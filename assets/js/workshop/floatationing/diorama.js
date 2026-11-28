@@ -1,14 +1,15 @@
-import {apertureCourse, apertureIncidence, crossingPose, framingWitness, signedAperture, tableRegarding} from "./aperture.js"
+import {apertureCourse, apertureIncidence, crossingPose, framingWitness, signedAperture, tableRegarding, turnAbout} from "./aperture.js"
 import {add, cabHit, cabRays, cross, dot, frame, look, projection, renderer, scale, scene, sectionDistance, sectionPlane, subtract, unit} from "./renderer.js"
 import {address, coordinate, registry} from "./sources.js"
 import {comparisonLabels, comparisonReadback, comparisonRecords, navAt} from "./commissioning_90544.js"
 import {arrivingCourse, coursePose, flatMonitor} from "./arriving.js"
 import {drawBunting} from "./bunting.js"
-import {keyboardNear, keyboardTurn, lockSelection, pick, railChord, screenRay, surfaceHits, sweepRegarding, wheelGain} from "./inspection.js"
+import {keyboardNear, keyboardTurn, lockSelection, pick, railChord, railPurchase, screenRay, surfaceHits, sweepRegarding, wheelGain} from "./inspection.js"
 
 // A single grab is a trial quarter-turn. Further turns start at the last admitted view.
 const grabLimit = Math.PI / 2
 const grabThreshold = 8
+const edgePositions = [[25, 4], [75, 4], [96, 25], [96, 75], [75, 96], [25, 96], [4, 75], [4, 25]]
 const exterior = {yaw: .66, pitch: .39}
 const ground = {yaw: -.55, pitch: .105}
 const modes = ["cutaway", "native", "closed", "horizontal", "bundle"]
@@ -32,7 +33,7 @@ function transition(current, command) {
       return {view: {...view, lock: null, travel: 0, detached: command.pivot, camera: command.camera},
         previous: view}
     case "return":
-      return previous ? {view: previous, previous: null} : current
+      return previous ? {view: previous, previous: previous.selectionOrigin ?? null} : current
     case "follow":
       return {view: {...view, ...ordinaryView, increment: "c", section: "open", lock: null, travel: 0,
         selected: command.source, arriving: command.arriving}, previous: view}
@@ -63,8 +64,9 @@ function transition(current, command) {
       return {view: {...view, ...ordinaryView, bearing: "exterior", section: view.section === "td" ? "open" : view.section, yaw: view.yaw + command.angle, lock: null, travel: 0}, previous: view}
     case "select":
       return {view: {...view, selected: command.source, lock: null, travel: 0,
+        ...(command.remember ? {detached: null, selectionOrigin: {...view, selectionOrigin: null}} : {}),
         nav: null, seam: command.source.id === view.seam ? view.seam : null},
-        previous: view.nav || view.detached ? previous : view}
+        previous: !command.remember && (view.nav || view.detached) ? previous : view}
     case "lock":
       return {view: {...view, lock: command.lock, travel: 0}, previous: view}
     default:
@@ -106,6 +108,10 @@ function mount(host, sendStory) {
   const railIndices = new Map(rail.map((sample, index) => [sample.id, index]))
   const wedges = new Map(world.inspection.wedges.map(wedge => [wedge.id, wedge]))
   const pilot = world.inspection.wedges[0]
+  const [railStart, railEnd] = pilot.interval
+  const railRevision = world.sources["Directed RAIL addresses.csv"]
+  const sectors = world.facets.filter(facet => facet.stations[0] === 28 && facet.stations[1] === 29)
+  const sectorCenter = scale(sectors.reduce((sum, facet) => add(sum, facet.frame.origin), [0, 0, 0]), 1 / sectors.length)
   const canvas = el("world")
   const course = arrivingCourse(world)
   const groundward = JSON.parse(host.dataset.groundward)
@@ -147,7 +153,7 @@ function mount(host, sendStory) {
     selected: engineering ? null : stations[0], cabCase: "cutaway", copy: false, lock: null, travel: 0,
     presentation: presentation()}, previous: null}
   let drag, drawing, rendered, animation
-  let sweepView, sweepStock
+  let sweepView, sweepStock, lastActivation, sectorRecord, railReciprocal
   let notice = ""
   let choices = []
   let lastReadback = null
@@ -156,6 +162,8 @@ function mount(host, sendStory) {
   const on = (node, kind, callback, options = {}) => node.addEventListener(kind, callback, {...options, signal: controller.signal})
 
   function dispatch(command) {
+    if (drag?.aperture && !drag.cancelled) cancelDrag()
+    lastActivation = null
     if (!engineering && !["approach", "detached-turn", "arrival"].includes(command.type)) {
       operation = {command: command.type, from: state.view.selected?.id ?? stations[station].id,
         toward: command.source?.id ?? command.patch?.selected?.id ?? state.view.selected?.id,
@@ -199,6 +207,21 @@ function mount(host, sendStory) {
 
   function apertureAction(action) {
     const v = state.view
+    if (action === "rail-opposed") {
+      if (railReciprocal === v) {
+        railReciprocal = null
+        return dispatch({type: "return"})
+      }
+      const from = v.selected
+      const target = rail[railStart].point
+      const {camera} = coursePose(course, railEnd, 0, true)
+      dispatch({type: "view", patch: {increment: "a", bearing: "exterior", section: "open", camera, selected: from},
+        arc: {kind: "Registered RAIL reciprocal comparison", addresses: [...pilot.entries].reverse(), eye: camera.eye,
+          target, forward: camera.forward, right: camera.right, up: camera.up,
+          inverse: "Return Regarding · restores the exact retained chart"} })
+      railReciprocal = state.view
+      return
+    }
     if (action === "forward" || action === "back") {
       if (crossing > 0 && action === "back") return regardingCrossing(crossing - 1)
       return sourceStation(station + (action === "forward" ? 1 : -1))
@@ -329,7 +352,7 @@ function mount(host, sendStory) {
   }
 
   function selection(record, hit, via) {
-    dispatch({type: "select", source: addressed(record, hit, via)})
+    dispatch({type: "select", source: addressed(record, hit, via), remember: !engineering})
   }
 
   function choose(id, via) {
@@ -349,7 +372,7 @@ function mount(host, sendStory) {
     }, via)
   }
 
-  function selectAt(x, y) {
+  function selectAt(x, y, activation) {
     if (!rendered || state.view.arriving) return
     if (state.view.chartPurchase) {
       if (!purchaseView || story.purchase?.second) return
@@ -365,14 +388,15 @@ function mount(host, sendStory) {
       return
     }
     choices = pick(rendered, state.view, x, y)
-    if (choices.length === 1) return takeHit(choices[0])
+    if (choices.length === 1) return takeHit(choices[0], activation)
+    lastActivation = null
     notice = choices.length
       ? "More than one source meets this purchase. Choose the admitted face or trace."
       : "No admitted source at this point. Use a WEDGE, an addressed witness, or a section."
     update()
   }
 
-  function takeHit(hit) {
+  function takeHit(hit, activation) {
     if (state.view.chartPurchase) {
       if (!purchaseView || story.purchase?.second) return
       const action = story.purchase ? "crossing" : "near"
@@ -395,7 +419,38 @@ function mount(host, sendStory) {
     const railIndex = railIndices.get(hit.id)
     const record = byId.get(hit.id) ?? hit
     const revision = railIndex === undefined ? hit.revision : world.sources["Directed RAIL addresses.csv"]
+    const source = addressed(record, {...hit, revision})
+    if (activation && !engineering) return activate(source, activation)
     selection(record, {...hit, revision})
+  }
+
+  function activate(source, {channel, count = 0, pixel = null} = {}) {
+    const v = state.view
+    const now = performance.now()
+    const previous = lastActivation
+    const same = v.selected?.id === source.id && v.selected.revision === source.revision
+    const stable = same && previous?.id === source.id && previous.revision === source.revision &&
+      previous.channel === channel && (!pixel || !previous.pixel || Math.hypot(...subtract(pixel, previous.pixel)) <= 18)
+    if (stable && (channel === "keyboard" || count === 2 || channel === "touch" && now - previous.time <= 520)) {
+      lastActivation = null
+      return attemptLock()
+    }
+    lastActivation = {id: source.id, revision: source.revision, channel, pixel, time: now}
+    if (count >= 2) {
+      notice = "LOCK withheld · the two activations must resolve the same locality."
+      return update()
+    }
+    if (same && !v.lock && !v.detached) return update()
+    const captured = lastActivation
+    dispatch({type: "select", source, remember: true})
+    lastActivation = captured
+  }
+
+  function selectSector(button, activation) {
+    const facet = sectors[Number(button.dataset.sector)]
+    if (!facet || !rendered) return
+    const record = byId.get(facet.id)
+    activate(addressed(record, {point: facet.frame.origin, frame: facet.frame, revision: facet.revision}), activation)
   }
 
   function requestStory(action, payload = {}, done = () => {}) {
@@ -509,10 +564,11 @@ function mount(host, sendStory) {
       return {type: "arrival", patch: {angle: yaw, aim, pose: arrivedPose(a, yaw, aim)}}
     }
     if (!engineering) {
-      if (!v.detached || !v.camera || !rendered) return null
-      const {point: origin, source, revision} = v.detached
+      if ((!v.detached && !v.lock) || !rendered) return null
+      const pivot = v.detached ?? {point: v.lock.point, source: v.lock.source, revision: v.lock.revision}
+      const {point: origin, source, revision} = pivot
       const axis = world.inspection.axis.direction
-      const base = v.camera
+      const base = frame(world, v, rendered.width / rendered.height)
       if (sweepView !== v) {
         sweepView = v
         sweepStock = scene(world, {...v, section: "open"}, v.selected)
@@ -523,9 +579,12 @@ function mount(host, sendStory) {
       const reason = obstruction ? `Turning stops at ${obstruction.id}. Last admitted Regarding held.` :
         sweep.reason ?? (limit && "This grab stops at a quarter-turn. Release to keep this Regarding.")
       const radius = Math.hypot(...cross(axis, subtract(base.eye, origin)))
-      const camera = sweep.angle ? look(sweep.eye, origin, base.lens) : base
+      const transport = vector => turnAbout(vector, [0, 0, 0], axis, sweep.angle)
+      const camera = sweep.angle ? {...base, eye: sweep.eye,
+        forward: transport(base.forward), right: transport(base.right), up: transport(base.up)} : base
       return {type: "detached-turn",
-        patch: sweep.angle ? {camera, yaw: v.yaw + sweep.angle} : null,
+        patch: sweep.angle ? {camera, yaw: v.yaw + sweep.angle,
+          lock: null, detached: pivot, travel: 0} : null,
         arc: {origin, axis, source, revision,
           requested, limit, angle: sweep.angle, developed: radius * Math.abs(sweep.angle), samples: sweep.samples,
           eye: camera.eye, target: origin, forward: camera.forward, right: camera.right, up: camera.up,
@@ -562,7 +621,7 @@ function mount(host, sendStory) {
       dispatch(command)
     } else {
       notice = !engineering && !state.view.detached ?
-        "Take Regarding LOCK and explicitly detach the aperture before turning." :
+        "Take Regarding LOCK at a locality before turning." :
         "YELLOW · the signed turning Arc meets a retained boundary."
       update()
     }
@@ -586,15 +645,38 @@ function mount(host, sendStory) {
     if (!engineering) {
       const near = apertureIncidence(aperture.reference, lock.eye, lock.forward)
       const exit = apertureIncidence(aperture.tunnelingExit, lock.eye, lock.forward)
-      if (!near.admitted || !exit.admitted || (lock.obstruction && lock.obstruction.distance < Math.max(near.depth, exit.depth))) {
-        notice = "LOCK withheld · the bearing must pass both finite CAB planes before occupied stock."
-        operation = {authority: "Regarding only", permitted: false, source: v.selected.id, near, exit, obstruction: lock.obstruction}
+      const cabDepth = Math.max(near.depth ?? Infinity, exit.depth ?? Infinity)
+      const blocked = lock.obstruction && lock.obstruction.distance < cabDepth
+      const aligned = near.admitted && exit.admitted && !blocked
+      const isRail = railIndices.has(v.selected.id)
+      const faceIncidence = id => {
+        const piece = world.stock.find(part => part.id === id)
+        const face = piece.faces[0]
+        const right = unit(subtract(face[1], face[0])), up = unit(subtract(face.at(-1), face[0]))
+        const center = scale(face.reduce((sum, point) => add(sum, point), [0, 0, 0]), 1 / face.length)
+        const chart = {center, right, up, normal: unit(cross(right, up)),
+          halfSpans: [Math.hypot(...subtract(face[1], face[0])) / 2, Math.hypot(...subtract(face.at(-1), face[0])) / 2]}
+        return {id: id + "/face/0", revision: piece.hash, chart,
+          incidence: apertureIncidence(chart, lock.eye, lock.forward)}
+      }
+      const planes = {monitor: faceIncidence("cb:monitor"), glass: faceIncidence("cb:glass")}
+      if ((!aligned && (!isRail || lock.obstruction)) || lock.limit <= 0) {
+        notice = lock.obstruction ? `LOCK withheld · ${lock.obstruction.id} occludes the ray.` :
+          "LOCK withheld · the bearing misses a finite CAB section or has no clear travel."
+        operation = {authority: "Regarding only", permitted: false, source: v.selected.id, near, exit, planes, obstruction: lock.obstruction}
         return update()
       }
-      lock.aperture = {near, exit, lens: lock.lens, reference: aperture.reference}
+      lock.aperture = {near, exit, lens: lock.lens, reference: aperture.reference, planes,
+        presentationOnly: !aligned, qualification: aligned ? "Digital CAB incidence" :
+          "RAIL presentation only · finite CAB incidence withheld; no embodied clearance"}
+
       state = {...state, previous: state.view}
     }
     dispatch({type: "lock", lock, arc: {bearing: lock.forward, extent: lock.limit, aperture: lock.aperture}})
+    if (lock.aperture?.presentationOnly) {
+      notice = "RAIL presentation only · finite CAB incidence withheld."
+      update()
+    }
   }
 
   function approach(distance) {
@@ -819,17 +901,18 @@ function mount(host, sendStory) {
     el("copy").setAttribute("aria-pressed", String(v.copy))
     el("lock").disabled = !v.selected?.point || Boolean(v.lock || v.detached || v.nav || v.chartPurchase || a)
     el("steer").disabled = Boolean(v.chartPurchase || a?.phase === "approaching" ||
-      (!engineering && !a && !v.detached))
+      (!engineering && !a && !v.detached && !v.lock))
     if (!engineering) {
       const help = a?.phase === "arrived" ? "Grab and drag sideways to turn from the COB." :
         v.chartPurchase ? "Choose a point on the marked purchase chart." :
-        v.detached ? "Grab and drag sideways to turn. Return restores the LOCK." :
-        v.lock ? "Sweep up or use the wheel to approach. Detach to turn." :
-        "Choose LOCK reference aperture to approach and turn, or drag XT FROM HERE along the visible RAIL."
+        v.detached ? "Grab to continue turning. Return restores the pre-LOCK Regarding." :
+        v.lock ? "Wheel or sweep up to approach. Grab sideways to turn from the purchase." :
+        "Select a locality, then double-click to LOCK. Trace the projected RAIL to Regard along it."
       const regardingStatus = el("regarding-help")
       const message = notice || help
       if (regardingStatus.textContent !== message) regardingStatus.textContent = message
       el("detach").disabled = !v.lock || !!a
+      el("detach").hidden = !["cab:reference/near", "cb:glass/face/0"].includes(v.lock?.source)
       el("course-forward").textContent = station === 0 ? "THROUGH SEVENTH" : "TOWARD SIXTH"
       el("course-forward").disabled = station === 2 || !!a || v.chartPurchase
       el("course-back").disabled = (station === 0 && crossing < 1) || !!a || v.chartPurchase
@@ -865,7 +948,7 @@ function mount(host, sendStory) {
       const record = {station: locality.id, whatFor: locality.purpose,
         qualification: "View office · constitutional Card and independent FOUR/SIX transform withheld",
         bounds: {SIX: world.six.bounds, FOUR: "YELLOW · no mounted chart transform"},
-        aperture, operation, table, framing: framingOpen ? framing : null,
+        aperture, operation, sector: sectorRecord, table, framing: framingOpen ? framing : null,
         lanterning: {count: lanterns, source: v.selected?.id, Footings: framing.acquiredFootings},
         entrance: entrance === null ? null : {step: entrance, office: entranceText,
           scope: "Digital approach · Alcove mount and embodied optics YELLOW",
@@ -876,6 +959,7 @@ function mount(host, sendStory) {
       el("aperture-record").textContent = JSON.stringify(record, null, 2)
       host.dataset.apertureRecord = JSON.stringify(record)
       canvas.dataset.grab = v.lock ? "approach" : v.detached || a?.phase === "arrived" ? "turn" : ""
+      el("rail-trace-surface").hidden = Boolean(v.lock || v.detached || a || v.chartPurchase)
       canvas.dataset.dragging = String(Boolean(drag?.aperture && drag.moved && !drag.cancelled))
     }
     el("near").hidden = el("far").hidden = !v.lock
@@ -1064,9 +1148,47 @@ function mount(host, sendStory) {
         host.dataset.signedAperture = JSON.stringify({reference: aperture.reference.source,
           forward, reversed, projection: projection(aperture.reference.center, camera, rendered.width, rendered.height)})
       }
+      if (!engineering) furnishEdgeAndTrace(displayed)
       host.dataset.ready = "true"
       el("render-status").hidden = true
     })
+  }
+
+  function furnishEdgeAndTrace(displayed) {
+    const {camera, width, height} = rendered
+    const lensCenter = projection(sectorCenter, camera, width, height)
+    const sectorSelected = sectors.find(facet => facet.id === state.view.selected?.id)
+    for (const button of all("[data-sector]")) {
+      const i = Number(button.dataset.sector), [x, y] = edgePositions[i]
+      button.style.left = `${x}%`
+      button.style.top = `${y}%`
+      button.setAttribute("aria-pressed", String(sectorSelected === sectors[i]))
+      button.disabled = Boolean(state.view.chartPurchase || state.view.arriving)
+    }
+    sectorRecord = sectorSelected && {
+      source: sectorSelected.id, revision: sectorSelected.revision, sectors: sectorSelected.sectors,
+      span: sectorSelected.stations, original: sectorSelected.original.frame, corrected: sectorSelected.frame,
+      mapping: {order: "Clockwise from top left · trial", aperturePercent: edgePositions[sectorSelected.sectors[0]]},
+      projectedCenter: lensCenter, projectedFacet: projection(sectorSelected.frame.origin, camera, width, height),
+      signedIncidence: dot(camera.forward, sectorSelected.frame.normal),
+      eye: camera.eye, ray: camera.forward, authority: "Regarding only · shell outward and embodied fit YELLOW"
+    }
+    const record = el("roundabout-record")
+    if (record) record.textContent = sectorRecord ? JSON.stringify(sectorRecord, null, 2) : ""
+    host.dataset.sectorRecord = JSON.stringify(sectorRecord ?? null)
+    const surface = el("rail-trace-surface")
+    if (drag?.rail || surface.hidden) return
+    const strips = []
+    for (let index = railStart; index < railEnd; index++) {
+      const chord = railChord(rendered, displayed, rail[index].point, rail[index + 1].point)
+      if (chord.reason) continue
+      const strip = document.createElement("span")
+      const [[x, y]] = chord.points
+      const angle = Math.atan2(chord.vector[1], chord.vector[0])
+      strip.style.cssText = `left:${x}px;top:${y - 7}px;width:${chord.length}px;transform:rotate(${angle}rad)`
+      strips.push(strip)
+    }
+    surface.replaceChildren(...strips)
   }
 
   function options(id, entries, empty) {
@@ -1096,6 +1218,33 @@ function mount(host, sendStory) {
     }
     section.append(heading, controls)
     el("witnesses").append(section)
+  }
+
+  function activateButton(button, activation) {
+    if (button.dataset.sector !== undefined) return selectSector(button, activation)
+    const id = button.dataset.locality
+    const sample = rail[railIndices.get(id)]
+    activate(addressed(byId.get(id), {point: sample.point, revision: railRevision,
+      frame: {origin: sample.point, u: sample.tangent, up: sample.up}}), activation)
+  }
+
+  for (const button of all("[data-locality], [data-sector]")) {
+    on(button, "keydown", event => {
+      if (button.dataset.locality && ["ArrowUp", "ArrowDown"].includes(event.key) && !drag) {
+        const v = state.view
+        if (v.lock || v.detached || v.arriving || v.chartPurchase || !rendered) return
+        event.preventDefault()
+        const n = railIndices.get(v.selected?.id) ?? railStart
+        const next = n + (event.key === "ArrowUp" ? 1 : -1)
+        const edge = next >= railStart && next <= railEnd && railChord(rendered, v, rail[n].point, rail[next].point)
+        if (edge && !edge.reason) return trace(next)
+        notice = edge?.reason ?? "The signed RAIL interval ends here."
+        return update()
+      }
+      if (!["Enter", " "].includes(event.key) || event.repeat || drag) return
+      event.preventDefault()
+      if (!state.view.chartPurchase && !state.view.arriving) activateButton(button, {channel: "keyboard"})
+    })
   }
 
   on(host, "click", event => {
@@ -1154,6 +1303,10 @@ function mount(host, sendStory) {
       section: v.section === "td" ? "td" : "open", camera: v.section === "td" ? v.camera : null})
     if (data.nav !== undefined) return navigate(Number(data.nav), v.nav?.index ?? 0, "course comparison")
     if (data.seamView && v.seam) return seamRegarding(v.seam, data.seamView)
+    if (data.locality || data.sector !== undefined) {
+      const activation = {channel: event.detail === 0 ? "keyboard" : event.pointerType || "mouse", count: event.detail}
+      return activateButton(button, activation)
+    }
     if (data.source) return choose(data.source)
     if (data.wedge) {
       if (suppressWedgeClick === data.wedge && event.detail !== 0) {
@@ -1273,7 +1426,9 @@ function mount(host, sendStory) {
       return
     }
     const r = canvas.getBoundingClientRect()
-    selectAt(event.clientX - r.left, event.clientY - r.top)
+    const pixel = [event.clientX - r.left, event.clientY - r.top]
+    if (!engineering && state.view.lock && event.detail >= 2) return
+    selectAt(...pixel, {channel: event.pointerType || "mouse", count: event.detail, pixel})
   })
   const keyboard = event => {
     if (drag) return
@@ -1282,7 +1437,7 @@ function mount(host, sendStory) {
       turn(event.key === "ArrowRight" ? keyboardTurn : -keyboardTurn)
     } else if (event.currentTarget === canvas && event.key === "Enter" && rendered) {
       event.preventDefault()
-      selectAt(rendered.width / 2, rendered.height / 2)
+      selectAt(rendered.width / 2, rendered.height / 2, {channel: "keyboard"})
     } else if (["+", "=", "-"].includes(event.key) && state.view.lock) {
       event.preventDefault()
       approach(event.key === "-" ? -keyboardNear : keyboardNear)
@@ -1298,17 +1453,60 @@ function mount(host, sendStory) {
     approach(-pixels * wheelGain)
   }, {passive: false})
 
+  function localPixel(event) {
+    const box = canvas.getBoundingClientRect()
+    return [event.clientX - box.left, event.clientY - box.top]
+  }
+  function traceHit(view, standing, pixel, first, last) {
+    const hits = [], refusals = []
+    for (let i = first; i <= last; i++) {
+      const hit = railPurchase(view, standing, rail, i, pixel)
+      if (hit.reason) refusals.push(hit.reason)
+      else hits.push(hit)
+    }
+    hits.sort((a, b) => a.gap - b.gap)
+    const closest = hits[0]
+    if (!closest) return {reason: refusals.find(reason => reason.includes("occluded")) ??
+      "The pointer left the connected, visible RAIL interval."}
+    if (hits.some(hit => Math.abs(hit.index - closest.index) > 1 && hit.gap < closest.gap + 1 &&
+        hit.t > .05 && hit.t < .95 && closest.t > .05 && closest.t < .95)) {
+      return {reason: "Multiple disconnected RAIL chords meet this purchase."}
+    }
+    return closest
+  }
+
   if (!engineering) {
-    on(canvas, "pointerdown", event => {
-      if (drag || !event.isPrimary || event.button !== 0) return
+    const surface = el("rail-trace-surface")
+    const begin = event => {
+      if (drag || !event.isPrimary || event.button !== 0 || !rendered) return
       suppressApertureClick = false
       const v = state.view
-      const mode = v.lock ? "approach" : v.detached || v.arriving?.phase === "arrived" ? "turn" : null
-      if (!mode) return
-      drag = {id: event.pointerId, aperture: mode, x: event.clientX, y: event.clientY,
-        width: canvas.clientWidth, origin: state, operation, notice, choices, angle: 0, moved: false}
-      canvas.focus({preventScroll: true})
-      canvas.setPointerCapture(event.pointerId)
+      if (v.chartPurchase) return
+      const pixel = localPixel(event)
+      const hit = !v.lock && !v.detached && !v.arriving ? traceHit(rendered, v,
+        pixel, railStart, railEnd - 1) : null
+      const mode = v.lock ? "locked" : v.detached || v.arriving?.phase === "arrived" ? "turn" :
+        hit && !hit.reason ? "trace" : null
+      drag = {id: event.pointerId, aperture: mode ?? "pending", x: event.clientX, y: event.clientY,
+        width: canvas.clientWidth, origin: state, operation, notice, choices, angle: 0, moved: false,
+        captureTarget: mode ? event.currentTarget : null,
+        rail: mode === "trace" ? {view: rendered, interval: pilot.entries, current: hit, source: hit} : null}
+      if (mode) {
+        canvas.focus({preventScroll: true})
+        event.currentTarget.setPointerCapture(event.pointerId)
+      }
+    }
+    on(canvas, "pointerdown", begin)
+    on(surface, "pointerdown", begin)
+    on(surface, "click", event => {
+      if (suppressApertureClick) {
+        suppressApertureClick = false
+        return
+      }
+      if (!rendered) return
+      const pixel = localPixel(event)
+      const hit = traceHit(rendered, state.view, pixel, railStart, railEnd - 1)
+      if (!hit.reason) activate(sourceFromTrace(hit), {channel: event.pointerType || "mouse", pixel, count: event.detail})
     })
   }
   let suppressWedgeClick = null
@@ -1317,64 +1515,63 @@ function mount(host, sendStory) {
       if (drag || !event.isPrimary || event.button !== 0 || state.view.chartPurchase) return
       suppressWedgeClick = null
       const wedge = wedges.get(button.dataset.wedge), [start, end] = wedge.interval
-      const v = state.view
-      if (!engineering && (wedge !== pilot || !rendered || v.lock || v.detached || v.arriving)) return
       const index = railIndices.get(state.view.selected?.id)
       drag = {id: event.pointerId, x: event.clientX, width: el("square").clientWidth,
         origin: state, wedge, start, end, index: index >= start && index <= end ? index : start}
-      if (!engineering) {
-        drag.rail = {view: rendered, y: event.clientY, operation, notice, choices}
-      }
       button.setPointerCapture(event.pointerId)
     })
   }
   function restoreDrag() {
     state = drag.origin
-    const snapshot = drag.rail ?? (drag.aperture ? drag : null)
+    const snapshot = drag.aperture ? drag : null
     if (snapshot) ({operation, notice, choices} = snapshot)
   }
 
-  function tracePilot(active, dx, dy) {
-    const {view} = active.rail, original = active.origin.view
-    const current = rail[active.index]
-    const ascending = active.index !== active.end
-    const neighbor = rail[active.index + (ascending ? 1 : -1)]
-    const tangent = ascending ? railChord(view, original, current.point, neighbor.point) :
-      railChord(view, original, neighbor.point, current.point)
-    let last = active.index, requestedDelta = 0, refusal = tangent.reason
+  function sourceFromTrace(hit) {
+    const id = hit.pair[hit.t < .5 ? 0 : 1]
+    return addressed(byId.get(id), {point: hit.point, revision: railRevision, clip: true,
+      frame: {origin: hit.point, u: hit.tangent, up: hit.up}})
+  }
+
+  function tracePilot(active, event) {
+    const {view, source, current} = active.rail
+    const pixel = localPixel(event)
+    const next = traceHit(view, active.origin.view, pixel,
+      Math.max(railStart, current.index - 1), Math.min(railEnd - 1, current.index + 1))
+    const refusal = next.reason ?? null
     if (!refusal) {
-      const signed = dot([dx, dy], tangent.direction)
-      requestedDelta = Math.round(signed * (active.end - active.start) / active.width * 4)
-      const requested = clamp(active.index + requestedDelta, active.start, active.end)
-      const step = Math.sign(requested - active.index)
-      while (last !== requested) {
-        const from = rail[last], to = rail[last + step]
-        const chord = railChord(view, original, from.point, to.point)
-        if (chord.reason || dot(chord.direction, tangent.direction) * step <= 0) {
-          refusal = chord.reason ?? "The RAIL changes signed screen direction here."
-          break
-        }
-        last += step
-      }
-      if (!refusal && requested !== active.index + requestedDelta) refusal = "The signed WEDGE interval ends here."
-      if (last !== active.index) trace(last, active.wedge.id)
+      active.rail.current = next
+      const selection = sourceFromTrace(next)
+      state = transition(active.origin, {type: "select", source: selection, remember: true})
     }
-    operation = {command: "Signed RAIL Regarding", interval: active.wedge.entries, from: current.id,
-      toward: rail[last].id, revision: world.sources["Directed RAIL addresses.csv"],
-      orderedTangent: current.tangent, normal: unit(cross(current.tangent, current.up)),
-      projectedChord: tangent.vector, eye: view.camera.eye, forward: view.camera.forward,
-      right: view.camera.right, up: view.camera.up, target: rail[last].point,
-      requestedStationDelta: requestedDelta, signedStationDelta: last - active.index, refusal, authority: "Regarding only"}
+    const target = active.rail.current
+    operation = {command: "Projected RAIL Regarding", interval: active.rail.interval,
+      from: source.pair, pair: target.pair, t: target.t, revision: railRevision,
+      target: target.point, orderedTangent: target.tangent, up: target.up,
+      signedProgress: target.progress - source.progress, signedStep: target.progress - current.progress, progress: target.progress,
+      projectedChord: target.chord.vector, eye: view.camera.eye, forward: view.camera.forward,
+      right: view.camera.right, cameraUp: view.camera.up, aperture: aperture.reference,
+      requestedPixel: pixel, refusal, authority: "Regarding only"}
     notice = refusal ?? ""
     update()
   }
 
+  function cancelDrag() {
+    if (!drag || drag.cancelled) return
+    restoreDrag()
+    drag.cancelled = true
+    lastActivation = null
+    update()
+  }
+
+  on(window, "pointerdown", event => {
+    if (drag?.aperture && event.pointerId !== drag.id) cancelDrag()
+  }, {capture: true})
+
   on(window, "keydown", event => {
     if (event.key !== "Escape") return
     if (drag) {
-      restoreDrag()
-      drag.cancelled = true
-      update()
+      cancelDrag()
     } else if (state.view.arriving) returnRegarding()
     else if (purchaseView || story.purchase || story.hold) releasePurchase()
   })
@@ -1388,6 +1585,20 @@ function mount(host, sendStory) {
   on(window, "pointermove", event => {
     if (drag?.id !== event.pointerId || drag.cancelled) return
     const distance = event.clientX - drag.x
+    if (drag.aperture === "pending") {
+      if (Math.hypot(distance, event.clientY - drag.y) >= grabThreshold) cancelDrag()
+      return
+    }
+    if (drag.aperture === "trace") {
+      if (Math.hypot(distance, event.clientY - drag.y) < 3 && !drag.moved) return
+      drag.moved = true
+      return tracePilot(drag, event)
+    }
+    if (drag.aperture === "locked") {
+      const dy = event.clientY - drag.y
+      if (Math.hypot(distance, dy) < grabThreshold) return
+      drag.aperture = Math.abs(dy) > Math.abs(distance) && event.pointerType === "touch" ? "approach" : "turn"
+    }
     if (drag.aperture === "approach") {
       const sweep = drag.y - event.clientY
       if (Math.abs(sweep) < 8 && !drag.moved) return
@@ -1399,13 +1610,8 @@ function mount(host, sendStory) {
     if (drag.aperture && Math.abs(distance) < grabThreshold && !drag.moved) return
     if (drag.aperture) drag.moved = true
     if (drag.wedge) {
-      const dy = drag.rail ? event.clientY - drag.rail.y : 0
-      if (Math.hypot(distance, dy) < grabThreshold && !drag.moved) return
+      if (Math.abs(distance) < grabThreshold && !drag.moved) return
       drag.moved = true
-      if (drag.rail) {
-        restoreDrag()
-        return tracePilot(drag, distance, dy)
-      }
       drag.target = clamp(drag.index + Math.round(distance * (drag.end - drag.start) / drag.width * 4),
         drag.start, drag.end)
       state = drag.origin
@@ -1425,21 +1631,24 @@ function mount(host, sendStory) {
     state = command ? transition(drag.origin, command) : drag.origin
     update()
   })
-  for (const eventName of ["pointerup", "pointercancel"]) {
+  for (const eventName of ["pointerup", "pointercancel", "lostpointercapture"]) {
     on(window, eventName, event => {
       if (drag?.id !== event.pointerId) return
+      // Chromium may deliver the preceding gesture's release after a new down.
+      if (eventName === "lostpointercapture" && (!drag.moved || drag.captureTarget !== event.target || event.target.hasPointerCapture?.(event.pointerId))) return
       const completed = drag
       const keepPreview = eventName === "pointerup" && !completed.cancelled &&
-        (completed.aperture === "turn" || completed.rail)
+        (completed.aperture === "turn" || completed.aperture === "trace")
       if (!keepPreview) restoreDrag()
       drag = null
       if (completed.aperture && (completed.moved || completed.cancelled)) {
         suppressApertureClick = true
+        lastActivation = null
         if (completed.aperture === "approach" && eventName === "pointerup" && !completed.cancelled) return approach(completed.sweep)
       }
       if (completed.wedge && (completed.moved || completed.cancelled)) {
         suppressWedgeClick = completed.wedge.id
-        if (eventName === "pointerup" && !completed.cancelled && !completed.rail) return trace(completed.target, completed.wedge.id)
+        if (eventName === "pointerup" && !completed.cancelled) return trace(completed.target, completed.wedge.id)
       }
       if (eventName === "pointerup" && completed.angle && !completed.cancelled && !keepPreview) turn(completed.angle)
       else update()

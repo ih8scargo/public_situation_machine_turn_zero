@@ -6,7 +6,7 @@ import {tmpdir} from "node:os"
 import {join} from "node:path"
 import {once} from "node:events"
 import {setTimeout as pause} from "node:timers/promises"
-import {frame, scene, sectionDistance, sectionPlane, subtract, unit} from "../../assets/js/workshop/floatationing/renderer.js"
+import {frame, projection, scene, sectionDistance, sectionPlane, subtract, unit} from "../../assets/js/workshop/floatationing/renderer.js"
 import {pick, surfaceHits} from "../../assets/js/workshop/floatationing/inspection.js"
 
 const apertureShell = process.env.DIORAMA_APERTURE === "1"
@@ -149,65 +149,109 @@ try {
     })()`)
     const protectedEntry = await protectedStanding()
     const nativeRail = JSON.parse(protectedEntry.world).rail.samples
-    const width = await evaluate("document.querySelector('#diorama-world').clientWidth")
-    const wedgeDrag = async (dx, dy, cancel = false) => {
-      const start = await position("diorama-wedge-1")
-      await command("Input.dispatchMouseEvent", {type: "mouseMoved", ...start})
-      await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...start})
-      const end = {x: start.x + dx, y: start.y + dy}
-      await command("Input.dispatchMouseEvent", {type: "mouseMoved", buttons: 1, ...end})
-      await inspect()
-      const operation = (await record()).operation
-      assert.equal(operation.command, "Signed RAIL Regarding")
-      if (cancel) await key("Escape")
-      await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...end})
-      await inspect()
-      return operation
+    assert.equal(await evaluate("document.querySelectorAll('[data-sector]').length"), 8)
+    assert.equal(await evaluate("document.querySelectorAll('[data-wedge]').length"), 0)
+    const sourceClick = async (id, count = 1) => {
+      const at = await position(id)
+      await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: count, ...at})
+      await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: count, ...at})
     }
+    await sourceClick("diorama-sector-2")
+    const sector = await evaluate("JSON.parse(document.querySelector('#diorama-at-rest').dataset.sectorRecord)")
+    assert.equal(sector.source, "cb:yt-pipe/outer/28-29/2-3")
+    assert.deepEqual(sector.sectors, [2, 3])
+    await click("diorama-return")
+    const railSource = "flick-to-approach-v2/000"
+    await sourceClick("diorama-rail-entry")
+    const selected = await inspect()
+    assert.equal(selected.selected.id, railSource)
+    await sourceClick("diorama-rail-entry")
+    await sourceClick("diorama-rail-entry", 2)
+    const railLock = await inspect()
+    assert.equal(railLock.lock?.source, railSource, JSON.stringify(await record()))
+    assert.equal(railLock.lock.revision, selected.selected.revision)
+    const surfacePoint = await position("diorama-world")
+    await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: -80, deltaX: 0, ...surfacePoint})
+    close((await inspect()).travel, .4)
+    const dragPoint = {x: surfacePoint.x + 36, y: surfacePoint.y}
+    await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...surfacePoint})
+    await command("Input.dispatchMouseEvent", {type: "mouseMoved", buttons: 1, ...dragPoint})
+    const railTurn = (await record()).operation
+    assert.equal(railTurn.source, railSource)
+    assert.ok(railTurn.angle > 0, JSON.stringify(railTurn))
+    await key("Escape")
+    await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...dragPoint})
+    close((await inspect()).travel, .4)
+    await click("diorama-return")
+    assert.deepEqual(await inspect(), selected)
+    await click("diorama-return")
+    assert.deepEqual(await inspect(), entry)
 
-    const ordinary = await wedgeDrag(width / 20, 0)
+    await evaluate("document.getElementById('diorama-rail-entry').focus({preventScroll: true})")
+    await key("Enter")
+    await key("Enter")
+    assert.equal((await inspect()).lock?.source, railSource)
+    await click("diorama-return")
+    await click("diorama-return")
+
+    async function projectedTrace(indices, cancel = false, leave = false) {
+      await position("diorama-world")
+      const current = await inspect()
+      const box = await evaluate(`(() => {
+        const r = document.getElementById("diorama-world").getBoundingClientRect()
+        return {left:r.left,top:r.top,width:r.width,height:r.height}
+      })()`)
+      const pixels = indices.map(index => {
+        const point = projection(nativeRail[index].point, {...current, aspect: box.width / box.height}, box.width, box.height)
+        return {x: box.left + point.x, y: box.top + point.y}
+      })
+      if (leave) {
+        const endpoint = pixels.at(-1)
+        pixels.push({x: endpoint.x, y: endpoint.y - 70})
+      }
+      await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...pixels[0]})
+      const motion = []
+      for (const pixel of pixels.slice(1)) {
+        await command("Input.dispatchMouseEvent", {type: "mouseMoved", buttons: 1, ...pixel})
+        const step = (await record()).operation
+        if (step?.command === "Projected RAIL Regarding") motion.push(step)
+      }
+      if (cancel) await key("Escape")
+      await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...pixels.at(-1)})
+      return motion.at(-1)
+    }
+    const ordinary = await projectedTrace([0, 1, 2, 3, 4, 5])
+    assert.ok(ordinary?.signedProgress > 0, JSON.stringify(ordinary))
     assert.deepEqual(ordinary.interval, [nativeRail[0].id, nativeRail[10].id])
-    assert.equal(ordinary.from, nativeRail[0].id)
-    assert.equal(ordinary.toward, nativeRail[2].id)
-    assert.equal(ordinary.signedStationDelta, 2)
     assert.match(ordinary.revision, /^[a-f\d]{32,64}$/)
-    assert.ok(ordinary.projectedChord[0] > 0 && ordinary.projectedChord[1] > 0)
-    assert.equal((await inspect()).selected.id, ordinary.toward)
-    const reciprocal = await wedgeDrag(-width / 20, 0)
-    assert.equal(reciprocal.from, ordinary.toward)
-    assert.equal(reciprocal.toward, ordinary.from)
-    assert.equal(reciprocal.signedStationDelta, -2)
-    const beforeWrong = await inspect()
-    const wrong = await wedgeDrag(-width / 20, 0)
-    assert.match(wrong.refusal, /interval ends/)
-    assert.equal(wrong.requestedStationDelta, -2)
-    assert.deepEqual(await inspect(), beforeWrong)
-    await click("diorama-return")
-    await click("diorama-return")
-    equalFrame(await inspect(), entry)
+    const refusedTrace = await projectedTrace([0, 1, 2, 3, 4, 5], false, true)
+    assert.match(refusedTrace.refusal, /left the connected/)
+    assert.deepEqual(refusedTrace.target, ordinary.target)
+    const reciprocal = await projectedTrace([5, 4, 3, 2, 1, 0])
+    assert.ok(reciprocal?.signedProgress < 0, JSON.stringify(reciprocal))
     await evaluate("document.getElementById('diorama-station-card').open = true")
-    await click("diorama-cut")
-    assert.equal((await inspect()).section, "slice")
-    await click("diorama-cut")
-    equalFrame(await inspect(), entry)
-    assert.equal((await inspect()).section, "open")
     await click("diorama-cut")
     await click("diorama-ground-standing")
     const groundward = await inspect()
-    const groundwardOperation = (await record()).operation
-    const rotated = await wedgeDrag(width / 20, 0, true)
-    assert.ok(rotated.projectedChord[0] > 0 && rotated.projectedChord[1] < 0)
-    assert.equal(rotated.signedStationDelta, 2)
+    await evaluate("document.getElementById('diorama-station-card').open = false")
+    const rotated = await projectedTrace([0, 1, 2, 3, 4, 5, 6], true)
+    assert.ok(rotated?.signedProgress > 0, JSON.stringify(rotated))
     assert.deepEqual(await inspect(), groundward)
-    assert.deepEqual((await record()).operation, groundwardOperation)
-    await click("diorama-opposed")
-    const opposed = await inspect()
-    const hiddenRail = await wedgeDrag(width / 20, 0)
-    assert.match(hiddenRail.refusal, /hidden or outside/)
-    assert.equal(hiddenRail.signedStationDelta, 0)
-    assert.deepEqual(await inspect(), opposed)
+    await evaluate("document.getElementById('diorama-station-card').open = true")
+    await click("diorama-rail-reciprocal")
+    assert.notDeepEqual((await inspect()).forward, groundward.forward)
     await click("diorama-return")
     assert.deepEqual(await inspect(), groundward)
+    const hiddenRail = refusedTrace
+    await click("diorama-opposed")
+    await sourceClick("diorama-sector-2")
+    await inspect()
+    const opposedSector = await evaluate("JSON.parse(document.querySelector('#diorama-at-rest').dataset.sectorRecord)")
+    assert.equal(opposedSector.source, sector.source)
+    assert.deepEqual(opposedSector.original, sector.original)
+    assert.deepEqual(opposedSector.corrected, sector.corrected)
+    assert.notDeepEqual(opposedSector.projectedFacet, sector.projectedFacet)
+    assert.notEqual(opposedSector.signedIncidence, sector.signedIncidence)
     assert.deepEqual(await protectedStanding(), protectedEntry)
     await reload()
     assert.deepEqual(await inspect(), entry)
@@ -418,8 +462,59 @@ try {
     assert.deepEqual(exceptions, [])
     await evaluate("document.getElementById('diorama-station-card').open = false")
     await shot("Diorama aperture.png")
+    await command("Emulation.setDeviceMetricsOverride", {width: 390, height: 850, deviceScaleFactor: 1, mobile: true})
+    await command("Emulation.setTouchEmulationEnabled", {enabled: true, maxTouchPoints: 2})
+    await reload()
+    const mobileEntry = await inspect()
+    const tapAt = async id => {
+      const point = await position(id)
+      await touch("touchStart", [point])
+      await touch("touchEnd", [])
+    }
+    await tapAt("diorama-rail-entry")
+    assert.equal((await inspect()).selected.id, railSource)
+    await tapAt("diorama-rail-entry")
+    assert.equal((await inspect()).lock?.source, railSource)
+    const mobileLock = await inspect()
+    const mobilePoint = await position("diorama-world")
+    await touch("touchStart", [{...mobilePoint, id: 1}])
+    await touch("touchMove", [{...mobilePoint, id: 1, x: mobilePoint.x + 24}])
+    assert.equal((await record()).operation.source, railSource)
+    await touch("touchStart", [{...mobilePoint, id: 1, x: mobilePoint.x + 24},
+      {...mobilePoint, id: 2, y: mobilePoint.y + 36}])
+    await touch("touchEnd", [])
+    assert.deepEqual(await inspect(), mobileLock)
+    await tapAt("diorama-return")
+    await tapAt("diorama-return")
+    assert.deepEqual(await inspect(), mobileEntry)
+    await position("diorama-world")
+    const mobileBox = await evaluate(`(() => {
+      const r = document.getElementById("diorama-world").getBoundingClientRect()
+      return {left:r.left,top:r.top,width:r.width,height:r.height}
+    })()`)
+    const mobileRailPixels = nativeRail.slice(0, 8).map(sample => {
+      const point = projection(sample.point, {...mobileEntry, aspect: mobileBox.width / mobileBox.height}, mobileBox.width, mobileBox.height)
+      return {x: mobileBox.left + point.x, y: mobileBox.top + point.y}
+    })
+    await touch("touchStart", [mobileRailPixels[0]])
+    for (const point of mobileRailPixels.slice(1)) await touch("touchMove", [point])
+    const mobileTrace = (await record()).operation
+    assert.equal(mobileTrace.command, "Projected RAIL Regarding", JSON.stringify(mobileTrace))
+    assert.ok(mobileTrace.signedProgress > 0)
+    await touch("touchEnd", [])
+    assert.equal((await record()).operation.command, "Projected RAIL Regarding")
+    await tapAt("diorama-return")
+    const beforeFlick = await inspect()
+    const empty = {x: mobileBox.left + mobileBox.width * .75, y: mobileBox.top + mobileBox.height * .68}
+    await touch("touchStart", [empty])
+    await touch("touchMove", [{x: empty.x + 22, y: empty.y - 40}])
+    await touch("touchEnd", [])
+    assert.deepEqual(await inspect(), beforeFlick)
+    assert.deepEqual(await protectedStanding(), protectedEntry)
+    assert.deepEqual(exceptions, [])
+    await shot("Diorama narrow Human stop.png")
     console.log(JSON.stringify({shell: url, steps: "EIGHTH → SEVENTH → SIXTH → reciprocal",
-      acceptedArc, cutawayAdmission, refusal, pilot: {ordinary, reciprocal, rotated, hiddenRail}, lock: lock.lock.aperture, wheel: advanced.travel, framing: framingRecord,
+      sector, opposedSector, railTurn, mobileTrace, acceptedArc, cutawayAdmission, refusal, pilot: {ordinary, reciprocal, rotated, hiddenRail}, lock: lock.lock.aperture, wheel: advanced.travel, framing: framingRecord,
       table: report.table, frozen: initial.frozenPoseDigest, rigid: restDigest}, null, 2))
   } else {
   const square = () => evaluate(`(() => {

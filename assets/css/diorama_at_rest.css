@@ -306,7 +306,7 @@ body:has(.diorama) {
 .diorama[data-engineering="false"] .diorama-steering { gap: .3rem; }
 .diorama[data-engineering="false"] #diorama-world[data-grab="approach"],
 .diorama[data-engineering="false"] #diorama-world[data-grab="turn"],
-.diorama[data-engineering="false"] .diorama-wedge-1 { touch-action: none; }
+.diorama[data-engineering="false"] #diorama-world[data-grab="trace"] { touch-action: none; }
 #diorama-world[data-grab="turn"] { cursor: grab; }
 #diorama-world[data-dragging="true"] { cursor: grabbing; }
 .diorama-regarding-help {
@@ -322,4 +322,37 @@ body:has(.diorama) {
   .diorama-aperture-stations { inset: .6rem 16% auto; }
   .diorama-aperture-stations details[open] { max-height: 52vw; overflow: auto; }
   .diorama-aperture-stations button { padding: .35rem .4rem; font-size: .68rem; }
+}
+
+.diorama-roundabout { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.diorama-roundabout button {
+  position: absolute;
+  min-width: 2rem;
+  min-height: 2rem;
+  padding: .24rem;
+  border-radius: 50%;
+  translate: -50% -50%;
+  pointer-events: auto;
+  font: 650 .7rem ui-monospace, monospace;
+}
+.diorama-roundabout [aria-pressed="true"] { color: #181e22; background: var(--amber); }
+
+#diorama-rail-trace-surface { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+#diorama-rail-trace-surface > span {
+  position: absolute;
+  height: 14px;
+  transform-origin: 0 50%;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: crosshair;
+}
+#diorama-roundabout-record { max-height: 20rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 560px) {
+  .diorama[data-engineering="false"] .diorama-aperture-stations { top: 2.65rem; }
+}
+
+.diorama-aperture-stations details[open] { max-height: min(18rem, 35vw); overflow: auto; }
+@media (max-width: 560px) {
+  .diorama-aperture-stations details[open] { max-height: 42vw; }
 }

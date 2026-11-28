@@ -98,7 +98,29 @@ export function railChord(view, state, a, b) {
   if (points.some(point => !point)) return {reason: "The RAIL chord is hidden or outside the aperture."}
   const vector = subtract(points[1], points[0]), length = Math.hypot(...vector)
   if (length < 1) return {reason: "The RAIL chord is too near end-on to resolve a screen direction."}
-  return {vector, direction: scale(vector, 1 / length), length}
+  return {points, vector, direction: scale(vector, 1 / length), length}
+}
+
+// Resolve a screen purchase on the finite, rendered chord. Perspective requires
+// a depth correction before returning to the material interval.
+export function railPurchase(view, state, rail, index, pixel, tolerance = 9) {
+  const a = rail[index], b = rail[index + 1]
+  const chord = railChord(view, state, a.point, b.point)
+  if (chord.reason) return chord
+  const projected = Math.max(0, Math.min(1, dot(subtract(pixel, chord.points[0]), chord.direction) / chord.length))
+  const nearest = add(chord.points[0], scale(chord.vector, projected))
+  const gap = Math.hypot(...subtract(pixel, nearest))
+  if (gap > tolerance) return {reason: "The pointer left the admitted RAIL chord.", gap}
+  const depth = p => dot(subtract(p, view.camera.eye), view.camera.forward)
+  const t = projected * depth(a.point) / ((1 - projected) * depth(b.point) + projected * depth(a.point))
+  const blend = (first, last) => add(first, scale(subtract(last, first), t))
+  const point = blend(a.point, b.point)
+  const ray = subtract(point, view.camera.eye)
+  const obstruction = surfaceHits(view.geometry, view.camera.eye, unit(ray), sectionPlane(state))
+    .find(hit => !hit.transparent && hit.distance < Math.hypot(...ray) - .015)
+  if (obstruction) return {reason: "The RAIL chord is occluded by " + obstruction.id + ".", obstruction}
+  return {index, t, gap, point, pair: [a.id, b.id], progress: a.distance + t * (b.distance - a.distance),
+    tangent: unit(blend(a.tangent, b.tangent)), up: unit(blend(a.up, b.up)), chord}
 }
 
 export function pick(view, state, x, y) {

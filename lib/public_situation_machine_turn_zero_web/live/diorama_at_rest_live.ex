@@ -168,7 +168,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               id="diorama-world"
               tabindex="0"
               aria-describedby={if @engineering?, do: nil, else: "diorama-regarding-help"}
-              aria-label="Bug-Eyed Regarding. Enter selects at center. Plus and minus approach when locked. Arrows turn after detachment."
+              aria-label="Bug-Eyed Regarding. Enter selects or locks the center source. Plus and minus approach. Left and right turn from a LOCK."
             >
               The addressed source witnesses are available below the Square.
             </canvas>
@@ -187,6 +187,8 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   <button id="diorama-ground-standing" type="button" data-aperture="ground">Ground → ZERO → ONE</button>
                   <button id="diorama-framing" type="button" data-aperture="framing">RE-STEPPING Framing</button>
                   <button id="diorama-near-square" type="button" data-action="near-square">Purchase the near Square</button>
+                  <button id="diorama-reference" type="button" data-aperture="reference">CAB reference-only comparison</button>
+                  <button id="diorama-rail-reciprocal" type="button" data-aperture="rail-opposed">Reciprocal RAIL Regarding</button>
                   <button id="diorama-opposed" type="button" data-aperture="opposed">Opposed aperture</button>
                   <button id="diorama-crossing" type="button" data-aperture="crossing">Flat ⇄ Crossing</button>
                   <button id="diorama-cut" type="button" data-aperture="section">Section</button>
@@ -217,16 +219,29 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p id="diorama-aperture-reading" aria-live="polite"></p>
               </details>
             </div>
-            <%= for wedge <- @wedges do %>
+            <div :if={not @engineering?} id="diorama-rail-trace-surface" aria-hidden="true"></div>
+            <div
+              :if={not @engineering?}
+              class="diorama-roundabout"
+              aria-label="ROUNDABOUT · eight EIGHTH material references"
+            >
+              <button
+                :for={sector <- 0..7}
+                id={"diorama-sector-#{sector}"}
+                type="button"
+                data-sector={sector}
+                aria-label={"EIGHTH sector #{sector} toward #{rem(sector + 1, 8)}"}
+                aria-pressed="false"
+              >
+                {sector}
+              </button>
+            </div>
+            <%= for wedge <- if(@engineering?, do: @wedges, else: []) do %>
               <button
                 id={"diorama-wedge-#{wedge.order}"}
                 class={["diorama-wedge", "diorama-wedge-#{wedge.order}"]}
                 type="button"
                 data-wedge={wedge.id}
-                title={
-                  if !@engineering? && wedge.order == 1,
-                    do: "Drag along the projected RAIL to trace the signed pilot interval."
-                }
                 aria-pressed="false"
               >
                 <span>{wedge.office}</span>
@@ -254,6 +269,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <div class="diorama-steering">
               <button
                 :if={not @engineering?}
+                hidden
                 id="diorama-detach"
                 type="button"
                 data-aperture="detach"
@@ -276,10 +292,11 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <div class="diorama-controls" id="diorama-purchase" aria-label="Selected Regarding purchase">
             <button
               :if={not @engineering?}
-              id="diorama-reference"
+              id="diorama-rail-entry"
               type="button"
-              data-aperture="reference"
-            >LOCK reference aperture</button>
+              data-locality="flick-to-approach-v2/000"
+              title="Enter twice to LOCK. Up and down arrows trace visible neighbouring samples."
+            >RAIL entry /000</button>
             <button id="diorama-lock" type="button" data-action="lock" disabled>Regarding LOCK</button>
             <button id="diorama-near" type="button" data-action="near" hidden>{if @engineering?,
               do: "Nearer · wheel here",
@@ -425,6 +442,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <details :if={not @engineering?} id="diorama-aperture-evidence">
             <summary>Signed aperture and operation record</summary>
             <pre id="diorama-aperture-record"></pre>
+            <pre id="diorama-roundabout-record"></pre>
           </details>
           <dl id="diorama-readback"></dl>
           <canvas

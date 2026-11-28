@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import test from "node:test"
-import {railChord, sweepRegarding} from "../../assets/js/workshop/floatationing/inspection.js"
+import {railChord, railPurchase, sweepRegarding} from "../../assets/js/workshop/floatationing/inspection.js"
 import {look, scale} from "../../assets/js/workshop/floatationing/renderer.js"
 
 const open = {section: "open"}
@@ -43,4 +43,19 @@ test("the RAIL chord follows the rendered camera and withholds invisible or unre
     id: "wall", face: [[-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]],
   }]}}
   assert.match(railChord(occluded, open, a, b).reason, /hidden/)
+})
+
+test("a projected RAIL purchase returns the addressed material parameter and rejects departure from the course", () => {
+  const view = {geometry: blank, width: 800, height: 800, camera: {...look(eye, origin), aspect: 1}}
+  const rail = [
+    {id: "start", point: [-.25, 0, 0], distance: 2, tangent: [1, 0, 0], up: [0, 1, 0]},
+    {id: "end", point: [.25, 0, 1], distance: 3, tangent: [1, 0, 0], up: [0, 1, 0]},
+  ]
+  const chord = railChord(view, open, rail[0].point, rail[1].point)
+  const midpoint = chord.points[0].map((coordinate, i) => (coordinate + chord.points[1][i]) / 2)
+  const result = railPurchase(view, open, rail, 0, midpoint)
+  assert.deepEqual(result.pair, ["start", "end"])
+  close(result.t, .6)
+  close(result.progress, 2.6)
+  assert.match(railPurchase(view, open, rail, 0, [midpoint[0], midpoint[1] + 40]).reason, /left/)
 })

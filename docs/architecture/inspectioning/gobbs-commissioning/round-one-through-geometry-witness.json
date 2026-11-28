@@ -1,0 +1,443 @@
+{
+  "scope": "Private localhost Chromium digital Regarding, including narrow touch emulation. No physical fit or consequential operation.",
+  "browserRoute": "http://127.0.0.1:4191/workshop/diorama-at-rest",
+  "railTurn": {
+    "command": "Detached AROUND ABOUT",
+    "origin": [
+      3,
+      1.63,
+      -2.62
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "source": "flick-to-approach-v2/000",
+    "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+    "requested": 0.2636301527487938,
+    "limit": null,
+    "angle": 0.2636301527487938,
+    "developed": 4.216076840673609,
+    "samples": 7,
+    "eye": [
+      15.894766539939834,
+      9.663833390015103,
+      6.83947193426772
+    ],
+    "target": [
+      3,
+      1.63,
+      -2.62
+    ],
+    "forward": [
+      -0.7205027282583466,
+      -0.4488952055045033,
+      -0.5285536047056616
+    ],
+    "right": [
+      0.6012950092579181,
+      -0.02474661328405231,
+      -0.7986437985563338
+    ],
+    "up": [
+      -0.34542746042229977,
+      0.8932416804012449,
+      -0.2877484491359793
+    ],
+    "lens": 2.05,
+    "reciprocal": -0.2636301527487938,
+    "authority": "Regarding only"
+  },
+  "railPilot": {
+    "ordinary": {
+      "interval": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/010"
+      ],
+      "from": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/001"
+      ],
+      "pair": [
+        "flick-to-approach-v2/004",
+        "flick-to-approach-v2/005"
+      ],
+      "t": 0.9999886027268827,
+      "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+      "progress": 0.2644507669680777,
+      "signedProgress": 0.26445021408912217,
+      "projectedChord": [
+        2.191667553011996,
+        0.6211021034158648
+      ],
+      "orderedTangent": [
+        0.9582382822440084,
+        -0.12412903931555587,
+        -0.2576264272947343
+      ],
+      "up": [
+        0.11930397838123807,
+        0.9922637098122334,
+        -0.03434080564099593
+      ],
+      "refusal": null
+    },
+    "reciprocal": {
+      "interval": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/010"
+      ],
+      "from": [
+        "flick-to-approach-v2/004",
+        "flick-to-approach-v2/005"
+      ],
+      "pair": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/001"
+      ],
+      "t": 9.698862452883157e-06,
+      "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+      "progress": 5.528789555168876e-07,
+      "signedProgress": -0.26445021408912217,
+      "projectedChord": [
+        2.229937971210802,
+        0.703370671541677
+      ],
+      "orderedTangent": [
+        0.9999999999997939,
+        -2.4250589268714547e-07,
+        -5.944696980268544e-07
+      ],
+      "up": [
+        2.420391558934387e-07,
+        0.9999999999999707,
+        -1.503935309026382e-08
+      ],
+      "refusal": null
+    },
+    "rotated": {
+      "interval": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/010"
+      ],
+      "from": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/001"
+      ],
+      "pair": [
+        "flick-to-approach-v2/005",
+        "flick-to-approach-v2/006"
+      ],
+      "t": 1,
+      "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+      "progress": 0.3124356898336132,
+      "signedProgress": 0.3124355247474112,
+      "projectedChord": [
+        1.5345191023512825,
+        -0.021605596319659526
+      ],
+      "orderedTangent": [
+        0.9460291721462077,
+        -0.14712953694715736,
+        -0.2887589042888135
+      ],
+      "up": [
+        0.1396198722102638,
+        0.9891102186571954,
+        -0.04655391102694491
+      ],
+      "refusal": null
+    },
+    "hiddenRail": {
+      "interval": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/010"
+      ],
+      "from": [
+        "flick-to-approach-v2/000",
+        "flick-to-approach-v2/001"
+      ],
+      "pair": [
+        "flick-to-approach-v2/004",
+        "flick-to-approach-v2/005"
+      ],
+      "t": 0.9999886027268827,
+      "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+      "progress": 0.2644507669680777,
+      "signedProgress": 0.26445021408912217,
+      "projectedChord": [
+        2.191667553011996,
+        0.6211021034158648
+      ],
+      "orderedTangent": [
+        0.9582382822440084,
+        -0.12412903931555587,
+        -0.2576264272947343
+      ],
+      "up": [
+        0.11930397838123807,
+        0.9922637098122334,
+        -0.03434080564099593
+      ],
+      "refusal": "The pointer left the connected, visible RAIL interval."
+    }
+  },
+  "narrowTouchTrace": {
+    "pair": [
+      "flick-to-approach-v2/002",
+      "flick-to-approach-v2/003"
+    ],
+    "t": 1,
+    "progress": 0.16424218686805048,
+    "signedProgress": 0.16424192784677796,
+    "refusal": null
+  },
+  "sameFacet": {
+    "exterior": {
+      "source": "cb:yt-pipe/outer/28-29/2-3",
+      "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+      "sectors": [
+        2,
+        3
+      ],
+      "span": [
+        28,
+        29
+      ],
+      "original": {
+        "normal": [
+          -0.2437733759399534,
+          0.9232239929591988,
+          0.29703871802731613
+        ],
+        "origin": [
+          2.0807611844574883,
+          3.545,
+          -2.0807611844574883
+        ],
+        "v": [
+          0.5856871009120607,
+          0.38426222664278786,
+          -0.7136617973527463
+        ],
+        "u": [
+          0.7730104533627368,
+          0,
+          0.6343932841636458
+        ]
+      },
+      "corrected": {
+        "normal": [
+          0.2437733759399534,
+          -0.9232239929591988,
+          -0.2970387180273162
+        ],
+        "origin": [
+          2.1915365936049143,
+          3.55305456351737,
+          -2.0148844889987227
+        ],
+        "v": [
+          -0.5856871009120608,
+          -0.3842622266427879,
+          0.7136617973527464
+        ],
+        "u": [
+          0.7730104533627368,
+          0,
+          0.6343932841636458
+        ]
+      },
+      "mapping": {
+        "order": "Clockwise from top left · trial",
+        "aperturePercent": [
+          96,
+          25
+        ]
+      },
+      "projectedCenter": {
+        "x": 318.1194854091684,
+        "y": 402.02539463944373,
+        "depth": 17.41167584759997
+      },
+      "projectedFacet": {
+        "x": 319.2043542287874,
+        "y": 404.14015075295663,
+        "depth": 17.43478237352086
+      },
+      "signedIncidence": 0.4553539055099981,
+      "eye": [
+        13.207391960545632,
+        9.843391472216906,
+        10.152077498318558
+      ],
+      "ray": [
+        -0.5227887452794258,
+        -0.3868589536761069,
+        -0.7596262750654375
+      ],
+      "authority": "Regarding only · shell outward and embodied fit YELLOW"
+    },
+    "opposed": {
+      "source": "cb:yt-pipe/outer/28-29/2-3",
+      "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+      "sectors": [
+        2,
+        3
+      ],
+      "span": [
+        28,
+        29
+      ],
+      "original": {
+        "normal": [
+          -0.2437733759399534,
+          0.9232239929591988,
+          0.29703871802731613
+        ],
+        "origin": [
+          2.0807611844574883,
+          3.545,
+          -2.0807611844574883
+        ],
+        "v": [
+          0.5856871009120607,
+          0.38426222664278786,
+          -0.7136617973527463
+        ],
+        "u": [
+          0.7730104533627368,
+          0,
+          0.6343932841636458
+        ]
+      },
+      "corrected": {
+        "normal": [
+          0.2437733759399534,
+          -0.9232239929591988,
+          -0.2970387180273162
+        ],
+        "origin": [
+          2.1915365936049143,
+          3.55305456351737,
+          -2.0148844889987227
+        ],
+        "v": [
+          -0.5856871009120608,
+          -0.3842622266427879,
+          0.7136617973527464
+        ],
+        "u": [
+          0.7730104533627368,
+          0,
+          0.6343932841636458
+        ]
+      },
+      "mapping": {
+        "order": "Clockwise from top left · trial",
+        "aperturePercent": [
+          96,
+          25
+        ]
+      },
+      "projectedCenter": {
+        "x": 252.37725297914056,
+        "y": 170.76075111668942,
+        "depth": 3.08992534423209
+      },
+      "projectedFacet": {
+        "x": 255.85740999795578,
+        "y": 182.05888681928653,
+        "depth": 3.1048844889987226
+      },
+      "signedIncidence": 0.2970387180273162,
+      "eye": [
+        3,
+        2.4,
+        1.0899999999999999
+      ],
+      "ray": [
+        0,
+        0,
+        -1
+      ],
+      "authority": "Regarding only · shell outward and embodied fit YELLOW"
+    }
+  },
+  "sweepRefusal": {
+    "command": "Detached AROUND ABOUT",
+    "origin": [
+      3.6709947297107584,
+      2.9351111106130503,
+      -1.034
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "source": "cb:glass/face/0",
+    "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+    "requested": 1.5707963267948966,
+    "limit": null,
+    "angle": 1.2217304763960306,
+    "developed": 2.279336806133676,
+    "samples": 28,
+    "eye": [
+      1.8057113979676982,
+      1.7629952006744611,
+      -1.0716148072715832
+    ],
+    "target": [
+      3.6709947297107584,
+      2.9351111106130503,
+      -1.034
+    ],
+    "forward": [
+      0.8465842973939105,
+      0.5319808026978454,
+      0.017071993644988515
+    ],
+    "right": [
+      -0.08402662803481958,
+      0.10190819303654888,
+      0.9912387431759938
+    ],
+    "up": [
+      -0.5255802062360765,
+      0.840601657001092,
+      -0.13097442903048634
+    ],
+    "lens": 2.05,
+    "reciprocal": -1.2217304763960306,
+    "obstruction": {
+      "id": "cb:monitor/face/0",
+      "point": [
+        1.8058132852065611,
+        1.7629952006744611,
+        -1.01
+      ],
+      "attempted": 1.2653637076958888
+    },
+    "authority": "Regarding only"
+  },
+  "retained": {
+    "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+    "rigidSIX": "f17d734f697638c0c57ede04fee24eae21bb6c69fdb3ae0885d57121672d78b5",
+    "frozenPose": "d1f183362959b24cbccf4cbd28dc17415f607f665268372621e96f9509976415"
+  },
+  "verification": {
+    "exunit": {
+      "tests": 388,
+      "failed": 0,
+      "skipped": 1
+    },
+    "javascript": {
+      "tests": 106,
+      "failed": 0
+    },
+    "humanBrowser": "passed",
+    "engineeringBrowser": "passed"
+  }
+}
