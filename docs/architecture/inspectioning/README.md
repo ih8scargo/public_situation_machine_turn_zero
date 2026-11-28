@@ -8,6 +8,7 @@ These repository copies capture the architectural findings at the **27 November 
 | [From Within the Mixing Chamber](mixing-chamber.md) and [source provenance](mixing-chamber-sources.md) | R58 material and the Gallery inlet, signed Gauge encounters, bounded SIXTH–SEVENTH mating and the prospective material succession. |
 | [Furnishmenting and Recovery Register](furnishmenting-and-recovery-register.md) | Current recovery and YELLOW ledger with explicit supersessions. |
 | [Paired succession and prospective first Human stop](prospective-first-stop.md) | Folder File and File File records, the actual refusal, reversible PRETEND, and readiness for a future Gobbs commissioning. |
+| [Proposed Gobbs commissioning](gobbs-commissioning/README.md) and [acceptance ledger](gobbs-commissioning/inspectioning.md) | Three bounded rounds through the actual appliance, ready for Human onward issuance. Constructioning remains HELD. |
 | [Convergence Inspectioning](convergence/README.md) and [YELLOW reconciliation](convergence/reconciliation.md) | Centerward WEDGING, actual records, ROOM and CHAIR cards, and a detached, source-registered Regarding. |
 | [Mixing Chamber numerical witness](mixing-chamber-witness.json) | Finite geometry and inverse checks. Original sources, detached rehearsals and reproduction packages remain in the appointed archive. |
 
