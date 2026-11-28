@@ -10,6 +10,7 @@ These repository copies capture the architectural findings at the **27 November 
 | [Paired succession and prospective first Human stop](prospective-first-stop.md) | Folder File and File File records, the actual refusal, reversible PRETEND, and readiness for a future Gobbs commissioning. |
 | [Gobbs commissioning](gobbs-commissioning/README.md) and [acceptance ledger](gobbs-commissioning/inspectioning.md) | Three bounded rounds through the actual appliance. The Constitutioning Human issued Round ONE at `1773ad9`. |
 | [Round ONE Human Inspectioning stop](gobbs-commissioning/round-one-human-stop.md) | Operate the single Bug-Eyed Ball FOR Regarding and reproduce the admitted and refused cutaway views. Round TWO remains HELD. |
+| [NINE, Tunneling Regarding and the spiraling geometry](nine-tunneling-spiraling.md) | Inquiry return on reciprocal Regarding, local Ceiling framing, Gauge, and prospective DIRT replay. |
 | [Convergence Inspectioning](convergence/README.md) and [YELLOW reconciliation](convergence/reconciliation.md) | Centerward WEDGING, actual records, ROOM and CHAIR cards, and a detached, source-registered Regarding. |
 | [Mixing Chamber numerical witness](mixing-chamber-witness.json) | Finite geometry and inverse checks. Original sources, detached rehearsals and reproduction packages remain in the appointed archive. |
 
