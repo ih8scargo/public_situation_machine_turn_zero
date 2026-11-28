@@ -1,0 +1,695 @@
+{
+  "geometry": {
+    "R58": {
+      "groundward_63": {
+        "cell": 63,
+        "from": [
+          3.75,
+          0.35,
+          -3.8
+        ],
+        "length": 0.04999999999999982,
+        "toward": [
+          3.7,
+          0.35,
+          -3.8
+        ]
+      },
+      "incoming_developed": 12.166142478460088,
+      "onward_developed": 4.053795740255628,
+      "shared_62": {
+        "cell": 62,
+        "from": [
+          3.55,
+          1.95,
+          -1.7
+        ],
+        "length": 2.6476404589747453,
+        "toward": [
+          3.75,
+          0.35,
+          -3.8
+        ]
+      },
+      "source": "room-ribbon:1"
+    },
+    "alongside_pretend": {
+      "finite_seam_max_x": 3.15,
+      "on_this_side": true,
+      "points": [
+        [
+          3,
+          1.63,
+          -2.64
+        ],
+        [
+          6,
+          1.63,
+          -2.64
+        ]
+      ],
+      "second_beyond_finite_seam": 2.85,
+      "separation": 3.0,
+      "table_y": 3
+    },
+    "axle_axis_offset_of_rear_face": 0.06000000000000005,
+    "bowstring_out": [
+      11.48528137423857,
+      0,
+      -3
+    ],
+    "bowstring_out_length": 8.48528137423857,
+    "bowstring_up_out": [
+      12.48528137423857,
+      1,
+      -3
+    ],
+    "centerward_vector": [
+      0,
+      -1,
+      0
+    ],
+    "cloth": {
+      "cup_pivot": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "four_appointments_are_PITTONING": false,
+      "four_points": [
+        [
+          2.52,
+          1.81,
+          -3.4899999999999998
+        ],
+        [
+          2.52,
+          2.0300000000000002,
+          -3.4899999999999998
+        ],
+        [
+          3.48,
+          1.81,
+          -3.4899999999999998
+        ],
+        [
+          3.48,
+          2.0300000000000002,
+          -3.4899999999999998
+        ]
+      ],
+      "load_and_mount": null,
+      "rear_center_to_invariant_axis": 0.69
+    },
+    "diorama": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+    "eye_two": [
+      3,
+      1.63,
+      -3
+    ],
+    "gate": {
+      "anchor": [
+        2.0807611844574883,
+        3.6,
+        -2.0807611844574883
+      ],
+      "chord_difference_degrees": 13.990376757871148,
+      "end_fixed_lift": [
+        0,
+        0.0375,
+        0.05,
+        0.0375,
+        0
+      ],
+      "gates": [
+        {
+          "center": [
+            2.038334777586295,
+            3.6,
+            -2.1231875913286813
+          ],
+          "corners": [
+            [
+              2.0036225409731814,
+              3.6088716303960284,
+              -2.088475354715567
+            ],
+            [
+              2.0150134139384415,
+              3.5699807574307685,
+              -2.099866227680827
+            ],
+            [
+              2.0425134139384413,
+              3.5538716303960283,
+              -2.127366227680827
+            ],
+            [
+              2.070013413938441,
+              3.5699807574307685,
+              -2.154866227680827
+            ],
+            [
+              2.0814042869037013,
+              3.6088716303960284,
+              -2.166257100646087
+            ],
+            [
+              2.070013413938441,
+              3.6477625033612884,
+              -2.154866227680827
+            ],
+            [
+              2.0425134139384413,
+              3.6638716303960286,
+              -2.127366227680827
+            ],
+            [
+              2.0150134139384415,
+              3.6477625033612884,
+              -2.099866227680827
+            ]
+          ],
+          "margins": [
+            0.0090905157985703,
+            0.006128369603971506
+          ],
+          "signed_incidence": 0.9845823848517942,
+          "step": -0.06
+        },
+        {
+          "center": [
+            2.1231875913286813,
+            3.6,
+            -2.038334777586295
+          ],
+          "corners": [
+            [
+              2.088475354715567,
+              3.6,
+              -2.0036225409731814
+            ],
+            [
+              2.099866227680827,
+              3.56110912703474,
+              -2.0150134139384415
+            ],
+            [
+              2.127366227680827,
+              3.545,
+              -2.0425134139384413
+            ],
+            [
+              2.154866227680827,
+              3.56110912703474,
+              -2.070013413938441
+            ],
+            [
+              2.166257100646087,
+              3.6,
+              -2.0814042869037013
+            ],
+            [
+              2.154866227680827,
+              3.63889087296526,
+              -2.070013413938441
+            ],
+            [
+              2.127366227680827,
+              3.6550000000000002,
+              -2.0425134139384413
+            ],
+            [
+              2.099866227680827,
+              3.63889087296526,
+              -2.0150134139384415
+            ]
+          ],
+          "margins": [
+            0.0090905157985703,
+            0.014999999999999847
+          ],
+          "signed_incidence": 0.9951847266721967,
+          "step": 0.06
+        }
+      ],
+      "narrow_gates": [
+        {
+          "center": [
+            2.038334777586295,
+            3.6,
+            -2.1231875913286813
+          ],
+          "corners": [
+            [
+              2.0036225409731814,
+              3.6088716303960284,
+              -2.088475354715567
+            ],
+            [
+              2.0150134139384415,
+              3.5699807574307685,
+              -2.099866227680827
+            ],
+            [
+              2.0425134139384413,
+              3.5538716303960283,
+              -2.127366227680827
+            ],
+            [
+              2.070013413938441,
+              3.5699807574307685,
+              -2.154866227680827
+            ],
+            [
+              2.0814042869037013,
+              3.6088716303960284,
+              -2.166257100646087
+            ],
+            [
+              2.070013413938441,
+              3.6477625033612884,
+              -2.154866227680827
+            ],
+            [
+              2.0425134139384413,
+              3.6638716303960286,
+              -2.127366227680827
+            ],
+            [
+              2.0150134139384415,
+              3.6477625033612884,
+              -2.099866227680827
+            ]
+          ],
+          "margins": [
+            -0.020909484201429705,
+            -0.0238716303960285
+          ],
+          "signed_incidence": 0.9845823848517942,
+          "step": -0.06
+        },
+        {
+          "center": [
+            2.1231875913286813,
+            3.6,
+            -2.038334777586295
+          ],
+          "corners": [
+            [
+              2.088475354715567,
+              3.6,
+              -2.0036225409731814
+            ],
+            [
+              2.099866227680827,
+              3.56110912703474,
+              -2.0150134139384415
+            ],
+            [
+              2.127366227680827,
+              3.545,
+              -2.0425134139384413
+            ],
+            [
+              2.154866227680827,
+              3.56110912703474,
+              -2.070013413938441
+            ],
+            [
+              2.166257100646087,
+              3.6,
+              -2.0814042869037013
+            ],
+            [
+              2.154866227680827,
+              3.63889087296526,
+              -2.070013413938441
+            ],
+            [
+              2.127366227680827,
+              3.6550000000000002,
+              -2.0425134139384413
+            ],
+            [
+              2.099866227680827,
+              3.63889087296526,
+              -2.0150134139384415
+            ]
+          ],
+          "margins": [
+            -0.020909484201429705,
+            -0.015000000000000159
+          ],
+          "signed_incidence": 0.9951847266721967,
+          "step": 0.06
+        }
+      ],
+      "normal": [
+        0.7071067811865474,
+        0.0,
+        0.7071067811865477
+      ],
+      "original_length": 1.0193782594274308,
+      "reversed_incidence": [
+        -0.9845823848517942,
+        -0.9951847266721967
+      ],
+      "scope": "Detached twin gates admit carried outer /28 ring and selected finite translations. Full pipe sweep, physical mount and installed receiver remain unproved.",
+      "selected_length": 1.0254795281634137,
+      "transverse": [
+        0.7071067811865477,
+        0.0,
+        -0.7071067811865474
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "gauge": {
+      "entry_from_there": [
+        3.179591836734694,
+        1.7116326530612245,
+        -3.4
+      ],
+      "entry_from_two": [
+        3.15265306122449,
+        1.6993877551020407,
+        -3.34
+      ],
+      "from_there": [
+        3.22,
+        1.73,
+        -3.49
+      ],
+      "near_nearest_edge": 0.050612244897959346,
+      "rear_nearest_edge": 0.038367346938775526,
+      "toward_two": [
+        3,
+        1.63,
+        -3
+      ]
+    },
+    "head": [
+      3.55,
+      2.4,
+      -1.04
+    ],
+    "head_radial_offset": 2.035706265648362,
+    "post_foot": [
+      3,
+      0,
+      -3
+    ],
+    "prior_approach_eye": [
+      3,
+      1.685283049495376,
+      -2.345
+    ],
+    "rear_axle_face_center": [
+      3.0,
+      0.47,
+      -3.06
+    ],
+    "rigid_six": "f17d734f697638c0c57ede04fee24eae21bb6c69fdb3ae0885d57121672d78b5",
+    "room_revision": "b7b94872c80b8dfedb7f733c5f867b095dff3a21100562533de9bf0c7426d408",
+    "seam_z": -2.62,
+    "seat_one": [
+      3,
+      1,
+      -3
+    ],
+    "tail": [
+      2.15,
+      0.15,
+      -4.15
+    ],
+    "tail_radial_offset": 1.4300349646075095,
+    "xt_to_xt_length": 1.0,
+    "zero": [
+      3,
+      0,
+      -2
+    ]
+  },
+  "records": {
+    "material": [
+      {
+        "gathered": 0,
+        "needle": "inkwell",
+        "outstanding": 0,
+        "ready_for_pinning": false,
+        "revision": 0,
+        "withdrawn": 0
+      },
+      {
+        "gathered": 0,
+        "needle": "held",
+        "outstanding": 0,
+        "ready_for_pinning": false,
+        "revision": 1,
+        "withdrawn": 0
+      },
+      {
+        "gathered": 0,
+        "needle": "held",
+        "outstanding": 125,
+        "ready_for_pinning": false,
+        "revision": 2,
+        "withdrawn": 125
+      },
+      {
+        "gathered": 0,
+        "needle": "held",
+        "outstanding": 125,
+        "ready_for_pinning": false,
+        "revision": 3,
+        "withdrawn": 125
+      },
+      {
+        "gathered": 0,
+        "needle": "gathering",
+        "outstanding": 125,
+        "ready_for_pinning": false,
+        "revision": 4,
+        "withdrawn": 125
+      },
+      {
+        "gathered": 125,
+        "needle": "inkwell",
+        "outstanding": 0,
+        "ready_for_pinning": true,
+        "revision": 5,
+        "withdrawn": 125
+      }
+    ],
+    "material_events": [
+      {
+        "action": "take"
+      },
+      {
+        "action": "withdraw",
+        "amount": 125
+      },
+      {
+        "action": "quill",
+        "text": "ROOM"
+      },
+      {
+        "action": "return"
+      },
+      {
+        "action": "gather",
+        "amount": 125
+      }
+    ],
+    "motor": {
+      "after_progress": 100.0,
+      "before_progress": 0.0,
+      "passages": [],
+      "samples": 256,
+      "standing_identical": true
+    },
+    "projection": {
+      "initial": {
+        "ROOM_hash": "f5797f69b783a940b74e04ef93dab26c34d355938dd1364838693c628d73cf73",
+        "allocation": {
+          "domain": [
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ]
+          ],
+          "measure": [
+            1,
+            1,
+            1
+          ]
+        },
+        "id": "ROOM/wedge-1",
+        "law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d",
+        "letter": "R",
+        "ordinal": 0,
+        "resolved": false,
+        "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+        "source_identity": "doorway:letter-R"
+      },
+      "native_local": [
+        0,
+        0,
+        0
+      ],
+      "projected": [
+        2.5881634794931987,
+        4.14202135171214,
+        -0.4854693034117441
+      ],
+      "resolved": {
+        "ROOM_hash": "f5797f69b783a940b74e04ef93dab26c34d355938dd1364838693c628d73cf73",
+        "allocation": {
+          "domain": [
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5
+            ]
+          ],
+          "measure": [
+            1,
+            1,
+            1
+          ]
+        },
+        "id": "ROOM/wedge-1",
+        "law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d",
+        "letter": "R",
+        "ordinal": 0,
+        "resolved": true,
+        "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+        "source_identity": "doorway:letter-R"
+      },
+      "stale": "inherited_projection_binding_changed"
+    },
+    "protected_acquisition": "BLOCKED protected_acquisition: ground_connection, pittoning, restomping, rezippering, completion_confirmation, physical_two_footing_capacity, material_supply, occupied_clearance.",
+    "room": {
+      "appointment": {
+        "attached": false,
+        "office": "staging_for_standing",
+        "source": "R",
+        "surface": "cb:stage-door"
+      },
+      "changed_appointment": null,
+      "changed_selection": "M",
+      "event": {
+        "acquired_delta": 0,
+        "command": ":appoint_stage",
+        "kind": "conditional_stage_appointment",
+        "scope": "prospective_rehearsal",
+        "sequence": 2
+      },
+      "initial_selection": null,
+      "letter_sources": [
+        {
+          "id": "R",
+          "office": "head_of_string_purchase_unproved",
+          "physical": "room:R",
+          "source": "specimen:R:1"
+        },
+        {
+          "id": "O1",
+          "office": "first_O_purchase_unfurnished",
+          "physical": null,
+          "source": "janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-2"
+        },
+        {
+          "id": "O2",
+          "office": "second_O_purchase_unfurnished",
+          "physical": null,
+          "source": "janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-3"
+        },
+        {
+          "id": "M",
+          "office": "human_held_terminal_return",
+          "physical": "room:M",
+          "semantic_ancestry": "janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-4",
+          "source": "room-ribbon:1/M"
+        }
+      ],
+      "missing_selection": "select_source_material_first",
+      "selection": "R",
+      "stale": "stale"
+    },
+    "slate": {
+      "concurrent_refusal": "A newer authored revision already stands. Take purchase again.",
+      "refusal": "That Affordmenting is unavailable FROM this standing.",
+      "registration": {
+        "qualification": "YELLOW · mounted near Square, Crossing receiver and signed SEAM unregistered",
+        "slate": {
+          "id": "cb:slate",
+          "point": [
+            3.0,
+            3.166392946948156,
+            -1.0438388347648317
+          ],
+          "revision": "f5260eed8550782b783e462ca7c095a65b8fe46eeb7623c41b72e6b31c6f364f"
+        },
+        "standing": {
+          "id": "cab-post/zero",
+          "office": "FOR STANDING",
+          "revision": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+          "side": "HERE"
+        }
+      },
+      "sealed": {
+        "letters": [
+          {
+            "grapheme": "R",
+            "id": "slate/1/1",
+            "ordinal": 1
+          },
+          {
+            "grapheme": "O",
+            "id": "slate/1/2",
+            "ordinal": 2
+          },
+          {
+            "grapheme": "O",
+            "id": "slate/1/3",
+            "ordinal": 3
+          },
+          {
+            "grapheme": "M",
+            "id": "slate/1/4",
+            "ordinal": 4
+          }
+        ],
+        "office": "STAGING FOR STANDING",
+        "receipt": null,
+        "revision": 1,
+        "source": "cb:slate",
+        "source_revision": "f5260eed8550782b783e462ca7c095a65b8fe46eeb7623c41b72e6b31c6f364f",
+        "standing_revision": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+        "text": "ROOM"
+      },
+      "stale_view": "The standing changed. Take purchase again."
+    }
+  },
+  "scope": "Executable source comparisons and synthetic fixtures. No production state was opened or written."
+}

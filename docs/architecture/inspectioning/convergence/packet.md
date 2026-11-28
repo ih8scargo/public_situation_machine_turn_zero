@@ -1,0 +1,32 @@
+# Actual records and ROOM / CHAIR cards
+
+[Executable export](export.exs) · [Actual emitted records](witness.json) · [Detached viewer](viewer.html)
+
+The current Human route has no unified transport packet. The durable store uses `storybooking_staging_records` rows with `id`, `revision`, and `standing`. Its authored record has the exact keys `revision`, `text`, `letters` with `id/ordinal/grapheme`, `source`, `source_revision`, `standing_revision`, `office`, `receipt`. Live session state separately exposes `revision`, `purchase`, `hold`, `sealed`, `notice`. A read-side registration carries `version`, `standing`, `axis`, `rail`, `near`, `crossing`, `slate`, `qualification`. Export invokes the real functions with disposable in-memory save responses.
+
+| Field requested | Actual carrier | Standing |
+|---|---|---|
+| Source membership and provenance | Slate `source/source_revision/standing_revision`. ROOM selected source and named letter ancestry. Projection `source_identity/source_hash` and `ROOM_hash`. | Explicit source binding in each office. Folder File membership is an externally furnished relation, absent in the persisted Slate schema. |
+| Authored material and revision | Slate `text/letters/revision`, compare-save on prior durable revision. `RoomFromHere` R/O1/O2/M selection refers to historical stock, and the separate projection reservation binds that shelf’s source hash. | Explicit respective records. Stock reservation does not refer to authored Slate text. |
+| Segmentationing | Native World `six/seventh/facets`, room and topology readbacks. | Externally furnished. No material-position Segmentationing field in the Slate or ROOM appointment. |
+| Native and projected placement | `RoomFromHere.appointment.surface` is `cb:stage-door` with `attached: false`. `OpeningSliceProjection` holds a local unit allocation, ordinal and input law hash, and derives the pose through `resolve_point/2`. | Explicit stage address and local chart. Derived World positions in separate chart. No attached placement of the authored Slate revision. |
+| Particular Tuple Ship | The v15 reservation pins `ROOM_hash`, `law_hash`, `source_hash`. | Explicit geometric binding to that ROOM. Particular Tuple Ship ID and selected signed SEVENTH delta/revision are absent. |
+| Bearinging and orientation | Live CAB signed chart, rail tangent/up and facet geometry. `storybooking.purchase` can carry two finite points. Projection derives signed binormal/radial placement from frame. | Externally furnished or derived. No single flight/transport frame in persisted authoring. |
+| Applicable extent and accounts | v15 `allocation.domain/measure`; Snail Body `withdrawn/gathered/outstanding` and ordered amount events. Motor `progress` is temporary. | Explicit within each distinct model. No joined charged interval, HERE/THERE slack or acquired Road balance in the current Slate record. |
+| Intended receiver | ROOM conditional Stage Door. Historical v15 address `ROOM/wedge-1`. Human route finite `near/crossing` registration and mounted qualification YELLOW. | Explicit address in the respective comparison, actual matched finite receiver unresolved. |
+| Human appointmenting and authority | Explicit hold, source revision, authored input and seal in Slate. ROOM requires select then appoint. | Local preparation authority. Authored placement, time release and live consequential permission are unbound. |
+| Consequential eligibility | ROOM appointment emits `acquired_delta: 0`. v15 reservation guards its input hashes and distinguishes `resolved`. Protected geometry returns structured blocked event. | Explicit refusals and preview eligibility. Actual receiver and corresponding securing prerequisites unresolved. |
+| Receipt and completion | Slate `receipt: nil`; ROOM staging unattached; projection `resolved` flips after complete chart progress. Laboratory Motor can record passages in a different legacy model. | Explicit absence of acquisition for these records and distinct comparison completion. No installed consequential receipt. |
+
+**Folder File FROM / File File TOWARD.** The ROOM ribbon’s indexed address and its provenance can be furnished before authored words. Keep the same source revision and cell while a File File resolves the particular authored material and its intended signed receiving chart. The existing fields above give candidate binding inputs. A shared organizer or join must await authority and registration. No schema change was made.
+
+## Small inspectioning cards
+
+| Card | What the Human inspects | Real record and result |
+|---|---|---|
+| **ROOM · lawfully appoint toward STAGING within the fixture** | Select the R source and confirm at the already-furnished Stage Door. Inspect the empty indexed Road /63 as a candidate onward address. | `RoomFromHere.change` emits `appointment={source:R,surface:cb:stage-door,office:staging_for_standing,attached:false}` and a prospective event with `acquired_delta:0`. The v15 `ROOM/wedge-1` reservation can independently resolve its finite chart. No relation between R's conditional Stage record and a mounted /63 successor is granted. |
+| **CHAIR · receiver refused** | Select the CHAIR readback. Compare the occupied native Seat stock with the absence of a matching CHAIR receiver or authority. | No dedicated CHAIR record exists in these production schemas. The real unselected ROOM appointment refuses with `select_source_material_first`. The real Slate acquire probe refuses as unavailable and Geometry Exploration blocks actual acquisition. CHAIR is a synthetic named case with those refusal witnesses. |
+| **ROOM · Regarding and selection** | Regard /63 and press Confirm selection. | Viewer confirmation retains a highlighted address only. Executable ROOM selection alone leaves appointment nil. Read the separate observational record before the conditional appointment. |
+| **ROOM → CHAIR · stale or changed** | Compare a changed material/receiver request with the previous revision. | A stale ROOM command errors `stale`; choosing M clears the previous appointment. Changing v15 R's source hash blocks opening with `inherited_projection_binding_changed`. A stale Slate session operation is refused. A racing seal retains the stronger authored ROOM revision rather than replacing it with CHAIR. No actual earlier consequential authorization exists to inherit in these fixtures. |
+
+The detached cards expose these existing records as readbacks. The renderer makes no request to a persistence or acquisition API.
