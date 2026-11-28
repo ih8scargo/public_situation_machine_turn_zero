@@ -1,4 +1,6 @@
-import {add, cross, dot, far, near, projection, scale, sectionDistance, sectionPlane, subtract, unit} from "./renderer.js"
+import {add, cross, dot, far, near, project, projection, scale, sectionDistance, sectionPlane, subtract, unit} from "./renderer.js"
+
+import {turnAbout} from "./aperture.js"
 
 const epsilon = 1e-7
 export const clearance = .18
@@ -57,6 +59,46 @@ function clippedSegment(a, b, section, projectionCamera) {
   if (!clipUpper(-depth(a), -depth(b), -near) || !clipUpper(depth(a), depth(b), far)) return null
   const at = t => add(a, scale(subtract(b, a), t))
   return [at(first), at(last), first, last]
+}
+
+// The section is a Regarding mask. Retained stock still bounds the camera sweep.
+export function sweepRegarding(geometry, eye, origin, axis, requested) {
+  const step = Math.PI / 72
+  const count = Math.ceil(Math.abs(requested) / step)
+  const section = sectionPlane({section: "open"})
+  let end = eye, angle = 0
+  for (let i = 1; i <= count; i++) {
+    const attempted = Math.sign(requested) * Math.min(i * step, Math.abs(requested))
+    const next = turnAbout(eye, origin, axis, attempted)
+    const delta = subtract(next, end), length = Math.hypot(...delta)
+    if (length <= epsilon) return {eye: end, angle, samples: i - 1,
+      reason: angle ? undefined : "No resolved turning radius."}
+    const obstruction = surfaceHits(geometry, end, unit(delta), section)
+      .find(hit => !hit.transparent && hit.distance < length + .045)
+    if (obstruction) return {eye: end, angle, samples: i - 1, obstruction, attempted}
+    end = next
+    angle = attempted
+  }
+  return {eye: end, angle, samples: count}
+}
+
+// Check the actual screen direction and visibility of each endpoint before tracing a source chord.
+export function railChord(view, state, a, b) {
+  const {geometry, camera, width, height} = view
+  const section = sectionPlane(state)
+  const points = [a, b].map(point => {
+    if (sectionDistance(point, section) > epsilon) return null
+    const pixel = project(point, camera, width, height)
+    if (!pixel || dot(subtract(point, camera.eye), camera.forward) > far) return null
+    const delta = subtract(point, camera.eye), length = Math.hypot(...delta)
+    const obstruction = surfaceHits(geometry, camera.eye, unit(delta), section)
+      .find(hit => !hit.transparent && hit.distance < length - .015)
+    return obstruction ? null : pixel
+  })
+  if (points.some(point => !point)) return {reason: "The RAIL chord is hidden or outside the aperture."}
+  const vector = subtract(points[1], points[0]), length = Math.hypot(...vector)
+  if (length < 1) return {reason: "The RAIL chord is too near end-on to resolve a screen direction."}
+  return {vector, direction: scale(vector, 1 / length), length}
 }
 
 export function pick(view, state, x, y) {

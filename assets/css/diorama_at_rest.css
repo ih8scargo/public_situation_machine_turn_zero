@@ -304,7 +304,18 @@ body:has(.diorama) {
 }
 .diorama-aperture-stations p { margin: .4rem 0; font-size: .78rem; }
 .diorama[data-engineering="false"] .diorama-steering { gap: .3rem; }
-.diorama[data-engineering="false"] #diorama-world[data-grab="true"] { touch-action: none; }
+.diorama[data-engineering="false"] #diorama-world[data-grab="approach"],
+.diorama[data-engineering="false"] #diorama-world[data-grab="turn"],
+.diorama[data-engineering="false"] .diorama-wedge-1 { touch-action: none; }
+#diorama-world[data-grab="turn"] { cursor: grab; }
+#diorama-world[data-dragging="true"] { cursor: grabbing; }
+.diorama-regarding-help {
+  margin: 0;
+  padding: .35rem .75rem .55rem;
+  color: var(--muted);
+  font-size: .82rem;
+  text-align: center;
+}
 #diorama-aperture-record { max-height: 23rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
 
 @media (max-width: 560px) {

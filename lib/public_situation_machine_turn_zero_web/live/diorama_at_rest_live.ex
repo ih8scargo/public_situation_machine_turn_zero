@@ -167,6 +167,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <canvas
               id="diorama-world"
               tabindex="0"
+              aria-describedby={if @engineering?, do: nil, else: "diorama-regarding-help"}
               aria-label="Bug-Eyed Regarding. Enter selects at center. Plus and minus approach when locked. Arrows turn after detachment."
             >
               The addressed source witnesses are available below the Square.
@@ -186,7 +187,6 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   <button id="diorama-ground-standing" type="button" data-aperture="ground">Ground → ZERO → ONE</button>
                   <button id="diorama-framing" type="button" data-aperture="framing">RE-STEPPING Framing</button>
                   <button id="diorama-near-square" type="button" data-action="near-square">Purchase the near Square</button>
-                  <button id="diorama-reference" type="button" data-aperture="reference">LOCK reference aperture</button>
                   <button id="diorama-opposed" type="button" data-aperture="opposed">Opposed aperture</button>
                   <button id="diorama-crossing" type="button" data-aperture="crossing">Flat ⇄ Crossing</button>
                   <button id="diorama-cut" type="button" data-aperture="section">Section</button>
@@ -223,6 +223,10 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 class={["diorama-wedge", "diorama-wedge-#{wedge.order}"]}
                 type="button"
                 data-wedge={wedge.id}
+                title={
+                  if !@engineering? && wedge.order == 1,
+                    do: "Drag along the projected RAIL to trace the signed pilot interval."
+                }
                 aria-pressed="false"
               >
                 <span>{wedge.office}</span>
@@ -270,6 +274,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             </p>
           </div>
           <div class="diorama-controls" id="diorama-purchase" aria-label="Selected Regarding purchase">
+            <button
+              :if={not @engineering?}
+              id="diorama-reference"
+              type="button"
+              data-aperture="reference"
+            >LOCK reference aperture</button>
             <button id="diorama-lock" type="button" data-action="lock" disabled>Regarding LOCK</button>
             <button id="diorama-near" type="button" data-action="near" hidden>{if @engineering?,
               do: "Nearer · wheel here",
@@ -277,6 +287,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <button id="diorama-far" type="button" data-action="far" hidden>Farther</button>
             <button id="diorama-return" type="button" data-action="return" disabled>Return Regarding</button>
           </div>
+          <p
+            :if={not @engineering?}
+            id="diorama-regarding-help"
+            class="diorama-regarding-help"
+            role="status"
+          >
+            Choose LOCK reference aperture to approach and turn, or drag XT FROM HERE along the visible RAIL.
+          </p>
           <div class="diorama-strip">
             <span id="diorama-view-title">AROUND ABOUT</span>
             <span id="diorama-section-note">Open extent</span>
