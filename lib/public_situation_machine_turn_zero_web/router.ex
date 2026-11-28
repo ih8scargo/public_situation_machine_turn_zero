@@ -50,11 +50,31 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
     # as long as you are also using SSL (which you should anyway).
     import Phoenix.LiveDashboard.Router
 
+    pipeline :storybooking do
+      plug :storybooking_browser
+    end
+
+    scope "/workshop", PublicSituationMachineTurnZeroWeb do
+      pipe_through [:browser, :storybooking]
+
+      live "/diorama-at-rest", DioramaAtRestLive, :index
+      live "/engineering-quarry/diorama-at-rest", DioramaAtRestLive, :engineering
+    end
+
     scope "/dev" do
       pipe_through :browser
 
       live_dashboard "/dashboard", metrics: PublicSituationMachineTurnZeroWeb.Telemetry
       forward "/mailbox", Plug.Swoosh.MailboxPreview
+    end
+  end
+
+  if Application.compile_env(:public_situation_machine_turn_zero, :dev_routes) do
+    defp storybooking_browser(conn, _opts) do
+      case get_session(conn, :storybooking_id) do
+        nil -> put_session(conn, :storybooking_id, Ecto.UUID.generate())
+        _ -> conn
+      end
     end
   end
 end

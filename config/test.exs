@@ -1,11 +1,11 @@
 import Config
 
 config :public_situation_machine_turn_zero, PublicSituationMachineTurnZero.Repo,
-  username: "postgres",
-  password: "postgres",
-  hostname: "localhost",
+  username: System.get_env("PSM_DB_USER", "postgres"),
+  password: System.get_env("PSM_DB_PASSWORD", "postgres"),
+  hostname: System.get_env("PSM_DB_HOST", "localhost"),
   port: String.to_integer(System.get_env("PGPORT") || "5432"),
-  database: "public_situation_machine_turn_zero_test",
+  database: System.get_env("PSM_TEST_DATABASE", "public_situation_machine_turn_zero_test"),
   pool: Ecto.Adapters.SQL.Sandbox,
   pool_size: System.schedulers_online() * 2
 

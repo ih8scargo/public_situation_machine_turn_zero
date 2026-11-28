@@ -1,20 +1,19 @@
-# PublicSituationMachineTurnZero
+# PUBLIC-SITUATION-MACHINE-
 
-Current geometric architectural authority: [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md).
+The `development` branch is the published engineering baseline. The tag `pre-appliance-shell-2026-11-27` pins the standing Diorama at Rest before the next appliance shell constructioning. **Gobbs constructioning remains HELD for Human issuance.**
 
-To start your Phoenix server:
+| Need | Begin here |
+| --- | --- |
+| Architecture and supersession | [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and [impact ledger](docs/architecture/geometry/impact-ledger.md) |
+| Constitutional language | [Standing morphology register](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) |
+| Current appliance standing | [Diorama at Rest engineering record](docs/architecture/floatationing/README.md) and [Bill Ten’s recent Inspectionings](docs/architecture/inspectioning/README.md) |
+| Local and private Codex Cloud setup | [Development and verification runbook](docs/development.md) and [AGENTS.md](AGENTS.md) |
 
-* Run `mix setup` to install and setup dependencies
-* Start Phoenix endpoint with `mix phx.server` or inside IEx with `iex -S mix phx.server`
+With the runbook’s prerequisites in place, from a checkout of `development` run
 
-Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
+```sh
+scripts/codex-development setup
+scripts/codex-development start
+```
 
-Ready to run in production? Please [check our deployment guides](https://phoenix.hexdocs.pm/deployment.html).
-
-## Learn more
-
-* Official website: https://www.phoenixframework.org/
-* Guides: https://phoenix.hexdocs.pm/overview.html
-* Docs: https://phoenix.hexdocs.pm
-* Forum: https://elixirforum.com/c/phoenix-forum
-* Source: https://github.com/phoenixframework/phoenix
+Open the [landing page](http://127.0.0.1:4001/), [Correspondencingments](http://127.0.0.1:4001/correspondencingments), or [Diorama at Rest](http://127.0.0.1:4001/workshop/diorama-at-rest). For verification, run `scripts/codex-development verify` from a second terminal and follow the runbook for the two Chromium passes.

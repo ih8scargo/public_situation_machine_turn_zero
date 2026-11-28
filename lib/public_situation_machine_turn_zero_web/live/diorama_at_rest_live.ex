@@ -1,0 +1,469 @@
+defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
+  use PublicSituationMachineTurnZeroWeb, :live_view
+
+  alias PublicSituationMachineTurnZero.Floatationing.{
+    Commissioning90544,
+    Diorama,
+    Storybooking,
+    StorybookingStaging
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.GeometryExploration
+
+  @impl true
+  def mount(_params, %{"storybooking_id" => browser_id}, socket) do
+    world = Diorama.build()
+    registration = Storybooking.registration(world, Commissioning90544.witness())
+    story = Storybooking.new(registration, StorybookingStaging.fetch(browser_id))
+
+    {:ok,
+     assign(socket,
+       page_title: "Diorama at Rest",
+       engineering?: socket.assigns.live_action == :engineering,
+       world: Jason.encode!(world),
+       world_digest: world.digest,
+       story: story,
+       story_browser: browser_id,
+       story_seed: Jason.encode!(%{registration: registration, state: Storybooking.read(story)}),
+       slate_form: to_form(%{"text" => ""}, as: :slate),
+       comparisons: Commissioning90544.encoded(),
+       wedges: world.inspection.wedges,
+       groundward:
+         Jason.encode!(%{
+           revision: GeometryExploration.version(),
+           references:
+             Enum.filter(
+               GeometryExploration.references(),
+               &(&1.id in ["HERE", "NEXT", "human-circle"])
+             )
+         }),
+       address: to_form(%{"x" => "5", "y" => "6", "z" => "7"}, as: :address)
+     )}
+  end
+
+  @impl true
+  def handle_event("storybooking", %{"action" => "sync"}, socket) do
+    {:reply, %{status: :ok, state: Storybooking.read(socket.assigns.story)}, socket}
+  end
+
+  def handle_event("storybooking", %{"action" => action, "revision" => revision} = params, socket) do
+    command =
+      case {action, params} do
+        {"near", %{"source" => id, "point" => point, "source_revision" => source_revision}} ->
+          {:near, id, point, source_revision}
+
+        {"crossing", %{"source" => id, "point" => point, "source_revision" => source_revision}} ->
+          {:crossing, id, point, source_revision}
+
+        {"hold_slate", %{"source" => id, "source_revision" => source_revision}} ->
+          {:hold_slate, id, source_revision}
+
+        {"seal", %{"text" => text}} ->
+          {:seal, text, &StorybookingStaging.save(socket.assigns.story_browser, &1, &2)}
+
+        {"cancel", _} ->
+          :cancel
+
+        _ ->
+          :unavailable
+      end
+
+    {status, state} = Storybooking.operate(socket.assigns.story, revision, command)
+    {:reply, %{status: status, state: Storybooking.read(state)}, assign(socket, :story, state)}
+  end
+
+  def handle_event("storybooking", _, socket) do
+    {:reply, %{status: :error, state: Storybooking.read(socket.assigns.story)}, socket}
+  end
+
+  @impl true
+  def render(assigns) do
+    ~H"""
+    <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+      <main
+        id="diorama-at-rest"
+        class="diorama"
+        phx-hook="DioramaAtRest"
+        phx-update="ignore"
+        data-engineering={to_string(@engineering?)}
+        data-world={@world}
+        data-world-digest={@world_digest}
+        data-groundward={@groundward}
+        data-comparisons={@comparisons}
+        data-storybooking={@story_seed}
+      >
+        <header class="diorama-heading">
+          <p class="diorama-overline">Engineering Hall · Storybooking</p>
+          <h1>Diorama at Rest</h1>
+          <p>Standing FROM ZERO <span aria-hidden="true">·</span> Regarding only</p>
+        </header>
+
+        <nav
+          hidden={not @engineering?}
+          id="diorama-views"
+          class="diorama-controls"
+          aria-label="CUBICAL Regarding"
+        >
+          <button id="diorama-increment-a" type="button" data-increment="a" aria-pressed="true">EIGHT</button>
+          <button id="diorama-increment-b" type="button" data-increment="b" aria-pressed="false">SEVENTH &amp; SIX</button>
+          <button id="diorama-increment-c" type="button" data-increment="c" aria-pressed="false">Squares &amp; CAB</button>
+          <button id="diorama-section" type="button" data-action="section" aria-pressed="false">Section</button>
+          <button id="diorama-exterior" type="button" data-bearing="exterior" aria-pressed="true">AROUND ABOUT</button>
+          <button id="diorama-ground" type="button" data-bearing="ground" aria-pressed="false">Ground</button>
+        </nav>
+
+        <details hidden={not @engineering?} id="diorama-ball" class="diorama-tools diorama-ball">
+          <summary>Bug-Eyed Ball FOR Regarding</summary>
+          <div class="diorama-controls" aria-label="Bug-Eyed Regarding">
+            <button id="diorama-follow" type="button" data-action="follow">Follow the COB</button>
+            <button id="diorama-table-trial" type="button" data-action="table-trial">Table purchase</button>
+            <div id="diorama-ball-views" class="diorama-controls" hidden>
+              <button type="button" id="diorama-concave" data-ball="concave" aria-pressed="false">Concave · alongside COB</button>
+              <button type="button" id="diorama-convex" data-ball="convex" aria-pressed="false">Convex · whole body</button>
+              <button type="button" id="diorama-monitor" data-ball="monitor" aria-pressed="false">Flat monitor</button>
+              <button
+                type="button"
+                id="diorama-monitor-reciprocal"
+                data-ball="monitor-reciprocal"
+                aria-pressed="false"
+              >Opposed monitor</button>
+              <button
+                id="diorama-reciprocal-regarding"
+                type="button"
+                data-action="regard-departure"
+                aria-pressed="false"
+              >Regard departure</button>
+              <button
+                id="diorama-regard-human"
+                type="button"
+                data-action="regard-human"
+                aria-pressed="false"
+              >Regard seated Human</button>
+              <button id="diorama-turn-left" type="button" data-turn="-1">Turn left</button>
+              <button id="diorama-turn-right" type="button" data-turn="1">Turn right</button>
+              <button type="button" data-action="return">Return Regarding</button>
+            </div>
+          </div>
+          <p id="diorama-ball-reading" role="status">
+            In the RAIL LINE, select 001–013 to follow the COB from station 000.
+          </p>
+          <div
+            id="diorama-ball-offices"
+            class="diorama-controls"
+            aria-label="Operations from within the Ball"
+            hidden
+          >
+            <button type="button" data-office="eight">EIGHT</button>
+            <button type="button" data-office="six">SEVENTH &amp; SIX</button>
+            <button type="button" data-office="cab">Squares &amp; CAB</button>
+            <button type="button" data-office="section">Section</button>
+            <button type="button" data-office="around">AROUND ABOUT</button>
+            <button type="button" data-office="ground">Ground</button>
+          </div>
+        </details>
+
+        <section class="diorama-appliance" aria-label="Square aperture">
+          <div id="diorama-square" class="diorama-square">
+            <canvas
+              id="diorama-world"
+              tabindex="0"
+              aria-label="Bug-Eyed Regarding. Enter selects at center. Plus and minus approach when locked. Arrows turn after detachment."
+            >
+              The addressed source witnesses are available below the Square.
+            </canvas>
+
+            <div
+              :if={not @engineering?}
+              id="diorama-aperture-stations"
+              class="diorama-aperture-stations"
+            >
+              <button id="diorama-course-forward" type="button" data-aperture="forward">THROUGH SEVENTH</button>
+              <button id="diorama-course-back" type="button" data-aperture="back">← Reciprocal</button>
+              <details id="diorama-station-card">
+                <summary>Station · WHAT FOR</summary>
+                <p id="diorama-station-purpose"></p>
+                <div class="diorama-controls">
+                  <button id="diorama-ground-standing" type="button" data-aperture="ground">Ground → ZERO → ONE</button>
+                  <button id="diorama-framing" type="button" data-aperture="framing">RE-STEPPING Framing</button>
+                  <button id="diorama-near-square" type="button" data-action="near-square">Purchase the near Square</button>
+                  <button id="diorama-reference" type="button" data-aperture="reference">LOCK reference aperture</button>
+                  <button id="diorama-opposed" type="button" data-aperture="opposed">Opposed aperture</button>
+                  <button id="diorama-crossing" type="button" data-aperture="crossing">Flat ⇄ Crossing</button>
+                  <button id="diorama-cut" type="button" data-aperture="section">Section</button>
+                  <button id="diorama-table" type="button" data-aperture="table">Table Regarding</button>
+                  <button id="diorama-cob" type="button" data-aperture="cob">Follow the COB</button>
+                </div>
+                <div id="diorama-table-places" class="diorama-controls" hidden>
+                  <button
+                    :for={height <- 1..3}
+                    id={"diorama-table-up-#{height}"}
+                    type="button"
+                    data-table-height={height}
+                  >
+                    {height} UP
+                  </button>
+                </div>
+                <div class="diorama-controls">
+                  <button id="diorama-coming-within" type="button" data-aperture="entrance">Come FROM WITHIN</button>
+                  <button id="diorama-puff" type="button" data-aperture="puff" hidden>First PUFFING</button>
+                  <button
+                    id="diorama-assistance-preview"
+                    type="button"
+                    data-aperture="assistance"
+                    hidden
+                  >Assisted COB Card preview</button>
+                  <button id="diorama-lanterns" type="button" data-aperture="lanterns">Lanterning · ONE</button>
+                </div>
+                <p id="diorama-aperture-reading" aria-live="polite"></p>
+              </details>
+            </div>
+            <%= for wedge <- @wedges do %>
+              <button
+                id={"diorama-wedge-#{wedge.order}"}
+                class={["diorama-wedge", "diorama-wedge-#{wedge.order}"]}
+                type="button"
+                data-wedge={wedge.id}
+                aria-pressed="false"
+              >
+                <span>{wedge.office}</span>
+                <small>YELLOW</small>
+              </button>
+            <% end %>
+
+            <button id="diorama-zero" class="diorama-datum" type="button" data-source="cab-post/zero">ZERO</button>
+            <button id="diorama-up" class="diorama-datum" type="button" data-source="fixed:post">+Y UP</button>
+            <button
+              id="diorama-longhouse"
+              class="diorama-datum"
+              type="button"
+              data-source="guide:longhouse-up-over"
+            >LONGHOUSE UP OVER</button>
+            <span id="diorama-target" class="diorama-target" aria-hidden="true" hidden></span>
+            <button
+              id="diorama-purchase-cue"
+              class="diorama-datum"
+              type="button"
+              data-action="purchase-focus"
+              hidden
+            ></button>
+            <span id="diorama-crosshair" class="diorama-crosshair" aria-hidden="true">+</span>
+            <div class="diorama-steering">
+              <button
+                :if={not @engineering?}
+                id="diorama-detach"
+                type="button"
+                data-aperture="detach"
+                disabled
+              >Detach aperture</button>
+              <button
+                id="diorama-steer"
+                type="button"
+                aria-label="Turn around the fixed Post. Drag horizontally or use left and right arrows."
+              >
+                <.icon name="hero-arrows-right-left" class="size-4" />
+                <span>Turn AROUND ABOUT</span>
+              </button>
+              <output id="diorama-angle">0°</output>
+            </div>
+            <p id="diorama-render-status" class="diorama-render-status" role="status">
+              Preparing Regarding…
+            </p>
+          </div>
+          <div class="diorama-controls" id="diorama-purchase" aria-label="Selected Regarding purchase">
+            <button id="diorama-lock" type="button" data-action="lock" disabled>Regarding LOCK</button>
+            <button id="diorama-near" type="button" data-action="near" hidden>{if @engineering?,
+              do: "Nearer · wheel here",
+              else: "Nearer"}</button>
+            <button id="diorama-far" type="button" data-action="far" hidden>Farther</button>
+            <button id="diorama-return" type="button" data-action="return" disabled>Return Regarding</button>
+          </div>
+          <div class="diorama-strip">
+            <span id="diorama-view-title">AROUND ABOUT</span>
+            <span id="diorama-section-note">Open extent</span>
+            <span id="diorama-axis-note">Fixed Post · +Y · YELLOW</span>
+          </div>
+        </section>
+
+        <details
+          hidden={not @engineering?}
+          id="diorama-90544"
+          class="diorama-tools diorama-comparisons"
+        >
+          <summary>90544 · Body, Lanterning, Gallery and NAV-STEPPING</summary>
+          <div class="diorama-controls" aria-label="Body and differentiated sectioning">
+            <button type="button" id="diorama-upper" data-body="upper">Upper sweep</button>
+            <button type="button" id="diorama-lower" data-body="lower">Lower crest</button>
+            <button type="button" id="diorama-td" data-action="td" aria-pressed="false">TD · X = 4.50 · +X half</button>
+            <button
+              type="button"
+              id="diorama-flat-disclosure"
+              data-action="disclose"
+              aria-pressed="false"
+            >Flat ⇄ CUBICAL</button>
+          </div>
+          <div class="diorama-controls" aria-label="Addressed comparisons">
+            <label class="diorama-comparison-field">EIGHTH bearing<select id="diorama-standing"></select></label>
+            <label class="diorama-comparison-field">EIGHT partition<select id="diorama-partition"></select></label>
+            <button type="button" id="diorama-rotation-back" data-action="rotation-back">← Reciprocal Post</button>
+            <button type="button" id="diorama-rotation-next" data-action="rotation-next">Post bearing →</button>
+          </div>
+          <div class="diorama-controls" aria-label="Lanterning and Gallery comparisons">
+            <label class="diorama-comparison-field">TF · Lanterning<select id="diorama-light"></select></label>
+            <label class="diorama-comparison-field">Ray<select id="diorama-light-ray" disabled></select></label>
+            <label class="diorama-comparison-field">TG · Gallery and Squares<select id="diorama-gallery"></select></label>
+            <label class="diorama-comparison-field">Bug comparison<select id="diorama-bug"></select></label>
+          </div>
+          <div class="diorama-controls" aria-label="Source seam Regarding">
+            <label class="diorama-comparison-field">Native seam<select id="diorama-seam"></select></label>
+            <button type="button" id="diorama-fore" data-seam-view="fore" disabled>Foreview</button>
+            <button type="button" id="diorama-aft" data-seam-view="aft" disabled>Aft view</button>
+          </div>
+          <div class="diorama-controls" aria-label="Read-only NAV-STEPPING COB">
+            <button type="button" id="diorama-nav-eight" data-nav="0" aria-pressed="false">NAV-STEPPING · EIGHTH</button>
+            <button type="button" id="diorama-nav-six" data-nav="1" aria-pressed="false">NAV-STEPPING · SIX Y = 5.80</button>
+            <button type="button" id="diorama-nav-back" data-action="nav-back" disabled>← NAV Reciprocal</button>
+            <button type="button" id="diorama-nav-next" data-action="nav-next" disabled>NAV Forward →</button>
+          </div>
+        </details>
+
+        <div
+          hidden={not @engineering?}
+          id="diorama-trace"
+          class="diorama-controls diorama-trace"
+          aria-label="Addressed RAIL LINE"
+        >
+          <button id="diorama-rail-back" type="button" data-action="rail-back">← Reciprocal</button>
+          <label for="diorama-rail">RAIL LINE station</label>
+          <input id="diorama-rail" type="range" min="0" max="168" step="1" value="0" />
+          <output id="diorama-station">000</output>
+          <button id="diorama-rail-next" type="button" data-action="rail-next">Forward →</button>
+        </div>
+
+        <section
+          id="diorama-outreading"
+          class="diorama-readback"
+          aria-label="Contextual OUT-Reading-Menting"
+        >
+          <div class="diorama-readback-heading">
+            <div>
+              <p class="diorama-overline">OUT-Reading-Menting</p>
+              <h2 id="diorama-readback-title">Choose a source</h2>
+              <p id="diorama-anchor">Take a WEDGE or select a surface or trace within the Square.</p>
+            </div>
+          </div>
+          <details id="diorama-cabinet" class="diorama-story" hidden>
+            <summary>Open the Cabinet FROM this locality</summary>
+            <dl id="diorama-cabinet-fields"></dl>
+            <details id="diorama-fieldside" class="diorama-story">
+              <summary>Groundward and Fieldside · EN-Furnishing-Menting</summary>
+              <div class="diorama-controls">
+                <button
+                  id="diorama-field-reciprocal"
+                  type="button"
+                  data-action="field-reciprocal"
+                  aria-pressed="false"
+                >Reciprocal Fieldside Regarding</button>
+                <.link navigate={~p"/workshop/coming-aboard"}>Regard the Toy Box opening rehearsal</.link>
+              </div>
+              <dl id="diorama-fieldside-fields"></dl>
+            </details>
+          </details>
+          <p id="diorama-notice" class="diorama-notice" role="status"></p>
+          <details id="diorama-story-tools" class="diorama-story">
+            <summary>Storybooking purchases</summary>
+            <div class="diorama-controls">
+              <button
+                :if={@engineering?}
+                id="diorama-near-square"
+                type="button"
+                data-action="near-square"
+              >Regard the near Square</button>
+              <button id="diorama-hold-slate" type="button" data-action="hold-slate">Take hold of the Slate</button>
+              <button id="diorama-release-purchase" type="button" data-action="cancel-purchase" hidden>{if @engineering?,
+                do: "Release purchase",
+                else: "RE-SET the Line"}</button>
+              <button
+                id="diorama-inkwell"
+                type="button"
+                data-action="inkwell"
+                aria-pressed="false"
+                disabled
+              >Inkwell Regarding</button>
+            </div>
+            <.form for={@slate_form} id="diorama-slate-form" hidden>
+              <.input field={@slate_form[:text]} label="Windbag Keyboard Slate" maxlength="128" />
+              <button id="diorama-seal-slate" type="submit">Relinquish the Slate</button>
+            </.form>
+            <p id="diorama-story-notice" class="diorama-notice" aria-live="polite"></p>
+            <div id="diorama-slate-reading" hidden></div>
+          </details>
+          <div
+            id="diorama-hit-choices"
+            class="diorama-controls"
+            hidden
+            aria-label="Admitted hit choices"
+          >
+          </div>
+          <details :if={not @engineering?} id="diorama-aperture-evidence">
+            <summary>Signed aperture and operation record</summary>
+            <pre id="diorama-aperture-record"></pre>
+          </details>
+          <dl id="diorama-readback"></dl>
+          <canvas
+            id="diorama-bunting"
+            width="300"
+            height="116"
+            role="img"
+            aria-label="Ordered Bunting curvature in its source chart"
+            hidden
+          ></canvas>
+          <details id="diorama-record" hidden>
+            <summary>Full source record</summary>
+            <pre id="diorama-record-text"></pre>
+          </details>
+        </section>
+
+        <section
+          id="diorama-cab-tools"
+          class="diorama-tools"
+          aria-label="Registered CAB controls"
+          hidden
+        >
+          <div class="diorama-controls">
+            <button id="diorama-approach" type="button" data-bearing="approach" aria-pressed="false">Approach CAB</button>
+            <button id="diorama-within" type="button" data-bearing="cab" aria-pressed="false">WITHIN THE CAB</button>
+            <label for="diorama-cab-case">CAB control</label>
+            <select id="diorama-cab-case">
+              <option value="cutaway">Registered cutaway · center</option>
+              <option value="native">Retained stock · center</option>
+              <option value="closed">Closed panel</option>
+              <option value="horizontal">Horizontal · below opening</option>
+              <option value="bundle">Finite off-axis bundle</option>
+            </select>
+          </div>
+        </section>
+
+        <details hidden={not @engineering?} id="diorama-source-addresses" class="diorama-tools">
+          <summary>Addressed witnesses and registered sections</summary>
+          <.form for={@address} id="diorama-address-form" class="diorama-controls">
+            <.input field={@address[:x]} type="number" label="X index" min="0" max="7" required />
+            <.input field={@address[:y]} type="number" label="Y index" min="0" max="7" required />
+            <.input field={@address[:z]} type="number" label="Z index" min="0" max="7" required />
+            <button id="diorama-find-address" type="submit">Read EIGHT address</button>
+          </.form>
+          <button id="diorama-copy" type="button" data-action="copy" aria-pressed="false">Compare detached SIX</button>
+          <div id="diorama-witnesses"></div>
+        </details>
+
+        <footer class="diorama-footer">
+          <p>
+            <strong>YELLOW</strong>
+            Fitted turning axis, rail-to-WEDGE correspondence, PITTONING, mounted CAB and optics, fitted SEVENTH, Square appointments and embodied EIGHTH correspondence THROUGH the poses.
+          </p>
+          <p>World <code>{String.slice(@world_digest, 0, 12)}</code></p>
+        </footer>
+      </main>
+    </Layouts.app>
+    """
+  end
+end

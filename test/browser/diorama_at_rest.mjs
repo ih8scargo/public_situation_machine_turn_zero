@@ -1,0 +1,827 @@
+import assert from "node:assert/strict"
+import {verifyArriving} from "./arriving_bearing.mjs"
+import {spawn} from "node:child_process"
+import {mkdir, mkdtemp, rm, writeFile} from "node:fs/promises"
+import {tmpdir} from "node:os"
+import {join} from "node:path"
+import {once} from "node:events"
+import {setTimeout as pause} from "node:timers/promises"
+import {frame, scene, sectionDistance, sectionPlane, subtract, unit} from "../../assets/js/workshop/floatationing/renderer.js"
+import {pick, surfaceHits} from "../../assets/js/workshop/floatationing/inspection.js"
+
+const apertureShell = process.env.DIORAMA_APERTURE === "1"
+const url = process.env.DIORAMA_URL ?? (apertureShell
+  ? "http://127.0.0.1:4181/workshop/diorama-at-rest"
+  : "http://127.0.0.1:4181/workshop/engineering-quarry/diorama-at-rest")
+assert(process.env.BROWSER_BIN, "Set BROWSER_BIN to a Chromium or Google Chrome executable.")
+const out = process.env.DIORAMA_WITNESSES
+if (out) await mkdir(out, {recursive: true})
+
+const profile = await mkdtemp(join(tmpdir(), "diorama-browser-"))
+const browser = spawn(process.env.BROWSER_BIN, [
+  ...(process.env.DIORAMA_HEADFUL ? [] : ["--headless=new"]),
+  "--enable-unsafe-swiftshader", "--no-first-run", "--no-default-browser-check",
+  "--no-sandbox", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "about:blank",
+], {stdio: ["ignore", "ignore", "pipe"]})
+const exited = once(browser, "exit")
+let socket
+try {
+  const endpoint = await Promise.race([
+    new Promise(resolve => {
+      let received = ""
+      browser.stderr.on("data", chunk => {
+        received += chunk
+        const match = received.match(/DevTools listening on ws:\/\/127\.0\.0\.1:(\d+)/)
+        if (match) resolve(`http://127.0.0.1:${match[1]}`)
+      })
+    }),
+    exited.then(([code]) => { throw new Error(`Browser exited with code ${code}`) }),
+    pause(10000, null, {ref: false}).then(() => { throw new Error("Browser inspection startup timed out") }),
+  ])
+  const target = await (await fetch(endpoint + "/json/new?about:blank", {method: "PUT"})).json()
+  socket = new WebSocket(target.webSocketDebuggerUrl)
+  await once(socket, "open")
+
+  let sequence = 0
+  const pending = new Map()
+  const exceptions = []
+  socket.addEventListener("message", event => {
+    const data = JSON.parse(event.data)
+    if (data.method === "Runtime.exceptionThrown") exceptions.push(data.params.exceptionDetails.exception?.description ?? data.params.exceptionDetails.text)
+    const request = pending.get(data.id)
+    if (!request) return
+    pending.delete(data.id)
+    if (data.error) request.reject(new Error(data.error.message))
+    else request.resolve(data.result)
+  })
+  const command = (method, params = {}) => new Promise((resolve, reject) => {
+    const id = ++sequence
+    pending.set(id, {resolve, reject})
+    socket.send(JSON.stringify({id, method, params}))
+  })
+  const evaluate = async expression => {
+    const value = await command("Runtime.evaluate", {expression, returnByValue: true, awaitPromise: true})
+    if (value.exceptionDetails) throw new Error(value.exceptionDetails.exception.description)
+    return value.result.value
+  }
+  const wait = async expression => {
+    for (let i = 0; i < 120; i++) {
+      if (await evaluate(expression)) return
+      await pause(100)
+    }
+    throw new Error(`Timed out waiting for ${expression}`)
+  }
+  const read = () => evaluate("({...document.querySelector('#diorama-at-rest').dataset, world: undefined})")
+  const output = () => evaluate("document.querySelector('#diorama-readback').innerText")
+  const position = async id => evaluate(`(() => {
+    const el = document.getElementById(${JSON.stringify(id)})
+    el.scrollIntoView({block: 'center', behavior: 'instant'})
+    const r = el.getBoundingClientRect()
+    return {x: r.x + r.width / 2, y: r.y + r.height / 2}
+  })()`)
+  const click = async id => {
+    const point = await position(id)
+    await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...point})
+    await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...point})
+  }
+  const key = async name => {
+    const codes = {Enter: 13, ArrowLeft: 37, ArrowRight: 39, "-": 189, "=": 187}
+    const params = {key: name, ...(codes[name] ? {windowsVirtualKeyCode: codes[name]} : {})}
+    if (name === " ") Object.assign(params, {code: "Space", windowsVirtualKeyCode: 32})
+    if (name === "Enter") Object.assign(params, {code: "Enter"})
+    await command("Input.dispatchKeyEvent", {type: "keyDown", ...params})
+    await command("Input.dispatchKeyEvent", {type: "keyUp", ...params})
+  }
+  const select = (id, value) => evaluate(`(() => {
+    const el = document.getElementById(${JSON.stringify(id)})
+    el.value = ${JSON.stringify(value)}
+    if (el.value !== ${JSON.stringify(value)}) throw Error('Missing option')
+    el.dispatchEvent(new Event('change', { bubbles: true }))
+  })()`)
+  const shot = async name => {
+    if (!out) return
+    await evaluate("scrollTo(0, 0)")
+    await pause(200)
+    const {cssContentSize: {width, height}} = await command("Page.getLayoutMetrics")
+    const {data} = await command("Page.captureScreenshot", {
+      format: "png", captureBeyondViewport: true, clip: {x: 0, y: 0, width, height, scale: 1},
+    })
+    await writeFile(join(out, name), Buffer.from(data, "base64"))
+  }
+
+  await command("Page.enable")
+  await command("Runtime.enable")
+  await command("Emulation.setDeviceMetricsOverride", {width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false})
+  const navigation = await command("Page.navigate", {url})
+  assert.equal(navigation.errorText, undefined)
+  await wait("document.querySelector('#diorama-at-rest')?.dataset.ready === 'true'")
+  assert.equal(await evaluate("location.href"), url)
+
+  const initial = await read()
+  const {worldDigest, restDigest} = initial
+  const inspect = () => evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve(JSON.parse(document.querySelector('#diorama-at-rest').dataset.regarding)))))")
+  const comparison = () => evaluate("JSON.parse(document.querySelector('#diorama-record-text').textContent).comparison")
+  const close = (a, b, e = 1e-7) => assert.ok(Math.abs(a - b) < e, `${a} versus ${b}`)
+  const equalFrame = (a, b) => {
+    for (const axis of ["eye", "forward", "right", "up"]) a[axis].forEach((v, i) => close(v, b[axis][i]))
+    assert.equal(a.lens, b.lens)
+  }
+  if (apertureShell) {
+    const record = () => evaluate("JSON.parse(document.querySelector('#diorama-at-rest').dataset.apertureRecord)")
+    const hidden = id => evaluate(`document.getElementById('${id}').getClientRects().length === 0`)
+    for (const id of ["diorama-views", "diorama-ball", "diorama-90544", "diorama-trace"]) assert.ok(await hidden(id))
+    const entry = await inspect()
+    await shot("Diorama at entry.png")
+    const entryRecord = await record()
+    assert.equal(entryRecord.aperture.seam.tangentDotUp, 0)
+    assert.equal(entryRecord.aperture.signedDepth.length, 2)
+    assert.ok(entryRecord.aperture.signedDepth.every(depth => depth < 0))
+    await click("diorama-course-forward")
+    assert.equal((await read()).increment, "b")
+    await click("diorama-course-forward")
+    assert.equal((await read()).increment, "c")
+    await click("diorama-course-back")
+    await click("diorama-course-back")
+    assert.equal((await record()).station, entryRecord.station)
+    equalFrame(await inspect(), entry)
+    await evaluate("document.getElementById('diorama-station-card').open = true")
+    await click("diorama-coming-within")
+    for (let step = 1; step <= 3; step++) {
+      await click("diorama-puff")
+      assert.equal((await record()).entrance.step, step)
+    }
+    assert.ok((await record()).entrance.signedDepth.every(depth => depth < 0))
+    await click("diorama-puff")
+    assert.equal((await record()).entrance, null)
+    await click("diorama-ground-standing")
+    assert.equal((await read()).selectedSource, "cab-post/zero")
+    await click("diorama-framing")
+    let report = await record()
+    close(report.framing.signedDegrees, 45)
+    close(report.framing.extent, Math.sqrt(2))
+    assert.equal(report.framing.eligibility, false)
+    assert.deepEqual(report.framing.acquiredFootings, [])
+    assert.ok(report.framing.localProjectioning.down < 0)
+    assert.ok(report.framing.localProjectioning.out > 0)
+    const framingRecord = report.framing
+    await click("diorama-lanterns")
+    assert.equal((await record()).lanterning.count, 2)
+    assert.deepEqual((await record()).lanterning.Footings, [])
+    await click("diorama-crossing")
+    const flat = await inspect()
+    await click("diorama-crossing")
+    await click("diorama-crossing")
+    assert.notDeepEqual((await inspect()).eye, flat.eye)
+    await click("diorama-crossing")
+    equalFrame(await inspect(), flat)
+    await click("diorama-reference")
+    const lock = await inspect()
+    assert.ok(lock.lock?.aperture.near.admitted, JSON.stringify(await record()))
+    assert.ok(lock.lock.aperture.exit.admitted)
+    const surface = await position("diorama-world")
+    await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: -80, deltaX: 0, ...surface})
+    const advanced = await inspect()
+    close(advanced.travel, .4)
+    close(advanced.lens, lock.lens)
+    assert.deepEqual(advanced.target, lock.target)
+    await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: 120, deltaX: 0, x: 5, y: 100})
+    close((await inspect()).travel, .4)
+    await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: 80, deltaX: 0, ...surface})
+    close((await inspect()).travel, 0)
+    const touch = (type, touchPoints) => command("Input.dispatchTouchEvent", {type, touchPoints})
+    await command("Emulation.setTouchEmulationEnabled", {enabled: true})
+    await touch("touchStart", [surface])
+    await touch("touchMove", [{x: surface.x, y: surface.y - 80}])
+    await touch("touchEnd", [])
+    close((await inspect()).travel, .4)
+    await command("Emulation.setTouchEmulationEnabled", {enabled: false})
+    const beforeDetach = await inspect()
+    await click("diorama-detach")
+    assert.equal((await inspect()).lock, null)
+    await evaluate("document.getElementById('diorama-world').focus({preventScroll: true})")
+    await key("ArrowLeft")
+    const turned = await inspect()
+    assert.notDeepEqual(turned.eye, beforeDetach.eye)
+    await key("ArrowLeft")
+    assert.notDeepEqual((await inspect()).eye, turned.eye)
+    await click("diorama-return")
+    assert.deepEqual(await inspect(), beforeDetach)
+    await click("diorama-table")
+    await click("diorama-table-up-3")
+    report = await record()
+    assert.equal(report.table.height, 3)
+    assert.match(report.table.qualification, /YELLOW/)
+    await click("diorama-assistance-preview")
+    assert.equal((await record()).assistance.preview, true)
+    assert.equal((await record()).assistance.exercise, null)
+    const departure = await inspect()
+    await click("diorama-cob")
+    await wait("document.querySelector('#diorama-at-rest').dataset.arrivalPhase === 'arrived'")
+    await click("diorama-cob")
+    await click("diorama-return")
+    assert.deepEqual(await inspect(), departure)
+    assert.equal((await read()).frozenPoseDigest, initial.frozenPoseDigest)
+    assert.equal((await read()).restDigest, restDigest)
+    assert.deepEqual(exceptions, [])
+    await evaluate("document.getElementById('diorama-station-card').open = false")
+    await shot("Diorama aperture.png")
+    console.log(JSON.stringify({shell: url, steps: "EIGHTH → SEVENTH → SIXTH → reciprocal",
+      lock: lock.lock.aperture, wheel: advanced.travel, framing: framingRecord,
+      table: report.table, frozen: initial.frozenPoseDigest, rigid: restDigest}, null, 2))
+  } else {
+  const square = () => evaluate(`(() => {
+    const r = document.querySelector('#diorama-world').getBoundingClientRect()
+    return {width:r.width,height:r.height,center:r.left+r.width/2,page:document.documentElement.clientWidth/2}
+  })()`)
+  async function checkSquare() {
+    const bounds = await square()
+    close(bounds.width, bounds.height, 1)
+    close(bounds.center, bounds.page, 1)
+    return bounds.width
+  }
+  async function pointer(point, type, pointerType = "mouse") {
+    await command("Input.dispatchMouseEvent", {type, pointerType, buttons: type === "mouseReleased" ? 0 : 1,
+      ...(type === "mouseMoved" ? {} : {button: "left", clickCount: 1}), ...point})
+  }
+  async function drag(dx, pointerType = "mouse", cancel = false) {
+    const start = await position("diorama-steer")
+    await pointer(start, "mousePressed", pointerType)
+    const end = {x: start.x + dx, y: start.y}
+    await pointer(end, "mouseMoved", pointerType)
+    if (cancel) await evaluate("document.getElementById('diorama-steer').dispatchEvent(new PointerEvent('pointercancel', {pointerId: 1, bubbles: true}))")
+    await pointer(end, "mouseReleased", pointerType)
+    await pause(80)
+  }
+  const witness = async id => {
+    await evaluate("document.getElementById('diorama-source-addresses').open=true")
+    const point = await evaluate(`(() => {
+      const e = document.querySelector('#diorama-witnesses [data-source=' + JSON.stringify(${JSON.stringify(id)}) + ']')
+      e.scrollIntoView({block:'center',behavior:'instant'}); const r=e.getBoundingClientRect()
+      return {x:r.x+r.width/2,y:r.y+r.height/2}
+    })()`)
+    await pointer(point, "mousePressed")
+    await pointer(point, "mouseReleased")
+    await pause(60)
+  }
+
+  const desktopWidth = await checkSquare()
+  assert.equal(await evaluate("document.querySelectorAll('#diorama-outreading').length"), 1)
+  assert.equal(await evaluate("document.querySelectorAll('aside,[data-register],[data-posture]').length"), 0)
+  assert.equal(await evaluate("document.querySelectorAll('#diorama-ball > summary').length"), 1)
+  const world = await evaluate("JSON.parse(document.querySelector('#diorama-at-rest').dataset.world)")
+  assert.equal(world.eight.address_count, 512)
+  assert.equal(world.rail.samples.length, 169)
+  assert.deepEqual(world.ball.map(p => p.inscription), ["CLASPED", "UN-CLASPED", "COMMON ONWARD"])
+  assert.deepEqual(world.inspection.axis.origin, [3, 0, -3])
+  assert.deepEqual(world.inspection.axis.direction, [0, 1, 0])
+  assert.equal(world.facets.length, 32)
+  assert.ok(world.facets.every(facet => facet.original.frame && facet.frame))
+  const corners = await evaluate(`Array.from(document.querySelectorAll('[data-wedge]')).map(el=>{
+    const r=el.getBoundingClientRect(); return [r.left,r.top]
+  })`)
+  close(corners[0][0], corners[2][0])
+  close(corners[1][0], corners[3][0])
+  close(corners[0][1], corners[1][1])
+  close(corners[2][1], corners[3][1])
+  assert.ok(corners[0][0] < corners[1][0] && corners[0][1] < corners[2][1])
+  await shot("01 - Centered Square.png")
+
+  for (const [index, wedge] of world.inspection.wedges.entries()) {
+    await click("diorama-wedge-" + (index + 1))
+    assert.equal((await read()).selectedSource, wedge.entries[0])
+    assert.match(await output(), /Receiving WEDGE/)
+    assert.match(await output(), /Signed entry tangent/)
+    assert.match(await output(), /candidate rail correspondence/)
+  }
+  await evaluate("document.getElementById('diorama-wedge-4').focus({preventScroll:true})")
+  await key("Enter")
+  assert.match((await read()).selectedSource, /030$/)
+  await click("diorama-rail-next")
+  assert.match((await read()).selectedSource, /031$/)
+  await click("diorama-rail-back")
+  assert.match((await read()).selectedSource, /030$/)
+  await click("diorama-increment-b")
+  assert.match((await read()).selectedSource, /030$/)
+  assert.match(await output(), /flick-to-approach-v2/)
+  await witness("cb:EIGHT-region-7")
+  assert.match(await output(), /Common station 28/)
+  await witness("cb:yt-pipe/outer/28-29/2-3")
+  assert.match(await output(), /Active normal · pipe-local outward/)
+  assert.match(await output(), /Original normal · pipe-local inward/)
+  assert.match(await output(), /Embodied correspondence THROUGH the poses\s+YELLOW/)
+  await click("diorama-increment-a")
+  await click("diorama-exterior")
+  const start = await inspect()
+  const zero = Number((await read()).yaw)
+  await drag(desktopWidth / 8)
+  close(Number((await read()).yaw) - zero, 45)
+  await drag(-desktopWidth / 8)
+  close(Number((await read()).yaw), zero)
+  equalFrame(await inspect(), start)
+  const beforeCancel = await inspect()
+  await drag(desktopWidth / 8, "mouse", true)
+  assert.deepEqual(await inspect(), beforeCancel)
+  for (let i = 0; i < 4; i++) await drag(desktopWidth / 4)
+  close(Number((await read()).yaw) - zero, 360)
+  equalFrame(await inspect(), start)
+  await evaluate("document.getElementById('diorama-steer').focus()")
+  await key("ArrowRight")
+  close(Number((await read()).yaw) - zero, 375)
+  await key("ArrowLeft")
+  equalFrame(await inspect(), start)
+  for (const id of ["zero", "up", "longhouse"]) {
+    assert.ok(await evaluate(`!!document.getElementById('diorama-${id}').dataset.visibility`))
+  }
+  await click("diorama-longhouse")
+  assert.match(await output(), /Signed Gallery tangent/)
+  assert.match(await output(), /45°/)
+
+  const center = await position("diorama-world")
+  await pointer(center, "mousePressed")
+  await pointer(center, "mouseReleased")
+  await pause(70)
+  const centerSource = (await read()).selectedSource
+  assert.match(centerSource, /\/face\//)
+  await evaluate("document.getElementById('diorama-world').focus()")
+  await key("Enter")
+  assert.equal((await read()).selectedSource, centerSource)
+
+  // Locate the visible archived rail in the actual canvas, then dispatch pointer events there.
+  const points = await evaluate(`(() => {
+    const host=document.getElementById('diorama-at-rest')
+    const w=JSON.parse(host.dataset.world), v=JSON.parse(host.dataset.regarding)
+    const c=document.getElementById('diorama-world')
+    c.scrollIntoView({block:'center',behavior:'instant'})
+    const r=c.getBoundingClientRect(), dot=(a,b)=>a.reduce((s,n,i)=>s+n*b[i],0)
+    return w.rail.samples.slice(0,41).map(s => {
+      const a=s.point.map((n,i)=>n-v.eye[i]), d=dot(a,v.forward)
+      return {x:r.left+r.width/2+dot(a,v.right)*v.lens*r.height/(2*d),
+        y:r.top+r.height/2-dot(a,v.up)*v.lens*r.height/(2*d)}
+    }).filter(p=>p.x>0&&p.y>0&&p.x<innerWidth&&p.y<innerHeight)
+  })()`)
+  let railPick = ""
+  for (const p of points) {
+    await pointer(p, "mousePressed")
+    await pointer(p, "mouseReleased")
+    const current = (await read()).selectedSource
+    if (current.startsWith("flick-to-approach-v2/")) { railPick = current; break }
+    const choice = await evaluate("Array.from(document.querySelectorAll('#diorama-hit-choices button')).find(b=>b.textContent.startsWith('flick-to-approach-v2/'))?.dataset.hit")
+    if (choice !== undefined) {
+      const chosen = await evaluate(`(() => {
+        const e=document.querySelector('#diorama-hit-choices [data-hit="${choice}"]')
+        e.scrollIntoView({block:'center',behavior:'instant'}); const r=e.getBoundingClientRect()
+        return {x:r.left+r.width/2,y:r.top+r.height/2}
+      })()`)
+      await pointer(chosen, "mousePressed")
+      await pointer(chosen, "mouseReleased")
+      railPick = (await read()).selectedSource
+      break
+    }
+  }
+  assert.match(railPick, /^flick-to-approach-v2\//)
+  await click("diorama-section")
+  assert.equal((await read()).selectedSource, railPick)
+  await click("diorama-section")
+  assert.equal((await read()).section, "closed")
+  await wait("document.getElementById('diorama-target').dataset.visibility === 'occluded'")
+  await click("diorama-section")
+
+  await witness("cb:yt-pipe/outer/28-29/2-3")
+  const prior = await inspect()
+  const desktopCue = await evaluate(`(() => {
+    const cue = document.getElementById('diorama-purchase-cue')
+    const square = document.getElementById('diorama-square')
+    return {label: cue.textContent, visible: !cue.hidden, withinSquare: square.contains(cue)}
+  })()`)
+  assert.deepEqual(desktopCue, {label: "Regarding LOCK ↓", visible: true, withinSquare: true})
+  await click("diorama-lock")
+  assert.match(await evaluate("document.getElementById('diorama-purchase-cue').textContent"), /Nearer \/ Farther/)
+  const locked = await inspect()
+  assert.equal(locked.lock.source, prior.selected.id)
+  assert.deepEqual(locked.lock.point, prior.target)
+  assert.deepEqual(locked.lock.local, prior.selected.frame)
+  assert.equal(locked.lens, prior.lens)
+  assert.ok(locked.lock.limit > 1)
+  assert.equal(locked.lock.archivedFixedEye.address, "S-HERE")
+  assert.ok(locked.lock.archivedFixedEye.returnError < 1e-12)
+  for (const section of locked.lock.archivedFixedEye.sections) {
+    assert.ok(section.corners.every(c => c.signedIncidence > 0 && c.inverseResidual < 1e-12))
+  }
+  const near = await position("diorama-near")
+  await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: -80, deltaX: 0, ...near})
+  await pause(100)
+  close((await inspect()).travel, .4)
+  await evaluate("document.getElementById('diorama-near').focus()")
+  await key("=")
+  close((await inspect()).travel, .65)
+  const moved = await inspect()
+  moved.eye.forEach((v,i)=>close(v, locked.eye[i] + locked.forward[i] * .65))
+  assert.deepEqual(moved.forward, locked.forward)
+  assert.deepEqual(moved.target, locked.target)
+  await key("-")
+  close((await inspect()).travel, .4)
+  await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: 80, deltaX: 0, ...near})
+  await pause(100)
+  close((await inspect()).travel, 0)
+  const scrollBefore = await evaluate("scrollY")
+  await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: 120, deltaX: 0, x: 5, y: 100})
+  await pause(120)
+  assert.ok(await evaluate("scrollY") > scrollBefore)
+  assert.equal((await inspect()).travel, 0)
+  await shot("02 - Regarding LOCK.png")
+  await click("diorama-return")
+  assert.deepEqual(await inspect(), prior)
+
+  await click("diorama-increment-c")
+  await witness("square:there-down-under")
+  assert.match(await output(), /Stages FROM DOWN UNDER/)
+  await witness("section:XY")
+  assert.match(await output(), /S1 → S2 → S3 → S4/)
+  const squares = await evaluate("JSON.parse(document.getElementById('diorama-record-text').textContent).source")
+  assert.ok([...squares.cornerChecks, ...squares.quadrantChecks].every(point => point.residual < 1e-12))
+  await click("diorama-approach")
+  await click("diorama-within")
+  assert.match(await output(), /Clear to \+Z SIX face/)
+  await select("diorama-cab-case", "native")
+  assert.match(await output(), /cb:monitor\/face\/0/)
+  await select("diorama-cab-case", "horizontal")
+  assert.match(await output(), /-0\.02/)
+  assert.match(await output(), /cab:panel\/lower\/face\/0/)
+  await select("diorama-cab-case", "bundle")
+  assert.match(await output(), /0\/5 reach target/)
+  await select("diorama-cab-case", "closed")
+  await witness("reference:flat")
+  await click("diorama-lock")
+  const blocked = await inspect()
+  assert.match(blocked.lock.obstruction.id, /cab:panel\/closed\/face\/0/)
+  assert.ok(blocked.lock.limit < blocked.lock.range)
+  const blockedPurchase = await position("diorama-near")
+  await command("Input.dispatchMouseEvent", {type: "mouseWheel", deltaY: -1000, deltaX: 0, ...blockedPurchase})
+  await pause(80)
+  close((await inspect()).travel, blocked.lock.limit)
+  await shot("03 - Closed CAB control.png")
+
+  await command("Page.reload")
+  await wait("document.querySelector('#diorama-at-rest')?.dataset.ready === 'true'")
+  assert.equal((await read()).selectedSource, "")
+  assert.equal((await read()).locked, "false")
+  assert.equal((await read()).bearing, "exterior")
+  await evaluate("document.getElementById('diorama-source-addresses').open=true")
+  await click("diorama-find-address")
+  assert.equal((await read()).selectedSource, "EIGHT/5/6/7")
+  assert.match(await output(), /6, 6\.5, 1/)
+  await command("Emulation.setDeviceMetricsOverride", {width: 390, height: 844, deviceScaleFactor: 1, mobile: true})
+  await command("Emulation.setTouchEmulationEnabled", {enabled: true, maxTouchPoints: 1})
+  await wait("document.documentElement.scrollWidth <= innerWidth")
+  const narrowWidth = await checkSquare()
+  await shot("04 - Narrow Square.png")
+  await position("diorama-steer")
+  await inspect() // Let the emulated viewport and scroll settle before dispatching a gesture.
+  const touch = await position("diorama-steer")
+  await wait(`Boolean(document.elementFromPoint(${touch.x}, ${touch.y})?.closest('#diorama-steer'))`)
+  await command("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [touch]})
+  await inspect()
+  await command("Input.dispatchTouchEvent", {type: "touchMove", touchPoints: [{x: touch.x + narrowWidth / 8, y: touch.y}]})
+  await inspect()
+  await command("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []})
+  await inspect()
+  close(Number((await read()).yaw) - zero, 45, .8)
+  await command("Emulation.setTouchEmulationEnabled", {enabled: false})
+  const beforePen = Number((await read()).yaw)
+  await drag(-narrowWidth / 8, "pen")
+  close(Number((await read()).yaw) - beforePen, -45, .8)
+  // The active purchase must remain locatable in the Square after a real narrow touch pick.
+  await click("diorama-exterior")
+  const touchPick = await position("diorama-world")
+  await command("Emulation.setTouchEmulationEnabled", {enabled: true, maxTouchPoints: 1})
+  async function tap(point) {
+    await command("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [point]})
+    await command("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []})
+    await pause(60)
+  }
+  await tap(touchPick)
+  if (await evaluate("!document.getElementById('diorama-hit-choices').hidden")) {
+    await evaluate("document.querySelector('#diorama-hit-choices button').id='diorama-test-touch-choice'")
+    await tap(await position("diorama-test-touch-choice"))
+  }
+  const cue = await evaluate(`(() => {
+    const cue = document.getElementById('diorama-purchase-cue')
+    const canvas = document.getElementById('diorama-world').getBoundingClientRect(), r = cue.getBoundingClientRect()
+    return {hidden: cue.hidden, top: r.top, bottom: r.bottom, canvasTop: canvas.top, canvasBottom: canvas.bottom}
+  })()`)
+  assert.ok(!cue.hidden && cue.top >= cue.canvasTop && cue.bottom <= cue.canvasBottom)
+  await tap(await position("diorama-purchase-cue"))
+  assert.equal(await evaluate("document.activeElement.id"), "diorama-lock")
+  const beforeTouchLock = await inspect()
+  await tap(await position("diorama-lock"))
+  assert.equal((await read()).locked, "true")
+  await tap(await position("diorama-near"))
+  close((await inspect()).travel, .25)
+  await shot("05 - Narrow purchase.png")
+  await tap(await position("diorama-far"))
+  close((await inspect()).travel, 0)
+  await tap(await position("diorama-return"))
+  assert.deepEqual(await inspect(), beforeTouchLock)
+
+  await command("Emulation.setTouchEmulationEnabled", {enabled: false})
+  await command("Emulation.setDeviceMetricsOverride", {width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false})
+  await command("Page.reload")
+  await wait("document.querySelector('#diorama-at-rest')?.dataset.ready === 'true'")
+  await click("diorama-increment-a")
+  await shot("06 - Body AROUND ABOUT.png")
+  await evaluate("document.getElementById('diorama-90544').open=true")
+  await click("diorama-lower")
+  assert.match(await output(), /upper sweep B/)
+  await click("diorama-upper")
+  await click("diorama-td")
+  await wait("document.getElementById('diorama-at-rest').dataset.tdCutFaces === '14'")
+  const td = await comparison()
+  assert.equal(td.section.finite_sections.length, 14)
+  assert.equal(td.section.candidate_wall_sections.length, 4)
+  assert.match(await output(), /X ≥ 4.50 · from −X/)
+  const tdCamera = await inspect()
+  assert.ok(tdCamera.eye[0] < 4.50)
+  const commission = await evaluate("JSON.parse(document.querySelector('#diorama-at-rest').dataset.comparisons)")
+  const tdState = {section: "td", bearing: "exterior", increment: "a", body: "upper", camera: tdCamera}
+  const combinedWorld = {...world, commissioning: commission}
+  const geometry = scene(combinedWorld, tdState)
+  const camera = frame(combinedWorld, tdState, 1)
+  const plane = sectionPlane(tdState)
+  const dimension = await checkSquare()
+  const ray = (x, y) => surfaceHits(geometry, camera.eye, unit(subtract([4.5, x, y], camera.eye)), plane)
+  let sampled = 0
+  for (let x = 0; x <= 8; x++) {
+    for (let z = -6; z < 2; z++) {
+      const hits = ray(x, z)
+      assert.ok(hits.every(hit => sectionDistance(hit.point, plane) <= 1e-7))
+      const picks = pick({geometry, camera, width: dimension, height: dimension}, tdState,
+        dimension * (x + 1) / 10, dimension * (z + 7) / 10)
+      assert.ok(picks.every(hit => sectionDistance(hit.point, plane) <= 1e-7))
+      sampled += hits.length + picks.length
+    }
+  }
+  assert.ok(sampled > 30)
+  await shot("07 - TD signed half and cut stock.png")
+  await click("diorama-return")
+  assert.equal((await read()).section, "open")
+  await click("diorama-zero")
+  assert.match(await output(), /ZERO · source-addressed reference pointer/)
+  const wholeRef = (await inspect()).selected
+  await click("diorama-section")
+  assert.deepEqual((await inspect()).selected, wholeRef)
+  await click("diorama-return")
+  assert.deepEqual((await inspect()).selected, wholeRef)
+  await witness("bunting/ordered")
+  assert.ok(await evaluate("!document.getElementById('diorama-bunting').hidden"))
+  assert.match(await output(), /World correspondence YELLOW/)
+  await click("diorama-flat-disclosure")
+  assert.deepEqual((await comparison()).flat.omission, [])
+  await click("diorama-flat-disclosure")
+  assert.deepEqual((await comparison()).flat.omission, ["cb:monitor"])
+  assert.match(await output(), /Inner aperture/)
+  await shot("08 - Flat to CUBICAL.png")
+
+  for (const axis of ["Z", "X"]) {
+    await select("diorama-partition", axis)
+    assert.equal((await comparison()).partition.axis, axis)
+    assert.equal((await comparison()).partition.addresses_per_side, 256)
+  }
+  for (const [name, expected] of [["EIGHTH/Groundward", null], ["EIGHTH/UPSTANDING", "cb:yt-pipe/face/173"], ["EIGHTH/reciprocal", "cb:yt-pipe/face/367"]]) {
+    await select("diorama-standing", name)
+    assert.equal((await comparison()).standing.first_opaque?.id ?? null, expected)
+    assert.equal((await inspect()).selected.id, "cb:yt-pipe/outer/28-29/2-3")
+  }
+  const beforeRoundabout = await inspect()
+  for (const [button, angle] of [["rotation-next", 360], ["rotation-back", 0]]) {
+    for (let step = 0; step < 9; step++) await click("diorama-" + button)
+    const probe = await comparison()
+    assert.equal(probe.rotation.angle_about_plus_Y, angle)
+    assert.equal(probe.rotation.rest_digest, commission.frozen_pose.digest)
+    assert.deepEqual((await inspect()).selected, beforeRoundabout.selected)
+  }
+  await click("diorama-return")
+  assert.deepEqual(await inspect(), beforeRoundabout)
+
+  const received = []
+  for (const beam of commission.lighting.beams) {
+    await select("diorama-light", beam.id)
+    for (let i = 0; i < beam.rays.length; i++) {
+      await select("diorama-light-ray", String(i))
+      const tf = (await comparison()).lighting
+      assert.deepEqual(tf.selectedRay, beam.rays[i])
+      assert.equal(tf.same_flat_patch.length, 0)
+    }
+    received.push((await comparison()).lighting.beam.received)
+  }
+  assert.deepEqual(received, [0, 0, 0, 25])
+  await shot("09 - TF explicit monitor cutaway.png")
+  for (const buy of commission.lighting.Bug_purchases) {
+    await select("diorama-bug", buy.id)
+    assert.equal((await read()).selectedSource, buy.id)
+    assert.match(await output(), /Native default\s+ONE/)
+  }
+
+  for (const id of ["LONGHOUSE / candidate", "ROUNDABOUT / candidate", "THERE/NEXT/detached"]) {
+    await select("diorama-gallery", id)
+    assert.equal((await read()).selectedSource, id)
+    assert.equal((await comparison()).gallery.transverse.bearing_degrees_to_signed_hinge_X, 45)
+  }
+  await select("diorama-gallery", "ROUNDABOUT / candidate")
+  const gallery = await inspect()
+  await click("diorama-lock")
+  await click("diorama-near")
+  assert.ok((await inspect()).travel > 0)
+  await click("diorama-return")
+  assert.deepEqual(await inspect(), gallery)
+  await shot("10 - TG ROUNDABOUT face-on.png")
+
+  await select("diorama-seam", "room-ribbon:1/seam-4")
+  const fore = await inspect()
+  await click("diorama-aft")
+  const aft = await inspect()
+  assert.equal(aft.selected.id, fore.selected.id)
+  close(fore.forward.reduce((sum, n, i) => sum + n * aft.forward[i], 0), -1)
+  assert.match(await output(), /Aft view THROUGH arriving material/)
+  await click("diorama-return")
+  assert.deepEqual(await inspect(), fore)
+  await shot("11 - Source seam Foreview.png")
+
+  await select("diorama-gallery", "ROUNDABOUT / candidate")
+  await click("diorama-lock")
+  await click("diorama-near")
+  const departure = await inspect(), pairs = []
+  const frozen = commission.frozen_pose.digest
+  assert.equal((await read()).frozenPoseDigest, frozen)
+  await click("diorama-nav-eight")
+  for (const [courseIndex, course] of commission.NAV.entries()) {
+    if (courseIndex) await click("diorama-nav-six")
+    const blocked = []
+    for (let i = 0; i < course.nodes.length; i++) {
+      const active = await read(), nav = (await comparison()).nav
+      const pose = course.regarding_poses[i]
+      assert.equal(nav.node.source, `cb:yt-pipe/${28 + i}`)
+      assert.equal(active.selectedSource, nav.node.source)
+      assert.equal(active.frozenPoseDigest, frozen)
+      assert.deepEqual(nav.pose.first_opaque, pose.first_opaque)
+      if (i < course.nodes.length - 1) {
+        assert.equal(nav.onward.target, course.nodes[i + 1].source)
+        const expected = unit(subtract(course.nodes[i + 1].point, course.nodes[i].point))
+        nav.onward.tangent.forEach((n, j) => close(n, expected[j]))
+      } else assert.equal(nav.onward, null)
+      if (courseIndex === 0) assert.notDeepEqual((await inspect()).eye, pose.eye)
+      else assert.deepEqual((await inspect()).eye, pose.eye)
+      blocked.push(nav.pose.first_opaque?.id ?? null)
+      if (i < course.nodes.length - 1) {
+        await position("diorama-nav-next")
+        await evaluate("document.getElementById('diorama-nav-next').focus()")
+        await key(" ")
+        await wait(`document.getElementById('diorama-at-rest').dataset.navIndex === '${i + 1}'`)
+      }
+    }
+    assert.ok(blocked.every(id => courseIndex ? id === null : id.startsWith("cb:yt-pipe/face/")))
+    pairs.push({course: course.id, blocked})
+    await shot(`1${2 + courseIndex} - NAV ${courseIndex ? "SIX" : "EIGHTH"}.png`)
+    await click("diorama-nav-back")
+    const firstReverse = (await comparison()).nav
+    assert.equal(firstReverse.onward.target, course.nodes[2].source)
+    for (let i = 0; i < 3; i++) await click("diorama-nav-back")
+    const reciprocal = (await comparison()).nav
+    close(reciprocal.progress, 0)
+    assert.equal(reciprocal.direction, "reciprocal")
+    assert.equal((await read()).frozenPoseDigest, frozen)
+  }
+  await click("diorama-return")
+  assert.deepEqual(await inspect(), departure)
+  assert.equal((await read()).frozenPoseDigest, frozen)
+  assert.equal((await comparison()).frozen.native_state_transition, null)
+  assert.equal((await read()).worldDigest, worldDigest)
+  assert.equal((await read()).restDigest, restDigest)
+  if (out) await writeFile(join(out, "90544 browser measurements.json"), JSON.stringify({
+    url, desktopWidth, narrowWidth, selectedSurface: centerSource, selectedRail: railPick, td,
+    lightingReceiverCounts: received, navProbes: pairs, exactDepartureReturn: true,
+    desktopPurchaseCue: desktopCue, touchPurchaseCue: cue, worldDigest, restDigest, frozenPoseDigest: frozen
+  }, null, 2) + "\n")
+  console.log(`90544: TD 14 inherited cuts / ${sampled} admitted samples; TF ${received.join(", ")}/25; NAV 5 blocked and 5 clear, exact Return to prior LOCK.`)
+  await click("diorama-increment-a")
+  await click("diorama-exterior")
+  await witness("cb:yt-pipe/outer/28-29/2-3")
+  await click("diorama-lock")
+  await click("diorama-near")
+  const unfitted = await inspect()
+  assert.equal(unfitted.lock.source, "cb:yt-pipe/outer/28-29/2-3")
+  await drag(desktopWidth / 8)
+  assert.deepEqual(await inspect(), unfitted)
+  await click("diorama-return")
+  await click("diorama-increment-a")
+  await click("diorama-exterior")
+  await witness("fixed:post")
+  await click("diorama-lock")
+  await click("diorama-near")
+  const postLock = await inspect()
+  assert.equal(postLock.lock?.source, "fixed:post")
+  await drag(desktopWidth / 8)
+  const turnedPost = await inspect()
+  assert.notDeepEqual(turnedPost.eye, postLock.eye)
+  assert.equal(turnedPost.lock.source, "fixed:post")
+  assert.deepEqual(turnedPost.target, postLock.target)
+  assert.equal(turnedPost.travel, postLock.travel)
+  await drag(-desktopWidth / 8)
+  equalFrame(await inspect(), postLock)
+  await click("diorama-return")
+
+  await click("diorama-wedge-4")
+  const wedgeGrip = await position("diorama-wedge-4")
+  const wedgeEnd = {...wedgeGrip, x: wedgeGrip.x + desktopWidth / 8}
+  await pointer(wedgeGrip, "mousePressed")
+  await pointer(wedgeEnd, "mouseMoved")
+  await pointer(wedgeEnd, "mouseReleased")
+  assert.match((await read()).selectedSource, /035$/)
+  const wedgeRelease = await inspect()
+  await pointer(wedgeGrip, "mousePressed")
+  await pointer({...wedgeGrip, x: wedgeGrip.x - desktopWidth / 8}, "mouseMoved")
+  await key("Escape")
+  await pointer(wedgeGrip, "mouseReleased")
+  assert.deepEqual(await inspect(), wedgeRelease)
+
+  const full = () => evaluate("JSON.parse(document.getElementById('diorama-record-text').textContent)")
+  const waitStory = fragment => wait(`document.getElementById('diorama-story-notice').textContent.includes(${JSON.stringify(fragment)})`)
+  await evaluate("document.getElementById('diorama-story-tools').open=true")
+  const beforePurchases = await inspect()
+  await click("diorama-near-square")
+  const pickCenter = async id => {
+    assert.equal((await inspect()).selected.id, id)
+    const center = await position("diorama-world")
+    const at = {...center, x: center.x + 30}
+    await pointer(at, "mousePressed")
+    await pointer(at, "mouseReleased")
+  }
+  await pickCenter("THERE/NEXT/detached")
+  await waitStory("Near Square comparison retained")
+  assert.equal((await full()).storybooking.purchase.first, "THERE/NEXT/detached")
+  await pickCenter("plane/regarding")
+  await waitStory("no Confirmationing")
+  assert.equal((await full()).storybooking.purchase.second.id, "plane/regarding")
+  assert.equal((await full()).storybooking.acquisition, null)
+  await shot("14 - Ordered Storybooking purchases.png")
+  await click("diorama-return")
+  await waitStory("Purchase released")
+  assert.deepEqual(await inspect(), beforePurchases)
+
+  const arriving = await verifyArriving({command, evaluate, wait, inspect, read, click, tap, position, shot, full})
+  if (out) await writeFile(join(out, "Arriving Bearing measurements.json"), JSON.stringify(arriving, null, 2) + "\n")
+
+  if (!process.env.DIORAMA_READ_ONLY) {
+    await click("diorama-hold-slate")
+    await waitStory("Slate is held")
+    const text = "  Écho 🌱  "
+    await command("Input.insertText", {text})
+    await click("diorama-seal-slate")
+    await waitStory("Local authored staging sealed")
+    assert.equal(await evaluate("document.getElementById('diorama-slate-reading').textContent"), text)
+    await click("diorama-inkwell")
+    const letterIDs = () => evaluate("Array.from(document.querySelectorAll('[data-letter-id]'), el => el.dataset.letterId)")
+    const originalIDs = await letterIDs()
+    assert.equal(new Set(originalIDs).size, 10)
+    await shot("15 - Retained IN-Stringing-Menting.png")
+    await command("Page.reload")
+    await wait("document.querySelector('#diorama-at-rest')?.dataset.ready === 'true'")
+    await evaluate("document.getElementById('diorama-story-tools').open=true")
+    assert.equal(await evaluate("document.getElementById('diorama-slate-reading').textContent"), text)
+    await click("diorama-inkwell")
+    assert.deepEqual(await letterIDs(), originalIDs)
+
+  }
+
+  await command("Emulation.setDeviceMetricsOverride", {width: 390, height: 844, deviceScaleFactor: 1, mobile: true})
+  await command("Emulation.setTouchEmulationEnabled", {enabled: true, maxTouchPoints: 1})
+  await tap(await position("diorama-near-square"))
+  const tapChart = async id => {
+    assert.equal((await inspect()).selected.id, id)
+    const center = await position("diorama-world")
+    await tap({...center, x: center.x + 13})
+  }
+  await tapChart("THERE/NEXT/detached")
+  await waitStory("Near Square comparison retained")
+  await tapChart("plane/regarding")
+  await waitStory("no Confirmationing")
+  await tap(await position("diorama-release-purchase"))
+  await waitStory("Purchase released")
+  assert.equal((await full()).storybooking.purchase, null)
+  assert.equal((await read()).frozenPoseDigest, frozen)
+  console.log(`Storybooking: retained Post LOCK, signed WEDGE hold/release and cancel, two finite purchases, guarded Confirmationing${process.env.DIORAMA_READ_ONLY ? "" : " and persisted authored graphemes"} passed.`)
+  assert.match(await evaluate("document.querySelector('.diorama-heading').innerText"), /Standing FROM ZERO/)
+  assert.deepEqual(exceptions, [])
+  console.log(`Verified ${url} · ${process.env.DIORAMA_HEADFUL ? "desktop window" : "headless Chromium"}`)
+  console.log(`Centered usable Square: ${desktopWidth} px desktop, ${narrowWidth} px narrow`)
+  console.log("Signed mouse ±45°, full +360°, interruption, keyboard ±15°, touch +45° and reciprocal pen step passed.")
+  console.log(`Direct surface: ${centerSource}; direct rail: ${railPick}; four WEDGES and exact return passed.`)
+  console.log(`LOCK: +.4 wheel, +.25 keyboard, exact inverse and Return; blocked at ${blocked.lock.limit} by ${blocked.lock.obstruction.id}.`)
+  console.log(`Archived S-HERE: four signed section depths ${locked.lock.archivedFixedEye.sections.map(s=>s.depth.toFixed(3)).join(", ")}; ordered-corner return residual ${locked.lock.archivedFixedEye.returnError}.`)
+  console.log(`World SHA-256 ${worldDigest}\nRigid SIX SHA-256 ${restDigest}`)
+  }
+} finally {
+  socket?.close()
+  browser.kill()
+  await exited.catch(() => {})
+  await rm(profile, {recursive: true, force: true, maxRetries: 8, retryDelay: 100})
+}

@@ -1,5 +1,14 @@
 This is a web application written using the Phoenix web framework.
 
+## Development standing
+
+`development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**
+
+- Read the [development and Cloud runbook](docs/development.md) for setup, separate development and test databases, startup and verification.
+- Use [the geometry table](docs/architecture/geometry/README.md) and [impact ledger](docs/architecture/geometry/impact-ledger.md) for architecture. Use the [standing morphology register](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) for canonical forms and preserve exact historical identifiers.
+- The [Inspectioning index](docs/architecture/inspectioning/README.md) links the current recovery register, the inherited geometry, remaining YELLOW and the prospective Human stop. Treat a preview, PRETEND fixture or Regarding-only test as evidence within its stated scope.
+- Verify with `scripts/codex-development verify` and both browser modes when changing appliance operationing. Keep development services private and use separate production runtime configuration only for a separately qualified release.
+
 ## Project guidelines
 
 - Use `mix precommit` alias when you are done with all changes and fix any pending issues
@@ -438,3 +447,15 @@ And **never** do this:
 ## Geometry architectural authority
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.
+
+## Engineering Hall standing delivery instructioning
+
+Use the private Engineering Hall destination provided by the Constitutioning Human or in the authorized handoff. Keep account identifiers, private destinations and delivery references out of the repository.
+
+1. Deliver each completed commissioned Inspectioning under the appointed Inspectioning Returns folder, using a distinct dated subfolder and preserving previous returns.
+2. Preserve the original formats of inspectioning reports, geometric plates, ordered station ledgers, measurement records, verification results, supporting witnesses and relevant reproduction instructions. Include a short Markdown manifest identifying the inspectioning, Engineering Bill, repository baseline, principal findings, outstanding registrations and accompanying files. Keep constitutional appointments, native evidence, derived relationships, exploratory comparisons and operational verification distinct.
+3. Before delivery, conduct a dedicated inspectioning of protected RE- and UN- morphology throughout all furnished text. Use RE-SOUND and RE-SOUNDING consistently. Preserve RE-STEPPING, RE-ZIPPERING, RE-REGARDING, UN-VANISHING and PENDING UN-BUTTONING.
+4. Preserve local originals. Do not overwrite previous returns, change Drive sharing permissions, modify the production repository merely to facilitate delivery, or upload credentials, secrets or unrelated repository material.
+5. Verify uploaded deliverables in Drive before reporting success. Confirm their identities, destination and readability. If delivery fails, preserve the local originals and report the exact outstanding condition.
+6. Return a concise account to the Constitutioning Human with principal recoveries, outstanding engineering questions, verification status and a Google Drive link to the completed inspectioning folder.
+7. Include this standing delivery instructioning in every subsequent Bill handoff package.

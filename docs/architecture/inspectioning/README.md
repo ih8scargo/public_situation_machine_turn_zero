@@ -1,0 +1,13 @@
+# Bill Ten’s Inspectionings before the next appliance shell
+
+These repository copies capture the architectural findings at the **27 November 2026** development standing. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
+
+| Record | Use |
+| --- | --- |
+| [Recovering the Furnished Appliance](recovering-the-furnished-appliance.md) and [source register](furnished-appliance-sources.md) | Articulated Human at TWO, invariant SIX, CLASP and UN-CLASP, per-Tuple Ship SEVENTH variance and projection through the Pointer and String. Read later supersessions below. |
+| [From Within the Mixing Chamber](mixing-chamber.md) and [source provenance](mixing-chamber-sources.md) | R58 material and the Gallery inlet, signed Gauge encounters, bounded SIXTH–SEVENTH mating and the prospective material succession. |
+| [Furnishmenting and Recovery Register](furnishmenting-and-recovery-register.md) | Current recovery and YELLOW ledger with explicit supersessions. |
+| [Paired succession and prospective first Human stop](prospective-first-stop.md) | Folder File and File File records, the actual refusal, reversible PRETEND, and readiness for a future Gobbs commissioning. |
+| [Mixing Chamber numerical witness](mixing-chamber-witness.json) | Finite geometry and inverse checks. Original sources, detached rehearsals and reproduction packages remain in the appointed archive. |
+
+The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md) and the [standing morphology register](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md). The witnessed current shell and future prospective architecture have distinct standings. The next shell and any consequential operationing remain HELD.

@@ -35,3 +35,7 @@ public_situation_machine_turn_zero-*.tar
 npm-debug.log
 /assets/node_modules/
 
+# Local worktrees and environment settings
+/.worktrees/
+/.env
+/.env.*

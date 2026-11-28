@@ -23,6 +23,7 @@ import "phoenix_html"
 import {Socket} from "phoenix"
 import {LiveSocket} from "phoenix_live_view"
 import {hooks as colocatedHooks} from "phoenix-colocated/public_situation_machine_turn_zero"
+import {DioramaAtRest} from "./workshop/floatationing/diorama"
 import {LayeringZero} from "./workshop/layering_zero"
 import {CommonMaterial} from "./workshop/common_material"
 import {PullingRing} from "./pulling_ring"
@@ -41,7 +42,7 @@ const csrfToken = document.querySelector("meta[name='csrf-token']").getAttribute
 const liveSocket = new LiveSocket("/live", Socket, {
   longPollFallbackMs: 2500,
   params: {_csrf_token: csrfToken},
-  hooks: {...colocatedHooks, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
+  hooks: {...colocatedHooks, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
 })
 
 // Show progress bar on live navigation and form submits

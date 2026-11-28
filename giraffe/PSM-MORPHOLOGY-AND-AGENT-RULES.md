@@ -1,6 +1,6 @@
 # Public Situation Machine — morphology and agent rules
 
-Updated October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
+M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
 
 ## Settled / high-confidence current forms
 
@@ -49,3 +49,57 @@ Earlier explicit addendum protections still stand where compatible: full **This 
 9. Relevant standing/Hailing → appointed Slumbering Lanterning Bugs light → Observationing Class Bell. No fake Bell test. Apparatus becomes consequential bodily; no checklist tour or premature Month-Zero expertise.
 10. Park generalized TABLE→Human-furnished THISNESS; margin note only. Do not pursue it during this pass.
 11. Record new decisions with source/date/scope. Close only the resolved part of a flag; retain remaining scene questions. Never convert all settled morphology into newly invented scenes.
+
+## November 25, 2026 — Inaugural Gobbs Commissioning and Addendum One
+
+Authority: the Constitutioning Human's inaugural commissioning, Addendum One — Morphology and Material Inscriptioning, and the Additional Standing Morphology Rule. The addendum supersedes the commissioning's corresponding spellings in current use. Earlier adjudications continue within their documented scopes.
+
+| Current form | Superseded form in current use |
+| --- | --- |
+| **Tuple Ship** | `Tupleship` |
+| **Toy Box** | `Toybox` |
+| **Theatre** | `Theater` |
+| **Shoppe** | `Shop` |
+| **Gobbs** | `Gobs` |
+| **infrastructioning** | `infrastructuring` |
+
+**Tuple Ship** and **Toy Box** each stand as two words. Preserve **This One Floatationing Tuple Ship**, **Toy Box of Affordmentings**, **Situationing Dollhouse Theatre**, and **Caterpillar Wardrobe Shoppe** exactly in new appliance material. See the [Video One story source](video-one/GIRAFFE-VIDEO-ONE.md), [M06, M07 and M11 adjudications](GIRAFFE-M01-M18-ADJUDICATIONS.md), and the [ROOM Toy Box architectural record](../docs/architecture/geometry/room-toy-box-v11-2026-11-16.md) for source ancestry. The M11 **THIS ONE TUPLE-SHIP DECK GALLERY** entry preserves an exact adjudicated source inscription. Preserve exact source quotations, archival inscriptions, branch and path names, module names and other source identifiers.
+
+**AGGRESSIVELY UN-NORMALIZE.** Check talk-to-text substitutions and automated spelling changes against this register and the governing constitutional documentation. Use the latest Human-authorized forms in Correspondencing, engineering documentation, interface inscriptions, material Inscriptioning and subsequent commissionings. Preserve the grammatical office and referent of each term.
+
+| Current forms gathered from the commissioning | Scope and source |
+| --- | --- |
+| **ZEROETH Bearinging**, **XT TO XT**, **XT TOWARD YT**, **CUBICAL** | Spell ZEROETH Z-E-R-O-E-T-H and write Bearinging with a capital B and no intervening hyphen. Keep the two ordered XT relations distinct. [Zeroeth integration](../docs/workshop-snail-zeroeth-turn-weaving.md) and [diagonals and pillar](../docs/architecture/geometry/diagonals-pillar.md). |
+| **floatationing**, **composementing**, **Affordmentings**, **Spinningaker**, **Co-Bobbining**, **In-Stringing-Mentings** | Use the commissioned forms in their established contexts. The ceremonial Co-Bobbining title remains recorded above. [Video One](video-one/GIRAFFE-VIDEO-ONE.md) and [inaugural recovery](../docs/inaugural-recovery.md). |
+| **RE-SOUND**, **RE-SOUNDING**, **RE-STEP**, **RE-STEPPING**, **RE-ZIPPERING**, **RE-REGARDING**, **UN-VANISHING**, **PENDING UN-BUTTONING** | Preserve the prefixes and spacing. [Lawful acquisition](../docs/architecture/geometry/lawful-acquisition.md), [pending return conditions](../docs/architecture/geometry/pending-return-conditions.md), [UN-VANISHING aperture](../docs/architecture/geometry/un-vanishing-aperture.md) and [first PUFFING witness](../docs/first-puffing-witness.md). |
+| **FROM WITHIN**, **THERE**, **HERE** | The commissioned acquisition standings. [Human, HERE and Landingings](../docs/architecture/geometry/human-here-landingings.md). |
+| **CLASPED**, **UN-CLASPED**, **COMMON ONWARD** | Operationing posture inscriptions. The November 26 Human correction settles **UN-CLASPED** for current use. The inaugural source retains its original `UNCLASPED` spelling in historical custody. |
+| **JANUSITE**, **substrationing**, **infrastructioning** | The scoped caterpillar segmentationing appointment is **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** Preserve earlier material descriptions under their source identities. [JANUSITE material architecture](../docs/architecture/geometry/janusite-material.md). |
+
+Add further forms here with their source, date and scope. Bring conflicting or uncertain usages to Human adjudication.
+
+### Material Inscriptioning during authorized rounds
+
+Furnish established Inscriptionings ALONG THROUGH or ALONGSIDE WITH the local material of tunneling, piping, archways, RAIL LINE furnishings, Gallery approaches, apparatus surfaces, Stationing Houses and JANUSITE segmentationing. Inspect the surface's material, curvature and orientation, its locality and the Regarding through which the Inscriptioning becomes available. Use aesthetic judgment within the established meaning, operationing and apparatus relationships.
+
+Register each furnished Inscriptioning with its exact text, material surface identity, ordered address and local frame, source ancestry and versioned placement or attachment. This allows additional or reappointed Inscriptionings to stand through continuing furnishingmenting while preserving earlier versions. Round ZERO records the morphology and custody guidance. Material placement proceeds through subsequent authorized building rounds and their Human review gates.
+
+## November 26, 2026 — Protected prefix inspectioning
+
+Authority for **UN-CLASPED** is the Constitutioning Human's November 26 correction, as used in the *FROM THE OUTSIDE IN* Round ONE draft. Use a hyphen immediately after a protected **UN-**, **RE-**, **IN-** or **EN-** prefix. Preserve the attested case, internal hyphens and grammatical endings. Ordinary prose retains its ordinary spelling. Keep exact historical inscriptions and source identifiers under their original spelling.
+
+| Prefix | Protected forms and scope |
+| --- | --- |
+| **UN-** | **UN-CLASPED**, **UN-VANISHING**, **PENDING UN-BUTTONING**, and **UN-NORMALIZE**. Preserve **UN-FOLD** and **UN-FOLDING** for the named furnishing relation. [Inaugural approach source](../docs/machine-instructionings/inaugural-approach-source.txt) and [recovered UN-FOLDING constraints](../docs/workshop-recovered-furnishing-constraints.md). |
+| **RE-** | **RE-STEP**, **RE-STEPPING**, **RE-STOMP**, **RE-STOMPING**, **RE-SOUND**, **RE-SOUNDING**, **RE-REGARDING**, **RE-ZIPPERING**, and **RE-STANDING** retain their differentiated offices. **RE-STEP Pedal** is the inscription in the Round ONE draft. [Lawful acquisition](../docs/architecture/geometry/lawful-acquisition.md) and [Regarding Stands record](../docs/workshop-regarding-stands.md). |
+| **IN-** | **In-Stringing-Menting** (singular) and **In-Stringing-Mentings** (plural). Keep both hyphens. The mixed-case forms and their uppercase inscription equivalents share this spelling. The historical `IN-STRINGINGMENTINGS` occurs alongside `IN-STRINGING-MENTINGS` in the original [XT–YT–XT inscription](../docs/machine-instructionings/xt-yt-xt-inscription.txt). Use **In-Stringing-Mentings** in newly furnished material. [Round Three source](../docs/machine-instructionings/round-three-source.txt). |
+| **EN-** | **EN-VOLUMINGABLE**, **EN-FIXTURING-MENT**, **EN-FIXTURING-MENTING**, and **EN-THRONING**. Preserve noun and ongoing forms in their source scopes. **EN-FURNISHING-MENTING** and **EN-FURNISHINGMENTING** both attest the **EN-** prefix. Keep the internal spelling in its source context pending adjudication across contexts. [M02 adjudication](GIRAFFE-M01-M18-ADJUDICATIONS.md), [ROOM FROM HERE](../docs/architecture/geometry/room-from-here-v12-2026-11-17.md), [material co-building](../docs/architecture/geometry/co-building-material-2026-11-15.md), and [Fountaining witness](../docs/fountaining-witness.md). |
+
+## November 27, 2026 — Lawful Storybooking commissioning
+
+The Constitutioning Human's approved *Recovering the lawful operationing of the standing Storybooking appliance* governs newly furnished text. **THIS ONE CO-SITUATIONING DOLL FROM HERE** is the current designation of the Human's appointed PRETENDING standing. Keep the former designation in archival custody.
+
+- Use **CO-SITUATIONING**, **CO-Bobbining Thing**, **CO-Captain**, **CO-Building**, **CO-Fashioning** and **CO-BUILDINGING** in their appointed offices.
+- Use **IN-Stringing-Menting**, **IN-Stringing-Mentings**, **OUT-Reading-Menting**, **EN-Furnishing-Menting**, **EN-Vizionizing-Menting** and **E-Merging-Menting** in current Storybooking material. Keep earlier source-specific morphology where it has a different established office.
+- Use **RE-SOUNDING** in every current grammatical use of the canonical operation. Keep historical source Inscriptionings verbatim.
+- Preserve **RE-STEP**, **RE-STEPPING**, **RE-STOMPING**, **RE-ZIPPERING**, **UN-CLASPED**, **PENDING UN-BUTTONING**, **ZEROETH Bearinging**, **XT TO XT**, **CUBICAL**, **JANUSITE**, **substrationing**, **infrastructioning**, **floatationing**, **composementing**, **Tuple Ship**, **Toy Box of Affordmentings**, **Spinningaker** and **Gobbs**. Continue to UN-NORMALIZE known substitutions by exact grammatical office.

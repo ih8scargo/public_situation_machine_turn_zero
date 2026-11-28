@@ -1,0 +1,154 @@
+{
+  "fixed_eye": {
+    "source": "From Within the Locked Extent/Measurements.json#/lock",
+    "source_sha256": "effe4c2267dc42d18056d1e29a6973ea68e264214f4d7de1d440c718a7bec13a",
+    "record": {
+      "address": "S-HERE",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "bearing": [
+        0,
+        0,
+        1
+      ],
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "source": "Diorama fixed_refs.seam_H",
+      "ancestry_sha256": "a56cb4c4708df52af62b047cbc984d820ab36f1c417a693280287608b99fa1fc"
+    },
+    "sha256": "3e86c3b3704d4cf1182e7bc22a0631cffed072b2e6ea612d395a3a0fe5592925",
+    "states": [
+      {
+        "origin": [
+          3.0,
+          1.63,
+          -2.62
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "half": 0.15,
+        "t": 0.3799999999999999,
+        "regarding": "3e86c3b3704d4cf1182e7bc22a0631cffed072b2e6ea612d395a3a0fe5592925",
+        "fixed_source_section": [
+          3,
+          1.63,
+          -2.62
+        ],
+        "measure_kind": "constant angular window",
+        "angular_half_width_deg": 21.540975918538447,
+        "unscaled_opening_control_half_angle_deg": 21.540975918538447
+      },
+      {
+        "origin": [
+          3.0,
+          1.63,
+          -2.715
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "half": 0.1125,
+        "t": 0.2849999999999999,
+        "regarding": "3e86c3b3704d4cf1182e7bc22a0631cffed072b2e6ea612d395a3a0fe5592925",
+        "fixed_source_section": [
+          3,
+          1.63,
+          -2.62
+        ],
+        "measure_kind": "constant angular window",
+        "angular_half_width_deg": 21.540975918538447,
+        "unscaled_opening_control_half_angle_deg": 27.75854060106003
+      },
+      {
+        "origin": [
+          3.0,
+          1.63,
+          -2.81
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "half": 0.075,
+        "t": 0.18999999999999995,
+        "regarding": "3e86c3b3704d4cf1182e7bc22a0631cffed072b2e6ea612d395a3a0fe5592925",
+        "fixed_source_section": [
+          3,
+          1.63,
+          -2.62
+        ],
+        "measure_kind": "constant angular window",
+        "angular_half_width_deg": 21.540975918538447,
+        "unscaled_opening_control_half_angle_deg": 38.29016319224307
+      },
+      {
+        "origin": [
+          3.0,
+          1.63,
+          -2.62
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "half": 0.15,
+        "t": 0.3799999999999999,
+        "regarding": "3e86c3b3704d4cf1182e7bc22a0631cffed072b2e6ea612d395a3a0fe5592925",
+        "fixed_source_section": [
+          3,
+          1.63,
+          -2.62
+        ],
+        "measure_kind": "constant angular window",
+        "angular_half_width_deg": 21.540975918538447,
+        "unscaled_opening_control_half_angle_deg": 21.540975918538447
+      }
+    ]
+  },
+  "flat_to_gallery": {
+    "source": "Focused appliance source recovery.md \u00a7Recovered specification and ancestry, LONGHOUSE, UP OVER and 45-degree PITTONING",
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "origin": [
+      3,
+      3.3,
+      -1
+    ],
+    "angle_deg": 45,
+    "flat_up": [
+      0,
+      1,
+      0
+    ],
+    "native_longhouse_forward_to_comparison_up_deg": 69.977984,
+    "archived_shared_edge_residual": 4.5e-16
+  }
+}

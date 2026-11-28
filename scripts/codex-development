@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
+
+export PORT="${PORT:-4001}"
+export PGPORT="${PGPORT:-5432}"
+export PSM_DEV_DATABASE="${PSM_DEV_DATABASE:-public_situation_machine_turn_zero_dev}"
+export PSM_TEST_DATABASE="${PSM_TEST_DATABASE:-public_situation_machine_turn_zero_test}"
+
+case "${1:-}" in
+  setup)
+    if [[ "$PSM_DEV_DATABASE" == "$PSM_TEST_DATABASE" ]]; then
+      printf '%s\n' 'Development and test require distinct databases.' >&2
+      exit 1
+    fi
+    MIX_ENV=dev mix setup
+    MIX_ENV=dev mix ecto.create
+    MIX_ENV=dev mix ecto.migrate
+    MIX_ENV=test mix ecto.create
+    MIX_ENV=test mix ecto.migrate
+    ;;
+  start)
+    exec env MIX_ENV=dev mix phx.server
+    ;;
+  verify)
+    if [[ "$PSM_DEV_DATABASE" == "$PSM_TEST_DATABASE" ]]; then
+      printf '%s\n' 'Development and test require distinct databases.' >&2
+      exit 1
+    fi
+    MIX_ENV=test mix precommit
+    node --test test/js/*.mjs
+    ;;
+  *)
+    printf '%s\n' 'Usage: scripts/codex-development {setup|start|verify}' >&2
+    exit 2
+    ;;
+esac

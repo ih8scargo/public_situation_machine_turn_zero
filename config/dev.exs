@@ -1,11 +1,11 @@
 import Config
 
 config :public_situation_machine_turn_zero, PublicSituationMachineTurnZero.Repo,
-  username: "postgres",
-  password: "postgres",
-  hostname: "localhost",
-  database: "public_situation_machine_turn_zero_dev",
-  show_sensitive_data_on_connection_error: true,
+  username: System.get_env("PSM_DB_USER", "postgres"),
+  password: System.get_env("PSM_DB_PASSWORD", "postgres"),
+  hostname: System.get_env("PSM_DB_HOST", "localhost"),
+  port: String.to_integer(System.get_env("PGPORT") || "5432"),
+  database: System.get_env("PSM_DEV_DATABASE", "public_situation_machine_turn_zero_dev"),
   pool_size: 10
 
 # For development, we disable any cache and enable
@@ -17,7 +17,7 @@ config :public_situation_machine_turn_zero, PublicSituationMachineTurnZero.Repo,
 config :public_situation_machine_turn_zero, PublicSituationMachineTurnZeroWeb.Endpoint,
   # Binding to loopback ipv4 address prevents access from other machines.
   # Change to `ip: {0, 0, 0, 0}` to allow access from other machines.
-  http: [ip: {127, 0, 0, 1}, port: 4001],
+  http: [ip: {127, 0, 0, 1}, port: String.to_integer(System.get_env("PORT") || "4001")],
   check_origin: false,
   code_reloader: true,
   debug_errors: true,

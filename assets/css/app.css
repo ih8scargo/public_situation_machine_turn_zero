@@ -3,6 +3,7 @@
 
 @import "tailwindcss" source(none);
 @import "./workshop.css";
+@import "./diorama_at_rest.css";
 @import "./coming_aboard.css";
 @import "./string_ribbon.css";
 @import "./co_building.css";

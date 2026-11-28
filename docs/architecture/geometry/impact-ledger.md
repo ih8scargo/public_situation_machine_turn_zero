@@ -142,3 +142,21 @@ New `OneCubicalDoorway` and its panel construct the preferred Table-furnished ca
 ### Round One continuation · v3
 
 The Layering ZERO registry adds four-point opening slices at eight addresses, independent straight and reciprocal curved witnesses, measured comparison bowstring and CUBICAL cages, differentiated floor sectors, and FT/TF material traces. It registers a first-Footing comparison at the recovered Diagonal A midpoint and preserves the earlier strip and segment-30 obstruction as controls. The v2 securing drafts remain outside the executable fixture. Established permissions and receipt protections remain under their canonical records. [Continuation geometry, physical securing and test report](layering-zero-continuation.md).
+
+## 90544 · Diorama at Rest first Human inspectioning stop
+
+The corrective Round ONE World, stock IDs, recorded EIGHTH frames and existing CAB contract remain the base. The 90544 supplement reproduces the verified Engineering Hall candidate, keyed to that World digest. The timed or consequential motor has no route from this appliance. A shared WebGL and CPU half-space controls TD rendering, picking and first hits. TF discloses the retained and explicit cutaway ray witnesses. NAV-STEPPING advances over addressed observer checkpoints with a frozen departure Regarding and an independent frozen COB witness. All added shell, Gallery and EIGHTH standings remain engineering comparisons. Fitted and embodied correspondences THROUGH the poses retain bounded YELLOW. [90544 local verification and source custody](../floatationing/commissioning-90544.md).
+
+## Lawful Storybooking · local composing and signed purchases
+
+The development-only Diorama composes the inherited 90544 World through the signed Post and Rail comparisons, a finite ordered two-purchase inspection and browser-local authored staging. Qualified acquisition under R10–R14 still requires its own mounted Crossing and receiving geometry. The detached near Square and Crossing references cannot issue a NAV-STEPPING COB Confirmationing. The authored Slate uses a separate optimistic-revision store and does not write the Field, historic motors or held operationing fixture. See [the Storybooking boundary](../floatationing/storybooking-operationing.md).
+
+### Arriving Bearinging first-stop comparison
+
+The Diorama's versioned `arriving-bearing-v1` observer section reuses RAIL
+`/000–/013`, fixed Post, seated ONE/TWO, and the actual monitor face. Its
+padded-stock admission applies to bounded comparison gauges. It leaves R01,
+R02, R25/R26, R51 and native acquisition requirements in their existing scope.
+The Flat surface is a signed digital presentation and carries no physical relay,
+Table/Alcove mounting, new Card law or RE-STEP authority. See the
+[arriving-standing record](../floatationing/arriving-standing.md).
