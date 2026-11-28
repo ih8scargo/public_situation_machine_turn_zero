@@ -8,6 +8,7 @@ The `development` branch is the published engineering baseline. The tag `pre-app
 | Constitutional language | [Standing morphology register](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) |
 | Current appliance standing | [Diorama at Rest engineering record](docs/architecture/floatationing/README.md) and [Bill Ten’s recent Inspectionings](docs/architecture/inspectioning/README.md) |
 | Local and private Codex Cloud setup | [Development and verification runbook](docs/development.md) and [AGENTS.md](AGENTS.md) |
+| Engineering Hall working arrangement | [Repository-first delivery and ChatGPT returns](AGENTS.md#repository-first-engineering-hall-working-arrangement) |
 
 With the runbook’s prerequisites in place, from a checkout of `development` run
 

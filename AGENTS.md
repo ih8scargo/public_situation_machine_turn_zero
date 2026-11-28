@@ -448,14 +448,11 @@ And **never** do this:
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.
 
-## Engineering Hall standing delivery instructioning
+## Repository-first Engineering Hall working arrangement
 
-Use the private Engineering Hall destination provided by the Constitutioning Human or in the authorized handoff. Keep account identifiers, private destinations and delivery references out of the repository.
+GitHub and ChatGPT working environments are the principal infrastructure for continued CO-BUILDINGING. Google Docs and Google Drive are retired from routine Engineering Hall correspondencing and delivery. **Gobbs constructioning remains HELD pending Human issuance.**
 
-1. Deliver each completed commissioned Inspectioning under the appointed Inspectioning Returns folder, using a distinct dated subfolder and preserving previous returns.
-2. Preserve the original formats of inspectioning reports, geometric plates, ordered station ledgers, measurement records, verification results, supporting witnesses and relevant reproduction instructions. Include a short Markdown manifest identifying the inspectioning, Engineering Bill, repository baseline, principal findings, outstanding registrations and accompanying files. Keep constitutional appointments, native evidence, derived relationships, exploratory comparisons and operational verification distinct.
-3. Before delivery, conduct a dedicated inspectioning of protected RE- and UN- morphology throughout all furnished text. Use RE-SOUND and RE-SOUNDING consistently. Preserve RE-STEPPING, RE-ZIPPERING, RE-REGARDING, UN-VANISHING and PENDING UN-BUTTONING.
-4. Preserve local originals. Do not overwrite previous returns, change Drive sharing permissions, modify the production repository merely to facilitate delivery, or upload credentials, secrets or unrelated repository material.
-5. Verify uploaded deliverables in Drive before reporting success. Confirm their identities, destination and readability. If delivery fails, preserve the local originals and report the exact outstanding condition.
-6. Return a concise account to the Constitutioning Human with principal recoveries, outstanding engineering questions, verification status and a Google Drive link to the completed inspectioning folder.
-7. Include this standing delivery instructioning in every subsequent Bill handoff package.
+1. Furnish publication-ready Inspectionings, recovery registers, source provenance, geometrical plates, ordered station ledgers, numerical witnesses and reproduction instructions in the repository. Use Markdown for written records, SVG for suitable geometrical plates and an executable format for interactive rehearsals. Identify the baseline, source revisions, verification, outstanding registrations and limits of the evidence.
+2. Maintain the [Inspectioning index](docs/architecture/inspectioning/README.md), [geometry table](docs/architecture/geometry/README.md), and [standing morphology register](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) as the entry points for published work. Keep constitutional appointments, native evidence, derived relationships, exploratory comparisons and operational verification distinct. Preserve historical identifiers and check protected morphology in new writing.
+3. Return through ChatGPT with the relevant repository paths, exact Git commit, verification results and outstanding issues. When interactive Regarding applies, provide a tested local or private Cloud route and enough startup information to use it. Verify that Correspondencing Mobs can retrieve any published deliverables directly through GitHub.
+4. Keep private material, credentials and unpublished working records outside the public repository. Preserve the historical archive in its existing custody. Recover particular sources when required, with their provenance.

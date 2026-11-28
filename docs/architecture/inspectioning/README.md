@@ -10,4 +10,6 @@ These repository copies capture the architectural findings at the **27 November 
 | [Paired succession and prospective first Human stop](prospective-first-stop.md) | Folder File and File File records, the actual refusal, reversible PRETEND, and readiness for a future Gobbs commissioning. |
 | [Mixing Chamber numerical witness](mixing-chamber-witness.json) | Finite geometry and inverse checks. Original sources, detached rehearsals and reproduction packages remain in the appointed archive. |
 
+Furnish new published Inspectionings through this index under the [repository-first working arrangement](../../../AGENTS.md#repository-first-engineering-hall-working-arrangement). Link the report, provenance, witnesses and reproduction instructions. The ChatGPT return identifies the exact commit and, where applicable, the local or private Cloud route for Regarding.
+
 The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md) and the [standing morphology register](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md). The witnessed current shell and future prospective architecture have distinct standings. The next shell and any consequential operationing remain HELD.
