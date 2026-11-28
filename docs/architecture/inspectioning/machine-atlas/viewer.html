@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machine Atlas</title>
+<style>
+body{margin:auto;max-width:58rem;padding:1.3rem;background:#11252c;color:#f0f6f4;font:1rem/1.55 system-ui,sans-serif}
+h1,h2{line-height:1.1}a{color:#b3e8db}select,button{font:inherit;padding:.35rem .6rem;border-radius:.45rem}
+.plate{position:relative;margin:1rem 0}
+img{display:block;width:100%;height:auto;border-radius:.7rem}
+.marker{position:absolute;width:1.2em;height:1.2em;border:2px solid #a85116;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+section{background:#19343d;border:1px solid #42636b;padding:1rem;margin-block:1rem;border-radius:.65rem}
+output{display:block;overflow-wrap:anywhere;margin-top:.55rem}label{display:block;margin:.5rem 0}
+</style><body>
+<h1>Machine Atlas</h1>
+<p>Choose a Flat plate and inspect its source in the atlas registers.</p>
+<label for="plate">Flat plate</label>
+<select id="plate"><option value="plates/01-here.svg">Where is HERE FROM HERE?</option><option value="plates/02-continuity.svg">ZEROETH Bearinging and the two TURNs</option><option value="plates/03-time.svg">The Current Local Moment and Time</option><option value="plates/04-weddinginging.svg">Weddinginging and the conjointing</option><option value="plates/05-opening.svg">Grand Opening through the Stage Apron</option><option value="plates/06-quadrangling.svg">THE LAWFUL QUADRANGLING MENTING</option><option value="plates/07-railway.svg">Snail House Railway Station</option><option value="plates/08-sail-basin.svg">Sailcloth, reciprocal sweep and Basin</option><option value="plates/09-sandwich.svg">Sandwich Shoppe · door, SEAM and sensor</option><option value="plates/10-records.svg">Folder File, File File and Computationaling</option></select>
+<div class="plate"><img src="plates/01-here.svg" id="image" alt="Where is HERE FROM HERE?">
+<span class="marker" id="marker" aria-hidden="true" hidden></span></div>
+<section><h2>Return ALONG THROUGH the two TURNs</h2>
+<p>The same opening FROM, material and source arc are retained as you read the addresses in either direction.</p>
+<label for="address">Developed address</label><input id="address" type="range" min="0" max="2" step="1" value="0">
+<button id="reverse" type="button" aria-pressed="false">Read in return order</button>
+<output id="record" aria-live="polite"></output></section>
+<p><a href="README.md">Plate index and Human procedure</a> · <a href="continuity.json">Exact TURN records</a> ·
+<a href="source-world.json">World source subset</a></p>
+<script>
+const data = {"addresses": [0, 1.3583803940526986, 2.7167607881053972], "from": {"basis": "human-standing", "here": "here", "human": "human"}, "markers": [[100, 217.25], [242.79999999999998, 251.0], [100.00000000000001, 284.75]], "material": "1a6fc9ae-3bf8-4ce9-9487-e79be71f78c4-material-2", "arc": "snail-radial-arc-v1"};
+const plate = document.getElementById("plate");
+const image = document.getElementById("image");
+const address = document.getElementById("address");
+const reverse = document.getElementById("reverse");
+const record = document.getElementById("record");
+const marker = document.getElementById("marker");
+plate.addEventListener("change", () => {
+  image.src = plate.value;
+  image.alt = plate.selectedOptions[0].text;
+  show();
+});
+function show(){
+  const returning = reverse.getAttribute("aria-pressed") === "true";
+  const index = Number(address.value);
+  const slot = returning ? 2 - index : index;
+  const [x, y] = data.markers[slot];
+  marker.style.left = (100 * x / 880) + "%";
+  marker.style.top = (100 * y / 425) + "%";
+  marker.hidden = plate.selectedIndex !== 1;
+  record.textContent = data.addresses[slot].toFixed(9) + " · " + ["Opening seam","Shared seam","TURN 2 terminal"][slot] +
+    " · " + (returning ? "Reciprocal Regarding" : "Forward reading") +
+    " · FROM " + data.from.here + " · " + data.arc + " · " + data.material;
+}
+reverse.addEventListener("click", () => {
+  reverse.setAttribute("aria-pressed", String(reverse.getAttribute("aria-pressed") !== "true"));
+  address.value = 2-Number(address.value);
+  show();
+});
+address.addEventListener("input", show);
+show();
+</script></body></html>
