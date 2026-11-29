@@ -128,128 +128,88 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         data-opening="closed"
       >
         <section class="appliance-shell__cab" aria-label="Approaching the Machine">
-          <div
-            id="toy-box-regarding"
-            class="toy-box__regarding"
-            role="region"
-            aria-label="Regarding the Toy Box"
-            aria-describedby="toy-box-orbit-help"
-            tabindex="-1"
-          >
-            <canvas id="toy-box-drawing" aria-hidden="true"></canvas>
-            <div class="toy-box__pull" id="toy-box-pull">
-              <button
-                id="toy-box-tab"
-                type="button"
-                aria-describedby="toy-box-pull-help"
-              >
-                <span aria-hidden="true">↓</span> PULL TO STAND OPEN THE TOY BOX FROM HERE
-              </button>
-              <p id="toy-box-pull-help">
-                Drag the tab toward you. With the keyboard, press Space, ↓, then Space.
-              </p>
-            </div>
-
-            <div id="toy-box-open" class="toy-box__open" hidden>
-              <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
-              <div class="toy-box__bearing">
-                <div>
-                  <p id="toy-box-bearing-readback" role="status"></p>
-                  <p class="toy-box__drag-hint">
-                    Drag to change your Regarding. Point or tap to inspect a piece. With the Theatre focused, press Enter to inspect.
-                  </p>
-                  <button id="toy-box-compare" type="button" aria-pressed="false">
-                    Compare native and Shell geometry
-                  </button>
-                </div>
-                <div
-                  role="group"
-                  class="toy-box__bearing-returns"
-                  aria-label="Return to a Regarding Bearing"
-                >
-                  <button id="toy-box-ninth" type="button" aria-pressed="true">NINTH</button>
-                  <button id="toy-box-bearing" type="button" aria-pressed="false">Seated Regarding</button>
-                </div>
-              </div>
-
-              <p id="toy-box-inscription" class="toy-box__inscription" aria-hidden="true" hidden>
-                <strong id="toy-box-inscription-title"></strong>
-                <span id="toy-box-inscription-detail"></span>
-              </p>
-              <p id="toy-box-locality-status" class="sr-only" role="status"></p>
-
-              <button id="toy-box-here" class="toy-box__locality" type="button" aria-pressed="false">
-                <span>THIS HERE SQUARE FROM HERE</span>
-                <small id="toy-box-here-action">Regard the Groundward fold ↓</small>
-              </button>
-              <span id="toy-box-toward" class="toy-box__locality">
-                THIS SQUARE STANDING TOWARD HERE FROM THERE
-              </span>
-              <button
-                id="toy-box-puff"
-                class="toy-box__locality"
-                type="button"
-                aria-expanded="false"
-                aria-controls="toy-box-puff-note"
-              >
-                <span>PUFFING Thing</span>
-                <small>Prospective locality</small>
-              </button>
-              <div id="toy-box-puff-note" class="toy-box__puff-note" hidden>
-                <p>THIS ONE TRULY BORINGINGING PUFFINGINGING TUNNELING THING</p>
-                <p>
-                  The upper Square’s seam is one candidate. The camera locality and central aperture remain open for Inspectioning.
-                </p>
-              </div>
-
-              <button
-                id="toy-box-seam"
-                class="toy-box__locality"
-                type="button"
-                aria-expanded="false"
-                aria-controls="toy-box-seam-note"
-              >
-                Monitor plane
-              </button>
-              <div id="toy-box-seam-note" class="toy-box__seam-note" hidden>
-                <p>FOUR THIS SIDE · FOUR OVER ACROSS</p>
-                <p>
-                  SIX stands AT REST. SEVENTH interpolates FROM and TOWARD, where the Folder File and File File stand in Relationing. EIGHTH furnishes the Snail House extent.
-                </p>
-                <p>Candidate reference planes · Monitor Z = 0 · Groundward Y = 0.</p>
-                <p id="toy-box-orbit-readback"></p>
-                <p id="toy-box-floor-readback"></p>
-                <p id="toy-box-chart-readback" hidden></p>
-              </div>
-
-              <div class="toy-box__cob">
-                <button
-                  id="toy-box-cob"
-                  type="button"
-                  aria-label="COB with the Pointing-able Thing. Regard guidance."
-                  aria-expanded="false"
-                  aria-controls="toy-box-guidance"
-                >
-                  <.historical_cob />
-                  <span>COB</span>
-                </button>
-                <p id="toy-box-guidance" hidden>
-                  Regard the two Squares. The PUFFING Thing stands for Inspectioning at the upper Square.
-                </p>
-              </div>
-
-              <p class="toy-box__rest">
-                <strong>AT REST</strong> · Consequential line paid out <output>0</output>
-              </p>
-              <div class="appliance-stage__turn" role="group" aria-label="Turn AROUND ABOUT">
+          <header id="toy-box-open" class="toy-box__toolbar" hidden>
+            <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
+            <div class="toy-box__bearing">
+              <p id="toy-box-bearing-readback" role="status"></p>
+              <div class="toy-box__bearing-returns" role="group" aria-label="Regarding Bearing">
+                <button id="toy-box-ninth" type="button" aria-pressed="true">NINTH</button>
+                <button id="toy-box-bearing" type="button" aria-pressed="false">Seated Regarding</button>
                 <button id="toy-box-left" type="button" aria-label="Turn AROUND ABOUT left">←</button>
-                <span>AROUND ABOUT</span>
-                <span id="toy-box-orbit-help" class="sr-only">
-                  Drag sideways to turn. Lift the geometry to look DOWN UNDER or pull it down to look UP OVER. Use the arrow keys for the same movements.
-                </span>
                 <button id="toy-box-right" type="button" aria-label="Turn AROUND ABOUT right">→</button>
+                <button id="toy-box-compare" type="button" aria-pressed="false">Compare geometry</button>
               </div>
             </div>
+          </header>
+
+          <div class="toy-box__theatre">
+            <div
+              id="toy-box-regarding"
+              class="toy-box__regarding"
+              role="region"
+              aria-label="Regarding the Toy Box"
+              aria-describedby="toy-box-orbit-help"
+              tabindex="-1"
+            >
+              <canvas id="toy-box-drawing" aria-hidden="true"></canvas>
+              <div class="toy-box__pull" id="toy-box-pull">
+                <button id="toy-box-tab" type="button" aria-describedby="toy-box-pull-help">
+                  <span aria-hidden="true">↓</span> PULL TO STAND OPEN THE TOY BOX FROM HERE
+                </button>
+                <p id="toy-box-pull-help">
+                  Drag the tab toward you. With the keyboard, press Space, ↓, then Space.
+                </p>
+              </div>
+              <div id="toy-box-cob" class="toy-box__cob" aria-hidden="true" hidden>
+                <.historical_cob />
+              </div>
+            </div>
+            <aside
+              id="toy-box-inspector"
+              class="toy-box__inspector"
+              aria-label="Local Inscriptioning"
+              hidden
+            >
+              <p id="toy-box-orbit-help" class="toy-box__drag-hint">
+                Drag to turn and lift. Click or tap a piece to select it, then scroll nearer or farther.
+                Press Enter to select by keyboard and Escape to release.
+              </p>
+              <section id="toy-box-inscription" class="toy-box__inscription" hidden>
+                <p id="toy-box-confirmation" class="toy-box__confirmation"></p>
+                <h2 id="toy-box-inscription-title"></h2>
+                <p id="toy-box-inscription-detail"></p>
+                <label id="toy-box-overlap" class="toy-box__overlap" hidden>
+                  Pieces at this point <select id="toy-box-choices"></select>
+                </label>
+                <div id="toy-box-selection-controls" class="toy-box__tools" hidden>
+                  <button id="toy-box-near" type="button">Nearer</button>
+                  <button id="toy-box-far" type="button">Farther</button>
+                  <button id="toy-box-release" type="button">Release</button>
+                </div>
+                <p id="toy-box-distance"></p>
+                <button id="toy-box-here" type="button" aria-pressed="false" hidden>
+                  Regard the Groundward fold ↓
+                </button>
+              </section>
+              <p id="toy-box-locality-status" class="sr-only" role="status"></p>
+              <div class="toy-box__inspector-footer">
+                <div class="toy-box__tools" role="group" aria-label="Inscriptioning text size">
+                  <button
+                    id="toy-box-text-smaller"
+                    type="button"
+                    aria-label="Smaller Inscriptioning text"
+                  >A−</button>
+                  <button
+                    id="toy-box-text-larger"
+                    type="button"
+                    aria-label="Larger Inscriptioning text"
+                  >A+</button>
+                </div>
+                <p class="toy-box__rest">
+                  <strong>AT REST</strong> · Consequential line paid out <output>0</output>
+                </p>
+              </div>
+            </aside>
           </div>
 
           <section class="appliance-apron" aria-labelledby="toy-box-apron">

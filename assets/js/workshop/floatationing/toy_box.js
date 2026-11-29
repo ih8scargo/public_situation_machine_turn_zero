@@ -1,4 +1,4 @@
-import {inscribeUnderside, localityAt} from "./toy_box_inscription"
+import {inscribeUnderside, localitiesAt, regardingProjection} from "./toy_box_inscription"
 
 const turn = Math.PI / 12
 const ninthTilt = Math.PI / 4
@@ -23,6 +23,10 @@ const segments = [
   [0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4],
   [0, 4], [1, 5], [2, 6], [3, 7]
 ]
+
+const boxFaces = [[0, 1, 2, 3], [4, 5, 6, 7], [0, 1, 5, 4],
+  [1, 2, 6, 5], [2, 3, 7, 6], [3, 0, 4, 7]]
+const center = points => [0, 1, 2].map(axis => points.reduce((sum, p) => sum + p[axis], 0) / points.length)
 
 function corners([[l, b, n], [r, t, f]]) {
   return [[l, b, n], [r, b, n], [r, t, n], [l, t, n], [l, b, f], [r, b, f], [r, t, f], [l, t, f]]
@@ -79,33 +83,44 @@ function chart(source) {
 function renderBox(ctx, width, height, model, state) {
   const {half, y, pivotY, six, seat, bunting} = model
   const {open, yaw, tilt, bearing, folded, pull, comparison} = state
-  const selected = state.hover ?? state.held
+  const selected = state.selection?.id ?? state.hover?.id
   const localities = []
   let undersideInscribed = false
-  const a = Math.cos(yaw), b = Math.sin(yaw)
-  const up = Math.sin(tilt), rear = Math.cos(tilt)
-  const eye = [orbitRadius * b * rear, pivotY + orbitRadius * up, orbitRadius * a * rear]
-  const project = ([x, y, z]) => {
-    const across = x * a - z * b
-    const depth = x * b + z * a
-    const vertical = (y - pivotY) * rear - depth * up
-    const viewDepth = (y - pivotY) * up + depth * rear
-    const size = Math.min(width / 15, height / 17) * (open ? orbitRadius / (orbitRadius - viewDepth) : 1)
-    return [width / 2 + across * size, height * (open ? .535 : .48) - vertical * size]
-  }
+  const {project, depthAt, eye, distance} = regardingProjection(width, height, pivotY, yaw, tilt,
+    open, orbitRadius, state.selection?.target, state.approach)
   const line = drawing(ctx)
   const draw = (points, stroke, fill) => line(points.map(project), stroke, fill)
-  const cage = (points, stroke) => {
-    for (const [i, j] of segments) draw([points[i], points[j]], stroke)
-  }
   const piece = (id, geometry, stroke, fill, title, detail, options = {}) => {
-    const {closed = true, interior = true, tolerance = 5, anchor = geometry[0]} = options
+    const {closed = true, interior = true, tolerance = 8, priority = 0, opaque = false} = options
     const points = geometry.map(project)
-    const active = selected === id
-    ctx.lineWidth = active ? 2.5 : 1.25
-    line(closed && !fill ? [...points, points[0]] : points, active ? "#ffe4ae" : stroke, fill)
-    ctx.lineWidth = 1.25
-    localities.push({id, points, closed, interior, tolerance, title, detail, anchor: project(anchor)})
+    if (stroke) {
+      const active = selected === id
+      ctx.lineWidth = active ? (state.selection ? 3 : 2) : 1.25
+      line(closed && !fill ? [...points, points[0]] : points, active ? "#ffedb0" : stroke, fill)
+      ctx.lineWidth = 1.25
+    }
+    localities.push({id, points, closed, interior, tolerance, priority, opaque, title, detail,
+      geometry, depths: geometry.map(depthAt), focus: center(geometry)})
+  }
+  const wire = (id, geometry, stroke, title, detail, options = {}) =>
+    piece(id, geometry, stroke, null, title, detail, {closed: false, interior: false, ...options})
+  const cage = (id, vertices, stroke, title, detail, cut = false) => {
+    const clip = (a, b) => a.map((value, k) => value + (b[k] - value) * a[2] / (a[2] - b[2]))
+    for (const face of boxFaces) {
+      const polygon = face.map(index => vertices[index])
+      const admitted = cut ? polygon.flatMap((p, i) => {
+        const q = polygon[(i + 1) % polygon.length]
+        const crossing = (p[2] > 0) !== (q[2] > 0)
+        return [...(p[2] <= 0 ? [p] : []), ...(crossing ? [clip(p, q)] : [])]
+      }) : polygon
+      if (admitted.length >= 3) piece(id, admitted, null, null, title, detail, {tolerance: 0, priority: -8})
+    }
+    for (const [i, j] of segments) {
+      const p = vertices[i], q = vertices[j]
+      if (cut && p[2] > 0 && q[2] > 0) continue
+      const edge = cut ? [p[2] > 0 ? clip(p, q) : p, q[2] > 0 ? clip(q, p) : q] : [p, q]
+      wire(id, edge, stroke, title, detail)
+    }
   }
   ctx.clearRect(0, 0, width, height)
   ctx.lineWidth = 1.25
@@ -132,31 +147,30 @@ function renderBox(ctx, width, height, model, state) {
     piece("ground", [[-half, 0, 0], [half, 0, 0], [half, 0, half], [-half, 0, half]],
       underside ? "#c7aa81" : "#836f56", underside ? "#4c6174b3" : "#705f3e44",
       underside ? "Groundward underside" : "Groundward floor",
-      "The 8 × 4 HERE half at Y = 0.", {anchor: [3.15, 0, 3.4]})
+      "The 8 × 4 HERE half at Y = 0. Its upper face and underside share this floor.")
     if (underside && selected === "ground") undersideInscribed = inscribeUnderside(ctx, project)
   }
 
   const toward = [[-2, 2.7, -half], [2, 2.7, -half], [2, 6.7, -half], [-2, 6.7, -half]]
   piece("toward", toward, "#9fcfc6", "#578b833c",
     "THIS SQUARE STANDING TOWARD HERE FROM THERE",
-    "Provisional OVER ACROSS face. The dashed seam is a prospective PUFFING locality.",
-    {anchor: [2, 4.7, -half]})
+    "Provisional OVER ACROSS face at Z = −4. Its dashed seam marks the prospective PUFFING locality. No separate appointed diagonal is drawn.")
   ctx.setLineDash([4, 4])
-  draw([[0, 2.7, -half], [0, 6.7, -half]], "#a9c8ba")
+  wire("puff", [[0, 2.7, -half], [0, 6.7, -half]], "#a9c8ba", "Prospective PUFFING Thing",
+    "The dashed center seam is a Shell projection on the standing Square. Camera and aperture localities are YELLOW. Available for Regarding only.",
+    {tolerance: 11, priority: 3})
   ctx.setLineDash([])
-  cage(far, "#6faba3a8")
-  if (bearing !== "seated") cage(near, "#c4a67e9c")
-  const rigid = corners(six)
-  for (const [i, j] of segments) {
-    const p = rigid[i], q = rigid[j]
-    if (bearing === "seated" && p[2] > 0 && q[2] > 0) continue
-    const clip = (a, b) => a.map((v, k) => v + (b[k] - v) * a[2] / (a[2] - b[2]))
-    const points = bearing === "seated" ? [p[2] > 0 ? clip(p, q) : p, q[2] > 0 ? clip(q, p) : q] : [p, q]
-    draw(points, "#c4d0c292")
+  const eighth = "Native EIGHT is 8 × 8 × 8 in the common chart. Its depth is divided into two FOUR extents at Z = 0."
+  cage("eight-far", far, "#6faba3a8", "EIGHT · OVER ACROSS half", `${eighth} This half spans −4 ≤ Z ≤ 0.`)
+  if (bearing !== "seated") {
+    cage("eight-here", near, "#c4a67e9c", "EIGHT · HERE half", `${eighth} This half spans 0 ≤ Z ≤ 4.`)
   }
-  piece("monitor", near.slice(0, 4), "#a7d9cd", "#71c1b914", "Shell monitor edge",
-    "Transparent FOUR and FOUR division at Z = 0. Its common registration with the native monitor is YELLOW.",
-    {interior: false, anchor: [half, 4.3, 0]})
+  cage("six", corners(six), "#c4d0c292", "SIX × SIX × SIX CUBICAL",
+    "Retained room:SIX. X and Z run from −3 to +3 and Y from 0 to 6. SEVENTH interpolates between this envelope and EIGHTH. The seated cut presents the OVER ACROSS portion.",
+    bearing === "seated")
+  piece("monitor", near.slice(0, 4), "#a7d9cd", "#71c1b914", "Shell monitor edge · FOUR and FOUR",
+    "Transparent Z = 0 comparison. It furnishes one partition witness for THE LAWFUL QUADRANGLING MENTING. The full transverse UPON / ON relation and its signed bends are YELLOW. The inherited monitor is separate.",
+    {interior: false})
 
   const hingeAngle = folded ? Math.PI / 5 : 0
   const floor = z => [-z * Math.sin(hingeAngle), z * Math.cos(hingeAngle)]
@@ -168,52 +182,54 @@ function renderBox(ctx, width, height, model, state) {
     piece("here", square, "#ffce8b", squareIncidence < 0 ? "#7a9db589" : "#c195585b",
       "THIS HERE SQUARE FROM HERE",
       folded ? "Fold preview at 36° DOWN. Use the separate control to return." :
-        "The separate 4 × 4 Square. Its fold control previews 36° DOWN.",
-      {anchor: [-1.75, ...floor(half * .82)]})
+        "The separate 4 × 4 Square. Its fold control previews 36° DOWN. Its visible edges are Shell appointments.")
   }
   const [sx, sy, sz] = seat
   const guideEnd = [sx, sy + 1.16, sz + 1.16]
   if (comparison) {
     const {nativeSeat, nativeMonitor, seatedCircle, one, nativeEye} = model
-    const outlines = {interior: false, tolerance: 7}
-    const guide = {closed: false, interior: false, tolerance: 7}
+    const outlines = {interior: false, tolerance: 9, priority: 2}
+    const guide = {closed: false, interior: false, tolerance: 9, priority: 3}
     piece("native-monitor", nativeMonitor, "#85c4ed", null, "Inherited monitor",
       `Native near plane at chart Z = ${Number(nativeMonitor[0][2].toFixed(2))}. The Shell division is at Z = 0.`,
-      {...outlines, anchor: nativeMonitor[2]})
+      outlines)
     piece("native-seat", nativeSeat, "#91dbc5", null, "Inherited Seat-back",
       `Native corner in the common chart ${coordinates(nativeSeat[0])}. The Shell marker uses ${coordinates(seat)}.`, outlines)
     piece("seated-circle", seatedCircle, "#d8d98e", null, "THIS ONE STANDINGING LANDINGING",
       "Inherited circular Ground-plan witness at Y = 0. The distinct Seat ONE datum stands at Y = 1.",
-      {...outlines, anchor: seatedCircle[0]})
+      outlines)
     const cross = (id, point, color, title, detail) => {
       const [x, y, z] = point
       piece(id, [[x - .14, y, z], [x, y + .14, z], [x + .14, y, z], [x, y - .14, z]],
-        color, color, title, detail, {...outlines, interior: true, anchor: point})
+        color, color, title, detail, {...outlines, interior: true, priority: 22})
     }
-    cross("one", one, "#f0ed9e", "Seat ONE", `Fixed seated datum in the common chart ${coordinates(one)}.`)
+    cross("one", one, "#f0ed9e", "Seat ONE", `Fixed native seated locality (World 3, 1, −3). Its Shell projection uses common chart ${coordinates(one)}, above the circular Ground-plan witness.`)
     cross("eye", nativeEye, "#f3b6bd", "Inherited CAB Eye reference",
-      `Chart ${coordinates(nativeEye)}. Seated Regarding uses the display eye (0, 4, 31).`)
+      `Projected inherited World CAB Eye fixture at chart ${coordinates(nativeEye)}. It stands apart from Seat ONE, the seated preset eye (0, 4, 31), and any fitted Eye-originating ray.`)
     ctx.setLineDash([3, 3])
     piece("ninth-axis", [[0, pivotY, 0], [0, pivotY + 4, 4]], "#d3b4ec", null,
-      "NINTH display axis", "From the EIGHT pivot toward the preset eye. The viewing direction runs back toward the pivot.",
-      {...guide, anchor: [0, pivotY + 3, 3]})
+      "NINTH display axis", "Projection of the preset axis from the EIGHT pivot toward the +45° display eye. The view runs back along the axis. The embodied Eye ray and TWO/FIVE Reciprocal Bearinging are separate inquiries.",
+      guide)
     piece("seat-offset", [nativeSeat[0], seat], "#91dbc5", null, "Seat-back depth comparison",
       "Common chart Z = +.90. Shell marker Z = +2.39, measured from the native monitor face instead.",
-      {...guide, anchor: seat})
+      guide)
     ctx.setLineDash([])
   }
   if (groundVisible || squareVisible) {
     const back = [[sx - .52, sy - 1, sz], [sx + .52, sy - 1, sz], [sx + .52, sy, sz], [sx - .52, sy, sz]]
     piece("seat", back, "#e1cbaf", "#4f6e67", "Seat-back marker · YELLOW",
       "Provisional display marker. Its midpoint uses the native left corner and monitor-relative depth.",
-      {anchor: back[2]})
+      {opaque: true, priority: 18})
     piece("guide", [seat, guideEnd], "#f1bc75", null, "Provisional 45° guide · YELLOW",
       "Equal rise and HERE depth (+1.16 each). Parallel to the reverse NINTH view at return. Reciprocal identity open.",
-      {closed: false, interior: false, tolerance: 4, anchor: guideEnd})
+      {closed: false, interior: false, tolerance: 9, priority: 5})
   }
 
-  if (a * rear > .48) {
-    draw(bunting.map(({position}) => position), "#caa977")
+  if (Math.cos(yaw) * Math.cos(tilt) > .48) {
+    wire("bunting", bunting.map(({position}) => position), "#caa977",
+      "Curved inscriptioning OVER ACROSS",
+      "THE PUBLIC SITUATION MACHINE. The Shell arranges the 25 inherited Steeling letters along this display projection.",
+      {tolerance: 14})
     ctx.fillStyle = "#f0dcb8"
     ctx.font = `600 ${Math.max(8, Math.min(width / 80, 13))}px Georgia`
     ctx.textAlign = "center"
@@ -224,15 +240,48 @@ function renderBox(ctx, width, height, model, state) {
   }
 
   return {
-    here: squareVisible ? project([1.35, ...floor(half * .73)]) : null,
-    groundFace,
-    localities,
-    undersideInscribed,
-    eyeSide: eyeOnHereSide ? "HERE" : "OVER ACROSS",
-    toward: project([-2, 5.7, -half]),
-    puff: project([0, 5.9, -half]),
-    seam: project([half, 3.2, 0])
+    groundFace, localities, undersideInscribed, distance,
+    puff: project([0, 5.9, -half])
   }
+}
+
+function cobLocalities(cob, pointing, stage) {
+  const {left, top} = stage.getBoundingClientRect()
+  const projected = (node, outline, id, title, detail, {closed = true, opaque = false, priority = 24} = {}) => {
+    const matrix = node.getScreenCTM()
+    const points = outline.map(([x, y]) => {
+      const hit = new DOMPoint(x, y).matrixTransform(matrix)
+      return [hit.x - left - stage.clientLeft, hit.y - top - stage.clientTop]
+    })
+    return {id, title, detail, points, closed, interior: closed, tolerance: 9, opaque, priority}
+  }
+  const body = cob.querySelector(".toy-box__cob-breath path")
+  const circumference = body.getTotalLength()
+  const outline = Array.from({length: 24}, (_, index) => {
+    const {x, y} = body.getPointAtLength(circumference * index / 24)
+    return [x, y]
+  })
+  const pointer = "Historic COB pointer projected in screen space toward the prospective PUFFING locality. Its office is separate from the Human’s Pointing-able Thing, the Seat-back guide and the Eye ray."
+  const shaft = pointing.querySelector("path")
+  const {x, y} = shaft.getPointAtLength(shaft.getTotalLength())
+  const tip = [[145, -52], [164, -61], [151, -41]]
+  const points = [...cob.querySelectorAll("[data-point-index]")].map(point => {
+    const index = point.dataset.pointIndex
+    const {cx, cy, r} = point
+    const x = cx.baseVal.value, y = cy.baseVal.value, radius = r.baseVal.value
+    const circle = [[x - radius, y], [x, y - radius], [x + radius, y], [x, y + radius]]
+    return projected(point, circle, `cob-point-${index}`, `COB indexed point ${index}`,
+      "Historic portrait coordinate. This witness inherits the COB’s neutral indexed outline and has no registered World position.",
+      {priority: 25})
+  })
+  return [
+    projected(body, outline, "cob", "COB",
+      "Historic pulsing portrait and local guidance. Regard the two Squares. The upper seam is a PUFFING candidate held for Inspectioning.",
+      {opaque: true, priority: 20}),
+    projected(pointing, [[0, 0], [x, y]], "cob-pointer", "COB’s Pointing-able Thing", pointer, {closed: false}),
+    projected(pointing, tip, "cob-pointer", "COB’s Pointing-able Thing", pointer),
+    ...points
+  ]
 }
 
 export const ToyBox = {
@@ -244,13 +293,18 @@ export const ToyBox = {
     const canvas = byId("drawing")
     const ctx = canvas.getContext("2d")
     const tab = byId("tab")
+    const cob = byId("cob")
+    const pointing = byId("pointing")
+    const inspector = byId("inspector")
     const state = {
       open: false, yaw: .23, tilt: Math.PI / 11, bearing: "ninth", folded: false, pull: 0,
-      comparison: false, hover: null, held: null
+      comparison: false, hover: null, selection: null, approach: 0
     }
     let gesture
     let grab
     let localities = []
+    let overlaps = []
+    let textSize = 1.0625
     let keyboardPull = false
     this.pointerEvents = new AbortController()
     const pointerOptions = {signal: this.pointerEvents.signal}
@@ -273,39 +327,65 @@ export const ToyBox = {
       }
       if (!state.open) pin(byId("pull"), anchors.tab)
       else {
-        pin(byId("here"), anchors.here)
-        pin(byId("toward"), anchors.toward)
-        pin(byId("puff"), anchors.puff)
-        pin(byId("seam"), anchors.seam)
         const [guideX, guideY] = anchors.puff
         const direction = Math.atan2(guideY - height * .55, guideX - width / 2)
-        byId("pointing").setAttribute("transform", `rotate(${direction * 180 / Math.PI + 20}) scale(.6)`)
+        pointing.setAttribute("transform", `rotate(${direction * 180 / Math.PI + 20}) scale(.6)`)
+        const active = state.selection?.id ?? state.hover?.id
+        cob.dataset.active = active ?? ""
+        const portraitScale = state.selection && !state.selection.target ? 1 / (1 - state.approach * .75) : 1
+        cob.style.setProperty("--cob-scale", portraitScale)
+        for (const point of cob.querySelectorAll("[data-point-index]")) {
+          point.toggleAttribute("data-active", active === `cob-point-${point.dataset.pointIndex}`)
+        }
+        localities = anchors.localities
         stage.dataset.yaw = String(state.yaw)
         stage.dataset.bearing = state.bearing
         stage.dataset.tilt = String(state.tilt)
         stage.dataset.floor = anchors.groundFace === "outside-bearing" ? "outside-bearing" : "visible"
         stage.dataset.floorFace = anchors.groundFace
-        localities = anchors.localities
-        const selection = localities.find(piece => piece.id === (state.hover ?? state.held))
-        stage.dataset.locality = selection?.id ?? ""
+        stage.dataset.locality = active ?? ""
+        stage.dataset.selected = state.selection?.id ?? ""
+        stage.dataset.purchase = state.selection?.target ? JSON.stringify(state.selection.target) : ""
+        stage.dataset.approach = String(state.approach)
+        stage.dataset.eyeDistance = anchors.distance?.toFixed(3) ?? ""
         stage.dataset.surfaceInscription = anchors.undersideInscribed ? "ground-underside" : ""
-        const note = byId("inscription")
-        note.hidden = !selection || anchors.undersideInscribed
-        if (!note.hidden) {
-          const [x, y] = selection.anchor
-          const noteWidth = note.offsetWidth
-          const side = x < width / 2 ? x - noteWidth - 10 : x + 10
-          note.style.left = `${Math.max(8, Math.min(width - noteWidth - 8, side))}px`
-          note.style.top = `${Math.max(125, Math.min(height - 112, y - 12))}px`
-        }
-        const reading = selection ? `${selection.title}. ${selection.detail}` : ""
-        const status = byId("locality-status")
-        if (status.textContent !== reading) status.textContent = reading
-        byId("inscription-title").textContent = selection?.title ?? ""
-        byId("inscription-detail").textContent = selection?.detail ?? ""
-        if (!byId("seam-note").hidden) readGeometry(anchors)
-        byId("puff-note").style.setProperty("--puff-top", `${byId("puff").style.top}`)
+        readLocality(anchors.distance)
       }
+    }
+
+    const visibleLocalities = () => [...localities, ...cobLocalities(cob, pointing, stage)]
+    function readLocality(distance) {
+      const {selection, hover, approach} = state
+      const active = selection ?? hover
+      const visible = active && (!active.geometry || localities.some(piece => piece.id === active.id))
+      const piece = (visible && localities.find(piece => piece.id === active.id)) || active
+      byId("inscription").hidden = !piece
+      byId("confirmation").textContent = selection
+        ? visible ? "Selection confirmed" : "Selection held · outside this bearing"
+        : "Pointing at"
+      byId("inscription-title").textContent = piece?.title ?? ""
+      const monitorReadback = piece?.id === "monitor"
+        ? ` Pivot (0, ${model.pivotY}, 0). Yaw ${signedDegrees(state.yaw)}. Elevation ${signedDegrees(state.tilt)}. Common chart (x − 4.5, y, −2.5 − z).`
+        : ""
+      byId("inscription-detail").textContent = (piece?.detail ?? "") + monitorReadback
+      byId("selection-controls").hidden = !selection
+      byId("near").disabled = approach >= .65
+      byId("far").disabled = !approach
+      byId("distance").textContent = !selection ? "" : selection.target
+        ? `Chart purchase ${coordinates(selection.target)} · Display eye distance ${distance?.toFixed(2)} extents`
+        : "Portrait purchase · screen-space Regarding"
+      byId("here").hidden = selection?.id !== "here" || !visible
+      const status = byId("locality-status")
+      const reading = selection ? `${byId("confirmation").textContent}. ${piece.title}. ${piece.detail}` : ""
+      if (status.textContent !== reading) status.textContent = reading
+      const choices = byId("choices")
+      const ids = overlaps.map(hit => hit.id).join(" ")
+      if (choices.dataset.choices !== ids) {
+        choices.dataset.choices = ids
+        choices.replaceChildren(...overlaps.map(hit => new Option(hit.title, hit.id)))
+      }
+      if (selection && choices.value !== selection.id) choices.value = selection.id
+      byId("overlap").hidden = overlaps.length < 2
     }
 
     const open = () => {
@@ -314,6 +394,8 @@ export const ToyBox = {
       host.dataset.opening = "open"
       byId("pull").hidden = true
       byId("open").hidden = false
+      inspector.hidden = false
+      cob.hidden = false
       stage.setAttribute("aria-label", "Regarding the Theatre")
       stage.tabIndex = 0
       readBearing()
@@ -369,30 +451,12 @@ export const ToyBox = {
       drawPull(0)
     })
 
-    function readGeometry({groundFace, eyeSide}) {
-      const yaw = state.yaw
-      const pitchAxis = [-Math.cos(yaw), 0, Math.sin(yaw)].map(value => snap(value).toFixed(3))
-      byId("orbit-readback").textContent =
-        `AROUND ABOUT ${signedDegrees(yaw)} · Elevation ${signedDegrees(state.tilt)}. ` +
-        `Pivot (0, ${model.pivotY}, 0) in the EIGHTH comparison. AROUND ABOUT axis +Y. ` +
-        `Elevation axis (${pitchAxis.join(", ")}), positive toward UP OVER.`
-      const comparison = byId("chart-readback")
-      comparison.hidden = !state.comparison
-      if (state.comparison) {
-        comparison.textContent = "Common EIGHT chart (x − 4.5, y, −2.5 − z). " +
-          "SIX center (0, 3, 0). Stage Apron is fixed in Flat Presentationing. " +
-          "Its mounted plane beyond EIGHTH is YELLOW."
-      }
-      byId("floor-readback").textContent = groundFace === "outside-bearing"
-        ? `Eye on the ${eyeSide} side. Groundward floor lies outside this bearing’s admission.`
-        : `Eye on the ${eyeSide} side. Groundward floor presents its ${groundFace} face.`
-    }
     function readBearing() {
       const {bearing, tilt, yaw} = state
       const tour = [yaw && "AROUND ABOUT", tilt > 0 && "UP OVER", tilt < 0 && "DOWN UNDER"].filter(Boolean)
       const inscription = bearing === "ninth"
-        ? "FROM NINTH · 45° diagonal candidate behind the Seat · FOUR THIS SIDE / FOUR OVER ACROSS"
-        : bearing === "seated" ? "FROM ORDINARY SEATED REGARDING · OVER ACROSS through the Flat plane"
+        ? "FROM NINTH · +45° display bearing"
+        : bearing === "seated" ? "FROM ORDINARY SEATED REGARDING"
         : tour.join(" · ") || "LEVEL REGARDING"
       const status = byId("bearing-readback")
       if (status.textContent !== inscription) status.textContent = inscription
@@ -401,6 +465,7 @@ export const ToyBox = {
       render()
     }
     const regard = (yaw, tilt) => {
+      overlaps = []
       state.bearing = "touring"
       state.hover = null
       state.yaw = snap(Math.atan2(Math.sin(yaw), Math.cos(yaw)))
@@ -409,7 +474,8 @@ export const ToyBox = {
     }
     for (const [id, bearing] of [["bearing", "seated"], ["ninth", "ninth"]]) {
       byId(id).addEventListener("click", () => {
-        Object.assign(state, bearings[bearing], {bearing, hover: null})
+        overlaps = []
+        Object.assign(state, bearings[bearing], {bearing, hover: null, approach: 0})
         readBearing()
       })
     }
@@ -418,33 +484,79 @@ export const ToyBox = {
     byId("compare").addEventListener("click", () => {
       state.comparison = !state.comparison
       state.hover = null
-      state.held = state.comparison ? "native-seat" : null
+      overlaps = []
       byId("compare").setAttribute("aria-pressed", String(state.comparison))
       render()
     })
-    stage.addEventListener("keydown", event => {
-      if (!state.open || event.target !== stage) return
+    const select = (piece, choices = []) => {
+      state.selection = piece ?? null
+      state.hover = null
+      state.approach = 0
+      overlaps = choices
+      render()
+    }
+    const approach = amount => {
+      if (!state.selection) return
+      const next = Math.max(0, Math.min(.65, state.approach + amount))
+      if (next === state.approach) return
+      overlaps = []
+      state.approach = next
+      render()
+    }
+    byId("choices").addEventListener("change", event =>
+      select(overlaps.find(hit => hit.id === event.target.value), overlaps))
+    byId("release").addEventListener("click", () => {
+      select(null)
+      stage.focus({preventScroll: true})
+    })
+    byId("near").addEventListener("click", () => approach(.12))
+    byId("far").addEventListener("click", () => approach(-.12))
+    for (const [id, step] of [["text-smaller", -.125], ["text-larger", .125]]) {
+      byId(id).addEventListener("click", () => {
+        textSize = Math.min(1.6875, Math.max(1.0625, textSize + step))
+        inspector.style.setProperty("--reading-size", `${textSize}rem`)
+      })
+    }
+    stage.addEventListener("wheel", event => {
+      if (!state.selection) return
+      event.preventDefault()
+      const pixels = event.deltaY * ([1, 16, stage.clientHeight][event.deltaMode] ?? 1)
+      approach(-pixels * .001)
+    }, {passive: false})
+    host.addEventListener("keydown", event => {
+      if (!state.open) return
+      if (event.key === "Escape" && (state.selection || state.hover)) {
+        event.preventDefault()
+        select(null)
+        stage.focus({preventScroll: true})
+      }
+      if (event.target !== stage) return
       if (Object.hasOwn(arrowTurns, event.key)) {
         event.preventDefault()
         const [yaw, tilt] = arrowTurns[event.key]
         regard(state.yaw + yaw, state.tilt + tilt)
-      } else if (event.key === "Enter" || event.key === "Escape") {
+      } else if (event.key === "Enter") {
         event.preventDefault()
-        state.hover = null
-        const index = localities.findIndex(piece => piece.id === state.held)
-        state.held = event.key === "Escape" ? null : localities[(index + 1) % localities.length]?.id
-        render()
+        const material = [...new Map(visibleLocalities().map(piece => [piece.id, piece])).values()]
+        const index = material.findIndex(piece => piece.id === state.selection?.id)
+        const piece = material[(index + 1) % material.length]
+        if (piece) select({...piece, target: piece.focus})
+      } else if (event.key === "+" || event.key === "-" || event.key === "=") {
+        if (!state.selection) return
+        event.preventDefault()
+        approach(event.key === "-" ? -.12 : .12)
       }
     })
     const pick = event => {
       const {left, top} = stage.getBoundingClientRect()
-      return localityAt(localities, [event.clientX - left, event.clientY - top])
+      return localitiesAt(visibleLocalities(),
+        [event.clientX - left - stage.clientLeft, event.clientY - top - stage.clientTop])
     }
     stage.addEventListener("pointermove", event => {
-      if (!state.open || grab || event.pointerType === "touch") return
-      const next = event.target.closest("button, a") ? null : pick(event)
-      if (state.hover === next) return
-      state.hover = next
+      if (!state.open || state.selection || grab || event.pointerType === "touch") return
+      const [next] = pick(event)
+      if (state.hover?.id === next?.id) return
+      state.hover = next ?? null
       render()
     })
     stage.addEventListener("pointerleave", () => {
@@ -471,28 +583,26 @@ export const ToyBox = {
       const moved = grab.moved || Math.hypot(event.clientX - grab.x, event.clientY - grab.y) >= 4
       grab = null
       if (moved || event.type !== "pointerup") return
-      state.hover = null
-      const next = pick(event)
-      state.held = state.held === next ? null : next
-      render()
+      const hits = pick(event)
+      select(hits[0], hits)
+      stage.focus({preventScroll: true})
     }
     window.addEventListener("pointerup", releaseStage, pointerOptions)
     window.addEventListener("pointercancel", releaseStage, pointerOptions)
 
     byId("here").addEventListener("click", () => {
       state.folded = !state.folded
+      const target = state.selection?.target
+      if (target && state.selection.id === "here") {
+        const [x, y, z] = target
+        const angle = state.folded ? Math.PI / 5 : -Math.PI / 5
+        state.selection.target = [x, y * Math.cos(angle) - z * Math.sin(angle),
+          y * Math.sin(angle) + z * Math.cos(angle)]
+      }
       byId("here").setAttribute("aria-pressed", String(state.folded))
-      byId("here-action").textContent = state.folded ? "DOWN TOWARD HERE · Return ↑" : "Regard the Groundward fold ↓"
+      byId("here").textContent = state.folded ? "DOWN TOWARD HERE · Return ↑" : "Regard the Groundward fold ↓"
       render()
     })
-    for (const [trigger, note] of [["cob", "guidance"], ["puff", "puff-note"], ["seam", "seam-note"]]) {
-      byId(trigger).addEventListener("click", () => {
-        const reading = byId(note)
-        reading.hidden = !reading.hidden
-        byId(trigger).setAttribute("aria-expanded", String(!reading.hidden))
-        if (trigger === "seam" && !reading.hidden) render()
-      })
-    }
 
     this.resize = new ResizeObserver(render)
     this.resize.observe(stage)
