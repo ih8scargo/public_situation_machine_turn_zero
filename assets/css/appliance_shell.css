@@ -338,6 +338,7 @@ body:has(.appliance-shell) {
   gap: .6rem;
 }
 .toy-box__bearing p { margin: 0; color: var(--cab-muted); font-size: .72rem; }
+.toy-box__bearing .toy-box__drag-hint { margin-top: .25rem; color: var(--cab-brass); }
 .toy-box__bearing button,
 .toy-box__locality {
   border: 1px solid #6e907f;
@@ -347,7 +348,16 @@ body:has(.appliance-shell) {
   color: #f1e7cd;
   font-size: .72rem;
 }
-.toy-box__bearing button { flex-shrink: 0; cursor: pointer; }
+.toy-box__bearing-returns { display: flex; gap: .35rem; flex-shrink: 0; }
+.toy-box__bearing button { cursor: pointer; }
+.toy-box__bearing button[aria-pressed="true"] { border-color: #d0ac74; color: #f7d6a0; }
+
+.toy-box__signage {
+  margin: 0;
+  color: var(--cab-ink);
+  font: normal clamp(.88rem, 1.9vw, 1.12rem)/1.2 Georgia, serif;
+  text-align: center;
+}
 
 .toy-box__locality {
   position: absolute;
@@ -366,7 +376,11 @@ button.toy-box__locality { cursor: pointer; }
   font-weight: 400;
 }
 #toy-box-here { border-color: #b59a69; transform: translate(-15%, 0); }
-#toy-box-toward { transform: translate(-88%, -8%); }
+#toy-box-toward {
+  max-width: 13rem;
+  white-space: normal;
+  transform: translate(-88%, -8%);
+}
 #toy-box-seam { transform: translate(-15%, -50%); }
 #toy-box-puff { border-color: #b59a69; transform: translate(-50%, -95%); }
 .toy-box__puff-note,
@@ -450,10 +464,13 @@ button.toy-box__locality { cursor: pointer; }
 
 @media (max-width: 40rem) {
   .toy-box__regarding { min-height: clamp(33rem, 83svh, 45rem); }
-  .toy-box__bearing { left: .65rem; right: .65rem; }
+  .toy-box__bearing { left: .65rem; right: .65rem; align-items: flex-start; }
+  .toy-box__bearing-returns { flex-direction: column; align-items: flex-end; }
+  .toy-box .appliance-apron__hinge { display: grid; grid-template-columns: 1fr auto; }
+  .toy-box__signage { grid-row: 2; grid-column: 1 / -1; text-align: left; }
   #toy-box-puff { transform: translate(4%, -25%); }
   #toy-box-seam { transform: translate(-59%, 65%); }
   #toy-box-here { transform: translate(-50%, 5%); }
-  #toy-box-toward { transform: translate(-69%, 55%); }
+  #toy-box-toward { max-width: 9.5rem; transform: translate(-60%, 45%); }
   .toy-box__rest { bottom: 4.05rem; }
 }

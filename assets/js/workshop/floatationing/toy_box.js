@@ -1,5 +1,21 @@
 const turn = Math.PI / 12
 const ninthTilt = Math.PI / 4
+const tiltLimit = 85 * Math.PI / 180
+const orbitRadius = 31
+const bearings = {
+  ninth: {yaw: 0, tilt: ninthTilt},
+  seated: {yaw: 0, tilt: 0}
+}
+const arrowTurns = {
+  ArrowLeft: [-turn, 0], ArrowRight: [turn, 0],
+  ArrowUp: [0, -turn], ArrowDown: [0, turn]
+}
+const degrees = radians => radians * 180 / Math.PI
+const signedDegrees = radians => {
+  const value = Math.round(degrees(radians) * 10) / 10
+  return `${value > 0 ? "+" : ""}${value.toFixed(1)}°`
+}
+const snap = value => Math.abs(value) < 1e-4 ? 0 : value
 const segments = [
   [0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4],
   [0, 4], [1, 5], [2, 6], [3, 7]
@@ -41,6 +57,7 @@ function chart(source) {
   const wordSpacing = {THE: 0, PUBLIC: 1, SITUATION: 2, MACHINE: 3}
   return {
     y: y1 - y0,
+    pivotY: (y1 - y0) / 2,
     half,
     six: [sixLow, sixHigh],
     seat,
@@ -52,16 +69,17 @@ function chart(source) {
 }
 
 function renderBox(ctx, width, height, model, state) {
-  const {half, y, six, seat, bunting} = model
-  const {open, yaw, bearing, folded, pull} = state
-  const tilt = !open ? Math.PI / 11 : bearing === "seated" ? 0 : ninthTilt
+  const {half, y, pivotY, six, seat, bunting} = model
+  const {open, yaw, tilt, bearing, folded, pull} = state
   const a = Math.cos(yaw), b = Math.sin(yaw)
+  const up = Math.sin(tilt), rear = Math.cos(tilt)
+  const eye = [orbitRadius * b * rear, pivotY + orbitRadius * up, orbitRadius * a * rear]
   const project = ([x, y, z]) => {
     const across = x * a - z * b
     const depth = x * b + z * a
-    const vertical = (y - 4) * Math.cos(tilt) - depth * Math.sin(tilt)
-    const viewDepth = (y - 4) * Math.sin(tilt) + depth * Math.cos(tilt)
-    const size = Math.min(width / 15, height / 17) * (open ? 31 / (31 - viewDepth) : 1)
+    const vertical = (y - pivotY) * rear - depth * up
+    const viewDepth = (y - pivotY) * up + depth * rear
+    const size = Math.min(width / 15, height / 17) * (open ? orbitRadius / (orbitRadius - viewDepth) : 1)
     return [width / 2 + across * size, height * (open ? .535 : .48) - vertical * size]
   }
   const line = drawing(ctx)
@@ -84,10 +102,15 @@ function renderBox(ctx, width, height, model, state) {
     return {tab: project([0, 2.65, z])}
   }
 
-  const behind = Math.cos(yaw) > .12
-  const groundVisible = bearing !== "seated" && behind
+  // Use the eye side of the candidate monitor and the Groundward surface.
+  // The seated cut conceals HERE, and the tour keeps the same two-sided floor.
+  const eyeOnHereSide = eye[2] > 0.01
+  const groundVisible = bearing !== "seated" && eyeOnHereSide && Math.abs(eye[1]) > 0.01
+  const groundFace = groundVisible ? eye[1] < 0 ? "underside" : "upper" : "outside-bearing"
   if (groundVisible) {
-    draw([[-half, 0, 0], [half, 0, 0], [half, 0, half], [-half, 0, half]], "#836f56", "#705f3e44")
+    draw([[-half, 0, 0], [half, 0, 0], [half, 0, half], [-half, 0, half]],
+      groundFace === "underside" ? "#c7aa81" : "#836f56",
+      groundFace === "underside" ? "#4c6174b3" : "#705f3e44")
   }
 
   const toward = [[-2, 2.7, -half], [2, 2.7, -half], [2, 6.7, -half], [-2, 6.7, -half]]
@@ -109,16 +132,21 @@ function renderBox(ctx, width, height, model, state) {
 
   const hingeAngle = folded ? Math.PI / 5 : 0
   const floor = z => [-z * Math.sin(hingeAngle), z * Math.cos(hingeAngle)]
-  if (groundVisible) {
+  const squareIncidence = eye[1] * Math.cos(hingeAngle) + eye[2] * Math.sin(hingeAngle)
+  const squareVisible = bearing !== "seated" && eyeOnHereSide && Math.abs(squareIncidence) > 0.01
+  if (squareVisible) {
     const [lift, reach] = floor(half)
-    draw([[-2, 0, 0], [2, 0, 0], [2, lift, reach], [-2, lift, reach]], "#ffce8b", "#c195585b")
+    const square = [[-2, 0, 0], [2, 0, 0], [2, lift, reach], [-2, lift, reach]]
+    draw(square, "#ffce8b", squareIncidence < 0 ? "#7a9db589" : "#c195585b")
+  }
+  if (groundVisible || squareVisible) {
     const [sx, sy, sz] = seat
     const back = [[sx - .52, sy - 1, sz], [sx + .52, sy - 1, sz], [sx + .52, sy, sz], [sx - .52, sy, sz]]
     draw(back, "#e1cbaf", "#4f6e67")
     draw([[sx, sy, sz], [sx, sy + 1.16, sz + 1.16]], "#f1bc75")
   }
 
-  if (Math.cos(yaw) > .62) {
+  if (a * rear > .48) {
     draw(bunting.map(({position}) => position), "#caa977")
     ctx.fillStyle = "#f0dcb8"
     ctx.font = `600 ${Math.max(8, Math.min(width / 80, 13))}px Georgia`
@@ -130,7 +158,9 @@ function renderBox(ctx, width, height, model, state) {
   }
 
   return {
-    here: groundVisible ? project([1.35, ...floor(half * .73)]) : null,
+    here: squareVisible ? project([1.35, ...floor(half * .73)]) : null,
+    groundFace,
+    eyeSide: eyeOnHereSide ? "HERE" : "OVER ACROSS",
     toward: project([-2, 5.7, -half]),
     puff: project([0, 5.9, -half]),
     seam: project([half, 3.2, 0])
@@ -146,7 +176,7 @@ export const ToyBox = {
     const canvas = byId("drawing")
     const ctx = canvas.getContext("2d")
     const tab = byId("tab")
-    const state = {open: false, yaw: .23, bearing: "ninth", folded: false, pull: 0}
+    const state = {open: false, yaw: .23, tilt: Math.PI / 11, bearing: "ninth", folded: false, pull: 0}
     let gesture
     let grab
     let keyboardPull = false
@@ -180,19 +210,21 @@ export const ToyBox = {
         byId("pointing").setAttribute("transform", `rotate(${direction * 180 / Math.PI + 20}) scale(.6)`)
         stage.dataset.yaw = String(state.yaw)
         stage.dataset.bearing = state.bearing
-        stage.dataset.floor = anchors.here ? "visible" : "outside-bearing"
+        stage.dataset.tilt = String(state.tilt)
+        stage.dataset.floor = anchors.groundFace === "outside-bearing" ? "outside-bearing" : "visible"
+        stage.dataset.floorFace = anchors.groundFace
+        if (!byId("seam-note").hidden) readGeometry(anchors)
         byId("puff-note").style.setProperty("--puff-top", `${byId("puff").style.top}`)
       }
     }
 
     const open = () => {
       state.open = true
-      // +Y and the rear side of the signed monitor division contribute equally.
-      state.yaw = 0
+      Object.assign(state, bearings.ninth)
       host.dataset.opening = "open"
       byId("pull").hidden = true
       byId("open").hidden = false
-      stage.setAttribute("aria-label", "Regarding the Theatre through NINTH")
+      stage.setAttribute("aria-label", "Regarding the Theatre")
       stage.tabIndex = 0
       readBearing()
       stage.focus({preventScroll: true})
@@ -247,44 +279,63 @@ export const ToyBox = {
       drawPull(0)
     })
 
-    const readings = {
-      ninth: "NINTH · 45° UP OVER from behind the Seat · FOUR THIS SIDE / FOUR OVER ACROSS",
-      seated: "Seated · OVER ACROSS through the Flat plane",
-      touring: "AROUND ABOUT · the same extent through a changed bearing"
+    function readGeometry({groundFace, eyeSide}) {
+      const yaw = state.yaw
+      const pitchAxis = [-Math.cos(yaw), 0, Math.sin(yaw)].map(value => snap(value).toFixed(3))
+      byId("orbit-readback").textContent =
+        `AROUND ABOUT ${signedDegrees(yaw)} · Elevation ${signedDegrees(state.tilt)}. ` +
+        `Pivot (0, ${model.pivotY}, 0) in the EIGHTH comparison. AROUND ABOUT axis +Y. ` +
+        `Elevation axis (${pitchAxis.join(", ")}), positive toward UP OVER.`
+      byId("floor-readback").textContent = groundFace === "outside-bearing"
+        ? `Eye on the ${eyeSide} side. Groundward floor lies outside this bearing’s admission.`
+        : `Eye on the ${eyeSide} side. Groundward floor presents its ${groundFace} face.`
     }
     function readBearing() {
-      byId("bearing-readback").textContent = readings[state.bearing]
-      byId("bearing").setAttribute("aria-pressed", String(state.bearing === "seated"))
-      byId("bearing").textContent = state.bearing === "ninth" ? "Seated Regarding" : "Return to NINTH"
+      const {bearing, tilt, yaw} = state
+      const tour = [yaw && "AROUND ABOUT", tilt > 0 && "UP OVER", tilt < 0 && "DOWN UNDER"].filter(Boolean)
+      const inscription = bearing === "ninth"
+        ? "FROM NINTH · 45° diagonal candidate behind the Seat · FOUR THIS SIDE / FOUR OVER ACROSS"
+        : bearing === "seated" ? "FROM ORDINARY SEATED REGARDING · OVER ACROSS through the Flat plane"
+        : tour.join(" · ") || "LEVEL REGARDING"
+      const status = byId("bearing-readback")
+      if (status.textContent !== inscription) status.textContent = inscription
+      byId("bearing").setAttribute("aria-pressed", String(bearing === "seated"))
+      byId("ninth").setAttribute("aria-pressed", String(bearing === "ninth"))
       render()
     }
-    const rotate = yaw => {
-      const changed = state.bearing !== "touring"
+    const regard = (yaw, tilt) => {
       state.bearing = "touring"
-      state.yaw = yaw % (2 * Math.PI)
-      if (changed) readBearing()
-      else render()
-    }
-    byId("bearing").addEventListener("click", () => {
-      state.bearing = state.bearing === "ninth" ? "seated" : "ninth"
-      state.yaw = 0
+      state.yaw = snap(Math.atan2(Math.sin(yaw), Math.cos(yaw)))
+      state.tilt = snap(Math.max(-tiltLimit, Math.min(tiltLimit, tilt)))
       readBearing()
-    })
-    byId("left").addEventListener("click", () => rotate(state.yaw - turn))
-    byId("right").addEventListener("click", () => rotate(state.yaw + turn))
+    }
+    for (const [id, bearing] of [["bearing", "seated"], ["ninth", "ninth"]]) {
+      byId(id).addEventListener("click", () => {
+        Object.assign(state, bearings[bearing], {bearing})
+        readBearing()
+      })
+    }
+    byId("left").addEventListener("click", () => regard(state.yaw - turn, state.tilt))
+    byId("right").addEventListener("click", () => regard(state.yaw + turn, state.tilt))
     stage.addEventListener("keydown", event => {
-      if (!state.open || event.target !== stage || !["ArrowLeft", "ArrowRight"].includes(event.key)) return
+      if (!state.open || event.target !== stage || !Object.hasOwn(arrowTurns, event.key)) return
       event.preventDefault()
-      rotate(state.yaw + (event.key === "ArrowRight" ? turn : -turn))
+      const [yaw, tilt] = arrowTurns[event.key]
+      regard(state.yaw + yaw, state.tilt + tilt)
     })
     stage.addEventListener("pointerdown", event => {
       if (!state.open || !event.isPrimary || event.button !== 0 || event.target.closest("button, a")) return
-      grab = {id: event.pointerId, start: event.clientX, yaw: state.yaw}
+      grab = {id: event.pointerId, x: event.clientX, y: event.clientY, yaw: state.yaw, tilt: state.tilt}
       stage.setPointerCapture(event.pointerId)
     })
     window.addEventListener("pointermove", event => {
-      if (grab?.id !== event.pointerId || Math.abs(event.clientX - grab.start) < 4) return
-      rotate(grab.yaw + (event.clientX - grab.start) * 2 * Math.PI / stage.clientWidth)
+      if (grab?.id !== event.pointerId) return
+      const dx = event.clientX - grab.x, dy = event.clientY - grab.y
+      if (!grab.moved && Math.hypot(dx, dy) < 4) return
+      grab.moved = true
+      // A lift brings the near floor up into view by moving the eye below.
+      regard(grab.yaw + dx * 2 * Math.PI / stage.clientWidth,
+        grab.tilt + dy * Math.PI / Math.min(stage.clientHeight, 600))
     }, pointerOptions)
     const releaseStage = event => {
       if (grab?.id === event.pointerId) grab = null
@@ -303,6 +354,7 @@ export const ToyBox = {
         const reading = byId(note)
         reading.hidden = !reading.hidden
         byId(trigger).setAttribute("aria-expanded", String(!reading.hidden))
+        if (trigger === "seam" && !reading.hidden) render()
       })
     }
 

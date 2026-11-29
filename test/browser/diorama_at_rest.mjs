@@ -90,7 +90,7 @@ try {
     await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...point})
   }
   const key = async name => {
-    const codes = {Enter: 13, ArrowLeft: 37, ArrowRight: 39, ArrowDown: 40, "-": 189, "=": 187}
+    const codes = {Enter: 13, ArrowLeft: 37, ArrowRight: 39, ArrowDown: 40, ArrowUp: 38, "-": 189, "=": 187}
     const params = {key: name, ...(codes[name] ? {windowsVirtualKeyCode: codes[name]} : {})}
     if (name === " ") Object.assign(params, {code: "Space", windowsVirtualKeyCode: 32})
     if (name === "Enter") Object.assign(params, {code: "Enter"})
@@ -125,8 +125,18 @@ try {
     const toyBox = () => evaluate("document.querySelector('#toy-box').dataset.opening")
     const bearing = () => evaluate("document.querySelector('#toy-box-regarding').dataset.bearing")
     const floor = () => evaluate("document.querySelector('#toy-box-regarding').dataset.floor")
+    const view = () => evaluate(`(() => {
+      const {yaw, tilt, floorFace} = document.querySelector('#toy-box-regarding').dataset
+      return {yaw: Number(yaw), tilt: Number(tilt), floorFace}
+    })()`)
+    const drag = async (point, dx, dy) => {
+      await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", buttons: 1, clickCount: 1, ...point})
+      await command("Input.dispatchMouseEvent", {type: "mouseMoved", buttons: 1, x: point.x + dx, y: point.y + dy})
+      await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, x: point.x + dx, y: point.y + dy})
+    }
     await wait("document.querySelector('#toy-box-pull')?.style.left")
     assert.equal(await toyBox(), "closed")
+    assert.equal(await evaluate("document.querySelector('#toy-box-signage').textContent"), "The Public Situation Machine")
     assert.equal(await evaluate("Boolean(document.querySelector('#diorama-station-card'))"), false)
     await shot("Toy Box - approach.png")
     await click("toy-box-tab")
@@ -139,6 +149,9 @@ try {
     await wait("document.querySelector('#toy-box').dataset.opening === 'open'")
     assert.equal(await bearing(), "ninth")
     assert.equal(await floor(), "visible")
+    assert.deepEqual(await view(), {yaw: 0, tilt: Math.PI / 4, floorFace: "upper"})
+    assert.equal(await evaluate("document.querySelector('#toy-box-here span').textContent"), "THIS HERE SQUARE FROM HERE")
+    assert.equal(await evaluate("document.querySelector('#toy-box-toward').textContent.trim()"), "THIS SQUARE STANDING TOWARD HERE FROM THERE")
     const source = await evaluate("document.querySelector('#toy-box').dataset.source")
     const registered = JSON.parse(source)
     assert.equal(registered.eight.bounds[1][2] - registered.eight.bounds[0][2], 8)
@@ -148,33 +161,61 @@ try {
     assert.equal(await evaluate("document.querySelectorAll('#toy-box-cob-drawing [data-point-index]').length"), 4)
     await shot("Toy Box - open.png")
 
+    const apronAtRest = await evaluate("document.querySelector('#toy-box-apron').getBoundingClientRect().toJSON()")
+    const signageAtRest = await evaluate("document.querySelector('#toy-box-signage').getBoundingClientRect().toJSON()")
+    const groundGrab = await evaluate(`(() => {
+      const rect = document.querySelector('#toy-box-here').getBoundingClientRect()
+      return {x: rect.left - 75, y: rect.top + 6}
+    })()`)
+    await drag(groundGrab, 0, -245)
+    await wait("document.querySelector('#toy-box-regarding').dataset.floorFace === 'underside'")
+    assert.equal((await view()).yaw, 0)
+    assert.ok((await view()).tilt < 0)
+    assert.equal(await bearing(), "touring")
+    assert.equal(await evaluate("document.querySelector('#toy-box-here').getAttribute('aria-pressed')"), "false")
+    assert.equal(await evaluate("document.querySelector('#toy-box-bearing-readback').textContent"), "DOWN UNDER")
+    await shot("Toy Box - DOWN UNDER.png")
+
+    await click("toy-box-ninth")
+    assert.deepEqual(await view(), {yaw: 0, tilt: Math.PI / 4, floorFace: "upper"})
     await click("toy-box-here")
     assert.equal(await evaluate("document.querySelector('#toy-box-here').getAttribute('aria-pressed')"), "true")
-    const apronAtRest = await evaluate("document.querySelector('#toy-box-apron').getBoundingClientRect().toJSON()")
+    const openView = await view()
+    const toyGrab = await evaluate(`(() => {
+      const bounds = document.querySelector('#toy-box-regarding').getBoundingClientRect()
+      return {x: bounds.left + 35, y: bounds.top + bounds.height * .46}
+    })()`)
+    await drag(toyGrab, 55, 60)
+    await wait("document.querySelector('#toy-box-bearing-readback').textContent === 'AROUND ABOUT · UP OVER'")
+    assert.ok((await view()).tilt > openView.tilt)
+    assert.ok((await view()).yaw > openView.yaw)
+    assert.equal(await evaluate("document.querySelector('#toy-box-here').getAttribute('aria-pressed')"), "true")
+    await click("toy-box-seam")
+    assert.equal(await evaluate("document.querySelector('#toy-box-seam-note').hidden"), false)
+    assert.match(await evaluate("document.querySelector('#toy-box-orbit-readback').textContent"), /Elevation \+63\.0°.*Pivot \(0, 4, 0\)/)
+    assert.match(await evaluate("document.querySelector('#toy-box-floor-readback').textContent"), /upper face/)
+    await click("toy-box-seam")
+
+    await drag(toyGrab, 400, 0)
+    await wait("document.querySelector('#toy-box-regarding').dataset.floorFace === 'outside-bearing'")
+    assert.ok((await view()).yaw > Math.PI / 2)
+    assert.equal(await evaluate("document.querySelector('#toy-box-signage').getClientRects().length"), 1)
+
     await click("toy-box-bearing")
     assert.equal(await bearing(), "seated")
+    assert.deepEqual(await view(), {yaw: 0, tilt: 0, floorFace: "outside-bearing"})
     assert.equal(await floor(), "outside-bearing")
     assert.equal(await evaluate("document.querySelector('#toy-box-here').hidden"), true)
-    await click("toy-box-bearing")
+    await click("toy-box-ninth")
     assert.equal(await bearing(), "ninth")
     assert.equal(await evaluate("document.querySelector('#toy-box-here').getAttribute('aria-pressed')"), "true")
     await click("toy-box-here")
     await click("toy-box-right")
     assert.equal(await bearing(), "touring")
-    const beforeToyDrag = await evaluate("Number(document.querySelector('#toy-box-regarding').dataset.yaw)")
-    const toyGrab = await evaluate(`(() => {
-      const bounds = document.querySelector('#toy-box-regarding').getBoundingClientRect()
-      return {x: bounds.left + 35, y: bounds.top + bounds.height * .46}
-    })()`)
-    await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", buttons: 1, clickCount: 1, ...toyGrab})
-    await command("Input.dispatchMouseEvent", {type: "mouseMoved", buttons: 1, x: toyGrab.x + 55, y: toyGrab.y})
-    await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, x: toyGrab.x + 55, y: toyGrab.y})
-    await wait(`Number(document.querySelector('#toy-box-regarding').dataset.yaw) !== ${beforeToyDrag}`)
+    assert.equal((await view()).tilt, Math.PI / 4)
     assert.deepEqual(await evaluate("document.querySelector('#toy-box-apron').getBoundingClientRect().toJSON()"), apronAtRest)
+    assert.deepEqual(await evaluate("document.querySelector('#toy-box-signage').getBoundingClientRect().toJSON()"), signageAtRest)
     assert.equal(await evaluate("document.querySelector('#toy-box').dataset.source"), source)
-    await click("toy-box-seam")
-    assert.equal(await evaluate("document.querySelector('#toy-box-seam-note').hidden"), false)
-    await click("toy-box-seam")
     await click("toy-box-cob")
     assert.equal(await evaluate("document.querySelector('#toy-box-guidance').hidden"), false)
     await click("toy-box-puff")
@@ -193,7 +234,12 @@ try {
     assert.ok(await evaluate("document.documentElement.scrollWidth <= innerWidth"))
     assert.equal(await bearing(), "ninth")
     await shot("Toy Box - open narrow.png")
-    console.log("Toy Box: displaced pull, keyboard pull, NINTH and seated visibility, fixed apron, COB guidance, prospective PUFFING, and AT REST passed.")
+    await key("ArrowDown")
+    await wait("document.querySelector('#toy-box-regarding').dataset.bearing === 'touring'")
+    assert.ok((await view()).tilt > Math.PI / 4)
+    await click("toy-box-ninth")
+    assert.equal((await view()).tilt, Math.PI / 4)
+    console.log("Toy Box: pull, vertical and diagonal Regarding, material and fold continuity, NINTH and seated returns, fixed Apron and signage, and AT REST passed.")
 
     await command("Emulation.setDeviceMetricsOverride", {width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false})
     shellUrl.searchParams.set("presentation", "round-zero")

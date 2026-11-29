@@ -129,6 +129,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             class="toy-box__regarding"
             role="region"
             aria-label="Regarding the Toy Box"
+            aria-describedby="toy-box-orbit-help"
             tabindex="-1"
           >
             <canvas id="toy-box-drawing" aria-hidden="true"></canvas>
@@ -148,15 +149,27 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <div id="toy-box-open" class="toy-box__open" hidden>
               <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
               <div class="toy-box__bearing">
-                <p id="toy-box-bearing-readback" role="status"></p>
-                <button id="toy-box-bearing" type="button" aria-pressed="false">Seated Regarding</button>
+                <div>
+                  <p id="toy-box-bearing-readback" role="status"></p>
+                  <p class="toy-box__drag-hint">Drag the geometry to change your Regarding.</p>
+                </div>
+                <div
+                  role="group"
+                  class="toy-box__bearing-returns"
+                  aria-label="Return to a Regarding Bearing"
+                >
+                  <button id="toy-box-ninth" type="button" aria-pressed="true">NINTH</button>
+                  <button id="toy-box-bearing" type="button" aria-pressed="false">Seated Regarding</button>
+                </div>
               </div>
 
               <button id="toy-box-here" class="toy-box__locality" type="button" aria-pressed="false">
-                <span>THIS HERE SQUARE</span>
+                <span>THIS HERE SQUARE FROM HERE</span>
                 <small id="toy-box-here-action">Regard the Groundward fold ↓</small>
               </button>
-              <span id="toy-box-toward" class="toy-box__locality">THIS TOWARD SQUARE</span>
+              <span id="toy-box-toward" class="toy-box__locality">
+                THIS SQUARE STANDING TOWARD HERE FROM THERE
+              </span>
               <button
                 id="toy-box-puff"
                 class="toy-box__locality"
@@ -188,6 +201,9 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p>
                   SIX stands AT REST. SEVENTH interpolates FROM and TOWARD, where the Folder File and File File stand in Relationing. EIGHTH furnishes the Snail House extent.
                 </p>
+                <p>Candidate reference planes · Monitor Z = 0 · Groundward Y = 0.</p>
+                <p id="toy-box-orbit-readback"></p>
+                <p id="toy-box-floor-readback"></p>
               </div>
 
               <div class="toy-box__cob">
@@ -212,6 +228,9 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <div class="appliance-stage__turn" role="group" aria-label="Turn AROUND ABOUT">
                 <button id="toy-box-left" type="button" aria-label="Turn AROUND ABOUT left">←</button>
                 <span>AROUND ABOUT</span>
+                <span id="toy-box-orbit-help" class="sr-only">
+                  Drag sideways to turn. Lift the geometry to look DOWN UNDER or pull it down to look UP OVER. Use the arrow keys for the same movements.
+                </span>
                 <button id="toy-box-right" type="button" aria-label="Turn AROUND ABOUT right">→</button>
               </div>
             </div>
@@ -220,6 +239,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <section class="appliance-apron" aria-labelledby="toy-box-apron">
             <div class="appliance-apron__hinge">
               <h2 id="toy-box-apron">Stage Apron</h2>
+              <p id="toy-box-signage" class="toy-box__signage">The Public Situation Machine</p>
               <.link href="/workshop/diorama-at-rest?inspection=1">Inspect RAIL /000
               <span aria-hidden="true">↗</span></.link>
             </div>
