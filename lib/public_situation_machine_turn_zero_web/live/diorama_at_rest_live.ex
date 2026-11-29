@@ -312,6 +312,48 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           >
             Choose LOCK reference aperture to approach and turn, or drag XT FROM HERE along the visible RAIL.
           </p>
+          <section
+            :if={not @engineering?}
+            id="round-zero"
+            class="round-zero"
+            aria-label="Round ZERO Framing"
+          >
+            <button id="round-zero-open" type="button">Regard Framing and un-sealed joints</button>
+            <div id="round-zero-controls" hidden>
+              <div class="round-zero-heading">
+                <h2 id="round-zero-target">Framing</h2>
+                <button id="round-zero-return" type="button">Return to prior Regarding</button>
+              </div>
+              <div class="round-zero-controls">
+                <label for="round-zero-locality">
+                  Machine Piece <select id="round-zero-locality"></select>
+                </label>
+                <label for="round-zero-mode">
+                  Regarding
+                  <select id="round-zero-mode">
+                    <option value="conjoint">Conjoint</option>
+                    <option value="section">Section</option>
+                    <option value="isolated">Isolated</option>
+                  </select>
+                </label>
+                <label id="round-zero-phase-label" for="round-zero-phase" hidden>
+                  Addressed sample <select id="round-zero-phase"></select>
+                </label>
+              </div>
+              <div id="round-zero-body" class="round-zero-controls" hidden>
+                <button id="round-zero-body-plane" type="button" aria-pressed="false">Retain body plane</button>
+                <button id="round-zero-body-ray" type="button" aria-pressed="false">Retain Regarding ray</button>
+              </div>
+              <button id="round-zero-reverse" type="button" aria-pressed="false" hidden>Read the edge reciprocally</button>
+              <p id="round-zero-comparison" role="status"></p>
+              <p id="round-zero-qualification"></p>
+              <details>
+                <summary>Source custody</summary>
+                <p id="round-zero-provenance"></p>
+              </details>
+            </div>
+            <p id="round-zero-reading" role="status"></p>
+          </section>
           <div class="diorama-strip">
             <span id="diorama-view-title">AROUND ABOUT</span>
             <span id="diorama-section-note">Open extent</span>

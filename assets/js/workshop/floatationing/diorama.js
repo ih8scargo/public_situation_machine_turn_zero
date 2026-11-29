@@ -4,6 +4,7 @@ import {address, coordinate, registry} from "./sources.js"
 import {comparisonLabels, comparisonReadback, comparisonRecords, navAt} from "./commissioning_90544.js"
 import {arrivingCourse, coursePose, flatMonitor} from "./arriving.js"
 import {drawBunting} from "./bunting.js"
+import {mountFraming} from "./round_zero.js"
 import {keyboardNear, keyboardTurn, lockSelection, pick, railChord, railPurchase, screenRay, surfaceHits, sweepRegarding, wheelGain} from "./inspection.js"
 
 // A single grab is a trial quarter-turn. Further turns start at the last admitted view.
@@ -160,6 +161,8 @@ function mount(host, sendStory) {
   let lastAnchor = null
   const controller = new AbortController()
   const on = (node, kind, callback, options = {}) => node.addEventListener(kind, callback, {...options, signal: controller.signal})
+  const roundZero = mountFraming(host, world, comparisons, schedule, on,
+    () => !drag && !followAnimation && !storyPending)
 
   function dispatch(command) {
     if (drag?.aperture && !drag.cancelled) cancelDrag()
@@ -1058,6 +1061,10 @@ function mount(host, sendStory) {
     animation = requestAnimationFrame(() => {
       animation = null
       if (!drawing) return
+      if (roundZero?.active) {
+        drawing.draw(world, roundZero.view(), {})
+        return
+      }
       const v = state.view
       const a = v.arriving
       let displayed = v, texture

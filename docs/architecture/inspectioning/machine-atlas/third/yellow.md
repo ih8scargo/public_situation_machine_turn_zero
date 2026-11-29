@@ -22,3 +22,14 @@ Begin the next conjoint observation at body / Eye / Seat and the existing physic
 ### Current commissioning direction · Seat Cushion and square axle
 
 The Human's post-authorization addendum appoints the intended AROUND ABOUT YT TOWARD YT meeting with the square axle. The edge is the first receiving locality to inspect TOWARD rising UP FROM DOWN UNDER. Retain the .25/.30 comparative portal fit and the native pan refusal. The earlier R58 /62 plane-only crossing misses the axle's lateral bound. Recover the supported signed edge and aperture through the Mixing Region, Correspondencing Exchange, and the Gallery Door/Floor relationship before proposing a separate pan opening. This authority updates the inquiry. Mouthing, occupied passage and mounting are still YELLOW. [Furnished direction for Rounds ZERO and TWO](../../gobbs-commissioning/re-furnishmenting-standing-appliance.md)
+
+### Round ZERO Human Inspectioning stop
+
+The [live Framing return](../../gobbs-commissioning/re-furnishmenting-round-zero-human-stop.md) brings the existing World stock and reversible comparisons into the Human Diorama. Exact Return preserves prior Regarding, including LOCK, the frozen pose, and the Storybooking readback. Round ONE is HELD for Human release.
+
+| Locality | Furnished or verified through the Diorama | Open YELLOW and withheld Operationing |
+| --- | --- | --- |
+| Calibrationing, YT and extent succession | Independent body-plane/ray references, monitor intersection and four signed slices, six alternating THREE/ONE-AND-A-HALF samples. | Register the body and aperture support THROUGH the poses, survey the mounted occupied path and inspect the signed Table/SEAM receiver. New movement and acquisition remain held. |
+| Square axle, Seat Cushion, Exchange and Gallery | Trial incidence at the actual upper rear edge (3,.94,−3.06), reciprocal .30 portal comparison, +.025 clearance per side for the centred .25 CUBICAL, finite refusal at the solid pan, and retained R58 /62 plane-only miss. Floor and Door references stay addressed across the open Exchange interval. | Recover the actual incoming finite section and register a supported joint and rising aperture. Check both bends and the receiving Floor/Door section. The pan stays solid and occupied transfer is refused. |
+| Post, Gimbal, Needle and Cup | Orthogonal order comparison, real Post, separate Needle offset, Hook, Mouthpiece, Cup and Cloth references. Prior common-bore refusal retained. | Measure fitted Gimbal supports, actual load and both Cup and Needle clearances in the same mounting. Driven transfer and acoustics remain open. |
+| EIGHTH directionality | Original and corrected signed frames retain their archived pipe-local geometrical witness. | Survey material normals, appliance-shell outward, Human Regarding and inscription reading orientation independently THROUGH embodied poses. |

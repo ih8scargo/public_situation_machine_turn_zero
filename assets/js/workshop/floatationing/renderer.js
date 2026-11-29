@@ -467,8 +467,31 @@ export function scene(world, state, selection = {}) {
   const geometry = {solid: [], lines: [], glass: [], paths: []}
   geometry.solid.surfaces = []
   geometry.glass.surfaces = []
-  base(world, state, geometry, selection)
-  for (const path of state.overlayPaths ?? []) polyline(geometry.lines, path, colors.trial, true)
+  if (state.framingInspection) {
+    const {mode, stock, paths, center, candidateFaces, sectionPlane: plane} = state.framingInspection
+    const detail = mode !== "conjoint"
+    if (!detail) {
+      edges(geometry.lines, world.eight.edges, colors.band)
+      edges(geometry.lines, world.six.edges, colors.room)
+    }
+    for (const part of world.stock) {
+      const addressed = stock.includes(part.id)
+      if (detail && !addressed) continue
+      for (const face of part.faces) {
+        if (mode === "section") {
+          const cut = planeEdge(face, plane)
+          if (cut.length > 1) polyline(geometry.lines, cut, colors.cut)
+        }
+        polyline(geometry.lines, outline(face), addressed ? colors.room : colors.band)
+      }
+    }
+    for (const face of candidateFaces) polygon(geometry.glass, face, [.93, .67, .29, .23])
+    for (const {points, tint} of paths) polyline(geometry.lines, points, tint)
+    marker(geometry.lines, center, .055, colors.selected)
+  } else {
+    base(world, state, geometry, selection)
+    for (const path of state.overlayPaths ?? []) polyline(geometry.lines, path, colors.trial, true)
+  }
   return {...geometry, surfaces: [...geometry.solid.surfaces, ...geometry.glass.surfaces]}
 }
 

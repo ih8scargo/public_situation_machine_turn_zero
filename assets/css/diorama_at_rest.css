@@ -356,3 +356,74 @@ body:has(.diorama) {
 @media (max-width: 560px) {
   .diorama-aperture-stations details[open] { max-height: 42vw; }
 }
+
+/* Round ZERO uses the existing aperture. The prior working view stays retained. */
+.round-zero {
+  display: grid;
+  gap: .45rem;
+  padding: .75rem;
+  border-top: 1px solid #36535d;
+  background: #16282f;
+}
+.round-zero-heading, .round-zero-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: .55rem .9rem;
+}
+.round-zero-heading {
+  justify-content: space-between;
+  align-items: center;
+}
+.round-zero h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: #dcf5f3;
+}
+.round-zero-controls label {
+  display: grid;
+  gap: .18rem;
+}
+.round-zero button, .round-zero select {
+  max-width: min(100%, 24rem);
+  padding: .4rem .55rem;
+  color: #e0f4f5;
+  border: 1px solid #547781;
+  border-radius: .35rem;
+  background: #13252c;
+}
+.round-zero button[aria-pressed="true"] {
+  border-color: #a4d9dd;
+  background: #2a545d;
+}
+.round-zero p {
+  margin: .4rem 0 0;
+  overflow-wrap: anywhere;
+}
+.round-zero p:empty {
+  display: none;
+}
+#round-zero-reading { color: #e2f5f5; }
+#round-zero-qualification { color: #ffd9a1; }
+[data-framing-active="true"] .diorama-square > :not(canvas) { visibility: hidden; }
+.round-zero [hidden], .round-zero[hidden] { display: none !important; }
+
+[data-framing-active="true"] .diorama-appliance > [inert]:not(.diorama-square) {
+  display: none;
+}
+@media (min-width: 760px) {
+  [data-framing-active="true"] .diorama-appliance {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  [data-framing-active="true"] .diorama-square { border-radius: .62rem 0 0 .62rem; }
+  [data-framing-active="true"] .round-zero { border: 0; }
+}
+
+.round-zero {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.round-zero-controls label { min-width: 0; max-width: 100%; }
+.round-zero-controls select { min-width: 0; max-width: 100%; }
