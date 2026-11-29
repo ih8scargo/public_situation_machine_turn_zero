@@ -161,6 +161,36 @@ try {
     assert.equal(await evaluate("document.querySelectorAll('#toy-box-cob-drawing [data-point-index]').length"), 4)
     await shot("Toy Box - open.png")
 
+    const locality = () => evaluate("document.querySelector('#toy-box-regarding').dataset.locality")
+    const localReading = () => evaluate("document.querySelector('#toy-box-locality-status').textContent")
+    const surfaceInscription = () => evaluate("document.querySelector('#toy-box-regarding').dataset.surfaceInscription")
+    const aimAt = point => evaluate(`(() => {
+      const stage = document.querySelector('#toy-box-regarding')
+      const rect = stage.getBoundingClientRect()
+      const [x, y, z] = ${JSON.stringify(point)}
+      const diagonal = Math.SQRT1_2
+      const size = Math.min(rect.width / 15, rect.height / 17) * 31 / (31 - (y - 4 + z) * diagonal)
+      return {x: rect.left + rect.width / 2 + x * size,
+        y: rect.top + rect.height * .535 - (y - 4 - z) * diagonal * size}
+    })()`)
+    const seatMarker = await aimAt([-1.85, .25, 2.39])
+    await command("Input.dispatchMouseEvent", {type: "mouseMoved", ...seatMarker})
+    assert.equal(await locality(), "seat")
+    assert.match(await localReading(), /Seat-back marker · YELLOW/)
+    await drag(seatMarker, 0, 0)
+    assert.equal(await locality(), "seat")
+    await click("toy-box-compare")
+    assert.equal(await locality(), "native-seat")
+    assert.match(await localReading(), /\(-1.85, 1.1, 0.9\).*\(-1.85, 1.1, 2.39\)/)
+    await shot("Toy Box - comparison.png")
+    await click("toy-box-compare")
+    assert.equal(await locality(), "")
+    const guideEnd = await aimAt([-1.85, 2.26, 3.55])
+    await command("Input.dispatchMouseEvent", {type: "mouseMoved", ...guideEnd})
+    assert.equal(await locality(), "guide")
+    assert.match(await localReading(), /45° guide.*Reciprocal identity open/)
+    await shot("Toy Box - Seat-back guide.png")
+
     const apronAtRest = await evaluate("document.querySelector('#toy-box-apron').getBoundingClientRect().toJSON()")
     const signageAtRest = await evaluate("document.querySelector('#toy-box-signage').getBoundingClientRect().toJSON()")
     const groundGrab = await evaluate(`(() => {
@@ -174,7 +204,14 @@ try {
     assert.equal(await bearing(), "touring")
     assert.equal(await evaluate("document.querySelector('#toy-box-here').getAttribute('aria-pressed')"), "false")
     assert.equal(await evaluate("document.querySelector('#toy-box-bearing-readback').textContent"), "DOWN UNDER")
+    await evaluate("document.querySelector('#toy-box-regarding').focus()")
+    await key("Enter")
+    assert.equal(await locality(), "ground")
+    assert.equal(await surfaceInscription(), "ground-underside")
+    assert.match(await localReading(), /Groundward underside.*HERE half/)
     await shot("Toy Box - DOWN UNDER.png")
+    await key("Escape")
+    assert.equal(await surfaceInscription(), "")
 
     await click("toy-box-ninth")
     assert.deepEqual(await view(), {yaw: 0, tilt: Math.PI / 4, floorFace: "upper"})
@@ -239,7 +276,11 @@ try {
     assert.ok((await view()).tilt > Math.PI / 4)
     await click("toy-box-ninth")
     assert.equal((await view()).tilt, Math.PI / 4)
-    console.log("Toy Box: pull, vertical and diagonal Regarding, material and fold continuity, NINTH and seated returns, fixed Apron and signage, and AT REST passed.")
+    await evaluate("document.querySelector('#toy-box-regarding').focus()")
+    await key("Enter")
+    assert.equal(await locality(), "ground")
+    assert.equal(await surfaceInscription(), "")
+    console.log("Toy Box: pull, local highlighting and underside inscription, native comparison, continuous Regarding and fold, both returns, fixed Apron and signage, and AT REST passed.")
 
     await command("Emulation.setDeviceMetricsOverride", {width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false})
     shellUrl.searchParams.set("presentation", "round-zero")

@@ -1,3 +1,5 @@
+import {inscribeUnderside, localityAt} from "./toy_box_inscription"
+
 const turn = Math.PI / 12
 const ninthTilt = Math.PI / 4
 const tiltLimit = 85 * Math.PI / 180
@@ -10,6 +12,7 @@ const arrowTurns = {
   ArrowLeft: [-turn, 0], ArrowRight: [turn, 0],
   ArrowUp: [0, -turn], ArrowDown: [0, turn]
 }
+const coordinates = point => `(${point.map(value => Number(value.toFixed(3))).join(", ")})`
 const degrees = radians => radians * 180 / Math.PI
 const signedDegrees = radians => {
   const value = Math.round(degrees(radians) * 10) / 10
@@ -61,6 +64,11 @@ function chart(source) {
     half,
     six: [sixLow, sixHigh],
     seat,
+    nativeSeat: source.seat.faces[0].map(local),
+    nativeMonitor: source.monitor.faces[0].map(local),
+    seatedCircle: source.seated_circle.map(local),
+    one: local(source.one),
+    nativeEye: local(source.eye),
     bunting: source.bunting.map(({letter, group, index, point: [, y]}) => ({
       letter,
       position: [((index - 1 + wordSpacing[group]) / 27 - .5) * 8.8, 7.2 + y * .10, -half - .09]
@@ -70,7 +78,10 @@ function chart(source) {
 
 function renderBox(ctx, width, height, model, state) {
   const {half, y, pivotY, six, seat, bunting} = model
-  const {open, yaw, tilt, bearing, folded, pull} = state
+  const {open, yaw, tilt, bearing, folded, pull, comparison} = state
+  const selected = state.hover ?? state.held
+  const localities = []
+  let undersideInscribed = false
   const a = Math.cos(yaw), b = Math.sin(yaw)
   const up = Math.sin(tilt), rear = Math.cos(tilt)
   const eye = [orbitRadius * b * rear, pivotY + orbitRadius * up, orbitRadius * a * rear]
@@ -86,6 +97,15 @@ function renderBox(ctx, width, height, model, state) {
   const draw = (points, stroke, fill) => line(points.map(project), stroke, fill)
   const cage = (points, stroke) => {
     for (const [i, j] of segments) draw([points[i], points[j]], stroke)
+  }
+  const piece = (id, geometry, stroke, fill, title, detail, options = {}) => {
+    const {closed = true, interior = true, tolerance = 5, anchor = geometry[0]} = options
+    const points = geometry.map(project)
+    const active = selected === id
+    ctx.lineWidth = active ? 2.5 : 1.25
+    line(closed && !fill ? [...points, points[0]] : points, active ? "#ffe4ae" : stroke, fill)
+    ctx.lineWidth = 1.25
+    localities.push({id, points, closed, interior, tolerance, title, detail, anchor: project(anchor)})
   }
   ctx.clearRect(0, 0, width, height)
   ctx.lineWidth = 1.25
@@ -108,13 +128,19 @@ function renderBox(ctx, width, height, model, state) {
   const groundVisible = bearing !== "seated" && eyeOnHereSide && Math.abs(eye[1]) > 0.01
   const groundFace = groundVisible ? eye[1] < 0 ? "underside" : "upper" : "outside-bearing"
   if (groundVisible) {
-    draw([[-half, 0, 0], [half, 0, 0], [half, 0, half], [-half, 0, half]],
-      groundFace === "underside" ? "#c7aa81" : "#836f56",
-      groundFace === "underside" ? "#4c6174b3" : "#705f3e44")
+    const underside = groundFace === "underside"
+    piece("ground", [[-half, 0, 0], [half, 0, 0], [half, 0, half], [-half, 0, half]],
+      underside ? "#c7aa81" : "#836f56", underside ? "#4c6174b3" : "#705f3e44",
+      underside ? "Groundward underside" : "Groundward floor",
+      "The 8 × 4 HERE half at Y = 0.", {anchor: [3.15, 0, 3.4]})
+    if (underside && selected === "ground") undersideInscribed = inscribeUnderside(ctx, project)
   }
 
   const toward = [[-2, 2.7, -half], [2, 2.7, -half], [2, 6.7, -half], [-2, 6.7, -half]]
-  draw(toward, "#9fcfc6", "#578b833c")
+  piece("toward", toward, "#9fcfc6", "#578b833c",
+    "THIS SQUARE STANDING TOWARD HERE FROM THERE",
+    "Provisional OVER ACROSS face. The dashed seam is a prospective PUFFING locality.",
+    {anchor: [2, 4.7, -half]})
   ctx.setLineDash([4, 4])
   draw([[0, 2.7, -half], [0, 6.7, -half]], "#a9c8ba")
   ctx.setLineDash([])
@@ -128,7 +154,9 @@ function renderBox(ctx, width, height, model, state) {
     const points = bearing === "seated" ? [p[2] > 0 ? clip(p, q) : p, q[2] > 0 ? clip(q, p) : q] : [p, q]
     draw(points, "#c4d0c292")
   }
-  draw([near[0], near[1], near[2], near[3]], "#a7d9cd", "#71c1b914")
+  piece("monitor", near.slice(0, 4), "#a7d9cd", "#71c1b914", "Shell monitor edge",
+    "Transparent FOUR and FOUR division at Z = 0. Its common registration with the native monitor is YELLOW.",
+    {interior: false, anchor: [half, 4.3, 0]})
 
   const hingeAngle = folded ? Math.PI / 5 : 0
   const floor = z => [-z * Math.sin(hingeAngle), z * Math.cos(hingeAngle)]
@@ -137,13 +165,51 @@ function renderBox(ctx, width, height, model, state) {
   if (squareVisible) {
     const [lift, reach] = floor(half)
     const square = [[-2, 0, 0], [2, 0, 0], [2, lift, reach], [-2, lift, reach]]
-    draw(square, "#ffce8b", squareIncidence < 0 ? "#7a9db589" : "#c195585b")
+    piece("here", square, "#ffce8b", squareIncidence < 0 ? "#7a9db589" : "#c195585b",
+      "THIS HERE SQUARE FROM HERE",
+      folded ? "Fold preview at 36° DOWN. Use the separate control to return." :
+        "The separate 4 × 4 Square. Its fold control previews 36° DOWN.",
+      {anchor: [-1.75, ...floor(half * .82)]})
+  }
+  const [sx, sy, sz] = seat
+  const guideEnd = [sx, sy + 1.16, sz + 1.16]
+  if (comparison) {
+    const {nativeSeat, nativeMonitor, seatedCircle, one, nativeEye} = model
+    const outlines = {interior: false, tolerance: 7}
+    const guide = {closed: false, interior: false, tolerance: 7}
+    piece("native-monitor", nativeMonitor, "#85c4ed", null, "Inherited monitor",
+      `Native near plane at chart Z = ${Number(nativeMonitor[0][2].toFixed(2))}. The Shell division is at Z = 0.`,
+      {...outlines, anchor: nativeMonitor[2]})
+    piece("native-seat", nativeSeat, "#91dbc5", null, "Inherited Seat-back",
+      `Native corner in the common chart ${coordinates(nativeSeat[0])}. The Shell marker uses ${coordinates(seat)}.`, outlines)
+    piece("seated-circle", seatedCircle, "#d8d98e", null, "THIS ONE STANDINGING LANDINGING",
+      "Inherited circular Ground-plan witness at Y = 0. The distinct Seat ONE datum stands at Y = 1.",
+      {...outlines, anchor: seatedCircle[0]})
+    const cross = (id, point, color, title, detail) => {
+      const [x, y, z] = point
+      piece(id, [[x - .14, y, z], [x, y + .14, z], [x + .14, y, z], [x, y - .14, z]],
+        color, color, title, detail, {...outlines, interior: true, anchor: point})
+    }
+    cross("one", one, "#f0ed9e", "Seat ONE", `Fixed seated datum in the common chart ${coordinates(one)}.`)
+    cross("eye", nativeEye, "#f3b6bd", "Inherited CAB Eye reference",
+      `Chart ${coordinates(nativeEye)}. Seated Regarding uses the display eye (0, 4, 31).`)
+    ctx.setLineDash([3, 3])
+    piece("ninth-axis", [[0, pivotY, 0], [0, pivotY + 4, 4]], "#d3b4ec", null,
+      "NINTH display axis", "From the EIGHT pivot toward the preset eye. The viewing direction runs back toward the pivot.",
+      {...guide, anchor: [0, pivotY + 3, 3]})
+    piece("seat-offset", [nativeSeat[0], seat], "#91dbc5", null, "Seat-back depth comparison",
+      "Common chart Z = +.90. Shell marker Z = +2.39, measured from the native monitor face instead.",
+      {...guide, anchor: seat})
+    ctx.setLineDash([])
   }
   if (groundVisible || squareVisible) {
-    const [sx, sy, sz] = seat
     const back = [[sx - .52, sy - 1, sz], [sx + .52, sy - 1, sz], [sx + .52, sy, sz], [sx - .52, sy, sz]]
-    draw(back, "#e1cbaf", "#4f6e67")
-    draw([[sx, sy, sz], [sx, sy + 1.16, sz + 1.16]], "#f1bc75")
+    piece("seat", back, "#e1cbaf", "#4f6e67", "Seat-back marker · YELLOW",
+      "Provisional display marker. Its midpoint uses the native left corner and monitor-relative depth.",
+      {anchor: back[2]})
+    piece("guide", [seat, guideEnd], "#f1bc75", null, "Provisional 45° guide · YELLOW",
+      "Equal rise and HERE depth (+1.16 each). Parallel to the reverse NINTH view at return. Reciprocal identity open.",
+      {closed: false, interior: false, tolerance: 4, anchor: guideEnd})
   }
 
   if (a * rear > .48) {
@@ -160,6 +226,8 @@ function renderBox(ctx, width, height, model, state) {
   return {
     here: squareVisible ? project([1.35, ...floor(half * .73)]) : null,
     groundFace,
+    localities,
+    undersideInscribed,
     eyeSide: eyeOnHereSide ? "HERE" : "OVER ACROSS",
     toward: project([-2, 5.7, -half]),
     puff: project([0, 5.9, -half]),
@@ -176,9 +244,13 @@ export const ToyBox = {
     const canvas = byId("drawing")
     const ctx = canvas.getContext("2d")
     const tab = byId("tab")
-    const state = {open: false, yaw: .23, tilt: Math.PI / 11, bearing: "ninth", folded: false, pull: 0}
+    const state = {
+      open: false, yaw: .23, tilt: Math.PI / 11, bearing: "ninth", folded: false, pull: 0,
+      comparison: false, hover: null, held: null
+    }
     let gesture
     let grab
+    let localities = []
     let keyboardPull = false
     this.pointerEvents = new AbortController()
     const pointerOptions = {signal: this.pointerEvents.signal}
@@ -213,6 +285,24 @@ export const ToyBox = {
         stage.dataset.tilt = String(state.tilt)
         stage.dataset.floor = anchors.groundFace === "outside-bearing" ? "outside-bearing" : "visible"
         stage.dataset.floorFace = anchors.groundFace
+        localities = anchors.localities
+        const selection = localities.find(piece => piece.id === (state.hover ?? state.held))
+        stage.dataset.locality = selection?.id ?? ""
+        stage.dataset.surfaceInscription = anchors.undersideInscribed ? "ground-underside" : ""
+        const note = byId("inscription")
+        note.hidden = !selection || anchors.undersideInscribed
+        if (!note.hidden) {
+          const [x, y] = selection.anchor
+          const noteWidth = note.offsetWidth
+          const side = x < width / 2 ? x - noteWidth - 10 : x + 10
+          note.style.left = `${Math.max(8, Math.min(width - noteWidth - 8, side))}px`
+          note.style.top = `${Math.max(125, Math.min(height - 112, y - 12))}px`
+        }
+        const reading = selection ? `${selection.title}. ${selection.detail}` : ""
+        const status = byId("locality-status")
+        if (status.textContent !== reading) status.textContent = reading
+        byId("inscription-title").textContent = selection?.title ?? ""
+        byId("inscription-detail").textContent = selection?.detail ?? ""
         if (!byId("seam-note").hidden) readGeometry(anchors)
         byId("puff-note").style.setProperty("--puff-top", `${byId("puff").style.top}`)
       }
@@ -286,6 +376,13 @@ export const ToyBox = {
         `AROUND ABOUT ${signedDegrees(yaw)} · Elevation ${signedDegrees(state.tilt)}. ` +
         `Pivot (0, ${model.pivotY}, 0) in the EIGHTH comparison. AROUND ABOUT axis +Y. ` +
         `Elevation axis (${pitchAxis.join(", ")}), positive toward UP OVER.`
+      const comparison = byId("chart-readback")
+      comparison.hidden = !state.comparison
+      if (state.comparison) {
+        comparison.textContent = "Common EIGHT chart (x − 4.5, y, −2.5 − z). " +
+          "SIX center (0, 3, 0). Stage Apron is fixed in Flat Presentationing. " +
+          "Its mounted plane beyond EIGHTH is YELLOW."
+      }
       byId("floor-readback").textContent = groundFace === "outside-bearing"
         ? `Eye on the ${eyeSide} side. Groundward floor lies outside this bearing’s admission.`
         : `Eye on the ${eyeSide} side. Groundward floor presents its ${groundFace} face.`
@@ -305,23 +402,55 @@ export const ToyBox = {
     }
     const regard = (yaw, tilt) => {
       state.bearing = "touring"
+      state.hover = null
       state.yaw = snap(Math.atan2(Math.sin(yaw), Math.cos(yaw)))
       state.tilt = snap(Math.max(-tiltLimit, Math.min(tiltLimit, tilt)))
       readBearing()
     }
     for (const [id, bearing] of [["bearing", "seated"], ["ninth", "ninth"]]) {
       byId(id).addEventListener("click", () => {
-        Object.assign(state, bearings[bearing], {bearing})
+        Object.assign(state, bearings[bearing], {bearing, hover: null})
         readBearing()
       })
     }
     byId("left").addEventListener("click", () => regard(state.yaw - turn, state.tilt))
     byId("right").addEventListener("click", () => regard(state.yaw + turn, state.tilt))
+    byId("compare").addEventListener("click", () => {
+      state.comparison = !state.comparison
+      state.hover = null
+      state.held = state.comparison ? "native-seat" : null
+      byId("compare").setAttribute("aria-pressed", String(state.comparison))
+      render()
+    })
     stage.addEventListener("keydown", event => {
-      if (!state.open || event.target !== stage || !Object.hasOwn(arrowTurns, event.key)) return
-      event.preventDefault()
-      const [yaw, tilt] = arrowTurns[event.key]
-      regard(state.yaw + yaw, state.tilt + tilt)
+      if (!state.open || event.target !== stage) return
+      if (Object.hasOwn(arrowTurns, event.key)) {
+        event.preventDefault()
+        const [yaw, tilt] = arrowTurns[event.key]
+        regard(state.yaw + yaw, state.tilt + tilt)
+      } else if (event.key === "Enter" || event.key === "Escape") {
+        event.preventDefault()
+        state.hover = null
+        const index = localities.findIndex(piece => piece.id === state.held)
+        state.held = event.key === "Escape" ? null : localities[(index + 1) % localities.length]?.id
+        render()
+      }
+    })
+    const pick = event => {
+      const {left, top} = stage.getBoundingClientRect()
+      return localityAt(localities, [event.clientX - left, event.clientY - top])
+    }
+    stage.addEventListener("pointermove", event => {
+      if (!state.open || grab || event.pointerType === "touch") return
+      const next = event.target.closest("button, a") ? null : pick(event)
+      if (state.hover === next) return
+      state.hover = next
+      render()
+    })
+    stage.addEventListener("pointerleave", () => {
+      if (!state.hover) return
+      state.hover = null
+      render()
     })
     stage.addEventListener("pointerdown", event => {
       if (!state.open || !event.isPrimary || event.button !== 0 || event.target.closest("button, a")) return
@@ -338,7 +467,14 @@ export const ToyBox = {
         grab.tilt + dy * Math.PI / Math.min(stage.clientHeight, 600))
     }, pointerOptions)
     const releaseStage = event => {
-      if (grab?.id === event.pointerId) grab = null
+      if (grab?.id !== event.pointerId) return
+      const moved = grab.moved || Math.hypot(event.clientX - grab.x, event.clientY - grab.y) >= 4
+      grab = null
+      if (moved || event.type !== "pointerup") return
+      state.hover = null
+      const next = pick(event)
+      state.held = state.held === next ? null : next
+      render()
     }
     window.addEventListener("pointerup", releaseStage, pointerOptions)
     window.addEventListener("pointercancel", releaseStage, pointerOptions)

@@ -30,6 +30,10 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 bunting: world.bunting.stations,
                 monitor: Enum.find(world.stock, &(&1.id == "cb:monitor")),
                 seat: Enum.find(world.stock, &(&1.id == "cb:seat-back")),
+                one: List.last(world.fixed.zero_one),
+                eye: world.cab.eye,
+                seated_circle:
+                  Enum.find(GeometryExploration.references(), &(&1.id == "human-circle")).points,
                 world: world.digest
               })
           }
@@ -151,7 +155,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <div class="toy-box__bearing">
                 <div>
                   <p id="toy-box-bearing-readback" role="status"></p>
-                  <p class="toy-box__drag-hint">Drag the geometry to change your Regarding.</p>
+                  <p class="toy-box__drag-hint">
+                    Drag to change your Regarding. Point or tap to inspect a piece. With the Theatre focused, press Enter to inspect.
+                  </p>
+                  <button id="toy-box-compare" type="button" aria-pressed="false">
+                    Compare native and Shell geometry
+                  </button>
                 </div>
                 <div
                   role="group"
@@ -162,6 +171,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   <button id="toy-box-bearing" type="button" aria-pressed="false">Seated Regarding</button>
                 </div>
               </div>
+
+              <p id="toy-box-inscription" class="toy-box__inscription" aria-hidden="true" hidden>
+                <strong id="toy-box-inscription-title"></strong>
+                <span id="toy-box-inscription-detail"></span>
+              </p>
+              <p id="toy-box-locality-status" class="sr-only" role="status"></p>
 
               <button id="toy-box-here" class="toy-box__locality" type="button" aria-pressed="false">
                 <span>THIS HERE SQUARE FROM HERE</span>
@@ -204,6 +219,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p>Candidate reference planes · Monitor Z = 0 · Groundward Y = 0.</p>
                 <p id="toy-box-orbit-readback"></p>
                 <p id="toy-box-floor-readback"></p>
+                <p id="toy-box-chart-readback" hidden></p>
               </div>
 
               <div class="toy-box__cob">

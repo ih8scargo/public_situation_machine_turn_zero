@@ -350,6 +350,23 @@ body:has(.appliance-shell) {
 }
 .toy-box__bearing-returns { display: flex; gap: .35rem; flex-shrink: 0; }
 .toy-box__bearing button { cursor: pointer; }
+#toy-box-compare { margin-top: .45rem; }
+.toy-box__inscription {
+  position: absolute;
+  z-index: 3;
+  width: min(13rem, 40%);
+  margin: 0;
+  padding: .35rem .5rem;
+  background: #142b2b;
+  border-left: 2px solid #e6bc81;
+  color: var(--cab-ink);
+  font-size: .72rem;
+}
+.toy-box__inscription span {
+  display: block;
+  margin-top: .15rem;
+  color: var(--cab-muted);
+}
 .toy-box__bearing button[aria-pressed="true"] { border-color: #d0ac74; color: #f7d6a0; }
 
 .toy-box__signage {
