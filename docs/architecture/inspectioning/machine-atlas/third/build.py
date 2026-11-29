@@ -13,8 +13,9 @@ HERE = Path(__file__).resolve().parent
 ATLAS = HERE.parent
 INSPECTION = ATLAS.parent
 original = runpy.run_path(str(ATLAS / "build.py"))
+model = runpy.run_path(str(HERE / "reinspection.py"))["model"]
 line, dot, label, box, frame = (original[k] for k in ("points_line", "dot", "label", "box", "frame"))
-BASELINE = "ce777e9e505901588d2b42b25424d58fc5859e38"
+BASELINE = "eab9ac18c565112252dd8808f3a69eb2a38b7908"
 IMPLEMENTATION = "b5e99618147c71a437fce2957f662bbf31bdd34d"
 FIXED = {"ground": 0, "seat": 1, "radius": 1.35, "monitor": -1, "rear": -3.34}
 WHEEL = [3, 1.5, -2.48]  # November 25 Wheel Cup and Stringing Line archive survey.
@@ -214,7 +215,9 @@ def plates(data):
         (HERE/"plates"/(file+".svg")).write_text(frame(len(made)+1,title,sub,body,footer))
         made.append((file,title))
 
-    a, b, c, e, f = (data[k] for k in ("approach","framing","pocket","assembly","accounting"))
+    a, b, c, e = (data[k] for k in ("approach","framing","pocket","assembly"))
+    active=data["reinspection"]
+    f=active["rhythm"]
     plan = lambda p:(98+83*(p[0]-1.5),123-61*p[2])
     yz = lambda p:(83+108*(p[2]+4.3),301-64*p[1])
     table = data["table"]
@@ -241,17 +244,19 @@ def plates(data):
     body += line(list(map(yz,b["ground"]["phoneSample"])),"proposal")
     body += dot(yz(b["ground"]["phoneSample"][1]),"Phone meets Seat plane",dx=7,dy=-11)
     body += dot(yz(data["seat"]),"Seat ONE",dx=7,dy=-11) + dot(yz(data["zero"]),"Ground / ZERO",dx=7,dy=18)
-    body += dot(yz(b["overhead"]["overRear"]),"Crosses rear UP OVER",dx=7,dy=-11)
+    body += dot(yz(b["overhead"]["overRear"]),"Earlier overhead clearance",dx=7,dy=-11)
+    body += dot(yz(active["body"]["pivot"]),"Default body pivot",dx=-103,dy=-3)
+    body += line([yz(s["eye"]) for s in active["body"]["samples"]],"native")
     body += box(500,123,"Two independently appointed references",["Ground at y=0 · Seat plane at y=1.","Back-of-Seat proxy z=−3.34.","Both orders preserve same frames and seam."],width=344)
     body += box(500,241,"Signed sweep",["Positive sweep clears near back plane in section.","Opposed sweep reaches Ground before it."],"proposal",344)
-    put("b-rooming","B · Opening THIS ONE ROOMING","Section +Z right, +Y up. Attached monitor is a separate chart.",body,"The two appointments can commute · the swept mechanism and actual device pose remain unregistered")
+    put("b-rooming","B · Opening THIS ONE ROOMING","Section +Z right, +Y up. Attached monitor is a separate chart.",body,"Bodily pivot is distinct from the earlier clearance comparator · optional registrations commute")
 
     p = lambda x:(169+122*(x[0]-3)+68*(x[2]+1.035),284-87*(x[1]-2.4)-79*(x[2]+1.035))
     body = "".join(line([p(x) for x in r["corners"]+[r["corners"][0]]], "proposal" if i else "native") for i,r in enumerate(c["rings"]))
     for j in range(4):
         body += line([p(r["corners"][j]) for r in c["rings"]],"proposal")
     body += box(468,125,"One aperture · four Flat sections",[".62 square edges, individually planar.","Normals step 0°, 12°, 24°, 36°.", "Curvature belongs to the section relation."],width=375)
-    body += box(468,247,"Finite stock refusal",["The positive center route hits the monitor.","The detached comparison carries no passage."],"withheld",375)
+    body += box(468,247,"YT axle correspondence",["The axis crosses THROUGH the monitor.","Finite mounted interference stays YELLOW."],"withheld",375)
     put("c-bellows","C · Regarding Ball and EN-Voluming","Source aperture center anchors a detached square bellows comparison.",body,"Casting may appoint COB TOWARD HERE while Human and aperture remain fixed")
 
     body = ""
@@ -290,13 +295,43 @@ def plates(data):
     put("e-axes","E · Exploded Cup and Needle alternatives","Relational sections. Separation in the exploded witness carries no mounting dimension.",body,
         "See the World-aligned section for measured source coordinates · test centers, apertures and both PITTONINGs independently")
 
-    pp=lambda p:(87+92*(p[0]-2),278+67*(p[2]+3))
-    body=line([pp(f["groundFrom"]),pp(f["groundTo"])],"proposal")+line([pp(f["tableFrom"]),pp(f["tableTo"])],"proposal")
-    body += line(list(map(pp,f["tableNativeMarks"]))) + dot(pp(table),"Table center / bore",dx=-52,dy=-12)
-    body += dot(pp(f["groundTo"]),"Retained HERE",dx=-51,dy=21)
-    body += box(527,126,"One paired TURN",["4.0 Groundward → 1.5 Table-side.","Paired index ratio 3/8, inverse 8/3.","Direct Table projection overshoots HERE."],width=321)
-    body += box(527,252,"Reliable Table marks",["Compare both radial 1.5 references.","Use separate annular working chord."],"proposal",321)
-    put("f-extents","F · FOUR Groundward and ONE-AND-A-HALF UPON Table","XZ projections with independent developed numerics and signed direction.",body,"Same paired index does not imply a mechanical drive ratio or common material displacement")
+    pp=lambda p:(87+92*(p[0]-2),278+45*(p[2]+3))
+    body=line([pp(f["here"]),pp(f["centerSeam"]),pp(f["outer"])],"proposal")
+    body += line(list(map(pp,f["tableMarks"]))) + dot(pp(table),"Table center / bore",dx=-52,dy=-12)
+    body += dot(pp(f["here"]),"HERE · Seat line",dx=-51,dy=-16)
+    body += dot(pp(f["centerSeam"]),"SEAM · 1.5",dx=-60,dy=-8)
+    body += dot(pp(f["outer"]),"OVER ACROSS · THREE",dx=-50,dy=-12)
+    body += box(527,126,"Six successive Regardings",["THREE · ONE-AND-A-HALF", "THREE · ONE-AND-A-HALF", "THREE · ONE-AND-A-HALF"],width=321)
+    body += box(527,252,"Separate Table disposition",["Human steps THROUGH 1.5.", "Table then comes TOWARD HERE 1.5."],"proposal",321)
+    put("f-extents","F · THREE / ONE-AND-A-HALF","Corrected Regarding extents, viewed on two signed reference courses.",body,
+        "Contraption SIX is invariant · EIGHTH Snail House is distinct · no mechanical transmission established")
+
+    body=""
+    project=lambda p:(88+57*(p[0]-.5),307-27*(p[2]+6.5))
+    rooms=active["roomings"]
+    body += line([project(r["edge"]) for r in rooms+[rooms[0]]],"reference")
+    for i,r in enumerate(rooms):
+        body += line([project(data["eye"]),project(r["edge"])],"proposal")
+        body += dot(project(r["edge"]),f'{i+1:02d}')
+    body += dot(project(data["eye"]),"FROM HERE",dy=24)
+    body += box(586,113,"EIGHT ROOMING options",["Native corner/edge antecedents.", "Unequal bearings from TWO.", "No installed rooms or equal spacing."],width=256)
+    body += box(586,232,"Working Pocketing",["First 1.5 along selected ray.", "Next follows actual preview Tail and cap."],"proposal",256)
+    put("f-roomings","F · EIGHT ROOMINGs and Pocketing alignment","World XZ cross-section at retained Eye level.",body,
+        "Regarding Wheel selects ROOMING · Steering Wheel aligns Pocketing TOWARD unchanged near aperture")
+
+    st=active["staging"]
+    p=lambda q:(38+116*(q[0]-.8)+62*(q[2]+3.5),333-66*q[1]-12*(q[2]+3.5))
+    body=line([p(q) for q in st["passage"]],"proposal")+line([p(q) for q in st["cushionPath"]],"withheld")
+    for index,name,dx,dy in ((0,"Mouth",15,-15),(1,"Down under",-60,17),(3,"Floor",-36,15),(4,"Cage",13,13),(7,"Door",14,9),(8,"Longhouse",20,-3)):
+        body += dot(p(st["passage"][index]),name,dx=dx,dy=dy)
+    body += box(542,119,"Mouth → Cage / Longhouse",[
+        f"Cage direct {st['directCage']:.3f} · along {st['developedCage']:.3f}",
+        f"Longhouse direct {st['directGallery']:.3f} · along {st['developedGallery']:.3f}",
+        f"XY projected {st['projectedCage']:.3f} / {st['projectedGallery']:.3f}",
+    ],width=304)
+    body += box(542,245,"Cushion / cage",["Keep outer bounds fixed.","Pan blocks proposed .30 portal.","Read single .25 cage and both toes."],"withheld",304)
+    put("d-staging","D · Mouth, Cushion and Staging","Signed conjunction of native anchors and proposed connections.",body,
+        "Flat drafting remains available without POOFING · no fitted transfer is inferred from succession")
 
     body = box(42,124,"Retained",["Appointment FROM HERE", "SIX, Seat, monitor and source line"],width=250)
     body += box(311,124,"Morphed and inherited",["Telephone Hook / RE-SOUND", "Capture and Regathering"],width=250)
@@ -323,12 +358,15 @@ def main():
     data=calculate(w,m,s,rail(w,sys.argv[1] if len(sys.argv)>1 else None))
     data["sourceDigests"]={p.name:sha256(p.read_bytes()).hexdigest() for p in
                           (ATLAS/"source-world.json",INSPECTION/"mixing-chamber-witness.json",INSPECTION/"stage-apron-rooming-witness.json",HERE/"rail-source.json")}
+    data["reinspection"] = model(w,data,m,ray_box)
     save(HERE/"measurements.json",{k:v for k,v in data.items() if k!="rail"})
     data["plates"] = plates(data)
     data["offices"] = [
         [cell.strip() for cell in row.strip("|").split("|")]
         for row in (HERE/"cab.md").read_text().splitlines() if row.startswith("| C") and row[3:5].isdigit()]
     html=(HERE/"viewer.in.html").read_text()
+    html=html.replace("@@REINSPECTION@@", (HERE/"reinspection.in.html").read_text())
+    html=html.replace("@@REINSPECTION_JS@@", (HERE/"reinspection.js").read_text())
     (HERE/"viewer.html").write_text(html.replace("@@DATA@@",json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")))
 
 

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Third Inspectioning · Coming Aboard</title>
+<title>Re-Inspectioning · Coming Aboard</title>
 <style>
 :root{color-scheme:light;--paper:#f7f4ec;--ink:#193335;--edge:#9bb1a8;--sea:#17666c;--faint:#e9eee8}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
 main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,2.6rem)}
 h1,h2,h3{line-height:1.12;margin:.3rem 0 .75rem}h1{font:clamp(2.45rem,7vw,4.65rem)/1.02 Georgia,serif}
-button,select,input{font:inherit}button,select{background:#fff;color:var(--ink);border:1px solid var(--edge);border-radius:.45rem;padding:.44rem .66rem;max-width:100%}
+button,select,input,textarea{font:inherit}textarea{display:block;width:100%;margin:.4rem 0}#clause-list button{display:block;margin:.34rem 0;text-align:left}button,select{background:#fff;color:var(--ink);border:1px solid var(--edge);border-radius:.45rem;padding:.44rem .66rem;max-width:100%}
 button:hover,button[aria-pressed=true]{background:#cee6dc}button:disabled{opacity:.55}a{color:#165b66}
 p{margin:.35rem 0 .8rem}nav,.controls{display:flex;gap:.48rem .75rem;flex-wrap:wrap;margin:.72rem 0;align-items:center}
 section{margin:1.15rem 0;padding:clamp(.75rem,2.5vw,1.4rem);background:#ffffff;border:1px solid var(--edge);border-radius:.8rem}
@@ -24,8 +24,8 @@ output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:7
 <main>
 <header><p>PUBLIC-SITUATION-MACHINE- · ENGINEERING HALL</p>
 <h1>Approaching the Machine</h1>
-<p>Third Inspectioning · Coming Aboard and Standing Fashioning FROM HERE</p>
-<nav><a href="#plates">Plates</a><a href="#approach">Coming Aboard</a><a href="#rooming">ROOMING</a><a href="#pocketing">Regarding Ball</a><a href="#cab">CAB</a><a href="#table">Fashion UPON the Table</a></nav>
+<p>Re-Inspectioning of the Third · Coming Aboard and Standing Fashioning FROM HERE</p>
+<nav><a href="#plates">Plates</a><a href="#localities">Machine Pieces</a><a href="#slicing">Aperture slices</a><a href="#theatre">Eight ROOMINGs</a><a href="#approach">Coming Aboard</a><a href="#rooming">ROOMING</a><a href="#pocketing">Regarding Ball</a><a href="#cab">CAB</a><a href="#table">Fashion UPON the Table</a></nav>
 </header>
 <section id="plates"><h2>THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE</h2>
 <div class="controls"><label for="plate">Plate family</label><select id="plate"></select></div>
@@ -40,6 +40,13 @@ output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:7
 <output id="approach-result" aria-live="polite"></output>
 </section>
 <section id="rooming"><h2>Open THIS ONE ROOMING</h2>
+<div class="controls">
+<label>Trial body midpoint offset <input type="range" id="cal-body-offset" min="-4" max="4" step="1" value="0"></label>
+<button id="cal-body" aria-pressed="false">Particularize body plane</button>
+<button id="cal-ray" aria-pressed="false">Particularize ray</button>
+<label>Body pivot · Groundward / UPSTANDING <input type="range" id="body-angle" min="-45" max="45" step="5" value="0"></label>
+</div>
+<output id="calibration" aria-live="polite"></output>
 <div class="controls">
 <button id="ground-ref" aria-pressed="false">Appoint Seat-level reference</button><button id="over-ref" aria-pressed="false">Appoint overhead reference</button>
 <button id="oppose">Test opposed sweep</button><button id="reset-planes">Reset appointments</button></div>
@@ -61,11 +68,12 @@ output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:7
 <div class="controls"><button id="hook">Lift the Telephone Cup</button><button id="hook-return">Return to Hook</button><button id="axis">Compare Cup and Needle axes</button></div>
 <output id="cup-result" aria-live="polite"></output>
 </section>
+@@REINSPECTION@@
 <section id="table"><h2>Fashion UPON the RE-Surfacing Table</h2>
 <div class="controls"><button id="hold">Hold a piece of Time</button><button id="purchase" disabled>Take Needle purchase</button>
 <button id="add-point" disabled>Add a point by keyboard</button><button id="release" disabled>Relinquish</button><button id="refashion" disabled>Refashion</button><button id="re-regard" disabled>RE-REGARD antecedent</button></div>
-<details><summary>Inspect FOUR and ONE-AND-A-HALF over one paired TURN</summary>
-<label>Paired index <input type="range" id="paired" min="0" max="100" value="0"></label>
+<details><summary>Inspect the alternating Regarding extents</summary>
+<label>Successive Regarding <input type="range" id="paired" min="0" max="5" step="1" value="0"></label>
 <svg id="extent-view" viewBox="0 0 672 280" role="img" aria-label="Paired Groundward and Table displacement"></svg>
 <output id="paired-result" aria-live="polite"></output>
 </details>
@@ -73,9 +81,10 @@ output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:7
 <svg id="fabric" viewBox="0 0 672 280" role="img" aria-label="Table working chord and authored String; use keyboard point button as alternative to pointer tracing"></svg>
 <output id="fashion-result" aria-live="polite"></output>
 <div class="controls">
-<label>Shoe comparison <select id="shoe"><option value="0">ONE · snug</option><option value="1" selected>TWO · medium</option><option value="2">THREE · loose</option></select></label>
-<label>Lanterning marks <select id="bugs"><option value="0">None</option><option value="1">ONE</option><option value="2">TWO</option><option value="3">THREE</option></select></label>
+<label>Shoe comparison <select id="shoe"><option value="0">FIRST · .08</option><option value="1">SECOND · .10</option><option value="2">THIRD · .14</option></select></label>
+<label>Lanterning marks <select id="bugs"><option value="0">None</option><option value="1" selected>ONE</option><option value="2">TWO</option><option value="3">THREE</option></select></label>
 <label>Bunkhouse reference <select id="bunk"><option>3</option><option selected>6</option><option>12</option></select></label>
+<label>Shoe TURN <select id="shoe-turn"><option value="0">At center</option><option value="1">First edge</option><option value="2">Reciprocal edge</option></select></label>
 <button type="button" id="roundabout" aria-pressed="false">Regard from ROUNDABOUT</button>
 <button type="button" id="rezip" disabled>Inspect COB RE-ZIPPERING</button></div>
 <svg id="enable-view" viewBox="0 0 672 280" role="img" aria-label="Retained Rail, comparison Shoe patch, Lanterning and Bunkhouse span"></svg>
@@ -149,8 +158,9 @@ approach(null,"The Seat stands FOR reception. Compare the lateral and straight p
 
 let ground=false, overhead=false, sign=1, order=[];
 let retreat=null;
+let customBody=null, customRay=null;
 function rooming(){
-  const id="rooming-section", f=d.framing;
+  const id="rooming-section", f=d.framing, body=d.reinspection.body;
   clear(id);
   plot(id,[yz([3,0,-3.95]),yz([3,0,-.9])]);
   plot(id,[yz([3,1,-3.95]),yz([3,1,-.9])],ground?"source":"ref");
@@ -158,6 +168,20 @@ function rooming(){
   plot(id,[yz([3,0,d.fixed.rear]),yz([3,3.1,d.fixed.rear])],overhead?"source":"ref");
   mark(id,yz([3,3.3,-1]),"Monitor");
   mark(id,yz(d.seat),"Seat ONE");
+  const offset=customBody??0, plane=body.plane+offset;
+  const rebase=point=>[point[0],point[1],point[2]+offset];
+  plot(id,[yz([3,.92,plane]),yz([3,2.1,plane])],"ref");
+  const sample=body.samples[(Number(get("body-angle").value)+45)/5];
+  mark(id,yz(rebase(body.pivot)),"Body pivot","#a05218");
+  mark(id,yz(rebase(sample.eye)),"Eye", "#174d97");
+  plot(id,[yz(rebase(sample.eye)),yz(rebase(sample.eye.map((v,i)=>v+.88*sample.ray[i])))],"held");
+  if(customRay!==null){
+    const captured=body.samples[(customRay+45)/5];
+    plot(id,[yz(rebase(captured.eye)),yz(rebase(captured.eye.map((v,i)=>v+.88*captured.ray[i])))],"trial");
+  }
+  tell("calibration",(customBody!==null?"Body plane particularization rehearsed at z="+fmt(plane):"Default body plane z=−3.11")+
+    " · "+(customRay!==null?"Human ray appointment rehearsed at "+customRay+"°":"default Looking reference")+" · "+
+    sample.angle+"° about the body. A phone attitude alone does not establish gaze.");
   mark(id,yz(d.zero),"Ground / ZERO");
   if(ground){
     plot(id,[yz(d.seat),yz(d.zero)],"held");
@@ -185,6 +209,9 @@ function rooming(){
   tell("plane-result",report+(order.length?" Order: "+order.join(" → ")+".":"")+
     (sign<0?" Opposed sweep reaches Ground first; previous positive appointment retained.":""));
 }
+on("cal-body",()=>{customBody=Number(get("cal-body-offset").value)/100;flag("cal-body",true);rooming();});
+on("cal-ray",()=>{customRay=Number(get("body-angle").value);flag("cal-ray",true);rooming();});
+get("body-angle").addEventListener("input",rooming);
 on("ground-ref",()=>{if(!ground)order.push("Seat-level");ground=true;sign=1;rooming();});
 on("over-ref",()=>{if(!overhead)order.push("overhead");overhead=true;sign=1;rooming();});
 on("oppose",()=>{sign=-1;rooming();});
@@ -193,7 +220,7 @@ on("temple",()=>{
   retreat="abbreviatedRetreat";rooming();
   const r=d.framing.returns;
   tell("return-result","Temple comparator "+fmt(r.templeBehindEyes)+" behind eye and "+fmt(r.templeAboveNose)+
-     " above nose. It stays on the same side of the ZERO–ONE plane. Actual RE-STEPPING remains held.");
+     " above nose. This is the smaller Selectioning motion WITHIN the ROOMING; it intentionally stays on the same side of ZERO–ONE. Actual RE-STEPPING remains held.");
 });
 on("gallery",()=>{
   retreat="galleryRetreat";rooming();
@@ -215,7 +242,7 @@ function pocket(){
       mark(id,project(m.monitorIntersection),"Retained stock refusal","#963c4d");
     }
     tell("pocket-result","Four individually Flat .62 sections. Developed arc "+fmt(m.developedArc)+
-       ", chord "+fmt(m.endChord)+" extent. The detached center ray hits retained monitor stock.");
+       ", chord "+fmt(m.endChord)+" extent. The measured center intersection corresponds with the YT axle THROUGH the monitor. Finite mounting remains YELLOW.");
     return;
   }
   const side=current==="side";
@@ -236,7 +263,7 @@ on("cast",()=>{
     castShown=true;
     get("bearing").value="rings";
     pocket();
-    tell("cast-result","Prospective cast reads "+d.rail[5].id+" TOWARD HERE. Aperture and Human position retained. The marked center path meets retained monitor stock. Cross-chart Net and COB receiving remain held.");
+    tell("cast-result","Prospective cast reads "+d.rail[5].id+" TOWARD HERE. Aperture and Human position retained. The marked center path meets the monitor at its retained witness. Cross-chart Net and occupied COB receiving remain held.");
   }else tell("cast-result","Establish the two ROOMING references before inspecting the cast. No change of Standing.");
 });
 pocket();
@@ -256,18 +283,18 @@ on("axis",()=>tell("cup-result","Coaxial mock bore leaves "+fmt(d.assembly.trial
   " radial clearance, while native Needle direction +Y sits "+fmt(d.assembly.needleDistanceOffHubAxis)+" extent off the trial column. Direct common mounting refuses."));
 
 function paired(){
-  const n=Number(get("paired").value)/100, id="extent-view";
+  const rhythm=d.reinspection.rhythm, s=rhythm.states[Number(get("paired").value)], id="extent-view";
   clear(id);
-  plot(id,[[90,96],[490,96]],"ref");
-  plot(id,[[90,185],[240,185]],"ref");
-  plot(id,[[90,96],[90+400*n,96]],"source");
-  plot(id,[[90,185],[90+150*n,185]],"held");
-  mark(id,[90,96],"Groundward reference");
-  mark(id,[490,96],"HERE");
-  mark(id,[90,185],"Table working chord");
-  mark(id,[240,185],"1.5");
-  tell("paired-result","Paired index "+fmt(n,2)+" · Groundward "+fmt(4*n)+" · Table "+fmt(1.5*n)+
-    " extent. Endpoint and source basis remain independently held. No actual operationing or payout follows.");
+  plot(id,[[100,108],[550,108]],"ref");
+  plot(id,[[100,108],[100+150*s.extent,108]],"held");
+  mark(id,[100,108],"HERE");
+  mark(id,[325,108],"SEAM");
+  mark(id,[550,108],"OVER ACROSS THREE");
+  plot(id,[[100,191],[325,191]],"trial");
+  mark(id,[100,191],"Separate Table address");
+  mark(id,[325,191],"ONE-AND-A-HALF");
+  tell("paired-result","Standing "+s.number+" · "+s.office+" · "+fmt(s.extent)+" extent. Human reference "+
+    xyz(s.human)+" · separate Table offset "+xyz(s.tableOffset)+". No common mechanical ratio.");
 }
 get("paired").addEventListener("input",paired);
 paired();
@@ -286,7 +313,7 @@ function table(firstMessage){
   const developed=visible.slice(1).reduce((sum,p,i)=>sum+1.5*Math.hypot(p[0]-visible[i][0],p[1]-visible[i][1]),0);
   const projected=visible.slice(1).reduce((sum,p,i)=>sum+1.5*Math.abs(p[0]-visible[i][0]),0);
   tell("extent","Preview developed "+fmt(developed)+" · X projected "+fmt(projected)+
-    " extent. Paired architectural witness: FOUR Groundward, ONE-AND-A-HALF Table. Neither is inferred from the traced curve.");
+    " extent. THREE stands FOR Reciprocal Regarding and ONE-AND-A-HALF FOR Fashioning Regarding. Neither is inferred from the traced curve.");
   tell("frozen","Frozen pose "+d.pose+" · established unrelated material remains readable.");
   if(firstMessage)tell("fashion-result",firstMessage);
   get("hold").disabled=holding;get("purchase").disabled=!holding||purchased;
@@ -327,6 +354,7 @@ on("rezip",()=>tell("fashion-result","COB can OUT-Read candidate source "+(selec
 let round=false;
 function enabling(){
   const id="enable-view", i=Number(get("shoe").value), bug=Number(get("bugs").value), n=get("bunk").value;
+  const shoe=d.reinspection.shoes[i], offset=shoe.turnOffsets[Number(get("shoe-turn").value)];
   const suffix=d.bunkhouseTies[n].toward.split("/").at(-1);
   const index=Number(suffix);
   const point=(p,k)=>[96+2.7*k,151-25*(p[1]-1.5)];
@@ -336,18 +364,23 @@ function enabling(){
   const from=d.rail[index-1], to=d.rail[index], t=d.bunkhouseTies[n].parameter, anchor=d.bunkhouseTies[n].point;
   plot(id,[[96,198],[96+2.7*(index-1+t),198]],"trial");
   mark(id,[96+2.7*(index-1+t),198],n+" extents");
-  plot(id,[[66,53],[138,53]],"ref");
-  draw(id,"text",{x:150,y:60,fill:"#163c3a"},"Receiving section / Shoe contact");
-  const width=600*d.shoeTrial.widths[i];
-  plot(id,[[102-width/2,66],[102+width/2,66]],i===2?"blocked":"trial");
+  plot(id,[[54,44],[150,44]],"trial");
+  plot(id,[[66,54],[138,54]],"ref");
+  const shoeCenter=102+600*offset, half=300*shoe.width, inner=300*shoe.innerWidthTrial;
+  plot(id,[[shoeCenter-half,67],[shoeCenter+half,67]],shoe.width/2+Math.abs(offset)>.06?"blocked":"held");
+  plot(id,[[shoeCenter-inner,80],[shoeCenter+inner,80]],"source");
+  draw(id,"text",{x:164,y:45,fill:"#163c3a"},"Outer Framing comparison .16");
+  draw(id,"text",{x:164,y:66,fill:"#163c3a"},"Road and Shoe · PURCHASE UPON THE TRACTIONING");
+  draw(id,"text",{x:164,y:87,fill:"#163c3a"},"Inner bearing · FEELING FOR FOOTHOLDING-ING");
   tell("enable-result",(round?"ROUNDABOUT readback · inspect eligible COB course. ":"Longhouse readback · regard retained material FOR staging. ")+"The same source geometry stays in view. "+bug+
     " Lanterning marks in the comparison. Shoe side margin "+fmt(d.shoeTrial.margins[i])+
-    " in detached .12 section. Bunkhouse "+n+" extent lead ties between "+from.id.split("/").at(-1)+
+    " in detached .12 section. Current TURN offset "+fmt(offset)+", outer frame side margin "+fmt(.08-shoe.width/2-Math.abs(offset))+". Inner Footholding and discomfort are unassigned. Bunkhouse "+n+" extent lead ties between "+from.id.split("/").at(-1)+
     " and "+to.id.split("/").at(-1)+" at "+xyz(anchor)+". Actual Footings and mounted ties remain held.");
 }
-for(const id of ["shoe","bugs","bunk"])change(id,enabling);
+for(const id of ["shoe","shoe-turn","bugs","bunk"])change(id,enabling);
 on("roundabout",()=>{round=!round;flag("roundabout",round);enabling();});
 enabling();table("Begin with the working chord and no authored material.");
+@@REINSPECTION_JS@@
 </script>
 </body>
 </html>

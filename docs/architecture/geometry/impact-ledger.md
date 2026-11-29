@@ -170,3 +170,8 @@ The Human appoints nine Segmentationings, the INNER FACE of NINE, and the OUTER 
 ### Third Inspectioning · Approaching and fashioning · November 28
 
 The Human particularizes FOUR extents Groundward of Contraption movement TOWARD the Human and ONE-AND-A-HALF extents of Table-side Resolutioning per corresponding TURN. The [Third Inspectioning](../inspectioning/machine-atlas/third/README.md) gives detached signed comparators for both, with distinct reference planes, approach and scope-limited receiver refusals. The accounted ratio does not install a coupling. Body fit, aperture fit, CO-Bobbining assembly and actual material RE-ZIPPERING remain held. Rigid SIX, frozen pose, original/corrected EIGHTH, earlier reports and the Human stop retain their source custody.
+
+
+### Re-Inspectioning of the Third · November 28
+
+The Human supersedes the earlier extent appointment in the preceding entry. **THREE OVER ACROSS** is Reciprocal Regarding and **ONE-AND-A-HALF** is Fashioning Regarding. Keep Contraption SIX and Snail House EIGHTH distinct. The measured monitor intersection now witnesses the YT axle correspondence THROUGH the monitor. The occupied obstruction guard stays in force. See [the active update](../inspectioning/machine-atlas/third/README.md) for default bodily Calibrationing, signed localities and held provisional rehearsal. No operative geometry or guard changes.
