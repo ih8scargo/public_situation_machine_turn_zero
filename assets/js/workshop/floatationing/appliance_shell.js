@@ -144,6 +144,8 @@ export const ApplianceShell = {
     let grab = null
     let folded = false
     let pick
+    this.pointerEvents = new AbortController()
+    const pointerOptions = {signal: this.pointerEvents.signal}
 
     const render = () => {
       const {clientWidth: width, clientHeight: height} = stage
@@ -175,21 +177,26 @@ export const ApplianceShell = {
       grab = {id: event.pointerId, start: event.clientX, top: event.clientY, yaw, moved: false}
       stage.setPointerCapture(event.pointerId)
     })
-    stage.addEventListener("pointermove", event => {
+    window.addEventListener("pointermove", event => {
       if (event.pointerId !== grab?.id) return
       const distance = event.clientX - grab.start
       if (!grab.moved && Math.abs(distance) < 5) return
       grab.moved = true
       yaw = (grab.yaw + distance * fullTurn / stage.clientWidth) % fullTurn
       render()
-    })
-    stage.addEventListener("pointerup", event => {
-      if (event.pointerId !== grab?.id || grab.moved || Math.abs(event.clientY - grab.top) >= 5) return
+    }, pointerOptions)
+    window.addEventListener("pointerup", event => {
+      if (event.pointerId !== grab?.id) return
+      const completed = grab
+      grab = null
+      if (completed.moved || Math.abs(event.clientY - completed.top) >= 5) return
       const bounds = stage.getBoundingClientRect()
       const index = pick?.(event.clientX - bounds.left, event.clientY - bounds.top)
       if (index !== undefined) select(index)
-    })
-    stage.addEventListener("lostpointercapture", () => { grab = null })
+    }, pointerOptions)
+    window.addEventListener("pointercancel", event => {
+      if (event.pointerId === grab?.id) grab = null
+    }, pointerOptions)
 
     function select(index) {
       selected = selected === index ? -1 : index
@@ -222,5 +229,6 @@ export const ApplianceShell = {
 
   destroyed() {
     this.stageSize?.disconnect()
+    this.pointerEvents?.abort()
   }
 }

@@ -13,7 +13,29 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   @impl true
   def mount(params, session, socket) do
     if socket.assigns.live_action == :index and params["inspection"] != "1" do
-      {:ok, assign(socket, shell?: true, page_title: "The Public Situation Machine")}
+      shell =
+        if params["presentation"] == "round-zero" do
+          %{shell?: true, toy_box?: false}
+        else
+          world = Diorama.build()
+
+          %{
+            shell?: true,
+            toy_box?: true,
+            toy_box_source:
+              Jason.encode!(%{
+                eight: world.eight,
+                six: world.six,
+                seventh: Map.take(world.seventh, [:low_margin, :high_margin]),
+                bunting: world.bunting.stations,
+                monitor: Enum.find(world.stock, &(&1.id == "cb:monitor")),
+                seat: Enum.find(world.stock, &(&1.id == "cb:seat-back")),
+                world: world.digest
+              })
+          }
+        end
+
+      {:ok, assign(socket, Map.put(shell, :page_title, "The Public Situation Machine"))}
     else
       mount_inspection(session, socket)
     end
@@ -90,6 +112,124 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   end
 
   @impl true
+  def render(%{toy_box?: true} = assigns) do
+    ~H"""
+    <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+      <main
+        id="toy-box"
+        class="appliance-shell toy-box"
+        phx-hook="ToyBox"
+        phx-update="ignore"
+        data-source={@toy_box_source}
+        data-opening="closed"
+      >
+        <section class="appliance-shell__cab" aria-label="Approaching the Machine">
+          <div
+            id="toy-box-regarding"
+            class="toy-box__regarding"
+            role="region"
+            aria-label="Regarding the Toy Box"
+            tabindex="-1"
+          >
+            <canvas id="toy-box-drawing" aria-hidden="true"></canvas>
+            <div class="toy-box__pull" id="toy-box-pull">
+              <button
+                id="toy-box-tab"
+                type="button"
+                aria-describedby="toy-box-pull-help"
+              >
+                <span aria-hidden="true">↓</span> PULL TO STAND OPEN THE TOY BOX FROM HERE
+              </button>
+              <p id="toy-box-pull-help">
+                Drag the tab toward you. With the keyboard, press Space, ↓, then Space.
+              </p>
+            </div>
+
+            <div id="toy-box-open" class="toy-box__open" hidden>
+              <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
+              <div class="toy-box__bearing">
+                <p id="toy-box-bearing-readback" role="status"></p>
+                <button id="toy-box-bearing" type="button" aria-pressed="false">Seated Regarding</button>
+              </div>
+
+              <button id="toy-box-here" class="toy-box__locality" type="button" aria-pressed="false">
+                <span>THIS HERE SQUARE</span>
+                <small id="toy-box-here-action">Regard the Groundward fold ↓</small>
+              </button>
+              <span id="toy-box-toward" class="toy-box__locality">THIS TOWARD SQUARE</span>
+              <button
+                id="toy-box-puff"
+                class="toy-box__locality"
+                type="button"
+                aria-expanded="false"
+                aria-controls="toy-box-puff-note"
+              >
+                <span>PUFFING Thing</span>
+                <small>Prospective locality</small>
+              </button>
+              <div id="toy-box-puff-note" class="toy-box__puff-note" hidden>
+                <p>THIS ONE TRULY BORINGINGING PUFFINGINGING TUNNELING THING</p>
+                <p>
+                  The upper Square’s seam is one candidate. The camera locality and central aperture remain open for Inspectioning.
+                </p>
+              </div>
+
+              <button
+                id="toy-box-seam"
+                class="toy-box__locality"
+                type="button"
+                aria-expanded="false"
+                aria-controls="toy-box-seam-note"
+              >
+                Monitor plane
+              </button>
+              <div id="toy-box-seam-note" class="toy-box__seam-note" hidden>
+                <p>FOUR THIS SIDE · FOUR OVER ACROSS</p>
+                <p>
+                  SIX stands AT REST. SEVENTH interpolates FROM and TOWARD, where the Folder File and File File stand in Relationing. EIGHTH furnishes the Snail House extent.
+                </p>
+              </div>
+
+              <div class="toy-box__cob">
+                <button
+                  id="toy-box-cob"
+                  type="button"
+                  aria-label="COB with the Pointing-able Thing. Regard guidance."
+                  aria-expanded="false"
+                  aria-controls="toy-box-guidance"
+                >
+                  <.historical_cob />
+                  <span>COB</span>
+                </button>
+                <p id="toy-box-guidance" hidden>
+                  Regard the two Squares. The PUFFING Thing stands for Inspectioning at the upper Square.
+                </p>
+              </div>
+
+              <p class="toy-box__rest">
+                <strong>AT REST</strong> · Consequential line paid out <output>0</output>
+              </p>
+              <div class="appliance-stage__turn" role="group" aria-label="Turn AROUND ABOUT">
+                <button id="toy-box-left" type="button" aria-label="Turn AROUND ABOUT left">←</button>
+                <span>AROUND ABOUT</span>
+                <button id="toy-box-right" type="button" aria-label="Turn AROUND ABOUT right">→</button>
+              </div>
+            </div>
+          </div>
+
+          <section class="appliance-apron" aria-labelledby="toy-box-apron">
+            <div class="appliance-apron__hinge">
+              <h2 id="toy-box-apron">Stage Apron</h2>
+              <.link href="/workshop/diorama-at-rest?inspection=1">Inspect RAIL /000
+              <span aria-hidden="true">↗</span></.link>
+            </div>
+          </section>
+        </section>
+      </main>
+    </Layouts.app>
+    """
+  end
+
   def render(%{shell?: true} = assigns) do
     ~H"""
     <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
@@ -650,6 +790,45 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         </footer>
       </main>
     </Layouts.app>
+    """
+  end
+
+  # The October 24 architecture_scene body, gradient, pointer and neutral points.
+  defp historical_cob(assigns) do
+    ~H"""
+    <svg
+      id="toy-box-cob-drawing"
+      viewBox="-84 -108 168 150"
+      aria-hidden="true"
+      data-source="1c41a8ef36b46e9f143dfa8f657fc866fb7dc2ac"
+    >
+      <defs>
+        <radialGradient id="toy-box-bobbing-volume" cx="35%" cy="25%">
+          <stop stop-color="#808e75" />
+          <stop offset=".6" stop-color="#46563f" />
+          <stop offset="1" stop-color="#253628" />
+        </radialGradient>
+      </defs>
+      <g class="toy-box__cob-breath">
+        <path
+          d="M-42 0 Q-26 -35 4 -31 Q33 -28 43 3 Q28 32 -5 30 Q-34 26 -42 0Z"
+          fill="url(#toy-box-bobbing-volume)"
+          stroke="#2e4030"
+          stroke-width="2"
+        />
+        <path d="M-29 -9 Q0 -33 28 -8" fill="none" stroke="#c3cda760" stroke-width="2" />
+      </g>
+      <g id="toy-box-pointing">
+        <path d="M0 0 L145 -52" stroke="#866743" stroke-width="9" stroke-linecap="round" />
+        <path d="M145 -52 L164 -61 L151 -41 Z" fill="#dfcc99" stroke="#715239" stroke-width="2" />
+      </g>
+      <g fill="#c9b57c" stroke="#46583d" stroke-width="1.5">
+        <circle data-point-index="0" cx="-35" cy="-22" r="5" />
+        <circle data-point-index="1" cx="35" cy="-22" r="5" />
+        <circle data-point-index="2" cx="35" cy="22" r="5" />
+        <circle data-point-index="3" cx="-35" cy="22" r="5" />
+      </g>
+    </svg>
     """
   end
 end
