@@ -65,7 +65,7 @@ def build_joints(world, data, mixing):
 
     passage = staging["passage"]
     bends = [degrees(acos(max(-1, min(1, dot(unit(sub(b, a)), unit(sub(c, b)))))))
-             for a, b, c in zip(passage, passage[1:], passage[2:])][:2]
+             for a, b, c in zip(passage, passage[1:], passage[2:])][:3]
     floor = mixing["floor"]["inlet_trial"]
     needle = data["assembly"]["needle"]
     inkwell = mixing["collar"]["pointing_trial"]["terminal"]

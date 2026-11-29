@@ -145,13 +145,13 @@
       box(mix.bag.bounds,"trial");
       line(mix.bag.ports,"trial");
       pin("Wind Bag outlet",mix.bag.ports[1],"trial","Atlas II historical comparison. Inlet "+coords(mix.bag.ports[0])+". Joined Mouth and basin supports remain YELLOW.");
-      ["Mouthing","ONWARD bend","UPSTANDING bend","Floor","Receiving chart"].forEach((name,i)=>
+      ["Mouthing","ONWARD bend","Groundward turn","UPSTANDING at Floor","Receiving chart"].forEach((name,i)=>
         pin(name,mix.course[i],"trial","Third comparison course · supported material connection YELLOW."));
     }
     return "R58 develops "+fixed(mix.developed)+" extents. The retained finite ribbon reports zero contacts at the under-Seat basin envelope. "+
       "Selected /"+frame.station+" section normal "+coords(frame.normal)+". The separate Mouthing trial runs "+
       fixed(mix.trialLength)+" extents to Longhouse. First two centreline turns "+fixed(mix.bends[0])+
-      "° and "+fixed(mix.bends[1])+"°. Wind Bag and basin inlet supports remain YELLOW.";
+      "° and "+fixed(mix.bends[1])+"°. The outgoing leg at Floor turns "+fixed(mix.bends[2])+"° and rises UPSTANDING. Wind Bag and basin inlet supports remain YELLOW.";
   }
 
   function drawAxle() {
