@@ -22,6 +22,10 @@
 
 [Signed geometry](geometry.md) · [Historical and source recovery](sources.md) · [Flat, mounted and operative distinctions](flat.md) · [Proposed Gobbs commissioning](commissioning.md) · [YELLOW and next observations](yellow.md)
 
+## Re-opening the geometrical Inspectioning hallway
+
+Open [Un-sealed joints](viewer.html#un-sealed-joints) to turn and section the SEAM, Mixing Chamber, square axle and Seat pan, Correspondencing Exchange, and Needle and Inkwell. The [first Inspectioning return](un-sealed-joints.md) gives the independent serving locality, exact sources and current held observations. [Standing YELLOW ledger](yellow.md#un-sealed-joints--first-inspectioning-return)
+
 ## Human Inspectioning
 
 1. Open the [updated viewer](viewer.html). In **Open THIS ONE ROOMING** move the body-pivot slider between Groundward and UPSTANDING. Optional calibration is available in either order and the default already stands. Compare the small temple motion inside the ROOMING with the separate Gallery crossing.
@@ -44,7 +48,7 @@ Open [Third Inspectioning on port 4195](http://127.0.0.1:4195/architecture/inspe
 
 ## Custody
 
-The [published original Third Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/eab9ac18c565112252dd8808f3a69eb2a38b7908/docs/architecture/inspectioning/machine-atlas/third) holds earlier plates and comparison findings. [Atlas I](../README.md) and [Atlas II](../second/README.md) keep their exact sources and earlier returns. This viewer updates the Third in place. The previous FOUR appointment and appearance/clearance interpretations remain in history, with the active corrections recorded in this directory.
+The [published original Third Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/eab9ac18c565112252dd8808f3a69eb2a38b7908/docs/architecture/inspectioning/machine-atlas/third) holds earlier plates and comparison findings. [Atlas I](../README.md) and [Atlas II](../second/README.md) keep their exact sources and earlier returns. The original RE-Inspectioning procedure retains port 4195. The [new Inspectioning return](un-sealed-joints.md#reproduce-the-viewer) supplies the isolated port 4199. The previous FOUR appointment and appearance/clearance interpretations remain in history, with the active corrections recorded in this directory.
 
 ## Verification
 

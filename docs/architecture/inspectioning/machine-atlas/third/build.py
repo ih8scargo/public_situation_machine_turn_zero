@@ -9,6 +9,8 @@ import runpy
 import sys
 from urllib.request import urlopen
 
+from joints import build_joints
+
 HERE = Path(__file__).resolve().parent
 ATLAS = HERE.parent
 INSPECTION = ATLAS.parent
@@ -360,11 +362,15 @@ def main():
                           (ATLAS/"source-world.json",INSPECTION/"mixing-chamber-witness.json",INSPECTION/"stage-apron-rooming-witness.json",HERE/"rail-source.json")}
     data["reinspection"] = model(w,data,m,ray_box)
     save(HERE/"measurements.json",{k:v for k,v in data.items() if k!="rail"})
+    data["joints"] = build_joints(w, data, m)
+    save(HERE/"joints-witness.json", data["joints"])
     data["plates"] = plates(data)
     data["offices"] = [
         [cell.strip() for cell in row.strip("|").split("|")]
         for row in (HERE/"cab.md").read_text().splitlines() if row.startswith("| C") and row[3:5].isdigit()]
     html=(HERE/"viewer.in.html").read_text()
+    html=html.replace("@@JOINTS@@", (HERE/"joints.in.html").read_text())
+    html=html.replace("@@JOINTS_JS@@", (HERE/"joints.js").read_text())
     html=html.replace("@@REINSPECTION@@", (HERE/"reinspection.in.html").read_text())
     html=html.replace("@@REINSPECTION_JS@@", (HERE/"reinspection.js").read_text())
     (HERE/"viewer.html").write_text(html.replace("@@DATA@@",json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")))

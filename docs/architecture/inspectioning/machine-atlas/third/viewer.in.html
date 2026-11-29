@@ -18,6 +18,15 @@ svg{aspect-ratio:2.4/1;font:13px system-ui,sans-serif}#fabric{touch-action:none;
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:.8rem}
 output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:700}details{margin-top:.6rem}
 :focus-visible{outline:2px solid #9c4d24;outline-offset:3px}[hidden]{display:none!important}summary{cursor:pointer}
+#joint-geometry{aspect-ratio:1.75;touch-action:none;cursor:grab}
+#joint-geometry:active{cursor:grabbing}
+#joint-geometry text{paint-order:stroke;stroke:var(--faint);stroke-width:3.5px;stroke-linejoin:round}
+#joint-geometry path{vector-effect:non-scaling-stroke}
+.joint-key{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin:.4rem 0;font-size:.9rem}
+.joint-key span::before{content:"";display:inline-block;width:1rem;border-top:3px solid currentColor;vertical-align:middle;margin-right:.34rem}
+.joint-native{color:#17666c}.joint-trial{color:#975215}.joint-refusal{color:#9a3049}
+#joint-reading,#joint-selection{border-left:3px solid var(--edge);padding-left:.75rem}
+@media(max-width:480px){#joint-geometry{aspect-ratio:1.2}}
 </style>
 </head>
 <body>
@@ -25,8 +34,9 @@ output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:7
 <header><p>PUBLIC-SITUATION-MACHINE- · ENGINEERING HALL</p>
 <h1>Approaching the Machine</h1>
 <p>Re-Inspectioning of the Third · Coming Aboard and Standing Fashioning FROM HERE</p>
-<nav><a href="#plates">Plates</a><a href="#localities">Machine Pieces</a><a href="#slicing">Aperture slices</a><a href="#theatre">Eight ROOMINGs</a><a href="#approach">Coming Aboard</a><a href="#rooming">ROOMING</a><a href="#pocketing">Regarding Ball</a><a href="#cab">CAB</a><a href="#table">Fashion UPON the Table</a></nav>
+<nav><a href="#un-sealed-joints">Un-sealed joints</a><a href="#plates">Plates</a><a href="#localities">Machine Pieces</a><a href="#slicing">Aperture slices</a><a href="#theatre">Eight ROOMINGs</a><a href="#approach">Coming Aboard</a><a href="#rooming">ROOMING</a><a href="#pocketing">Regarding Ball</a><a href="#cab">CAB</a><a href="#table">Fashion UPON the Table</a></nav>
 </header>
+@@JOINTS@@
 <section id="plates"><h2>THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE</h2>
 <div class="controls"><label for="plate">Plate family</label><select id="plate"></select></div>
 <img id="image" alt="A · Approaching, entering and seating" src="plates/a-approaching.svg">
@@ -381,6 +391,7 @@ for(const id of ["shoe","shoe-turn","bugs","bunk"])change(id,enabling);
 on("roundabout",()=>{round=!round;flag("roundabout",round);enabling();});
 enabling();table("Begin with the working chord and no authored material.");
 @@REINSPECTION_JS@@
+@@JOINTS_JS@@
 </script>
 </body>
 </html>
