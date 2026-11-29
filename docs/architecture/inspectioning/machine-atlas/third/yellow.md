@@ -64,3 +64,9 @@ The [interim report and six plates](from-ninth-toward-inhabitation.md#current-ye
 ## NINTH Furnishmenting through the Exchange · interim disposition
 
 The [conjoint Exchange return](ninth-through-the-exchange.md#yellow-delta-and-next-commissioning) distinguishes rigid SIXTH, antecedent SEVENTH offset and authored DEFORMATIONING. One finite card has signed prospective dispositions, with both local fit and native-stock refusal. Actual occupied passage, Sleeve and Cartridge fit, and consequential receipt remain held.
+
+## Ordinary Computering and continuing Standing · interim disposition
+
+The [current bounded return](ordinary-computering-and-continuing-standing.md#recommendation-and-yellow-delta) distinguishes the appointed XT origin, enclosing HERE, FOUR held through TURNs, Collar Staging and Cloth inheritance. Groundward capacity, actually furnished Footings, local completion and protected acquisition retain independent witnesses. The signed insertion, lawful closure and next-frame mount remain YELLOW.
+
+[Coiling inheritance audit](coiling-inheritance.md) preserves the six reaffirmed laws and holds viewer issuance pending confirmation of their inheritance. Open geometry concerns signed placement, joins and receipts.

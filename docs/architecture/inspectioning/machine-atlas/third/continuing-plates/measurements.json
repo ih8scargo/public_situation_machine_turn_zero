@@ -1,0 +1,107 @@
+{
+  "sourceWorld": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+  "rigidSIX": "f17d734f697638c0c57ede04fee24eae21bb6c69fdb3ae0885d57121672d78b5",
+  "frozenPose": "d1f183362959b24cbccf4cbd28dc17415f607f665268372621e96f9509976415",
+  "xtRegistration": {
+    "office": "GROUNDING EN-STANDING-MENTING \u00b7 XT \u00b7 ZERO, ZERO FROM HERE",
+    "flatUV": [
+      0,
+      0
+    ],
+    "materialRange": "ZERO through EIGHT; NINTH is FOR Regarding",
+    "worldMount": null,
+    "nativeZeroToOne": [
+      [
+        3,
+        0,
+        -2
+      ],
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "nearApertureLowerEdgeSectionX3": [
+      3,
+      1.65,
+      -1.035
+    ]
+  },
+  "dimensions": {
+    "glassFour": [
+      2,
+      2
+    ],
+    "tableThree": [
+      1.5,
+      1.5
+    ]
+  },
+  "coil": {
+    "source": "SnailBody.arc_point/1, placed by LayeringZero.coil_point/1",
+    "sampleCount": 145,
+    "windings": 1.5,
+    "dyPlaced": -1.5,
+    "dyPerRevolution": -1,
+    "localRadius": 0.85,
+    "placedRadius": 1.5,
+    "localDeveloped": 8.150282364316192,
+    "placedDeveloped": 14.21652169562089,
+    "placedSamplePolylineLength": 14.214012619926491,
+    "currentPlacedDevelopedThrough96": 9.477681130413927,
+    "returnPlacedDeveloped96Through144": 4.738840565206964,
+    "worldAddresses": {
+      "0": [
+        4.5,
+        0.0,
+        -3.0
+      ],
+      "96": [
+        4.5,
+        -1.0,
+        -3.0000000000000004
+      ],
+      "144": [
+        1.5,
+        -1.5,
+        -2.9999999999999996
+      ]
+    },
+    "localAddresses": {
+      "0": [
+        0.8500000000000001,
+        -0.55,
+        0.0
+      ],
+      "96": [
+        0.8500000000000001,
+        -1.55,
+        0.0
+      ],
+      "144": [
+        -0.8500000000000001,
+        -2.05,
+        4.440892098500626e-16
+      ]
+    },
+    "lawfulClosure": null,
+    "nextVerticalRequirement": "y_next=y_closure+CUBICAL height; current SIX witness would give +6 if registered"
+  },
+  "coilingInvariants": {
+    "authority": "Human reaffirmation, 29 November \u00b7 retention of established coiling geometry",
+    "footingOffsetTurn": 0.125,
+    "framingOffsetTurn": 0.25,
+    "localUpExtent": 1,
+    "localOutExtent": 1,
+    "sharedWorldAxis": null,
+    "worldHandedness": null,
+    "independentOfSampleIndex": true
+  },
+  "acquisitionReceipt": null
+}
