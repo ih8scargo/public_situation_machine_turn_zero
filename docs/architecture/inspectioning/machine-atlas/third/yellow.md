@@ -48,3 +48,7 @@ The [first Standing Inspectioning package](standing-joints.md) opens this furthe
 | T–U | Survey Needle support, Inkwell Baptisming, Doll Stitching and the 45° Longhouse path with square Rail, round Head, U WITHIN U and free-hanging material. Preserve collar and UN-VANISHING/VANISHING relations. |
 | V–W | Identify interim Tail and controlling Stringing/Chaining relations. Preserve local staging and explicit consequential authority separately. |
 | X–Z | Verify source interruption and retained provenance with authorized disposable specimens, Harbor/Hailing and two-sided exchange, and clarify the actual ROOMING resolver and its permission boundary. |
+
+## Interim analytical disposition
+
+The [29 November Interim Analysis](interim-constitutional-analysis.md#e-revised-az-yellow-register) records current constitutional recovery, contrary witnesses and the smallest subsequent observation for each A–Z group and inherited safeguard. The earlier registers retain their evidence.
