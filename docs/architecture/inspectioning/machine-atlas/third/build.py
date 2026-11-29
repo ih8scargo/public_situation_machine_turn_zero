@@ -10,6 +10,7 @@ import sys
 from urllib.request import urlopen
 
 from joints import build_joints
+from standing import plates as standing_plates, standing
 
 HERE = Path(__file__).resolve().parent
 ATLAS = HERE.parent
@@ -364,6 +365,9 @@ def main():
     save(HERE/"measurements.json",{k:v for k,v in data.items() if k!="rail"})
     data["joints"] = build_joints(w, data, m)
     save(HERE/"joints-witness.json", data["joints"])
+    data["standing"] = standing(w, data)
+    save(HERE/"standing-witness.json", data["standing"])
+    standing_plates(HERE/"plates", data["standing"])
     data["plates"] = plates(data)
     data["offices"] = [
         [cell.strip() for cell in row.strip("|").split("|")]

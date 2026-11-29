@@ -26,6 +26,8 @@
 
 Open [Un-sealed joints](viewer.html#un-sealed-joints) to turn and section the SEAM, Mixing Chamber, square axle and Seat pan, Correspondencing Exchange, and Needle and Inkwell. The [first Inspectioning return](un-sealed-joints.md) gives the independent serving locality, exact sources and current held observations. [Standing YELLOW ledger](yellow.md#un-sealed-joints--first-inspectioning-return)
 
+[Standing Inspectioning return and exact startup](standing-joints.md) · [Four ledgers and A–Z YELLOW](yellow.md#standing-inspectioning--second-return)
+
 ## Human Inspectioning
 
 1. Open the [updated viewer](viewer.html). In **Open THIS ONE ROOMING** move the body-pivot slider between Groundward and UPSTANDING. Optional calibration is available in either order and the default already stands. Compare the small temple motion inside the ROOMING with the separate Gallery crossing.

@@ -30,3 +30,21 @@ The [first interactive return](un-sealed-joints.md) resumes this ledger through 
 | Correspondencing Exchange and Gallery | Centred .60 Gauge admits the /63 section by .240. Offset control refuses by .010. Native Floor and Slate Door, trial receiver and open joining intervals remain separately addressed. | Inspect ordered receiving faces THROUGH the two bends, compare the Groundward Floor and UP FOR Staging, and carry the result toward the finite 45° Longhouse entrance. Hold consequential receiving. |
 | Quilling Stitching Needle and Inkwell | The +Y Needle and same-length signed Inkwell aim stand in comparison. Common bore remains refused. The Pointing ray, Steering Wheel, Gimbal, Harbor, Table, globular material and line on each side retain their offices. | Survey both Needle supports and actual globular inlet/outlet. Preserve the Little Pocket POOFING Needle office. Then test the U WITHIN the U, round Head and square Rail Line with ribbon free below. |
 | Chaining Thing and further inquiries | Reservation through globular letters precedes commitment. Actual RE-ZIPPERING has its own extent. Gauge and reciprocal Seat-back contacts remain live antecedents to the Mixing/Exchange inquiry. Collar, UN-VANISHING and VANISHING and SIXTH–SEVENTH transport stay in the preceding ledger. | Inspect source-supported carrier, collar and receivers after the incoming and rising joints. Hold actual commitment, payout, transport and consequential receiver bindings. |
+
+## Standing Inspectioning · second return
+
+The [first Standing Inspectioning package](standing-joints.md) opens this further commission through a small priority collection. The previous register remains the material antecedent.
+
+| Series | Open observation |
+| --- | --- |
+| A–B | Identify actual FOUR placement and signed bodily Groundward/entrance registration. Keep (0,8) and (8,0) as ordered constitutional conditions. |
+| C–E | Register Floor-side opening, FROM/TOWARD and Groundward Folder File offices, and the finite Tunneling terminus. Existing staged identifiers establish only their scoped persistence. |
+| F–G | Locate the actual NINTH and distinct Appointmenting origins. Verify moving on, held purchase and lawful return with real addressed sources. |
+| H–J | Survey the native Seat/Cloth connector and joined receiver. Compare common turn, independent PITTONING and changed Pocketing without conflating them with successive RE-STEPs. |
+| K | Inspect whether the heart-shaped curvature emerges from actual material and the Donut Helmet course. Retain the visual description as an inquiry. |
+| L–N | Survey cap and finite retained aperture, actual Mouth Cup/Horn mount, and separate COB Sounding and Human RE-SOUNDING. |
+| O–Q | Resolve authoritative resource identity, stewardship, recipient and scoped permission lifecycle. Hook state is verified, server resource-gate correspondence remains open. |
+| R–S | Resolve the ordered finite /62–/63 joining course, Floor-side UPSTANDING and actual axle-edge aperture. Test any proposed Valve movement and its separate Chain office. |
+| T–U | Survey Needle support, Inkwell Baptisming, Doll Stitching and the 45° Longhouse path with square Rail, round Head, U WITHIN U and free-hanging material. Preserve collar and UN-VANISHING/VANISHING relations. |
+| V–W | Identify interim Tail and controlling Stringing/Chaining relations. Preserve local staging and explicit consequential authority separately. |
+| X–Z | Verify source interruption and retained provenance with authorized disposable specimens, Harbor/Hailing and two-sided exchange, and clarify the actual ROOMING resolver and its permission boundary. |

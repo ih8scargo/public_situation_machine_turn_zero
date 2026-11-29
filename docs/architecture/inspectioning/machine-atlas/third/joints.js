@@ -1,5 +1,6 @@
 {
   const joint = d.joints;
+  const standing = d.standing;
   const surface = get("joint-geometry");
   const locality = get("joint-locality");
   const comparison = get("joint-comparison");
@@ -16,6 +17,8 @@
   const labels = {
     seam:"SEAM", mix:"Mixing Chamber", axle:"Square axle and Seat pan",
     exchange:"Correspondencing Exchange", needle:"Needle and Inkwell",
+    cloth:"Traversaling Seat and Sail Cloth", probe:"NINTH Regarding and Appointmenting",
+    sound:"RE-SOUNDING and Exchange gate", four:"THE LAWFUL QUADRANGLING MENTING",
   };
   const alternatives = {
     seam:["Both planes", "Native monitor", "Shell · FOUR + FOUR"],
@@ -23,11 +26,28 @@
     axle:["Edge and solid-pan refusal", "R58 plane-only miss"],
     exchange:["Centred Floor Gauge", "+.250 width control"],
     needle:["Retained vertical Needle", "Same-length Inkwell aim"],
+    cloth:standing.poses.map(pose=>pose.label),
+    probe:["AROUND ABOUT", "Probe the Harbor", "Move on to the Slate Door", "Particularized Harbor trial", "Regard elsewhere · retain Harbor"],
+    sound:["Hook and separate Cups", "Column cap and retained opening", "Both sides open · detached", "FROM closes · detached",
+      "TOWARD closes · detached", "Both close · detached"],
+    four:["Retained EIGHT and SIX", "Compare proposed FOUR placement"],
   };
   const centers = {seam:[4,2.7,-2], mix:[3.7,1.2,-2.5], axle:[3,.94,-3.06],
-    exchange:[3.8,1.05,-2.4], needle:[3.15,1.8,-1.8]};
-  const referenceScale = {seam:34,mix:96,axle:218,exchange:102,needle:132};
-  let scene, choice, cut, yaw, elevation, zoom, drag, projection;
+    exchange:[3.8,1.05,-2.4], needle:[3.15,1.8,-1.8], cloth:[3,1.16,-3.23],
+    probe:[3,1.82,-2.3], sound:[3,1.58,-2.9], four:[4.5,3,-2.5]};
+  const referenceScale = {seam:34,mix:96,axle:218,exchange:102,needle:132,cloth:141,probe:116,sound:173,four:38};
+  let scene, choice, cut, yaw, elevation, zoom, drag, projection, selected;
+  const purpose = {
+    seam:"FOR passage and comparative Projectioning at the differentiated boundaries.",
+    mix:"FOR reading the finite Mouth-to-Staging course and its receiving joints.",
+    axle:"FOR testing YT TOWARD YT incidence and the rise into the Seat Cushion.",
+    exchange:"FOR comparing a supported Floor-side receiver and an open joining interval.",
+    needle:"FOR inspecting Inkwell material and the qualified axis TOWARD Stitching.",
+    cloth:"FOR retained purchase, common Steering turn and independent PITTONING from the Traversaling Seat.",
+    probe:"FOR free Regarding and the separately retained locality of a particularized purchase.",
+    sound:"FOR distinguishing COB Sounding, Human RE-SOUNDING and independent availability and reception.",
+    four:"FOR inspecting the Human-appointed FOUR × FOUR × FOUR CUBICAL ALONGSIDE WITH native EIGHT and SIX.",
+  };
   const defaultYaw = -.63, defaultElevation = .35;
 
   function reset() {
@@ -78,9 +98,15 @@
     if (x<8 || x>664 || y<10 || y>370) return;
     const label = element("text", {x:x+(x>520?-9:8),y:y-8,"text-anchor":x>520?"end":"start",fill:palette[type],"font-size":16,"pointer-events":"none"});
     label.textContent = name;
-    const hit = element("circle",{cx:x,cy:y,r:7,fill:palette[type],stroke:"#fff","stroke-width":2,
+    const hit = element("circle",{cx:x,cy:y,r:7,fill:palette[type],stroke:selected===name?"#193335":"#fff","stroke-width":2,
       tabindex:0,role:"button","aria-label":name,"data-joint-pin":name});
-    const read = () => tell("joint-selection", name+" · "+coords(point)+". "+detail);
+    const show = () => tell("joint-selection", name+" · "+coords(point)+". "+detail);
+    const read = () => {
+      selected=name;
+      surface.querySelectorAll("[data-joint-pin]").forEach(node=>node.setAttribute("stroke",node===hit?"#193335":"#fff"));
+      show();
+    };
+    if (selected===name) show();
     hit.addEventListener("click",read);
     hit.addEventListener("keydown",event => {
       if (event.key==="Enter" || event.key===" ") {event.preventDefault();read();}
@@ -232,7 +258,92 @@
       "Inkwell and side-line geometry remain YELLOW. The globular material precedes the later Rail Line head registration.";
   }
 
-  const renderers = {seam:drawSeam,mix:drawMix,axle:drawAxle,exchange:drawExchange,needle:drawNeedle};
+  function drawCloth() {
+    const pose = standing.poses[choice];
+    box(stock["cb:seat"],"native");
+    box(stock["cb:seat-back"]);
+    if (pose.steering || pose.translate) pose.seatEdges.forEach(edge=>line(edge,"trial"));
+    face(exchange.floor.points,"native");
+    face(exchange.door.points,"native");
+    if (choice) face(standing.poses[0].cloth,"context",{dash:true});
+    face(pose.cloth,choice>1 ? "trial" : "native");
+    line(pose.connector,"trial",{width:3});
+    line(pose.hinge,"trial",{width:3});
+    if (pose.purchase.length) {
+      line(pose.purchase,"trial",{dash:true});
+      pin("ONE bend",pose.purchase[1],"trial","Retained purchase reference in this frozen trial.");
+    }
+    pin("Seat ONE",pose.seat,pose.translate?"trial":"native","Moved Seat datum in the locality trial. Native Seat stock remains visible.");
+    pin("Sail Cloth",pose.cloth[3],choice>1?"trial":"native","Four-corner stock witness with conserved diagonals in the trials.");
+    pin("Floor-side opening trial",pose.floorOpening,"trial","At the Floor comparison level. Folder File binding and receiver remain YELLOW.");
+    return pose.label+". Common turn "+fixed(pose.steering)+"° about +Y. Independent pitch "+fixed(pose.pitch)+
+      "° about trial +X. Seat trial offset "+fixed(pose.translate)+" X. Connector spans "+
+      fixed(standing.connector)+" extent from native Seat-back edge to lower Cloth line. "+
+      "The same ONE bend is retained after the hypothetical later RE-STEPs. No mounted joint or consequential change has been verified.";
+  }
+
+  function drawProbe() {
+    line(standing.post,"native",{width:2.4});
+    joint.seventh.forEach(part=>line(part.points,"context"));
+    const origin=standing.probeOrigin;
+    const targets=[standing.door,standing.harbor,standing.door,standing.harbor,standing.door];
+    line([origin,targets[choice]],"trial",{width:3});
+    if (choice>=3) line([origin,standing.harbor],"refusal",{dash:true});
+    pin("Eye TWO",origin,"native","Regarding origin for this trial.");
+    pin("Harbor",standing.harbor,"trial","Candidate inlet.");
+    pin("Slate Door",standing.door,"native","Existing source address.");
+    pin("Central post",standing.post[0],"native","Common reference only.");
+    return (choice>=3 ?
+      "Detached Harbor purchase is retained independently of the Regarding ray. The dashed bearing is a placeholder for the still-YELLOW Appointmenting origin and terminus." :
+      "Regarding only. Sweep and move on without retaining a purchase.")+
+      " Central-post/NINTH mapping, actual Pocketing and continuing Tunneling stay YELLOW. This comparison issues no resource operation.";
+  }
+
+  function drawSound() {
+    const {wheel, horn, hook, cup, mouth}=standing;
+    line([shift(wheel,[0,0,-.42]),shift(wheel,[0,0,.44])],"native");
+    line([hook,cup],"context",{dash:true});
+    pin("Telephone Hook",hook,"native","Independent hook proxy. Historic line comparison "+fixed(standing.hookBudget)+" extent.");
+    pin("COB Sounding Cup",cup,"native","Separate rear PITTONING.");
+    pin("Human Mouthing",mouth,"native","Distinct Human Mouth Cup inquiry.");
+    if (choice) {
+      line(standing.outer,"trial",{width:2.4});
+      line(standing.ring,"trial",{width:2.6});
+      line([mouth,horn],"trial",{dash:true});
+      line(needle.retained,"native",{width:2.4});
+      pin("Retained aperture",horn,"trial","Trial +Z axis. Radius "+fixed(standing.bore)+" extent.");
+      pin("Quilling Needle",needle.retained[0],"native","Native proxy remains off the column axis.");
+    }
+    if (choice>=2) {
+      const fromClosed = choice===3 || choice===5, towardClosed = choice>=4;
+      line([horn,standing.door],fromClosed || towardClosed ? "refusal" : "trial",{dash:true});
+      pin(fromClosed ? "FROM closed" : "FROM availability",shift(horn,[.12,.15,0]),fromClosed?"refusal":"trial",
+        "Detached availability. The workshop has no recovered resource gate at this address.");
+      pin(towardClosed ? "TOWARD closed" : "TOWARD receiver",standing.door,towardClosed?"refusal":"trial",
+        "Independently appointed reception is YELLOW.");
+    }
+    return "Hook budget "+fixed(standing.hookBudget)+" extent. Cap on the Wheel column leaves a .040-radius candidate opening. "+
+      "Needle is "+fixed(standing.needleOffset)+" extent off that axis. Common bore refuses. "+
+      (choice>=2?"FROM availability and TOWARD acceptance are separate. A closed side interrupts continuing exchange. An independently furnished artifact retains its own standing. No server resource gate is exercised.":"COB Sounding and Human RE-SOUNDING retain separate offices. Aperture mounting and any acoustic or exchange coupling remain YELLOW.");
+  }
+
+  function drawFour() {
+    box(joint.eight,"context");
+    box(joint.sixBounds,"native");
+    if (choice) box(standing.fourTrial,"trial");
+    line([standing.framedZero,standing.ground],"context",{dash:true});
+    pin("Framed ZERO",standing.framedZero,"native","Retained ZERO pointer. Actual Human Groundward registration stays YELLOW.");
+    pin("Groundward datum",standing.ground,"native","A separate native reference.");
+    if (choice) pin("FOUR placement trial",standing.fourTrial[1],"trial","Ground-aligned display candidate with a 4-extent side.");
+    return "Native EIGHT: "+coords(joint.eight[0])+" to "+coords(joint.eight[1])+
+      ". Rigid SIX: "+coords(joint.sixBounds[0])+" to "+coords(joint.sixBounds[1])+
+      ". THE LAWFUL QUADRANGLING MENTING is the Human-appointed FOUR × FOUR × FOUR CUBICAL. "+
+      (choice?"Its trial bounds are "+coords(standing.fourTrial[0])+" to "+coords(standing.fourTrial[1])+". ":"")+
+      "World placement and bodily registration remain YELLOW.";
+  }
+
+  const renderers = {seam:drawSeam,mix:drawMix,axle:drawAxle,exchange:drawExchange,needle:drawNeedle,
+    cloth:drawCloth,probe:drawProbe,sound:drawSound,four:drawFour};
   function draw() {
     surface.replaceChildren();
     const ox = Math.cos(yaw), oz = Math.sin(yaw), ey = Math.cos(elevation), ep = Math.sin(elevation);
@@ -241,6 +352,7 @@
       const [x,y,z] = vector(centers[scene],point);
       return [336+scale*(ox*x-oz*z),190-scale*(ey*y-ep*(oz*x+ox*z))];
     };
+    tell("joint-purpose",purpose[scene]);
     tell("joint-reading",renderers[scene]());
     tell("joint-bearing",(cut ? "Section X = "+fixed(sectionX.valueAsNumber)+" · Profiles retain their World coordinates · " : "")+
       "AROUND ABOUT "+fixed(yaw*180/Math.PI)+"° · elevation "+fixed(elevation*180/Math.PI)+"° · "+zoom.toFixed(2)+"×");
@@ -250,6 +362,7 @@
     options("joint-comparison",alternatives[scene].map((label,i)=>[i,label]));
     get("joint-station-control").hidden=scene!=="mix";
     choice=0;
+    selected=null;
     tell("joint-selection","");
     reset();
   }
@@ -265,7 +378,7 @@
 
   options("joint-locality",Object.entries(labels));
   change("joint-locality",choose);
-  change("joint-comparison",()=>{choice=Number(comparison.value);tell("joint-selection","");draw();});
+  change("joint-comparison",()=>{choice=Number(comparison.value);draw();});
   change("joint-view",()=>{
     cut=view.value==="section";
     get("joint-section-control").hidden=!cut;
