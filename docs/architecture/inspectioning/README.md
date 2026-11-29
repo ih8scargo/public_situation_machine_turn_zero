@@ -8,6 +8,7 @@ These repository copies capture the architectural findings at the **27 November 
 | [From Within the Mixing Chamber](mixing-chamber.md) and [source provenance](mixing-chamber-sources.md) | R58 material and the Gallery inlet, signed Gauge encounters, bounded SIXTH–SEVENTH mating and the prospective material succession. |
 | [Furnishmenting and Recovery Register](furnishmenting-and-recovery-register.md) | Current recovery and YELLOW ledger with explicit supersessions. |
 | [Paired succession and prospective first Human stop](prospective-first-stop.md) | Folder File and File File records, the actual refusal, reversible PRETEND, and readiness for a future Gobbs commissioning. |
+| [RE-Furnishmenting the standing Appliance · Scope B](gobbs-commissioning/re-furnishmenting-standing-appliance.md) | Comprehensive commissioning toward Gobbs, with five Human-gated rounds and the square axle/Seat Cushion addendum incorporated. FOR Human issuance. |
 | [Gobbs commissioning](gobbs-commissioning/README.md) and [acceptance ledger](gobbs-commissioning/inspectioning.md) | Three bounded rounds through the actual appliance. The Constitutioning Human issued Round ONE at `1773ad9`. |
 | [Round ONE engineering return](gobbs-commissioning/round-one-human-stop.md) | Retained executable witnesses. The Human withheld acceptance of the interaction. |
 | [THROUGH THE FURNISHED GEOMETRY](gobbs-commissioning/round-one-flicking-rooming-commissioning.md) | Human-issued corrective constructioning under sections 1–4. Later FLICKING and ROOMing alignments remain prospective. |

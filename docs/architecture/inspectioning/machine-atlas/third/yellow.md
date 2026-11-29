@@ -17,3 +17,8 @@ The [prior Third return](https://github.com/ih8scargo/public_situation_machine_t
 | Return and COB Tail | Antecedent authored record, existing closure and receiver refusal, first two TURN records remain. | Read separately carried Tail across YT → XT with retained File identity. State transition into eventual secured Resolutioning stays separate. | Compare guarded orthogonal mounted passes, distinct authorization and occupied receipt on actual source. |
 
 Begin the next conjoint observation at body / Eye / Seat and the existing physical monitor. Then compare one supported Cushion section and a true receiving Aperture before occupied passage. Further constructioning needs Human issuance.
+
+
+### Current commissioning direction · Seat Cushion and square axle
+
+The Human's post-authorization addendum appoints the intended AROUND ABOUT YT TOWARD YT meeting with the square axle. The edge is the first receiving locality to inspect TOWARD rising UP FROM DOWN UNDER. Retain the .25/.30 comparative portal fit and the native pan refusal. The earlier R58 /62 plane-only crossing misses the axle's lateral bound. Recover the supported signed edge and aperture through the Mixing Region, Correspondencing Exchange, and the Gallery Door/Floor relationship before proposing a separate pan opening. This authority updates the inquiry. Mouthing, occupied passage and mounting are still YELLOW. [Furnished direction for Rounds ZERO and TWO](../../gobbs-commissioning/re-furnishmenting-standing-appliance.md)

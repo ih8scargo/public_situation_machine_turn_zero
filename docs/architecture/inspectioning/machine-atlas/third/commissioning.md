@@ -1,6 +1,8 @@
 # Proposed commissioning toward Gobbs
 ## The Atlas FROM The Same General Machine FROM HERE
 
+> The [comprehensive successive-round commissioning](../../gobbs-commissioning/re-furnishmenting-standing-appliance.md) incorporates this layout and custody proposal, Scope B and the later Seat Cushion/square axle addendum. This document remains the historical consolidation-only proposal.
+
 **FOR Human Inspectioning and issuance · HELD · 28 November 2026**
 
 Gobbs, upon explicit Human issuance, furnish one maintained Atlas with the exact title **The Atlas FROM The Same General Machine FROM HERE**. This is a consolidation pass. The Constitutioning Human remains at the corrective Round ONE Human stop.
