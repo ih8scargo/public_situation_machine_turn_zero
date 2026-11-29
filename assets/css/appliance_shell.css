@@ -1,0 +1,256 @@
+body:has(.appliance-shell) {
+  background: #112023;
+  color-scheme: dark;
+}
+
+.appliance-shell {
+  --cab-ink: #f4e9d1;
+  --cab-muted: #adc0b7;
+  --cab-brass: #edc88c;
+  min-height: 100svh;
+  width: min(100% - clamp(1.25rem, 5vw, 5rem), 78rem);
+  margin-inline: auto;
+  padding-block: clamp(1.2rem, 4vh, 2.75rem) 1.5rem;
+  color: var(--cab-ink);
+  font-family: system-ui, sans-serif;
+}
+
+.appliance-shell__heading {
+  display: flex;
+  justify-content: center;
+  margin-bottom: clamp(.8rem, 2.5vh, 1.75rem);
+}
+
+.appliance-shell__heading h1 {
+  margin: 0;
+  font: normal clamp(1.9rem, 5vw, 4.15rem)/1.03 Georgia, serif;
+  letter-spacing: -.045em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.appliance-shell__cab {
+  overflow: hidden;
+  border: 1px solid #897455;
+  border-radius: 14px;
+  background: #253431;
+  box-shadow: 0 1.2rem 4rem #06101280, inset 0 0 0 4px #172326;
+}
+
+.appliance-stage {
+  isolation: isolate;
+  position: relative;
+  min-height: clamp(25rem, 66svh, 50rem);
+  margin: 5px 5px 0;
+  overflow: hidden;
+  border-radius: 9px 9px 0 0;
+  background: radial-gradient(ellipse at 50% 47%, #294443, #162b2d 56%, #102124);
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.appliance-stage:active { cursor: grabbing; }
+.appliance-stage canvas,
+.appliance-stage__wedgings {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.appliance-stage__wedgings { pointer-events: none; }
+
+.appliance-stage__legend,
+.appliance-stage__selection,
+.appliance-stage__turn {
+  position: absolute;
+  z-index: 10;
+}
+
+.appliance-stage__legend {
+  top: clamp(.85rem, 3vw, 2.1rem);
+  left: clamp(.85rem, 3vw, 2.1rem);
+  pointer-events: none;
+}
+
+.appliance-stage__legend h2,
+.appliance-apron h2 {
+  margin: 0;
+  font: normal clamp(1.16rem, 2.55vw, 1.8rem)/1.12 Georgia, serif;
+}
+
+.appliance-stage__legend p,
+.appliance-apron__hinge p {
+  margin: .35rem 0 0;
+  color: var(--cab-brass);
+  font-size: .64rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.appliance-stage__selection {
+  bottom: 1rem;
+  left: clamp(.85rem, 3vw, 2.1rem);
+  max-width: calc(100% - 13rem);
+  pointer-events: none;
+}
+
+.appliance-stage__selection p { margin: 0; font-size: .86rem; }
+.appliance-stage__selection p + p { margin-top: .2rem; color: var(--cab-muted); font-size: .74rem; }
+
+.appliance-stage__turn {
+  right: clamp(.85rem, 3vw, 2.1rem);
+  bottom: .9rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  color: var(--cab-brass);
+  font-size: .67rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.appliance-stage__turn button,
+.appliance-apron__opening button {
+  display: inline-grid;
+  place-items: center;
+  min-height: 2.75rem;
+  color: var(--cab-ink);
+  border: 1px solid #967f57;
+  border-radius: 4px;
+  background-color: #203231;
+  cursor: pointer;
+}
+
+.appliance-stage__turn button { width: 2.75rem; font-size: 1.15rem; }
+
+.appliance-stage__wedge {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.appliance-stage__purchase {
+  width: .78rem;
+  height: .78rem;
+  border: 1px solid #fff0c1;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: #2c4540;
+  box-shadow: 0 0 0 3px #122321db;
+}
+
+.appliance-stage__wedge:hover .appliance-stage__purchase,
+.appliance-stage__wedge[aria-pressed="true"] .appliance-stage__purchase { background: #f6c979; }
+.appliance-stage__wedge-reading {
+  display: none;
+  position: absolute;
+  left: 2.5rem;
+  padding: .2rem .35rem;
+  color: var(--cab-ink);
+  border: 1px solid #9d865e;
+  border-radius: 3px;
+  background: #14282a;
+  font-size: .69rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.appliance-stage__wedge[data-reading-side="left"] .appliance-stage__wedge-reading {
+  left: auto;
+  right: 2.5rem;
+}
+
+.appliance-stage__wedge[aria-pressed="true"] .appliance-stage__wedge-reading { display: block; }
+
+.appliance-stage__turn button:hover,
+.appliance-apron__opening button:hover { background-color: #3e5145; }
+
+.appliance-shell :focus-visible {
+  outline: 2px solid #ffe1a7;
+  outline-offset: -2px;
+}
+
+.appliance-apron {
+  border-top: 2px solid #b79c6b;
+  background: #303b32;
+}
+
+.appliance-apron__hinge {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .8rem clamp(.85rem, 3vw, 2.1rem);
+  border-bottom: 1px solid #9c835d;
+  background: linear-gradient(105deg, #3b4335, #263834 60%);
+}
+.appliance-apron__hinge p { margin: 0 0 .27rem; }
+.appliance-apron__hinge a {
+  padding: .55rem .15rem;
+  color: var(--cab-brass);
+  font-size: .79rem;
+  text-underline-offset: .22em;
+}
+.appliance-apron__hinge a:hover { text-decoration: underline; }
+
+.appliance-apron__opening {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .5rem;
+  min-height: 3.2rem;
+  padding: .2rem clamp(.85rem, 3vw, 2.1rem);
+  perspective: 520px;
+  background: repeating-linear-gradient(130deg, #152737 0 7px, #182e3f 7px 8px);
+}
+
+.appliance-apron__opening p {
+  z-index: 1;
+  margin: 0;
+  color: var(--cab-ink);
+  font-size: .78rem;
+}
+.appliance-apron__opening button {
+  grid-column: 2;
+  grid-row: 1;
+  z-index: 1;
+  display: inline-flex;
+  gap: .55rem;
+  padding-inline: .65rem;
+  font-size: .77rem;
+}
+
+.appliance-apron__flap {
+  position: absolute;
+  inset: 0;
+  transform-origin: top center;
+  clip-path: polygon(0 0, 100% 0, 96% 100%, 4% 100%);
+  background: linear-gradient(100deg, #807052, #544d3a 40%, #685d44);
+  transition: transform .35s ease;
+}
+
+.appliance-shell[data-apron="down"] .appliance-apron__flap { transform: rotateX(-72deg); }
+
+@media (max-width: 40rem) {
+  .appliance-stage { min-height: clamp(25rem, 64svh, 38rem); }
+  .appliance-stage__selection {
+    bottom: 4.15rem;
+    max-width: calc(100% - 1.7rem);
+  }
+  .appliance-stage__turn { left: .85rem; right: auto; bottom: .65rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appliance-apron__flap { transition: none; }
+}

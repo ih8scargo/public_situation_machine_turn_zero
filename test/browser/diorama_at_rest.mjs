@@ -10,7 +10,7 @@ import {frame, projection, scene, sectionDistance, sectionPlane, subtract, unit}
 import {pick, surfaceHits} from "../../assets/js/workshop/floatationing/inspection.js"
 
 const apertureShell = process.env.DIORAMA_APERTURE === "1"
-const url = process.env.DIORAMA_URL ?? (apertureShell
+const requestedUrl = process.env.DIORAMA_URL ?? (apertureShell
   ? "http://127.0.0.1:4181/workshop/diorama-at-rest"
   : "http://127.0.0.1:4181/workshop/engineering-quarry/diorama-at-rest")
 assert(process.env.BROWSER_BIN, "Set BROWSER_BIN to a Chromium or Google Chrome executable.")
@@ -117,6 +117,62 @@ try {
   await command("Page.enable")
   await command("Runtime.enable")
   await command("Emulation.setDeviceMetricsOverride", {width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false})
+  const inspectionUrl = new URL(requestedUrl)
+  if (apertureShell) {
+    const shellUrl = new URL(requestedUrl)
+    shellUrl.searchParams.delete("inspection")
+    await command("Page.navigate", {url: shellUrl.href})
+    await wait("document.querySelector('#situationing-stage')?.dataset.yaw !== undefined")
+    assert.equal(await evaluate("document.querySelector('h1').textContent"), "The Public Situation Machine")
+    assert.equal(await evaluate("document.querySelectorAll('[data-wedging]').length"), 8)
+    assert.equal(await evaluate("Boolean(document.querySelector('#diorama-station-card'))"), false)
+
+    const yaw = () => evaluate("Number(document.querySelector('#situationing-stage').dataset.yaw)")
+    const apron = () => evaluate("document.querySelector('.appliance-apron__hinge').getBoundingClientRect().toJSON()")
+    const initialYaw = await yaw()
+    const initialApron = await apron()
+    await evaluate("document.querySelector('#situationing-stage').focus()")
+    await key("ArrowRight")
+    assert.ok(await yaw() > initialYaw)
+    assert.deepEqual(await apron(), initialApron)
+
+    await click("appliance-wedging-2")
+    assert.equal(await evaluate("document.querySelector('#appliance-wedging-2').getAttribute('aria-pressed')"), "true")
+    assert.match(await evaluate("document.querySelector('#appliance-wedging-reading').textContent"), /ROOMING\/02/)
+    const beforeFold = await yaw()
+    await click("appliance-apron-fold")
+    assert.equal(await evaluate("document.querySelector('#appliance-shell').dataset.apron"), "down")
+    assert.equal(await yaw(), beforeFold)
+    assert.equal(await evaluate("document.querySelector('#appliance-apron-reading').hidden"), false)
+    await click("appliance-apron-fold")
+    assert.equal(await evaluate("document.querySelector('#appliance-shell').dataset.apron"), "flat")
+
+    await command("Emulation.setDeviceMetricsOverride", {width: 390, height: 844, deviceScaleFactor: 1, mobile: false})
+    await wait("document.querySelector('#appliance-stage-canvas').width < 390")
+    assert.ok(await evaluate("document.documentElement.scrollWidth <= innerWidth"))
+    const beforeDrag = await yaw()
+    const point = await evaluate(`(() => {
+      const stage = document.querySelector('#situationing-stage')
+      stage.scrollIntoView({block: 'center'})
+      const bounds = stage.getBoundingClientRect()
+      return {x: bounds.x + bounds.width * .54, y: bounds.y + bounds.height * .22}
+    })()`)
+    await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...point})
+    await command("Input.dispatchMouseEvent", {type: "mouseMoved", buttons: 1, x: point.x + 45, y: point.y})
+    await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, x: point.x + 45, y: point.y})
+    assert.notEqual(await yaw(), beforeDrag)
+    assert.equal(await evaluate("document.querySelector('#appliance-wedging-2').getAttribute('aria-pressed')"), "true")
+    await shot("Coming Aboard - narrow.png")
+    await command("Emulation.setDeviceMetricsOverride", {width: 1440, height: 1100, deviceScaleFactor: 1, mobile: false})
+    await wait("document.querySelector('#appliance-stage-canvas').width > 1000")
+    await shot("Coming Aboard.png")
+
+    const railLink = await evaluate("document.querySelector('.appliance-apron__hinge a').href")
+    inspectionUrl.searchParams.set("inspection", "1")
+    assert.equal(railLink, inspectionUrl.href)
+    console.log("Coming Aboard: desktop and narrow screen, immediate turn, WEDGING selection and reversible fixed Apron passed.")
+  }
+  const url = inspectionUrl.href
   const navigation = await command("Page.navigate", {url})
   assert.equal(navigation.errorText, undefined)
   await wait("document.querySelector('#diorama-at-rest')?.dataset.ready === 'true'")

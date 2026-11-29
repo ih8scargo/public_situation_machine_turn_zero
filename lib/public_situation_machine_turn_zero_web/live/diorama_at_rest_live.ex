@@ -11,13 +11,22 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   alias PublicSituationMachineTurnZero.Workshop.GeometryExploration
 
   @impl true
-  def mount(_params, %{"storybooking_id" => browser_id}, socket) do
+  def mount(params, session, socket) do
+    if socket.assigns.live_action == :index and params["inspection"] != "1" do
+      {:ok, assign(socket, shell?: true, page_title: "The Public Situation Machine")}
+    else
+      mount_inspection(session, socket)
+    end
+  end
+
+  defp mount_inspection(%{"storybooking_id" => browser_id}, socket) do
     world = Diorama.build()
     registration = Storybooking.registration(world, Commissioning90544.witness())
     story = Storybooking.new(registration, StorybookingStaging.fetch(browser_id))
 
     {:ok,
      assign(socket,
+       shell?: false,
        page_title: "Diorama at Rest",
        engineering?: socket.assigns.live_action == :engineering,
        world: Jason.encode!(world),
@@ -42,6 +51,10 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   end
 
   @impl true
+  def handle_event("storybooking", _params, %{assigns: %{shell?: true}} = socket) do
+    {:reply, %{status: :error}, socket}
+  end
+
   def handle_event("storybooking", %{"action" => "sync"}, socket) do
     {:reply, %{status: :ok, state: Storybooking.read(socket.assigns.story)}, socket}
   end
@@ -77,6 +90,98 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   end
 
   @impl true
+  def render(%{shell?: true} = assigns) do
+    ~H"""
+    <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+      <main id="appliance-shell" class="appliance-shell" phx-hook="ApplianceShell" phx-update="ignore">
+        <header class="appliance-shell__heading">
+          <h1>The Public Situation Machine</h1>
+        </header>
+
+        <section class="appliance-shell__cab" aria-label="From within the CAB">
+          <div
+            id="situationing-stage"
+            class="appliance-stage"
+            role="region"
+            aria-label="Situationing Stage over across"
+            aria-describedby="appliance-turn-help"
+            tabindex="0"
+          >
+            <div class="appliance-stage__legend">
+              <h2>Situationing Stage</h2>
+              <p>OVER ACROSS</p>
+            </div>
+            <canvas id="appliance-stage-canvas" aria-hidden="true"></canvas>
+            <div
+              id="appliance-wedgings"
+              class="appliance-stage__wedgings"
+              aria-label="Proposed Snail House CUBICALs"
+            >
+              <button
+                :for={rooming <- 1..8}
+                id={"appliance-wedging-#{rooming}"}
+                type="button"
+                class="appliance-stage__wedge"
+                data-wedging={rooming}
+                aria-label={"Select Snail House WEDGING #{rooming}"}
+                aria-pressed="false"
+              >
+                <span class="appliance-stage__purchase" aria-hidden="true"></span>
+                <span class="appliance-stage__wedge-reading" aria-hidden="true">ROOMING/{String.pad_leading(
+                  to_string(rooming),
+                  2,
+                  "0"
+                )}</span>
+              </button>
+            </div>
+
+            <div class="appliance-stage__selection" aria-live="polite">
+              <p id="appliance-wedging-reading">Eight Snail House CUBICALs · proposed</p>
+              <p id="appliance-wedging-effect">Select a WEDGING in the stage to regard its fold.</p>
+            </div>
+
+            <div class="appliance-stage__turn" role="group" aria-label="Turn AROUND ABOUT">
+              <button id="appliance-turn-left" type="button" aria-label="Turn AROUND ABOUT left">←</button>
+              <span>AROUND ABOUT</span>
+              <button id="appliance-turn-right" type="button" aria-label="Turn AROUND ABOUT right">→</button>
+              <span id="appliance-turn-help" class="sr-only">
+                Drag the stage sideways or use the left and right arrow keys to turn around the vertical axis.
+              </span>
+            </div>
+          </div>
+
+          <section class="appliance-apron" aria-labelledby="appliance-apron-title">
+            <div class="appliance-apron__hinge">
+              <div>
+                <p>FROM WITHIN THE CAB</p>
+                <h2 id="appliance-apron-title">Stage Apron</h2>
+              </div>
+              <.link href="/workshop/diorama-at-rest?inspection=1">
+                Inspect RAIL /000 <span aria-hidden="true">↗</span>
+              </.link>
+            </div>
+            <div class="appliance-apron__opening">
+              <p id="appliance-apron-reading" aria-live="polite" hidden>
+                DOWN TOWARD the architecture behind the monitor
+              </p>
+              <div class="appliance-apron__flap" aria-hidden="true"></div>
+              <button
+                id="appliance-apron-fold"
+                type="button"
+                aria-pressed="false"
+                aria-controls="appliance-apron-reading"
+              >
+                <span id="appliance-apron-action">Preview RE-STEP</span>
+                <span id="appliance-apron-direction" aria-hidden="true">↓</span>
+              </button>
+            </div>
+          </section>
+        </section>
+      </main>
+    </Layouts.app>
+    """
+  end
+
   def render(assigns) do
     ~H"""
     <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
@@ -93,6 +198,9 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         data-storybooking={@story_seed}
       >
         <header class="diorama-heading">
+          <.link :if={not @engineering?} href="/workshop/diorama-at-rest">
+            Return to The Public Situation Machine
+          </.link>
           <p class="diorama-overline">Engineering Hall · Storybooking</p>
           <h1>Diorama at Rest</h1>
           <p>Standing FROM ZERO <span aria-hidden="true">·</span> Regarding only</p>
