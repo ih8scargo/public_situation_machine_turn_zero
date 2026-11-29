@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Third Inspectioning · Coming Aboard</title>
+<style>
+:root{color-scheme:light;--paper:#f7f4ec;--ink:#193335;--edge:#9bb1a8;--sea:#17666c;--faint:#e9eee8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,2.6rem)}
+h1,h2,h3{line-height:1.12;margin:.3rem 0 .75rem}h1{font:clamp(2.45rem,7vw,4.65rem)/1.02 Georgia,serif}
+button,select,input{font:inherit}button,select{background:#fff;color:var(--ink);border:1px solid var(--edge);border-radius:.45rem;padding:.44rem .66rem;max-width:100%}
+button:hover,button[aria-pressed=true]{background:#cee6dc}button:disabled{opacity:.55}a{color:#165b66}
+p{margin:.35rem 0 .8rem}nav,.controls{display:flex;gap:.48rem .75rem;flex-wrap:wrap;margin:.72rem 0;align-items:center}
+section{margin:1.15rem 0;padding:clamp(.75rem,2.5vw,1.4rem);background:#ffffff;border:1px solid var(--edge);border-radius:.8rem}
+img,svg{display:block;width:100%;border-radius:.7rem;background:var(--faint)}
+svg{aspect-ratio:2.4/1;font:13px system-ui,sans-serif}#fabric{touch-action:none;cursor:crosshair}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:.8rem}
+output{display:block;margin:.65rem 0;overflow-wrap:anywhere}strong{font-weight:700}details{margin-top:.6rem}
+:focus-visible{outline:2px solid #9c4d24;outline-offset:3px}[hidden]{display:none!important}summary{cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<header><p>PUBLIC-SITUATION-MACHINE- · ENGINEERING HALL</p>
+<h1>Approaching the Machine</h1>
+<p>Third Inspectioning · Coming Aboard and Standing Fashioning FROM HERE</p>
+<nav><a href="#plates">Plates</a><a href="#approach">Coming Aboard</a><a href="#rooming">ROOMING</a><a href="#pocketing">Regarding Ball</a><a href="#cab">CAB</a><a href="#table">Fashion UPON the Table</a></nav>
+</header>
+<section id="plates"><h2>THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE</h2>
+<div class="controls"><label for="plate">Plate family</label><select id="plate"></select></div>
+<img id="image" alt="A · Approaching, entering and seating" src="plates/a-approaching.svg">
+<details><summary>Engineering records</summary>
+<nav><a href="README.md">Index and procedure</a><a href="geometry.md">Signed geometry</a><a href="measurements.json">Numerical witness</a><a href="garage.md">Spare Parts Garage</a><a href="flat.md">Flat studies</a><a href="commissioning.md">Draft toward Gobbs</a></nav>
+<p id="custody"></p></details>
+</section>
+<section id="approach"><h2>Come to stand UPON the Seat</h2>
+<div class="controls"><button id="lateral">Trace the receiving course</button><button id="front">Test the straight course</button><button id="clasp" disabled>CLASP the chart</button><button id="unclasp" disabled>UN-CLASP Regarding</button></div>
+<svg id="approach-plan" viewBox="0 0 672 280" role="img" aria-label="Approach courses in XZ"></svg>
+<output id="approach-result" aria-live="polite"></output>
+</section>
+<section id="rooming"><h2>Open THIS ONE ROOMING</h2>
+<div class="controls">
+<button id="ground-ref" aria-pressed="false">Appoint Seat-level reference</button><button id="over-ref" aria-pressed="false">Appoint overhead reference</button>
+<button id="oppose">Test opposed sweep</button><button id="reset-planes">Reset appointments</button></div>
+<svg id="rooming-section" viewBox="0 0 672 280" role="img" aria-label="Phone sweep, two reference planes and terrestrial monitor"></svg>
+<output id="plane-result" aria-live="polite"></output>
+<div class="controls"><button id="temple">Bring phone toward temple</button><button id="gallery">Cross ZERO–ONE reference</button></div>
+<output id="return-result" aria-live="polite"></output>
+</section>
+<section id="pocketing"><h2>Regard the same Pocketing</h2>
+<div class="controls">
+<label for="bearing">Regarding</label><select id="bearing"><option value="front">Flat from front</option><option value="side">Oblique from the side</option><option value="rings">Inspect four bellows sections</option></select>
+<button id="cast">Cast TOWARD the COB</button></div>
+<svg id="pocket-view" viewBox="0 0 672 280" role="img" aria-label="Same material from different Regardings"></svg>
+<output id="pocket-result" aria-live="polite"></output><output id="cast-result" aria-live="polite"></output>
+</section>
+<section id="cab"><h2>Regard FROM WITHIN the CAB</h2>
+<label for="office">Apparatus</label><select id="office"></select>
+<div id="office-result" aria-live="polite"></div>
+<div class="controls"><button id="hook">Lift the Telephone Cup</button><button id="hook-return">Return to Hook</button><button id="axis">Compare Cup and Needle axes</button></div>
+<output id="cup-result" aria-live="polite"></output>
+</section>
+<section id="table"><h2>Fashion UPON the RE-Surfacing Table</h2>
+<div class="controls"><button id="hold">Hold a piece of Time</button><button id="purchase" disabled>Take Needle purchase</button>
+<button id="add-point" disabled>Add a point by keyboard</button><button id="release" disabled>Relinquish</button><button id="refashion" disabled>Refashion</button><button id="re-regard" disabled>RE-REGARD antecedent</button></div>
+<details><summary>Inspect FOUR and ONE-AND-A-HALF over one paired TURN</summary>
+<label>Paired index <input type="range" id="paired" min="0" max="100" value="0"></label>
+<svg id="extent-view" viewBox="0 0 672 280" role="img" aria-label="Paired Groundward and Table displacement"></svg>
+<output id="paired-result" aria-live="polite"></output>
+</details>
+<label for="sample">Keyboard point above the working chord</label> <input type="range" id="sample" min="-25" max="65" value="30">
+<svg id="fabric" viewBox="0 0 672 280" role="img" aria-label="Table working chord and authored String; use keyboard point button as alternative to pointer tracing"></svg>
+<output id="fashion-result" aria-live="polite"></output>
+<div class="controls">
+<label>Shoe comparison <select id="shoe"><option value="0">ONE · snug</option><option value="1" selected>TWO · medium</option><option value="2">THREE · loose</option></select></label>
+<label>Lanterning marks <select id="bugs"><option value="0">None</option><option value="1">ONE</option><option value="2">TWO</option><option value="3">THREE</option></select></label>
+<label>Bunkhouse reference <select id="bunk"><option>3</option><option selected>6</option><option>12</option></select></label>
+<button type="button" id="roundabout" aria-pressed="false">Regard from ROUNDABOUT</button>
+<button type="button" id="rezip" disabled>Inspect COB RE-ZIPPERING</button></div>
+<svg id="enable-view" viewBox="0 0 672 280" role="img" aria-label="Retained Rail, comparison Shoe patch, Lanterning and Bunkhouse span"></svg>
+<output id="enable-result" aria-live="polite"></output>
+<details><summary>Developed extent and source custody</summary><p id="extent"></p><p id="frozen"></p></details>
+</section>
+</main>
+<script type="application/json" id="records">@@DATA@@</script>
+<script>
+"use strict";
+const d=JSON.parse(document.getElementById("records").textContent);
+const get=id=>document.getElementById(id);
+const tell=(id,value)=>get(id).textContent=value;
+const on=(id,handler)=>get(id).addEventListener("click",handler);
+const flag=(id,value)=>get(id).setAttribute("aria-pressed",String(value));
+const fmt=(value,digits=3)=>Number(value.toFixed(digits)).toString();
+const xyz=a=>"("+a.map(x=>fmt(x)).join(", ")+")";
+const options=(id,rows)=>get(id).replaceChildren(...rows.map(([value,title])=>new Option(title,value)));
+const change=(id,fn)=>get(id).addEventListener("change",fn);
+function draw(id,tag,attrs,text){
+  const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+  if(text!=null)node.textContent=text;
+  get(id).append(node);
+}
+function plot(id,points,style="source"){
+  if(points.length<2)return;
+  const color={source:"#17666c",trial:"#a05218",blocked:"#963c4d",ref:"#718481",held:"#174d97"}[style];
+  draw(id,"polyline",{points:points.map(p=>p.join(",")).join(" "),fill:"none",stroke:color,
+      "stroke-width":2.5,"stroke-dasharray":style==="source"||style==="held"?"none":"6 4"});
+}
+function mark(id,[x,y],text,style="#17666c"){
+  draw(id,"circle",{cx:x,cy:y,r:4,fill:style});
+  if(text)draw(id,"text",{x:x+7,y:y-7,fill:"#163c3a"},text);
+}
+const clear=id=>get(id).replaceChildren();
+const yz=p=>[100+130*(p[2]+4),242-62*p[1]];
+options("plate",d.plates);
+change("plate",()=>{
+  get("image").src="plates/"+get("plate").value+".svg";
+  get("image").alt=get("plate").selectedOptions[0].text;
+});
+tell("custody","Inspected "+d.baseline+" · executable geometry "+d.implementation+" · World "+d.world);
+let seated=false, attached=false;
+function approach(path, report){
+  const id="approach-plan", xy=p=>[145+(p[0]-2)*112,58-53*p[2]];
+  clear(id);
+  const [a,b]=d.bounds["cb:monitor"];
+  plot(id,[xy(a),xy([b[0],a[1],a[2]])]);
+  mark(id,xy([a[0],a[1],a[2]]),"Retained monitor");
+  mark(id,xy(d.assembly.wheel),"Wheel");
+  mark(id,xy(d.eye),"Seat / TWO");
+  mark(id,xy(d.zero),"XT · ZERO");
+  plot(id,[xy(d.zero),xy(d.foot)],"ref");
+  plot(id,[xy([2.72,1.5,-2.48]),xy([3.28,1.5,-2.48])],"trial");
+  const [seatLow,seatHigh]=d.bounds["cb:seat"];
+  plot(id,[seatLow,[seatLow[0],seatLow[1],seatHigh[2]],seatHigh,[seatHigh[0],seatHigh[1],seatLow[2]],seatLow].map(xy));
+  if(path)plot(id,d.approach[path].map(xy),path==="straight"?"blocked":"trial");
+  tell("approach-result",report);
+  get("clasp").disabled=!seated || attached;
+  get("unclasp").disabled=!attached;
+}
+on("lateral",()=>{
+  seated=true;
+  approach("lateral","Lateral eye-gauge comparison clears sampled stock by at least "+fmt(d.approach.sampledLateral[1])+" extent. TWO is the target; whole-body fit is YELLOW.");
+});
+on("front",()=>approach("straight","Refused in retained geometry: "+d.approach.straightHits.join(" · ")+". The previous seated/attached relationship is retained."));
+on("clasp",()=>{attached=true;approach("lateral","CLASPED in the comparison. The near Regarding and fixed Projectioning share the retained Seat/Post address.");});
+on("unclasp",()=>{attached=false;approach(null,"UN-CLASPED Regarding is released from the local attachment. The monitor plane, Seat and stock remain fixed.");});
+approach(null,"The Seat stands FOR reception. Compare the lateral and straight paths.");
+
+let ground=false, overhead=false, sign=1, order=[];
+let retreat=null;
+function rooming(){
+  const id="rooming-section", f=d.framing;
+  clear(id);
+  plot(id,[yz([3,0,-3.95]),yz([3,0,-.9])]);
+  plot(id,[yz([3,1,-3.95]),yz([3,1,-.9])],ground?"source":"ref");
+  plot(id,[yz([3,-.05,-1]),yz([3,3.4,-1])]);
+  plot(id,[yz([3,0,d.fixed.rear]),yz([3,3.1,d.fixed.rear])],overhead?"source":"ref");
+  mark(id,yz([3,3.3,-1]),"Monitor");
+  mark(id,yz(d.seat),"Seat ONE");
+  mark(id,yz(d.zero),"Ground / ZERO");
+  if(ground){
+    plot(id,[yz(d.seat),yz(d.zero)],"held");
+    plot(id,f.ground.phoneSample.map(yz),"trial");
+    mark(id,yz(f.ground.phoneSample[1]),"Phone / Seat plane");
+  }
+  if(overhead || sign<0){
+    const cut=sign>0?f.overhead.samples:f.overhead.opposed.slice(0,10).concat([f.overhead.negativeGroundHit]);
+    plot(id,cut.map(yz),sign>0?"trial":"blocked");
+    mark(id,yz(sign>0?f.overhead.overRear:f.overhead.negativeGroundHit),sign>0?"UP OVER":"Ground refusal",sign>0?"#a05218":"#963c4d");
+  }
+  if(retreat){
+    const r=f.returns;
+    const y=.5, z=-2.5;
+    plot(id,[yz([3,y-.6,z-.6]),yz([3,y+.85,z+.85])],"ref");
+    plot(id,r[retreat].map(yz),"held");
+    mark(id,yz(r[retreat].at(-1)),retreat==="galleryRetreat"?"Crossed":"Temple");
+  }
+  flag("ground-ref",ground);flag("over-ref",overhead);
+  const established=ground&&overhead;
+  get("rooming").dataset.pair=established?"seat:y=1|rear:z=-3.34":"pending";
+  get("rooming").dataset.fixed=d.pose;
+  const report=established?"Same pair established. Seat y=1, rear z=−3.34; common seam along X. Aperture ready in this comparison.":
+    (order.length? "First reference recorded. The second uses the same retained material.":"Both references are available for appointmenting.");
+  tell("plane-result",report+(order.length?" Order: "+order.join(" → ")+".":"")+
+    (sign<0?" Opposed sweep reaches Ground first; previous positive appointment retained.":""));
+}
+on("ground-ref",()=>{if(!ground)order.push("Seat-level");ground=true;sign=1;rooming();});
+on("over-ref",()=>{if(!overhead)order.push("overhead");overhead=true;sign=1;rooming();});
+on("oppose",()=>{sign=-1;rooming();});
+on("reset-planes",()=>{ground=false;overhead=false;order=[];sign=1;retreat=null;tell("return-result","");rooming();});
+on("temple",()=>{
+  retreat="abbreviatedRetreat";rooming();
+  const r=d.framing.returns;
+  tell("return-result","Temple comparator "+fmt(r.templeBehindEyes)+" behind eye and "+fmt(r.templeAboveNose)+
+     " above nose. It stays on the same side of the ZERO–ONE plane. Actual RE-STEPPING remains held.");
+});
+on("gallery",()=>{
+  retreat="galleryRetreat";rooming();
+  const r=d.framing.returns.seamSigns;
+  tell("return-result","Separate Gallery comparator crosses from "+fmt(r[0])+" to "+fmt(r[2])+
+    " signed extent. RE-SET refers the local comparison to ZERO→ONE. Retained material stays addressable; physical RE-PITTONING held.");
+});
+rooming();
+
+let castShown=false;
+function pocket(){
+  const id="pocket-view", current=get("bearing").value, m=d.pocket;
+  clear(id);
+  if(current==="rings"){
+    const project=p=>[170+126*(p[0]-3)+224*(p[2]+1.035),165-118*(p[1]-2.4)-87*(p[2]+1.035)];
+    for(const ring of m.rings){plot(id,[...ring.corners,ring.corners[0]].map(project),"trial");mark(id,project(ring.center),ring.address);}
+    if(castShown){
+      plot(id,m.rings.map(r=>project(r.center)),"blocked");
+      mark(id,project(m.monitorIntersection),"Retained stock refusal","#963c4d");
+    }
+    tell("pocket-result","Four individually Flat .62 sections. Developed arc "+fmt(m.developedArc)+
+       ", chord "+fmt(m.endChord)+" extent. The detached center ray hits retained monitor stock.");
+    return;
+  }
+  const side=current==="side";
+  const p=a=>[95+(side?a[2]*113+a[0]*35:a[0]*103),230-67*a[1]-(side?13*a[2]:0)];
+  const flat=m.witnesses[0].point, stock=m.witnesses[1].point, empty=m.witnesses[2].point;
+  plot(id,[[1.3,.78,1.2],[2.3,.78,1.2],[2.3,1.85,1.2],[1.3,1.85,1.2],[1.3,.78,1.2]].map(p));
+  mark(id,p(flat),"Flat reference");
+  plot(id,[[2.95,1.15,1.1],[3.27,1.15,1.1],[3.27,2.15,1.1],[2.95,2.15,1.1],[2.95,1.15,1.1]].map(p),"ref");
+  if(side){plot(id,[[3.3,.85,1.2],stock].map(p),"held");mark(id,p(stock),"Standing OUT", "#174d97");}
+  plot(id,[p(empty),[p(empty)[0]-20,p(empty)[1]+9]],"trial");
+  tell("pocket-result",side ?
+    "The previously occluded material stands OUT from its plane. The unfashioned interval remains empty." :
+    "The Flat inscription is legible. Its depth is unresolved from this bearing. The out-standing material is occluded and remains in source custody. The unfashioned interval is empty.");
+}
+change("bearing",pocket);
+on("cast",()=>{
+  if(ground && overhead){
+    castShown=true;
+    get("bearing").value="rings";
+    pocket();
+    tell("cast-result","Prospective cast reads "+d.rail[5].id+" TOWARD HERE. Aperture and Human position retained. The marked center path meets retained monitor stock. Cross-chart Net and COB receiving remain held.");
+  }else tell("cast-result","Establish the two ROOMING references before inspecting the cast. No change of Standing.");
+});
+pocket();
+
+options("office",d.offices.map(r=>[r[0],r[1]]));
+function office(){
+  const row=d.offices.find(r=>r[0]===get("office").value);
+  get("office-result").replaceChildren(
+    Object.assign(document.createElement("h3"),{textContent:row[1]}),
+    ...row.slice(2).map(s=>Object.assign(document.createElement("p"),{textContent:s}))
+  );
+}
+change("office",office);office();
+on("hook",()=>tell("cup-result","Off-Hook comparison · communication line opens. Telephone budget retained at "+fmt(d.assembly.hookBudget,6)+" extent."));
+on("hook-return",()=>tell("cup-result","Returned to Hook; communication line closes. Rear COB Sounding Cup remains separately addressed."));
+on("axis",()=>tell("cup-result","Coaxial mock bore leaves "+fmt(d.assembly.trialBoreMargin)+
+  " radial clearance, while native Needle direction +Y sits "+fmt(d.assembly.needleDistanceOffHubAxis)+" extent off the trial column. Direct common mounting refuses."));
+
+function paired(){
+  const n=Number(get("paired").value)/100, id="extent-view";
+  clear(id);
+  plot(id,[[90,96],[490,96]],"ref");
+  plot(id,[[90,185],[240,185]],"ref");
+  plot(id,[[90,96],[90+400*n,96]],"source");
+  plot(id,[[90,185],[90+150*n,185]],"held");
+  mark(id,[90,96],"Groundward reference");
+  mark(id,[490,96],"HERE");
+  mark(id,[90,185],"Table working chord");
+  mark(id,[240,185],"1.5");
+  tell("paired-result","Paired index "+fmt(n,2)+" · Groundward "+fmt(4*n)+" · Table "+fmt(1.5*n)+
+    " extent. Endpoint and source basis remain independently held. No actual operationing or payout follows.");
+}
+get("paired").addEventListener("input",paired);
+paired();
+
+let holding=false, purchased=false, working=[], saved=[], selected=-1, drawing=false;
+const fit=p=>[122+395*p[0],142-154*p[1]];
+const tableMarkers=()=>[[122,142],[320,142],[517,142]];
+function table(firstMessage){
+  const id="fabric", chosen=selected>=0?saved[selected]:[];
+  clear(id);
+  plot(id,tableMarkers());
+  for(const [i,p] of tableMarkers().entries())mark(id,p,["FROM working chord","Midpoint","TOWARD 1.5"][i]);
+  if(chosen.length)plot(id,chosen.map(fit),"held");
+  if(working.length){plot(id,working.map(fit),"trial");mark(id,fit(working.at(-1)),"");}
+  const visible=working.length?working:chosen;
+  const developed=visible.slice(1).reduce((sum,p,i)=>sum+1.5*Math.hypot(p[0]-visible[i][0],p[1]-visible[i][1]),0);
+  const projected=visible.slice(1).reduce((sum,p,i)=>sum+1.5*Math.abs(p[0]-visible[i][0]),0);
+  tell("extent","Preview developed "+fmt(developed)+" · X projected "+fmt(projected)+
+    " extent. Paired architectural witness: FOUR Groundward, ONE-AND-A-HALF Table. Neither is inferred from the traced curve.");
+  tell("frozen","Frozen pose "+d.pose+" · established unrelated material remains readable.");
+  if(firstMessage)tell("fashion-result",firstMessage);
+  get("hold").disabled=holding;get("purchase").disabled=!holding||purchased;
+  get("add-point").disabled=!purchased;get("release").disabled=!purchased||working.length<2;
+  get("re-regard").disabled=!saved.length;get("refashion").disabled=holding||!saved.length;get("rezip").disabled=!saved.length;
+}
+function start(){holding=true;purchased=false;working=[];table("Time held. Take the Needle purchase before shaping the witness.");}
+on("hold",start);on("refashion",start);
+on("purchase",()=>{purchased=holding;working=[[0,0]];table("Trial purchase retained. Trace in the section, or set the keyboard point and add it.");});
+on("add-point",()=>{
+  if(!purchased)return;
+  const x=Math.min(1,working.at(-1)[0]+.14);
+  working.push([x,Number(get("sample").value)/100]);table("The Human chose the next point. Machine lengths are available below.");
+});
+function capture(event){
+  const matrix=get("fabric").getScreenCTM().inverse();
+  const p=new DOMPoint(event.clientX,event.clientY).matrixTransform(matrix);
+  if(p.x<117||p.x>525||p.y<34||p.y>184||working.length>=256)return;
+  const v=[(p.x-122)/395,(142-p.y)/154], previous=working.at(-1);
+  if(Math.hypot(v[0]-previous[0],v[1]-previous[1])>.014){working.push(v);table("Authoring preview. The machine reads the chosen curve.");}
+}
+get("fabric").addEventListener("pointerdown",e=>{
+  if(purchased){drawing=true;get("fabric").setPointerCapture(e.pointerId);capture(e);}
+});
+get("fabric").addEventListener("pointermove",e=>{if(drawing&&purchased)capture(e);});
+for(const event of ["pointerup","pointercancel","lostpointercapture"])get("fabric").addEventListener(event,()=>{drawing=false;});
+on("release",()=>{
+  if(working.length<2 || !purchased)return;
+  saved.push(working);
+  selected=saved.length-1;working=[];holding=false;purchased=false;
+  table("Relinquished detached witness "+(selected+1)+". Its appearance is retained. Machine/COB receipt, closure and installed securing remain held.");
+});
+on("re-regard",()=>{
+  selected=(selected+saved.length-1)%saved.length;
+  table("RE-REGARDING antecedent "+(selected+1)+" of "+saved.length+". Source shape and custody retained.");
+});
+on("rezip",()=>tell("fashion-result","COB can OUT-Read candidate source "+(selected+1)+". Material RE-ZIPPERING refuses without signed closure, actual fitted receiver and authorization. The source remains readable."));
+let round=false;
+function enabling(){
+  const id="enable-view", i=Number(get("shoe").value), bug=Number(get("bugs").value), n=get("bunk").value;
+  const suffix=d.bunkhouseTies[n].toward.split("/").at(-1);
+  const index=Number(suffix);
+  const point=(p,k)=>[96+2.7*k,151-25*(p[1]-1.5)];
+  clear(id);
+  plot(id,d.rail.map((r,k)=>point(r.point,k)));
+  for(let k=0;k<bug;k++){const s=d.rail[3+5*k];mark(id,point(s.point,3+5*k),"", "#ad651c");}
+  const from=d.rail[index-1], to=d.rail[index], t=d.bunkhouseTies[n].parameter, anchor=d.bunkhouseTies[n].point;
+  plot(id,[[96,198],[96+2.7*(index-1+t),198]],"trial");
+  mark(id,[96+2.7*(index-1+t),198],n+" extents");
+  plot(id,[[66,53],[138,53]],"ref");
+  draw(id,"text",{x:150,y:60,fill:"#163c3a"},"Receiving section / Shoe contact");
+  const width=600*d.shoeTrial.widths[i];
+  plot(id,[[102-width/2,66],[102+width/2,66]],i===2?"blocked":"trial");
+  tell("enable-result",(round?"ROUNDABOUT readback · inspect eligible COB course. ":"Longhouse readback · regard retained material FOR staging. ")+"The same source geometry stays in view. "+bug+
+    " Lanterning marks in the comparison. Shoe side margin "+fmt(d.shoeTrial.margins[i])+
+    " in detached .12 section. Bunkhouse "+n+" extent lead ties between "+from.id.split("/").at(-1)+
+    " and "+to.id.split("/").at(-1)+" at "+xyz(anchor)+". Actual Footings and mounted ties remain held.");
+}
+for(const id of ["shoe","bugs","bunk"])change(id,enabling);
+on("roundabout",()=>{round=!round;flag("roundabout",round);enabling();});
+enabling();table("Begin with the working chord and no authored material.");
+</script>
+</body>
+</html>

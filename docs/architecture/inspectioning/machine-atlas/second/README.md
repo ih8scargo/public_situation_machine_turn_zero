@@ -1,6 +1,8 @@
 # MACHINE ATLAS · SECOND INSPECTIONING
 ## FROM SIX INWARD AND FROM SIX OUTWARD
 
+> [Third Inspectioning · Approaching the Machine](../third/README.md) carries this evidence forward and returns the prospective consolidation commissioning for Human issuance.
+
 **Engineering Bill Ten · 28 November 2026 · FOR Human Inspectioning**
 
 **NINE is the ninth Segmentationing. Its INNER FACE stands. Its OUTER FACE is absent until the Constitutioning Human comes to stand FROM WITHIN.** This supersedes the first Atlas’s narrower or erroneous readings of NINE. The old radius-nine witness remains an inherited Regarding comparison. No drawing in this return supplies a physical NINE mount. The Observer at the Annex can Regard TOWARD the INNER FACE, EIGHT and the whole Tuple without changing the Standing. Survey both eyes OVER ACROSS the SEAM and the favored YT TOWARD YT course before placing surface Inscriptionings.

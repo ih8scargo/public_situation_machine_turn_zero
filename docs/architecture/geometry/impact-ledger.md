@@ -165,3 +165,8 @@ Table/Alcove mounting, new Card law or RE-STEP authority. See the
 ### Machine Atlas Second Inspectioning · November 28
 
 The Human appoints nine Segmentationings, the INNER FACE of NINE, and the OUTER FACE conditional upon coming to stand FROM WITHIN. The Observationing Annex is the perch at NINE. This updates the prior NINE Regarding-only language. The prior radius-nine witness, EIGHTH face frames, rigid SIX and frozen pose retain their exact source custody. Signed NINE face mounts, embodied alignment THROUGH the SEAM, YT TOWARD YT receiving, and material implications of RE-Surfacing remain YELLOW. The [Second Inspectioning](../inspectioning/machine-atlas/second/README.md) supplies current registers and detached comparison witnesses. The Human stop holds.
+
+
+### Third Inspectioning · Approaching and fashioning · November 28
+
+The Human particularizes FOUR extents Groundward of Contraption movement TOWARD the Human and ONE-AND-A-HALF extents of Table-side Resolutioning per corresponding TURN. The [Third Inspectioning](../inspectioning/machine-atlas/third/README.md) gives detached signed comparators for both, with distinct reference planes, approach and scope-limited receiver refusals. The accounted ratio does not install a coupling. Body fit, aperture fit, CO-Bobbining assembly and actual material RE-ZIPPERING remain held. Rigid SIX, frozen pose, original/corrected EIGHTH, earlier reports and the Human stop retain their source custody.
