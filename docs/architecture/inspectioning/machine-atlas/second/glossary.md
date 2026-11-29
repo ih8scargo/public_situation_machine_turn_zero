@@ -1,0 +1,21 @@
+# Glossary supplement
+
+The [standing register](../../../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) holds the authorized morphology. This document records local vocabulary, its role and the remaining engineering registrations. [Atlas I glossary](../glossary.md) retains its historical office and source witnesses. For directional usage and alternatives use the [Prepositioning Table](prepositionings.md).
+
+| Form | Office | Engineering witness |
+| --- | --- | --- |
+| EMBODYINGMENTING INHABITATIONING FROM WITHIN HERE | Human’s situated occupation and fashioning through the architectural relation. THERE and OVER ACROSS can remain within HERE. | L01–L04, S06 and S09. Actual hardware/pose registration YELLOW. |
+| SIX INWARD · SIX OUTWARD | Two compass readings FROM invariant SIX through the architecture AT REST. | A2/A3. Reference directions independent of a claim about signed embodied faces. |
+| SEVEN · Deformationing | SEVEN registers particular relations between fixed SIX and signed EIGHT. Deformationing can be semantical, registration/Projectioning, pose-related or material. | End-fixed lift and v14 rigid pose show different kinds of changes. |
+| NINE · INNER FACE · OUTER FACE | Ninth architectural Segmentationing. INNER FACE stands. OUTER FACE is conditional upon the Human coming to stand FROM WITHIN. Every subdivision is an interface. | S09, W09. Signed mount and YT reception YELLOW. |
+| ZEROETH BEARINGING · THIS ONE CURRENT LOCAL MOMENT | Retained TOWARD HERE, FOR the local relation UNDER FROM HERE. The occasion of embodied standing remains separately identified. | Preserve native ZERO and axle; calibration to NOT-TIME basis YELLOW. |
+| THE NOT-TIME RELATIONING | Bottom line identified with NINE, through ZEROETH. Two half-extents distinguish the Human’s moments, one recorded COB office across that differentiation. | L13 normalized spatial comparator; signed mount and central anchor unregistered. |
+| Head of String · interim Tail of String · official Tail of String | Head supports UP, interim Tail and trailing toe hold corner open for Regard, official Tail appointed toward 45° DOWN closure. Actual closure and relinquishment independently witnessed. | C1 and W10, separately retained Eye and Mouth wedges. |
+| THIS ONE TRAVERSALING SEAT FOR STANDING UP SEATED UPON. | Human-appointed Seat inscription; the Landinging enables its support, staging and understanding relations. | L04, I01; document native Pan and body pose independently. |
+| Chaining Thing · Seat Cushion · Caterpillar Tunnel | Chain affords CO-Bobbining and traverses same Cushion region prior to Tunnel; extent is retained during accumulation. | J02, D1. Localized finite match remains to be demonstrated. |
+| Observationing Annex · Observationing Net · Mouthing of Observationing Harbor | Perch at NINE, cast-to-COB means of taking Regard, and later inlet of YT TOWARD YT. | J04. Keep historical Harbor, visible Annex, and physical Net mounts independently sourced. |
+| INQUIRING-MENTING · QUESTIONING-MENTING | Human inquiry toward Pocketing, followed by deterministic COB reply with eligible architectural alternatives. | W07. ABOVE/BELOW reference vs UP/DOWN operation; intent requires Human. |
+| STANDING · RE-STANDING · REGARDING · RE-REGARDING | Existing standing, consequent historic re-furnishing, initial viewing and renewed view of retained relation, respectively. | W06/W12. A refashioning TOWARD RE-STANDING precedes its own qualified receipt. |
+| EN-STANDING-MENTING · Rigid Pointer · Indexed Length | Antecedent record or draft, inflexible pointer to the whole indexed length, and full furnished extent standing through the index. | L14. The index locates source occurrence while attached ray, curvature and material extent retain separate evidence. |
+| RE-Surfacing · Donut Helmet Thing · THROUGHING | Human fashioning UPON Table and prospective common-geometry globular regard. A material read affords THROUGHING when bent and faced by the addressed geometry. | F1, W11. Flat, mobile and globular share source identity; actual optical registration YELLOW. |
+| STEADY PLUS STEADY | Particular medium Configurationing FOR relevant Furnishmenting. | Historical record and F05. A reference for continued furnishing; no scalar threshold inferred. |

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machine Atlas · Second Inspectioning</title>
+<style>
+:root{color-scheme:dark;--paper:#f3f7f6;--tint:#c7e3dc;--body:#13252b;--edge:#537179;--panel:#1b353d}
+*{box-sizing:border-box}body{margin:0;background:var(--body);color:var(--paper);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,2.6rem)}
+h1,h2,h3{line-height:1.12;margin:.3rem 0 .75rem}h1{font:clamp(2.2rem,6vw,4rem)/1.05 Georgia,serif}
+a{color:var(--tint)}p{margin:.45rem 0 .75rem}button,select{font:inherit;padding:.45rem .65rem;border-radius:.45rem;border:1px solid var(--edge);background:#10282e;color:var(--paper);max-width:100%}
+select{display:block;width:100%;margin:.35rem 0 .7rem}button:hover{background:#28505b}button:disabled{opacity:.5}input{width:100%}
+label{display:block}.controls{display:flex;gap:.6rem;align-items:start;flex-wrap:wrap}
+section{margin:1.1rem 0;background:var(--panel);border:1px solid var(--edge);padding:clamp(.8rem,2.5vw,1.3rem);border-radius:.8rem}
+img,svg{width:100%;display:block;border-radius:.6rem}svg{background:var(--paper);font:13px system-ui,sans-serif;aspect-ratio:17/6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:.65rem 0}dl{margin:0}dt{font-weight:700}dd{margin:0 0 .45rem}
+[aria-live]{overflow-wrap:anywhere}summary{cursor:pointer}small{color:#c6d8da}
+[hidden]{display:none!important}:focus-visible{outline:2px solid #fff1bd;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p>PUBLIC-SITUATION-MACHINE- · ENGINEERING HALL</p>
+<h1>Machine Atlas</h1>
+<p>Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD</p>
+<nav aria-label="Inspectioning">
+<a href="#plates">Plates</a><a href="#bearings">Bearingings</a><a href="#regarding">Presentationings</a><a href="#witnesses">Rehearsals</a><a href="../viewer.html">First Atlas viewer</a>
+</nav>
+</header>
+<section id="plates">
+<h2>Plates AT REST</h2>
+<label for="plate">Plate family</label>
+<select id="plate"><option value="plates/a1-at-rest.svg">A · The Machine AT REST</option><option value="plates/a2-six-inward.svg">A · FROM SIX INWARD</option><option value="plates/a3-six-outward.svg">A · FROM SIX OUTWARD</option><option value="plates/a4-nine.svg">A · NINE and WITHIN HERE</option><option value="plates/b1-bearings.svg">B · Prepositionings, Segmentationings and JANUSITE</option><option value="plates/c1-not-time.svg">C · NOT-TIME, Bowstring and Time</option><option value="plates/c2-framing.svg">C · Successive COB Framing witnesses</option><option value="plates/d1-seat.svg">D · Traversaling Seat and Toy Box</option><option value="plates/d2-cushion.svg">D · Cushion, chain and retained extent</option><option value="plates/e1-gallery.svg">E · Galleries, Fountaining and Harbor</option><option value="plates/e2-letters.svg">E · Procession and existing 25-letter reference</option><option value="plates/f1-presentation.svg">F · RE-Surfacing and Presentationing</option><option value="plates/f2-stage.svg">F · Reversible Situationing Stage</option><option value="plates/g1-computering.svg">G · Ordinary Computering</option></select>
+<img id="image" src="plates/a1-at-rest.svg" alt="A · The Machine AT REST">
+<details>
+<summary>Source geometry and evidence</summary>
+<p>Solid blue shows source geometry. Amber dashed lines depict proposed fits or routes. Crossed or refused cases have independent clearance witnesses. H, T, D, C and M identify role, independent of evidence.</p>
+<p id="source-pose"></p>
+<nav><a href="README.md">Complete Atlas index</a><a href="measurements.json">Numerical witness</a><a href="../source-world.json">Full source subset</a><a href="roles.md">Role register</a></nav>
+</details>
+</section>
+<section id="bearings">
+<h2>Prepositionings and Segmentationings</h2>
+<div class="grid">
+<label>Regard THROUGH a Prepositioning<select id="prep"></select></label>
+<label>Regard FROM a Segmentationing<select id="segment"></select></label>
+</div>
+<div class="grid">
+<dl id="prep-record" aria-live="polite"></dl>
+<dl id="segment-record" aria-live="polite"></dl>
+</div>
+</section>
+<section id="regarding">
+<h2>One source, three Presentationings</h2>
+<div class="grid">
+<label>Presentationing<select id="mode"><option value="flat">Full-screen Flat</option><option value="mobile">Mobile · Pretendinging sweep</option><option value="globe">Prospective globular ray chart</option></select></label>
+<label>Sample Angle<input type="range" min="-60" max="60" id="angle" value="0"></label>
+<label>Regard an addressed letter<select id="letter"></select></label>
+</div>
+<div class="grid">
+<div><h3>Retained Flat source</h3><svg id="flat-reference" viewBox="0 0 680 240" role="img" aria-label="Stable Flat letter reference"></svg></div>
+<div><h3>Selected Regarding</h3><svg id="projection" viewBox="0 0 680 240" role="img" aria-label="Source letter positions projected in the selected chart"></svg></div>
+</div>
+<p id="projection-record" aria-live="polite"></p>
+<details>
+<summary>Paired Stage sweep and retained reference</summary>
+<label>Normalized Stage fold sample<input type="range" min="0" max="4" id="fold" value="0"></label>
+<svg id="stage" viewBox="0 0 680 240" role="img" aria-label="Existing Stage fold and retained Groundward reference"></svg>
+<p id="stage-record" aria-live="polite"></p>
+</details>
+</section>
+<section id="witnesses">
+<h2>Elementary interaction witnesses</h2>
+<label>Witness<select id="witness"></select></label>
+<dl id="witness-record" aria-live="polite"></dl>
+<div id="practice-extra" hidden>
+<label for="action-choice" id="action-label"></label>
+<select id="action-choice"></select>
+<label id="curvature-control" hidden>Sample authored curvature<input type="range" id="curvature" min="-100" max="100" value="40"></label>
+</div>
+<div class="controls">
+<button type="button" id="appoint">Inspect appointment</button>
+<button type="button" id="result" disabled>Read result</button>
+<button type="button" id="reset">Reciprocal / reset</button>
+</div>
+<div id="readback" aria-live="polite"></div>
+<svg id="practice" viewBox="0 0 680 240" role="img" aria-label="Selected witness comparison" hidden></svg>
+<details>
+<summary>Inspect the road, source address and held guards</summary>
+<p id="road"></p>
+<nav><a href="inscriptionings.md">Machine Inscriptionings</a><a href="localities.md">Localities and Appointmentings</a><a href="junctions.md">Junctions</a><a href="yellow.md">YELLOW</a></nav>
+</details>
+</section>
+</main>
+<script id="atlas-data" type="application/json">{"baseline":"2986dda88f6e4d8f9dcc9813e731b5d9597e2a56","implementation":"b5e99618147c71a437fce2957f662bbf31bdd34d","world":"6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927","six":"f17d734f697638c0c57ede04fee24eae21bb6c69fdb3ae0885d57121672d78b5","pose":"d1f183362959b24cbccf4cbd28dc17415f607f665268372621e96f9509976415","inputDigests":{"source-world.json":"005843413b5f5d04348e5b2a6e588db9235c458fc035eeae21412ee16ec1adc7","continuity.json":"950964cd1ebc9887f34e36bd915ea614bea6782040521a4f0542a9c580119314","stage-apron-rooming-witness.json":"ddd95bf5a56691876a7264a8ebc991c51b33a641443b6f81e9d054ab51d3a883","mixing-chamber-witness.json":"64ec2cdd9bb94b1b9f0d6b7a15ac6fc752d5ea9a3e4153f62e678c4ff4bee9f1","witness.json":"03adf8fb72efe0fb3a80c8b38d862c4b3b33ce444ff81aebb8e20ffd7c0e7b49"},"seat":[3,1,-3],"table":[6,3,-2],"eye":[3,1.63,-3],"zero":[3,0,-2],"plateEvidence":{"native":[[1.7,3.6,-3.0000000000000004],[1.7249791354758004,3.6,-2.746382581379033],[1.7989566077353274,3.6,-2.502511537925383],[1.9190895040066909,3.6,-2.2777586970745176],[2.0807611844574883,3.6,-2.0807611844574883]],"selected":[[1.7,3.6,-3.0000000000000004],[1.7249791354758004,3.6375,-2.746382581379033],[1.7989566077353274,3.65,-2.502511537925383],[1.9190895040066909,3.6375,-2.2777586970745176],[2.0807611844574883,3.6,-2.0807611844574883]],"gate":{"anchor":[2.0807611844574883,3.6,-2.0807611844574883],"normal":[0.7071067811865474,0.0,0.7071067811865477],"transverse":[0.7071067811865477,0.0,-0.7071067811865474],"up":[0,1,0],"original_length":1.0193782594274308,"selected_length":1.0254795281634137,"end_fixed_lift":[0,0.0375,0.05,0.0375,0],"chord_difference_degrees":13.990376757871148,"gates":[{"step":-0.06,"center":[2.038334777586295,3.6,-2.1231875913286813],"signed_incidence":0.9845823848517942,"corners":[[2.0036225409731814,3.6088716303960284,-2.088475354715567],[2.0150134139384415,3.5699807574307685,-2.099866227680827],[2.0425134139384413,3.5538716303960283,-2.127366227680827],[2.070013413938441,3.5699807574307685,-2.154866227680827],[2.0814042869037013,3.6088716303960284,-2.166257100646087],[2.070013413938441,3.6477625033612884,-2.154866227680827],[2.0425134139384413,3.6638716303960286,-2.127366227680827],[2.0150134139384415,3.6477625033612884,-2.099866227680827]],"margins":[0.0090905157985703,0.006128369603971506]},{"step":0.06,"center":[2.1231875913286813,3.6,-2.038334777586295],"signed_incidence":0.9951847266721967,"corners":[[2.088475354715567,3.6,-2.0036225409731814],[2.099866227680827,3.56110912703474,-2.0150134139384415],[2.127366227680827,3.545,-2.0425134139384413],[2.154866227680827,3.56110912703474,-2.070013413938441],[2.166257100646087,3.6,-2.0814042869037013],[2.154866227680827,3.63889087296526,-2.070013413938441],[2.127366227680827,3.6550000000000002,-2.0425134139384413],[2.099866227680827,3.63889087296526,-2.0150134139384415]],"margins":[0.0090905157985703,0.014999999999999847]}],"narrow_gates":[{"step":-0.06,"center":[2.038334777586295,3.6,-2.1231875913286813],"signed_incidence":0.9845823848517942,"corners":[[2.0036225409731814,3.6088716303960284,-2.088475354715567],[2.0150134139384415,3.5699807574307685,-2.099866227680827],[2.0425134139384413,3.5538716303960283,-2.127366227680827],[2.070013413938441,3.5699807574307685,-2.154866227680827],[2.0814042869037013,3.6088716303960284,-2.166257100646087],[2.070013413938441,3.6477625033612884,-2.154866227680827],[2.0425134139384413,3.6638716303960286,-2.127366227680827],[2.0150134139384415,3.6477625033612884,-2.099866227680827]],"margins":[-0.020909484201429705,-0.0238716303960285]},{"step":0.06,"center":[2.1231875913286813,3.6,-2.038334777586295],"signed_incidence":0.9951847266721967,"corners":[[2.088475354715567,3.6,-2.0036225409731814],[2.099866227680827,3.56110912703474,-2.0150134139384415],[2.127366227680827,3.545,-2.0425134139384413],[2.154866227680827,3.56110912703474,-2.070013413938441],[2.166257100646087,3.6,-2.0814042869037013],[2.154866227680827,3.63889087296526,-2.070013413938441],[2.127366227680827,3.6550000000000002,-2.0425134139384413],[2.099866227680827,3.63889087296526,-2.0150134139384415]],"margins":[-0.020909484201429705,-0.015000000000000159]}],"reversed_incidence":[-0.9845823848517942,-0.9951847266721967],"scope":"Detached twin gates admit carried outer /28 ring and selected finite translations. Full pipe sweep, physical mount and installed receiver remain unproved."}},"illustrativeConjointAdvance":{"displacement":[1.2026755886059097,0.8017837257372732,0.4008918628686366],"developedRigidTranslation":1.5,"retainedSeparation":3.7416573867739413,"projectedXZDisplacement":1.267731382092775,"projectedYZDisplacement":0.8964214570007952,"newReferences":[[4.20267558860591,1.8017837257372733,-2.5991081371313633],[7.20267558860591,3.8017837257372733,-1.5991081371313633]]},"notTimeComparison":{"extents":[-0.5,0,0.5],"elapsedTime":null,"closureDegrees":45,"registeredAncestry":{"post_foot":[3,0,-3],"bowstring_out":[11.48528137423857,0,-3],"bowstring_up_out":[12.48528137423857,1,-3],"head":[3.55,2.4,-1.04],"tail":[2.15,0.15,-4.15]},"candidateHalfExtentWorld":[[2.5,0,-3],[3,0,-3],[3.5,0,-3]],"unitTailComparison":{"before":[0,0,1],"axis":[1,0,0],"downward":[0,-0.7071067811865475,0.7071067811865476],"opposed":[0,0.7071067811865475,0.7071067811865476]},"sourceRoute":"Placement and Tail pivot unregistered to ZEROETH and NINE. Detached comparisons."},"railSource":"44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296","rail":[{"distance":0.0,"id":"flick-to-approach-v2/000","point":[3.0,1.63,-2.62],"source":[0,0.32,2.6],"tangent":[1,0,0],"up":[0,1,0]},{"distance":0.057004515550432885,"id":"flick-to-approach-v2/001","point":[3.0569733796296292,1.6292950665509258,-2.6217469618055556],"source":[0.0017469618055555556,0.3192950665509259,2.6569733796296293],"tangent":[0.9978066071087397,-0.02500353919919522,-0.06129272255055635],"up":[0.02495541681669869,0.999687362486994,-0.0015506306144377577]},{"distance":0.11163599972484378,"id":"flick-to-approach-v2/002","point":[3.111342592592593,1.6272424768518516,-2.626684027777778],"source":[0.0066840277777777775,0.31724247685185186,2.711342592592593],"tangent":[0.9916080277880541,-0.05030952493924687,-0.11909017980787903],"up":[0.0499337632557479,0.9987336641247799,-0.006139008959955097]},{"distance":0.16424218686805048,"id":"flick-to-approach-v2/003","point":[3.16328125,1.6239355468749999,-2.63435546875],"source":[0.014355468750000001,0.31393554687499997,2.76328125],"tangent":[0.9822195626272022,-0.07549238817884711,-0.17188842345976035],"up":[0.07428037780589065,0.9971462654962678,-0.013481493977337137]},{"distance":0.21510710056936344,"id":"flick-to-approach-v2/004","point":[3.212962962962963,1.6194675925925925,-2.6443055555555555],"source":[0.024305555555555556,0.3094675925925926,2.812962962962963],"tangent":[0.9707007845082917,-0.10019018811532013,-0.21840767651436568],"up":[0.09749980663354657,0.9949676759936015,-0.02308920601304844]},{"distance":0.26445132935772997,"id":"flick-to-approach-v2/005","point":[3.260561342592593,1.6139319299768518,-2.656078559027778],"source":[0.03607855902777778,0.30393192997685187,2.860561342592593],"tangent":[0.9582381278270369,-0.12412931055301352,-0.25762687095908465],"up":[0.11930422647789508,0.9922636755484654,-0.0343409337607651]},{"distance":0.3124356898336132,"id":"flick-to-approach-v2/006","point":[3.30625,1.607421875,-2.66921875],"source":[0.049218750000000006,0.297421875,2.90625],"tangent":[0.9460291721462075,-0.14712953694715733,-0.28875890428881346],"up":[0.13961987221026384,0.9891102186571956,-0.046553911026944915]},{"distance":0.3591679484672386,"id":"flick-to-approach-v2/007","point":[3.3502025462962965,1.6000307436342591,-2.6832703993055556],"source":[0.06327039930555556,0.2900307436342593,2.9502025462962966],"tangent":[0.9351871839655173,-0.16909106301630045,-0.31118024255190635],"up":[0.1585597855314662,0.9855829693735713,-0.059033930014777726]},{"distance":0.404712150358662,"id":"flick-to-approach-v2/008","point":[3.3925925925925924,1.5918518518518519,-2.697777777777778],"source":[0.07777777777777778,0.28185185185185185,2.9925925925925925],"tangent":[0.9266710421087668,-0.18996756363229722,-0.3243348647380683],"up":[0.1763754647091171,0.9817520127103636,-0.07109627970430707]},{"distance":0.4491001558858095,"id":"flick-to-approach-v2/009","point":[3.43359375,1.5829785156249998,-2.71228515625],"source":[0.09228515625,0.272978515625,3.03359375],"tangent":[0.9212333229218941,-0.20972916698455701,-0.3276321737165768],"up":[0.19339686227909228,0.9776830031877839,-0.08205850923772548]},{"distance":0.49234516192631905,"id":"flick-to-approach-v2/010","point":[3.4733796296296298,1.573504050925926,-2.7263368055555555],"source":[0.10633680555555557,0.26350405092592594,3.07337962962963],"tangent":[0.9193710938630424,-0.2283172683321383,-0.320356078060684],"up":[0.20996277939487362,0.9734453264366306,-0.0912130895620884]},{"distance":0.5344572090741967,"id":"flick-to-approach-v2/011","point":[3.512123842592593,1.5635217737268519,-2.739476996527778],"source":[0.11947699652777777,0.2535217737268519,3.112123842592593],"tangent":[0.9212603318279333,-0.2455910833571914,-0.301603084824621],"up":[0.22633564310952392,0.9691276744766822,-0.09779431078347987]},{"distance":0.5754608651872188,"id":"flick-to-approach-v2/012","point":[3.55,1.5531249999999999,-2.75125],"source":[0.13125,0.243125,3.15],"tangent":[0.9266562756460301,-0.26126558882797785,-0.2702747470634254],"up":[0.24258966716098537,0.9648609923619672,-0.10096295758842758]},{"distance":0.6154153211376889,"id":"flick-to-approach-v2/013","point":[3.587181712962963,1.5424070457175925,-2.7612000868055557],"source":[0.14120008680555554,0.2324070457175926,3.187181712962963],"tangent":[0.9347518878820982,-0.27484454773992156,-0.22516523416924653],"up":[0.25846559692836596,0.9608464942696116,-0.09984763219155847]}],"railTrace":[{"distance":0.0,"id":"flick-to-approach-v2/000","point":[3.0,1.63,-2.62],"source":[0,0.32,2.6],"tangent":[1,0,0],"up":[0,1,0]},{"distance":0.057004515550432885,"id":"flick-to-approach-v2/001","point":[3.0569733796296292,1.6292950665509258,-2.6217469618055556],"source":[0.0017469618055555556,0.3192950665509259,2.6569733796296293],"tangent":[0.9978066071087397,-0.02500353919919522,-0.06129272255055635],"up":[0.02495541681669869,0.999687362486994,-0.0015506306144377577]},{"distance":0.11163599972484378,"id":"flick-to-approach-v2/002","point":[3.111342592592593,1.6272424768518516,-2.626684027777778],"source":[0.0066840277777777775,0.31724247685185186,2.711342592592593],"tangent":[0.9916080277880541,-0.05030952493924687,-0.11909017980787903],"up":[0.0499337632557479,0.9987336641247799,-0.006139008959955097]},{"distance":0.16424218686805048,"id":"flick-to-approach-v2/003","point":[3.16328125,1.6239355468749999,-2.63435546875],"source":[0.014355468750000001,0.31393554687499997,2.76328125],"tangent":[0.9822195626272022,-0.07549238817884711,-0.17188842345976035],"up":[0.07428037780589065,0.9971462654962678,-0.013481493977337137]},{"distance":0.21510710056936344,"id":"flick-to-approach-v2/004","point":[3.212962962962963,1.6194675925925925,-2.6443055555555555],"source":[0.024305555555555556,0.3094675925925926,2.812962962962963],"tangent":[0.9707007845082917,-0.10019018811532013,-0.21840767651436568],"up":[0.09749980663354657,0.9949676759936015,-0.02308920601304844]},{"distance":0.26445132935772997,"id":"flick-to-approach-v2/005","point":[3.260561342592593,1.6139319299768518,-2.656078559027778],"source":[0.03607855902777778,0.30393192997685187,2.860561342592593],"tangent":[0.9582381278270369,-0.12412931055301352,-0.25762687095908465],"up":[0.11930422647789508,0.9922636755484654,-0.0343409337607651]},{"distance":0.3124356898336132,"id":"flick-to-approach-v2/006","point":[3.30625,1.607421875,-2.66921875],"source":[0.049218750000000006,0.297421875,2.90625],"tangent":[0.9460291721462075,-0.14712953694715733,-0.28875890428881346],"up":[0.13961987221026384,0.9891102186571956,-0.046553911026944915]},{"distance":0.3591679484672386,"id":"flick-to-approach-v2/007","point":[3.3502025462962965,1.6000307436342591,-2.6832703993055556],"source":[0.06327039930555556,0.2900307436342593,2.9502025462962966],"tangent":[0.9351871839655173,-0.16909106301630045,-0.31118024255190635],"up":[0.1585597855314662,0.9855829693735713,-0.059033930014777726]},{"distance":0.404712150358662,"id":"flick-to-approach-v2/008","point":[3.3925925925925924,1.5918518518518519,-2.697777777777778],"source":[0.07777777777777778,0.28185185185185185,2.9925925925925925],"tangent":[0.9266710421087668,-0.18996756363229722,-0.3243348647380683],"up":[0.1763754647091171,0.9817520127103636,-0.07109627970430707]},{"distance":0.4491001558858095,"id":"flick-to-approach-v2/009","point":[3.43359375,1.5829785156249998,-2.71228515625],"source":[0.09228515625,0.272978515625,3.03359375],"tangent":[0.9212333229218941,-0.20972916698455701,-0.3276321737165768],"up":[0.19339686227909228,0.9776830031877839,-0.08205850923772548]},{"distance":0.49234516192631905,"id":"flick-to-approach-v2/010","point":[3.4733796296296298,1.573504050925926,-2.7263368055555555],"source":[0.10633680555555557,0.26350405092592594,3.07337962962963],"tangent":[0.9193710938630424,-0.2283172683321383,-0.320356078060684],"up":[0.20996277939487362,0.9734453264366306,-0.0912130895620884]}],"letters":[{"group":"THE","id":"steeling-letter-1","index":1,"letter":"T","point":[0.0,0.0,0.0],"references":["the-public-curve"]},{"group":"THE","id":"steeling-letter-2","index":2,"letter":"H","point":[0.138816,0.35980799999999996,0.0],"references":["the-public-curve"]},{"group":"THE","id":"steeling-letter-3","index":3,"letter":"E","point":[0.522432,1.074816,0.0],"references":["the-public-curve"]},{"group":"PUBLIC","id":"steeling-letter-4","index":4,"letter":"P","point":[1.251798,2.033499,0.0],"references":["the-public-curve","gallery-plane"]},{"group":"PUBLIC","id":"steeling-letter-5","index":5,"letter":"U","point":[2.3552639999999996,3.1000319999999997,0.0],"references":["the-public-curve","gallery-plane"]},{"group":"PUBLIC","id":"steeling-letter-6","index":6,"letter":"B","point":[4.067538000000001,4.3233690000000005,0.0],"references":["the-public-curve","gallery-plane"]},{"group":"PUBLIC","id":"steeling-letter-7","index":7,"letter":"L","point":[5.812145999999999,5.224473,0.0],"references":["the-public-curve","gallery-plane"]},{"group":"PUBLIC","id":"steeling-letter-8","index":8,"letter":"I","point":[7.741782,5.854491,0.0],"references":["the-public-curve","gallery-plane"]},{"group":"PUBLIC","id":"steeling-letter-9","index":9,"letter":"C","point":[9.0,6.0,0.0],"references":["the-public-curve","gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-10","index":10,"letter":"S","point":[10,5.5,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-11","index":11,"letter":"I","point":[11.25,5,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-12","index":12,"letter":"T","point":[13,4,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-13","index":13,"letter":"U","point":[15,3,0],"references":["u-projection-return","u-post-reference","central-upper-aperture","gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-14","index":14,"letter":"A","point":[16.2,2.5,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-15","index":15,"letter":"T","point":[16.8,1.8,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-16","index":16,"letter":"I","point":[17.4,0.9,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-17","index":17,"letter":"O","point":[17.7,0.4,0],"references":["gallery-plane"]},{"group":"SITUATION","id":"steeling-letter-18","index":18,"letter":"N","point":[18,0,0],"references":["n-ground-return","machine-from-n","gallery-plane"]},{"group":"MACHINE","id":"steeling-letter-19","index":19,"letter":"M","point":[17.745441558772843,0.2545584412271571,0.0],"references":["machine-from-n","n-ground-return"]},{"group":"MACHINE","id":"steeling-letter-20","index":20,"letter":"A","point":[17.36360389693211,0.6363961030678927,0.0],"references":["machine-from-n","n-ground-return"]},{"group":"MACHINE","id":"steeling-letter-21","index":21,"letter":"C","point":[16.896913421348987,1.1030865786510142,0.0],"references":["machine-from-n","n-ground-return"]},{"group":"MACHINE","id":"steeling-letter-22","index":22,"letter":"H","point":[16.302943725152286,1.6970562748477145,0.0],"references":["machine-from-n","n-ground-return"]},{"group":"MACHINE","id":"steeling-letter-23","index":23,"letter":"I","point":[15.539268401470816,2.4607315985291853,0.0],"references":["machine-from-n","n-ground-return"]},{"group":"MACHINE","id":"steeling-letter-24","index":24,"letter":"N","point":[14.648313857175765,3.3516861428242355,0.0],"references":["machine-from-n","n-ground-return"]},{"group":"MACHINE","id":"steeling-letter-25","index":25,"letter":"E","point":[13.757359312880716,4.242640687119286,0.0],"references":["machine-from-n","n-ground-return"]}],"letterSource":"inscription-resolution-v1","fold":[{"t":0,"tip":[0,1,0],"hinge":[[0,0,0],[1,1,0]],"invariantLineTip":[1,0.6384414646283658,0.6384414646283657]},{"t":0.25,"tip":[0.03806023374435663,0.9619397662556434,-0.2705980500730985],"hinge":[[0,0,0],[1,1,0]],"invariantLineTip":[1,0.6384414646283658,0.6384414646283657]},{"t":0.5,"tip":[0.1464466094067262,0.8535533905932737,-0.5],"hinge":[[0,0,0],[1,1,0]],"invariantLineTip":[1,0.6384414646283658,0.6384414646283657]},{"t":0.75,"tip":[0.3086582838174551,0.6913417161825449,-0.6532814824381883],"hinge":[[0,0,0],[1,1,0]],"invariantLineTip":[1,0.6384414646283658,0.6384414646283657]},{"t":1,"tip":[0.49999999999999994,0.5,-0.7071067811865476],"hinge":[[0,0,0],[1,1,0]],"invariantLineTip":[1,0.6384414646283658,0.6384414646283657]}],"framing":{"origin":[3,1,-3],"end":[3,2,-2],"normal":[-1,0,0],"out":[0,1,1],"signedDegrees":45,"extent":1.4142135623730951,"acquiredFootings":[],"ceiling":null,"eligibility":false},"pointing":{"origin":[3,1.63,-3],"terminal":[2.25,1.275,-1.425],"delta":[-0.75,-0.355,1.575],"signed_direction":[-0.4212984542443893,-0.1994146016756776,0.8847267539132175],"length":1.7802106616914752,"elevation_deg":-11.502728627918454,"azimuth_deg":115.46334506187162},"gallery":[{"id":"Gallery Floor / inherited comparison","origin":[3.85,-0.32,-2.6],"u":[1,0,0],"v":[0,0,-1],"n":[0.0,1.0,0.0],"half_spans":[0.45,0.45],"points":[[3.4,-0.32,-2.15],[4.3,-0.32,-2.15],[4.3,-0.32,-3.0500000000000003],[3.4,-0.32,-3.0500000000000003]],"source":"This One String Geometry.json / prior_squares","REGARDING_from_TWO":{"id":"cb:seat/face/3","t":0.2717948717948718,"incidence":-0.900906693761602,"point":[3.231025641025641,1.1,-2.8912820512820514]},"face_on_eye":[3.85,1.18,-2.6],"face_on_first_opaque":null,"bounds":[[3.4,-0.32,-3.0500000000000003],[4.3,-0.32,-2.15]],"finite_clearance_scope":"zero-gauge read, physical mounting YELLOW"},{"id":"Gallery Door / native Slate opening","origin":[3,2.4,-1.035],"u":[1,0,0],"v":[0,1,0],"n":[0.0,0.0,1.0],"half_spans":[0.9,0.75],"points":[[2.1,1.65,-1.035],[3.9,1.65,-1.035],[3.9,3.15,-1.035],[2.1,3.15,-1.035]],"source":"Bill Nine Bug-Eyed Aperture vertices","REGARDING_from_TWO":null,"face_on_eye":[3.0,2.4,0.4650000000000001],"face_on_first_opaque":{"id":"cb:monitor/face/1","t":0.9700000000000002,"incidence":-1.0,"point":[3.0,2.4,-0.9900000000000002]},"bounds":[[2.1,1.65,-1.035],[3.9,3.15,-1.035]],"finite_clearance_scope":"zero-gauge read, physical mounting YELLOW"},{"id":"Gallery FLAT / hinged candidate","origin":[3,2.8499999999999996,-1],"u":[1,0,0],"v":[0,1,0],"n":[0.0,0.0,1.0],"half_spans":[0.45,0.45],"points":[[2.55,2.3999999999999995,-1.0],[3.45,2.3999999999999995,-1.0],[3.45,3.3,-1.0],[2.55,3.3,-1.0]],"source":"90541 shared +X edge and prior .90 Gallery Square","REGARDING_from_TWO":{"id":"cb:monitor/face/0","t":0.9950000000000001,"incidence":-0.8537036098724309,"point":[3.0,2.8438999999999997,-1.0099999999999998]},"face_on_eye":[3.0,2.8499999999999996,0.5],"face_on_first_opaque":{"id":"cb:monitor/face/1","t":0.9933333333333333,"incidence":-1.0,"point":[3.0,2.8499999999999996,-0.99]},"bounds":[[2.55,2.3999999999999995,-1.0],[3.45,3.3,-1.0]],"finite_clearance_scope":"zero-gauge read, physical mounting YELLOW"},{"id":"LONGHOUSE / candidate","origin":[3.0,3.6181980515339465,-0.6818019484660536],"u":[1,0,0],"v":[0,0.7071067811865476,0.7071067811865475],"n":[0.0,-0.7071067811865475,0.7071067811865476],"half_spans":[0.45,0.45],"points":[[2.55,3.3,-1.0],[3.45,3.3,-1.0],[3.45,3.936396103067893,-0.3636038969321072],[2.55,3.936396103067893,-0.3636038969321072]],"source":"+45° about signed shared +X","REGARDING_from_TWO":null,"face_on_eye":[3.0,2.5575378797541255,0.37885822331376784],"face_on_first_opaque":null,"bounds":[[2.55,3.3,-1.0],[3.45,3.936396103067893,-0.3636038969321072]],"finite_clearance_scope":"zero-gauge read, physical mounting YELLOW"},{"id":"ROUNDABOUT / candidate","origin":[3.0,3.9363961030678927,0.08639610306789275],"u":[1,0,0],"v":[0,6.123233995736766e-17,1.0],"n":[0.0,-1.0,6.123233995736766e-17],"half_spans":[0.45,0.45],"points":[[2.55,3.9363961030678927,-0.36360389693210726],[3.45,3.9363961030678927,-0.36360389693210726],[3.45,3.9363961030678927,0.5363961030678928],[2.55,3.9363961030678927,0.5363961030678928]],"source":"equal Square folded +45° further about distinct far edge","REGARDING_from_TWO":{"id":"cb:monitor/face/0","t":0.6447649405797042,"incidence":-0.8010453723733308,"point":[3.0,3.1170833463478314,-1.0099999999999996]},"face_on_eye":[3.0,2.4363961030678927,0.08639610306789285],"face_on_first_opaque":null,"bounds":[[2.55,3.9363961030678927,-0.36360389693210726],[3.45,3.9363961030678927,0.5363961030678928]],"finite_clearance_scope":"zero-gauge read, physical mounting YELLOW"},{"id":"Near fashioning / detached XZ","origin":[3,1.45,-2.1],"u":[1,0,0],"v":[0,0,-1],"n":[0.0,1.0,0.0],"half_spans":[0.15,0.15],"points":[[2.85,1.45,-1.9500000000000002],[3.15,1.45,-1.9500000000000002],[3.15,1.45,-2.25],[2.85,1.45,-2.25]],"source":"TWO working chart thickness unset","REGARDING_from_TWO":null,"face_on_eye":[3.0,2.95,-2.1],"face_on_first_opaque":null,"bounds":[[2.85,1.45,-2.25],[3.15,1.45,-1.9500000000000002]],"finite_clearance_scope":"zero-gauge read, physical mounting YELLOW"}],"continuity":{"FROM":{"basis":"human-standing","here":"here","human":"human"},"reverse":[2.7167607881053972,1.3583803940526986,0],"turns":["590038f3-8b09-4265-8795-764c6bfae454-turn-1","590038f3-8b09-4265-8795-764c6bfae454-turn-2"],"material":"1a6fc9ae-3bf8-4ce9-9487-e79be71f78c4-material-2"},"prepositions":[["P01","FROM HERE","1,3,6,9","T0 and T3. Particular Human SOURCE → relation, retained across roles. Post root or ZERO gives native comparison, with Standing witness separately owned.","Stable authored FROM. Landmark by itself leaves actual situated Human identity unassigned.","Re-read same FROM after Return. Appoint L01 plus H02 in Atlas I once witnessed."],["P02","FROM WITHIN","3,6,9","T6 and inaugural threshold. Take the inside side of the qualified SEAM as origin of Regarding.","Allows interior Regarding and condition for NINE OUTER. Optical see-through alone leaves crossing held.","Return TOWARD WITHIN then INTO WITHIN, or preserve inherited interior origin. Appoint L02/L07."],["P03","TOWARD","2,3,4,6,7,8,9","T4 purchase vector from an identified point toward separate receiver. Direction is signed and bounded.","Allows aimed Regarding short of contact. Separate admission gates remain.","Face the originating locality from the receiving chart. Appoint each start and target at L03/L06/L10."],["P04","OVER ACROSS","2,3,4,6,8,9","T2/T3. Seat/HERE → Table/THERE across a common named partition or within HERE.","Span keeps both sides intelligible. Crossing of a constitutional boundary requires independent evidence.","OVER ACROSS FROM THERE can regard HERE. Appoint L03/L08."],["P05","UP OVER","3,4,6,8","Preparatory sweep and Longhouse. Identified origin below/near Section → signed rise and span over receiving datum.","Stage candidate; clearance remains finite.","Return reference downward in same chart. Appoint L05/L10."],["P06","DOWN UNDER","1,3,6,9","Second Inspectioning and rear YELLOW. Seated frame → lower locality UNDER Seat. Test signed y relative to Seat level.","Tests nested Groundward location. Native ZERO stays fixed.","Resolve UP FROM UNDER only after named receiver. Appoint L04/L09 independently."],["P07","DOWN TOWARD","1,3,6,8","Stage Apron. Seat-level origin → Ground with comparison normal −Y.","Groundward LOCK reference; actual terminal LOCK and swept coupling remain held.","Retain Seat-level chart on return. Appoint L04."],["P08","ON","1,4,6","Quadrangling Menting. Support/contact stance → bounded Ground plane.","Stable support reference. Projection overlap yields no traction.","Same finite support during re-Regarding. Appoint L01/L08."],["P09","UPON","3,4,5,6","T5 purchase surface and Traversaling Seat. Body → named purchase plane transverse to ON when that office applies.","Enables identifiable purchase. TOWARD alone gives no support.","Preserve support when sight changes. Appoint L03/L04/L08."],["P10","THROUGH","3,4,6,7,8,9","T3 cross–through sequence. Origin → finite aperture → identified receiving extent, with entry/exit.","Optical visibility and occupied clearance independently measurable.","Test reversed incidence and actual finite receiving face. Appoint L06/L07/L10–12."],["P11","THROUGHBY","3,6,7,8","Seat THROUGHBY Landinging, registration THROUGHBY SEVEN, and curvature THROUGHBY Machine. Source → named mediation → receiver.","Makes the retained intermediary inspectable. Unsurveyed charts hold transfer.","Invert the registered mediation, if available. Appoint L03/L06/L10."],["P12","ALONG THROUGH","2,4,6,7,8,9","Crooked RAIL LINE and inherited Return. Ordered source interval → next address with tangent change.","Admitted read-only NAV. Bounds and occupied refusals still apply.","Reverse address order, tangent and incidence individually. Appoint L05/L06/L11."],["P13","THROUGHALONG","2,3,7,8,9","Named receiving course or indexed ordered interval. Ray attaches between opening and closure provisionally.","Addresses next span. A numbered index alone affords no material route.","Read the same length reciprocally. Appoint L11/L14."],["P14","THROUGHING","4,6,8,9","Material Inscriptioning and opening tour. Viewer → source stock carrying readout across curvature.","Shows carried reading orientation. Flat label alone carries no surface identity.","Re-read through the permitted face, no mirror assumption. Appoint L05/L07/L10."],["P15","AROUND ABOUT","2,4,6,8,9","Fixed-post, local LOCK and source-preserving mobile Regarding. Retained origin/pivot → ordered changes of direction.","View rotation retains stock. Wheel motion and helix each retain own measures.","Exact Return in shell. Appoint L05/L07/L09."],["P16","FROM OUT OF","1,3,6,8","T1 and R51. Registered interior source → exterior toward opening with signed egress.","Names origin and exit. R51 transport remains YELLOW.","A return requires a receiving place WITHIN. Appoint L02/L12."],["P17","UP FROM OUT OF","3,4,6,8","Fountaining and Groundward origin. Interior → positive-local-height exit through named bounds.","Projectioning Staging comparison. Occupied cage/PITTONING launch held.","Inverse is comparison of the same route. Appoint L10/L12."],["P18","BY WAY OF","1,3,6,8,9","Seat-level LOCK TOWARD Ground BY WAY OF Seat, and COB readback BY WAY OF RE-ZIPPERING.","Names mediation. Mechanical transmission requires its own test.","Preserve intermediate reference in Return. Appoint L04/L13."],["P19","UNDER FROM HERE","1,3,6,9","Appointment in §§9–10. Current Local Moment → lower region WITHIN HERE relative to local standing.","Makes ZEROETH and Groundward relation addressable. Gives no ZERO displacement.","Read UP TOWARD the egress if mounted. Appoint L04/L09."],["P20","TOWARD WITHIN","2,3,6,7,8,9","T6 and COB Return. Remote comparison → retained interior receiving chart via named aperture.","Qualifies direction and receiving continuity. Reverse vector alone leaves it unregistered.","Outbound FROM WITHIN is a different signed office. Appoint L02/L11."],["P21","INTO WITHIN","3,6,7,8,9","T6. Admission endpoint after crossing to a qualified receiving region.","Returns into retained relation if finite entry, receiver and guards agree.","Re-read source and receiver from WITHIN. Appoint L02/L06/L11."],["P22","ABOVE · BELOW","3,6,9","Current Standing local plane → signed reference offset in that basis.","Human may envision a ROOMING or place a Pocketing in reference. Neither word initiates UP/DOWN.","Swap comparison datum or read opposite sign while retaining Standing. Appoint L03/L15."],["P23","UP · DOWN","3,4,6,8","Actual Machine operationing in admitted local chart. Start → changed posture with signed witness.","Offers differentiated RE-STEPPING Framing subject to authority. Reference-only ABOVE/BELOW makes no operation.","Test explicit inverse and guards. Appoint L04/L05."],["P24","HERE OVER ACROSS THERE UPON THIS ONE DISCRETE PIECE OF TIME","3,4,6,8,9","Second Inspectioning. HERE Square → opposed framed locality over held extent, ZEROETH reference below.","Allows held fashioning and regarding THROUGH trailing toe. Time duration measures no spatial extent.","Read same two half-extents upon relinquishment without additional acquisition. Appoint L13."],["P25","STANDING UP WHAT FOR UPON WHAT FOR FROM HERE","3,5,6,8","Seat and PITTONING. Rise from HERE → bounded contact with appointed support.","Can show definite support where measured. Detach where finite overlap refuses.","Return to support from same local chart. Appoint L04/L10."],["P26","STANDING UP WHAT FOR TOWARD WHAT FOR FROM HERE","3,4,6,8","Seat and gallery. Rise from HERE → a named potential receiver without requiring contact.","Staging FOR Standing. TOWARD does not install receiver.","Return to retained FROM in same view. Appoint L03/L10."]],"segments":[["S01","ONE","World Seat ONE (3,1,−3), axle foot (3,0,−3), finite Pan top y=1.10. Seat-reference plane and Ground remain distinct. Numbered face assignment YELLOW.","Seat TOWARD Ground −Y. ZERO → axle foot −Z precedes rise toward ONE.","Retains Ground and seat datum while a ROOMING is registered TOWARD ONE. Actual acquisition independent."],["S02","TWO","Eye TWO (3,1.63,−3), Post, narrow RAIL origin and aperture comparison. Exact boundary of a discrete TWO surface YELLOW.","Eye–Slate forward ray, independent signed pivot for AROUND ABOUT and /000 T+X.","Eye changes Regarding while retained origin and frozen geometry persist."],["S03","THREE","Table THREE (6,3,−2), finite top y=3.02, rim radial 1.5, bore .32. A prospective reference plane through Seat/Table uses +Y and signed cross relation. THREE-to-FOUR offset is a separate comparator.","Support +Y. Fixed +THREE open survey looks −Y. Table-directed and Groundward bearings are separate.","Source table retains its fit and radial divisions. Refashioned File File available UPON Table without changing support by implication."],["S04","FOUR","FOUR + FOUR across World X=4.5 or Z=−2.5, distinct from the inherited FOUR CUBICAL Projectioning Crossing and detached TD sectioning.","Transverse UPON/ON relation. Each candidate signed +45° pairing keeps its own chart.","Compare changed projection in one partition. Physical assignment of these frames to a common FOUR stays YELLOW."],["S05","FIVE","Retained earlier FIVE FROM TWO acquisition/Regarding chart in reconciliation. Exact installed face and receiving material SEAM unassigned.","Purchase surface ancestry T5 is contextual, not a calibration. Keep outgoing and returning signed readbacks.","Existing read-only chart available. Full acquired access and a particular change require actual receipt."],["S06","SIX","Invariant SIX min (1.5,0,−5.5), max (7.5,6,.5), stock, shared Post and local U/Seat/Glass. SIX INWARD and SIX OUTWARD are the Atlas’s two directions from this datum.","Box outward normals ±X ±Y ±Z are geometric. For inspection use the finite face charts L02 and the independently signed wedge.","Exact rigid SIX digest stays fixed. Author/source/pose may vary with six-bound support and inverse evidence."],["S07","SEVEN","Native cb:EIGHT-region-7 /24–28, leaving at common /28. A proposed particular variance is registered relative to invariant SIX and signed EIGHT.","At /28 retain incoming vs outgoing tangent, +Y and signed finite transverse gate. Analytic gate fit does not install mount.","Show at-rest course, detached finite lane variance, and unchanged SIX together. Material, Projectioning and semantic Deformationing are separate offices."],["S08","EIGHT","World min (.5,0,−6.5), max (8.5,8,1.5), EIGHTH /28–32, outer facets, JANUSITE piping, bureaucracy and native reserved omissions 16–31 and 48–55.","Pipe-local normals under the archived radial check. Placement orientation, shell outward and embodied ray registration independent.","Retain original and corrected 32-frame witnesses and native stock. Show presented or registered Deformationing beside frozen stock."],["S09","NINE","Human-appointed ninth Segmentationing. **INNER FACE stands. OUTER FACE is absent before the Human comes to stand FROM WITHIN.** Observationing Annex is its perch. Exact signed face and SEAM survey YELLOW.","Human may Regard FROM NINE TOWARD INNER FACE, EIGHT and whole Tuple. Embodied eyes OVER ACROSS SEAM and Regarding Ball FROM HERE require a signed fit. Favored direction YT TOWARD YT through Snail House opening.","NINE permits RE-REGARDING without changing Standing. Conditional OUTER arises in RE-Surfacing office after Human comes FROM WITHIN. Material stock implication YELLOW."]],"witnesses":[["W01","Regard AT REST from SIX","Frozen pose and rigid SIX, retained ZERO","Choose INWARD or OUTWARD, then an addressed surface","Same pose, reversed reading direction. For NINE use W09","Return reads same source. Occlusion belongs to the view, stock remains."],["W02","NAV-STEP BY WAY OF COB","Rail /000, native /000–/013 COB comparison, independent Human trace /000–/010","Select destination along admitted prefix","COB developed prefix .615415321 and exact signed source. Scope is tour; no material or RE-STEP","At /014 or source mismatch refuse. Reciprocal lies TOWARD WITHIN into the named retained receiver when qualified."],["W03","Appoint OVER ACROSS","Retain H01–H10 distinct. HERE and THERE each have proposed positions WITHIN HERE","Compare Seat TOWARD Table or retrospectively regard FROM THERE","Signed pair of frames, separate Contact UPON and Regarding TOWARD","Exchange reading origin, keep original source and material. Unregistered interior or finite crossing held."],["W04","Bring a Relationing TOWARD Table","Table THREE, immutable authored File File","Select fresh source or antecedent EN-STANDING-MENTING","Retain source revision; Table is comparison support, local authored change has separate identity","Retrieve existing file; refuse stale or unsupported receiver."],["W05","Fashion String AROUND ABOUT","Human FROM, Slate and held native ZERO","Enter a detached preview of authored source. Keep original, compare proposed arc in existing light/section","One source, two sampled forms. Semantical registration and genuine material displacement distinguished. Machine executes sampling; author chooses arc","Retain source on reciprocal. Material mount and actual paid-out length held."],["W06","RE-REGARD a File File","Prior File File plus immutable FROM, retained historical shop TURNs","Select prior record index or road display","Same record identity and provenance. Historical store events and new Human fashioning keep independent indices","Return to previous selection. Re-REGARDING carries no RE-STANDING receipt."],["W07","INQUIRING-MENTING → QUESTIONING-MENTING","Standing at Seat local plane y=1, same source and current Standing","Choose preview **Pocketing ABOVE** or **Framing UP**. COB asks which office the Human intends","First previews a signed local reference offset. Second previews the separate native ONE UP/ONE OUT comparison toward (3,2,−2). No Human intent inferred","Reset preserves standing. No signed placement appointment or actual passage by preview."],["W08","Point UP or Regard OVER ACROSS","Eye ray and independent Pointing candidate from TWO. Retain Seat and Table","Move Regarding while holding candidate Pointing origin, compare both rays","Same source registers two directions. Independent actual Mouth mount and Pointing origin remain YELLOW","Read inverse with retained reference. No attribution of Groundward target from changed camera."],["W09","NINE and coming FROM WITHIN","NINE has INNER FACE. OUTER FACE absent before Human comes FROM WITHIN","Compare prior view against Human-appointed interior standing condition","Shows OUTER only under the interior condition. No inferred stock or mounted transform. Eyes and SEAM survey remain YELLOW","Reset returns to precondition. Inspectioning cannot witness actual constitutional crossing by itself."],["W10","Hold, Tail, relinquishment, COB, RE-STANDING","THIS ONE DISCRETE PIECE OF TIME, native ZERO, antecedent File File","Step held → Tail appointed 45° → relinquishment → independently verified closure → COB readback → next piece","Two half-extents distinguish the moment. COB gets one recorded office across differentiation of two Human pieces. Actual clearance, closure and material RE-ZIPPERING remain YELLOW","Refuse absent closure/receiver and retain original File File. An additional RE-ZIPPERING requires Human choice and qualified conditions."],["W11","Flat, mobile and prospective globular","Same source-grounded stock and letters, frozen authored identity","Compare Flat with a normalized sampled mobile sweep or prospective globular ray chart","Pose changes sample ray or orientation. Potential device-to-aperture refraction uses independently recorded device, Seat/Glass and Eye/Mouth bases","Reverse in same chart. Actual tracking, cross-chart fit and hardware absent from witness."],["W12","Standing to RE-STANDING","Retained source, prior Standing and separately held new relation","Compare RE-REGARD, refashion TOWARD and explicit RE-STANDING","Shows permissible readback plus distinct proposed consequent record","Refuse actual transition if no authorized receiver and receipt. Existing Standing remains available."]]}</script>
+<script>
+"use strict";
+const atlas = JSON.parse(document.getElementById("atlas-data").textContent);
+const get = id => document.getElementById(id);
+const button = (id, handler) => get(id).addEventListener("click", handler);
+
+function select(id, values, chosen) {
+  get(id).replaceChildren(...values.map(([value, title]) => new Option(title, value)));
+  if (chosen != null) get(id).value = chosen;
+}
+function records(id, labels, values) {
+  get(id).replaceChildren(...labels.flatMap((text, i) => {
+    const title = document.createElement("dt");
+    const value = document.createElement("dd");
+    title.textContent = text;
+    value.textContent = values[i];
+    return [title, value];
+  }));
+}
+function draw(parent, tag, attributes, text) {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+  if (text != null) node.textContent = text;
+  parent.append(node);
+}
+function path(parent, points, proposal = false) {
+  draw(parent, "polyline", {
+    points: points.map(pair => pair.join(",")).join(" "),
+    fill: "none", stroke: proposal ? "#a45b13" : "#146477",
+    "stroke-width": proposal ? 2 : 2.6, "stroke-dasharray": proposal ? "6 4" : "none"
+  });
+}
+function mark(parent, [x, y], text, chosen = false) {
+  draw(parent, "circle", {cx: x, cy: y, r: chosen ? 6 : 3, fill: chosen ? "#a45b13" : "#146477"});
+  if (text) draw(parent, "text", {x: x+8, y: y-8, fill: "#192e36"}, text);
+}
+const display = coordinates => "[" + coordinates.map(value => Number(value.toFixed(6))).join(", ") + "]";
+
+get("plate").addEventListener("change", event => {
+  get("image").src = event.target.value;
+  get("image").alt = event.target.selectedOptions[0].text;
+});
+get("source-pose").textContent = "World " + atlas.world + " · rigid SIX " + atlas.six + " · frozen pose " + atlas.pose;
+const numbers = row => row[2].split(",").map(n => "S" + n.padStart(2, "0"));
+select("prep", atlas.prepositions.map(row => [row[0], row[0] + " · " + row[1]]));
+select("segment", atlas.segments.map(row => [row[0], row[0] + " · " + row[1]]));
+function bearings(changed) {
+  let prep = atlas.prepositions.find(row => row[0] === get("prep").value);
+  let segment = atlas.segments.find(row => row[0] === get("segment").value);
+  if (!numbers(prep).includes(segment[0])) {
+    if (changed === "prep") {
+      get("segment").value = numbers(prep)[0];
+      segment = atlas.segments.find(row => row[0] === get("segment").value);
+    } else {
+      prep = atlas.prepositions.find(row => numbers(row).includes(segment[0]));
+      get("prep").value = prep[0];
+    }
+  }
+  records("prep-record", ["Origination → reception", "Enabled and held", "Receiving locality and reciprocal"], prep.slice(3));
+  records("segment-record", ["Faces and SEAMS", "Signed THROUGH office", "AT REST and Deformationing", "Prepositionings available here"],
+    [...segment.slice(2), atlas.prepositions.filter(row => numbers(row).includes(segment[0])).map(row => row[1]).join(" · ")]);
+}
+get("prep").addEventListener("change", () => bearings("prep"));
+get("segment").addEventListener("change", () => bearings("segment"));
+bearings("prep");
+
+select("letter", atlas.letters.map(row => [row.index, row.index + " · " + row.letter + " · " + row.group]), 1);
+function projection() {
+  const view = get("mode").value;
+  const angle = Number(get("angle").value);
+  const theta = angle * Math.PI / 180;
+  const index = Number(get("letter").value);
+  const source = atlas.letters[index - 1];
+  const flat = get("flat-reference");
+  const flatProject = ([x, y]) => [31+34*x, 202-26*y];
+  flat.replaceChildren();
+  path(flat, atlas.letters.map(row => flatProject(row.point)));
+  mark(flat, flatProject(source.point), source.letter+" "+index, true);
+  const svg = get("projection");
+  svg.replaceChildren();
+  const project = ([x, y]) => {
+    if (view === "flat") return flatProject([x,y]);
+    if (view === "mobile") {
+      const tilt = theta *.75;
+      const forward = 14 + (y-3)*Math.sin(tilt);
+      return [338 + 478*(x-9)/forward, 122 - 360*(y-3)*Math.cos(tilt)/forward];
+    }
+    const depth = 12;
+    const yaw = Math.atan2(x-9, depth) - theta*.43;
+    const pitch = Math.atan2(y-3, Math.hypot(depth, x-9));
+    return [340 + 311*yaw, 128 - 232*pitch];
+  };
+  path(svg, atlas.letters.map(row => project(row.point)), view !== "flat");
+  for (const row of atlas.letters) mark(svg, project(row.point), row.index === index ? row.letter + " " + row.index : "", row.index === index);
+  get("angle").disabled = view === "flat";
+  get("projection-record").textContent = source.id + " · " + atlas.letterSource + " · " + display(source.point) +
+    (view === "flat" ? " · orthographic XY" : " · " + angle + "° detached comparison of the same source");
+}
+for (const [id, event] of [["mode","change"], ["angle","input"], ["letter","change"]]) get(id).addEventListener(event, projection);
+projection();
+
+function fold() {
+  const f = atlas.fold[Number(get("fold").value)];
+  const svg = get("stage");
+  svg.replaceChildren();
+  const xy = p => [80 + p[0]*190, 176 - p[1]*121 - p[2]*82];
+  path(svg, [f.hinge[0], f.tip, f.hinge[1], f.hinge[0]].map(xy));
+  mark(svg, xy(f.tip), "Moving tip", true);
+  path(svg, [[397, 137], [632, 137]]);
+  path(svg, [[397, 194], [632, 194]]);
+  mark(svg, [464,137], "Seat level y=1");
+  mark(svg, [464,194], "Ground y=0");
+  get("stage-record").textContent = Math.round(90*f.t) + "° draw-space fold · tip " + display(f.tip) +
+    " · inverse retains both hinge addresses. The Seat and Ground marks show a separate World comparison.";
+}
+get("fold").addEventListener("input", fold);
+fold();
+
+const cases = {
+  W01:["Direction",["SIX INWARD","SIX OUTWARD"]],
+  W02:["Rail request", [...atlas.rail.map(k => k.id.split("/").at(-1)),"014"]],
+  W03:["Regarding direction",["FROM HERE TOWARD Table","FROM THERE TOWARD HERE"]],
+  W04:["Custody",["Fresh source","Antecedent EN-STANDING-MENTING"]],
+  W05:["Relation to inspect",["Native SEVEN","End-fixed SEVEN comparison","Human-authored arc preview"]],
+  W06:["Record",["Opening","TURN 1","TURN 2"]],
+  W07:["COB QUESTIONING-MENTING",["Pocketing ABOVE","Framing UP"]],
+  W08:["Regarding",["Eye toward Slate","Eye toward offset"]],
+  W09:["NINE condition",["Prior to coming FROM WITHIN","Human FROM WITHIN · hypothetical"]],
+  W10:["Standing of Time",["Hold","Appoint Tail","Relinquish","Closure check","COB readback","RE-REGARD prior File File"]],
+  W11:["Correspondence",["Flat","Mobile","Globular"]],
+  W12:["Action",["RE-REGARD","Refashion TOWARD RE-STANDING","Request RE-STANDING"]]
+};
+select("witness", atlas.witnesses.map(row => [row[0], row[0] + " · " + row[1]]));
+
+function reset() {
+  const row = atlas.witnesses.find(w => w[0] === get("witness").value);
+  const [description, options] = cases[row[0]];
+  get("action-label").textContent = description;
+  select("action-choice", options.map((name, n) => [n,name]), 0);
+  get("practice-extra").hidden = false;
+  get("practice").hidden = true;
+  get("curvature-control").hidden = true;
+  get("result").disabled = true;
+  get("readback").textContent = "Retained initial Standing. Choose an alternative for Regarding.";
+  records("witness-record", ["Initial and retained", "Regarding or appointment", "Deterministic readout", "Reciprocal or refusal"], row.slice(2));
+}
+function readback(stage) {
+  const id = get("witness").value;
+  const selected = Number(get("action-choice").value);
+  const chosen = cases[id][1][selected];
+  const presented = get("practice");
+  presented.hidden = true;
+  presented.replaceChildren();
+  let result = "";
+  get("curvature-control").hidden = !(id === "W05" && selected === 2);
+  if (id === "W01") {
+    get("plate").value = selected ? "plates/a3-six-outward.svg" : "plates/a2-six-inward.svg";
+    get("plate").dispatchEvent(new Event("change"));
+    result = "Read the selected orthographic chart above. Frozen operationing pose remains " + atlas.pose.slice(0,12) + ".";
+  } else if (id === "W02") {
+    const frame = atlas.rail[selected];
+    result = frame ? frame.id + " · developed " + frame.distance.toFixed(9) + " extent · tangent " + display(frame.tangent) +
+      " · up " + display(frame.up) + " · exact retained rail source." : "Refused: the COB comparison stops at /013. Original rail address retained.";
+    presented.hidden = false;
+    const r = p => [95+1120*(p[0]-3), 79-750*(p[2]+2.62)];
+    path(presented, atlas.rail.map(sample => r(sample.point)));
+    mark(presented, r(atlas.rail[0].point), "/000");
+    if (frame) mark(presented, r(frame.point), frame.id.split("/").at(-1), true);
+    else mark(presented, r(atlas.rail.at(-1).point), "Held at /013", true);
+  } else if (id === "W03") {
+    result = selected ? "Retrospective reading FROM "+display(atlas.table)+" TOWARD "+display(atlas.seat)+
+      ". The original FROM and both named localities remain." : "Regarding FROM Seat "+display(atlas.seat)+
+      " TOWARD Table "+display(atlas.table)+". UPON contact requires separate survey.";
+  } else if (id === "W04") {
+    result = selected ? "Retain the antecedent EN-STANDING-MENTING reference and independently name any new fashioning." :
+      "A fresh Folder File may offer its own inlet. The unchanged Groundward Standing and prior records remain available.";
+  } else if (id === "W05" && selected === 2) {
+    presented.hidden = false;
+    const strength = Number(get("curvature").value) / 100;
+    const points = Array.from({length: 33}, (_, i) => [72+16.5*i, 165-94*strength*Math.sin(Math.PI*i/32)]);
+    path(presented, [[72,165],[600,165]]);
+    path(presented, points, true);
+    mark(presented, points[0], "Retained Head");
+    mark(presented, points.at(-1), "Tail inquiry");
+    result = "Human-selected illustrative arc at " + strength.toFixed(2) +
+      ". The Machine deterministically samples the chosen preview. No common material law or fixture receipt.";
+  } else if (id === "W05") {
+    const route = selected ? atlas.plateEvidence.selected : atlas.plateEvidence.native;
+    presented.hidden = false;
+    const project = p => [80+400*(p[0]-1.65), 133-680*(p[1]-3.6)+55*(p[2]+3)];
+    path(presented, route.map(project), selected === 1);
+    mark(presented, project(route[0]), "/24 retained");
+    mark(presented, project(route.at(-1)), "/28 retained");
+    result = "Developed " + (selected ? atlas.plateEvidence.gate.selected_length : atlas.plateEvidence.gate.original_length).toFixed(9) +
+      " extent. SIX and both end addresses retained. Detached engineering comparison.";
+  } else if (id === "W06") {
+    const exact = [...atlas.continuity.reverse].reverse()[selected];
+    result = "s=" + exact.toFixed(9) + " · " + (atlas.continuity.turns[selected-1] ?? "opening") +
+      " · source material " + atlas.continuity.material;
+  } else if (id === "W07" || id === "W08") {
+    presented.hidden = false;
+    const origin = [173,162];
+    path(presented, [[82,162],[625,162]]);
+    mark(presented, origin, id === "W07" ? "Seat plane y=1" : "Retained TWO");
+    if (id === "W07") {
+      path(presented, selected ? [origin,[335,58]] : [[230,109],[506,109]], true);
+      result = selected ? "Framing candidate ONE UP + ONE OUT → " + display(atlas.framing.end) + ". Eligibility is false in source." :
+        "A Pocketing at an ABOVE reference offset. No machine UP event, no change to retained Seat or Ground.";
+    } else {
+      path(presented, [origin,[510,122]], true);
+      path(presented, [origin,selected ? [390,54] : [528,82]]);
+      result = "Pointing reference retains " + display(atlas.pointing.origin) + " → " + display(atlas.pointing.terminal) +
+        ". The blue Looking direction changes independently.";
+    }
+  } else if (id === "W09") {
+    presented.hidden = false;
+    path(presented, [[113,55],[374,55],[374,184],[113,184],[113,55]]);
+    mark(presented, [165,119], "INNER FACE");
+    if (selected) {
+      path(presented, [[95,42],[395,42],[395,200],[95,200],[95,42]], true);
+      mark(presented, [399,163], "OUTER FACE · conditional", true);
+    }
+    result = selected ? "Hypothetical Human FROM WITHIN condition admits OUTER FACE. INNER FACE persists. No additional material geometry is established." :
+      "INNER FACE stands. OUTER FACE is absent before the Human comes to stand FROM WITHIN.";
+  } else if (id === "W10") {
+    presented.hidden = false;
+    path(presented, [[80,172],[600,172]]);
+    for (const [i, text] of ["−½ extent","Differentiation","＋½ extent"].entries())
+      mark(presented, [80 + 260*i,172], text, (selected < 2 ? 0 : selected < 5 ? 1 : 2) === i);
+    result = [
+      "Held source and interim trailing toe. Regarding THROUGH the open corner.",
+      "Tail appointment TOWARD a 45° closure. Detached DOWN comparison " +
+        display(atlas.notTimeComparison.unitTailComparison.downward) + ". Source remains held.",
+      "Relinquishment recorded as a distinct test condition. Receiver is still unverified.",
+      "Closure refused in this rehearsal: actual signed closing and receiving witness absent.",
+      "COB can OUT-Read the prospective route. Material RE-ZIPPERING refuses at the held receiver.",
+      "Antecedent File File is still readable. Later refashioning retains its own record."
+    ][selected];
+  } else if (id === "W11") {
+    get("mode").value = ["flat","mobile","globe"][selected];
+    projection();
+    result = "Shared letter identity, World provenance and sample now shown in Presentationings above.";
+  } else if (id === "W12") {
+    result = ["Same retained File File and Standing; ordinary RE-REGARDING.",
+      "Prospective refashioning with a distinct relation. Original File File remains addressable.",
+      "Refused: an actual authorized receiver and qualifying receipt are absent. Standing retained."][selected];
+  }
+  const row = atlas.witnesses.find(w => w[0] === id);
+  get("readback").textContent = stage + " · " + chosen + " · " + (result || row[4]);
+  get("road").textContent = "RAIL " + atlas.railSource + " · displayed source addresses " + atlas.rail[0].id +
+    " → " + atlas.rail.at(-1).id + " · retained prior pose " + atlas.pose;
+}
+get("witness").addEventListener("change", reset);
+get("action-choice").addEventListener("change", () => {
+  get("result").disabled = true;
+  readback("Regarding preview");
+});
+get("curvature").addEventListener("input", () => {
+  get("result").disabled = true;
+  readback("Human preview");
+});
+button("appoint", () => { get("result").disabled = false; readback("Prospective appointment"); });
+button("result", () => readback("Readback only"));
+button("reset", reset);
+reset();
+</script>
+</body>
+</html>

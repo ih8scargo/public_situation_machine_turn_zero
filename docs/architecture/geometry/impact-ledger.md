@@ -160,3 +160,8 @@ R02, R25/R26, R51 and native acquisition requirements in their existing scope.
 The Flat surface is a signed digital presentation and carries no physical relay,
 Table/Alcove mounting, new Card law or RE-STEP authority. See the
 [arriving-standing record](../floatationing/arriving-standing.md).
+
+
+### Machine Atlas Second Inspectioning · November 28
+
+The Human appoints nine Segmentationings, the INNER FACE of NINE, and the OUTER FACE conditional upon coming to stand FROM WITHIN. The Observationing Annex is the perch at NINE. This updates the prior NINE Regarding-only language. The prior radius-nine witness, EIGHTH face frames, rigid SIX and frozen pose retain their exact source custody. Signed NINE face mounts, embodied alignment THROUGH the SEAM, YT TOWARD YT receiving, and material implications of RE-Surfacing remain YELLOW. The [Second Inspectioning](../inspectioning/machine-atlas/second/README.md) supplies current registers and detached comparison witnesses. The Human stop holds.

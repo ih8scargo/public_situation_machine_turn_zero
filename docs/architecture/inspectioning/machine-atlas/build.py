@@ -263,7 +263,7 @@ output{display:block;overflow-wrap:anywhere;margin-top:.55rem}label{display:bloc
 <label for="address">Developed address</label><input id="address" type="range" min="0" max="2" step="1" value="0">
 <button id="reverse" type="button" aria-pressed="false">Read in return order</button>
 <output id="record" aria-live="polite"></output></section>
-<p><a href="README.md">Plate index and Human procedure</a> · <a href="continuity.json">Exact TURN records</a> ·
+<p><a href="second/viewer.html">Second Inspectioning viewer</a> · <a href="README.md">Plate index and Human procedure</a> · <a href="continuity.json">Exact TURN records</a> ·
 <a href="source-world.json">World source subset</a></p>
 <script>
 const data = ''' + data + ''';

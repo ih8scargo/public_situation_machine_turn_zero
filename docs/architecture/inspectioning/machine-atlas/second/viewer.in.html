@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machine Atlas · Second Inspectioning</title>
+<style>
+:root{color-scheme:dark;--paper:#f3f7f6;--tint:#c7e3dc;--body:#13252b;--edge:#537179;--panel:#1b353d}
+*{box-sizing:border-box}body{margin:0;background:var(--body);color:var(--paper);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,2.6rem)}
+h1,h2,h3{line-height:1.12;margin:.3rem 0 .75rem}h1{font:clamp(2.2rem,6vw,4rem)/1.05 Georgia,serif}
+a{color:var(--tint)}p{margin:.45rem 0 .75rem}button,select{font:inherit;padding:.45rem .65rem;border-radius:.45rem;border:1px solid var(--edge);background:#10282e;color:var(--paper);max-width:100%}
+select{display:block;width:100%;margin:.35rem 0 .7rem}button:hover{background:#28505b}button:disabled{opacity:.5}input{width:100%}
+label{display:block}.controls{display:flex;gap:.6rem;align-items:start;flex-wrap:wrap}
+section{margin:1.1rem 0;background:var(--panel);border:1px solid var(--edge);padding:clamp(.8rem,2.5vw,1.3rem);border-radius:.8rem}
+img,svg{width:100%;display:block;border-radius:.6rem}svg{background:var(--paper);font:13px system-ui,sans-serif;aspect-ratio:17/6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:.65rem 0}dl{margin:0}dt{font-weight:700}dd{margin:0 0 .45rem}
+[aria-live]{overflow-wrap:anywhere}summary{cursor:pointer}small{color:#c6d8da}
+[hidden]{display:none!important}:focus-visible{outline:2px solid #fff1bd;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p>PUBLIC-SITUATION-MACHINE- · ENGINEERING HALL</p>
+<h1>Machine Atlas</h1>
+<p>Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD</p>
+<nav aria-label="Inspectioning">
+<a href="#plates">Plates</a><a href="#bearings">Bearingings</a><a href="#regarding">Presentationings</a><a href="#witnesses">Rehearsals</a><a href="../viewer.html">First Atlas viewer</a>
+</nav>
+</header>
+<section id="plates">
+<h2>Plates AT REST</h2>
+<label for="plate">Plate family</label>
+<select id="plate">@@OPTIONS@@</select>
+<img id="image" src="plates/a1-at-rest.svg" alt="A · The Machine AT REST">
+<details>
+<summary>Source geometry and evidence</summary>
+<p>Solid blue shows source geometry. Amber dashed lines depict proposed fits or routes. Crossed or refused cases have independent clearance witnesses. H, T, D, C and M identify role, independent of evidence.</p>
+<p id="source-pose"></p>
+<nav><a href="README.md">Complete Atlas index</a><a href="measurements.json">Numerical witness</a><a href="../source-world.json">Full source subset</a><a href="roles.md">Role register</a></nav>
+</details>
+</section>
+<section id="bearings">
+<h2>Prepositionings and Segmentationings</h2>
+<div class="grid">
+<label>Regard THROUGH a Prepositioning<select id="prep"></select></label>
+<label>Regard FROM a Segmentationing<select id="segment"></select></label>
+</div>
+<div class="grid">
+<dl id="prep-record" aria-live="polite"></dl>
+<dl id="segment-record" aria-live="polite"></dl>
+</div>
+</section>
+<section id="regarding">
+<h2>One source, three Presentationings</h2>
+<div class="grid">
+<label>Presentationing<select id="mode"><option value="flat">Full-screen Flat</option><option value="mobile">Mobile · Pretendinging sweep</option><option value="globe">Prospective globular ray chart</option></select></label>
+<label>Sample Angle<input type="range" min="-60" max="60" id="angle" value="0"></label>
+<label>Regard an addressed letter<select id="letter"></select></label>
+</div>
+<div class="grid">
+<div><h3>Retained Flat source</h3><svg id="flat-reference" viewBox="0 0 680 240" role="img" aria-label="Stable Flat letter reference"></svg></div>
+<div><h3>Selected Regarding</h3><svg id="projection" viewBox="0 0 680 240" role="img" aria-label="Source letter positions projected in the selected chart"></svg></div>
+</div>
+<p id="projection-record" aria-live="polite"></p>
+<details>
+<summary>Paired Stage sweep and retained reference</summary>
+<label>Normalized Stage fold sample<input type="range" min="0" max="4" id="fold" value="0"></label>
+<svg id="stage" viewBox="0 0 680 240" role="img" aria-label="Existing Stage fold and retained Groundward reference"></svg>
+<p id="stage-record" aria-live="polite"></p>
+</details>
+</section>
+<section id="witnesses">
+<h2>Elementary interaction witnesses</h2>
+<label>Witness<select id="witness"></select></label>
+<dl id="witness-record" aria-live="polite"></dl>
+<div id="practice-extra" hidden>
+<label for="action-choice" id="action-label"></label>
+<select id="action-choice"></select>
+<label id="curvature-control" hidden>Sample authored curvature<input type="range" id="curvature" min="-100" max="100" value="40"></label>
+</div>
+<div class="controls">
+<button type="button" id="appoint">Inspect appointment</button>
+<button type="button" id="result" disabled>Read result</button>
+<button type="button" id="reset">Reciprocal / reset</button>
+</div>
+<div id="readback" aria-live="polite"></div>
+<svg id="practice" viewBox="0 0 680 240" role="img" aria-label="Selected witness comparison" hidden></svg>
+<details>
+<summary>Inspect the road, source address and held guards</summary>
+<p id="road"></p>
+<nav><a href="inscriptionings.md">Machine Inscriptionings</a><a href="localities.md">Localities and Appointmentings</a><a href="junctions.md">Junctions</a><a href="yellow.md">YELLOW</a></nav>
+</details>
+</section>
+</main>
+<script id="atlas-data" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const atlas = JSON.parse(document.getElementById("atlas-data").textContent);
+const get = id => document.getElementById(id);
+const button = (id, handler) => get(id).addEventListener("click", handler);
+
+function select(id, values, chosen) {
+  get(id).replaceChildren(...values.map(([value, title]) => new Option(title, value)));
+  if (chosen != null) get(id).value = chosen;
+}
+function records(id, labels, values) {
+  get(id).replaceChildren(...labels.flatMap((text, i) => {
+    const title = document.createElement("dt");
+    const value = document.createElement("dd");
+    title.textContent = text;
+    value.textContent = values[i];
+    return [title, value];
+  }));
+}
+function draw(parent, tag, attributes, text) {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+  if (text != null) node.textContent = text;
+  parent.append(node);
+}
+function path(parent, points, proposal = false) {
+  draw(parent, "polyline", {
+    points: points.map(pair => pair.join(",")).join(" "),
+    fill: "none", stroke: proposal ? "#a45b13" : "#146477",
+    "stroke-width": proposal ? 2 : 2.6, "stroke-dasharray": proposal ? "6 4" : "none"
+  });
+}
+function mark(parent, [x, y], text, chosen = false) {
+  draw(parent, "circle", {cx: x, cy: y, r: chosen ? 6 : 3, fill: chosen ? "#a45b13" : "#146477"});
+  if (text) draw(parent, "text", {x: x+8, y: y-8, fill: "#192e36"}, text);
+}
+const display = coordinates => "[" + coordinates.map(value => Number(value.toFixed(6))).join(", ") + "]";
+
+get("plate").addEventListener("change", event => {
+  get("image").src = event.target.value;
+  get("image").alt = event.target.selectedOptions[0].text;
+});
+get("source-pose").textContent = "World " + atlas.world + " · rigid SIX " + atlas.six + " · frozen pose " + atlas.pose;
+const numbers = row => row[2].split(",").map(n => "S" + n.padStart(2, "0"));
+select("prep", atlas.prepositions.map(row => [row[0], row[0] + " · " + row[1]]));
+select("segment", atlas.segments.map(row => [row[0], row[0] + " · " + row[1]]));
+function bearings(changed) {
+  let prep = atlas.prepositions.find(row => row[0] === get("prep").value);
+  let segment = atlas.segments.find(row => row[0] === get("segment").value);
+  if (!numbers(prep).includes(segment[0])) {
+    if (changed === "prep") {
+      get("segment").value = numbers(prep)[0];
+      segment = atlas.segments.find(row => row[0] === get("segment").value);
+    } else {
+      prep = atlas.prepositions.find(row => numbers(row).includes(segment[0]));
+      get("prep").value = prep[0];
+    }
+  }
+  records("prep-record", ["Origination → reception", "Enabled and held", "Receiving locality and reciprocal"], prep.slice(3));
+  records("segment-record", ["Faces and SEAMS", "Signed THROUGH office", "AT REST and Deformationing", "Prepositionings available here"],
+    [...segment.slice(2), atlas.prepositions.filter(row => numbers(row).includes(segment[0])).map(row => row[1]).join(" · ")]);
+}
+get("prep").addEventListener("change", () => bearings("prep"));
+get("segment").addEventListener("change", () => bearings("segment"));
+bearings("prep");
+
+select("letter", atlas.letters.map(row => [row.index, row.index + " · " + row.letter + " · " + row.group]), 1);
+function projection() {
+  const view = get("mode").value;
+  const angle = Number(get("angle").value);
+  const theta = angle * Math.PI / 180;
+  const index = Number(get("letter").value);
+  const source = atlas.letters[index - 1];
+  const flat = get("flat-reference");
+  const flatProject = ([x, y]) => [31+34*x, 202-26*y];
+  flat.replaceChildren();
+  path(flat, atlas.letters.map(row => flatProject(row.point)));
+  mark(flat, flatProject(source.point), source.letter+" "+index, true);
+  const svg = get("projection");
+  svg.replaceChildren();
+  const project = ([x, y]) => {
+    if (view === "flat") return flatProject([x,y]);
+    if (view === "mobile") {
+      const tilt = theta *.75;
+      const forward = 14 + (y-3)*Math.sin(tilt);
+      return [338 + 478*(x-9)/forward, 122 - 360*(y-3)*Math.cos(tilt)/forward];
+    }
+    const depth = 12;
+    const yaw = Math.atan2(x-9, depth) - theta*.43;
+    const pitch = Math.atan2(y-3, Math.hypot(depth, x-9));
+    return [340 + 311*yaw, 128 - 232*pitch];
+  };
+  path(svg, atlas.letters.map(row => project(row.point)), view !== "flat");
+  for (const row of atlas.letters) mark(svg, project(row.point), row.index === index ? row.letter + " " + row.index : "", row.index === index);
+  get("angle").disabled = view === "flat";
+  get("projection-record").textContent = source.id + " · " + atlas.letterSource + " · " + display(source.point) +
+    (view === "flat" ? " · orthographic XY" : " · " + angle + "° detached comparison of the same source");
+}
+for (const [id, event] of [["mode","change"], ["angle","input"], ["letter","change"]]) get(id).addEventListener(event, projection);
+projection();
+
+function fold() {
+  const f = atlas.fold[Number(get("fold").value)];
+  const svg = get("stage");
+  svg.replaceChildren();
+  const xy = p => [80 + p[0]*190, 176 - p[1]*121 - p[2]*82];
+  path(svg, [f.hinge[0], f.tip, f.hinge[1], f.hinge[0]].map(xy));
+  mark(svg, xy(f.tip), "Moving tip", true);
+  path(svg, [[397, 137], [632, 137]]);
+  path(svg, [[397, 194], [632, 194]]);
+  mark(svg, [464,137], "Seat level y=1");
+  mark(svg, [464,194], "Ground y=0");
+  get("stage-record").textContent = Math.round(90*f.t) + "° draw-space fold · tip " + display(f.tip) +
+    " · inverse retains both hinge addresses. The Seat and Ground marks show a separate World comparison.";
+}
+get("fold").addEventListener("input", fold);
+fold();
+
+const cases = {
+  W01:["Direction",["SIX INWARD","SIX OUTWARD"]],
+  W02:["Rail request", [...atlas.rail.map(k => k.id.split("/").at(-1)),"014"]],
+  W03:["Regarding direction",["FROM HERE TOWARD Table","FROM THERE TOWARD HERE"]],
+  W04:["Custody",["Fresh source","Antecedent EN-STANDING-MENTING"]],
+  W05:["Relation to inspect",["Native SEVEN","End-fixed SEVEN comparison","Human-authored arc preview"]],
+  W06:["Record",["Opening","TURN 1","TURN 2"]],
+  W07:["COB QUESTIONING-MENTING",["Pocketing ABOVE","Framing UP"]],
+  W08:["Regarding",["Eye toward Slate","Eye toward offset"]],
+  W09:["NINE condition",["Prior to coming FROM WITHIN","Human FROM WITHIN · hypothetical"]],
+  W10:["Standing of Time",["Hold","Appoint Tail","Relinquish","Closure check","COB readback","RE-REGARD prior File File"]],
+  W11:["Correspondence",["Flat","Mobile","Globular"]],
+  W12:["Action",["RE-REGARD","Refashion TOWARD RE-STANDING","Request RE-STANDING"]]
+};
+select("witness", atlas.witnesses.map(row => [row[0], row[0] + " · " + row[1]]));
+
+function reset() {
+  const row = atlas.witnesses.find(w => w[0] === get("witness").value);
+  const [description, options] = cases[row[0]];
+  get("action-label").textContent = description;
+  select("action-choice", options.map((name, n) => [n,name]), 0);
+  get("practice-extra").hidden = false;
+  get("practice").hidden = true;
+  get("curvature-control").hidden = true;
+  get("result").disabled = true;
+  get("readback").textContent = "Retained initial Standing. Choose an alternative for Regarding.";
+  records("witness-record", ["Initial and retained", "Regarding or appointment", "Deterministic readout", "Reciprocal or refusal"], row.slice(2));
+}
+function readback(stage) {
+  const id = get("witness").value;
+  const selected = Number(get("action-choice").value);
+  const chosen = cases[id][1][selected];
+  const presented = get("practice");
+  presented.hidden = true;
+  presented.replaceChildren();
+  let result = "";
+  get("curvature-control").hidden = !(id === "W05" && selected === 2);
+  if (id === "W01") {
+    get("plate").value = selected ? "plates/a3-six-outward.svg" : "plates/a2-six-inward.svg";
+    get("plate").dispatchEvent(new Event("change"));
+    result = "Read the selected orthographic chart above. Frozen operationing pose remains " + atlas.pose.slice(0,12) + ".";
+  } else if (id === "W02") {
+    const frame = atlas.rail[selected];
+    result = frame ? frame.id + " · developed " + frame.distance.toFixed(9) + " extent · tangent " + display(frame.tangent) +
+      " · up " + display(frame.up) + " · exact retained rail source." : "Refused: the COB comparison stops at /013. Original rail address retained.";
+    presented.hidden = false;
+    const r = p => [95+1120*(p[0]-3), 79-750*(p[2]+2.62)];
+    path(presented, atlas.rail.map(sample => r(sample.point)));
+    mark(presented, r(atlas.rail[0].point), "/000");
+    if (frame) mark(presented, r(frame.point), frame.id.split("/").at(-1), true);
+    else mark(presented, r(atlas.rail.at(-1).point), "Held at /013", true);
+  } else if (id === "W03") {
+    result = selected ? "Retrospective reading FROM "+display(atlas.table)+" TOWARD "+display(atlas.seat)+
+      ". The original FROM and both named localities remain." : "Regarding FROM Seat "+display(atlas.seat)+
+      " TOWARD Table "+display(atlas.table)+". UPON contact requires separate survey.";
+  } else if (id === "W04") {
+    result = selected ? "Retain the antecedent EN-STANDING-MENTING reference and independently name any new fashioning." :
+      "A fresh Folder File may offer its own inlet. The unchanged Groundward Standing and prior records remain available.";
+  } else if (id === "W05" && selected === 2) {
+    presented.hidden = false;
+    const strength = Number(get("curvature").value) / 100;
+    const points = Array.from({length: 33}, (_, i) => [72+16.5*i, 165-94*strength*Math.sin(Math.PI*i/32)]);
+    path(presented, [[72,165],[600,165]]);
+    path(presented, points, true);
+    mark(presented, points[0], "Retained Head");
+    mark(presented, points.at(-1), "Tail inquiry");
+    result = "Human-selected illustrative arc at " + strength.toFixed(2) +
+      ". The Machine deterministically samples the chosen preview. No common material law or fixture receipt.";
+  } else if (id === "W05") {
+    const route = selected ? atlas.plateEvidence.selected : atlas.plateEvidence.native;
+    presented.hidden = false;
+    const project = p => [80+400*(p[0]-1.65), 133-680*(p[1]-3.6)+55*(p[2]+3)];
+    path(presented, route.map(project), selected === 1);
+    mark(presented, project(route[0]), "/24 retained");
+    mark(presented, project(route.at(-1)), "/28 retained");
+    result = "Developed " + (selected ? atlas.plateEvidence.gate.selected_length : atlas.plateEvidence.gate.original_length).toFixed(9) +
+      " extent. SIX and both end addresses retained. Detached engineering comparison.";
+  } else if (id === "W06") {
+    const exact = [...atlas.continuity.reverse].reverse()[selected];
+    result = "s=" + exact.toFixed(9) + " · " + (atlas.continuity.turns[selected-1] ?? "opening") +
+      " · source material " + atlas.continuity.material;
+  } else if (id === "W07" || id === "W08") {
+    presented.hidden = false;
+    const origin = [173,162];
+    path(presented, [[82,162],[625,162]]);
+    mark(presented, origin, id === "W07" ? "Seat plane y=1" : "Retained TWO");
+    if (id === "W07") {
+      path(presented, selected ? [origin,[335,58]] : [[230,109],[506,109]], true);
+      result = selected ? "Framing candidate ONE UP + ONE OUT → " + display(atlas.framing.end) + ". Eligibility is false in source." :
+        "A Pocketing at an ABOVE reference offset. No machine UP event, no change to retained Seat or Ground.";
+    } else {
+      path(presented, [origin,[510,122]], true);
+      path(presented, [origin,selected ? [390,54] : [528,82]]);
+      result = "Pointing reference retains " + display(atlas.pointing.origin) + " → " + display(atlas.pointing.terminal) +
+        ". The blue Looking direction changes independently.";
+    }
+  } else if (id === "W09") {
+    presented.hidden = false;
+    path(presented, [[113,55],[374,55],[374,184],[113,184],[113,55]]);
+    mark(presented, [165,119], "INNER FACE");
+    if (selected) {
+      path(presented, [[95,42],[395,42],[395,200],[95,200],[95,42]], true);
+      mark(presented, [399,163], "OUTER FACE · conditional", true);
+    }
+    result = selected ? "Hypothetical Human FROM WITHIN condition admits OUTER FACE. INNER FACE persists. No additional material geometry is established." :
+      "INNER FACE stands. OUTER FACE is absent before the Human comes to stand FROM WITHIN.";
+  } else if (id === "W10") {
+    presented.hidden = false;
+    path(presented, [[80,172],[600,172]]);
+    for (const [i, text] of ["−½ extent","Differentiation","＋½ extent"].entries())
+      mark(presented, [80 + 260*i,172], text, (selected < 2 ? 0 : selected < 5 ? 1 : 2) === i);
+    result = [
+      "Held source and interim trailing toe. Regarding THROUGH the open corner.",
+      "Tail appointment TOWARD a 45° closure. Detached DOWN comparison " +
+        display(atlas.notTimeComparison.unitTailComparison.downward) + ". Source remains held.",
+      "Relinquishment recorded as a distinct test condition. Receiver is still unverified.",
+      "Closure refused in this rehearsal: actual signed closing and receiving witness absent.",
+      "COB can OUT-Read the prospective route. Material RE-ZIPPERING refuses at the held receiver.",
+      "Antecedent File File is still readable. Later refashioning retains its own record."
+    ][selected];
+  } else if (id === "W11") {
+    get("mode").value = ["flat","mobile","globe"][selected];
+    projection();
+    result = "Shared letter identity, World provenance and sample now shown in Presentationings above.";
+  } else if (id === "W12") {
+    result = ["Same retained File File and Standing; ordinary RE-REGARDING.",
+      "Prospective refashioning with a distinct relation. Original File File remains addressable.",
+      "Refused: an actual authorized receiver and qualifying receipt are absent. Standing retained."][selected];
+  }
+  const row = atlas.witnesses.find(w => w[0] === id);
+  get("readback").textContent = stage + " · " + chosen + " · " + (result || row[4]);
+  get("road").textContent = "RAIL " + atlas.railSource + " · displayed source addresses " + atlas.rail[0].id +
+    " → " + atlas.rail.at(-1).id + " · retained prior pose " + atlas.pose;
+}
+get("witness").addEventListener("change", reset);
+get("action-choice").addEventListener("change", () => {
+  get("result").disabled = true;
+  readback("Regarding preview");
+});
+get("curvature").addEventListener("input", () => {
+  get("result").disabled = true;
+  readback("Human preview");
+});
+button("appoint", () => { get("result").disabled = false; readback("Prospective appointment"); });
+button("result", () => readback("Readback only"));
+button("reset", reset);
+reset();
+</script>
+</body>
+</html>

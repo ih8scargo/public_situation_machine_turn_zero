@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD](second/README.md) carries forward this Atlas. Its Human appointment of NINE's INNER FACE and conditional OUTER FACE supersedes the narrower readings in this historical return. The original geometry, measurements and two-TURN witness remain in custody.
+
 **FOR Human Inspectioning.** This return maps which place may be furnished FOR the Human, which relation identifies the Human standing FROM HERE, and which courses can be Regarded THROUGH the standing geometry. The Atlas derives observations from the existing World and the named historical fixtures. Inscriptioning placements are proposals for Human appointmenting. The operative Machine retains corrective Round ONE at its Human stop.
 
 Inspected baseline [79cbe4ad5a653babd4a7674e35d29c19385166c3](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/79cbe4ad5a653babd4a7674e35d29c19385166c3), the published Stage Apron and ROOMING Inspectioning atop corrective implementation `b5e99618147c71a437fce2957f662bbf31bdd34d`. The served World digest begins `6ea7042baa2b`, rigid SIX begins `f17d734f69763` and the frozen operationing pose begins `d1f183362959`. Both furnished memos were one byte-identical custody witness. Exact source charts and working identifiers were preserved. [Stage Apron](../stage-apron-rooming.md) · [Current Human stop](../gobbs-commissioning/round-one-through-geometry-human-stop.md) · [Geometry authority](../../geometry/README.md) · [Standing morphology](../../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md)
