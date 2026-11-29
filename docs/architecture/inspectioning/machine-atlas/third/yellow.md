@@ -56,3 +56,7 @@ The [29 November Interim Analysis](interim-constitutional-analysis.md#e-revised-
 ## ONE Working Machine · conjoint disposition
 
 The [conjoint analytical return](one-working-machine.md#9-current-yellow-disposition-and-next-viewer-witnesses) updates NINTH, ordered opening, reciprocal SIXTH–SEVENTH registration, Cloth inheritance and separate accounts. The preceding Interim A–Z and every inherited safeguard retain their evidence.
+
+## NINTH and the Inhabitationingable Contraption · interim disposition
+
+The [interim report and six plates](from-ninth-toward-inhabitation.md#current-yellow-delta-and-what-workmobs-can-next-furnish) retain FOR HERE and OVER ACROSS as differentiated plane offices. Signed mounting, finite occupied clearance, bodily registration, A/B and Cartridge fitting, and actual TURN/TERM implementation retain their YELLOW evidence. Earlier frozen witnesses remain in custody.

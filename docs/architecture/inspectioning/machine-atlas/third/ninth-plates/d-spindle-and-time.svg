@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 735" role="img">
+<title>D · Spindle, TURN and TERM</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+            <path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+            <rect width="1120" height="735" fill="#f7f4ec"/>
+            <g font-family="system-ui, sans-serif">
+<text x="40" y="34" fill="#126c69" font-size="14" font-weight="700" text-anchor="start">PUBLIC-SITUATION-MACHINE-    /    INTERIM INSPECTIONING</text>
+<text x="40" y="77" fill="#193335" font-size="32" font-weight="700" text-anchor="start">D   Spindle, TURN and TERM</text>
+<text x="40" y="105" fill="#193335" font-size="15" font-weight="400" text-anchor="start">Three axes remain separate. A Pocketing acquires a locality ON the spindle through the inaugural TURN.</text>
+<rect x="40" y="134" width="1040" height="217" rx="10" fill="#fffdf7" stroke="#b5c3bc"/>
+<text x="56" y="161" fill="#193335" font-size="15" font-weight="700" text-anchor="start">Address succession · ordinal, unscaled</text>
+<polyline points="110.000,248.000 1014.000,248.000" fill="none" stroke="#126c69" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="69" y="190" fill="#126c69" font-size="16" font-weight="700" text-anchor="start">Spindle     XT TOWARD YT FROM HERE</text>
+<circle cx="250.000" cy="248.000" r="6" fill="#255da1" stroke="#f7f4ec" stroke-width="1"/>
+<text x="250" y="273" fill="#255da1" font-size="15" font-weight="700" text-anchor="middle">T₀ · inaugural TURN</text>
+<text x="250" y="300" fill="#193335" font-size="13" font-weight="400" text-anchor="middle">Select → POOF → confirm RE-STEP</text>
+<circle cx="540.000" cy="248.000" r="6" fill="#255da1" stroke="#f7f4ec" stroke-width="1"/>
+<text x="540" y="273" fill="#255da1" font-size="15" font-weight="700" text-anchor="middle">T₁ · acquired successor</text>
+<text x="540" y="300" fill="#193335" font-size="13" font-weight="400" text-anchor="middle">Retain T₀ and new PINNED point</text>
+<circle cx="828.000" cy="248.000" r="6" fill="#255da1" stroke="#f7f4ec" stroke-width="1"/>
+<text x="828" y="273" fill="#255da1" font-size="15" font-weight="700" text-anchor="middle">T₂ · acquired successor</text>
+<text x="828" y="300" fill="#193335" font-size="13" font-weight="400" text-anchor="middle">Re-PIN YT TOWARD YT to retained bearing</text>
+<rect x="40" y="369" width="1040" height="237" rx="10" fill="#fffdf7" stroke="#b5c3bc"/>
+<text x="56" y="396" fill="#193335" font-size="15" font-weight="700" text-anchor="start">Human TERMs of Time · intervals drawn independently of geometrical extent</text>
+<polyline points="118.000,466.000 990.000,466.000" fill="none" stroke="#60777c" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="190.000,466.000 407.000,466.000" fill="none" stroke="#97500b" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="190.000" cy="466.000" r="5" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<circle cx="407.000" cy="466.000" r="5" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<text x="298.5" y="447" fill="#97500b" font-size="14" font-weight="400" text-anchor="middle">TERM α · type → relinquish</text>
+<polyline points="515.000,466.000 650.000,466.000" fill="none" stroke="#97500b" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="515.000" cy="466.000" r="5" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<circle cx="650.000" cy="466.000" r="5" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<text x="582.5" y="447" fill="#97500b" font-size="14" font-weight="400" text-anchor="middle">TERM β</text>
+<polyline points="742.000,466.000 957.000,466.000" fill="none" stroke="#97500b" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="742.000" cy="466.000" r="5" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<circle cx="957.000" cy="466.000" r="5" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<text x="849.5" y="447" fill="#97500b" font-size="14" font-weight="400" text-anchor="middle">TERM γ · refashion</text>
+<text x="125" y="529" fill="#193335" font-size="16" font-weight="400" text-anchor="start">Same File File and original TURN on return. Later revisions retain ancestry.</text>
+<text x="125" y="555" fill="#193335" font-size="14" font-weight="400" text-anchor="start">Reservation and Chain Resolutioning are read at named TERMs. Elapsed duration grants no extent.</text>
+<text x="125" y="578" fill="#a02a49" font-size="14" font-weight="400" text-anchor="start">Steering Axle, YT axle and historical feed/spindle retain independent identity.</text>
+<polyline points="40.000,653.000 1080.000,653.000" fill="none" stroke="#60777c" stroke-width="1" stroke-linejoin="round"/>
+<text x="40" y="677" fill="#193335" font-size="14" font-weight="400" text-anchor="start">Intervals and spacing above are ordinal proposals. The retained two-TURN replay independently measures 0 → 1.358380 → 2.716761.</text>
+<text x="40" y="697" fill="#193335" font-size="14" font-weight="400" text-anchor="start">No time-to-length conversion and no spindle-to-axle mount is derived by the replay.</text>
+</g></svg>

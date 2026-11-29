@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 735" role="img">
+<title>B · Held references and relative pivoting</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+            <path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+            <rect width="1120" height="735" fill="#f7f4ec"/>
+            <g font-family="system-ui, sans-serif">
+<text x="40" y="34" fill="#126c69" font-size="14" font-weight="700" text-anchor="start">PUBLIC-SITUATION-MACHINE-    /    INTERIM INSPECTIONING</text>
+<text x="40" y="77" fill="#193335" font-size="32" font-weight="700" text-anchor="start">B   Held references and relative pivoting</text>
+<text x="40" y="105" fill="#193335" font-size="15" font-weight="400" text-anchor="start">Two proper rotations of trial material. Each LOCK names a plane, a separate axis and the moving set.</text>
+<rect x="40" y="134" width="520" height="474" rx="10" fill="#fffdf7" stroke="#b5c3bc"/>
+<text x="56" y="161" fill="#193335" font-size="15" font-weight="700" text-anchor="start">LOCK 1 · native midplane as fixed comparison</text>
+<rect x="576" y="134" width="504" height="474" rx="10" fill="#fffdf7" stroke="#b5c3bc"/>
+<text x="592" y="161" fill="#193335" font-size="15" font-weight="700" text-anchor="start">LOCK 2 · carried FOR HERE reference</text>
+<polyline points="206.000,480.000 446.000,480.000 446.000,240.000 206.000,240.000 206.000,480.000" fill="none" stroke="#60777c" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="371.000,480.000 371.000,210.000" fill="none" stroke="#255da1" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="192.210,426.466 400.056,546.466 520.056,338.620 312.210,218.620 192.210,426.466" fill="none" stroke="#97500b" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="186.960,425.060 394.806,545.060 514.806,337.214 306.960,217.214 186.960,425.060" fill="none" stroke="#97500b" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="206.000,240.000 207.640,239.196 209.286,238.405 210.940,237.630 212.600,236.869 214.267,236.122 215.940,235.390 217.620,234.672 219.306,233.969 220.998,233.281 222.696,232.608 224.399,231.950 226.109,231.306 227.823,230.677 229.544,230.064 231.269,229.465 233.000,228.882 234.736,228.313 236.476,227.760 238.222,227.222 239.972,226.699 241.726,226.192 243.485,225.700 245.248,225.223 247.016,224.762 248.787,224.316 250.562,223.885 252.341,223.470 254.123,223.071 255.909,222.687 257.697,222.319 259.490,221.966 261.285,221.629 263.083,221.308 264.883,221.002 266.687,220.712 268.492,220.438 270.301,220.180 272.111,219.937 273.923,219.711 275.737,219.500 277.553,219.305 279.371,219.125 281.190,218.962 283.011,218.815 284.832,218.683 286.655,218.567 288.479,218.468 290.303,218.384 292.129,218.316 293.954,218.264 295.780,218.228 297.607,218.208 299.433,218.203 301.260,218.215 303.086,218.243 304.912,218.286 306.737,218.346 308.562,218.422 310.386,218.513 312.210,218.620" fill="none" stroke="#a02a49" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="349.240" cy="240.000" r="6" fill="#a02a49" stroke="#f7f4ec" stroke-width="1"/>
+<circle cx="299.000" cy="427.500" r="4" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<circle cx="299.000" cy="417.000" r="4" fill="#255da1" stroke="#f7f4ec" stroke-width="1"/>
+<text x="61" y="560" fill="#193335" font-size="14" font-weight="400" text-anchor="start">AT REST dashed grey. +30° +X trial solid amber.</text>
+<text x="61" y="582" fill="#193335" font-size="13" font-weight="400" text-anchor="start">+0.35 Y bar alternative dashed amber. Roof sweep red.</text>
+<polyline points="720.210,426.466 928.056,546.466 1048.056,338.620 840.210,218.620 720.210,426.466" fill="none" stroke="#60777c" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="720.884,460.653 952.706,522.769 1014.822,290.947 783.000,228.831 720.884,460.653" fill="none" stroke="#97500b" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="824.133,486.466 944.133,278.620" fill="none" stroke="#255da1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="899.000,480.000 899.000,270.000" fill="none" stroke="#126c69" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="840.210,218.620 838.269,218.717 836.330,218.832 834.392,218.963 832.455,219.111 830.519,219.276 828.585,219.457 826.653,219.656 824.722,219.872 822.793,220.104 820.867,220.353 818.942,220.619 817.020,220.902 815.101,221.201 813.184,221.518 811.270,221.851 809.359,222.200 807.452,222.567 805.547,222.950 803.646,223.349 801.748,223.765 799.854,224.198 797.964,224.647 796.078,225.113 794.197,225.595 792.319,226.093 790.446,226.608 788.577,227.139 786.713,227.687 784.854,228.251 783.000,228.831" fill="none" stroke="#a02a49" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="824.685" cy="240.000" r="6" fill="#a02a49" stroke="#f7f4ec" stroke-width="1"/>
+<circle cx="850.383" cy="441.000" r="4" fill="#97500b" stroke="#f7f4ec" stroke-width="1"/>
+<text x="596" y="560" fill="#193335" font-size="13" font-weight="400" text-anchor="start">−15° about new +X trial axis. Physical Glass stays put.</text>
+<text x="596" y="582" fill="#193335" font-size="13" font-weight="400" text-anchor="start">Blue line is the held carried chart, separate from Glass.</text>
+<polyline points="161.000,240.000 461.000,240.000" fill="none" stroke="#a02a49" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="689.000,240.000 989.000,240.000" fill="none" stroke="#a02a49" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="40.000,653.000 1080.000,653.000" fill="none" stroke="#60777c" stroke-width="1" stroke-linejoin="round"/>
+<text x="40" y="677" fill="#193335" font-size="14" font-weight="400" text-anchor="start">Red traces follow the rear upper corner. Red dots mark moved roof crossing at fixed Y=8. Ground and stock clearance remain YELLOW.</text>
+<text x="40" y="697" fill="#193335" font-size="14" font-weight="400" text-anchor="start">Recover AT REST by applying the inverse of LOCK 2, followed by the inverse of LOCK 1. Change the Regarding basis independently.</text>
+</g></svg>
