@@ -60,3 +60,7 @@ The [conjoint analytical return](one-working-machine.md#9-current-yellow-disposi
 ## NINTH and the Inhabitationingable Contraption · interim disposition
 
 The [interim report and six plates](from-ninth-toward-inhabitation.md#current-yellow-delta-and-what-workmobs-can-next-furnish) retain FOR HERE and OVER ACROSS as differentiated plane offices. Signed mounting, finite occupied clearance, bodily registration, A/B and Cartridge fitting, and actual TURN/TERM implementation retain their YELLOW evidence. Earlier frozen witnesses remain in custody.
+
+## NINTH Furnishmenting through the Exchange · interim disposition
+
+The [conjoint Exchange return](ninth-through-the-exchange.md#yellow-delta-and-next-commissioning) distinguishes rigid SIXTH, antecedent SEVENTH offset and authored DEFORMATIONING. One finite card has signed prospective dispositions, with both local fit and native-stock refusal. Actual occupied passage, Sleeve and Cartridge fit, and consequential receipt remain held.
