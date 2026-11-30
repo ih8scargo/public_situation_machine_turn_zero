@@ -1,0 +1,15 @@
+# Constitutional Operationings · FROM HERE
+
+**PUBLIC-SITUATION-MACHINE- · maintained record · 30 November 2026**
+
+Start here when recovering the Human's current appointments for HERE, THERE, the inaugural aperture and Coming Aboard. This is the operative reading within [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md). The Table keeps rule IDs, historical architecture, engineering versions and scope. The [standing morphology register](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) governs canonical spelling. The [Third Special Architectural RE-Inspectioning](../inspectioning/machine-atlas/third/registering-from-here/README.md) supplies the historical audit, detached evidence and Human determinations. Gobbs constructioning is HELD.
+
+| Record | Maintained office |
+| --- | --- |
+| [HERE, THERE and the transverse SEAM](aperture-and-seam.md) | Two invariant FOUR-by-FOUR Squares, the fourfold architecture, five ordered Relationings, R05 crossed pair, full-width laid-down cursor and what remains unset. |
+| [Coming Aboard](coming-aboard.md) | Public arrival, two PUFFINGs and one POOFING, qualified RE-STEPs, Groundward standing, ROOMING, Pocketing, authored Time, consequential material and continuing ROUNDABOUT. |
+| [Inaugural Inscriptionings](inscriptionings.md) | Exact current texts, locality and operationing, historical variants and missing formal inscriptions. |
+
+**Authority.** The Constitutioning Human's *Third Special Architectural RE-Inspectioning*, 30 November 2026, §§ONE, FOUR–NINE, FOURTEEN–NINETEEN, in Correspondencing custody at SHA-256 `6c8711d6626fbd291d475d87fdeee76cb57d7f5f59af79e9841ad4d63f8af865`, governs this consolidation. Preserve verifiable original source files under their own paths and revisions. Future changes should identify the Human appointment, date, exact source or custody reference, changed relation and its affected Engineering records. Geometry labelled experimental remains a witness. To register a finite joint, link its measured signed frame, actual occupied profile and clearance independently of the settled office.
+
+**Three layers.** A constitutional appointment binds identities, dimensions, offices and ordered Relations. A particularizable geometrical registration binds a named chart, signed transformation and measured/calibrated pose. Finite mechanical Furnishmenting binds actual supported stock, mounting, clearance and receipt where required. Lack of the third may hold an operationing while the first remains established.

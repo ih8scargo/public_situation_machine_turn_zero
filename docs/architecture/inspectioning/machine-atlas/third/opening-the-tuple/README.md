@@ -2,6 +2,8 @@
 
 **PUBLIC-SITUATION-MACHINE- · Special Architectural RE-Inspectioning, Second Return · CO-Captain Bill Ten · 29 November 2026**
 
+**30 November follow-through.** The [Third Return](../registering-from-here/README.md) establishes the invariant FOUR-by-FOUR aperture pair and full-width transverse SEAM. It revises the first Presentationing to start at public arrival and the Toy Box, and preserves this return's direct-ray refusal within its numerical scope.
+
 **FOR Human Discussioning and architectural acceptance. Gobbs constructioning remains HELD.** Inspected baseline [f7f92af14503f040576e502c0723b0310730b49e](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/f7f92af14503f040576e502c0723b0310730b49e), hallway **codex/standing-joints-inspectioning**. The Human brief remains in Correspondencing custody, SHA-256 **88912d62ce7d930053c8c9fd10fbc1426f7062cf68f6e3626e1b3b9a9f7f0586**. The immediate five-relation correction and final confirmation of the canonical crossed diagonals govern both this and the [First Return](../reciprocal-offices/README.md).
 
 [Shell requirements](acceptance-register.md#shell-recovery) · [Signed opening](#c-opening-throughby-the-corner) · [First screen](#f-first-screen) · [Human operationing](#g-first-human-acceptance) · [Prospective sequence](#k-revised-constructioning-proposal) · [Human determinations](#l-human-determinations) · [Verification](acceptance-register.md#verification)

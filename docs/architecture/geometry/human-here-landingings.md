@@ -2,6 +2,8 @@
 
 [Geometry RE-surfacing Table](README.md) · Version `geometry-table-2026-11-13.v4`
 
+**30 November Human appointment.** The [constitutional HERE and TOWARD aperture Squares](../constitutional-operationings/aperture-and-seam.md) each stand FOUR by FOUR. The SIX-by-SIX Groundward placements recorded below belong to the November 14 workshop specimen. Preserve that evidence separately from the invariant aperture and full-width transverse SEAM.
+
 **ESTABLISHED ARCHITECTURAL REQUIREMENT — R01.** The Constitutioning Human remains seated FROM HERE. THIS ONE STANDINGING LANDINGING is the circular seated locality; THIS HERE APPROACHING LANDINGING is the persistent square HERE; THIS NEXT APPROACHING LANDINGING is the differentiated square OVER ACROSS. NEXT does not become HERE. The ordinary flat monitor remains the physical monitor, not a transported Human avatar.
 
 **ESTABLISHED ARCHITECTURAL REQUIREMENT — R02.** One continuous HERE pillar rises from Ground ZERO to SIX immediately behind the seated locality. Seat at ONE, pointing seam around TWO, Standing Up Table / Projectioning Crossing at THREE and ceiling SIX have different offices. The pillar neither changes length nor follows AROUND ABOUT bearing.

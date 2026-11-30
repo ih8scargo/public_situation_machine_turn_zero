@@ -8,6 +8,8 @@ The room is furnished before the Human RE-STEPS. The Human lawfully acquires ext
 
 ## Enter the architectural picture
 
+The [maintained Constitutional Operationings](../constitutional-operationings/README.md) records the Human's current aperture, transverse SEAM and inaugural sequence. The rule and witness records below retain their respective scope and provenance.
+
 Start with Human HERE, then framing/diagonals, Table/Crossing, material, offices and acquisition. Continue into coils, conditions and the emerging Gallery. Projection and DIRT records preserve the identities and ancestry of those relations.
 
 1. [Constitutioning Human, HERE, and Landingings](human-here-landingings.md).

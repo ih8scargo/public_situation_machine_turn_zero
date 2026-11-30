@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 620" role="img" aria-labelledby="title desc">
+  <title id="title">Inaugural Regarding through the monitor</title>
+  <desc id="desc">Public arrival, tab and ordinary Regarding precede the qualified Camera Eye passage and INNER FACE. These are separate occasions of one Machine.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#90d8dd"/>
+    </marker>
+    <marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#f6c583"/>
+    </marker>
+  </defs>
+  <style>
+text{font:17px system-ui,sans-serif;fill:#e4eeef}
+.title{font-size:31px;font-weight:700}
+.heading{font-size:19px;font-weight:700}
+.small{font-size:14px;fill:#bed3da}
+.cyan{fill:#90d8dd}
+.gold{fill:#f6c583}
+.panel{fill:#142932;stroke:#3d5c67;stroke-width:1.4}
+.trace{fill:none;stroke:#90d8dd;stroke-width:2}
+.trial{fill:none;stroke:#f6c583;stroke-width:2;stroke-dasharray:7 5}
+.subtle{fill:none;stroke:#71959f;stroke-width:1.5}
+.arrow{fill:none;stroke:#90d8dd;stroke-width:2;marker-end:url(#tip)}
+.alt-arrow{fill:none;stroke:#f6c583;stroke-width:2;marker-end:url(#amber)}
+</style>
+  <rect width="1050" height="620" rx="15" fill="#0c1c24"/>
+  <text x="40" y="38" class="small gold">PUBLIC-SITUATION-MACHINE- · Third Special Architectural RE-Inspectioning</text>
+  <text x="40" y="81" class="title">Inaugural Regarding through the monitor</text>
+  <text x="40" y="112" class="small">Ordinary first practice and a later qualified passage</text>
+  <rect x="40" y="161" width="278" height="335" rx="10" class="panel"/>
+  <rect x="387" y="161" width="278" height="335" rx="10" class="panel"/>
+  <rect x="734" y="161" width="278" height="335" rx="10" class="panel"/>
+  <path d="M324 317h54" class="arrow"/>
+  <path d="M671 317h54" class="alt-arrow"/>
+  <text x="61" y="199" class="heading">Public arrival</text>
+  <text x="61" y="228" class="small">SituationMachine.Systems</text>
+  <path d="M96 267h165v142H96Z M173 409h25v29h-25Z" class="trace"/>
+  <text x="105" y="320" class="small">YOUR VERY OWN</text>
+  <text x="105" y="345" class="small">SITUATIONING</text>
+  <text x="105" y="370" class="small">DOLLHOUSE THEATRE</text>
+  <text x="61" y="475" class="small cyan">Pull the Toy Box tab</text>
+  <text x="408" y="199" class="heading">Regarding TOWARD</text>
+  <text x="408" y="228" class="small">The composed Machine stands AT REST</text>
+  <rect x="441" y="265" width="165" height="165" class="subtle"/>
+  <path d="M441 352h165M463 307l38 -24 75 0 10 55M460 399h119v-30" class="trace"/>
+  <text x="460" y="337" class="small">TOWARD</text>
+  <text x="460" y="389" class="small">FROM</text>
+  <text x="408" y="475" class="small cyan">Full-width aperture · ordinary Return</text>
+  <text x="755" y="199" class="heading">FROM WITHIN</text>
+  <text x="755" y="228" class="small gold">Later PUFFING and qualified RE-STEP</text>
+  <path d="M780 281h117m-76 29l140 88m-100 -7v-38m0 38h99v-30" class="trace"/>
+  <circle cx="821" cy="310" r="6" fill="#f6c583"/>
+  <text x="755" y="438" class="small">Camera Eye UP OVER the Diorama</text>
+  <text x="755" y="475" class="small cyan">FROM THE INNER FACE OF NINE</text>
+  <text x="40" y="564" class="small">The actual Human remains at the monitor. The accepted scope of the first qualified passage remains for Human Inspectioning.</text>
+</svg>

@@ -63,3 +63,7 @@ The [Special Architectural RE-Inspectioning](machine-atlas/third/reciprocal-offi
 ### 29 November · Opening the Tuple
 
 The [Second Return](machine-atlas/third/opening-the-tuple/README.md) makes the first Human Regarding the governing stop for a fresh isolated Presentationing. The [acceptance register](machine-atlas/third/opening-the-tuple/acceptance-register.md) retains the suspension, signed stock refusals and verified Computationing. Preserve the five ordered relations, separate from the fourfold architecture, and the two canonical crossed R05 diagonals inside XT TOWARD YT. The signed corner mount, supported physical opening and account/arrival ceremony remain for Human determination.
+
+### 30 November · Registering FROM HERE
+
+The [maintained Constitutional Operationings](../constitutional-operationings/README.md) holds the two FOUR-by-FOUR aperture Squares, transverse SEAM, qualified Coming Aboard succession and exact Inscriptionings. The [Third Return](machine-atlas/third/registering-from-here/README.md) recovers the older SIX specimen, distinguishes represented Regarding from direct light/material passage, and records numerical and mechanical YELLOW without reopening the established offices.

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 620" role="img" aria-labelledby="title desc">
+  <title id="title">The extended transverse swinging support</title>
+  <desc id="desc">The earlier bar trial is a line segment with two end supports. A side view compares its offset to Eye TWO and Ribbon shown down through the apparatus. No mounted bracket is claimed.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#90d8dd"/>
+    </marker>
+    <marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#f6c583"/>
+    </marker>
+  </defs>
+  <style>
+text{font:17px system-ui,sans-serif;fill:#e4eeef}
+.title{font-size:31px;font-weight:700}
+.heading{font-size:19px;font-weight:700}
+.small{font-size:14px;fill:#bed3da}
+.cyan{fill:#90d8dd}
+.gold{fill:#f6c583}
+.panel{fill:#142932;stroke:#3d5c67;stroke-width:1.4}
+.trace{fill:none;stroke:#90d8dd;stroke-width:2}
+.trial{fill:none;stroke:#f6c583;stroke-width:2;stroke-dasharray:7 5}
+.subtle{fill:none;stroke:#71959f;stroke-width:1.5}
+.arrow{fill:none;stroke:#90d8dd;stroke-width:2;marker-end:url(#tip)}
+.alt-arrow{fill:none;stroke:#f6c583;stroke-width:2;marker-end:url(#amber)}
+</style>
+  <rect width="1050" height="620" rx="15" fill="#0c1c24"/>
+  <text x="40" y="38" class="small gold">PUBLIC-SITUATION-MACHINE- · Third Special Architectural RE-Inspectioning</text>
+  <text x="40" y="81" class="title">The extended transverse swinging support</text>
+  <text x="40" y="112" class="small">Earlier +X bar and raised alternative in their World trial frame</text>
+  <rect x="43" y="153" width="494" height="359" rx="10" class="panel"/>
+  <rect x="566" y="153" width="444" height="359" rx="10" class="panel"/>
+  <text x="65" y="191" class="heading">Across the actual span</text>
+  <path d="M106 266H470" class="trial"/>
+  <path d="M106 329H470" class="trace"/>
+  <path d="M106 329l0 78M470 329l0 78" class="subtle"/>
+  <circle cx="106" cy="329" r="6" fill="#90d8dd"/><circle cx="470" cy="329" r="6" fill="#90d8dd"/>
+  <text x="152" y="248" class="small gold">Raised trial y=2.10 · extent .70</text>
+  <text x="65" y="439" class="small">Left (2.65,1.75,−3.40)</text>
+  <text x="295" y="439" class="small">Right (3.35,1.75,−3.40)</text>
+  <text x="65" y="477" class="small">Candidate support at Seat-back · endpoints in World</text>
+  <text x="587" y="191" class="heading">From the side</text>
+  <circle cx="651" cy="341" r="6" fill="#90d8dd"/>
+  <text x="595" y="380" class="small">Eye TWO</text>
+  <circle cx="721" cy="306" r="6" fill="#f6c583"/>
+  <path d="M656 338l59 -29" class="trial"/>
+  <text x="646" y="274" class="small gold">Eye-to-bar .417612 extent</text>
+  <path d="M724 305h227v134h-116l-111 -134" class="subtle"/>
+  <path d="M725 303h182v112" class="arrow"/>
+  <text x="748" y="338" class="small cyan">Ribbon OVER ACROSS</text>
+  <text x="807" y="464" class="small cyan">Ribbon DOWN THROUGH</text>
+  <text x="43" y="565" class="small">Trial only. Brackets, loading, Ribbon incidence and the mounted relationship to the cursor SEAM remain YELLOW.</text>
+</svg>

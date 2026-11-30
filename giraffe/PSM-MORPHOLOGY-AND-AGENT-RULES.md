@@ -109,6 +109,8 @@ The Constitutioning Human's approved *Recovering the lawful operationing of the 
 
 Authority: the Constitutioning Human’s appointments through *FROM SIX INWARD AND FROM SIX OUTWARD*. Preserve **EMBODYINGMENTING INHABITATIONING FROM WITHIN HERE**, **THE NOT-TIME RELATIONING**, **STANDING**, **RE-STANDING**, **REGARDING**, **RE-REGARDING**, **EN-STANDING-MENTING**, **INQUIRING-MENTING**, **QUESTIONING-MENTING** and **THIS ONE TRAVERSALING SEAT FOR STANDING UP SEATED UPON.** Use **ABOVE** and **BELOW** for local RE-Referencing. **UP** and **DOWN** name the actual Machine operationings. Preserve **TOWARD WITHIN** and **INTO WITHIN** in the COB Return office. Keep the **INNER FACE** and conditional **OUTER FACE** of **NINE** as differentiated offices. Retain historical forms under existing source custody. [Second Inspectioning](../docs/architecture/inspectioning/machine-atlas/second/README.md)
 
+The [inaugural Inscriptionings](../docs/architecture/constitutional-operationings/inscriptionings.md) locate the current texts within the maintained constitutional succession. Preserve the scoped historical variants and the distinct office of **THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB**.
+
 
 ### Third Inspectioning · Approaching the Machine
 

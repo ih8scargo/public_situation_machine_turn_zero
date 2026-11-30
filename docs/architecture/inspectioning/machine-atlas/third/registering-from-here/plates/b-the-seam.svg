@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 620" role="img" aria-labelledby="title desc">
+  <title id="title">The constitutional transverse SEAM</title>
+  <desc id="desc">The full-width cursor is directed toward XT across HERE, with TOWARD above and FROM below. The seated offset and ordinate remain unknown. Monitor and throat have separate registers.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#90d8dd"/>
+    </marker>
+    <marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#f6c583"/>
+    </marker>
+  </defs>
+  <style>
+text{font:17px system-ui,sans-serif;fill:#e4eeef}
+.title{font-size:31px;font-weight:700}
+.heading{font-size:19px;font-weight:700}
+.small{font-size:14px;fill:#bed3da}
+.cyan{fill:#90d8dd}
+.gold{fill:#f6c583}
+.panel{fill:#142932;stroke:#3d5c67;stroke-width:1.4}
+.trace{fill:none;stroke:#90d8dd;stroke-width:2}
+.trial{fill:none;stroke:#f6c583;stroke-width:2;stroke-dasharray:7 5}
+.subtle{fill:none;stroke:#71959f;stroke-width:1.5}
+.arrow{fill:none;stroke:#90d8dd;stroke-width:2;marker-end:url(#tip)}
+.alt-arrow{fill:none;stroke:#f6c583;stroke-width:2;marker-end:url(#amber)}
+</style>
+  <rect width="1050" height="620" rx="15" fill="#0c1c24"/>
+  <text x="40" y="38" class="small gold">PUBLIC-SITUATION-MACHINE- · Third Special Architectural RE-Inspectioning</text>
+  <text x="40" y="81" class="title">The constitutional transverse SEAM</text>
+  <text x="40" y="112" class="small">Two independent readings · front chart at left, Seat relationship at right</text>
+  <rect x="55" y="164" width="345" height="345" class="panel"/>
+  <text x="72" y="197" class="heading">THIS HERE Square</text>
+  <text x="72" y="230" class="small">FOUR by FOUR</text>
+  <text x="112" y="265" class="cyan">TOWARD above</text>
+  <path d="M55 303H392" class="arrow"/>
+  <text x="285" y="287" class="small cyan">Head TOWARD XT</text>
+  <text x="112" y="365" class="cyan">FROM below</text>
+  <text x="72" y="473" class="small">(0,h) → (4,h) · h unset</text>
+  <rect x="472" y="164" width="526" height="345" rx="9" class="panel"/>
+  <circle cx="518" cy="306" r="7" fill="#90d8dd"/>
+  <text x="490" y="268" class="small">Seat datum</text>
+  <path d="M530 306H924" class="arrow"/>
+  <text x="547" y="337" class="small">Fixed OVER ACROSS · d remains unset</text>
+  <path d="M687 217V392M716 217V392" class="trial"/>
+  <text x="640" y="411" class="small gold">Adjustable monitor</text>
+  <path d="M936 226V290m0 43v55" class="trace"/>
+  <text x="846" y="211" class="small">SEAM address</text>
+  <path d="M935 313l-59 112" class="subtle"/>
+  <text x="762" y="450" class="small">Finite throat · its own fit and mounting</text>
+  <text x="55" y="565" class="small">The cursor span is FOUR. Drawn Y-position, monitor distance and throat proportions are schematic.</text>
+</svg>

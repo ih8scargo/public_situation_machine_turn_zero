@@ -448,6 +448,8 @@ And **never** do this:
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.
 
+For the current HERE/TOWARD aperture dimensions, transverse SEAM, Coming Aboard succession and their Inscriptionings, start with the [maintained Constitutional Operationings](docs/architecture/constitutional-operationings/README.md).
+
 ## Repository-first Engineering Hall working arrangement
 
 GitHub and ChatGPT working environments are the principal infrastructure for continued CO-BUILDINGING. Google Docs and Google Drive are retired from routine Engineering Hall correspondencing and delivery. **Gobbs constructioning remains HELD pending Human issuance.**

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 620" role="img" aria-labelledby="title desc">
+  <title id="title">The reciprocal Groundward RE-STEP</title>
+  <desc id="desc">Ordered dependencies distinguish the Groundward ramp and Human down from the COB up onto the next Footing and rear Square up. Table placement is a qualified consequence.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#90d8dd"/>
+    </marker>
+    <marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#f6c583"/>
+    </marker>
+  </defs>
+  <style>
+text{font:17px system-ui,sans-serif;fill:#e4eeef}
+.title{font-size:31px;font-weight:700}
+.heading{font-size:19px;font-weight:700}
+.small{font-size:14px;fill:#bed3da}
+.cyan{fill:#90d8dd}
+.gold{fill:#f6c583}
+.panel{fill:#142932;stroke:#3d5c67;stroke-width:1.4}
+.trace{fill:none;stroke:#90d8dd;stroke-width:2}
+.trial{fill:none;stroke:#f6c583;stroke-width:2;stroke-dasharray:7 5}
+.subtle{fill:none;stroke:#71959f;stroke-width:1.5}
+.arrow{fill:none;stroke:#90d8dd;stroke-width:2;marker-end:url(#tip)}
+.alt-arrow{fill:none;stroke:#f6c583;stroke-width:2;marker-end:url(#amber)}
+</style>
+  <rect width="1050" height="620" rx="15" fill="#0c1c24"/>
+  <text x="40" y="38" class="small gold">PUBLIC-SITUATION-MACHINE- · Third Special Architectural RE-Inspectioning</text>
+  <text x="40" y="81" class="title">The reciprocal Groundward RE-STEP</text>
+  <text x="40" y="112" class="small">Established constitutional dispositions · schematic placement</text>
+  <rect x="41" y="151" width="968" height="381" rx="10" class="panel"/>
+  <path d="M95 463H949" class="subtle"/>
+  <path d="M365 344L170 451" class="arrow"/>
+  <text x="89" y="497" class="small cyan">HERE Square folds DOWN toward feet</text>
+  <circle cx="311" cy="259" r="16" fill="none" stroke="#90d8dd" stroke-width="2"/>
+  <path d="M312 275v44H354M359 315v29H302m10 -20v117" class="subtle"/>
+  <path d="M272 261v91" class="arrow"/>
+  <text x="96" y="207" class="heading">Human RE-STEPS DOWN</text>
+  <text x="96" y="233" class="small">Actual body remains seated at monitor</text>
+  <path d="M526 280v131" class="arrow"/>
+  <text x="452" y="247" class="small">Contraption DOWN the Landinging</text>
+  <path d="M626 400h101m-22 -23h82m-23 -24h82" class="subtle"/>
+  <path d="M650 391l85 -48" class="arrow"/>
+  <text x="601" y="310" class="heading">COB UPON next Footing</text>
+  <path d="M906 391v-95" class="arrow"/>
+  <text x="848" y="276" class="small cyan">Rear Square UP</text>
+  <path d="M681 207h260" class="subtle"/>
+  <text x="672" y="190" class="small gold">Table · qualified material OVER ACROSS</text>
+  <text x="41" y="571" class="small">Keep each disposition, source and receipt distinct. Finite ramp, actual supports and a mounted transform remain YELLOW.</text>
+</svg>
