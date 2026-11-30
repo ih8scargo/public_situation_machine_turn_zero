@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 674" role="img" aria-labelledby="title desc">
+  <title id="title">One Machine FROM HERE, two reciprocal computational readbacks</title>
+  <desc id="desc">A proposed architecture. A continuing authorized Human operates through a composed LiveView. A single application context checks and records commands against durable custody. The same accepted revision supplies the retained AT REST readback and the particularized readback. Both can furnish FT or TF Regarding. No physical mounting is represented.</desc>
+  <defs>
+    <marker id="read" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 1L8 5L0 9Z" fill="#7ed0d6"/>
+    </marker>
+    <marker id="write" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 1L8 5L0 9Z" fill="#f1be76"/>
+    </marker>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#e5eef0}
+      .heading{font-size:28px;font-weight:700}
+      .label{font-size:18px;font-weight:700}
+      .small{font-size:14px;fill:#bed1d9}
+      .teal{fill:#8bdddf}
+      .gold{fill:#ffd294}
+      .box{fill:#142832;stroke:#40606b;stroke-width:1.5}
+      .read{fill:none;stroke:#7ed0d6;stroke-width:2;marker-end:url(#read)}
+      .write{fill:none;stroke:#f1be76;stroke-width:2;marker-end:url(#write)}
+    </style>
+  </defs>
+  <rect width="1040" height="674" rx="14" fill="#0c1b22"/>
+  <text x="36" y="35" class="small gold">PUBLIC-SITUATION-MACHINE- · Special Architectural RE-Inspectioning</text>
+  <text x="36" y="73" class="heading">One Machine FROM HERE</text>
+  <text x="36" y="98" class="small">Proposed computational offices · 29 November 2026</text>
+
+  <rect x="36" y="128" width="968" height="79" rx="10" class="box"/>
+  <text x="56" y="158" class="label">THIS ONE CONSTITUTIONING HUMAN FROM HERE</text>
+  <text x="56" y="182" class="small">Authorized Human scope · particular Tuple Ship · continuing seated HERE and inherited TOWARD</text>
+  <path d="M520 207V240" class="write"/>
+  <rect x="250" y="242" width="540" height="72" rx="10" class="box"/>
+  <text x="270" y="270" class="label">One composed Diorama per Presentationing</text>
+  <text x="270" y="294" class="small">Local Eye, viewport and caret · both FT/TF offices may Regard</text>
+
+  <path d="M250 278H209V348" class="write"/>
+  <text x="50" y="330" class="small gold">Deliberate command</text>
+  <path d="M789 278H837V348" class="read"/>
+  <text x="850" y="330" class="small teal">Read request</text>
+  <rect x="36" y="350" width="370" height="142" rx="10" class="box"/>
+  <text x="56" y="380" class="label gold">One transactional authority</text>
+  <text x="56" y="405" class="small">Current grant and expected revision</text>
+  <text x="56" y="427" class="small">One active Appointmenting and exact draft</text>
+  <text x="56" y="449" class="small">Separate Stringing and Chaining measures</text>
+  <text x="56" y="471" class="small">Qualified Standing, predecessor and receipt</text>
+
+  <path d="M406 404H432" class="read"/>
+  <rect x="434" y="350" width="570" height="142" rx="10" class="box"/>
+  <text x="454" y="380" class="label teal">The same authorized revision</text>
+  <text x="454" y="405" class="small">HERE → TOWARD · named circuit and aperture</text>
+  <text x="454" y="427" class="small">One authored material identity · retained source and interval</text>
+  <text x="454" y="449" class="small">One accepted material and operationing account</text>
+  <text x="454" y="471" class="small">Reload and reconcile from durable custody after reconnect</text>
+
+  <path d="M601 492V526" class="read"/>
+  <path d="M865 492V526" class="read"/>
+  <rect x="434" y="528" width="278" height="91" rx="10" class="box"/>
+  <text x="454" y="559" class="label teal">A · SIXTH AT REST</text>
+  <text x="454" y="583" class="small">Retained chart and invariant Glass</text>
+  <text x="454" y="603" class="small">FROM reference and signed inverse</text>
+  <rect x="727" y="528" width="277" height="91" rx="10" class="box"/>
+  <text x="747" y="559" class="label teal">B · SEVENTH</text>
+  <text x="747" y="583" class="small">Particular DEFORMATIONING</text>
+  <text x="747" y="603" class="small">Same source, ancestry and account</text>
+  <text x="36" y="650" class="small">A and B are composed in the Diorama. Mounted axes, receiver and finite passage remain FOR Inspectioning.</text>
+</svg>

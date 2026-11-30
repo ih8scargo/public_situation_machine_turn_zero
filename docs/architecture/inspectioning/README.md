@@ -1,6 +1,6 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
-These repository copies capture the architectural findings at the **27 November 2026** development standing. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
+This index retains the **27 November 2026** development standing and subsequent isolated Inspectionings at their named checkpoints. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
 
 | Record | Use |
 | --- | --- |
@@ -19,6 +19,7 @@ These repository copies capture the architectural findings at the **27 November 
 | [Ordinary Computering and continuing Standing](machine-atlas/third/ordinary-computering-and-continuing-standing.md) | XT and enclosing HERE, FOUR holding SEVENTH, Collar/Cloth, RE-STEPPING condition ledger, two Footings and the inherited coil. FOR Human Inspectioning. |
 | [The Inspectioning of Inherited Relationings](machine-atlas/third/inherited-relationings.md) | Source recovery, four geometrical plates, executable tests and the recorded Regarding-before-Slate gap. FOR Human Inspectioning. |
 | [One particular fashioning Operationing](machine-atlas/third/fashioning-operationing-inspectioning.md) | Follow the COB, Traversaling accounts, one held Pocketing, Confirmationing, reversal and revision custody. FOR Human Inspectioning. |
+| [The reciprocal Computationing offices of ONE Machine FROM HERE](machine-atlas/third/reciprocal-offices/README.md) and [proposed Gobbs commissioning](machine-atlas/third/reciprocal-offices/gobbs-commissioning.md) | One authority, reciprocal geometry and material accounts, verification register and nine Human-stopped rounds. The proposal stands FOR Human issuance. |
 | [The apparatus of THIS ONE CONSTITUTIONING HUMAN](machine-atlas/third/human-apparatus-inspectioning.md) | Detached yaw-only seated witness, independent Head Regarding, successive FROM readings, restored Machine and the HALF-extent Valve inquiry. |
 | [Con-Jointing-Menting · cumulative Inspectioning](machine-atlas/third/conjoint-inspectioning.md) | One interactive World with coiling, conditional SEAM, Valve comparisons, LONGHOUSE entrance and reciprocal Table/Harbor. FOR Human Inspectioning. |
 | [NINTH · The perch, the SEAM and reciprocal Table Standing](machine-atlas/third/ninth-perch-seam-and-table.md) | Corrected camera locality, signed Regardings, finite material and Table witnesses, and a seven-condition Computering ledger. FOR Human Inspectioning. |

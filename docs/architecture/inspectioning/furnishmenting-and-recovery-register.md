@@ -55,3 +55,7 @@ The entries below supersede the scope or preferred inference where indicated. Th
 ### 28 November · Convergence annotation
 
 The [Convergence reconciliation](convergence/reconciliation.md) carries each standing YELLOW forward by its original row name and source. It records the converged center, opening and receiver correspondences, bounded verification, preserved negatives and proposed next Inspectioning actions.
+
+### 29 November · Reciprocal Computationing offices
+
+The [Special Architectural RE-Inspectioning](machine-atlas/third/reciprocal-offices/README.md#k-reassessed-yellow) records the constitutional, computational and signed standings of the common center, FOUR, SIXTH/SEVENTH, FT/TF, retained material, one held Appointmenting and the Groundward NINTH. It carries the earlier joint refusals forward. [Witnesses and test dispositions](machine-atlas/third/reciprocal-offices/verification.md) · [Proposed Gobbs commissioning FOR Human issuance](machine-atlas/third/reciprocal-offices/gobbs-commissioning.md)
