@@ -1,0 +1,35 @@
+{
+  "custody": "27 November 2026 \u00b7 Bill Ten \u00b7 Commissioning 90543 \u00b7 ROUNDABOUT",
+  "report": "Principal ROUNDABOUT inspectioning.md",
+  "reportSha256": "2ee0f66d15817a0520d9676faeef88d03845449390336a1341b071c95dad8d73",
+  "companion": "Recomputed witnesses.json",
+  "companionSha256": "fb9726b25280907c94051d6f444cbaab6f0bd73705539f70e05e5312f0defec4",
+  "address": "RETURN.center_and_edges for N18 to M19",
+  "measureScope": "Retained developed centerline and four ordered edges, not the independently normalized RailRecovery center chord.",
+  "return": {
+    "center_and_edges": {
+      "return source": [
+        0.9574117984413999,
+        1.0045347536962679,
+        0.910288843186532,
+        0.9978029901329577,
+        0.9035570796232218
+      ],
+      "return hand +": [
+        0.9574117984413999,
+        1.33228653348121,
+        1.265834262459812,
+        1.3404485085366367,
+        1.2740850731894569
+      ],
+      "return hand -": [
+        0.9574117984413999,
+        1.3413284860273917,
+        1.25679230991363,
+        1.3501725185245235,
+        1.2656358308365785
+      ]
+    },
+    "handover_edge_disagreement": 0.35999999999999943
+  }
+}
