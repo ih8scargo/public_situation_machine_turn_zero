@@ -1,0 +1,60 @@
+:root{color-scheme:dark;--bg:#111c20;--surface:#18282d;--line:#37515a;--text:#f1ede3;--muted:#b4c3c3;--inherited:#88d9c5;--developed:#91bbec;--yellow:#f0cb82;--refused:#ff9cae}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif}
+header,main{width:min(1460px,100%);margin:auto;padding-inline:clamp(12px,3vw,38px)}
+header{padding-block:25px 18px;position:relative}
+header p{margin:0;color:var(--inherited);letter-spacing:.12em;font-size:.73rem;font-weight:700}
+header span{color:var(--muted);margin-inline-start:8px}
+h1{margin:4px 0 1px;font:clamp(2rem,5.4vw,4rem)/1.1 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:1.06rem;line-height:1.28;margin:.35rem 0 .62rem}
+p{margin:.55rem 0}
+a{color:var(--inherited);text-underline-offset:3px}
+header a{font-size:.9rem}
+button,select,input{font:inherit}
+button,select{color:var(--text);background:#21353d;border:1px solid var(--line);border-radius:7px}
+button{cursor:pointer;padding:.44rem .68rem}
+button:hover,select:hover{border-color:var(--inherited)}
+button[aria-pressed=true]{color:#132420;background:var(--inherited);border-color:var(--inherited)}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+nav,.toolbar,.legend,#valve-controls{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+nav{margin-block:0 .7rem}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(285px,340px);gap:.75rem;align-items:start}
+.stage,aside{min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar{padding:.65rem .75rem}
+.toolbar label{color:var(--muted);font-size:.85rem}
+select{min-width:0;max-width:100%;padding:.35rem}
+#reset{margin-inline-start:auto}
+#geometry{display:block;width:100%;height:auto;background:#102026;border-block:1px solid var(--line);touch-action:none;cursor:grab}
+#geometry:active{cursor:grabbing}
+.trace{fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.25;opacity:.76;pointer-events:none}
+.trace.context{opacity:.41}
+.trace.selected{stroke-width:3.1;opacity:1}
+.trace.yellow{stroke-dasharray:5 5}
+.trace.refused{stroke-dasharray:3 3}
+.inherited{color:var(--inherited)} .developed{color:var(--developed)} .yellow{color:var(--yellow)} .refused{color:var(--refused)}
+.pin{cursor:pointer}
+.pin circle{fill:#15272e;stroke:currentColor;stroke-width:1.7}
+.pin text{fill:currentColor;font:700 10px system-ui,sans-serif;pointer-events:none}
+.pin.selected circle,.pin:hover circle{fill:currentColor;stroke:white}
+.pin.selected text,.pin:hover text{fill:#101c21}
+.legend{padding:.7rem .75rem 0;gap:.55rem 1rem;font-size:.8rem}
+.legend span::before{content:"";background:currentColor;display:inline-block;width:.65rem;height:.65rem;border-radius:50%;margin-right:.4rem}
+.diagram-help,footer{font-size:.8rem;color:var(--muted);padding:.35rem .75rem .6rem;margin:0}
+aside{display:flex;flex-direction:column;padding:.8rem}
+#valve,#succession{order:-1;margin-top:0;padding-top:0;border-top:0;border-bottom:1px solid var(--line);padding-bottom:.5rem;margin-bottom:.65rem}
+aside label{display:block;font-size:.8rem;font-weight:650;color:var(--muted);margin-bottom:.35rem}
+#things,#station{width:100%}
+#things option{padding:.2rem .32rem;white-space:normal}
+#detail,#valve,#succession,#other-witnesses{border-top:1px solid var(--line);margin-top:.72rem;padding-top:.63rem}
+#status{font-size:.7rem;letter-spacing:.11em;font-weight:750;margin:.05rem 0}
+#coordinates,#measurement{color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
+#next{color:var(--yellow)}
+#source,#other-witnesses a{font-size:.84rem}
+#other-witnesses a{display:block;margin-top:.4rem}
+#valve-section{width:100%;display:block;margin-top:.48rem;border-radius:6px;background:#102026}
+#travel{width:100%;accent-color:var(--yellow)}
+#travel-label{margin-top:.5rem}
+#valve-reading{font-size:.87rem}
+footer{margin:.6rem 0}
+[hidden]{display:none!important}
+@media(max-width:870px){.workspace{grid-template-columns:1fr}.toolbar button,.toolbar select,nav button{font-size:.83rem}#reset{margin-inline-start:0}}

@@ -78,3 +78,7 @@ The [current report and smallest next observations](reliable-reference-geometry.
 ## NINTH perch and reciprocal Table
 
 The [current return](ninth-perch-seam-and-table.md#inheritance-and-smallest-next-observations) corrects the invariant camera locality and distinguishes the NINTH Eye ray, central Crossing and material arrival UPON the reciprocal side of the Table. Preserve the Slate-center substitution refusal, native pan refusal and preview-without-acquisition control. Finite opening, signed mounted joins, both actual Regardings and the acquired receiver remain FOR Human Inspectioning.
+
+## Cumulative Con-Jointing-Menting
+
+The [cumulative Inspectioning and local viewer](conjoint-inspectioning.md) locate open joins directly in the World. The first conjoint Human observation is the actual TOWARD aperture’s lower edge with the Framing cut and LONGHOUSE bridge in one signed section. The mounted Valve throat, Cage entrance and first rail address, secured Table receiver and distinct Harbor results relation retain their YELLOW spans.

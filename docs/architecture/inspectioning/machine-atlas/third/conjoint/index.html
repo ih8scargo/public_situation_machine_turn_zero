@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Con-Jointing-Menting · PUBLIC-SITUATION-MACHINE-</title>
+  <link rel="stylesheet" href="viewer.css">
+  <script type="module" src="viewer.js"></script>
+</head>
+<body>
+  <header>
+    <p>PUBLIC-SITUATION-MACHINE- <span>Engineering Hall</span></p>
+    <h1>Con-Jointing-Menting</h1>
+    <a href="../conjoint-inspectioning.md">Inspectioning report</a>
+  </header>
+  <main>
+    <p id="load-state" role="status">Loading retained geometry…</p>
+    <div id="instrument" hidden>
+      <nav id="scenes" aria-label="Inspectioning views"></nav>
+      <div class="workspace">
+        <section class="stage" aria-label="World geometry">
+          <div class="toolbar">
+            <label for="view-type">View</label>
+            <select id="view-type">
+              <option value="orbit">Oblique</option>
+              <option value="side">Side · YZ</option>
+              <option value="front">Front · XY</option>
+              <option value="plan">Plan · XZ</option>
+            </select>
+            <button id="turn-left" type="button" aria-label="Turn view left">‹</button>
+            <button id="turn-right" type="button" aria-label="Turn view right">›</button>
+            <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+            <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+            <label id="toward-label" hidden><input type="checkbox" id="toward" checked> Aperture displays TOWARD</label>
+            <button id="reset" type="button">Return to common assembly</button>
+          </div>
+          <svg id="geometry" viewBox="0 0 800 610" aria-label="Selectable World-space geometrical witnesses">
+            <defs>
+              <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+                <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#b9ccca" stroke-opacity=".12"/>
+              </pattern>
+            </defs>
+            <rect width="800" height="610" fill="url(#grid)" aria-hidden="true"/>
+            <g id="drawing"></g>
+          </svg>
+          <div class="legend" aria-label="Witness standings">
+            <span class="inherited">Inherited</span><span class="developed">Developed comparison</span>
+            <span class="yellow">YELLOW join</span><span class="refused">Refused in tested fit</span>
+          </div>
+          <p class="diagram-help">Drag to turn the oblique view. Select a numbered locality or use the register.</p>
+        </section>
+        <aside aria-label="Locality readback">
+          <label for="things">Locality register</label>
+          <select id="things" size="7"></select>
+          <article id="detail" aria-live="polite">
+            <p id="status"></p>
+            <h2 id="name"></h2>
+            <p id="office"></p>
+            <p id="coordinates"></p>
+            <p id="measurement"></p>
+            <p id="next"></p>
+            <a id="source"></a>
+          </article>
+          <section id="valve" aria-labelledby="valve-title" hidden>
+            <h2 id="valve-title">Valve section comparison</h2>
+            <div id="valve-controls">
+              <button type="button" data-valve="closed">CLOSED</button>
+              <button type="button" data-valve="open">OPEN</button>
+              <button type="button" data-valve="transition">TRANSITION</button>
+            </div>
+            <label id="travel-label" for="travel">Detached slide fraction</label>
+            <input id="travel" type="range" min="0" max="1" step="0.01" value=".5">
+            <svg id="valve-section" viewBox="0 0 320 86" role="img" aria-label="Detached section compared with the same centered material envelope"></svg>
+            <p id="valve-reading" role="status"></p>
+          </section>
+          <section id="succession" aria-labelledby="succession-title" hidden>
+            <h2 id="succession-title">Material succession</h2>
+            <label for="station">Compare a station</label>
+            <select id="station"></select>
+          </section>
+          <details id="other-witnesses">
+            <summary>Earlier interactive witnesses</summary>
+            <a href="../viewer.html#un-sealed-joints">Signed finite joints, R58 sections and reciprocal controls</a>
+            <a href="../viewer.html">Third Inspectioning · Machine Pieces and the paired offices</a>
+          </details>
+        </aside>
+      </div>
+      <footer>Inspectioning only · retained World and frozen operationing pose · no consequential controls</footer>
+    </div>
+  </main>
+</body>
+</html>
