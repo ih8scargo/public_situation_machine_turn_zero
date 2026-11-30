@@ -29,11 +29,11 @@ class AtlasHandler(SimpleHTTPRequestHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=4206)
+    parser.add_argument("--port", type=int, default=4207)
     args = parser.parse_args()
     sources = json.loads((ATLAS / "sources.json").read_text())
     local = ("index.html", "atlas.css", "atlas.mjs", "model.mjs", "scene.mjs",
-             "register.json", "sources.json", "README.md")
+             "register.json", "sources.json", "refinement.mjs", "README.md", "refurnishmenting.md")
     paths = {str((ATLAS / name).relative_to(ROOT)) for name in local}
     paths.update(source["path"] for key, source in sources.items()
                  if source["geometry"] or key in SHARED_MODULES)

@@ -4,7 +4,7 @@ This index retains the **27 November 2026** development standing and subsequent 
 
 | Record | Use |
 | --- | --- |
-| [The Atlas FROM The Same General Machine FROM HERE](one-working-machine/README.md) | Current Machine Atlas. Coupled Geometry, NINTH and custody views, source correspondence and Human determination. Gobbs HELD. |
+| [The Atlas FROM The Same General Machine FROM HERE](one-working-machine/README.md) | Current Machine Atlas. Coupled Geometry, NINTH, Issuing and Custody views, the standing YELLOW register and Human determination. Gobbs HELD. |
 | [From Constitutional Recovery TOWARD ONE Working Machine](constitutional-recovery-working-machine.md) | November 30 architectural Inspectioning. One NINTH Presentationing, signed geometry, material and authority boundaries, and Human determinations before the next commissioning. |
 | [Recovering the Furnished Appliance](recovering-the-furnished-appliance.md) and [source register](furnished-appliance-sources.md) | Articulated Human at TWO, invariant SIX, CLASP and UN-CLASP, per-Tuple Ship SEVENTH variance and projection through the Pointer and String. Read later supersessions below. |
 | [From Within the Mixing Chamber](mixing-chamber.md) and [source provenance](mixing-chamber-sources.md) | R58 material and the Gallery inlet, signed Gauge encounters, bounded SIXTH–SEVENTH mating and the prospective material succession. |

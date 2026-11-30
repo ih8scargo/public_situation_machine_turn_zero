@@ -168,5 +168,45 @@
     "path": "docs/architecture/inspectioning/machine-atlas/third/reference-plates/build.py",
     "sha256": "a7b3402ac66b30134b323932eccb5287f4cebe237b2620825aefe214af74b2b1",
     "geometry": false
+  },
+  "perch": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/measurements.json",
+    "sha256": "bc791c1b21fbe5a3fb1ae9b0ca0834e852b54695844b3e1b4bd0197bb699d31d",
+    "geometry": true
+  },
+  "standing": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+    "sha256": "9ab474ebb526054ce33edaa8095bc78ef7da2277b20c27c84c8ee0e1e3265037",
+    "geometry": true
+  },
+  "apronSource": {
+    "path": "docs/architecture/inspectioning/stage-apron-rooming.md",
+    "sha256": "1c2a8e76a0e0a64e1ebbbef16b57ff2809bfe17a79466deee9844dd831061d91",
+    "geometry": false
+  },
+  "postureSource": {
+    "path": "docs/architecture/inspectioning/recovering-the-furnished-appliance.md",
+    "sha256": "3bf97ce174f853585ce4d1006b3114306948f75e5d57be49219c6e88d853ddc5",
+    "geometry": false
+  },
+  "issuingSource": {
+    "path": "docs/architecture/geometry/un-vanishing-aperture.md",
+    "sha256": "a1397beec2b5510186a124fc1bad3d7a6989b4792f1adc674ceb66d7b6fea4b2",
+    "geometry": false
+  },
+  "mixingSource": {
+    "path": "docs/architecture/inspectioning/mixing-chamber.md",
+    "sha256": "13d47d6a7ed0563f8cdbfd3f807203561e1372e908a11ca0b4b36b7f37efacf4",
+    "geometry": false
+  },
+  "holdingSource": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/fashioning-operationing-inspectioning.md",
+    "sha256": "c4cea412d20d8309716c4f99d9920bef9facb2661ceb225510f59e849af28791",
+    "geometry": false
+  },
+  "halfSource": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/human-apparatus-inspectioning.md",
+    "sha256": "5cc739349cc500b9f41eb4527dbe53ca2094d80579bf4cd69c516062c881def6",
+    "geometry": false
   }
 }

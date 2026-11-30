@@ -1,5 +1,5 @@
 {
-  "version": "one-machine-atlas/1",
+  "version": "one-machine-atlas/2",
   "baseline": "a1161f28f08f1c32a276c425a73d72dbc1a93121",
   "commissionSHA256": "374defc514e92de2521e27096b3ad823bf6771a0e4ddd233bed462c2a57c2987",
   "dimensions": {
@@ -209,6 +209,55 @@
       "scope": "Human determination · pending",
       "source": "report",
       "detail": "Accept the common Reference and exact Return, a nonvisual or alternative-input readback, a protected cross-device return if authorized, and one actual finite Ribbon course before acquisition. Profile timing is a Human choice."
+    },
+    {
+      "id": "divisioning",
+      "name": "Stage Apron Divisioning",
+      "scope": "Human appointment · YELLOW hinge",
+      "source": "apronSource",
+      "detail": "In the NINTH Apron, XT affords the returning Human RE-BUCKLING TOWARD a particular ROOMING. YT is the unimpeded inaugural entrance. The WEDGING folds DOWN TOWARD HERE. The inherited normalized fold holds its own diagonal, separate from the horizontal SEAM and actual signed mount."
+    },
+    {
+      "id": "postures",
+      "name": "Three canonical postures",
+      "scope": "Human appointment · bounded antecedents",
+      "source": "postureSource",
+      "detail": "The original CLASP and UN-CLASP witnesses conserve Seat, monitor, material and release/return references. COMMON ONWARD retains an open geometrical inquiry. None of these previews changes issuing, grants or actual Standing."
+    },
+    {
+      "id": "resolution",
+      "name": "NINTH THROUGH Head ZERO, ZERO",
+      "scope": "Human appointment · signed trial · YELLOW mount",
+      "source": "perch",
+      "detail": "Straight Resolutioning passes from NINTH through Head ZERO, ZERO TOWARD Ground. Compare the inherited NINTH trial and neutral Head proxy, while steering the independent Ray. The indicated Groundward contact, actual Head ZERO and mounted relationship are unappointed."
+    },
+    {
+      "id": "gallery",
+      "name": "LONGHOUSE and ROUNDABOUT · quarter-TURN",
+      "scope": "Human appointment · YELLOW joint",
+      "source": "perch",
+      "detail": "After qualified commitment and UPSTANDING at TWO, ROUNDABOUT has the same operative level as LONGHOUSE. Preserve both native witnesses. The 90° Framing offset, 45° UP OVER Regard, three-extents relationship and prior 180° bodily comparison have different offices."
+    },
+    {
+      "id": "cage",
+      "name": "CUBICAL Letter Cage · THREE/HALF section",
+      "scope": "Conditional derivation · YELLOW mount",
+      "source": "perch",
+      "detail": "Letters issue TOWARD and INTO the Cage, then UPON the LONGHOUSE Road. A reciprocal Table section tests the one-and-a-half THROUGH component and 45° elevation. The exit toward the Table and the Cage aperture need a signed common section, no assigned physical translation."
+    },
+    {
+      "id": "valve",
+      "name": "Groundward, Valve and pieces of Time",
+      "scope": "Tested refusal · conditional clearance",
+      "source": "joints",
+      "detail": "Groundward Selectioning reads the Valve bridge OVER ACROSS TOWARD HERE. After qualified disposition the Human stands FROM Ground and material THREE OVER ACROSS. The curved Door, basin and YT TOWARD YT flow await finite common mounting. Door Regarding, access, material appointment, Valve and acquisition retain independent authority."
+    },
+    {
+      "id": "issuing",
+      "name": "Needle and UN-VANISHING POINT / LINE",
+      "scope": "Human appointment · bounded framing",
+      "source": "issuingSource",
+      "detail": "One held Pocketing and authored succession. The Pointing-able Thing and ordinary caret have different offices from the held geometrical issuing reference. Two directional readings of the same registered Thing retain finite Ribbon stock. Cage entrance and issuing axis stay YELLOW."
     }
   ],
   "deformationTrial": [
@@ -217,5 +266,90 @@
     0.05,
     0.0375,
     0
-  ]
+  ],
+  "refinement": {
+    "baseline": "9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae",
+    "commissionSHA256": "75886792e56d51cd1aaa00b66c9984056ad21d300c16a2c579ac245311a01959",
+    "through": 1.5,
+    "bearingDegrees": 45,
+    "crossingHalf": 0.5,
+    "issuingWitness": "R58 /63",
+    "divisioning": "THIS ONE DIVISIONING FOR CONSTITUTIONING HUMANS",
+    "grounds": [
+      "Groundward Selectioning",
+      "Confirmationing Standing"
+    ],
+    "postures": {
+      "clasping": [
+        "CLASPING",
+        "Attached witness. Holds the named near-aperture frame and present projectioning basis. A ROOMING-specific RE-BUCKLING may afford the occasion for CLASPING. Recognition, authorized entry, attachment and issuing authority stay distinct."
+      ],
+      "unclasping": [
+        "UN-CLASPING",
+        "F01 releases the attached Regard. Retain purchase, the mounted reference and the exact Return. Expressly qualified signed PUSHING OFF and reciprocal travel are separate subsequent comparisons."
+      ],
+      "onward": [
+        "COMMON ONWARD",
+        "The canonical posture is available for comparison. Its precise retained attachment, permissible change and returning mechanism remain YELLOW. No mechanical office is assigned."
+      ]
+    },
+    "joints": {
+      "divisioning": {
+        "Intrinsic and adjoining": "WEDGING or partial WEDGING within the Stage Apron at NINTH, with separate horizontal SEAM, crossed A/B and signed hinge.",
+        "Bounded evidence": "Original two cells, fixed diagonal and retained flap stock. YT fold is a rehearsal on the inherited drawing chart.",
+        "YELLOW · next witness": "Name one fixed NINTH plane, two ordered hinge points and one off-axis moving point. Check reversible fold and preserved stock with XT available and YT unimpeded."
+      },
+      "postures": {
+        "Authority and invariant": "CLASPING retains attachment. UN-CLASPING releases Regard at a retained purchase. Preserve issuing basis, material, Seat and exact Return.",
+        "Bounded evidence": "F00/F01, attached LOCK and reciprocal travel. Signed PUSHING OFF needs its own purchase. They do not settle COMMON ONWARD.",
+        "YELLOW · next witness": "Inspect which carried frame and prior reference COMMON ONWARD retains. Compare the same ROOMING entry through two authorized devices and a refused attachment."
+      },
+      "resolution": {
+        "Intrinsic and adjoining": "Straight NINTH → Head ZERO, ZERO → Ground. Separate UP HERE, seated contact, near plane and independently steerable Ray.",
+        "Negative control": "Trial intercept with extended native monitor plane misses the finite rectangle. Ground intercept stays distinct from World ZERO and axle foot.",
+        "YELLOW · next witness": "Measure mounted NINTH point and Head ZERO in the same signed pose and check both intersections against the actual stock."
+      },
+      "squares": {
+        "Intrinsic and adjoining": "Centered HERE and distinct TOWARD. FOUR chart / FOUR CUBICAL Resolutioning / TWO Crossing with finite Bug-Eyed opening. Retain five Relationings and qualified current TURN.",
+        "Bounded evidence": "Centered chart exact. SIXTH 45° and body-diagonal elevation comparison differ, with SEVENTH available for particularization. B remains the current-TURN measure.",
+        "YELLOW · next witness": "Register each signed mount, common near edge, finite opening and SEAM ordinate and Seat offset. Choose the actual signed transfer from rigid SIXTH to the particular elevation."
+      },
+      "head": {
+        "YELLOW · next witness": "Register uppermost Head, Head ZERO, ZERO, neck and sacral points and seated and Groundward contact in two signed poses. Preserve posture/Regard independence and actual anatomy references."
+      },
+      "gallery": {
+        "Required invariant": "Same operative Gallery level after qualified commitment and UPSTANDING at TWO. Retain native heights and the local ZERO TO ONE XT TO XT relation.",
+        "Bounded evidence": "A quarter-TURN offset and 45° UP OVER are distinct. The archived 180° body trial preserves the reference yet fails to place the Seat nearer the Cylinder.",
+        "YELLOW · next witness": "Register a supported prior and next Landinging, signed quarter-turn axis and direction, a common operative level datum and both endpoints for THREE."
+      },
+      "cage": {
+        "Intrinsic and adjoining": "1.50 THROUGH toward the Table center and 45° UP in the tested reciprocal section. Crossing center and two HALF material references are distinct.",
+        "Bounded evidence": "Both candidate sections derive a straight diagonal. Native Staging Door, Slate, receiver and one-extent bridge are retained. Axial or chart agreement does not fit the Ribbon.",
+        "YELLOW · next witness": "Name the Cage mouth center, ordered mouth basis, first rail address and signed axis for both HALFs. Test finite entry/exit without shifting stock."
+      },
+      "valve": {
+        "Authorized operationings": "Separate Floor–Door Regarding, connectivity, permission, material Appointmenting, stewarded opening/closing, and qualified acquisition.",
+        "Positive and negative": "Detached clearance changes from refusal, through zero at 11/12, to a positive margin. Native pan overlap persists. The 1.37 dependency is axial.",
+        "YELLOW · next witness": "Obtain lowest signed Door/Cylinder contact and curved Door/basin receiver in the same pose. Sweep occupied Ribbon and account the piece of Time and qualified stop."
+      },
+      "issuing": {
+        "Required invariant": "One held WEDGING/Pocketing, File File and source revision, held aperture, Head and interim Tail. Preserve authored order, payout and confirmation as separate ledgers.",
+        "Bounded evidence": "Historical storage reach refusal retained. No independently necessary storage-to-hand movement recovered for an eligible first edit. R58 finite width and thickness support two read directions.",
+        "YELLOW · next witness": "Resolve center-to-issuing transform, point/line signed width at the actual Cage, held-to-relinquished acceptance and first finite receiver. Require an exact receipt only after qualification."
+      },
+      "arcs": {
+        "YELLOW · next witness": "Pair one particular appointed excursion with retained arc on common transverse sections. Measure actual variance and signed allowance before defining lawful drifting or Shadowing."
+      },
+      "table": {
+        "YELLOW · next witness": "Confirm Table datum, common Gallery level and supported receiving surface. Compare finite COB Ribbon at ONE UP on the same registered material interval."
+      },
+      "harbor": {
+        "Positive and negative": "Retain one source reference and reopen with a valid example grant. Withdrawing the grant refuses reopening, while the reference remains retained. No material moves.",
+        "YELLOW · next witness": "Actual Harbor lifecycle, versioned grant, authorized historic read and safe failure. Register installed Airiness Gauge with one signed transverse section and verify response."
+      },
+      "custody": {
+        "YELLOW · next witness": "Verify one named ROOMING return on another authorized device, revocation and bounded terrestrial export. Separately verify Valve stewardship, authored revision and repeat-safe consequence."
+      }
+    }
+  }
 }

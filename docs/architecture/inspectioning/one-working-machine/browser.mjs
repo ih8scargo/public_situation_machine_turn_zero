@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 
 const { chromium } = await import(process.env.ATLAS_PLAYWRIGHT ?? "playwright");
 const url = process.env.ATLAS_URL ??
-  "http://127.0.0.1:4206/docs/architecture/inspectioning/one-working-machine/index.html";
+  "http://127.0.0.1:4207/docs/architecture/inspectioning/one-working-machine/index.html";
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true });
 try {
   const page = await browser.newPage({ viewport: {width: 1400, height: 1000} });
@@ -82,17 +82,106 @@ try {
   await select("#actor", "return");
   assert.match(await text("#scope-readback"), /device B.*Retained Groundward.*No receipt/);
   await select("#plan", "profile");
-  assert.match(await text("#plan-steps"), /Phoenix Accounts.*without sign-in.*Converge/);
+  assert.match(await text("#plan-steps"), /Phoenix Accounts.*ROOMING RE-BUCKLING.*Valve/);
   await select("#plan", "arrival");
-  assert.match(await text("#plan-steps"), /reversible public arrival.*Protected continuity/);
+  assert.match(await text("#plan-steps"), /Reversible public YT arrival.*protected Groundward/);
+
+  await click("[data-view=ninth]");
+  await select("#entrance", "yt");
+  assert.match(await text("#entrance-status"), /without an account or a guest choice/);
+  const fold = await svg("#ninth-marks");
+  await select("#entrance", "xt");
+  await select("#room", "ROOMING B");
+  assert.notEqual(await svg("#ninth-marks"), fold);
+  assert.match(await text("#entrance-status"), /ROOMING B.*Authority and actual entry are still separate/);
+  await select("#posture", "unclasping");
+  assert.match(await text("#posture-status"), /UN-CLASPING.*PUSHING OFF.*issuing/);
+  await select("#posture", "onward");
+  assert.match(await text("#posture-status"), /COMMON ONWARD.*YELLOW/);
+  await click("#attachment-return");
+  assert.match(await text("#posture-status"), /CLASPING · Attached/);
+  assert.match(await page.locator("#room").inputValue(), /ROOMING B/);
+
+  await click("[data-view=geometry]");
+  await select("#lens", "resolution");
+  assert.match(await text("#magnitudes"), /2\.625.*-3\.80625.*outside native stock bounds/);
+  const pinnedLine = await page.locator(".tentative[data-thing='resolution']").first().getAttribute("points");
+  const neutralRay = await text("#magnitudes");
+  const head = page.locator("#headYaw");
+  await head.focus();
+  await head.press("Home");
+  assert.notEqual(await text("#magnitudes"), neutralRay);
+  assert.equal(await page.locator(".tentative[data-thing='resolution']").first().getAttribute("points"), pinnedLine);
+
+  await select("#lens", "joints");
+  await select("#joint", "gallery");
+  assert.match(await text("#magnitudes"), /90° phase.*45° elevation/);
+  await select("#disposition", "confirmation");
+  assert.match(await text("#scene-marks"), /FROM Ground.*THREE OVER ACROSS/);
+  await select("#joint", "cage");
+  assert.match(await text("#magnitudes"), /6, 1\.5, -3\.5.*2\.12132/);
+  await select("#throughAxis", "X");
+  assert.match(await text("#magnitudes"), /4\.5, 1\.5, -2.*2\.12132/);
+  await select("#joint", "half");
+  assert.match(await text("#magnitudes"), /1\.37 = 1\.5 \+ 0\.02 − 0\.15/);
+  await select("#joint", "valve");
+  await page.locator("#opening").press("End");
+  assert.match(await text("#valve-readback"), /0\.025.*native pan still refuses/);
+  await page.locator("#opening").press("ArrowLeft");
+  assert.match(await text("#valve-readback"), /margin 0 · native/);
+  await select("#piece", "2");
+  assert.match(await text("#scene-marks"), /Piece of Time 2.*no inferred wake count or charge/);
+
+  await click("[data-view=issuing-view]");
+  const field = caption => page.locator("#issuance-state div").filter({hasText: caption}).locator("dd").textContent();
+  const issued = await field("Held issuing address");
+  const flatCenter = await field("displayed pixels");
+  await page.locator("#flat-preview").click({position: {x: 25, y: 30}});
+  assert.equal(await field("Held issuing address"), issued);
+  await page.locator("#pointerU").press("End");
+  await page.locator("#pointerV").fill("0");
+  await page.locator("#draft").press("Home");
+  assert.match(await field("Ordinary caret"), /offset 0.*r0/);
+  await page.locator("#draft").press("End");
+  await page.locator("#draft").press("X");
+  assert.match(await field("Ordinary caret"), /r1/);
+  assert.match(await field("Needle"), /first authored edit took up/);
+  await select("#device", "phone");
+  await page.locator("#flatSize").press("Home");
+  assert.notEqual(await field("displayed pixels"), flatCenter);
+  assert.equal(await field("Held issuing address"), issued);
+  assert.match(await field("Pointing-able Thing"), /\(2, 0\)/);
+  await select("#issueView", "line");
+  assert.match(await text("#issue-marks"), /UN-VANISHING LINE.*R58 \/63/);
+  assert.equal(await field("Held issuing address"), issued);
+  await page.locator("#eligible").uncheck();
+  await page.locator("#draft").press("Backspace");
+  assert.match(await field("Needle"), /issuance withheld/);
+  assert.match(await field("Payout, TURN and receipt"), /None/);
+
+  await click("[data-view=custody]");
+  await select("#resource", "desktop");
+  assert.match(await text("#resource-readback"), /desktop resource · unavailable.*Closed comparison/);
+  await click("#custody-valve");
+  assert.match(await text("#resource-readback"), /Open comparison.*no transfer or charge/);
+  await click("#harbor-collect");
+  await click("#harbor-reopen");
+  assert.match(await text("#harbor-status"), /RE-REGARDING cb:table.*signed bearing.*Harbor reference/);
+  await select("#actor", "revoked");
+  await click("#harbor-reopen");
+  assert.match(await text("#harbor-status"), /Refused.*reference remains retained/);
 
   await page.setViewportSize({ width: 390, height: 844 });
-  for (const view of ["custody", "ninth", "geometry"]) {
+  for (const view of ["custody", "issuing-view", "ninth", "geometry"]) {
     await click("[data-view=" + view + "]");
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
   }
   await click("#reset");
   assert.equal(await svg("#scene-marks"), medium);
+  await click("[data-view=issuing-view]");
+  assert.match(await field("Ordinary caret"), /offset 8.*r0/);
+  assert.equal(await page.locator("#draft").inputValue(), "THIS ONE");
+  assert.equal(await field("Held issuing address"), issued);
   assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
   assert.deepEqual(await page.context().cookies(), []);
   assert.deepEqual(writes, []);
@@ -105,7 +194,7 @@ try {
   await page.reload();
   await page.waitForFunction(() => document.querySelector("#loading").textContent.includes("changed"));
   assert.ok(await page.locator("#workbench").isHidden());
-  console.log("Chromium passed the three views, keyboard, 390px, independent Head/NAV, exact Return, signed refusals and inspection-only custody.");
+  console.log("Chromium passed the four views, keyboard and 390px, postures and ROOMING, Resolutioning, joints, caret/resize independence, Harbor reauthorization and exact Return.");
   console.log("No client persistence or state-changing requests. Local server allowlist and changed-source fail-closed control passed.");
 } finally {
   await browser.close();

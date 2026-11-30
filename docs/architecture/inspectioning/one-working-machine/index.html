@@ -22,6 +22,7 @@
         <nav aria-label="Regard the same Machine">
           <button type="button" data-view="geometry" aria-pressed="true">Geometry</button>
           <button type="button" data-view="ninth" aria-pressed="false">NINTH</button>
+          <button type="button" data-view="issuing-view" aria-pressed="false">Issuing</button>
           <button type="button" data-view="custody" aria-pressed="false">Custody</button>
         </nav>
         <button type="button" id="reset" class="reset">Return to STEADY PLUS STEADY</button>
@@ -35,9 +36,27 @@
                 <select id="lens">
                   <option value="common">Common reference</option>
                   <option value="embodied">Embodied Regarding</option>
+                  <option value="resolution">Straight Resolutioning</option>
+                  <option value="joints">Gallery and Valve joints</option>
                   <option value="material">Material Traversaling</option>
                   <option value="particular">Particular DEFORMATIONING</option>
                 </select>
+              </label>
+            </div>
+            <div class="controls joint-controls" id="joints-controls" hidden>
+              <label>Common section
+                <select id="joint">
+                  <option value="gallery">Gallery level and quarter-TURN</option>
+                  <option value="cage">Table to Letter Cage</option>
+                  <option value="half">Crossing HALF and axial residual</option>
+                  <option value="valve">Valve and pieces of Time</option>
+                </select>
+              </label>
+              <label id="axis-controls" hidden>THROUGH trial axis
+                <select id="throughAxis"><option value="Z">+World Z</option><option value="X">+World X</option></select>
+              </label>
+              <label>Disposition
+                <select id="disposition"><option value="ground">Groundward Selectioning</option><option value="confirmation">Confirmationing Standing</option></select>
               </label>
             </div>
             <div class="drawing">
@@ -70,6 +89,15 @@
               <label id="yaw-control">AROUND ABOUT <output id="yaw-value" for="yaw"></output>
                 <input id="yaw" type="range" min="-180" max="180" step="1">
               </label>
+            </div>
+            <div class="controls" id="valve-controls" hidden>
+              <label>Detached slide <output id="opening-value" for="opening"></output>
+                <input id="opening" type="range" min="0" max="12" step="1">
+              </label>
+              <label>Inspect discrete piece of Time
+                <select id="piece"><option value="0">At rest</option><option value="1">Piece 1 · staged</option><option value="2">Piece 2 · retained Regard</option></select>
+              </label>
+              <p id="valve-readback" role="status"></p>
             </div>
             <div class="controls" id="body-controls" hidden>
               <label>Head yaw <output id="headYaw-value" for="headYaw"></output><input id="headYaw" type="range" min="-60" max="60"></label>
@@ -121,6 +149,56 @@
               </label>
             </div>
             <p id="stage-status" role="status"></p>
+            <div class="controls" id="divisioning-controls">
+              <h3>THIS ONE DIVISIONING FOR CONSTITUTIONING HUMANS</h3>
+              <label>Inaugural disposition
+                <select id="entrance"><option value="yt">YT · unimpeded arrival</option><option value="xt">XT · RE-BUCKLING TOWARD ROOMING</option></select>
+              </label>
+              <label id="room-label" hidden>Choose a particular ROOMING
+                <select id="room"><option>ROOMING A</option><option>ROOMING B</option></select>
+              </label>
+              <label>Regarding posture
+                <select id="posture"><option value="clasping">CLASPING</option><option value="unclasping">UN-CLASPING</option><option value="onward">COMMON ONWARD</option></select>
+              </label>
+              <button type="button" id="division-compare">Compare this entrance</button>
+              <button type="button" id="attachment-return">Return to retained purchase</button>
+              <p id="entrance-status" role="status"></p>
+              <p id="posture-status"></p>
+            </div>
+          </section>
+
+          <section id="issuing-view" aria-labelledby="issuing-title" hidden>
+            <div class="view-heading">
+              <div><h2 id="issuing-title">From caret to issuing geometry</h2><p class="muted">One Pocketing · authored rehearsal</p></div>
+              <label>Device comparison
+                <select id="device"><option value="desktop">Desktop Flat Presentationing</option><option value="phone">Phone Flat Presentationing</option></select>
+              </label>
+            </div>
+            <div class="controls editor-tools">
+              <label>Presentationing scale <output id="flatSize-value" for="flatSize"></output>
+                <input id="flatSize" type="range" min="55" max="100" step="1">
+              </label>
+              <label>Pointing-able Thing · U <input id="pointerU" type="range" min="-2" max="2" step=".05"></label>
+              <label>Pointing-able Thing · V <input id="pointerV" type="range" min="-2" max="2" step=".05"></label>
+            </div>
+            <div id="flat-preview" class="flat-preview" aria-hidden="true">
+              <span class="flat-square"></span><span class="flat-center"></span><span id="pointer-mark"></span>
+            </div>
+            <label for="draft" class="draft-label">Authored String · move the ordinary caret or edit the rehearsal</label>
+            <textarea id="draft" rows="2" maxlength="160" spellcheck="false" autocomplete="off"></textarea>
+            <label class="draft-label"><input id="eligible" type="checkbox"> Compare an eligible held Pocketing</label>
+            <dl id="issuance-state" class="scope"></dl>
+            <div class="controls">
+              <label>Direction of readback
+                <select id="issueView"><option value="point">Punctual · along the width axis</option><option value="line">Transverse · OVER ACROSS</option></select>
+              </label>
+            </div>
+            <div class="drawing">
+              <svg id="issue-scene" viewBox="0 0 780 290" role="img" aria-labelledby="issue-title">
+                <title id="issue-title">Two directional readings of a retained finite Ribbon framing</title><g id="issue-marks"></g>
+              </svg>
+              <p>R58 finite section is a directional comparison. The actual issuing axis and signed Cage entrance remain YELLOW.</p>
+            </div>
           </section>
 
           <section id="custody" aria-labelledby="custody-title" hidden>
@@ -142,6 +220,20 @@
             </div>
             <dl id="scope-readback" class="scope"></dl>
             <p class="muted">Illustrative outcomes only. The Atlas has no account session or protected source data. Transient attention, intentionally retained reference, Harbor collection and deliberate furnishing require different authorization and custody.</p>
+            <h3>Groundward resource and Valve</h3>
+            <div class="controls">
+              <label>Terrestrial continuity
+                <select id="resource"><option value="result">Already furnished result</option><option value="desktop">Private desktop resource on phone</option></select>
+              </label>
+              <button id="custody-valve" type="button" aria-pressed="false">Compare Valve opening</button>
+            </div>
+            <dl id="resource-readback" class="scope"></dl>
+            <h3>Observationing Harbor</h3>
+            <div class="controls">
+              <button type="button" id="harbor-collect">Retain this Table reference</button>
+              <button type="button" id="harbor-reopen" disabled>RE-Regard retained reference</button>
+            </div>
+            <p id="harbor-status" role="status"></p>
             <h3>Material Standing</h3>
             <ol id="material" class="material-states"></ol>
           </section>
@@ -155,6 +247,7 @@
           <h3 id="thing-title"></h3>
           <p id="thing-office"></p>
           <dl id="magnitudes"></dl>
+          <dl id="joint-record"></dl>
           <a id="thing-source" href="./README.md">Registered source</a>
           <details>
             <summary>Source and verification</summary>

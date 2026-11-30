@@ -15,7 +15,12 @@ export const length = points => points.slice(1).reduce((sum, p, i) => sum + dist
 export const initial = Object.freeze({
   view: "geometry", lens: "common", thing: "eight", bearing: "around", yaw: -30,
   headYaw: 0, headPitch: 0, torso: 0, plane: "all", course: "ribbon", step: 0,
-  stage: 0, face: "concave", actor: "origin", plan: "arrival"
+  stage: 0, face: "concave", actor: "origin", plan: "arrival",
+  entrance: "yt", room: "ROOMING A", posture: "clasping", divisionPreview: false,
+  joint: "gallery", disposition: "ground", throughAxis: "Z", opening: 0, piece: 0,
+  device: "desktop", flatSize: 90, pointerU: 0, pointerV: 0, issueView: "point",
+  draft: "THIS ONE", revision: 0, eligible: true, needleHeld: false,
+  resource: "result", custodyValve: false, harborReference: null, harborNotice: ""
 });
 
 export function chart(register, world) {

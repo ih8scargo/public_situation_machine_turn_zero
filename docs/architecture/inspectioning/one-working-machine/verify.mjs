@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 import { arcPair, arrivalStock, chart, course, cross, custody, distance, dot, embodied,
   initial, planes, repoRoot, valveSection } from "./model.mjs";
 
+import { authority, gallery, issuing, presentation, resolution, roomFor } from "./refinement.mjs";
+
 const options = process.argv.slice(2);
 if (options.length && (options.length !== 2 || options[0] !== "--ref")) {
   throw Error("Usage: node verify.mjs [--ref <local Git ref>]");
@@ -114,3 +116,61 @@ assert.equal(new Set(register.evidence.map(({id}) => id)).size, register.evidenc
 console.log(Object.keys(lock).length + " source fingerprints agree with " + (options[1] ?? "the worktree") + ".");
 console.log("Dimensions, five Relationings, crossed diagonals, fixed planes, embodied separation, 34 R58 and 169 RAIL frames passed.");
 console.log("End-fixed arc, retained fold, portal/stock controls, fixture custody and exact material Inscriptionings passed.");
+
+const constitutionLine = resolution(data);
+near(constitutionLine.ground, [2.625, 0, -3.80625]);
+assert.equal(constitutionLine.monitorInside, false);
+assert.equal(constitutionLine.signedMount, null);
+assert.ok(distance(constitutionLine.ground, data.world.fixed.zero_one[0]) > .8);
+assert.ok(distance(constitutionLine.ground, data.world.fixed.zero_one[1]) > .8);
+const seated = embodied(data, initial);
+const steered = embodied(data, {...initial, headYaw: 40, headPitch: -15});
+assert.ok(distance(seated.ray, steered.ray) > .2);
+assert.deepEqual(resolution(data), constitutionLine);
+
+const alongZ = gallery(data, register, "Z", 1);
+const alongX = gallery(data, register, "X", 11/12);
+near(alongZ.straight.from, [6, 1.5, -3.5]);
+near(alongX.straight.from, [4.5, 1.5, -2]);
+near(alongX.table, alongZ.table);
+close(alongZ.straight.chord, 1.5 * Math.SQRT2);
+close(alongZ.residual, 1.37);
+close(alongZ.bridgeToMonitor, .5);
+assert.deepEqual(alongX.crossing, {center:0, material:[-.5,.5], axis:null});
+assert.ok(Math.min(...Object.values(alongX.misses), ...Object.values(alongZ.misses)) > 1.3);
+assert.deepEqual([alongZ.quarterDegrees, alongZ.footingDegrees, alongZ.riseDegrees], [90,45,45]);
+assert.equal(alongZ.commonLevel, null);
+assert.equal(alongZ.threeEndpoints, null);
+assert.equal(alongZ.nextLandinging, null);
+assert.equal(alongZ.actualCageEntrance, null);
+close(alongZ.panOverlap, alongX.panOverlap);
+close(alongZ.portal.margin, .025);
+close(alongX.portal.margin, 0);
+assert.ok(gallery(data, register, "Z", 0).portal.margin < 0);
+
+const issue = issuing(data, register);
+assert.equal(issue.id, "R58 /63");
+close(issue.widthExtent, .12);
+close(issue.thickness, .02);
+close(distance(...issue.line), .12);
+near(issue.point, issue.line[0].map((v,i) => (v + issue.line[1][i])/2));
+close(dot(issue.width, issue.normal), 0);
+assert.equal(issue.payout, null);
+assert.equal(issue.aperture, null);
+assert.equal(issue.receipt, null);
+for (const [w,h,pixels] of [[800,400,[500,250]],[300,450,[225,262.5]]]) {
+  const display = presentation(measure.here, w,h,pixels);
+  assert.equal(display.side, 4);
+  assert.deepEqual(display.local, [1,-.5]);
+  assert.deepEqual(issuing(data, register), issue);
+}
+
+assert.deepEqual(Object.values(register.refinement.postures).map(([name]) => name),
+  ["CLASPING","UN-CLASPING","COMMON ONWARD"]);
+assert.notEqual(roomFor("ROOMING A").reading, roomFor("ROOMING B").reading);
+assert.match(authority("origin","desktop",true,true).device,/unavailable/);
+assert.match(authority("revoked","result",true,true).harbor,/withheld/);
+assert.equal(authority("origin","result",true,true).acquisition, authority("origin","result",false,false).acquisition);
+assert.ok(distance(data.standing.harbor,data.body.hands["grip to Needle storage"].target) > 1);
+assert.equal(JSON.stringify(data), original);
+console.log("Refurnishmenting checks passed: straight distinct line, Gallery axes and preserved stock, HALF/residual, finite issuing, display inverse and simulated authority.");

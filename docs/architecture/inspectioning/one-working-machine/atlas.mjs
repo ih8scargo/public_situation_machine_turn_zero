@@ -1,15 +1,17 @@
-import { arcPair, arrivalStock, chart, course, custody, embodied, initial, planes, repoRoot,
+import { sub, arcPair, arrivalStock, chart, course, custody, embodied, initial, planes, repoRoot,
   valveSection } from "./model.mjs";
-import { ninthScene, worldScene } from "./scene.mjs";
+import { issueScene, ninthScene, worldScene } from "./scene.mjs";
+import { authority, gallery, issuing, presentation, resolution, roomFor } from "./refinement.mjs";
 
 const el = id => document.getElementById(id);
 const round = (number, places = 6) => Number(number.toFixed(places));
 const vector = values => "(" + values.map(n => round(n)).join(", ") + ")";
 const resource = file => new URL(file, import.meta.url);
 const label = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
-const views = ["geometry", "ninth", "custody"];
-const sliders = ["yaw", "headYaw", "headPitch", "torso", "step"];
-const selectors = ["bearing", "plane", "lens", "thing", "course", "face", "stage", "actor", "plan"];
+const views = ["geometry", "ninth", "issuing-view", "custody"];
+const sliders = ["yaw", "headYaw", "headPitch", "torso", "step", "opening", "flatSize", "pointerU", "pointerV"];
+const selectors = ["bearing", "plane", "lens", "thing", "course", "face", "stage", "actor", "plan",
+  "entrance", "room", "posture", "joint", "throughAxis", "disposition", "piece", "device", "issueView", "resource"];
 const fieldTitles = {principal:"Current principal and device", projected:"TOWARD readback",
   source:"Originating source", here:"Private Groundward context", revision:"Revision and Harbor",
   consequence:"Consequential Standing"};
@@ -41,6 +43,8 @@ const descriptions = {
   common: "Native EIGHT and SIX, Groundward and measured plane references. Atlas projection only.",
   embodied: "The amber Square is an orientation glyph. The Seat, native stock and appointed-face comparison stay fixed.",
   material: "Discrete source addresses. Axis legs are glyphs. The finite R58 sections use their recorded vertices.",
+  resolution: "Fixed trial line from NINTH through the neutral archived Head proxy. The current Eye Ray remains steerable.",
+  joints: "Native readings and local section comparisons. Moving a selector never moves installed stock.",
   particular: "Teal invariant arc · violet end-fixed SEVENTH candidate. Mount, lawful drifting and Shadowing remain YELLOW."
 };
 
@@ -124,6 +128,42 @@ function magnitudes(data, register, state, body, station) {
         ["Trial arc variation", "+" + round(pair.delta, 9) + " developed extents"],
         ["Open", "Signed transverse join, discharge law and scoped collection/Return"]];
     }
+    case "resolution": {
+      const r = resolution(data);
+      return [["NINTH trial / neutral Head proxy", vector(r.ninth) + " / " + vector(r.head)],
+        ["Signed line vector", vector(r.bearing)], ["Ground intercept", vector(r.ground)],
+        ["Monitor-plane intercept", vector(r.onMonitor) + (r.monitorInside ? "" : " · outside native stock bounds")],
+        ["Current Eye Ray", vector(body.ray)],
+        ["Actual mount", "Survey Head ZERO, ZERO, UP HERE and contact separately. The trial intercept has no World ZERO or axle-foot appointment."]];
+    }
+    case "gallery":
+    case "cage":
+    case "valve": {
+      const j = gallery(data, register, state.throughAxis, state.opening / 12);
+      if (state.thing === "gallery") return [["Native Table reference", vector(j.table)],
+        ["Gallery level", "Same operative level · signed common datum unset"],
+        ["Quarter-TURN / UP OVER", j.quarterDegrees + "° phase / " + j.riseDegrees + "° elevation"],
+        ["THREE and next Landinging", "Signed direction, endpoints and support unset"]];
+      if (state.thing === "valve" || state.joint === "half") return [
+        ["Crossing section", vector([j.crossing.material[0], j.crossing.center, j.crossing.material[1]]) + " · local axis unset"],
+        ["World +Z residual", round(j.residual, 2) + " = " + round(j.bridgeFromSeat, 2) + " + " +
+          round(j.valveOffset, 2) + " − " + round(j.halfPortal, 2)],
+        ["Bridge endpoint to monitor", round(j.bridgeToMonitor, 2) + " · length agreement only"],
+        ["Native pan overlap", round(j.panOverlap) + " · REFUSED"],
+        ["Detached portal margin", round(j.portal.margin) + " · no common occupied passage"]];
+      return [["Reciprocal departure → retained Table", vector(j.straight.from) + " → " + vector(j.table)],
+        ["Conditional legs and straight chord", vector(j.straight.legs) + " · " + round(j.straight.chord)],
+        ...Object.entries(j.misses).map(([name, gap]) => ["Distance to " + name, round(gap)]),
+        ["Material path", round(data.perch.materialWitnesses.inheritedRouteLength) + " · inherited detached route · separate from chord"]];
+    }
+    case "issuing": {
+      const r = issuing(data, register);
+      const storage = data.body.hands["grip to Needle storage"];
+      return [["One finite source section", r.id + " · " + vector(r.point)],
+        ["Width / thickness", round(r.widthExtent) + " / " + round(r.thickness)],
+        ["Transverse width axis", vector(r.width)], ["Cross-section normal", vector(r.normal)],
+        ["Historical Needle storage reach margin", round(storage.margin) + " · retained refusal"]];
+    }
     case "custody":
       return [["Current example", custody(state.actor).principal], ["Protected result", custody(state.actor).source]];
     default: return [];
@@ -132,12 +172,16 @@ function magnitudes(data, register, state, body, station) {
 
 function setup({data, registration, lock}) {
   const state = {...initial};
+  for (const axis of ["pointerU", "pointerV"]) {
+    el(axis).min = -registration.dimensions.here / 2;
+    el(axis).max = registration.dimensions.here / 2;
+  }
   const entries = new Map(registration.evidence.map(entry => [entry.id, entry]));
   const courses = Object.fromEntries(["ribbon", "rail"].map(key => [key, course(data, key)]));
   const option = (value, name) => Object.assign(label("option", name), {value});
   el("thing").append(...registration.evidence.map(({id, name}) => option(id, name)));
   el("stage").append(...registration.arrival.map(([name], i) => option(i, name)));
-  el("baseline").textContent = "Inspected baseline " + registration.baseline;
+  el("baseline").textContent = "Geometry baseline " + registration.baseline + " · Refurnishmenting from " + registration.refinement.baseline;
   el("material").append(...registration.material.map(([name, office]) => {
     const item = label("li", name);
     item.append(label("span", office));
@@ -158,9 +202,16 @@ function setup({data, registration, lock}) {
     for (const button of document.querySelectorAll("[data-view]")) {
       button.setAttribute("aria-pressed", String(button.dataset.view === state.view));
     }
-    el("body-controls").hidden = !["embodied", "material"].includes(state.lens) || state.thing === "squares";
+    el("body-controls").hidden = !["embodied", "material", "resolution"].includes(state.lens) || state.thing === "squares";
     el("course-controls").hidden = state.lens !== "material" || state.thing === "squares";
-    el("world-controls").hidden = state.thing === "squares";
+    el("world-controls").hidden = state.thing === "squares" || state.lens === "joints";
+    el("joints-controls").hidden = state.lens !== "joints";
+    el("axis-controls").hidden = state.joint !== "cage";
+    el("valve-controls").hidden = state.lens !== "joints" || state.joint !== "valve";
+    el("opening-value").textContent = state.opening + "/12";
+    el("valve-readback").textContent = "Detached margin " +
+      round(valveSection(state.opening / 12).margin) + " · native pan still refuses · no material charge.";
+    el("room-label").hidden = state.entrance !== "xt";
     el("yaw-control").hidden = state.bearing !== "around";
     el("step").max = frames.length - 1;
     for (const id of [...sliders, ...selectors]) el(id).value = state[id];
@@ -182,6 +233,7 @@ function setup({data, registration, lock}) {
         registration.baseline + "/" + source.path;
     el("digest").textContent = source.path + " · SHA-256 " + source.sha256;
     fields(el("magnitudes"), magnitudes(data, registration, state, body, station));
+    fields(el("joint-record"), Object.entries(registration.refinement.joints?.[state.thing] ?? {}));
 
     if (state.view === "geometry") {
       el("scene-scope").textContent = state.thing === "squares" ?
@@ -192,26 +244,95 @@ function setup({data, registration, lock}) {
       ninthScene(el("ninth-marks"), registration, state);
       const [name, office] = registration.arrival[state.stage];
       el("stage-status").textContent = name + " · " + office + " · Atlas preview";
+      const [posture, disposition] = registration.refinement.postures[state.posture];
+      el("posture-status").textContent = posture + " · " + disposition +
+        " The retained issuing geometry and material stay available for Return.";
+      el("entrance-status").textContent = state.entrance === "yt" ?
+        "YT · newcomer may proceed without an account or a guest choice. Compare the inherited normalized fold DOWN TOWARD HERE." :
+        "XT · " + roomFor(state.room).reading + ". " + roomFor(state.room).effect;
+    } else if (state.view === "issuing-view") {
+      renderIssuance(true);
     } else {
       fields(el("scope-readback"), Object.entries(custody(state.actor))
         .map(([id, value]) => [fieldTitles[id], value]));
+      const boundary = authority(state.actor, state.resource, state.custodyValve, state.harborReference);
+      fields(el("resource-readback"), [["Resource availability", boundary.device], ["Authorization", boundary.access],
+        ["Valve stewardship", boundary.valve], ["Material", boundary.acquisition]]);
+      el("custody-valve").setAttribute("aria-pressed", String(state.custodyValve));
+      el("harbor-reopen").disabled = !state.harborReference;
+      el("harbor-status").textContent = state.harborNotice || boundary.harbor;
     }
     const branch = state.plan === "arrival" ?
-      ["Common reference geometry and verification", "One reversible public arrival",
-        "Protected continuity", "One qualified finite Ribbon course and consequential operationing"] :
-      ["Common reference geometry ∥ Phoenix Accounts and profile foundation",
-        "Reversible public arrival remains available without sign-in",
-        "Converge at protected restoration, grants and authoritative revisions",
-        "One qualified finite Ribbon course and consequential operationing"];
+      ["Common geometry, Divisioning and exact Return", "Reversible public YT arrival and particular attachment trials",
+        "Identity, authorized ROOMING return and protected Groundward connectivity",
+        "Issuing, finite Ribbon and Cage, qualified RE-STEP and ROUNDABOUT readback"] :
+      ["Common geometry and Divisioning ∥ Phoenix Accounts and profile foundation",
+        "Particular ROOMING RE-BUCKLING and CLASPING converge on a retained reference",
+        "Protected Groundward access and separately stewarded Valve",
+        "Issuing, finite Ribbon and Cage, qualified RE-STEP and ROUNDABOUT readback"];
     el("plan-steps").replaceChildren(...branch.map(text => label("li", text)));
-    el("plan-status").textContent = "Profile timing is for Human determination. Resource authority and a verified occupied course are both needed before consequence.";
+    el("plan-status").textContent = "Profile timing remains for Human determination. Public YT entry needs no sign-in. The first consequence needs source authority, an issuing appointment and an occupied course to the named receiver.";
   }
 
-  const lensFor = {head:"embodied", seat:"embodied", ribbon:"material", table:"material",
+  const flat = el("flat-preview"), draft = el("draft");
+  const fit = value => Math.max(-registration.dimensions.here / 2, Math.min(registration.dimensions.here / 2, value));
+  function renderIssuance(draw = false) {
+    if (state.view !== "issuing-view") return;
+    flat.style.width = state.flatSize + "%";
+    flat.style.aspectRatio = state.device === "phone" ? "3/4" : "16/9";
+    flat.style.maxHeight = state.device === "phone" ? "390px" : "255px";
+    el("flatSize-value").textContent = state.flatSize + "%";
+    el("eligible").checked = state.eligible;
+    if (draft.value !== state.draft) draft.value = state.draft;
+    const w = flat.clientWidth, h = flat.clientHeight;
+    if (!w || !h) return;
+    const fitChart = presentation(registration.dimensions.here, w, h, [0, 0]);
+    const px = [fitChart.center[0] + state.pointerU * fitChart.scale, fitChart.center[1] - state.pointerV * fitChart.scale];
+    el("pointer-mark").style.left = px[0] + "px";
+    el("pointer-mark").style.top = px[1] + "px";
+    const r = issuing(data, registration);
+    fields(el("issuance-state"), [["Flat center · displayed pixels", vector(fitChart.center)],
+      ["Pointing-able Thing · intrinsic U,V about center", vector([state.pointerU, state.pointerV])],
+      ["Ordinary caret", "Edited text UTF-16 offset " + draft.selectionStart + " · authored rehearsal r" + state.revision],
+      ["Intrinsic HERE side", fitChart.side + " extents · independent of device"],
+      ["Held issuing address", r.id + " · " + vector(r.point) + " · Ribbon width " + round(r.widthExtent)],
+      ["Needle", state.needleHeld ? "Eligible first authored edit took up the Needle in this fixture" :
+        state.eligible ? "Eligible held context · first authored edit pending" : "Ordinary editing only · issuance withheld"],
+      ["Payout, TURN and receipt", "None · mounted Flat-center-to-issuing transformation YELLOW"]]);
+    if (draw) issueScene(el("issue-marks"), data, registration, state);
+  }
+  new ResizeObserver(() => renderIssuance()).observe(flat);
+  flat.addEventListener("click", event => {
+    const bounds = flat.getBoundingClientRect();
+    const pointer = presentation(registration.dimensions.here, flat.clientWidth, flat.clientHeight,
+      [event.clientX - bounds.left - flat.clientLeft, event.clientY - bounds.top - flat.clientTop]);
+    [state.pointerU, state.pointerV] = pointer.local.map(fit);
+    el("pointerU").value = state.pointerU;
+    el("pointerV").value = state.pointerV;
+    renderIssuance();
+  });
+  draft.addEventListener("input", () => {
+    if (draft.value === state.draft) return;
+    state.draft = draft.value;
+    state.revision++;
+    if (state.eligible) state.needleHeld = true;
+    renderIssuance();
+  });
+  for (const event of ["select", "keyup", "click"]) draft.addEventListener(event, () => renderIssuance());
+  el("eligible").addEventListener("change", event => {
+    state.eligible = event.target.checked;
+    if (!state.eligible) state.needleHeld = false;
+    renderIssuance();
+  });
+  const lensFor = {resolution:"resolution", gallery:"joints", cage:"joints", valve:"joints", head:"embodied", seat:"embodied", ribbon:"material", table:"material",
     arcs:"particular", harbor:"particular", "stock-refusal":"material", eight:"common", six:"common", monitor:"common"};
   function selectThing(id, chooseView = true) {
     state.thing = id;
+    if (chooseView && ["divisioning", "postures"].includes(id)) state.view = "ninth";
+    if (chooseView && id === "issuing") state.view = "issuing-view";
+    if (chooseView && ["custody", "harbor"].includes(id)) state.view = "custody";
     if (chooseView && state.view === "geometry" && lensFor[id]) state.lens = lensFor[id];
+    if (chooseView && state.view === "geometry" && ["gallery","cage","valve"].includes(id)) state.joint = id;
     if (state.lens !== "material") stop();
   }
   for (const id of selectors) {
@@ -222,9 +343,18 @@ function setup({data, registration, lock}) {
         state.step = 0;
         state.thing = "ribbon";
       }
-      if (id === "lens") state.thing = {embodied:"head", common:"eight", material:"ribbon", particular:"arcs"}[v];
+      if (id === "lens") state.thing = {embodied:"head", common:"eight", material:"ribbon", particular:"arcs",
+        resolution:"resolution", joints:state.joint === "half" ? "valve" : state.joint}[v];
+      if (id === "joint") state.thing = v === "half" ? "valve" : v;
+      if (id === "entrance") {
+        state.divisionPreview = true;
+        state.thing = "divisioning";
+      }
+      if (id === "posture") state.thing = "postures";
+      if (id === "stage") state.divisionPreview = false;
+      if (id === "actor" || id === "resource") state.harborNotice = "";
       if (id === "thing") selectThing(v);
-      else state[id] = id === "stage" ? Number(v) : v;
+      else state[id] = ["stage", "piece"].includes(id) ? Number(v) : v;
       render();
     });
   }
@@ -242,6 +372,7 @@ function setup({data, registration, lock}) {
     button.addEventListener("click", () => {
       stop();
       state.view = button.dataset.view;
+      if (state.view === "issuing-view") state.thing = "issuing";
       render();
     });
   }
@@ -263,11 +394,48 @@ function setup({data, registration, lock}) {
   el("reset").addEventListener("click", () => {
     stop();
     Object.assign(state, initial);
+    draft.value = initial.draft;
+    draft.setSelectionRange(initial.draft.length, initial.draft.length);
     render();
   });
   el("tab").addEventListener("click", () => {
     state.stage = 1;
+    state.divisionPreview = false;
     state.thing = "monitor";
+    render();
+  });
+  el("division-compare").addEventListener("click", () => {
+    state.divisionPreview = true;
+    state.thing = "divisioning";
+    render();
+  });
+  el("attachment-return").addEventListener("click", () => {
+    state.posture = "clasping";
+    state.thing = "postures";
+    render();
+  });
+  el("custody-valve").addEventListener("click", () => {
+    state.custodyValve = !state.custodyValve;
+    render();
+  });
+  el("harbor-collect").addEventListener("click", () => {
+    if (state.actor === "revoked") state.harborNotice = "Refused · grant unavailable.";
+    else {
+      state.harborReference = {id:"cb:table", revision: data.world.stock["cb:table"].revision,
+        bearing: sub(data.reference.tableTHREE, data.world.eye), harbor: data.standing.harbor};
+      state.harborNotice = "Retained cb:table · no source or Table relocation.";
+    }
+    render();
+  });
+  el("harbor-reopen").addEventListener("click", () => {
+    const ref = state.harborReference;
+    if (!ref) return;
+    if (state.actor === "revoked") state.harborNotice = "Refused · rechecked grant · reference remains retained.";
+    else {
+      state.thing = "table";
+      state.harborNotice = "RE-REGARDING " + ref.id + " · revision " + ref.revision +
+        " · signed bearing " + vector(ref.bearing) + " · Harbor reference " + vector(ref.harbor);
+    }
     render();
   });
   for (const id of ["scene", "ninth-scene"]) {
