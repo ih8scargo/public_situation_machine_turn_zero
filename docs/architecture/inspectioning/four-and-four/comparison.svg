@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1170 745" role="img" aria-labelledby="title description">
+  <title id="title">What FOUR and FOUR changes</title>
+  <desc id="description">Left, the inherited SIX diagonals and their centered FOUR comparison in the same local plane. Right, a common World Z scale shows the retained EIGHT division, SIX frame, Seat, and two separate planes. The installed apertures are deliberately unplotted.</desc>
+  <defs>
+    <marker id="a-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#79d6cf"/></marker>
+    <marker id="b-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#bdb0f4"/></marker>
+  </defs>
+  <style>
+    text{font:16px system-ui,sans-serif;fill:#e5f0f4}
+    .title{font-size:35px;font-weight:700} .heading{font-size:21px;font-weight:700}
+    .small{font-size:14px;fill:#b9cbd1} .muted{fill:#b9cbd1}
+    .teal{fill:#79d6cf} .lilac{fill:#bdb0f4} .gold{fill:#edc484}
+    .panel{fill:#162832;stroke:#3d5662}
+    .native{stroke:#97afba;stroke-width:2;fill:none}
+    .registered{stroke:#79d6cf;stroke-width:2;fill:none}
+    .survey{stroke:#edc484;stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+    .a{stroke:#79d6cf;stroke-width:2.5;fill:none;marker-end:url(#a-arrow)}
+    .b{stroke:#bdb0f4;stroke-width:2.5;fill:none;marker-end:url(#b-arrow)}
+    .a-trial,.b-trial{stroke:#8fa7b3;stroke-width:1.5;stroke-dasharray:4 4;fill:none}
+  </style>
+  <rect width="1170" height="745" rx="14" fill="#0d1b25"/>
+  <text x="32" y="32" class="small">PUBLIC-SITUATION-MACHINE- · SPECIAL GEOMETRICAL INSPECTIONING</text>
+  <text x="32" y="81" class="title">What FOUR and FOUR changes</text>
+  <text x="32" y="112" class="muted">The new registration fixes spans and local correspondences. The inherited World and material frames keep their coordinates.</text>
+
+  <rect x="30" y="139" width="545" height="351" rx="10" class="panel"/>
+  <text x="53" y="173" class="heading">R05 · one signed trial plane</text>
+  <rect x="84" y="193" width="216" height="216" class="native"/>
+  <rect x="120" y="229" width="144" height="144" fill="#203a42" stroke="#79d6cf" stroke-width="2"/>
+  <path d="M84 409L300 193" class="a-trial"/>
+  <path d="M84 193L300 409" class="b-trial"/>
+  <path d="M120 373L264 229" class="a"/>
+  <path d="M120 229L264 373" class="b"/>
+  <circle cx="192" cy="301" r="4.5" fill="#e5f0f4"/>
+  <text x="270" y="218" class="small teal">A</text>
+  <text x="270" y="390" class="small lilac">B</text>
+  <path d="M84 434v-5m0 5h216m0 0v-5M120 457v-5m0 5h144m0 0v-5" class="native"/>
+  <text x="192" y="450" text-anchor="middle" class="small">SIX</text>
+  <text x="192" y="474" text-anchor="middle" class="small teal">FOUR</text>
+  <text x="328" y="218">Retained SIX witness</text>
+  <text x="328" y="240" class="small">6√2 = 8.485281 extents</text>
+  <text x="328" y="277" class="teal">Centered FOUR readback</text>
+  <text x="328" y="299" class="small">4√2 = 5.656854 extents</text>
+  <text x="328" y="339" class="small">Center (3, 3, 0) · local z = 0</text>
+  <text x="328" y="360" class="small">One extent on each side</text>
+  <text x="328" y="399" class="small">A · lower left TO upper right</text>
+  <text x="328" y="420" class="small">B · upper left TO lower right</text>
+  <text x="328" y="457" class="small gold">Trial only · World mount unset</text>
+
+  <rect x="594" y="139" width="546" height="351" rx="10" class="panel"/>
+  <text x="618" y="173" class="heading">Inherited World · signed Z</text>
+  <rect x="651" y="230" width="216" height="36" fill="#254753"/>
+  <rect x="867" y="230" width="216" height="36" fill="#24404e"/>
+  <path d="M651 226v45m0 -5h432m0 5v-45M867 226v45" class="registered"/>
+  <text x="759" y="253" text-anchor="middle" class="teal">FOUR</text>
+  <text x="975" y="253" text-anchor="middle" class="teal">FOUR</text>
+  <text x="651" y="217" text-anchor="middle" class="small">−6.5</text>
+  <text x="1083" y="217" text-anchor="middle" class="small">+1.5</text>
+  <path d="M705 286v12m0 -6h324m0 -6v12" class="native"/>
+  <text x="867" y="316" text-anchor="middle" class="small">SIX framing depth</text>
+  <path d="M840 325v28m27 -28v28m81 -28v28" class="survey"/>
+  <text x="832" y="371" text-anchor="end" class="small">Seat −3</text>
+  <text x="867" y="391" text-anchor="middle" class="small">Division −2.5</text>
+  <text x="956" y="371" class="small">Monitor −1</text>
+  <path d="M867 407h81m0 -5v10m-81 -10v10" class="survey"/>
+  <text x="907.5" y="434" text-anchor="middle" class="gold">+1.50</text>
+  <text x="618" y="466" class="small gold">Survey both mounted centers, the SEAM and aperture normals.</text>
+
+  <rect x="30" y="510" width="1110" height="194" rx="10" class="panel"/>
+  <text x="53" y="548" class="heading">What carries across a TURN</text>
+  <text x="53" y="582" class="teal">Earlier XT TOWARD YT</text>
+  <text x="279" y="582" class="muted">→</text>
+  <text x="315" y="582">Next XT TO XT</text>
+  <text x="479" y="582" class="muted">→</text>
+  <text x="514" y="582">XT TOWARD XT</text>
+  <text x="682" y="582" class="muted">→</text>
+  <text x="718" y="582">Next XT TOWARD YT</text>
+  <text x="53" y="615" class="small">Carry the ordered source, origin, terminal and B measure. The next signed fit and receiver still need evidence.</text>
+  <text x="53" y="644" class="small">YT TOWARD YT requires separate qualified issue. YT TOWARD XT retains its own return and gathering office.</text>
+  <text x="53" y="673" class="small">Later TERMs can RE-Fashion WITHIN the same TURN. FOUR fixes the aperture spans at the Crossing.</text>
+</svg>
