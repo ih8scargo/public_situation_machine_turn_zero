@@ -108,3 +108,12 @@ details { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px
 #draft { display: block; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; font: inherit; width: 100%; padding: .65em; }
 
 #eligible { display: inline-block; margin-inline-end: .45rem; accent-color: var(--teal); }
+
+.operating-tools { margin-block: 0 13px; }
+#operating-probe-result { color: var(--gold); }
+.drawing .secured { fill: var(--gold); stroke: #302616; stroke-width: 2; }
+.drawing .guide { fill: none; stroke: #96bec8; stroke-width: 1.5; stroke-dasharray: 5 5; }
+.drawing .lift { fill: #dbb3781c; stroke: #e6b471; stroke-width: 1.3; }
+.drawing .coil-material { fill: none; stroke: var(--violet); stroke-width: 2.2; }
+.drawing .witness-panel { fill: #122832; stroke: var(--line); stroke-width: 1; }
+#operating-regard, #operating-pose { text-overflow: ellipsis; }

@@ -124,3 +124,7 @@ Use **THREE OVER ACROSS** for Reciprocal Regarding and **ONE-AND-A-HALF** for Fa
 ## November 30, 2026 · Machine Atlas Refurnishmenting
 
 Use **THIS ONE DIVISIONING FOR CONSTITUTIONING HUMANS** for the NINTH Stage Apron office. XT affords **RE-BUCKLING TOWARD THIS ONE ROOMING**. YT affords unimpeded entry. The three current posture names are **CLASPING**, **UN-CLASPING**, and **COMMON ONWARD**. Earlier CLASPED, UN-CLASPED and exact source spellings remain in historical custody. Keep **UN-VANISHING POINT** and **UN-VANISHING LINE** as two directional readings of the same issuing reference. The extended spoken UP HERE Inscriptioning awaits Human appointment. [Atlas Refurnishmenting](../docs/architecture/inspectioning/one-working-machine/refurnishmenting.md)
+
+## November 30, 2026 · Directional inheritance
+
+**FROM HERE TOWARD THERE** governs inheritance. **XT FROM THE LEFT** is the appointed constitutional reading. Preserve **THIS HERE APPROACHING LANDINGING** and **THIS NEXT APPROACHING LANDINGING FROM HERE** as the predecessor and successor offices. Keep these full inscriptions in new governing architecture. **RE-STEPPING Pedal** and **THIS ONE FOOT-RESTINGING THING** give distinct foot offices. Preserve historical source names in their own custody. [Directional inheritance and Joint Registrationing](../docs/architecture/inspectioning/one-working-machine/operating.md)

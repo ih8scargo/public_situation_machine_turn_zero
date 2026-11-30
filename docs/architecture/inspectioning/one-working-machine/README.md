@@ -2,29 +2,27 @@
 
 **PUBLIC-SITUATION-MACHINE- · Engineering CO-Captain Bill Ten · 30 November 2026**
 
-**Atlas Refurnishmenting · FOR Human Regarding and Determination. Gobbs constructioning remains HELD.**
+**Directional Inheritance · FOR Human Regarding and Determination. Gobbs constructioning remains HELD.**
 
-[Open the Atlas on this Terrestrial Computer](http://127.0.0.1:4207/docs/architecture/inspectioning/one-working-machine/index.html) · [Browser entry source](index.html) · [Registered appointments and Things](register.json) · [Source fingerprints](sources.json) · [Engineering return and remaining YELLOW](refurnishmenting.md)
+[Open the Atlas on this Terrestrial Computer](http://127.0.0.1:4208/docs/architecture/inspectioning/one-working-machine/index.html) · [Browser entry source](index.html) · [Registered appointments and Things](register.json) · [Source fingerprints](sources.json) · [Engineering return](operating.md) · [25 joint entries](schedule.json) · [Derived frozen poses](operating-witness.json)
 
-One registered Machine is available through **Geometry**, **NINTH**, **Issuing** and **Custody**. Each retains the selected Thing and its source address. The views pair measured World stock, synthetic bodily witnesses, signed sections and normalized drawing trials with the Human’s current appointments. The interactive transitions are Atlas Inspectioning. **Return to STEADY PLUS STEADY** restores the exact opening view, planes, selections and preview indices.
+One registered Machine is available through **Operating trial**, **Geometry**, **NINTH**, **Issuing** and **Custody**. Each retains the selected Thing and its source address. The views pair measured World stock, synthetic bodily witnesses, signed sections and normalized drawing trials with the Human’s current appointments. The interactive transitions are Atlas Inspectioning. **Return to STEADY PLUS STEADY** restores the exact opening view, planes, selections and preview indices.
 
 ## Stand Regarding
 
-The server uses Python 3 and a current browser with JavaScript. The Atlas itself requires no Phoenix server, PostgreSQL, Node packages, sensor hardware or account. It serves the published Atlas files and their public witnesses from this worktree on **127.0.0.1:4207**. Separate services remain at [Diorama 4181](http://127.0.0.1:4181/workshop/diorama-at-rest), [earlier viewer 4195](http://127.0.0.1:4195/architecture/inspectioning/machine-atlas/third/viewer.html) and [original Atlas 4206](http://127.0.0.1:4206/docs/architecture/inspectioning/one-working-machine/index.html).
+The server uses Python 3 and a current browser with JavaScript. The Atlas itself requires no Phoenix server, PostgreSQL, Node packages, sensor hardware or account. It serves the published Atlas files and their public witnesses from this worktree on **127.0.0.1:4208**. Separate services remain at [Diorama 4181](http://127.0.0.1:4181/workshop/diorama-at-rest), [earlier viewer 4195](http://127.0.0.1:4195/architecture/inspectioning/machine-atlas/third/viewer.html) and [original Atlas 4206](http://127.0.0.1:4206/docs/architecture/inspectioning/one-working-machine/index.html) and [prior Refurnishmenting 4207](http://127.0.0.1:4207/docs/architecture/inspectioning/one-working-machine/index.html).
 
 ```sh
-cd /home/ih8scargo/portal/public_situation_machine_turn_zero/.worktrees/machine-atlas-refurnishmenting
-python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 4207
+cd /home/ih8scargo/portal/public_situation_machine_turn_zero/.worktrees/directional-inheritance
+python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 4208
 ```
 
-If the Atlas is already open on 4207, use that instance. On another Terrestrial Computer, check out the returned Atlas revision of `codex/machine-atlas-refurnishmenting` and run the same Python command from the checkout root. Open [the Atlas browser route](http://127.0.0.1:4207/docs/architecture/inspectioning/one-working-machine/index.html).
+If the Atlas is already open on 4208, use that instance. On another Terrestrial Computer, check out the returned Atlas revision of `codex/directional-inheritance` and run the same Python command from the checkout root. Open [the Atlas browser route](http://127.0.0.1:4208/docs/architecture/inspectioning/one-working-machine/index.html).
 
-1. In **NINTH**, choose YT and **Compare this entrance** to see the normalized Apron fold. Choose XT and change the particular ROOMING. Read CLASPING, UN-CLASPING and COMMON ONWARD. **Return to retained purchase** restores the attached comparison while keeping the ROOMING.
-2. In **Geometry**, select **Straight Resolutioning** and steer the current Head Ray. The trial line still goes THROUGH the same neutral Head proxy TOWARD Ground. In **Gallery and Valve joints**, compare the two Gallery dispositions, the quarter-TURN, signed +Z and +X Cage sections, Crossing HALF and the 1.37 residual. Change the detached slide and piece of Time. The native pan refusal remains.
-3. In **Issuing**, click the Flat or use the U/V controls. Move the ordinary caret, try an edit, change the device and Presentationing scale, and switch POINT to LINE. The retained finite address persists. Uncheck eligibility to compare an ordinary edit with issuance withheld.
-4. In **Custody**, compare the private desktop resource from the phone, then compare Valve opening. Retain the Table in **Observationing Harbor**, reopen it and withdraw the example grant. In **Prospective dependencies**, compare the two orders. **Return to STEADY PLUS STEADY** restores the opening view and discards the Atlas-only draft and selection changes.
-
-The common geometry and its R58/RAIL Framing controls remain available. [Original Atlas at its exact commit](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae/docs/architecture/inspectioning/one-working-machine)
+1. At **AT REST**, read **FROM HERE TOWARD THERE** and **XT FROM THE LEFT**. Choose **First RE-STEP**. In the readback inspect the signed axis, displacement and predecessor. **Next pose** shows the next two Footings before the second RE-STEP establishes Framing 3.
+2. In **Joint Registrationing Schedule**, choose **09** for the articulated path, **23** for the optional COB at EIGHT, ZERO and **15** for the finite Cage course. Change the receiving stock at **18** to see the native pan refusal. Change back to the relieved candidate and choose **25** for the receiving and securing trial.
+3. Choose reciprocal Regarding to reread those same poses. Select **PRETEND slow**, then **Play** and stop on any frozen pose. Ordinary preview plays the same operationing records at its faster rate. The Quiet Alcove remains available through group 23 or the frozen-pose selector. **Return to STEADY PLUS STEADY** restores the initial view and clears all preview state.
+4. Use the inherited NINTH, Geometry, Issuing and Custody controls for the protected offices and earlier comparisons. The original [Refurnishmenting report](refurnishmenting.md) and [its exact checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/d0afee3e7fa2fbb596ba38ed7cc7a81410a6d0bd/docs/architecture/inspectioning/one-working-machine) preserve the earlier operationing procedure.
 
 ## The inherited and newly integrated Relationings
 
@@ -45,7 +43,7 @@ The antique privacy appointment governs this Atlas. Its exact source wording rem
 
 ## Correspondencing and source custody
 
-**Atlas ancestry.** The Refurnishmenting continues the Atlas at [`9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae`](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae) in the isolated `codex/machine-atlas-refurnishmenting` worktree. The original source checkpoint and the new commission hash stand in the register. The World, SIX and frozen-pose digests are read from the existing export and compared to its inherited measurements. Signed face originals, corrections and scope, the inverse witnesses and earlier reconstruction remain in custody. No copied World mesh or material course is maintained here. The browser composes live from seven locked geometry files plus imported body, section and fold functions. The detached verifier checks 42 source fingerprints including operative renderer/route/lifecycle inputs. [Source lock](sources.json) · [Inherited signed EIGHTH witness](../gobbs-commissioning/round-one-through-geometry-witness.json) · [Human frame and measurements](../machine-atlas/third/human-apparatus-inspectioning.md)
+**Atlas ancestry.** The operating trial continues [`d0afee3e7fa2fbb596ba38ed7cc7a81410a6d0bd`](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/d0afee3e7fa2fbb596ba38ed7cc7a81410a6d0bd) on the isolated `codex/directional-inheritance` branch. All 42 antecedent source pins remain byte-for-byte and two additional pins bind the coiling geometry and measurements. The running Atlas computes its view from the same sources and functions as the exported deterministic geometry. [Source lock](sources.json) · [Joint schedule](schedule.json) · [Cycle and finite evidence](operating-witness.json)
 
 **Reading the standing.** The Thing register distinguishes Human appointments, demonstrated bounded relations, existing executable references, proposed architecture, particularizable configurations, unresolved YELLOW, tested refusals and historical witnesses. Prospective dependencies and Human Inhabitationing acceptance have their own readbacks. Preserve the old SIX Groundward specimen, rectangular CAB and prior measurements as source comparisons. None substitutes for the central FOUR mount and TWO Crossing opening. The synthetic body, normalized glyph and display positions are engineering choices. They keep the signed mounting alternatives explicit.
 
@@ -54,20 +52,32 @@ The antique privacy appointment governs this Atlas. Its exact source wording rem
 ```sh
 atlas=docs/architecture/inspectioning/one-working-machine
 node "$atlas/verify.mjs"
-node "$atlas/verify.mjs" --ref 9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae
-node "$atlas/verify.mjs" --ref 60a1beea2a4691b2612032300b51808af29576f8
+node "$atlas/verify.mjs" --ref d0afee3e7fa2fbb596ba38ed7cc7a81410a6d0bd
+node "$atlas/verify-operating.mjs"
+node "$atlas/browser-operating.mjs"
+node "$atlas/browser.mjs"
 ```
 
-The last comparison intentionally reports drift for the inspected `development` checkpoint. It lacks several separately published Inspectioning witnesses and has different Diorama hook, inspection and LiveView files. Its result is a source comparison. The operative development release retains separate custody.
+To regenerate the signed witness after a reviewed engineering change, run `node "$atlas/verify-operating.mjs" --export`. The browser regressions use Node 22, Playwright and Chromium. Set `ATLAS_PLAYWRIGHT` to a locally installed Playwright module outside the checkout and `CHROMIUM_PATH` for a selected Chromium binary. These are verification dependencies only. The Atlas itself runs with Python 3 and a browser.
 
-**Executed for this Atlas.** Node verified 42 fingerprints against the parent and worktree, the inherited exact dimensions, two courses and refusal controls, the fixed straight-line trial despite Head motion, quarter-TURN and reciprocal section arithmetic, both HALF references and axial residual, and the independent Flat inverse and finite POINT/LINE geometry. Chromium operated the four views with keyboard and 390 px layouts, the three postures and ROOMING comparison, Head/Framing independence, the Gallery/Valve controls, pointer and caret edits, device resize, withheld issuance and Harbor reauthorization. Exact Return restored the common view and cleared the rehearsal editor. The inherited Human and 64-locality Con-Jointing-Menting checks passed again. No client persistence, cookies, or write requests occurred. A changed geometry file blocked the viewer, and the server withheld unrelated files.
+**Executed for this Atlas.** The Node verifiers checked all 44 source fingerprints, exact previous pins, signed Frames and inverse, finite stock and both material courses, foot/probe and directed poses, all 25 joint anchors, native refusal, supported trial and byte-identical witness. Chromium exercised the operating trial and the inherited views at wide and 390 px widths with keyboard, including both Regardings, both preview rates, native refusal, exact Return and held custody. The inherited Human and Con-Jointing-Menting checks ran again, and all 106 JavaScript tests passed. The Phoenix application suite was also rerun with `mix precommit` against a disposable copy of the prior PostgreSQL 18 test database. It returned **388 tests, zero failures and one skip**. The copy already held all six migration entries.
 
-The optional browser regression uses Node 22, Playwright and Chromium. With the local server running, set `ATLAS_PLAYWRIGHT` to the absolute path to the installed Playwright module if it is outside the checkout, and set `CHROMIUM_PATH` if using an existing Chromium binary. Run `node docs/architecture/inspectioning/one-working-machine/browser.mjs`. These tools are for verification only.
+**Inherited checks.** The accepted November 30 Inspectioning also recorded separate focused runs of **three** fashioning lifecycle and **two** detached reciprocal-office tests. Those focused runs are inherited evidence. This Atlas used the prior application schema and exercised no mounted passage, live account or operation creating Standing. [Verification in the antecedent](../constitutional-recovery-working-machine.md#8-human-determination-and-verification)
 
-**Inherited checks.** The accepted November 30 Inspectioning recorded `mix precommit` with **388 tests, zero failures and one inherited skip**, **106** JavaScript tests, **three** fashioning lifecycle and **two** detached reciprocal-office tests, and Human and Con-Jointing-Menting verifiers. Those results govern their named witnesses. The application suite was not repeated for this documentation and Atlas-only change. No mounted passage, live account, application migration or operation creating Standing was performed. [Verification in the antecedent](../constitutional-recovery-working-machine.md#8-human-determination-and-verification)
+## Changed-file account
+
+| Files in the Atlas directory | Work furnished |
+| --- | --- |
+| `index.html`, `atlas.css`, `atlas.mjs`, `model.mjs`, `scene.mjs`, `serve.py` | Operating entry and local serving integrated with the same tab/readback, reset and inherited comparisons. |
+| `operating.mjs`, `operating-scene.mjs`, `operating-view.mjs` | Signed source-derived successive frames and routes, projection and read-only controls. |
+| `operating-witness.json`, `schedule.json`, `sources.json` | Derived pose and geometric evidence, the 25 joint addresses and the inherited source lock plus two pins. |
+| `verify-operating.mjs`, `browser-operating.mjs`, `browser.mjs` | Deterministic numerical verification, new operating browser test and retained-view regression. |
+| `README.md`, `operating.md` | Principal procedure, engineering assumptions, refusals and Human stop. |
+
+The standing Inspectioning index and morphology register also link the return. The Phoenix application and existing witness geometry stay in their inherited custody.
 
 ## Human Regarding and Determination
 
-The prospective dependencies now make Divisioning, profile and particular ROOMING attachment explicit before protected connectivity and consequence. The Atlas also shows the authorized question of **earlier Accounts and profile**. That foundation can proceed alongside geometry without a sign-in requirement for public Regarding. A public reversible arrival can also precede private material. The paths converge when private or shared references, held authored revisions and actual consequences require authoritative restoration and grants. The final order, COMMON ONWARD mechanism and first signed mount and occupied course require Human determination. [Current engineering return](refurnishmenting.md)
+The prospective dependencies now make Divisioning, profile and particular ROOMING attachment explicit before protected connectivity and consequence. The Atlas also shows the authorized question of **earlier Accounts and profile**. That foundation can proceed alongside geometry without a sign-in requirement for public Regarding. A public reversible arrival can also precede private material. The paths converge when private or shared references, held authored revisions and actual consequences require authoritative restoration and grants. The final order, COMMON ONWARD mechanism and first signed mount and occupied course require Human determination. [Current engineering return](operating.md)
 
 Before authorization, Regard the reference and exact Return, decide which signed pose/anchor witnesses govern the operative mount, decide which identity and private-custody affordmentings should arrive first, and name the first finite Ribbon/receiver course whose actual result can qualify the same Human transition. The Atlas stands at the Human stop.

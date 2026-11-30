@@ -13,7 +13,7 @@ export const cross = ([x, y, z], [a, b, c]) => [y * c - z * b, z * a - x * c, x 
 export const center = points => times(points.reduce(add), 1 / points.length);
 export const length = points => points.slice(1).reduce((sum, p, i) => sum + distance(p, points[i]), 0);
 export const initial = Object.freeze({
-  view: "geometry", lens: "common", thing: "eight", bearing: "around", yaw: -30,
+  view: "operating-view", lens: "common", thing: "eight", bearing: "around", yaw: -30,
   headYaw: 0, headPitch: 0, torso: 0, plane: "all", course: "ribbon", step: 0,
   stage: 0, face: "concave", actor: "origin", plan: "arrival",
   entrance: "yt", room: "ROOMING A", posture: "clasping", divisionPreview: false,

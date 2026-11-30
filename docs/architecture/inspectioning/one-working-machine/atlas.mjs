@@ -1,5 +1,6 @@
 import { sub, arcPair, arrivalStock, chart, course, custody, embodied, initial, planes, repoRoot,
   valveSection } from "./model.mjs";
+import { operatingView } from "./operating-view.mjs";
 import { issueScene, ninthScene, worldScene } from "./scene.mjs";
 import { authority, gallery, issuing, presentation, resolution, roomFor } from "./refinement.mjs";
 
@@ -8,7 +9,7 @@ const round = (number, places = 6) => Number(number.toFixed(places));
 const vector = values => "(" + values.map(n => round(n)).join(", ") + ")";
 const resource = file => new URL(file, import.meta.url);
 const label = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
-const views = ["geometry", "ninth", "issuing-view", "custody"];
+const views = ["operating-view", "geometry", "ninth", "issuing-view", "custody"];
 const sliders = ["yaw", "headYaw", "headPitch", "torso", "step", "opening", "flatSize", "pointerU", "pointerV"];
 const selectors = ["bearing", "plane", "lens", "thing", "course", "face", "stage", "actor", "plan",
   "entrance", "room", "posture", "joint", "throughAxis", "disposition", "piece", "device", "issueView", "resource"];
@@ -23,7 +24,7 @@ async function bytes(url) {
 }
 const json = buffer => JSON.parse(new TextDecoder().decode(buffer));
 async function load() {
-  const [registration, lock] = await Promise.all(["register.json", "sources.json"]
+  const [registration, lock, schedule] = await Promise.all(["register.json", "sources.json", "schedule.json"]
     .map(async file => json(await bytes(resource(file)))));
   const data = Object.fromEntries(await Promise.all(Object.entries(lock)
     .filter(([, source]) => source.geometry).map(async ([id, source]) => {
@@ -37,7 +38,7 @@ async function load() {
   if (data.world.world !== data.joints.world || data.world.world !== data.rail.world ||
       data.world.frozen !== data.joints.frozen || data.world.frozen !== data.reference.frozenPose ||
       data.world.rigid_six !== data.joints.six) throw Error("Inherited World, SIX or frozen pose disagree.");
-  return {data, registration, lock};
+  return {data, registration, lock, schedule};
 }
 const descriptions = {
   common: "Native EIGHT and SIX, Groundward and measured plane references. Atlas projection only.",
@@ -170,7 +171,17 @@ function magnitudes(data, register, state, body, station) {
   }
 }
 
-function setup({data, registration, lock}) {
+function setup({data, registration, lock, schedule}) {
+  const trial = operatingView(data,registration,schedule,(name,classification,office,rows)=>{
+    el("thing-title").textContent=name;
+    el("classification").textContent=classification;
+    el("thing-office").textContent=office;
+    fields(el("magnitudes"),rows);
+    fields(el("joint-record"),[]);
+    el("thing-source").textContent="Deterministic geometry and frozen poses";
+    el("thing-source").href=resource("operating-witness.json");
+    el("digest").textContent="World " + data.world.world + " · frozen source " + data.world.frozen;
+  });
   const state = {...initial};
   for (const axis of ["pointerU", "pointerV"]) {
     el(axis).min = -registration.dimensions.here / 2;
@@ -223,6 +234,10 @@ function setup({data, registration, lock}) {
     el("station").textContent = station.id + " · index " + state.step + " of " + (frames.length - 1) +
       " · preview · no TURN, Footing or acquisition";
     el("step").setAttribute("aria-valuetext", station.id);
+    const operational = state.view === "operating-view";
+    el("thing").hidden = el("thing-label").hidden = operational;
+    el("operating-joint").hidden = el("operating-joint-label").hidden = !operational;
+    el("thing-source").textContent = "Registered source";
     const entry = entries.get(state.thing);
     el("thing-title").textContent = entry.name;
     el("classification").textContent = entry.scope;
@@ -235,7 +250,9 @@ function setup({data, registration, lock}) {
     fields(el("magnitudes"), magnitudes(data, registration, state, body, station));
     fields(el("joint-record"), Object.entries(registration.refinement.joints?.[state.thing] ?? {}));
 
-    if (state.view === "geometry") {
+    if (operational) {
+      trial.render();
+    } else if (state.view === "geometry") {
       el("scene-scope").textContent = state.thing === "squares" ?
         "FOUR and FOUR at equal local scale. Each chart keeps its own source. The World mounting is unset." :
         descriptions[state.lens];
@@ -371,6 +388,7 @@ function setup({data, registration, lock}) {
   for (const button of document.querySelectorAll("[data-view]")) {
     button.addEventListener("click", () => {
       stop();
+      trial.stop();
       state.view = button.dataset.view;
       if (state.view === "issuing-view") state.thing = "issuing";
       render();
@@ -394,6 +412,7 @@ function setup({data, registration, lock}) {
   el("reset").addEventListener("click", () => {
     stop();
     Object.assign(state, initial);
+    trial.reset();
     draft.value = initial.draft;
     draft.setSelectionRange(initial.draft.length, initial.draft.length);
     render();

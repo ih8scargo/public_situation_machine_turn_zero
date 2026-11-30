@@ -9,7 +9,7 @@ function element(tag, attrs, text) {
   if (text) node.textContent = text;
   return node;
 }
-function canvas(container, point, active) {
+export function canvas(container, point, active) {
   const layer = document.createDocumentFragment();
   const css = (style, id) => id && active === id ? style + " active" : style;
   const at = p => point(p).map(x => x.toFixed(2)).join(",");

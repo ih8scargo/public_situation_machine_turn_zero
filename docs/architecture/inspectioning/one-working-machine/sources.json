@@ -208,5 +208,15 @@
     "path": "docs/architecture/inspectioning/machine-atlas/third/human-apparatus-inspectioning.md",
     "sha256": "5cc739349cc500b9f41eb4527dbe53ca2094d80579bf4cd69c516062c881def6",
     "geometry": false
+  },
+  "layer": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/conjoint/layering-zero.json",
+    "sha256": "f0323b4ec45a587f9e2821b5628eecec3eece289ebf4949ab04a3ea712d37eb2",
+    "geometry": true
+  },
+  "coiling": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/continuing-plates/measurements.json",
+    "sha256": "e8d597dcdd37ca2bd0033f9ea8635e14938b7e64efa660d8ad2322a26943a729",
+    "geometry": true
   }
 }

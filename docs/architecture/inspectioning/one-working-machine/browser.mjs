@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 
 const { chromium } = await import(process.env.ATLAS_PLAYWRIGHT ?? "playwright");
 const url = process.env.ATLAS_URL ??
-  "http://127.0.0.1:4207/docs/architecture/inspectioning/one-working-machine/index.html";
+  "http://127.0.0.1:4208/docs/architecture/inspectioning/one-working-machine/index.html";
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true });
 try {
   const page = await browser.newPage({ viewport: {width: 1400, height: 1000} });
@@ -22,6 +22,7 @@ try {
   };
   assert.equal((await page.goto(url)).status(), 200);
   await page.locator("#workbench").waitFor();
+  await click("[data-view=geometry]");
   const medium = await svg("#scene-marks");
   assert.match(await text("#thing-title"), /EIGHT/);
 
@@ -34,6 +35,7 @@ try {
   await select("#plane", "monitor");
   assert.equal(await page.locator("#scene-marks polygon").count(), 2); // Native face and detached CAB outline
   await click("#reset");
+  await click("[data-view=geometry]");
   assert.equal(await svg("#scene-marks"), medium);
 
   await select("#lens", "material");
@@ -177,6 +179,7 @@ try {
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
   }
   await click("#reset");
+  await click("[data-view=geometry]");
   assert.equal(await svg("#scene-marks"), medium);
   await click("[data-view=issuing-view]");
   assert.match(await field("Ordinary caret"), /offset 8.*r0/);

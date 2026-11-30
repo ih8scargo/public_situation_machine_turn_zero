@@ -20,7 +20,8 @@
     <section id="workbench" class="workbench" aria-label="One Machine" hidden>
       <div class="toolbar">
         <nav aria-label="Regard the same Machine">
-          <button type="button" data-view="geometry" aria-pressed="true">Geometry</button>
+          <button type="button" data-view="operating-view" aria-pressed="true">Operating trial</button>
+          <button type="button" data-view="geometry" aria-pressed="false">Geometry</button>
           <button type="button" data-view="ninth" aria-pressed="false">NINTH</button>
           <button type="button" data-view="issuing-view" aria-pressed="false">Issuing</button>
           <button type="button" data-view="custody" aria-pressed="false">Custody</button>
@@ -29,6 +30,64 @@
       </div>
       <div class="bench-grid">
         <div class="view">
+          <section id="operating-view" aria-labelledby="operating-title">
+            <div class="view-heading">
+              <div>
+                <h2 id="operating-title">FROM HERE TOWARD THERE</h2>
+                <p class="muted">XT FROM THE LEFT · signed Atlas constructioning trial</p>
+              </div>
+              <label>Section
+                <select id="operating-focus">
+                  <option>ONE Machine</option><option>Framings</option>
+                  <option>Approach</option><option>Course</option>
+                </select>
+              </label>
+            </div>
+            <div class="controls operating-tools">
+              <label>Regarding
+                <select id="operating-regard">
+                  <option value="forward">FROM HERE TOWARD THERE</option>
+                  <option value="reciprocal">FROM THERE TOWARD HERE</option>
+                </select>
+              </label>
+              <label>Receiving stock
+                <select id="operating-stock"><option value="trial">Relieved pan trial</option>
+                  <option value="native">Native pan refusal</option></select>
+              </label>
+              <label>Foot office
+                <select id="operating-foot"><option value="left">Left · RE-STEPPING Pedal</option>
+                  <option value="right">Right · RE-STEPPING Pedal</option></select>
+              </label>
+            </div>
+            <div class="drawing">
+              <svg id="operating-scene" viewBox="0 0 780 520" role="img" aria-labelledby="operating-drawing-title">
+                <title id="operating-drawing-title">The signed Frames, material and optional Regarding of one operating Machine</title>
+                <g id="operating-marks"></g>
+              </svg>
+              <p id="operating-scope">Atlas geometry · no application consequence.</p>
+            </div>
+            <div class="course-controls">
+              <label>Frozen pose <select id="operating-pose"></select></label>
+              <label>Presentationing rate
+                <select id="operating-speed"><option value="ordinary">Ordinary preview</option>
+                  <option value="slow">PRETEND slow</option></select>
+              </label>
+              <div class="row">
+                <button id="operating-back" type="button">Previous pose</button>
+                <button id="operating-next" type="button">Next pose</button>
+                <button id="operating-play" type="button">Play trial</button>
+                <button id="operating-first-step" type="button">First RE-STEP</button>
+              </div>
+              <p id="operating-current" role="status"></p>
+            </div>
+            <div class="controls">
+              <label>PROBING the WEDGING
+                <select id="operating-probe"><option value="none">No appointment</option>
+                  <option value="inside">Inside triangular section</option><option value="outside">Outside · refusal</option></select>
+              </label>
+              <p id="operating-probe-result" role="status"></p>
+            </div>
+          </section>
           <section id="geometry" aria-labelledby="geometry-title">
             <div class="view-heading">
               <h2 id="geometry-title">Geometry</h2>
@@ -220,6 +279,9 @@
             </div>
             <dl id="scope-readback" class="scope"></dl>
             <p class="muted">Illustrative outcomes only. The Atlas has no account session or protected source data. Transient attention, intentionally retained reference, Harbor collection and deliberate furnishing require different authorization and custody.</p>
+            <details><summary>Three Terrestrial Computer offices</summary>
+              <p>One actual Terrestrial Computer supplies ordinary authorization and resolution. Real Pretend and Pretend Pretend remain differentiated Presentationing offices on the same retained geometry.</p>
+            </details>
             <h3>Groundward resource and Valve</h3>
             <div class="controls">
               <label>Terrestrial continuity
@@ -241,7 +303,9 @@
 
         <aside class="readback" aria-labelledby="readback-title">
           <h2 id="readback-title">OUT-Reading-Menting</h2>
-          <label for="thing">Thing</label>
+          <label id="thing-label" for="thing">Thing</label>
+          <label id="operating-joint-label" for="operating-joint">Joint Registrationing Schedule</label>
+          <select id="operating-joint"></select>
           <select id="thing"></select>
           <p id="classification" class="classification"></p>
           <h3 id="thing-title"></h3>
