@@ -4,6 +4,8 @@
 
 **Antecedent** [e7d499909a4aff5dd7c97af2712546fafd21ab33](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/e7d499909a4aff5dd7c97af2712546fafd21ab33) · [Standing Inspectioning of Inherited Relationings](inherited-relationings.md).
 
+**Follow-up** [One particular fashioning Operationing](fashioning-operationing-inspectioning.md).
+
 **Finding.** In the standing Diorama, ordinary Regarding can change while the Slate is held and its unsaved text remains available. The held Slate excludes a second Slate hold, a separate prospective Near Square purchase, and the browser’s **Follow the COB** arriving circuit. That last circuit is itself Regarding-only. The hypothesis that *all* Regarding remains available and *only* consequential operations are constrained therefore exceeds the standing implementation. [Browser witness](inheritance/held-fashioning.mjs) · [Follow guard](../../../../../assets/js/workshop/floatationing/diorama.js#L493)
 
 ## The recovered concurrent-operationing guard
