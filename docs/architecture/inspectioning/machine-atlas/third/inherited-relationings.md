@@ -6,6 +6,8 @@
 
 [Inheritance register](#inheritance-register) · [Interrogated Relationings](#interrogated-relationings) · [Plates](#plates) · [Tests and reproduction](inheritance-tests.md) · [Human stop](#remaining-yellow-and-human-stop)
 
+Follow-up · [Freedom of Regarding WITHIN a held IN-Stringing-Menting](held-fashioning-inspectioning.md).
+
 ## Principal recoveries
 
 1. **The center discrepancy is measurable, and the sequencing gap is executable.** The finite aperture chart centers at (3,2.4,−1.035). Storybooking uses the centroid of the **first face** of cb:slate, yielding (3,3.166393,−1.043839). The centroid is .766393 above the aperture center, .016393 above the chart’s top limit and .008839 off its plane. Whether the two points were intended to serve the same office remains open. From clean state the reducer accepts a Slate hold with no antecedent Regarding purchase. It validates the Slate revision, and sealing preserves that revision with a nil receipt. It supplies no common Head/Ray/Slate/issuing registration. [Signed readback](inheritance/geometrical-readbacks.json) · [Executable probe](inheritance/probe.exs)
