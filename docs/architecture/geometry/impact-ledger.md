@@ -2,6 +2,8 @@
 
 [Geometry RE-surfacing Table](README.md) · `geometry-table-2026-11-13.v4`. This is an inspection inventory, not an automatic migration plan. “Retain” means retain under the named source version, not endorse its old coordinates as current canon. New architectural requirements govern future construction.
 
+**29 November Human confirmation.** Preserve the five ordered relations and the separate fourfold architecture. Geometry Exploration's existing R05 crossed-pair endpoints remain valid in their source chart. Preserve the common center and A/B offices through resizing. Actual installation of the square aperture, separate from the detached rectangular CAB cutaway, remains YELLOW. [Relationings and executable evidence](../inspectioning/machine-atlas/third/opening-the-tuple/acceptance-register.md#five-ordered-relations)
+
 | File / symbol | Existing model / inherited assumption | Current relation and compatibility | Action / status / unresolved witness |
 |---|---|---|---|
 | `lib/public_situation_machine_turn_zero/workshop/coming_aboard_machine.ex`, `registration/0` | Ground Table; Traversaling Seat [0,0,2], Craft Seat [0,6,2] | Seat ONE, Standing Up Table THREE, ceiling SIX; these old placements are superseded as defaults | Precise source notice; retain versioned historic registration. Need physical Craft/Human mounting review before migration. |

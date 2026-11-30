@@ -2,7 +2,9 @@
 
 [Geometry RE-surfacing Table](README.md) · Version `geometry-table-2026-11-13.v4`
 
-**ESTABLISHED ARCHITECTURAL REQUIREMENT — R05.** Diagonal A is the fixed lower-left→upper-right 45-degree XT TOWARD YT bar in elevation. **DIAGONAL B FURNISHES THE LENGTH OF XT TOWARD YT FOR THIS ONE CURRENT TURN**, upper-left→lower-right THROUGH the center. It is not a decorative crossed reference. Do not identify material length with projected rise.
+**Human confirmation · 29 November 2026.** XT TOWARD YT accounts for the canonical crossed pair. **A stands lower left TO upper right. B stands upper left TO lower right.** Upper right TO lower left is reciprocal A. Preserve their common center, plane and signed basis registrations, origins and terminals, and differentiated offices through deterministic resizing of the square aperture. [Five ordered relations and measured diagonal evidence](../inspectioning/machine-atlas/third/opening-the-tuple/acceptance-register.md#five-ordered-relations)
+
+**ESTABLISHED ARCHITECTURAL REQUIREMENT — R05.** The November 13 elevation registers A lower-left→upper-right as the Ground-to-ceiling reference and B upper-left→lower-right THROUGH the center. **DIAGONAL B FURNISHES THE LENGTH OF XT TOWARD YT FOR THIS ONE CURRENT TURN.** Material length and projected rise have distinct measures.
 
 **SOURCE-BACKED IMPLEMENTED GEOMETRY.** A=[0,0,0]→[6,6,0]; B=[0,6,0]→[6,0,0]. Both have rise magnitude SIX, run SIX and length SIX√2. Their shared center is [3,3,0]. The inherited Paired Motor XT TO XT unit bar remains its own source object, not this diagonal and not the six-high HERE pillar. The new witness registers a distinct local `xt-to-xt-from-here` unit marker [3,0,−4]→[3,1,−4]; that vertical placement is a candidate embedding of the established ZERO-TO-ONE office, not an identity bridge to the old motor frame.
 

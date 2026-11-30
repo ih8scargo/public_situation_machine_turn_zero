@@ -58,4 +58,8 @@ The [Convergence reconciliation](convergence/reconciliation.md) carries each sta
 
 ### 29 November · Reciprocal Computationing offices
 
-The [Special Architectural RE-Inspectioning](machine-atlas/third/reciprocal-offices/README.md#k-reassessed-yellow) records the constitutional, computational and signed standings of the common center, FOUR, SIXTH/SEVENTH, FT/TF, retained material, one held Appointmenting and the Groundward NINTH. It carries the earlier joint refusals forward. [Witnesses and test dispositions](machine-atlas/third/reciprocal-offices/verification.md) · [Proposed Gobbs commissioning FOR Human issuance](machine-atlas/third/reciprocal-offices/gobbs-commissioning.md)
+The [Special Architectural RE-Inspectioning](machine-atlas/third/reciprocal-offices/README.md#k-reassessed-yellow) records the constitutional, computational and signed standings of the common center, FOUR, SIXTH/SEVENTH, FT/TF, retained material, one held Appointmenting and the Groundward NINTH. It carries the earlier joint refusals forward. [Witnesses and test dispositions](machine-atlas/third/reciprocal-offices/verification.md) · [First Return proposal in custody](machine-atlas/third/reciprocal-offices/gobbs-commissioning.md)
+
+### 29 November · Opening the Tuple
+
+The [Second Return](machine-atlas/third/opening-the-tuple/README.md) makes the first Human Regarding the governing stop for a fresh isolated Presentationing. The [acceptance register](machine-atlas/third/opening-the-tuple/acceptance-register.md) retains the suspension, signed stock refusals and verified Computationing. Preserve the five ordered relations, separate from the fourfold architecture, and the two canonical crossed R05 diagonals inside XT TOWARD YT. The signed corner mount, supported physical opening and account/arrival ceremony remain for Human determination.
