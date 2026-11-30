@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>The Atlas FROM The Same General Machine FROM HERE</title>
+  <link rel="stylesheet" href="atlas.css">
+  <script type="module" src="atlas.mjs"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="publication">PUBLIC-SITUATION-MACHINE- <span>Engineering Hallway</span></div>
+    <h1>The Atlas FROM The Same General Machine FROM HERE</h1>
+    <p>Human Inspectioning · Gobbs HELD</p>
+  </header>
+
+  <main id="atlas" aria-busy="true">
+    <p id="loading" role="status">Loading the registered World and witnesses…</p>
+    <section id="workbench" class="workbench" aria-label="One Machine" hidden>
+      <div class="toolbar">
+        <nav aria-label="Regard the same Machine">
+          <button type="button" data-view="geometry" aria-pressed="true">Geometry</button>
+          <button type="button" data-view="ninth" aria-pressed="false">NINTH</button>
+          <button type="button" data-view="custody" aria-pressed="false">Custody</button>
+        </nav>
+        <button type="button" id="reset" class="reset">Return to STEADY PLUS STEADY</button>
+      </div>
+      <div class="bench-grid">
+        <div class="view">
+          <section id="geometry" aria-labelledby="geometry-title">
+            <div class="view-heading">
+              <h2 id="geometry-title">Geometry</h2>
+              <label>Regard
+                <select id="lens">
+                  <option value="common">Common reference</option>
+                  <option value="embodied">Embodied Regarding</option>
+                  <option value="material">Material Traversaling</option>
+                  <option value="particular">Particular DEFORMATIONING</option>
+                </select>
+              </label>
+            </div>
+            <div class="drawing">
+              <svg id="scene" viewBox="0 0 780 500" role="img" aria-labelledby="scene-title scene-desc">
+                <title id="scene-title">Source-bound inspection of ONE Machine</title>
+                <desc id="scene-desc">Use the Thing selector and numerical OUT-Reading-Menting for a textual equivalent.</desc>
+                <g id="scene-marks"></g>
+              </svg>
+              <p id="scene-scope"></p>
+            </div>
+            <div class="controls" id="world-controls">
+              <label>View
+                <select id="bearing">
+                  <option value="around">AROUND ABOUT</option>
+                  <option value="front">Near plane</option>
+                  <option value="side">Transverse section</option>
+                  <option value="plan">Groundward plan</option>
+                </select>
+              </label>
+              <label>Plane
+                <select id="plane">
+                  <option value="all">Ground, Shell and monitor</option>
+                  <option value="ground">Groundward</option>
+                  <option value="shell">Shell dividing plane</option>
+                  <option value="monitor">Native monitor</option>
+                  <option value="back">Seat-back reference stock</option>
+                  <option value="none">Hide reference planes</option>
+                </select>
+              </label>
+              <label id="yaw-control">AROUND ABOUT <output id="yaw-value" for="yaw"></output>
+                <input id="yaw" type="range" min="-180" max="180" step="1">
+              </label>
+            </div>
+            <div class="controls" id="body-controls" hidden>
+              <label>Head yaw <output id="headYaw-value" for="headYaw"></output><input id="headYaw" type="range" min="-60" max="60"></label>
+              <label>Head pitch <output id="headPitch-value" for="headPitch"></output><input id="headPitch" type="range" min="-35" max="35"></label>
+              <label>Torso inclination <output id="torso-value" for="torso"></output><input id="torso" type="range" min="-20" max="20"></label>
+            </div>
+            <div class="course-controls" id="course-controls" hidden>
+              <label>Framing witness
+                <select id="course">
+                  <option value="ribbon">R58 Ribbon sections</option>
+                  <option value="rail">Inherited RAIL readback</option>
+                </select>
+              </label>
+              <label class="seek">Discrete index <input id="step" type="range" min="0" value="0"></label>
+              <div class="row">
+                <button id="previous" type="button">Reciprocal</button>
+                <button id="advance" type="button">NAV-STEP</button>
+                <button id="play" type="button">Play preview</button>
+                <button id="course-return" type="button">Return to first frame</button>
+              </div>
+              <p id="station" role="status"></p>
+            </div>
+          </section>
+
+          <section id="ninth" aria-labelledby="ninth-title" hidden>
+            <div class="view-heading">
+              <div>
+                <h2 id="ninth-title">YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h2>
+                <p class="muted">NINTH · prospective flat Presentationing</p>
+              </div>
+              <label>Regard
+                <select id="face">
+                  <option value="concave">Concave · fashioning</option>
+                  <option value="convex">Convex · Confirmationing</option>
+                </select>
+              </label>
+            </div>
+            <div class="drawing">
+              <svg id="ninth-scene" viewBox="0 0 780 500" role="img" aria-labelledby="ninth-drawing-title">
+                <title id="ninth-drawing-title">Upper Crossing region, full-width SEAM and lower Stage Apron</title>
+                <g id="ninth-marks"></g>
+              </svg>
+              <p>Composition chart and normalized fold witness. World mounting, curvature and finite passage remain YELLOW.</p>
+            </div>
+            <div class="controls arrival">
+              <button id="tab" type="button" class="reset">STAND OPEN THE TOY BOX FROM HERE</button>
+              <label>Coming Aboard
+                <select id="stage"></select>
+              </label>
+            </div>
+            <p id="stage-status" role="status"></p>
+          </section>
+
+          <section id="custody" aria-labelledby="custody-title" hidden>
+            <div class="view-heading">
+              <div><h2 id="custody-title">FROM and TOWARD</h2><p class="muted">Authorization and custody · architectural readback</p></div>
+              <label>Inspectioning example
+                <select id="actor">
+                  <option value="origin">Originating Human · device A</option>
+                  <option value="return">Same Human · device B</option>
+                  <option value="recipient">Other Human · authorized TOWARD</option>
+                  <option value="revoked">Other Human · grant withdrawn</option>
+                </select>
+              </label>
+            </div>
+            <div class="identity-chain" aria-label="Reciprocal record offices">
+              <div>GROUNDWARD<small>Folder File FROM</small></div>
+              <div>Same ROOMING<small>File File TOWARD · Folder File FROM</small></div>
+              <div>Pocketing<small>File File TOWARD</small></div>
+            </div>
+            <dl id="scope-readback" class="scope"></dl>
+            <p class="muted">Illustrative outcomes only. The Atlas has no account session or protected source data. Transient attention, intentionally retained reference, Harbor collection and deliberate furnishing require different authorization and custody.</p>
+            <h3>Material Standing</h3>
+            <ol id="material" class="material-states"></ol>
+          </section>
+        </div>
+
+        <aside class="readback" aria-labelledby="readback-title">
+          <h2 id="readback-title">OUT-Reading-Menting</h2>
+          <label for="thing">Thing</label>
+          <select id="thing"></select>
+          <p id="classification" class="classification"></p>
+          <h3 id="thing-title"></h3>
+          <p id="thing-office"></p>
+          <dl id="magnitudes"></dl>
+          <a id="thing-source" href="./README.md">Registered source</a>
+          <details>
+            <summary>Source and verification</summary>
+            <p id="digest"></p>
+            <p id="baseline"></p>
+            <a href="README.md#correspondencing-and-source-custody">Read the verification and custody record</a>
+          </details>
+        </aside>
+      </div>
+      <section class="dependency" aria-labelledby="dependency-title">
+        <div class="view-heading">
+          <h2 id="dependency-title">Prospective dependencies</h2>
+          <label>Compare orderings
+            <select id="plan">
+              <option value="arrival">Reversible arrival first</option>
+              <option value="profile">Account foundation alongside geometry</option>
+            </select>
+          </label>
+        </div>
+        <ol id="plan-steps"></ol>
+        <p id="plan-status"></p>
+        <p><a href="README.md#human-regarding-and-determination">Human determination and engineering return</a></p>
+      </section>
+    </section>
+  </main>
+  <noscript>This source-bound browser Inspectioning requires JavaScript. The repository README provides the same constitutional register, sources and operating procedure.</noscript>
+</body>
+</html>

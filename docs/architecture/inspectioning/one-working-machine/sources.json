@@ -1,0 +1,172 @@
+{
+  "world": {
+    "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+    "sha256": "005843413b5f5d04348e5b2a6e588db9235c458fc035eeae21412ee16ec1adc7",
+    "geometry": true
+  },
+  "body": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+    "sha256": "c4c32ae9f88a1e82707e33a7b7aed35dd0996366b982df7fc32e66c51cc4cc12",
+    "geometry": true
+  },
+  "joints": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
+    "sha256": "2e59f95a3e14e5d41a6437b3e285215db905781ecfce00f0bfa36f4c7301866e",
+    "geometry": true
+  },
+  "rail": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+    "sha256": "78e8c654fc7ec371054d696b8835f563274112682026c806b1c6ae2e7d7e36a8",
+    "geometry": true
+  },
+  "reference": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/reference-plates/measurements.json",
+    "sha256": "162146851ac8a40fda7fa77041c62b750e7a223337a2911e6404a307aa6d5cde",
+    "geometry": true
+  },
+  "four": {
+    "path": "docs/architecture/inspectioning/four-and-four/README.md",
+    "sha256": "7c2ea30cf52b7ec1fba6919ebccebafbb49058fc7947f624ae3ffc559ebba719",
+    "geometry": false
+  },
+  "report": {
+    "path": "docs/architecture/inspectioning/constitutional-recovery-working-machine.md",
+    "sha256": "75c1bce79aeae7d8dfa4fbbd4299a16d46f515c39a767d069433768c287819e0",
+    "geometry": false
+  },
+  "history": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/opening-the-tuple/README.md",
+    "sha256": "ce198c1a5913e88e67480dc9ebe5ee189dee631dec37840bb2f306a7d16f6302",
+    "geometry": false
+  },
+  "bodyTransforms": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/human/frames.js",
+    "sha256": "791aef0d8296d78bc200e711ebb4c57bfa81b93ecc0aefd0b6add5ab267adea2",
+    "geometry": false
+  },
+  "stockMath": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/conjoint/assembly.js",
+    "sha256": "a9d4af4f808fe9845c327e484e970abd36bdf482ba2eb3266244376277f35e5d",
+    "geometry": false
+  },
+  "fold": {
+    "path": "assets/js/workshop/coming_aboard_composition.js",
+    "sha256": "10277693d47642b6cd75a40be369d8cea33c7507fe085019bff2241f709fa354",
+    "geometry": false
+  },
+  "panel": {
+    "path": "assets/js/panel_assembly.js",
+    "sha256": "d06829ad03d7804b3459ccc33a176590528a2c4aa5b25d6c95d99d287ca9c837",
+    "geometry": false
+  },
+  "renderer": {
+    "path": "assets/js/workshop/floatationing/renderer.js",
+    "sha256": "958accf7c9915bc5b77f6d77b485eb58f3076b8f5908da6f904a1743ab83af24",
+    "geometry": false
+  },
+  "regarding": {
+    "path": "assets/js/workshop/floatationing/diorama.js",
+    "sha256": "0a39ca83e3c4cb003df583378fc4c2ec81b2f589cacbff8dadd8bbb45aa8e3ad",
+    "geometry": false
+  },
+  "aperture": {
+    "path": "assets/js/workshop/floatationing/aperture.js",
+    "sha256": "2c81353adb7bad129f6139d1832004b860fa6eba5e355c7744343465ec72f6bf",
+    "geometry": false
+  },
+  "input": {
+    "path": "assets/js/workshop/floatationing/inspection.js",
+    "sha256": "9f62ab585ac4c0201f66974a6bce86158c3ea71b50652c8d73c6db6022d0a0f4",
+    "geometry": false
+  },
+  "worldExport": {
+    "path": "lib/public_situation_machine_turn_zero/floatationing/diorama.ex",
+    "sha256": "7854f06612cc01d01d82ed21e05e7fc1e825752dd69b65491d1c824d243486d9",
+    "geometry": false
+  },
+  "comingAboard": {
+    "path": "lib/public_situation_machine_turn_zero_web/live/coming_aboard_reconstruction_live.ex",
+    "sha256": "3632e06a37efdc3b1f578bd4ac10b7cbe4f864d35d582343981f65ea4badb434",
+    "geometry": false
+  },
+  "liveView": {
+    "path": "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
+    "sha256": "a42a3684b972dd17b6aa4a6827d1a07e3beaa87ece1fbbb7400796742c3ddf55",
+    "geometry": false
+  },
+  "router": {
+    "path": "lib/public_situation_machine_turn_zero_web/router.ex",
+    "sha256": "875e0815f9856dbe8f7ac622e11b99040d5d23b61bb801b70dac2d12b07a00c9",
+    "geometry": false
+  },
+  "session": {
+    "path": "lib/public_situation_machine_turn_zero_web/endpoint.ex",
+    "sha256": "6c066989a3bd3211005f598ccb9f7a22ac47d5d4d94868f6ff6ec0abb0abcf79",
+    "geometry": false
+  },
+  "lifecycle": {
+    "path": "lib/public_situation_machine_turn_zero/floatationing/storybooking.ex",
+    "sha256": "f9abb6af48653b3272bbbd9c977ea44d939e8fb214a4b5f1488d07a67f9bbe05",
+    "geometry": false
+  },
+  "staging": {
+    "path": "lib/public_situation_machine_turn_zero/floatationing/storybooking_staging.ex",
+    "sha256": "8906c557eb159258bf1e7bf54e17ba8ab8e0ff17dca6b3e79d59b74fb394b5b3",
+    "geometry": false
+  },
+  "registry": {
+    "path": "lib/public_situation_machine_turn_zero/parkinging_stand_registry.ex",
+    "sha256": "611b0788e72c6b41739c84af0809a283696a9c8081c77f7cc906e5ee30897120",
+    "geometry": false
+  },
+  "revisions": {
+    "path": "priv/repo/migrations/20261127000001_retain_storybooking_staging_revisions.exs",
+    "sha256": "7f8f2d4280161beba06a09ae75c7e54ee5500949eeaa493844e9576a0bbccc23",
+    "geometry": false
+  },
+  "diagonalSource": {
+    "path": "lib/public_situation_machine_turn_zero/workshop/geometry_exploration.ex",
+    "sha256": "d62d9fc69566a615fe125f56d04835c9c58cf6c369a4831b16e636401dececc8",
+    "geometry": false
+  },
+  "diagonalWitness": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/opening-the-tuple/diagonal-study.exs",
+    "sha256": "f3665a98e20a42e61f6ae6c420c6ec5cdec3a28cda5c22a06a65a2601d9d38f8",
+    "geometry": false
+  },
+  "humanWitness": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/human/verify.mjs",
+    "sha256": "5547964b4fb2d086e0333f47031ef9476b6fb149a88c6157eb21eb2a0f8c6471",
+    "geometry": false
+  },
+  "jointWitness": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/conjoint/verify.mjs",
+    "sha256": "c3d4c4c4bc74cbcf2e63cba1df025421d2f679e45a5d79692fbefbbef7ce5036",
+    "geometry": false
+  },
+  "turnWitness": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/inheritance/probe.exs",
+    "sha256": "9b499b51a369145f64d35d0c2268461b5e358cf833ada840f20562f601c465cf",
+    "geometry": false
+  },
+  "scopeWitness": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/reciprocal-offices/rehearsal.exs",
+    "sha256": "a3c1b357948c8b25342839a0871ecd8f6a056db7988e28b0f5e37000a5582ab3",
+    "geometry": false
+  },
+  "signedFaces": {
+    "path": "docs/architecture/inspectioning/gobbs-commissioning/round-one-through-geometry-witness.json",
+    "sha256": "0e4a08705acfa0f29ab32637d2e2668516663ceb2f6d9b7af3a9e2cc44e7b15c",
+    "geometry": false
+  },
+  "dependencies": {
+    "path": "mix.lock",
+    "sha256": "a4edf152ddc472410e946065ff217561d9b5c78b815b1881a5233db618a0253f",
+    "geometry": false
+  },
+  "arcTrial": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/reference-plates/build.py",
+    "sha256": "a7b3402ac66b30134b323932eccb5287f4cebe237b2620825aefe214af74b2b1",
+    "geometry": false
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "version": "one-machine-atlas/1",
+  "baseline": "a1161f28f08f1c32a276c425a73d72dbc1a93121",
+  "commissionSHA256": "374defc514e92de2521e27096b3ad823bf6771a0e4ddd233bed462c2a57c2987",
+  "dimensions": {
+    "here": 4,
+    "toward": 4,
+    "quadrangling": 4,
+    "crossing": 2,
+    "computer": 3,
+    "tableHere": 1.5,
+    "tableAcross": 3,
+    "cobAboveTable": 1,
+    "atRestDegrees": 45,
+    "footingTurn": 0.125,
+    "framingTurn": 0.25,
+    "up": 1,
+    "out": 1
+  },
+  "axes": {
+    "ground": [
+      0,
+      1,
+      0
+    ],
+    "nearTrial": [
+      0,
+      0,
+      1
+    ]
+  },
+  "ninthAddresses": {
+    "human": [
+      0,
+      0
+    ],
+    "camera": [
+      8,
+      0
+    ],
+    "apron": [
+      0,
+      8
+    ]
+  },
+  "relations": [
+    "XT TO XT",
+    "XT TOWARD XT",
+    "XT TOWARD YT",
+    "YT TOWARD YT",
+    "YT TOWARD XT"
+  ],
+  "material": [
+    [
+      "JUST PRETEND FROM HERE",
+      "Groundward Standing and ordinary Imaginationing."
+    ],
+    [
+      "PRETENDING FOR PRETENDING FROM HERE",
+      "LONGHOUSE fashioning · STAGING FOR STANDING. Keep authored revision, held Time, signed chart and ordered material."
+    ],
+    [
+      "PRETENDINGING FOR REAL FROM HERE",
+      "Continuing Standing after qualified RE-STEP and COB RE-ZIPPERING. The safeguarded receipt is a separate authoritative record."
+    ]
+  ],
+  "arrival": [
+    [
+      "STAND OPEN THE TOY BOX FROM HERE",
+      "A continuing Affordmenting. Re-open the slit FOR ACROSS Regarding on a later occasion.",
+      "held"
+    ],
+    [
+      "Slit FOR ACROSS Regarding",
+      "The held pull opens the Diorama FOR Regarding.",
+      "loosened"
+    ],
+    [
+      "ASSENT",
+      "The Human expressly chooses Coming Aboard.",
+      "loosened"
+    ],
+    [
+      "ASCENT",
+      "Geometrical approach. The normalized curving stock is an inherited trial.",
+      "curved"
+    ],
+    [
+      "Inaugural PUFFING",
+      "Furnishes possibility. The finite Ribbon course and the mounted opening still need a common witness.",
+      "folded"
+    ],
+    [
+      "First qualified RE-STEP · FROM WITHIN",
+      "Prospective qualification only. THIS ONE SOME SUCH QUIET ALCOVE affords RESTFULLYINGINGLYMENTING. Terrestrial Computer DOWN UNDER, COB gently bobbing ALONGSIDE WITH the Human.",
+      "folded"
+    ],
+    [
+      "ROOMING Selectioning",
+      "Select a particular WEDGING from the Groundward reference.",
+      "folded"
+    ],
+    [
+      "Groundward qualification",
+      "Second PUFFING and qualified RE-STEP. The HERE Square folds DOWN, and the terminal LOCK stands at Seat level TOWARD Ground.",
+      "folded"
+    ],
+    [
+      "Pocketing POOFING",
+      "Through the COB. A separate qualified RE-STEP appoints the particular Pocketing.",
+      "folded"
+    ]
+  ],
+  "evidence": [
+    {
+      "id": "eight",
+      "name": "EIGHT · Snail House",
+      "scope": "Executable · invariant",
+      "source": "world",
+      "detail": "Registered World envelope, rigid SIX, and separate X and Z partition trials. UP Bearinging is always a Projectioning. A TOWARD reading does not carry the originating Human’s private FROM."
+    },
+    {
+      "id": "six",
+      "name": "SIXTH · STEADY PLUS STEADY",
+      "scope": "Executable · invariant",
+      "source": "world",
+      "detail": "Groundward and the perpendicular reference planes remain available while particular frames move. The shown monitor and Shell are separate measured locations."
+    },
+    {
+      "id": "squares",
+      "name": "HERE, TOWARD and the Crossing",
+      "scope": "Human appointment · YELLOW mount",
+      "source": "four",
+      "detail": "HERE centers in the SIX face chart. The two FOUR Squares, FOUR CUBICAL and TWO Crossing keep different offices. The Bug-Eyed Regarding Ball is the opening of the Crossing. Its finite section and World mount remain YELLOW."
+    },
+    {
+      "id": "seat",
+      "name": "Traversaling Seat · HERE HERE",
+      "scope": "Executable · synthetic contact",
+      "source": "body",
+      "detail": "HERE HERE, ZERO FROM HERE is the seated contact office. The shown mean of both archived contact patches is a synthetic witness. Seat ONE, axle foot, World ZERO and the contact are separately registered."
+    },
+    {
+      "id": "head",
+      "name": "UP HERE · carried Regard",
+      "scope": "Human appointment · synthetic witness · YELLOW survey",
+      "source": "body",
+      "detail": "Uppermost Head locality UP HERE, Head ZERO, ZERO, ears, upper-neck articulationing, lower-spine articulationing, the Ray and body forward keep separate offices. The shown Head point and hip articulation are archived proxies. Signed offsets for UP HERE and Head ZERO, ZERO remain unset. The carried Square and Donut Helmet Thing turn with the Head. The displayed Square is a normalized glyph."
+    },
+    {
+      "id": "table",
+      "name": "RE-Surfacing Table and COB",
+      "scope": "Human appointment · native Table · YELLOW joint",
+      "source": "world",
+      "detail": "The COB is Ribbon and stands Traversaling ONE extent UP FROM the Table. The dimension remains distinct from the occupied R58 section. PRETEND CUBICAL volume is a comparison. The Quiet Alcove’s bobbing COB and Circle-to-Square intake for typing, speech and Stage Apron material share one apparatus. The Doll stitches. The Human fashions through the Quilling Stitching Needle. The COB RE-ZIPPERS and secures after qualification."
+    },
+    {
+      "id": "ribbon",
+      "name": "Ribbon · transverse Framings",
+      "scope": "Demonstrated · bounded source",
+      "source": "joints",
+      "detail": "R58 retains a signed finite section sequence. The independent RAIL witness bears its own IDs, tangent and developed address. Neither establishes the surveyed lawful course to the Seat. Steering the Head keeps both courses and their ancestry fixed."
+    },
+    {
+      "id": "arcs",
+      "name": "Reference arc and particular excursion",
+      "scope": "Demonstrated trial · YELLOW correspondence",
+      "source": "joints",
+      "detail": "The Plump Croissant Glass Pair affords the inherited arc. The displayed SEVENTH comparison uses the same five source addresses and the earlier signed +Y offsets. Actual variance, lawful drifting and Shadowing depend on appointed Pocketing and a surveyed correspondence."
+    },
+    {
+      "id": "monitor",
+      "name": "NINTH · monitor, Glass and SEAM",
+      "scope": "Executable · YELLOW joint",
+      "source": "world",
+      "detail": "Actual monitor and invariant Glass are finite separate stock. The horizontal full-width SEAM is a FOUR chart line. Its ordinate, Seat-to-SEAM distance and mounted basis remain unset. The 45° Projectioning reference has another office."
+    },
+    {
+      "id": "stock-refusal",
+      "name": "Finite Ribbon and stock refusals",
+      "scope": "Tested refusal",
+      "source": "joints",
+      "detail": "The native Seat pan and monitor comparisons retain obstruction. The detached positioned portal has a separate positive margin. Neither licenses passage through a conjoint receiver. The Human’s consequential course requires lawful passage of the Ribbon through that same course."
+    },
+    {
+      "id": "harbor",
+      "name": "Observationing Harbor and Gauge",
+      "scope": "Human appointment · proposed readback · YELLOW join",
+      "source": "joints",
+      "detail": "The observationary netting stands THROUGH invariant geometry. Fieldside Pocketing affords a registered transverse comparison of inherited and particular arcs. Bugs wake as the COB comes THROUGH. The medium Shoe, Footings and wake count keep separate registers. Harbor gathers references TOWARD the Things in place and rechecks authority when they are reopened through the Ball. The installed Gauge law and Harbor lifecycle remain YELLOW."
+    },
+    {
+      "id": "custody",
+      "name": "FROM and TOWARD · custody",
+      "scope": "Approved architecture · proposed implementation",
+      "source": "report",
+      "detail": "One underlying ROOMING identity gives a File File TOWARD and a Folder File FROM. Phoenix Scope supplies the principal while server authorization gates resources, revision and consequence. A geometrical inverse grants no source rights."
+    },
+    {
+      "id": "history",
+      "name": "Historical comparisons",
+      "scope": "Historical · superseded as governing geometry",
+      "source": "history",
+      "detail": "Keep the SIX Groundward HERE/NEXT specimen, rectangular CAB and earlier montage under their exact addresses. The medium reference and current dimensional appointments govern the prospective Atlas."
+    },
+    {
+      "id": "acceptance",
+      "name": "Human Inhabitationing acceptance",
+      "scope": "Human determination · pending",
+      "source": "report",
+      "detail": "Accept the common Reference and exact Return, a nonvisual or alternative-input readback, a protected cross-device return if authorized, and one actual finite Ribbon course before acquisition. Profile timing is a Human choice."
+    }
+  ],
+  "deformationTrial": [
+    0,
+    0.0375,
+    0.05,
+    0.0375,
+    0
+  ]
+}
