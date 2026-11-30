@@ -74,3 +74,7 @@ The [current bounded return](ordinary-computering-and-continuing-standing.md#rec
 ## Reliable reference geometry · bounded disposition
 
 The [current report and smallest next observations](reliable-reference-geometry.md#e--coiling-inheritance-inspectioning-readiness-and-yellow) retain the corrected COB POOFING office, the whole rear XT line, the Holly Tree inverse readbacks and the reciprocal SEAM arithmetic. Physical camera/plane registration, mounted apron integration, authoritative issued String and Chaining receipts and actual occupied coiling joins remain open. The established coiling laws and prior refusals retain Standing. Viewer issuance remains HELD.
+
+## NINTH perch and reciprocal Table
+
+The [current return](ninth-perch-seam-and-table.md#inheritance-and-smallest-next-observations) corrects the invariant camera locality and distinguishes the NINTH Eye ray, central Crossing and material arrival UPON the reciprocal side of the Table. Preserve the Slate-center substitution refusal, native pan refusal and preview-without-acquisition control. Finite opening, signed mounted joins, both actual Regardings and the acquired receiver remain FOR Human Inspectioning.
