@@ -64,14 +64,24 @@
       <div id="human-presence"><span id="human-identity"></span><output id="human-next" aria-live="polite"></output></div>
       <div id="human-opening" hidden><output id="human-opening-where"></output><div id="human-opening-action"></div></div>
       <nav id="human-navigation" aria-label="Addressed Navigationing"></nav>
+      <div id="human-executive-at-cob"></div>
       <button id="human-geometry" type="button">Material geometry</button>
     </div>
     <section id="human-way" aria-label="Situationing Stage and Groundward Well">
       <div id="human-seam"></div>
+      <div id="human-flooring" hidden><output id="human-flooring-name"></output>
+        <div id="human-flooring-controls"></div><details><summary>Appoint a Flooring relation</summary>
+          <label>Name <input id="human-flooring-input" maxlength="36"></label>
+          <button id="human-flooring-appoint" type="button">Appoint name FROM FLOORING ZERO</button>
+        </details></div>
       <div id="human-well">
         <button id="human-well-open" type="button" hidden>Bring COB toward the Well</button>
         <output id="human-chain" hidden></output>
         <div id="human-well-actions" hidden></div>
+        <div id="human-exchange-offices" hidden>
+          <div id="human-groundward"><span>GROUNDWARD STANDING</span></div>
+          <div id="human-yt"><span>YT STANDING</span><output id="human-yt-context"></output></div>
+        </div>
       </div>
       <div id="human-locality">
         <div class="human-place"><h2 id="human-place"></h2><div id="human-net-source"></div></div>
@@ -80,11 +90,34 @@
         <button id="human-pick" type="button" aria-controls="human-netting-tools" hidden>Observationary Netting</button>
         <div id="human-condition-results"></div>
       </div>
-      <div id="human-work"></div><div id="human-footing-inline" class="computing-actions"></div>
-      <div id="human-material-status"></div>
+      <div id="human-work"></div><div id="human-bearing-tools" class="computing-actions" hidden>
+        <button id="human-bearing-appoint" type="button" hidden>RE-appoint the Collar bearing</button></div><div id="human-footing-inline" class="computing-actions"></div>
+      <div id="human-material-status"></div><output id="human-prepared-receiver" hidden></output>
       <section id="human-netting-tools" aria-label="Conditioning in the selected Pocketing" hidden></section>
       <div id="human-regard"><div id="human-return"></div><div id="human-table"></div></div>
-      <section id="human-inspection-tools" aria-label="Independent ROUNDABOUT" hidden></section>
+      <button id="human-table-compare" type="button" hidden>Compare Inscriptioning on Table</button>
+      <section id="human-table-study" hidden aria-label="Inscriptioning and Table divisions">
+        <output id="human-table-material"></output>
+        <label>Table division <select id="human-table-division"><option value="1">ONE</option><option value="2">TWO</option><option value="3" selected>THREE</option></select></label>
+        <label>Bug comparison <select id="human-table-bug"><option value="0">First Bug</option><option value="1">Second Bug</option><option value="2">Third Bug</option></select></label>
+        <button id="human-bug-relation" type="button">Relate the Bug to selected Table division</button>
+        <output id="human-table-relation"></output>
+      </section>
+      <section id="human-inspection-tools" aria-label="Independent ROUNDABOUT" hidden>
+        <p id="register-identity"></p><output id="register-disposition"></output>
+        <div class="computing-actions">
+          <select id="register-thing" aria-label="Constituted Thing through the Ball"></select>
+          <button id="register-approach" type="button">Approach this Thing</button>
+          <button id="register-restore" type="button">Complete Machine</button>
+        </div>
+        <details id="register-details" hidden>
+          <summary>Inspect the Registrationing here</summary>
+          <p><output id="register-origin"></output> · <output id="register-chart"></output></p>
+          <div id="register-attachments" class="computing-actions"></div>
+          <pre id="register-readback"></pre>
+        </details>
+        <button id="register-withdraw" type="button" hidden>Withdraw into the Nozzle</button>
+      </section>
       <section id="human-frame" aria-label="Executive RE-STEP" hidden>
         <h2 id="human-frame-place"></h2><button id="human-framing" type="button" aria-controls="human-framing-tools">Framing qualifications</button>
         <div id="human-frame-action"></div>

@@ -1,0 +1,106 @@
+{
+  "id": "registered-machine.v1",
+  "predecessor": "ac2baae2dcff8f06044f56952768314c4e0a7a1f",
+  "sourceSHA256": {
+    "composition": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9",
+    "operating": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+    "motor": "46d5609a069030a25e729d3e0c0ea9e2549346fe44b67ec48cc954a4a007b4a6",
+    "joints": "2e59f95a3e14e5d41a6437b3e285215db905781ecfce00f0bfa36f4c7301866e",
+    "mixing": "64ec2cdd9bb94b1b9f0d6b7a15ac6fc752d5ea9a3e4153f62e678c4ff4bee9f1"
+  },
+  "recovery": {
+    "revision": "1c41a8ef36b46e9f143dfa8f657fc866fb7dc2ac",
+    "bodySource": "lib/public_situation_machine_turn_zero_web/components/architecture_scene.ex",
+    "poseSource": "assets/js/toy_apparatus.js",
+    "paths": [
+      "M-42 0 Q-26 -35 4 -31 Q33 -28 43 3 Q28 32 -5 30 Q-34 26 -42 0Z",
+      "M-29 -9 Q0 -33 28 -8"
+    ],
+    "pointer": [
+      "M0 0 L145 -52",
+      "M145 -52 L164 -61 L151 -41 Z"
+    ],
+    "pointerEnd": [
+      164,
+      -61
+    ],
+    "gradient": [
+      "#808e75",
+      "#46563f",
+      "#253628"
+    ],
+    "globular": [
+      [
+        -35,
+        -22
+      ],
+      [
+        35,
+        -22
+      ],
+      [
+        35,
+        22
+      ],
+      [
+        -35,
+        22
+      ]
+    ],
+    "square": [
+      [
+        -38,
+        -38
+      ],
+      [
+        38,
+        -38
+      ],
+      [
+        38,
+        38
+      ],
+      [
+        -38,
+        38
+      ]
+    ],
+    "grasp": [
+      [
+        -27,
+        -15
+      ],
+      [
+        27,
+        -15
+      ],
+      [
+        27,
+        15
+      ],
+      [
+        -27,
+        15
+      ]
+    ],
+    "offer": [
+      [
+        -46,
+        -28
+      ],
+      [
+        46,
+        -28
+      ],
+      [
+        46,
+        28
+      ],
+      [
+        -46,
+        28
+      ]
+    ],
+    "pointRadius": 5
+  }
+}

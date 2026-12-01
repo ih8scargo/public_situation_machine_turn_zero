@@ -219,3 +219,7 @@ GREEN confirms the stated aspect. YELLOW identifies what must be corrected or re
 ## Continuing Human Using extension
 
 [HU-A01–HU-A08](../engineering-storybooking/follow-the-material/human-using/architectural-inheritance.md) bind the earlier Thing registrations and material custody to the current situated presentation. The source snapshot and generator retain their identifiers and prior dimensions. [Current gate](../engineering-storybooking/follow-the-material/human-using/acceptance.md)
+
+## Continuing Registrationing through the Ball
+
+The [authoritative readback and Attachmentings](../engineering-storybooking/follow-the-material/registered-machine/registrations.md) consume the earlier exact code and registered Thing data. They preserve all recorded IDs, including the ledger-only draws, and bind the October body, directed exchange, Collar and Flooring predecessors and Table comparisons to the current Human route.

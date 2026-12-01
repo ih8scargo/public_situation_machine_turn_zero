@@ -187,3 +187,7 @@ Preserve **THIS ONE FURNISHING TRAVERSALING COB** and **THIS ONE TRAVERSALING FU
 ### December 1, 2026 · The actual Human Using Arrangementing
 
 Use **RE-STAND COB** for releasing the working COB Relationing. Keep Human departure independent. Inscribe **TRANSVERSE SEAM · Ribbon passage** in the current workshop. Preserve the finite JANUSITE Ribbon, its passage Way, and the transverse supporting SEAM as separate Things. The earlier slit-is-Ribbon inscription remains in its historical custody. [Source and current acceptance](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/source-custody.md)
+
+### December 1, 2026 · Continuing Registrationing
+
+**THE BALL IS THE WAY INTO THE GEOMETRY. THE COB IS THE END OF MY POINTING-ABLE THING. THE POCKETING IS THE TUBE.** Preserve **FLOORING ZERO** as the reserved issuing office independently of other ZERO references. Use **GROUNDWARD STANDING** and **YT STANDING** for the paired offices. Keep **Sail Cloth** provisional in the directed Sounding Cup correspondence. [Current constitutional scope](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/registrations.md)

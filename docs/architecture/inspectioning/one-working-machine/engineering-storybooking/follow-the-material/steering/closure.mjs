@@ -1,5 +1,7 @@
 import {subtract, dot} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 
+export const TABLE_DIVISION_DIAMETERS = Object.freeze([1, 2, 3])
+
 export function revisionOf(state) {
   const {footings, registers} = state.framework
   return JSON.stringify([registers.current.id, footings.map(({term, revision}) => [term, revision]),
@@ -29,7 +31,7 @@ export function appointLantern(state, slot) {
   const record = {
     id: registers.current.id + "/lantern/" + slot + "/" + (previous.length + 1),
     appointment: {office: requiredOffice[slot], reference: endpoint.id, revision},
-    table: {origin: material.tableCenter ?? [6, 3.02, -2], diameters: [1, 2, 3],
+    table: {origin: material.tableCenter ?? [6, 3.02, -2], diameters: TABLE_DIVISION_DIAMETERS,
       scope: "concentric Table ancestry · NO operative threshold inferred"},
     traversal: null, awake: null, consequence: null,
   }

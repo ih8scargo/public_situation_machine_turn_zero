@@ -100,3 +100,7 @@ The Human appointed the [Architectural Inheritance Ledger](architectural-inherit
 ## December 1 · The Human Using Arrangementing
 
 The [preconstruction sweep and custody](engineering-storybooking/follow-the-material/human-using/source-custody.md) ground the correction of the Human presentation while retaining the independent Engineering figures and the evaluated computational predecessor. The current root instructions give constitutional presentation and physical proximity precedence. [Actual Using occasions](engineering-storybooking/follow-the-material/human-using/README.md) · [Atlas handoff](engineering-storybooking/follow-the-material/human-using/handoff.md)
+
+## December 1 · The continuing Registered Machine
+
+The [source custody and joint reconciliation](engineering-storybooking/follow-the-material/registered-machine/fitment.md) recover the historical COB and separate the signed bounded passages from their remaining fitted joints. Current HU requirements survive. [REG-01–11](engineering-storybooking/follow-the-material/registered-machine/acceptance.md) add independent registration and actual ordinary aperture evidence.

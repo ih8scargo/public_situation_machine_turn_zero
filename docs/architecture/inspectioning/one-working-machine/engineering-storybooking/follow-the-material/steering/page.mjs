@@ -17,16 +17,18 @@ import {furnishMark, gatherStringing, panAtRest, relinquishLine} from "./deforma
 import {gaugeReadback, transverseRibbon} from "./reciprocal.mjs"
 import {installOrbit} from "./orbit.mjs"
 
-import {installComputing, windowAtView} from "./computation.mjs"
+import {installComputing, reading, windowAtView} from "./computation.mjs"
 import {connectComputing} from "./mobile-computation.mjs"
 import {installHarbor, executiveStep, qualifyHarborEntry} from "./harbor.mjs"
 import {connectHarbor} from "./harbor-controls.mjs"
-import {connectAppliance, installAppliance} from "./appliance.mjs"
+import {applianceReading, connectAppliance, installAppliance, registerBodilyStanding} from "./appliance.mjs"
+import {buildRegister, exchangeWitness, footingTable, recoveredCob, verifySource} from "./registration.mjs"
+import {connectRegistered} from "./inspection-controls.mjs"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance
+let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
@@ -39,6 +41,7 @@ let labelMode = engineering ? "all" : "hover"
 let outline = "all"
 let surveyAddresses = false
 let originalPan = false
+let animatedExchange = null
 const dismissed = new Set()
 const viewCamera = (eye, target, lens) => orbit.camera(eye, target, lens)
 
@@ -61,18 +64,18 @@ function polyline(points, style, close = false, data = {}) {
   return svg(close ? "polygon" : "polyline", {points: toPoints(points), class: style, ...data})
 }
 
-function course(points, camera, style, closed = false) {
+function course(points, camera, style, closed = false, attributes = {}) {
   const pixels = points.map(point => project(point, camera, size))
-  if (closed && pixels.every(pixel => pixel.depth > near)) return polyline(pixels, style, true)
+  if (closed && pixels.every(pixel => pixel.depth > near)) return polyline(pixels, style, true, attributes)
   let visible = []
   for (const pixel of pixels) {
     if (pixel.depth > near) visible.push(pixel)
     else {
-      polyline(visible, style)
+      polyline(visible, style, false, attributes)
       visible = []
     }
   }
-  polyline(visible, style)
+  return polyline(visible, style, false, attributes)
 }
 
 function label(x, y, name, id, shape) {
@@ -510,6 +513,105 @@ function drawHarbor() {
     " · " + record.measure.status : "Prospective · source material THROUGH the Netting")
 }
 
+function plotRegistered(targets) {
+  const inspection = registered.current()
+  const chosen = inspection.record
+  const focus = inspection.focused && chosen?.origin
+  const detached = String(chosen?.chart ?? "").startsWith("Detached ")
+  const center = focus || (detached ? chosen.origin : geometry.composition.center)
+  const eye = add(center ?? geometry.composition.center, focus ? [1.2, 1.14, 1.57] : [8, 6, 11])
+  const camera = viewCamera(eye, center ?? geometry.composition.center, focus ? 1.75 : 1.65)
+  const chart = detached ? registers.filter(row => row.chart === chosen.chart) :
+    registers.filter(row => !String(row.chart ?? "").startsWith("Detached "))
+  const visible = focus ? chart.filter(row => row === chosen ||
+    chosen?.toward.includes(row.key) || chosen?.through.some(rel => rel.from === row.key || rel.to === row.key)) : chart
+  for (const row of visible) {
+    const selected = row === chosen
+    const style = selected ? "active" : "registered-outline"
+    for (const path of row.geometry) {
+      if (path.length < 2) continue
+      const shape = course(path, camera, style, false, {"data-registration": row.key})
+      if (shape && labelMode === "hover" && !dismissed.has("registered:registered:" + row.key)) {
+        shape.append(svg("title", {}, row.name))
+      }
+    }
+    if (selected || labelMode === "all" || row.geometry.some(path => path.length === 1)) {
+      const p = row.origin && project(row.origin, camera, size)
+      if (p && p.depth > near) {
+        const spot = svg("circle", {cx: p.x, cy: p.y, r: selected ? 6 : 3.2,
+          class: style, "data-registration": row.key})
+        if (labelMode === "all" && !selected) label(p.x, p.y, row.name, "registered:" + row.key, spot)
+      }
+    }
+  }
+  if (chosen?.origin && chosen.geometry.length) {
+    const p = project(chosen.origin, camera, size)
+    if (p.depth > near) label(p.x, p.y, chosen.name, "registered:" + chosen.key,
+      svg("circle", {cx: p.x, cy: p.y, r: 6, class: "active", "data-registration": chosen.key}))
+  }
+  for (const target of visibleTargets(targets)) {
+    course(targetVertices(target), camera, target.key === state.view.pocket ? "chosen" : "patch", true,
+      {"data-tube": target.key})
+  }
+  const receiver = state.appliance.exchange?.receiver
+  if (receiver) mark(receiver.reference, camera, "Prospective receiving WEDGING", "active")
+  if (chosen?.key === "bridge" || chosen?.key === "pan" || chosen?.key === "seam") {
+    const witness = exchangeWitness(geometry)
+    course(witness.incoming.path, camera, "prospective")
+    for (const section of witness.returning.sections) course(section, camera, "helix")
+    mark(witness.refusal.hit, camera, "Native Pan refusal", "interference")
+  }
+  return camera
+}
+
+function tableDivisionDrawing() {
+  const table = footingTable(geometry)
+  const camera = viewCamera(add(table.center, [2.7, 4.8, 2.2]), table.center, 1.85)
+  const material = reading(state, geometry)
+  const result = material.term && state.harbor.records.findLast(item => item.condition.window.term === material.term.id)
+  for (const {points, diameter} of table.rings) {
+    course(points, camera, "division-ring", true, {"data-table-division": diameter})
+    const p = project(points[0], camera, size)
+    if (p.depth > near) text(p.x + 10, p.y, ["ONE", "TWO", "THREE"][diameter - 1])
+  }
+  if (result) {
+    const depth = result.sectional.table.comparisonExtent
+    const tip = add(table.center, [0, depth, 0])
+    course([table.center, tip], camera, "active")
+    mark(tip, camera, "Inscriptioning extent")
+    text(20, 556, "Inscriptioning section · " + depth.toFixed(4) + " chart extents")
+  }
+  text(20, 580, "Table · invariant diameter comparison")
+}
+
+function recoveredPresence(at, form, target, scale, active) {
+  const source = recoveredCob
+  const anchor = svg("g", {transform: "translate(" + at.x + " " + at.y + ") scale(" + scale + ")",
+    "data-recovery": source.revision, "data-cob": "cob", "data-form": form})
+  const gradient = svg("radialGradient", {id: "cob-metal", cx: "35%", cy: "25%"})
+  gradient.append(...source.gradient.map((color, i) =>
+    svg("stop", {offset: [0, .6, 1][i], "stop-color": color})))
+  const defs = svg("defs", {})
+  defs.append(gradient)
+  const angle = Math.atan2(at.y - target.y, at.x - target.x) * 180 / Math.PI -
+    Math.atan2(source.pointerEnd[1], source.pointerEnd[0]) * 180 / Math.PI
+  const pointer = svg("g", {"data-pointing-able-thing": "historic-pointer", transform: "rotate(" + angle + ") translate(-164 61)"})
+  pointer.append(...source.pointer.map((d, i) => svg("path", {d, class: i ? "cob-pointing-tip" : "cob-pointing-stem"})))
+  anchor.append(pointer)
+  const body = svg("g", {class: form === "Globular" && !active ? "human-cob-glyph" : ""})
+  body.append(svg("path", {d: source.paths[0], class: "human-cob-face"}),
+    svg("path", {d: source.paths[1], class: "human-cob-ring"}))
+  const points = form === "Square" ? source.square : source.globular
+  for (const [i, [cx, cy]] of points.entries()) {
+    body.append(svg("circle", {cx, cy, r: source.pointRadius, class: "cob-articulation", "data-point-index": i}))
+  }
+  if (form === "Square") {
+    body.append(polyline([...points, points[0]].map(([x, y]) => ({x, y})), "cob-articulation-outline"))
+  }
+  anchor.append(body)
+  return {anchor, body}
+}
+
 function drawBall() {
   const active = addressAt(geometry, state.view.index)
   const underway = state.computing.operation
@@ -543,38 +645,57 @@ function drawBall() {
     svg("circle", {cx: p.x, cy: p.y, r: 7, class: "human-cob-ring", "data-opening": offer.key})
     svg("line", {x1: p.x, y1: p.y, x2: 532, y2: within ? 235 : 436, class: "human-track"})
   }
-  if (within) {
-    const {from, toward: groundward} = state.appliance.chain
-    const chain = [projection(from), {x: 300, y: 433}, projection(groundward), {x: 300, y: 592}]
-    polyline(chain, "human-chain-path", false, {"data-reference": state.appliance.chain.source})
+  const exchange = state.appliance.exchange
+  const passageChart = p => ({x: 248 + 53 * (p[0] - 3) + 28 * (p[2] + 1),
+    y: 352 - 57 * (p[1] - 2.4)})
+  let at = underway ? projection(underway.path[underway.station].point) : {x: 300, y: 294}
+  let receiving = null
+  if (exchange) {
+    const fromAbove = {x: 280, y: 318}
+    const way = exchange.course.path?.map(passageChart)
+    if (within && way) {
+      at = way.at(-1)
+      polyline(way, "human-chain-path", false,
+        {"data-reference": "transverse-Ribbon", "data-exchange": "through-way"})
+      polyline(exchange.course.chainer.map(passageChart), "registered-crossing", false, {"data-chaining": "bounded"})
+      svg("line", {x1: 142, y1: 348, x2: 452, y2: 348, class: "registered-crossing"})
+      svg("circle", {cx: fromAbove.x, cy: fromAbove.y, r: 7, class: "active", "data-pointer-side": "over"})
+      drawing.dataset.cobSide = "under"
+    } else if (exchange.course.sections && !underway) {
+      for (const [i, points] of exchange.course.sections.entries()) {
+        polyline(points.map(passageChart), i === 0 ? "human-chain-path" : "registered-crossing", false,
+          {"data-exchange": i === 0 ? "over-bridge" : "receiving-reference"})
+      }
+      const prepared = applianceReading(state, geometry).preparedReceiver
+      if (prepared) receiving = {point: projection(prepared.reference), id: prepared.id}
+      drawing.dataset.cobSide = "over"
+    }
   }
-  const at = underway ? projection(underway.path[underway.station].point) : {x: 300, y: within ? 432 : 294}
-  const scale = underway ? 155 : 393
-  const phase = currentTerm(state) || underway ? state.view.presentation : "Globular"
-  const group = svg("g", {class: phase === "Globular" ? "human-cob-glyph" : "",
-    "data-cob": source.id, "data-source-anchor": source.anchor.join(","), "data-form": phase})
-  const gradient = svg("radialGradient", {id: "cob-metal", cx: "35%", cy: "26%", r: "70%"})
-  gradient.append(svg("stop", {offset: "0%", "stop-color": "#ffdf9b"}),
-    svg("stop", {offset: "50%", "stop-color": "#aa7952"}), svg("stop", {offset: "100%", "stop-color": "#392d28"}))
-  const defs = svg("defs", {})
-  defs.append(gradient)
-  const radius = (source.paths[0][0][0] - source.anchor[0]) * scale
-  if (phase === "Square") {
-    group.append(svg("rect", {x: at.x - radius, y: at.y - radius, width: radius * 2, height: radius * 2,
-      rx: 8, class: "human-cob-face"}))
-  } else {
-    group.append(svg("circle", {cx: at.x, cy: at.y, r: radius, class: "human-cob-face"}))
+  const phase = applianceReading(state, geometry).phase
+  const handle = $("human-cob")
+  handle.style.left = (at.x / 6) + "%"
+  handle.style.top = (at.y / 6) + "%"
+  const target = within ? {x: 280, y: 318} : projection(exchange?.receiver?.reference ?? active.edge)
+  const {anchor, body} = recoveredPresence(at, phase, target, underway ? .75 : 1.7, underway)
+  if (exchange && exchange !== animatedExchange && !underway) {
+    animatedExchange = exchange
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const course = (within ? exchange.course.path : exchange.course.sections?.[0]) ?? []
+      anchor.animate(course.map(point => {
+        const p = passageChart(point)
+        return {transform: "translate(" + p.x + "px, " + p.y + "px) scale(1.7)"}
+      }), {duration: 390, easing: "ease-in-out"})
+    }
   }
-  for (const path of source.paths) {
-    group.append(polyline(path.map(([x, y, z]) => ({
-      x: at.x + (x - source.anchor[0] + .38 * (z - source.anchor[2])) * scale,
-      y: at.y - (y - source.anchor[1] - .21 * (z - source.anchor[2])) * scale,
-    })), "human-cob-ring"))
+  if (receiving) {
+    const {point, id} = receiving
+    svg("circle", {cx: point.x, cy: point.y, r: 13, class: "actual-receiving-glow", "data-receiver": id})
   }
   const term = currentTerm(state)
-  if (term && state.view.presentation === "Square" && term.text) {
-    group.append(svg("text", {x: at.x, y: at.y + 6, "text-anchor": "middle"}, [...term.text].slice(0, 12).join("")))
+  if (term && phase === "Square" && term.text) {
+    body.append(svg("text", {x: 0, y: 5, "text-anchor": "middle"}, [...term.text].slice(0, 12).join("")))
   }
+
 }
 
 function options(element, values, selected) {
@@ -584,10 +705,13 @@ function options(element, values, selected) {
 
 function renderDrawing(address = addressAt(geometry, state.view.index), targets = targetsFor(state, geometry)) {
   delete drawing.dataset.harborView
+  delete drawing.dataset.cobSide
   drawing.dataset.labelMode = labelMode
   drawing.replaceChildren()
   if (humanRoute && scene !== "ball") svg("circle", {cx: 300, cy: 293, r: 272, class: "human-track"})
   if (scene === "ball" && state.appliance) drawBall()
+  else if (scene === "registered" && registered) plotRegistered(targets)
+  else if (scene === "table-division") tableDivisionDrawing()
   else if (scene === "regard") drawRegarding(address, targets)
   else if (["frames", "cubical", "ribbon", "archive"].includes(scene)) drawFraming()
   else if (scene === "pointer") drawPointer()
@@ -676,9 +800,9 @@ function render() {
   $("fold-progress").disabled = scene !== "ribbon" || !(state.framework.trial || state.framework.probe)
   $("fold-progress").value = Math.round(foldProgress * 100)
   $("fold-percent").textContent = $("fold-progress").value + "%"
-  const registered = Object.keys(state.grounding)
-  options($("recall"), [["", "Appointed Pocketings"], ...registered.map(key => [key, key])], "")
-  $("recall").disabled = !registered.length
+  const registeredPockets = Object.keys(state.grounding)
+  options($("recall"), [["", "Appointed Pocketings"], ...registeredPockets.map(key => [key, key])], "")
+  $("recall").disabled = !registeredPockets.length
   options($("pocket"), [["", "Select"], ...targets.map(target =>
     [target.key, (target.parent ? "WITHIN " + target.depth : target.ordinal) + " · " + target.distance.toFixed(3)])], state.view.pocket ?? "")
   const write = (id, value) => { $(id).textContent = JSON.stringify(value, null, 2) }
@@ -710,16 +834,27 @@ function render() {
   mobile?.paint(state)
   harbor?.paint(state)
   appliance?.paint(state)
+  registered?.paint()
 }
 
 function update(newState) {
+  const completed = newState.computing?.last
+  const exchange = newState.appliance?.exchange
+  if (exchange?.receiver && state.computing.operation && !newState.computing.operation &&
+      completed?.status === "staged" && completed.term === exchange.receiver.term) {
+    newState = {...newState, appliance: {...newState.appliance, exchange: {...exchange, committed: true,
+      confirmation: {term: completed.term, revision: completed.revision, scope: "explicit computational staging", receipt: null}}}}
+  }
+  if (humanRoute && currentTerm(newState)?.id !== currentTerm(state)?.id && newState.held) {
+    newState = registerBodilyStanding(newState, geometry, angularSettings)
+  }
   if (newState.framework.footings !== state.framework.footings) stockComparison = null
   state = newState
   render()
 }
 
 function view(name) {
-  if (name === "close-regarding") name = "regard"
+  if (name === "close-regarding") name = humanRoute ? "registered" : "regard"
   scene = name
   $("scene").value = name
 }
@@ -737,12 +872,17 @@ async function load() {
   const pairs = await Promise.all(Object.entries(sources).map(async ([key, path]) => {
     const response = await fetch("/" + path)
     if (!response.ok) throw Error("Could not read " + path)
-    return [key, await response.json()]
+    const bytes = await response.arrayBuffer()
+    if (humanRoute) await verifySource(key, bytes)
+    return [key, JSON.parse(new TextDecoder().decode(bytes))]
   }))
   geometry = prepare(Object.fromEntries(pairs), {minLevel: -2})
   material = materialScene(geometry)
   state = composedAtRest(engineering ? start() : installHarbor(installComputing(inhabit(start()))), geometry)
-  if (humanRoute) state = installAppliance(state)
+  if (humanRoute) {
+    state = installAppliance(state)
+    registers = buildRegister(geometry)
+  }
   transverse = transverseRibbon(geometry)
   gauge = gaugeReadback(geometry)
   restPan = panAtRest(geometry)
@@ -829,6 +969,16 @@ async function load() {
   $("entry").onclick = () => { view("frames"); update(legacyPassage ? qualifyEntry(state) : qualifyHarborEntry(state)) }
   $("advance-frame").onclick = () => { view("frames"); update(legacyPassage ? stepFrame(state, geometry) : executiveStep(state, geometry)) }
   drawing.addEventListener("click", event => {
+    if (scene === "registered") {
+      const element = event.target.closest("[data-registration], [data-tube]")
+      if (element?.dataset.registration) registered.choose(element.dataset.registration)
+      if (element?.dataset.tube && state.aboard) {
+        const target = targetsFor(state, geometry).find(target => target.key === element.dataset.tube)
+        if (target) update(choosePocket(state, target))
+        registered.choose("tube")
+      }
+      return
+    }
     if (scene !== "regard" || !state.aboard) return
     const screen = drawing.getScreenCTM()
     if (!screen) return
@@ -849,7 +999,11 @@ async function load() {
       }}
     mobile = connectComputing(shared)
     harbor = connectHarbor(shared)
-    if (humanRoute) appliance = connectAppliance({...shared, currentScene: () => scene})
+    if (humanRoute) {
+      appliance = connectAppliance({...shared, currentScene: () => scene})
+      registered = connectRegistered({register: registers, geometry, read: () => state, redraw: render})
+      $("human-bearing-appoint").onclick = () => update(registerBodilyStanding(state, geometry, angularSettings, true))
+    }
   }
   $("controls").hidden = false
   render()

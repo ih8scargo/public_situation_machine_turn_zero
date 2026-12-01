@@ -179,3 +179,7 @@ For the qualified executive occasion, verify at least TWO distinct Pocketing enc
 ## Human Using presentation and publication
 
 Before a new round, record every applicable invariant and retain the source and earlier dispositions. Run the normal browser entry, with opening viewport, spatial relationship measurements, motion and viewport changes, actual gestures and explicit evaluated RE-STEP. A screenshot can substantiate rendered placement. The executable gate independently verifies state and actual operationing. [HU-01–14 and reproduction](engineering-storybooking/follow-the-material/human-using/acceptance.md)
+
+## Registered Machine and ordinary Inspectioning
+
+Run the [REG-01–11 witnesses](engineering-storybooking/follow-the-material/registered-machine/acceptance.md), the [HU and VWR/APL scopes](engineering-storybooking/follow-the-material/human-using/acceptance.md), and the inherited numerical, actual viewer and isolated refusals. A displaced or substituted source shall refuse before the ordinary route begins. Case scope, geometry at rest, exact return and material receipt remain separately verified.

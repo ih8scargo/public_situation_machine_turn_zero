@@ -12,3 +12,6 @@ The successor should inherit this exact published checkpoint as one Atlas unit i
 ## YELLOW and HELD
 
 The physical optical mount, historical A/B office binding, exact mechanically fitted Chaining, Bow and Gauge, transfer across the SEAM and Table, continuous occupied SIX passage, supported work/material and exact mounting remain YELLOW. Operative acquisition, receipts, payout, public transmission, durable authority integration and Gobbs constructioning remain HELD. The Human appoints the version and any subsequent constructioning.
+
+
+[Continuation to the registered Machine](../registered-machine/handoff.md) binds the current aperture to the exact accepted source paths.

@@ -140,3 +140,7 @@ Current [R44–R47 construction and inspection return](gallery-course-v8-2026-11
 ## The Machine Atlas Shall Stand Toward the Actual Appliance
 
 The [Human Using register](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md) appends HU-01–14 to the maintained scope. The Ball and native COB body operate through one invariant square. This constitutional presentation keeps adequate space and direct relationing for the opening, held material, Well, Netting and executive RE-STEP. [Registered geometrical inheritance](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/architectural-inheritance.md)
+
+## The Continuing Registered Machine
+
+The [authoritative Registrationing and directed attachments](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/registrations.md) consume the pinned earlier native Things. The ordinary Ball affords inspection of their coordinates and attached relations. The registered comparison preserves finite Pan refusal, genuine signed SEAM sides, the detached Bridge, original Table stock and the same Tube/Pocketing identity. [Exactly named outstanding joints](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/fitment.md)

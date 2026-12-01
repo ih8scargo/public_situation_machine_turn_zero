@@ -464,6 +464,18 @@ Place operative Affordmentings at the Thing itself or directly alongside it, wit
 
 Before edits, register the exact governing requirement, source revision, Thing, baseline implementation, actual Human Using witness, executable check and disposition. A failed or unexecuted applicable gate disqualifies the return. Maintain the separate dispositions for not applicable with reason, proposed, YELLOW and HELD. [HU-01–14 and inherited VWR/APL scope](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md)
 
+## Continuing Registrationing and unified Inspectioning
+
+**THE MACHINE ATLAS SHALL BE AN ACCUMULATION OF ACCEPTED REGISTRATIONINGS, NOT A SUCCESSION OF REINTERPRETATIONS.**
+
+**EVERY ACCEPTED REGISTRATIONING SHALL CONTINUE STANDING THROUGH EVERY SUBSEQUENT COMPOSEMENTING UNLESS THE CONSTITUTIONING HUMAN EXPLICITLY RE-APPOINTS IT.**
+
+Consume the registered identity, form, coordinates, supports, bearings and governing transformations in the actual implementation. Freeze source revisions. An authorized particular transformation retains its original reference. An authorized RE-appointment retains its predecessor and Human authority. Detect unauthorized substitution or displacement with an independent executable refusal. Distinguish physical support, geometrical registration, optical correspondence and computational dependence. [REG-01–02](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md)
+
+**NO CONSTITUTED THING SHALL REQUIRE A SEPARATE ENGINEERING INTERFACE IN ORDER TO BECOME INSPECTIONING-ABLE BY THE CONSTITUTIONING HUMAN.**
+
+The Bug-Eyed Regarding Ball is the way into the geometry. Offer successive depths of Regarding from the Thing, including at rest. Preserve exact custody during a change of Regarding; keep the particular Pointing-able Thing, the COB and its situated Affordmenting together. Maintain HU-01–14, applicable VWR/APL, and the [REG-03–11 acceptance gates](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md). Gobbs remains HELD.
+
 ## Geometry architectural authority
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.
