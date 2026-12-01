@@ -21,18 +21,20 @@ import {installComputing, windowAtView} from "./computation.mjs"
 import {connectComputing} from "./mobile-computation.mjs"
 import {installHarbor, executiveStep, qualifyHarborEntry} from "./harbor.mjs"
 import {connectHarbor} from "./harbor-controls.mjs"
+import {connectAppliance, installAppliance} from "./appliance.mjs"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor
+let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
 const params = new URLSearchParams(location.search)
 const engineering = params.has("engineering")
 const legacyPassage = engineering || params.has("comparison")
-let scene = params.has("at-rest") ? "frames" : "regard"
+const humanRoute = !legacyPassage && !params.has("witness")
+let scene = humanRoute ? "ball" : params.has("at-rest") ? "frames" : "regard"
 let labelMode = engineering ? "all" : "hover"
 let outline = "all"
 let surveyAddresses = false
@@ -379,7 +381,7 @@ function drawReciprocal() {
   course(transverse.ribbon, camera, "fine", true)
   if (scene === "transverse") {
     course(transverse.swing, camera, "active", true)
-    text(24, 573, "THE SLIT IS A RIBBON · 45° transverse comparison")
+    text(24, 573, "Ribbon passage · 45° transverse comparison")
   } else {
     course(fromNine ? transverse.nineTowardZero : transverse.zeroTowardNine, camera, "active")
     mark(transverse.center, camera, "Bug-Eyed Aperture")
@@ -477,7 +479,9 @@ function drawHarbor() {
   const {center, normal, right, up, halfSpans} = plane
   const direction = reciprocal ? -1 : 1
   const camera = op ? viewCamera([8, 5.2, 2.2], [4.5, 1.8, -1.8], 2.3)
-    : viewCamera(add(center, add(scale(normal, direction * 1.25), add(scale(up, .35), scale(right, .55)))), center, 1.8)
+    : humanRoute
+      ? viewCamera(add(center, add(scale(normal, direction * .78), add(scale(up, .72), scale(right, .78)))), center, 2.25)
+      : viewCamera(add(center, add(scale(normal, direction * 1.25), add(scale(up, .35), scale(right, .55)))), center, 1.8)
   if (window) {
     course(window.bow.corners, camera, "fine", true)
     course(reciprocal ? window.bow.reciprocal : window.bow.points, camera, "prospective")
@@ -506,6 +510,73 @@ function drawHarbor() {
     " · " + record.measure.status : "Prospective · source material THROUGH the Netting")
 }
 
+function drawBall() {
+  const active = addressAt(geometry, state.view.index)
+  const underway = state.computing.operation
+  const within = state.appliance.relation === "FROM-STANDING"
+  const source = geometry.composition.things.find(thing => thing.id === "cob")
+  svg("rect", {x: 12, y: 12, width: 576, height: 576, rx: 12, class: "human-aperture"})
+  svg("circle", {cx: 300, cy: 285, r: 241, class: "human-rim"})
+  svg("circle", {cx: 300, cy: 285, r: 222, class: "human-track"})
+  svg("circle", {cx: 300, cy: 285, r: 198, class: "human-track"})
+  const stations = geometry.operating.assembly.coil
+  const datum = geometry.operating.datum.worldZero
+  const projection = p => ({x: 300 + (p[0] - datum[0]) * 55, y: 334 - (p[1] - datum[1]) * 37 + (p[2] - datum[2]) * 17})
+  const layerings = [stations.slice(0, 97), stations.slice(96)]
+  for (const [index, layering] of layerings.entries()) {
+    const shape = polyline(layering.map(projection), index === 0 ? "human-layering-current" : "human-layering")
+    shape.dataset.layering = String(index)
+  }
+  const table = geometry.motor.composition.table
+  const receiver = Array.from({length: 33}, (_, i) => {
+    const theta = i * Math.PI / 16
+    return [table.center[0] + table.radius * Math.cos(theta), table.top, table.center[2] + table.radius * Math.sin(theta)]
+  })
+  polyline(receiver.map(projection), "human-track", true, {"data-reference": "table"})
+  const origin = projection(geometry.operating.datum.seat)
+  const toward = projection(active.helicalPoint)
+  svg("line", {x1: origin.x, y1: origin.y, x2: toward.x, y2: toward.y, class: "human-track"})
+  svg("circle", {cx: toward.x, cy: toward.y, r: 5, class: "human-cob-ring", "data-reference": "cylinder"})
+  const offer = opportunity(state, geometry).address
+  if (state.aboard && offer) {
+    const p = projection(offer.edge)
+    svg("circle", {cx: p.x, cy: p.y, r: 7, class: "human-cob-ring", "data-opening": offer.key})
+    svg("line", {x1: p.x, y1: p.y, x2: 532, y2: within ? 235 : 436, class: "human-track"})
+  }
+  if (within) {
+    const {from, toward: groundward} = state.appliance.chain
+    const chain = [projection(from), {x: 300, y: 433}, projection(groundward), {x: 300, y: 592}]
+    polyline(chain, "human-chain-path", false, {"data-reference": state.appliance.chain.source})
+  }
+  const at = underway ? projection(underway.path[underway.station].point) : {x: 300, y: within ? 432 : 294}
+  const scale = underway ? 155 : 393
+  const phase = currentTerm(state) || underway ? state.view.presentation : "Globular"
+  const group = svg("g", {class: phase === "Globular" ? "human-cob-glyph" : "",
+    "data-cob": source.id, "data-source-anchor": source.anchor.join(","), "data-form": phase})
+  const gradient = svg("radialGradient", {id: "cob-metal", cx: "35%", cy: "26%", r: "70%"})
+  gradient.append(svg("stop", {offset: "0%", "stop-color": "#ffdf9b"}),
+    svg("stop", {offset: "50%", "stop-color": "#aa7952"}), svg("stop", {offset: "100%", "stop-color": "#392d28"}))
+  const defs = svg("defs", {})
+  defs.append(gradient)
+  const radius = (source.paths[0][0][0] - source.anchor[0]) * scale
+  if (phase === "Square") {
+    group.append(svg("rect", {x: at.x - radius, y: at.y - radius, width: radius * 2, height: radius * 2,
+      rx: 8, class: "human-cob-face"}))
+  } else {
+    group.append(svg("circle", {cx: at.x, cy: at.y, r: radius, class: "human-cob-face"}))
+  }
+  for (const path of source.paths) {
+    group.append(polyline(path.map(([x, y, z]) => ({
+      x: at.x + (x - source.anchor[0] + .38 * (z - source.anchor[2])) * scale,
+      y: at.y - (y - source.anchor[1] - .21 * (z - source.anchor[2])) * scale,
+    })), "human-cob-ring"))
+  }
+  const term = currentTerm(state)
+  if (term && state.view.presentation === "Square" && term.text) {
+    group.append(svg("text", {x: at.x, y: at.y + 6, "text-anchor": "middle"}, [...term.text].slice(0, 12).join("")))
+  }
+}
+
 function options(element, values, selected) {
   element.replaceChildren(...values.map(([value, label]) => new Option(label, value)))
   element.value = selected
@@ -515,7 +586,9 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   delete drawing.dataset.harborView
   drawing.dataset.labelMode = labelMode
   drawing.replaceChildren()
-  if (scene === "regard") drawRegarding(address, targets)
+  if (humanRoute && scene !== "ball") svg("circle", {cx: 300, cy: 293, r: 272, class: "human-track"})
+  if (scene === "ball" && state.appliance) drawBall()
+  else if (scene === "regard") drawRegarding(address, targets)
   else if (["frames", "cubical", "ribbon", "archive"].includes(scene)) drawFraming()
   else if (scene === "pointer") drawPointer()
   else if (scene.startsWith("standing-") || scene.startsWith("stock-")) drawProspective()
@@ -549,7 +622,7 @@ function render() {
     ? locality ? levelName(address.turn) + (room ? " · ROOMING " + room.ordinal : " · invariant WEDGING")
       : address.turn < 0 ? levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)
       : "ROOMING " + (address.index + 1) + " · " + ((address.turn + 1) * 8) + " extents"
-    : $("scene").selectedOptions[0].textContent
+    : $("scene").selectedOptions[0]?.textContent ?? "Bug-Eyed Regarding Ball"
 
   $("standing").textContent = state.pose + (state.cob.ready ? " · COB ready ALONGSIDE" : " · UN-CLASPED")
   $("hold").textContent = term
@@ -636,6 +709,7 @@ function render() {
     cob: state.cob, wheel: "Cylinder", native: material.source.native, lastPassage: state.lastPassage})
   mobile?.paint(state)
   harbor?.paint(state)
+  appliance?.paint(state)
 }
 
 function update(newState) {
@@ -645,6 +719,7 @@ function update(newState) {
 }
 
 function view(name) {
+  if (name === "close-regarding") name = "regard"
   scene = name
   $("scene").value = name
 }
@@ -667,6 +742,7 @@ async function load() {
   geometry = prepare(Object.fromEntries(pairs), {minLevel: -2})
   material = materialScene(geometry)
   state = composedAtRest(engineering ? start() : installHarbor(installComputing(inhabit(start()))), geometry)
+  if (humanRoute) state = installAppliance(state)
   transverse = transverseRibbon(geometry)
   gauge = gaugeReadback(geometry)
   restPan = panAtRest(geometry)
@@ -765,9 +841,15 @@ async function load() {
   $("continuing-tools").open = engineering || params.has("retained")
   if (!engineering) {
     $("view-controls-link").href = "#computing"
-    const shared = {geometry, read: () => state, apply: update, inspect: name => { view(name); render() }}
+    const shared = {geometry, read: () => state, apply: update,
+      inspect: name => {
+        const returnToBall = name === "frames" || name === "regard" && scene !== "regard"
+        view(humanRoute && returnToBall ? "ball" : name)
+        render()
+      }}
     mobile = connectComputing(shared)
     harbor = connectHarbor(shared)
+    if (humanRoute) appliance = connectAppliance({...shared, currentScene: () => scene})
   }
   $("controls").hidden = false
   render()

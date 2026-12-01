@@ -93,3 +93,7 @@ The next issued return shall carry VWR-19–24 and APL-07 alongside the inherite
 | **APL-08** | Integrate VWR-25–34 and applicable architectural inheritance gates on an actual native aperture under the existing authority, with its registered Things. |
 
 VWR-01–24 and APL-01–07 retain scope. OFF intentionally hides labels while VWR-19–24 protect attachment, recoverability, selection and readback. APL-01–08 as an operating-shell gate are **NOT APPLICABLE** to the external Atlas and read-only FT and TF charts. Dedicated touch pan remains unfurnished. Physical-device feel and browser-engine parity remain unexecuted. [Second COMPOSEMENTING](second-composition-return.md) · [Architectural Inheritance Ledger](architectural-inheritance.json)
+
+## Human Using Arrangementing
+
+The [HU-01–14 acceptance register](engineering-storybooking/follow-the-material/human-using/acceptance.md) is required on the actual Human Using route, alongside the separately named [VWR/APL scopes](engineering-storybooking/follow-the-material/human-using/viewer-cross-reference.md). Verify an immediately present central COB, exact square, associated controls and lawful readiness in the rendered apparatus. Supporting Engineering projection does not substitute for that gate. Actual appliance operationing remains HELD.

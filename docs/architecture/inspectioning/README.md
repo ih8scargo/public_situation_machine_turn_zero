@@ -4,6 +4,7 @@ This index retains the **27 November 2026** development standing and subsequent 
 
 | Record | Use |
 | --- | --- |
+| [Bill Eleven · The Constitutioning Human's Using Arrangementing](one-working-machine/engineering-storybooking/follow-the-material/human-using/README.md) | Principal Bug-Eyed Ball and central COB, situated affordmentings, actual browser acceptance and held Atlas handoff. |
 | [Bill Eleven · Observationing Harbor](one-working-machine/engineering-storybooking/follow-the-material/observationing-harbor/README.md) | Reciprocal Harbor, particular IF–THEN with evaluated encounters, distinct Bug/Bell, retained TERMs, and qualified executive RE-STEP. |
 | [Bill Eleven · Continuing COMPUTATIONING](one-working-machine/engineering-storybooking/follow-the-material/continuing-computationing/README.md) | One-thumb Navigationing and central COB, the Groundward Well, reciprocal Observationary Netting, and the standing inheritance gate. |
 | [Bill Eleven · The Machine Stands Ready FOR Particular DEFORMATIONING](one-working-machine/engineering-storybooking/follow-the-material/particular-deformationing/README.md) | Inhabited ROOMINGs and free ROUNDABOUT, transverse Ribbon, two-mark Pan comparison, Lanterning and SIX closure, and Gauge sources. |

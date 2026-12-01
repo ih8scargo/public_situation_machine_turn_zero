@@ -96,3 +96,7 @@ The Constitutioning Human's direct Regarding issuance adds VWR-19–24 and APL-0
 ## November 30 · Second COMPOSEMENTING and Addenda One/Two
 
 The Human appointed the [Architectural Inheritance Ledger](architectural-inheritance.json) and permanent architecture and Viewer gates. Begin each applicable round with independently pinned shapes, signed relationships and missing offices. Corner-to-circle, distributed WEDGING, the circular Groundward Landinging and THREE-through-SIX retain their own directed witnesses. [Pre/post return and limits](second-composition-return.md) · [Standing verification](verification.md#second-composementing-architecture-and-viewer-gates)
+
+## December 1 · The Human Using Arrangementing
+
+The [preconstruction sweep and custody](engineering-storybooking/follow-the-material/human-using/source-custody.md) ground the correction of the Human presentation while retaining the independent Engineering figures and the evaluated computational predecessor. The current root instructions give constitutional presentation and physical proximity precedence. [Actual Using occasions](engineering-storybooking/follow-the-material/human-using/README.md) · [Atlas handoff](engineering-storybooking/follow-the-material/human-using/handoff.md)

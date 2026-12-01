@@ -14,7 +14,7 @@ DIORAMA = "assets/js/workshop/floatationing/"
 FILES = {
     ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs",
         "prospective.mjs", "impression.mjs", "local-field-note.txt", "inhabit.mjs", "closure.mjs",
-        "deformation.mjs", "orbit.mjs", "reciprocal.mjs", "computation.mjs", "mobile-computation.mjs", "computation.css", "harbor.mjs", "harbor-controls.mjs")
+        "deformation.mjs", "orbit.mjs", "reciprocal.mjs", "computation.mjs", "mobile-computation.mjs", "computation.css", "harbor.mjs", "harbor-controls.mjs", "appliance.mjs", "appliance.css")
 } | {
     ARCHITECTURE + "inspectioning/machine-atlas/third/measurements.json",
     ARCHITECTURE + "inspectioning/machine-atlas/third/joints-witness.json",
@@ -44,7 +44,7 @@ class WitnessHandler(SimpleHTTPRequestHandler):
         if path == "/":
             self.send_response(302)
             requested = parse_qs(request.query, keep_blank_values=True)
-            flags = [key for key in ("at-rest", "engineering", "retained", "comparison") if key in requested]
+            flags = [key for key in ("at-rest", "engineering", "retained", "comparison", "witness") if key in requested]
             query = "?" + "&".join(flags) if flags else ""
             self.send_header("Location", "/" + ENTRY + "/index.html" + query)
             self.end_headers()

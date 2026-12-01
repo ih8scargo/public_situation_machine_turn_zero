@@ -215,3 +215,7 @@ GREEN confirms the stated aspect. YELLOW identifies what must be corrected or re
 | `AX:down-under-relay` · DOWN UNDER Projectioning relay | **YELLOW.** Earlier separate office survives. No independent relay furnished. | Recover signed origin/aperture and finite source path. [NINE](sources.md#nine) · [GND](sources.md#gnd) · [IR](sources.md#ir) |
 | `AX:v13-under-table-real` · v13 Real TC · under-Table cabinet specimen | **YELLOW.** GREEN retained dated specimen. No independent current mesh or constitutional office mapping. | Carry both v13 cupboards and document the later appointed correspondence only when independently established. [V13](sources.md#v13) · [SECOND](sources.md#second) |
 | `AX:v13-paired-channel` · v13 paired finite registration channel | **YELLOW.** Earlier signed geometry survives as detached historical witness. Joint absent from current composed preview. | Compare finite sections and maintain source endpoints without attributing an electronic mapping. [V13](sources.md#v13) · [SECOND](sources.md#second) |
+
+## Continuing Human Using extension
+
+[HU-A01–HU-A08](../engineering-storybooking/follow-the-material/human-using/architectural-inheritance.md) bind the earlier Thing registrations and material custody to the current situated presentation. The source snapshot and generator retain their identifiers and prior dimensions. [Current gate](../engineering-storybooking/follow-the-material/human-using/acceptance.md)

@@ -14,3 +14,5 @@
 | Purchase/Gauge and outward | Measured local trial against preserved SIX and named Wall, Purchase Surface and reciprocal Stand; local outward bearing carries its own record. | Operative Oscillationing Airiness Gauge, calibrated fitted FIVE approach, exact Weddinging and prospective Engagementing |
 
 The live appliance architecture can inherit these guards, identities and transitions with a single authoritative reducer and readback projections. Present testing covers browser-local state. LiveView custody, authorization and installed geometry await the Human's commissioning. [Architecture and tests](specificationings.md) · [Inherited evidence](inheritance.md)
+
+The [Human Using advancement](../human-using/handoff.md) carries these computational offices into the now appointed situated Arrangementing.

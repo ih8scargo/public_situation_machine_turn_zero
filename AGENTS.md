@@ -444,6 +444,26 @@ And **never** do this:
 <!-- phoenix:liveview-end -->
 
 <!-- usage-rules-end -->
+## Constitutional Presentationing and Human Using
+
+**CSS SERVES THE CONSTITUTED MACHINE. CSS DOES NOT CONSTITUTE THE MACHINE.**
+
+Human-appointed geometry, Arrangementing and Affordmentings govern when generic UI/UX, CSS framework, responsive layout or component defaults conflict. Preserve the appointed inner aperture square, its proportions and internal coordinates. CSS may uniformly resize the physical presentation. Scope all geometry-affecting rules to their own apparatus. Global SVG, canvas, container or typography rules shall preserve unrelated constituted Things. Text expansion, control disclosure and evaluated readbacks shall preserve the square and its availability. Material, outlines, pointing, picking and registered localities share the appropriate geometrical transformation. Browser resize, orientation, zoom and accessibility settings shall preserve material identity, signed bearings, reference appointments, held Stringing, retained TERMs and executive qualification. Preserve accessibility, ordinary magnification and reduced motion. Decline packages whose behavior defeats these requirements. Verify the actual desktop and mobile Human Using entry. [HU-02–03](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md)
+
+**THE AFFORDMENTING SHALL STAND ALONGSIDE WITH THAT WHICH IT FURNISHES FOR OR TOWARD.**
+
+**THE BY-WAY-OF SHALL STAND IN THE WAY OF.**
+
+Place operative Affordmentings at the Thing itself or directly alongside it, with detail disclosed from that locality. Verify rendered visibility, containment and intervening space from the actual Human viewing position. Exceptions require explicit Human appointment. [HU-04](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md)
+
+**THE MACHINE ATLAS SHALL STAND TOWARD THE ACTUAL APPLIANCE.**
+
+**THE ENGINEERING INSPECTIONING SHALL NOT SUBSTITUTE FOR THE HUMAN USING OCCASION.**
+
+**NO COMPOSEMENTING SHALL BE ACCEPTED WHILE IT VIOLATES AN ESTABLISHED APPLICABLE CONSTITUTIONAL PRESENTATIONING REQUIREMENT.**
+
+Before edits, register the exact governing requirement, source revision, Thing, baseline implementation, actual Human Using witness, executable check and disposition. A failed or unexecuted applicable gate disqualifies the return. Maintain the separate dispositions for not applicable with reason, proposed, YELLOW and HELD. [HU-01–14 and inherited VWR/APL scope](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md)
+
 ## Geometry architectural authority
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.

@@ -8,6 +8,8 @@
 
 [Observationing Harbor and executive RE-STEP](observationing-harbor/README.md) · [Continue to the mobile COMPUTATIONING Storybook](continuing-computationing/README.md) and its [standing inheritance verification](continuing-computationing/inheritance.md).
 
+[The Constitutioning Human's Using Arrangementing](human-using/README.md) is the current principal entry.
+
 This is an inhabitation in **PRETEND**. I sit as THIS ONE CONSTITUTIONING HUMAN FROM HERE. The three state names, the diameter-EIGHT ROUND, the complementary halves, the Gallery Door on the NINTH plane and its COMMON ONWARD bearing are Human determinations. When I say what I could do next, that continuation is the story's experiment. The [Specificationings](specificationings.md) carry its provisional coordinates, qualifications and material accounts. Earlier implemented witnesses keep their own scope. Nothing in this story acquires actual extent. The R previously followed at `renewal:authored/R/1` stays held with nil receipt. This time the constitutional story follows a new PRETEND ROOM String and its attached chair.
 
 ## ONE — I find a place ready for Regarding

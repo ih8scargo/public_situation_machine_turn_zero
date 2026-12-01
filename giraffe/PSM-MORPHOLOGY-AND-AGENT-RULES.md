@@ -183,3 +183,7 @@ Preserve **THIS HERE RE-STEPPING FRAME** and **THIS NEXT APPROACHING RE-STEPPING
 ### December 1, 2026 · Observationing Harbor
 
 Preserve **THIS ONE FURNISHING TRAVERSALING COB** and **THIS ONE TRAVERSALING FURNISHING COB** as the differentiated offices of one COB. Keep **THIS HERE HERE** a constituted reference and **ABOUT** an appointed bearing. **THE OBSERVATIONING CLASS BELL IS IN SESSIONING** appoints an occasion whose Sounding depends on separate qualification. Keep local returning consequences, outward RE-SOUNDING and prospective **THERE–HERE ENGAGEMENTING** distinct while the name of the local return remains open. [Continuing source passages](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/observationing-harbor/source-passages.md)
+
+### December 1, 2026 · The actual Human Using Arrangementing
+
+Use **RE-STAND COB** for releasing the working COB Relationing. Keep Human departure independent. Inscribe **TRANSVERSE SEAM · Ribbon passage** in the current workshop. Preserve the finite JANUSITE Ribbon, its passage Way, and the transverse supporting SEAM as separate Things. The earlier slit-is-Ribbon inscription remains in its historical custody. [Source and current acceptance](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/source-custody.md)

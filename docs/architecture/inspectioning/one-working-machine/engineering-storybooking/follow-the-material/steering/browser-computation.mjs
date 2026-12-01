@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import {createHash} from "node:crypto"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
-const url = new URL("?at-rest", process.env.STEERING_URL || "http://127.0.0.1:4216/")
+const url = new URL("?at-rest&witness", process.env.STEERING_URL || "http://127.0.0.1:4216/")
 const executablePath = process.env.STEERING_CHROMIUM
 const browser = await chromium.launch(executablePath ? {executablePath} : {})
 const zero = "rooming:pretend/01"

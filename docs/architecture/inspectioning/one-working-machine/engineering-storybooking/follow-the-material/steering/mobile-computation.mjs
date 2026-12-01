@@ -87,7 +87,7 @@ export function connectComputing({geometry, read, apply, inspect}) {
     invoke(beginStringing, geometry, kind)
     if (!$("mobile-editor").hidden) {
       if (!prior) $("mobile-transcript").value = ""
-      if (reveal) $("mobile-editor").scrollIntoView({block: "nearest"})
+      if (reveal && !document.querySelector(".human-composition")) $("mobile-editor").scrollIntoView({block: "nearest"})
     }
   }
   $("mobile-cob").onclick = () => openStringing("fresh")
@@ -174,7 +174,7 @@ export function connectComputing({geometry, read, apply, inspect}) {
     invoke(confirmStringing, geometry, route)
     if (read().computing.operation?.kind === "stringing") {
       inspect("regard")
-      $("mobile-cob").scrollIntoView({block: "center"})
+      if (!document.querySelector(".human-composition")) $("mobile-cob").scrollIntoView({block: "center"})
     }
   }
   $("mobile-confirm").onclick = () => confirm("computational")

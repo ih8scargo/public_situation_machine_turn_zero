@@ -17,7 +17,8 @@ export function transverseRibbon(geometry, degrees = 45) {
   const groundCenter = [center[0], operating.datum.nativeGroundY, center[2]]
   return {
     id: "transverse-Ribbon",
-    office: "THE SLIT IS A RIBBON · OUT OVER ACROSS",
+    office: "TRANSVERSE SEAM · Ribbon passage OUT OVER ACROSS",
+    relation: {support: "transverse SEAM", passage: "Way shaped in correspondence with the Ribbon", material: "finite JANUSITE Ribbon"},
     axis, bar, width, seam, ribbon, swing, degrees, center, groundCenter,
     floor: [[-2, 0, -2], [2, 0, -2], [2, 0, 2], [-2, 0, 2]].map(offset => add(groundCenter, offset)),
     nineTowardZero: [center, groundCenter], zeroTowardNine: [groundCenter, center],
