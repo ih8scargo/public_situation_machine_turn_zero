@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
+import { addSecondComposition } from "./second-geometry.mjs";
+import { architecturalLedger } from "./architecture-ledger.mjs";
 import { add, box, center, times, planes, arrivalStock, sub, norm } from "./model.mjs";
 
 const load = path => JSON.parse(readFileSync(new URL(path, import.meta.url)));
@@ -241,8 +243,8 @@ const alternatives = {
 };
 
 const snapshot = {
-  version:"composementing-read-only/v1",
-  inherited:"9def6572819dc09de94ccf3198619375f41871a7",
+  version:"composementing-read-only/v2",
+  inherited:"45ec3ee77e012920340d0e932bc8697dc528e154",
   sourceRevision:motorSource.sourceRevision,
   world:prior.world,
   frozen:prior.frozen,
@@ -253,9 +255,19 @@ const snapshot = {
   groups, things, directedChain:motorSource.sharedReadbacks[0],
   poses:states.map(([id,label,spotlight,note])=>({id,label,spotlight,note,overrides:overrides[id]??{},alternatives:alternatives[id]??[]})),
 };
+const v12=load("../../geometry/diagrams/room-from-here-v12-witness.json");
+const v13=load("../../geometry/diagrams/one-cubical-doorway-v13-witness.json");
+addSecondComposition(snapshot,{motor:motorSource,world,perch,prior,v12,reference:load("../machine-atlas/third/reference-plates/measurements.json"),
+  cabinet:v13.parts.find(part=>part.id==="doorway:pretend-tc"),
+  rearSupport:v13.parts.find(part=>part.id==="doorway:table-supports")});
+snapshot.ledger=architecturalLedger(snapshot);
 snapshot.revision = createHash("sha256").update(JSON.stringify(snapshot)).digest("hex");
 const output = JSON.stringify(snapshot,null,2)+"\n";
 const file = new URL("composition.json", import.meta.url);
 if (process.argv.includes("--check")) assert.equal(readFileSync(file,"utf8"),output);
 else writeFileSync(file,output);
-console.log(things.length+" registered Things, "+states.length+" Inspectioning poses · "+snapshot.revision);
+const ledgerFile=new URL("architectural-inheritance.json",import.meta.url);
+const ledgerBytes=JSON.stringify(snapshot.ledger,null,2)+"\n";
+if (process.argv.includes("--check")) assert.equal(readFileSync(ledgerFile,"utf8"),ledgerBytes);
+else writeFileSync(ledgerFile,ledgerBytes);
+console.log(snapshot.things.length+" registered Things, "+snapshot.poses.length+" Inspectioning poses · "+snapshot.revision);

@@ -54,7 +54,7 @@ def disposable(spec, original):
             subprocess.run(["tar", "-x", "-C", path], stdin=archive.stdout, check=True)
             assert archive.wait() == 0
         target = folder / PREFIX
-        for file in ("serve.py", "composition.html", "composition.json", "composition.css", "composition-page.mjs", "model.mjs"):
+        for file in ("serve.py", "composition.html", "composition.json", "composition.css", "composition-page.mjs", "model.mjs", "composition-ledger-view.mjs", "roundabout.mjs"):
             (target / file).write_bytes((ATLAS / file).read_bytes())
         assert original.decode().count(find) == 1, name
         defect = original.decode().replace(find, replacement).encode()

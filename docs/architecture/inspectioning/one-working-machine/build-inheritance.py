@@ -122,7 +122,8 @@ COMPOSITION = json.loads((ATLAS / "composition.json").read_text())
 COMPOSITION_IDS = {thing["id"] for thing in COMPOSITION["things"]}
 COMPOSITION_IDENTITIES = {"reg-square": "square", "valve": "pan", "closure": "aperture",
                           "line": "stringing-line", "peri": "glass-reference",
-                          "floor": "gallery-floor", "longhouse": "longhouse-wall"}
+                          "floor": "gallery-floor", "longhouse": "longhouse-wall",
+                          "landing": "landinging", "here": "here-approaching", "next": "next-approaching"}
 
 
 def toy_box():

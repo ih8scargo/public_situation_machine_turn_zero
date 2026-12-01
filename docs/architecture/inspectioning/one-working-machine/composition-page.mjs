@@ -13,9 +13,11 @@ try {
   if (hex(await crypto.subtle.digest("SHA-256",encode.encode(JSON.stringify(body))))!==revision) {
     throw Error("Registered snapshot digest differs");
   }
-  const ancestry = new URL("https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/"+snapshot.inherited+
+  const params=new URL(location.href).searchParams;
+  const sourceURL=(path,revision=snapshot.inherited)=>new URL(path,
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/"+revision+
     "/docs/architecture/inspectioning/one-working-machine/");
-  mountComposition(root,snapshot,{sourceURL:path=>new URL(path,ancestry),initialThing:new URL(location.href).searchParams.get("thing")});
+  mountComposition(root,snapshot,{sourceURL,initialThing:params.get("thing"),inspection:params.get("inspection")});
 } catch (error) {
   root.textContent=error.message;
   root.setAttribute("role","alert");

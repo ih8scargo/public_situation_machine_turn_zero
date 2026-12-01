@@ -75,3 +75,21 @@ The Constitutioning Human's Inaugural COMPOSEMENTING §§TWO–SIX appoints the 
 | Devices and authority | Dedicated touch pan is **NOT FURNISHED**. Mouse and keyboard pan, and touch PIVOTING and spatial pinch stand within exercised Chromium scope. Physical device feel, other engines and consequential application authority are **NOT EXECUTED**. |
 
 The next issued return shall carry VWR-19–24 and APL-07 alongside the inherited identities and exercise deliberate missing-Inscriptioning, wrong/disabled selection and wrong-readback controls on the actual applicable implementation. [Executable gates](verification.md#inaugural-composementing-execution)
+
+## Second COMPOSEMENTING · readable geometry and inheritance
+
+| ID | Permanent requirement |
+| --- | --- |
+| **VWR-25** | Single-action OFF/HOVER/ALL. OFF clears all overlaid Inscriptionings while direct geometry, selection, highlighting, approach and readback remain. Preserve elected visibility through Viewer changes, frozen poses and PRETEND. |
+| **VWR-26** | Reveal attached Inscriptionings with immediate visual distinction on hover. Withdraw temporary display on departure. Furnish equivalent keyboard and touch actions. |
+| **VWR-27** | Retain several Inscriptionings independently. Dismiss one while retaining the Thing and selection. Restore the complete in-frame comparison. |
+| **VWR-28** | Distinguish surfaces, volumes, finite stock, reference envelopes and swept/comparison geometry. Furnish readable surface and wireframe choices with reachable surroundings. |
+| **VWR-29** | The independent Human bearing arrow carries origin, vector, extent, current posture, PIVOTING/PITTONING, invariant reference and variance. External Viewing preserves it. |
+| **VWR-30** | Address CLASPING, UN-CLASPING and COMMON ONWARD in inspectable embodied comparisons. Preserve the immovable Camera through posture and STAGING. Disclose unresolved mounting. |
+| **VWR-31** | Keep the Eye, Ray FOR Regarding, accompanying source, incident Light Ray, individually selectable boundary Rays and illuminating WEDGING distinct. |
+| **VWR-32** | Disclose finite obstruction and in-region classifications independently of external drawing order. Preserve incidence, angular comparisons and limits of illumination evidence. |
+| **VWR-33** | Provide two-way navigation between rendered Thing and stable Architectural Inheritance Ledger entry, including missing, mounted, detached, proposed and YELLOW dispositions. |
+| **VWR-34** | Furnish invariant SIX and particular SEVEN independently, with corner-to-circle bearings, radial/diagonal comparison, Camera height versus Viewing scale, and the independent Groundward circular witness. Return exactly. |
+| **APL-08** | Integrate VWR-25–34 and applicable architectural inheritance gates on an actual native aperture under the existing authority, with its registered Things. |
+
+VWR-01–24 and APL-01–07 retain scope. OFF intentionally hides labels while VWR-19–24 protect attachment, recoverability, selection and readback. APL-01–08 as an operating-shell gate are **NOT APPLICABLE** to the external Atlas and read-only FT and TF charts. Dedicated touch pan remains unfurnished. Physical-device feel and browser-engine parity remain unexecuted. [Second COMPOSEMENTING](second-composition-return.md) · [Architectural Inheritance Ledger](architectural-inheritance.json)

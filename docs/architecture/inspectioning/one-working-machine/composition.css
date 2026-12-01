@@ -95,3 +95,53 @@
   #conjoint-authority { margin-inline-start:0; display:block; }
 }
 @media (prefers-reduced-motion: reduce) { .conjoint-shell button { transition:none; } }
+
+#conjoint-visibility {
+  padding: .4rem .65rem;
+  background: var(--conjoint-panel);
+  border: 1px solid var(--conjoint-line);
+  border-radius: 8px;
+}
+#conjoint-visibility strong { margin-inline-end: .4rem; }
+#conjoint-retained:empty { display: none; }
+.conjoint-shape.is-regarded { --mark: #f9e68d; }
+.conjoint-shape.is-regarded polyline { stroke-width: 3.5; }
+.conjoint-shape.is-regarded circle { stroke: #fff4b5; stroke-width: 3; }
+
+.conjoint-shape > polygon { fill: var(--mark); fill-opacity: .085; stroke: none; pointer-events: visiblePainted; }
+.conjoint-shape[data-form="Annular stock"] > polygon { fill-opacity: .23; }
+.conjoint-shape[data-form="Cabinet comparison"] > polygon { fill-opacity: .18; }
+.conjoint-shape[data-form="Comparison region"] > polygon { fill-opacity: .023; pointer-events: none; }
+.conjoint-shape.is-selected > polygon { fill-opacity: .17; }
+.conjoint-shape[data-thing="human-bearing"] > polyline { stroke: #f3c77e; stroke-width: 3.5; }
+.conjoint-shape[data-thing="illumination-ray"], .conjoint-shape[data-thing="illuminating-wedging"] { --mark: #eab45f; }
+.conjoint-shape[data-thing="regarding-volume"] { --mark: #73b8ea; }
+#conjoint-relation { pointer-events: none; fill: #fbda75; stroke: #fbda75; stroke-width: 2.5; }
+#conjoint-relation polyline { fill: none; stroke-dasharray: 7 6; }
+#conjoint-ledger {
+  width: min(65rem, calc(100% - 1.5rem));
+  height: min(80dvh, 53rem);
+  padding: clamp(.8rem, 2vw, 1.6rem);
+  background: var(--conjoint-panel, #14252b);
+  color: #f1f2e8;
+  border: 1px solid #45676f;
+  border-radius: 14px;
+}
+#conjoint-ledger::backdrop { background: rgb(8 18 21 / .75); }
+#conjoint-ledger header { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+#conjoint-ledger details { border-bottom:1px solid #38555c; padding:.6rem 0; }
+#conjoint-ledger details > :not(summary) { margin:.5rem .45rem; }
+#conjoint-ledger input, #conjoint-ledger select, #conjoint-ledger button {
+  background:#20353d; color:#edf1ea; border:1px solid #38555c; padding:.45rem .62rem; border-radius:.4rem; font:inherit;
+}
+#conjoint-ledger dt { color:#a9ebe3; font-size:.82rem; }
+#conjoint-ledger dd { margin:.15rem 0 .55rem; }
+#conjoint-corner-controls {
+  padding: .4rem .65rem;
+  color: var(--conjoint-accent);
+  border: 1px solid var(--conjoint-line);
+  border-radius: 8px;
+}
+.conjoint-shape[data-thing="corner-reference"] { --mark: #8bd7ee; }
+.conjoint-shape[data-thing="corner-particular"] { --mark: #eeb286; }
+.conjoint-shape[data-form="Measuring lines"] polyline { stroke-dasharray: 4 3; }

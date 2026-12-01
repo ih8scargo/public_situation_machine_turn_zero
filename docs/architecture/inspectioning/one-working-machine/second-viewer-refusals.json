@@ -1,0 +1,67 @@
+{
+  "intactPre": "PASSED",
+  "intactPost": "PASSED",
+  "originalSHA256": "8d0c350ba58715cdcb8e4893787549c7208f42f36a96b5e1f9c3fb5a036eb92d",
+  "trials": [
+    {
+      "id": "off-leaves-overlays",
+      "expected": "VWR-25 OFF clears",
+      "exitCode": 1,
+      "sha256": "1012f38994238ae160946cc51e062a2c742251a6d4e2509c818a8c21474a0bc7"
+    },
+    {
+      "id": "off-deletes-geometry",
+      "expected": "VWR-25 OFF preserves",
+      "exitCode": 1,
+      "sha256": "5ec6595d7634685f95376afdc3079fd4ea716c8d63c0d2e8479864b2109d80d7"
+    },
+    {
+      "id": "dismissal-loses-Thing",
+      "expected": "VWR-27 dismiss keeps",
+      "exitCode": 1,
+      "sha256": "6d157ab32167d497950d908d0770b5dedf9af0610285e89c86b8d72af2872855"
+    },
+    {
+      "id": "hidden-selection-disabled",
+      "expected": "VWR-25 geometry selection works",
+      "exitCode": 1,
+      "sha256": "456e350b49bfbe0e8c371b7bfb987819a698d5383167d6d7e56f506db2c68275"
+    },
+    {
+      "id": "bearing-follows-external-Eye",
+      "expected": "VWR-29 bearing origin independent",
+      "exitCode": 1,
+      "sha256": "ab97384c5c755d58a50d559d28d0b1229d094aa3b1deb9adfa3a5161a9a2265e"
+    },
+    {
+      "id": "Camera-follows-Human",
+      "expected": "VWR-30 Camera invariant",
+      "exitCode": 1,
+      "sha256": "6f959860db7d58a27bfe3ed38ddf5a2c2b3e999302d5a46bfffdf402fe1fb5e4"
+    },
+    {
+      "id": "Light-duplicates-Eye",
+      "expected": "VWR-31 independent illumination origin",
+      "exitCode": 1,
+      "sha256": "c235617f16e6515d0ce0c9313b13ba8aebcacfc115801e7844d60f8451fa52cb"
+    },
+    {
+      "id": "known-obstruction-marked-visible",
+      "expected": "VWR-32 known obstruction",
+      "exitCode": 1,
+      "sha256": "a6f33e7ce5f0666bf98fd2cba7ee17feace6cdc299d1f0c79fc56931cb860b37"
+    },
+    {
+      "id": "redraw-alters-held-address",
+      "expected": "VWR-18 redraw preserves",
+      "exitCode": 1,
+      "sha256": "82538d2ecf5ac1817a7c5e530e3ad844f401b0da977b24ea58b77efda7b854c4"
+    },
+    {
+      "id": "Viewer-substituted-for-particular",
+      "expected": "VWR-34 external Viewing cannot substitute",
+      "exitCode": 1,
+      "sha256": "f251ebf92a5ff9a0e43ce8d73845f7c53fd437f1c45f6eca2d78a6c92b8dbca7"
+    }
+  ]
+}

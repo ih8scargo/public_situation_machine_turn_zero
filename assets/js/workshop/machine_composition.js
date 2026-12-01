@@ -3,13 +3,16 @@ import { mountComposition } from "../../../docs/architecture/inspectioning/one-w
 export const MachineComposition = {
   mounted() {
     const snapshot = JSON.parse(this.el.dataset.snapshot)
-    const base = new URL(
-      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/" + snapshot.inherited +
+    const sourceURL = (path, revision = snapshot.inherited) => new URL(path,
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/" + revision +
       "/docs/architecture/inspectioning/one-working-machine/"
     )
+    const params = new URL(location.href).searchParams
     this.composition = mountComposition(this.el, snapshot, {
       role: this.el.dataset.role,
-      sourceURL: path => new URL(path, base),
+      sourceURL,
+      inspection: params.get("inspection"),
+      initialThing: params.get("thing"),
       confirm: callback => this.pushEvent("confirm_readback", {}, callback),
     })
   },

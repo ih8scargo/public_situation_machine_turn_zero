@@ -1,0 +1,76 @@
+{
+  "intactPre": "PASSED",
+  "intactPost": "PASSED",
+  "trials": [
+    {
+      "id": "missing-Groundward-circle",
+      "diagnostic": "missing circular THIS ONE STANDINGING LANDINGING",
+      "exitCode": 1
+    },
+    {
+      "id": "HERE-substituted-for-Landinging",
+      "diagnostic": "Groundward Landinging requires its independent circular geometry",
+      "exitCode": 1
+    },
+    {
+      "id": "Table-rim-substituted-for-Landinging",
+      "diagnostic": "Groundward Landinging requires its independent circular geometry",
+      "exitCode": 1
+    },
+    {
+      "id": "lost-THREE-SIX-WEDGING",
+      "diagnostic": "AR-15 required signed Relationing witness",
+      "exitCode": 1
+    },
+    {
+      "id": "missing-THREE",
+      "diagnostic": "pp-computer missing required Thing",
+      "exitCode": 1
+    },
+    {
+      "id": "point-THREE",
+      "diagnostic": "pp-computer required six-faced CUBICAL volume",
+      "exitCode": 1
+    },
+    {
+      "id": "wrong-THREE-extent",
+      "diagnostic": "pp-computer appointed extent 3",
+      "exitCode": 1
+    },
+    {
+      "id": "missing-FOUR",
+      "diagnostic": "quadrangling missing required Thing",
+      "exitCode": 1
+    },
+    {
+      "id": "wrong-Table-diameter",
+      "diagnostic": "Table appointed THREE diameter",
+      "exitCode": 1
+    },
+    {
+      "id": "lost-independent-support",
+      "diagnostic": "Table independent four-point support",
+      "exitCode": 1
+    },
+    {
+      "id": "merged-camera-and-projection",
+      "diagnostic": "Camera and Main Projectioning Thing conflated",
+      "exitCode": 1
+    },
+    {
+      "id": "lost-staging-relation",
+      "diagnostic": "AR-05 required signed Relationing witness",
+      "exitCode": 1
+    },
+    {
+      "id": "lost-corner-to-circle",
+      "diagnostic": "AR-10 required signed Relationing witness",
+      "exitCode": 1
+    },
+    {
+      "id": "Camera-advances-with-Regarding",
+      "diagnostic": "Camera moved during embodied Regarding",
+      "exitCode": 1
+    }
+  ]
+}

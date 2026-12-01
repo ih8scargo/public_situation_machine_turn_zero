@@ -88,10 +88,10 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
   function reset() {state={...original};notify();}
   function focus(center) {state={...original,center,distance:center ? 5 : original.distance};notify();}
   describe();
-  function align(center,direction,reciprocal=false) {
+  function align(center,direction,reciprocal=false, distance) {
     const [x,y,z]=direction;
     const degrees=180/Math.PI;
-    state={...original,center,distance:5,projection:"volume",
+    state={...original,center,distance:distance??5,zoom:distance ? state.zoom : original.zoom,projection:"volume",
       yaw:wrap(-Math.atan2(x,z)*degrees-(reciprocal?180:0)),
       pitch:-Math.atan2(y,Math.hypot(x,z))*degrees};
     notify();

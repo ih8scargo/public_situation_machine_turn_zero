@@ -6,7 +6,8 @@
     "office": "Inherited circular locality and mounted SIX frame",
     "historical": "Retained circular Human locality. R01 H=(3,0,−3), radius 1.5 trial; volume independent",
     "standing": "established office; source-backed survey. Compare with L01/L02/L08",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L42"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L42",
+    "compositionAddress": "atlas:thing/landinging"
   },
   {
     "id": "here",
@@ -15,7 +16,8 @@
     "office": "Mounted predecessor of the trial Framing",
     "historical": "Persistent HERE square. Y=0 X 0…6 Z −6…0, signed winding −Y",
     "standing": "source-backed registration. Compare with L01/L02/L08",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L43"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L43",
+    "compositionAddress": "atlas:thing/here-approaching"
   },
   {
     "id": "next",
@@ -24,7 +26,8 @@
     "office": "Successor Framing with signed +UP and +OUT inheritance",
     "historical": "Prospective receiving square. Y=0 X 0…6 Z 0…6; signed boundary",
     "standing": "reference; actual receiving attachment deferred. Prospective receiver",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L44"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L44",
+    "compositionAddress": "atlas:thing/next-approaching"
   },
   {
     "id": "ground",
@@ -426,7 +429,8 @@
     "office": "Accomplished constitutional co-labor. zeroeth-cubical-v1 accomplishment chain",
     "historical": "Accomplished constitutional co-labor. zeroeth-cubical-v1 accomplishment chain",
     "standing": "native rehearsal with guarded consequence. Flat provenance",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L87"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L87",
+    "compositionAddress": "atlas:thing/pointing"
   },
   {
     "id": "spindle",

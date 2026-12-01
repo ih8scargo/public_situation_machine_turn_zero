@@ -27,6 +27,7 @@ async function load(target, options={}) {
   return {page,errors,writes};
 }
 async function focusedCup(page) {
+  await click(page,"labels-all");
   await choose(page,"cup");
   await click(page,"focus");
   await click(page,"isolate");
@@ -38,21 +39,23 @@ async function focusedCup(page) {
 }
 async function direct(page) {
   await click(page,"restore");
+  await element(page,"surface").selectOption("wire");
   await choose(page,"cup");
   await click(page,"focus");
+  await click(page,"labels-off");
+  await choose(page,"seat");
   const point=geometry(page,"cup").locator("circle");
   await point.scrollIntoViewIfNeeded();
   const box=await point.boundingBox();
   const x=box.x+box.width/2,y=box.y+box.height/2;
   const target=await page.evaluate(([x,y])=>document.elementFromPoint(x,y)?.closest("[data-thing]")?.dataset.thing,[x,y]);
-  assert.equal(target,"cup","direct geometry pointer reaches the selected Cup");
-  assert.equal(await inscription(page,"cup").isVisible(),true,"VWR-19 · missing attached Sounding Cup Inscriptioning");
-  // Shift selection while retaining the same camera. The Cup geometry must select itself.
-  await choose(page,"seat");
+  assert.equal(target,"cup","direct geometry pointer reaches the Cup");
   await page.mouse.click(x,y);
   assert.equal((await view(page)).selected,"cup","VWR-20 · direct geometry did not select the Cup");
   assert.equal(await chosen(page),"Rear Sounding Cup","VWR-24 · OUT-Reading-Menting does not correspond to the Cup");
   assert.match(await readback(page).textContent(),/atlas:thing\/cup/);
+  await click(page,"labels-all");
+  assert.equal(await inscription(page,"cup").isVisible(),true,"VWR-19 · missing attached Sounding Cup Inscriptioning");
   assert.ok(await geometry(page,"cup").evaluate(el=>parseFloat(getComputedStyle(el.querySelector("circle")).strokeWidth)>=3));
   const highlight=await inscription(page,"cup").locator("rect").evaluate(el=>getComputedStyle(el).fill);
   assert.equal(highlight,"rgb(249, 230, 141)","visible attached label LIGHTS UP");
@@ -109,7 +112,7 @@ async function rich(page) {
   assert.match(await element(page,"pose-note").textContent(),/intersection/);
   await element(page,"speed").selectOption("slow");
   await click(page,"play");
-  await page.waitForFunction(()=>document.getElementById("conjoint-scene").dataset.pose==="return-material");
+  await page.waitForFunction(()=>document.getElementById("conjoint-scene")?.dataset.pose==="return-material");
   await click(page,"play");
   const paused=await view(page);
   await click(page,"focus");
@@ -127,7 +130,8 @@ async function coverRegistry(page) {
   const ids=new Set(snapshot.things.map(t=>t.id));
   assert.equal(ids.size,snapshot.things.length);
   assert.equal(await element(page,"thing").locator("option").count(),ids.size);
-  assert.equal(await element(page,"pose").locator("option").count(),20);
+  assert.equal(await element(page,"pose").locator("option").count(),snapshot.poses.length);
+  await click(page,"labels-all");
   for(const item of snapshot.things) {
     await choose(page,item.id);
     await click(page,"focus");
@@ -159,6 +163,7 @@ async function touch(target) {
   await click(page,"focus");
   await scene.scrollIntoViewIfNeeded();
   await click(page,"isolate");
+  await click(page,"labels-all");
   await inscription(page,"interim-tail").tap();
   assert.equal(await chosen(page),"Interim Tail of String");
   const before=await view(page);
@@ -237,7 +242,7 @@ try {
       assert.deepEqual(run.writes,[]);
     }
     await Promise.all(["ft","tf"].map(role=>touch(app+"/workshop/conjoint/"+role)));
-    console.log("Atlas registry and 20 poses, FT/TF shared snapshot, reciprocal chart, reconnect/reselect, frozen touch and exact Return passed.");
+    console.log("Atlas registry and all poses, FT/TF shared snapshot, reciprocal chart, reconnect/reselect, frozen touch and exact Return passed.");
   } else {
     console.log("Visible Inscriptioning, geometry selection, LIGHTING UP and corresponding readback gate passed.");
   }

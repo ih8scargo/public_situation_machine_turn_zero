@@ -92,3 +92,7 @@ Read the governing sources before geometry changes. Record both pre-round and po
 ## November 30 · Inaugural COMPOSEMENTING
 
 The Constitutioning Human's direct Regarding issuance adds VWR-19–24 and APL-07 and authorizes the bounded Atlas renewal and two actual read-only reciprocal LiveView Presentationings. Gobbs, consequential operationing, receipts, production custody and development integration remain **HELD**. The return carries pre/post custody, the new Thing register and comparison poses, all inherited numerical controls and the directed next YELLOW witnesses. [Issued scope and post-round return](composition-return.md) · [Direct Regarding rules](viewer-requirements.md#inaugural-composementing--direct-regarding)
+
+## November 30 · Second COMPOSEMENTING and Addenda One/Two
+
+The Human appointed the [Architectural Inheritance Ledger](architectural-inheritance.json) and permanent architecture and Viewer gates. Begin each applicable round with independently pinned shapes, signed relationships and missing offices. Corner-to-circle, distributed WEDGING, the circular Groundward Landinging and THREE-through-SIX retain their own directed witnesses. [Pre/post return and limits](second-composition-return.md) · [Standing verification](verification.md#second-composementing-architecture-and-viewer-gates)

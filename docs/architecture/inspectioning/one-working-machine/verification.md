@@ -154,3 +154,18 @@ SELECT id, lock_version, md5(standing::text)
 FROM experimental_architecture_records
 ORDER BY id;
 ```
+
+## Second COMPOSEMENTING architecture and Viewer gates
+
+Before and after applicable rounds compare the [Architectural Inheritance Ledger](architectural-inheritance.json) to independent pinned sources, generated geometry and rendered geometry on the actual routes. A changed generator or witness cannot alone change expected dimensions, support, signed relation or identity.
+
+    atlas=docs/architecture/inspectioning/one-working-machine
+    node "$atlas/build-composition.mjs" --check
+    node "$atlas/verify-architecture.mjs"
+    node "$atlas/verify-architecture-refusals.mjs"
+    node "$atlas/browser-architecture.mjs"
+    python3 "$atlas/verify-second-viewer-refusals.py"
+
+The independent gate checks inherited Thing identities, CUBICAL faces and dimensions, native annular stock and bore, the four independent support markers, signed invariant Camera, corner/radial/diagonal measures, eight native Groundward sectors, THREE-through-SIX plan, directed register and deterministic obstructions. Actual browser checks exercise visible geometry, direct selection, Ledger navigation, overlays, the two circles, two reciprocal roles, independent Camera/pose control, illumination and held readback. Negative runners isolate one defect per copy with intact pre/post controls. Run the inherited source, numerical, JavaScript, asset and Phoenix gates above. Run the historic d09 Viewer negative runner from the original succession checkpoint ec05d91d3ba186a3c92db8abbc339e3a3f46bd7b and its 4209 baseline. The Second COMPOSEMENTING adds an optional range to shared camera alignment, preserving previous call behavior.
+
+[Startup and verification](second-composition-return.md) · [Architectural refusals](architectural-refusals.json) · [Viewer refusals](second-viewer-refusals.json)
