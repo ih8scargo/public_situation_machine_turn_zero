@@ -12,13 +12,15 @@ ENTRY = HERE.relative_to(ROOT).as_posix()
 ARCHITECTURE = "docs/architecture/"
 DIORAMA = "assets/js/workshop/floatationing/"
 FILES = {
-    ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs")
+    ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs")
 } | {
     ARCHITECTURE + "inspectioning/machine-atlas/third/measurements.json",
     ARCHITECTURE + "inspectioning/machine-atlas/third/joints-witness.json",
     ARCHITECTURE + "inspectioning/one-working-machine/operating-witness.json",
     ARCHITECTURE + "inspectioning/one-working-machine/motor-witness.json",
     ARCHITECTURE + "geometry/diagrams/opening-slice-projection-v15-witness.json",
+    ARCHITECTURE + "geometry/diagrams/cubical-witness.json",
+    ARCHITECTURE + "inspectioning/one-working-machine/composition.json",
 } | {
     DIORAMA + name for name in ("renderer.js", "aperture.js", "inspection.js")
 }
@@ -28,10 +30,12 @@ class WitnessHandler(SimpleHTTPRequestHandler):
     extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".mjs": "text/javascript"}
 
     def send_head(self):
-        path = urlsplit(self.path).path
+        request = urlsplit(self.path)
+        path = request.path
         if path == "/":
             self.send_response(302)
-            self.send_header("Location", "/" + ENTRY + "/index.html")
+            query = "?at-rest" if request.query == "at-rest" else ""
+            self.send_header("Location", "/" + ENTRY + "/index.html" + query)
             self.end_headers()
             return None
         if path.removeprefix("/") not in FILES:

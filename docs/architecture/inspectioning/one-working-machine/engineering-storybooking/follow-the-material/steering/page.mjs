@@ -1,14 +1,20 @@
 import {
-  appoint, cameraFor, choosePocket, comeAboard, currentTerm, fashion, materialScene, pick,
+  addressAt, appoint, cameraFor, choosePocket, comeAboard, currentTerm, fashion, levelName, materialScene, pick,
   prepare, present, project, reference, regard, reregard, reStep, sources, start, takeNeedle, targetsFor, targetVertices,
 } from "./model.mjs"
+import {innerRibbon, world} from "./footing-geometry.mjs"
+import {
+  acquireFooting, compareNextStock, composedAtRest, createInnerPocket, inspectCeiling,
+  qualifyEntry, stageFooting, stepFrame, witnessPassage,
+} from "./restep.mjs"
 import {add, look, near, scale} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
 let geometry, material, state
-let scene = "regard"
+let foldProgress = 1
+let scene = new URLSearchParams(location.search).has("at-rest") ? "frames" : "regard"
 
 function svg(tag, attributes, content) {
   const element = document.createElementNS("http://www.w3.org/2000/svg", tag)
@@ -53,7 +59,7 @@ function mark(point, camera, label, style = "fine") {
 function drawRegarding(address, targets) {
   const camera = cameraFor(geometry, address.index)
   const seating = geometry.operating.datum.seat
-  const exterior = {...look([11, 7, 12], [4.5, 1, -2.5], 1.85), aspect: 1}
+  const exterior = {...look([11, 7, 12], [4.5, address.turn / 2, -2.5], 1.85), aspect: 1}
   course(geometry.helix, exterior, "helix")
   course(geometry.operating.assembly.frames[0].groundFace, exterior, "fine", true)
   course(geometry.operating.assembly.frames[0].face, exterior, "fine", true)
@@ -82,20 +88,20 @@ function drawRegarding(address, targets) {
   for (const target of [...targets].reverse()) {
     // Pocketings share the source ray. Separate their display footprints vertically
     // with camera viewports only when more than one candidate is visible.
-    const viewport = pocketCamera(address, target, targets.length)
+    const viewport = pocketCamera(address, target, targets)
     const vertices = targetVertices(target).map(point => project(point, viewport, size))
     const style = target.key === state.view.pocket ? "chosen" : "patch"
     polyline(vertices, style, true, {"data-pocket": target.key})
     const midpoint = project(target.center, viewport, size)
-    text(midpoint.x, midpoint.y + 5, "P" + target.ordinal, {"text-anchor": "middle"})
+    text(midpoint.x, midpoint.y + 5, target.parent ? "WITHIN " + target.depth : "P" + target.ordinal, {"text-anchor": "middle"})
   }
   text(24, 578, "Projection · " + address.source.id + " edge · " + address.source.angle.toFixed(3) + "°")
 }
 
-function pocketCamera(address, target, count) {
-  if (count === 1) return cameraFor(geometry, address.index)
+function pocketCamera(address, target, targets) {
+  if (targets.length === 1) return cameraFor(geometry, address.index)
   const regionalAim = [...address.edge]
-  regionalAim[1] += (Math.min(count, 4) / 2 - target.ordinal + .5) * .58
+  regionalAim[1] += (targets.length / 2 - targets.indexOf(target) - .5) * .58
   return {...look(address.eye, regionalAim, 1.3), aspect: 1}
 }
 
@@ -152,13 +158,97 @@ function drawMaterial() {
   }
 }
 
+function drawFraming() {
+  const archived = scene === "archive" ? state.framework.history.at(-1) : null
+  const {registers, ribbon, trial, probe, footings} = archived ?? state.framework
+  const frame = registers.current.frame
+  const camera = {...look(world(frame, [6, 6.75, -8]), world(frame, [-.1, 1.8, 1.15]), 2.15), aspect: 1}
+  if (scene === "cubical") {
+    const six = registers.whole
+    const sourceCamera = {...look([12, 8, -11], [3, 3, 2.5], 2.4), aspect: 1}
+    six.edges.forEach(edge => course(edge.map(i => six.vertices[i]), sourceCamera, "fine"))
+    course(six.inauguralApproach, sourceCamera, "active")
+    mark(six.inauguralApproach[0], sourceCamera, "Ground")
+    mark(six.inauguralApproach[1], sourceCamera, "R32 · straight UP halfway", "active")
+    text(24, 565, "Whole SIX source chart · local bisection ceiling THREE")
+    return
+  }
+  course(frame.groundFace, camera, "fine", true)
+  course(registers.here.face, camera, "fine", true)
+  if (scene === "frames") {
+    for (const sector of registers.standing.circle) course(sector, camera, "helix")
+    const roof = registers.ceiling.corners
+    course(roof, camera, "active", true)
+    mark(roof[0], camera, "Current ceiling", "active")
+    if (registers.next) {
+      course(registers.next.face, camera, "prospective", true)
+      course([registers.next.bearing.from, registers.next.bearing.toward], camera, "prospective")
+      mark(registers.entry.point, camera, "Next entry · prospective")
+    }
+    mark(registers.standing.center, camera, "Circular Groundward Landinging")
+    text(24, 558, "FOUR HERE / TOWARD · minimum " + registers.capacity + " available")
+    text(24, 579, "Current framing kept through " + footings.length + " local Footing(s)")
+    return
+  }
+  const candidate = probe ?? trial?.ribbon
+  const incoming = probe?.bands[0] ?? trial?.footing
+  const shown = candidate && foldProgress < 1
+    ? innerRibbon([...footings, incoming], registers, foldProgress)
+    : candidate ?? ribbon
+  course(shown.feed.lead.map(point => world(frame, point)), camera, "prospective")
+  mark(registers.aperture.center, camera, "Fixed feed center", "active")
+  shown.bands.forEach((band, slot) => {
+    const style = slot === 0 ? "active" : "helix"
+    course(band.sections.map(({point}) => world(frame, point)), camera, style)
+    band.sections.filter((_, i) => i % 12 === 0).forEach(section =>
+      course(section.corners.map(point => world(frame, point)), camera, "fine", true))
+  })
+  if (shown.overpass.overlap) {
+    const {first, second} = shown.overpass
+    course([first.point, second.point].map(point => world(frame, point)), camera, "interference")
+    mark(world(frame, second.point), camera, "Finite recontact", "interference")
+  }
+  text(24, 560, "Continuous .16 × .04 strip · newest nearest floor")
+  text(24, 580, (archived ? "DEFORMATIONING · prior framed Standing" : probe ? "Stock comparison" :
+    trial ? "Staged comparison" : "Retained PRETEND material") +
+    " · " + shown.bands.length + " fold(s)" + (candidate ? " · " + Math.round(foldProgress * 100) + "%" : ""))
+}
+
+function drawPointer() {
+  const term = currentTerm(state)
+  const extent = term?.extent ?? state.framework.footings.at(-1)?.extent
+  if (!extent) {
+    text(24, 560, "Take the Needle and enter the particular material.")
+    return
+  }
+  const {head, interimTail, length} = extent
+  const midpoint = scale(add(head.point, interimTail.point), .5)
+  const camera = {...look(add(midpoint, [.10, .16, .32]), midpoint, 1.1), aspect: 1}
+  course([head.point, interimTail.point], camera, "active")
+  mark(head.point, camera, "Head")
+  mark(interimTail.point, camera, "Interim Tail")
+  mark(midpoint, camera, "Pointer · exact extent reference")
+  text(24, 560, "Held signed measure " + length.toFixed(9) + " · revision " + extent.pointer.revision)
+}
+
+const ribbonSummary = ribbon => ({...ribbon,
+  bands: ribbon.bands.map(({sections, ...band}) => ({...band, sectionCount: sections.length}))})
+
+function frameworkReadback() {
+  const {registers, material, footings, ribbon, trial, probe, ceiling, passage, entry, history, result} = state.framework
+  return {registers, material, footings, ribbon: ribbonSummary(ribbon),
+    trial: trial && {footing: trial.footing, ribbon: ribbonSummary(trial.ribbon)},
+    probe: probe && ribbonSummary(probe),
+    ceiling, passage, entry, history: history.map(({ribbon, ...standing}) => ({...standing, ribbon: ribbonSummary(ribbon)})), result}
+}
+
 function options(element, values, selected) {
   element.replaceChildren(...values.map(([value, label]) => new Option(label, value)))
   element.value = selected
 }
 
 function render() {
-  const address = geometry.addresses[state.view.index]
+  const address = addressAt(geometry, state.view.index)
   const targets = targetsFor(state, geometry)
   const term = currentTerm(state)
   const same = state.held?.pocket === state.view.pocket
@@ -167,9 +257,12 @@ function render() {
 
   drawing.replaceChildren()
   if (scene === "regard") drawRegarding(address, targets)
+  else if (["frames", "cubical", "ribbon", "archive"].includes(scene)) drawFraming()
+  else if (scene === "pointer") drawPointer()
   else drawMaterial()
   $("caption").textContent = scene === "regard"
-    ? "ROOMING " + (address.index + 1) + " · " + ((address.turn + 1) * 8) + " extents"
+    ? address.turn < 0 ? levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)
+      : "ROOMING " + (address.index + 1) + " · " + ((address.turn + 1) * 8) + " extents"
     : $("scene").selectedOptions[0].textContent
 
   $("standing").textContent = state.pose + (state.cob.ready ? " · COB ready ALONGSIDE" : " · UN-CLASPED")
@@ -177,10 +270,10 @@ function render() {
     ? (same ? "Holding " : "Holding elsewhere · ") + term.material + " · " + state.held.pocket + " · TERM " + term.number + " · revision " + term.revision
     : state.cob.returnedFrom ? "COB returned TOWARD HERE · arc of SIX · material standing OVER ACROSS" : ""
   $("aboard").disabled = state.aboard
-  $("prev").disabled = !state.aboard || address.index === 0
-  $("next").disabled = !state.aboard || address.index === geometry.addresses.length - 1
-  $("down").disabled = !state.aboard || address.turn === 0
-  $("up").disabled = !state.aboard || address.turn === 2
+  $("prev").disabled = !state.aboard || !addressAt(geometry, address.index - 1)
+  $("next").disabled = !state.aboard || !addressAt(geometry, address.index + 1)
+  $("down").disabled = !state.aboard || address.turn === geometry.minLevel
+  $("up").disabled = !state.aboard || address.turn === geometry.maxLevel
   $("rooming").disabled = !state.aboard
   $("reference").disabled = !state.aboard
   $("pocket").disabled = !state.aboard
@@ -197,12 +290,26 @@ function render() {
     ? state.lastPassage.message ?? "Qualified PRETEND · actual acquisition false · receipt and payout nil" : ""
   $("rooming").value = state.view.index
   $("reference").value = state.view.reference
+  $("level-status").textContent = levelName(address.turn) + " · " + (delta === 0 ? "AT reference" :
+    Math.abs(delta) + (delta > 0 ? " ABOVE " : " BELOW ") + levelName(state.view.reference))
+  const {registers, footings, ceiling, entry, result, history} = state.framework
+  $("frame-status").textContent = registers.current.name + " " + (state.framework.frameIndex + 1) + " · " + footings.length + " local / minimum " +
+    registers.capacity + " · ceiling " + (ceiling ? "inspected" : "furnished") + " · entry " +
+    (entry ? "qualified PRETEND" : registers.entry ? "prospective" : "outside furnished witness") +
+    (registers.next ? " · COB TOWARD next Landinging" : "") +
+    (history.length ? " · PRETEND frame changes " + history.length : "")
+  $("frame-action").textContent = result ? result.status + " · " + result.message : ""
+  $("scene").querySelector('[value="archive"]').disabled = history.length === 0
+  $("fold-progress").disabled = scene !== "ribbon" || !(state.framework.trial || state.framework.probe)
+  $("fold-progress").value = Math.round(foldProgress * 100)
+  $("fold-percent").textContent = $("fold-progress").value + "%"
   const registered = Object.keys(state.grounding)
   options($("recall"), [["", "Appointed Pocketings"], ...registered.map(key => [key, key])], "")
   $("recall").disabled = !registered.length
   options($("pocket"), [["", "Select"], ...targets.map(target =>
-    [target.key, target.ordinal + " · " + target.distance.toFixed(3)])], state.view.pocket ?? "")
+    [target.key, (target.parent ? "WITHIN " + target.depth : target.ordinal) + " · " + target.distance.toFixed(3)])], state.view.pocket ?? "")
   const write = (id, value) => { $(id).textContent = JSON.stringify(value, null, 2) }
+  write("frame-readback", frameworkReadback())
   write("grounding", state.grounding)
   write("toward", state.towardStanding)
   write("readback", {current: state.view, address, aboveBelow: delta === 0 ? "AT reference" : delta > 0 ? "ABOVE" : "BELOW",
@@ -214,9 +321,13 @@ function update(newState) {
   render()
 }
 
+function view(name) {
+  scene = name
+  $("scene").value = name
+}
+
 function steer(index) {
-  scene = "regard"
-  $("scene").value = scene
+  view("regard")
   update(regard(state, geometry, index))
 }
 
@@ -230,18 +341,20 @@ async function load() {
     if (!response.ok) throw Error("Could not read " + path)
     return [key, await response.json()]
   }))
-  geometry = prepare(Object.fromEntries(pairs))
+  geometry = prepare(Object.fromEntries(pairs), {minLevel: -2})
   material = materialScene(geometry)
-  state = start()
-  options($("rooming"), geometry.addresses.map(address => [address.index, address.key]), 0)
-  options($("reference"), [[0, "Inaugural level"], [1, "Level TWO"], [2, "Level THREE"]], 0)
+  state = composedAtRest(start(), geometry)
+  view(scene)
+  options($("rooming"), geometry.addresses.map(address => [address.index,
+    levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)]), 0)
+  options($("reference"), geometry.levels.map(level => [level, levelName(level)]), 0)
   $("aboard").onclick = () => update(comeAboard(state))
   $("prev").onclick = () => steer(state.view.index - 1)
   $("next").onclick = () => steer(state.view.index + 1)
   $("down").onclick = () => steer(state.view.index - 8)
   $("up").onclick = () => steer(state.view.index + 8)
   $("rooming").onchange = event => steer(Number(event.target.value))
-  $("reference").onchange = event => update(reference(state, Number(event.target.value)))
+  $("reference").onchange = event => update(reference(state, Number(event.target.value), geometry))
   $("pocket").onchange = event => update(choosePocket(state, targetsFor(state, geometry).find(target => target.key === event.target.value)))
   $("appoint").onclick = () => update(appoint(state, chosen()))
   $("recall").onchange = event => {
@@ -259,12 +372,23 @@ async function load() {
     scene = event.target.value
     render()
   }
+  $("frame-view").onclick = () => { view("frames"); render() }
+  $("nested").onclick = () => { view("regard"); update(createInnerPocket(state, geometry, "within")) }
+  $("adjacent").onclick = () => { view("regard"); update(createInnerPocket(state, geometry, "adjacent")) }
+  $("stage-fold").onclick = () => { foldProgress = 1; view("ribbon"); update(stageFooting(state, geometry)) }
+  $("acquire-fold").onclick = () => { foldProgress = 1; view("ribbon"); update(acquireFooting(state)) }
+  $("stock-probe").onclick = () => { foldProgress = 1; view("ribbon"); update(compareNextStock(state)) }
+  $("fold-progress").oninput = event => { foldProgress = Number(event.target.value) / 100; render() }
+  $("ceiling").onclick = () => { view("frames"); update(inspectCeiling(state)) }
+  $("passage").onclick = () => update(witnessPassage(state))
+  $("entry").onclick = () => { view("frames"); update(qualifyEntry(state)) }
+  $("advance-frame").onclick = () => { view("frames"); update(stepFrame(state, geometry)) }
   drawing.addEventListener("click", event => {
     if (scene !== "regard" || !state.aboard) return
     const {left, top, width} = drawing.getBoundingClientRect()
-    const address = geometry.addresses[state.view.index]
+    const address = addressAt(geometry, state.view.index)
     const targets = targetsFor(state, geometry)
-    const hits = targets.map(target => pick(pocketCamera(address, target, targets.length),
+    const hits = targets.map(target => pick(pocketCamera(address, target, targets),
       [target], event.clientX - left, event.clientY - top, width)).filter(Boolean)
     hits.sort((a, b) => a.depth - b.depth)
     if (hits[0]) update(choosePocket(state, hits[0].target))

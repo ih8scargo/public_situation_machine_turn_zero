@@ -9,6 +9,8 @@ export const sources = {
   operating: oneWorkingMachine + "/operating-witness.json",
   motor: oneWorkingMachine + "/motor-witness.json",
   room: "docs/architecture/geometry/diagrams/opening-slice-projection-v15-witness.json",
+  composition: oneWorkingMachine + "/composition.json",
+  cubical: "docs/architecture/geometry/diagrams/cubical-witness.json",
 }
 
 const up = [0, 1, 0]
@@ -24,38 +26,53 @@ const letters = ["R", "O1", "O2", "M"]
 const slots = ["r1", "o1", "o2", "m1"]
 export const cob = "THIS ONE NEVER-ENDING BOBBINING STRINGING THING"
 
-export function prepare({atlas, joints, operating, motor, room}) {
+export function prepare({atlas, joints, operating, motor, room, composition, cubical}, {minLevel = 0} = {}) {
   const rooms = atlas.reinspection.roomings
   const coil = operating.assembly.coil
   const pitch = coil[0][1] - coil[samplesPerTurn][1]
   const footingRadians = operating.appointments.footingTurn * 2 * Math.PI
-  const nativePitch = coil.slice(0, samplesPerTurn + 1).reverse()
-  const helix = Array.from({length: turns}, (_, turn) =>
-    nativePitch.map(point => add(point, riseBy(turn * pitch)))).flat()
-  const addresses = Array.from({length: turns * roomingsPerTurn}, (_, index) => {
-    const turn = Math.floor(index / roomingsPerTurn)
-    const ordinal = index % roomingsPerTurn
-    const source = rooms[ordinal]
+  const maxLevel = turns - 1
+  const levels = Array.from({length: turns - minLevel}, (_, offset) => minLevel + offset)
+  function coilReading(level, offset) {
+    const sourceSample = samplesPerTurn - offset - level * samplesPerTurn
+    const native = level <= 0 ? coil[sourceSample] : null
+    const point = native ?? add(coil[samplesPerTurn - offset], riseBy(level * pitch))
+    return {point, sourceSample, support: native ? "native sample" : "periodic PRETEND continuation"}
+  }
+  const helix = levels.flatMap(level =>
+    Array.from({length: samplesPerTurn + 1}, (_, offset) => coilReading(level, offset).point))
+  const addresses = levels.flatMap(turn => rooms.map((source, ordinal) => {
+    const index = turn * roomingsPerTurn + ordinal
     const phaseIndex = samplesPerTurn - ordinal * step
-    const helicalPoint = add(coil[phaseIndex], riseBy(turn * pitch))
+    const {point: helicalPoint, sourceSample, support} = coilReading(turn, ordinal * step)
     const rise = helicalPoint[1] - coil[samplesPerTurn][1]
+    const key = turn < 0 ? "rooming:pretend/level" + turn + "/" + pad(ordinal + 1) : "rooming:pretend/" + pad(index + 1)
     return {
-      key: "rooming:pretend/" + pad(index + 1), index, ordinal, turn, source,
-      phaseIndex, helicalPoint, rise, cylinderRadians: index * footingRadians,
+      key, index, ordinal, turn, source, sourceSample, support, phaseIndex, helicalPoint, rise,
+      cylinderRadians: index * footingRadians,
       eye: add(atlas.eye, riseBy(rise)), edge: add(source.edge, riseBy(rise)),
       readback: turnAbout(source.u, [0, 0, 0], up, -source.angle * Math.PI / 180),
     }
-  })
+  }))
   const returnArc = {
     id: "room:six-arc", source: "snail-radial-arc-v1 · Layering ZERO world samples",
     points: [...coil].reverse(), purchases: [120, 96, 72, 48, 24, 0],
     scope: "Reciprocal reference readback with an unfitted physical return join",
   }
-  return {atlas, joints, operating, motor, room, pitch, helix, addresses, returnArc}
+  return {atlas, joints, operating, motor, room, composition, cubical, pitch, helix, addresses, returnArc,
+    levels, minLevel, maxLevel, byIndex: new Map(addresses.map(address => [address.index, address]))}
+}
+
+export const addressAt = (geometry, index) => geometry.byIndex.get(index)
+
+export function levelName(level) {
+  if (level === 0) return "LEVEL ZERO"
+  return "LEVEL " + (level > 0 ? "+" + level : "−" + Math.abs(level))
 }
 
 export function pocket(geometry, index, standing = null) {
-  const address = geometry.addresses[index]
+  const address = addressAt(geometry, index)
+  if (!address) return null
   if (standing && standing.room !== address.key) return null
   const distance = standing ? standing.tail + first : first
   if (distance > address.source.limit - .10) return null
@@ -65,7 +82,7 @@ export function pocket(geometry, index, standing = null) {
   return {
     key: address.key + "/pocketing/" + pad(ordinal), room: address.key,
     road: address.key + "/road/1", atlas: address.source.id, world: geometry.atlas.world,
-    phaseIndex: address.phaseIndex, turn: address.turn, ordinal, distance, center,
+    phaseIndex: address.phaseIndex, sourceSample: address.sourceSample, turn: address.turn, ordinal, distance, center,
     atlasBaseline: geometry.atlas.baseline, zero: geometry.operating.datum.worldZero, sourceEye: geometry.atlas.eye,
     appointmentBy: "THIS ONE CONSTITUTIONING HUMAN FROM HERE", authority: "isolated PRETEND witness",
     limit: address.source.limit, edge: address.edge, signedRay: address.source.u,
@@ -73,7 +90,7 @@ export function pocket(geometry, index, standing = null) {
 }
 
 export function cameraFor(geometry, index) {
-  const address = geometry.addresses[index]
+  const address = addressAt(geometry, index)
   return {...look(address.eye, address.edge, 1.3), aspect: 1}
 }
 
@@ -115,7 +132,7 @@ export function comeAboard(state) {
 }
 
 export function regard(state, geometry, index) {
-  if (!state.aboard || !geometry.addresses[index]) return state
+  if (!state.aboard || !addressAt(geometry, index)) return state
   return {...state, view: {...state.view, index, pocket: null}}
 }
 
@@ -127,8 +144,8 @@ export function choosePocket(state, target) {
 export function reregard(state, geometry, key) {
   const target = state.grounding[key]
   if (!target) return state
-  const index = geometry.addresses.findIndex(address => address.key === target.room)
-  return choosePocket(regard(state, geometry, index), target)
+  const address = geometry.addresses.find(candidate => candidate.key === target.room)
+  return address ? choosePocket(regard(state, geometry, address.index), target) : state
 }
 
 export function present(state, presentation) {
@@ -136,8 +153,8 @@ export function present(state, presentation) {
   return {...state, view: {...state.view, presentation}}
 }
 
-export function reference(state, turn) {
-  if (!Number.isInteger(turn) || turn < 0 || turn >= turns) return state
+export function reference(state, turn, geometry = {minLevel: 0, maxLevel: turns - 1}) {
+  if (!Number.isInteger(turn) || turn < geometry.minLevel || turn > geometry.maxLevel) return state
   return {...state, view: {...state.view, reference: turn}}
 }
 
@@ -172,11 +189,26 @@ function updateTerm(state, term) {
     [key]: {...file, terms: [...file.terms.slice(0, -1), term]}}}
 }
 
+export function settleHeld(state, term) {
+  return {...updateTerm(state, term), held: null}
+}
+
+export function stringExtent(target, term) {
+  const length = Math.hypot(.045 * [...graphemes.segment(term.text)].length, .14)
+  const head = {distance: target.distance, point: target.center}
+  const interimTail = {distance: head.distance + length, point: add(head.point, scale(target.signedRay, length))}
+  const id = term.id + "/extent/" + term.revision
+  return {id, head, interimTail, length, signedRay: target.signedRay,
+    pointer: {office: "Pointer / Extenter", exactReference: id, pocketing: target.key, term: term.id,
+      revision: term.revision, world: target.world, interval: [head.distance, interimTail.distance]}}
+}
+
 export function fashion(state, text) {
   const term = currentTerm(state)
   if (!term || state.view.pocket !== state.held.pocket || state.view.presentation !== "Square" || term.text === text) return state
   const revision = term.revision + 1
-  return updateTerm(state, {...term, text, revision, revisions: [...term.revisions, {revision, text}]})
+  const next = {...term, text, revision, revisions: [...term.revisions, {revision, text}]}
+  return updateTerm(state, {...next, extent: stringExtent(state.grounding[state.held.pocket], next)})
 }
 
 export function tailOf(state, target) {
@@ -193,7 +225,10 @@ export function targetsFor(state, geometry) {
     if (!next) break
     targets.push(next)
   }
-  return targets
+  const selected = state.grounding[state.view.pocket]
+  const registered = targets.map(target => state.grounding[target.key] ?? target)
+  if (selected?.room === targets[0].room && !registered.some(target => target.key === selected.key)) registered.push(selected)
+  return registered
 }
 
 function readMaterial(geometry) {
@@ -262,7 +297,7 @@ export function reStep(state, geometry, route) {
   const term = currentTerm(state)
   if (!term || state.held.pocket !== state.view.pocket) return refusal(state, "Return to the held Pocketing.")
   const target = state.grounding[state.held.pocket]
-  const tail = target.distance + Math.hypot(.045 * [...graphemes.segment(term.text)].length, .14)
+  const tail = term.extent?.interimTail.distance ?? Infinity
   if (term.text !== "ROOM" || target.room !== "rooming:pretend/01" || target.ordinal !== 1 || tail > target.limit - .10) {
     return refusal(state, "The inherited signed receiving comparison is qualified for ROOM at the first Pocketing.")
   }

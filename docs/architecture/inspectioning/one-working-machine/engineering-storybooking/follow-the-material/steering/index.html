@@ -13,6 +13,8 @@
   svg:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #f5ce83; outline-offset: 2px; }
   svg text { fill: #e4eee9; font: 500 15px system-ui, sans-serif; pointer-events: none; }
   .fine { stroke: #658784; fill: none; stroke-width: 1.2; }
+  .prospective { stroke: #779de1; stroke-dasharray: 6 4; fill: none; stroke-width: 2; }
+  .interference { stroke: #f49b82; stroke-width: 2; fill: none; }
   .helix, .tube { stroke: #74c7c0; fill: none; stroke-width: 2; }
   .seam { stroke: #829d91; stroke-dasharray: 6 5; }
   .active { stroke: #f5ce83; fill: none; stroke-width: 2.6; }
@@ -58,6 +60,7 @@
         <label>ROOMING <select id="rooming"></select></label>
         <label>RE-reference <select id="reference"></select></label>
       </div>
+      <output id="level-status"></output>
     </fieldset>
     <fieldset>
       <legend>Appoint and Fashion</legend>
@@ -74,11 +77,31 @@
     <fieldset>
       <legend>Follow the material</legend>
       <div class="controls">
-        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
+        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
         <label>RE-STEP comparison <select id="route"><option value="native">Native Seat Pan</option><option value="relieved">Earlier relieved PRETEND</option></select></label>
         <button id="restep">Try qualified PRETEND RE-STEP</button>
       </div>
       <output id="action" aria-live="polite"></output>
+    </fieldset>
+    <fieldset>
+      <legend>RE-STEPPING Machine · PRETEND</legend>
+      <output id="frame-status" aria-live="polite"></output>
+      <div class="controls">
+        <button id="frame-view">Regard the furnished framing</button>
+        <button id="nested">Appoint Pocketing WITHIN</button>
+        <button id="adjacent">Appoint side-by-side Pocketing</button>
+        <button id="stage-fold">Stage the held Footing</button>
+        <button id="acquire-fold">Acquire local Footing · PRETEND</button>
+        <button id="stock-probe">Compare next full-size stock</button>
+        <button id="ceiling">Inspect current ceiling</button>
+        <button id="passage">Witness PRETEND passage and securing</button>
+        <button id="entry">Qualify next-frame entry</button>
+        <button id="advance-frame">RE-STEP into next frame · PRETEND</button>
+      </div>
+      <label>Fold preview <input type="range" id="fold-progress" min="0" max="100" value="100" disabled></label>
+      <output for="fold-progress" id="fold-percent">100%</output>
+      <output id="frame-action" aria-live="polite"></output>
+      <details><summary>Framing, Footings and material computation</summary><pre id="frame-readback"></pre></details>
     </fieldset>
     <details><summary>GROUNDING EN-STANDING-MENTING FOLDER FILE</summary><pre id="grounding"></pre></details>
     <details><summary>TOWARD-STANDING FOLDER FILE</summary><pre id="toward"></pre></details>
