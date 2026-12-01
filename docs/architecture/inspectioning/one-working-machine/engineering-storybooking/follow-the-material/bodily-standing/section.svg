@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 592" role="img" aria-labelledby="title desc">
+  <title id="title">Paired center section of the centrally threaded Arrangementing</title>
+  <desc id="desc">A schematic showing the Table chart and reciprocal seated chart, matched at two landmarks by a PRETEND translation. The existing closed THREE top remains a refusal witness. The axle through-opening and the material outlet are unmeasured.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path fill="#2e6358" d="M0 0L8 4 0 8Z"/>
+    </marker>
+    <style>
+      text {font-family: system-ui, sans-serif; fill:#152a36}
+      .heading {font-size:29px;font-weight:725}
+      .subtitle{font-size:16px;fill:#385562}
+      .panel{font-size:20px;font-weight:725}
+      .label{font-size:15px;font-weight:560}
+      .small{font-size:13px;fill:#385562}
+      .coord{font-size:13px;font-family:ui-monospace, monospace;fill:#385562}
+      .source{stroke:#203b4a;stroke-width:2.5;fill:none}
+      .intent{stroke:#2e6358;stroke-width:2.6;stroke-dasharray:7 5;fill:none}
+      .refusal{stroke:#a14335;stroke-width:2.8;stroke-dasharray:5 4;fill:none}
+    </style>
+  </defs>
+  <rect width="1040" height="592" rx="20" fill="#f3f3ed"/>
+  <text x="35" y="50" class="heading">One central Arrangementing in two readings</text>
+  <text x="36" y="77" class="subtitle">Side section for Regarding · PRETEND registration · schematic profile</text>
+  <rect x="32" y="101" width="474" height="398" rx="15" fill="#fffef9" stroke="#cad4d2"/>
+  <rect x="534" y="101" width="474" height="398" rx="15" fill="#fffef9" stroke="#cad4d2"/>
+  <text x="53" y="137" class="panel">Table-relative chart</text>
+  <text x="555" y="137" class="panel">Seated reciprocal chart</text>
+  <text x="54" y="160" class="small">COB stands UP ONE from the Table.</text>
+  <text x="555" y="160" class="small">Human HERE. Reciprocal Computer office DOWN UNDER.</text>
+
+  <path d="M238 185V461M737 230V461" class="intent"/>
+  <circle cx="238" cy="209" r="11" fill="#deebdf" stroke="#2e6358" stroke-width="2"/>
+  <path d="M238 219C237 229 231 231 239 246" class="intent"/>
+  <text x="260" y="205" class="label">Little Crystal Ball</text>
+  <text x="260" y="224" class="small">Historical upper tip</text>
+  <path d="M210 249H266L253 273L266 298H210L222 273Z" fill="#deebdf" stroke="#2e6358" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="62" y="273" class="label">Hourglass / body</text>
+  <text x="62" y="292" class="small">Original support office</text>
+  <circle cx="238" cy="267" r="5" fill="#2e6358"/>
+  <text x="276" y="264" class="label">COB level C</text>
+  <text x="276" y="283" class="coord">(6, 4, −2)</text>
+
+  <rect x="94" y="321" width="127" height="12" rx="2" fill="#e3ebeb" stroke="#203b4a" stroke-width="2"/>
+  <rect x="255" y="321" width="143" height="12" rx="2" fill="#e3ebeb" stroke="#203b4a" stroke-width="2"/>
+  <path d="M219 318L227 330H249L257 318" class="intent"/>
+  <circle cx="238" cy="327" r="5" fill="#2e6358"/>
+  <text x="58" y="313" class="small">Table and bore</text>
+  <text x="274" y="353" class="coord">T (6, 3, −2)</text>
+  <path d="M151 327H329V459H151Z" class="source"/>
+  <path d="M221 327H255" class="refusal"/>
+  <text x="173" y="394" class="label">Old THREE envelope</text>
+  <text x="173" y="417" class="small">Closed-face refusal</text>
+  <text x="173" y="438" class="small">Lower clearance unmeasured</text>
+
+  <circle cx="737" cy="211" r="15" fill="#e3ebeb" stroke="#203b4a" stroke-width="2"/>
+  <path d="M737 226L730 244L746 264H776M730 244L760 241" class="source"/>
+  <path d="M697 245V267H801" class="source"/>
+  <circle cx="737" cy="267" r="5" fill="#2e6358"/>
+  <text x="810" y="264" class="label">Seat ONE</text>
+  <text x="810" y="284" class="coord">S (3, 1, −3)</text>
+  <path d="M601 327H930" class="source"/>
+  <circle cx="737" cy="327" r="5" fill="#2e6358"/>
+  <text x="778" y="316" class="coord">P (3, 0, −3)</text>
+  <text x="778" y="341" class="small">Groundward foot</text>
+  <path d="M663 355H803V435H663Z" class="intent"/>
+  <rect x="728" y="355" width="18" height="80" fill="#deebdf" fill-opacity=".6"/>
+  <path d="M727 358V433M747 358V433" class="intent"/>
+  <text x="812" y="375" class="label">Reciprocal TC office</text>
+  <text x="812" y="396" class="small">Intended YT through-pass</text>
+  <text x="812" y="416" class="small">No surveyed enclosure</text>
+  <path d="M706 450H768V467H706Z" class="intent"/>
+  <text x="553" y="465" class="small">Gear seating office</text>
+
+  <path d="M513 267H527M513 327H527" stroke="#2e6358" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M943 480V450M943 480H973" class="intent" marker-end="url(#arrow)"/>
+  <text x="932" y="446" class="small">+Y</text>
+  <text x="972" y="491" class="small">+X</text>
+  <path d="M43 528H76" class="source"/>
+  <text x="86" y="533" class="label">Retained geometry</text>
+  <path d="M292 528H326" class="intent"/>
+  <text x="336" y="533" class="label">Historical office or proposed fit</text>
+  <path d="M661 528H694" class="refusal"/>
+  <text x="705" y="533" class="label">Retained refusal</text>
+  <text x="43" y="567" class="subtitle">C → S and T → P in the signed sample. The chart leaves the measured Seat and Table in their existing localities.</text>
+</svg>
