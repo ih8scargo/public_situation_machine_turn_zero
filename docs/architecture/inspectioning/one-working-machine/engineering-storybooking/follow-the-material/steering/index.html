@@ -11,20 +11,20 @@
   #view-controls-link { display: none; }
   @media (pointer: coarse) { #view-controls-link { display: block; position: absolute; right: .75rem; bottom: .7rem; color: #e4eee9; background: #15282d; padding: .25rem .45rem; border-radius: .3rem; } }
   #diorama { position: relative; margin: 0 auto; width: min(100%, calc(100svh - 1.5rem)); aspect-ratio: 1; }
-  svg { display: block; width: 100%; height: 100%; background: #15282d; border-radius: .75rem; touch-action: none; }
-  svg:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #f5ce83; outline-offset: 2px; }
-  svg text { fill: #e4eee9; font: 500 15px system-ui, sans-serif; pointer-events: none; }
-  .fine { stroke: #658784; fill: none; stroke-width: 1.2; }
-  .prospective { stroke: #779de1; stroke-dasharray: 6 4; fill: none; stroke-width: 2; }
-  .interference { stroke: #f49b82; stroke-width: 2; fill: none; }
-  .helix, .tube { stroke: #74c7c0; fill: none; stroke-width: 2; }
-  .seam { stroke: #829d91; stroke-dasharray: 6 5; }
-  .active { stroke: #f5ce83; fill: none; stroke-width: 2.6; }
-  g[data-annotation] [data-label] { pointer-events: auto; cursor: pointer; paint-order: stroke; stroke: #15282d; stroke-width: 4px; }
-  [data-label-mode="off"] [data-label], [data-label-mode="hover"] g[data-annotation]:not(:hover):not(:focus-within) [data-label] { visibility: hidden; }
-  .label-hit { fill: transparent; cursor: default; }
-  .patch { fill: transparent; stroke: #8bbeaf; cursor: crosshair; }
-  .chosen { fill: transparent; stroke: #f5ce83; cursor: crosshair; }
+  #geometry { display: block; width: 100%; height: 100%; background: #15282d; border-radius: .75rem; touch-action: none; }
+  #geometry:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #f5ce83; outline-offset: 2px; }
+  #geometry text { fill: #e4eee9; font: 500 15px system-ui, sans-serif; pointer-events: none; }
+  #geometry .fine { stroke: #658784; fill: none; stroke-width: 1.2; }
+  #geometry .prospective { stroke: #779de1; stroke-dasharray: 6 4; fill: none; stroke-width: 2; }
+  #geometry .interference { stroke: #f49b82; stroke-width: 2; fill: none; }
+  #geometry :is(.helix, .tube) { stroke: #74c7c0; fill: none; stroke-width: 2; }
+  #geometry .seam { stroke: #829d91; stroke-dasharray: 6 5; }
+  #geometry .active { stroke: #f5ce83; fill: none; stroke-width: 2.6; }
+  #geometry g[data-annotation] [data-label] { pointer-events: auto; cursor: pointer; paint-order: stroke; stroke: #15282d; stroke-width: 4px; }
+  #geometry[data-label-mode="off"] [data-label], #geometry[data-label-mode="hover"] g[data-annotation]:not(:hover):not(:focus-within) [data-label] { visibility: hidden; }
+  #geometry .label-hit { fill: transparent; cursor: default; }
+  #geometry .patch { fill: transparent; stroke: #8bbeaf; cursor: crosshair; }
+  #geometry .chosen { fill: transparent; stroke: #f5ce83; cursor: crosshair; }
   #caption { position: absolute; left: 1rem; top: .75rem; margin: 0; pointer-events: none; color: #d9eee4; }
   h1 { font-size: clamp(1.45rem, 3vw, 2.25rem); margin: 1rem 0 .35rem; line-height: 1.2; }
   h2 { font-size: 1rem; }
@@ -60,6 +60,7 @@
         <output id="mobile-upper-reading" class="computing-correspondence"></output>
         <output id="mobile-reference" class="computing-status"></output>
         <output id="mobile-landing"></output>
+        <button type="button" id="harbor-open">Observationing Harbor</button>
       </header>
       <div class="dial-column">
         <div id="mobile-dial" class="computing-dial" tabindex="0" role="group" aria-label="Bug-Eyed Regarding Ball · rotate or use arrow keys to navigate">
@@ -116,6 +117,79 @@
         <button type="button" id="mobile-release">Relinquish</button>
       </div>
     </section>
+    <details id="harbor-controls" class="computing-tools">
+      <summary>Observationing Harbor and executive RE-STEP</summary>
+      <div class="computing-actions">
+        <button type="button" id="harbor-view-a" aria-pressed="true">View A · offer</button>
+        <button type="button" id="harbor-view-b" aria-pressed="false">View B · Harbor</button>
+        <button type="button" id="harbor-purchase">Regard Purchase Surface</button>
+      </div>
+      <output id="harbor-office"></output>
+      <output id="harbor-zero"></output>
+      <details>
+        <summary>THIS HERE HERE and ABOUT</summary>
+        <div class="computing-actions">
+          <select id="harbor-plane" aria-label="Reference plane"><option value="transverse">Transverse</option><option value="longitudinal">Longitudinal</option></select>
+          <select id="harbor-corner" aria-label="Signed corner"><option value="0">−U −V</option><option value="1">+U −V</option><option value="2">+U +V</option><option value="3">−U +V</option></select>
+          <button type="button" id="harbor-reference">Appoint THIS HERE HERE</button>
+          <select id="harbor-reference-history" aria-label="Regard earlier reference"></select>
+        </div>
+        <output id="harbor-ref-status"></output>
+        <div class="computing-actions">
+          <select id="harbor-bearing" aria-label="Signed ABOUT-bearing"><option>-45</option><option>-30</option><option selected>0</option><option>30</option><option>45</option></select>
+          <button type="button" id="harbor-about">Appoint ABOUT</button>
+        </div>
+        <output id="harbor-about-status"></output>
+      </details>
+      <details>
+        <summary>Cast and appoint IF–THEN</summary>
+        <label>Bow <select id="harbor-bow"><option value="shoulder">Shoulder sweep</option><option value="sideways">Sideways</option></select></label>
+        <label>IF <select id="harbor-branch"><option value="presence">Presence</option><option value="and">Presence AND Groundward revision</option><option value="or">Presence OR Groundward revision</option><option value="through">Presence THEN evaluate Groundward revision</option></select></label>
+        <label>Purpose <select id="harbor-purpose"><option value="executive">Observationing and executive qualification</option><option value="local">Local Observationing</option></select></label>
+        <label>Lanterning Bugs <select id="harbor-bug-count"><option>1</option><option selected>2</option><option>3</option></select></label>
+        <label>Bug One <select id="harbor-bug-1"><option value="presence">Presence</option><option value="ground">Groundward</option><option value="branch">Branch</option></select></label>
+        <label id="harbor-bug-2-label">Bug Two <select id="harbor-bug-2"><option value="ground">Groundward</option><option value="presence">Presence</option><option value="branch">Branch</option></select></label>
+        <label id="harbor-bug-3-label" hidden>Bug Three <select id="harbor-bug-3"><option value="branch">Branch</option><option value="presence">Presence</option><option value="ground">Groundward</option></select></label>
+        <button type="button" id="harbor-cast">Cast and appoint</button>
+        <select id="harbor-condition-history" aria-label="Regard earlier Conditioning"></select>
+      </details>
+      <details>
+        <summary>Evaluate and Regard a TERM</summary>
+        <div class="computing-actions">
+          <select id="harbor-route" aria-label="Traversal trial"><option value="crossing">Bounded crossing</option><option value="miss">Bounded offset</option><option value="native">Native passage</option></select>
+          <select id="harbor-revision" aria-label="Enrolled revision"><option value="first">First revision</option><option value="selected">Selected revision</option></select>
+          <button type="button" id="harbor-run">Traverse and evaluate · PRETEND</button>
+          <select id="harbor-history" aria-label="Regard evaluated TERM"></select>
+        </div>
+        <output id="harbor-terms-status"></output>
+        <output id="harbor-bugs-status"></output>
+        <output id="harbor-section-status"></output>
+      </details>
+      <details>
+        <summary>Bell and outward bearing</summary>
+        <button type="button" id="harbor-bell">Put the Observationing Class Bell in Sessioning</button>
+        <output id="harbor-bell-status"></output>
+        <div class="computing-actions">
+          <select id="harbor-outward-bearing" aria-label="Local outward bearing"><option>-45</option><option>-30</option><option selected>0</option><option>30</option><option>45</option></select>
+          <button type="button" id="harbor-outward">Appoint outward bearing · local PRETEND</button>
+        </div>
+      </details>
+      <details>
+        <summary>Footings, ceiling and prospective entry</summary>
+        <div class="computing-actions">
+          <button type="button" id="harbor-stage-foot">Stage held Footing</button>
+          <button type="button" id="harbor-confirm-foot">Confirm local Footing · PRETEND</button>
+          <button type="button" id="harbor-adjacent">Appoint adjacent Pocketing</button>
+          <button type="button" id="harbor-ceiling">Qualify current ceiling</button>
+          <button type="button" id="harbor-entry">Qualify prospective entry</button>
+        </div>
+        <output id="harbor-frame-status"></output>
+      </details>
+      <output id="harbor-status" aria-live="polite"></output>
+      <output id="harbor-green" data-ready="false" aria-live="polite"></output>
+      <button type="button" id="harbor-step">Undertake executive RE-STEP</button>
+      <details><summary>Harbor Engineering readback</summary><pre id="harbor-readback"></pre></details>
+    </details>
     <details id="mobile-netting" class="computing-tools">
       <summary>Observationary Netting</summary>
       <label>Bow orientation <select id="mobile-bow"><option value="shoulder">STEADY PLUS STEADY · shoulder sweep</option><option value="sideways">RE-referenced sideways scoop</option></select></label>
@@ -191,7 +265,7 @@
       <div class="controls">
         <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option>
           <option value="nine-zero">FROM NINE TOWARD ZERO</option><option value="zero-nine">FROM ZERO TOWARD NINE</option><option value="transverse">Transverse Ribbon · OUT OVER ACROSS</option>
-          <option value="marks">Particular DEFORMATIONING · Seat Pan</option><option value="gauge">Oscillationing Airiness Gauge · FOUR</option><option value="netting">Observationary Netting and Bow</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
+          <option value="marks">Particular DEFORMATIONING · Seat Pan</option><option value="gauge">Oscillationing Airiness Gauge · FOUR</option><option value="netting">Observationary Netting and Bow</option><option value="harbor">Observationing Harbor</option><option value="purchase">Purchase Surface and return comparison</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
         <label>RE-STEP comparison <select id="route"><option value="native">Native Seat Pan</option><option value="relieved">Earlier relieved PRETEND</option></select></label>
         <button id="restep">Try qualified PRETEND RE-STEP</button>
       </div>

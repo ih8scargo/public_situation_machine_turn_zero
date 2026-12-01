@@ -9,7 +9,7 @@ import {
   acquireFooting, compareNextStock, composedAtRest, createInnerPocket, inspectCeiling,
   qualifyEntry, stageFooting, stepFrame, witnessPassage,
 } from "./restep.mjs"
-import {add, near, scale} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
+import {add, dot, near, scale, subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 
 import {appointLevel, depart, enter, furnishRoom, inhabit, opportunity} from "./inhabit.mjs"
 import {appointLantern, traverseLantern} from "./closure.mjs"
@@ -19,16 +19,19 @@ import {installOrbit} from "./orbit.mjs"
 
 import {installComputing, windowAtView} from "./computation.mjs"
 import {connectComputing} from "./mobile-computation.mjs"
+import {installHarbor, executiveStep, qualifyHarborEntry} from "./harbor.mjs"
+import {connectHarbor} from "./harbor-controls.mjs"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state, orbit, transverse, gauge, restPan, mobile
+let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
 const params = new URLSearchParams(location.search)
 const engineering = params.has("engineering")
+const legacyPassage = engineering || params.has("comparison")
 let scene = params.has("at-rest") ? "frames" : "regard"
 let labelMode = engineering ? "all" : "hover"
 let outline = "all"
@@ -432,12 +435,84 @@ function drawGauge() {
   text(24, 579, "Operative Airiness law · unappointed")
 }
 
+function drawHarbor() {
+  const {data, view, record, reference, condition} = harbor.presentation(state)
+  const {aperture, zero, purchase} = data.architecture
+  const op = state.computing.operation?.kind === "harbor" ? state.computing.operation : null
+  const reciprocal = view === "B"
+  drawing.dataset.harborView = view
+  if (scene === "purchase") {
+    const target = [4.55, 1.8, -1.85]
+    const angle = state.computing.bearing * Math.PI / 180
+    const eye = add(target, [3.45 * Math.cos(angle) + 4.05 * Math.sin(angle), 3.4,
+      4.05 * Math.cos(angle) - 3.45 * Math.sin(angle)])
+    const camera = viewCamera(eye, target, 2.3)
+    const table = geometry.composition.things.find(thing => thing.id === "table")
+    course(purchase.wall.course, camera, "fine", true)
+    course(table.paths[0], camera, "active", true)
+    mark(table.anchor, camera, "RE-Surfacing Table")
+    course(aperture.toward.points, camera, "fine", true)
+    course(geometry.returnArc.points, camera, "helix")
+    if (record?.traversaled) course(record.traversaled, camera, "active")
+    if (record?.measure.point) mark(record.measure.point, camera, "Measured encounter / miss")
+    mark(zero.cob, camera, "COB FROM World ZERO")
+    mark(zero.frame, camera, "Framing ZERO")
+    text(20, 541, "FOUR–FIVE Wall · FIVE Purchase and Regard")
+    text(20, 562, "SIX reference / return · YT TOWARD YT")
+    text(20, 582, record ? record.measure.status + " · trial " + record.turn.split("/").at(-1) : "Select an evaluated TERM.")
+    return
+  }
+  const window = record?.condition.window ?? condition?.window
+  const plane = window?.plane ?? reference?.plane
+  if (!plane) {
+    const camera = viewCamera([8, 5, 2.3], [4.5, 1.8, -1.8], 2.2)
+    course(aperture.here.points, camera, "fine", true)
+    course(aperture.toward.points, camera, "active", true)
+    mark(zero.frame, camera, "Framing ZERO")
+    mark(zero.cob, camera, "COB FROM World ZERO")
+    text(24, 553, "FOUR × FOUR · HERE and TOWARD")
+    text(24, 577, "TWO THROUGH FOUR · reciprocal Regard FROM FIVE / NINE")
+    return
+  }
+  const {center, normal, right, up, halfSpans} = plane
+  const direction = reciprocal ? -1 : 1
+  const camera = op ? viewCamera([8, 5.2, 2.2], [4.5, 1.8, -1.8], 2.3)
+    : viewCamera(add(center, add(scale(normal, direction * 1.25), add(scale(up, .35), scale(right, .55)))), center, 1.8)
+  if (window) {
+    course(window.bow.corners, camera, "fine", true)
+    course(reciprocal ? window.bow.reciprocal : window.bow.points, camera, "prospective")
+    course(reciprocal ? [window.material.tail, window.material.head] : [window.material.head, window.material.tail], camera, "helix")
+    const depth = record?.sectional.monitor.comparisonExtent ??
+      Math.abs(dot(subtract(window.material.tail, window.material.head), normal))
+    const cap = Array.from({length: 25}, (_, i) => {
+      const u = i / 12 - 1
+      return add(center, add(scale(right, u * halfSpans[0]), scale(normal, -depth * Math.sqrt(1 - u * u))))
+    })
+    course(cap, camera, reciprocal ? "harbor-return" : "harbor-face", true)
+  }
+  if (record?.traversaled) course(record.traversaled, camera, "active")
+  if (reference) {
+    mark(reference.point, camera, "THIS HERE HERE")
+    course([reference.point, add(reference.point, scale(reference.orientation, .16))], camera, "active")
+  }
+  if (record?.measure.point) mark(record.measure.point, camera, record.measure.status, "active")
+  if (op) {
+    course(geometry.returnArc.points, camera, "prospective")
+    mark(op.path[op.station].point, camera, "COB station " + op.path[op.station].index, "active")
+  }
+  text(22, 525, reciprocal ? "VIEW B · Harbor · convex TOWARD HERE" : "VIEW A · Offer · convex AWAY")
+  text(22, 549, "FOUR × FOUR aperture reference · transverse section comparison")
+  text(22, 573, record ? "COB UPSTANDING FROM ZERO · " + record.upstanding.fromZero.toFixed(4) +
+    " · " + record.measure.status : "Prospective · source material THROUGH the Netting")
+}
+
 function options(element, values, selected) {
   element.replaceChildren(...values.map(([value, label]) => new Option(label, value)))
   element.value = selected
 }
 
 function renderDrawing(address = addressAt(geometry, state.view.index), targets = targetsFor(state, geometry)) {
+  delete drawing.dataset.harborView
   drawing.dataset.labelMode = labelMode
   drawing.replaceChildren()
   if (scene === "regard") drawRegarding(address, targets)
@@ -452,6 +527,7 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   else if (scene === "marks") drawPan()
   else if (scene === "gauge") drawGauge()
   else if (scene === "netting") drawNetting()
+  else if (["harbor", "purchase"].includes(scene) && harbor) drawHarbor()
   else drawMaterial()
 }
 
@@ -559,6 +635,7 @@ function render() {
   write("readback", {current: state.view, address, aboveBelow: delta === 0 ? "AT reference" : delta > 0 ? "ABOVE" : "BELOW",
     cob: state.cob, wheel: "Cylinder", native: material.source.native, lastPassage: state.lastPassage})
   mobile?.paint(state)
+  harbor?.paint(state)
 }
 
 function update(newState) {
@@ -589,7 +666,7 @@ async function load() {
   }))
   geometry = prepare(Object.fromEntries(pairs), {minLevel: -2})
   material = materialScene(geometry)
-  state = composedAtRest(engineering ? start() : installComputing(inhabit(start())), geometry)
+  state = composedAtRest(engineering ? start() : installHarbor(installComputing(inhabit(start()))), geometry)
   transverse = transverseRibbon(geometry)
   gauge = gaugeReadback(geometry)
   restPan = panAtRest(geometry)
@@ -672,22 +749,25 @@ async function load() {
   $("resolve-impression").onclick = () => update(resolveImpression(state))
   $("fold-progress").oninput = event => { foldProgress = Number(event.target.value) / 100; render() }
   $("ceiling").onclick = () => { view("frames"); update(inspectCeiling(state)) }
-  $("passage").onclick = () => update(witnessPassage(state))
-  $("entry").onclick = () => { view("frames"); update(qualifyEntry(state)) }
-  $("advance-frame").onclick = () => { view("frames"); update(stepFrame(state, geometry)) }
+  $("passage").onclick = () => update(legacyPassage ? witnessPassage(state) : qualifyHarborEntry(state))
+  $("entry").onclick = () => { view("frames"); update(legacyPassage ? qualifyEntry(state) : qualifyHarborEntry(state)) }
+  $("advance-frame").onclick = () => { view("frames"); update(legacyPassage ? stepFrame(state, geometry) : executiveStep(state, geometry)) }
   drawing.addEventListener("click", event => {
     if (scene !== "regard" || !state.aboard) return
-    const {left, top, width} = drawing.getBoundingClientRect()
+    const screen = drawing.getScreenCTM()
+    if (!screen) return
+    const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(screen.inverse())
     const address = addressAt(geometry, state.view.index)
     const hit = pick(regardCamera(address), visibleTargets(targetsFor(state, geometry)),
-      event.clientX - left, event.clientY - top, width)
+      point.x, point.y, size)
     if (hit) update(choosePocket(state, hit.target))
   })
   $("continuing-tools").open = engineering || params.has("retained")
   if (!engineering) {
     $("view-controls-link").href = "#computing"
-    mobile = connectComputing({geometry, read: () => state, apply: update,
-      inspect: name => { view(name); render() }})
+    const shared = {geometry, read: () => state, apply: update, inspect: name => { view(name); render() }}
+    mobile = connectComputing(shared)
+    harbor = connectHarbor(shared)
   }
   $("controls").hidden = false
   render()

@@ -36,7 +36,7 @@ try {
     await page.mouse.up()
   }
   async function start() {
-    await page.goto(new URL("?at-rest&retained", url).href, options)
+    await page.goto(new URL("?at-rest&retained&comparison", url).href, options)
     await page.waitForSelector("#controls:not([hidden])")
     assert.deepEqual((await data("inhabitation-readback")).rooms, {})
     assert.match(await content("rooming-notice"), /Next opening 1 FROM LEVEL ZERO/)

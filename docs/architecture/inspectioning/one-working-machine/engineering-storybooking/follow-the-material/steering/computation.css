@@ -179,3 +179,16 @@
   .computing-dial { width: 5.8rem; height: 5.8rem; }
   #mobile-cob { width: 2.9rem; height: 2.9rem; }
 }
+
+#harbor-open { margin-top: .35rem; font-size: .75rem; min-height: 2.6rem; }
+#harbor-controls :is(button, select) { font-size: .79rem; min-height: 2.7rem; max-width: 100%; }
+#harbor-controls > .computing-actions { margin-top: .5rem; }
+#harbor-controls > details { border-top: 1px solid var(--line); padding-top: .45rem; }
+#harbor-controls label[hidden] { display: none; }
+#harbor-green { padding: .35rem 0; }
+#harbor-green[data-ready="true"] { color: #b9f0b6; font-weight: 700; }
+#harbor-green[data-ready="true"]::before { content: "● "; }
+#geometry .harbor-face { fill: #2b5559b3; stroke: #7fb9b0; stroke-width: 1.7; }
+#geometry .harbor-return { fill: #4e6559b3; stroke: #d9bf89; stroke-width: 1.7; }
+
+#computing button:where(:not(#mobile-well, #mobile-wedge)) { touch-action: manipulation; }

@@ -81,13 +81,13 @@ export function connectComputing({geometry, read, apply, inspect}) {
   }
   $("mobile-back").onclick = () => navigateBy(-1)
   $("mobile-next").onclick = () => navigateBy(1)
-  function openStringing(kind) {
+  function openStringing(kind, reveal = true) {
     const prior = currentTerm(read())
     editor = true
     invoke(beginStringing, geometry, kind)
     if (!$("mobile-editor").hidden) {
       if (!prior) $("mobile-transcript").value = ""
-      $("mobile-editor").scrollIntoView({block: "nearest"})
+      if (reveal) $("mobile-editor").scrollIntoView({block: "nearest"})
     }
   }
   $("mobile-cob").onclick = () => openStringing("fresh")
@@ -121,9 +121,6 @@ export function connectComputing({geometry, read, apply, inspect}) {
     event.preventDefault()
   }
 
-  function draw() {
-    openStringing("well")
-  }
   function resetDrag() {
     delete well.dataset.dragging
     drag?.ghost?.remove()
@@ -159,7 +156,7 @@ export function connectComputing({geometry, read, apply, inspect}) {
     end(event) {
       const seam = $("mobile-seam").getBoundingClientRect()
       if (drag.crossed && event.clientY <= seam.top &&
-          event.clientX >= seam.left && event.clientX <= seam.right) draw()
+          event.clientX >= seam.left && event.clientX <= seam.right) openStringing("well", false)
       resetDrag()
     },
     cancel: resetDrag,
@@ -168,7 +165,7 @@ export function connectComputing({geometry, read, apply, inspect}) {
     if (dragged && event.detail > 0) { dragged = false; return }
     invoke(regardWell)
   }
-  $("mobile-draw").onclick = draw
+  $("mobile-draw").onclick = () => openStringing("well")
   $("mobile-text").oninput = event => invoke(enterStringing, event.target.value)
   $("mobile-use-transcript").onclick = () => invoke(enterStringing, $("mobile-transcript").value, "simulated voice transcript")
   $("mobile-reappoint").onclick = () => invoke(reappointReceiver, $("mobile-receiver").value)
@@ -285,7 +282,7 @@ export function connectComputing({geometry, read, apply, inspect}) {
       mixing: ["TWO TOWARD THREE", "ONWARD", "UPSTANDING"], staging: position.term?.staging ?? null},
     extent, held: term, operation, last, window, windows: state.computing.windows}
     set("mobile-readback", JSON.stringify(records, null, 2))
-    if (operation && timer === null) timer = setTimeout(() => {
+    if (operation && operation.kind !== "harbor" && timer === null) timer = setTimeout(() => {
       timer = null
       invoke(advanceComputing, geometry)
     }, 105)

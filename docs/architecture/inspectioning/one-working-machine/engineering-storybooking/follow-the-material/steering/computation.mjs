@@ -159,7 +159,7 @@ export function reappointReceiver(state, receiver = state.inhabitation.receivers
   return mark(next, {notice: "Receiving ROOMING explicitly reappointed."})
 }
 
-function passage(reference) {
+export function returnStations(reference) {
   return [0, 24, 48, 72, 96, 120, 144].map(index => ({index, point: reference[index]}))
 }
 
@@ -172,7 +172,7 @@ export function confirmStringing(state, geometry, route) {
   return mark(present(state, "Square"), {notice: "COB Traversaling · PRETEND",
     operation: {kind: "stringing", route, term: term.id, revision: term.revision, source: term.source.id,
       native: route === "native" ? geometry.operating.nativePoses[24].refusal : null,
-      receiving: term.fashioning, pocket: state.held.pocket, station: 0, path: passage(geometry.returnArc.points)}})
+      receiving: term.fashioning, pocket: state.held.pocket, station: 0, path: returnStations(geometry.returnArc.points)}})
 }
 
 function regionBow(geometry, plane, orientation) {
@@ -197,7 +197,7 @@ function regionBow(geometry, plane, orientation) {
 
 export function appointWindow(state, geometry, orientation) {
   const {term, antecedent, target, file} = reading(state, geometry)
-  const stood = term?.staging || ["standing PRETEND", "computational STANDING PRETEND"].includes(term?.status)
+  const stood = term?.staging || term?.footing || ["standing PRETEND", "computational STANDING PRETEND"].includes(term?.status)
   if (!["shoulder", "sideways"].includes(orientation) || !state.aboard || state.computing.operation ||
       !term?.extent || !target || !file || !stood) {
     return refuse(state, "Regard an existing staged File File within its furnished ROOMING first.")
@@ -233,7 +233,7 @@ export function evaluateWindow(state, geometry, version) {
   }
   const evaluated = version === "earlier" ? window.condition.baseline : window.revision
   return mark(present(state, "Square"), {notice: "COB evaluates the appointed window · PRETEND",
-    operation: {kind: "netting", window: window.id, evaluated, station: 0, path: passage(geometry.returnArc.points)}})
+    operation: {kind: "netting", window: window.id, evaluated, station: 0, path: returnStations(geometry.returnArc.points)}})
 }
 
 export function advanceComputing(state, geometry) {

@@ -1,0 +1,31 @@
+# Observationing Harbor · Continuing inheritance verification
+
+**EVERY CONTINUING COMPOSEMENTING SHALL INHERIT THE ESTABLISHED AFFORDMENTINGS OF THE MACHINE FROM WHICH IT PROCEEDS.** This continues the [preceding acceptance ledger](../continuing-computationing/inheritance.md) and the [standing Engineering gate](../../../verification.md#continuing-storybooking-acceptance). Executable names below are in the [existing Steering workshop](../steering/).
+
+| Protected office and originating witness | Active implementation | Executable outcome | Authorized change | Remaining scope |
+| --- | --- | --- | --- | --- |
+| Immediate ROUNDABOUT, common camera and transparent Pocketing, from [Particular DEFORMATIONING](../particular-deformationing/specificationings.md) | `page.mjs`, `orbit.mjs`, square CSS | `browser`, `browser-particular`, `browser-computation`, `browser-harbor` exercise initial drag, pan, wheel/pinch, exact picking, OFF/HOVER/ALL, dismissal/recovery and viewport invariance | Inverse SVG screen transform and scoped CSS; browser zoom shortcuts available | Tested Chromium input matrix |
+| Lawful sparse ROOMING, Steering and Bug-Eyed rotary, from [Continuing COMPUTATIONING](../continuing-computationing/specificationings.md) | `inhabit.mjs`, `model.mjs`, `computation.mjs`, `mobile-computation.mjs` | `verify`, `verify-particular`, `browser-computation` exercised early +2 refusal, ZERO then +2, eligible next, rotary and paired readbacks | Harbor opens from the existing NINE controls | Furnished model only |
+| Held Needle, revision, source, HERE/NEXT and departure, from [TOWARD NEXT](../toward-next/specificationings.md) and [Continuing COMPUTATIONING](../continuing-computationing/specificationings.md) | Existing custody reducers, shared with Harbor | `verify-next`, `browser-next`, `verify-computation`, `browser-computation`, `browser-harbor` retain authored data, receiver, Groundward bytes and nil receipt, including touch/pointer SEAM draw and separate confirmation | Same records enroll in Harbor | Simulated transcript; finite transfer YELLOW |
+| Directed Cup/Collar, native Seat Pan and two marks, from [Particular DEFORMATIONING](../particular-deformationing/specificationings.md) | `impression.mjs`, `deformation.mjs`, Harbor native trial | `verify-next`, `verify-particular`, `browser-particular`, `verify-harbor`: −.150000, then −.145528 retained through second mark, +.055218394 hypothetical incremental demand; native stops at station 24 | Native refusal governs new encounter | Fitted finite clearance YELLOW |
+| Reversed seven stations and reciprocal Bow, from [Continuing COMPUTATIONING](../continuing-computationing/specificationings.md) | `computation.mjs`, `harbor.mjs`, view geometry | `verify-computation`, `browser-computation`, `verify-harbor`, `browser-harbor`: 0/24/48/72/96/120/144, exact authored plane, signed corner and distinct falling/returning readings; history available | Independent appended bounded encounter and convex section | Exact A/B binding and return mounting YELLOW |
+| THREE fixed arc, FOUR Gauge and A04 signed samples, from [A04](../../../../../geometry/cubical-engineering-report-2026-11-15.md#three--four-investigation) | `reciprocal.mjs`, `computation.mjs`, Purchase drawing | `verify-computation`, `browser-computation`, `browser-harbor`: FOUR/SIX/EIGHT remain −.5/0/+.5 relative to source SIX; horizontal change displays an actual recorded traverse | Recorded TURN compared at Purchase Surface | Gauge transmission and operative measurement YELLOW |
+| Two ceiling/entry Lanterns and TWO/FIVE closure, from [Composed AT REST](../composed-at-rest/specificationings.md) and [Particular DEFORMATIONING](../particular-deformationing/specificationings.md) | `closure.mjs`, `restep.mjs`, `harbor.mjs` | `verify-restep`, `verify-particular`, `browser-restep`, `browser-particular`, `verify-harbor`, `browser-harbor`: earlier closures retained, evaluated successor advances once with whole SIX | Earlier stipulated Human witness explicitly selected with `comparison`; current default and `retained` use evaluated gate | Occupied continuous closure, installation and acquisition YELLOW |
+| Particular Bugs and antecedent, from [Continuing COMPUTATIONING](../continuing-computationing/specificationings.md) | Existing revision witness plus Harbor condition and Bell | `verify-computation`, `browser-computation`, `verify-harbor`, `browser-harbor`: prospective, false/true, branches and separate Bell, retained earlier results | Default TWO, explicit ONE/THREE and predicate reappointment | Bounded vocabulary and fixture revisions |
+
+## Executive refusals
+
+| Negative control | Expected disposition |
+| --- | --- |
+| Only one particular Pocketing has qualified | Unavailable until the second enrolled material has an evaluated encounter |
+| Region unvisited or missed | Prospective or completed non-encounter leaves the gate unavailable |
+| Reference or ABOUT missing after reappointment | Pending recast with current signed reference and bearing |
+| Relevant material revision changed | Recorded evidence stays available and qualified passage requires fresh evaluation |
+| Current ceiling unfulfilled | Ceiling awaits its own qualification |
+| Prospective entry unfulfilled | Executive stays unavailable until qualified entry |
+| Native trial refuses early | Refusal at `cb:seat` precedes local encounter and preserves earlier material |
+| Green with executive action withheld | Frame and history stay unchanged until the Human elects RE-STEP |
+
+The numerical witness isolates these controls. The Chromium witness runs the normal workshop through actual touch/pointer orbit, Well drag and WEDGING pivot, and verifies state correspondence at portrait 390×844, rotated landscape 844×390, desktop 1100×930 and narrow desktop 620×760. It exercises Chromium page scale and 150% root text, keeps the 600 × 600 viewBox, and checks that browser requests remain reads of the loopback workshop. [Reproduction](specificationings.md#verification) · [Handoff and YELLOW](atlas-handoff.md)
+
+The six Steering numerical and six Chromium programs passed, including the retained historical comparison. The Operating replay reproduced its witness bytes and the Motor regression passed. `mix precommit` reported 388 tests, zero failures and one inherited skip.

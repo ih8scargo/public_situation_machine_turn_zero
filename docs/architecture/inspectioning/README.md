@@ -4,6 +4,7 @@ This index retains the **27 November 2026** development standing and subsequent 
 
 | Record | Use |
 | --- | --- |
+| [Bill Eleven · Observationing Harbor](one-working-machine/engineering-storybooking/follow-the-material/observationing-harbor/README.md) | Reciprocal Harbor, particular IF–THEN with evaluated encounters, distinct Bug/Bell, retained TERMs, and qualified executive RE-STEP. |
 | [Bill Eleven · Continuing COMPUTATIONING](one-working-machine/engineering-storybooking/follow-the-material/continuing-computationing/README.md) | One-thumb Navigationing and central COB, the Groundward Well, reciprocal Observationary Netting, and the standing inheritance gate. |
 | [Bill Eleven · The Machine Stands Ready FOR Particular DEFORMATIONING](one-working-machine/engineering-storybooking/follow-the-material/particular-deformationing/README.md) | Inhabited ROOMINGs and free ROUNDABOUT, transverse Ribbon, two-mark Pan comparison, Lanterning and SIX closure, and Gauge sources. |
 | [Bill Eleven · The Machine Always Stands TOWARD NEXT](one-working-machine/engineering-storybooking/follow-the-material/toward-next/README.md) | Prospective ONE, finite stock controls, directed Cup-to-Collar Impressioning and retained material appointments. |

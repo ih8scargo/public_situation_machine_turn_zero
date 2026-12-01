@@ -74,14 +74,14 @@ export function installOrbit(square, refresh, steer) {
     event.stopImmediatePropagation()
   }, true)
   square.addEventListener("wheel", event => {
-    if (!event.deltaY) return
+    if (!event.deltaY || event.ctrlKey || event.metaKey) return
     if (event.shiftKey && steer(Math.sign(event.deltaY))) {
       event.preventDefault()
       return
     }
     event.preventDefault()
     const delta = clamp(event.deltaY * (event.deltaMode === 1 ? 16 : 1) / 550, -.55, .55)
-    scaleBy(Math.exp(event.ctrlKey ? -delta : delta), event.ctrlKey)
+    scaleBy(Math.exp(delta))
   }, {passive: false})
   square.addEventListener("keydown", event => {
     if (event.target !== square) return

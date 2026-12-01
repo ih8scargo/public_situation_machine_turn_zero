@@ -2,7 +2,7 @@
 
 **Engineering CO-Captain Bill Eleven · December 1, 2026**
 
-The continuing Diorama furnishes the Bug-Eyed Regarding Ball, the central COB, the Stage Apron FROM DOWN UNDER, and the reciprocal Observationary Netting. They share the existing ROOMING, Pocketing and TERM registers. This rehearsal proceeds from Engineering checkpoint `90310824de0f710409cff350ac3283748fb6bbfc`. [Preceding Storybooking](../particular-deformationing/README.md) · [Specificationings](specificationings.md) · [Source passages](source-passages.md) · [Inheritance verification](inheritance.md)
+The continuing Diorama furnishes the Bug-Eyed Regarding Ball, the central COB, the Stage Apron FROM DOWN UNDER, and the reciprocal Observationary Netting. They share the existing ROOMING, Pocketing and TERM registers. This rehearsal proceeds from Engineering checkpoint `90310824de0f710409cff350ac3283748fb6bbfc`. [Preceding Storybooking](../particular-deformationing/README.md) · [Specificationings](specificationings.md) · [Source passages](source-passages.md) · [Inheritance verification](inheritance.md) · [Continuing Observationing Harbor](../observationing-harbor/README.md)
 
 ## Human Using sequence
 
@@ -15,7 +15,7 @@ The continuing Diorama furnishes the Bug-Eyed Regarding Ball, the central COB, t
 
 ## Run the continuing Diorama
 
-From the repository root at the published Engineering revision, use Python 3.10 or later.
+From the repository root at the published Engineering revision, use Python 3.10 or later. From the current Harbor checkpoint, the [historical comparison route](http://127.0.0.1:4216/?at-rest&retained&comparison) preserves the earlier stipulated closure.
 
 ```sh
 STEERING=docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering
