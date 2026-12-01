@@ -4,6 +4,7 @@ This index retains the **27 November 2026** development standing and subsequent 
 
 | Record | Use |
 | --- | --- |
+| [Bill Eleven · Inaugural Inheritance Inspectioning](one-working-machine/bill-eleven-inheritance.md) | Independent acceptance of the pinned Atlas, measured scope, and next conjoint commissioning template. Gobbs HELD. |
 | [Engineering Hallway Succession · Bill Eleven](one-working-machine/bill-eleven.md) | Published inheritance, mandatory Viewer and appliance-shell requirements, controlled refusals, and appointed two-LiveView COMPOSEMENTING. Gobbs HELD. |
 | [The Atlas FROM The Same General Machine FROM HERE](one-working-machine/README.md) | Standing build plan. Conjoint Motor, Square FOR Regarding, finite Pocketing and earlier RE-STEP. Full ROUNDABOUT and spatial APPROACHING, Toy Box of Affordmentings, standing verification and Human determination. Gobbs HELD. |
 | [Circumambulationing and Engineering inheritance](one-working-machine/circumambulationing.md) | Governing Appointmentings, accepted architecture, public inventory and significant YELLOW. |
