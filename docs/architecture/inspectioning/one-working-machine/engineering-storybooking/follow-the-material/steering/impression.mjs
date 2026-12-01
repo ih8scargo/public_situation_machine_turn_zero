@@ -13,7 +13,7 @@ export const fixture = {id: "fixture:local-field-note", revision: "9960532fcc9d5
   title: "Local Field Note", path: "./local-field-note.txt", origin: "REAL REAL · controlled local resource"}
 const scope = {actualAcquired: false, actualAcquisitionDelta: 0, receipt: null, payout: null}
 export const bodyDefault = {hip: 0, head: 0, aim: 0, plane: 0, source: "string"}
-const hips = [-10, 0, 10], heads = [-15, 0, 15], aims = [-1, 0, 1], planes = [-15, 0, 15]
+const hips = [-10, 0, 10], heads = [-15, 0, 15], aims = [-1, 0, 1]
 
 function rotate(from, toward, fallback) {
   const axis = cross(from, toward)
@@ -52,7 +52,7 @@ export function embodied(geometry, settings = bodyDefault) {
   }
 }
 
-function sectionThroughPlane(vertices, direction, receiving) {
+export function sectionThroughPlane(vertices, direction, receiving) {
   const orientation = dot(direction, receiving.axes[2])
   if (Math.abs(orientation) < 1e-9) return {orientation, hit: null, direction: "parallel"}
   const intersections = vertices.map(point => {
@@ -130,6 +130,7 @@ function makeImpression(state, geometry, settings, target, extent, term) {
     discreteTurn: term.id + "/turn", term: term.id, revision: term.revision,
     source: sourceRecord, room: target.room, wedging: target.atlas, pocket: target.key, road: target.road,
     world: target.world, exactExtent: extent, plane, body,
+    fashioning: term.fashioning ?? null,
     regardingRay: {id: "THIS ONE RAY FOR THIS ONE CONSTITUTIONING HUMAN'S REGARDING FROM HERE",
       origin: body.eye, direction: body.headDirection},
     approach: {origin, direction, terminal: hit.point, incidence: hit.sign, admitted: hit.admitted,
@@ -155,9 +156,9 @@ const result = (state, status, message) => ({...state, impressionResult: {status
 
 export function registerImpression(state, geometry, settings) {
   const term = currentTerm(state)
-  if (!term || state.held.pocket !== state.view.pocket) return result(state, "REFUSED", "Return to the exact held TERM.")
+  if (!state.aboard || !term || state.held.pocket !== state.view.pocket) return result(state, "REFUSED", "Return to the exact held TERM.")
   if (!hips.includes(settings.hip) || !heads.includes(settings.head) ||
-      !aims.includes(settings.aim) || !planes.includes(settings.plane) ||
+      !aims.includes(settings.aim) || !Number.isFinite(settings.plane) || Math.abs(settings.plane) > 180 ||
       !["string", "fixture"].includes(settings.source)) {
     return result(state, "REFUSED", "Choose a furnished PRETEND bearing and source.")
   }
@@ -177,7 +178,7 @@ export function registerImpression(state, geometry, settings) {
 export function resolveImpression(state) {
   const term = currentTerm(state)
   const record = term?.impressions?.at(-1)
-  if (!record || record.revision !== term.revision || record.pocket !== state.view.pocket) {
+  if (!state.aboard || !record || record.revision !== term.revision || record.pocket !== state.view.pocket) {
     return result(state, "REFUSED", "Register the exact current revision at its appointed Pocketing first.")
   }
   const next = settleHeld(state, {...term, status: "computational STANDING PRETEND",

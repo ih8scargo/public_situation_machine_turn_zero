@@ -8,8 +8,10 @@
   :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; background: #101b20; color: #e4eee9; }
   body { margin: 0; }
   main { max-width: 70rem; margin: auto; padding: .75rem; }
+  #view-controls-link { display: none; }
+  @media (pointer: coarse) { #view-controls-link { display: block; position: absolute; right: .75rem; bottom: .7rem; color: #e4eee9; background: #15282d; padding: .25rem .45rem; border-radius: .3rem; } }
   #diorama { position: relative; margin: 0 auto; width: min(100%, calc(100svh - 1.5rem)); aspect-ratio: 1; }
-  svg { display: block; width: 100%; height: 100%; background: #15282d; border-radius: .75rem; touch-action: pan-y; }
+  svg { display: block; width: 100%; height: 100%; background: #15282d; border-radius: .75rem; touch-action: none; }
   svg:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #f5ce83; outline-offset: 2px; }
   svg text { fill: #e4eee9; font: 500 15px system-ui, sans-serif; pointer-events: none; }
   .fine { stroke: #658784; fill: none; stroke-width: 1.2; }
@@ -18,8 +20,11 @@
   .helix, .tube { stroke: #74c7c0; fill: none; stroke-width: 2; }
   .seam { stroke: #829d91; stroke-dasharray: 6 5; }
   .active { stroke: #f5ce83; fill: none; stroke-width: 2.6; }
-  .patch { fill: #426762; stroke: #8bbeaf; cursor: crosshair; }
-  .chosen { fill: #654b2b; stroke: #f5ce83; cursor: crosshair; }
+  g[data-annotation] [data-label] { pointer-events: auto; cursor: pointer; paint-order: stroke; stroke: #15282d; stroke-width: 4px; }
+  [data-label-mode="off"] [data-label], [data-label-mode="hover"] g[data-annotation]:not(:hover):not(:focus-within) [data-label] { visibility: hidden; }
+  .label-hit { fill: transparent; cursor: default; }
+  .patch { fill: transparent; stroke: #8bbeaf; cursor: crosshair; }
+  .chosen { fill: transparent; stroke: #f5ce83; cursor: crosshair; }
   #caption { position: absolute; left: 1rem; top: .75rem; margin: 0; pointer-events: none; color: #d9eee4; }
   h1 { font-size: clamp(1.45rem, 3vw, 2.25rem); margin: 1rem 0 .35rem; line-height: 1.2; }
   h2 { font-size: 1rem; }
@@ -42,14 +47,36 @@
 <body>
 <main>
   <figure id="diorama">
-    <svg id="geometry" viewBox="0 0 600 600" role="img" tabindex="0" aria-label="Steering projection. Left and right arrow keys turn the Cylinder. Use the Pocketing selector for keyboard appointment."></svg>
+    <svg id="geometry" viewBox="0 0 600 600" role="img" tabindex="0" aria-label="ROUNDABOUT view. Drag or use arrow keys to orbit. Scroll or pinch to zoom. Use the separate Cylinder and Pocketing controls to appoint."></svg>
     <figcaption id="caption"></figcaption>
+    <a id="view-controls-link" href="#controls">Controls</a>
   </figure>
   <h1>Threading the Machine</h1>
   <output id="standing" aria-live="polite">Loading the inherited geometry…</output>
   <p id="hold"></p>
   <div id="controls" hidden>
-    <button id="aboard">Take the inaugural TURN · come aboard</button>
+    <div class="controls">
+      <button id="aboard">Take the inaugural TURN · come aboard</button>
+      <button id="depart" hidden>Take myself out of the Machine</button>
+    </div>
+    <fieldset id="inhabit-controls" hidden>
+      <legend>Stand FROM a ROOMING</legend>
+      <div class="controls">
+        <label>Fashioning FROM <select id="fashion-level"></select></label>
+        <button id="furnish-room">Furnish next ROOMING · PRETEND</button>
+      </div>
+      <output id="rooming-notice" aria-live="polite"></output>
+    </fieldset>
+    <details>
+      <summary>ROUNDABOUT Regarding</summary>
+      <div class="controls">
+        <button id="orbit-home">Return camera</button>
+        <button id="orbit-plus">Magnify</button><button id="orbit-minus">Reduce</button>
+        <label>Pocketing outlines <select id="outline"><option value="all">Visible</option><option value="selected">Selected only</option><option value="none">Hidden</option></select></label>
+        <label>Labels <select id="label-mode"><option value="off">OFF</option><option value="hover" selected>HOVER</option><option value="all">ALL</option></select></label>
+        <button id="restore-labels">Restore labels</button>
+      </div>
+    </details>
     <fieldset>
       <legend>Steering Wheel · Cylinder</legend>
       <div class="controls">
@@ -77,7 +104,9 @@
     <fieldset>
       <legend>Follow the material</legend>
       <div class="controls">
-        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
+        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option>
+          <option value="nine-zero">FROM NINE TOWARD ZERO</option><option value="zero-nine">FROM ZERO TOWARD NINE</option><option value="transverse">Transverse Ribbon · OUT OVER ACROSS</option>
+          <option value="marks">Particular DEFORMATIONING · Seat Pan</option><option value="gauge">Oscillationing Airiness Gauge · FOUR</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
         <label>RE-STEP comparison <select id="route"><option value="native">Native Seat Pan</option><option value="relieved">Earlier relieved PRETEND</option></select></label>
         <button id="restep">Try qualified PRETEND RE-STEP</button>
       </div>
@@ -99,6 +128,15 @@
         <button id="entry">Qualify next-frame entry</button>
         <button id="advance-frame">RE-STEP into next frame · PRETEND</button>
       </div>
+      <details id="lantern-controls" hidden>
+        <summary>Lanterning Bug conditions</summary>
+        <div class="controls">
+          <label>Condition <select id="lantern-slot"><option value="ceiling">Current ceiling</option><option value="entry">Next framing</option></select></label>
+          <button id="appoint-bug">Appoint Lanterning Bug · PRETEND</button>
+          <button id="traverse-bug">COB Traversaling · PRETEND</button>
+        </div>
+        <output id="lantern-notice" aria-live="polite"></output>
+      </details>
       <label>Fold preview <input type="range" id="fold-progress" min="0" max="100" value="100" disabled></label>
       <output for="fold-progress" id="fold-percent">100%</output>
       <output id="frame-action" aria-live="polite"></output>
@@ -107,11 +145,14 @@
     </fieldset>
     <details id="angular-controls">
       <summary>Particular angular Impressioning</summary>
+      <p><strong>THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING</strong><br>
+      THIS ONE CONSTITUTIONING HUMAN FROM HERE stands FROM HERE FOR THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING.</p>
       <div class="controls">
         <label>Hip PIVOTING <select id="hip"><option value="-10">Left</option><option value="0" selected>Steady</option><option value="10">Right</option></select></label>
         <label>Head PIVOTING <select id="head"><option value="-15">Look down</option><option value="0" selected>Steady</option><option value="15">Look up</option></select></label>
         <label>Approach <select id="aim"><option value="-1">From one side</option><option value="0" selected>From center</option><option value="1">From the other side</option></select></label>
-        <label>Appointed plane <select id="plane"><option value="-15">Tip down</option><option value="0" selected>Native orientation</option><option value="15">Tip up</option></select></label>
+        <label id="plane-choices">Appointed plane <select id="plane"><option value="-15">Tip down</option><option value="0" selected>Native orientation</option><option value="15">Tip up</option></select></label>
+        <label id="interior-tip" hidden>Interior plane angle <input id="interior-angle" type="range" min="-180" max="180" step="any" value="0"> <output id="interior-degrees">0°</output></label>
         <label>Material source <select id="angular-source"><option value="string">Authored String</option><option value="fixture">Local Field Note</option></select></label>
         <a href="./local-field-note.txt">Read the local fixture</a>
         <button id="register-impression">Register Cup TOWARD Collar</button>
@@ -119,6 +160,24 @@
       </div>
       <output id="angular-action" aria-live="polite"></output>
       <details><summary>Exact appointment and visibility readback</summary><pre id="angular-readback"></pre></details>
+    </details>
+    <details id="deformation-controls">
+      <summary>Particular DEFORMATIONING and Stringing account</summary>
+      <div class="controls">
+        <button id="compare-pan">Regard AT REST Pan encounter</button>
+        <button id="furnish-mark">Furnish one next marking</button>
+        <button id="gather-line">Gather outstanding Stringing · PRETEND</button>
+        <button id="relinquish-line">Relinquish measured Line explicitly</button>
+      </div>
+      <output id="material-notice" aria-live="polite"></output>
+      <details><summary>Pan, Tube and Bobbining readback</summary><pre id="deformation-readback"></pre></details>
+    </details>
+    <details>
+      <summary>Engineering source readbacks</summary>
+      <label><input type="checkbox" id="survey-addresses"> Show all signed mathematical ROOMING references</label>
+      <pre id="inhabitation-readback"></pre>
+      <pre id="reciprocal-readback"></pre>
+      <pre id="gauge-readback"></pre>
     </details>
     <details><summary>GROUNDING EN-STANDING-MENTING FOLDER FILE</summary><pre id="grounding"></pre></details>
     <details><summary>TOWARD-STANDING FOLDER FILE</summary><pre id="toward"></pre></details>

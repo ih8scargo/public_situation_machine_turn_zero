@@ -4,7 +4,7 @@ import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[6]
@@ -13,7 +13,8 @@ ARCHITECTURE = "docs/architecture/"
 DIORAMA = "assets/js/workshop/floatationing/"
 FILES = {
     ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs",
-        "prospective.mjs", "impression.mjs", "local-field-note.txt")
+        "prospective.mjs", "impression.mjs", "local-field-note.txt", "inhabit.mjs", "closure.mjs",
+        "deformation.mjs", "orbit.mjs", "reciprocal.mjs")
 } | {
     ARCHITECTURE + "inspectioning/machine-atlas/third/measurements.json",
     ARCHITECTURE + "inspectioning/machine-atlas/third/joints-witness.json",
@@ -21,6 +22,9 @@ FILES = {
     ARCHITECTURE + "inspectioning/one-working-machine/motor-witness.json",
     ARCHITECTURE + "geometry/diagrams/opening-slice-projection-v15-witness.json",
     ARCHITECTURE + "geometry/diagrams/cubical-witness.json",
+    ARCHITECTURE + "inspectioning/one-working-machine/stock-clearance.mjs",
+    ARCHITECTURE + "inspectioning/machine-atlas/third/ninth-plates/measurements.json",
+    ARCHITECTURE + "inspectioning/mixing-chamber-witness.json",
     ARCHITECTURE + "inspectioning/one-working-machine/composition.json",
 } | {
     DIORAMA + name for name in ("renderer.js", "aperture.js", "inspection.js")
@@ -35,7 +39,9 @@ class WitnessHandler(SimpleHTTPRequestHandler):
         path = request.path
         if path == "/":
             self.send_response(302)
-            query = "?at-rest" if request.query == "at-rest" else ""
+            requested = parse_qs(request.query, keep_blank_values=True)
+            flags = [key for key in ("at-rest", "engineering") if key in requested]
+            query = "?" + "&".join(flags) if flags else ""
             self.send_header("Location", "/" + ENTRY + "/index.html" + query)
             self.end_headers()
             return None

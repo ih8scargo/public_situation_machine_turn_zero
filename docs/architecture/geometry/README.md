@@ -124,3 +124,7 @@ Current [R44–R47 construction and inspection return](gallery-course-v8-2026-11
 ## The Machine Always Stands TOWARD NEXT
 
 [Continuing Investigationing](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/toward-next/specificationings.md) retains the sixth-stock refusal through camera and coordinate comparisons and tests active Placementing in relationing to prospective ONE. It also exercises the directed Sounding Cup TOWARD JANUSITE Collar comparison. The finite feed, support and signed occupied Gallery joint remain YELLOW.
+
+## The Machine Stands Ready FOR Particular DEFORMATIONING
+
+[Current Specificationings](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/particular-deformationing/specificationings.md) establish LEVEL ZERO Grounding and per-level eight-slice ROOMING opportunity, with particular geometry WITHIN the furnished room and the earlier signed 90° PITTONING comparison. Reciprocal ZERO/NINE Regarding reads through the transverse Ribbon without changing the occupied winding. The two-mark Pan comparison, shared exact clearance and explicit SIX closure are bounded computational witnesses. The operative Airiness law and installed supported stock remain YELLOW.

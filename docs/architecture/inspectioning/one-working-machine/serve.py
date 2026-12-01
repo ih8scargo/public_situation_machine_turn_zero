@@ -33,7 +33,7 @@ def main():
     args = parser.parse_args()
     sources = json.loads((ATLAS / "sources.json").read_text())
     local = ("index.html", "atlas.css", "atlas.mjs", "model.mjs", "scene.mjs",
-             "register.json", "sources.json", "refinement.mjs", "operating.mjs", "operating-scene.mjs", "operating-view.mjs", "schedule.json", "operating-witness.json", "operating.md", "README.md", "refurnishmenting.md")
+             "register.json", "sources.json", "refinement.mjs", "stock-clearance.mjs", "operating.mjs", "operating-scene.mjs", "operating-view.mjs", "schedule.json", "operating-witness.json", "operating.md", "README.md", "refurnishmenting.md")
     renewal = ("motor.mjs", "motor-view.mjs", "roundabout.mjs", "inheritance-view.mjs",
                "inheritance.json", "toy-box.json", "renewal.md", "circumambulationing.md",
                "verification.md", "motor-witness.json", "motor.svg")
@@ -49,7 +49,7 @@ def main():
                  if "/one-working-machine/" not in path and kind in {
                      "Plate", "Figure", "Activity", "Executable", "Numerical witness"
                  })
-    paths.update({"assets/js/workshop/coming_aboard_composition.js", "assets/js/panel_assembly.js"})
+    paths.update({"assets/js/workshop/coming_aboard_composition.js", "assets/js/panel_assembly.js", "assets/js/workshop/floatationing/renderer.js"})
     paths.update(source["path"] for key, source in sources.items()
                  if source["geometry"] or key in SHARED_MODULES)
     handler = partial(AtlasHandler, directory=ROOT)

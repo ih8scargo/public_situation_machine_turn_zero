@@ -20,7 +20,7 @@ try {
   const inspect = async id => JSON.parse(await contents(id))
 
   async function begin() {
-    await page.goto(new URL("?at-rest", url).href)
+    await page.goto(new URL("?at-rest&engineering", url).href)
     await page.waitForSelector("#controls:not([hidden])")
     const frame = await inspect("frame-readback")
     assert.equal(frame.standingReferences.one.acquired, false)

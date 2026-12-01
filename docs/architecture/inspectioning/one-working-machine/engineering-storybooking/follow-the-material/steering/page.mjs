@@ -1,5 +1,5 @@
 import {
-  addressAt, appoint, cameraFor, choosePocket, comeAboard, currentTerm, fashion, levelName, materialScene, pick,
+  addressAt, appoint, choosePocket, comeAboard, currentTerm, fashion, levelName, materialScene, pick,
   prepare, present, project, reference, regard, reregard, reStep, sources, start, takeNeedle, targetsFor, targetVertices,
 } from "./model.mjs"
 import {bodyDefault, embodied, recordedImpression, registerImpression, resolveImpression, visibility} from "./impression.mjs"
@@ -9,16 +9,30 @@ import {
   acquireFooting, compareNextStock, composedAtRest, createInnerPocket, inspectCeiling,
   qualifyEntry, stageFooting, stepFrame, witnessPassage,
 } from "./restep.mjs"
-import {add, look, near, scale} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
+import {add, near, scale} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
+
+import {appointLevel, depart, enter, furnishRoom, inhabit, opportunity} from "./inhabit.mjs"
+import {appointLantern, traverseLantern} from "./closure.mjs"
+import {furnishMark, gatherStringing, panAtRest, relinquishLine} from "./deformation.mjs"
+import {gaugeReadback, transverseRibbon} from "./reciprocal.mjs"
+import {installOrbit} from "./orbit.mjs"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state
+let geometry, material, state, orbit, transverse, gauge, restPan
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
-let scene = new URLSearchParams(location.search).has("at-rest") ? "frames" : "regard"
+const params = new URLSearchParams(location.search)
+const engineering = params.has("engineering")
+let scene = params.has("at-rest") ? "frames" : "regard"
+let labelMode = engineering ? "all" : "hover"
+let outline = "all"
+let surveyAddresses = false
+let originalPan = false
+const dismissed = new Set()
+const viewCamera = (eye, target, lens) => orbit.camera(eye, target, lens)
 
 function svg(tag, attributes, content) {
   const element = document.createElementNS("http://www.w3.org/2000/svg", tag)
@@ -36,7 +50,7 @@ const section = (x1, y1, x2, y2, style) => svg("line", {x1, y1, x2, y2, class: s
 const toPoints = points => points.map(({x, y}) => [x.toFixed(2), y.toFixed(2)].join(",")).join(" ")
 function polyline(points, style, close = false, data = {}) {
   if (points.length < 2) return
-  svg(close ? "polygon" : "polyline", {points: toPoints(points), class: style, ...data})
+  return svg(close ? "polygon" : "polyline", {points: toPoints(points), class: style, ...data})
 }
 
 function course(points, camera, style, closed = false) {
@@ -53,66 +67,83 @@ function course(points, camera, style, closed = false) {
   polyline(visible, style)
 }
 
-function mark(point, camera, label, style = "fine") {
+function label(x, y, name, id, shape) {
+  const group = svg("g", {"data-annotation": id})
+  group.append(shape, svg("circle", {cx: x, cy: y, r: 9, class: "label-hit"}))
+  const key = scene + ":" + id
+  if (dismissed.has(key)) return
+  const element = svg("text", {x: x + 8, y: y - 8, "data-label": id, tabindex: 0, role: "button",
+    "aria-label": name + " · dismiss label"}, name + " ×")
+  const dismiss = event => {
+    event.stopPropagation()
+    dismissed.add(key)
+    element.remove()
+  }
+  element.onclick = dismiss
+  element.onkeydown = event => {
+    if (!["Enter", " "].includes(event.key)) return
+    event.preventDefault()
+    dismiss(event)
+  }
+  group.append(element)
+}
+
+function mark(point, camera, name, style = "fine") {
   const p = project(point, camera, size)
   if (p.depth <= near) return
-  svg("circle", {cx: p.x, cy: p.y, r: 4, class: style})
-  text(p.x + 8, p.y - 8, label)
+  label(p.x, p.y, name, name, svg("circle", {cx: p.x, cy: p.y, r: 4, class: style}))
+}
+
+function regardCamera(address) {
+  const rise = address.rise
+  return viewCamera([8, 4.6 + rise, 3.7], [4.55, .90 + rise, -2.45], 2.6)
+}
+
+function visibleTargets(targets) {
+  if (outline === "none") return []
+  return outline === "selected" ? targets.filter(target => target.key === state.view.pocket) : targets
 }
 
 function drawRegarding(address, targets) {
-  const camera = cameraFor(geometry, address.index)
-  const seating = geometry.operating.datum.seat
-  const exterior = {...look([11, 7, 12], [4.5, address.turn / 2, -2.5], 1.85), aspect: 1}
-  course(geometry.helix, exterior, "helix")
-  course(geometry.operating.assembly.frames[0].groundFace, exterior, "fine", true)
-  course(geometry.operating.assembly.frames[0].face, exterior, "fine", true)
-  course(geometry.operating.assembly.frames[1].face, exterior, "fine", true)
-  mark(seating, exterior, "Seat")
-  mark(address.helicalPoint, exterior, "Cylinder / " + address.phaseIndex, "active")
-  geometry.addresses.filter(room => room.turn === address.turn).forEach(room => {
-    course([room.edge, room.helicalPoint], exterior, room === address ? "active" : "fine")
-  })
-  section(24, 300, 576, 300, "seam")
-  text(24, 289, "TOWARD-STANDING")
-  text(24, 323, "FROM-STANDING")
-  text(24, 555, "ZERO · ONE · TWO · THREE · FOUR · FIVE · SIX · SEVEN · EIGHT · NINE")
-  const level = geometry.addresses.filter(room => room.turn === address.turn)
-  course([...level.map(room => room.edge), level[0].edge], camera, "fine")
+  const camera = regardCamera(address)
+  course(geometry.helix, camera, "helix")
+  course(geometry.operating.assembly.frames[0].groundFace, camera, "fine", true)
+  course(geometry.operating.assembly.frames[0].face, camera, "fine", true)
+  course(geometry.operating.assembly.frames[1].face, camera, "fine", true)
+  mark(geometry.operating.datum.seat, camera, "Seat")
+  mark(address.helicalPoint, camera, "Cylinder", "active")
+  const roomData = state.inhabitation?.rooms
+  const level = geometry.addresses.filter(room => room.turn === address.turn &&
+    (!roomData || surveyAddresses || roomData[room.key]))
+  if (level.length > 1) course([...level.map(room => room.edge), level[0].edge], camera, "fine")
   for (const room of level) {
-    mark(room.edge, camera, room.source.id.slice(-2), room === address ? "active" : "fine")
+    course([room.edge, room.helicalPoint], camera, room === address ? "active" : "fine")
+    mark(room.edge, camera, (roomData && !roomData[room.key] ? "Survey slice " : "ROOMING ") + (room.ordinal + 1), room === address ? "active" : "fine")
   }
-  const edge = project(address.edge, camera, size)
-  svg("circle", {cx: edge.x, cy: edge.y, r: 14, class: "active"})
+  if (roomData?.[address.key]) {
+    const table = geometry.composition.things.find(thing => thing.id === "table")
+    course(table.paths[0], camera, "fine", true)
+    mark(table.anchor, camera, "RE-Surfacing Table")
+  }
+  const center = project(address.helicalPoint, camera, size)
   const cobOutline = state.view.presentation === "Square"
-    ? svg("rect", {x: 248, y: 248, width: 104, height: 104, class: "fine"})
-    : svg("circle", {cx: 300, cy: 300, r: 52, class: "fine"})
+    ? svg("rect", {x: center.x - 16, y: center.y - 16, width: 32, height: 32, class: "fine"})
+    : svg("circle", {cx: center.x, cy: center.y, r: 16, class: "fine"})
   cobOutline.setAttribute("data-cob-presentation", state.view.presentation)
-
-  for (const target of [...targets].reverse()) {
-    // Pocketings share the source ray. Separate their display footprints vertically
-    // with camera viewports only when more than one candidate is visible.
-    const viewport = pocketCamera(address, target, targets)
-    const vertices = targetVertices(target).map(point => project(point, viewport, size))
+  for (const target of visibleTargets(targets)) {
+    const vertices = targetVertices(target).map(point => project(point, camera, size))
+    if (vertices.some(point => point.depth <= near)) continue
     const style = target.key === state.view.pocket ? "chosen" : "patch"
-    polyline(vertices, style, true, {"data-pocket": target.key})
-    const midpoint = project(target.center, viewport, size)
-    text(midpoint.x, midpoint.y + 5, target.parent ? "WITHIN " + target.depth : "P" + target.ordinal, {"text-anchor": "middle"})
+    const shape = polyline(vertices, style, true, {"data-pocket": target.key})
+    const midpoint = project(target.center, camera, size)
+    label(midpoint.x, midpoint.y, target.parent ? "WITHIN " + target.depth : "P" + target.ordinal, target.key, shape)
   }
-  text(24, 578, "Projection · " + address.source.id + " edge · " + address.source.angle.toFixed(3) + "°")
-}
-
-function pocketCamera(address, target, targets) {
-  if (targets.length === 1) return cameraFor(geometry, address.index)
-  const regionalAim = [...address.edge]
-  regionalAim[1] += (targets.length / 2 - targets.indexOf(target) - .5) * .58
-  return {...look(address.eye, regionalAim, 1.3), aspect: 1}
 }
 
 function drawMaterial() {
   const {source, profiles} = material
   if (scene === "return") {
-    const camera = {...look([9, 4, 5], [3, -.5, -3], 2.3), aspect: 1}
+    const camera = viewCamera([9, 4, 5], [3, -.5, -3], 2.3)
     const arc = geometry.returnArc
     course(arc.points, camera, "active")
     arc.purchases.forEach((sample, index) => mark(arc.points[144 - sample], camera, String(6 - index)))
@@ -123,13 +154,14 @@ function drawMaterial() {
     const gallery = scene === "wall"
     const [right, up, normal] = gallery ? wall.galleryBasis : wall.reStepBasis
     const eye = add(wall.reference, scale(normal, 1.5))
-    const camera = {...look(eye, wall.reference, 1.4), right, up, aspect: 1}
+    const view = viewCamera(eye, wall.reference, 1.4)
+    const camera = orbit.neutral() ? {...view, right, up} : view
     course(wall.points, camera, "active", true)
     mark(wall.points[0], camera, "Same source corner")
     mark(wall.reference, camera, "Signed center")
     text(24, 565, gallery ? "LONGHOUSE Gallery Wall · source face" : "RE-STEP Wall · reciprocal face of the same Wall")
   } else if (scene === "tube") {
-    const camera = {...look([12, 9, 10], [4.2, 1.9, -2], 2.3), aspect: 1}
+    const camera = viewCamera([12, 9, 10], [4.2, 1.9, -2], 2.3)
     course([source.rail.from, source.rail.toward], camera, "active")
     mark(source.rail.from, camera, "XT TO XT")
     const opening = source.ribbonOpening.signedFrame
@@ -142,7 +174,7 @@ function drawMaterial() {
     mark(source.tube.course.at(-1).point, camera, "Table Tail")
     text(24, 565, "Separate inherited frames · examine the unfitted join")
   } else {
-    const camera = {...look([8, 7, 10], [3.6, 2.3, -1.4], 2.45), aspect: 1}
+    const camera = viewCamera([8, 7, 10], [3.6, 2.3, -1.4], 2.45)
     course(source.gallery.section, camera, "tube")
     mark(source.gallery.floor, camera, "Gallery Floor · DOWN UNDER")
     mark(source.gallery.door, camera, "Gallery Door · NINE", "active")
@@ -167,7 +199,7 @@ function drawProspective() {
   const frame = registers.current.frame
   const useNextCamera = scene === "stock-regard" || scene === "standing-one"
   const chart = useNextCamera && registers.next ? registers.next.frame : frame
-  const camera = {...look(world(chart, [5.8, 5.7, -8]), world(frame, [0, 1.9, 1.15]), 2), aspect: 1}
+  const camera = viewCamera(world(chart, [5.8, 5.7, -8]), world(frame, [0, 1.9, 1.15]), 2)
   course(frame.groundFace, camera, "fine", true)
   course(frame.face, camera, "fine", true)
   if (registers.next) {
@@ -202,7 +234,7 @@ function boxEdges(bounds) {
 
 function drawImpression(record, comparison) {
   const body = record?.body ?? embodied(geometry, angularSettings)
-  const camera = {...look([8.7, 4.8, 6.4], [3, 1.45, -2.4], 2.9), aspect: 1}
+  const camera = viewCamera([8.7, 4.8, 6.4], [3, 1.45, -2.4], 2.9)
   if (scene === "cup" || scene === "collar") {
     course(body.gimbal.post, camera, "fine")
     course(body.cup.purchases, camera, "active", true)
@@ -229,7 +261,7 @@ function drawImpression(record, comparison) {
   const shape = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([u, v]) =>
     add(plane.center, add(scale(plane.right, u * plane.halfSpans[0]), scale(plane.up, v * plane.halfSpans[1]))))
   const sample = scene === "rear" ? comparison.rear : comparison.appointed
-  const focused = {...look([7.5, 3.65, .3], [3.4, 1.6, -2.7], 2.3), aspect: 1}
+  const focused = viewCamera([7.5, 3.65, .3], [3.4, 1.6, -2.7], 2.3)
   course(shape, focused, "active", true)
   for (const edge of boxEdges(comparison.stock)) course(edge, focused, "fine")
   course([sample.origin, sample.obstruction ?? sample.target], focused, sample.obstruction ? "interference" : "active")
@@ -244,10 +276,10 @@ function drawFraming() {
   const archived = scene === "archive" ? state.framework.history.at(-1) : null
   const {registers, ribbon, trial, probe, footings} = archived ?? state.framework
   const frame = registers.current.frame
-  const camera = {...look(world(frame, [6, 6.75, -8]), world(frame, [-.1, 1.8, 1.15]), 2.15), aspect: 1}
+  const camera = viewCamera(world(frame, [6, 6.75, -8]), world(frame, [-.1, 1.8, 1.15]), 2.15)
   if (scene === "cubical") {
     const six = registers.whole
-    const sourceCamera = {...look([12, 8, -11], [3, 3, 2.5], 2.4), aspect: 1}
+    const sourceCamera = viewCamera([12, 8, -11], [3, 3, 2.5], 2.4)
     six.edges.forEach(edge => course(edge.map(i => six.vertices[i]), sourceCamera, "fine"))
     course(six.inauguralApproach, sourceCamera, "active")
     mark(six.inauguralApproach[0], sourceCamera, "Ground")
@@ -305,7 +337,7 @@ function drawPointer() {
   }
   const {head, interimTail, length} = extent
   const midpoint = scale(add(head.point, interimTail.point), .5)
-  const camera = {...look(add(midpoint, [.10, .16, .32]), midpoint, 1.1), aspect: 1}
+  const camera = viewCamera(add(midpoint, [.10, .16, .32]), midpoint, 1.1)
   course([head.point, interimTail.point], camera, "active")
   mark(head.point, camera, "Head")
   mark(interimTail.point, camera, "Interim Tail")
@@ -321,7 +353,51 @@ function frameworkReadback() {
   return {registers, material, footings, ribbon: ribbonSummary(ribbon),
     trial: trial && {footing: trial.footing, ribbon: ribbonSummary(trial.ribbon)},
     probe: probe && ribbonSummary(probe),
-    ceiling, passage, entry, history: history.map(({ribbon, ...standing}) => ({...standing, ribbon: ribbonSummary(ribbon)})), result}
+    ceiling, passage, entry, lanterns: state.framework.lanterns, history: history.map(({ribbon, ...standing}) => ({...standing, ribbon: ribbonSummary(ribbon)})), result}
+}
+
+function drawReciprocal() {
+  const fromNine = scene === "nine-zero"
+  const pivot = scene === "transverse" ? [7, 4.4, 1.4] : fromNine ? [6.1, 6.3, 2] : [6.1, 1.2, 2]
+  const camera = viewCamera(pivot, [3, 1.1, -1.85], 2.02)
+  course(transverse.floor, camera, "helix", true)
+  course(transverse.bar, camera, "fine")
+  for (const [i, point] of transverse.bar.entries()) mark(point, camera, i === 0 ? "Left support" : "Right support")
+  course(transverse.ribbon, camera, "fine", true)
+  if (scene === "transverse") {
+    course(transverse.swing, camera, "active", true)
+    text(24, 573, "THE SLIT IS A RIBBON · 45° transverse comparison")
+  } else {
+    course(fromNine ? transverse.nineTowardZero : transverse.zeroTowardNine, camera, "active")
+    mark(transverse.center, camera, "Bug-Eyed Aperture")
+    mark(transverse.groundCenter, camera, "Ground directly below")
+    svg("rect", {x: 20, y: 446, width: 56, height: 56, class: fromNine ? "active" : "fine"})
+    svg("rect", {x: 20, y: 502, width: 56, height: 56, class: fromNine ? "fine" : "active"})
+    text(87, 477, "NINE · aperture")
+    text(87, 534, "ZERO · Grounding Square")
+  }
+}
+
+function drawPan() {
+  const step = originalPan ? null : state.deformation?.steps.at(-1)
+  const value = step ?? restPan
+  const camera = viewCamera([4.65, 2.5, -.6], [3.18, 1.12, -3.02], 2.25)
+  const bounds = geometry.operating.route.stock["cb:seat"].bounds
+  for (const line of boxEdges(bounds)) course(line, camera, "fine")
+  const sections = value.ribbon.slice(14, 19)
+  course(sections.map(section => section.point), camera, "active")
+  for (const section of sections) course(section.vertices, camera, "helix", true)
+  if (value.pan.refusals[0]?.hit) mark(value.pan.refusals[0].hit, camera, "Seat Pan encounter", "interference")
+  text(24, 558, step ? step.bend + " · retained " + step.written : "Native AT REST · station 24")
+  text(24, 579, "Signed Pan margin " + value.pan.minimumSeparatingMargin.toFixed(6))
+}
+
+function drawGauge() {
+  const camera = viewCamera([18, 3.1, 6.4], [15, .72, .8], 2)
+  course(gauge.reference.points, camera, "active")
+  for (const variant of gauge.candidates) course(variant.candidate.points, camera, "fine")
+  text(24, 557, "FOUR · signed variation from a fixed source reference")
+  text(24, 579, "Operative Airiness law · unappointed")
 }
 
 function options(element, values, selected) {
@@ -329,7 +405,25 @@ function options(element, values, selected) {
   element.value = selected
 }
 
+function renderDrawing(address = addressAt(geometry, state.view.index), targets = targetsFor(state, geometry)) {
+  drawing.dataset.labelMode = labelMode
+  drawing.replaceChildren()
+  if (scene === "regard") drawRegarding(address, targets)
+  else if (["frames", "cubical", "ribbon", "archive"].includes(scene)) drawFraming()
+  else if (scene === "pointer") drawPointer()
+  else if (scene.startsWith("standing-") || scene.startsWith("stock-")) drawProspective()
+  else if (["cup", "collar", "approach", "rear", "plane"].includes(scene)) {
+    const record = recordedImpression(state)
+    drawImpression(record, record && visibility(geometry, record))
+  }
+  else if (["nine-zero", "zero-nine", "transverse"].includes(scene)) drawReciprocal()
+  else if (scene === "marks") drawPan()
+  else if (scene === "gauge") drawGauge()
+  else drawMaterial()
+}
+
 function render() {
+  orbit.cancelPending()
   const address = addressAt(geometry, state.view.index)
   const targets = targetsFor(state, geometry)
   const term = currentTerm(state)
@@ -339,15 +433,12 @@ function render() {
 
   const impression = recordedImpression(state)
   const visibilityComparison = impression && visibility(geometry, impression)
-  drawing.replaceChildren()
-  if (scene === "regard") drawRegarding(address, targets)
-  else if (["frames", "cubical", "ribbon", "archive"].includes(scene)) drawFraming()
-  else if (scene === "pointer") drawPointer()
-  else if (scene.startsWith("standing-") || scene.startsWith("stock-")) drawProspective()
-  else if (["cup", "collar", "approach", "rear", "plane"].includes(scene)) drawImpression(impression, visibilityComparison)
-  else drawMaterial()
+  renderDrawing(address, targets)
+  const locality = state.inhabitation
+  const room = locality?.rooms[address.key]
   $("caption").textContent = scene === "regard"
-    ? address.turn < 0 ? levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)
+    ? locality ? levelName(address.turn) + (room ? " · ROOMING " + room.ordinal : " · invariant WEDGING")
+      : address.turn < 0 ? levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)
       : "ROOMING " + (address.index + 1) + " · " + ((address.turn + 1) * 8) + " extents"
     : $("scene").selectedOptions[0].textContent
 
@@ -356,6 +447,8 @@ function render() {
     ? (same ? "Holding " : "Holding elsewhere · ") + term.material + " · " + state.held.pocket + " · TERM " + term.number + " · revision " + term.revision
     : state.cob.returnedFrom ? "COB returned TOWARD HERE · arc of SIX · material standing OVER ACROSS" : ""
   $("aboard").disabled = state.aboard
+  $("aboard").textContent = locality?.departed ? "Return to the appointed office" : "Take the inaugural TURN · come aboard"
+  $("depart").disabled = !state.aboard
   $("prev").disabled = !state.aboard || !addressAt(geometry, address.index - 1)
   $("next").disabled = !state.aboard || !addressAt(geometry, address.index + 1)
   $("down").disabled = !state.aboard || address.turn === geometry.minLevel
@@ -363,18 +456,30 @@ function render() {
   $("rooming").disabled = !state.aboard
   $("reference").disabled = !state.aboard
   $("pocket").disabled = !state.aboard
-  $("appoint").disabled = !selected || Boolean(state.grounding[selected.key])
-  $("needle").disabled = !selected || !state.grounding[selected.key] || Boolean(term)
+  $("appoint").disabled = !state.aboard || !selected || Boolean(state.grounding[selected.key])
+  $("needle").disabled = !state.aboard || Boolean(locality && !locality.receivers[locality.fashionLevel]) || !selected || !state.grounding[selected.key] || Boolean(term)
   $("globular").setAttribute("aria-pressed", state.view.presentation === "Globular")
   $("square").setAttribute("aria-pressed", state.view.presentation === "Square")
-  $("stringing").disabled = !term || !same || state.view.presentation !== "Square"
+  $("stringing").disabled = !state.aboard || !term || !same || state.view.presentation !== "Square"
   const displayedText = term && same ? term.text : ""
   if ($("stringing").value !== displayedText) $("stringing").value = displayedText
   $("restep").disabled = !term
   $("scene").querySelector('[value="return"]').disabled = !state.cob.returnedFrom
   $("action").textContent = state.lastPassage
     ? state.lastPassage.message ?? "Qualified PRETEND · actual acquisition false · receipt and payout nil" : ""
-  $("rooming").value = state.view.index
+  const roomChoices = geometry.addresses.filter(candidate => !locality || surveyAddresses || locality.rooms[candidate.key])
+  options($("rooming"), [["", locality ? "Standing ROOMINGs" : "Signed ROOMINGs"], ...roomChoices.map(candidate =>
+    [candidate.index, levelName(candidate.turn) + " · ROOMING " + (candidate.ordinal + 1) +
+      (locality && !locality.rooms[candidate.key] ? " · mathematical reference" : "")])],
+    roomChoices.includes(address) ? address.index : "")
+  if (locality) {
+    const offer = opportunity(state, geometry)
+    $("fashion-level").disabled = !state.aboard
+    $("fashion-level").value = locality.fashionLevel
+    $("furnish-room").disabled = !state.aboard
+    $("rooming-notice").textContent = (locality.notice ? locality.notice + " · " : "") +
+      (offer.address ? "Next opening " + (offer.address.ordinal + 1) + " FROM " + levelName(locality.fashionLevel) : offer.reason)
+  }
   $("reference").value = state.view.reference
   $("level-status").textContent = levelName(address.turn) + " · " + (delta === 0 ? "AT reference" :
     Math.abs(delta) + (delta > 0 ? " ABOVE " : " BELOW ") + levelName(state.view.reference))
@@ -407,6 +512,15 @@ function render() {
   write("angular-readback", {currentSettings: angularSettings, recorded: impression, visibility: visibilityComparison,
     result: state.impressionResult ?? null})
   write("frame-readback", {...frameworkReadback(), standingReferences: standingReferences(registers)})
+  $("lantern-notice").textContent = state.lanternNotice ?? ""
+  $("material-notice").textContent = state.materialNotice ?? ""
+  write("inhabitation-readback", locality ?? null)
+  write("reciprocal-readback", transverse)
+  write("gauge-readback", gauge)
+  write("deformation-readback", {native: restPan.native.refusal, occupiedAtRest: restPan.length, panAtRest: restPan.pan,
+    line: state.deformation?.id, steps: state.deformation?.steps.map(({ribbon, ...record}) => record),
+    outstanding: state.deformation?.outstanding, gathered: state.deformation?.gathered,
+    totalFurnished: state.deformation?.totalFurnished})
   write("grounding", state.grounding)
   write("toward", state.towardStanding)
   write("readback", {current: state.view, address, aboveBelow: delta === 0 ? "AT reference" : delta > 0 ? "ABOVE" : "BELOW",
@@ -441,17 +555,39 @@ async function load() {
   }))
   geometry = prepare(Object.fromEntries(pairs), {minLevel: -2})
   material = materialScene(geometry)
-  state = composedAtRest(start(), geometry)
+  state = composedAtRest(engineering ? start() : inhabit(start()), geometry)
+  transverse = transverseRibbon(geometry)
+  gauge = gaugeReadback(geometry)
+  restPan = panAtRest(geometry)
+  orbit = installOrbit(drawing, renderDrawing, direction => {
+    if (!state.aboard || scene !== "regard") return false
+    steer(state.view.index + direction)
+    return true
+  })
+  $("label-mode").value = labelMode
+  for (const id of ["depart", "inhabit-controls", "lantern-controls", "interior-tip"]) $(id).hidden = engineering
+  $("plane-choices").hidden = !engineering
+  options($("fashion-level"), geometry.levels.map(level => [level, levelName(level)]), 0)
   view(scene)
   options($("rooming"), geometry.addresses.map(address => [address.index,
     levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)]), 0)
   options($("reference"), geometry.levels.map(level => [level, levelName(level)]), 0)
-  $("aboard").onclick = () => update(comeAboard(state))
+  $("aboard").onclick = () => update(engineering ? comeAboard(state) : enter(state))
+  $("depart").onclick = () => update(depart(state))
+  $("fashion-level").onchange = event => update(appointLevel(state, geometry, Number(event.target.value)))
+  $("furnish-room").onclick = () => { view("regard"); update(furnishRoom(state, geometry)) }
+  $("survey-addresses").onchange = event => { surveyAddresses = event.target.checked; render() }
+  $("label-mode").onchange = event => { labelMode = event.target.value; render() }
+  $("outline").onchange = event => { outline = event.target.value; render() }
+  $("restore-labels").onclick = () => { dismissed.clear(); render() }
+  $("orbit-home").onclick = orbit.reset
+  $("orbit-plus").onclick = orbit.magnify
+  $("orbit-minus").onclick = orbit.reduce
   $("prev").onclick = () => steer(state.view.index - 1)
   $("next").onclick = () => steer(state.view.index + 1)
   $("down").onclick = () => steer(state.view.index - 8)
   $("up").onclick = () => steer(state.view.index + 8)
-  $("rooming").onchange = event => steer(Number(event.target.value))
+  $("rooming").onchange = event => { if (event.target.value) steer(Number(event.target.value)) }
   $("reference").onchange = event => update(reference(state, Number(event.target.value), geometry))
   $("pocket").onchange = event => update(choosePocket(state, targetsFor(state, geometry).find(target => target.key === event.target.value)))
   $("appoint").onclick = () => update(appoint(state, chosen()))
@@ -488,6 +624,16 @@ async function load() {
       render()
     }
   }
+  $("interior-angle").oninput = event => {
+    angularSettings = {...angularSettings, plane: Number(event.target.value)}
+    $("interior-degrees").textContent = angularSettings.plane.toFixed(2) + "°"
+  }
+  $("compare-pan").onclick = () => { originalPan = true; view("marks"); render() }
+  $("furnish-mark").onclick = () => { originalPan = false; view("marks"); update(furnishMark(state, geometry)) }
+  $("gather-line").onclick = () => update(gatherStringing(state))
+  $("relinquish-line").onclick = () => update(relinquishLine(state))
+  $("appoint-bug").onclick = () => update(appointLantern(state, $("lantern-slot").value))
+  $("traverse-bug").onclick = () => update(traverseLantern(state, $("lantern-slot").value))
   $("register-impression").onclick = () => { view("approach"); update(registerImpression(state, geometry, angularSettings)) }
   $("resolve-impression").onclick = () => update(resolveImpression(state))
   $("fold-progress").oninput = event => { foldProgress = Number(event.target.value) / 100; render() }
@@ -499,22 +645,10 @@ async function load() {
     if (scene !== "regard" || !state.aboard) return
     const {left, top, width} = drawing.getBoundingClientRect()
     const address = addressAt(geometry, state.view.index)
-    const targets = targetsFor(state, geometry)
-    const hits = targets.map(target => pick(pocketCamera(address, target, targets),
-      [target], event.clientX - left, event.clientY - top, width)).filter(Boolean)
-    hits.sort((a, b) => a.depth - b.depth)
-    if (hits[0]) update(choosePocket(state, hits[0].target))
+    const hit = pick(regardCamera(address), visibleTargets(targetsFor(state, geometry)),
+      event.clientX - left, event.clientY - top, width)
+    if (hit) update(choosePocket(state, hit.target))
   })
-  drawing.addEventListener("keydown", event => {
-    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return
-    event.preventDefault()
-    steer(state.view.index + (event.key === "ArrowLeft" ? -1 : 1))
-  })
-  drawing.addEventListener("wheel", event => {
-    if (!state.aboard || scene !== "regard" || !event.shiftKey || !event.deltaY) return
-    event.preventDefault()
-    steer(state.view.index + Math.sign(event.deltaY))
-  }, {passive: false})
   $("controls").hidden = false
   render()
 }

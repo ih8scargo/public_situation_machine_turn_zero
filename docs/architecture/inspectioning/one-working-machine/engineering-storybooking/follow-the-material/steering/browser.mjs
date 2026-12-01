@@ -15,7 +15,7 @@ try {
       badRequests.push(request.method() + " " + request.url())
     }
   })
-  await page.goto(url)
+  await page.goto(new URL("?engineering", url).href)
   await page.waitForSelector("#controls:not([hidden])")
   const text = selector => page.locator(selector).textContent()
   const record = async name => JSON.parse(await text("#" + name))

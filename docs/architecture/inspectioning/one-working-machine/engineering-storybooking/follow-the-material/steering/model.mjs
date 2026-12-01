@@ -11,6 +11,8 @@ export const sources = {
   room: "docs/architecture/geometry/diagrams/opening-slice-projection-v15-witness.json",
   composition: oneWorkingMachine + "/composition.json",
   cubical: "docs/architecture/geometry/diagrams/cubical-witness.json",
+  ninth: "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/measurements.json",
+  mixing: "docs/architecture/inspectioning/mixing-chamber-witness.json",
 }
 
 const up = [0, 1, 0]
@@ -26,7 +28,7 @@ const letters = ["R", "O1", "O2", "M"]
 const slots = ["r1", "o1", "o2", "m1"]
 export const cob = "THIS ONE NEVER-ENDING BOBBINING STRINGING THING"
 
-export function prepare({atlas, joints, operating, motor, room, composition, cubical}, {minLevel = 0} = {}) {
+export function prepare({atlas, joints, operating, motor, room, composition, cubical, ninth, mixing}, {minLevel = 0} = {}) {
   const rooms = atlas.reinspection.roomings
   const coil = operating.assembly.coil
   const pitch = coil[0][1] - coil[samplesPerTurn][1]
@@ -59,7 +61,7 @@ export function prepare({atlas, joints, operating, motor, room, composition, cub
     points: [...coil].reverse(), purchases: [120, 96, 72, 48, 24, 0],
     scope: "Reciprocal reference readback with an unfitted physical return join",
   }
-  return {atlas, joints, operating, motor, room, composition, cubical, pitch, helix, addresses, returnArc,
+  return {atlas, joints, operating, motor, room, composition, cubical, ninth, mixing, pitch, helix, addresses, returnArc,
     levels, minLevel, maxLevel, byIndex: new Map(addresses.map(address => [address.index, address]))}
 }
 
@@ -160,18 +162,23 @@ export function reference(state, turn, geometry = {minLevel: 0, maxLevel: turns 
 
 export function appoint(state, target) {
   if (!state.aboard || !target || state.view.pocket !== target.key) return state
+  if (state.inhabitation && !state.inhabitation.rooms[target.room]) return state
   if (state.grounding[target.key]) return state
   return {...state, grounding: {...state.grounding, [target.key]: target}}
 }
 
 export function takeNeedle(state, target) {
-  if (!target || state.held || !state.grounding[target.key] || state.view.pocket !== target.key) return state
+  if (!state.aboard || !target || state.held || !state.grounding[target.key] || state.view.pocket !== target.key) return state
   const file = state.towardStanding[target.key] ?? {grounding: target.key, terms: []}
+  const locality = state.inhabitation
+  const receiving = locality?.receivers[locality.fashionLevel]
+  if (locality && !receiving) return state
   const number = file.terms.length + 1
   const term = {
     id: target.key + "/term/" + number, number, text: "", revision: 0, revisions: [],
     material: target.room === "rooming:pretend/01" && target.ordinal === 1 ? "room-string/1" : target.key + "/string/1",
     status: "held",
+    ...(receiving ? {fashioning: {level: locality.fashionLevel, receivingRoom: receiving, originRoom: target.room}} : {}),
   }
   return {...state, pose: "TWO · STAGED", cob: {...state.cob, ready: false},
     held: {pocket: target.key, term: term.id},
@@ -205,7 +212,7 @@ export function stringExtent(target, term) {
 
 export function fashion(state, text) {
   const term = currentTerm(state)
-  if (!term || state.view.pocket !== state.held.pocket || state.view.presentation !== "Square" || term.text === text) return state
+  if (!state.aboard || !term || state.view.pocket !== state.held.pocket || state.view.presentation !== "Square" || term.text === text) return state
   const revision = term.revision + 1
   const next = {...term, text, revision, revisions: [...term.revisions, {revision, text}]}
   return updateTerm(state, {...next, extent: stringExtent(state.grounding[state.held.pocket], next)})
@@ -217,6 +224,8 @@ export function tailOf(state, target) {
 }
 
 export function targetsFor(state, geometry) {
+  const address = addressAt(geometry, state.view.index)
+  if (state.inhabitation && !state.inhabitation.rooms[address.key]) return []
   const targets = [pocket(geometry, state.view.index)]
   for (const target of targets) {
     const tail = tailOf(state, target)
@@ -294,6 +303,7 @@ function refusal(state, message) {
 }
 
 export function reStep(state, geometry, route) {
+  if (!state.aboard) return refusal(state, "Return to your appointed office first.")
   const term = currentTerm(state)
   if (!term || state.held.pocket !== state.view.pocket) return refusal(state, "Return to the held Pocketing.")
   const target = state.grounding[state.held.pocket]

@@ -181,6 +181,7 @@ export function materialComparison(geometry, registers) {
   const compare = (point, direction) => ({world: point, local: local(frame, point),
     direction: [frame.right, frame.up, frame.out].map(axis => dot(direction, axis))})
   return {
+    tableCenter: geometry.composition.things.find(thing => thing.id === "table").anchor,
     rail: {office: "XT TO XT RAIL LINE FROM HERE", from: geometry.operating.datum.worldZero,
       toward: geometry.operating.datum.axleFoot},
     ribbonOutlet: compare(outlet.origin, outlet.axis),

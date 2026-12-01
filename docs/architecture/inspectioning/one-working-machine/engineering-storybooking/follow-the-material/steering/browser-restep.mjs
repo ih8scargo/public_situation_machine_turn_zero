@@ -29,7 +29,7 @@ try {
   }
 
   async function start() {
-    await page.goto(new URL("?at-rest", url).href)
+    await page.goto(new URL("?at-rest&engineering", url).href)
     await page.waitForSelector("#controls:not([hidden])")
     const view = await frame()
     assert.equal(view.footings.length, 0)

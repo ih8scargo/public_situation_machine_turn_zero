@@ -1,4 +1,5 @@
 import {addressAt, appoint, choosePocket, cob, currentTerm, pocket, settleHeld} from "./model.mjs"
+import {awakeFor, closureWitness, revisionOf} from "./closure.mjs"
 import {foldCandidate, frameRegisters, innerRibbon, materialComparison, sourceLength} from "./footing-geometry.mjs"
 
 const firstPocket = "rooming:pretend/01/pocketing/01"
@@ -9,7 +10,7 @@ function compose(geometry, frameIndex) {
   return {
     frameIndex, registers, material: materialComparison(geometry, registers),
     footings: [], ribbon: innerRibbon([], registers), trial: null,
-    ceiling: null, passage: null, entry: null, probe: null,
+    ceiling: null, passage: null, entry: null, probe: null, lanterns: {},
   }
 }
 
@@ -24,6 +25,7 @@ function change(state, update, message, status = "PRETEND") {
 const refuse = (state, message, update = {}) => change(state, update, message, "REFUSED")
 
 export function createInnerPocket(state, geometry, mode) {
+  if (!state.aboard) return refuse(state, "Return to your appointed office first.")
   const {footings, registers} = state.framework
   const selected = footings.find(footing => footing.pocket === state.view.pocket)
   if (state.held) return refuse(state, "Finish the held TERM before appointing another Pocketing.")
@@ -95,6 +97,7 @@ export function stageFooting(state, geometry) {
 }
 
 export function acquireFooting(state) {
+  if (!state.aboard) return refuse(state, "Return to your appointed office first.")
   const {trial, footings} = state.framework
   const term = currentTerm(state)
   if (!trial || !term || state.held.pocket !== state.view.pocket ||
@@ -121,19 +124,21 @@ export function compareNextStock(state) {
 }
 
 export function inspectCeiling(state) {
+  if (!state.aboard) return refuse(state, "Return to your appointed office first.")
   const {registers, footings} = state.framework
   if (footings.length < registers.capacity) return refuse(state, "The ceiling occasion requires at least TWO locally acquired PRETEND Footings.")
-  return change(state, {ceiling: {id: registers.ceiling.id, occasion: "ceiling-reference-inspected", arrived: false}},
+  if (state.inhabitation && !awakeFor(state, "ceiling")) return refuse(state, "The current ceiling Lanterning Bug must stand awake through the present revision.")
+  return change(state, {ceiling: {revision: revisionOf(state), id: registers.ceiling.id, occasion: "ceiling-reference-inspected", arrived: false}},
     "Current ceiling reference inspected. Next-frame entry is a separate qualification.")
 }
 
 export function witnessPassage(state) {
   const {registers, footings} = state.framework
-  if (footings.length < registers.capacity || state.held) {
+  if (!state.aboard || footings.length < registers.capacity || state.held) {
     return refuse(state, "Complete at least TWO local Footings and finish the held TERM first.")
   }
   const passage = {
-    scope: "stipulated PRETEND evidence slots from R10/R13/R14",
+    scope: "stipulated PRETEND evidence slots from R10/R13/R14", revision: revisionOf(state),
     grounding: true, pittoning: true, restomping: "appropriate simulated witness", rezippering: true,
     condition: "presence · earlier R13 fixture", appointed: true, satisfied: true,
     completedExit: true, completedPassage: true, secured: true, confirmed: true,
@@ -144,28 +149,38 @@ export function witnessPassage(state) {
 
 export function qualifyEntry(state) {
   const {registers, ceiling, passage} = state.framework
-  if (!registers.next?.furnished || !ceiling || !passage?.completedExit || !passage?.secured || state.held) {
+  if (!state.aboard || !registers.next?.furnished || !ceiling || !passage?.completedExit || !passage?.secured || state.held) {
     return refuse(state, "Entry requires the furnished next frame, the current ceiling occasion and completed PRETEND exit and securing.")
   }
-  return change(state, {entry: {id: registers.entry.id, acquired: false, footings: state.framework.footings.length,
-    closure: "stipulated for PRETEND only; +SIX full-CUBICAL physical closure remains YELLOW",
+  const revision = revisionOf(state)
+  if (state.inhabitation && (!awakeFor(state, "ceiling") || !awakeFor(state, "entry") ||
+      ceiling.revision !== revision || passage.revision !== revision)) {
+    return refuse(state, "The ceiling, entry Lanterning Bug and passage must qualify on the same current revision.")
+  }
+  return change(state, {entry: {revision, id: registers.entry.id, acquired: false, footings: state.framework.footings.length,
+    closure: closureWitness(registers),
     pendingUnbuttoning: passage.pendingUnbuttoning}}, "This next frame's entry qualifies in PRETEND. The Human must choose RE-STEP.")
 }
 
 export function stepFrame(state, geometry) {
+  if (!state.aboard) return refuse(state, "Return to your appointed office first.")
   const {registers, frameIndex, footings, ribbon, ceiling, passage, entry, history} = state.framework
   if (footings.length < registers.capacity) return refuse(state, "RE-STEP requires the minimum TWO local Footings.")
   if (state.held) return refuse(state, "The current TERM is held. Finish the particular Fashioning first.")
-  if (entry?.id !== registers.entry?.id || !entry || !ceiling || !passage?.secured || entry.footings !== footings.length) {
+  if (entry?.id !== registers.entry?.id || !entry || !ceiling || !passage?.secured || entry.footings !== footings.length || !entry.closure.qualified) {
     return refuse(state, "RE-STEP refused: the separate next-frame entry condition is unsatisfied.")
+  }
+  if (state.inhabitation && (entry.revision !== revisionOf(state) || !awakeFor(state, "ceiling") || !awakeFor(state, "entry"))) {
+    return refuse(state, "The earlier qualification must be renewed against the current authored revision.")
   }
   const standing = {
     from: registers.current.id, toward: registers.next.id,
     deformation: registers.current.id + "/deformationing/" + (history.length + 1) + "/footings/" + footings.length,
-    registers, footings, ribbon, ceiling, passage, entry, outerRoomingIndex: state.view.index,
+    registers, footings, ribbon, ceiling, passage, entry, lanterns: state.framework.lanterns,
+    roomings: state.inhabitation?.rooms ?? null, deformationing: state.deformation ?? null, outerRoomingIndex: state.view.index,
     status: "next frame acquired PRETEND", ...authority,
   }
-  const next = {...state, pose: "THREE · STANDING · Pretendinging FOR REAL",
+  const next = {...state, deformation: null, pose: "THREE · STANDING · Pretendinging FOR REAL",
     cob: {id: cob, ready: true, side: "HERE ALONGSIDE"}}
   return change(next, {...compose(geometry, frameIndex + 1), history: [...history, standing]},
     "Qualified PRETEND RE-STEP. Prior material stands THROUGH. Next furnished capacity is available.")
