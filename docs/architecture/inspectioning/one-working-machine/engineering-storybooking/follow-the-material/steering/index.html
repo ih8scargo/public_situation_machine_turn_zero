@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threading the Machine · Steering</title>
+<style>
+  :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; background: #101b20; color: #e4eee9; }
+  body { margin: 0; }
+  main { max-width: 70rem; margin: auto; padding: .75rem; }
+  #diorama { position: relative; margin: 0 auto; width: min(100%, calc(100svh - 1.5rem)); aspect-ratio: 1; }
+  svg { display: block; width: 100%; height: 100%; background: #15282d; border-radius: .75rem; touch-action: pan-y; }
+  svg:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid #f5ce83; outline-offset: 2px; }
+  svg text { fill: #e4eee9; font: 500 15px system-ui, sans-serif; pointer-events: none; }
+  .fine { stroke: #658784; fill: none; stroke-width: 1.2; }
+  .helix, .tube { stroke: #74c7c0; fill: none; stroke-width: 2; }
+  .seam { stroke: #829d91; stroke-dasharray: 6 5; }
+  .active { stroke: #f5ce83; fill: none; stroke-width: 2.6; }
+  .patch { fill: #426762; stroke: #8bbeaf; cursor: crosshair; }
+  .chosen { fill: #654b2b; stroke: #f5ce83; cursor: crosshair; }
+  #caption { position: absolute; left: 1rem; top: .75rem; margin: 0; pointer-events: none; color: #d9eee4; }
+  h1 { font-size: clamp(1.45rem, 3vw, 2.25rem); margin: 1rem 0 .35rem; line-height: 1.2; }
+  h2 { font-size: 1rem; }
+  button, select, input { font: inherit; color: inherit; background: #20363b; border: 1px solid #506b6a; padding: .36rem .65rem; border-radius: .35rem; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .48; cursor: default; }
+  button:not(:disabled):hover { border-color: #f5ce83; }
+  button[aria-pressed="true"] { border-color: #f5ce83; color: #f5ce83; }
+  fieldset { margin: .65rem 0; border: 1px solid #506b6a; border-radius: .45rem; padding: .65rem; }
+  legend { color: #9dd2bf; }
+  .controls { display: flex; gap: .5rem .75rem; align-items: center; flex-wrap: wrap; }
+  #standing, #action { display: block; color: #f5ce83; }
+  #hold { color: #9dd2bf; }
+  details { margin-block: .5rem; }
+  summary { cursor: pointer; }
+  pre { overflow: auto; padding: .75rem; background: #15282d; max-height: 24rem; }
+  input { max-width: min(15rem, 100%); }
+</style>
+</head>
+<body>
+<main>
+  <figure id="diorama">
+    <svg id="geometry" viewBox="0 0 600 600" role="img" tabindex="0" aria-label="Steering projection. Left and right arrow keys turn the Cylinder. Use the Pocketing selector for keyboard appointment."></svg>
+    <figcaption id="caption"></figcaption>
+  </figure>
+  <h1>Threading the Machine</h1>
+  <output id="standing" aria-live="polite">Loading the inherited geometry…</output>
+  <p id="hold"></p>
+  <div id="controls" hidden>
+    <button id="aboard">Take the inaugural TURN · come aboard</button>
+    <fieldset>
+      <legend>Steering Wheel · Cylinder</legend>
+      <div class="controls">
+        <button id="prev">Turn back</button>
+        <button id="next">Turn onward</button>
+        <button id="down">DOWN FROM HERE</button>
+        <button id="up">UP FROM HERE</button>
+        <label>ROOMING <select id="rooming"></select></label>
+        <label>RE-reference <select id="reference"></select></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Appoint and Fashion</legend>
+      <div class="controls">
+        <label>Pocketing <select id="pocket"></select></label>
+        <button id="appoint">Appoint Pocketing</button>
+        <label>RE-REGARD <select id="recall"></select></label>
+        <button id="needle">Take Needle · new TERM</button>
+        <button id="globular" aria-pressed="true">Globular</button>
+        <button id="square" aria-pressed="false">Square</button>
+        <label>IN-Stringing-Mentings <input id="stringing" autocomplete="off" maxlength="64"></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Follow the material</legend>
+      <div class="controls">
+        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
+        <label>RE-STEP comparison <select id="route"><option value="native">Native Seat Pan</option><option value="relieved">Earlier relieved PRETEND</option></select></label>
+        <button id="restep">Try qualified PRETEND RE-STEP</button>
+      </div>
+      <output id="action" aria-live="polite"></output>
+    </fieldset>
+    <details><summary>GROUNDING EN-STANDING-MENTING FOLDER FILE</summary><pre id="grounding"></pre></details>
+    <details><summary>TOWARD-STANDING FOLDER FILE</summary><pre id="toward"></pre></details>
+    <details><summary>Current Regarding and comparison references</summary><pre id="readback"></pre></details>
+  </div>
+  <noscript>This witness requires JavaScript to project the retained source geometries.</noscript>
+</main>
+<script type="module" src="./page.mjs"></script>
+</body>
+</html>
