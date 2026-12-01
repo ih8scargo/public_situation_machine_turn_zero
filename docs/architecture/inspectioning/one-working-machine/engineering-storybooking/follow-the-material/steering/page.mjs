@@ -17,10 +17,13 @@ import {furnishMark, gatherStringing, panAtRest, relinquishLine} from "./deforma
 import {gaugeReadback, transverseRibbon} from "./reciprocal.mjs"
 import {installOrbit} from "./orbit.mjs"
 
+import {installComputing, windowAtView} from "./computation.mjs"
+import {connectComputing} from "./mobile-computation.mjs"
+
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state, orbit, transverse, gauge, restPan
+let geometry, material, state, orbit, transverse, gauge, restPan, mobile
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
@@ -125,7 +128,13 @@ function drawRegarding(address, targets) {
     course(table.paths[0], camera, "fine", true)
     mark(table.anchor, camera, "RE-Surfacing Table")
   }
-  const center = project(address.helicalPoint, camera, size)
+  const operation = state.computing?.operation
+  if (operation) course(geometry.returnArc.points, camera, "prospective")
+  const term = currentTerm(state)
+  if (term?.draw && state.held.pocket === state.view.pocket) {
+    course([term.draw.from, term.draw.through], camera, "active")
+  }
+  const center = project(operation?.path[operation.station].point ?? address.helicalPoint, camera, size)
   const cobOutline = state.view.presentation === "Square"
     ? svg("rect", {x: center.x - 16, y: center.y - 16, width: 32, height: 32, class: "fine"})
     : svg("circle", {cx: center.x, cy: center.y, r: 16, class: "fine"})
@@ -138,6 +147,7 @@ function drawRegarding(address, targets) {
     const midpoint = project(target.center, camera, size)
     label(midpoint.x, midpoint.y, target.parent ? "WITHIN " + target.depth : "P" + target.ordinal, target.key, shape)
   }
+  if (center.depth > near) drawing.append(cobOutline)
 }
 
 function drawMaterial() {
@@ -392,10 +402,32 @@ function drawPan() {
   text(24, 579, "Signed Pan margin " + value.pan.minimumSeparatingMargin.toFixed(6))
 }
 
+function drawNetting() {
+  const window = state.computing && windowAtView(state, geometry)
+  if (!window) {
+    text(24, 559, "Appoint a window FOR a particular File File.")
+    return
+  }
+  const {plane, bow, material} = window
+  const reverse = state.computing.bearing < 0
+  const camera = viewCamera(add(plane.center, [reverse ? -1.6 : 1.6, 1.2, reverse ? -1.4 : 1.4]), plane.center, 1.5)
+  course(bow.corners, camera, "active", true)
+  course(reverse ? bow.reciprocal : bow.points, camera, "prospective")
+  course(reverse ? [material.tail, material.head] : [material.head, material.tail], camera, "helix")
+  mark(material.head, camera, "JANUSITE Pocketing material THROUGH the window", "active")
+  mark(reverse ? bow.toward : bow.from, camera, "Bow · directed origin")
+  text(24, 557, reverse ? "TOWARD FROM · registered antecedent" : "TOWARD TOWARD · registered File File")
+  text(24, 579, window.evaluation?.awake ? "Lanterning Bug awake · condition fulfilled"
+    : window.evaluation ? "Condition unfulfilled" : "Prospective · awaiting evaluation")
+}
+
 function drawGauge() {
   const camera = viewCamera([18, 3.1, 6.4], [15, .72, .8], 2)
   course(gauge.reference.points, camera, "active")
-  for (const variant of gauge.candidates) course(variant.candidate.points, camera, "fine")
+  for (const [index, variant] of gauge.candidates.entries()) {
+    const selected = state.computing?.extent === [4, 6, 8][index]
+    course(variant.candidate.points, camera, selected ? "helix" : "fine")
+  }
   text(24, 557, "FOUR · signed variation from a fixed source reference")
   text(24, 579, "Operative Airiness law · unappointed")
 }
@@ -419,6 +451,7 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   else if (["nine-zero", "zero-nine", "transverse"].includes(scene)) drawReciprocal()
   else if (scene === "marks") drawPan()
   else if (scene === "gauge") drawGauge()
+  else if (scene === "netting") drawNetting()
   else drawMaterial()
 }
 
@@ -460,7 +493,7 @@ function render() {
   $("needle").disabled = !state.aboard || Boolean(locality && !locality.receivers[locality.fashionLevel]) || !selected || !state.grounding[selected.key] || Boolean(term)
   $("globular").setAttribute("aria-pressed", state.view.presentation === "Globular")
   $("square").setAttribute("aria-pressed", state.view.presentation === "Square")
-  $("stringing").disabled = !state.aboard || !term || !same || state.view.presentation !== "Square"
+  $("stringing").disabled = !state.aboard || !term || term.inputMode === "well" || !same || state.view.presentation !== "Square"
   const displayedText = term && same ? term.text : ""
   if ($("stringing").value !== displayedText) $("stringing").value = displayedText
   $("restep").disabled = !term
@@ -525,6 +558,7 @@ function render() {
   write("toward", state.towardStanding)
   write("readback", {current: state.view, address, aboveBelow: delta === 0 ? "AT reference" : delta > 0 ? "ABOVE" : "BELOW",
     cob: state.cob, wheel: "Cylinder", native: material.source.native, lastPassage: state.lastPassage})
+  mobile?.paint(state)
 }
 
 function update(newState) {
@@ -555,7 +589,7 @@ async function load() {
   }))
   geometry = prepare(Object.fromEntries(pairs), {minLevel: -2})
   material = materialScene(geometry)
-  state = composedAtRest(engineering ? start() : inhabit(start()), geometry)
+  state = composedAtRest(engineering ? start() : installComputing(inhabit(start())), geometry)
   transverse = transverseRibbon(geometry)
   gauge = gaugeReadback(geometry)
   restPan = panAtRest(geometry)
@@ -649,6 +683,12 @@ async function load() {
       event.clientX - left, event.clientY - top, width)
     if (hit) update(choosePocket(state, hit.target))
   })
+  $("continuing-tools").open = engineering || params.has("retained")
+  if (!engineering) {
+    $("view-controls-link").href = "#computing"
+    mobile = connectComputing({geometry, read: () => state, apply: update,
+      inspect: name => { view(name); render() }})
+  }
   $("controls").hidden = false
   render()
 }

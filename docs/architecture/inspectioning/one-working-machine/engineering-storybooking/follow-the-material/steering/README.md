@@ -2,6 +2,8 @@
 
 ## THREADING THE MACHINE — THE STEERING AND THE CONTINUING MATERIAL
 
+The same loopback route now opens the [continuing mobile COMPUTATIONING arrangement](../continuing-computationing/README.md). Add `&retained` to the AT REST URL to open the original controls immediately, or open **Continuing workshop and Engineering controls** on that same page.
+
 **PUBLIC-SITUATION-MACHINE- · December 1, 2026 · Engineering CO-Captain Bill Eleven**
 
 [Open the local Steering witness](http://127.0.0.1:4216/) · [Specificationings, source limits and next witness](specificationings.md) · [Executable entry](index.html)

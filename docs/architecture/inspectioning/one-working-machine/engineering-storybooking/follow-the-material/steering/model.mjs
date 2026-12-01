@@ -212,7 +212,8 @@ export function stringExtent(target, term) {
 
 export function fashion(state, text) {
   const term = currentTerm(state)
-  if (!state.aboard || !term || state.view.pocket !== state.held.pocket || state.view.presentation !== "Square" || term.text === text) return state
+  if (!state.aboard || !term || term.inputMode === "well" || state.view.pocket !== state.held.pocket ||
+      state.view.presentation !== "Square" || term.text === text) return state
   const revision = term.revision + 1
   const next = {...term, text, revision, revisions: [...term.revisions, {revision, text}]}
   return updateTerm(state, {...next, extent: stringExtent(state.grounding[state.held.pocket], next)})

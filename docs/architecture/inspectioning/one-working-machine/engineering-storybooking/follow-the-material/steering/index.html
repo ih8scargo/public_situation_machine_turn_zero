@@ -43,6 +43,7 @@
   pre { overflow: auto; padding: .75rem; background: #15282d; max-height: 24rem; }
   input { max-width: min(15rem, 100%); }
 </style>
+<link rel="stylesheet" href="./computation.css">
 </head>
 <body>
 <main>
@@ -51,6 +52,90 @@
     <figcaption id="caption"></figcaption>
     <a id="view-controls-link" href="#controls">Controls</a>
   </figure>
+  <section id="computing" aria-label="The continuing COMPUTATIONING" hidden>
+    <div class="computing-top">
+      <header id="mobile-upper">
+        <div class="computing-office">NINE · Situation Stage</div>
+        <h1>TOWARD-STANDING</h1>
+        <output id="mobile-upper-reading" class="computing-correspondence"></output>
+        <output id="mobile-reference" class="computing-status"></output>
+        <output id="mobile-landing"></output>
+      </header>
+      <div class="dial-column">
+        <div id="mobile-dial" class="computing-dial" tabindex="0" role="group" aria-label="Bug-Eyed Regarding Ball · rotate or use arrow keys to navigate">
+          <span class="dial-bearing"></span>
+          <button type="button" id="mobile-cob" data-form="globular" aria-label="Central COB · take the Needle or recover the held Stringing">COB</button>
+        </div>
+        <div class="dial-keys">
+          <button type="button" id="mobile-back" aria-label="Navigate back around the Bug-Eyed Ball">‹</button>
+          <button type="button" id="mobile-next" aria-label="Navigate onward around the Bug-Eyed Ball">›</button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-seam" aria-label="Transverse SEAM through NINE">TRANSVERSE SEAM · THE SLIT IS A RIBBON</div>
+    <section id="mobile-apron" class="apron" aria-label="Stage Apron from DOWN UNDER">
+      <button type="button" id="mobile-wedge" class="wedging" aria-label="PIVOTING WEDGING. Drag sideways to turn. Drag up or down to shift extent. Arrow keys also work.">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 48 L32 12 L54 48 Z M32 32 L32 12 M10 48 L32 32 L54 48"></path></svg>
+        <span>WEDGING</span>
+      </button>
+      <header id="mobile-lower">
+        <div class="computing-office">Stage Apron · REAL PRETEND Computer</div>
+        <h2>FROM-STANDING</h2>
+        <output id="mobile-lower-reading" class="computing-correspondence"></output>
+        <output id="mobile-extent" class="computing-status"></output>
+      </header>
+      <nav aria-label="Folder Files ALONGSIDE WITH one another">
+        <h3 class="folder-heading">GROUNDING EN-STANDING-MENTING</h3>
+        <div class="file-strip"><button type="button" id="mobile-well" class="file-tile">Local Field Note</button></div>
+        <h3 class="folder-heading">POCKETINGS · TOWARD-STANDING</h3>
+        <div id="mobile-files" class="file-strip"></div>
+      </nav>
+    </section>
+    <div class="computing-actions locality-actions">
+      <button type="button" id="mobile-aboard">Come aboard</button>
+      <select id="mobile-level" aria-label="Fashioning level"></select>
+      <button type="button" id="mobile-room">Furnish ROOMING</button>
+      <button type="button" id="mobile-draw">Draw UP</button>
+      <a id="mobile-read-source" href="./local-field-note.txt" target="_blank" rel="noopener" hidden>Read the Field Note</a>
+    </div>
+    <output id="mobile-action" aria-live="polite"></output>
+    <section id="mobile-editor" class="computing-tools" aria-label="Held Stringing" hidden>
+      <div class="computing-office">Central COB · Square OUT-Reading-Menting</div>
+      <output id="mobile-held"></output>
+      <label id="mobile-text-label">IN-Stringing-Mentings<textarea id="mobile-text" rows="2" maxlength="64"></textarea></label>
+      <details id="mobile-voice">
+        <summary>Simulated voice transcript</summary>
+        <label>Transcript <input id="mobile-transcript" type="text" maxlength="64"></label>
+        <button type="button" id="mobile-use-transcript">Use as Stringing</button>
+      </details>
+      <div class="computing-actions">
+        <button type="button" id="mobile-confirm">Confirm PRETEND</button>
+        <button type="button" id="mobile-native">Try native passage</button>
+        <select id="mobile-receiver" aria-label="Furnished receiver to reappoint"></select>
+        <button type="button" id="mobile-reappoint">Reappoint receiver</button>
+        <button type="button" id="mobile-release">Relinquish</button>
+      </div>
+    </section>
+    <details id="mobile-netting" class="computing-tools">
+      <summary>Observationary Netting</summary>
+      <label>Bow orientation <select id="mobile-bow"><option value="shoulder">STEADY PLUS STEADY · shoulder sweep</option><option value="sideways">RE-referenced sideways scoop</option></select></label>
+      <div class="computing-actions">
+        <button type="button" id="mobile-appoint-window">Appoint revision window</button>
+        <select id="mobile-evaluation" aria-label="Registered revision to evaluate"><option value="earlier">First authored revision</option><option value="selected">Appointed revision</option></select>
+        <button type="button" id="mobile-evaluate">Evaluate · PRETEND</button>
+      </div>
+      <output id="mobile-window"></output>
+      <output id="mobile-bug" class="bug-indicator" data-awake="false"></output>
+    </details>
+    <details class="computing-tools">
+      <summary>Using and Inspectioning</summary>
+      <p>Rotate the ring to Regard ROOMINGs and File Files. Drag the square to orbit independently. Draw the Field Note across the SEAM, or choose Draw UP. Pivot the WEDGING sideways, or drag it up and down for the three source extent comparisons.</p>
+      <button type="button" id="mobile-view-gauge">Regard the Gauge comparison</button>
+      <pre id="mobile-readback"></pre>
+    </details>
+  </section>
+  <details id="continuing-tools" open>
+    <summary>Continuing workshop and Engineering controls</summary>
   <h1>Threading the Machine</h1>
   <output id="standing" aria-live="polite">Loading the inherited geometry…</output>
   <p id="hold"></p>
@@ -106,7 +191,7 @@
       <div class="controls">
         <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option>
           <option value="nine-zero">FROM NINE TOWARD ZERO</option><option value="zero-nine">FROM ZERO TOWARD NINE</option><option value="transverse">Transverse Ribbon · OUT OVER ACROSS</option>
-          <option value="marks">Particular DEFORMATIONING · Seat Pan</option><option value="gauge">Oscillationing Airiness Gauge · FOUR</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
+          <option value="marks">Particular DEFORMATIONING · Seat Pan</option><option value="gauge">Oscillationing Airiness Gauge · FOUR</option><option value="netting">Observationary Netting and Bow</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
         <label>RE-STEP comparison <select id="route"><option value="native">Native Seat Pan</option><option value="relieved">Earlier relieved PRETEND</option></select></label>
         <button id="restep">Try qualified PRETEND RE-STEP</button>
       </div>
@@ -183,6 +268,7 @@
     <details><summary>TOWARD-STANDING FOLDER FILE</summary><pre id="toward"></pre></details>
     <details><summary>Current Regarding and comparison references</summary><pre id="readback"></pre></details>
   </div>
+  </details>
   <noscript>This witness requires JavaScript to project the retained source geometries.</noscript>
 </main>
 <script type="module" src="./page.mjs"></script>
