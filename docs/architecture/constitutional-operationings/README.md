@@ -6,6 +6,7 @@ Start here when recovering the Human's current appointments for HERE, THERE, the
 
 | Record | Maintained office |
 | --- | --- |
+| [Developmental Inscriptionings · Follow the Material](developmental-inscriptionings.md) | Human-authored THIS ONE PLACE, THIS HERE HERE, and ALONG THROUGH / THROUGH ALONG, with originating AT REST reference for the TERM. |
 | [HERE, THERE and the transverse SEAM](aperture-and-seam.md) | Two invariant FOUR-by-FOUR Squares, the fourfold architecture, five ordered Relationings, R05 crossed pair, full-width laid-down cursor and what remains unset. |
 | [Coming Aboard](coming-aboard.md) | Public arrival, two PUFFINGs and one POOFING, qualified RE-STEPs, Groundward standing, ROOMING, Pocketing, authored Time, consequential material and continuing ROUNDABOUT. |
 | [Inaugural Inscriptionings](inscriptionings.md) | Exact current texts, locality and operationing, historical variants and missing formal inscriptions. |
