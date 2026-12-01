@@ -117,3 +117,16 @@ details { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px
 .drawing .coil-material { fill: none; stroke: var(--violet); stroke-width: 2.2; }
 .drawing .witness-panel { fill: #122832; stroke: var(--line); stroke-width: 1; }
 #operating-regard, #operating-pose { text-overflow: ellipsis; }
+
+.camera-tools { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; margin:.65rem 0; }
+.camera-tools output { color:var(--accent); margin-inline:.4rem; }
+.camera-tools p { width:100%; margin:.15rem 0; font-size:.85rem; }
+.orbital-scene { display:block; width:100%; touch-action:none; cursor:grab; overflow:hidden; outline-offset:-3px; }
+.orbital-scene:active { cursor:grabbing; }
+.orbital-scene:focus-visible { outline:2px solid #e2bd83; }
+.drawing .swept { fill:#73afa335; stroke:#95c5b17a; stroke-width:.7; }
+.drawing .finite-section { fill:#e7b06538; stroke:#f1b973; stroke-width:.8; }
+.inheritance-items { padding-inline-start:1.35rem; overflow-wrap:anywhere; }
+.inheritance-items li { padding:.2rem .1rem; }
+#toy-entry { margin-block:.9rem; }
+#toy-entry h3 { margin:.35rem 0; }

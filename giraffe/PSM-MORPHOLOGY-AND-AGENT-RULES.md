@@ -128,3 +128,8 @@ Use **THIS ONE DIVISIONING FOR CONSTITUTIONING HUMANS** for the NINTH Stage Apro
 ## November 30, 2026 · Directional inheritance
 
 **FROM HERE TOWARD THERE** governs inheritance. **XT FROM THE LEFT** is the appointed constitutional reading. Preserve **THIS HERE APPROACHING LANDINGING** and **THIS NEXT APPROACHING LANDINGING FROM HERE** as the predecessor and successor offices. Keep these full inscriptions in new governing architecture. **RE-STEPPING Pedal** and **THIS ONE FOOT-RESTINGING THING** give distinct foot offices. Preserve historical source names in their own custody. [Directional inheritance and Joint Registrationing](../docs/architecture/inspectioning/one-working-machine/operating.md)
+
+
+## November 30, 2026 · Machine Atlas Renewal
+
+Use **Circumambulationing**, **THIS ONE VOICING BOXING THING**, **Square FOR Regarding**, **HERE HERE**, **Plump Croissant Glass Pair** and **Toy Box of Affordmentings**. Retain **THE POCKETING IS THE TUBE** and the reciprocal inscription. Preserve **PIVOTING**, **APPROACHING**, **RE-SOUNDING**, **UN-FOLD**, **RE-FOLD** and **PRETEND slow**. Viewer PIVOTING, embodied PIVOTING and consequential operationing have distinct offices. [Current standing register](../docs/architecture/inspectioning/one-working-machine/circumambulationing.md)

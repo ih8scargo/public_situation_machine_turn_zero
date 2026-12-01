@@ -218,5 +218,40 @@
     "path": "docs/architecture/inspectioning/machine-atlas/third/continuing-plates/measurements.json",
     "sha256": "e8d597dcdd37ca2bd0033f9ea8635e14938b7e64efa660d8ad2322a26943a729",
     "geometry": true
+  },
+  "seatI25": {
+    "path": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+    "sha256": "39b118e7cc8ab4c525ad965c0f0dff55ec0a51cbe4dfc7097ecf063cd16832bd",
+    "geometry": false
+  },
+  "reciprocalAppointment": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/reciprocal-offices/README.md",
+    "sha256": "749f3b7e7c7fe55aadfe712f942f6d6232a524a29898d4f8ef54d5e7a38a816e",
+    "geometry": false
+  },
+  "sailStanding": {
+    "path": "docs/architecture/inspectioning/machine-atlas/third/standing-joints.md",
+    "sha256": "8ecff0fcae5e4cf47c1641f35582fa2ffdcdff3008f02759de3a250b3794460b",
+    "geometry": false
+  },
+  "toyKit": {
+    "path": "giraffe/toykitassemblementing/mysterytoykit",
+    "sha256": "1118397d3b4fcc1d07dc1a333b4862c75076be4b5e80ea8f6f990fcc18d181bc",
+    "geometry": false
+  },
+  "helmet": {
+    "path": "giraffe/GIRAFFE-M01-M18-ADJUDICATIONS.md",
+    "sha256": "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
+    "geometry": false
+  },
+  "steeling": {
+    "path": "docs/workshop-steeling-assignment-two.md",
+    "sha256": "4239d63453e823537b3f0eca6576728ca22c7091bda0bd1739e0dff2d8defa62",
+    "geometry": false
+  },
+  "unitLetter": {
+    "path": "docs/architecture/geometry/same-letter-transformations-v14-2026-11-17.md",
+    "sha256": "3472d0898ad04d6620a71f12cbf5f2223ba7357fc4986e5e9de41066937e74ba",
+    "geometry": false
   }
 }

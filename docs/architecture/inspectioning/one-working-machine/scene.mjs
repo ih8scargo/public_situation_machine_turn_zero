@@ -12,18 +12,30 @@ function element(tag, attrs, text) {
 export function canvas(container, point, active) {
   const layer = document.createDocumentFragment();
   const css = (style, id) => id && active === id ? style + " active" : style;
-  const at = p => point(p).map(x => x.toFixed(2)).join(",");
+  const at = p => point(p)?.map(x => x.toFixed(2)).join(",");
   function trace(points, style, id, closed = false) {
-    layer.append(element(closed ? "polygon" : "polyline", {
-      points: points.map(at).join(" "), class: css(style, id), ...(id ? {"data-thing": id} : {})
-    }));
+    const projected=points.map(at);
+    const attributes={class:css(style,id),...(id ? {"data-thing":id} : {})};
+    if (projected.every(Boolean)) {
+      layer.append(element(closed ? "polygon" : "polyline",{...attributes,points:projected.join(" ")}));
+    } else if (point.clip) {
+      const ends=closed ? [...points,points[0]] : points;
+      ends.slice(1).forEach((p,i)=>{
+        const segment=point.clip(ends[i],p);
+        if (segment) layer.append(element("polyline",{...attributes,points:segment.map(at).join(" ")}));
+      });
+    }
   }
   function label(p, text, style = "caption") {
-    const [x, y] = point(p);
+    const coords=point(p);
+    if (!coords) return;
+    const [x,y]=coords;
     layer.append(element("text", {x, y, class: style}, text));
   }
   function mark(p, id, size = 4, style = "landmark") {
-    const [cx, cy] = point(p);
+    const coords=point(p);
+    if (!coords) return;
+    const [cx,cy]=coords;
     layer.append(element("circle", {cx, cy, r: size, class: css(style, id), "data-thing": id}));
   }
   return { trace, label, mark, show: () => container.replaceChildren(layer) };

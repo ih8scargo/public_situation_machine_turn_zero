@@ -40,7 +40,7 @@ function section(point, tangent, profile) {
   return { point, normal, width, up, vertices };
 }
 
-function sections(nodes, profile) {
+export function sections(nodes, profile) {
   return nodes.map((node, i) => {
     const before = nodes[Math.max(0, i - 1)].point;
     const after = nodes[Math.min(i + 1, nodes.length - 1)].point;
@@ -165,7 +165,7 @@ function between(a,b,bounds) {
   return lerp(a,b,near);
 }
 
-function clearance(ribbon, stock) {
+export function clearance(ribbon, stock) {
   const refusals = [], uncertain = [];
   let minimum = Infinity;
   for (let i=1; i<ribbon.length; i++) {
@@ -215,7 +215,7 @@ function hullMargin(a, b) {
   return margin;
 }
 
-function separation(ribbon, profile) {
+export function separation(ribbon, profile) {
   const diameter = Math.hypot(profile.width,profile.thickness);
   const examined = [];
   const skipped = [];

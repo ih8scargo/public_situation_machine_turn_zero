@@ -20,17 +20,73 @@
     <section id="workbench" class="workbench" aria-label="One Machine" hidden>
       <div class="toolbar">
         <nav aria-label="Regard the same Machine">
-          <button type="button" data-view="operating-view" aria-pressed="true">Operating trial</button>
+          <button type="button" data-view="motor-view" aria-pressed="true">Motor</button>
+          <button type="button" data-view="operating-view" aria-pressed="false">RE-STEP</button>
           <button type="button" data-view="geometry" aria-pressed="false">Geometry</button>
           <button type="button" data-view="ninth" aria-pressed="false">NINTH</button>
           <button type="button" data-view="issuing-view" aria-pressed="false">Issuing</button>
           <button type="button" data-view="custody" aria-pressed="false">Custody</button>
+          <button type="button" data-view="toy-view" aria-pressed="false">Toy Box</button>
+          <button type="button" data-view="inheritance-view" aria-pressed="false">Build Plan</button>
         </nav>
         <button type="button" id="reset" class="reset">Return to STEADY PLUS STEADY</button>
       </div>
       <div class="bench-grid">
         <div class="view">
-          <section id="operating-view" aria-labelledby="operating-title">
+          <section id="motor-view" aria-labelledby="motor-title">
+            <div class="view-heading">
+              <div><h2 id="motor-title">The conjoint Motor</h2><p class="muted">FROM HERE TOWARD THERE · FOR Human Regarding</p></div>
+              <label>Isolate <select id="motor-focus"></select></label>
+            </div>
+            <div id="motor-camera" class="camera-tools" role="group" aria-label="Viewer PIVOTING and distance"></div>
+            <div class="drawing">
+              <svg id="motor-scene" class="orbital-scene" viewBox="0 0 780 520" tabindex="0" role="img" aria-labelledby="motor-svg-title" aria-describedby="motor-help">
+                <title id="motor-svg-title">ROUNDABOUT Regarding of the signed Motor and material passage</title>
+                <g id="motor-marks"></g>
+              </svg>
+            </div>
+            <div class="row">
+              <button id="motor-face" type="button">Square face-on</button>
+              <button id="motor-edge" type="button">Square edge-on</button>
+              <button id="motor-focus-thing" type="button" disabled>Regard selected Thing in the Toy Box</button>
+            </div>
+            <div class="controls">
+              <label>Inspectioning <select id="motor-stage"></select></label>
+              <label>Reciprocal Regarding <select id="motor-regard">
+                <option value="forward">ZERO TOWARD NINE</option><option value="reciprocal">NINE TOWARD ZERO</option>
+              </select></label>
+              <label>Embodied yaw <input id="motor-yaw" type="range" min="-80" max="80" value="0"></label>
+              <label>Embodied pitch <input id="motor-pitch" type="range" min="-75" max="75" value="0"></label>
+            </div>
+            <div class="controls">
+              <button id="motor-appoint" type="button">Hold the authored interval</button>
+              <button id="motor-close" type="button">Register Closure</button>
+              <button id="motor-withhold" type="button">Withhold RE-STEP</button>
+              <button id="motor-elect" type="button">Elect RE-STEP trial</button>
+              <label>Pan and Valve <select id="motor-stock"><option value="native">Native pan</option><option value="relieved">Relieved engineering trial</option></select></label>
+            </div>
+            <div class="course-controls">
+              <label>Frozen occupied section <input id="motor-phase" type="range" min="0" max="1" value="0"></label>
+              <label>Presentationing rate <select id="motor-speed"><option value="ordinary">Ordinary</option><option value="slow">PRETEND slow</option></select></label>
+              <button id="motor-play" type="button">Play preview</button>
+              <p id="motor-standing" role="status"></p>
+            </div>
+          </section>
+          <section id="toy-view" aria-labelledby="toy-title" hidden>
+            <div class="view-heading"><h2 id="toy-title">Toy Box of Affordmentings</h2><label>Thing <select id="toy-thing"></select></label></div>
+            <div id="toy-entry"></div>
+            <button id="toy-regard" type="button">Regard in the Motor</button>
+          </section>
+          <section id="inheritance-view" aria-labelledby="inheritance-title" hidden>
+            <div class="view-heading"><h2 id="inheritance-title">The standing build plan</h2></div>
+            <div id="inheritance-links" class="row"></div>
+            <div class="controls"><label>Find a plate, activity or record <input id="inheritance-query" type="search"></label>
+              <label>Kind <select id="inheritance-kind"><option value="">All</option></select></label></div>
+            <p id="inheritance-count" role="status"></p>
+            <ol id="inheritance-items" class="inheritance-items"></ol>
+            <button id="inheritance-more" type="button">Show more</button>
+          </section>
+          <section id="operating-view" aria-labelledby="operating-title" hidden>
             <div class="view-heading">
               <div>
                 <h2 id="operating-title">FROM HERE TOWARD THERE</h2>
@@ -59,8 +115,9 @@
                   <option value="right">Right · RE-STEPPING Pedal</option></select>
               </label>
             </div>
+            <div id="operating-camera" class="camera-tools" role="group" aria-label="Viewer PIVOTING and distance"></div>
             <div class="drawing">
-              <svg id="operating-scene" viewBox="0 0 780 520" role="img" aria-labelledby="operating-drawing-title">
+              <svg id="operating-scene" class="orbital-scene" tabindex="0" viewBox="0 0 780 520" role="img" aria-labelledby="operating-drawing-title" aria-describedby="operating-help">
                 <title id="operating-drawing-title">The signed Frames, material and optional Regarding of one operating Machine</title>
                 <g id="operating-marks"></g>
               </svg>

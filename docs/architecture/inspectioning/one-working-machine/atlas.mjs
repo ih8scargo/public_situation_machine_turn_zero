@@ -1,3 +1,5 @@
+import { motorView } from "./motor-view.mjs";
+import { loadInheritance } from "./inheritance-view.mjs";
 import { sub, arcPair, arrivalStock, chart, course, custody, embodied, initial, planes, repoRoot,
   valveSection } from "./model.mjs";
 import { operatingView } from "./operating-view.mjs";
@@ -9,7 +11,7 @@ const round = (number, places = 6) => Number(number.toFixed(places));
 const vector = values => "(" + values.map(n => round(n)).join(", ") + ")";
 const resource = file => new URL(file, import.meta.url);
 const label = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
-const views = ["operating-view", "geometry", "ninth", "issuing-view", "custody"];
+const views = ["motor-view","operating-view","geometry","ninth","issuing-view","custody","toy-view","inheritance-view"];
 const sliders = ["yaw", "headYaw", "headPitch", "torso", "step", "opening", "flatSize", "pointerU", "pointerV"];
 const selectors = ["bearing", "plane", "lens", "thing", "course", "face", "stage", "actor", "plan",
   "entrance", "room", "posture", "joint", "throughAxis", "disposition", "piece", "device", "issueView", "resource"];
@@ -24,7 +26,7 @@ async function bytes(url) {
 }
 const json = buffer => JSON.parse(new TextDecoder().decode(buffer));
 async function load() {
-  const [registration, lock, schedule] = await Promise.all(["register.json", "sources.json", "schedule.json"]
+  const [registration, lock, schedule, inventory, toys] = await Promise.all(["register.json", "sources.json", "schedule.json", "inheritance.json", "toy-box.json"]
     .map(async file => json(await bytes(resource(file)))));
   const data = Object.fromEntries(await Promise.all(Object.entries(lock)
     .filter(([, source]) => source.geometry).map(async ([id, source]) => {
@@ -38,7 +40,7 @@ async function load() {
   if (data.world.world !== data.joints.world || data.world.world !== data.rail.world ||
       data.world.frozen !== data.joints.frozen || data.world.frozen !== data.reference.frozenPose ||
       data.world.rigid_six !== data.joints.six) throw Error("Inherited World, SIX or frozen pose disagree.");
-  return {data, registration, lock, schedule};
+  return {data, registration, lock, schedule, inventory, toys};
 }
 const descriptions = {
   common: "Native EIGHT and SIX, Groundward and measured plane references. Atlas projection only.",
@@ -171,7 +173,7 @@ function magnitudes(data, register, state, body, station) {
   }
 }
 
-function setup({data, registration, lock, schedule}) {
+function setup({data, registration, lock, schedule, inventory, toys}) {
   const trial = operatingView(data,registration,schedule,(name,classification,office,rows)=>{
     el("thing-title").textContent=name;
     el("classification").textContent=classification;
@@ -182,7 +184,32 @@ function setup({data, registration, lock, schedule}) {
     el("thing-source").href=resource("operating-witness.json");
     el("digest").textContent="World " + data.world.world + " · frozen source " + data.world.frozen;
   });
-  const state = {...initial};
+  const firstView=new URL(location.href).searchParams.get("view")==="operating" ? "operating-view" : "motor-view";
+  const starting={...initial,view:firstView};
+  const state = {...starting};
+  const write=(name,status,office,rows,file)=>{
+    el("thing-title").textContent=name;
+    el("classification").textContent=status;
+    el("thing-office").textContent=office;
+    fields(el("magnitudes"),rows);
+    fields(el("joint-record"),[]);
+    el("thing-source").textContent="Engineering record";
+    el("thing-source").href=resource(file);
+    el("digest").textContent=inventory.baseline;
+  };
+  let inherited;
+  const motor=motorView(data,registration,trial.model,(name,status,rows)=>
+    write(name,status,"One signed trial and two corresponding readbacks. Gobbs HELD.",rows,"motor-witness.json"),id=>{
+      inherited.choose(id);
+      state.view="toy-view";
+      render();
+    });
+  inherited=loadInheritance(inventory,toys,id=>{
+    state.view="motor-view";
+    motor.focus(id);
+    render();
+  },toy=>write(toy.name,toy.locality?"Registered in the Motor":"Historical office or YELLOW mount",
+    toy.office,[["Retained ID",toy.id],["Qualification",toy.standing]],"toy-box.json"));
   for (const axis of ["pointerU", "pointerV"]) {
     el(axis).min = -registration.dimensions.here / 2;
     el(axis).max = registration.dimensions.here / 2;
@@ -235,7 +262,7 @@ function setup({data, registration, lock, schedule}) {
       " · preview · no TURN, Footing or acquisition";
     el("step").setAttribute("aria-valuetext", station.id);
     const operational = state.view === "operating-view";
-    el("thing").hidden = el("thing-label").hidden = operational;
+    el("thing").hidden = el("thing-label").hidden = operational || ["motor-view","toy-view","inheritance-view"].includes(state.view);
     el("operating-joint").hidden = el("operating-joint-label").hidden = !operational;
     el("thing-source").textContent = "Registered source";
     const entry = entries.get(state.thing);
@@ -250,7 +277,15 @@ function setup({data, registration, lock, schedule}) {
     fields(el("magnitudes"), magnitudes(data, registration, state, body, station));
     fields(el("joint-record"), Object.entries(registration.refinement.joints?.[state.thing] ?? {}));
 
-    if (operational) {
+    if (state.view==="motor-view") {
+      motor.render();
+    } else if (state.view==="toy-view") {
+      inherited.renderToy();
+    } else if (state.view==="inheritance-view") {
+      inherited.renderInventory();
+      write("Atlas inheritance","Standing build plan","Each witness retains its source revision and scope.",
+        [["Baseline files",inventory.entries.length],["Earlier file witnesses",inventory.historicalVariants.length]],"circumambulationing.md");
+    } else if (operational) {
       trial.render();
     } else if (state.view === "geometry") {
       el("scene-scope").textContent = state.thing === "squares" ?
@@ -389,6 +424,7 @@ function setup({data, registration, lock, schedule}) {
     button.addEventListener("click", () => {
       stop();
       trial.stop();
+      motor.stop();
       state.view = button.dataset.view;
       if (state.view === "issuing-view") state.thing = "issuing";
       render();
@@ -411,8 +447,9 @@ function setup({data, registration, lock, schedule}) {
   });
   el("reset").addEventListener("click", () => {
     stop();
-    Object.assign(state, initial);
+    Object.assign(state, starting);
     trial.reset();
+    motor.reset();
     draft.value = initial.draft;
     draft.setSelectionRange(initial.draft.length, initial.draft.length);
     render();

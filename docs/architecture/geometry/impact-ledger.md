@@ -177,3 +177,15 @@ The Human particularizes FOUR extents Groundward of Contraption movement TOWARD 
 ### Re-Inspectioning of the Third · November 28
 
 The Human supersedes the earlier extent appointment in the preceding entry. **THREE OVER ACROSS** is Reciprocal Regarding and **ONE-AND-A-HALF** is Fashioning Regarding. Keep Contraption SIX and Snail House EIGHTH distinct. The measured monitor intersection now witnesses the YT axle correspondence THROUGH the monitor. The occupied obstruction guard stays in force. See [the active update](../inspectioning/machine-atlas/third/README.md) for default bodily Calibrationing, signed localities and held provisional rehearsal. No operative geometry or guard changes.
+
+
+## November 30 · Machine Atlas Renewal
+
+| Geometry office | Renewal impact and retained scope |
+| --- | --- |
+| Human center-to-center, Square FOR Regarding, the monitor and near aperture | Pure signed trial under the same reciprocal revision. Body proxies and stock retain source coordinates. Held aperture, interim Tail, purchase and material remain fixed during Steering. Mounted shape and optics stay YELLOW. |
+| SIX/SEVEN, Closure and Bowstring | Prospective interpolation and local signed offsets with initial and interim Tail. The prior −90° fitting choice and coiling laws retain their independent offices. |
+| Pocketing and Cage | The lower-monitor Ray and finite Pocketing have distinct geometric readbacks. Directed east/west alternatives, native pan and full-size refusal, .06 representative fit, support and terminal half-twist comparison preserved. No change to operating application or actual acquisition. |
+| Viewer and inventory | The Atlas is the build plan. Spatial approach, independent magnification and full ROUNDABOUT verified in the browser. Prior artifact and appointed material identities are preserved. |
+
+[Current composition](../inspectioning/one-working-machine/renewal.md) · [Governing register](../inspectioning/one-working-machine/circumambulationing.md) · [Standing verification](../inspectioning/one-working-machine/verification.md)

@@ -1,3 +1,5 @@
+import { center } from "./model.mjs";
+import { cameraControls, makeRoundabout } from "./roundabout.mjs";
 import { operate, probe } from "./operating.mjs";
 import { issuing } from "./refinement.mjs";
 import { drawOperating } from "./operating-scene.mjs";
@@ -20,6 +22,10 @@ export function operatingView(data, register, schedule, readback) {
   joint.append(...schedule.map(([id,label])=>option(id,id+" · "+label)));
   let timer;
   let populated;
+  cameraControls("operating");
+  const scene=el("operating-scene");
+  const camera=makeRoundabout(scene,center(data.world.eight),render,"operating");
+  const focusPoint={"ONE Machine":null,Framings:model.assembly.frames[1].origin,Approach:model.joint.origin,Course:model.route.cage};
   const poses = () => state.stock==="native" ? model.nativePoses : model.poses;
   const active = () => poses()[state.pose];
   function nextPose(displacement) {
@@ -43,7 +49,10 @@ export function operatingView(data, register, schedule, readback) {
     const pose = active();
     const group = groups.get(state.joint);
     const proof = q();
-    drawOperating(el("operating-marks"),data,model,pose,state,proof);
+    scene.dataset.pose=pose.id;
+    scene.dataset.material=pose.material ?? "";
+    scene.dataset.acquired=String(pose.acquired);
+    drawOperating(el("operating-marks"),data,model,pose,state,proof,camera);
     el("operating-scope").textContent = "Governed FROM HERE TOWARD THERE · " +
       (state.regard==="forward" ? "forward Regarding" : "reciprocal Regarding through the same records") +
       " · Human FROM NINTH retained · gold marker is the COB.";
@@ -110,6 +119,7 @@ export function operatingView(data, register, schedule, readback) {
       const value=event.target.value;
       const id=active().id;
       state[key]=key==="pose" ? Number(value) : value;
+      const priorFocus=state.focus;
       if (key==="stock") {
         const match=poses().findIndex(p=>p.id===id);
         state.pose=match<0 ? poses().length-1 : match;
@@ -120,7 +130,8 @@ export function operatingView(data, register, schedule, readback) {
         const match=poses().findIndex(p=>p.id===group[4]);
         if (match>=0) state.pose=match;
       }
-      render();
+      if(key==="focus"||priorFocus!==state.focus) camera.focus(focusPoint[state.focus]);
+      else render();
     });
   }
   el("operating-back").addEventListener("click",()=>{stop();move(-1);});
@@ -130,7 +141,7 @@ export function operatingView(data, register, schedule, readback) {
     state.pose=poses().findIndex(p=>p.operation==="RE-STEP trial");
     state.focus="Framings";
     state.joint="03";
-    render();
+    camera.focus(focusPoint.Framings);
   });
   el("operating-play").addEventListener("click",()=>{
     if (timer) stop();
@@ -141,5 +152,6 @@ export function operatingView(data, register, schedule, readback) {
     }
     render();
   });
-  return {render,stop,reset:()=>{stop();Object.assign(state,initial);}};
+  el("operating-home").addEventListener("click",()=>{state.focus="ONE Machine";render();});
+  return {model,render,stop,reset:()=>{stop();Object.assign(state,initial);camera.reset();}};
 }

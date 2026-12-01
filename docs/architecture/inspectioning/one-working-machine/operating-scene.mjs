@@ -1,22 +1,10 @@
-import { add, box, center, pitch, sub, times, yaw } from "./model.mjs";
+import { add, box, times } from "./model.mjs";
 import { canvas } from "./scene.mjs";
-import { boxOf } from "./operating.mjs";
 
-export function drawOperating(container, data, model, pose, control, probe) {
+export function drawOperating(container, data, model, pose, control, probe, camera) {
   const {assembly, joint, datum, route, circularFold} = model;
-  const focus = {
-    "ONE Machine":[center(data.world.eight),32,-34,-15],
-    Framings:[center(boxOf(assembly.frames.flatMap(f=>f.face))),46,-23,-19],
-    Approach:[center([joint.forward[0],route.cob]),48,-91,-6],
-    Course:[center([route.aperture,route.tableRim,route.floor]),69,-34,-22]
-  }[control.focus];
-  const [origin,scale,angle,tilt] = focus;
-  const reciprocal = control.regard === "reciprocal";
-  const project = p => {
-    const [x,y] = pitch(yaw(sub(p,origin),angle + (reciprocal ? 180 : 0)),tilt);
-    return [390 + x*scale,252 - y*scale];
-  };
-  const d = canvas(container,project,null);
+  const d = canvas(container,camera.projection(control.focus==="ONE Machine" ? 35 : 46,
+    control.regard==="reciprocal"),null);
   const frameOnly = control.focus==="Framings";
   const approachOnly = control.focus==="Approach";
   const courseOnly = control.focus==="Course";

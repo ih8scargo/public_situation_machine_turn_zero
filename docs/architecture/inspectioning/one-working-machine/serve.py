@@ -29,12 +29,22 @@ class AtlasHandler(SimpleHTTPRequestHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=4208)
+    parser.add_argument("--port", type=int, default=4209)
     args = parser.parse_args()
     sources = json.loads((ATLAS / "sources.json").read_text())
     local = ("index.html", "atlas.css", "atlas.mjs", "model.mjs", "scene.mjs",
              "register.json", "sources.json", "refinement.mjs", "operating.mjs", "operating-scene.mjs", "operating-view.mjs", "schedule.json", "operating-witness.json", "operating.md", "README.md", "refurnishmenting.md")
-    paths = {str((ATLAS / name).relative_to(ROOT)) for name in local}
+    renewal = ("motor.mjs", "motor-view.mjs", "roundabout.mjs", "inheritance-view.mjs",
+               "inheritance.json", "toy-box.json", "renewal.md", "circumambulationing.md",
+               "verification.md", "motor-witness.json", "motor.svg")
+    paths = {str((ATLAS / name).relative_to(ROOT)) for name in (*local, *renewal)}
+    inventory = json.loads((ATLAS / "inheritance.json").read_text())
+    # The generated public inventory lists explicit files. Keep historical activities and their local assets accessible.
+    paths.update(path for path, _, kind, _ in inventory["entries"]
+                 if "/one-working-machine/" not in path and kind in {
+                     "Plate", "Figure", "Activity", "Executable", "Numerical witness"
+                 })
+    paths.update({"assets/js/workshop/coming_aboard_composition.js", "assets/js/panel_assembly.js"})
     paths.update(source["path"] for key, source in sources.items()
                  if source["geometry"] or key in SHARED_MODULES)
     handler = partial(AtlasHandler, directory=ROOT)
