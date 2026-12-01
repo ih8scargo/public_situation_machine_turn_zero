@@ -2,6 +2,8 @@ import {
   addressAt, appoint, cameraFor, choosePocket, comeAboard, currentTerm, fashion, levelName, materialScene, pick,
   prepare, present, project, reference, regard, reregard, reStep, sources, start, takeNeedle, targetsFor, targetVertices,
 } from "./model.mjs"
+import {bodyDefault, embodied, recordedImpression, registerImpression, resolveImpression, visibility} from "./impression.mjs"
+import {prospectiveComparison, standingReferences} from "./prospective.mjs"
 import {innerRibbon, world} from "./footing-geometry.mjs"
 import {
   acquireFooting, compareNextStock, composedAtRest, createInnerPocket, inspectCeiling,
@@ -14,6 +16,8 @@ const drawing = $("geometry")
 const size = 600
 let geometry, material, state
 let foldProgress = 1
+let stockComparison = null
+let angularSettings = bodyDefault
 let scene = new URLSearchParams(location.search).has("at-rest") ? "frames" : "regard"
 
 function svg(tag, attributes, content) {
@@ -158,6 +162,84 @@ function drawMaterial() {
   }
 }
 
+function drawProspective() {
+  const {registers} = state.framework
+  const frame = registers.current.frame
+  const useNextCamera = scene === "stock-regard" || scene === "standing-one"
+  const chart = useNextCamera && registers.next ? registers.next.frame : frame
+  const camera = {...look(world(chart, [5.8, 5.7, -8]), world(frame, [0, 1.9, 1.15]), 2), aspect: 1}
+  course(frame.groundFace, camera, "fine", true)
+  course(frame.face, camera, "fine", true)
+  if (registers.next) {
+    course(registers.next.face, camera, "prospective", true)
+    course([registers.next.bearing.from, registers.next.bearing.toward], camera, "prospective")
+    mark(registers.next.frame.origin, camera, "ONE · available")
+  }
+  mark(frame.origin, camera, "ZERO · current", "active")
+  if (!scene.startsWith("stock") || !stockComparison) return
+  const ribbon = scene === "stock-one" ? stockComparison.prospective : stockComparison.current
+  course(ribbon.feed.lead.map(point => world(frame, point)), camera, "active")
+  for (const band of ribbon.bands) {
+    course(band.sections.map(({point}) => world(frame, point)), camera, "helix")
+    band.sections.filter((_, i) => i % 10 === 0).forEach(({corners}) =>
+      course(corners.map(point => world(frame, point)), camera, "fine", true))
+  }
+  const hit = ribbon.overpass
+  if (hit.first) course([hit.first.point, hit.second.point].map(point => world(frame, point)),
+    camera, hit.overlap ? "interference" : "active")
+  if (scene === "stock-one") mark(ribbon.floor.worldPoint, camera, "Lowest occupied corner", "interference")
+  text(24, 560, "Inner overpass clearance " + ribbon.overpass.clearance.toFixed(6))
+  text(24, 581, scene === "stock-one" ? "Active placement · feed and support refusal" :
+    scene === "stock-regard" ? "Regard from ONE · occupied placement unchanged" : "Current finite placement")
+}
+
+function boxEdges(bounds) {
+  const [lo, hi] = bounds
+  const v = [lo, [hi[0], lo[1], lo[2]], [hi[0], hi[1], lo[2]], [lo[0], hi[1], lo[2]]]
+  const far = v.map(point => [point[0], point[1], hi[2]])
+  return [[...v, v[0]], [...far, far[0]], ...v.map((point, i) => [point, far[i]])]
+}
+
+function drawImpression(record, comparison) {
+  const body = record?.body ?? embodied(geometry, angularSettings)
+  const camera = {...look([8.7, 4.8, 6.4], [3, 1.45, -2.4], 2.9), aspect: 1}
+  if (scene === "cup" || scene === "collar") {
+    course(body.gimbal.post, camera, "fine")
+    course(body.cup.purchases, camera, "active", true)
+    mark(body.cup.origin, camera, "Sounding Cup")
+    mark(body.cup.back, camera, "Bodily back")
+    mark(body.gimbal.pivot, camera, "PITTONING reference")
+    course([body.eye, add(body.eye, scale(body.headDirection, .6))], camera, "fine")
+    course(body.light.ray, camera, "prospective")
+    if (scene === "collar" && record) {
+      course(record.transfer.comparing, camera, "helix", true)
+      mark(record.transfer.collar.origin, camera, "Collar FROM WITHIN")
+      course([body.cup.origin, record.transfer.collar.origin], camera, "active")
+      course(record.mixing.given, camera, "fine")
+      course(record.mixing.particular, camera, "prospective")
+      mark(record.mixing.particular[2], camera, "Particular contour")
+    }
+    return
+  }
+  if (!record) {
+    text(24, 565, "Register the held appointment to read its exact plane.")
+    return
+  }
+  const {plane} = record
+  const shape = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([u, v]) =>
+    add(plane.center, add(scale(plane.right, u * plane.halfSpans[0]), scale(plane.up, v * plane.halfSpans[1]))))
+  const sample = scene === "rear" ? comparison.rear : comparison.appointed
+  const focused = {...look([7.5, 3.65, .3], [3.4, 1.6, -2.7], 2.3), aspect: 1}
+  course(shape, focused, "active", true)
+  for (const edge of boxEdges(comparison.stock)) course(edge, focused, "fine")
+  course([sample.origin, sample.obstruction ?? sample.target], focused, sample.obstruction ? "interference" : "active")
+  mark(sample.origin, focused, scene === "rear" ? "Rear Regarding" : "Appointed approach")
+  mark(plane.center, focused, "Same exact plane")
+  if (sample.obstruction) mark(sample.obstruction, focused, "Seat-back obstruction", "interference")
+  course([record.exactExtent.head.point, record.exactExtent.interimTail.point], focused, "prospective")
+  text(24, 565, "Central sight line · " + sample.visibility)
+}
+
 function drawFraming() {
   const archived = scene === "archive" ? state.framework.history.at(-1) : null
   const {registers, ribbon, trial, probe, footings} = archived ?? state.framework
@@ -255,10 +337,14 @@ function render() {
   const selected = targets.find(target => target.key === state.view.pocket)
   const delta = address.turn - state.view.reference
 
+  const impression = recordedImpression(state)
+  const visibilityComparison = impression && visibility(geometry, impression)
   drawing.replaceChildren()
   if (scene === "regard") drawRegarding(address, targets)
   else if (["frames", "cubical", "ribbon", "archive"].includes(scene)) drawFraming()
   else if (scene === "pointer") drawPointer()
+  else if (scene.startsWith("standing-") || scene.startsWith("stock-")) drawProspective()
+  else if (["cup", "collar", "approach", "rear", "plane"].includes(scene)) drawImpression(impression, visibilityComparison)
   else drawMaterial()
   $("caption").textContent = scene === "regard"
     ? address.turn < 0 ? levelName(address.turn) + " · ROOMING " + (address.ordinal + 1)
@@ -309,7 +395,18 @@ function render() {
   options($("pocket"), [["", "Select"], ...targets.map(target =>
     [target.key, (target.parent ? "WITHIN " + target.depth : target.ordinal) + " · " + target.distance.toFixed(3)])], state.view.pocket ?? "")
   const write = (id, value) => { $(id).textContent = JSON.stringify(value, null, 2) }
-  write("frame-readback", frameworkReadback())
+  $("compare-one").disabled = !registers.next || !footings.length
+  for (const name of ["stock-current", "stock-regard", "stock-one"]) {
+    $("scene").querySelector('[value="' + name + '"]').disabled = !stockComparison
+  }
+  const {current: caseA, cameraOnly, passive, prospective: caseC} = stockComparison ?? {}
+  $("stock-result").textContent = caseC ? caseC.qualification : ""
+  write("stock-readback", stockComparison && {zero: stockComparison.zero, one: stockComparison.one, localPurchase: stockComparison.localPurchase,
+    current: ribbonSummary(caseA), cameraOnly, passive, prospective: ribbonSummary(caseC)})
+  $("angular-action").textContent = state.impressionResult?.message ?? ""
+  write("angular-readback", {currentSettings: angularSettings, recorded: impression, visibility: visibilityComparison,
+    result: state.impressionResult ?? null})
+  write("frame-readback", {...frameworkReadback(), standingReferences: standingReferences(registers)})
   write("grounding", state.grounding)
   write("toward", state.towardStanding)
   write("readback", {current: state.view, address, aboveBelow: delta === 0 ? "AT reference" : delta > 0 ? "ABOVE" : "BELOW",
@@ -317,6 +414,7 @@ function render() {
 }
 
 function update(newState) {
+  if (newState.framework.footings !== state.framework.footings) stockComparison = null
   state = newState
   render()
 }
@@ -378,6 +476,20 @@ async function load() {
   $("stage-fold").onclick = () => { foldProgress = 1; view("ribbon"); update(stageFooting(state, geometry)) }
   $("acquire-fold").onclick = () => { foldProgress = 1; view("ribbon"); update(acquireFooting(state)) }
   $("stock-probe").onclick = () => { foldProgress = 1; view("ribbon"); update(compareNextStock(state)) }
+  $("compare-one").onclick = () => {
+    stockComparison = prospectiveComparison(state.framework)
+    view("stock-one")
+    $("scene").querySelector('[value="stock-one"]').disabled = false
+    render()
+  }
+  for (const [key, id] of Object.entries({hip: "hip", head: "head", aim: "aim", plane: "plane", source: "angular-source"})) {
+    $(id).onchange = event => {
+      angularSettings = {...angularSettings, [key]: key === "source" ? event.target.value : Number(event.target.value)}
+      render()
+    }
+  }
+  $("register-impression").onclick = () => { view("approach"); update(registerImpression(state, geometry, angularSettings)) }
+  $("resolve-impression").onclick = () => update(resolveImpression(state))
   $("fold-progress").oninput = event => { foldProgress = Number(event.target.value) / 100; render() }
   $("ceiling").onclick = () => { view("frames"); update(inspectCeiling(state)) }
   $("passage").onclick = () => update(witnessPassage(state))

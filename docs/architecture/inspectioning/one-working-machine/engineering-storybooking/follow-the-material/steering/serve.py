@@ -12,7 +12,8 @@ ENTRY = HERE.relative_to(ROOT).as_posix()
 ARCHITECTURE = "docs/architecture/"
 DIORAMA = "assets/js/workshop/floatationing/"
 FILES = {
-    ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs")
+    ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs",
+        "prospective.mjs", "impression.mjs", "local-field-note.txt")
 } | {
     ARCHITECTURE + "inspectioning/machine-atlas/third/measurements.json",
     ARCHITECTURE + "inspectioning/machine-atlas/third/joints-witness.json",

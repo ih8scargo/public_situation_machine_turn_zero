@@ -13,7 +13,7 @@ export function world(frame, [u, y, depth]) {
   return add(frame.origin, add(scale(frame.right, u), add(scale(frame.up, y), scale(frame.out, depth))))
 }
 
-const local = (frame, point) => [frame.right, frame.up, frame.out].map(axis => dot(subtract(point, frame.origin), axis))
+export const local = (frame, point) => [frame.right, frame.up, frame.out].map(axis => dot(subtract(point, frame.origin), axis))
 
 export function frameRegisters(geometry, index) {
   const {assembly, appointments} = geometry.operating
@@ -100,14 +100,15 @@ function joinSeparation(bands) {
   }, null)
 }
 
-export function innerRibbon(footings, registers, progress = 1, sampleSections = true) {
+export function innerRibbon(footings, registers, progress = 1, sampleSections = true, terminalRise = 0) {
   let angle = 0
   const posed = [...footings].reverse()
   const bands = posed.flatMap((footing, slot) => {
     const incoming = slot === 0
     if (incoming && progress === 0) return []
     const bottom = incoming ? lowest : height(slot - 1) + progress * (height(slot) - height(slot - 1))
-    const top = height(slot) + progress * (height(slot + 1) - height(slot))
+    const top = height(slot) + progress * (height(slot + 1) - height(slot)) +
+      (slot === posed.length - 1 ? progress * terminalRise : 0)
     const length = footing.length * (incoming ? progress : 1)
     const start = angle
     const sweep = Math.sqrt(length ** 2 - (top - bottom) ** 2) / radius

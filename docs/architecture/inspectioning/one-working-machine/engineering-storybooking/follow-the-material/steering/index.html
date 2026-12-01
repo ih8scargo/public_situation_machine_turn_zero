@@ -53,8 +53,8 @@
     <fieldset>
       <legend>Steering Wheel · Cylinder</legend>
       <div class="controls">
-        <button id="prev">Turn back</button>
-        <button id="next">Turn onward</button>
+        <button id="prev">RETURN FROM</button>
+        <button id="next">STAND ONWARD</button>
         <button id="down">DOWN FROM HERE</button>
         <button id="up">UP FROM HERE</button>
         <label>ROOMING <select id="rooming"></select></label>
@@ -77,7 +77,7 @@
     <fieldset>
       <legend>Follow the material</legend>
       <div class="controls">
-        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
+        <label>Geometry <select id="scene"><option value="regard">ROOMING and Snail House</option><option value="frames">Current ceiling and next Landinging</option><option value="standing-zero">CURRENT STANDING — ZERO</option><option value="standing-one">PROSPECTIVE STANDING — ONE</option><option value="stock-current" disabled>Case A · Current occupied material</option><option value="stock-regard" disabled>Case B · Regard the same stock from ONE</option><option value="stock-one" disabled>Case C · Prospective occupied material</option><option value="cup">Sounding Cup FROM behind</option><option value="collar">JANUSITE Collar FROM WITHIN</option><option value="approach">Registered angle of approach</option><option value="rear">Reciprocal visibility</option><option value="plane">Exact appointed plane</option><option value="cubical">R32 · straight UP in whole SIX</option><option value="ribbon">Inner Ribbon and finite feed</option><option value="archive" disabled>Retained DEFORMATIONING</option><option value="pointer">Exact Head, interim Tail and Pointer</option><option value="tube">Rail Line and Tube</option><option value="gallery">Gallery receiver and Road</option><option value="wall">LONGHOUSE Gallery Wall</option><option value="reciprocal">RE-STEP Wall · reciprocal face</option><option value="return" disabled>COB return · arc of SIX</option></select></label>
         <label>RE-STEP comparison <select id="route"><option value="native">Native Seat Pan</option><option value="relieved">Earlier relieved PRETEND</option></select></label>
         <button id="restep">Try qualified PRETEND RE-STEP</button>
       </div>
@@ -93,6 +93,7 @@
         <button id="stage-fold">Stage the held Footing</button>
         <button id="acquire-fold">Acquire local Footing · PRETEND</button>
         <button id="stock-probe">Compare next full-size stock</button>
+        <button id="compare-one" disabled>Compare placement FROM ONE</button>
         <button id="ceiling">Inspect current ceiling</button>
         <button id="passage">Witness PRETEND passage and securing</button>
         <button id="entry">Qualify next-frame entry</button>
@@ -102,7 +103,23 @@
       <output for="fold-progress" id="fold-percent">100%</output>
       <output id="frame-action" aria-live="polite"></output>
       <details><summary>Framing, Footings and material computation</summary><pre id="frame-readback"></pre></details>
+      <details><summary>Current and prospective stock measurements</summary><output id="stock-result"></output><pre id="stock-readback"></pre></details>
     </fieldset>
+    <details id="angular-controls">
+      <summary>Particular angular Impressioning</summary>
+      <div class="controls">
+        <label>Hip PIVOTING <select id="hip"><option value="-10">Left</option><option value="0" selected>Steady</option><option value="10">Right</option></select></label>
+        <label>Head PIVOTING <select id="head"><option value="-15">Look down</option><option value="0" selected>Steady</option><option value="15">Look up</option></select></label>
+        <label>Approach <select id="aim"><option value="-1">From one side</option><option value="0" selected>From center</option><option value="1">From the other side</option></select></label>
+        <label>Appointed plane <select id="plane"><option value="-15">Tip down</option><option value="0" selected>Native orientation</option><option value="15">Tip up</option></select></label>
+        <label>Material source <select id="angular-source"><option value="string">Authored String</option><option value="fixture">Local Field Note</option></select></label>
+        <a href="./local-field-note.txt">Read the local fixture</a>
+        <button id="register-impression">Register Cup TOWARD Collar</button>
+        <button id="resolve-impression">Resolve authored appointment · PRETEND</button>
+      </div>
+      <output id="angular-action" aria-live="polite"></output>
+      <details><summary>Exact appointment and visibility readback</summary><pre id="angular-readback"></pre></details>
+    </details>
     <details><summary>GROUNDING EN-STANDING-MENTING FOLDER FILE</summary><pre id="grounding"></pre></details>
     <details><summary>TOWARD-STANDING FOLDER FILE</summary><pre id="toward"></pre></details>
     <details><summary>Current Regarding and comparison references</summary><pre id="readback"></pre></details>

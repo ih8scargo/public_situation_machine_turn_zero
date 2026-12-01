@@ -120,3 +120,7 @@ Current [R44–R47 construction and inspection return](gallery-course-v8-2026-11
 ## The RE-STEPPING Machine Composed AT REST
 
 [The continuing PRETEND witness](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/composed-at-rest/specificationings.md) combines R10–R15 and R31–R42 with the inherited signed approach and compact R readback. It exercises the minimum and extended inner successions in one frame, preserves the historical refusals and records a full-size stock recontact in the bounded sixth comparison. The local ceiling, prospective entry and lawful full-CUBICAL closure keep their separate registrations.
+
+## The Machine Always Stands TOWARD NEXT
+
+[Continuing Investigationing](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/toward-next/specificationings.md) retains the sixth-stock refusal through camera and coordinate comparisons and tests active Placementing in relationing to prospective ONE. It also exercises the directed Sounding Cup TOWARD JANUSITE Collar comparison. The finite feed, support and signed occupied Gallery joint remain YELLOW.

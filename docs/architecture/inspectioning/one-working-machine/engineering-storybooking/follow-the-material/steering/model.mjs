@@ -182,7 +182,7 @@ export function takeNeedle(state, target) {
 
 export const currentTerm = state => state.held ? state.towardStanding[state.held.pocket].terms.at(-1) : null
 
-function updateTerm(state, term) {
+export function updateTerm(state, term) {
   const key = state.held.pocket
   const file = state.towardStanding[key]
   return {...state, towardStanding: {...state.towardStanding,
