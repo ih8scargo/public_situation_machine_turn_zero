@@ -29,7 +29,7 @@ class AtlasHandler(SimpleHTTPRequestHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=4209)
+    parser.add_argument("--port", type=int, default=4210)
     args = parser.parse_args()
     sources = json.loads((ATLAS / "sources.json").read_text())
     local = ("index.html", "atlas.css", "atlas.mjs", "model.mjs", "scene.mjs",
@@ -37,7 +37,9 @@ def main():
     renewal = ("motor.mjs", "motor-view.mjs", "roundabout.mjs", "inheritance-view.mjs",
                "inheritance.json", "toy-box.json", "renewal.md", "circumambulationing.md",
                "verification.md", "motor-witness.json", "motor.svg")
-    paths = {str((ATLAS / name).relative_to(ROOT)) for name in (*local, *renewal)}
+    succession = ("bill-eleven.md", "viewer-requirements.md", "conjoint-build-plan.md",
+                  "viewer-refusals.json")
+    paths = {str((ATLAS / name).relative_to(ROOT)) for name in (*local, *renewal, *succession)}
     inventory = json.loads((ATLAS / "inheritance.json").read_text())
     # The generated public inventory lists explicit files. Keep historical activities and their local assets accessible.
     paths.update(path for path, _, kind, _ in inventory["entries"]

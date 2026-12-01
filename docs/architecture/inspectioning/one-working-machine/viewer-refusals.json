@@ -1,0 +1,101 @@
+{
+  "baseline": "d09cdf125a4b31c9cee9ea741eef91fe06a0d491",
+  "command": "ATLAS_URL=<URL_FROM_DISPOSABLE_SERVER> node docs/architecture/inspectioning/one-working-machine/browser-renewal.mjs",
+  "isolatedServerCommand": "python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 0",
+  "isolation": "Each case used its own Git archive, temporary directory and ephemeral loopback port. One source edit. The pinned browser test was unchanged.",
+  "node": "v22.22.1",
+  "intactURL": "http://127.0.0.1:4209/docs/architecture/inspectioning/one-working-machine/index.html",
+  "intactPre": [
+    "Chromium passed >360° drag, +/− elevation, spatial wheel and touch approach, independent magnification, pan, close centers, paused-pose preservation and exact Return.",
+    "Motor holding, native refusal, relieved preview, RE-STEP orbit, Toy Box round trip, earlier activity access, no writes and 390px touch passed."
+  ],
+  "intactPost": [
+    "Chromium passed >360° drag, +/− elevation, spatial wheel and touch approach, independent magnification, pan, close centers, paused-pose preservation and exact Return.",
+    "Motor holding, native refusal, relieved preview, RE-STEP orbit, Toy Box round trip, earlier activity access, no writes and 390px touch passed."
+  ],
+  "intactSourceSHA256": {
+    "docs/architecture/inspectioning/one-working-machine/index.html": "87368c705d20e4bdd270da0688c37917c9e22993188e4d0ed2c45d799d897b7c",
+    "docs/architecture/inspectioning/one-working-machine/motor.mjs": "92db66dd0e6f94fc3c68578b1858caff950156a4c2d1c0dcdbba7f7a168fa93b",
+    "docs/architecture/inspectioning/one-working-machine/roundabout.mjs": "248db17c74d27e6f95676928348386006ad1ac963d92c584cce54300a1ac795f",
+    "docs/architecture/inspectioning/one-working-machine/motor-view.mjs": "de5bf63f6a1588141ac850046dd87785499529938daef63ed9c404ee5a6df1fc",
+    "docs/architecture/inspectioning/one-working-machine/browser-renewal.mjs": "36a8b32291e34fb67c9f33a75496a183ef9911da8ba7ec7678ce135bf4352632"
+  },
+  "trials": [
+    {
+      "id": "limited-azimuth",
+      "requirements": [
+        "VWR-01",
+        "VWR-03"
+      ],
+      "source": "roundabout.mjs",
+      "original": "state.yaw=wrap(state.yaw+dx*.48)",
+      "replacement": "state.yaw=clamp(state.yaw+dx*.48,-70,70)",
+      "expectedLine": 40,
+      "diagnostic": "AssertionError",
+      "expected": "The measured accumulated azimuth refuses below 360°.",
+      "exitCode": 1,
+      "actual": "EXPECTED REFUSAL",
+      "excerpt": [
+        "AssertionError [ERR_ASSERTION]: 104,47.60001464843751,70,70,70,70",
+        "    at file://<DISPOSABLE_COPY>/docs/architecture/inspectioning/one-working-machine/browser-renewal.mjs:40:10 {"
+      ],
+      "originalSHA256": "248db17c74d27e6f95676928348386006ad1ac963d92c584cce54300a1ac795f",
+      "defectSHA256": "3891cd1041490929bee6e0e31afb7925c7e533951e57762b3339b94c812bfa72"
+    },
+    {
+      "id": "magnification-instead-of-distance",
+      "requirements": [
+        "VWR-04",
+        "VWR-05"
+      ],
+      "source": "roundabout.mjs",
+      "original": "state.distance=clamp(state.distance*factor,.48,70);",
+      "replacement": "state.zoom=clamp(state.zoom/factor,.28,8);",
+      "expectedLine": 58,
+      "diagnostic": "TimeoutError",
+      "expected": "The browser wait for camera distance to decrease times out after a wheel approach.",
+      "exitCode": 1,
+      "actual": "EXPECTED REFUSAL",
+      "excerpt": [
+        "page.waitForFunction: Timeout 30000ms exceeded.",
+        "    at <DISPOSABLE_COPY>/docs/architecture/inspectioning/one-working-machine/browser-renewal.mjs:58:14 {",
+        "  name: 'TimeoutError'"
+      ],
+      "originalSHA256": "248db17c74d27e6f95676928348386006ad1ac963d92c584cce54300a1ac795f",
+      "defectSHA256": "f0116866ea6c9bf183dc09b4a2c4b49c16adbfdb76074537e4ab32d91899d90e"
+    },
+    {
+      "id": "view-changes-paused-pose",
+      "requirements": [
+        "VWR-13",
+        "VWR-14",
+        "VWR-15",
+        "VWR-18"
+      ],
+      "source": "motor-view.mjs",
+      "original": "makeRoundabout(scene,center(data.world.eight),render,\"motor\")",
+      "replacement": "makeRoundabout(scene,center(data.world.eight),()=>{\n    if (state.elected && state.stage===\"passage\" && !timer && state.phase>0 && state.phase<course.length-1) state.phase++;\n    render();\n  },\"motor\")",
+      "expectedLine": 113,
+      "diagnostic": "ERR_ASSERTION",
+      "expected": "After operating the paused camera, the actual frozen pose and material address differ from the captured values.",
+      "exitCode": 1,
+      "actual": "EXPECTED REFUSAL",
+      "excerpt": [
+        "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+        "+ actual - expected",
+        "+   'passage/4',",
+        "+   'Lower Crossing plane',",
+        "-   'passage/1',",
+        "-   'Framing departure · near side',",
+        "    'renewal:authored/R/1',",
+        "    at file://<DISPOSABLE_COPY>/docs/architecture/inspectioning/one-working-machine/browser-renewal.mjs:113:10 {",
+        "    'passage/4',",
+        "    'renewal:authored/R/1',",
+        "    'passage/1',",
+        "    'renewal:authored/R/1',"
+      ],
+      "originalSHA256": "de5bf63f6a1588141ac850046dd87785499529938daef63ed9c404ee5a6df1fc",
+      "defectSHA256": "0d6bbbc31a94ac4f2e1e756caca375087fd4ed593630c8a999e47583d201ecc2"
+    }
+  ]
+}

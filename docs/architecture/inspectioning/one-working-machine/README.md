@@ -4,17 +4,19 @@
 
 **The standing Machine Atlas FOR Human Regarding. Gobbs constructioning remains HELD.**
 
-[Open the renewed Atlas on 4209](http://127.0.0.1:4209/docs/architecture/inspectioning/one-working-machine/index.html) · [Current composition](renewal.md) · [Circumambulationing](circumambulationing.md) · [Standing verification](verification.md) · [Toy Box of Affordmentings](toy-box.json) · [Public inheritance inventory](inheritance.json) · [Signed Motor](motor-witness.json) · [Motor plate](motor.svg)
+[Engineering Hallway Succession and Bill Eleven’s handoff](bill-eleven.md) · [Mandatory Viewer and appliance-shell requirements](viewer-requirements.md) · [Appointed conjoint LiveView build plan](conjoint-build-plan.md)
+
+[Open the succession Atlas on 4210](http://127.0.0.1:4210/docs/architecture/inspectioning/one-working-machine/index.html) · [Current composition](renewal.md) · [Circumambulationing](circumambulationing.md) · [Standing verification](verification.md) · [Toy Box of Affordmentings](toy-box.json) · [Public inheritance inventory](inheritance.json) · [Signed Motor](motor-witness.json) · [Motor plate](motor.svg)
 
 ## Stand Regarding
 
 The renewed Atlas starts with the **Motor**. **RE-STEP** retains the three-Framing succession and the earlier operating trial. Geometry, NINTH, Issuing and Custody are available in the same Atlas. **Toy Box** opens an individual Affordmenting with its historical office, plate, verification and any current Motor locality. **Build Plan** opens the whole registered inheritance and governing records.
 
-The service is already running on this Terrestrial Computer. Start it from this checkout when needed.
+The succession service is running on this Terrestrial Computer. Start it from this checkout when needed.
 
 ```sh
-cd /home/ih8scargo/portal/public_situation_machine_turn_zero/.worktrees/machine-atlas-renewal
-python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 4209
+cd /home/ih8scargo/portal/public_situation_machine_turn_zero/.worktrees/engineering-succession
+python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 4210
 ```
 
 1. Start at **AT REST**. Drag the drawing or use arrows to PIVOT all the way ROUNDABOUT, including above and below. Shift-drag or Shift-arrow pans.
@@ -23,9 +25,13 @@ python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 4209
 4. Hold the authored interval, register Closure, change Regarding and inspect the retained aperture and Tail. Withhold, then elect the RE-STEP trial to compare native refusal with the relieved route. Choose individual occupied sections or **PRETEND slow**. Pause at a joint and move ROUNDABOUT and closer without advancing the pose.
 5. Inspect the receiving and securing stages. **Return to STEADY PLUS STEADY** resets the exact starting view and preview. There is no actual acquisition.
 
-The Python server binds to loopback and serves an explicit public-file allowlist. The earlier Diorama on 4181, viewer on 4195, Atlas on 4206, Refurnishmenting on 4207 and directional trial on 4208 remain available in their earlier checkouts. The renewed Atlas shares no application listener, accounts or database with them.
+The Python server binds to loopback and serves an explicit public-file allowlist. The earlier Diorama on 4181, viewer on 4195, Atlas on 4206, Refurnishmenting on 4207 directional trial on 4208 and Renewal on 4209 remain available in their earlier checkouts. The renewed Atlas shares no application listener, accounts or database with them.
 
-## Current changed-file account
+## Succession changed-file account
+
+The retirement changes the [succession package](bill-eleven.md), [conjoint plan](conjoint-build-plan.md), [Viewer requirements](viewer-requirements.md), the existing Circumambulationing and verification registers, the Build Plan navigation and the static documentation allowlist. It adds [browser acceptance](browser-viewer-acceptance.mjs), the [negative runner](verify-viewer-refusals.py) and [its recorded output](viewer-refusals.json). Root `AGENTS.md` and the Engineering Inspectioning index carry the entrance. The mounted application, historical Viewer behavior and indexed historical assets keep their pinned source bytes. [Exact checkpoint and publication](bill-eleven.md#repository-and-checkpoint)
+
+## Renewal changed-file account
 
 | Files | Office |
 | --- | --- |

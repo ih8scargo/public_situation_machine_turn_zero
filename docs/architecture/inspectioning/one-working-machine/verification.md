@@ -32,22 +32,100 @@ Use the [Atlas entry](README.md) and [Circumambulationing](circumambulationing.m
 | Half-twist and receiving | Observe ordered left/right faces, leading/trailing Toe and globe clearance before and after a proposed twist and handoff. Measure clearances from Table stock throughout. |
 | Reciprocal display, qualified authority and return | When authorized, test two pure views under one verified held snapshot and one durable revision-checked actor context. Exercise scoped permissions, retries, refusal, and same receipt for a single qualified operation. Existing Atlas prohibits that execution. |
 
-## Reproduce
+## Renewal execution in custody
+
+The earlier Renewal application witness also reported **388 tests, zero failures, one skip** on an isolated PostgreSQL 18 test copy. Its commands and output remain at [d09cdf125a4b31c9cee9ea741eef91fe06a0d491](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d09cdf125a4b31c9cee9ea741eef91fe06a0d491/docs/architecture/inspectioning/one-working-machine/verification.md#reproduce). Reproduce the standing witnesses for this release using the retirement procedure below. Earlier detached scope and apparatus comparisons outside those commands are inherited.
+
+## Retirement Viewer acceptance and regression refusals
+
+**Engineering Hallway Succession · 30 November 2026.** The [stable VWR/APL register](viewer-requirements.md) relates each mandatory Affordmenting to the actually exercised artifact and its scope. Constitutional invariants retain their Human source. Accepted Engineering invariants support only their accepted relationships. Exact geometry and behavior remain bounded regressions. Measured negatives, proposed tests and historical tests remain recoverable when a legitimate successor changes their scope. State every proposed weakening, retirement or replacement in the return.
+
+### Executed again in this retirement
+
+| Verification | Result and scope |
+| --- | --- |
+| Renewal-source baseline on port 4209 | **PASSED.** HTTP and unchanged browser run. Repeat browser run passed after the three isolated defects. Checked five protected implementation/test file hashes before and after. |
+| Succession viewer on port 4210 | **PASSED.** `browser-renewal.mjs`, `browser-operating.mjs`, `browser.mjs`, and `browser-viewer-acceptance.mjs`. Browser gates exercised the actual pinned interactive surface. All 47 relieved and 45 native frozen RE-STEP addresses retain pose, geometry readback and identity under keyboard orbit, approach and withdrawal. First/second/third historical selectors function, with 10, 14 and 11 plates. Atlas succession entrance resolves the handoff, requirements and conjoint build plan. |
+| Source and numerical verifiers | **PASSED.** 51 fingerprints against the current checkout and inherited directional ref. Exact predecessor, ordered routes, 25 joint anchors, 64 separately checked localities, signed Human, Carrying/Regarding, Motor and Tube controls. Inventory matches 971 paths, 76 earlier records and 86 Toy Box addresses. |
+| JavaScript suite | **PASSED.** 106 tests, zero failures, zero skips. |
+| Phoenix source/application suite | **PASSED.** `mix format --check-formatted` and `mix precommit` on an isolated PostgreSQL 18.6 test copy with the same six existing migration entries. `mix precommit` compiled with warnings as errors and returned **388 tests, zero failures, one skip**. The marked skip is retained in [Tuple Ship Field LiveView tests](../../../../test/public_situation_machine_turn_zero_web/live/tuple_ship_field_live_test.exs#L989). |
+| Defective Viewer copies | **FAILED as expected** at their specific pinned assertions in the table below. Each failure is evidence for the acceptance gate. The runner passed. |
+| New operative appliance shell and actual reciprocal LiveViews | **NOT EXECUTED**. This retirement returns a static Inspectioning surface, documentation and verification. Historical shell mode results stay at their cited revision. The future two mounted LiveViews and one authority require a separate Human commission and an actual browser acceptance. |
+| Physical devices, signed embodiment and installed finite passage | Physical/cross-browser touch parity **NOT EXECUTED**. Body/mount, Valve and Table joints remain **YELLOW**. General constructioning, production custody and effects are **HELD**. |
+
+### Deliberate regressions
+
+The [runner](verify-viewer-refusals.py) extracts an unmodified Git archive of `d09cdf125a4b31c9cee9ea741eef91fe06a0d491` into a separate temporary directory for each case, changes one source file, and serves that directory on its own ephemeral loopback port. It compares the served file to the altered bytes and the browser script to the pinned bytes. It runs the **same verifier** in each copy using `ATLAS_URL=<disposable URL> node docs/architecture/inspectioning/one-working-machine/browser-renewal.mjs`. The verifier's assertions are unmodified. The intact pre/post source hashes, exact replacements, exit codes and normalized failure excerpts are in the [machine-readable witness](viewer-refusals.json). Disposable servers and copies are removed. The 4209 and 4210 artifacts and historical source remain intact.
+
+| Deliberate nonconformity | Protected requirement and expected refusal | Actual refusal |
+| --- | --- | --- |
+| Clamp Viewer azimuth to **−70°…+70°** instead of wrapping a full circuit. | VWR-01 and VWR-03. The measured drag accumulation must reach at least 360°. | Exit **1**, [line 40](browser-renewal.mjs#L40). `AssertionError [ERR_ASSERTION]: 104,47.60001464843751,70,70,70,70`. The full circuit refused at **104°**. |
+| Substitute changes of image zoom for changes in spatial approach distance. | VWR-04 and VWR-05. A wheel approach must actually reduce camera distance. Subsequent independent magnification checks require that it hold distance and Eye fixed. | Exit **1**, [line 58](browser-renewal.mjs#L58). `page.waitForFunction: Timeout 30000ms exceeded.` The specific wait for wheel-driven distance decrease expired after successful page and orbit checks. |
+| Advance the selected phase on camera redraw during paused, elected passage. | VWR-13–15 and VWR-18. The held material, occupied address and selected pose must remain identical while orbiting or approaching. | Exit **1**, [line 113](browser-renewal.mjs#L113). Deep equality changed `passage/1 · Framing departure · near side` to `passage/4 · Lower Crossing plane` while the same authored interval was held. |
+
+### Reproduce the retirement evidence
+
+Use a full checkout of the pinned [Bill Eleven release](bill-eleven.md#repository-and-checkpoint), with historical Git objects available. This return used **Node v22.22.1**, **Python 3.14.4**, **Playwright Core 1.65.1**, **Chrome for Testing 156.0.8078.4**, **Elixir 1.18.3** on **Erlang/OTP 27**, and **PostgreSQL 18.6**. The static Atlas needs Python and a browser. Node/Playwright and Elixir/PostgreSQL have separate verification offices.
+
+If there is no existing compatible Playwright/Chromium installation, install test tools outside the checkout. The following declares the two environment variables consumed by the tests. Use the full executable path printed for Chromium. On another host the installed browser may have a different absolute path.
+
+```sh
+psm_browser_tools=$(mktemp -d)
+npm install --prefix "$psm_browser_tools" --no-save playwright-core@1.65.1
+node "$psm_browser_tools/node_modules/playwright-core/cli.js" install chromium
+export ATLAS_PLAYWRIGHT="$psm_browser_tools/node_modules/playwright-core/index.mjs"
+export CHROMIUM_PATH="$(node -p 'require(process.argv[1]).chromium.executablePath()' "$psm_browser_tools/node_modules/playwright-core")"
+"$CHROMIUM_PATH" --version
+```
+
+Start the successor in one terminal from the repository root. On this Terrestrial Computer the pinned 4209 and succession 4210 listeners already stand.
+
+```sh
+atlas=docs/architecture/inspectioning/one-working-machine
+python3 "$atlas/serve.py" --port 4210
+```
+
+On a fresh host, reproduce the inherited 4209 baseline in a second terminal, using an unused path.
+
+```sh
+psm_renewal_checkout=$(mktemp -d)
+git worktree add --detach "$psm_renewal_checkout" d09cdf125a4b31c9cee9ea741eef91fe06a0d491
+cd "$psm_renewal_checkout"
+python3 docs/architecture/inspectioning/one-working-machine/serve.py --port 4209
+```
+
+From the succession checkout, run the verification with both servers live. The negative runner uses temporary ports from the OS. Its optional `--record` flag refreshes the published evidence file after an authorized run. Without that flag it leaves the checkout untouched.
 
 ```sh
 atlas=docs/architecture/inspectioning/one-working-machine
 python3 "$atlas/build-inheritance.py" --check
+node "$atlas/verify.mjs"
 node "$atlas/verify.mjs" --ref d6a3246847829635923ca05b5c81b0a37fdab11a
 node "$atlas/verify-operating.mjs"
 node "$atlas/verify-motor.mjs"
 node docs/architecture/inspectioning/machine-atlas/third/human/verify.mjs
 node docs/architecture/inspectioning/machine-atlas/third/conjoint/verify.mjs
 node --test test/js/*.mjs
-node "$atlas/browser-renewal.mjs"
-ATLAS_URL='http://127.0.0.1:4209/docs/architecture/inspectioning/one-working-machine/index.html?view=operating' node "$atlas/browser-operating.mjs"
-ATLAS_URL='http://127.0.0.1:4209/docs/architecture/inspectioning/one-working-machine/index.html?view=operating' node "$atlas/browser.mjs"
+
+psm_viewer=http://127.0.0.1:4210/$atlas/index.html
+ATLAS_URL="$psm_viewer" node "$atlas/browser-renewal.mjs"
+ATLAS_URL="$psm_viewer" node "$atlas/browser-viewer-acceptance.mjs"
+ATLAS_URL="$psm_viewer?view=operating" node "$atlas/browser-operating.mjs"
+ATLAS_URL="$psm_viewer?view=operating" node "$atlas/browser.mjs"
+python3 "$atlas/verify-viewer-refusals.py"
 ```
 
-Atlas execution uses Node 22 for verification and Python 3 for local service. Chromium and Playwright were installed outside the checkout. Set `ATLAS_PLAYWRIGHT` and `CHROMIUM_PATH` to the corresponding installed entry and browser. The served Atlas uses neither. `node "$atlas/verify-motor.mjs" --export` regenerates the JSON and SVG after an authorized evidence change.
+Use the pinned Elixir/OTP installation and locked dependencies for the application suite. Set only a **disposable PostgreSQL** database endpoint. This round used a copy of an already-migrated test database, localhost port `55439`, with `PSM_TEST_DATABASE=psm_report_custody_test`. A fresh host can initialize a new disposable test cluster and apply the existing migrations there alone. The operating and production databases remain outside this procedure. [Database and dependency runbook](../../../development.md)
 
-Application verification was rerun with Elixir 1.18.3 and isolated PostgreSQL 18 from a disposable already-migrated test copy. `mix format --check-formatted` and `mix precommit` passed. The latter includes warnings-as-errors compilation and **388 tests, zero failures, one skip**. No operating Phoenix, application migration or custody state changed. Earlier detached scope and apparatus comparisons outside the listed commands remain inherited.
+```sh
+export MIX_ENV=test
+export PSM_DB_HOST=127.0.0.1
+export PGPORT=55439
+export PSM_TEST_DATABASE=psm_report_custody_test
+# Supply PSM_DB_USER and PSM_DB_PASSWORD for this disposable cluster.
+mix deps.get
+mix format --check-formatted
+mix precommit
+```
+
+The two read-only inherited Diorama browser commands are retained [in the application runbook](../../../development.md#verify-through-the-appliance), including the actual Human aperture and the Engineering Quarry. In an issued shell round, add both when applicable and bind the test runner to the exact isolated shell route. Application-suite success and static Atlas browser success leave actual shell conformity pending its own browser gate.

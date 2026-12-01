@@ -21,6 +21,9 @@ export function loadInheritance(inventory,toys,focus,readback) {
   const plateRoot="docs/architecture/inspectioning/machine-atlas/";
   let visible=24;
   const resources=[
+    ["Bill Eleven handoff","bill-eleven.md"],
+    ["Viewer and appliance-shell requirements","viewer-requirements.md"],
+    ["Conjoint LiveView build plan","conjoint-build-plan.md"],
     ["Current Machine composition","renewal.md"],
     ["Circumambulationing and governing registers","circumambulationing.md"],
     ["Standing Verification and proposed tests","verification.md"],
