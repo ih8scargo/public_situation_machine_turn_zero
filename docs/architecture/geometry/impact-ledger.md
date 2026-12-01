@@ -201,3 +201,7 @@ THREE and FOUR CUBICAL extents, the native annular Table, its independent four-c
 ### November 30 · Follow the Material
 
 The continuing Human commission distinguishes three foundational states from the CLASPED, UN-CLASPED and COMMON ONWARD postures, and appoints the Gallery Door on the NINTH plane with bearing COMMON ONWARD. The complementary ROUND/EIGHT division, seated TWO TOWARD THREE SEAM and particular Table relation carry forward. [Narrative and Specificationings](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/README.md) connect those determinations to the permanent rules and retained negative controls. The signed samples and numerical budgets are PRETEND. These documentation records appoint no geometry version or mounted fit.
+
+### December 1 · Through the Stringing Joint
+
+The Human distinguishes Road material, the continuing Stringing Line, the particular IN-Stringing-Mentings, Chaining and NAV-STEPping. The Table-center Line relates THROUGH the TWO–THREE SEAM. Chaining is constituted THROUGHBY the Globular letter reservations and participates in deterministic Resolutioning upon qualified RE-STEP. THREE — STANDING is Pretendinging FOR REAL. [The bounded continuation](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/stringing-joint/README.md) compares the open bore against the closed THREE CUBICAL witness and records a same-measure Road subtraction. No fitted passage, issued stock or geometry version is added.

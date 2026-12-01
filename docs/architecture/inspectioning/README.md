@@ -4,6 +4,7 @@ This index retains the **27 November 2026** development standing and subsequent 
 
 | Record | Use |
 | --- | --- |
+| [Bill Eleven · Through the Stringing Joint](one-working-machine/engineering-storybooking/follow-the-material/stringing-joint/README.md) | Continuation of ROOM and chair through Table-centered Stringing, Globular Chaining, and the revised Road account. |
 | [Bill Eleven · Follow the Material](one-working-machine/engineering-storybooking/follow-the-material/README.md) | Embodied continuation, R–O–O–M and a chair, three foundational states, material and geometric Specificationings. |
 | [Bill Eleven · The Engineering Storybooking](one-working-machine/engineering-storybooking/README.md) | One seated Human and one continuing material, frozen pose chapters, narrative discrepancies, and Recommendationing for A ALONGSIDE WITH B. |
 | [Bill Eleven · Architectural Accounting Before Further COMPOSEMENTING](one-working-machine/architectural-accounting/README.md) | Read-only source reconciliation, complete Toy Box dispositions, architectural Ledger and discrepancy register. |
