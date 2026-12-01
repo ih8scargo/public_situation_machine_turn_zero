@@ -8,6 +8,10 @@
 
 [Open the succession Atlas on 4210](http://127.0.0.1:4210/docs/architecture/inspectioning/one-working-machine/index.html) · [Current composition](renewal.md) · [Circumambulationing](circumambulationing.md) · [Standing verification](verification.md) · [Toy Box of Affordmentings](toy-box.json) · [Public inheritance inventory](inheritance.json) · [Signed Motor](motor-witness.json) · [Motor plate](motor.svg)
 
+## Inaugural COMPOSEMENTING
+
+[Open the renewed Atlas](http://127.0.0.1:4212/docs/architecture/inspectioning/one-working-machine/composition.html) to inspect direct Inscriptionings, selected geometry and its OUT-Reading-Menting through twenty reversible poses. The standing plan now includes both actual reciprocal LiveViews. The Motor and RE-STEP below retain the preceding witnesses. [Human Inspectioning, startup and verification return](composition-return.md)
+
 ## Stand Regarding
 
 The renewed Atlas starts with the **Motor**. **RE-STEP** retains the three-Framing succession and the earlier operating trial. Geometry, NINTH, Issuing and Custody are available in the same Atlas. **Toy Box** opens an individual Affordmenting with its historical office, plate, verification and any current Motor locality. **Build Plan** opens the whole registered inheritance and governing records.

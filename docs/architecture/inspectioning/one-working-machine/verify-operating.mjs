@@ -1,8 +1,9 @@
+const repoRoot = new URL("../../../../", import.meta.url);
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { add, cross, distance, dot, repoRoot, sub, times } from "./model.mjs";
+import { add, cross, distance, dot, sub, times } from "./model.mjs";
 import { operate, probe, rotate } from "./operating.mjs";
 import { issuing } from "./refinement.mjs";
 

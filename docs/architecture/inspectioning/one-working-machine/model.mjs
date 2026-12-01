@@ -3,7 +3,6 @@ import { box, valveSection } from "../machine-atlas/third/conjoint/assembly.js";
 import { compose, poses } from "../../../../assets/js/workshop/coming_aboard_composition.js";
 
 export { box, valveSection, distance, yaw, pitch };
-export const repoRoot = new URL("../../../../", import.meta.url);
 export const add = (a, b) => a.map((n, i) => n + b[i]);
 export const sub = (a, b) => a.map((n, i) => n - b[i]);
 export const times = (a, n) => a.map(x => x * n);

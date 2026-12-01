@@ -1,6 +1,7 @@
+const repoRoot = new URL("../../../../", import.meta.url);
 import { motorView } from "./motor-view.mjs";
 import { loadInheritance } from "./inheritance-view.mjs";
-import { sub, arcPair, arrivalStock, chart, course, custody, embodied, initial, planes, repoRoot,
+import { sub, arcPair, arrivalStock, chart, course, custody, embodied, initial, planes,
   valveSection } from "./model.mjs";
 import { operatingView } from "./operating-view.mjs";
 import { issueScene, ninthScene, worldScene } from "./scene.mjs";
@@ -506,6 +507,10 @@ function setup({data, registration, lock, schedule, inventory, toys}) {
   el("atlas").removeAttribute("aria-busy");
   el("loading").hidden = true;
   el("workbench").hidden = false;
+  const composition = label("a", "Open the renewed Atlas · Inaugural COMPOSEMENTING");
+  composition.href = resource("composition.html");
+  document.querySelector(".mast > p").append(" · ", composition);
+
 }
 
 try {

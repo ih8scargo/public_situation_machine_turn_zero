@@ -1,4 +1,4 @@
-import { repoRoot } from "./model.mjs";
+const repoRoot = new URL("../../../../", import.meta.url);
 
 const el=id=>document.getElementById(id);
 const host="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/";
@@ -66,6 +66,8 @@ export function loadInheritance(inventory,toys,focus,readback) {
     links.append(link("Ancestry",source),link("Architectural plate",new URL(plate,repoRoot)),
       link("Standing verification",local("verification.md")),link("Joint register",local("circumambulationing.md")),
       link("Earlier Atlas activity",new URL(plateRoot+"second/viewer.html",repoRoot)));
+    if (t.compositionAddress) links.append(link("Regard in COMPOSEMENTING",
+      local("composition.html?thing="+encodeURIComponent(t.compositionAddress.split("/").at(-1)))));
     el("toy-entry").replaceChildren(node("h3",t.name),node("p",t.office),node("p",t.standing),links);
     el("toy-regard").disabled=!t.locality;
     readback(t);

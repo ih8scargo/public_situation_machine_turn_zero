@@ -52,3 +52,26 @@ These are the already recovered shell offices that future applicable commissions
 4. Report each applicable ID as **PASSED**, **FAILED**, **NOT EXECUTED**, **NOT APPLICABLE** with reason, **PROPOSED**, **YELLOW** or **HELD**. A missing mandatory applicable behavior leaves the artifact diagnostic. Record any proposed replacement or weakened check for Human determination.
 
 **Retirement standing.** The Atlas Viewer is conforming for its exercised scope above. A future paired LiveView shell has no current conformity result. Operative constructioning and Gobbs remain **HELD**.
+
+## Inaugural COMPOSEMENTING · direct Regarding
+
+The Constitutioning Human's Inaugural COMPOSEMENTING §§TWO–SIX appoints the following permanent IDs. The same obligations carry to applicable actual appliances through APL-07. [Human issuance and return](composition-return.md)
+
+| ID | Permanent requirement |
+| --- | --- |
+| **VWR-19** | Direct Inscriptioning on, or visibly attached to, every independently meaningful presented Thing. Preserve intelligible canonical or explicitly qualified identity through all applicable poses and projections. Recover crowded Inscriptionings through direct geometry selection and close Regarding. Rendering subdivisions can inherit their parent's identity. |
+| **VWR-20** | Direct mouse/touch geometry or Inscriptioning selection with an accessible keyboard path. Provide a choice at overlapping hits. Selection has a Regarding office. |
+| **VWR-21** | Immediate visible LIGHTING UP of the selected geometry and its attached Inscriptioning. Preserve visible distinction and readable feedback through Viewer changes. |
+| **VWR-22** | Particular APPROACHING. Separate selection, focusing and isolation. Orbit above/below, approach/withdraw, restore surroundings and return to the complete Machine center while retaining selection and the frozen operationing pose. |
+| **VWR-23** | Stable Thing identity through chart, Viewer, pose, material and reciprocal readback. Compare both actual Presentationings against one authorized snapshot and preserve material and held Standing. |
+| **VWR-24** | Corresponding OUT-Reading-Menting with identity, address, constitutional office, purpose, dimensions, frame, pose, ancestry, sources, related Things, verification and YELLOW as applicable. Keep exact source values available and distinguish prospective, particular, retained and invariant evidence. |
+| **APL-07** | In each applicable native shell, integrate VWR-19–24 through the furnished aperture, Where/WHAT FOR, local geometry and existing selected-locality affordmentings. Verify actual shell route and retained station/material identity, including direct selection, visible LIGHTING UP and correspondence with a qualified held readback. |
+
+| Actual route and office | Executed applicability and scope |
+| --- | --- |
+| Renewed Atlas | VWR-01–18 exercised within fixture scope by the inherited Motor/RE-STEP and the renewed surface. VWR-19–24 exercise the registered comparison and selected Thing readback. |
+| FT and TF read-only routes | VWR-01–18 and VWR-19–24 apply within each route's exercised fixture scope. Prior native appliance and historical Atlas routes remain separate inheritance entrances. A compromised registered Thing or failed visible/readback test leaves the route diagnostic. |
+| APL-01–07 | **NOT APPLICABLE** as an operating-shell gate for the two external Engineering chart routes and the static Atlas. They furnish a common read-only atlas fixture and no new native appliance shell. The applicable direct Regarding offices run under VWR-19–24. A future actual shell must exercise APL-01–07 through its own aperture. |
+| Devices and authority | Dedicated touch pan is **NOT FURNISHED**. Mouse and keyboard pan, and touch PIVOTING and spatial pinch stand within exercised Chromium scope. Physical device feel, other engines and consequential application authority are **NOT EXECUTED**. |
+
+The next issued return shall carry VWR-19–24 and APL-07 alongside the inherited identities and exercise deliberate missing-Inscriptioning, wrong/disabled selection and wrong-readback controls on the actual applicable implementation. [Executable gates](verification.md#inaugural-composementing-execution)

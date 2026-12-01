@@ -70,7 +70,10 @@ def inventory():
     variants = [[path, oid, revision, kind(path), "HISTORICAL"]
                 for (path, oid), revision in sorted(history.items())]
     return {"baseline": BASELINE, "revisions": REVISIONS, "scope": SCOPE,
-            "entries": entries, "historicalVariants": variants}
+            "entries": entries, "historicalVariants": variants,
+            "currentComposition": {"path": str((ATLAS / "composition.json").relative_to(ROOT)),
+                                   "revision": COMPOSITION["revision"],
+                                   "thingCount": len(COMPOSITION["things"])}}
 
 CURRENT = {
     "landing": ["THIS ONE STANDINGING LANDINGING", "contraption", "Inherited circular locality and mounted SIX frame"],
@@ -115,6 +118,13 @@ ADDED = [
     ["cartridge", "Situationing Cartridge", "SEVENTH furnishes particular DEFORMATIONING with invariant Looking THROUGHING THROUGHING Glass retained.", "Physical Cartridge and measured attachment remain YELLOW.", None]
 ]
 
+COMPOSITION = json.loads((ATLAS / "composition.json").read_text())
+COMPOSITION_IDS = {thing["id"] for thing in COMPOSITION["things"]}
+COMPOSITION_IDENTITIES = {"reg-square": "square", "valve": "pan", "closure": "aperture",
+                          "line": "stringing-line", "peri": "glass-reference",
+                          "floor": "gallery-floor", "longhouse": "longhouse-wall"}
+
+
 def toy_box():
     text = git("show", f"{BASELINE}:{I25}").splitlines()
     start = next(i for i, line in enumerate(text) if line.startswith("| Exact I25 ID"))
@@ -131,6 +141,10 @@ def toy_box():
             continue
         source = f"{TOY}/mysterytoykit#L157" if identity in ("hamster","airplane") else "renewal.md"
         entries.append({"id":identity,"name":name,"office":office,"standing":status,"locality":locality,"ancestry":source})
+    for entry in entries:
+        identity = COMPOSITION_IDENTITIES.get(entry["id"], entry["id"])
+        if identity in COMPOSITION_IDS:
+            entry["compositionAddress"] = "atlas:thing/" + identity
     return entries
 
 def write_or_check(name, data, check):

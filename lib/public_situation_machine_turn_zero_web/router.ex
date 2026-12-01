@@ -61,6 +61,13 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       live "/engineering-quarry/diorama-at-rest", DioramaAtRestLive, :engineering
     end
 
+    scope "/workshop/conjoint", PublicSituationMachineTurnZeroWeb do
+      pipe_through :browser
+
+      live "/ft", MachineCompositionLive, :ft
+      live "/tf", MachineCompositionLive, :tf
+    end
+
     scope "/dev" do
       pipe_through :browser
 

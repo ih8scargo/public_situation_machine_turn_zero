@@ -42,7 +42,8 @@
     "office": "Groundward axle-to-Seat ONE, support patch and quarter-depth reference",
     "historical": "Embodied seated operationing. Pan bounds (2.65,1.04,−3.35)…(3.35,1.10,−2.65), TWO (3,1.63,−3)",
     "standing": "finite Pan export; human reach unmeasured. Compare with L04/L12",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L46"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L46",
+    "compositionAddress": "atlas:thing/seat"
   },
   {
     "id": "cushion",
@@ -69,7 +70,8 @@
     "office": "Source/readiness and Needle return locality. historic cb:inkwell box (2,1.15,−1.55)…(2.25,1.40,−1.30); collar +X; actual Cushion mount open",
     "historical": "Source/readiness and Needle return locality. historic cb:inkwell box (2,1.15,−1.55)…(2.25,1.40,−1.30); collar +X; actual Cushion mount open",
     "standing": "historical geometric proxy only; transfer and actual attachment YELLOW. Compare with L04/L11",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L49"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L49",
+    "compositionAddress": "atlas:thing/inkwell"
   },
   {
     "id": "needle",
@@ -78,7 +80,8 @@
     "office": "Human's furnishing office. Inkwell and fitted needle transfer remain YELLOW",
     "historical": "Exclusive Human furnishing into standing WITHIN. native vertical axis (2.30,1.20,−1.40)→(2.30,1.55,−1.40), radius .015; operative pose open",
     "standing": "established; working mount and complete finite passage YELLOW. Compare with L10/L13",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L50"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L50",
+    "compositionAddress": "atlas:thing/needle"
   },
   {
     "id": "cage",
@@ -87,7 +90,8 @@
     "office": "Signed lower-monitor Projectioning, ordered carrier and receiving mouth",
     "historical": "Occupied opening toward LONGHOUSE Gallery. exact mounted location open; Door trial center (4.34,.62,−3), +X; TWO cube different",
     "standing": "office established; Door and UN-VANISHING remain separate controls. Compare with L02/L10",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L51"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L51",
+    "compositionAddress": "atlas:thing/cage"
   },
   {
     "id": "unvan",
@@ -114,7 +118,8 @@
     "office": "Retained four-sided purchase and bounded Cup displacement",
     "historical": "Rear cupping and sounding relation. trial rim and center (3,1.81,−3.69)",
     "standing": "rear attachment and loading YELLOW. Compare with L04/L12",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L54"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L54",
+    "compositionAddress": "atlas:thing/cup"
   },
   {
     "id": "sail",
@@ -123,7 +128,8 @@
     "office": "Retained four-point readback and separate Cup deformation",
     "historical": "Ordered receiving/preparing comparison. four trial points X 2.52/3.48, Y 1.81/2.03, Z −3.49",
     "standing": "four corner witnesses; physical load and mount YELLOW. Compare with L04/L12",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L55"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L55",
+    "compositionAddress": "atlas:thing/sail"
   },
   {
     "id": "pedal",
@@ -168,7 +174,8 @@
     "office": "Regard from the Crossing office. Mounted optical transfer remains YELLOW",
     "historical": "Addressed Regarding and bringing near. locked t=.38 or .19, +Z from TWO",
     "standing": "verified viewing, actual mount open. Compare with L05/L07",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L60"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L60",
+    "compositionAddress": "atlas:thing/ball"
   },
   {
     "id": "unicycle",
@@ -195,7 +202,8 @@
     "office": "FT/TF offices and preview receiving control",
     "historical": "Qualified Traversaling, readout and securing. ROOM remembered; reciprocal FIVE→FOUR→THREE→TWO",
     "standing": "exact view and candidate route; no acquisition. Compare with L05/L07",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L63"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L63",
+    "compositionAddress": "atlas:thing/cob"
   },
   {
     "id": "snail",
@@ -231,7 +239,8 @@
     "office": "Inspect the inherited Glass witness alongside the signed course",
     "historical": "Addressed successive standing behind Seat. rear (3.53,1.98,−3.72); one-extent trial ticks",
     "standing": "first three fit in trial; tick 7 overrun. Prospective receiver",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L67"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L67",
+    "compositionAddress": "atlas:thing/glass"
   },
   {
     "id": "seam",
@@ -240,7 +249,8 @@
     "office": "Ordered boundary and paired interface. S-HERE (3,1.63,−2.62) +Z; S-THERE (6,3.32,−2) axes +Z,+Y",
     "historical": "Ordered boundary and paired interface. S-HERE (3,1.63,−2.62) +Z; S-THERE (6,3.32,−2) axes +Z,+Y",
     "standing": "paired chart exact; physical arrangement separate. Compare with L02/L10",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L68"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L68",
+    "compositionAddress": "atlas:thing/seam"
   },
   {
     "id": "flat",
@@ -267,7 +277,8 @@
     "office": "Retained Floor, Cage and Pan route comparators",
     "historical": "Groundward occupied radial stock and supports. native Door 1 Floor Y=−.32; earlier native .64 gap",
     "standing": "narrow Door sector fails Tail width. See L01–L15 for current pairing",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L71"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L71",
+    "compositionAddress": "atlas:thing/gallery-floor"
   },
   {
     "id": "longhouse",
@@ -276,7 +287,8 @@
     "office": "Retained receiver at its native height and signed operative level",
     "historical": "Working transverse/through Regarding. historic eye (3,3.9,−5) and forward in DIO; 1.5 trial different measure",
     "standing": "view recovered; physical receiving mount YELLOW. Compare with L02/L10",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L72"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L72",
+    "compositionAddress": "atlas:thing/longhouse-wall"
   },
   {
     "id": "string",
@@ -303,7 +315,8 @@
     "office": "Selected whole support and boundary. A/B World stock; independently R25",
     "historical": "Selected whole support and boundary. A/B World stock; independently R25",
     "standing": "native stock, supported .64 Floor join unqualified. Compare with L01/L02/L08",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L75"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L75",
+    "compositionAddress": "atlas:thing/wedging"
   },
   {
     "id": "pitton",
@@ -384,7 +397,8 @@
     "office": "Stitches through the Human's fashioning and Needle office. COB handles POOFING and securing",
     "historical": "Pretending and addressed Stitching. historic pinned head in inaugural frame; World tie unproved",
     "standing": "historic frame and custodied roles. Flat provenance",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L84"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L84",
+    "compositionAddress": "atlas:thing/doll"
   },
   {
     "id": "stick",
@@ -402,7 +416,8 @@
     "office": "Carried HERE HERE, swept WEDGING and retained aperture",
     "historical": "Survey and bearing instrument. zeroeth-cubical-v1",
     "standing": "source-backed available office; physical placement open. Compare with L05/L07",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L86"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L86",
+    "compositionAddress": "atlas:thing/square"
   },
   {
     "id": "pointing",
@@ -438,7 +453,8 @@
     "office": "Material Projectioning through lower monitor. The keyboard is an input affordment",
     "historical": "Prepares Human-authored input. historic cb:slate bounds and tilted frame; collar link unqualified",
     "standing": "unqualified Slate–Inkwell–Fountain join. Compare with L04/L11",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L90"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L90",
+    "compositionAddress": "atlas:thing/slate"
   },
   {
     "id": "feather",
@@ -501,7 +517,8 @@
     "office": "Finite supported Ribbon, native bore and ONE-UP COB",
     "historical": "Work and orientation at THREE. native center (6,3,−2), radius1.5, bore .32, thickness .04",
     "standing": "positive local probes do not close Cage registration. Compare with L02/L10",
-    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L97"
+    "ancestry": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md#L97",
+    "compositionAddress": "atlas:thing/table"
   },
   {
     "id": "foot-time",
@@ -680,7 +697,8 @@
     "office": "Mouth, Neck, rear Cup and the Slate. Marks may issue through typed, voiced or Stage Apron input.",
     "standing": "Transmission, mounting and held authority remain YELLOW.",
     "locality": "voice",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/voice"
   },
   {
     "id": "tube",
@@ -688,7 +706,8 @@
     "office": "The same finite authored passaging volume through Crossing, Cage, Valve, RAIL and Table.",
     "standing": "Native and full-size refusals retained. Installed continuous clearance and handoff remain YELLOW.",
     "locality": "tube",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/tube"
   },
   {
     "id": "closure",
@@ -696,7 +715,8 @@
     "office": "XT TOWARD YT furnishes the reliable center line FROM which YT issues.",
     "standing": "Exact mechanism and final secure Tail remain YELLOW.",
     "locality": "closure",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/aperture"
   },
   {
     "id": "line",
@@ -704,7 +724,8 @@
     "office": "Issues FROM the inauguration bend in the Ray FOR Regarding, preserving Head and Tail.",
     "standing": "Loaded boundary tangents and authored curvature remain YELLOW.",
     "locality": "line",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/stringing-line"
   },
   {
     "id": "valve",
@@ -712,7 +733,8 @@
     "office": "Refusal, Human withholding and deliberate finite preview between Seat and Mixing Chamber.",
     "standing": "Loaded actuation and physical Pan opening remain YELLOW.",
     "locality": "valve",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/pan"
   },
   {
     "id": "hook",
@@ -720,7 +742,8 @@
     "office": "Retain the historical reserve, alongside hold and authorized release office.",
     "standing": "Cup/Hook drive and reliable sounding transfer remain YELLOW.",
     "locality": "hook",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/hook"
   },
   {
     "id": "peri",
@@ -728,7 +751,8 @@
     "office": "Read the invariant reference arc and particular COB excursion THROUGH the Square.",
     "standing": "Seed source and signed comparison are available. Installed optical and deformation law remain YELLOW.",
     "locality": "peri",
-    "ancestry": "renewal.md"
+    "ancestry": "renewal.md",
+    "compositionAddress": "atlas:thing/glass-reference"
   },
   {
     "id": "hamster",

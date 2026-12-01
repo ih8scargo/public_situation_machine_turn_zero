@@ -99,6 +99,12 @@
     "sha256": "875e0815f9856dbe8f7ac622e11b99040d5d23b61bb801b70dac2d12b07a00c9",
     "geometry": false
   },
+  "composition-router": {
+    "path": "lib/public_situation_machine_turn_zero_web/router.ex",
+    "sha256": "85ba764f399e58285a8581df90729a149c3909fc05351c47f6db6ea310740e96",
+    "geometry": false,
+    "supersedes": "router"
+  },
   "session": {
     "path": "lib/public_situation_machine_turn_zero_web/endpoint.ex",
     "sha256": "6c066989a3bd3211005f598ccb9f7a22ac47d5d4d94868f6ff6ec0abb0abcf79",

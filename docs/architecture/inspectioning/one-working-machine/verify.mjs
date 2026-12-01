@@ -1,10 +1,11 @@
+const repoRoot = new URL("../../../../", import.meta.url);
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { arcPair, arrivalStock, chart, course, cross, custody, distance, dot, embodied,
-  initial, planes, repoRoot, valveSection } from "./model.mjs";
+  initial, planes, valveSection } from "./model.mjs";
 
 import { authority, gallery, issuing, presentation, resolution, roomFor } from "./refinement.mjs";
 
@@ -20,7 +21,10 @@ const get = path => options.length ?
   readFileSync(new URL(path, repoRoot));
 const data = {};
 const drift = [];
-for (const [key, source] of Object.entries(lock)) {
+const successors = new Set(Object.values(lock).map(source => source.supersedes).filter(Boolean));
+const applicable = Object.entries(lock).filter(([key, source]) =>
+  options.length ? !source.supersedes : !successors.has(key));
+for (const [key, source] of applicable) {
   try {
     const bytes = get(source.path);
     const hash = createHash("sha256").update(bytes).digest("hex");
@@ -113,7 +117,7 @@ assert.deepEqual(register.material.map(([wording]) => wording),
 for (const entry of register.evidence) assert.ok(lock[entry.source], entry.id);
 assert.equal(new Set(register.evidence.map(({id}) => id)).size, register.evidence.length);
 
-console.log(Object.keys(lock).length + " source fingerprints agree with " + (options[1] ?? "the worktree") + ".");
+console.log(applicable.length + " source fingerprints agree with " + (options[1] ?? "the worktree") + ".");
 console.log("Dimensions, five Relationings, crossed diagonals, fixed planes, embodied separation, 34 R58 and 169 RAIL frames passed.");
 console.log("End-fixed arc, retained fold, portal/stock controls, fixture custody and exact material Inscriptionings passed.");
 

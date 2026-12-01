@@ -129,3 +129,28 @@ mix precommit
 ```
 
 The two read-only inherited Diorama browser commands are retained [in the application runbook](../../../development.md#verify-through-the-appliance), including the actual Human aperture and the Engineering Quarry. In an issued shell round, add both when applicable and bind the test runner to the exact isolated shell route. Application-suite success and static Atlas browser success leave actual shell conformity pending its own browser gate.
+
+## Inaugural COMPOSEMENTING execution
+
+[November 30 Engineering return](composition-return.md). Use Node 22.22.1, Python 3.14.4, Playwright Core 1.65.1, Chrome for Testing 156.0.8078.4, Elixir 1.18.3 / OTP 27 and PostgreSQL 18.6 as in the inherited gate. Start the exact routes from the [return](composition-return.md#start-from-the-published-checkout) and load the Playwright and Chromium environment described above. Run from the repository root.
+
+```sh
+atlas=docs/architecture/inspectioning/one-working-machine
+MIX_ENV=test mix run --no-start "$atlas/export-return-interval.exs" -- --check
+node "$atlas/build-composition.mjs" --check
+python3 "$atlas/build-inheritance.py" --check
+node "$atlas/browser-composition.mjs"
+python3 "$atlas/verify-composition-refusals.py"
+```
+
+The positive gate exercises actual Atlas and FT/TF browser routes. It visits each Thing and each pose in the Atlas, then verifies attached visible geometry and Inscriptioning, direct pointer selection without the Thing selector, computed visible highlight, signed corresponding readback, focused orbit/approach, isolation/restore, pause, camera independence, signed reciprocal transform, reconnect/re-selection and exact Return on the applicable routes. The same focused browser gate refuses all three defects in separately served disposable copies. [Browser gate](browser-composition.mjs) · [Disposable runner](verify-composition-refusals.py) · [Refusal results](composition-refusals.json)
+
+Run the inherited verification sequence with the renewed inherited-Atlas route on port 4212 and the original Renewal on 4209 for the pinned historical negative controls. Its exact source placements, qualified measurements, historic selectors and no-write controls remain meaningful. The current router comparison carries its additive successor fingerprint; the directional pin still checks its earlier bytes. Run `mix format --check-formatted`, `mix assets.build` and `mix precommit` with the isolated environments specified in the return.
+
+For the application read-only control, compare the existing experimental architecture record IDs, lock versions and full standing fingerprints before and after the browser gates in the disposable database.
+
+```sql
+SELECT id, lock_version, md5(standing::text)
+FROM experimental_architecture_records
+ORDER BY id;
+```

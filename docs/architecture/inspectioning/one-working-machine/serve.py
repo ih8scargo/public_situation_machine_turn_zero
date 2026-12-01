@@ -39,7 +39,9 @@ def main():
                "verification.md", "motor-witness.json", "motor.svg")
     succession = ("bill-eleven.md", "viewer-requirements.md", "conjoint-build-plan.md",
                   "viewer-refusals.json")
-    paths = {str((ATLAS / name).relative_to(ROOT)) for name in (*local, *renewal, *succession)}
+    composition = ("composition.html", "composition-page.mjs", "composition-view.mjs", "composition.css",
+                   "composition.json", "composition-return.md")
+    paths = {str((ATLAS / name).relative_to(ROOT)) for name in (*local, *renewal, *succession, *composition)}
     inventory = json.loads((ATLAS / "inheritance.json").read_text())
     # The generated public inventory lists explicit files. Keep historical activities and their local assets accessible.
     paths.update(path for path, _, kind, _ in inventory["entries"]

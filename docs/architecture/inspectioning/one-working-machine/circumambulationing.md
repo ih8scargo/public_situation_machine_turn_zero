@@ -88,3 +88,7 @@ The renewed Motor plate and browser projections use the same signed export. Unre
 ## Permanent return procedure
 
 Read the governing sources before geometry changes. Record both pre-round and post-round dispositions. Update this register, the current composed entry, Toy Box, affected Inventory records and standing verification. Retain executable refusals and exact historical source identities. Where a current chart changes discoverable functionality, preserve the old route or state its replacement and the evidence for the change. Every future Viewer round must verify full ROUNDABOUT with independent spatial approach/withdrawal, touch, wheel, pose preservation, exact Return and zero consequential writes. Publish the exact revision for Human Regarding and stop at the applicable authorization boundary.
+
+## November 30 · Inaugural COMPOSEMENTING
+
+The Constitutioning Human's direct Regarding issuance adds VWR-19–24 and APL-07 and authorizes the bounded Atlas renewal and two actual read-only reciprocal LiveView Presentationings. Gobbs, consequential operationing, receipts, production custody and development integration remain **HELD**. The return carries pre/post custody, the new Thing register and comparison poses, all inherited numerical controls and the directed next YELLOW witnesses. [Issued scope and post-round return](composition-return.md) · [Direct Regarding rules](viewer-requirements.md#inaugural-composementing--direct-regarding)

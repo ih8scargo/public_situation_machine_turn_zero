@@ -1,0 +1,27 @@
+{
+  "intactPre": "Visible Inscriptioning, geometry selection, LIGHTING UP and corresponding readback gate passed.",
+  "intactPost": "Visible Inscriptioning, geometry selection, LIGHTING UP and corresponding readback gate passed.",
+  "trials": [
+    {
+      "id": "missing-inscription",
+      "diagnostic": "VWR-19 · missing attached Sounding Cup Inscriptioning",
+      "exitCode": 1,
+      "originalSHA256": "9b064b42928c97252175e612de87667e7ed791eaabfd24ee3a6ff9c6e9385fcb",
+      "defectSHA256": "5e04fbab0f3aab462432bc7917e966cecddd8a67dcf53e785a9778bea448f102"
+    },
+    {
+      "id": "disabled-direct-selection",
+      "diagnostic": "VWR-20 · direct geometry did not select the Cup",
+      "exitCode": 1,
+      "originalSHA256": "9b064b42928c97252175e612de87667e7ed791eaabfd24ee3a6ff9c6e9385fcb",
+      "defectSHA256": "d1e87e967f3adb62b87052b9eda7f553c35530d3e3408121845614a548054d87"
+    },
+    {
+      "id": "incorrect-readback",
+      "diagnostic": "VWR-24 · OUT-Reading-Menting does not correspond to the Cup",
+      "exitCode": 1,
+      "originalSHA256": "9b064b42928c97252175e612de87667e7ed791eaabfd24ee3a6ff9c6e9385fcb",
+      "defectSHA256": "4778182371406052f8110e44a226be53ec4d497a3ab5a40832afca418f36c92f"
+    }
+  ]
+}

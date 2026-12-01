@@ -1074,5 +1074,6 @@
     ["docs/architecture/inspectioning/one-working-machine/sources.json", "55b40ddfac441cb7243be2bc23f34b8885cd557d", "d0afee3e7fa2fbb596ba38ed7cc7a81410a6d0bd", "Numerical witness", "HISTORICAL"],
     ["docs/architecture/inspectioning/one-working-machine/sources.json", "fd2e0b04c1af13e8882f2909e8e764fc5df393b6", "9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae", "Numerical witness", "HISTORICAL"],
     ["docs/architecture/inspectioning/one-working-machine/verify.mjs", "72e2dc71af2bb0602c88624653b0a288d55e33f9", "9c15892d6a9cd0863ca1ab5e1c0dc5ce77d267ae", "Executable", "HISTORICAL"]
-  ]
+  ],
+  "currentComposition": {"path": "docs/architecture/inspectioning/one-working-machine/composition.json", "revision": "65dfcc39f95729dfd998c8183b4bc49962f05bd333a0e0c589cce13f6ac77ef1", "thingCount": 100}
 }

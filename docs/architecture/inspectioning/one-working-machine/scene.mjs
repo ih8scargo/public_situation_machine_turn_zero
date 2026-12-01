@@ -132,8 +132,8 @@ export function worldScene(container, data, register, state, body, station) {
     d.trace(pair.trial, "particular", "arcs");
     d.mark(pair.points[0], "arcs");
     d.mark(pair.points.at(-1), "arcs");
-    d.label(add(pair.points[0], [-.08, .13, 0]), "/"+pair.stations[0]);
-    d.label(add(pair.points.at(-1), [-.06, .15, 0]), "/"+pair.stations[1]);
+    d.label(add(pair.points[0], [-.08, .13, 0]), String(pair.stations[0] ?? pair.id));
+    d.label(add(pair.points.at(-1), [-.06, .15, 0]), String(pair.stations.at(-1) ?? pair.id));
   }
   if (state.lens === "resolution") {
     const r = resolution(data);
