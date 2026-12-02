@@ -148,3 +148,7 @@ The [authoritative Registrationing and directed attachments](../inspectioning/on
 ## YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE
 
 [Source-backed Theatre, deterministic offsets, and returning Fold](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/relations.md) continue the immutable geometry in the Human Ball. The native and re-expressed Bridge-to-Tube intervals retain their separate authorities.
+
+## Originating conjoint embodiment
+
+[Two FOUR × FOUR Squares and the first working Table](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) distinguish the established common ZEROETH relation from the particular numerical mounting. Keep inherited physical dimensions, source paths and refusals.

@@ -22,3 +22,7 @@ The Machine Atlas accumulates accepted Registrationings. Identity, form, referen
 ## The Situationing Dollhouse Theatre
 
 [One Human Using succession](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md) begins with DOWN TOWARD HERE Pull and preserves the distinction between Selectioning, APPROACHING, Standing WITHIN, and the particular qualified material act.
+
+## Originating conjoint embodiment
+
+[The ordinary inaugurated and expressly PRETEND AT REST occasions](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md) preserve the two PUFFINGs, one POOFING, their differentiated qualifications and exact material custody.

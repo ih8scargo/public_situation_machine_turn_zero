@@ -5,7 +5,7 @@ const radians = degrees => degrees * Math.PI / 180
 const degrees = angle => angle * 180 / Math.PI
 const wrap = angle => ((angle + 180) % 360 + 360) % 360 - 180
 
-export function installOrbit(square, refresh, steer) {
+export function installOrbit(square, refresh, steer, {bind = true} = {}) {
   const initial = {yaw: 0, pitch: 0, distance: 1, zoom: 1, x: 0, y: 0}
   let state = {...initial}, moved = false
   const pointers = new Map()
@@ -38,13 +38,13 @@ export function installOrbit(square, refresh, steer) {
   }
   function reset() { state = {...initial}; notify(true) }
 
-  square.addEventListener("pointerdown", event => {
+  if (bind) square.addEventListener("pointerdown", event => {
     if (event.button !== 0 && event.button !== 1) return
     if (!pointers.size) moved = false
     pointers.set(event.pointerId, {x: event.clientX, y: event.clientY, startX: event.clientX, startY: event.clientY,
       pan: event.shiftKey || event.button === 1})
   })
-  square.addEventListener("pointermove", event => {
+  if (bind) square.addEventListener("pointermove", event => {
     const point = pointers.get(event.pointerId)
     if (!point) return
     if (pointers.size === 1 && !moved &&
@@ -63,17 +63,17 @@ export function installOrbit(square, refresh, steer) {
     point.y = event.clientY
   })
   const release = event => pointers.delete(event.pointerId)
-  square.addEventListener("pointerup", release)
-  square.addEventListener("pointercancel", release)
-  square.addEventListener("pointerleave", event => {
+  if (bind) square.addEventListener("pointerup", release)
+  if (bind) square.addEventListener("pointercancel", release)
+  if (bind) square.addEventListener("pointerleave", event => {
     if (!square.hasPointerCapture(event.pointerId)) release(event)
   })
-  square.addEventListener("click", event => {
+  if (bind) square.addEventListener("click", event => {
     if (!moved) return
     moved = false
     event.stopImmediatePropagation()
   }, true)
-  square.addEventListener("wheel", event => {
+  if (bind) square.addEventListener("wheel", event => {
     if (!event.deltaY || event.ctrlKey || event.metaKey) return
     if (event.shiftKey && steer(Math.sign(event.deltaY))) {
       event.preventDefault()
@@ -83,7 +83,7 @@ export function installOrbit(square, refresh, steer) {
     const delta = clamp(event.deltaY * (event.deltaMode === 1 ? 16 : 1) / 550, -.55, .55)
     scaleBy(Math.exp(delta))
   }, {passive: false})
-  square.addEventListener("keydown", event => {
+  if (bind) square.addEventListener("keydown", event => {
     if (event.target !== square) return
     const dirs = {ArrowLeft: [-20, 0], ArrowRight: [20, 0], ArrowUp: [0, -20], ArrowDown: [0, 20]}
     if (dirs[event.key]) orbit(...dirs[event.key], event.shiftKey)
@@ -107,6 +107,6 @@ export function installOrbit(square, refresh, steer) {
     const pan = add(scale(axes.right, -state.x * range / 500), scale(axes.up, state.y * range / 500))
     return {...axes, eye: add(movedEye, pan), aspect: 1}
   }
-  return {camera, reset, cancelPending, magnify: () => scaleBy(1.18, true), reduce: () => scaleBy(1 / 1.18, true),
+  return {camera, reset, cancelPending, orbit, scaleBy, magnify: () => scaleBy(1.18, true), reduce: () => scaleBy(1 / 1.18, true),
     neutral: () => state.yaw === 0 && state.pitch === 0}
 }

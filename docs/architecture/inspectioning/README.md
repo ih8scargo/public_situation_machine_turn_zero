@@ -64,3 +64,5 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 - [Situationing Dollhouse Theatre · Human Using](one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md) and its [registered acceptance](one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md).
 
 - [Bug-Eyed Regarding Ball · Alignmenting-Menting](one-working-machine/engineering-storybooking/follow-the-material/dollhouse/alignmenting-menting.md) records the appliance Inspectioning and the questions for its next commission.
+
+- [The embodied and continuing appliance](one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md) furnishes the originating conjoint reference and the first working Table.

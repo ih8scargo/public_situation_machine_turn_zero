@@ -108,3 +108,7 @@ The [source custody and joint reconciliation](engineering-storybooking/follow-th
 ## December 1 · YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE
 
 The ordinary Bug-Eyed Regarding Ball carries source-backed Theatre, directional Pull, discrete TURN, composed offsets and continuing material custody. The measured Booth/SEAM/Fold and Gallery comparisons retain their independent scope. [Theatre Storybook](engineering-storybooking/follow-the-material/dollhouse/README.md) · [Directed registers](engineering-storybooking/follow-the-material/dollhouse/relations.md) · [Acceptance](engineering-storybooking/follow-the-material/dollhouse/acceptance.md)
+
+## December 1 · The embodied and continuing appliance
+
+[Conjoint origin and first working Table](engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) continue the Alignmenting-Menting. Preserve the circular Landinging, standing source frames, both FOUR × FOUR Squares, ZEROETH centers, central PINNING, situated working surface and qualified material succession. [Ordinary and AT REST witness](engineering-storybooking/follow-the-material/dollhouse/embodied.md)

@@ -1,0 +1,276 @@
+import assert from "node:assert/strict"
+import {mkdir} from "node:fs/promises"
+import {join} from "node:path"
+
+const {chromium}=await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const browser=await chromium.launch({executablePath:process.env.STEERING_CHROMIUM})
+const home=process.env.STEERING_URL || "http://127.0.0.1:4222/"
+const captures=process.env.EMBODIED_CAPTURE_DIR
+if(captures) await mkdir(captures,{recursive:true})
+try {
+  for(const [width,height,touch] of [[390,844,true],[1180,920,false],[844,390,true]]) {
+    const context=await browser.newContext({viewport:{width,height},hasTouch:touch,isMobile:touch})
+    const page=await context.newPage()
+    const cdp=await context.newCDPSession(page)
+    const errors=[]
+    page.on("pageerror",error=>errors.push(error.message))
+    page.on("request",request=>{
+      if(request.method()!=="GET" || new URL(request.url()).origin!==new URL(home).origin) errors.push(request.url())
+    })
+    const id=name=>page.locator("#"+name)
+    const on=name=>page.locator("#geometry "+name)
+    const data=async (name="embodied-readback")=>JSON.parse(await id(name).textContent())
+    const phase=()=>id("geometry").getAttribute("data-embodied-phase")
+    const capture=async name=>{
+      if(captures && width===390) await page.screenshot({path:join(captures,name+".png"),animations:"disabled"})
+    }
+    const select=(name,value)=>id(name).selectOption(value)
+    const click=name=>id(name).click()
+    const center=async locator=>{
+      const box=await locator.boundingBox()
+      assert.ok(box,locator.toString())
+      return [box.x+box.width/2,box.y+box.height/2]
+    }
+    const tap=async ([x,y])=>{
+      if(touch)await page.touchscreen.tap(x,y)
+      else await page.mouse.click(x,y)
+    }
+    async function draw(origin,path,cancel=false) {
+      if(touch) {
+        const event=(type,p)=>cdp.send("Input.dispatchTouchEvent",{type,touchPoints:p?[{x:p[0],y:p[1],id:0}]:[]})
+        await event("touchStart",origin)
+        for(const p of path) await event("touchMove",p)
+        await event(cancel?"touchCancel":"touchEnd")
+      } else {
+        await page.mouse.move(...origin)
+        await page.mouse.down()
+        for(const p of path)await page.mouse.move(...p,{steps:4})
+        await page.mouse.up()
+      }
+    }
+    const targetBox=async rule=>{
+      const box=await on(rule).boundingBox()
+      assert.ok(box,rule)
+      return box
+    }
+    async function openSummary(name, text) {
+      const item=id(name).getByText(text,{exact:true})
+      if(!await item.evaluate(el=>el.parentElement.open))await item.click()
+    }
+    async function settle() {
+      await page.waitForFunction(()=>JSON.parse(document.querySelector("#mobile-readback").textContent).held===null)
+    }
+    await page.goto(home,{waitUntil:"load"})
+    await id("embodied-next").waitFor()
+    assert.equal(await phase(),"closed")
+    assert.equal(await on("[data-hollow-square]").getAttribute("data-hollow-square"),"0.32")
+    assert.equal(await on("[data-hollow-span]").getAttribute("data-hollow-span"),"0.17")
+    assert.equal(await on("[data-string-length]").getAttribute("data-string-length"),"0.9")
+    await capture("01-historical-tab")
+    const tab=await center(on("[data-hollow-square]"))
+    await draw(tab,[[tab[0]+40,tab[1]-5]])
+    assert.equal(await phase(),"closed")
+    if(touch){
+      await draw(tab,[[tab[0],tab[1]+24]],true)
+      assert.equal(await phase(),"closed")
+    }
+    if(width===844) {
+      await id("embodied-next").press("Enter")
+      await id("embodied-next").press("ArrowDown")
+      await id("embodied-next").press("Enter")
+    } else await draw(tab,[[tab[0],tab[1]+26],[tab[0],tab[1]+48]])
+    assert.equal(await phase(),"exterior")
+    assert.equal(await id("geometry").getAttribute("data-seam"),"closed")
+    assert.equal((await data()).labor.measure.profile,"STEADY PLUS STEADY")
+    assert.ok((await data()).labor.measure.value>2.5)
+    assert.equal((await data()).labor.actualAcquisitionDelta,0)
+    assert.equal((await data("human-readback")).room,null)
+    await capture("02-nine-closed-seam")
+    const labor=(await data()).labor
+    await openSummary("embodied-seat","PRETEND seated Relationing")
+    await id("embodied-particular").fill("2.7")
+    await click("embodied-remeasure")
+    assert.deepEqual((await data()).labor.measure.predecessor,labor.measure)
+    assert.equal((await data()).labor.measure.value,2.7)
+    await page.setViewportSize({width:width+15,height})
+    assert.equal((await data()).labor.measure.value,2.7)
+    await page.setViewportSize({width,height})
+    await click("embodied-next")
+    assert.equal(await phase(),"theatre-puffed")
+    await click("embodied-next")
+    assert.equal(await phase(),"interior")
+    assert.match(await id("embodied-locality").textContent(),/FLOORING ZERO.*Door 1/)
+    const standing=await data()
+    assert.equal(standing.occasions.length,3)
+    assert.equal(standing.occasions.at(-1).receipt,null)
+    const box=await targetBox("[data-embodied-target='theatre:door/1'].embodied-door")
+    const figure=await id("geometry").boundingBox()
+    assert.ok(Math.abs(box.x+box.width/2-figure.x-figure.width/2)<18)
+    assert.equal(await on(".embodied-door").count(),1)
+    await capture("03-door-one")
+    for(let i=1;i<=8;i++){
+      await click("embodied-right")
+      assert.match(await id("embodied-locality").textContent(),new RegExp("Door "+(i%8+1)+"$"))
+    }
+    await click("embodied-left")
+    assert.match(await id("embodied-locality").textContent(),/Door 8$/)
+    assert.equal(await id("embodied-next").isDisabled(),true)
+    await click("embodied-right")
+    assert.deepEqual((await data()).occasions,standing.occasions)
+    assert.equal((await data("human-readback")).room,null)
+    const door=await center(on(".embodied-door"))
+    const out=[door[0]-41,door[1]]
+    await draw(door,[out,door])
+    assert.equal(await phase(),"interior")
+    await tap(await center(on(".embodied-door")))
+    assert.equal(await phase(),"door-puffed")
+    await click("embodied-next")
+    assert.equal(await phase(),"grounded")
+    await click("embodied-next")
+    assert.equal(await phase(),"pocket-poofed")
+    await click("embodied-next")
+    assert.equal(await phase(),"table")
+    assert.equal(await id("geometry").getAttribute("data-cob-station"),"UP ONE")
+    assert.deepEqual((await data()).occasions.map(x=>x.office),[
+      "PULL FROM HERE","First PUFFING · Ribbon FOR Tunneling","Qualified local RE-STEP · Standing FROM WITHIN",
+      "Second PUFFING · TOWARD Gallery Door","Qualified local RE-STEP · Groundward FROM",
+      "Particular POOFING THROUGH the COB","Qualified Pocketing RE-STEP · Table available",
+    ])
+    const work=await targetBox("[data-working-table]")
+    assert.ok(work.width/(await id("geometry").boundingBox()).width>.68)
+    assert.equal(await on(".registered-outline").count(),0)
+    await capture("04-working-table")
+    await tap([work.x+work.width*.26,work.y+work.height*.52])
+    assert.equal(await id("mobile-text").isVisible(),true)
+    await id("mobile-text").fill("ROOM")
+    const authored=await data()
+    assert.equal(authored.material.term.text,"ROOM")
+    assert.equal(authored.material.nozzle.pin,"zeroeth:xt-toward-yt")
+    assert.equal(authored.material.newMaterial.office,"YT TOWARD YT · new material")
+    assert.equal(await id("embodied-flat").getAttribute("data-revision"),String(authored.material.term.revision))
+    assert.equal(await on("[data-cob]").getAttribute("data-material"),authored.material.term.material)
+    assert.equal(await on("[data-yt-toward-yt]").getAttribute("data-revision"),String(authored.material.term.revision))
+    assert.equal(await id("mobile-text").evaluate(el=>el.closest("#diorama")!==null),true)
+    await capture("05-table-stringing")
+    await click("human-geometry")
+    assert.equal(await on(".registered-outline").count()>100,true)
+    assert.equal(await on("[data-embodied-target='constitutional:HERE']").count(),1)
+    assert.equal(await on("[data-embodied-target='constitutional:NEXT']").count(),1)
+    assert.equal(await on("[data-floor-source]").getAttribute("data-floor-source"),"AI:gallery-floor")
+    await select("register-thing","constitutional:HERE")
+    await click("register-add")
+    await select("register-thing","constitutional:NEXT")
+    assert.equal((await data("register-offset")).TOWARD[0].status,"Derived from registered coordinates")
+    assert.equal((await data()).material.term.revision,authored.material.term.revision)
+    if(width===390) {
+      const floor=await targetBox("[data-embodied-target='floor']")
+      const shape=await id("geometry").boundingBox()
+      assert.ok(floor.width>0 && floor.height>0 && shape.y+shape.height>floor.y)
+      const tether=on("[data-floor-source]")
+      assert.equal(await tether.getAttribute("data-floor-source"),"AI:gallery-floor")
+      const from=await tether.getAttribute("x1"), prior=await tether.getAttribute("x2")
+      await on("[data-embodied-key='floor']").press("Shift+Enter")
+      await id("geometry").press("Shift+ArrowRight")
+      assert.equal(await tether.getAttribute("x1"),from)
+      assert.notEqual(await tether.getAttribute("x2"),prior)
+      await id("geometry").press("Escape")
+    }
+    await capture("06-conjoint-section")
+    await click("human-geometry")
+    assert.equal((await data()).material.term.revision,authored.material.term.revision)
+    if(width===390){
+      await openSummary("embodied-proof","Material qualifications and RAIL LINE")
+      await click("harbor-stage-foot")
+      await click("harbor-confirm-foot")
+      await settle()
+      await click("harbor-adjacent")
+      const adjacent="rooming:pretend/01/pocketing/02", first="rooming:pretend/01/pocketing/01"
+      assert.equal((await data("human-readback")).pocket,adjacent)
+      const neighbor=on("[data-embodied-target='"+first+"']")
+      await page.mouse.move(width-3,height/2)
+      await page.mouse.wheel(0,-900)
+      await page.waitForFunction(()=>document.querySelector("#geometry").getBoundingClientRect().top>=0)
+      const window=await id("geometry").boundingBox()
+      const part=await center(neighbor)
+      assert.ok(part[0]>window.x && part[0]<window.x+window.width &&
+        part[1]>window.y && part[1]<window.y+window.height && part[1]>0 && part[1]<height)
+      const send=(type,p)=>cdp.send("Input.dispatchTouchEvent",{type,touchPoints:p?[{x:p[0],y:p[1],id:0}]:[]})
+      await send("touchStart",part)
+      await id("embodied-neighbor").waitFor({timeout:3000})
+      await send("touchCancel")
+      assert.equal((await data("human-readback")).pocket,adjacent)
+      assert.equal(await id("embodied-neighbor").isVisible(),false)
+      await send("touchStart",part)
+      await id("embodied-neighbor").waitFor({timeout:3000})
+      await send("touchMove",[part[0]+37,part[1]-9])
+      await send("touchEnd")
+      assert.equal((await data("human-readback")).pocket,first)
+      await id("human-files").getByRole("button",{name:"Pocketing 2",exact:true}).click()
+      assert.equal((await data("human-readback")).pocket,adjacent)
+      await click("embodied-next")
+      await id("mobile-text").fill("ANOTHER")
+      const stillHeld=(await data()).material.term
+      await on("[data-embodied-key='"+first+"']").press("Shift+Enter")
+      assert.equal(await id("embodied-neighbor").isVisible(),false)
+      assert.match(await id("embodied-notice").textContent(),/Finish the held TERM/)
+      assert.equal((await data("human-readback")).pocket,adjacent)
+      assert.deepEqual((await data()).material.term,stillHeld)
+      await openSummary("embodied-ground","Groundward Standing and HERE Square")
+      await click("embodied-over")
+      await click("mobile-confirm")
+      await settle()
+      await id("human-files").getByRole("button",{name:"ROOM",exact:true}).click()
+      await click("human-bring-file")
+      await id("mobile-text").fill("SECOND")
+      await click("harbor-stage-foot")
+      await click("harbor-confirm-foot")
+      await settle()
+      async function evaluate(bearing,route="crossing") {
+        if(!await id("human-netting-tools").isVisible())await click("human-pick")
+        await openSummary("human-netting-tools","THIS HERE HERE and ABOUT")
+        await click("harbor-reference")
+        await select("harbor-bearing",bearing)
+        await click("harbor-about")
+        await openSummary("human-netting-tools","Cast and appoint IF–THEN")
+        await click("harbor-cast")
+        await openSummary("human-netting-tools","Evaluate and Regard a TERM")
+        await select("harbor-route",route)
+        const count=(await data("harbor-readback")).terms.length
+        await click("harbor-run")
+        await page.waitForFunction(n=>JSON.parse(document.querySelector("#harbor-readback").textContent).terms.length>n,count)
+        if(await id("diorama").getAttribute("data-scene")!=="ball"){
+          await click("human-geometry")
+          if(await id("diorama").getAttribute("data-full")==="true")await click("human-geometry")
+        }
+        return (await data("harbor-readback")).terms.at(-1)
+      }
+      const a=await evaluate("30")
+      assert.equal(a.measure.status,"encounter")
+      await id("human-files").getByRole("button",{name:"ANOTHER",exact:true}).click()
+      const b=await evaluate("-30")
+      assert.equal(b.measure.status,"encounter")
+      assert.equal((await data("human-readback")).ready.ready,false)
+      await click("human-framing")
+      await click("harbor-ceiling")
+      await click("harbor-entry")
+      assert.equal((await data("human-readback")).ready.ready,true)
+      const qualified=await center(id("embodied-executive"))
+      assert.ok(qualified[1]>0 && qualified[1]<height,"the executive action stands in the working aperture")
+      await capture("07-qualified-return")
+      await click("harbor-step")
+      assert.equal((await data()).arrivals,1)
+      assert.equal((await data("harbor-readback")).terms.at(-1).id,b.id)
+      assert.equal((await data()).occasions.at(-1).receipt,null)
+    }
+    await page.goto(new URL("?at-rest",home).href)
+    await id("embodied-next").waitFor()
+    assert.equal(await phase(),"interior")
+    const rested=await data()
+    assert.match(rested.premise,/Expressly PRETEND AT REST/)
+    assert.equal(rested.labor,null)
+    assert.deepEqual(rested.occasions,[])
+    assert.deepEqual(errors,[])
+    console.log(width+"×"+height+(touch?" touch":" pointer")+" · ordinary aperture, original tab, ordered inaugural succession, geometric Fashioning, signed custody and expressly PRETEND AT REST passed.")
+    await context.close()
+  }
+} finally {await browser.close()}

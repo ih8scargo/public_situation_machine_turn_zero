@@ -245,3 +245,7 @@ The accepted source paths retain their original geometry. The Ball's registry ad
 ### December 1 · The continuing Machine stands Inhabitationing-able
 
 The [Theatre](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md) consumes the previous geometry and adds inspectable body, Gallery, Bellows and discrete TURN witnesses. Compare the remaining fit of the original Bridge and Tube without moving either registered end. [Continuing disposition](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md)
+
+### December 1 · Conjoint origin and one working Table
+
+The [embodied Relationings](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) furnish an inspectable signed section, bounded native Table mount and measured sacral-to-monitor PRETEND comparison. Original stock, Bridge-to-Tube refusal and distinct optical mount retain the prior gates.

@@ -195,3 +195,7 @@ Use **RE-STAND COB** for releasing the working COB Relationing. Keep Human depar
 ### December 1, 2026 · YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE
 
 Preserve **EN-VOLUMING**, **EN-VOLUMINGABLE**, **GROUNDING EN-STANDING-MENTING**, **IN-Stringing-Mentings**, **OUT-Reading-Mentings**, **RE-STEP**, **NAV-STEP**, **RE-SOUNDING** and **RE-referencing**. **THIS STEWARDLY CO-CAPTAIN COB stands IN-Questioning-Menting after THIS ONE CONSTITUTIONING HUMAN's IN-Quiring-Menting.** The precise constitutional Tidings office remains under recovery. [Standing Theatre](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md)
+
+### December 1, 2026 · Originating conjoint embodiment
+
+Preserve **THE LAWFUL QUADRANGLING MENTING**, **ZEROETH Bearinging**, central **PINNING**, and both separately named FOUR × FOUR Squares. **XT TOWARD YT IS THE NOZZLE FOR THIS TURN.** **YT TOWARD YT IS THE NEW MATERIAL.** [Continuing appliance witness](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md)

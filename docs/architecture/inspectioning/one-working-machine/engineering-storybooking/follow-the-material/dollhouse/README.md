@@ -13,7 +13,7 @@ STEERING=docs/architecture/inspectioning/one-working-machine/engineering-storybo
 python3 "$STEERING/serve.py" --port 4220
 ```
 
-[Open the ordinary Human route](http://127.0.0.1:4220/?at-rest). The earlier [Registrationing witness](http://127.0.0.1:4220/?at-rest&registration-witness) remains available.
+[Open this Theatre witness](http://127.0.0.1:4220/?at-rest&theatre-witness). [The continuing ordinary Human route opens the embodied appliance](embodied.md). The earlier [Registrationing witness](http://127.0.0.1:4220/?at-rest&registration-witness) remains available.
 
 1. **I pull the tab DOWN.** A sideways or canceled draw leaves the Toy Box closed. The opening uses the two inherited FOUR × FOUR references. Press Enter, Down, Enter to pull with the keyboard.
 2. **I discover the Theatre.** I drag horizontally to Regard ROUNDABOUT or vertically to Regard UP OVER and DOWN UNDER. Eight addressed Gallery edges and their existing situated readings stand around the common geometry. I may stand WITHIN the Theatre, or begin fresh Fashioning through the local default succession.

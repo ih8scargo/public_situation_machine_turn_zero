@@ -227,3 +227,7 @@ The [authoritative readback and Attachmentings](../engineering-storybooking/foll
 ## Situationing Dollhouse Theatre · continuing extension
 
 Retain all native source records and their byte fingerprints. The [Theatre offsets and directed witness](../engineering-storybooking/follow-the-material/dollhouse/relations.md) append eight source-backed Gallery edges, the ear line, represented monitor and axle foot. Attach the same accepted source IDs to the executable Theatre, with measured world and detached charts identified independently.
+
+## Originating conjoint extension
+
+Keep the [embodied registrations](../engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) with the unchanged source geometry. Four new composed offices retain the HERE/NEXT pair, common ZEROETH and the conjoint seated section. A proper rigid comparison carries them together; isolated displacement refuses.

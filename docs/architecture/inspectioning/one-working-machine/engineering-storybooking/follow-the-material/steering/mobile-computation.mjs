@@ -244,7 +244,29 @@ export function connectComputing({geometry, read, apply, inspect}) {
         button.textContent = stop.label
         button.setAttribute("aria-pressed", String(stop.id === position.id))
         button.disabled = !state.aboard
-        button.onclick = () => { invoke(navigate, geometry, stop.id); inspect("regard") }
+        function recall() {
+          invoke(navigate, geometry, stop.id)
+          inspect("regard")
+        }
+        button.onclick = recall
+        // Some touch releases deliver PointerEvents without a synthesized click.
+        // Keep horizontal scrolling and cancelled purchases free of selection.
+        let touch = null
+        button.onpointerdown = event => {
+          if (event.isPrimary && event.pointerType === "touch") touch = {id: event.pointerId, x: event.clientX, y: event.clientY}
+          else touch = null
+        }
+        button.onpointermove = event => {
+          if (touch && Math.hypot(event.clientX - touch.x, event.clientY - touch.y) > 8) touch = null
+        }
+        button.onpointercancel = () => { touch = null }
+        button.onpointerup = event => {
+          const released = touch?.id === event.pointerId &&
+            Math.hypot(event.clientX - touch.x, event.clientY - touch.y) <= 8 &&
+            button.contains(document.elementFromPoint(event.clientX, event.clientY))
+          touch = null
+          if (released && !button.disabled) recall()
+        }
         return button
       }))
       apron.scrollLeft = scroll

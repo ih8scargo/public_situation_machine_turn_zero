@@ -1,0 +1,234 @@
+import {add,cross,dot,look,near,scale,subtract,unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
+import {targetRegistration,targetVertices} from "./model.mjs"
+import {bodyFrame,openingTab,workingTable} from "./embodied-geometry.mjs"
+import {currentMaterial} from "./embodied-use.mjs"
+import {recoveredCob} from "./registration.mjs"
+import {approachPoint} from "./theatre.mjs"
+
+const X=[1,0,0], Y=[0,1,0], Z=[0,0,1]
+const fixtureCamera=(eye,aim,lens)=>({...look(eye,aim,lens),aspect:1})
+const pad=(point,a,b)=>add(point,add(a,b))
+const pointsOf=face=>[[-1,-1],[1,-1],[1,1],[-1,1]].map(([a,b])=>
+  pad(face.center,scale(face.right,face.halfSpans[0]*a),scale(face.up,face.halfSpans[1]*b)))
+
+export function embodiedRegisters(origin) {
+  const row=(id,name,at,paths,office,toward=[])=>({id,key:id,name,origin:at,geometry:paths,
+    revision:origin.revision,predecessor:"1ad1c989d389a443665e66667090b2eebb22a3da",
+    source:origin.source,group:"Originating Projectioning",form:"signed PRETEND reference",
+    chart:"Composed World",dimensions:null,status:["Source-backed"],disposition:"REGISTERED within source scope",
+    office,inspection:"Bug-Eyed Regarding Ball",according:"Preserve conjoint source and signed basis",toward,through:[]})
+  return [
+    row(origin.here.id,"THIS HERE APPROACHING LANDINGING FROM HERE · FOUR × FOUR",origin.here.center,
+      [[...origin.here.corners,origin.here.corners[0]]],"Descending from the monitor toward the sacral reference",[origin.zeroeth.id]),
+    row(origin.next.id,"THIS NEXT APPROACHING LANDINGING FROM HERE · FOUR × FOUR",origin.next.center,
+      [[...origin.next.corners,origin.next.corners[0]]],"Perpendicular Stage Apron comparison",[origin.zeroeth.id]),
+    row(origin.zeroeth.id,"ZEROETH BEARINGING · XT TOWARD YT",origin.zeroeth.from,
+      [[origin.zeroeth.from,origin.zeroeth.toward]],"Both centers and continuing Line PINNING",[origin.here.id,origin.next.id]),
+    row("originating:section","Conjoint monitor, SEAM, Seat, sacral PITTONING and Sounding Cup",origin.monitor.origin,
+      [[origin.monitor.origin,origin.lock.point,origin.axleFoot],origin.seam.projected,origin.cupRay],
+      "Native and derived references, mounted hinge and optical correspondence remain separate",
+      [origin.here.id,origin.next.id,"landinging","table","monitor","cup","stage-apron"]),
+  ]
+}
+
+let tracedBody
+function bodyPaths() {
+  return tracedBody ??= recoveredCob.paths.map((d,index)=>{
+    const path=document.createElementNS("http://www.w3.org/2000/svg","path")
+    path.setAttribute("d",d)
+    const end=path.getTotalLength()
+    const count=index ? 24 : 56
+    return Array.from({length:count+1},(_,i)=>{
+      const p=path.getPointAtLength(end*i/count)
+      return [p.x,p.y]
+    })
+  })
+}
+
+function ring(center,right,up,radius) {
+  return Array.from({length:64},(_,i)=>{
+    const angle=i*Math.PI/32
+    return pad(center,scale(right,radius*Math.cos(angle)),scale(up,radius*Math.sin(angle)))
+  })
+}
+
+export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered}) {
+  const {phase,viewing}=state.embodied
+  const {full,held,displacement,labelMotion,approach:progress}=controls
+  const door=theatre.gallery[viewing]
+  const table=workingTable(geometry,theatre.gallery[0])
+  const material=currentMaterial(state,geometry,origin)
+  const localForward=door.direction
+  const localEye=theatre.eye
+  const body=state.appliance.exchange
+  const candidates=[]
+  let camera
+  const useTable=phase==="table"
+  const doorFrame={center:door.origin, right:unit(cross(localForward,Y)),up:Y,normal:localForward,
+    halfSpans:geometry.joints.exchange.door.half_spans}
+  if (phase==="closed") camera=fixtureCamera([0,0,5.8],[0,0,0],3.7)
+  else if (full) {
+    const base=geometry.composition.center
+    const focused=selection?.focusAnchor?.origin ? selection.approach*.55 : 0
+    const center=focused ? add(scale(base,1-focused),scale(selection.focusAnchor.origin,focused)) : base
+    camera=orbit.camera(add(center,[8-focused,6-focused,11-2*focused]),center,1.6)
+  } else if (useTable) {
+    const aim=add(table.datum,scale(Y,.27))
+    camera=orbit.camera(add(table.camera,scale(localForward,-1.85)),aim,1.88)
+  } else if (["interior","door-puffed","grounded","pocket-poofed"].includes(phase)) {
+    const extent=Math.hypot(...subtract(door.origin,localEye))
+    camera=fixtureCamera(localEye,door.origin,extent*.56)
+  } else {
+    const aim=origin.monitor.origin
+    camera=orbit.camera(add(aim,[5,4,6]),aim,1.8)
+  }
+  function faceHit(id,face,extra={},paint=null) {
+    candidates.push({id,face,...extra})
+    if (paint) course(pointsOf(face),camera,paint,true,{"data-embodied-target":id})
+  }
+  function line(id,points,style,extra={},close=false) {
+    course(points,camera,style,close,{"data-embodied-target":id})
+    candidates.push({id,points:close ? [...points,points[0]] : points,...extra})
+  }
+  function mark(id,point,caption,style="embodied-caption",key=null) {
+    const at=project(point,camera,600)
+    if (at.depth>near && at.x>0 && at.x<600 && at.y>0 && at.y<600) {
+      svg("circle",{cx:at.x,cy:at.y,r:3.5,class:"embodied-anchor","data-embodied-anchor":id})
+      text(at.x+8,at.y-7,caption,{class:style,...(key?{"data-embodied-key":key,tabindex:0,role:"button"}:{})})
+    }
+  }
+  svg("rect",{x:10,y:10,width:580,height:580,rx:17,class:"embodied-field"})
+  if (phase==="closed") {
+    const tab=openingTab(displacement)
+    const purchase=tab.purchase, origin=tab.origin
+    const sourceFace={center:tab.circle.center,right:X,up:Y,normal:Z,halfSpans:[tab.sheet.half_width,tab.sheet.half_height]}
+    course(pointsOf(sourceFace),camera,"embodied-opening-sheet",true)
+    course(ring(tab.circle.center,X,Y,tab.circle.radius),camera,"embodied-historic-ring",true,{"data-opening-circle":tab.circle.radius})
+    course(ring(purchase.anchor,X,Y,purchase.anchor_radius),camera,"embodied-historic-anchor",true)
+    course([purchase.anchor,add(origin,[0,purchase.tab_half,0])],camera,"embodied-string",false,{"data-string-length":purchase.length})
+    const tabFace={center:origin,right:X,up:Y,normal:Z,halfSpans:[purchase.tab_half,purchase.tab_half]}
+    const outer=pointsOf(tabFace), inner=pointsOf({...tabFace,halfSpans:[purchase.hollow_half,purchase.hollow_half]})
+    const path=points=>points.map((p,i)=>{
+      const at=project(p,camera,600)
+      return (i?"L":"M")+at.x+" "+at.y
+    }).join(" ")+" Z"
+    svg("path",{d:path(outer)+" "+path(inner),"fill-rule":"evenodd",class:"embodied-tab","data-embodied-key":"pull",
+      "data-hollow-square":purchase.tab_half*2,"data-hollow-span":purchase.hollow_half*2,tabindex:0,role:"button",
+      "aria-label":"Pull the tab to stand open the Toy Box FROM HERE."})
+    faceHit("pull",tabFace,{pull:true})
+  } else if (full || ["exterior","theatre-puffed"].includes(phase)) {
+    if (full) {
+      plotRegistered(targets,camera)
+      for (const row of registers) {
+        if (!row.origin || String(row.chart??"").startsWith("Detached ")) continue
+        for (const path of row.geometry) if (path.length) candidates.push({id:row.key,points:path,registration:row.key})
+      }
+    }
+    line(origin.here.id,origin.here.corners,"embodied-here",{registration:origin.here.id},true)
+    line(origin.next.id,origin.next.corners,"embodied-next-square",{registration:origin.next.id},true)
+    line(origin.zeroeth.id,[origin.zeroeth.from,origin.zeroeth.toward],"embodied-pin",{registration:origin.zeroeth.id})
+    line("seat-lock",[origin.monitor.origin,origin.lock.point,origin.axleFoot],"embodied-course",{registration:"originating:section"})
+    line("cup",origin.cupRay,"embodied-cup",{registration:"cup"})
+    line("seam",origin.seam.projected,phase==="exterior"?"embodied-seam-closed":"embodied-seam-open",{registration:"seam"})
+    for (const path of origin.standing.paths) course(path,camera,"embodied-floor",false)
+    for (const path of geometry.composition.things.find(thing=>thing.id==="table").paths)
+      course(path,camera,"embodied-native-table",false)
+    if (full) {
+      const floorFace={center:origin.floor.origin,right:origin.floor.basis[0],up:origin.floor.basis[1],
+        normal:origin.floor.basis[2],halfSpans:geometry.joints.exchange.floor.half_spans}
+      faceHit("floor",floorFace,{registration:"gallery-floor",press:true,floor:true},"embodied-floor")
+      const p=project(origin.floor.origin,camera,600)
+      if (p.depth>near) {
+        const labelX=Math.max(68,Math.min(505,p.x+18+labelMotion))
+        svg("line",{x1:p.x,y1:p.y,x2:labelX,y2:p.y-29,class:"embodied-tether","data-floor-source":origin.floor.id})
+        text(labelX,p.y-33,"FLOORING ZERO · Gallery Floor witness",{class:"embodied-caption","data-floor-readable":origin.floor.id,
+        "data-embodied-key":"floor",tabindex:0,role:"button"})
+      }
+    }
+    mark(origin.here.id,origin.here.center,"HERE")
+    mark(origin.next.id,origin.next.center,"NEXT")
+    mark("cup",origin.cup,"Sounding Cup")
+    mark("sacral",origin.sacral,"Sacral PITTONING")
+    if (!full) {
+      const face={center:origin.here.center,normal:origin.here.basis[2],right:origin.here.basis[0],
+        up:origin.here.basis[1],halfSpans:[2,2]}
+      faceHit("exterior",face,{action:"step"})
+    }
+  } else if (!useTable) {
+    const edge=[door.path[0],door.origin,door.path.at(-1)]
+    const plane=state.theatre.approval?.plane
+    const approach=phase!=="interior" && plane ? {
+      center:plane.center,normal:plane.normal,right:plane.right,up:plane.up,halfSpans:plane.halfSpans,
+    } : null
+    const extension=scale(Y,-doorFrame.halfSpans[1])
+    course(edge.map(point=>add(point,extension)),camera,"embodied-door-threshold",false)
+    faceHit(door.id,doorFrame,{action:"step",press:phase==="interior"}, "embodied-door")
+    if (approach) course(pointsOf(approach),camera,"embodied-approach-sample",true)
+    if (phase!=="interior") {
+      const coursePoints=state.theatre.approval && [0,.25,.5,.75,1].map(f=>approachPoint(state.theatre.approval,theatre,f))
+      if (coursePoints) course(coursePoints,camera,"embodied-course",false,{"data-bellows":"presentation-samples"})
+      const place=state.theatre.approval ? approachPoint(state.theatre.approval,theatre,progress) : door.from
+      const body=bodyFrame(geometry,place,localForward)
+      course(ring(body.origin,body.right,Y,body.scale*42),camera,"embodied-cob-outline",true)
+      course([body.origin,door.origin],camera,"embodied-pointer",false)
+    }
+    mark(door.id,add(door.origin,[0,.28,0]),"Gallery Door "+door.ordinal)
+  } else {
+    const tableFace=table.face
+    course(table.rings.at(-1).points,camera,"embodied-table-surface",true,{"data-working-table":table.id})
+    for (const ring of table.rings) course(ring.points,camera,"embodied-table-ring",true,{"data-table-division":ring.diameter})
+    course(ring(table.center,table.face.right,table.face.up,table.bore),camera,"embodied-bore",true)
+    faceHit("working-table",tableFace,{action:"step",accept:({point})=>{
+      const radius=Math.hypot(...subtract(point,table.center))
+      return radius>=table.bore && radius<=table.radius
+    }})
+    const target=state.grounding[state.view.pocket]
+    for (const neighbor of targets) {
+      if (!target || neighbor.key===target.key ||
+        !(neighbor.adjacentTo===target.key || target.adjacentTo===neighbor.key || neighbor.parent===target.key || target.parent===neighbor.key)) continue
+      const face=targetRegistration(neighbor)
+      faceHit(neighbor.key,face,{neighbor:neighbor.key,press:true},held?.id===neighbor.key?"embodied-held":"embodied-relation")
+      mark(neighbor.key,neighbor.center,"WEDGING","embodied-caption",neighbor.key)
+    }
+    if (material.nozzle) line("xt-toward-yt",[material.nozzle.from,material.nozzle.toward],"embodied-pin",
+      {registration:origin.zeroeth.id})
+    if (material.newMaterial) {
+      course([material.newMaterial.from,material.newMaterial.toward],camera,"embodied-thread",false,
+        {"data-yt-toward-yt":material.newMaterial.id,"data-revision":material.newMaterial.revision})
+    }
+    if (body?.course.path) course(body.course.path,camera,"embodied-course",false,{"data-exchange":"through-way"})
+    if (body?.course.sections) body.course.sections.forEach((path,i)=>course(path,camera,"embodied-course",false,
+      {"data-exchange":i===0?"over-bridge":"receiving-reference"}))
+    const terminal=material.terminal ?? (state.embodied.arrivals ? material.nozzle?.toward : null)
+    const bodilyCenter=terminal ? add(terminal,Y) : table.seat
+    const cob=bodyFrame(geometry,bodilyCenter,localForward)
+    const pointOnBody=([x,y])=>pad(cob.origin,scale(cob.right,x*cob.scale),scale(cob.up,-y*cob.scale))
+    const [outline,highlight]=bodyPaths()
+    const corporeal=svg("g",{"data-body-form":state.held?"Square":"Globular",
+      class:state.held || state.computing.operation ? "" : "embodied-bobbining"})
+    const skin=course(outline.map(pointOnBody),camera,"embodied-cob-face",true,{"data-cob":"AI:cob",
+      "data-source":cob.source,"data-material":material.term?.material ?? "","data-revision":material.term?.revision ?? ""})
+    const glint=course(highlight.map(pointOnBody),camera,"embodied-cob-highlight")
+    if (skin) corporeal.append(skin)
+    if (glint) corporeal.append(glint)
+    const articulated=state.held ? recoveredCob.square : recoveredCob.globular
+    for (const [index,point] of articulated.entries()) {
+      const foot=course(ring(pointOnBody(point),cob.right,Y,recoveredCob.pointRadius*cob.scale),camera,"embodied-foot",true,
+        {"data-point-index":index})
+      if (foot) corporeal.append(foot)
+    }
+    course([cob.origin,material.nozzle?.toward ?? table.center],camera,"embodied-pointer",false,
+      {"data-pointing-able-thing":"registered Nozzle and COB UP ONE"})
+    if (material.term?.text) {
+      const p=project(cob.origin,camera,600)
+      text(p.x,p.y,[...material.term.text].slice(0,12).join(""),{"text-anchor":"middle",class:"embodied-inscription",
+        "data-cob-text":material.term.material,"data-revision":material.term.revision})
+    }
+    mark(table.id,table.center,"")
+  }
+  drawing.dataset.embodiedPhase=phase
+  drawing.dataset.seam=phase==="exterior"?"closed":phase==="closed"?"unregarded":"represented"
+  drawing.dataset.cobStation=useTable?"UP ONE":""
+  const pixels=drawing.getBoundingClientRect().width
+  return {camera,targets:candidates,tolerance:pixels ? 600*6/pixels : 6,table,origin}
+}

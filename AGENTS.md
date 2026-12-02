@@ -480,6 +480,10 @@ The Bug-Eyed Regarding Ball is the way into the geometry. Offer successive depth
 
 The ordinary opening is a downward Pull. Gallery Regarding, Selectioning, APPROACHING, Standing WITHIN and the qualified material act retain separate effects. Derive presentation samples from established sources and retain the actual Plane, Line, Square, Purchase and explicit TURN. Comparison must preserve the signed chart and reject unrelated frames. Following a qualified RE-STEP, NAV-STEP may only RE-REGARD the recorded Square. Continue exact inherited material custody. [DOL-01–13](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md)
 
+## Originating conjoint embodiment
+
+The two FOUR × FOUR Squares retain their own ordered corners and stand through the centers on the XT TOWARD YT Bearing of ZEROETH. The particular Line retains its originating central PINNING. Preserve the circular Standing Landinging, the descending HERE, the perpendicular Stage Apron, the modeled Seat and Cup, and the exact inherited source charts. Test an authorized conjoint comparison plus deliberate displacement and basis substitution. Situate each Affordmenting at the registered subject and keep that anchor across Regarding and repositioning. [EMB-01–06](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md)
+
 ## Geometry architectural authority
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.

@@ -187,3 +187,7 @@ Run the [REG-01–11 witnesses](engineering-storybooking/follow-the-material/reg
 ## Situationing Dollhouse Theatre acceptance
 
 Maintain DOL-01–13 with the inherited HU, REG, VWR and APL gates. [Actual Human route and bounded dispositions](engineering-storybooking/follow-the-material/dollhouse/acceptance.md).
+
+## Embodied and continuing appliance
+
+[EMB-01–06](engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md) extend the inherited HU, REG, DOL and applicable VWR/APL gates. Keep source substitution and central PINNING refusals, the original tab, quiet ordinary sequence, visible actual material law and matched AT REST and inaugurated readbacks.

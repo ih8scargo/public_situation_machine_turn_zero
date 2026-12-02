@@ -1,0 +1,252 @@
+import {bindEmbodiedGestures} from "./embodied-interaction.mjs"
+import {currentMaterial, inauguralAct, nearCourse, openEmbodied, remeasure, restandNeighbor, turnDoors} from "./embodied-use.mjs"
+import {tabSource} from "./embodied-geometry.mjs"
+
+const $=id=>document.getElementById(id)
+const steps={
+  closed:["YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE","Pull the tab to stand open the Toy Box FROM HERE."],
+  exterior:["FROM NINE · Exterior Regarding","PUFF TOWARD the Theatre"],
+  "theatre-puffed":["Ribbon FOR Tunneling","RE-STEP through the SEAM"],
+  interior:["Gallery Door","PUFF TOWARD this Door"],
+  "door-puffed":["The ROOMING approaches","RE-STEP · Groundward FROM"],
+  grounded:["Standing FROM Groundward","POOF THROUGH the COB"],
+  "pocket-poofed":["Pocketing approaches","RE-STEP to the Table"],
+  table:["RE-Surfacing Table","Take up the Quilling Stitching Needle"],
+}
+
+export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene}) {
+  const aperture=$("diorama"), controls=$("embodied-controls")
+  const proof=$("embodied-proof"), surface=$("embodied-surface")
+  aperture.append(controls)
+  drawing.setAttribute("role","group")
+  aperture.after($("embodied-apron"))
+  $("embodied-proof").append($("human-way"))
+  surface.append($("human-work"))
+  $("embodied-apron").after($("human-inspection-tools"))
+  $("human-inspection-tools").classList.add("embodied-inspection")
+  $("embodied-left-ground").append($("theatre-groundward"))
+  $("embodied-left-ground").append($("human-well-actions"))
+  $("embodied-other-route").href=location.pathname + (read().embodied.premise ? "" : "?at-rest")
+  $("embodied-other-route").textContent=read().embodied.premise ? "Inaugural Toy Box" : "Regard expressly PRETEND AT REST"
+  let full=false, held=null, neighbor=null, notice="", keyPull=false, displacement=[0,0,0], labelMotion=0
+  let turnMotion=0, frameTime=null, approach=1
+  const take=()=>{
+    if (read().computing.operation || read().embodied.phase!=="table") return
+    $("mobile-cob").click()
+    $("mobile-text").focus({preventScroll:true})
+  }
+  function step() {
+    const state=read()
+    const {phase}=state.embodied
+    if (phase==="table") {take();return}
+    if (phase==="closed") {
+      const p=tabSource.purchase.length
+      if (!keyPull) {
+        keyPull=true
+        notice="Press Down to draw, then Enter to release."
+        draw()
+        paint()
+      } else if (displacement[1]<0) {
+        resolve("pull",{start:[0,-p,0],end:[0,-p+displacement[1],0],raw:[0,0],method:"keyboard"})
+      }
+      return
+    }
+    const commands={exterior:"puff-theatre","theatre-puffed":"step-within",interior:"puff-door","door-puffed":"step-groundward",
+      grounded:"poof-pocket","pocket-poofed":"step-table"}
+    const next=inauguralAct(state,geometry,theatre,origin,commands[phase])
+    if (next===state) { notice="This WEDGING has no current qualified opening."; paint();return }
+    notice=""
+    const animated=["door-puffed","pocket-poofed","theatre-puffed"].includes(next.embodied.phase) &&
+      !matchMedia("(prefers-reduced-motion: reduce)").matches
+    approach=animated?0:1
+    if (frameTime!==null) cancelAnimationFrame(frameTime)
+    apply(next)
+    if (animated) {
+      const began=performance.now()
+      function frame(now) {
+        approach=Math.min(1,(now-began)/430)
+        draw()
+        frameTime=approach<1 ? requestAnimationFrame(frame) : null
+      }
+      frameTime=requestAnimationFrame(frame)
+    }
+  }
+  function turn(offset) {
+    notice=""
+    orbit.reset()
+    apply(turnDoors(read(),offset,theatre.gallery.length))
+  }
+  function chooseNeighbor() {
+    const state=read()
+    const next=neighbor ? restandNeighbor(state,geometry,neighbor) : state
+    notice=next===state ? "The addressed WEDGING needs an available adjacent Pocketing and no pending Operationing." :
+      "COB RE-STANDS toward the appointed neighboring WEDGING."
+    held=neighbor=null
+    if (next!==state) apply(next)
+    else {draw();paint()}
+  }
+  function hit(target,compare=false) {
+    if (!target) return
+    if (target.action==="step") step()
+    else if (target.neighbor) {neighbor=target.neighbor;paint()}
+    else if (target.registration && full) {
+      if ($("human-inspection-tools").hidden) {
+        $("human-inspection-tools").hidden=false
+      }
+      register.choose(target.registration,compare)
+    }
+  }
+  function resolve(intent,data) {
+    const phase=read().embodied.phase
+    if (intent==="pull") {
+      const next=openEmbodied(read(),origin,data)
+      keyPull=false
+      displacement=[0,0,0]
+      notice=next===read() ? "Draw the square tab DOWN from its circular purchase." : ""
+      apply(next)
+    } else if (intent==="pull-preview") {displacement=data.displacement;draw()}
+    else if (intent==="pick") hit(data.target,data.compare)
+    else if (intent==="hold") {
+      if (data.target.neighbor && (read().held || read().computing.operation)) {
+        held=neighbor=null
+        notice="Finish the held TERM or Traversaling before RE-STANDING."
+        paint()
+        return
+      }
+      held=data.target
+      neighbor=held.neighbor ?? null
+      notice=neighbor ? "Retained WEDGING purchase · sweep to RE-STAND." : "Purchase retained."
+      draw()
+      paint()
+    } else if (intent==="sweep") {
+      if (data.target.neighbor) chooseNeighbor()
+      else if (data.target.floor) {labelMotion+=data.displacement[0]*.25;draw();paint()}
+      else if (data.target.action==="step") step()
+      held=null
+    } else if (intent==="cancel") {
+      held=neighbor=null
+      displacement=[0,0,0]
+      keyPull=false
+      turnMotion=0
+      notice=""
+      draw()
+      paint()
+    } else if (intent==="orbit" && phase!=="closed") {
+      if (phase==="interior" && !full && !data.pan) {turnMotion+=data.dx;return}
+      orbit.orbit(data.dx,data.dy,data.pan)
+    } else if (intent==="release" && phase==="interior" && !full) {
+      const amount=turnMotion
+      turnMotion=0
+      if (Math.abs(data.displacement[0])>=26 && Math.abs(amount)>=26) turn(amount<0 ? 1 : -1)
+    } else if (intent==="zoom" && phase!=="closed") orbit.scaleBy(data.factor)
+    else if (intent==="key-target") {
+      if (data.key==="pull") step()
+      else {
+        const target=view()?.targets.find(item=>item.id===data.key)
+        if (data.hold && target?.press) {
+          resolve("hold",{target})
+          if (neighbor) $("embodied-neighbor").focus({preventScroll:true})
+        }
+        else hit(target)
+      }
+    } else if (intent==="key") {
+      if (data.key==="Escape") resolve("cancel",{})
+      else if (phase==="closed" && keyPull && data.key==="ArrowDown") {
+        displacement=[0,-.2,0]
+        draw()
+      } else if (phase==="interior" && !full && ["ArrowLeft","ArrowRight"].includes(data.key)) turn(data.key==="ArrowLeft" ? -1 : 1)
+      else if (held?.floor && data.shift && ["ArrowLeft","ArrowRight"].includes(data.key)) {
+        labelMotion+=data.key==="ArrowRight"?18:-18
+        draw()
+      }
+      else if (phase!=="closed" && data.key==="Home") orbit.reset()
+      else if (phase!=="closed" && ["+","=","-"].includes(data.key)) orbit.scaleBy(data.key==="-" ? 1/1.18 : 1.18,true)
+      else if (phase!=="closed" && data.key.startsWith("Arrow")) {
+        const moves={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}
+        orbit.orbit(...moves[data.key],data.shift)
+      }
+    }
+  }
+  bindEmbodiedGestures(drawing,{view,project,resolve})
+  $("embodied-next").onclick=step
+  $("embodied-next").onkeydown=event=>{
+    if (read().embodied.phase==="closed" && event.key==="ArrowDown") {
+      event.preventDefault()
+      resolve("key",{key:"ArrowDown"})
+    }
+    if (event.key==="Escape") resolve("cancel",{})
+  }
+  $("embodied-left").onclick=()=>turn(-1)
+  $("embodied-right").onclick=()=>turn(1)
+  $("embodied-neighbor").onclick=chooseNeighbor
+  $("embodied-remeasure").onclick=()=>apply(remeasure(read(),$("embodied-particular").valueAsNumber))
+  $("embodied-medium").onclick=()=>apply(remeasure(read(),origin.medium.measure,origin.medium.id))
+  $("embodied-through").onclick=()=>apply(nearCourse(read(),geometry,"well"))
+  $("embodied-over").onclick=()=>apply(nearCourse(read(),geometry,"here"))
+  const detailClick=$("human-geometry").onclick
+  $("human-geometry").onclick=()=>{
+    if (read().embodied.phase==="closed") return
+    full=!full
+    held=neighbor=null
+    notice=""
+    if (activeScene()!=="ball") seeBall()
+    detailClick()
+    $("human-inspection-tools").hidden=!full
+    orbit.reset()
+    draw()
+    paint()
+  }
+  proof.ontoggle=paint
+  function paint() {
+    const state=read()
+    const {phase,viewing,labor,premise}=state.embodied
+    const table=phase==="table", interior=phase==="interior"
+    const auxiliary=activeScene()!=="ball"
+    const active=steps[phase]
+    aperture.dataset.embodied=phase
+    aperture.dataset.opened="true"
+    aperture.dataset.full=String(full)
+    $("human-heading").hidden=false
+    $("human-geometry").disabled=phase==="closed"
+    $("human-geometry").textContent=full ? "Return to working Regard" : "Inspect Things"
+    $("theatre-opening").hidden=$("theatre-world-actions").hidden=$("human-face-controls").hidden=true
+    controls.hidden=auxiliary
+    $("embodied-apron").hidden=false
+    $("embodied-locality").textContent=interior ? "FLOORING ZERO · Gallery Door "+(viewing+1) : active[0]
+    $("embodied-notice").textContent=notice || (phase==="closed" ? "Draw DOWN · keyboard Enter, Down, Enter" :
+      table && state.embodied.arrivals && !state.held ? "COB quietly Globular · material Standing retained" : premise ?? "")
+    $("embodied-next").textContent=active[1]
+    $("embodied-next").hidden=full || table && !state.computing.operation && Boolean(state.held)
+    $("embodied-next").disabled=table && Boolean(state.computing.operation) || interior && viewing!==0
+    $("embodied-left").hidden=$("embodied-right").hidden=!interior || full
+    $("embodied-neighbor").hidden=!neighbor || full
+    $("embodied-seat").hidden=!labor
+    $("embodied-measure").textContent=labor ? labor.measure.profile+" · "+labor.measure.value.toFixed(6)+" PRETEND extents" : ""
+    $("embodied-ground").hidden=!["grounded","pocket-poofed","table"].includes(phase)
+    $("human-well-actions").hidden=state.appliance.relation!=="FROM-STANDING"
+    if (!table) $("mobile-draw").disabled=true
+    const neighborSurface=neighbor && view()?.targets.find(target=>target.neighbor===neighbor)
+    if (neighborSurface) {
+      const p=project(neighborSurface.face.center,view().camera,600)
+      $("embodied-neighbor").style.setProperty("--neighbor-x",Math.max(5,Math.min(61,p.x/6))+"%")
+      $("embodied-neighbor").style.setProperty("--neighbor-y",Math.max(20,Math.min(74,p.y/6))+"%")
+    }
+    const ready=$("harbor-green").dataset.ready==="true"
+    const executive=$("embodied-executive")
+    executive.hidden=!ready || full || !table
+    if (!executive.hidden) executive.append($("harbor-green"),$("harbor-step"))
+    proof.hidden=!table
+    $("human-way").hidden=!table || !proof.open
+    $("human-inspection-tools").hidden=!full
+    const material=currentMaterial(state,geometry,origin)
+    const heldTerm=material.term?.id===state.held?.term
+    surface.hidden=auxiliary || full || !table || !material.term
+    $("embodied-flat").textContent=material.term?.text || material.term?.source?.title || ""
+    $("embodied-flat").dataset.material=material.term?.material ?? ""
+    $("embodied-flat").dataset.revision=material.term?.revision ?? ""
+    $("embodied-voice").textContent=heldTerm ? "COB · IN-Questioning-Menting · What shall this Stringing stand TOWARD?" : ""
+    $("embodied-readback").textContent=JSON.stringify({...state.embodied, material,
+      local:state.view, scope:"PRETEND · no actual receipts or acquisition"},null,2)
+  }
+  return {paint, presentation:()=>({full,held,displacement,labelMotion,neighbor,approach}), resolve}
+}

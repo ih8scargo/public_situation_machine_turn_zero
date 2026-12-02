@@ -1,0 +1,138 @@
+import {subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
+import {currentTerm, appoint, choosePocket, pocket as candidatePocket} from "./model.mjs"
+import {enter} from "./inhabit.mjs"
+import {reading} from "./computation.mjs"
+import {reStandCob, moveCob} from "./appliance.mjs"
+import {prepareApproach, registerTurn, selectDoor, standWithin} from "./theatre.mjs"
+import {pinnedLine, pullLabor, reappointMeasure, validatePin} from "./embodied-geometry.mjs"
+
+export function installEmbodied(state, atRest) {
+  const next = atRest ? {...enter(state),theatre:{...state.theatre,opened:{premise:"Expressly PRETEND AT REST"}}} : state
+  return {...next, embodied: {phase: atRest ? "interior" : "closed", viewing:0, labor:null, occasions:[],
+    premise: atRest ? "Expressly PRETEND AT REST · applicable inaugural exterior work presumed" : null,
+    nozzle:null, successor:null, arrivals:0}}
+}
+
+function change(state, values) {
+  return {...state, embodied:{...state.embodied,...values}}
+}
+
+function record(state, phase, office, witness) {
+  const {occasions} = state.embodied
+  return change(state,{phase,occasions:[...occasions,{id:"using/"+(occasions.length+1), office, witness,
+    receipt:null, actualAcquisitionDelta:0}]})
+}
+
+export function openEmbodied(state, origin, gesture) {
+  if (state.embodied.phase !== "closed") return state
+  const labor = pullLabor(origin,gesture)
+  const standing= labor ? {...state,theatre:{...state.theatre,opened:{id:labor.id, release:labor.raw,
+    direction:"DOWN TOWARD HERE", here:origin.here.corners, next:origin.next.corners, scope:"source-charted labor"}}} : state
+  return labor ? record(change(standing,{labor}),"exterior","PULL FROM HERE",labor.id) : state
+}
+
+export function remeasure(state,value,profile) {
+  const next = reappointMeasure(state.embodied.labor,value,profile)
+  return next === state.embodied.labor ? state : change(state,{labor:next})
+}
+
+export function turnDoors(state,offset,count) {
+  if (state.embodied.phase !== "interior" || ![-1,1].includes(offset)) return state
+  return change(state,{viewing:(state.embodied.viewing+offset+count)%count})
+}
+
+export function inauguralAct(state, geometry, theatre, origin, action) {
+  if (state.held || state.computing.operation) return state
+  const {phase,viewing} = state.embodied
+  if (phase === "exterior" && action === "puff-theatre") {
+    return record(state,"theatre-puffed","First PUFFING · Ribbon FOR Tunneling",origin.seam.id)
+  }
+  if (phase === "theatre-puffed" && action === "step-within") {
+    const opening = state.embodied.occasions.at(-1)
+    return opening?.witness === origin.seam.id ?
+      record(enter(state),"interior","Qualified local RE-STEP · Standing FROM WITHIN",opening.id) : state
+  }
+  const door = theatre.gallery[viewing]
+  if (phase === "interior" && action === "puff-door") {
+    const selected = selectDoor(state,geometry,door)
+    // Regard may reach all eight doors. The sparse next-use path binds the current opportunity.
+    if (!selected.theatre.choice?.available) return state
+    const approached = prepareApproach(selected,geometry,theatre,"room")
+    return record(approached,"door-puffed","Second PUFFING · TOWARD Gallery Door",door.id)
+  }
+  if (phase === "door-puffed" && action === "step-groundward") {
+    const next = standWithin(state,geometry)
+    return next !== state ? record(next,"grounded","Qualified local RE-STEP · Groundward FROM",next.theatre.approval.id) : state
+  }
+  if (phase === "grounded" && action === "poof-pocket") {
+    const next = prepareApproach(state,geometry,theatre,"pocket")
+    return next !== state ? record(next,"pocket-poofed","Particular POOFING THROUGH the COB",next.theatre.approval.target) : state
+  }
+  if (phase === "pocket-poofed" && action === "step-table") {
+    const {approval,choice} = state.theatre
+    const aperture = reading(state,geometry)
+    // The previous authorized Room furnishes the source of this exact prospective Pocketing.
+    const address = geometry.addresses.find(candidate=>candidate.key===choice.room)
+    const target = aperture.target?.key === approval.target ? aperture.target :
+      state.grounding[approval.target] ?? theatrePocket(geometry,address)
+    if (!target || target.key !== approval.target || !state.inhabitation.rooms[target.room]) return state
+    const next = registerTurn(appoint(choosePocket(state,target),target),approval)
+    const nozzle = pinnedLine(origin,origin.next.center)
+    validatePin(origin,nozzle)
+    return record(change(next,{nozzle}),"table","Qualified Pocketing RE-STEP · Table available",target.key)
+  }
+  return state
+}
+
+function theatrePocket(geometry,address) {
+  return address ? candidatePocket(geometry,address.index) : null
+}
+
+export function currentMaterial(state, geometry, origin) {
+  const local = reading(state,geometry)
+  const eligible = state.held?.pocket === local.target?.key ? currentTerm(state) : null
+  const term = eligible ?? local.term
+  const terminal = term?.extent?.interimTail?.point
+  const nozzle = terminal ? pinnedLine(origin,terminal,state.embodied.nozzle?.id) : state.embodied.successor ?? state.embodied.nozzle
+  if (nozzle) validatePin(origin,nozzle)
+  const start=term?.extent?.head?.point
+  const antecedent=term?.embodiedOrigin?.toward
+  const issuance = start && antecedent ? {antecedent, head:start, gap:Math.hypot(...subtract(start,antecedent)),
+    scope:"source endpoints; physical joining remains separate"} : null
+  return {term, nozzle, terminal, issuance,
+    newMaterial: start && terminal ? {id:term.material, revision:term.revision, from:start, toward:terminal,
+      office:"YT TOWARD YT · new material", pocketing:local.target?.key} : null}
+}
+
+export function bindMaterial(previous, next, geometry, origin) {
+  const held = currentTerm(next)
+  if (!held || held.id === currentTerm(previous)?.id || held.embodiedOrigin) return next
+  const line = previous.embodied.successor ?? previous.embodied.nozzle
+  if (!line) return next
+  validatePin(origin,line)
+  const ancestry = {...line, term: currentMaterial(previous,geometry,origin).term?.id ?? null}
+  const key = next.held.pocket, file = next.towardStanding[key]
+  return {...next,towardStanding:{...next.towardStanding,[key]:{...file,
+    terms:[...file.terms.slice(0,-1),{...held,embodiedOrigin:ancestry}]}}}
+}
+
+export function afterReturn(previous, next, geometry, origin) {
+  if (previous.framework.frameIndex === next.framework.frameIndex) return next
+  const {nozzle, term} = currentMaterial(previous,geometry,origin)
+  return record(change(next,{successor:nozzle,arrivals:next.embodied.arrivals+1}),"table",
+    "Executive material RE-STEP · continuing Standing",term?.id ?? nozzle?.id ?? null)
+}
+
+export function restandNeighbor(state, geometry, key) {
+  if (state.held || state.computing.operation || state.embodied.phase !== "table") return state
+  const from = state.grounding[state.view.pocket]
+  const to = state.grounding[key]
+  if (!from || !to || from.key === to.key || from.room !== to.room ||
+      !(from.adjacentTo === to.key || to.adjacentTo === from.key || to.parent === from.key || from.parent === to.key)) return state
+  return choosePocket(reStandCob(state),to)
+}
+
+export function nearCourse(state, geometry, side) {
+  if (["closed","exterior","theatre-puffed"].includes(state.embodied.phase)) return state
+  return moveCob(state,geometry,side)
+}

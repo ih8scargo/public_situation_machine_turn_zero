@@ -26,11 +26,15 @@ import {buildRegister, exchangeWitness, footingTable, recoveredCob, verifySource
 import {connectRegistered} from "./inspection-controls.mjs"
 import {approachPoint, bodyOffsets, furnishTheatre, installTheatre, openingSquare, recordSquare, theatreRegisters} from "./theatre.mjs"
 import {connectTheatre} from "./theatre-controls.mjs"
+import {originate} from "./embodied-geometry.mjs"
+import {afterReturn,bindMaterial,installEmbodied} from "./embodied-use.mjs"
+import {embodiedRegisters,drawEmbodied} from "./embodied-drawing.mjs"
+import {connectEmbodied} from "./embodied-controls.mjs"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered, theatre, theatreControls
+let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered, theatre, theatreControls, origin, embodiedControls, embodiedView
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
@@ -39,6 +43,7 @@ const engineering = params.has("engineering")
 const legacyPassage = engineering || params.has("comparison")
 const humanRoute = !legacyPassage && !params.has("witness")
 const theatreRoute = humanRoute && !params.has("registration-witness")
+const embodiedRoute = theatreRoute && !params.has("theatre-witness")
 let scene = humanRoute ? "ball" : params.has("at-rest") ? "frames" : "regard"
 let labelMode = engineering ? "all" : "hover"
 let outline = "all"
@@ -857,7 +862,10 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   drawing.dataset.labelMode = labelMode
   drawing.replaceChildren()
   if (humanRoute && scene !== "ball") svg("circle", {cx: 300, cy: 293, r: 272, class: "human-track"})
-  if (theatreRoute && scene === "ball" && theatreControls) drawTheatre(targets)
+  if (embodiedRoute && scene === "ball" && embodiedControls) {
+    embodiedView=drawEmbodied({state,geometry,theatre,origin,targets,controls:embodiedControls.presentation(),
+      orbit,registers,selection:registered.current(),drawing,svg,course,text,project,plotRegistered})
+  } else if (theatreRoute && scene === "ball" && theatreControls) drawTheatre(targets)
   else if (scene === "ball" && state.appliance) drawBall()
   else if (scene === "registered" && registered) plotRegistered(targets)
   else if (scene === "table-division") tableDivisionDrawing()
@@ -985,6 +993,7 @@ function render() {
   appliance?.paint(state)
   registered?.paint()
   theatreControls?.paint(state)
+  embodiedControls?.paint()
 }
 
 function update(newState) {
@@ -999,6 +1008,10 @@ function update(newState) {
     newState = registerBodilyStanding(newState, geometry, angularSettings)
   }
   if (theatreRoute) newState = recordSquare(state, newState, theatre)
+  if (embodiedRoute) {
+    newState=bindMaterial(state,newState,geometry,origin)
+    newState=afterReturn(state,newState,geometry,origin)
+  }
   if (newState.framework.footings !== state.framework.footings) stockComparison = null
   state = newState
   render()
@@ -1037,6 +1050,11 @@ async function load() {
       state = installTheatre(state)
       theatre = furnishTheatre(geometry)
       registers = [...registers, ...theatreRegisters(geometry, theatre)]
+      if (embodiedRoute) {
+        origin=originate(geometry)
+        state=installEmbodied(state,params.has("at-rest"))
+        registers=[...registers,...embodiedRegisters(origin)]
+      }
     }
   }
   transverse = transverseRibbon(geometry)
@@ -1046,7 +1064,7 @@ async function load() {
     if (!state.aboard || scene !== "regard") return false
     steer(state.view.index + direction)
     return true
-  })
+  }, {bind: !embodiedRoute})
   $("label-mode").value = labelMode
   for (const id of ["depart", "inhabit-controls", "lantern-controls", "interior-tip"]) $(id).hidden = engineering
   $("plane-choices").hidden = !engineering
@@ -1126,7 +1144,7 @@ async function load() {
   $("advance-frame").onclick = () => { view("frames"); update(legacyPassage ? stepFrame(state, geometry) : executiveStep(state, geometry)) }
   drawing.addEventListener("keydown", event => {
     const target = event.target.closest("[data-theatre-door]")
-    if (!theatreRoute || !target || !["Enter", " "].includes(event.key)) return
+    if (embodiedRoute || !theatreRoute || !target || !["Enter", " "].includes(event.key)) return
     event.preventDefault()
     theatreControls.choose(target.dataset.theatreDoor)
   })
@@ -1148,7 +1166,7 @@ async function load() {
   }
   let pickStart = null
   drawing.addEventListener("pointerdown", event => {
-    if (theatreRoute && scene === "ball" && event.isPrimary && event.button === 0) {
+    if (!embodiedRoute && theatreRoute && scene === "ball" && event.isPrimary && event.button === 0) {
       pickStart = {id: event.pointerId, x: event.clientX, y: event.clientY}
     }
   })
@@ -1201,6 +1219,12 @@ async function load() {
         const actions = $("theatre-world-actions")
         $("diorama").after(actions)
         theatreControls = connectTheatre({...shared, theatre, resetView: () => orbit.reset(), redraw: renderDrawing})
+        if (embodiedRoute) {
+          $("diorama").dataset.embodied="closed"
+          embodiedControls=connectEmbodied({...shared,drawing,theatre,origin,view:()=>scene==="ball"?embodiedView:null,
+            project, draw:renderDrawing,orbit,register:registered,activeScene:()=>scene,
+            seeBall:()=>{view("ball");render()}})
+        }
       }
       $("human-bearing-appoint").onclick = () => update(registerBodilyStanding(state, geometry, angularSettings, true))
     }

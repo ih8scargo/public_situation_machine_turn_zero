@@ -4,7 +4,7 @@ import {join} from "node:path"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM})
-const url = new URL("?at-rest", process.env.STEERING_URL || "http://127.0.0.1:4220/")
+const url = new URL("?at-rest&theatre-witness", process.env.STEERING_URL || "http://127.0.0.1:4220/")
 const captures = process.env.THEATRE_CAPTURE_DIR
 if (captures) await mkdir(captures, {recursive: true})
 const viewports = [
