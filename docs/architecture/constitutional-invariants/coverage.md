@@ -239,3 +239,16 @@ The first 126 inherited audit rows retain their historical scope. The following 
 | <a id="ci-136"></a> CI-136 | Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE | Recovered, current §§35–38 | actual Cage replacement refuses and Pan retains finite refusal | Mounted letter channel and finished fitted receipt remain YELLOW or REFUSED |
 | <a id="ci-137"></a> CI-137 | One registered conjoint PRETEND and accountable Fold | New scoped Engineering composition under existing law, current §§39–45,54–58 | actual conjoint route and independently mutated movement or geometry | Physical fitments remain individually recorded |
 | <a id="ci-138"></a> CI-138 | Situated disclosure, dismissal and reciprocal RE-disclosure | Newly explicit permanent Human Using law, current §§46–53 | actual Investigationing detail scope tested; full ordinary Human Using checks remain deferred | Actual ordinary unobstructed active Fashioning workflow and immediate COB awaiting later authorization |
+
+
+## Third corrective coverage update
+
+The second-round rows above retain their original scope and date. The new [governing expectations](expectations-v3.json) apply to CI-139–142, with actual ordinary CI-138 coverage at the qualified Table. [Third-round law and witness register](round-three.md)
+
+| CI | Governing office | Executable protection | Outstanding |
+| --- | --- | --- | --- |
+| CI-138 | Situated lower disclosure at the registered ordinary COB | Actual tether, withdrawal, unblocked pointer and touch, exact Return, reciprocal RE-disclosure and resumed Fashioning of same TERM | Immediate COB availability at Toy Box remains HELD |
+| <a id="ci-139"></a> CI-139 | Projectioning | Same addressed unit, source and inverse, 25 letters, N-to-M RETURN, v14/v15 distinction | Fitted coiling, signed material half-twist, full swept transfer |
+| <a id="ci-140"></a> CI-140 | ENABLING-MENTING | Required scoped evidence, exact current/next Frame, material and authored-revision binding | Actual apparatus supplying the scoped evidence |
+| <a id="ci-141"></a> CI-141 | Succession THROUGH the Motor | Predecessor and inherited scope, protected offsets and once-consumed qualified entry | Joined actual-evidence PRETEND witness |
+| <a id="ci-142"></a> CI-142 | Reciprocal Presentationing | One shared held state, invariant Table Camera measured during ordinary mobile Regard, earlier exact SEAM and shared-Body views | Production LiveView integration and physical optics |

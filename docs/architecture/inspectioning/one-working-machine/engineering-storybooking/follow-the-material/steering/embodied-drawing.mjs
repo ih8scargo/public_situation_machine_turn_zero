@@ -56,10 +56,10 @@ function ring(center,right,up,radius) {
   })
 }
 
-export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered}) {
+export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement}) {
   const registration = squareUse(origin,"ordinary renderer")
   const {phase,viewing}=state.embodied
-  const {full,held,displacement,labelMotion,approach:progress}=controls
+  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen}=controls
   const door=theatre.gallery[viewing]
   const table=workingTable(geometry,theatre.gallery[0])
   const material=currentMaterial(state,geometry,origin)
@@ -67,7 +67,7 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
   const localEye=theatre.eye
   const body=state.appliance.exchange
   const candidates=[]
-  let camera
+  let camera,consoling=null, fixedTable=null
   let office = {revision, chart:originChart, cameraRole:"section-comparison", id:"section-regarding",
     ceiling:origin.references.ceiling, appointsCeiling:false}
   const useTable=phase==="table"
@@ -86,10 +86,14 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
   } else if (useTable) {
     // Orientation and lens are a working comparison. The registered eye is fixed.
     const aim=add(table.center,scale(localForward,.34))
+    const fixedCamera=fixtureCamera(table.camera,aim,1.75)
+    const fixedOffice={revision,chart:"Door ONE · rigid Table comparison",cameraRole:"native-table",id:table.cameraOffice,
+      nativeEye:table.nativeCamera,adapter:table.cameraAdapter}
+    verifyCameraUse(fixedCamera,fixedOffice,"ordinary renderer · invariant Table readback","native-table")
+    fixedTable={camera:fixedCamera,office:fixedOffice}
     if (orbit.atRest()) {
-      camera=fixtureCamera(table.camera,aim,1.75)
-      office={revision,chart:"Door ONE · rigid Table comparison",cameraRole:"native-table",id:table.cameraOffice,
-        nativeEye:table.nativeCamera,adapter:table.cameraAdapter}
+      camera=fixedCamera
+      office=fixedOffice
     } else {
       camera=orbit.camera(table.camera,aim,1.75)
       office={revision,chart:"Door ONE · transient Table Regarding",cameraRole:"transient-regarding",id:"working-table-orbit"}
@@ -226,15 +230,28 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     if (body?.course.path) course(body.course.path,camera,"embodied-course",false,{"data-exchange":"through-way"})
     if (body?.course.sections) body.course.sections.forEach((path,i)=>course(path,camera,"embodied-course",false,
       {"data-exchange":i===0?"over-bridge":"receiving-reference"}))
-    const terminal=material.terminal ?? (state.embodied.arrivals ? material.nozzle?.toward : null)
-    const bodilyCenter=terminal ? add(terminal,Y) : table.seat
-    const cob=bodyFrame(geometry,bodilyCenter,localForward)
+    const placement=tablePlacement(material.term)
+    const bodilyCenter=table.place(placement.body.origin)
+    const bodilyBearing=subtract(table.place(add(placement.body.origin,placement.body.forward)),bodilyCenter)
+    const cob=bodyFrame(geometry,bodilyCenter,bodilyBearing)
+    const {incoming,held:within,outgoing,fitment}=placement.material
+    if (material.term) {
+      const data=part=>({"data-cob-course":part,"data-material":within.id,"data-revision":within.revision,
+        "data-held-term":within.time})
+      course(incoming.course.map(table.place),camera,"embodied-body-comparison",false,data("INTO"))
+      course(outgoing.course.slice(0,3).map(table.place),camera,"embodied-body-comparison",false,
+        {...data("FROM"),"data-janusite-section":placement.through.section})
+      const section=placement.through.vertices.map(table.place)
+      course(section,camera,"embodied-body-comparison",true,{"data-ordinary-janusite":placement.through.section,
+        "data-scope":fitment})
+    }
     const pointOnBody=([x,y])=>pad(cob.origin,scale(cob.right,x*cob.scale),scale(cob.up,-y*cob.scale))
     const [outline,highlight]=bodyPaths()
     const corporeal=svg("g",{"data-body-form":state.held?"Square":"Globular",
       class:state.held || state.computing.operation ? "" : "embodied-bobbining"})
     const skin=course(outline.map(pointOnBody),camera,"embodied-cob-face",true,{"data-cob":"AI:cob",
-      "data-source":cob.source,"data-material":material.term?.material ?? "","data-revision":material.term?.revision ?? ""})
+      "data-source":cob.source,"data-material":material.term?.material ?? "","data-revision":material.term?.revision ?? "",
+      "data-cob-course":material.term ? "WITHIN" : "", "data-held-term":material.term?.id ?? ""})
     const glint=course(highlight.map(pointOnBody),camera,"embodied-cob-highlight")
     if (skin) corporeal.append(skin)
     if (glint) corporeal.append(glint)
@@ -244,19 +261,37 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
         {"data-point-index":index})
       if (foot) corporeal.append(foot)
     }
-    course([cob.origin,material.nozzle?.toward ?? table.center],camera,"embodied-pointer",false,
-      {"data-pointing-able-thing":"registered Nozzle and COB UP ONE"})
+    course([cob.origin,table.place(placement.pointing.toward)],camera,"embodied-pointer",false,
+      {"data-pointing-able-thing":"registered native JANUSITE section and COB UP ONE"})
     if (material.term?.text) {
       const p=project(cob.origin,camera,600)
       text(p.x,p.y,[...material.term.text].slice(0,12).join(""),{"text-anchor":"middle",class:"embodied-inscription",
         "data-cob-text":material.term.material,"data-revision":material.term.revision})
     }
     mark(table.id,table.center,"")
+    if (material.term) {
+      const at=project(cob.origin,camera,600)
+      if (at.depth>near && at.x>12 && at.x<588 && at.y>12 && at.y<588) {
+        const id="cob-consoling", edge=Math.max(22,Math.min(578,at.x))
+        consoling={id:cob.id,edge}
+        const expanded=disclosureOpen(material.term)
+        if (expanded) {
+          svg("path",{d:"M"+at.x+" "+at.y+" Q"+edge+" "+Math.min(at.y+80,590)+" "+edge+" 600",
+            class:"embodied-consoling-chain","data-consoling-tether":cob.id})
+        }
+        svg("circle",{cx:at.x,cy:at.y,r:14,class:"embodied-consoling-purchase","data-embodied-key":id,
+          "data-consoling-purchase":cob.id,tabindex:0,role:"button","aria-controls":"embodied-surface",
+          "aria-expanded":String(expanded),"aria-label":"Reopen the COB Consoling Surface"})
+        const left=at.x>540
+        text(at.x+(left?-20:20),at.y+4,"COB",{class:"embodied-cob-label","text-anchor":left?"end":"start"})
+        candidates.push({id,points:[cob.origin],action:"consoling",screenPurchase:17})
+      }
+    }
   }
-  drawing.dataset.constitutionalView=JSON.stringify({camera,office,registration})
+  drawing.dataset.constitutionalView=JSON.stringify({camera,office,registration,fixedTable})
   drawing.dataset.embodiedPhase=phase
   drawing.dataset.seam=phase==="exterior"?"closed":phase==="closed"?"unregarded":"represented"
   drawing.dataset.cobStation=useTable?"UP ONE":""
   const pixels=drawing.getBoundingClientRect().width
-  return {camera,office,registration,targets:candidates,expectedRole,tolerance:pixels ? 600*6/pixels : 6,table,origin}
+  return {camera,office,registration,targets:candidates,expectedRole,tolerance:pixels ? 600*6/pixels : 6,table,origin,consoling}
 }

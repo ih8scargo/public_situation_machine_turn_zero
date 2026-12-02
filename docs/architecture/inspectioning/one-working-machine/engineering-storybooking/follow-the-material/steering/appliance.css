@@ -242,9 +242,9 @@
 
 #diorama[data-embodied] { display: block; --surface-ink: #e1dfc6; }
 #diorama[data-embodied] #geometry { background: #152623; }
-#embodied-controls { position: absolute; inset: 0; pointer-events: none; font-size: .79rem; }
+#embodied-controls { position: absolute; inset: 0 0 auto; aspect-ratio: 1; pointer-events: none; font-size: .79rem; }
 #embodied-controls[hidden], #embodied-apron[hidden], #embodied-controls [hidden], #embodied-apron [hidden] { display: none; }
-#embodied-controls :is(button,input,textarea,select,a,summary), #embodied-surface { pointer-events: auto; }
+#embodied-controls :is(button,input,textarea,select,a,summary) { pointer-events: auto; }
 #embodied-locality {
   position: absolute; left: 7%; top: 5%; right: 7%; margin: 0; text-align: center;
   font: 600 clamp(.9rem, 2.6vw, 1.27rem)/1.13 Georgia, serif; color: #f0dfb2;
@@ -256,10 +256,24 @@
 #embodied-neighbor { position: absolute; right: 5%; bottom: 12%; max-width: 50%; }
 #embodied-executive { position: absolute; left: 5%; top: 21%; max-width: 50%; display: flex; gap: .35rem; align-items: center; background: #23413a; border: 1px solid #859d67; padding: .35rem; border-radius: .5rem; }
 #embodied-executive #harbor-step { white-space: nowrap; background: #28563a; }
-#embodied-surface {
-  box-sizing: border-box; position: absolute; inset: auto 8% 5%; max-height: 42%; overflow: auto;
-  background: #1a302af2; border: 1px solid #9e9068; border-radius: .52rem; padding: .32rem .45rem;
+#embodied-disclosure { position: relative; padding: .55rem .65rem .65rem; background: #172b25; color: #e1dfc6; }
+#embodied-disclosure[hidden], #embodied-disclosure [hidden] { display: none; }
+#embodied-disclosure[data-visible-purchase="true"]::before {
+  content: ""; position: absolute; top: 0; height: .56rem; left: var(--purchase-x, 50%); border-left: 2px solid #e4c778;
+  pointer-events: none;
 }
+#embodied-purchase, .embodied-disclosure-heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+#embodied-return { margin-left: auto; }
+#embodied-surface {
+  box-sizing: border-box; margin-top: .45rem; background: #1c332c; border: 1px solid #9e9068; border-radius: .52rem; padding: .55rem;
+}
+.embodied-disclosure-heading h2 { margin: 0; font-size: .92rem; color: #f0dfb2; }
+#embodied-surface button, #embodied-purchase button { min-height: 2.5rem; touch-action: manipulation; }
+#geometry .embodied-consoling-chain { fill: none; stroke: #e4c778; stroke-width: 2; stroke-dasharray: 3 5; pointer-events: none; }
+#geometry .embodied-consoling-purchase { fill: none; stroke: #ffe7a6; stroke-width: 2; cursor: pointer; }
+#geometry .embodied-cob-label { fill: #ffe7a6; font-size: 16px; font-weight: 650; paint-order: stroke; stroke: #162a24; stroke-width: 4px; }
+#geometry .embodied-consoling-purchase:focus-visible { outline: none; stroke-width: 4; }
+#geometry .embodied-body-comparison { fill: none; stroke: #b0c5a4; stroke-width: 1.8; stroke-dasharray: 3 4; }
 #embodied-flat, #embodied-voice { display: block; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .71rem; color: #e7dab0; }
 #embodied-surface #mobile-editor { border: 0; padding: .18rem; margin: 0; background: transparent; }
 #embodied-surface #mobile-text { width: 100%; box-sizing: border-box; min-height: 2rem; }

@@ -1,0 +1,17 @@
+{
+  "checkpoint": "f337c85c1d1baeb7ea92b20c27a4dc103782259b",
+  "authority": "b3a0f04edea282c29e0d6b963155eda3a94afa600847891068fad63991600363",
+  "predecessor": "originating-relationings/2",
+  "successor": "originating-relationings/3",
+  "expectedSHA256": {
+    "authority-succession.json": "cc82a3a316123b913d1452560fb44798d4bf8dcd821d1de6d15b026793dac858",
+    "expectations-v2.json": "6a721dca82a952531c5e724d25ac75438fb8b7166b77d8ce51e83eb8df6b3a53",
+    "expectations-v3.json": "75140851c5d4c25f3f2853706d4b3d6de1e4e4c8533aa7965635ddc87696e15f",
+    "expectations.json": "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86169ccaa700afc",
+    "native-inscription.json": "5f0f3f19de90b0e978525786f4e3d38397175811924080ffa353324e4e2949df"
+  },
+  "authorizedAssuranceEdits": [
+    "constructioning-gate.mjs"
+  ],
+  "sourceProvenance": "Third corrective Human Appointmenting §§1–35; original witnesses pinned in round-three.md."
+}

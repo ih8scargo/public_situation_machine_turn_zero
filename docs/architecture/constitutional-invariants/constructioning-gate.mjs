@@ -17,6 +17,10 @@ const originalExpectation = "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86
 const roundOneCheckpoint = "d56e75a2ca4cc4c9f365345055cd023e2435a9d5"
 const secondHumanAppointment = "492cb7e7fbef61ec5e3a70481c9047a969c7fc96aed824f974beda9ad2836f51"
 const secondReceipt = "cc82a3a316123b913d1452560fb44798d4bf8dcd821d1de6d15b026793dac858"
+const roundTwoCheckpoint = "f337c85c1d1baeb7ea92b20c27a4dc103782259b"
+const thirdRevision = "originating-relationings/3"
+const thirdHumanAppointment = "b3a0f04edea282c29e0d6b963155eda3a94afa600847891068fad63991600363"
+const thirdReceipt = "59626e61ca67ce576bb40bd97bb98f7f5825842f15dc594bd129298fa213b3c1"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -34,7 +38,8 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
-const successor = round.appointedRegister === pretendRevision
+const governingLaws = round.appointedRegister === thirdRevision
+const successor = governingLaws || round.appointedRegister === pretendRevision
 const protectedLegacy = ["expectations.json","verify-constitution.mjs","browser-constitution.mjs"]
 const protectedSuccessor = ["expectations-v2.json","authority-succession.json","native-inscription.json","verify-pretend.mjs","browser-pretend.mjs","constructioning-gate.mjs"]
 
@@ -70,6 +75,26 @@ function authoritativeRecords() {
   if (requestedBase===roundOneCheckpoint) {
     assert.equal(round.appointment,receipt.authority,"first successor requires its pinned exact Human appointment")
     assert.equal(current.records.length,138,"all 12 appointed successor laws must stand")
+  } else if (governingLaws) {
+    const appointment = json("authority-operationing-succession.json")
+    assert.equal(digest(read("authority-operationing-succession.json")),thirdReceipt,"independent Operationing succession receipt changed")
+    assert.equal(appointment.checkpoint,roundTwoCheckpoint)
+    assert.equal(appointment.authority,thirdHumanAppointment)
+    assert.equal(appointment.predecessor,pretendRevision)
+    assert.equal(appointment.successor,thirdRevision)
+    for (const [path,expected] of Object.entries(appointment.expectedSHA256))
+      assert.equal(digest(read(path)),expected,"independent Operationing source or expectation changed: "+path)
+    samePrior(".github/workflows/constitutional-gate.yml")
+    for (const path of protectedSuccessor.filter(path=>!appointment.authorizedAssuranceEdits.includes(path)))
+      samePrior(directory+path)
+    if (requestedBase === roundTwoCheckpoint) {
+      assert.equal(round.appointment,thirdHumanAppointment,"governing laws require their pinned exact Human Appointmenting")
+      assert.deepEqual(current.records.slice(recorded.records.length).map(item=>item.id),json("expectations-v3.json").protectedRecords)
+    } else {
+      for (const path of [...appointment.authorizedAssuranceEdits,"authority-operationing-succession.json","expectations-v3.json",
+        "verify-operationing.mjs","browser-ordinary-regarding.mjs"]) samePrior(directory+path)
+      assert.equal(current.records.length,recorded.records.length,"new constitutional demands require an authorized succession")
+    }
   } else {
     for (const path of protectedSuccessor) samePrior(directory+path)
     samePrior(".github/workflows/constitutional-gate.yml")
@@ -112,6 +137,11 @@ function preflight() {
       assert.ok(round.verification.includes(witness),"mandatory successor witness removed: "+witness)
     }
   }
+  if (governingLaws) {
+    for (const witness of ["operationing-laws","ordinary-regarding-refusals"]) {
+      assert.ok(round.verification.includes(witness),"mandatory governing law witness removed: "+witness)
+    }
+  }
   for (const when of ["before","after"]) {
     const [file,anchor] = round.circumambulationing[when].split("#")
     const heading = when === "before" ? "Pre-Round Circumambulationing" : "Post-Round Circumambulationing"
@@ -140,6 +170,7 @@ async function browserChecks() {
     check(directory+"browser-constitution.mjs")
     check(steering+"browser-embodied.mjs")
     if (successor) check(directory+"browser-pretend.mjs")
+    if (governingLaws) check(directory+"browser-ordinary-regarding.mjs")
   } finally {
     server.kill()
   }
@@ -150,5 +181,10 @@ if (mode === "local" || mode === "postflight") {
   for (const path of [directory+"verify-constitution.mjs",steering+"verify-embodied.mjs",
     steering+"verify-harbor.mjs",atlas+"verify-architecture.mjs",atlas+"verify-architecture-refusals.mjs"]) check(path)
   if (successor) check(directory+"verify-pretend.mjs")
+  if (governingLaws) {
+    check(directory+"verify-operationing.mjs")
+    for (const path of [atlas+"verify-motor.mjs",atlas+"verify-operating.mjs",steering+"verify-restep.mjs",steering+"verify-computation.mjs"])
+      check(path)
+  }
 }
 if (mode === "browser" || mode === "postflight") await browserChecks()

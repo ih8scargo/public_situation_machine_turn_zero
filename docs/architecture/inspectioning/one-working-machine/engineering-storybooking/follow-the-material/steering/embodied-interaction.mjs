@@ -41,11 +41,13 @@ export function hitEmbodied(view, point, project, {press = false} = {}) {
       const t=length ? Math.min(1,Math.max(0,((point.x-a.x)*dx+(point.y-a.y)*dy)/length)) : 0
       const distance=Math.hypot(point.x-a.x-t*dx,point.y-a.y-t*dy)
       const depth=a.depth+(b.depth-a.depth)*t
-      if (distance<=view.tolerance && (!best || distance<best.rank)) best={target,depth,rank:distance}
+      if (distance<=(target.screenPurchase ?? view.tolerance) && (!best || distance<best.rank))
+        best={target,depth,rank:distance}
     }
     if (best) candidates.push(best)
   }
-  return candidates.sort((a,b)=>a.depth-b.depth || a.rank-b.rank)[0]?.target ?? null
+  return candidates.sort((a,b)=>Number(Boolean(b.target.screenPurchase))-Number(Boolean(a.target.screenPurchase)) ||
+    a.depth-b.depth || a.rank-b.rank)[0]?.target ?? null
 }
 
 export function localPull(view,point) {

@@ -1,0 +1,138 @@
+{
+  "revision": "originating-relationings/3",
+  "predecessor": "originating-relationings/2",
+  "checkpoint": "f337c85c1d1baeb7ea92b20c27a4dc103782259b",
+  "appointment": "b3a0f04edea282c29e0d6b963155eda3a94afa600847891068fad63991600363",
+  "protectedRecords": [
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142"
+  ],
+  "projectioning": {
+    "words": [
+      "THE",
+      "PUBLIC",
+      "SITUATION",
+      "MACHINE"
+    ],
+    "allocations": [
+      3,
+      6,
+      9,
+      7
+    ],
+    "cube": [
+      -0.5,
+      0.5
+    ],
+    "return": [
+      18,
+      19
+    ],
+    "sourceLaw": "snail-radial-arc-v1",
+    "trialTranslation": [
+      3.3,
+      6.1,
+      -0.95
+    ],
+    "references": [
+      "docs/architecture/geometry/same-letter-transformations-v14-2026-11-17.md",
+      "docs/architecture/geometry/opening-slice-projection-v15-2026-11-17.md"
+    ],
+    "reservation": "straight opening reserves one source-addressed wedge",
+    "resolution": "same source identity, distinct particular curved placement"
+  },
+  "enabling": {
+    "minimumFootings": 2,
+    "necessary": [
+      "grounding",
+      "pittoning",
+      "restomping",
+      "rezippering",
+      "condition",
+      "appointed",
+      "satisfied",
+      "completedExit",
+      "completedPassage",
+      "secured",
+      "confirmed",
+      "pendingUnbuttoning"
+    ],
+    "qualification": "current Frame, exact prospective Frame/entry, material identities and authored revision",
+    "passageScope": "stipulated PRETEND evidence slots from R10/R13/R14"
+  },
+  "motor": {
+    "footingTurn": 0.125,
+    "framingTurn": 0.25,
+    "offset": [
+      0,
+      1,
+      1
+    ],
+    "actualAcquisitionDelta": 0
+  },
+  "reciprocal": {
+    "table": [
+      6,
+      3,
+      -2
+    ],
+    "invariantEye": [
+      6,
+      6,
+      -2
+    ],
+    "originatingEye": [
+      3,
+      2.4,
+      -1
+    ],
+    "orderedReferences": [
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "sectionElevation": 45,
+    "mobileReturn": "exact initial camera and chart",
+    "scope": "one shared ordinary and PRETEND constitution; A/B letter assignment pending source"
+  },
+  "ordinary": {
+    "purchase": "AI:cob",
+    "originSections": [
+      "INTO",
+      "WITHIN",
+      "FROM"
+    ],
+    "held": [
+      "TERM",
+      "String",
+      "authored revision",
+      "held Time",
+      "TURN",
+      "current and prospective Framing",
+      "Footings",
+      "Motor history",
+      "acquisition"
+    ],
+    "layout": [
+      [
+        1180,
+        920
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ]
+  }
+}

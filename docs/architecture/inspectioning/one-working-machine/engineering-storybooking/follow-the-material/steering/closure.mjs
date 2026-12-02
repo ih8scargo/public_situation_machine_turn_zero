@@ -4,10 +4,10 @@ export const TABLE_DIVISION_DIAMETERS = Object.freeze([1, 2, 3])
 
 export function revisionOf(state) {
   const {footings, registers} = state.framework
-  return JSON.stringify([registers.current.id, footings.map(({term, revision}) => [term, revision]),
+  return JSON.stringify([registers.current.id, footings.map(({id, term, material, revision}) => [id, term, material, revision]),
     state.deformation?.steps.map(({revision}) => revision) ?? [],
     Object.entries(state.towardStanding).map(([key, file]) =>
-      [key, file.terms.map(term => [term.id, term.revision, term.impressions?.length ?? 0, term.status])])])
+      [key, file.terms.map(term => [term.id, term.material, term.revision, term.impressions?.length ?? 0, term.status])])])
 }
 
 const allowed = slot => slot === "ceiling" || slot === "entry"
@@ -39,8 +39,13 @@ export function appointLantern(state, slot) {
 }
 
 export function awakeFor(state, slot) {
-  const latest = state.framework.lanterns?.[slot]?.at(-1)
-  return Boolean(latest?.awake && latest.appointment.revision === revisionOf(state))
+  const {registers,lanterns}=state.framework
+  const latest=lanterns?.[slot]?.at(-1)
+  const endpoint=registers[slot]?.id
+  const revision=revisionOf(state)
+  return Boolean(endpoint && latest?.awake?.through===endpoint && latest.appointment.reference===endpoint &&
+    latest.traversal?.terminal===endpoint && latest.awake.revision===revision &&
+    latest.appointment.revision===revision && latest.traversal.revision===revision)
 }
 
 export function traverseLantern(state, slot) {

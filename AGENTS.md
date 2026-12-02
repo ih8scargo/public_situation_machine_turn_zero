@@ -519,3 +519,5 @@ The [Bill Eleven succession package](docs/architecture/inspectioning/one-working
 ## Constitutional Invariant Reconciliationing
 
 The Constitutioning Human accepted the [Constitutional Invariant Register](docs/architecture/constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](docs/architecture/constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
+
+The current bounded ordinary witness and four governing Operationings stand in the [third corrective Engineering return](docs/architecture/constitutional-invariants/round-three.md). Earlier expectation revisions and Human authority retain their registered scopes.

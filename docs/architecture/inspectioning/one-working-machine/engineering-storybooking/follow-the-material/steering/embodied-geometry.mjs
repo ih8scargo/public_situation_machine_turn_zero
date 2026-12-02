@@ -229,7 +229,7 @@ export function workingTable(geometry, door) {
   const bore = geometry.motor.composition.table.boreRadius
   const center = place(source.center)
   return {id:source.id, door:door.id, center, datum:door.toward, radius: source.outerRadius, bore,
-    seat: add(door.toward,up), camera: place(fixedCamera.eye), nativeCamera: fixedCamera.eye,
+    seat: add(door.toward,up), place, camera: place(fixedCamera.eye), nativeCamera: fixedCamera.eye,
     cameraOffice:fixedCamera.id, cameraAdapter:{from:datum,toward:door.toward,basis:rotation, scope:"native fixed eye expressed in trial working chart"},
     face: {center, normal:up, right:across, up:forward, halfSpans:[source.outerRadius,source.outerRadius]},
     rings:source.rings.map(ring=>({...ring,points:ring.points.map(place)})), scope:"Door ONE PRETEND working face and reversible rigid registration",

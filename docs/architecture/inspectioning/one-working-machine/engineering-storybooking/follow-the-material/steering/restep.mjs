@@ -4,6 +4,39 @@ import {foldCandidate, frameRegisters, innerRibbon, materialComparison, sourceLe
 
 const firstPocket = "rooming:pretend/01/pocketing/01"
 const authority = {actualAcquired: false, actualAcquisitionDelta: 0, receipt: null, payout: null}
+const stipulatedPassage = "stipulated PRETEND evidence slots from R10/R13/R14"
+const evaluatedPassage = "evaluated bounded computational passage and securing"
+
+function passageEvidence(state,passage,revision) {
+  if (passage?.revision!==revision || ![passage.completedExit,passage.completedPassage,passage.secured].every(value=>value===true))
+    return null
+  if (passage.scope===stipulatedPassage) {
+    const flags=["grounding","pittoning","rezippering","appointed","satisfied","confirmed"]
+    return flags.every(key=>passage[key]===true) &&
+      passage.restomping==="appropriate simulated witness" && passage.condition==="presence · earlier R13 fixture" &&
+      passage.pendingUnbuttoning==="PRETEND eligible · earlier fixture" ? ["R10","R13","R14"] : null
+  }
+  if (passage.scope!==evaluatedPassage || passage.pendingUnbuttoning!=="computational entry eligible" ||
+      new Set(passage.evidence).size<2) return null
+  return passage.evidence.every(id=>state.harbor?.records.some(item=>item.id===id && item.anchor===revision &&
+    item.measure?.status==="encounter" && item.result?.value)) ? passage.evidence : null
+}
+
+function qualification(state) {
+  const {registers,footings,ceiling,passage,lanterns}=state.framework
+  if (!state.aboard || state.held || state.computing?.operation || footings.length<registers.capacity ||
+      !registers.next?.furnished || !registers.entry || ceiling?.id!==registers.ceiling?.id) return null
+  const revision=revisionOf(state)
+  const evidence=passageEvidence(state,passage,revision)
+  if (!evidence || ceiling.revision!==revision ||
+      (state.inhabitation && (!awakeFor(state,"ceiling") || !awakeFor(state,"entry")))) return null
+  const closure=closureWitness(registers)
+  if (!closure.qualified) return null
+  const binding=JSON.stringify([revision,registers.current.id,registers.next.id,registers.entry.id,
+    registers.next.signedOffset,registers.next.signedTurn,registers.entry.point,registers.entry.normal,ceiling.id,
+    lanterns.ceiling?.at(-1)?.id,lanterns.entry?.at(-1)?.id,passage.scope,evidence,passage.pendingUnbuttoning])
+  return {revision,closure,binding}
+}
 
 function compose(geometry, frameIndex) {
   const registers = frameRegisters(geometry, frameIndex)
@@ -138,7 +171,7 @@ export function witnessPassage(state) {
     return refuse(state, "Complete at least TWO local Footings and finish the held TERM first.")
   }
   const passage = {
-    scope: "stipulated PRETEND evidence slots from R10/R13/R14", revision: revisionOf(state),
+    scope: stipulatedPassage, revision: revisionOf(state),
     grounding: true, pittoning: true, restomping: "appropriate simulated witness", rezippering: true,
     condition: "presence · earlier R13 fixture", appointed: true, satisfied: true,
     completedExit: true, completedPassage: true, secured: true, confirmed: true,
@@ -148,18 +181,14 @@ export function witnessPassage(state) {
 }
 
 export function qualifyEntry(state) {
-  const {registers, ceiling, passage} = state.framework
-  if (!state.aboard || !registers.next?.furnished || !ceiling || !passage?.completedExit || !passage?.secured || state.held) {
-    return refuse(state, "Entry requires the furnished next frame, the current ceiling occasion and completed PRETEND exit and securing.")
-  }
-  const revision = revisionOf(state)
-  if (state.inhabitation && (!awakeFor(state, "ceiling") || !awakeFor(state, "entry") ||
-      ceiling.revision !== revision || passage.revision !== revision)) {
-    return refuse(state, "The ceiling, entry Lanterning Bug and passage must qualify on the same current revision.")
-  }
-  return change(state, {entry: {revision, id: registers.entry.id, acquired: false, footings: state.framework.footings.length,
-    closure: closureWitness(registers),
-    pendingUnbuttoning: passage.pendingUnbuttoning}}, "This next frame's entry qualifies in PRETEND. The Human must choose RE-STEP.")
+  const {registers,ceiling,passage,footings}=state.framework
+  if (!state.aboard || !registers.next?.furnished || !ceiling || !passage?.completedExit || !passage?.secured || state.held)
+    return refuse(state,"Entry requires the furnished next frame, the current ceiling occasion and completed PRETEND exit and securing.",{entry:null})
+  const eligible=qualification(state)
+  if (!eligible)
+    return refuse(state,"The ceiling, entry Lanterning Bug and passage must qualify on the same current revision and prospective Framing.",{entry:null})
+  return change(state,{entry:{...eligible,id:registers.entry.id,acquired:false,footings:footings.length,
+    pendingUnbuttoning:passage.pendingUnbuttoning}},"This next frame's entry qualifies in PRETEND. The Human must choose RE-STEP.")
 }
 
 export function stepFrame(state, geometry) {
@@ -167,10 +196,11 @@ export function stepFrame(state, geometry) {
   const {registers, frameIndex, footings, ribbon, ceiling, passage, entry, history} = state.framework
   if (footings.length < registers.capacity) return refuse(state, "RE-STEP requires the minimum TWO local Footings.")
   if (state.held) return refuse(state, "The current TERM is held. Finish the particular Fashioning first.")
-  if (entry?.id !== registers.entry?.id || !entry || !ceiling || !passage?.secured || entry.footings !== footings.length || !entry.closure.qualified) {
+  if (entry?.id !== registers.entry?.id || !entry || !ceiling || !passage?.secured || entry.footings !== footings.length || !entry.closure?.qualified || entry.acquired !== false) {
     return refuse(state, "RE-STEP refused: the separate next-frame entry condition is unsatisfied.")
   }
-  if (state.inhabitation && (entry.revision !== revisionOf(state) || !awakeFor(state, "ceiling") || !awakeFor(state, "entry"))) {
+  const eligible=qualification(state)
+  if (!eligible || entry.revision!==eligible.revision || entry.binding!==eligible.binding) {
     return refuse(state, "The earlier qualification must be renewed against the current authored revision.")
   }
   const standing = {

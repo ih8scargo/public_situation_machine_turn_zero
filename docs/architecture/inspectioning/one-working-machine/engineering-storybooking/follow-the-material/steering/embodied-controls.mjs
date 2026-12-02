@@ -17,7 +17,7 @@ const steps={
 export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull}) {
   const aperture=$("diorama"), controls=$("embodied-controls")
   const proof=$("embodied-proof"), surface=$("embodied-surface")
-  aperture.append(controls)
+  aperture.append(controls,$("embodied-disclosure"))
   drawing.setAttribute("role","group")
   aperture.after($("embodied-apron"))
   $("embodied-proof").append($("human-way"))
@@ -29,7 +29,17 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   $("embodied-other-route").href=location.pathname + (read().embodied.premise ? "" : "?at-rest")
   $("embodied-other-route").textContent=read().embodied.premise ? "Inaugural Toy Box" : "Regard expressly PRETEND AT REST"
   let full=initialFull, held=null, neighbor=null, notice="", keyPull=false, displacement=[0,0,0], labelMotion=0
-  let turnMotion=0, frameTime=null, approach=1
+  let turnMotion=0, frameTime=null, approach=1, withdrawnTerm=null
+  const disclosureOpen=term=>Boolean(term && withdrawnTerm!==term.id)
+  function setDisclosure(open,{focus=true}={}) {
+    const state=read()
+    const term=currentMaterial(state,geometry,origin).term
+    if (!term || full || activeScene()!=="ball" || state.embodied.phase!=="table") return
+    withdrawnTerm=open ? null : term.id
+    draw()
+    paint()
+    if (focus) $(open && !$("mobile-editor").hidden ? "mobile-text" : open ? "embodied-dismiss" : "embodied-reopen").focus({preventScroll:true})
+  }
   const take=()=>{
     if (read().computing.operation || read().embodied.phase!=="table") return
     $("mobile-cob").click()
@@ -88,6 +98,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   function hit(target,compare=false) {
     if (!target) return
     if (target.action==="step") step()
+    else if (target.action==="consoling") setDisclosure(true)
     else if (target.neighbor) {neighbor=target.neighbor;paint()}
     else if (target.registration && full) {
       if ($("human-inspection-tools").hidden) {
@@ -151,7 +162,10 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
         else hit(target)
       }
     } else if (intent==="key") {
-      if (data.key==="Escape") resolve("cancel",{})
+      if (data.key==="Escape") {
+        if (!$("embodied-surface").hidden) setDisclosure(false,{focus:false})
+        else resolve("cancel",{})
+      }
       else if (phase==="closed" && keyPull && data.key==="ArrowDown") {
         displacement=[0,-.2,0]
         draw()
@@ -163,7 +177,8 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
       else if (phase!=="closed" && data.key==="Home") orbit.reset()
       else if (phase!=="closed" && ["+","=","-"].includes(data.key)) orbit.scaleBy(data.key==="-" ? 1/1.18 : 1.18,true)
       else if (phase!=="closed" && data.key.startsWith("Arrow")) {
-        const moves={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}
+        const moves={ArrowLeft:[-20,0],ArrowRight:[20,0],
+          ArrowUp:[0,phase==="table" ? 20 : -20],ArrowDown:[0,phase==="table" ? -20 : 20]}
         orbit.orbit(...moves[data.key],data.shift)
       }
     }
@@ -203,6 +218,31 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     completeInspection.setActive(!completeInspection.active())
     draw()
     paint()
+  }
+  function bindDisclosureButton(id,activate) {
+    const button=$(id)
+    let touch=null
+    button.onclick=event=>{
+      if (event.pointerType!=="touch") activate()
+    }
+    button.onpointerdown=event=>{
+      if (event.pointerType==="touch") touch={id:event.pointerId,x:event.clientX,y:event.clientY}
+    }
+    button.onpointercancel=()=>{touch=null}
+    button.onpointerup=event=>{
+      if (touch?.id!==event.pointerId) return
+      const {x,y}=touch
+      touch=null
+      if (Math.hypot(event.clientX-x,event.clientY-y)<8) activate()
+    }
+  }
+  bindDisclosureButton("embodied-dismiss",()=>setDisclosure(false))
+  bindDisclosureButton("embodied-reopen",()=>setDisclosure(true))
+  bindDisclosureButton("embodied-return",()=>{orbit.reset();drawing.focus({preventScroll:true})})
+  surface.onkeydown=event=>{
+    if (event.key!=="Escape") return
+    event.preventDefault()
+    setDisclosure(false)
   }
   proof.ontoggle=paint
   function paint() {
@@ -249,13 +289,31 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     completeInspection.paint(full && !auxiliary)
     const material=currentMaterial(state,geometry,origin)
     const heldTerm=material.term?.id===state.held?.term
-    surface.hidden=auxiliary || full || !table || !material.term
+    const disclosure=$("embodied-disclosure")
+    disclosure.hidden=auxiliary || full || !table || !material.term
+    surface.hidden=disclosure.hidden || !disclosureOpen(material.term)
+    $("embodied-reopen").hidden=!surface.hidden
+    $("embodied-reopen").setAttribute("aria-expanded",String(!surface.hidden))
+    const purchase=view()?.consoling
+    alignPurchase(purchase)
+    surface.dataset.origin=purchase?.id ?? "AI:cob"
+    surface.dataset.term=material.term?.id ?? ""
+    surface.dataset.material=material.term?.material ?? ""
+    surface.dataset.revision=material.term?.revision ?? ""
+    $("embodied-flat").hidden=heldTerm && !$("mobile-editor").hidden
     $("embodied-flat").textContent=material.term?.text || material.term?.source?.title || ""
     $("embodied-flat").dataset.material=material.term?.material ?? ""
     $("embodied-flat").dataset.revision=material.term?.revision ?? ""
-    $("embodied-voice").textContent=heldTerm ? "COB · IN-Questioning-Menting · What shall this Stringing stand TOWARD?" : ""
+    $("embodied-voice").textContent=heldTerm ? "INTO · WITHIN · FROM the registered COB. JANUSITE connections shown in PRETEND. What shall this Stringing stand TOWARD?" :
+      "Retained material. JANUSITE connections shown in PRETEND."
     $("embodied-readback").textContent=JSON.stringify({...state.embodied, material,
       local:state.view, scope:"PRETEND · no actual receipts or acquisition"},null,2)
   }
-  return {paint, presentation:()=>({full,held,displacement,labelMotion,neighbor,approach}), resolve}
+  function alignPurchase(purchase) {
+    const disclosure=$("embodied-disclosure")
+    disclosure.style.setProperty("--purchase-x",((purchase?.edge ?? 300)/6)+"%")
+    disclosure.dataset.origin=purchase?.id ?? ""
+    disclosure.dataset.visiblePurchase=String(Boolean(purchase))
+  }
+  return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen}),resolve}
 }

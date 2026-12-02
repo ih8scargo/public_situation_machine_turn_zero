@@ -1,10 +1,9 @@
 import {add,near,scale} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {
-  bodyPlacement,composePretend,foldedNinth,registeredCamera,verifyConsumer,
+  bodyPlacement,foldedNinth,registeredCamera,verifyConsumer,
 } from "../../../../../constitutional-invariants/pretend-registration.mjs"
 import {bodyFrame} from "./embodied-geometry.mjs"
 import {currentTerm} from "./model.mjs"
-import {embodied,collarTransfer} from "./impression.mjs"
 import {bodyPaths} from "./embodied-drawing.mjs"
 import {recoveredCob} from "./registration.mjs"
 
@@ -24,7 +23,7 @@ const methods={
   body:"Inherited bodily office",comparison:"Provisional PRETEND",material:"Registered material course",
 }
 
-export function connectComplete({geometry,origin,theatre,read,draw,orbit,initial}) {
+export function connectComplete({geometry,origin,registeredPretend,read,draw,orbit,initial}) {
   const panel=$("complete-inspection")
   const selector=$("complete-thing")
   const disclosure=$("complete-detail")
@@ -32,8 +31,7 @@ export function connectComplete({geometry,origin,theatre,read,draw,orbit,initial
   let active=initial, selected=origin.standing.id, role="free", placement="table", fold=0
   function prepare() {
     if (model) return
-    model=composePretend(geometry,origin,theatre,direction=>
-      collarTransfer(geometry,embodied(geometry),direction,true).transfer)
+    model=registeredPretend()
     for (const item of [...model.records.map(r=>[r.id,r.name]),...renderedRecords]) {
       selector.add(new Option(item[1],item[0]))
     }

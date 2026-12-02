@@ -59,3 +59,8 @@ The implemented checks cover the named originating scope. Broader ordinary Human
 | **5 · Return and continuing appointed offices** | Recover one authorized previous Situationing and exact File File without inauguration, then perform one lawful local occasion or withdraw. Scope deferred Inscriptioning, observation, Shadowing, drift and external offices only when their authority and dependency have been resolved. |
 
 Each corrective return starts from the accepted protected predecessor, updates precise cross-references and the independent actual witness, and records unresolved or inapplicable scope. Existing integration and Human acceptance remain as specified by the standing process. The order places origin protection before a new ordinary surface. [Outstanding Appointmentings](appointmentings.md)
+
+
+## Third corrective succession
+
+The [third authority receipt](authority-operationing-succession.json) and [v3 independent expectations](expectations-v3.json) bind CI-139–142 to the exact second checkpoint. The [declaration](round.json) names the inherited dependency closure, applicable paths and actual ordinary verification. The workflow uses the existing status name with the unchanged GitHub Actions entry point. Local numerical postflight also runs the inherited Motor, Operating, RE-STEPPING and computation checks. Browser postflight includes the actual ordinary Human Using and independent refusal witness alongside both earlier constitutional suites. [Verification and existing administrative dependency](round-three-verification.md)
