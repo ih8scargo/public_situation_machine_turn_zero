@@ -25,3 +25,9 @@ The preserved [governing audit](https://github.com/ih8scargo/public_situation_ma
 The appointed constitutional-invariants locality gives the Hall one entry to rules spanning Operations, the Geometry RE-Surfacing Table, Architectural Inheritance, the Atlas and user acceptance. It indexes and relates their appointed sources. The existing two inheritance registers retain canonical historical Things, exact geometry and directed evidence. Prior R, AI, AX, AR, A, HU, REG, VWR, APL, DOL and EMB identifiers keep their scope. The accepted register governs traceability and independent verification by referencing those owners. A changed record here alone cannot re-appoint a Thing or alter the authoritative executable geometry. [Architectural Inheritance](../inspectioning/one-working-machine/architectural-accounting/ledger.md) · [Geometry Impact Ledger](../geometry/impact-ledger.md)
 
 The maintained public source archive remains in place. Private Correspondencing intake is cited by scope and digest. The 126 stable CI entries include the commissioned 105, the continuing offices under §22 and six additional inherited distinctions recovered during the audit. Twelve second-round records and four governing Operationing laws extend the original 126. Subsequent commissions inherit the current revision by reference. Each authorized scope requires preflight, the applicable mandatory checks and postflight.
+
+[Fourth corrective Engineering COMPOSEMENTING](round-four.md) · [Three new governing offices and existing identity extensions](coverage.md#fourth-corrective-coverage-update)
+
+[Fifth constitutional COMPOSEMENTING](round-five.md) · [Independent v5 expectations with same stable identities](expectations-v5.json)
+
+[Sixth constitutional refinement of 145 inherited invariants](round-six.md) · [Independent expectations v6](expectations-v6.json) · [Verification](round-six-verification.md)

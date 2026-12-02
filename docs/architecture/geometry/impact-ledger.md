@@ -255,3 +255,9 @@ The [embodied Relationings](../inspectioning/one-working-machine/engineering-sto
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective round · Stage apron and aperture, fixed and mobile Camera offices, exact remaining fitments](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+Fifth authorized local quarter-circle now feeds the ordinary held, retained and reciprocal material render. Independent native helix and refusal, unmounted split and surveyed support remain held in their original scopes. [Signed assembly export and measured limits](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning)
+
+Sixth distinguishes the local Footing advance from invariant Ground, ROOMING floor and Framinging. It carries the same registered Projectioning through TWO and FIVE, and resolves the evidentiary offices of the ideal HERE Fold and the direct Bridge–Cage comparison. [Signed dimensional and fit report](../constitutional-invariants/round-six-geometry.md)

@@ -199,3 +199,16 @@ Preserve **EN-VOLUMING**, **EN-VOLUMINGABLE**, **GROUNDING EN-STANDING-MENTING**
 ### December 1, 2026 · Originating conjoint embodiment
 
 Preserve **THE LAWFUL QUADRANGLING MENTING**, **ZEROETH Bearinging**, central **PINNING**, and both separately named FOUR × FOUR Squares. **XT TOWARD YT IS THE NOZZLE FOR THIS TURN.** **YT TOWARD YT IS THE NEW MATERIAL.** [Continuing appliance witness](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md)
+
+## Fifth constitutional morphology · 2 December 2026
+
+- **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING** is the continuing Thing.
+- **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING** reads **Gimbalizingingingable Pittoninging Pivoting-ON-ON Thing** in mixed case. The ING formations are THREE, TWO and ONE.
+- **UP ONE THROUGHBY OUT BY ONE** articulates the inherited signed displacement.
+- Protect **RE-SETTING THE LINE**, **RE-Referencing**, **RE-Fashioning**, **IN-Stringing-Mentings**, **OUT-Reading-Mentings**, **EN-Vizionizing-Menting**, **CO-SITUATIONING**, and **GROUNDING EN-STANDING-MENTING** in current material.
+
+Exact historical quotations, source records and identifiers retain their original morphology. [Human Appointmenting §TWO](../docs/architecture/constitutional-operationings/round-five-appointmenting.txt)
+
+## Sixth constitutional morphology · 2 December 2026
+
+Use **BUCKLING** and **RE-BUCKLING** for contemporary Human-facing Presentationing and maintained constitutional records. Preserve exact historical sources and necessary existing implementation identifiers. [Sixth Human Appointmenting §FOURTEEN](../docs/architecture/constitutional-operationings/round-six-appointmenting.txt)

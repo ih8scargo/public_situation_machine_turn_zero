@@ -346,3 +346,50 @@
 #geometry .complete-anchor { fill: #c7ac77; }
 #geometry .complete-tether { stroke: #e8d6a6; stroke-dasharray: 3 4; }
 #geometry .complete-refusal { fill: #edaa87; font-size: 12px; }
+
+
+/* The ordinary aperture and its attached reading surfaces share one responsive column. */
+.human-composition:has(#diorama[data-embodied][data-full="false"]) {
+  --aperture: min(100%, 52rem, max(17rem, calc(100svh - 8rem)));
+}
+.human-composition #diorama[data-embodied] #geometry { height: auto; aspect-ratio: 1; }
+#embodied-regard-buttons, #embodied-thing {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .4rem;
+  padding: .42rem .65rem; background: #172b25;
+}
+#embodied-regard-buttons[hidden], #embodied-thing[hidden] { display: none; }
+#embodied-regard-buttons button, #embodied-thing button { min-height: 2.5rem; touch-action: manipulation; }
+#embodied-thing { border-top: 1px solid #536850; color: #e7dab0; font-size: .84rem; }
+#embodied-thing output { flex: 1 1 14rem; }
+#embodied-author-label { display: grid; gap: .26rem; inline-size: min(100%, 17rem); color: #e7dab0; font-size: .8rem; }
+#embodied-author { min-height: 2.5rem; inline-size: 100%; padding-inline: .5rem; text-align: start; }
+#diorama[data-embodied="table"] #embodied-next { bottom: 2.4%; left: auto; right: 4%; transform: none; min-width: 0; }
+#geometry .embodied-stage { fill: #273e36; stroke: #829e82; stroke-width: 1.7; }
+#geometry .embodied-stage-opening { fill: #101c19; stroke: #f0cb86; stroke-width: 2; }
+#geometry .embodied-stage-closed { fill: #557157; stroke: #829e82; stroke-width: 1.4; }
+
+
+.human-composition:has(#diorama[data-embodied][data-full="false"][data-display="compact"]) { --aperture: min(78%, 37rem, max(15rem, calc(100svh - 8rem))); }
+#continuing-material { background:#172b25; padding:.5rem .65rem; color:#eadfbd; border-top:1px solid #60795e; }
+#continuing-material[hidden], #continuing-material [hidden], #assembly-comparison [hidden] { display:none; }
+.continuing-actions { display:flex; flex-wrap:wrap; align-items:end; gap:.45rem; }
+.continuing-actions button, .ordinary-qualification button, #ordinary-mouths { min-height:2.5rem; touch-action:manipulation; }
+.ordinary-qualification { display:flex; flex-wrap:wrap; gap:.4rem; }
+#ordinary-offices { display:flex; align-items:center; gap:.38rem .85rem; flex-wrap:wrap; padding-block:.4rem; }
+#ordinary-offices output { font-size:.83rem; overflow-wrap:anywhere; }
+#ordinary-staging-source { color:#d4d9b0; }
+#ordinary-two { color:#f3d18a; }
+#ordinary-five { color:#aee1d4; }
+#ordinary-local-standing { display:block; font-size:.82rem; }
+#geometry .ordinary-gallery-door { fill:#c5d3ab0d; stroke:#b2c4a3; stroke-width:1.6; }
+#geometry .ordinary-footing { fill:#b5a17020; stroke:#a3a45e; stroke-width:1.5; stroke-dasharray:4 3; pointer-events:none; }
+#geometry .ordinary-tunnel-direction { fill:none; stroke:#d1e8d4; stroke-width:2.3; }
+#geometry .ordinary-tunnel-mouths { fill:none; stroke:#b7c2a1; stroke-width:1.6; stroke-dasharray:3 3; }
+#term-securing-status { display:block; font-size:.82rem; }
+#reservation-detail { margin-top:.38rem; }
+#reservation-letters { max-height:9rem; overflow:auto; font-size:.78rem; }
+#assembly-data { max-height:15rem; overflow:auto; font-size:.72rem; }
+#geometry .ordinary-projectioning { fill:none; stroke:#f3d18a; stroke-width:3.1; }
+#geometry .ordinary-retained-material { fill:none; stroke:#99cabc; stroke-width:2.2; }
+#geometry .ordinary-projectioning-section { fill:#b6a76e52; stroke:#f3d18a; stroke-width:1.65; }
+#geometry .ordinary-assembly-geometry { fill:none; stroke:#9ee6d4; stroke-width:2; stroke-dasharray:4 3; pointer-events:none; }

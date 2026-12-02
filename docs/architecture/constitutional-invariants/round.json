@@ -1,34 +1,42 @@
 {
-  "id": "third-corrective-governing-operationing",
-  "governingMachineCheckpoint": "f337c85c1d1baeb7ea92b20c27a4dc103782259b",
-  "appointedRegister": "originating-relationings/3",
-  "appointment": "b3a0f04edea282c29e0d6b963155eda3a94afa600847891068fad63991600363",
-  "scope": "Register four governing Operationing laws, qualify current exact PRETEND evidence, and recover unobstructed ordinary Table Regarding and reversible COB disclosure.",
+  "id": "sixth-constitutional-local-succession-and-return",
+  "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
+  "appointedRegister": "originating-relationings/6",
+  "appointment": "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b",
+  "scope": "Constitutional local Footing succession, reciprocal same-material TWO/FIVE Regarding, signed occupied comparisons and disposable owner-bound retained Standing.",
   "affectedInvariants": [
-    "CI-006",
-    "CI-069",
-    "CI-074",
-    "CI-075",
-    "CI-076",
-    "CI-134",
-    "CI-138",
-    "CI-139",
-    "CI-140",
-    "CI-141",
-    "CI-142"
+    "CI-049",
+    "CI-058",
+    "CI-062",
+    "CI-082",
+    "CI-090",
+    "CI-096",
+    "CI-118",
+    "CI-123",
+    "CI-126",
+    "CI-129",
+    "CI-137",
+    "CI-142",
+    "CI-143"
   ],
   "earlierIdentities": [
-    "R77",
-    "R80",
-    "R81",
+    "R05",
+    "R08",
+    "R09",
     "R10",
-    "R13",
-    "R14",
-    "R22",
-    "HU-04",
-    "HU-05",
-    "EMB-02",
-    "EMB-08"
+    "R12",
+    "R20",
+    "R30",
+    "R58",
+    "R77–R83",
+    "N18",
+    "U13",
+    "CI-143–145",
+    "R59",
+    "CTG-025",
+    "CI-118",
+    "CI-119",
+    "CI-120"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -45,6 +53,7 @@
     "CI-012",
     "CI-013",
     "CI-014",
+    "CI-015",
     "CI-016",
     "CI-017",
     "CI-021",
@@ -68,6 +77,8 @@
     "CI-041",
     "CI-042",
     "CI-043",
+    "CI-044",
+    "CI-045",
     "CI-046",
     "CI-047",
     "CI-049",
@@ -98,6 +109,7 @@
     "CI-075",
     "CI-076",
     "CI-077",
+    "CI-078",
     "CI-079",
     "CI-080",
     "CI-081",
@@ -146,11 +158,14 @@
     "CI-134",
     "CI-135",
     "CI-136",
+    "CI-137",
     "CI-138",
     "CI-139",
     "CI-140",
     "CI-141",
-    "CI-142"
+    "CI-142",
+    "CI-143",
+    "CI-144"
   ],
   "movementLaws": [
     "M01",
@@ -166,9 +181,11 @@
     "M12"
   ],
   "consumingRoutes": [
-    "existing Bug-Eyed Ball ordinary ?at-rest → qualified Working Table, and unchanged inaugural entrance",
-    "existing Complete PRETEND Inspectioning and previous comparison routes",
-    "finite native material, exact PRETEND qualification and Motor succession"
+    "Existing ordinary Toy Box and PRETEND AT REST working Table",
+    "Existing complete reciprocal and fourth witnesses",
+    "Ordinary held/material return, display and addressed PRETEND assembly in the same Ball",
+    "Ordinary TWO and FIVE, local Footing qualification, original material and subsequent RE-Fashioning",
+    "Opt-in ordinary own Tuple Ship Return and RE-BUCKLING on loopback"
   ],
   "verification": [
     "preflight",
@@ -180,28 +197,44 @@
     "pretend-composition",
     "pretend-actual-consumer",
     "operationing-laws",
-    "ordinary-regarding-refusals"
+    "ordinary-regarding-refusals",
+    "furnishmenting-laws",
+    "ordinary-coming-aboard",
+    "fifth-signed-assembly-and-material",
+    "fifth-ordinary-continuity",
+    "sixth-derived-geometry-and-refusals",
+    "sixth-ordinary-pointer-touch",
+    "sixth-disposable-retained-standing"
   ],
   "fitments": [
-    "Seven round-two outstanding fitted or constitutive correspondences remain held",
-    "Actual geometry and material supplying the complete ENABLING-MENTING remain open",
-    "Native Pan refusal, Bridge separation and actual stock transfer remain registered"
+    "Shared SEAM-to-Stage and cursor material fit YELLOW",
+    "Retained round-two fitted/constitutive inventory",
+    "Accumulated ordinary material Projectioning and actual loaded COB DEFORMATIONING YELLOW",
+    "Computed finite section and disclosed mounted sweep refusal; no physical acquisition",
+    "Ideal HERE comparison and ordered Bridge/Cage role classification",
+    "Protected station-24 Seat Pan refusal retained",
+    "Separate signed and durable computational routes YELLOW where they require actual stock or production identity"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-three.md#pre-round-circumambulationing",
-    "after": "round-three.md#post-round-circumambulationing"
+    "before": "round-six.md#pre-round-circumambulationing",
+    "after": "round-six.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
+    "docs/architecture/constitutional-operationings/",
     "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/",
     "AGENTS.md",
-    "docs/architecture/constitutional-operationings/README.md",
     "docs/architecture/geometry/README.md",
     "docs/architecture/geometry/impact-ledger.md",
     "docs/architecture/inspectioning/README.md",
     "docs/architecture/inspectioning/one-working-machine/README.md",
     "docs/architecture/inspectioning/one-working-machine/verification.md",
-    "docs/architecture/inspectioning/one-working-machine/circumambulationing.md"
-  ]
+    "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+    "docs/architecture/inspectioning/one-working-machine/architectural-accounting/ledger.md",
+    "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+    "bin/psm-regard"
+  ],
+  "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
+  "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8"
 }
