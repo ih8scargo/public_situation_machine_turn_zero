@@ -346,3 +346,24 @@
 #geometry .complete-anchor { fill: #c7ac77; }
 #geometry .complete-tether { stroke: #e8d6a6; stroke-dasharray: 3 4; }
 #geometry .complete-refusal { fill: #edaa87; font-size: 12px; }
+
+
+/* The ordinary aperture and its attached reading surfaces share one responsive column. */
+.human-composition:has(#diorama[data-embodied][data-full="false"]) {
+  --aperture: min(100%, 52rem, max(17rem, calc(100svh - 8rem)));
+}
+.human-composition #diorama[data-embodied] #geometry { height: auto; aspect-ratio: 1; }
+#embodied-regard-buttons, #embodied-thing {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .4rem;
+  padding: .42rem .65rem; background: #172b25;
+}
+#embodied-regard-buttons[hidden], #embodied-thing[hidden] { display: none; }
+#embodied-regard-buttons button, #embodied-thing button { min-height: 2.5rem; touch-action: manipulation; }
+#embodied-thing { border-top: 1px solid #536850; color: #e7dab0; font-size: .84rem; }
+#embodied-thing output { flex: 1 1 14rem; }
+#embodied-author-label { display: grid; gap: .26rem; inline-size: min(100%, 17rem); color: #e7dab0; font-size: .8rem; }
+#embodied-author { min-height: 2.5rem; inline-size: 100%; padding-inline: .5rem; text-align: start; }
+#diorama[data-embodied="table"] #embodied-next { bottom: 2.4%; left: auto; right: 4%; transform: none; min-width: 0; }
+#geometry .embodied-stage { fill: #273e36; stroke: #829e82; stroke-width: 1.7; }
+#geometry .embodied-stage-opening { fill: #101c19; stroke: #f0cb86; stroke-width: 2; }
+#geometry .embodied-stage-closed { fill: #557157; stroke: #829e82; stroke-width: 1.4; }

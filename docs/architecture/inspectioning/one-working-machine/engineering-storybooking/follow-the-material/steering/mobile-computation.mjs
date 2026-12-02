@@ -311,5 +311,16 @@ export function connectComputing({geometry, read, apply, inspect}) {
   }
 
   $("computing").hidden = false
-  return {paint}
+  function acceptDirectEdit(author,text) {
+    const prior=read()
+    const next=author(prior,geometry,text)
+    if (next===prior) return false
+    editor=true
+    $("mobile-transcript").value=""
+    apply(next)
+    $("mobile-text").focus({preventScroll:true})
+    $("mobile-text").setSelectionRange(text.length,text.length)
+    return true
+  }
+  return {paint,acceptDirectEdit}
 }

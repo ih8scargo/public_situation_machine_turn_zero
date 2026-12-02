@@ -1231,7 +1231,7 @@ async function load() {
           $("diorama").dataset.embodied="closed"
           completeInspection=connectComplete({geometry,origin,registeredPretend,read:()=>state,draw:renderDrawing,orbit,initial:completeRoute})
           embodiedControls=connectEmbodied({...shared,drawing,theatre,origin,completeInspection,initialFull:completeRoute,view:()=>scene==="ball"?embodiedView:null,
-            project, draw:renderDrawing,orbit,register:registered,activeScene:()=>scene,
+            project, draw:renderDrawing,orbit,register:registered,activeScene:()=>scene,acceptDirectEdit:mobile.acceptDirectEdit,
             seeBall:()=>{view("ball");render()}})
         }
       }
