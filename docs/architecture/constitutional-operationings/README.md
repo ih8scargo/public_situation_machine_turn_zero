@@ -38,3 +38,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Fifth constitutional succession](fifth-constitutional-succession.md) · [Proposed constitutional Prepositioning Register](prepositioning-register.md)
 
 [Sixth constitutional succession · retained ROOMING, TWO/FIVE and RE-BUCKLING](sixth-constitutional-succession.md) · [Exact Sixth Human Appointmenting](round-six-appointmenting.txt)
+
+[Seventh constitutional succession · conjoint embodied Standing, Lanterning TWO and the COB through EIGHTH](seventh-constitutional-succession.md) · [Exact Seventh Appointmenting](round-seven-appointmenting.txt)

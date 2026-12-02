@@ -203,3 +203,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Fifth ordinary continuity, material and protected refusal verification](../../constitutional-invariants/round-five-verification.md)
 
 [Sixth independent geometry, ordinary pointer/touch and disposable Return witnesses](../../constitutional-invariants/round-six-verification.md)
+
+[Seventh Protection Register, actual pointer/touch, inherited custody and deliberate violations](../../constitutional-invariants/round-seven-verification.md)

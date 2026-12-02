@@ -164,3 +164,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Fifth assembly · A/B, coiling, Cloth and finite SEAM](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning). The appointed local quarter-circle and historical helix retain separate metrics.
 
 [Sixth signed geometry and occupied comparisons](../constitutional-invariants/round-six-geometry.md) · [Current Sixth Constitutional Operationings](../constitutional-operationings/sixth-constitutional-succession.md)
+
+[Seventh signed embodiment, Collar, aperture-relative illumination and HERE reach](../constitutional-invariants/round-seven-embodiment.md) · [Seventh maintained Operationings](../constitutional-operationings/seventh-constitutional-succession.md)

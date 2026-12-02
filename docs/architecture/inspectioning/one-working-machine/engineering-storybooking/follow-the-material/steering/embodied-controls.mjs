@@ -3,9 +3,10 @@ import {depart,enter} from "./inhabit.mjs"
 import {bindEmbodiedGestures} from "./embodied-interaction.mjs"
 import {authorAtCob, beginOrdinaryStringing, currentMaterial, eligibleCobEdit, sealOrdinaryTerm, stageLocalFooting, termTurn,
   inauguralAct, nearCourse, openEmbodied, remeasure, restandNeighbor, turnDoors} from "./embodied-use.mjs"
-import {ordinaryReferences, retainedOrdinaryTerms, stagingSource} from "./sixth-ordinary.mjs"
+import {nextLocalFootingSource, ordinaryReferences, retainedOrdinaryTerms, stagingSource} from "./sixth-ordinary.mjs"
 import {r59Stands,tunnelingReadings,upOnePair} from "./sixth-geometry.mjs"
 import {tabSource} from "./embodied-geometry.mjs"
+import {installLanterning} from "./seventh-lanterning.mjs"
 
 const $=id=>document.getElementById(id)
 const steps={
@@ -22,7 +23,9 @@ const steps={
 export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull,acceptDirectEdit,openPrepared,registeredAssembly,custodyStatus}) {
   const aperture=$("diorama"), controls=$("embodied-controls")
   const proof=$("embodied-proof"), surface=$("embodied-surface")
-  aperture.append(controls,$("embodied-disclosure"),$("embodied-regard-buttons"),$("embodied-thing"),$("continuing-material"))
+  aperture.append(controls,$("embodied-disclosure"),$("embodied-regard-buttons"),$("embodied-thing"),$("continuing-material"),
+    $("seventh-regarding"),$("seventh-embodiment"))
+  const lanterning=installLanterning({node:$("seventh-lanterning"),read,apply})
   drawing.setAttribute("role","group")
   aperture.after($("embodied-apron"))
   $("embodied-proof").append($("human-way"))
@@ -31,6 +34,53 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   const terms=$("retained-term")
   let retainedKey=""
   let compact=false, regarded=null, showMouths=false, footingNotice=""
+  let seventhSubject=null, eighthReciprocal=false, glassReciprocal=false, prospectiveGlass=false
+  let bodyRegistration=null, previousOrdinaryOrbit=null
+  function repaintRegarding() { draw();paint() }
+  $("seventh-regarding").ontoggle=()=>{
+    if (!$("seventh-regarding").open) {
+      seventhSubject=null
+      eighthReciprocal=glassReciprocal=prospectiveGlass=false
+    }
+    repaintRegarding()
+  }
+  $("seventh-letter").ontoggle=repaintRegarding
+  $("seventh-embodiment").ontoggle=async()=>{
+    if (!$("seventh-embodiment").open) {
+      if (previousOrdinaryOrbit) orbit.restore(previousOrdinaryOrbit)
+      previousOrdinaryOrbit=null
+      repaintRegarding()
+      return
+    }
+    if (!bodyRegistration) {
+      try {
+        const module=await import("./seventh-embodiment.mjs")
+        bodyRegistration={inspect:module.seventhEmbodiment,source:await module.loadSeventhEmbodiment()}
+      } catch (error) {
+        $("seventh-embodiment-reading").textContent=error.message
+        return
+      }
+    }
+    if ($("seventh-embodiment").open && !previousOrdinaryOrbit) {
+      previousOrdinaryOrbit=orbit.snapshot()
+      orbit.reset()
+    }
+    repaintRegarding()
+  }
+  for (const part of ["hip","head","aperture"]) $("seventh-embodiment-"+part).onchange=repaintRegarding
+  $("seventh-eighth-reciprocal").onclick=()=>{eighthReciprocal=!eighthReciprocal;repaintRegarding()}
+  $("seventh-glass-reciprocal").onclick=()=>{glassReciprocal=!glassReciprocal;repaintRegarding()}
+  $("seventh-glass-prospective").onclick=()=>{prospectiveGlass=!prospectiveGlass;repaintRegarding()}
+  function seventhPresentation(state,material) {
+    if (state.embodied.phase!=="table" || !bodyRegistration || !$("seventh-embodiment").open) return null
+    const target=state.grounding[state.view.pocket]
+    const retained=retainedOrdinaryTerms(state,target?.room)
+    const retainedTerm=retained.find(term=>term.id===regarded) ?? (material.term?.secured ? material.term : null) ?? retained.at(-1)
+    return bodyRegistration.inspect(geometry,origin,bodyRegistration.source,{
+      hip:Number($("seventh-embodiment-hip").value),head:Number($("seventh-embodiment-head").value),
+      apertureTurn:Number($("seventh-embodiment-aperture").value),term:material.term ?? retainedTerm,retainedTerm,projection:material.projection,
+    })
+  }
   $("retained-term").onchange=()=>{
     const state=read()
     if (state.embodied.localSuccessions?.length || state.held) {
@@ -150,6 +200,12 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     if (target.action==="step") step()
     else if (target.action==="consoling") setDisclosure(true)
     else if (target.action==="author") authorInput.focus({preventScroll:true})
+    else if (target.seventh) {
+      seventhSubject=target.seventh
+      eighthReciprocal=false
+      glassReciprocal=false
+      repaintRegarding()
+    }
     else if (target.readback) inspectThing(target)
     else if (target.neighbor) {neighbor=target.neighbor;paint()}
     else if (target.registration && full) {
@@ -415,6 +471,39 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     $("embodied-voice").textContent=heldTerm ? "INTO · WITHIN · FROM the registered COB. JANUSITE connections shown in PRETEND. What shall this Stringing stand TOWARD?" :
       "Retained material. JANUSITE connections shown in PRETEND."
     paintContinuity(state,material,table && !full && !auxiliary)
+    $("seventh-embodiment").hidden=auxiliary || full || !table
+    const embodied=view()?.embodiment
+    $("seventh-embodiment-data").textContent=embodied ? JSON.stringify(embodied) : ""
+    if (embodied) {
+      const {pointing,bodilyReach,material}=embodied.reach
+      const extent=value=>Number.isFinite(value) ? value.toFixed(3) : "YELLOW"
+      $("seventh-embodiment-reading").textContent="HERE-side Pointing "+extent(pointing.extent)+
+        " · archived shoulder to held Needle "+extent(bodilyReach.heldNeedle?.shoulder_distance)+
+        (material ? " · appointed material "+extent(material.placedExtent)+
+          " · developed "+extent(material.developed)+" · projected chord "+extent(material.projectedChord) : "")+
+        " · occupied fitting YELLOW."
+    }
+    $("seventh-regarding").hidden=auxiliary || full || !table
+    const encounter=view()?.encounter
+    const glass=view()?.glass
+    $("seventh-regarding-data").textContent=JSON.stringify({encounter:encounter ?? null,glass:glass ?? null})
+    $("seventh-regarding-guide").hidden=Boolean(encounter)
+    $("seventh-eighth-reading").textContent=encounter ?
+      encounter.relation+" · "+encounter.ordered.find(office=>office.startsWith("EIGHTH"))+
+      " · COB OUT-Reading-Menting · "+encounter.subject.name+" · "+encounter.subject.office : ""
+    $("seventh-eighth-reciprocal").hidden=!encounter
+    $("seventh-glass").hidden=!glass
+    $("seventh-glass-reading").textContent=glass ?
+      "Regard "+glass.subject.name+" THROUGH "+glass.reference.name+" · "+glass.reference.section+
+      " · loaded fit YELLOW" : ""
+    $("seventh-glass-prospective").setAttribute("aria-pressed",String(Boolean(glass?.prospective)))
+    $("seventh-letter").hidden=auxiliary || full || !table
+    const letter=view()?.letter
+    $("seventh-letter-data").textContent=letter ? JSON.stringify(letter) : ""
+    $("seventh-letter-reading").textContent=letter ? (letter.authored ?
+      letter.authored.roles.standing+" · "+letter.authored.letter+" · "+letter.authored.id+" · "+letter.authored.source+
+        " · Quilling → CUBICAL Letter Cage → COB Pointing → Doll’s Toes → Collar purchase and Sail Cloth" :
+      "Native R · "+letter.native.id+" · lead and trailing Toe addresses, upper carriage without Stitching. Type R to inspect your particular tracing.") : ""
     const assembly=$("assembly-family").value
     $("assembly-comparison").hidden=phase==="closed" || full || auxiliary
     $("assembly-sample-label").hidden=!["seam","cloth"].includes(assembly)
@@ -426,6 +515,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   }
   function paintContinuity(state,material,visible) {
     $("continuing-material").hidden=!visible
+    lanterning.paint(state,visible)
     const {target}=reading(state,geometry)
     const references=ordinaryReferences(state,geometry,target)
     const retained=retainedOrdinaryTerms(state,target?.room)
@@ -466,7 +556,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     $("depart-standing").textContent=state.aboard ? "Leave the Machine" : "Return to the Machine"
     $("seal-particular-term").hidden=!visible || material.term?.id!==state.held?.term || !material.term?.text?.trim()
     $("seal-particular-term").disabled=!state.aboard || Boolean(state.computing.operation)
-    $("qualify-local-footing").hidden=$("seal-particular-term").hidden || localSuccessions.length>=state.framework.registers.capacity ||
+    $("qualify-local-footing").hidden=$("seal-particular-term").hidden || !nextLocalFootingSource(state,geometry) ||
       localSuccessions.some(item=>item.pocket===target?.key)
     $("qualify-local-footing").disabled=$("seal-particular-term").disabled || qualified
     $("qualify-local-footing").textContent=qualified ? "Local Footing qualified · PRETEND" : "Qualify local Footing"
@@ -509,5 +599,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     disclosure.dataset.visiblePurchase=String(Boolean(purchase))
   }
   return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen,selectedThing,regarded,showMouths,
-    assembly:$("assembly-family").value,sample:$("assembly-sample").valueAsNumber,canAuthor:ownCustody()}),resolve}
+    assembly:$("assembly-family").value,sample:$("assembly-sample").valueAsNumber,canAuthor:ownCustody(),
+    seventh:{enabled:$("seventh-regarding").open,subject:seventhSubject,eighthReciprocal,glassReciprocal,prospectiveGlass,
+      letter:$("seventh-letter").open,embodiment:seventhPresentation(read(),currentMaterial(read(),geometry,origin))}}),resolve}
 }

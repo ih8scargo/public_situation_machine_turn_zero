@@ -22,7 +22,7 @@ DIORAMA = "assets/js/workshop/floatationing/"
 FILES = {
     ENTRY + "/" + name for name in ("index.html", "model.mjs", "projectioning.mjs", "reservations.mjs", "assembly-comparison.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs",
         "prospective.mjs", "impression.mjs", "local-field-note.txt", "inhabit.mjs", "closure.mjs",
-        "deformation.mjs", "orbit.mjs", "reciprocal.mjs", "computation.mjs", "mobile-computation.mjs", "computation.css", "harbor.mjs", "harbor-controls.mjs", "appliance.mjs", "appliance.css", "registration.json", "registration.mjs", "inspection-controls.mjs", "theatre.mjs", "theatre-controls.mjs", "embodied-geometry.mjs", "embodied-use.mjs", "embodied-interaction.mjs", "embodied-controls.mjs", "embodied-drawing.mjs", "complete-inspection.mjs", "sixth-custody.mjs", "sixth-geometry.mjs", "sixth-ordinary.mjs")
+        "deformation.mjs", "orbit.mjs", "reciprocal.mjs", "computation.mjs", "mobile-computation.mjs", "computation.css", "harbor.mjs", "harbor-controls.mjs", "appliance.mjs", "appliance.css", "registration.json", "registration.mjs", "inspection-controls.mjs", "theatre.mjs", "theatre-controls.mjs", "embodied-geometry.mjs", "embodied-use.mjs", "embodied-interaction.mjs", "embodied-controls.mjs", "embodied-drawing.mjs", "complete-inspection.mjs", "sixth-custody.mjs", "sixth-geometry.mjs", "sixth-ordinary.mjs", "seventh-regarding.mjs", "seventh-embodiment.mjs", "seventh-lanterning.mjs")
 } | {
     ARCHITECTURE + "constitutional-invariants/origin-registration.mjs",
     ARCHITECTURE + "constitutional-invariants/expectations.json",
@@ -31,6 +31,7 @@ FILES = {
     ARCHITECTURE + "constitutional-invariants/pretend-registration.mjs",
     ARCHITECTURE + "inspectioning/machine-atlas/third/measurements.json",
     ARCHITECTURE + "inspectioning/machine-atlas/third/joints-witness.json",
+    ARCHITECTURE + "inspectioning/machine-atlas/third/human/body-witness.json",
     ARCHITECTURE + "inspectioning/one-working-machine/operating-witness.json",
     ARCHITECTURE + "inspectioning/one-working-machine/motor-witness.json",
     ARCHITECTURE + "geometry/diagrams/opening-slice-projection-v15-witness.json",
@@ -39,8 +40,8 @@ FILES = {
     ARCHITECTURE + "inspectioning/machine-atlas/third/ninth-plates/measurements.json",
     ARCHITECTURE + "inspectioning/mixing-chamber-witness.json",
     ARCHITECTURE + "inspectioning/one-working-machine/composition.json",
-} | {"assets/js/elementary_opening.js"} | {
-    DIORAMA + name for name in ("renderer.js", "aperture.js", "inspection.js")
+} | {"assets/js/elementary_opening.js", "priv/floatationing/lanterning.json"} | {
+    DIORAMA + name for name in ("renderer.js", "aperture.js", "inspection.js", "lanterning.js")
 }
 
 

@@ -5,6 +5,7 @@ import {bodyFrame,openingTab,workingTable} from "./embodied-geometry.mjs"
 import {currentMaterial,eligibleCobEdit} from "./embodied-use.mjs"
 import {retainedOrdinaryTerms,stagingSource} from "./sixth-ordinary.mjs"
 import {tunnelingReadings} from "./sixth-geometry.mjs"
+import {eighthEncounter,eighthOffice,embodimentViewing,footingSubjects,glassComparison,letterContinuity,letterSubject,tableSubject} from "./seventh-regarding.mjs"
 import {recoveredCob} from "./registration.mjs"
 import {approachPoint} from "./theatre.mjs"
 
@@ -62,7 +63,7 @@ function ring(center,right,up,radius) {
 export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement,registeredAssembly}) {
   const registration = squareUse(origin,"ordinary renderer")
   const {phase,viewing}=state.embodied
-  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing,regarded,showMouths,assembly,sample,canAuthor}=controls
+  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing,regarded,showMouths,assembly,sample,canAuthor,seventh}=controls
   const door=theatre.gallery[viewing]
   const table=workingTable(geometry,theatre.gallery[0])
   const material=currentMaterial(state,geometry,origin)
@@ -70,7 +71,7 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
   const localEye=theatre.eye
   const body=state.appliance.exchange
   const candidates=[]
-  let camera,consoling=null, fixedTable=null
+  let camera,consoling=null, fixedTable=null, encounter=null, glass=null, letter=null
   let office = {revision, chart:originChart, cameraRole:"section-comparison", id:"section-regarding",
     ceiling:origin.references.ceiling, appointsCeiling:false}
   const useTable=phase==="table"
@@ -110,7 +111,11 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     const aim=origin.monitor.origin
     camera=orbit.camera(add(aim,[5,4,6]),aim,1.8)
   }
-  const expectedRole=phase==="closed" ? "opening-specimen" : full ? "transient-regarding" :
+  if (seventh.embodiment && !full && useTable) {
+    camera=embodimentViewing(seventh.embodiment.paths,orbit)
+    office={revision,chart:"Seventh signed native source fit",cameraRole:"transient-regarding",id:"seventh-embodied-regarding"}
+  }
+  const expectedRole=seventh.embodiment && !full && useTable ? "transient-regarding" : phase==="closed" ? "opening-specimen" : full ? "transient-regarding" :
     useTable ? (orbit.atRest() ? "native-table" : "transient-regarding") :
       ["exterior","theatre-puffed"].includes(phase) ? "section-comparison" : "addressed-door"
   verifyCameraUse(camera,office,"ordinary renderer",expectedRole)
@@ -134,7 +139,7 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     if (at.depth<=near || at.x<=12 || at.x>=588 || at.y<=12 || at.y>=588) return null
     svg("circle",{cx:at.x,cy:at.y,r:14,class:"embodied-consoling-purchase","data-embodied-key":id,
       tabindex:0,role:"button","aria-label":label,...attributes})
-    candidates.push({id,points:[point],screenPurchase:17,...intent})
+    candidates.push({id,points:[point],screenPurchase:Number(attributes.r ?? 14)+3,...intent})
     return at
   }
   function cobSkin(cob,particular=null,ordinaryOpening=false) {
@@ -329,7 +334,7 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       const finite=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>
         finiteSection(registered.chart,registered.profile,.5,u*registered.profile[0],v*registered.profile[1]))
       if (finite.every(Boolean)) course(finite,camera,"ordinary-projectioning-section",true,{"data-finite-section":registered.term})
-      purchaseAt("projection-address",midpoint.curved,"Inspect the material address HALF",
+      if (!seventh.enabled) purchaseAt("projection-address",midpoint.curved,"Inspect the material address HALF",
         {"data-reservation-address":registered.term,"data-source-q":.5},
         {readback:"HALF · "+registered.term+" · revision "+registered.revision+" · registered quarter-circle, PRETEND occupied joins."})
     }
@@ -347,6 +352,59 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       const section=placement.through.vertices.map(table.place)
       course(section,camera,"embodied-body-comparison",true,{"data-ordinary-janusite":placement.through.section,
         "data-scope":fitment})
+    }
+    if (seventh.letter || seventh.enabled) {
+      const current=letterContinuity(geometry,origin,material.term,target)
+      const selected=placements.find(item=>item.term.id===regarded)?.term
+      const earlier=selected && selected.id!==material.term?.id ?
+        letterContinuity(geometry,origin,selected,state.grounding[selected.secured.placement.pocketing]).authored : null
+      letter={...current,earlier}
+      if (seventh.letter) for (const traced of [letter.authored,letter.earlier]) {
+        if (!traced) continue
+        course(traced.path,camera,"seventh-letter",false,{"data-seventh-letter":traced.id,
+          "data-seventh-letter-stage":traced.roles.rezippered ? "SIXTH" : "SEVENTH",
+          "data-seventh-letter-source":traced.source,"data-seventh-letter-revision":traced.revision})
+      }
+    }
+    if (seventh.enabled) {
+      const shoes=localSuccessions.map(footing=>footingSubjects(geometry,footing))
+      const examined=letter && letterSubject(letter.earlier ? {authored:letter.earlier} : letter)
+      const standingTable=tableSubject(geometry,table)
+      const subjects=[standingTable,...shoes.map(([footing])=>footing),examined].filter(Boolean)
+      const selected=subjects.find(subject=>subject.id===seventh.subject?.id &&
+        subject.revision===seventh.subject.revision && subject.source===seventh.subject.source)
+      if (selected) {
+        encounter=eighthEncounter({subject:selected,direction:seventh.eighthReciprocal ? "ZERO TO NINE" : "NINE TO ZERO",
+          origin,cob,pointing:placement.pointing,table,
+          purchase:selected===standingTable ? selected.paths[0][seventh.subject.address] : selected.point,intermediates:[
+            "NINTH",eighthOffice,"SEVENTH",origin.standing.id,origin.here.id,origin.zeroeth.id,
+          ]})
+        const pair=shoes.find(([footing])=>footing?.id===selected.id)
+        if (pair) glass=glassComparison(pair,seventh.glassReciprocal,seventh.prospectiveGlass)
+      }
+      if (encounter) for (const [index,path] of encounter.flat.world.entries())
+        course(path,camera,"seventh-source",false,{"data-seventh-flat":encounter.subject.id,
+          "data-seventh-flat-path":index,"data-seventh-flat-revision":encounter.flat.revision,"data-seventh-flat-source":encounter.flat.source})
+      if (glass) {
+        for (const [record,style] of [[glass.reference,"seventh-reference"],[glass.subject,"seventh-source"]])
+          for (const path of record.paths)
+            course(path,camera,style,false,{"data-seventh-glass-source":record.id,"data-seventh-glass-revision":record.revision})
+        if (glass.prospective) for (const path of glass.prospective.paths)
+          course(path,camera,"seventh-prospective",false,{"data-seventh-prospective":glass.prospective.support})
+      }
+      for (const subject of subjects) {
+        const points=subject===standingTable ? subject.paths[0] : [subject.point]
+        const visible=points.map((point,index)=>({point,index,at:project(point,camera,600)}))
+          .filter(({at})=>at.depth>near && at.x>22 && at.x<578 && at.y>22 && at.y<578)
+          .sort((a,b)=>Math.hypot(a.at.x-300,a.at.y-300)-Math.hypot(b.at.x-300,b.at.y-300))
+        const anchor=visible[0]
+        if (!anchor) continue
+        const at=purchaseAt("seventh:"+subject.id,anchor.point,"Point toward "+subject.name,
+          {r:20,"data-seventh-purchase":subject.id,"data-seventh-purchase-address":anchor.index,"data-seventh-purchase-revision":subject.revision},
+          {seventh:{id:subject.id,revision:subject.revision,source:subject.source,address:anchor.index}})
+        if (at) text(at.x+(at.x>490?-17:17),at.y-15,subject.name,{
+          "text-anchor":at.x>490?"end":"start",class:"embodied-caption","data-seventh-label":subject.id})
+      }
     }
     cobSkin(cob,material.term)
     course([cob.origin,table.place(placement.pointing.toward)],camera,"embodied-pointer",false,
@@ -398,10 +456,13 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       show(view.seam.seam.endpoints)
     }
   }
+  const embodiment=seventh.embodiment
+  if (embodiment && !full && useTable) for (const path of embodiment.paths)
+    course(path.points,camera,"seventh-embodied",false,{"data-seventh-embodiment":path.id,"data-seventh-role":path.role})
   drawing.dataset.constitutionalView=JSON.stringify({camera,office,registration,fixedTable})
   drawing.dataset.embodiedPhase=phase
   drawing.dataset.seam=phase==="exterior"?"closed":phase==="closed"?"unregarded":"represented"
   drawing.dataset.cobStation=useTable?"UP ONE":""
   const pixels=drawing.getBoundingClientRect().width
-  return {camera,office,registration,targets:candidates,expectedRole,tolerance:pixels ? 600*6/pixels : 6,table,origin,consoling}
+  return {camera,office,registration,targets:candidates,expectedRole,tolerance:pixels ? 600*6/pixels : 6,table,origin,consoling,encounter,glass,letter,embodiment}
 }

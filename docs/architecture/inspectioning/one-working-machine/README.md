@@ -141,3 +141,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Fifth ordinary two-TERM continuity and PRETEND assembly](../../constitutional-invariants/round-five.md)
 
 [Sixth pre-Round baseline, continuing ordinary Using and bounded Return](../../constitutional-invariants/round-six.md)
+
+[Seventh pre-Round baseline, ordinary COB and reciprocal Glass](../../constitutional-invariants/round-seven.md)

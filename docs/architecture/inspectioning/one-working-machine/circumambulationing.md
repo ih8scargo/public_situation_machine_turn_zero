@@ -122,3 +122,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Fifth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-five.md)
 
 [Sixth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-six.md)
+
+[Seventh pre- and post-Round Circumambulationing](../../constitutional-invariants/round-seven.md)

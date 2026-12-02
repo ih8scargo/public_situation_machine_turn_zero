@@ -35,6 +35,15 @@ export function retainedOrdinaryTerms(state, room) {
     .sort((left,right)=>(left.secured.sequence ?? 0)-(right.secured.sequence ?? 0))
 }
 
+// The inherited finite station register furnishes the two qualified examples.
+export function nextLocalFootingSource(state, geometry) {
+  const {registers, frameIndex} = state.framework
+  const transition = geometry.operating.assembly.transitions[frameIndex]
+  const count = (state.embodied.localSuccessions ?? []).filter(item => item.framing.id === registers.current.id).length
+  const station = transition?.footingStations[count]
+  return geometry.operating.assembly.footings.find(item => item.station === station && item.parent === transition?.predecessor) ?? null
+}
+
 export function qualifyLocalFooting(state, geometry, target, turn) {
   const term = currentTerm(state)
   const {registers, frameIndex} = state.framework
@@ -42,15 +51,14 @@ export function qualifyLocalFooting(state, geometry, target, turn) {
   const ordinal = previous.length + 1
   if (!state.aboard || state.computing.operation || !turn || target?.key !== state.held?.pocket ||
       !term?.text.trim() || term.extent.interimTail.distance > target.limit - .10 ||
-      ordinal > registers.capacity || previous.some(item => item.pocket === target.key)) return null
+      previous.some(item => item.pocket === target.key)) return null
   const next = pocket(geometry,state.view.index,{room:target.room,tail:term.extent.interimTail.distance,pocketOrdinal:target.ordinal})
   if (!next || state.grounding[next.key]) return null
   const {assembly, appointments} = geometry.operating
   const transition = assembly.transitions[frameIndex]
-  if (!transition) return null
-  const station = transition.footingStations[ordinal-1]
-  const inherited = assembly.footings.find(footing => footing.station === station && footing.parent === transition.predecessor)
+  const inherited = nextLocalFootingSource(state,geometry)
   if (!inherited) return null
+  const station = inherited.station
   const references = ordinaryReferences(state,geometry,target)
   const lastDistance = previous.at(-1)?.sourceInterval[1] ?? 0
   const length = sourceLength(ordinal)

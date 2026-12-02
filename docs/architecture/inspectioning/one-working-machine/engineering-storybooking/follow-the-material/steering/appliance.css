@@ -393,3 +393,28 @@
 #geometry .ordinary-retained-material { fill:none; stroke:#99cabc; stroke-width:2.2; }
 #geometry .ordinary-projectioning-section { fill:#b6a76e52; stroke:#f3d18a; stroke-width:1.65; }
 #geometry .ordinary-assembly-geometry { fill:none; stroke:#9ee6d4; stroke-width:2; stroke-dasharray:4 3; pointer-events:none; }
+
+#seventh-regarding, #seventh-embodiment {
+  border-top: 1px solid #536850;
+  padding: .55rem .65rem;
+  font-size: .84rem;
+  color: #e7dab0;
+}
+#seventh-regarding[hidden], #seventh-regarding [hidden],
+#seventh-embodiment[hidden], #seventh-embodiment [hidden] { display: none; }
+#seventh-regarding summary, #seventh-embodiment summary, #seventh-letter summary {
+  cursor: pointer;
+  padding-block: .25rem;
+}
+#seventh-regarding p { margin: .35rem 0; }
+#seventh-regarding output, #seventh-embodiment output, #seventh-letter output { display: block; }
+#seventh-regarding button { min-height: 2.5rem; touch-action: manipulation; }
+#seventh-glass { margin-block-start: .35rem; }
+.seventh-actions { display: flex; gap: .4rem .7rem; flex-wrap: wrap; margin-block: .35rem; }
+#geometry .seventh-source { stroke: #ebd793; stroke-width: 2.4; fill: none; pointer-events: none; }
+#geometry .seventh-reference { stroke: #80d0c2; stroke-width: 1.7; fill: none; pointer-events: none; }
+#geometry .seventh-prospective { stroke: #e1b4ef; stroke-width: 2; stroke-dasharray: 4 3; fill: none; pointer-events: none; }
+#geometry .seventh-embodied { stroke: #d8b883; stroke-width: 2; fill: none; pointer-events: none; }
+#geometry .seventh-embodied[data-seventh-role="illumination"] { stroke: #f5c46c; stroke-dasharray: 7 3; }
+#geometry .seventh-letter { stroke: #ecd77a; stroke-width: 3; fill: none; pointer-events: none; }
+#geometry [data-seventh-purchase] { pointer-events: all; }
