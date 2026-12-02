@@ -1,5 +1,5 @@
 import {bindEmbodiedGestures} from "./embodied-interaction.mjs"
-import {currentMaterial, inauguralAct, nearCourse, openEmbodied, remeasure, restandNeighbor, turnDoors} from "./embodied-use.mjs"
+import {authorAtCob, currentMaterial, eligibleCobEdit, inauguralAct, nearCourse, openEmbodied, remeasure, restandNeighbor, turnDoors} from "./embodied-use.mjs"
 import {tabSource} from "./embodied-geometry.mjs"
 
 const $=id=>document.getElementById(id)
@@ -14,10 +14,10 @@ const steps={
   table:["RE-Surfacing Table","Take up the Quilling Stitching Needle"],
 }
 
-export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull}) {
+export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull,acceptDirectEdit}) {
   const aperture=$("diorama"), controls=$("embodied-controls")
   const proof=$("embodied-proof"), surface=$("embodied-surface")
-  aperture.append(controls,$("embodied-disclosure"))
+  aperture.append(controls,$("embodied-disclosure"),$("embodied-regard-buttons"),$("embodied-thing"))
   drawing.setAttribute("role","group")
   aperture.after($("embodied-apron"))
   $("embodied-proof").append($("human-way"))
@@ -29,7 +29,21 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   $("embodied-other-route").href=location.pathname + (read().embodied.premise ? "" : "?at-rest")
   $("embodied-other-route").textContent=read().embodied.premise ? "Inaugural Toy Box" : "Regard expressly PRETEND AT REST"
   let full=initialFull, held=null, neighbor=null, notice="", keyPull=false, displacement=[0,0,0], labelMotion=0
-  let turnMotion=0, frameTime=null, approach=1, withdrawnTerm=null
+  aperture.dataset.full=String(full)
+  let frameTime=null, approach=1, withdrawnTerm=null, selectedThing=null
+  const authorInput=$("embodied-author")
+  function author(event) {
+    if (event.isComposing) return
+    if (acceptDirectEdit(authorAtCob,authorInput.value)) authorInput.value=""
+  }
+  authorInput.oninput=author
+  authorInput.oncompositionend=author
+  function inspectThing(target) {
+    selectedThing=target
+    $("embodied-thing-reading").textContent=target.readback
+    draw()
+    paint()
+  }
   const disclosureOpen=term=>Boolean(term && withdrawnTerm!==term.id)
   function setDisclosure(open,{focus=true}={}) {
     const state=read()
@@ -66,11 +80,13 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     const next=inauguralAct(state,geometry,theatre,origin,commands[phase])
     if (next===state) { notice="This WEDGING has no current qualified opening."; paint();return }
     notice=""
+    selectedThing=null
     const animated=["door-puffed","pocket-poofed","theatre-puffed"].includes(next.embodied.phase) &&
       !matchMedia("(prefers-reduced-motion: reduce)").matches
     approach=animated?0:1
     if (frameTime!==null) cancelAnimationFrame(frameTime)
     apply(next)
+    orbit.reset()
     if (animated) {
       const began=performance.now()
       function frame(now) {
@@ -99,6 +115,8 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     if (!target) return
     if (target.action==="step") step()
     else if (target.action==="consoling") setDisclosure(true)
+    else if (target.action==="author") authorInput.focus({preventScroll:true})
+    else if (target.readback) inspectThing(target)
     else if (target.neighbor) {neighbor=target.neighbor;paint()}
     else if (target.registration && full) {
       if ($("human-inspection-tools").hidden) {
@@ -139,17 +157,11 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
       held=neighbor=null
       displacement=[0,0,0]
       keyPull=false
-      turnMotion=0
       notice=""
       draw()
       paint()
     } else if (intent==="orbit" && phase!=="closed") {
-      if (phase==="interior" && !full && !data.pan) {turnMotion+=data.dx;return}
       orbit.orbit(data.dx,data.dy,data.pan)
-    } else if (intent==="release" && phase==="interior" && !full) {
-      const amount=turnMotion
-      turnMotion=0
-      if (Math.abs(data.displacement[0])>=26 && Math.abs(amount)>=26) turn(amount<0 ? 1 : -1)
     } else if (intent==="zoom" && phase!=="closed") orbit.scaleBy(data.factor)
     else if (intent==="key-target") {
       if (data.key==="pull") step()
@@ -169,8 +181,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
       else if (phase==="closed" && keyPull && data.key==="ArrowDown") {
         displacement=[0,-.2,0]
         draw()
-      } else if (phase==="interior" && !full && ["ArrowLeft","ArrowRight"].includes(data.key)) turn(data.key==="ArrowLeft" ? -1 : 1)
-      else if (held?.floor && data.shift && ["ArrowLeft","ArrowRight"].includes(data.key)) {
+      } else if (held?.floor && data.shift && ["ArrowLeft","ArrowRight"].includes(data.key)) {
         labelMotion+=data.key==="ArrowRight"?18:-18
         draw()
       }
@@ -178,13 +189,13 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
       else if (phase!=="closed" && ["+","=","-"].includes(data.key)) orbit.scaleBy(data.key==="-" ? 1/1.18 : 1.18,true)
       else if (phase!=="closed" && data.key.startsWith("Arrow")) {
         const moves={ArrowLeft:[-20,0],ArrowRight:[20,0],
-          ArrowUp:[0,phase==="table" ? 20 : -20],ArrowDown:[0,phase==="table" ? -20 : 20]}
+          ArrowUp:[0,20],ArrowDown:[0,-20]}
         orbit.orbit(...moves[data.key],data.shift)
       }
     }
   }
   bindEmbodiedGestures(drawing,{view,project,resolve})
-  $("embodied-next").onclick=step
+  bindDisclosureButton("embodied-next",step)
   $("embodied-next").onkeydown=event=>{
     if (read().embodied.phase==="closed" && event.key==="ArrowDown") {
       event.preventDefault()
@@ -203,6 +214,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   $("human-geometry").onclick=()=>{
     if (read().embodied.phase==="closed") return
     full=!full
+    aperture.dataset.full=String(full)
     if (!full && completeInspection.active()) completeInspection.setActive(false)
     held=neighbor=null
     notice=""
@@ -239,6 +251,9 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   bindDisclosureButton("embodied-dismiss",()=>setDisclosure(false))
   bindDisclosureButton("embodied-reopen",()=>setDisclosure(true))
   bindDisclosureButton("embodied-return",()=>{orbit.reset();drawing.focus({preventScroll:true})})
+  bindDisclosureButton("embodied-approach",()=>orbit.scaleBy(.83))
+  bindDisclosureButton("embodied-withdraw-regard",()=>orbit.scaleBy(1/.83))
+  bindDisclosureButton("embodied-thing-close",()=>{selectedThing=null;draw();paint();drawing.focus({preventScroll:true})})
   surface.onkeydown=event=>{
     if (event.key!=="Escape") return
     event.preventDefault()
@@ -260,6 +275,8 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     $("theatre-opening").hidden=$("theatre-world-actions").hidden=$("human-face-controls").hidden=true
     controls.hidden=auxiliary
     $("embodied-apron").hidden=false
+    $("embodied-regard-buttons").hidden=auxiliary || full || phase==="closed"
+    $("embodied-thing").hidden=auxiliary || full || phase==="closed" || !selectedThing
     $("embodied-locality").textContent=interior ? "FLOORING ZERO · Gallery Door "+(viewing+1) : active[0]
     $("embodied-notice").textContent=notice || (phase==="closed" ? "Draw DOWN · keyboard Enter, Down, Enter" :
       table && state.embodied.arrivals && !state.held ? "COB quietly Globular · material Standing retained" : premise ?? "")
@@ -290,9 +307,12 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     const material=currentMaterial(state,geometry,origin)
     const heldTerm=material.term?.id===state.held?.term
     const disclosure=$("embodied-disclosure")
-    disclosure.hidden=auxiliary || full || !table || !material.term
+    const direct=Boolean(!auxiliary && !full && eligibleCobEdit(state))
+    disclosure.hidden=auxiliary || full || !table || (!material.term && !direct)
+    $("embodied-held-lane").hidden=disclosure.hidden || !material.term
     surface.hidden=disclosure.hidden || !disclosureOpen(material.term)
-    $("embodied-reopen").hidden=!surface.hidden
+    $("embodied-author-label").hidden=!direct
+    $("embodied-reopen").hidden=!surface.hidden || !material.term
     $("embodied-reopen").setAttribute("aria-expanded",String(!surface.hidden))
     const purchase=view()?.consoling
     alignPurchase(purchase)
@@ -315,5 +335,5 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     disclosure.dataset.origin=purchase?.id ?? ""
     disclosure.dataset.visiblePurchase=String(Boolean(purchase))
   }
-  return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen}),resolve}
+  return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen,selectedThing}),resolve}
 }

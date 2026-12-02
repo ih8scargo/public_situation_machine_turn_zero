@@ -21,6 +21,10 @@ const roundTwoCheckpoint = "f337c85c1d1baeb7ea92b20c27a4dc103782259b"
 const thirdRevision = "originating-relationings/3"
 const thirdHumanAppointment = "b3a0f04edea282c29e0d6b963155eda3a94afa600847891068fad63991600363"
 const thirdReceipt = "59626e61ca67ce576bb40bd97bb98f7f5825842f15dc594bd129298fa213b3c1"
+const roundThreeCheckpoint = "885e34efa6288e259414961ed10263298ea3e01a"
+const fourthRevision = "originating-relationings/4"
+const fourthHumanAppointment = "a592591615b672ec55d3053b65bdf1973102c33e3f86b4f984063d88fe3c7c32"
+const fourthReceipt = "ee4826ddca4101840d890b1ee7a12076e19f0647b5f8cec556a89682f88daf0b"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -38,7 +42,8 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
-const governingLaws = round.appointedRegister === thirdRevision
+const ordinaryFurnishmenting = round.appointedRegister === fourthRevision
+const governingLaws = ordinaryFurnishmenting || round.appointedRegister === thirdRevision
 const successor = governingLaws || round.appointedRegister === pretendRevision
 const protectedLegacy = ["expectations.json","verify-constitution.mjs","browser-constitution.mjs"]
 const protectedSuccessor = ["expectations-v2.json","authority-succession.json","native-inscription.json","verify-pretend.mjs","browser-pretend.mjs","constructioning-gate.mjs"]
@@ -90,6 +95,25 @@ function authoritativeRecords() {
     if (requestedBase === roundTwoCheckpoint) {
       assert.equal(round.appointment,thirdHumanAppointment,"governing laws require their pinned exact Human Appointmenting")
       assert.deepEqual(current.records.slice(recorded.records.length).map(item=>item.id),json("expectations-v3.json").protectedRecords)
+    } else if (ordinaryFurnishmenting) {
+      const receipt = json("authority-furnishmenting-succession.json")
+      assert.equal(digest(read("authority-furnishmenting-succession.json")),fourthReceipt,"independent Furnishmenting succession receipt changed")
+      assert.equal(receipt.checkpoint,roundThreeCheckpoint)
+      assert.equal(receipt.authority,fourthHumanAppointment)
+      assert.equal(receipt.predecessor,thirdRevision)
+      assert.equal(receipt.successor,fourthRevision)
+      for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+        assert.equal(digest(read(path)),expected,"independent Furnishmenting source or expectation changed: "+path)
+      for (const path of ["authority-operationing-succession.json","expectations-v3.json","verify-operationing.mjs","browser-ordinary-regarding.mjs"])
+        samePrior(directory+path)
+      if (requestedBase===roundThreeCheckpoint) {
+        assert.equal(round.appointment,receipt.authority,"Furnishmenting requires its pinned exact Human Appointmenting")
+        assert.deepEqual(current.records.slice(recorded.records.length).map(item=>item.id),json("expectations-v4.json").newRecords)
+      } else {
+        for (const path of [...receipt.authorizedAssuranceEdits,"authority-furnishmenting-succession.json","expectations-v4.json",
+          "verify-furnishmenting.mjs","browser-coming-aboard.mjs"]) samePrior(directory+path)
+        assert.equal(current.records.length,recorded.records.length,"new constitutional demands require an authorized succession")
+      }
     } else {
       for (const path of [...appointment.authorizedAssuranceEdits,"authority-operationing-succession.json","expectations-v3.json",
         "verify-operationing.mjs","browser-ordinary-regarding.mjs"]) samePrior(directory+path)
@@ -142,6 +166,10 @@ function preflight() {
       assert.ok(round.verification.includes(witness),"mandatory governing law witness removed: "+witness)
     }
   }
+  if (ordinaryFurnishmenting) {
+    for (const witness of ["furnishmenting-laws","ordinary-coming-aboard"])
+      assert.ok(round.verification.includes(witness),"mandatory Furnishmenting witness removed: "+witness)
+  }
   for (const when of ["before","after"]) {
     const [file,anchor] = round.circumambulationing[when].split("#")
     const heading = when === "before" ? "Pre-Round Circumambulationing" : "Post-Round Circumambulationing"
@@ -171,6 +199,7 @@ async function browserChecks() {
     check(steering+"browser-embodied.mjs")
     if (successor) check(directory+"browser-pretend.mjs")
     if (governingLaws) check(directory+"browser-ordinary-regarding.mjs")
+    if (ordinaryFurnishmenting) check(directory+"browser-coming-aboard.mjs")
   } finally {
     server.kill()
   }
@@ -187,4 +216,5 @@ if (mode === "local" || mode === "postflight") {
       check(path)
   }
 }
+if (ordinaryFurnishmenting && ["local","postflight"].includes(mode)) check(directory+"verify-furnishmenting.mjs")
 if (mode === "browser" || mode === "postflight") await browserChecks()

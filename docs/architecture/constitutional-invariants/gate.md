@@ -64,3 +64,7 @@ Each corrective return starts from the accepted protected predecessor, updates p
 ## Third corrective succession
 
 The [third authority receipt](authority-operationing-succession.json) and [v3 independent expectations](expectations-v3.json) bind CI-139–142 to the exact second checkpoint. The [declaration](round.json) names the inherited dependency closure, applicable paths and actual ordinary verification. The workflow uses the existing status name with the unchanged GitHub Actions entry point. Local numerical postflight also runs the inherited Motor, Operating, RE-STEPPING and computation checks. Browser postflight includes the actual ordinary Human Using and independent refusal witness alongside both earlier constitutional suites. [Verification and existing administrative dependency](round-three-verification.md)
+
+## Fourth corrective succession
+
+[Authority receipt](authority-furnishmenting-succession.json) · [Independent v4 expectation](expectations-v4.json) · [Actual ordinary Coming Aboard](browser-coming-aboard.mjs) · [Independent signed geometry and qualification](verify-furnishmenting.mjs) · [Required GitHub enforcement](round-four-verification.md#github-enforcement-held)
