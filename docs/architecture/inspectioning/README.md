@@ -76,3 +76,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Fourth corrective Engineering COMPOSEMENTING · ordinary Coming Aboard](../constitutional-invariants/round-four.md)
 
 [Fifth Constitutional COMPOSEMENTING · continuing ordinary Diorama and PRETEND assembly](../constitutional-invariants/round-five.md)
+
+[Sixth Constitutional COMPOSEMENTING · retained ROOMING, TWO/FIVE and disposable Return](../constitutional-invariants/round-six.md)

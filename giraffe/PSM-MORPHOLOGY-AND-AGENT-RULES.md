@@ -208,3 +208,7 @@ Preserve **THE LAWFUL QUADRANGLING MENTING**, **ZEROETH Bearinging**, central **
 - Protect **RE-SETTING THE LINE**, **RE-Referencing**, **RE-Fashioning**, **IN-Stringing-Mentings**, **OUT-Reading-Mentings**, **EN-Vizionizing-Menting**, **CO-SITUATIONING**, and **GROUNDING EN-STANDING-MENTING** in current material.
 
 Exact historical quotations, source records and identifiers retain their original morphology. [Human Appointmenting §TWO](../docs/architecture/constitutional-operationings/round-five-appointmenting.txt)
+
+## Sixth constitutional morphology · 2 December 2026
+
+Use **BUCKLING** and **RE-BUCKLING** for contemporary Human-facing Presentationing and maintained constitutional records. Preserve exact historical sources and necessary existing implementation identifiers. [Sixth Human Appointmenting §FOURTEEN](../docs/architecture/constitutional-operationings/round-six-appointmenting.txt)

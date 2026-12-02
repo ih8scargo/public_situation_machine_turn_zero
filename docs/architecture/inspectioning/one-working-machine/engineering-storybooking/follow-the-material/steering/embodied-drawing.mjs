@@ -3,6 +3,8 @@ import {add,cross,dot,look,near,scale,subtract,unit} from "../../../../../../../
 import {targetRegistration,targetVertices} from "./model.mjs"
 import {bodyFrame,openingTab,workingTable} from "./embodied-geometry.mjs"
 import {currentMaterial,eligibleCobEdit} from "./embodied-use.mjs"
+import {retainedOrdinaryTerms,stagingSource} from "./sixth-ordinary.mjs"
+import {tunnelingReadings} from "./sixth-geometry.mjs"
 import {recoveredCob} from "./registration.mjs"
 import {approachPoint} from "./theatre.mjs"
 
@@ -60,7 +62,7 @@ function ring(center,right,up,radius) {
 export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement,registeredAssembly}) {
   const registration = squareUse(origin,"ordinary renderer")
   const {phase,viewing}=state.embodied
-  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing,assembly,sample}=controls
+  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing,regarded,showMouths,assembly,sample,canAuthor}=controls
   const door=theatre.gallery[viewing]
   const table=workingTable(geometry,theatre.gallery[0])
   const material=currentMaterial(state,geometry,origin)
@@ -269,7 +271,21 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       return radius>=table.bore && radius<=table.radius
     }})
     const target=state.grounding[state.view.pocket]
-    for (const neighbor of targets) {
+    const source=stagingSource(geometry,door)
+    line("gallery-staging-source",pointsOf(doorFrame),"ordinary-gallery-door",{
+      readback:source.office+" · Gallery Door "+door.ordinal+" · inherited "+source.sample.letter+" available for tracing."},true)
+    course([doorFrame.center,door.path[0],door.path.at(-1)],camera,"ordinary-gallery-door",false,
+      {"data-staging-source":source.galleryDoor})
+    const localSuccessions=(state.embodied.localSuccessions ?? []).filter(item=>item.rooming.id===target?.room)
+    const adjoining=new Map(targets.map(item=>[item.key,item]))
+    for (const footing of localSuccessions) {
+      const roomPocket=state.grounding[footing.nextPocketing.key]
+      if (roomPocket) adjoining.set(roomPocket.key,roomPocket)
+      course(footing.source.platform,camera,"ordinary-footing",true,{"data-local-footing":footing.id})
+      course(geometry.operating.assembly.ribbon.slice(footing.coil.from,footing.coil.toward+1).map(item=>item.point),
+        camera,"ordinary-footing",false,{"data-local-coil":footing.id})
+    }
+    for (const neighbor of adjoining.values()) {
       if (!target || neighbor.key===target.key ||
         !(neighbor.adjacentTo===target.key || target.adjacentTo===neighbor.key || neighbor.parent===target.key || target.parent===neighbor.key)) continue
       const face=targetRegistration(neighbor)
@@ -286,14 +302,27 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     if (body?.course.sections) body.course.sections.forEach((path,i)=>course(path,camera,"embodied-course",false,
       {"data-exchange":i===0?"over-bridge":"receiving-reference"}))
     const registered=material.projection
-    const file=state.towardStanding[state.view.pocket]
-    const placements=(file?.terms ?? []).filter(item=>item.secured && item.id!==material.term?.id)
-      .map(item=>item.secured.placement)
-    if (registered?.chart) placements.push(registered)
-    for (const item of placements) {
-      const projected=Array.from({length:33},(_,i)=>projectAddress(item.chart,i/32).curved)
-      course(projected,camera,item.term===registered?.term?"ordinary-projectioning":"ordinary-retained-material",false,
-        {"data-material-projection":item.term,"data-material-revision":item.revision,"data-projection-law":item.chart.law})
+    const placements=retainedOrdinaryTerms(state,target?.room).filter(term=>term.id!==material.term?.id)
+      .map(term=>({term,projection:term.secured.placement}))
+    if (registered?.chart) placements.push({term:material.term,projection:registered})
+    for (const {term,projection:item} of placements) {
+      const reading=tunnelingReadings(item,term,state.grounding[item.pocketing],material.nozzle)
+      const office=term.secured ? reading.FIVE : reading.TWO
+      const reciprocal=office.office==="FIVE"
+      const highlighted=term.id===regarded
+      const projected=Array.from({length:33},(_,i)=>projectAddress(item.chart,reciprocal ? 1-i/32 : i/32).curved)
+      const style=!reciprocal || highlighted ? "ordinary-projectioning" : "ordinary-retained-material"
+      course(showMouths ? projected : projected.slice(2,-2),camera,style,false,
+        {"data-material-projection":item.term,"data-material-revision":item.revision,"data-projection-law":item.chart.law,
+          "data-reading-office":office.office,"data-tunnel-from":office.start.q,"data-tunnel-toward":office.end.q})
+      const ahead=projected[17],previous=projected[15]
+      const back=scale(unit(subtract(previous,ahead)),.032)
+      const across=scale(item.chart.binormal,.023)
+      course([pad(ahead,back,across),ahead,pad(ahead,back,scale(across,-1))],camera,
+        "ordinary-tunnel-direction",false,{"data-tunnel-direction":office.office})
+      if (showMouths) for (const sample of [office.samples[0],office.samples.at(-1)])
+        course(ring(sample.curved,sample.tangent,sample.radial,.032),camera,"ordinary-tunnel-mouths",true,
+          {"data-tunnel-mouth":sample.sourceQ,"data-tunnel-term":term.id})
     }
     if (registered?.chart) {
       const midpoint=projectAddress(registered.chart,.5)
@@ -328,8 +357,8 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
         "data-cob-text":material.term.material,"data-revision":material.term.revision})
     }
     mark(table.id,table.center,"")
-    if (material.term || eligibleCobEdit(state)) {
-      const direct=Boolean(eligibleCobEdit(state))
+    if (material.term || canAuthor && eligibleCobEdit(state)) {
+      const direct=Boolean(canAuthor && eligibleCobEdit(state))
       const at=project(cob.origin,camera,600)
       if (at.depth>near && at.x>12 && at.x<588 && at.y>12 && at.y<588) {
         const id=direct ? "cob-author" : "cob-consoling", edge=Math.max(22,Math.min(578,at.x))

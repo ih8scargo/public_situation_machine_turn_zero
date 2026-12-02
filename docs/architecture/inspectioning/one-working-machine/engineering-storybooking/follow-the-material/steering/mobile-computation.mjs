@@ -35,7 +35,7 @@ function gesture(node, {start, move, end, cancel}, ignore = () => false) {
   node.addEventListener("lostpointercapture", release)
 }
 
-export function connectComputing({geometry, read, apply, inspect}) {
+export function connectComputing({geometry, read, apply, inspect, beginFresh = state => beginStringing(state,geometry,"fresh")}) {
   const dial = $("mobile-dial")
   const wedge = $("mobile-wedge")
   const well = $("mobile-well")
@@ -84,7 +84,8 @@ export function connectComputing({geometry, read, apply, inspect}) {
   function openStringing(kind, reveal = true) {
     const prior = currentTerm(read())
     editor = true
-    invoke(beginStringing, geometry, kind)
+    if (kind==="fresh" && !prior) apply(beginFresh(read()))
+    else invoke(beginStringing, geometry, kind)
     if (!$("mobile-editor").hidden) {
       if (!prior) $("mobile-transcript").value = ""
       if (reveal && !document.querySelector(".human-composition")) $("mobile-editor").scrollIntoView({block: "nearest"})
@@ -311,16 +312,19 @@ export function connectComputing({geometry, read, apply, inspect}) {
   }
 
   $("computing").hidden = false
-  function acceptDirectEdit(author,text) {
-    const prior=read()
-    const next=author(prior,geometry,text)
-    if (next===prior) return false
+  function openPrepared(next, length=0) {
     editor=true
     $("mobile-transcript").value=""
     apply(next)
     $("mobile-text").focus({preventScroll:true})
-    $("mobile-text").setSelectionRange(text.length,text.length)
+    $("mobile-text").setSelectionRange(length,length)
+  }
+  function acceptDirectEdit(author,text) {
+    const prior=read()
+    const next=author(prior,geometry,text)
+    if (next===prior) return false
+    openPrepared(next,text.length)
     return true
   }
-  return {paint,acceptDirectEdit}
+  return {paint,acceptDirectEdit,openPrepared}
 }

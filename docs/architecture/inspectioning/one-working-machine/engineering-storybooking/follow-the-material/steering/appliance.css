@@ -373,7 +373,18 @@
 #continuing-material { background:#172b25; padding:.5rem .65rem; color:#eadfbd; border-top:1px solid #60795e; }
 #continuing-material[hidden], #continuing-material [hidden], #assembly-comparison [hidden] { display:none; }
 .continuing-actions { display:flex; flex-wrap:wrap; align-items:end; gap:.45rem; }
-.continuing-actions button, #seal-particular-term { min-height:2.5rem; touch-action:manipulation; }
+.continuing-actions button, .ordinary-qualification button, #ordinary-mouths { min-height:2.5rem; touch-action:manipulation; }
+.ordinary-qualification { display:flex; flex-wrap:wrap; gap:.4rem; }
+#ordinary-offices { display:flex; align-items:center; gap:.38rem .85rem; flex-wrap:wrap; padding-block:.4rem; }
+#ordinary-offices output { font-size:.83rem; overflow-wrap:anywhere; }
+#ordinary-staging-source { color:#d4d9b0; }
+#ordinary-two { color:#f3d18a; }
+#ordinary-five { color:#aee1d4; }
+#ordinary-local-standing { display:block; font-size:.82rem; }
+#geometry .ordinary-gallery-door { fill:#c5d3ab0d; stroke:#b2c4a3; stroke-width:1.6; }
+#geometry .ordinary-footing { fill:#b5a17020; stroke:#a3a45e; stroke-width:1.5; stroke-dasharray:4 3; pointer-events:none; }
+#geometry .ordinary-tunnel-direction { fill:none; stroke:#d1e8d4; stroke-width:2.3; }
+#geometry .ordinary-tunnel-mouths { fill:none; stroke:#b7c2a1; stroke-width:1.6; stroke-dasharray:3 3; }
 #term-securing-status { display:block; font-size:.82rem; }
 #reservation-detail { margin-top:.38rem; }
 #reservation-letters { max-height:9rem; overflow:auto; font-size:.78rem; }

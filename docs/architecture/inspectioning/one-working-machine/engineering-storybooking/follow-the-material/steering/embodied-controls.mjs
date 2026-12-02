@@ -1,7 +1,10 @@
 import {navigate,reading} from "./computation.mjs"
 import {depart,enter} from "./inhabit.mjs"
 import {bindEmbodiedGestures} from "./embodied-interaction.mjs"
-import {authorAtCob, currentMaterial, eligibleCobEdit, sealOrdinaryTerm, termTurn, inauguralAct, nearCourse, openEmbodied, remeasure, restandNeighbor, turnDoors} from "./embodied-use.mjs"
+import {authorAtCob, beginOrdinaryStringing, currentMaterial, eligibleCobEdit, sealOrdinaryTerm, stageLocalFooting, termTurn,
+  inauguralAct, nearCourse, openEmbodied, remeasure, restandNeighbor, turnDoors} from "./embodied-use.mjs"
+import {ordinaryReferences, retainedOrdinaryTerms, stagingSource} from "./sixth-ordinary.mjs"
+import {r59Stands,tunnelingReadings,upOnePair} from "./sixth-geometry.mjs"
 import {tabSource} from "./embodied-geometry.mjs"
 
 const $=id=>document.getElementById(id)
@@ -16,7 +19,7 @@ const steps={
   table:["RE-Surfacing Table","Take up the Quilling Stitching Needle"],
 }
 
-export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull,acceptDirectEdit,registeredAssembly}) {
+export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull,acceptDirectEdit,openPrepared,registeredAssembly,custodyStatus}) {
   const aperture=$("diorama"), controls=$("embodied-controls")
   const proof=$("embodied-proof"), surface=$("embodied-surface")
   aperture.append(controls,$("embodied-disclosure"),$("embodied-regard-buttons"),$("embodied-thing"),$("continuing-material"))
@@ -27,10 +30,18 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   $("embodied-apron").after($("human-inspection-tools"))
   const terms=$("retained-term")
   let retainedKey=""
-  let compact=false
+  let compact=false, regarded=null, showMouths=false, footingNotice=""
   $("retained-term").onchange=()=>{
-    const next=navigate(read(),geometry,terms.value)
-    if (next!==read()) {selectedThing=null;apply(next)}
+    const state=read()
+    if (state.embodied.localSuccessions?.length || state.held) {
+      regarded=terms.value || null
+      selectedThing=null
+      draw()
+      paint()
+      return
+    }
+    const next=navigate(state,geometry,terms.value)
+    if (next!==state) {selectedThing=null;apply(next)}
   }
   $("assembly-comparison").ontoggle=()=>{
     if (!$("assembly-comparison").open) {$("assembly-family").value="";draw();paint()}
@@ -50,9 +61,12 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   aperture.dataset.full=String(full)
   let frameTime=null, approach=1, withdrawnTerm=null, selectedThing=null
   const authorInput=$("embodied-author")
+  const ownCustody=()=>!custodyStatus()?.enabled || custodyStatus().covered
   function author(event) {
-    if (event.isComposing) return
-    if (acceptDirectEdit(authorAtCob,authorInput.value)) authorInput.value=""
+    if (event.isComposing || !ownCustody()) return
+    regarded=null
+    footingNotice=""
+    if (acceptDirectEdit((state,world,text)=>authorAtCob(state,world,text,theatre),authorInput.value)) authorInput.value=""
   }
   authorInput.oninput=author
   authorInput.oncompositionend=author
@@ -73,7 +87,9 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     if (focus) $(open && !$("mobile-editor").hidden ? "mobile-text" : open ? "embodied-dismiss" : "embodied-reopen").focus({preventScroll:true})
   }
   const take=()=>{
-    if (read().computing.operation || read().embodied.phase!=="table") return
+    if (read().computing.operation || read().embodied.phase!=="table" || !ownCustody()) return
+    regarded=null
+    footingNotice=""
     $("mobile-cob").click()
     $("mobile-text").focus({preventScroll:true})
   }
@@ -277,11 +293,22 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     event.preventDefault()
     setDisclosure(false)
   }
+  bindDisclosureButton("qualify-local-footing",()=>{
+    const prior=read(), next=stageLocalFooting(prior,geometry)
+    footingNotice=next===prior ? "This exact TERM has no available qualified local Footing." : ""
+    if (next===prior) paint()
+    else apply(next)
+  })
   bindDisclosureButton("seal-particular-term",()=>{
+    if (!ownCustody()) {
+      footingNotice="RE-BUCKLE to your own Tuple Ship before securing."
+      paint()
+      return
+    }
     const prior=read(), next=sealOrdinaryTerm(prior,geometry,origin)
-    if (next===prior) {
-      $("term-securing-status").textContent="PRETEND securing refused. The exact held TERM and prior Standing continue."
-    } else apply(next)
+    footingNotice=next===prior ? "PRETEND securing refused. The exact held TERM and prior Standing continue." : ""
+    if (next===prior) paint()
+    else apply(next)
   })
   bindDisclosureButton("depart-standing",()=>{
     const state=read()
@@ -289,8 +316,28 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   })
   bindDisclosureButton("material-return",()=>{
     const state=read()
+    if (regarded) {
+      regarded=null
+      draw()
+      paint()
+      return
+    }
     const latest=state.towardStanding[state.view.pocket]?.terms.findLast(term=>term.secured)
     if (latest) apply(navigate(state,geometry,latest.id))
+  })
+  bindDisclosureButton("refashion-material",()=>{
+    const state=read(), next=beginOrdinaryStringing(state,geometry,theatre,terms.value)
+    if (next===state) return
+    regarded=null
+    footingNotice=""
+    openPrepared(next)
+  })
+  bindDisclosureButton("ordinary-mouths",()=>{
+    showMouths=!showMouths
+    $("ordinary-mouths").setAttribute("aria-pressed",String(showMouths))
+    $("ordinary-mouths").textContent=showMouths ? "Regard through Tunnel" : "Show Tunnel mouths"
+    draw()
+    paint()
   })
   bindDisclosureButton("referencing-size",()=>{
     compact=!compact
@@ -323,7 +370,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
       table && state.embodied.arrivals && !state.held ? "COB quietly Globular · material Standing retained" : premise ?? "")
     $("embodied-next").textContent=active[1]
     $("embodied-next").hidden=full || table && !state.computing.operation && Boolean(state.held)
-    $("embodied-next").disabled=table && Boolean(state.computing.operation) || interior && viewing!==0
+    $("embodied-next").disabled=table && (Boolean(state.computing.operation) || !ownCustody()) || interior && viewing!==0
     $("embodied-left").hidden=$("embodied-right").hidden=!interior || full
     $("embodied-neighbor").hidden=!neighbor || full
     $("embodied-seat").hidden=!labor
@@ -348,7 +395,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     const material=currentMaterial(state,geometry,origin)
     const heldTerm=material.term?.id===state.held?.term
     const disclosure=$("embodied-disclosure")
-    const direct=Boolean(!auxiliary && !full && eligibleCobEdit(state))
+    const direct=Boolean(!auxiliary && !full && ownCustody() && eligibleCobEdit(state))
     disclosure.hidden=auxiliary || full || !table || (!material.term && !direct)
     $("embodied-held-lane").hidden=disclosure.hidden || !material.term
     surface.hidden=disclosure.hidden || !disclosureOpen(material.term)
@@ -379,26 +426,56 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   }
   function paintContinuity(state,material,visible) {
     $("continuing-material").hidden=!visible
-    const file=state.towardStanding[state.view.pocket]
-    const retained=file?.terms.filter(term=>term.secured) ?? []
+    const {target}=reading(state,geometry)
+    const references=ordinaryReferences(state,geometry,target)
+    const retained=retainedOrdinaryTerms(state,target?.room)
+    const localSuccessions=(state.embodied.localSuccessions ?? []).filter(item=>item.rooming.id===target?.room)
+    const qualification=state.embodied.localFootingQualification
+    const held=material.term?.id===state.held?.term ? material.term : null
+    const qualified=Boolean(held && qualification?.term===held.id && qualification.revision===held.revision)
+    const turn=termTurn(state,target?.key,held?.ordinaryTurn)?.id ?? null
+    const currentRead=material.projection?.chart ? tunnelingReadings(material.projection,material.term,target,material.nozzle,turn) : null
     const key=retained.map(({id})=>id).join()
     if (key!==retainedKey) {
       retainedKey=key
       terms.replaceChildren(new Option("Select retained material",""),
         ...retained.map(term=>new Option("TERM "+term.number+" · "+term.text,term.id)))
     }
-    terms.value=retained.some(term=>term.id===state.view.term) ? state.view.term : ""
+    const selection=retained.find(term=>term.id===(regarded ?? state.view.term))
+    terms.value=selection?.id ?? ""
     terms.disabled=!state.aboard || Boolean(state.computing.operation)
     $("retained-term-label").hidden=!retained.length
-    $("material-return").hidden=retained.length<2 || !terms.value || terms.value===retained.at(-1)?.id
+    $("material-return").hidden=!regarded && (retained.length<2 || !terms.value || terms.value===retained.at(-1)?.id)
+    $("material-return").textContent=state.held ? "Return to current Fashioning" : "Return to latest TERM"
+    $("refashion-material").hidden=!selection || Boolean(held)
+    $("refashion-material").disabled=!state.aboard || !ownCustody() || Boolean(state.computing.operation)
+    const standing=selection ?? retained.at(-1)
+    const five=standing ? tunnelingReadings(standing.secured.placement,standing,state.grounding[standing.secured.placement.pocketing],material.nozzle) : null
+    const gallerySource=references ? stagingSource(geometry,theatre.gallery[state.embodied.viewing]) : null
+    $("ordinary-offices").hidden=!gallerySource
+    $("ordinary-staging-source").textContent=gallerySource ?
+      gallerySource.office+" · Gallery Door "+theatre.gallery[state.embodied.viewing].ordinal : ""
+    $("ordinary-two").hidden=!held || !currentRead
+    $("ordinary-two").textContent=held ? "TWO · STAGING FOR STANDING · "+held.text : ""
+    $("ordinary-five").hidden=!five
+    $("ordinary-five").textContent=standing ? "FIVE · STANDING FOR STAGING · "+standing.text : ""
+    $("ordinary-local-footings").hidden=!references
+    $("ordinary-local-standing").textContent=references ?
+      references.rooming.id+" · retained floor "+references.rooming.floor.origin[1]+" · "+
+      localSuccessions.length+" qualified local Footings · FOR "+state.framework.registers.capacity : ""
     $("depart-standing").textContent=state.aboard ? "Leave the Machine" : "Return to the Machine"
     $("seal-particular-term").hidden=!visible || material.term?.id!==state.held?.term || !material.term?.text?.trim()
     $("seal-particular-term").disabled=!state.aboard || Boolean(state.computing.operation)
+    $("qualify-local-footing").hidden=$("seal-particular-term").hidden || localSuccessions.length>=state.framework.registers.capacity ||
+      localSuccessions.some(item=>item.pocket===target?.key)
+    $("qualify-local-footing").disabled=$("seal-particular-term").disabled || qualified
+    $("qualify-local-footing").textContent=qualified ? "Local Footing qualified · PRETEND" : "Qualify local Footing"
     const operation=state.computing.operation
     const last=state.computing.last
     $("term-securing-status").textContent=!state.aboard ? "The Machine stands as left." :
       operation?.ordinarySeal ? "COB · PRETEND taking and securing "+operation.station+" / "+(operation.path.length-1) :
-      last?.ordinarySeal || last?.native ? state.computing.notice : ""
+      footingNotice || (qualified ? "Exact local Footing qualified FOR this PRETEND RE-STEP." :
+        last?.ordinarySeal || last?.native ? state.computing.notice : "")
     const projection=material.projection
     $("reservation-detail").hidden=!projection
     const contentKey=projection ? projection.term+"/"+projection.revision : ""
@@ -412,11 +489,18 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
         return item
       }))
     }
-    const {target}=reading(state,geometry)
-    $("continuity-data").textContent=JSON.stringify({aboard:state.aboard,held:state.held,turn:termTurn(state,target?.key)?.id ?? null,
+    $("continuity-data").textContent=JSON.stringify({aboard:state.aboard,held:state.held,turn,
       frame:state.framework.frameIndex,history:state.framework.history.length,footings:state.framework.footings,
       road:target?.road,groundward:target?.room,towardFolder:target?.room ? target.room+"/toward-standing" : null,
-      pocketFile:target?.key ? target.key+"/file-file" : null,view:state.view,projection,bodily:material.embodied,retained})
+      pocketFile:target?.key ? target.key+"/file-file" : null,view:state.view,projection,bodily:material.embodied,retained,
+      references, localSuccessions, qualifiedLocalFooting:qualified ? qualification : null, cob:state.cob,
+      historicalTurns:state.theatre.turns,
+      regarded, TWO:held ? currentRead : null, FIVE:five, heldMaterial:held, refashioning:held?.refashioning ?? null,
+      materialOffices:{forStaging:gallerySource,
+        forStanding:held && currentRead ? {term:held.id,revision:held.revision,pocketing:currentRead.pocketing} : null,
+        standingForStaging:standing ? {term:standing.id,revision:standing.revision,pocketing:five.pocketing} : null},
+      worldStands:references ? r59Stands(geometry) : null,
+      nextUpstanding:references ? {...upOnePair(geometry), localFooting:localSuccessions.at(-1)?.id ?? null} : null})
   }
   function alignPurchase(purchase) {
     const disclosure=$("embodied-disclosure")
@@ -424,6 +508,6 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     disclosure.dataset.origin=purchase?.id ?? ""
     disclosure.dataset.visiblePurchase=String(Boolean(purchase))
   }
-  return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen,selectedThing,
-    assembly:$("assembly-family").value,sample:$("assembly-sample").valueAsNumber}),resolve}
+  return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen,selectedThing,regarded,showMouths,
+    assembly:$("assembly-family").value,sample:$("assembly-sample").valueAsNumber,canAuthor:ownCustody()}),resolve}
 }

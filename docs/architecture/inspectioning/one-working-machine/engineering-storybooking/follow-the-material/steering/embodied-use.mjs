@@ -1,12 +1,13 @@
 import {nativePocketChart, requireOriginUse, squareUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
 import {subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
-import {currentTerm, appoint, choosePocket, pocket as candidatePocket} from "./model.mjs"
+import {currentTerm, appoint, choosePocket, pocket as candidatePocket, reregard, updateTerm} from "./model.mjs"
 import {enter} from "./inhabit.mjs"
 import {beginStringing, confirmStringing, enterStringing, reading} from "./computation.mjs"
 import {reStandCob, moveCob} from "./appliance.mjs"
 import {inauguralPassage, prepareApproach, registerTurn, selectDoor, standWithin} from "./theatre.mjs"
 import {embodiedAddress} from "./assembly-comparison.mjs"
 import {sectionProfile,termProjection} from "./reservations.mjs"
+import {qualifyLocalFooting, retainedOrdinaryTerms} from "./sixth-ordinary.mjs"
 import {pinnedLine, pullLabor, reappointMeasure, validatePin} from "./embodied-geometry.mjs"
 
 function originatingUse(origin, consumer) {
@@ -110,14 +111,56 @@ export function eligibleCobEdit(state) {
     target && state.inhabitation.rooms[target.room] && termTurn(state,target.key)
 }
 
-export function authorAtCob(state,geometry,text) {
-  if (typeof text!=="string" || !text.trim() || !eligibleCobEdit(state)) return state
-  const begun=beginStringing(state,geometry,"fresh")
-  return begun.held?.pocket===state.view.pocket ? enterStringing(begun,text) : state
+export function beginOrdinaryStringing(state,geometry,theatre,antecedent=null) {
+  if (!eligibleCobEdit(state)) return state
+  const from=state.grounding[state.view.pocket]
+  const heldRecord=antecedent && retainedOrdinaryTerms(state,from.room).find(term=>term.id===antecedent)
+  if (antecedent && !heldRecord) return state
+  const framing=state.framework.registers.current.id
+  const successor=state.embodied.localSuccessions?.findLast(item=>item.rooming.id===from.room && item.framing.id===framing)?.nextPocketing
+  const pocket=heldRecord?.secured.placement.pocketing ?? successor?.key ?? from.key
+  const destination=state.grounding[pocket]
+  if (!destination || destination.room!==from.room) return state
+  const selected=reregard(state,geometry,pocket)
+  const sourceTurn=termTurn(state,from.key)
+  const appointing=Boolean(heldRecord || destination.key!==from.key)
+  let next=selected
+  if (appointing) {
+    const choice={...selected.theatre.choice,pocket}
+    const prepared=prepareApproach({...selected,theatre:{...selected.theatre,choice}},geometry,theatre,"pocket")
+    const approval=prepared.theatre.approval
+    if (approval?.authority!=="STAGING only" || approval.target!==pocket) return state
+    next=registerTurn(prepared,{...approval,openedFrame:state.framework.registers.current.id,
+      priorStanding:heldRecord?.secured.turn ?? sourceTurn.id})
+  }
+  const begun=beginStringing(next,geometry,"fresh")
+  if (currentTerm(begun)?.id===currentTerm(state)?.id || begun.held?.pocket!==pocket) return state
+  if (!appointing) return begun
+  const term=currentTerm(begun)
+  const refashioning=heldRecord ? {
+    office:"RE-Fashioning", term:heldRecord.id, turn:heldRecord.secured.turn, revision:heldRecord.revision,
+    material:heldRecord.material, source:heldRecord.source, placement:heldRecord.secured.placement,
+    predecessor:heldRecord.refashioning?.term ?? null,
+  } : null
+  return updateTerm(begun,{...term,ordinaryTurn:termTurn(next,pocket).id,...(refashioning ? {refashioning} : {})})
 }
 
-export function termTurn(state,pocket) {
-  return state.theatre.turns.findLast(turn=>turn.mode==="pocket" && turn.target===pocket &&
+export function authorAtCob(state,geometry,text,theatre) {
+  if (typeof text!=="string" || !text.trim()) return state
+  const begun=beginOrdinaryStringing(state,geometry,theatre)
+  return begun===state ? state : enterStringing(begun,text)
+}
+
+export function stageLocalFooting(state,geometry) {
+  if (state.embodied.phase!=="table") return state
+  const target=state.grounding[state.view.pocket]
+  const term=currentTerm(state)
+  const footing=qualifyLocalFooting(state,geometry,target,termTurn(state,target?.key,term?.ordinaryTurn))
+  return footing ? change(state,{localFootingQualification:footing}) : state
+}
+
+export function termTurn(state,pocket,identity=null) {
+  return state.theatre.turns.findLast(turn=>(!identity || turn.id===identity) && turn.mode==="pocket" && turn.target===pocket &&
     turn.openedFrame===state.framework.registers.current.id && turn.authority==="one Human-appointed discrete TURN") ?? null
 }
 
@@ -129,14 +172,16 @@ export function nativeSealBoundary(geometry) {
 export function sealOrdinaryTerm(state,geometry,origin) {
   const term=currentTerm(state)
   const {target}=reading(state,geometry)
-  const turn=termTurn(state,target?.key)
+  const turn=termTurn(state,target?.key,term?.ordinaryTurn)
   const comparison=termProjection(term,target,sectionProfile(geometry))
   if (state.embodied.phase!=="table" || !state.aboard || state.computing.operation || !term?.embodiedOrigin ||
       !term.text.trim() || !turn || !comparison?.chart || term.extent.interimTail.distance>target.limit-.10 ||
       state.held.pocket!==target.key || !nativeSealBoundary(geometry)) return state
   validatePin(origin,term.embodiedOrigin)
+  const pending=state.embodied.localFootingQualification
+  const footing=pending?.term===term.id && pending.revision===term.revision && pending.turn===turn.id ? pending : null
   const seal={turn:turn.id,frame:state.framework.registers.current.id,projection:comparison,
-    bodily:embodiedAddress(origin,target,term),nativeRefusal:geometry.operating.nativePoses[24].refusal}
+    bodily:embodiedAddress(origin,target,term),nativeRefusal:geometry.operating.nativePoses[24].refusal,footing}
   return confirmStringing(state,geometry,"computational",seal)
 }
 

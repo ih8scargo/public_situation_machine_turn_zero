@@ -1,22 +1,23 @@
 {
-  "id": "fifth-constitutional-continuity",
+  "id": "sixth-constitutional-local-succession-and-return",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/5",
-  "appointment": "cb3d4ee563f8d326e0498bf616a80ea2687ef8f498e0ac50107f39c17a183622",
-  "scope": "Human constitutional law succession, local signed assembly comparisons, exact authored TERMs in one already opened TURN and actual readback.",
+  "appointedRegister": "originating-relationings/6",
+  "appointment": "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b",
+  "scope": "Constitutional local Footing succession, reciprocal same-material TWO/FIVE Regarding, signed occupied comparisons and disposable owner-bound retained Standing.",
   "affectedInvariants": [
-    "CI-013",
+    "CI-049",
+    "CI-058",
+    "CI-062",
     "CI-082",
-    "CI-084",
-    "CI-097",
+    "CI-090",
+    "CI-096",
+    "CI-118",
+    "CI-123",
     "CI-126",
-    "CI-139",
-    "CI-140",
-    "CI-141",
+    "CI-129",
+    "CI-137",
     "CI-142",
-    "CI-143",
-    "CI-144",
-    "CI-145"
+    "CI-143"
   ],
   "earlierIdentities": [
     "R05",
@@ -30,7 +31,12 @@
     "R77–R83",
     "N18",
     "U13",
-    "CI-143–145"
+    "CI-143–145",
+    "R59",
+    "CTG-025",
+    "CI-118",
+    "CI-119",
+    "CI-120"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -72,6 +78,7 @@
     "CI-042",
     "CI-043",
     "CI-044",
+    "CI-045",
     "CI-046",
     "CI-047",
     "CI-049",
@@ -151,14 +158,14 @@
     "CI-134",
     "CI-135",
     "CI-136",
+    "CI-137",
     "CI-138",
     "CI-139",
     "CI-140",
     "CI-141",
     "CI-142",
     "CI-143",
-    "CI-144",
-    "CI-145"
+    "CI-144"
   ],
   "movementLaws": [
     "M01",
@@ -176,7 +183,9 @@
   "consumingRoutes": [
     "Existing ordinary Toy Box and PRETEND AT REST working Table",
     "Existing complete reciprocal and fourth witnesses",
-    "Ordinary held/material return, display and addressed PRETEND assembly in the same Ball"
+    "Ordinary held/material return, display and addressed PRETEND assembly in the same Ball",
+    "Ordinary TWO and FIVE, local Footing qualification, original material and subsequent RE-Fashioning",
+    "Opt-in ordinary own Tuple Ship Return and RE-BUCKLING on loopback"
   ],
   "verification": [
     "preflight",
@@ -192,18 +201,24 @@
     "furnishmenting-laws",
     "ordinary-coming-aboard",
     "fifth-signed-assembly-and-material",
-    "fifth-ordinary-continuity"
+    "fifth-ordinary-continuity",
+    "sixth-derived-geometry-and-refusals",
+    "sixth-ordinary-pointer-touch",
+    "sixth-disposable-retained-standing"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
     "Retained round-two fitted/constitutive inventory",
     "Accumulated ordinary material Projectioning and actual loaded COB DEFORMATIONING YELLOW",
-    "Computed finite section and disclosed mounted sweep refusal; no physical acquisition"
+    "Computed finite section and disclosed mounted sweep refusal; no physical acquisition",
+    "Ideal HERE comparison and ordered Bridge/Cage role classification",
+    "Protected station-24 Seat Pan refusal retained",
+    "Separate signed and durable computational routes YELLOW where they require actual stock or production identity"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-five.md#pre-round-circumambulationing",
-    "after": "round-five.md#post-round-circumambulationing"
+    "before": "round-six.md#pre-round-circumambulationing",
+    "after": "round-six.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -220,5 +235,6 @@
     "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
     "bin/psm-regard"
   ],
-  "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab"
+  "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
+  "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8"
 }

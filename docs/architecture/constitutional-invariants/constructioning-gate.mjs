@@ -28,6 +28,10 @@ const fourthReceipt = "ee4826ddca4101840d890b1ee7a12076e19f0647b5f8cec556a89682f
 const fourthCandidate = "71027f19581b098c8e5f230976de9ceb93b031ab"
 const fifthRevision = "originating-relationings/5"
 const fifthReceipt = "561465ad72954fd9754cfceb5cd15659fdafdf1e4ab7bcb487ef92666118706e"
+const fifthCandidate = "e235b004e9b5cbeac9932f1a6ee9f113282413f8"
+const sixthRevision = "originating-relationings/6"
+const sixthHumanAppointment = "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b"
+const sixthReceipt = "ce93299fa224eef51c86c28e8543aa460054d511117ac6c48a60f319325abc69"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -45,7 +49,8 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
-const continuity = round.appointedRegister === fifthRevision
+const localSuccession = round.appointedRegister === sixthRevision
+const continuity = localSuccession || round.appointedRegister === fifthRevision
 const ordinaryFurnishmenting = continuity || round.appointedRegister === fourthRevision
 const governingLaws = ordinaryFurnishmenting || round.appointedRegister === thirdRevision
 const successor = governingLaws || round.appointedRegister === pretendRevision
@@ -143,7 +148,7 @@ function verifyContinuity(current) {
   assert.equal(round.inheritedCandidate,fourthCandidate)
   assert.equal(receipt.predecessor,fourthRevision)
   assert.equal(receipt.successor,fifthRevision)
-  assert.equal(round.appointment,receipt.authority)
+  if (!localSuccession) assert.equal(round.appointment,receipt.authority)
   assert.equal(wanted.appointment,receipt.authority)
   git("merge-base","--is-ancestor",fourthCandidate,"HEAD")
   for (const [path,expected] of Object.entries(receipt.expectedSHA256))
@@ -153,6 +158,42 @@ function verifyContinuity(current) {
   assert.deepEqual(current.roundFiveCoverage.authorizedDependencyAdditions,wanted.refinements)
   for (const file of ["browser-coming-aboard.mjs","verify-furnishmenting.mjs"])
     assert.equal(git("diff","--name-only",fourthCandidate,"--",directory+file),"","protected Fourth witness changed: "+file)
+  if (localSuccession) verifyLocalSuccession(current)
+}
+
+function verifyLocalSuccession(current) {
+  const receipt = json("authority-local-succession.json")
+  const wanted = json("expectations-v6.json")
+  assert.equal(digest(read("authority-local-succession.json")),sixthReceipt,"independent Sixth succession receipt changed")
+  assert.equal(requestedBase,receipt.governing,"reconcile any newly admitted Engineering predecessor")
+  assert.equal(round.inheritedFifthCandidate,fifthCandidate)
+  assert.equal(receipt.inheritedFifthCandidate,fifthCandidate)
+  assert.equal(wanted.inheritedFifthCandidate,fifthCandidate)
+  assert.equal(receipt.predecessor,fifthRevision)
+  assert.equal(receipt.successor,sixthRevision)
+  assert.equal(wanted.revision,sixthRevision)
+  assert.equal(round.appointment,sixthHumanAppointment)
+  assert.equal(receipt.authority,sixthHumanAppointment)
+  assert.equal(wanted.appointment,sixthHumanAppointment)
+  git("merge-base","--is-ancestor",fifthCandidate,"HEAD")
+  for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+    assert.equal(digest(read(path)),expected,"independent Sixth source or expectation changed: "+path)
+  const prior = JSON.parse(git("show",fifthCandidate+":"+directory+"register.json"))
+  const priorRound = JSON.parse(git("show",fifthCandidate+":"+directory+"round.json"))
+  const {roundSixCoverage,...inherited} = current
+  assert.deepEqual(inherited,prior,"inherited Fifth register, records or stable identities changed")
+  assert.deepEqual(round.allowedPaths,priorRound.allowedPaths,"candidate publication path scope changed")
+  assert.equal(inherited.records.length,wanted.records)
+  assert.equal(roundSixCoverage.register,sixthRevision)
+  assert.equal(receipt.expectedSHA256[roundSixCoverage.appointment],sixthHumanAppointment)
+  assert.deepEqual(roundSixCoverage.authorizedDependencyAdditions,wanted.refinements)
+  assert.deepEqual(roundSixCoverage.scopedSuccessor,wanted.scopedSuccessor)
+  assert.ok(read(wanted.scopedSuccessor.historicalFile).includes(wanted.scopedSuccessor.historicalAssertion),
+    "historical TERM-only Footing assertion missing")
+  assert.deepEqual(roundSixCoverage.engineeringWitnesses,wanted.mandatoryWitnesses)
+  assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
+  for (const witness of wanted.mandatoryWitnesses)
+    assert.ok(round.verification.includes(witness),"mandatory Sixth witness removed: "+witness)
 }
 
 function preflight() {
@@ -160,6 +201,8 @@ function preflight() {
   assert.match(requestedBase,/^[a-f0-9]{40}$/,"an exact governing Machine checkpoint is required")
   assert.equal(requestedBase,round.governingMachineCheckpoint,"the pre-Round declaration must identify the actual governing Machine checkpoint")
   git("merge-base","--is-ancestor",requestedBase,"HEAD")
+  if (run("git",["merge-base","--is-ancestor",fifthCandidate,"HEAD"]).status === 0)
+    assert.ok(localSuccession,"retain the appointed Sixth successor revision")
   assert.match(round.appointment,/^[a-f0-9]{64}$/,"pinned Human authority required")
   assert.equal(expectation.predecessor,originalAudit,"appointing predecessor must be retained")
   const recorded=authoritativeRecords()
@@ -173,7 +216,9 @@ function preflight() {
     assert.ok(item,"unregistered originating dependency "+id)
     if (closure.has(id)) continue
     closure.add(id)
-    frontier.push(...item.supportingThings,...(continuity ? recorded.roundFiveCoverage.authorizedDependencyAdditions[id] ?? [] : []))
+    frontier.push(...item.supportingThings)
+    if (continuity) frontier.push(...(recorded.roundFiveCoverage.authorizedDependencyAdditions[id] ?? []))
+    if (localSuccession) frontier.push(...(recorded.roundSixCoverage.authorizedDependencyAdditions[id] ?? []))
   }
   assert.deepEqual([...closure].sort(),round.dependencyClosure,"missing inherited dependency closure")
   const movements = new Set(JSON.parse(git("show",originalAudit+":"+directory+"movements.json")).movements.map(item=>item.id))
@@ -232,6 +277,10 @@ async function browserChecks() {
     if (governingLaws) check(directory+"browser-ordinary-regarding.mjs")
     if (ordinaryFurnishmenting) check(directory+"browser-coming-aboard.mjs")
     if (continuity) check(directory+"browser-continuity.mjs")
+    if (localSuccession) {
+      check(steering+"browser-sixth-ordinary.mjs")
+      check(steering+"browser-custody-sixth.mjs")
+    }
   } finally {
     server.kill()
   }
@@ -250,4 +299,5 @@ if (mode === "local" || mode === "postflight") {
 }
 if (ordinaryFurnishmenting && ["local","postflight"].includes(mode)) check(directory+"verify-furnishmenting.mjs")
 if (continuity && ["local","postflight"].includes(mode)) check(directory+"verify-continuity.mjs")
+if (localSuccession && ["local","postflight"].includes(mode)) check(directory+"verify-sixth-geometry.mjs")
 if (mode === "browser" || mode === "postflight") await browserChecks()

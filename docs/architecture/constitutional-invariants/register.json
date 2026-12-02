@@ -16147,5 +16147,119 @@
     },
     "return": "round-five.md",
     "newIdentities": []
+  },
+  "roundSixCoverage": {
+    "appointment": "../constitutional-operationings/round-six-appointmenting.txt",
+    "register": "originating-relationings/6",
+    "authorizedDependencyAdditions": {
+      "CI-049": [
+        "CI-010",
+        "CI-011",
+        "CI-053",
+        "CI-056"
+      ],
+      "CI-058": [
+        "CI-049",
+        "CI-056",
+        "CI-059",
+        "CI-082",
+        "CI-141"
+      ],
+      "CI-062": [
+        "CI-054",
+        "CI-064",
+        "CI-084",
+        "CI-123",
+        "CI-136"
+      ],
+      "CI-082": [
+        "CI-002",
+        "CI-049",
+        "CI-053",
+        "CI-088",
+        "CI-141"
+      ],
+      "CI-090": [
+        "CI-074",
+        "CI-084",
+        "CI-098",
+        "CI-118",
+        "CI-139",
+        "CI-142"
+      ],
+      "CI-096": [
+        "CI-058",
+        "CI-097",
+        "CI-118",
+        "CI-119"
+      ],
+      "CI-118": [
+        "CI-012",
+        "CI-088",
+        "CI-096",
+        "CI-099",
+        "CI-119",
+        "CI-120",
+        "CI-143"
+      ],
+      "CI-123": [
+        "CI-049",
+        "CI-054",
+        "CI-062",
+        "CI-064",
+        "CI-136"
+      ],
+      "CI-126": [
+        "CI-011",
+        "CI-014",
+        "CI-065",
+        "CI-069"
+      ],
+      "CI-129": [
+        "CI-025",
+        "CI-084",
+        "CI-127",
+        "CI-139",
+        "CI-142"
+      ],
+      "CI-137": [
+        "CI-016",
+        "CI-031",
+        "CI-040",
+        "CI-065",
+        "CI-123",
+        "CI-144"
+      ],
+      "CI-142": [
+        "CI-008",
+        "CI-051",
+        "CI-074",
+        "CI-084",
+        "CI-089",
+        "CI-126",
+        "CI-139"
+      ],
+      "CI-143": [
+        "CI-058",
+        "CI-082",
+        "CI-090",
+        "CI-096",
+        "CI-118",
+        "CI-119",
+        "CI-142"
+      ]
+    },
+    "scopedSuccessor": {
+      "authoritySection": "THREE",
+      "historicalFile": "browser-continuity.mjs",
+      "historicalAssertion": "assert.deepEqual(second.footings,first.footings)",
+      "historicalScope": "Unqualified successive TERM securing retains the complete earlier Footing state.",
+      "appointedScope": "A separately qualified local PRETEND advancement may append a successor while retaining every earlier Footing and holding Ground, the ROOMING floor and Framinging fixed. Ordinary TERM securing creates no Footing and actual acquisition remains separately qualified."
+    },
+    "engineeringWitnesses": [
+      "sixth-derived-geometry-and-refusals",
+      "sixth-ordinary-pointer-touch",
+      "sixth-disposable-retained-standing"
+    ]
   }
 }

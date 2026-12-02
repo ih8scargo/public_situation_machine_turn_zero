@@ -29,3 +29,5 @@ The maintained public source archive remains in place. Private Correspondencing 
 [Fourth corrective Engineering COMPOSEMENTING](round-four.md) · [Three new governing offices and existing identity extensions](coverage.md#fourth-corrective-coverage-update)
 
 [Fifth constitutional COMPOSEMENTING](round-five.md) · [Independent v5 expectations with same stable identities](expectations-v5.json)
+
+[Sixth constitutional refinement of 145 inherited invariants](round-six.md) · [Independent expectations v6](expectations-v6.json) · [Verification](round-six-verification.md)

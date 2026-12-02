@@ -4,6 +4,7 @@ import {addressAt, appoint, choosePocket, currentTerm, fashion, present, regard,
 import {appointLevel, opportunity} from "./inhabit.mjs"
 import {fixture} from "./impression.mjs"
 import {transverseRibbon} from "./reciprocal.mjs"
+import {retainedOrdinaryTerms, settleLocalFooting} from "./sixth-ordinary.mjs"
 
 const scope = {actualAcquisitionDelta: 0, receipt: null, payout: null}
 const extents = [4, 6, 8]
@@ -269,13 +270,19 @@ export function advanceComputing(state, geometry) {
       const sameTurn=!seal || (state.theatre.turns.some(turn=>turn.id===seal.turn && turn.target===operation.pocket && turn.openedFrame===seal.frame) &&
         state.framework.registers.current.id===seal.frame && state.view.pocket===operation.pocket &&
         seal.projection.revision===term.revision && seal.projection.material===term.material)
-      if (sameTurn) {
+      const furnished=sameTurn && (seal ? settleLocalFooting(next,geometry,seal,term) : next)
+      if (furnished) {
         const secured=seal ? {turn:seal.turn,frame:seal.frame,placement:seal.projection,embodied:seal.bodily,
-          reference:"SEVENTH · same authored DEFORMATIONING", receipt:null, actualAcquisitionDelta:0} : null
-        next = settleHeld(next, {...term, staging:eligible,...(secured ? {secured,localProjection:seal.projection} : {}),
+          reference:"SEVENTH · same authored DEFORMATIONING", receipt:null, actualAcquisitionDelta:0,
+          sequence:retainedOrdinaryTerms(state,state.grounding[operation.pocket].room).length+1,
+          ...(seal.footing ? {localFooting:seal.footing.id} : {})} : null
+        const settled=seal && furnished.embodied.localFootingQualification ?
+          {...furnished,embodied:{...furnished.embodied,localFootingQualification:null}} : furnished
+        next = settleHeld(settled, {...term, staging:eligible,...(secured ? {secured,localProjection:seal.projection} : {}),
           status:secured ? "SEVENTH · secured computational PRETEND" : "UPSTANDING FOR STAGING · computational PRETEND", ...scope})
         status=secured ? "secured-pretend" : "staged"
-        notice=secured ? "Exact TERM retained through SEVENTH. The same TURN stands." :
+        notice=seal?.footing ? "COB RE-ZIPPERS. Exact TERM and qualified local Footing stand together in PRETEND." :
+          secured ? "Exact TERM retained through SEVENTH. The same TURN stands." :
           "The particular File File stands UP FOR STAGING in PRETEND."
       }
     } else if (eligible) notice = "Native occupied trial refused at " + operation.native.solid + " · " +
