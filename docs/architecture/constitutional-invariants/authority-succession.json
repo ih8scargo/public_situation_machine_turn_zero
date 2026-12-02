@@ -1,0 +1,28 @@
+{
+  "checkpoint": "d56e75a2ca4cc4c9f365345055cd023e2435a9d5",
+  "authority": "492cb7e7fbef61ec5e3a70481c9047a969c7fc96aed824f974beda9ad2836f51",
+  "predecessor": "originating-relationings/1",
+  "successor": "originating-relationings/2",
+  "expectedSHA256": {
+    "expectations.json": "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86169ccaa700afc",
+    "expectations-v2.json": "6a721dca82a952531c5e724d25ac75438fb8b7166b77d8ce51e83eb8df6b3a53",
+    "native-inscription.json": "5f0f3f19de90b0e978525786f4e3d38397175811924080ffa353324e4e2949df"
+  },
+  "authorizedAssuranceEdits": [
+    "constructioning-gate.mjs",
+    ".github/workflows/constitutional-gate.yml"
+  ],
+  "sourceProvenance": "Current Human Appointmenting \u00a7\u00a75\u20137, 59\u201362. Existing original witnesses pinned in round-two.md.",
+  "preserved": [
+    "All 126 inherited constitutional records",
+    "First expectation and original source validators",
+    "Exact first-round numerical and browser requirements",
+    "Ordinary Human Using refusals and separate consequential authority"
+  ],
+  "added": [
+    "SIXTH support, THIS ONE PLACE, bounded SEVENTH variance",
+    "SEAM-centered numerical PRETEND Eye and Camera relation",
+    "Shared material-holding Body, appointed Table issuance, cursor and Cage",
+    "Accountable Fold; deferred ordinary Human Using laws"
+  ]
+}

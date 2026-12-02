@@ -14,7 +14,7 @@ const steps={
   table:["RE-Surfacing Table","Take up the Quilling Stitching Needle"],
 }
 
-export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene}) {
+export function connectEmbodied({drawing,geometry,theatre,origin,view,project,read,apply,draw,orbit,register,seeBall,activeScene,completeInspection,initialFull}) {
   const aperture=$("diorama"), controls=$("embodied-controls")
   const proof=$("embodied-proof"), surface=$("embodied-surface")
   aperture.append(controls)
@@ -28,7 +28,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   $("embodied-left-ground").append($("human-well-actions"))
   $("embodied-other-route").href=location.pathname + (read().embodied.premise ? "" : "?at-rest")
   $("embodied-other-route").textContent=read().embodied.premise ? "Inaugural Toy Box" : "Regard expressly PRETEND AT REST"
-  let full=false, held=null, neighbor=null, notice="", keyPull=false, displacement=[0,0,0], labelMotion=0
+  let full=initialFull, held=null, neighbor=null, notice="", keyPull=false, displacement=[0,0,0], labelMotion=0
   let turnMotion=0, frameTime=null, approach=1
   const take=()=>{
     if (read().computing.operation || read().embodied.phase!=="table") return
@@ -98,6 +98,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   }
   function resolve(intent,data) {
     const phase=read().embodied.phase
+    if (full && completeInspection.active()) {completeInspection.interaction(intent,data);return}
     if (intent==="pull") {
       const next=openEmbodied(read(),origin,data)
       keyPull=false
@@ -187,12 +188,19 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   $("human-geometry").onclick=()=>{
     if (read().embodied.phase==="closed") return
     full=!full
+    if (!full && completeInspection.active()) completeInspection.setActive(false)
     held=neighbor=null
     notice=""
     if (activeScene()!=="ball") seeBall()
     detailClick()
     $("human-inspection-tools").hidden=!full
     orbit.reset()
+    draw()
+    paint()
+  }
+  $("complete-open").onclick=()=>{
+    if (!full) return
+    completeInspection.setActive(!completeInspection.active())
     draw()
     paint()
   }
@@ -238,6 +246,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     proof.hidden=!table
     $("human-way").hidden=!table || !proof.open
     $("human-inspection-tools").hidden=!full
+    completeInspection.paint(full && !auxiliary)
     const material=currentMaterial(state,geometry,origin)
     const heldTerm=material.term?.id===state.held?.term
     surface.hidden=auxiliary || full || !table || !material.term

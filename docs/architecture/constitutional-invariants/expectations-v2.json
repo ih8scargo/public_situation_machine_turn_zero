@@ -1,0 +1,61 @@
+{
+  "revision": "originating-relationings/2",
+  "predecessor": "originating-relationings/1",
+  "checkpoint": "d56e75a2ca4cc4c9f365345055cd023e2435a9d5",
+  "appointment": "492cb7e7fbef61ec5e3a70481c9047a969c7fc96aed824f974beda9ad2836f51",
+  "sixth": {
+    "locality": "SIXTH",
+    "circle": "AI:landinging",
+    "materialOffice": "AT REST material FOR Resolutioning",
+    "place": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+    "human": "THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+    "basis": [[1,0,0],[0,0,-1],[0,1,0]],
+    "bounds": [[1.5,0,-5.5],[7.5,6,0.5]],
+    "source": "from-ninth-toward-inhabitation.md §E; reciprocal-offices/README.md §§3,7; Appointmenting §§8–14"
+  },
+  "seventh": {
+    "locality": "SEVENTH",
+    "from": "SIXTH",
+    "motion": "bounded signed Collar rotation about retained section purchase",
+    "section": "flick-to-approach-v2/000",
+    "firstSample": 19,
+    "lastSample": 25,
+    "source": "ninth-through-the-exchange.md §C; impression.mjs reciprocal witness; Appointmenting §§15–17,45"
+  },
+  "ceiling": {
+    "id": "snail-house:ceiling-camera",
+    "orderedReferences": [[8,0],[0,8]],
+    "eye": [3,2.4,-1],
+    "seam": [[1,2.4,-1],[5,2.4,-1]],
+    "elevation": 45,
+    "nativeRear": [3,0,-6.5],
+    "sectionReference": [3,0,-3.4],
+    "nativeToSection": [0,0,3.1],
+    "fromTableCamera": "AI:table-camera",
+    "source": "reliable-reference-geometry.md §A; from-ninth-toward-inhabitation.md §B; Appointmenting §§18–23"
+  },
+  "body": {
+    "id": "AI:cob",
+    "tableUp": [0,1,0],
+    "particularSection": "flick-to-approach-v2/000",
+    "heldOffice": "WITHIN COB",
+    "source": "cob-alongside-source.txt; registered-machine/registrations.md; operating-witness.json#/route/ribbon/19; Appointmenting §§24–30"
+  },
+  "issuance": {
+    "tableCenter": [6,3,-2],
+    "tableTop": [6,3.02,-2],
+    "cageCenter": [4.34,0.62,-3],
+    "cursor": [3,1.4,-2.09],
+    "cursorDirection": [1,0,0],
+    "cursorSpan": 4,
+    "letters": "THEPUBLICSITUATIONMACHINE",
+    "returnFrom": 18,
+    "returnTo": 19,
+    "source": "operating.md §Finite Fashioning; three-foundational-poses.md; follow-the-material/specificationings.md; Appointmenting §§31–38"
+  },
+  "humanUsing": {
+    "state": "REGISTERED · ordinary corrective implementation held",
+    "mustRetain": ["originating Thing", "appreciable purchase", "dismissal", "reciprocal RE-disclosure", "same material and held Time", "unobstructed Regarding", "independent ROUNDABOUT"],
+    "source": "AGENTS.md; HU-04–05; Appointmenting §§46–53"
+  }
+}

@@ -132,4 +132,4 @@ Before authorization, Regard the reference and exact Return, decide which signed
 
 ## Constitutional Invariant Reconciliationing
 
-The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/1 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
+The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.

@@ -306,3 +306,29 @@
 #geometry .embodied-bobbining { animation: human-bobbining 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 @media (prefers-reduced-motion: reduce) { #geometry .embodied-bobbining { animation: none; } }
 #embodied-neighbor { z-index: 1; }
+
+#complete-inspection {
+  border: 1px solid #526657;
+  border-radius: 10px;
+  display: grid;
+  gap: .45rem;
+  margin: .5rem 0;
+  padding: .75rem;
+}
+#complete-inspection[hidden] { display: none; }
+#complete-inspection label { display: grid; gap: .25rem; min-width: 0; }
+#complete-inspection select { max-width: 100%; width: 100%; }
+#complete-provenance { white-space: pre-wrap; overflow-wrap: anywhere; }
+.complete-controls { display: flex; gap: .4rem .7rem; flex-wrap: wrap; }
+#complete-caption { color: #e8d6a6; margin: 0; }
+#complete-measures { font-variant-numeric: tabular-nums; }
+#geometry .complete-path { fill: none; stroke: #8bad9c; opacity: .52; stroke-width: 1.4; }
+#geometry .complete-path.provisional,
+#geometry .complete-path.comparison { stroke: #d4aa64; stroke-dasharray: 5 4; }
+#geometry .complete-path.derived { stroke: #8acac1; }
+#geometry .complete-path.body,
+#geometry .complete-path.material { stroke: #e9d588; opacity: .92; stroke-width: 2.2; }
+#geometry .complete-path.focused { opacity: 1; stroke-width: 3; }
+#geometry .complete-anchor { fill: #c7ac77; }
+#geometry .complete-tether { stroke: #e8d6a6; stroke-dasharray: 3 4; }
+#geometry .complete-refusal { fill: #edaa87; font-size: 12px; }

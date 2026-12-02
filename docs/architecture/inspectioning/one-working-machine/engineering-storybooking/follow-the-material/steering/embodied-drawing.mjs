@@ -36,7 +36,7 @@ export function embodiedRegisters(origin) {
 }
 
 let tracedBody
-function bodyPaths() {
+export function bodyPaths() {
   return tracedBody ??= recoveredCob.paths.map((d,index)=>{
     const path=document.createElementNS("http://www.w3.org/2000/svg","path")
     path.setAttribute("d",d)

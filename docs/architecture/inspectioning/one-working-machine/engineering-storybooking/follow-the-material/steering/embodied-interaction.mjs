@@ -4,10 +4,17 @@ import {apertureIncidence} from "../../../../../../../assets/js/workshop/floatat
 
 import {requireOriginUse, squareUse, verifyCameraUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
 
+import {verifyConsumer} from "../../../../../constitutional-invariants/pretend-registration.mjs"
+
 export function hitEmbodied(view, point, project, {press = false} = {}) {
   if (!view) return null
-  requireOriginUse(view.registration,squareUse(view.origin,"ordinary picker"),"ordinary picker")
-  verifyCameraUse(view.camera,view.office,"ordinary picker",view.expectedRole)
+  if (view.complete) {
+    const {model,particular,role}=view.complete
+    verifyConsumer(model,particular,view.camera,role,"actual Inspectioning picker")
+  } else {
+    requireOriginUse(view.registration,squareUse(view.origin,"ordinary picker"),"ordinary picker")
+    verifyCameraUse(view.camera,view.office,"ordinary picker",view.expectedRole)
+  }
   const ray = screenRay(view.camera,point.x,point.y,600,600)
   const candidates=[]
   for (const target of view.targets) {

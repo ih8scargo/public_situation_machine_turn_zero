@@ -15,6 +15,10 @@ Supply STEERING_PLAYWRIGHT and STEERING_CHROMIUM when using local installations.
 
 The remainder preserves the accepted design and scope of subsequent corrective rounds. The first round implements its bounded executable slice.
 
+## Appointed successor
+
+The first-round expectation and independent browser/numerical verifiers retain their exact bytes and keep running. The scope-specific receipt and gate verify the v2 SHA, immutable v1, full ancestry and 138 registered IDs against the declared predecessor. The current Human digest expressly authorizes the v1–v2 gate integration. Subsequent commits compare the protected gate, workflow, receipt, native letter source and successor verifiers to their actual event base. The ordinary v1 witness keeps its historically unmounted Eye. The successor complete consumer requires the actual v2 Eye FROM the FOUR SEAM center. Active repository enforcement and independent authorization review remain administrative dependencies. [Receipt](authority-succession.json) · [Second corrective verification](round-two-verification.md)
+
 ## Before work begins
 
 Each Engineering commission declares the exact governing checkpoint and authorized scope, changed CI and prior IDs, affected signed relations, dependencies and callers, governing comparisons and prohibitions, applicable actual desktop/mobile witnesses, and any departure requiring express Human authorization. Pre-Round Circumambulationing reads the register and traces the dependency closure of the changed office across the ordinary consumer and any applicable workshop. Classify a witness as registered native, derived through a signed source transform, authorized particular configuration, historical, bounded PRETEND or transient Regarding. Designate which charts and finite fixtures remain fixed, which move jointly, and how each inverse is exercised. An unresolved required dependency blocks the affected construction. A bounded investigation, if authorized, declares its named limits and receives no ordinary-route authority. [Standing Circumambulationing](../inspectioning/one-working-machine/circumambulationing.md) · [Proposed register](register.json)

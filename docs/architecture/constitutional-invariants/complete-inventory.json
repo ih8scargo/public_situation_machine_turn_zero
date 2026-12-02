@@ -1,0 +1,4078 @@
+{
+  "revision": "originating-relationings/2",
+  "checkpoint": "d56e75a2ca4cc4c9f365345055cd023e2435a9d5",
+  "records": [
+    {
+      "id": "world",
+      "name": "EIGHT CUBICAL",
+      "disposition": "authoritative",
+      "anchor": [
+        4.5,
+        3.5555555555555554,
+        -2.944444444444444
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.5,
+        3.5555555555555554,
+        -2.944444444444444
+      ],
+      "depends": [],
+      "source": "../machine-atlas/source-world.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "six",
+      "name": "Rigid SIXTH enclosure",
+      "disposition": "authoritative",
+      "anchor": [
+        4.5,
+        2.6666666666666665,
+        -2.833333333333333
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.5,
+        2.6666666666666665,
+        -2.833333333333333
+      ],
+      "depends": [],
+      "source": "../../constitutional-operationings/aperture-and-seam.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "axle",
+      "name": "Square axle",
+      "disposition": "authoritative",
+      "anchor": [
+        2.9999999999999996,
+        0.41777777777777764,
+        -3.0066666666666664
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        2.9999999999999996,
+        0.41777777777777764,
+        -3.0066666666666664
+      ],
+      "depends": [],
+      "source": "../machine-atlas/source-world.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "groundward-zero",
+      "name": "Groundward ZERO",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        0,
+        -3
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "human",
+      "name": "Constitutioning Human · seated anatomical witness",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        1.6,
+        -3.0450000000000004
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.6,
+        -3.0450000000000004
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "seat",
+      "name": "THIS ONE TRAVERSALING SEAT",
+      "disposition": "authoritative",
+      "anchor": [
+        2.9999999999999996,
+        1.227777777777778,
+        -3.2061111111111127
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        2.9999999999999996,
+        1.227777777777778,
+        -3.2061111111111127
+      ],
+      "depends": [],
+      "source": "../machine-atlas/source-world.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "sacral",
+      "name": "Sacral PITTONING · proposed",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "eye",
+      "name": "Represented Eye TWO",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        1.63,
+        -3
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.63,
+        -3
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "monitor",
+      "name": "Native finite monitor",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        2.3,
+        -1.0011111111111108
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        2.3,
+        -1.0011111111111108
+      ],
+      "depends": [],
+      "source": "../machine-atlas/source-world.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "near-plane",
+      "name": "Native Bug-Eyed aperture comparison",
+      "disposition": "authoritative",
+      "anchor": [
+        3.7,
+        3.2,
+        -2.5
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3.7,
+        3.2,
+        -2.5
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/joints-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "glass",
+      "name": "Looking THROUGHING THROUGHING Glass",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        2.4,
+        -1.0295
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1.0295
+      ],
+      "depends": [],
+      "source": "../machine-atlas/source-world.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "sail",
+      "name": "Sail Cloth · acquired Projectioning office",
+      "disposition": "authoritative",
+      "anchor": [
+        2.904,
+        1.8980000000000001,
+        -3.4900000000000007
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        2.904,
+        1.8980000000000001,
+        -3.4900000000000007
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "roundabout-gallery",
+      "name": "ROUNDABOUT Gallery · Table-side support comparison",
+      "disposition": "authoritative",
+      "anchor": [
+        6.045454545454546,
+        3.0199999999999996,
+        -2.0000000000000004
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6.045454545454546,
+        3.0199999999999996,
+        -2.0000000000000004
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/ninth-perch-seam-and-table.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "lower-door",
+      "name": "Native Gallery Door",
+      "disposition": "authoritative",
+      "anchor": [
+        4.313380533142136,
+        0.4788037492464101,
+        -2.9395432157873715
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.313380533142136,
+        0.4788037492464101,
+        -2.9395432157873715
+      ],
+      "depends": [],
+      "source": "operating-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "table",
+      "name": "RE-Surfacing Table",
+      "disposition": "authoritative",
+      "anchor": [
+        6,
+        3.02,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        3.02,
+        -2
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/ninth-perch-seam-and-table.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "table-bore",
+      "name": "Table central bore and UP axle reference",
+      "disposition": "authoritative",
+      "anchor": [
+        6,
+        3,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        3,
+        -2
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/ninth-perch-seam-and-table.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "table-supports",
+      "name": "Table's four independent supporting points",
+      "disposition": "authoritative",
+      "anchor": [
+        6,
+        2.98,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        2.98,
+        -2
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/ninth-perch-seam-and-table.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "lower-crossing",
+      "name": "Projectioning Crossing",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        1.38,
+        -1
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.38,
+        -1
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "cage",
+      "name": "Letter Cage · finite inherited section",
+      "disposition": "authoritative",
+      "anchor": [
+        4.313380533142136,
+        0.4788037492464101,
+        -2.9395432157873715
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.313380533142136,
+        0.4788037492464101,
+        -2.9395432157873715
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "doll",
+      "name": "THIS ONE CO-SITUATIONING DOLL · stitching locality",
+      "disposition": "authoritative",
+      "anchor": [
+        4.311724740800004,
+        0.6018097999207147,
+        -2.992408798629425
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.311724740800004,
+        0.6018097999207147,
+        -2.992408798629425
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/localities.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "letter",
+      "name": "Particular letter R · specimen:R:1",
+      "disposition": "authoritative",
+      "anchor": [
+        4.324699089447718,
+        0.6266993667142885,
+        -3.003000103647967
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.324699089447718,
+        0.6266993667142885,
+        -3.003000103647967
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "letter-g",
+      "name": "G · readable-face comparison",
+      "disposition": "authoritative",
+      "anchor": [
+        1.6006293977871153,
+        1.6448740100413906,
+        3.2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        1.6006293977871153,
+        1.6448740100413906,
+        3.2
+      ],
+      "depends": [],
+      "source": "../../../workshop-rail-recovery-half-twist.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "leading-toe",
+      "name": "Letter R · leading Toe",
+      "disposition": "authoritative",
+      "anchor": [
+        4.3376734380954325,
+        0.6515889335078623,
+        -3.0135914086665094
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.3376734380954325,
+        0.6515889335078623,
+        -3.0135914086665094
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "trailing-toe",
+      "name": "Letter R · trailing Toe",
+      "disposition": "authoritative",
+      "anchor": [
+        4.311724740800004,
+        0.6018097999207147,
+        -2.992408798629425
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        4.311724740800004,
+        0.6018097999207147,
+        -2.992408798629425
+      ],
+      "depends": [],
+      "source": "motor-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "return-interval",
+      "name": "N TOWARD M · 25-letter return inquiry",
+      "disposition": "authoritative",
+      "anchor": [
+        1.602096507482359,
+        1.611046855140963,
+        3.1987313546652647
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        1.602096507482359,
+        1.611046855140963,
+        3.1987313546652647
+      ],
+      "depends": [],
+      "source": "../../../workshop-rail-recovery-half-twist.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge TOWARD LONGHOUSE",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        1.15,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.15,
+        -2
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/ninth-perch-seam-and-table.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "rail",
+      "name": "XT RAIL LINE FROM HERE",
+      "disposition": "authoritative",
+      "anchor": [
+        7.1461497370151195,
+        0.8831065088757407,
+        -2.591597633136095
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        7.1461497370151195,
+        0.8831065088757407,
+        -2.591597633136095
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/rail-source.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "longhouse-wall",
+      "name": "LONGHOUSE Gallery Wall · receiver candidate",
+      "disposition": "authoritative",
+      "anchor": [
+        2.91,
+        3.5545584412271576,
+        -0.7454415587728429
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        2.91,
+        3.5545584412271576,
+        -0.7454415587728429
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/joints-witness.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "table-receiver",
+      "name": "Table receiver trial",
+      "disposition": "authoritative",
+      "anchor": [
+        6.75,
+        3.02,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6.75,
+        3.02,
+        -2
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/ninth-perch-seam-and-table.md",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "illumination-ray",
+      "name": "Ray of Light · incident comparison",
+      "disposition": "authoritative",
+      "anchor": [
+        3.19,
+        1.7449999999999999,
+        -2.27
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3.19,
+        1.7449999999999999,
+        -2.27
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/conjoint-inspectioning.md#regarding-and-weather",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "pp-computer",
+      "name": "PRETEND PRETEND TERRESTRIAL COMPUTER · THREE",
+      "disposition": "authoritative",
+      "anchor": [
+        6,
+        1.5,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        1.5,
+        -2
+      ],
+      "depends": [],
+      "source": "../machine-atlas/third/registering-from-here/README.md#7-reciprocal-re-step-and-table-standing",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/1",
+      "name": "Gallery Door 1",
+      "disposition": "derived",
+      "anchor": [
+        8.5,
+        1.63,
+        1.5
+      ],
+      "basis": [
+        [
+          -0.6332377902572626,
+          0,
+          0.7739572992033208
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.773957299203321,
+          0,
+          -0.6332377902572627
+        ]
+      ],
+      "purchase": [
+        8.5,
+        1.63,
+        1.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/2",
+      "name": "Gallery Door 2",
+      "disposition": "derived",
+      "anchor": [
+        4.5,
+        1.63,
+        1.5
+      ],
+      "basis": [
+        [
+          -0.9486832980505138,
+          0,
+          0.31622776601683794
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.31622776601683794,
+          0,
+          -0.9486832980505138
+        ]
+      ],
+      "purchase": [
+        4.5,
+        1.63,
+        1.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/3",
+      "name": "Gallery Door 3",
+      "disposition": "derived",
+      "anchor": [
+        0.5,
+        1.63,
+        1.5
+      ],
+      "basis": [
+        [
+          -0.8741572761215377,
+          0,
+          -0.48564293117863205
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.48564293117863205,
+          0,
+          -0.8741572761215377
+        ]
+      ],
+      "purchase": [
+        0.5,
+        1.63,
+        1.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/4",
+      "name": "Gallery Door 4",
+      "disposition": "derived",
+      "anchor": [
+        0.5,
+        1.63,
+        -2.5
+      ],
+      "basis": [
+        [
+          -0.196116135138184,
+          0,
+          -0.98058067569092
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.9805806756909202,
+          0,
+          -0.19611613513818404
+        ]
+      ],
+      "purchase": [
+        0.5,
+        1.63,
+        -2.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/5",
+      "name": "Gallery Door 5",
+      "disposition": "derived",
+      "anchor": [
+        0.5,
+        1.63,
+        -6.5
+      ],
+      "basis": [
+        [
+          0.813733471206735,
+          0,
+          -0.5812381937190965
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.5812381937190965,
+          0,
+          0.813733471206735
+        ]
+      ],
+      "purchase": [
+        0.5,
+        1.63,
+        -6.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/6",
+      "name": "Gallery Door 6",
+      "disposition": "derived",
+      "anchor": [
+        4.5,
+        1.63,
+        -6.5
+      ],
+      "basis": [
+        [
+          0.919145030018058,
+          0,
+          0.39391929857916774
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.39391929857916763,
+          0,
+          0.9191450300180578
+        ]
+      ],
+      "purchase": [
+        4.5,
+        1.63,
+        -6.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/7",
+      "name": "Gallery Door 7",
+      "disposition": "derived",
+      "anchor": [
+        8.5,
+        1.63,
+        -6.5
+      ],
+      "basis": [
+        [
+          0.5368754921931593,
+          0,
+          0.8436614877321076
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.8436614877321074,
+          0,
+          0.5368754921931592
+        ]
+      ],
+      "purchase": [
+        8.5,
+        1.63,
+        -6.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre:door/8",
+      "name": "Gallery Door 8",
+      "disposition": "derived",
+      "anchor": [
+        8.5,
+        1.63,
+        -2.5
+      ],
+      "basis": [
+        [
+          -0.09053574604251853,
+          0,
+          0.9958932064677039
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.9958932064677039,
+          0,
+          -0.09053574604251853
+        ]
+      ],
+      "purchase": [
+        8.5,
+        1.63,
+        -2.5
+      ],
+      "depends": [
+        "theatre"
+      ],
+      "source": "machine-atlas/third/measurements.json#/reinspection/roomings",
+      "fitment": "Native address and threshold; .30 × .20 finite aperture comparison; mounted jamb YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "inscription-letter-1",
+      "name": "THE · 1 T",
+      "disposition": "provisional",
+      "anchor": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-2",
+      "name": "THE · 2 H",
+      "disposition": "provisional",
+      "anchor": [
+        4.174814867039017,
+        0.6401668504611796,
+        -3.22381124763656
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-3",
+      "name": "THE · 3 E",
+      "disposition": "provisional",
+      "anchor": [
+        4.035673815065935,
+        0.7000546422983741,
+        -3.457985380755877
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-4",
+      "name": "PUBLIC · 4 P",
+      "disposition": "provisional",
+      "anchor": [
+        3.9268045745361855,
+        0.7978437152612953,
+        -3.6954071368209496
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend, public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-5",
+      "name": "PUBLIC · 5 U",
+      "disposition": "provisional",
+      "anchor": [
+        3.8515150822327717,
+        0.9305627978516235,
+        -3.928862575914946
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend, public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-6",
+      "name": "PUBLIC · 6 B",
+      "disposition": "provisional",
+      "anchor": [
+        3.8120929712810114,
+        1.0941792879039476,
+        -4.151258272655147
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend, public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-7",
+      "name": "PUBLIC · 7 L",
+      "disposition": "provisional",
+      "anchor": [
+        3.8097360625736236,
+        1.2837217811619666,
+        -4.355836846333755
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend, public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-8",
+      "name": "PUBLIC · 8 I",
+      "disposition": "provisional",
+      "anchor": [
+        3.8445159695890276,
+        1.4934311248811654,
+        -4.536382280511297
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend, public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-9",
+      "name": "PUBLIC · 9 C",
+      "disposition": "provisional",
+      "anchor": [
+        3.9153759224520437,
+        1.7169354067706841,
+        -4.68740879353069
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · the-public-bend, public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-10",
+      "name": "SITUATION · 10 S",
+      "disposition": "provisional",
+      "anchor": [
+        4.020162877351795,
+        1.9474435623239335,
+        -4.804327521216939
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-11",
+      "name": "SITUATION · 11 I",
+      "disposition": "provisional",
+      "anchor": [
+        4.124698907388625,
+        2.1915221757152183,
+        -4.889663055940882
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-12",
+      "name": "SITUATION · 12 T",
+      "disposition": "provisional",
+      "anchor": [
+        4.194813709887867,
+        2.4553254996244163,
+        -4.946899629409651
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-13",
+      "name": "SITUATION · 13 U",
+      "disposition": "provisional",
+      "anchor": [
+        4.2283768820553815,
+        2.730838003545471,
+        -4.974298137301498
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-14",
+      "name": "SITUATION · 14 A",
+      "disposition": "provisional",
+      "anchor": [
+        4.224368623888642,
+        3.0096883794627933,
+        -4.971026089818447
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-15",
+      "name": "SITUATION · 15 T",
+      "disposition": "provisional",
+      "anchor": [
+        4.182910724283771,
+        3.283403899809235,
+        -4.937182906467532
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-16",
+      "name": "SITUATION · 16 I",
+      "disposition": "provisional",
+      "anchor": [
+        4.105262860541552,
+        3.543667857005806,
+        -4.873796895249394
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-17",
+      "name": "SITUATION · 17 O",
+      "disposition": "provisional",
+      "anchor": [
+        3.993784323710078,
+        3.782572262413006,
+        -4.782794008040027
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-18",
+      "name": "SITUATION · 18 N",
+      "disposition": "provisional",
+      "anchor": [
+        3.85186233272011,
+        3.9928581265639975,
+        -4.666939321517605
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · public-situation-face, situation-n-twist",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-19",
+      "name": "MACHINE · 19 M",
+      "disposition": "provisional",
+      "anchor": [
+        3.683809115451887,
+        4.168136019886337,
+        -4.52975302170681
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-20",
+      "name": "MACHINE · 20 A",
+      "disposition": "provisional",
+      "anchor": [
+        3.4296186078013426,
+        4.366902598310247,
+        -4.3740349342825375
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-21",
+      "name": "MACHINE · 21 C",
+      "disposition": "provisional",
+      "anchor": [
+        3.1374382771659843,
+        4.5557021905150314,
+        -4.2882767976296075
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-22",
+      "name": "MACHINE · 22 H",
+      "disposition": "provisional",
+      "anchor": [
+        2.821919265362678,
+        4.725067596589103,
+        -4.276778882814591
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-23",
+      "name": "MACHINE · 23 I",
+      "disposition": "provisional",
+      "anchor": [
+        2.498883013135898,
+        4.866506127863559,
+        -4.340117743297425
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-24",
+      "name": "MACHINE · 24 N",
+      "disposition": "provisional",
+      "anchor": [
+        2.1845279070542123,
+        4.972925465784426,
+        -4.47511730413345
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "inscription-letter-25",
+      "name": "MACHINE · 25 E",
+      "disposition": "provisional",
+      "anchor": [
+        1.8946170247691665,
+        5.038989300379898,
+        -4.675008123633274
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage-bore"
+      ],
+      "source": "InscriptionResolution.model/0 · machine-return",
+      "fitment": "unit-metric signed comparison, no fitted inter-letter clearance",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the native ordered inscription sample through the unit-metric Cage receiver frame",
+      "reason": "Preserve the exact letter path, its two sectional edges and ORDINAL correspondence",
+      "correction": "Measure separate mounted Cage transfer, finite stock and physically admissible N-to-M twist",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "AI:landinging",
+      "name": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        0,
+        -3
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [
+        "axle",
+        "sixth-at-rest"
+      ],
+      "source": "from-ninth-toward-inhabitation.md §E; reciprocal-offices/README.md §§3,7; Appointmenting §§8–14",
+      "fitment": "Diameter EIGHT · comparison foot, mounted rim and EIGHT enclosure correspondence YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "this-one-place",
+      "name": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        0,
+        -3
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [
+        "AI:landinging",
+        "human",
+        "sixth-at-rest"
+      ],
+      "source": "from-ninth-toward-inhabitation.md §E; reciprocal-offices/README.md §§3,7; Appointmenting §§8–14",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "sixth-at-rest",
+      "name": "SIXTH · AT REST Ribbon FOR Resolutioning",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [
+        "AI:landinging",
+        "six",
+        "glass"
+      ],
+      "source": "from-ninth-toward-inhabitation.md §E; reciprocal-offices/README.md §§3,7; Appointmenting §§8–14",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "seventh-variance",
+      "name": "SEVENTH · particular variance",
+      "disposition": "provisional",
+      "anchor": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "depends": [
+        "sixth-at-rest",
+        "collar",
+        "cup"
+      ],
+      "source": "ninth-through-the-exchange.md §C; impression.mjs reciprocal witness; Appointmenting §§15–17,45",
+      "fitment": "Signed reversible span comparison · constitutive law and strain under load remain open",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Apply the source Cup–Collar trial to the retained /000–/006 span about /000",
+      "reason": "Keeps anchored source, signed section measure and an exact inverse while showing variance",
+      "correction": "Measure actual material law and loaded Collar rotation",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "constitutional:HERE",
+      "name": "HERE · FOUR × FOUR",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0.5130441023431512,
+          0.8583622481510413
+        ],
+        [
+          0,
+          -0.8583622481510413,
+          0.5130441023431512
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1
+      ],
+      "depends": [
+        "AI:landinging",
+        "AI:seam",
+        "zeroeth:xt-toward-yt"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "constitutional:NEXT",
+      "name": "NEXT · FOUR × FOUR",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        2.75,
+        -1.0875
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -0.8583622481510413,
+          0.5130441023431512
+        ],
+        [
+          0,
+          -0.5130441023431512,
+          -0.8583622481510413
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1
+      ],
+      "depends": [
+        "constitutional:HERE",
+        "zeroeth:xt-toward-yt"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "zeroeth:xt-toward-yt",
+      "name": "ZEROETH BEARINGING",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "depends": [
+        "constitutional:HERE",
+        "constitutional:NEXT"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "flooring-zero",
+      "name": "FLOORING ZERO · Gallery Floor comparison",
+      "disposition": "provisional",
+      "anchor": [
+        3.85,
+        -0.32,
+        -2.6
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [
+        "AI:landinging",
+        "gallery-floor"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Signed Floor is native · issuing origin relative to SIXTH YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use native Gallery Floor origin as provisional named locality",
+      "reason": "One retained signed floor and a measurable offset FROM the Groundward foot",
+      "correction": "Appoint or recover the issuing point and mounted Groundward relation",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "gallery-floor",
+      "name": "Gallery Floor",
+      "disposition": "authoritative",
+      "anchor": [
+        3.85,
+        -0.32,
+        -2.6
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "purchase": [
+        3.85,
+        -0.32,
+        -2.6
+      ],
+      "depends": [],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "AI:seam",
+      "name": "Transverse Ribbon-shaped SEAM · FOUR",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1
+      ],
+      "depends": [
+        "constitutional:HERE",
+        "near-plane",
+        "nine:fold"
+      ],
+      "source": "reliable-reference-geometry.md §A; from-ninth-toward-inhabitation.md §B; Appointmenting §§18–23",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "bar",
+      "name": "Transverse swinging bar · lower source trial",
+      "disposition": "provisional",
+      "anchor": [
+        3,
+        1.75,
+        -3.4
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.75,
+        -3.4
+      ],
+      "depends": [
+        "seat",
+        "sacral",
+        "AI:seam"
+      ],
+      "source": "reliable-reference-geometry.md §A; from-ninth-toward-inhabitation.md §B; Appointmenting §§18–23",
+      "fitment": "Separate +X native bar and proposed SEAM hinge · support-load reciprocity YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use lower native +X comparison and preserve raised alternative",
+      "reason": "Lower trial has the measured Seat-back extent and its ground projection supplies the 45° section",
+      "correction": "Recover the signed bar-to-hinge linkage and loaded support",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "nine:fold",
+      "name": "NINE · plane and signed Fold",
+      "disposition": "provisional",
+      "anchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1
+      ],
+      "depends": [
+        "AI:seam",
+        "bar",
+        "monitor"
+      ],
+      "source": "reliable-reference-geometry.md §A; from-ninth-toward-inhabitation.md §B; Appointmenting §§18–23",
+      "fitment": "Outer afforded by actual Human Eyes upon Coming Aboard. Inner afforded THROUGH NINE. Installed mount YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the FOUR SEAM as fixed through-purchase for the 0–90° NINE plane trial",
+      "reason": "Makes the same-edge signed inverse available without moving the fixed Seat, NEXT or Camera",
+      "correction": "Measure mounted stock, clearance and true fold interval",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "apron",
+      "name": "Integral Stage Apron · perpendicular NEXT office",
+      "disposition": "provisional",
+      "anchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -0.8583622481510413,
+          0.5130441023431512
+        ],
+        [
+          0,
+          -0.5130441023431512,
+          -0.8583622481510413
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1
+      ],
+      "depends": [
+        "nine:fold",
+        "constitutional:NEXT"
+      ],
+      "source": "reliable-reference-geometry.md §A; from-ninth-toward-inhabitation.md §B; Appointmenting §§18–23",
+      "fitment": "Named common SEAM hinge comparison. Mount, stock and swept clearance YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Attach a receiving four-extent panel at the same SEAM using retained NEXT in-plane direction",
+      "reason": "Keeps distinct HERE and NEXT, their perpendicular relation and actual finite common edge",
+      "correction": "Recover signed attachment from the previous detached Apron witness",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "snail-house:ceiling-camera",
+      "name": "Snail House Camera · mounted PRETEND at SEAM center",
+      "disposition": "provisional",
+      "anchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        2.4,
+        -1
+      ],
+      "depends": [
+        "AI:seam",
+        "AI:table-camera",
+        "zeroeth:xt-toward-yt",
+        "bar"
+      ],
+      "source": "reliable-reference-geometry.md §A; from-ninth-toward-inhabitation.md §B; Appointmenting §§18–23",
+      "fitment": "Native rear ray stays separate. 45° only in named displaced section; optical fit YELLOW",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Retain projected native SEAM midpoint; move reference into the bar-foot section by +3.1 Z",
+      "reason": "45° rise in the adapted chart with bounded continuity to the actually registered FOUR SEAM",
+      "correction": "Confirm actual rear-reference transform, optical orientation and bodily offset",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "AI:table-camera",
+      "name": "Invariant Table Camera · native THREE UP",
+      "disposition": "authoritative",
+      "anchor": [
+        6,
+        6,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        3,
+        -2
+      ],
+      "depends": [
+        "table"
+      ],
+      "source": "db940619107af36f2ab5c95e1f781c4a27e85f2a · ninth-perch-seam-and-table.md §A; current Appointmenting §11A",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "table:issuing-nozzle",
+      "name": "Nozzle FOR IN-Stringing-Mentings · Table center",
+      "disposition": "derived",
+      "anchor": [
+        6,
+        3,
+        -2
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        3,
+        -2
+      ],
+      "depends": [
+        "table",
+        "table-bore"
+      ],
+      "source": "operating.md §Finite Fashioning; three-foundational-poses.md; follow-the-material/specificationings.md; Appointmenting §§31–38",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "turn-nozzle",
+      "name": "XT TOWARD YT · centrally PINNED Line FOR THIS TURN",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "depends": [
+        "zeroeth:xt-toward-yt",
+        "table:issuing-nozzle"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "issuing-cursor",
+      "name": "Geometrical cursor · first issuing locality",
+      "disposition": "provisional",
+      "anchor": [
+        3,
+        1.4,
+        -2.09
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.4,
+        -2.09
+      ],
+      "depends": [
+        "table:issuing-nozzle",
+        "lower-crossing"
+      ],
+      "source": "operating.md §Finite Fashioning; three-foundational-poses.md; follow-the-material/specificationings.md; Appointmenting §§31–38",
+      "fitment": "Inherited detached near XT comparison · cursor-to-Table occupied transfer YELLOW. Ordinary caret remains independent.",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use historical near XT lead point and the signed FOUR extent",
+      "reason": "Keeps geometrical WHERE separate from the caret and Table-center origin",
+      "correction": "Verify the occupied transfer to Table and the first Cage section",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "ribbon-course",
+      "name": "Ribbon · actual finite issuing, Cage and Gallery course",
+      "disposition": "derived",
+      "anchor": [
+        3.5,
+        3.0999999999999996,
+        -1.0900000000000003
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        6,
+        3,
+        -2
+      ],
+      "depends": [
+        "table:issuing-nozzle",
+        "issuing-cursor",
+        "cage",
+        "longhouse-wall"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Native Pan remains REFUSED; shown as retained computational course",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "cage-bore",
+      "name": "Letter Cage · signed receiver and bore",
+      "disposition": "derived",
+      "anchor": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "basis": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "purchase": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "depends": [
+        "cage",
+        "ribbon-course"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "snail",
+      "name": "Snail House · inherited spiral",
+      "disposition": "derived",
+      "anchor": [
+        4.5,
+        0,
+        -3
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [
+        "AI:landinging"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "theatre",
+      "name": "Grand Furnished Theatre · eight native Door addresses",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        0,
+        -3
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        0,
+        -3
+      ],
+      "depends": [
+        "AI:landinging",
+        "roundabout-gallery",
+        "flooring-zero"
+      ],
+      "source": "measurements.json#/reinspection/roomings",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "wedging",
+      "name": "Particular ROOMING WEDGING · Door ONE",
+      "disposition": "provisional",
+      "anchor": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        8.5,
+        1.63,
+        1.5
+      ],
+      "depends": [
+        "theatre",
+        "AI:landinging"
+      ],
+      "source": "measurements.json#/reinspection/roomings/0",
+      "fitment": "Door margin known in inherited witness · joined WEDGING mount open",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning",
+      "date": "2026-12-01",
+      "choice": "Use the exact Door ONE first point, incoming approach and Door edge",
+      "reason": "Retains registered ROOMING/WEDGING source selection without new occupancy",
+      "correction": "Measure the finite supported wall and clearance over the COB",
+      "particularization": "only expressly approved scoped reversible PRETEND; preserve invariant authority"
+    },
+    {
+      "id": "collar",
+      "name": "JANUSITE Collar · particular signed purchase",
+      "disposition": "derived",
+      "anchor": [
+        2.1564585653306514,
+        1.4153121520040228,
+        -1.4717707173346746
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "depends": [
+        "seventh-variance",
+        "cup",
+        "sail"
+      ],
+      "source": "ninth-through-the-exchange.md §C; impression.mjs reciprocal witness; Appointmenting §§15–17,45",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "cup",
+      "name": "Sounding Cup · reciprocal readback",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "depends": [
+        "collar",
+        "seat",
+        "seventh-variance"
+      ],
+      "source": "ninth-through-the-exchange.md §C; impression.mjs reciprocal witness; Appointmenting §§15–17,45",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "pan-refusal",
+      "name": "Native Pan refusal · station 24",
+      "disposition": "authoritative",
+      "anchor": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "purchase": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "depends": [
+        "ribbon-course"
+      ],
+      "source": "motor-witness.json#/composition; operating-witness.json#/route; composition.json",
+      "fitment": "Source scope only",
+      "revision": "originating-relationings/2",
+      "chart": "World; detached sources remain separately named",
+      "verification": "verify-pretend.mjs plus complete Inspectioning"
+    },
+    {
+      "id": "complete-cob",
+      "name": "Shared articulated Globular and Square COB",
+      "disposition": "derived",
+      "anchor": [
+        6,
+        4,
+        -2
+      ],
+      "depends": [
+        "complete-janusite",
+        "AI:table-camera"
+      ],
+      "fitment": "Table UP ONE and source-body points. Particular placement uses the section center, never authored endpoint plus Y.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate"
+    },
+    {
+      "id": "complete-janusite",
+      "name": "Particular JANUSITE Segmentationing",
+      "disposition": "authoritative",
+      "anchor": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "depends": [
+        "ribbon-course"
+      ],
+      "fitment": "Native /000 signed section. Comparisons hold no actual receipt.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate"
+    },
+    {
+      "id": "complete-pointing",
+      "name": "Pointing-able Thing",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "depends": [
+        "complete-cob",
+        "complete-janusite"
+      ],
+      "fitment": "Body-relative direction and current registered sample.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate"
+    },
+    {
+      "id": "complete-incoming",
+      "name": "String INTO COB",
+      "disposition": "provisional",
+      "anchor": [
+        6,
+        3,
+        -2
+      ],
+      "depends": [
+        "table:issuing-nozzle",
+        "complete-cob"
+      ],
+      "fitment": "Body-relative custody, provisional center-to-body connector. Joint needs loaded section evidence.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate",
+      "date": "2026-12-01",
+      "choice": "finite comparison connector",
+      "reason": "show causal Body correspondence against actual native course",
+      "correction": "measure signed physical section at both identified purchases before fitted claim",
+      "particularization": "comparison only; no new authored revision or receipt"
+    },
+    {
+      "id": "complete-held",
+      "name": "String WITHIN COB",
+      "disposition": "derived",
+      "anchor": [
+        6,
+        4,
+        -2
+      ],
+      "depends": [
+        "complete-cob"
+      ],
+      "fitment": "One exact identity/revision/Head/Tail and separate held Time.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate"
+    },
+    {
+      "id": "complete-outgoing",
+      "name": "String FROM COB INTO JANUSITE",
+      "disposition": "provisional",
+      "anchor": [
+        6,
+        4,
+        -2
+      ],
+      "depends": [
+        "complete-cob",
+        "complete-janusite",
+        "ribbon-course"
+      ],
+      "fitment": "Native developing course with provisional body-to-section join. Pan refused.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate",
+      "date": "2026-12-01",
+      "choice": "finite comparison connector",
+      "reason": "show causal Body correspondence against actual native course",
+      "correction": "measure signed physical section at both identified purchases before fitted claim",
+      "particularization": "comparison only; no new authored revision or receipt"
+    },
+    {
+      "id": "complete-active-extent",
+      "name": "Exact Head and Tail",
+      "disposition": "derived",
+      "anchor": [
+        3,
+        1.63,
+        -2.62
+      ],
+      "depends": [
+        "complete-held"
+      ],
+      "fitment": "Active authorized authored coordinates when available, otherwise pinned material specimen.",
+      "chart": "World · second corrective PRETEND section",
+      "source": "bodyPlacement and native Motor/Operating witnesses",
+      "basis": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "purchase": [
+        6,
+        4,
+        -2
+      ],
+      "revision": "originating-relationings/2",
+      "verification": "verify-pretend.mjs and actual consumer browser gate"
+    }
+  ],
+  "absent": {
+    "disposition": "precisely unregistered fitted or constitutive office",
+    "records": [
+      {
+        "id": "installed-ceiling-optics",
+        "why": "The native rear edge and SEAM center rise at 23.574706°, so a 45° installed common chart needs measured offset or approved datum",
+        "needed": "identified corresponding rear and SEAM points and an independent calibration axis"
+      },
+      {
+        "id": "ordinarily-qualified-physical-theatre-entry",
+        "why": "Stage Apron is a reversible section comparison with uncleared light and material stock",
+        "needed": "signed hinged fixed and moving supports, receiver and demonstrated stock clearance"
+      },
+      {
+        "id": "fitted-table-to-tube",
+        "why": "Native bridge gap 2.259756624 and Pan interval refusal −0.15 still prevent fitted through passage",
+        "needed": "an actual joined receiving alignment and independently clear swept stock"
+      },
+      {
+        "id": "manufactured-cob-janusite-receiving-join",
+        "why": "Body-to-String and native section connectors prove custody and comparison geometry. Computation has no measured load or physical receiving path.",
+        "needed": "two finite signed body interfaces and actual occupied material profile"
+      },
+      {
+        "id": "constitutive-seventh-law",
+        "why": "The bounded Cup–Collar trial preserves developed length. Actual constitutive deformation after load has not been measured.",
+        "needed": "signed fitted purchase geometry, load response, and exact reciprocal material correspondence"
+      },
+      {
+        "id": "exact-installed-flooring-zero",
+        "why": "Native floor frame and eccentric foot retain distinct coordinates and no measured issuing correspondence",
+        "needed": "the appointed FLOORING ZERO anchor and signed support tying it to the SIXTH rim"
+      },
+      {
+        "id": "first-character-physical-transfer",
+        "why": "Near issuing cursor and invariant Table center use separate supported source charts",
+        "needed": "common signed adapter and finite receiving throat from origin through body and the Cage"
+      }
+    ]
+  }
+}

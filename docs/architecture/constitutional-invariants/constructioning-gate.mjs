@@ -6,6 +6,7 @@ import {once} from "node:events"
 import {createInterface} from "node:readline"
 import {fileURLToPath} from "node:url"
 import {expectation, revision} from "./origin-registration.mjs"
+import {pretendRevision} from "./pretend-registration.mjs"
 
 const directory = "docs/architecture/constitutional-invariants/"
 const atlas = "docs/architecture/inspectioning/one-working-machine/"
@@ -13,6 +14,9 @@ const steering = atlas + "engineering-storybooking/follow-the-material/steering/
 const cwd = fileURLToPath(new URL("../../../", import.meta.url))
 const originalAudit = "f1d27a773471343bde78ad93faa342ae1ee287ec"
 const originalExpectation = "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86169ccaa700afc"
+const roundOneCheckpoint = "d56e75a2ca4cc4c9f365345055cd023e2435a9d5"
+const secondHumanAppointment = "492cb7e7fbef61ec5e3a70481c9047a969c7fc96aed824f974beda9ad2836f51"
+const secondReceipt = "cc82a3a316123b913d1452560fb44798d4bf8dcd821d1de6d15b026793dac858"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -30,29 +34,58 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
+const successor = round.appointedRegister === pretendRevision
+const protectedLegacy = ["expectations.json","verify-constitution.mjs","browser-constitution.mjs"]
+const protectedSuccessor = ["expectations-v2.json","authority-succession.json","native-inscription.json","verify-pretend.mjs","browser-pretend.mjs","constructioning-gate.mjs"]
+
+function samePrior(path) {
+  assert.equal(git("diff","--name-only",requestedBase,"--",path),"","protected assurance mechanism changed: "+path)
+}
+
+function authoritativeRecords() {
+  const priorAudit = JSON.parse(git("show",originalAudit+":"+directory+"register.json"))
+  const current = json("register.json")
+  const prior = run("git",["show",requestedBase+":"+directory+"expectations.json"])
+  assert.equal(digest(read("expectations.json")),originalExpectation,"first independent expectation changed")
+  if (prior.status !== 0) {
+    assert.equal(requestedBase,originalAudit,"missing prior independent expectation")
+    assert.equal(round.appointment,expectation.appointment,"bootstrap Human appointment mismatch")
+    assert.equal(round.appointedRegister,revision)
+    return priorAudit
+  }
+  for (const path of protectedLegacy) samePrior(directory+path)
+  assert.ok(successor,"retain the appointed successor revision")
+  const receipt=json("authority-succession.json")
+  assert.equal(receipt.checkpoint,roundOneCheckpoint,"invalid appointing predecessor")
+  assert.equal(receipt.authority,secondHumanAppointment,"unknown Human Appointmenting")
+  assert.equal(digest(read("authority-succession.json")),secondReceipt,"independent succession receipt changed")
+  assert.equal(digest(read("expectations-v2.json")),receipt.expectedSHA256["expectations-v2.json"],
+    "independent successor expectation changed without Human appointment")
+  assert.equal(digest(read("native-inscription.json")),receipt.expectedSHA256["native-inscription.json"],
+    "independent native 25-letter registration changed")
+  assert.equal(receipt.predecessor,revision)
+  assert.equal(receipt.successor,pretendRevision)
+  const recorded=JSON.parse(git("show",requestedBase+":"+directory+"register.json"))
+  assert.deepEqual(current.records.slice(0,recorded.records.length),recorded.records,"inherited constitutional records changed")
+  if (requestedBase===roundOneCheckpoint) {
+    assert.equal(round.appointment,receipt.authority,"first successor requires its pinned exact Human appointment")
+    assert.equal(current.records.length,138,"all 12 appointed successor laws must stand")
+  } else {
+    for (const path of protectedSuccessor) samePrior(directory+path)
+    samePrior(".github/workflows/constitutional-gate.yml")
+    assert.equal(current.records.length,recorded.records.length,"new constitutional demands require an authorized succession")
+  }
+  return current
+}
 
 function preflight() {
   assert.ok(["preflight","local","browser","postflight"].includes(mode),"Choose the applicable Constructioning gate")
   assert.match(requestedBase,/^[a-f0-9]{40}$/,"an exact governing Machine checkpoint is required")
   assert.equal(requestedBase,round.governingMachineCheckpoint,"the pre-Round declaration must identify the actual governing Machine checkpoint")
   git("merge-base","--is-ancestor",requestedBase,"HEAD")
-  assert.equal(round.appointedRegister,revision,"the accepted register revision must be declared")
   assert.match(round.appointment,/^[a-f0-9]{64}$/,"pinned Human authority required")
   assert.equal(expectation.predecessor,originalAudit,"appointing predecessor must be retained")
-  const expectations = read("expectations.json")
-  const prior = run("git",["show",requestedBase+":"+directory+"expectations.json"])
-  if (prior.status === 0) {
-    assert.equal(digest(expectations),digest(prior.stdout),"independent expectation changed without a separately appointed authority integration")
-    for (const path of [directory+"constructioning-gate.mjs",directory+"browser-constitution.mjs",
-      directory+"verify-constitution.mjs",".github/workflows/constitutional-gate.yml"]) {
-      assert.equal(git("diff","--name-only",requestedBase,"--",path),"","protected assurance mechanism changed: "+path)
-    }
-  } else {
-    assert.equal(requestedBase,originalAudit,"missing prior independent expectation")
-    assert.equal(digest(expectations),originalExpectation,"bootstrap independent Human expectation changed")
-    assert.equal(round.appointment,expectation.appointment,"bootstrap Human appointment mismatch")
-  }
-  const recorded = JSON.parse(git("show",originalAudit+":"+directory+"register.json"))
+  const recorded=authoritativeRecords()
   const invariant = new Map(recorded.records.map(item=>[item.id,item]))
   const frontier = [...round.affectedInvariants]
   assert.ok(frontier.length > 0,"affected CI identities required")
@@ -73,6 +106,11 @@ function preflight() {
     "declared departure requires separately registered Human Appointmenting")
   for (const test of ["preflight","numerical","ordinary-desktop-touch","consumer-mutations","inherited-material","postflight"]) {
     assert.ok(round.verification.includes(test),"mandatory witness removed: "+test)
+  }
+  if (successor) {
+    for (const witness of ["pretend-composition","pretend-actual-consumer"]) {
+      assert.ok(round.verification.includes(witness),"mandatory successor witness removed: "+witness)
+    }
   }
   for (const when of ["before","after"]) {
     const [file,anchor] = round.circumambulationing[when].split("#")
@@ -101,6 +139,7 @@ async function browserChecks() {
     process.env.STEERING_URL=url
     check(directory+"browser-constitution.mjs")
     check(steering+"browser-embodied.mjs")
+    if (successor) check(directory+"browser-pretend.mjs")
   } finally {
     server.kill()
   }
@@ -110,5 +149,6 @@ preflight()
 if (mode === "local" || mode === "postflight") {
   for (const path of [directory+"verify-constitution.mjs",steering+"verify-embodied.mjs",
     steering+"verify-harbor.mjs",atlas+"verify-architecture.mjs",atlas+"verify-architecture-refusals.mjs"]) check(path)
+  if (successor) check(directory+"verify-pretend.mjs")
 }
 if (mode === "browser" || mode === "postflight") await browserChecks()
