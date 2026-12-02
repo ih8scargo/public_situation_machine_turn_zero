@@ -170,3 +170,72 @@
 #human-bug-relation { touch-action: none; }
 #human-executive-at-cob[data-ready="false"] { top: 24%; bottom: auto; width: 41%; }
 #geometry .actual-receiving-glow { pointer-events: none; }
+
+#theatre-opening {
+  color: #eadfc3;
+  background: radial-gradient(ellipse at 50% 36%, #29463c 0, #182e2a 49%, #132322 78%);
+  min-height: min(66svh, 31rem);
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .8rem;
+  padding: 1.5rem max(1.25rem, 8%);
+  text-align: center;
+  border: 1px solid #5e7466;
+  border-radius: .85rem;
+}
+#theatre-opening[hidden], #theatre-world-actions[hidden], #human-way[hidden], #theatre-rail-label[hidden] { display: none; }
+.theatre-opening-copy h1 { margin: 0; }
+.theatre-opening-copy p { letter-spacing: .17em; font-size: .71rem; color: #a6c4b7; }
+.theatre-opening-copy h1 { font-family: Georgia, serif; font-size: clamp(1.3rem, 3.6vw, 2.15rem); line-height: 1.11; }
+#theatre-tab, #theatre-sweep { touch-action: none; transform: translateY(var(--pull, 0)); }
+#theatre-tab {
+  color: #f4e4bf;
+  border-color: #d1a96f;
+  box-shadow: inset 0 -2px #795e36, 0 .3rem 0 #122320;
+  background: #405044;
+  padding: .75rem 1rem;
+  min-height: 3rem;
+  max-width: 20rem;
+}
+#theatre-pull-help { font-size: .76rem; color: #a5c0b4; }
+#human-appliance[data-theatre] #human-heading { margin-bottom: .36rem; }
+#diorama[data-theatre][data-opened="false"] { display: none; }
+#diorama[data-theatre] #human-rim { pointer-events: none; }
+#theatre-world-actions { box-sizing: border-box; width: var(--aperture); margin: .38rem auto .5rem; padding: .6rem .72rem; border: 1px solid #3f5b53; border-radius: .55rem; }
+#theatre-world-actions h2 { margin: 0 0 .36rem; color: #d6dfc5; font-size: .77rem; letter-spacing: .06em; }
+.theatre-purchases { display: flex; align-items: center; gap: .31rem; flex-wrap: wrap; margin: .22rem 0; }
+.theatre-purchases label, #theatre-rail-label { font-size: .76rem; color: #a5c0b4; }
+.theatre-purchases output { font-size: .75rem; color: #d3b981; }
+#theatre-world-actions :is(button,select) { min-height: 2.25rem; padding: .3rem .45rem; font-size: .75rem; }
+#theatre-groundward { margin-top: .25rem; }
+#theatre-cob-surface { margin: .28rem 0; padding: .4rem .5rem; border-left: 2px solid #b9c98b; }
+#theatre-cob-surface h3 { font-size: .78rem; margin: 0 0 .2rem; }
+#theatre-cob-voice, #theatre-string-material, #theatre-quiet { font-size: .78rem; color: #acd0c0; white-space: pre-wrap; overflow-wrap: anywhere; }
+#geometry .theatre-door { stroke: #99b8a3; stroke-width: 4; fill: none; pointer-events: stroke; cursor: pointer; }
+#geometry .theatre-door-mark { fill: #9ccfb0; stroke: #142927; stroke-width: 1.5; }
+#geometry .theatre-door[data-selected="true"], #geometry .theatre-door-mark[data-selected="true"] { stroke: #f0ca81; }
+#geometry .theatre-inherited-square { stroke: #dbbc7e; stroke-width: 1.75; fill: #7c694019; pointer-events: none; }
+#geometry .theatre-approach { stroke: #c3cc99; fill: #a5bfa922; stroke-width: 2; pointer-events: none; }
+#geometry .theatre-number { pointer-events: none; font-size: 14px; fill: #d9e6d3; }
+#geometry .theatre-quiet-body { opacity: .92; }
+#geometry .theatre-coil { stroke: #81a895; stroke-width: 1.6; fill: none; }
+#geometry .theatre-fixed-glass { stroke: #658d97; stroke-width: 2; fill: #38677822; }
+#register-offset { max-height: 20rem; overflow: auto; white-space: pre-wrap; font-size: .74rem; }
+#human-heading[hidden], #theatre-choice-actions[hidden] { display: none; }
+#theatre-title:focus { outline: none; }
+#diorama[data-theatre] #human-cob { width: 18%; }
+#diorama[data-theatre] .registered-outline { stroke: #5a7771; }
+#geometry .theatre-coil[data-registration] { pointer-events: stroke; cursor: pointer; }
+#diorama[data-theatre] #geometry g[data-annotation] [data-label].theatre-caption,
+#diorama[data-theatre] #geometry .label-hit { pointer-events: none; }
+#geometry .theatre-fold { stroke: #b6a5ca; stroke-width: 2; stroke-dasharray: 3 4; fill: none; pointer-events: none; }
+#geometry .theatre-body-bearing { stroke: #e5bd8d; stroke-width: 2; fill: none; pointer-events: stroke; }
+#theatre-door-table { flex-basis: 100%; font-size: .75rem; }
+#theatre-door-table[hidden] { display: none; }
+#diorama[data-theatre] #human-executive-at-cob[data-ready="true"] {
+  top: var(--cob-panel-top, 52%);
+  bottom: auto;
+  left: var(--cob-panel-left, 4%);
+  width: 41%;
+}

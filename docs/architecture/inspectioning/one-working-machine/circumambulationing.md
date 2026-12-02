@@ -104,3 +104,7 @@ The [preconstruction sweep and custody](engineering-storybooking/follow-the-mate
 ## December 1 · The continuing Registered Machine
 
 The [source custody and joint reconciliation](engineering-storybooking/follow-the-material/registered-machine/fitment.md) recover the historical COB and separate the signed bounded passages from their remaining fitted joints. Current HU requirements survive. [REG-01–11](engineering-storybooking/follow-the-material/registered-machine/acceptance.md) add independent registration and actual ordinary aperture evidence.
+
+## December 1 · YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE
+
+The ordinary Bug-Eyed Regarding Ball carries source-backed Theatre, directional Pull, discrete TURN, composed offsets and continuing material custody. The measured Booth/SEAM/Fold and Gallery comparisons retain their independent scope. [Theatre Storybook](engineering-storybooking/follow-the-material/dollhouse/README.md) · [Directed registers](engineering-storybooking/follow-the-material/dollhouse/relations.md) · [Acceptance](engineering-storybooking/follow-the-material/dollhouse/acceptance.md)

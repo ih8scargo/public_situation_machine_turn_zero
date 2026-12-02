@@ -5,7 +5,7 @@ import registration from "./registration.json" with {type: "json"}
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM})
-const url = new URL("?at-rest", process.env.STEERING_URL || "http://127.0.0.1:4216/")
+const url = new URL("?at-rest&registration-witness", process.env.STEERING_URL || "http://127.0.0.1:4216/")
 const images = process.env.APPLIANCE_CAPTURE_DIR
 if (images) await mkdir(images, {recursive: true})
 

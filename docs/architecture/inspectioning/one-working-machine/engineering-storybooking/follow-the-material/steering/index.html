@@ -58,6 +58,44 @@
       <span>PUBLIC-SITUATION-MACHINE-</span>
       <h1>Bug-Eyed Regarding Ball</h1>
     </header>
+    <section id="theatre-opening" hidden aria-label="Inaugural Toy Box Pull">
+      <div class="theatre-opening-copy">
+        <p>PUBLIC-SITUATION-MACHINE-</p>
+        <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
+      </div>
+      <button id="theatre-tab" type="button" aria-describedby="theatre-pull-help">Pull the tab to stand open the Toy Box FROM HERE.</button>
+      <p id="theatre-pull-help">Draw the tab down. With the keyboard, use Enter, Down, Enter.</p>
+    </section>
+    <section id="theatre-world-actions" aria-label="Situationing Theatre" hidden>
+      <h2 id="theatre-title" tabindex="-1" hidden>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h2>
+      <div id="theatre-inaugural-actions"><button id="theatre-enter" type="button">Stand WITHIN the Theatre</button></div>
+      <div class="theatre-purchases">
+        <button id="theatre-fresh" type="button">Begin fresh Fashioning</button>
+        <label>Gallery Door <select id="theatre-door-choice"></select></label>
+        <button id="theatre-return-view" type="button">Return Regard</button>
+      </div>
+      <div class="theatre-purchases" id="theatre-choice-actions">
+        <button id="theatre-sweep" type="button">Sweep the Bellows</button>
+        <button id="theatre-approach" type="button">Approach</button>
+        <button id="theatre-within" type="button">Stand WITHIN this WEDGING</button>
+        <output id="theatre-selection"></output>
+        <details id="theatre-door-table" hidden>
+          <summary>Regard this Door's Table</summary>
+          <output id="theatre-door-table-readback"></output>
+        </details>
+      </div>
+      <details id="theatre-groundward" aria-label="Groundward Folder File and File File">
+        <summary>Groundward Standing</summary>
+        <div class="theatre-purchases">
+          <label>Folder File <select id="theatre-folder"><option value="">Choose a Folder File</option><option value="folder:local-groundward">Local Groundward Folder File</option></select></label>
+          <label>File File <select id="theatre-file" disabled><option value="">Choose a File File</option><option value="fixture:local-field-note">Local Field Note</option></select></label>
+          <button id="theatre-appoint-file" type="button" disabled>Appoint this File File FROM HERE</button>
+          <output id="theatre-file-standing"></output>
+        </div>
+      </details>
+      <label id="theatre-rail-label" hidden>RAIL LINE · NAV-STEP <select id="theatre-rail"></select></label>
+      <output id="theatre-quiet"></output>
+    </section>
     <div id="human-face-controls" hidden>
       <button id="human-rim" type="button" aria-label="Turn the Bug-Eyed Regarding Ball"></button>
       <button id="human-cob" type="button" aria-describedby="human-next"></button>
@@ -90,7 +128,11 @@
         <button id="human-pick" type="button" aria-controls="human-netting-tools" hidden>Observationary Netting</button>
         <div id="human-condition-results"></div>
       </div>
-      <div id="human-work"></div><div id="human-bearing-tools" class="computing-actions" hidden>
+      <div id="human-work"></div>
+      <aside id="theatre-cob-surface" hidden aria-label="COB Consoling Surface">
+        <h3>COB · IN-Questioning-Menting</h3><output id="theatre-cob-voice"></output>
+      </aside>
+      <details id="theatre-string" hidden><summary>Flat OUT-Reading-Menting</summary><output id="theatre-string-material"></output></details><div id="human-bearing-tools" class="computing-actions" hidden>
         <button id="human-bearing-appoint" type="button" hidden>RE-appoint the Collar bearing</button></div><div id="human-footing-inline" class="computing-actions"></div>
       <div id="human-material-status"></div><output id="human-prepared-receiver" hidden></output>
       <section id="human-netting-tools" aria-label="Conditioning in the selected Pocketing" hidden></section>
@@ -108,12 +150,14 @@
         <div class="computing-actions">
           <select id="register-thing" aria-label="Constituted Thing through the Ball"></select>
           <button id="register-approach" type="button">Approach this Thing</button>
+          <button id="register-add" type="button" hidden>Hold this Thing for comparison</button>
           <button id="register-restore" type="button">Complete Machine</button>
         </div>
         <details id="register-details" hidden>
           <summary>Inspect the Registrationing here</summary>
           <p><output id="register-origin"></output> · <output id="register-chart"></output></p>
           <div id="register-attachments" class="computing-actions"></div>
+          <div id="register-compared" class="computing-actions" hidden></div><pre id="register-offset" hidden></pre>
           <pre id="register-readback"></pre>
         </details>
         <button id="register-withdraw" type="button" hidden>Withdraw into the Nozzle</button>
@@ -126,7 +170,7 @@
       <div id="human-return-actions"><button id="human-restand" type="button" hidden>RE-STAND COB</button><button id="human-depart" type="button" hidden>Depart the Machine</button></div>
       <details id="human-records"><summary>Engineering Inspectioning</summary>
         <a id="human-engineering" href="?at-rest&amp;witness">Open the supporting workshop</a>
-        <pre id="human-readback"></pre><div id="human-register"></div>
+        <pre id="human-readback"></pre><pre id="theatre-readback" hidden></pre><div id="human-register"></div>
       </details>
     </section>
   </section>

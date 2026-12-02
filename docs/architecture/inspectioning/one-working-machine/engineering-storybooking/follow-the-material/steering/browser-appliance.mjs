@@ -4,7 +4,7 @@ import {join} from "node:path"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM})
-const base = new URL("?at-rest", process.env.STEERING_URL || "http://127.0.0.1:4216/")
+const base = new URL("?at-rest&registration-witness", process.env.STEERING_URL || "http://127.0.0.1:4216/")
 const captureDir = process.env.APPLIANCE_CAPTURE_DIR
 if (captureDir) await mkdir(captureDir, {recursive: true})
 const first = "rooming:pretend/01/pocketing/01"

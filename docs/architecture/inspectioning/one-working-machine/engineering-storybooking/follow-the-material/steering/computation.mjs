@@ -78,6 +78,7 @@ export function fashionFrom(state, geometry, level) {
 }
 
 export function regardWell(state) {
+  if (state.theatre && !state.theatre.groundward?.file) return state
   return {...pivotWedging(state, -30), view: {...state.view, groundward: fixture.id}}
 }
 
@@ -118,6 +119,9 @@ function landings(state, term) {
 
 export function beginStringing(state, geometry, kind) {
   if (!["fresh", "well"].includes(kind) || !state.aboard || state.computing.operation) return state
+  if (kind === "well" && state.theatre && !state.theatre.groundward?.appointed) {
+    return refuse(state, "Select the Groundward Folder File and appoint its particular File File first.")
+  }
   const term = currentTerm(state)
   if (term) return heldAtView(state) && kind === "fresh" ? present(state, "Square")
     : refuse(state, "RE-REGARD the held TERM before taking another.")

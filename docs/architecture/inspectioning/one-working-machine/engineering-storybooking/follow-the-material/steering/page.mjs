@@ -24,11 +24,13 @@ import {connectHarbor} from "./harbor-controls.mjs"
 import {applianceReading, connectAppliance, installAppliance, registerBodilyStanding} from "./appliance.mjs"
 import {buildRegister, exchangeWitness, footingTable, recoveredCob, verifySource} from "./registration.mjs"
 import {connectRegistered} from "./inspection-controls.mjs"
+import {approachPoint, bodyOffsets, furnishTheatre, installTheatre, openingSquare, recordSquare, theatreRegisters} from "./theatre.mjs"
+import {connectTheatre} from "./theatre-controls.mjs"
 
 const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
-let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered
+let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered, theatre, theatreControls
 let foldProgress = 1
 let stockComparison = null
 let angularSettings = bodyDefault
@@ -36,6 +38,7 @@ const params = new URLSearchParams(location.search)
 const engineering = params.has("engineering")
 const legacyPassage = engineering || params.has("comparison")
 const humanRoute = !legacyPassage && !params.has("witness")
+const theatreRoute = humanRoute && !params.has("registration-witness")
 let scene = humanRoute ? "ball" : params.has("at-rest") ? "frames" : "regard"
 let labelMode = engineering ? "all" : "hover"
 let outline = "all"
@@ -83,12 +86,16 @@ function label(x, y, name, id, shape) {
   group.append(shape, svg("circle", {cx: x, cy: y, r: 9, class: "label-hit"}))
   const key = scene + ":" + id
   if (dismissed.has(key)) return
-  const element = svg("text", {x: x + 8, y: y - 8, "data-label": id, tabindex: 0, role: "button",
-    "aria-label": name + " · dismiss label"}, name + " ×")
+  const caption = theatreRoute && scene === "ball" ? svg("text",
+    {x: x + 8, y: y - 8, "data-label": id, class: "theatre-caption"}, name) : null
+  if (caption) group.append(caption)
+  const element = svg("text", {x: x + 8 + (caption ? -19 : 0), y: y - 8,
+    "data-label": id, tabindex: 0, role: "button", "aria-label": name + " · dismiss label"}, caption ? "×" : name + " ×")
   const dismiss = event => {
     event.stopPropagation()
     dismissed.add(key)
     element.remove()
+    caption?.remove()
   }
   element.onclick = dismiss
   element.onkeydown = event => {
@@ -513,25 +520,25 @@ function drawHarbor() {
     " · " + record.measure.status : "Prospective · source material THROUGH the Netting")
 }
 
-function plotRegistered(targets) {
+function plotRegistered(targets, commonCamera = null) {
   const inspection = registered.current()
   const chosen = inspection.record
   const focus = inspection.focused && chosen?.origin
   const detached = String(chosen?.chart ?? "").startsWith("Detached ")
   const center = focus || (detached ? chosen.origin : geometry.composition.center)
   const eye = add(center ?? geometry.composition.center, focus ? [1.2, 1.14, 1.57] : [8, 6, 11])
-  const camera = viewCamera(eye, center ?? geometry.composition.center, focus ? 1.75 : 1.65)
-  const chart = detached ? registers.filter(row => row.chart === chosen.chart) :
+  const camera = commonCamera ?? viewCamera(eye, center ?? geometry.composition.center, focus ? 1.75 : 1.65)
+  const chart = detached && !commonCamera ? registers.filter(row => row.chart === chosen.chart) :
     registers.filter(row => !String(row.chart ?? "").startsWith("Detached "))
-  const visible = focus ? chart.filter(row => row === chosen ||
+  const visible = focus && !commonCamera ? chart.filter(row => row === chosen ||
     chosen?.toward.includes(row.key) || chosen?.through.some(rel => rel.from === row.key || rel.to === row.key)) : chart
   for (const row of visible) {
-    const selected = row === chosen
+    const selected = row === chosen || inspection.held?.includes(row.key)
     const style = selected ? "active" : "registered-outline"
     for (const path of row.geometry) {
       if (path.length < 2) continue
       const shape = course(path, camera, style, false, {"data-registration": row.key})
-      if (shape && labelMode === "hover" && !dismissed.has("registered:registered:" + row.key)) {
+      if (shape && labelMode === "hover" && !dismissed.has(scene + ":registered:" + row.key)) {
         shape.append(svg("title", {}, row.name))
       }
     }
@@ -540,11 +547,11 @@ function plotRegistered(targets) {
       if (p && p.depth > near) {
         const spot = svg("circle", {cx: p.x, cy: p.y, r: selected ? 6 : 3.2,
           class: style, "data-registration": row.key})
-        if (labelMode === "all" && !selected) label(p.x, p.y, row.name, "registered:" + row.key, spot)
+        if (labelMode === "all" && (!selected || commonCamera)) label(p.x, p.y, row.name, "registered:" + row.key, spot)
       }
     }
   }
-  if (chosen?.origin && chosen.geometry.length) {
+  if (chosen?.origin && chosen.geometry.length && !commonCamera) {
     const p = project(chosen.origin, camera, size)
     if (p.depth > near) label(p.x, p.y, chosen.name, "registered:" + chosen.key,
       svg("circle", {cx: p.x, cy: p.y, r: 6, class: "active", "data-registration": chosen.key}))
@@ -610,6 +617,147 @@ function recoveredPresence(at, form, target, scale, active) {
   }
   anchor.append(body)
   return {anchor, body}
+}
+
+function nearestRegistered(event) {
+  const matrix = drawing.getScreenCTM()
+  if (!matrix) return null
+  const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse())
+  const tolerance = Math.abs(matrix.inverse().a) * 6
+  let nearest = null, limit = tolerance
+  const gap = (a, b) => {
+    const x = b.x - a.x, y = b.y - a.y
+    const span = x * x + y * y
+    const fraction = span ? Math.max(0, Math.min(1, ((point.x - a.x) * x + (point.y - a.y) * y) / span)) : 0
+    return Math.hypot(point.x - a.x - x * fraction, point.y - a.y - y * fraction)
+  }
+  for (const candidate of drawing.querySelectorAll("polyline[data-registration], polygon[data-registration], circle[data-registration]")) {
+    let distance = Infinity
+    if (candidate instanceof SVGCircleElement) {
+      distance = Math.max(0, Math.hypot(point.x - candidate.cx.baseVal.value, point.y - candidate.cy.baseVal.value) - candidate.r.baseVal.value)
+    } else {
+      const points = Array.from(candidate.points)
+      if (candidate instanceof SVGPolygonElement) points.push(points[0])
+      for (let i = 1; i < points.length; i++) distance = Math.min(distance, gap(points[i - 1], points[i]))
+    }
+    if (distance < limit) { nearest = candidate; limit = distance }
+  }
+  return nearest
+}
+
+function drawTheatre(targets) {
+  if (!state.theatre.opened) return
+
+  const {choice, approval, rail, railView} = state.theatre
+  const index = state.view.index
+  const address = addressAt(geometry, index)
+  const selected = theatre.gallery.find(door => door.id === choice?.id)
+  const selection = registered.current()
+  const chosen = selection.focusAnchor
+  const worldFocus = chosen?.origin && !String(chosen.chart ?? "").startsWith("Detached ")
+  const broad = geometry.composition.center
+  const approaching = worldFocus ? selection.approach : 0
+  const center = worldFocus ? add(scale(chosen.origin, .62 * approaching), scale(broad, 1 - .62 * approaching)) : broad
+  const camera = viewCamera(add(center, [8 - approaching, 6 - approaching, 11 - 2 * approaching]),
+    center, 1.54 + .05 * approaching)
+  drawing.dataset.contextApproach = approaching.toFixed(2)
+  svg("rect", {x: 11, y: 11, width: 578, height: 578, rx: 12, class: "human-aperture"})
+  plotRegistered(targets, camera)
+  const monitor = geometry.joints.exchange.door
+  course(monitor.points, camera, "theatre-fixed-glass", true, {"data-theatre-glass": "registered-slate-reference"})
+  const table = footingTable(geometry)
+  for (const {points, diameter} of table.rings) {
+    course(points, camera, "theatre-coil", true, {"data-theatre-table": diameter, "data-registration": "table"})
+  }
+  for (const door of theatre.gallery) {
+    const data = {"data-theatre-door": door.id, "data-selected": String(door === selected)}
+    course(door.path, camera, "theatre-door", false, data)
+    const p = project(door.origin, camera, size)
+    if (p.depth > near) {
+      svg("circle", {cx: p.x, cy: p.y, r: 8, ...data, class: "theatre-door-mark", tabindex: 0, role: "button",
+        "aria-label": "Select Gallery Door " + door.ordinal})
+      text(p.x + 9, p.y - 8, String(door.ordinal), {class: "theatre-number"})
+    }
+  }
+
+  if (selection.record && ["eye", "head", "transverse-ears", "neck", "monitor", "represented-monitor", "cup"].includes(selection.record.key)) {
+    const body = bodyOffsets(geometry, angularSettings)
+    course(body.ears, camera, "theatre-body-bearing", false, {"data-registration": "transverse-ears"})
+    if (body.intersection) course([body.frames.eye.point, body.intersection.point], camera,
+      "theatre-body-bearing", false, {"data-registration": "eye"})
+  }
+
+  const standing = rail.find(square => square.id === railView)
+  const opening = theatreControls.openingFraction()
+  const here = opening < 1 ? openingSquare(theatre, opening) : theatre.corners
+  course(standing?.appointed ?? here, camera, "theatre-inherited-square", true,
+    {"data-here-square": standing?.id ?? theatre.aperture.id})
+  const operation = state.computing.operation
+  const data = applianceReading(state, geometry)
+  const exchange = state.appliance.exchange
+  let cobPoint = geometry.composition.things.find(thing => thing.id === "cob-table-through").anchor
+  let pointing = selected?.origin ?? address.edge
+  if (selected && !approval) cobPoint = selected.from
+  if (approval) {
+    cobPoint = approachPoint(approval, theatre, theatreControls.approachFraction())
+    pointing = approval.toward
+    const plane = approval.plane, position = cobPoint
+    const patch = [[-1,-1],[1,-1],[0,1]].map(([a,b]) =>
+      add(position, add(scale(plane.right, plane.halfSpans[0] * a), scale(plane.up, plane.halfSpans[1] * b))))
+    course(patch, camera, "theatre-approach", true, {"data-theatre-approach": approval.mode})
+    course([approval.line.from, position], camera, "human-chain-path", false,
+      {"data-theatre-line": approval.id})
+  }
+  if (exchange?.course.path && data.about === "FROM-STANDING") {
+    cobPoint = exchange.point
+    pointing = monitor.origin
+    drawing.dataset.cobSide = "under"
+    course(exchange.course.path, camera, "human-chain-path", false, {"data-exchange": "through-way"})
+    course(exchange.course.chainer, camera, "registered-crossing", false, {"data-chaining": "bounded"})
+    const p = project(monitor.origin, camera, size)
+    if (p.depth > near) svg("circle", {cx: p.x, cy: p.y, r: 6, class: "active", "data-pointer-side": "over"})
+  } else if (exchange?.course.sections) {
+    cobPoint = exchange.point
+    pointing = exchange.receiver?.reference ?? pointing
+    drawing.dataset.cobSide = "over"
+    course(theatre.foldWorld.fold, camera, "theatre-fold", false, {"data-fold": theatre.foldWorld.id})
+    exchange.course.sections.forEach((points, i) => course(points, camera,
+      i === 0 ? "human-chain-path" : "registered-crossing", false,
+      {"data-exchange": i === 0 ? "over-bridge" : "receiving-reference"}))
+    const p = data.preparedReceiver && project(data.preparedReceiver.reference, camera, size)
+    if (p?.depth > near) svg("circle", {cx: p.x, cy: p.y, r: 11, class: "actual-receiving-glow",
+      "data-receiver": data.preparedReceiver.id})
+  }
+  if (operation) cobPoint = operation.path[operation.station].point
+  const at = project(cobPoint, camera, size)
+  const toward = project(pointing, camera, size)
+  const handle = $("human-cob")
+  const within = at.depth > near && at.x > 48 && at.x < 552 && at.y > 50 && at.y < 550
+  handle.hidden = !within
+  if (!within) return
+  handle.style.left = at.x / 6 + "%"
+  handle.style.top = at.y / 6 + "%"
+  const executive = $("human-executive-at-cob")
+  executive.style.setProperty("--cob-panel-top", Math.max(19, Math.min(56, at.y / 6 + 11)) + "%")
+  executive.style.setProperty("--cob-panel-left", Math.max(4, Math.min(48, at.x / 6 - 22)) + "%")
+  const {anchor, body} = recoveredPresence(at, data.phase, toward, operation ? .62 : 1.05, Boolean(operation))
+  if (exchange && exchange !== animatedExchange && !operation) {
+    animatedExchange = exchange
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const samples = exchange.course.path ?? exchange.course.sections?.[0] ?? []
+      anchor.animate(samples.map(point => {
+        const p = project(point, camera, size)
+        return {transform: "translate(" + p.x + "px, " + p.y + "px) scale(1.05)"}
+      }), {duration: 360, easing: "ease-in-out"})
+    }
+  }
+  const term = currentTerm(state) ?? reading(state, geometry).term
+  if (term) {
+    body.dataset.material = term.material
+    if (term.text) body.append(svg("text", {x: 0, y: 5, "text-anchor": "middle"},
+      Array.from(term.text).slice(0, 12).join("")))
+  }
+  if (labelMode !== "off" && selected && at.depth > near) text(at.x + 5, at.y + 68, "COB", {class: "theatre-number"})
 }
 
 function drawBall() {
@@ -709,7 +857,8 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   drawing.dataset.labelMode = labelMode
   drawing.replaceChildren()
   if (humanRoute && scene !== "ball") svg("circle", {cx: 300, cy: 293, r: 272, class: "human-track"})
-  if (scene === "ball" && state.appliance) drawBall()
+  if (theatreRoute && scene === "ball" && theatreControls) drawTheatre(targets)
+  else if (scene === "ball" && state.appliance) drawBall()
   else if (scene === "registered" && registered) plotRegistered(targets)
   else if (scene === "table-division") tableDivisionDrawing()
   else if (scene === "regard") drawRegarding(address, targets)
@@ -835,6 +984,7 @@ function render() {
   harbor?.paint(state)
   appliance?.paint(state)
   registered?.paint()
+  theatreControls?.paint(state)
 }
 
 function update(newState) {
@@ -848,6 +998,7 @@ function update(newState) {
   if (humanRoute && currentTerm(newState)?.id !== currentTerm(state)?.id && newState.held) {
     newState = registerBodilyStanding(newState, geometry, angularSettings)
   }
+  if (theatreRoute) newState = recordSquare(state, newState, theatre)
   if (newState.framework.footings !== state.framework.footings) stockComparison = null
   state = newState
   render()
@@ -882,6 +1033,11 @@ async function load() {
   if (humanRoute) {
     state = installAppliance(state)
     registers = buildRegister(geometry)
+    if (theatreRoute) {
+      state = installTheatre(state)
+      theatre = furnishTheatre(geometry)
+      registers = [...registers, ...theatreRegisters(geometry, theatre)]
+    }
   }
   transverse = transverseRibbon(geometry)
   gauge = gaugeReadback(geometry)
@@ -968,7 +1124,43 @@ async function load() {
   $("passage").onclick = () => update(legacyPassage ? witnessPassage(state) : qualifyHarborEntry(state))
   $("entry").onclick = () => { view("frames"); update(legacyPassage ? qualifyEntry(state) : qualifyHarborEntry(state)) }
   $("advance-frame").onclick = () => { view("frames"); update(legacyPassage ? stepFrame(state, geometry) : executiveStep(state, geometry)) }
+  drawing.addEventListener("keydown", event => {
+    const target = event.target.closest("[data-theatre-door]")
+    if (!theatreRoute || !target || !["Enter", " "].includes(event.key)) return
+    event.preventDefault()
+    theatreControls.choose(target.dataset.theatreDoor)
+  })
+  function selectInTheatre(event, element) {
+    const door = element?.closest("[data-theatre-door]")
+    if (door) {
+      theatreControls.choose(door.dataset.theatreDoor)
+      return
+    }
+    if (element?.closest("[data-label]")) return
+    const item = element?.closest("[data-registration], [data-tube]") ?? nearestRegistered(event)
+    if (!item) return
+    if (item.dataset.tube && $("human-inspection-tools").hidden) {
+      theatreControls.choosePocketing(item.dataset.tube)
+      return
+    }
+    if ($("human-inspection-tools").hidden) $("human-geometry").click()
+    registered.choose(item.dataset.registration ?? "tube", event.shiftKey)
+  }
+  let pickStart = null
+  drawing.addEventListener("pointerdown", event => {
+    if (theatreRoute && scene === "ball" && event.isPrimary && event.button === 0) {
+      pickStart = {id: event.pointerId, x: event.clientX, y: event.clientY}
+    }
+  })
+  drawing.addEventListener("pointerup", event => {
+    if (!pickStart || pickStart.id !== event.pointerId) return
+    const tapped = Math.hypot(event.clientX - pickStart.x, event.clientY - pickStart.y) < 4
+    pickStart = null
+    if (tapped && scene === "ball") selectInTheatre(event, document.elementFromPoint(event.clientX, event.clientY))
+  })
+  drawing.addEventListener("pointercancel", () => { pickStart = null })
   drawing.addEventListener("click", event => {
+    if (theatreRoute && scene === "ball") return
     if (scene === "registered") {
       const element = event.target.closest("[data-registration], [data-tube]")
       if (element?.dataset.registration) registered.choose(element.dataset.registration)
@@ -1001,7 +1193,15 @@ async function load() {
     harbor = connectHarbor(shared)
     if (humanRoute) {
       appliance = connectAppliance({...shared, currentScene: () => scene})
-      registered = connectRegistered({register: registers, geometry, read: () => state, redraw: render})
+      registered = connectRegistered({register: registers, geometry, read: () => state, redraw: render, redrawGeometry: renderDrawing,
+        bodily: theatreRoute ? () => bodyOffsets(geometry, angularSettings) : null, theatre})
+      if (theatreRoute) {
+        $("human-appliance").dataset.theatre = ""
+        $("diorama").dataset.theatre = ""
+        const actions = $("theatre-world-actions")
+        $("diorama").after(actions)
+        theatreControls = connectTheatre({...shared, theatre, resetView: () => orbit.reset(), redraw: renderDrawing})
+      }
       $("human-bearing-appoint").onclick = () => update(registerBodilyStanding(state, geometry, angularSettings, true))
     }
   }

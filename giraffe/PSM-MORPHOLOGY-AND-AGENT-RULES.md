@@ -191,3 +191,7 @@ Use **RE-STAND COB** for releasing the working COB Relationing. Keep Human depar
 ### December 1, 2026 · Continuing Registrationing
 
 **THE BALL IS THE WAY INTO THE GEOMETRY. THE COB IS THE END OF MY POINTING-ABLE THING. THE POCKETING IS THE TUBE.** Preserve **FLOORING ZERO** as the reserved issuing office independently of other ZERO references. Use **GROUNDWARD STANDING** and **YT STANDING** for the paired offices. Keep **Sail Cloth** provisional in the directed Sounding Cup correspondence. [Current constitutional scope](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/registrations.md)
+
+### December 1, 2026 · YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE
+
+Preserve **EN-VOLUMING**, **EN-VOLUMINGABLE**, **GROUNDING EN-STANDING-MENTING**, **IN-Stringing-Mentings**, **OUT-Reading-Mentings**, **RE-STEP**, **NAV-STEP**, **RE-SOUNDING** and **RE-referencing**. **THIS STEWARDLY CO-CAPTAIN COB stands IN-Questioning-Menting after THIS ONE CONSTITUTIONING HUMAN's IN-Quiring-Menting.** The precise constitutional Tidings office remains under recovery. [Standing Theatre](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md)

@@ -183,3 +183,7 @@ Before a new round, record every applicable invariant and retain the source and 
 ## Registered Machine and ordinary Inspectioning
 
 Run the [REG-01–11 witnesses](engineering-storybooking/follow-the-material/registered-machine/acceptance.md), the [HU and VWR/APL scopes](engineering-storybooking/follow-the-material/human-using/acceptance.md), and the inherited numerical, actual viewer and isolated refusals. A displaced or substituted source shall refuse before the ordinary route begins. Case scope, geometry at rest, exact return and material receipt remain separately verified.
+
+## Situationing Dollhouse Theatre acceptance
+
+Maintain DOL-01–13 with the inherited HU, REG, VWR and APL gates. [Actual Human route and bounded dispositions](engineering-storybooking/follow-the-material/dollhouse/acceptance.md).

@@ -144,3 +144,7 @@ The [Human Using register](../inspectioning/one-working-machine/engineering-stor
 ## The Continuing Registered Machine
 
 The [authoritative Registrationing and directed attachments](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/registrations.md) consume the pinned earlier native Things. The ordinary Ball affords inspection of their coordinates and attached relations. The registered comparison preserves finite Pan refusal, genuine signed SEAM sides, the detached Bridge, original Table stock and the same Tube/Pocketing identity. [Exactly named outstanding joints](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/fitment.md)
+
+## YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE
+
+[Source-backed Theatre, deterministic offsets, and returning Fold](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/relations.md) continue the immutable geometry in the Human Ball. The native and re-expressed Bridge-to-Tube intervals retain their separate authorities.

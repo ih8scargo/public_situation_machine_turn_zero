@@ -232,6 +232,11 @@ export function connectAppliance({geometry, read, apply, inspect, currentScene})
 
   takeRim($("human-rim"), offset => { apply(moveNavigation(read(), geometry, offset)); inspect("ball") })
   $("human-geometry").onclick = () => {
+    if (read().theatre) {
+      panel("inspection")
+      inspect("ball")
+      return
+    }
     const toward = currentScene() === "ball" ? "regard" : "ball"
     panel(toward === "regard" ? "inspection" : "")
     inspect(toward === "regard" ? "close-regarding" : toward)
@@ -360,6 +365,10 @@ export function connectAppliance({geometry, read, apply, inspect, currentScene})
   body.addEventListener("lostpointercapture", cancelGesture)
   body.onclick = event => {
     if (moved && event.detail) { moved = false; return }
+    if (read().theatre && read().aboard && !reading(read(), geometry).room) {
+      $("theatre-fresh").click()
+      return
+    }
     if (!read().aboard) $("mobile-aboard").click()
     else $("mobile-cob").click()
     if (currentScene() === "ball" || currentScene() === "frames") inspect("ball")
@@ -373,7 +382,9 @@ export function connectAppliance({geometry, read, apply, inspect, currentScene})
     const scene = currentScene()
     main.dataset.scene = scene
     aperture.dataset.scene = scene
-    $("geometry").setAttribute("aria-label", scene === "ball"
+    $("geometry").setAttribute("aria-label", state.theatre
+      ? "Situationing Dollhouse Theatre. Drag to Regard ROUNDABOUT or UP OVER; use the Door or Pointing-able Thing to select."
+      : scene === "ball"
       ? "Bug-Eyed Regarding Ball and the continuing COB. Choose Material geometry for independent orbit."
       : "ROUNDABOUT material geometry. Drag or use arrow keys to orbit. Scroll or pinch to approach.")
     aperture.dataset.presence = data.about
@@ -391,7 +402,7 @@ export function connectAppliance({geometry, read, apply, inspect, currentScene})
     $("human-opening").hidden = !state.aboard
     $("human-opening").dataset.glow = opening ? "appointment" : "withheld"
     $("mobile-room").disabled = !opening || Boolean(work)
-    $("mobile-room").textContent = opening ? "Furnish ROOMING " + opening.ordinal : "Opening unavailable"
+    $("mobile-room").textContent = opening ? (state.theatre ? "Select ROOMING " : "Furnish ROOMING ") + opening.ordinal : "Opening unavailable"
     const floors = state.appliance.floorings
     const floorLabel = index => {
       const appointed = floors[index]?.at(-1)?.name
@@ -431,14 +442,19 @@ export function connectAppliance({geometry, read, apply, inspect, currentScene})
     }
     const actionHost = situated && scene === "ball" ? "human-executive-at-cob" : "human-frame-action"
     if ($("harbor-step").parentElement.id !== actionHost) place(actionHost, "harbor-green", "harbor-step")
-    $("mobile-draw").disabled = locality.source.id !== "fixture:local-field-note" || Boolean(work || currentTerm(state))
+    $("mobile-draw").disabled = locality.source.id !== "fixture:local-field-note" ||
+      Boolean(work || currentTerm(state) || state.theatre && !state.theatre.groundward?.appointed)
+    $("mobile-well").hidden = Boolean(state.theatre && !state.theatre.groundward?.file)
+    if (state.theatre) $("mobile-text-label").childNodes[0].textContent = "Human Consoling Surface · IN-Stringing-Mentings"
     $("mobile-draw").dataset.glow = $("mobile-draw").disabled ? "withheld" : "appointment"
     $("human-well-open").hidden = !state.aboard || scene !== "ball"
     $("human-well-open").textContent = inWell ? "Return COB toward HERE" : "Bring COB toward the Well"
     $("human-restand").hidden = !state.aboard
     $("human-restand").disabled = Boolean(work) || data.about === "RE-STANDING" && data.phase === "Globular"
     $("human-depart").hidden = !state.aboard
-    $("human-geometry").textContent = scene === "ball" ? "Material geometry" : "Return to Ball"
+    $("human-geometry").textContent = state.theatre ? "Inspect Things" : scene === "ball" ? "Material geometry" : "Return to Ball"
+    $("human-geometry").disabled = Boolean(state.theatre && !state.theatre.opened)
+    if (state.theatre) $("human-geometry").setAttribute("aria-expanded", String(selectedPanel === "inspection"))
     body.setAttribute("aria-pressed", String(data.about === "FROM-STANDING"))
     $("human-frame").hidden = !state.aboard
     $("human-frame").dataset.ready = String(data.ready.ready)

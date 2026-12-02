@@ -18,3 +18,7 @@ Start here when recovering the Human's current appointments for HERE, THERE, the
 ## Continuing Registrationing through the Bug-Eyed Regarding Ball
 
 The Machine Atlas accumulates accepted Registrationings. Identity, form, reference, supports and directed bearings stand until the Human explicitly RE-appoints them. **THE BALL IS THE WAY INTO THE GEOMETRY.** A Human may inspect a Thing's applicable registration through the ordinary aperture, at rest or during its appointed occasion. **THE COB IS THE END OF MY POINTING-ABLE THING.** **THE POCKETING IS THE TUBE.** The [Registrationing register](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/registrations.md) and [REG-01–11](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md) carry the distinct signed, material and authority scopes.
+
+## The Situationing Dollhouse Theatre
+
+[One Human Using succession](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md) begins with DOWN TOWARD HERE Pull and preserves the distinction between Selectioning, APPROACHING, Standing WITHIN, and the particular qualified material act.

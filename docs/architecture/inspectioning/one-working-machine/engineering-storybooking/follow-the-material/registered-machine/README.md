@@ -13,7 +13,7 @@ STEERING=docs/architecture/inspectioning/one-working-machine/engineering-storybo
 python3 "$STEERING/serve.py"
 ```
 
-[Open the Ball AT REST](http://127.0.0.1:4216/?at-rest). The loopback server accepts `--port PORT`. The previous [supporting workshop](http://127.0.0.1:4216/?at-rest&witness) remains in custody. The ordinary Ball affords all registered Inspectioning, including at rest. A reload starts a fresh computational rehearsal.
+[Open this Registrationing witness AT REST](http://127.0.0.1:4216/?at-rest&registration-witness). [The continuing ordinary Human entry opens the Situationing Dollhouse Theatre](../dollhouse/README.md). The loopback server accepts `--port PORT`. The previous [supporting workshop](http://127.0.0.1:4216/?at-rest&witness) remains in custody. The ordinary Ball affords all registered Inspectioning, including at rest. A reload starts a fresh computational rehearsal.
 
 ## I stand Regarding FROM HERE
 

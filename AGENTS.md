@@ -476,6 +476,10 @@ Consume the registered identity, form, coordinates, supports, bearings and gover
 
 The Bug-Eyed Regarding Ball is the way into the geometry. Offer successive depths of Regarding from the Thing, including at rest. Preserve exact custody during a change of Regarding; keep the particular Pointing-able Thing, the COB and its situated Affordmenting together. Maintain HU-01–14, applicable VWR/APL, and the [REG-03–11 acceptance gates](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md). Gobbs remains HELD.
 
+## Inhabitationing through the Situationing Dollhouse Theatre
+
+The ordinary opening is a downward Pull. Gallery Regarding, Selectioning, APPROACHING, Standing WITHIN and the qualified material act retain separate effects. Derive presentation samples from established sources and retain the actual Plane, Line, Square, Purchase and explicit TURN. Comparison must preserve the signed chart and reject unrelated frames. Following a qualified RE-STEP, NAV-STEP may only RE-REGARD the recorded Square. Continue exact inherited material custody. [DOL-01–13](docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md)
+
 ## Geometry architectural authority
 
 Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Gallery, acquisition or projection geometry, consult [THE GEOMETRY RE-SURFACING TABLE](docs/architecture/geometry/README.md) and its impact ledger. Preserve historical source versions; executable older geometry does not override current Human-established requirements.

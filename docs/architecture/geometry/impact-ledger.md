@@ -241,3 +241,7 @@ The prior detached Human interface failed the appointed presentationing. The rec
 ### December 1 · Continuing Registrationing and the Bug-Eyed Ball
 
 The accepted source paths retain their original geometry. The Ball's registry admits the full composed evidence, including unmounted and separate charts, before ordinary rendering. It returns the October green four-point COB and carried Pointer, protects the prior material and records the signed incoming and OVER comparison. Floor and Collar appointments keep their predecessors. No fitted Bridge, optics, occupied SIX or Airiness law follows from local qualification. [Registrationing](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/registrations.md) · [Acceptance](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md)
+
+### December 1 · The continuing Machine stands Inhabitationing-able
+
+The [Theatre](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/README.md) consumes the previous geometry and adds inspectable body, Gallery, Bellows and discrete TURN witnesses. Compare the remaining fit of the original Bridge and Tube without moving either registered end. [Continuing disposition](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md)
