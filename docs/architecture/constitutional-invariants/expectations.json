@@ -1,0 +1,59 @@
+{
+  "revision": "originating-relationings/1",
+  "appointment": "d36d3ae064616ef903f1233f6f9cf10e3fd956ff4448ff16b3fcfec6997abd41",
+  "predecessor": "f1d27a773471343bde78ad93faa342ae1ee287ec",
+  "circle": {
+    "ci": "CI-001",
+    "id": "AI:landinging",
+    "office": "THIS ONE STANDINGING LANDINGING FROM HERE",
+    "diameter": 8,
+    "radius": 4,
+    "sectors": 8,
+    "groundwardComparison": [3, 0, -3],
+    "basis": [[1, 0, 0], [0, 0, -1], [0, 1, 0]],
+    "nativeSpecimen": "cb:standing-circle",
+    "nativeRadius": 1.5,
+    "source": "Architectural Accounting HUMAN §ONE · 08a67488d0f64c92cf60e3a0f589c2809bc01c454c4c2579d840f70076ed7edd; current Appointmenting §§7–8"
+  },
+  "squares": {
+    "extent": 4,
+    "here": "constitutional:HERE",
+    "next": "constitutional:NEXT",
+    "zeroeth": "zeroeth:xt-toward-yt",
+    "pin": "xt-toward-yt/nozzle",
+    "comparisonHere": [3, 1.75, -2.0875],
+    "comparisonNext": [3, 2.75, -1.0875]
+  },
+  "table": {
+    "ci": "CI-034",
+    "id": "AI:table-camera",
+    "table": [6, 3, -2],
+    "eye": [6, 6, -2],
+    "extent": 3,
+    "source": "db940619107af36f2ab5c95e1f781c4a27e85f2a · ninth-perch-seam-and-table.md §A; current Appointmenting §11A"
+  },
+  "ceiling": {
+    "ci": "CI-031",
+    "id": "snail-house:ceiling-camera",
+    "support": "Snail House ceiling",
+    "orderedReferences": [[8, 0], [0, 8]],
+    "rearEdge": [[0.5, 0, -6.5], [8.5, 0, -6.5]],
+    "rearBasis": [[1, 0, 0], [0, 1, 0], [0, 0, -1]],
+    "segmentationings": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    "eye": null,
+    "source": "31b0997a8c1027afc20b8cc1480ec4297c3c73a8 · reliable-reference-geometry.md §A; current Appointmenting §11B"
+  },
+  "embodied": {
+    "seamSpan": 4,
+    "monitor": [3, 2.4, -1],
+    "seat": [3, 1, -3],
+    "sacral": [3, 1.1, -3.175],
+    "cup": [3, 1.81, -3.69],
+    "barTrial": [3, 1.75, -3.4],
+    "alternateBarTrial": [3, 2.1, -3.4],
+    "barAxis": [1, 0, 0],
+    "eight": [[0.5, 0, -6.5], [8.5, 8, 1.5]],
+    "splits": [4, 4],
+    "medium": 2.533895223
+  }
+}

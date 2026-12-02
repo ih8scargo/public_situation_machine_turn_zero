@@ -107,6 +107,6 @@ export function installOrbit(square, refresh, steer, {bind = true} = {}) {
     const pan = add(scale(axes.right, -state.x * range / 500), scale(axes.up, state.y * range / 500))
     return {...axes, eye: add(movedEye, pan), aspect: 1}
   }
-  return {camera, reset, cancelPending, orbit, scaleBy, magnify: () => scaleBy(1.18, true), reduce: () => scaleBy(1 / 1.18, true),
+  return {camera, atRest: () => Object.keys(initial).every(key => state[key] === initial[key]), reset, cancelPending, orbit, scaleBy, magnify: () => scaleBy(1.18, true), reduce: () => scaleBy(1 / 1.18, true),
     neutral: () => state.yaw === 0 && state.pitch === 0}
 }

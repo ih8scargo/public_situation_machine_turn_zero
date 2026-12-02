@@ -1,3 +1,4 @@
+import {embodiedReferences, protect} from "../../../../../constitutional-invariants/origin-registration.mjs"
 import {add, cross, dot, scale, subtract, unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {apertureIncidence, turnAbout} from "../../../../../../../assets/js/workshop/floatationing/aperture.js"
 import {addressAt, currentTerm, settleHeld, stringExtent, targetRegistration, updateTerm} from "./model.mjs"
@@ -106,6 +107,22 @@ function resolveContour(geometry, rotation, direction) {
   }
 }
 
+export function collarTransfer(geometry, body, direction, originRegistered) {
+  const rotation = rotate(body.cup.axes[2], direction, body.cup.axes[1])
+  const collar = {origin: geometry.joints.needle.inkwell, axes: body.cup.axes.map(rotation.apply),
+    reference: "Inkwell Collar / STAGING", stock: "R58 /62 · independently retained",
+    office: "flexible JANUSITE Collar FROM WITHIN"}
+  const forward = body.cup.purchases.map(point => via(body.cup, collar, point))
+  const inverseResidual = Math.max(...forward.map((point, i) =>
+    norm(subtract(body.cup.purchases[i], via(collar, body.cup, point)))))
+  const reflection = originRegistered ? embodiedReferences(geometry).bodily.reflection : null
+  if (reflection) protect(Number.isFinite(rotation.degrees) && inverseResidual < 1e-8,
+    "CI-023/024", "ordinary bodily registration", "signed Collar purchase and reciprocal Sounding Cup reflection")
+  return {rotation, transfer:{direction:"FROM THE SOUNDING CUP TOWARD THE JANUSITE COLLAR", collar,
+    axis:rotation.axis,angle:rotation.degrees,comparing:forward,inverseResidual,
+    ...(reflection ? {reflection, particularPurchase:rotation.degrees} : {})}}
+}
+
 function makeImpression(state, geometry, settings, target, extent, term) {
   const body = embodied(geometry, settings)
   const source = targetRegistration(target)
@@ -116,11 +133,7 @@ function makeImpression(state, geometry, settings, target, extent, term) {
   const origin = add(address.eye, scale(source.right, settings.aim * source.halfSpans[0]))
   const direction = unit(subtract(plane.center, origin))
   const hit = apertureIncidence(plane, origin, direction)
-  const rotation = rotate(body.cup.axes[2], direction, body.cup.axes[1])
-  const collar = {origin: geometry.joints.needle.inkwell, axes: body.cup.axes.map(rotation.apply),
-    reference: "Inkwell Collar / STAGING", stock: "R58 /62 · independently retained",
-    office: "flexible JANUSITE Collar FROM WITHIN"}
-  const forward = body.cup.purchases.map(point => via(body.cup, collar, point))
+  const {rotation,transfer} = collarTransfer(geometry,body,direction,Boolean(state.embodied))
   const sourceRecord = settings.source === "fixture" ? fixture : {
     id: term.text === "ROOM" && term.material === "room-string/1" ? term.material : term.id + "/authored-string",
     revision: term.revision, origin: "the particular Human-authored String",
@@ -136,10 +149,7 @@ function makeImpression(state, geometry, settings, target, extent, term) {
     approach: {origin, direction, terminal: hit.point, incidence: hit.sign, admitted: hit.admitted,
       yawFromWedge: degrees(Math.atan2(dot(direction, source.right), dot(direction, source.normal))),
       elevation: degrees(Math.asin(direction[1]))},
-    transfer: {direction: "FROM THE SOUNDING CUP TOWARD THE JANUSITE COLLAR", collar,
-      axis: rotation.axis, angle: rotation.degrees, comparing: forward,
-      inverseResidual: Math.max(...forward.map((point, i) =>
-        norm(subtract(body.cup.purchases[i], via(collar, body.cup, point)))))},
+    transfer,
     standing: standingReferences(state.framework.registers),
     mixing: resolveContour(geometry, rotation, direction),
     authorization: {sourceScope: settings.source === "fixture" ? "controlled local fixture" : "this authored String",

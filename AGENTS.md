@@ -518,4 +518,4 @@ The [Bill Eleven succession package](docs/architecture/inspectioning/one-working
 
 ## Constitutional Invariant Reconciliationing
 
-The proposed audit records the governing dependencies, ordinary Human Using gaps and prospective verification gate. It awaits Human Appointmenting. Constructioning and Gobbs remain HELD. [Proposed Constitutional Invariant Register](docs/architecture/constitutional-invariants/README.md)
+The Constitutioning Human accepted the [Constitutional Invariant Register](docs/architecture/constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/1 and declare their scope through the [executable Constructioning gate](docs/architecture/constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.

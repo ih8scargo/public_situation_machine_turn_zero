@@ -97,7 +97,13 @@ defmodule PublicSituationMachineTurnZero.MixProject do
         "esbuild public_situation_machine_turn_zero --minify",
         "phx.digest"
       ],
-      precommit: ["compile --warnings-as-errors", "deps.unlock --unused", "format", "test"]
+      precommit: [
+        "compile --warnings-as-errors",
+        "deps.unlock --unused",
+        "format",
+        "cmd node docs/architecture/constitutional-invariants/constructioning-gate.mjs local",
+        "test"
+      ]
     ]
   end
 end

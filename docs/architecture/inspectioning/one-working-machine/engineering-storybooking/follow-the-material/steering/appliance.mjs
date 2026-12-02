@@ -3,7 +3,7 @@ import {moveNavigation, reading} from "./computation.mjs"
 import {depart, opportunity} from "./inhabit.mjs"
 import {executiveReadiness, harborReadback} from "./harbor.mjs"
 import {transverseRibbon} from "./reciprocal.mjs"
-import {embodied} from "./impression.mjs"
+import {collarTransfer, embodied} from "./impression.mjs"
 import {exchangeSide, exchangeWitness, pocketingTube} from "./registration.mjs"
 import {subtract, unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 
@@ -77,10 +77,12 @@ export function registerBodilyStanding(state, geometry, settings, explicit = fal
   if (prior && !explicit) return state
   const body = embodied(geometry, settings)
   const rail = geometry.joints.needle
+  const direction = unit(subtract(target.center, rail.inkwell))
+  const transfer = state.embodied ? collarTransfer(geometry,body,direction,true).transfer : null
   const reading = {id: term.id + "/bearing/" + ((term.originatingImpression?.length ?? 0) + 1),
     eye: body.eye, heading: body.headDirection, regard: unit(subtract(target.center, body.eye)),
     bearing: target.signedRay, target: target.key, room: target.room, cup: body.cup,
-    collar: {reference: rail.inkwell, direction: unit(subtract(target.center, rail.inkwell)), scope: "signed Impressioning"},
+    collar: {reference:rail.inkwell,direction,scope:"signed Impressioning",...(transfer ? {transfer} : {})},
     constitution: {reliable: geometry.motor.composition.six, particular: "SEVENTH", aperture: "EIGHTH"},
     predecessor: prior?.id ?? null, authority: explicit ? "Explicit Human RE-appointment" : "Commencement through the Needle"}
   return updateTerm(state, {...term, originatingImpression: [...(term.originatingImpression ?? []), reading]})

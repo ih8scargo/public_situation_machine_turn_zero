@@ -29,4 +29,4 @@ The Machine Atlas accumulates accepted Registrationings. Identity, form, referen
 
 ## Constitutional Invariant Reconciliationing
 
-The proposed audit cross-references these Operationings to the exact source and actual ordinary consumer. The existing constitutional appointments retain their authority. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)
+The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/1 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.

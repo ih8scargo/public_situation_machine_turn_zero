@@ -1,3 +1,4 @@
+import {nativePocketChart, squareUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
 import {add, cross, dot, scale, subtract, unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {turnAbout} from "../../../../../../../assets/js/workshop/floatationing/aperture.js"
 import {embodied} from "./impression.mjs"
@@ -16,13 +17,13 @@ const basis = [x, y, z]
 const baseline = "044cf6ad8c8e41f3cc84f0d6b1625bbe474decc9"
 const column = (point, axes) => axes.map(axis => dot(point, axis))
 
-export function furnishTheatre(geometry) {
+export function furnishTheatre(geometry, origin = null) {
   const door = geometry.joints.exchange.door
   const table = datum(geometry, "table")
   const rail = datum(geometry, "rail")
   const eye = geometry.atlas.eye
   const aperture = datum(geometry, "here-square")
-  const corners = aperture.paths[0].slice(0, 4)
+  const corners = origin?.here.corners ?? aperture.paths[0].slice(0, 4)
   const fold = datum(geometry, "fold")
   const doorSource = "machine-atlas/third/measurements.json#/reinspection/roomings"
   // The registered Theatre uses the eight World ROOMING edges. The older flat Gallery has a separate chart.
@@ -46,7 +47,7 @@ export function furnishTheatre(geometry) {
     const vertices = [[-1,-1],[1,-1],[1,1],[-1,1]].map(([a, b]) => add(center, add(scale(u, a * .31), scale(y, b * .31))))
     return {sample, angle, center, vertices, basis: [u, y, normal], authority: "inherited Bellows presentation sample"}
   })
-  const next = geometry.motor.composition.landings.particular
+  const next = origin?.next.corners ?? geometry.motor.composition.landings.particular
   const bridgeEnd = datum(geometry, "bridge").paths[0].at(-1)
   const tube = geometry.motor.composition.tube.receiver.origin
   const course = exchangeWitness(geometry)
@@ -54,6 +55,7 @@ export function furnishTheatre(geometry) {
   const returningFrame = squareFrame(next)
   const lifted = expressBetween(hereFrame, returningFrame, bridgeEnd)
   return {gallery, table, rail, eye, bellows, corners, next, aperture, fold,
+    originUse:origin ? {...squareUse(origin,"ordinary Theatre"),receiverChart:nativePocketChart} : null,
     foldWorld: geometry.operating.circularFold,
     fit: {bridgeEnd, tube, interval: Math.hypot(...subtract(tube, bridgeEnd)),
       remainder: subtract(tube, bridgeEnd), unmounted: true,
@@ -126,7 +128,7 @@ export function prepareApproach(state, geometry, theatre, mode) {
   const samples = theatre.bellows.map(section => ({...section, authority: "Presentationing only"}))
   const line = {from: address.eye, toward: plane.center, direction: unit(subtract(plane.center, address.eye))}
   const settled = {id: chosen.room + "/TURN/" + mode, source: chosen.id, mode, samples, from, toward: plane.center,
-    line, plane, square: theatre.corners, bearing: address.source.angle, target: target?.key ?? null,
+    line, plane, square: theatre.corners, originUse:theatre.originUse, bearing: address.source.angle, target: target?.key ?? null,
     bend: Math.acos(Math.min(1, Math.abs(dot(line.direction, z)))) * 180 / Math.PI,
     revision: chosen.revision, authority: "STAGING only", predecessor: state.theatre.approval?.id ?? null}
   return {...state, theatre: {...state.theatre, approval: settled}}

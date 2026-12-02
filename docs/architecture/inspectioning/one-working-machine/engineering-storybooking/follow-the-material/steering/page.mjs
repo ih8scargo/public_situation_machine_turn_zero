@@ -1048,11 +1048,11 @@ async function load() {
     registers = buildRegister(geometry)
     if (theatreRoute) {
       state = installTheatre(state)
-      theatre = furnishTheatre(geometry)
+      if (embodiedRoute) origin=originate(geometry)
+      theatre = furnishTheatre(geometry,origin)
       registers = [...registers, ...theatreRegisters(geometry, theatre)]
       if (embodiedRoute) {
-        origin=originate(geometry)
-        state=installEmbodied(state,params.has("at-rest"))
+        state=installEmbodied(state,params.has("at-rest"),origin)
         registers=[...registers,...embodiedRegisters(origin)]
       }
     }

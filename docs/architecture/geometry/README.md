@@ -155,4 +155,4 @@ The [authoritative Registrationing and directed attachments](../inspectioning/on
 
 ## Constitutional Invariant Reconciliationing
 
-The proposed audit relates this Table to registered and provisional charts, accountable movements and ordinary consumers. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)
+The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/1 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.

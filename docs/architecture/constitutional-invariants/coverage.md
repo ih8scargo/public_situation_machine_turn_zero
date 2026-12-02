@@ -1,8 +1,37 @@
 # Coverage matrix
 
-Each row gives the governing relation, dimensions, current executable consumer, tests and negative controls and the actual-route dispositions. Source keys are pinned in the [source register](sources.md). Desktop and mobile scopes, reciprocal references and dependent Things appear in the [structured register](register.json). An Engineering pass and an ordinary Human refusal can apply to the same office. Every row records an established office. The synthesis remains proposed.
+Each row gives the governing relation, dimensions, current executable consumer, tests and negative controls and the actual-route dispositions. Source keys are pinned in the [source register](sources.md). Desktop and mobile scopes, reciprocal references and dependent Things appear in the [structured register](register.json). An Engineering pass and an ordinary Human refusal can apply to the same office. Every row records an established office. The Human accepted this correspondence at the audit revision. The original audit rows below retain their baseline dispositions.
 
-## Coverage totals
+## First corrective coverage update
+
+The original 126-row audit and totals below remain historically attributable. This round changes only the protections named here. No entire installed assembly or newly accepted Human Using circumstance is claimed.
+
+| CI | Exercised new protection | Remaining scope |
+| --- | --- | --- |
+| [CI-001](#ci-001) | Appointed eight-sector radius FOUR consumed by ordinary exterior and complete Inspectioning. Runtime and independent SVG refusals for historical radius 1.5. | Center relative to signed axle foot remains a comparison. Mounted support YELLOW. |
+| [CI-002](#ci-002) | Ordinary Theatre and renderer read common HERE ordered frame through shared origin. | Opening receiver and signed mounted relation remain outstanding. |
+| [CI-003](#ci-003) | Ordinary Theatre and renderer read common NEXT ordered frame through shared origin. | Physical transfer and visible Stage Apron YELLOW. |
+| [CI-004](#ci-004) | Both FOUR frames checked in actual drawing, receiver rollout and pick chart. Numeric independent displacement, wrong basis and SIX substitutions refused. | Common World placement is a bounded comparison. |
+| [CI-005](#ci-005) | ZEROETH runtime and actual inspection preserve both centers and exact directed references. | Mounted axis remains YELLOW. |
+| [CI-006](#ci-006) | Actual Nozzle, new authored TERM lineage, material readback and qualified evaluator carry central PINNING. | Native adapter from the inaugural issuance to actual Tube Head remains YELLOW. |
+| [CI-009](#ci-009) | Native EIGHT and FOUR plus FOUR remain protected as fixed references in the conjoint comparison. | Installed physical comparison remains open. |
+| [CI-014](#ci-014) | Seat and sacral PITTONING registration checked. Named carried references and seating measure return conjointly. | No actual load-bearing fit appointed. |
+| [CI-017](#ci-017) | Signed native Shell-to-monitor translation and the separately unset bodily offset are retained. | Bodily-to-ceiling signed mount YELLOW. |
+| [CI-018](#ci-018) | Existing modeled chord stays protected and its reference endpoints co-transform in lawful bounded comparison. | Ordinary particular Pull-to-seating relation remains HELD. |
+| [CI-023](#ci-023) | Reversible particular purchase at JANUSITE Collar carries the sourced bounded comparison. | Installed signed angular law and load YELLOW. |
+| [CI-024](#ci-024) | Ordinary impression retains Collar-to-Cup reflection, exact source and reciprocal residual. | No approved physical angular transfer. |
+| [CI-026](#ci-026) | NINE, supported monitor and both differentiated Face offices are explicit. | Installed hinge, receiver and optical mapping YELLOW. |
+| [CI-029](#ci-029) | EIGHT, ZERO retains the signed native rear edge and ordered address through actual ordinary render/pick check. | No complete mounted chart crossing. |
+| [CI-030](#ci-030) | ZERO, EIGHT retains differentiated vertical sequence. Actual ordered substitution refused. | No arbitrary World position. |
+| [CI-031](#ci-031) | Required support and ordered references checked and unrelated optical substitutions refused. | Ceiling Camera installed World eye YELLOW. Existing section view remains a bounded ordinary deficiency. |
+| [CI-034](#ci-034) | Native fixed [6,6,−2] from [6,3,−2] through the ordinary Table drawable and picker, with actual relocation refusal. Transient view returns exactly. | Door ONE Chart is a named rigid PRETEND comparison. Optical direction/intrinsics and mounted support remain YELLOW. |
+| [CI-040](#ci-040) | Independent SEAM projection and native Slate stock retain separate charts. | Ordinary opening affordment and mounted full joint remain open. |
+| [CI-041](#ci-041) | Exact FOUR span checked in originating comparison and actual exterior readback. | Mounted ordinate and interlock remain YELLOW. |
+| [CI-043](#ci-043) | Perpendicular NEXT Stage Apron basis and inherited hinge ancestor checked. | Integral ordinary Stage Apron missing at the opening. |
+| [CI-088](#ci-088) | Existing executive guard now checks originating chart and active PINNING plus applicable held ancestry. | Existing finite material, stock and authorization limits remain. |
+| [CI-092](#ci-092) | Actual originating transitions retain movement IDs and explicit TURN/preview distinction. | Physical interpolation of omitted ordinary geometry remains open. |
+
+## Coverage totals at the governing audit
 
 | Dimension | Dispositions across 126 proposed cross-references |
 | --- | --- |

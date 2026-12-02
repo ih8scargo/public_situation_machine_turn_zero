@@ -1,0 +1,45 @@
+name: Constitutional Constructioning gate
+
+on:
+  push:
+    branches: [codex/engineering-succession]
+  pull_request:
+    branches: [codex/engineering-succession]
+
+permissions:
+  contents: read
+
+jobs:
+  constitutional-origin:
+    name: Constitutional origin and actual consumer
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check the declared governing checkpoint
+        env:
+          PUSH_BASE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          base="$PR_BASE"
+          if [ -z "$base" ]; then base="$PUSH_BASE"; fi
+          node docs/architecture/constitutional-invariants/constructioning-gate.mjs preflight "$base"
+          if git cat-file -e "$base:docs/architecture/constitutional-invariants/constructioning-gate.mjs" 2>/dev/null; then
+            git diff --exit-code "$base" -- docs/architecture/constitutional-invariants/expectations.json docs/architecture/constitutional-invariants/constructioning-gate.mjs docs/architecture/constitutional-invariants/browser-constitution.mjs docs/architecture/constitutional-invariants/verify-constitution.mjs .github/workflows/constitutional-gate.yml
+          fi
+      - run: npm install --prefix "$RUNNER_TEMP/constitutional-ui" --no-save --no-package-lock playwright@1.65.1
+      - run: node "$RUNNER_TEMP/constitutional-ui/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Run numerical, actual browser and independent refusal witnesses
+        env:
+          PUSH_BASE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          base="$PR_BASE"
+          if [ -z "$base" ]; then base="$PUSH_BASE"; fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node docs/architecture/constitutional-invariants/constructioning-gate.mjs postflight "$base"
+          node --test test/js/*.mjs

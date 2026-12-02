@@ -1,3 +1,4 @@
+import {expectation, nativePocketChart, protect, requireOriginUse, samePoint, revision as constitutionalRevision} from "../../../../../constitutional-invariants/origin-registration.mjs"
 import {add, cross, dot, scale, subtract, unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {addressAt, present} from "./model.mjs"
 import {appointWindow, returnStations, reading} from "./computation.mjs"
@@ -351,6 +352,20 @@ export function qualifyHarborEntry(state) {
 export function executiveStep(state, geometry) {
   const ready = executiveReadiness(state)
   if (!ready.ready) return note(state, ready.blocker)
+  if (state.embodied?.phase === "table") {
+    const registration = state.embodied.registration
+    protect(registration?.revision === constitutionalRevision && registration.receiverChart === nativePocketChart,
+      "CI-006/088", "ordinary executive evaluator", "missing originating registration or incompatible receiver chart")
+    const line = state.embodied.successor ?? state.embodied.nozzle
+    protect(line?.pin === registration.zeroeth && line.originRevision === registration.revision && line.chart === registration.chart &&
+      samePoint(line.from,expectation.squares.comparisonHere),
+      "CI-006/088", "ordinary executive evaluator", "detached central PINNING")
+    for (const id of ready.evidence) {
+      const encounter = state.harbor.records.find(record => record.id === id)
+      const term = state.towardStanding[encounter.pocket]?.terms.find(item => item.id === encounter.condition.window.term)
+      if (term?.embodiedOrigin) requireOriginUse(term.embodiedOrigin.registration,registration,"ordinary executive material")
+    }
+  }
   const next = stepFrame(state, geometry)
   return note(next, next.framework.result.message)
 }

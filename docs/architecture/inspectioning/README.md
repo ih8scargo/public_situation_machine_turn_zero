@@ -69,4 +69,4 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 
 ## Constitutional Invariant Reconciliationing
 
-The proposed audit gives the constitutional inventory, coverage and independently reproduced ordinary-route evidence. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)
+The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/1 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.

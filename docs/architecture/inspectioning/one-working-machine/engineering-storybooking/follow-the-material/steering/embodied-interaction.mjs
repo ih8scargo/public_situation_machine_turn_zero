@@ -2,29 +2,41 @@ import {add,dot,near,scale,subtract} from "../../../../../../../assets/js/worksh
 import {screenRay} from "../../../../../../../assets/js/workshop/floatationing/inspection.js"
 import {apertureIncidence} from "../../../../../../../assets/js/workshop/floatationing/aperture.js"
 
-export function hitEmbodied(view, point, project) {
+import {requireOriginUse, squareUse, verifyCameraUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
+
+export function hitEmbodied(view, point, project, {press = false} = {}) {
   if (!view) return null
+  requireOriginUse(view.registration,squareUse(view.origin,"ordinary picker"),"ordinary picker")
+  verifyCameraUse(view.camera,view.office,"ordinary picker",view.expectedRole)
   const ray = screenRay(view.camera,point.x,point.y,600,600)
   const candidates=[]
   for (const target of view.targets) {
+    if (press && !target.press) continue
+    let outline=target.points
     if (target.face) {
       const hit=apertureIncidence(target.face,view.camera.eye,ray)
-      if (!hit.admitted || target.accept && !target.accept(hit)) continue
-      candidates.push({target,depth:dot(subtract(hit.point,view.camera.eye),view.camera.forward), rank:0})
-    } else {
-      let best=null
-      const pixels=target.points.map(p=>project(p,view.camera,600))
-      for (let i=0;i<pixels.length;i++) {
-        const a=pixels[i], b=pixels[i+1] ?? a
-        if (a.depth<=near || b.depth<=near) continue
-        const dx=b.x-a.x,dy=b.y-a.y,length=dx*dx+dy*dy
-        const t=length ? Math.min(1,Math.max(0,((point.x-a.x)*dx+(point.y-a.y)*dy)/length)) : 0
-        const distance=Math.hypot(point.x-a.x-t*dx,point.y-a.y-t*dy)
-        const depth=a.depth+(b.depth-a.depth)*t
-        if (distance<=view.tolerance && (!best || distance<best.rank)) best={target,depth,rank:distance}
+      if (hit.admitted && (!target.accept || target.accept(hit))) {
+        candidates.push({target,depth:dot(subtract(hit.point,view.camera.eye),view.camera.forward), rank:0})
+        continue
       }
-      if (best) candidates.push(best)
+      // A registered WEDGING seen edge-on can still be held by its actual visible edge.
+      // This only affords the existing long press and never qualifies material passage.
+      if (!press || !target.silhouette ||
+          Math.abs(dot(subtract(view.camera.eye,target.face.center),target.face.normal)) >= 1e-8) continue
+      outline=[...target.silhouette,target.silhouette[0]]
     }
+    let best=null
+    const pixels=outline.map(p=>project(p,view.camera,600))
+    for (let i=0;i<pixels.length;i++) {
+      const a=pixels[i], b=pixels[i+1] ?? a
+      if (a.depth<=near || b.depth<=near) continue
+      const dx=b.x-a.x,dy=b.y-a.y,length=dx*dx+dy*dy
+      const t=length ? Math.min(1,Math.max(0,((point.x-a.x)*dx+(point.y-a.y)*dy)/length)) : 0
+      const distance=Math.hypot(point.x-a.x-t*dx,point.y-a.y-t*dy)
+      const depth=a.depth+(b.depth-a.depth)*t
+      if (distance<=view.tolerance && (!best || distance<best.rank)) best={target,depth,rank:distance}
+    }
+    if (best) candidates.push(best)
   }
   return candidates.sort((a,b)=>a.depth-b.depth || a.rank-b.rank)[0]?.target ?? null
 }
@@ -66,12 +78,14 @@ export function bindEmbodiedGestures(svg,{view,project,resolve}) {
       return
     }
     const target=hitEmbodied(frame,at,project)
+    const purchase=target?.pull ? null : hitEmbodied(frame,at,project,{press:true})
     gesture={pointer:event.pointerId,at,raw:[event.clientX,event.clientY],frame,target,max:0,
       compare:event.shiftKey,pan:event.shiftKey || event.button===1,press:false,multiple:false}
-    if (target?.press) timer=setTimeout(()=>{
+    if (purchase) timer=setTimeout(()=>{
       if (!gesture || gesture.max>=5 || gesture.multiple) return
       gesture.press=true
-      resolve("hold",{target})
+      gesture.target=purchase
+      resolve("hold",{target:purchase})
     },460)
   })
   svg.addEventListener("pointermove",event=>{

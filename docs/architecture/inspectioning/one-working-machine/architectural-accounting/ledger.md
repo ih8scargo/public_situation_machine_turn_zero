@@ -234,4 +234,4 @@ Keep the [embodied registrations](../engineering-storybooking/follow-the-materia
 
 ## Constitutional Invariant Reconciliationing
 
-The proposed audit cross-references these Things and directed Relationings. The exact historically scoped entries remain in their standing custody. [Proposed Constitutional Invariant Register](../../../constitutional-invariants/README.md)
+The Constitutioning Human accepted the [Constitutional Invariant Register](../../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/1 and declare their scope through the [executable Constructioning gate](../../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.

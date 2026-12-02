@@ -5,6 +5,8 @@ import {currentMaterial} from "./embodied-use.mjs"
 import {recoveredCob} from "./registration.mjs"
 import {approachPoint} from "./theatre.mjs"
 
+import {originChart, revision, squareUse, verifyCameraUse, verifyCircle} from "../../../../../constitutional-invariants/origin-registration.mjs"
+
 const X=[1,0,0], Y=[0,1,0], Z=[0,0,1]
 const fixtureCamera=(eye,aim,lens)=>({...look(eye,aim,lens),aspect:1})
 const pad=(point,a,b)=>add(point,add(a,b))
@@ -18,6 +20,8 @@ export function embodiedRegisters(origin) {
     chart:"Composed World",dimensions:null,status:["Source-backed"],disposition:"REGISTERED within source scope",
     office,inspection:"Bug-Eyed Regarding Ball",according:"Preserve conjoint source and signed basis",toward,through:[]})
   return [
+    row(origin.standing.id,origin.standing.office,origin.standing.center,origin.standing.paths,
+      "Appointed diameter EIGHT · bounding Groundward axle comparison, installed center YELLOW",["AI:groundward-zero"]),
     row(origin.here.id,"THIS HERE APPROACHING LANDINGING FROM HERE · FOUR × FOUR",origin.here.center,
       [[...origin.here.corners,origin.here.corners[0]]],"Descending from the monitor toward the sacral reference",[origin.zeroeth.id]),
     row(origin.next.id,"THIS NEXT APPROACHING LANDINGING FROM HERE · FOUR × FOUR",origin.next.center,
@@ -53,6 +57,7 @@ function ring(center,right,up,radius) {
 }
 
 export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered}) {
+  const registration = squareUse(origin,"ordinary renderer")
   const {phase,viewing}=state.embodied
   const {full,held,displacement,labelMotion,approach:progress}=controls
   const door=theatre.gallery[viewing]
@@ -63,27 +68,46 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
   const body=state.appliance.exchange
   const candidates=[]
   let camera
+  let office = {revision, chart:originChart, cameraRole:"section-comparison", id:"section-regarding",
+    ceiling:origin.references.ceiling, appointsCeiling:false}
   const useTable=phase==="table"
   const doorFrame={center:door.origin, right:unit(cross(localForward,Y)),up:Y,normal:localForward,
     halfSpans:geometry.joints.exchange.door.half_spans}
-  if (phase==="closed") camera=fixtureCamera([0,0,5.8],[0,0,0],3.7)
+  if (phase==="closed") {
+    camera=fixtureCamera([0,0,5.8],[0,0,0],3.7)
+    office={revision, chart:"Original opening XY", cameraRole:"opening-specimen", id:"opening-regarding"}
+  }
   else if (full) {
     const base=geometry.composition.center
     const focused=selection?.focusAnchor?.origin ? selection.approach*.55 : 0
     const center=focused ? add(scale(base,1-focused),scale(selection.focusAnchor.origin,focused)) : base
     camera=orbit.camera(add(center,[8-focused,6-focused,11-2*focused]),center,1.6)
+    office={revision,chart:originChart,cameraRole:"transient-regarding",id:"inspection-orbit"}
   } else if (useTable) {
-    const aim=add(table.datum,scale(Y,.27))
-    camera=orbit.camera(add(table.camera,scale(localForward,-1.85)),aim,1.88)
+    // Orientation and lens are a working comparison. The registered eye is fixed.
+    const aim=add(table.center,scale(localForward,.34))
+    if (orbit.atRest()) {
+      camera=fixtureCamera(table.camera,aim,1.75)
+      office={revision,chart:"Door ONE · rigid Table comparison",cameraRole:"native-table",id:table.cameraOffice,
+        nativeEye:table.nativeCamera,adapter:table.cameraAdapter}
+    } else {
+      camera=orbit.camera(table.camera,aim,1.75)
+      office={revision,chart:"Door ONE · transient Table Regarding",cameraRole:"transient-regarding",id:"working-table-orbit"}
+    }
   } else if (["interior","door-puffed","grounded","pocket-poofed"].includes(phase)) {
     const extent=Math.hypot(...subtract(door.origin,localEye))
     camera=fixtureCamera(localEye,door.origin,extent*.56)
+    office={...office,cameraRole:"addressed-door",id:door.id}
   } else {
     const aim=origin.monitor.origin
     camera=orbit.camera(add(aim,[5,4,6]),aim,1.8)
   }
+  const expectedRole=phase==="closed" ? "opening-specimen" : full ? "transient-regarding" :
+    useTable ? (orbit.atRest() ? "native-table" : "transient-regarding") :
+      ["exterior","theatre-puffed"].includes(phase) ? "section-comparison" : "addressed-door"
+  verifyCameraUse(camera,office,"ordinary renderer",expectedRole)
   function faceHit(id,face,extra={},paint=null) {
-    candidates.push({id,face,...extra})
+    candidates.push({id,face,...extra,...(extra.neighbor ? {silhouette:pointsOf(face)} : {})})
     if (paint) course(pointsOf(face),camera,paint,true,{"data-embodied-target":id})
   }
   function line(id,points,style,extra={},close=false) {
@@ -130,7 +154,10 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     line("seat-lock",[origin.monitor.origin,origin.lock.point,origin.axleFoot],"embodied-course",{registration:"originating:section"})
     line("cup",origin.cupRay,"embodied-cup",{registration:"cup"})
     line("seam",origin.seam.projected,phase==="exterior"?"embodied-seam-closed":"embodied-seam-open",{registration:"seam"})
-    for (const path of origin.standing.paths) course(path,camera,"embodied-floor",false)
+    const standingForView = origin.standing
+    verifyCircle(standingForView,"ordinary renderer")
+    for (const [sector,path] of standingForView.paths.entries())
+      course(path,camera,"embodied-floor",false,{"data-appointed-landinging":sector})
     for (const path of geometry.composition.things.find(thing=>thing.id==="table").paths)
       course(path,camera,"embodied-native-table",false)
     if (full) {
@@ -226,9 +253,10 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     }
     mark(table.id,table.center,"")
   }
+  drawing.dataset.constitutionalView=JSON.stringify({camera,office,registration})
   drawing.dataset.embodiedPhase=phase
   drawing.dataset.seam=phase==="exterior"?"closed":phase==="closed"?"unregarded":"represented"
   drawing.dataset.cobStation=useTable?"UP ONE":""
   const pixels=drawing.getBoundingClientRect().width
-  return {camera,targets:candidates,tolerance:pixels ? 600*6/pixels : 6,table,origin}
+  return {camera,office,registration,targets:candidates,expectedRole,tolerance:pixels ? 600*6/pixels : 6,table,origin}
 }
