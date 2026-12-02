@@ -2,9 +2,11 @@ import {nativePocketChart, requireOriginUse, squareUse} from "../../../../../con
 import {subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {currentTerm, appoint, choosePocket, pocket as candidatePocket} from "./model.mjs"
 import {enter} from "./inhabit.mjs"
-import {beginStringing, enterStringing, reading} from "./computation.mjs"
+import {beginStringing, confirmStringing, enterStringing, reading} from "./computation.mjs"
 import {reStandCob, moveCob} from "./appliance.mjs"
 import {inauguralPassage, prepareApproach, registerTurn, selectDoor, standWithin} from "./theatre.mjs"
+import {embodiedAddress} from "./assembly-comparison.mjs"
+import {sectionProfile,termProjection} from "./reservations.mjs"
 import {pinnedLine, pullLabor, reappointMeasure, validatePin} from "./embodied-geometry.mjs"
 
 function originatingUse(origin, consumer) {
@@ -93,7 +95,8 @@ export function inauguralAct(state, geometry, theatre, origin, action) {
     const target = aperture.target?.key === approval.target ? aperture.target :
       state.grounding[approval.target] ?? theatrePocket(geometry,address)
     if (!target || target.key !== approval.target || !state.inhabitation.rooms[target.room]) return state
-    const next = registerTurn(appoint(choosePocket(state,target),target),approval)
+    const next = registerTurn(appoint(choosePocket(state,target),target),
+      {...approval,openedFrame:state.framework.registers.current.id})
     const nozzle = pinnedLine(origin,origin.next.center)
     validatePin(origin,nozzle)
     return record(change(next,{nozzle}),"table","Qualified Pocketing RE-STEP · Table available",target.key,"M06")
@@ -104,14 +107,37 @@ export function inauguralAct(state, geometry, theatre, origin, action) {
 export function eligibleCobEdit(state) {
   const target=state.grounding[state.view.pocket]
   return state.embodied.phase==="table" && state.aboard && !state.held && !state.computing.operation &&
-    target && state.inhabitation.rooms[target.room] && state.theatre.turns.some(turn=>
-      turn.mode==="pocket" && turn.target===target.key && turn.authority==="one Human-appointed discrete TURN")
+    target && state.inhabitation.rooms[target.room] && termTurn(state,target.key)
 }
 
 export function authorAtCob(state,geometry,text) {
   if (typeof text!=="string" || !text.trim() || !eligibleCobEdit(state)) return state
   const begun=beginStringing(state,geometry,"fresh")
   return begun.held?.pocket===state.view.pocket ? enterStringing(begun,text) : state
+}
+
+export function termTurn(state,pocket) {
+  return state.theatre.turns.findLast(turn=>turn.mode==="pocket" && turn.target===pocket &&
+    turn.openedFrame===state.framework.registers.current.id && turn.authority==="one Human-appointed discrete TURN") ?? null
+}
+
+export function nativeSealBoundary(geometry) {
+  const pose=geometry.operating.nativePoses[24]
+  return pose?.index===24 && pose.refusal?.solid==="cb:seat" && Math.abs(pose.refusal.margin+.15)<1e-8
+}
+
+export function sealOrdinaryTerm(state,geometry,origin) {
+  const term=currentTerm(state)
+  const {target}=reading(state,geometry)
+  const turn=termTurn(state,target?.key)
+  const comparison=termProjection(term,target,sectionProfile(geometry))
+  if (state.embodied.phase!=="table" || !state.aboard || state.computing.operation || !term?.embodiedOrigin ||
+      !term.text.trim() || !turn || !comparison?.chart || term.extent.interimTail.distance>target.limit-.10 ||
+      state.held.pocket!==target.key || !nativeSealBoundary(geometry)) return state
+  validatePin(origin,term.embodiedOrigin)
+  const seal={turn:turn.id,frame:state.framework.registers.current.id,projection:comparison,
+    bodily:embodiedAddress(origin,target,term),nativeRefusal:geometry.operating.nativePoses[24].refusal}
+  return confirmStringing(state,geometry,"computational",seal)
 }
 
 function theatrePocket(geometry,address) {
@@ -135,7 +161,9 @@ export function currentMaterial(state, geometry, origin) {
   const antecedent=term?.embodiedOrigin?.toward
   const issuance = start && antecedent ? {antecedent, head:start, gap:Math.hypot(...subtract(start,antecedent)),
     scope:"source endpoints; physical joining remains separate"} : null
-  return {term, nozzle, terminal, issuance, registration,
+  const projection=termProjection(term,local.target,sectionProfile(geometry))
+  return {term, nozzle, terminal, issuance, registration,projection,
+    embodied:embodiedAddress(origin,local.target,term),
     newMaterial: start && terminal ? {id:term.material, revision:term.revision, from:start, toward:terminal,
       office:"YT TOWARD YT · new material", pocketing:local.target?.key} : null}
 }

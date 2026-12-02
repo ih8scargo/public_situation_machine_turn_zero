@@ -262,3 +262,5 @@ The second-round rows above retain their original scope and date. The new [gover
 | CI-143 | Continuing authored Diorama | Existing ordinary signed material and readback, exact NAV and provenance. Complete accumulated Projectioning still YELLOW. |
 | CI-144 | Conjoint SEAM issuance and Snail House Eye | FOUR midpoint, retained directed opening, distinct Table Eye and Nozzle. Installed transfer and full-width XT transformation YELLOW. |
 | CI-145 | RESETTING THE LINE | Narrow prospective WEDGING withdrawal with originating directed Line and secured history in custody. Uncommitted-TERM disposal awaits authority. |
+
+[Fifth identity refinements and ordinary coverage](round-five.md#constitutional-registrationing). The Fourth 145 invariant records remain immutable snapshots. The Fifth authority supplies directed additions under those same identities.

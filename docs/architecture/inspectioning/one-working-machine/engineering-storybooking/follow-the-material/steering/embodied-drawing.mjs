@@ -1,3 +1,4 @@
+import {projectAddress,finiteSection} from "./projectioning.mjs"
 import {add,cross,dot,look,near,scale,subtract,unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {targetRegistration,targetVertices} from "./model.mjs"
 import {bodyFrame,openingTab,workingTable} from "./embodied-geometry.mjs"
@@ -56,10 +57,10 @@ function ring(center,right,up,radius) {
   })
 }
 
-export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement}) {
+export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement,registeredAssembly}) {
   const registration = squareUse(origin,"ordinary renderer")
   const {phase,viewing}=state.embodied
-  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing}=controls
+  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing,assembly,sample}=controls
   const door=theatre.gallery[viewing]
   const table=workingTable(geometry,theatre.gallery[0])
   const material=currentMaterial(state,geometry,origin)
@@ -284,6 +285,25 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     if (body?.course.path) course(body.course.path,camera,"embodied-course",false,{"data-exchange":"through-way"})
     if (body?.course.sections) body.course.sections.forEach((path,i)=>course(path,camera,"embodied-course",false,
       {"data-exchange":i===0?"over-bridge":"receiving-reference"}))
+    const registered=material.projection
+    const file=state.towardStanding[state.view.pocket]
+    const placements=(file?.terms ?? []).filter(item=>item.secured && item.id!==material.term?.id)
+      .map(item=>item.secured.placement)
+    if (registered?.chart) placements.push(registered)
+    for (const item of placements) {
+      const projected=Array.from({length:33},(_,i)=>projectAddress(item.chart,i/32).curved)
+      course(projected,camera,item.term===registered?.term?"ordinary-projectioning":"ordinary-retained-material",false,
+        {"data-material-projection":item.term,"data-material-revision":item.revision,"data-projection-law":item.chart.law})
+    }
+    if (registered?.chart) {
+      const midpoint=projectAddress(registered.chart,.5)
+      const finite=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>
+        finiteSection(registered.chart,registered.profile,.5,u*registered.profile[0],v*registered.profile[1]))
+      if (finite.every(Boolean)) course(finite,camera,"ordinary-projectioning-section",true,{"data-finite-section":registered.term})
+      purchaseAt("projection-address",midpoint.curved,"Inspect the material address HALF",
+        {"data-reservation-address":registered.term,"data-source-q":.5},
+        {readback:"HALF · "+registered.term+" · revision "+registered.revision+" · registered quarter-circle, PRETEND occupied joins."})
+    }
     const placement=tablePlacement(material.term)
     const bodilyCenter=table.place(placement.body.origin)
     const bodilyBearing=subtract(table.place(add(placement.body.origin,placement.body.forward)),bodilyCenter)
@@ -326,6 +346,27 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
         const left=at.x>540
         text(at.x+(left?-20:20),at.y+4,"COB",{class:"embodied-cob-label","text-anchor":left?"end":"start"})
       }
+    }
+  }
+  if (assembly && !full && phase!=="closed") {
+    const view=registeredAssembly(), adapt=useTable ? table.place : point=>point
+    const show=(points,closed=false)=>course(points.map(adapt),camera,"ordinary-assembly-geometry",closed,
+      {"data-assembly-joint":assembly,"data-assembly-sample":sample})
+    if (assembly==="embodied") {
+      show([view.embodied.origin,view.embodied.monitor.origin,view.embodied.mainProjectioning])
+      show(view.embodied.reference.corners,true)
+    } else if (assembly==="coiling") {
+      view.coiling.standing.paths.forEach(points=>show(points))
+      show(geometry.operating.assembly.coil)
+    } else if (assembly==="cloth") {
+      const id=view.cloth.source[sample] ?? view.cloth.source[0]
+      const section=geometry.operating.route.ribbon.find(item=>item.id===id)
+      show(section.vertices,true)
+      for (const points of view.cloth.glass.way) show(points)
+      show([view.cloth.collar.collar.origin,section.point,view.cloth.cloth.anchor])
+    } else if (assembly==="seam") {
+      show((view.seam.fold[sample] ?? view.seam.fold[0]).vertices,true)
+      show(view.seam.seam.endpoints)
     }
   }
   drawing.dataset.constitutionalView=JSON.stringify({camera,office,registration,fixedTable})

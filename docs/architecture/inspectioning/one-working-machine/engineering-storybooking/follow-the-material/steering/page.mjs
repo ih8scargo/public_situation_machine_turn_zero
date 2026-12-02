@@ -1,3 +1,4 @@
+import {assemblyComparison} from "./assembly-comparison.mjs"
 import {
   addressAt, appoint, choosePocket, comeAboard, currentTerm, fashion, levelName, materialScene, pick,
   prepare, present, project, reference, regard, reregard, reStep, sources, start, takeNeedle, targetsFor, targetVertices,
@@ -37,7 +38,8 @@ const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
 let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered, theatre, theatreControls, origin, embodiedControls, embodiedView, completeInspection
-let pretendModel
+let pretendModel,assemblyModel
+const registeredAssembly=()=>assemblyModel ??= assemblyComparison(geometry,origin,theatre,registeredPretend())
 const registeredPretend=()=>pretendModel ??= composePretend(geometry,origin,theatre,
   direction=>collarTransfer(geometry,embodied(geometry),direction,true).transfer)
 let foldProgress = 1
@@ -871,7 +873,7 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   if (embodiedRoute && scene === "ball" && embodiedControls) {
     embodiedView=completeInspection?.active() ? completeInspection.render({drawing,svg,course,text,project}) : drawEmbodied({state,geometry,theatre,origin,targets,controls:embodiedControls.presentation(),
       orbit,registers,selection:registered.current(),drawing,svg,course,text,project,plotRegistered,
-      tablePlacement:term=>bodyPlacement(registeredPretend(),geometry,"table",term)})
+      tablePlacement:term=>bodyPlacement(registeredPretend(),geometry,"table",term),registeredAssembly})
     embodiedControls.alignPurchase(embodiedView?.consoling)
   } else if (theatreRoute && scene === "ball" && theatreControls) drawTheatre(targets)
   else if (scene === "ball" && state.appliance) drawBall()
@@ -1231,7 +1233,7 @@ async function load() {
           $("diorama").dataset.embodied="closed"
           completeInspection=connectComplete({geometry,origin,registeredPretend,read:()=>state,draw:renderDrawing,orbit,initial:completeRoute})
           embodiedControls=connectEmbodied({...shared,drawing,theatre,origin,completeInspection,initialFull:completeRoute,view:()=>scene==="ball"?embodiedView:null,
-            project, draw:renderDrawing,orbit,register:registered,activeScene:()=>scene,acceptDirectEdit:mobile.acceptDirectEdit,
+            project, draw:renderDrawing,orbit,register:registered,registeredAssembly,activeScene:()=>scene,acceptDirectEdit:mobile.acceptDirectEdit,
             seeBall:()=>{view("ball");render()}})
         }
       }

@@ -199,3 +199,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Third corrective round · governing Operationings and verification](../../constitutional-invariants/round-three-verification.md)
 
 [Fourth corrective verification and enforcement](../../constitutional-invariants/round-four-verification.md)
+
+[Fifth ordinary continuity, material and protected refusal verification](../../constitutional-invariants/round-five-verification.md)

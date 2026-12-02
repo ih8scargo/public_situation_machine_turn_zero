@@ -68,3 +68,5 @@ The [third authority receipt](authority-operationing-succession.json) and [v3 in
 ## Fourth corrective succession
 
 [Authority receipt](authority-furnishmenting-succession.json) · [Independent v4 expectation](expectations-v4.json) · [Actual ordinary Coming Aboard](browser-coming-aboard.mjs) · [Independent signed geometry and qualification](verify-furnishmenting.mjs) · [Required GitHub enforcement](round-four-verification.md#github-enforcement-held)
+
+The Fifth successor checks both the exact actual Engineering predecessor and the separate exact Fourth draft candidate. Its pinned source receipt, prior record identities and added directed dependencies are mandatory. It runs both [the signed numerical witness](verify-continuity.mjs) and [ordinary browser continuity witness](browser-continuity.mjs).

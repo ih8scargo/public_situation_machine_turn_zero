@@ -27,3 +27,5 @@ The appointed constitutional-invariants locality gives the Hall one entry to rul
 The maintained public source archive remains in place. Private Correspondencing intake is cited by scope and digest. The 126 stable CI entries include the commissioned 105, the continuing offices under §22 and six additional inherited distinctions recovered during the audit. Twelve second-round records and four governing Operationing laws extend the original 126. Subsequent commissions inherit the current revision by reference. Each authorized scope requires preflight, the applicable mandatory checks and postflight.
 
 [Fourth corrective Engineering COMPOSEMENTING](round-four.md) · [Three new governing offices and existing identity extensions](coverage.md#fourth-corrective-coverage-update)
+
+[Fifth constitutional COMPOSEMENTING](round-five.md) · [Independent v5 expectations with same stable identities](expectations-v5.json)

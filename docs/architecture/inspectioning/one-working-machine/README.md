@@ -137,3 +137,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Third corrective round · governing Operationings and ordinary Regarding](../../constitutional-invariants/round-three.md)
 
 [Fourth corrective ordinary Human Using](../../constitutional-invariants/round-four.md#ordinary-human-using)
+
+[Fifth ordinary two-TERM continuity and PRETEND assembly](../../constitutional-invariants/round-five.md)

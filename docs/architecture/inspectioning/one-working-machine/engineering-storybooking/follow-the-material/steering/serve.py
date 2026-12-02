@@ -12,7 +12,7 @@ ENTRY = HERE.relative_to(ROOT).as_posix()
 ARCHITECTURE = "docs/architecture/"
 DIORAMA = "assets/js/workshop/floatationing/"
 FILES = {
-    ENTRY + "/" + name for name in ("index.html", "model.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs",
+    ENTRY + "/" + name for name in ("index.html", "model.mjs", "projectioning.mjs", "reservations.mjs", "assembly-comparison.mjs", "page.mjs", "footing-geometry.mjs", "restep.mjs",
         "prospective.mjs", "impression.mjs", "local-field-note.txt", "inhabit.mjs", "closure.mjs",
         "deformation.mjs", "orbit.mjs", "reciprocal.mjs", "computation.mjs", "mobile-computation.mjs", "computation.css", "harbor.mjs", "harbor-controls.mjs", "appliance.mjs", "appliance.css", "registration.json", "registration.mjs", "inspection-controls.mjs", "theatre.mjs", "theatre-controls.mjs", "embodied-geometry.mjs", "embodied-use.mjs", "embodied-interaction.mjs", "embodied-controls.mjs", "embodied-drawing.mjs", "complete-inspection.mjs")
 } | {

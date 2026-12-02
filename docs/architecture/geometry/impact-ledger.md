@@ -257,3 +257,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
 
 [Fourth corrective round · Stage apron and aperture, fixed and mobile Camera offices, exact remaining fitments](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+Fifth authorized local quarter-circle now feeds the ordinary held, retained and reciprocal material render. Independent native helix and refusal, unmounted split and surveyed support remain held in their original scopes. [Signed assembly export and measured limits](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning)

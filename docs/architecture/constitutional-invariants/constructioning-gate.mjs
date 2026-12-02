@@ -25,6 +25,9 @@ const roundThreeCheckpoint = "885e34efa6288e259414961ed10263298ea3e01a"
 const fourthRevision = "originating-relationings/4"
 const fourthHumanAppointment = "a592591615b672ec55d3053b65bdf1973102c33e3f86b4f984063d88fe3c7c32"
 const fourthReceipt = "ee4826ddca4101840d890b1ee7a12076e19f0647b5f8cec556a89682f88daf0b"
+const fourthCandidate = "71027f19581b098c8e5f230976de9ceb93b031ab"
+const fifthRevision = "originating-relationings/5"
+const fifthReceipt = "561465ad72954fd9754cfceb5cd15659fdafdf1e4ab7bcb487ef92666118706e"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -42,7 +45,8 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
-const ordinaryFurnishmenting = round.appointedRegister === fourthRevision
+const continuity = round.appointedRegister === fifthRevision
+const ordinaryFurnishmenting = continuity || round.appointedRegister === fourthRevision
 const governingLaws = ordinaryFurnishmenting || round.appointedRegister === thirdRevision
 const successor = governingLaws || round.appointedRegister === pretendRevision
 const protectedLegacy = ["expectations.json","verify-constitution.mjs","browser-constitution.mjs"]
@@ -106,7 +110,9 @@ function authoritativeRecords() {
         assert.equal(digest(read(path)),expected,"independent Furnishmenting source or expectation changed: "+path)
       for (const path of ["authority-operationing-succession.json","expectations-v3.json","verify-operationing.mjs","browser-ordinary-regarding.mjs"])
         samePrior(directory+path)
-      if (requestedBase===roundThreeCheckpoint) {
+      if (continuity) {
+        verifyContinuity(current)
+      } else if (requestedBase===roundThreeCheckpoint) {
         assert.equal(round.appointment,receipt.authority,"Furnishmenting requires its pinned exact Human Appointmenting")
         assert.deepEqual(current.records.slice(recorded.records.length).map(item=>item.id),json("expectations-v4.json").newRecords)
       } else {
@@ -127,6 +133,28 @@ function authoritativeRecords() {
   return current
 }
 
+function verifyContinuity(current) {
+  const receipt=json("authority-continuity-succession.json")
+  const wanted=json("expectations-v5.json")
+  assert.equal(digest(read("authority-continuity-succession.json")),fifthReceipt,"independent Fifth succession receipt changed")
+  assert.equal(receipt.governing,roundThreeCheckpoint)
+  assert.equal(requestedBase,receipt.governing,"reconcile any newly admitted Engineering predecessor")
+  assert.equal(receipt.inheritedCandidate,fourthCandidate)
+  assert.equal(round.inheritedCandidate,fourthCandidate)
+  assert.equal(receipt.predecessor,fourthRevision)
+  assert.equal(receipt.successor,fifthRevision)
+  assert.equal(round.appointment,receipt.authority)
+  assert.equal(wanted.appointment,receipt.authority)
+  git("merge-base","--is-ancestor",fourthCandidate,"HEAD")
+  for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+    assert.equal(digest(read(path)),expected,"independent Fifth source or expectation changed: "+path)
+  const prior=JSON.parse(git("show",fourthCandidate+":"+directory+"register.json"))
+  assert.deepEqual(current.records,prior.records,"inherited Fourth records and stable identities changed")
+  assert.deepEqual(current.roundFiveCoverage.authorizedDependencyAdditions,wanted.refinements)
+  for (const file of ["browser-coming-aboard.mjs","verify-furnishmenting.mjs"])
+    assert.equal(git("diff","--name-only",fourthCandidate,"--",directory+file),"","protected Fourth witness changed: "+file)
+}
+
 function preflight() {
   assert.ok(["preflight","local","browser","postflight"].includes(mode),"Choose the applicable Constructioning gate")
   assert.match(requestedBase,/^[a-f0-9]{40}$/,"an exact governing Machine checkpoint is required")
@@ -145,7 +173,7 @@ function preflight() {
     assert.ok(item,"unregistered originating dependency "+id)
     if (closure.has(id)) continue
     closure.add(id)
-    frontier.push(...item.supportingThings)
+    frontier.push(...item.supportingThings,...(continuity ? recorded.roundFiveCoverage.authorizedDependencyAdditions[id] ?? [] : []))
   }
   assert.deepEqual([...closure].sort(),round.dependencyClosure,"missing inherited dependency closure")
   const movements = new Set(JSON.parse(git("show",originalAudit+":"+directory+"movements.json")).movements.map(item=>item.id))
@@ -170,6 +198,9 @@ function preflight() {
     for (const witness of ["furnishmenting-laws","ordinary-coming-aboard"])
       assert.ok(round.verification.includes(witness),"mandatory Furnishmenting witness removed: "+witness)
   }
+  if (continuity)
+    for (const witness of ["fifth-signed-assembly-and-material","fifth-ordinary-continuity"])
+      assert.ok(round.verification.includes(witness),"mandatory Fifth witness removed: "+witness)
   for (const when of ["before","after"]) {
     const [file,anchor] = round.circumambulationing[when].split("#")
     const heading = when === "before" ? "Pre-Round Circumambulationing" : "Post-Round Circumambulationing"
@@ -200,6 +231,7 @@ async function browserChecks() {
     if (successor) check(directory+"browser-pretend.mjs")
     if (governingLaws) check(directory+"browser-ordinary-regarding.mjs")
     if (ordinaryFurnishmenting) check(directory+"browser-coming-aboard.mjs")
+    if (continuity) check(directory+"browser-continuity.mjs")
   } finally {
     server.kill()
   }
@@ -217,4 +249,5 @@ if (mode === "local" || mode === "postflight") {
   }
 }
 if (ordinaryFurnishmenting && ["local","postflight"].includes(mode)) check(directory+"verify-furnishmenting.mjs")
+if (continuity && ["local","postflight"].includes(mode)) check(directory+"verify-continuity.mjs")
 if (mode === "browser" || mode === "postflight") await browserChecks()

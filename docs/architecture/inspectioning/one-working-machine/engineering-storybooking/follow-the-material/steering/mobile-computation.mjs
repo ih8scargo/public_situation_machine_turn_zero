@@ -304,7 +304,7 @@ export function connectComputing({geometry, read, apply, inspect}) {
       mixing: ["TWO TOWARD THREE", "ONWARD", "UPSTANDING"], staging: position.term?.staging ?? null},
     extent, held: term, operation, last, window, windows: state.computing.windows}
     set("mobile-readback", JSON.stringify(records, null, 2))
-    if (operation && operation.kind !== "harbor" && timer === null) timer = setTimeout(() => {
+    if (state.aboard && operation && operation.kind !== "harbor" && timer === null) timer = setTimeout(() => {
       timer = null
       invoke(advanceComputing, geometry)
     }, 105)

@@ -34,3 +34,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
 
 [Continuing authored Diorama](continuing-diorama.md) · [Fourth Human Appointmenting](round-four-appointmenting.txt)
+
+[Fifth constitutional succession](fifth-constitutional-succession.md) · [Proposed constitutional Prepositioning Register](prepositioning-register.md)

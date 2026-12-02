@@ -160,3 +160,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
 
 [Fourth corrective round · ordinary Stage, HERE and conjoint SEAM reconciliation](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+[Fifth assembly · A/B, coiling, Cloth and finite SEAM](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning). The appointed local quarter-circle and historical helix retain separate metrics.
