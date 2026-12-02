@@ -235,3 +235,9 @@ Keep the [embodied registrations](../engineering-storybooking/follow-the-materia
 ## Constitutional Invariant Reconciliationing
 
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
+
+## Fourth corrective ordinary inheritance
+
+Retained · originating tab, FOUR HERE and NEXT, both fixed Camera offices, native Pan/Bridge negatives, signed Gallery, exact Head/Tail and authored TERM, qualified material succession, v1–v3 records. Furnished · integral ordinary Stage/aperture and immediate original COB, exact local inaugural qualification, direct eligible Fashioning and situated Inspectioning. The compulsory visible Needle prerequisite on the principal eligible route yields to first accepted edit. The inherited explicit Needle action remains available for existing occasions. Gallery step buttons retain discrete Door selection while free dragging Regards independently. YELLOW · mounted HERE/SEAM Fold and clearance, exact common-origin cursor transfer, loaded COB, full accumulated and fitted material. [Constitutional custody and provenance](../../../constitutional-invariants/round-four.md)
+
+The Fifth return retains inaugural, predecessor and Fourth candidate sources. It furnishes signed comparative geometry and ordinary continued material custody while preserving the seven earlier YELLOW entries. [Fifth four-family signed assembly and retained refusals](../../../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning)

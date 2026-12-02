@@ -167,7 +167,7 @@ export function returnStations(reference) {
   return [0, 24, 48, 72, 96, 120, 144].map(index => ({index, point: reference[index]}))
 }
 
-export function confirmStringing(state, geometry, route) {
+export function confirmStringing(state, geometry, route, ordinarySeal=null) {
   const term = heldAtView(state)
   if (!["computational", "native"].includes(route) || state.computing.operation) return state
   if (!term || !term.inputMode || (term.inputMode === "fresh" && !term.text.trim()) || !landings(state, term)) {
@@ -176,7 +176,7 @@ export function confirmStringing(state, geometry, route) {
   return mark(present(state, "Square"), {notice: "COB Traversaling · PRETEND",
     operation: {kind: "stringing", route, term: term.id, revision: term.revision, source: term.source.id,
       native: route === "native" ? geometry.operating.nativePoses[24].refusal : null,
-      receiving: term.fashioning, pocket: state.held.pocket, station: 0, path: returnStations(geometry.returnArc.points)}})
+      ...(ordinarySeal ? {ordinarySeal} : {}), receiving: term.fashioning, pocket: state.held.pocket, station: 0, path: returnStations(geometry.returnArc.points)}})
 }
 
 function regionBow(geometry, plane, orientation) {
@@ -242,7 +242,7 @@ export function evaluateWindow(state, geometry, version) {
 
 export function advanceComputing(state, geometry) {
   const operation = state.computing.operation
-  if (!operation) return state
+  if (!operation || state.inhabitation?.departed) return state
   if (state.aboard && operation.station < operation.path.length - 1) {
     return mark(state, {operation: {...operation, station: operation.station + 1}})
   }
@@ -265,9 +265,19 @@ export function advanceComputing(state, geometry) {
     const eligible = state.aboard && term?.id === operation.term && term.revision === operation.revision &&
       term.source.id === operation.source && term.fashioning === operation.receiving && landings(state, term)
     if (eligible && operation.route === "computational") {
-      next = settleHeld(next, {...term, staging: eligible, status: "UPSTANDING FOR STAGING · computational PRETEND", ...scope})
-      status = "staged"
-      notice = "The particular File File stands UP FOR STAGING in PRETEND."
+      const seal=operation.ordinarySeal
+      const sameTurn=!seal || (state.theatre.turns.some(turn=>turn.id===seal.turn && turn.target===operation.pocket && turn.openedFrame===seal.frame) &&
+        state.framework.registers.current.id===seal.frame && state.view.pocket===operation.pocket &&
+        seal.projection.revision===term.revision && seal.projection.material===term.material)
+      if (sameTurn) {
+        const secured=seal ? {turn:seal.turn,frame:seal.frame,placement:seal.projection,embodied:seal.bodily,
+          reference:"SEVENTH · same authored DEFORMATIONING", receipt:null, actualAcquisitionDelta:0} : null
+        next = settleHeld(next, {...term, staging:eligible,...(secured ? {secured,localProjection:seal.projection} : {}),
+          status:secured ? "SEVENTH · secured computational PRETEND" : "UPSTANDING FOR STAGING · computational PRETEND", ...scope})
+        status=secured ? "secured-pretend" : "staged"
+        notice=secured ? "Exact TERM retained through SEVENTH. The same TURN stands." :
+          "The particular File File stands UP FOR STAGING in PRETEND."
+      }
     } else if (eligible) notice = "Native occupied trial refused at " + operation.native.solid + " · " +
       operation.native.margin.toFixed(6) + ". The TERM remains held."
   }

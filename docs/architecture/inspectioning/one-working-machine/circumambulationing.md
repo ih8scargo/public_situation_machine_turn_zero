@@ -116,3 +116,7 @@ The ordinary Bug-Eyed Regarding Ball carries source-backed Theatre, directional 
 ## Constitutional Invariant Reconciliationing
 
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
+
+[Fourth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-four.md)
+
+[Fifth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-five.md)

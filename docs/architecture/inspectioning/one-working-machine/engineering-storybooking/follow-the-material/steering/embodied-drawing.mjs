@@ -1,7 +1,8 @@
+import {projectAddress,finiteSection} from "./projectioning.mjs"
 import {add,cross,dot,look,near,scale,subtract,unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {targetRegistration,targetVertices} from "./model.mjs"
 import {bodyFrame,openingTab,workingTable} from "./embodied-geometry.mjs"
-import {currentMaterial} from "./embodied-use.mjs"
+import {currentMaterial,eligibleCobEdit} from "./embodied-use.mjs"
 import {recoveredCob} from "./registration.mjs"
 import {approachPoint} from "./theatre.mjs"
 
@@ -56,10 +57,10 @@ function ring(center,right,up,radius) {
   })
 }
 
-export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement}) {
+export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orbit,registers,selection,drawing,svg,course,text,project,plotRegistered,tablePlacement,registeredAssembly}) {
   const registration = squareUse(origin,"ordinary renderer")
   const {phase,viewing}=state.embodied
-  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen}=controls
+  const {full,held,displacement,labelMotion,approach:progress,disclosureOpen,selectedThing,assembly,sample}=controls
   const door=theatre.gallery[viewing]
   const table=workingTable(geometry,theatre.gallery[0])
   const material=currentMaterial(state,geometry,origin)
@@ -100,7 +101,8 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     }
   } else if (["interior","door-puffed","grounded","pocket-poofed"].includes(phase)) {
     const extent=Math.hypot(...subtract(door.origin,localEye))
-    camera=fixtureCamera(localEye,door.origin,extent*.56)
+    camera=orbit.atRest() ? fixtureCamera(localEye,door.origin,extent*.56) :
+      orbit.camera(localEye,door.origin,extent*.56)
     office={...office,cameraRole:"addressed-door",id:door.id}
   } else {
     const aim=origin.monitor.origin
@@ -125,7 +127,59 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       text(at.x+8,at.y-7,caption,{class:style,...(key?{"data-embodied-key":key,tabindex:0,role:"button"}:{})})
     }
   }
+  function purchaseAt(id,point,label,attributes={},intent={}) {
+    const at=project(point,camera,600)
+    if (at.depth<=near || at.x<=12 || at.x>=588 || at.y<=12 || at.y>=588) return null
+    svg("circle",{cx:at.x,cy:at.y,r:14,class:"embodied-consoling-purchase","data-embodied-key":id,
+      tabindex:0,role:"button","aria-label":label,...attributes})
+    candidates.push({id,points:[point],screenPurchase:17,...intent})
+    return at
+  }
+  function cobSkin(cob,particular=null,ordinaryOpening=false) {
+    const pointOnBody=([x,y])=>pad(cob.origin,scale(cob.right,x*cob.scale),scale(cob.up,-y*cob.scale))
+    const [outline,highlight]=bodyPaths()
+    const square=Boolean(state.held)
+    const corporeal=svg("g",{"data-body-form":square?"Square":"Globular",
+      class:square || state.computing.operation ? "" : "embodied-bobbining"})
+    const skin=course(outline.map(pointOnBody),camera,"embodied-cob-face",true,{"data-cob":"AI:cob",
+      "data-source":cob.source,"data-material":particular?.material ?? "","data-revision":particular?.revision ?? "",
+      "data-cob-course":particular ? "WITHIN" : "", "data-held-term":particular?.id ?? "",
+      ...(ordinaryOpening ? {"data-inaugural-cob":"registered"} : {})})
+    const glint=course(highlight.map(pointOnBody),camera,"embodied-cob-highlight")
+    if (skin) corporeal.append(skin)
+    if (glint) corporeal.append(glint)
+    const articulated=square ? recoveredCob.square : recoveredCob.globular
+    for (const [index,point] of articulated.entries()) {
+      const foot=course(ring(pointOnBody(point),cob.right,Y,recoveredCob.pointRadius*cob.scale),camera,"embodied-foot",true,
+        {"data-point-index":index})
+      if (foot) corporeal.append(foot)
+    }
+  }
+  function inspectStage() {
+    const stage=theatre.stage
+    for (const [panel,vertices] of stage.panels.entries()) course(vertices,camera,"embodied-stage",true,
+      {"data-integral-stage":stage.id,"data-stage-panel":panel,"data-stage-support":stage.support})
+    const opened=phase!=="exterior"
+    course(stage.aperture.vertices,camera,opened?"embodied-stage-opening":"embodied-stage-closed",true,
+      {"data-stage-aperture":stage.aperture.id,"data-open":opened})
+    if (full) return
+    const point=pad(stage.center,scale(stage.along,-stage.span/4),scale(stage.down,stage.depth/2))
+    const at=purchaseAt("stage-apron-purchase",point,"Inspect the Stage Apron",
+      {"data-stage-purchase":stage.id,"aria-expanded":String(selectedThing?.id==="stage-apron-purchase")},
+      {readback:"Stage Apron · common FOUR SEAM and Ribbon aperture. The aperture and fixed Apron are registered PRETEND. Mounted hinge and occupied clearance remain open."})
+    if (at) text(at.x+19,at.y+5,"Stage Apron",{class:"embodied-cob-label"})
+  }
+  function ordinaryOpeningCob(place,bearing) {
+    const cob=bodyFrame(geometry,place,bearing)
+    cobSkin(cob,null,true)
+    if (full) return
+    const at=purchaseAt("opening-cob",cob.origin,"Inspect the COB",
+      {"data-opening-cob-purchase":cob.id,"aria-expanded":String(selectedThing?.id==="opening-cob")},
+      {readback:"COB · registered articulated Body. Fashioning opens when the particular Pocketing qualifies."})
+    if (at) text(at.x+19,at.y+5,"COB",{class:"embodied-cob-label"})
+  }
   svg("rect",{x:10,y:10,width:580,height:580,rx:17,class:"embodied-field"})
+  if (phase!=="closed" && (!useTable || full)) inspectStage()
   if (phase==="closed") {
     const tab=openingTab(displacement)
     const purchase=tab.purchase, origin=tab.origin
@@ -184,6 +238,8 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       const face={center:origin.here.center,normal:origin.here.basis[2],right:origin.here.basis[0],
         up:origin.here.basis[1],halfSpans:[2,2]}
       faceHit("exterior",face,{action:"step"})
+      const {body}=tablePlacement(null)
+      ordinaryOpeningCob(body.origin,body.forward)
     }
   } else if (!useTable) {
     const edge=[door.path[0],door.origin,door.path.at(-1)]
@@ -199,9 +255,8 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       const coursePoints=state.theatre.approval && [0,.25,.5,.75,1].map(f=>approachPoint(state.theatre.approval,theatre,f))
       if (coursePoints) course(coursePoints,camera,"embodied-course",false,{"data-bellows":"presentation-samples"})
       const place=state.theatre.approval ? approachPoint(state.theatre.approval,theatre,progress) : door.from
-      const body=bodyFrame(geometry,place,localForward)
-      course(ring(body.origin,body.right,Y,body.scale*42),camera,"embodied-cob-outline",true)
-      course([body.origin,door.origin],camera,"embodied-pointer",false)
+      ordinaryOpeningCob(place,localForward)
+      course([place,door.origin],camera,"embodied-pointer",false)
     }
     mark(door.id,add(door.origin,[0,.28,0]),"Gallery Door "+door.ordinal)
   } else {
@@ -230,6 +285,25 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     if (body?.course.path) course(body.course.path,camera,"embodied-course",false,{"data-exchange":"through-way"})
     if (body?.course.sections) body.course.sections.forEach((path,i)=>course(path,camera,"embodied-course",false,
       {"data-exchange":i===0?"over-bridge":"receiving-reference"}))
+    const registered=material.projection
+    const file=state.towardStanding[state.view.pocket]
+    const placements=(file?.terms ?? []).filter(item=>item.secured && item.id!==material.term?.id)
+      .map(item=>item.secured.placement)
+    if (registered?.chart) placements.push(registered)
+    for (const item of placements) {
+      const projected=Array.from({length:33},(_,i)=>projectAddress(item.chart,i/32).curved)
+      course(projected,camera,item.term===registered?.term?"ordinary-projectioning":"ordinary-retained-material",false,
+        {"data-material-projection":item.term,"data-material-revision":item.revision,"data-projection-law":item.chart.law})
+    }
+    if (registered?.chart) {
+      const midpoint=projectAddress(registered.chart,.5)
+      const finite=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>
+        finiteSection(registered.chart,registered.profile,.5,u*registered.profile[0],v*registered.profile[1]))
+      if (finite.every(Boolean)) course(finite,camera,"ordinary-projectioning-section",true,{"data-finite-section":registered.term})
+      purchaseAt("projection-address",midpoint.curved,"Inspect the material address HALF",
+        {"data-reservation-address":registered.term,"data-source-q":.5},
+        {readback:"HALF · "+registered.term+" · revision "+registered.revision+" · registered quarter-circle, PRETEND occupied joins."})
+    }
     const placement=tablePlacement(material.term)
     const bodilyCenter=table.place(placement.body.origin)
     const bodilyBearing=subtract(table.place(add(placement.body.origin,placement.body.forward)),bodilyCenter)
@@ -245,22 +319,7 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       course(section,camera,"embodied-body-comparison",true,{"data-ordinary-janusite":placement.through.section,
         "data-scope":fitment})
     }
-    const pointOnBody=([x,y])=>pad(cob.origin,scale(cob.right,x*cob.scale),scale(cob.up,-y*cob.scale))
-    const [outline,highlight]=bodyPaths()
-    const corporeal=svg("g",{"data-body-form":state.held?"Square":"Globular",
-      class:state.held || state.computing.operation ? "" : "embodied-bobbining"})
-    const skin=course(outline.map(pointOnBody),camera,"embodied-cob-face",true,{"data-cob":"AI:cob",
-      "data-source":cob.source,"data-material":material.term?.material ?? "","data-revision":material.term?.revision ?? "",
-      "data-cob-course":material.term ? "WITHIN" : "", "data-held-term":material.term?.id ?? ""})
-    const glint=course(highlight.map(pointOnBody),camera,"embodied-cob-highlight")
-    if (skin) corporeal.append(skin)
-    if (glint) corporeal.append(glint)
-    const articulated=state.held ? recoveredCob.square : recoveredCob.globular
-    for (const [index,point] of articulated.entries()) {
-      const foot=course(ring(pointOnBody(point),cob.right,Y,recoveredCob.pointRadius*cob.scale),camera,"embodied-foot",true,
-        {"data-point-index":index})
-      if (foot) corporeal.append(foot)
-    }
+    cobSkin(cob,material.term)
     course([cob.origin,table.place(placement.pointing.toward)],camera,"embodied-pointer",false,
       {"data-pointing-able-thing":"registered native JANUSITE section and COB UP ONE"})
     if (material.term?.text) {
@@ -269,23 +328,45 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
         "data-cob-text":material.term.material,"data-revision":material.term.revision})
     }
     mark(table.id,table.center,"")
-    if (material.term) {
+    if (material.term || eligibleCobEdit(state)) {
+      const direct=Boolean(eligibleCobEdit(state))
       const at=project(cob.origin,camera,600)
       if (at.depth>near && at.x>12 && at.x<588 && at.y>12 && at.y<588) {
-        const id="cob-consoling", edge=Math.max(22,Math.min(578,at.x))
+        const id=direct ? "cob-author" : "cob-consoling", edge=Math.max(22,Math.min(578,at.x))
         consoling={id:cob.id,edge}
-        const expanded=disclosureOpen(material.term)
+        const expanded=material.term ? disclosureOpen(material.term) : direct
         if (expanded) {
           svg("path",{d:"M"+at.x+" "+at.y+" Q"+edge+" "+Math.min(at.y+80,590)+" "+edge+" 600",
             class:"embodied-consoling-chain","data-consoling-tether":cob.id})
         }
-        svg("circle",{cx:at.x,cy:at.y,r:14,class:"embodied-consoling-purchase","data-embodied-key":id,
-          "data-consoling-purchase":cob.id,tabindex:0,role:"button","aria-controls":"embodied-surface",
-          "aria-expanded":String(expanded),"aria-label":"Reopen the COB Consoling Surface"})
+        purchaseAt(id,cob.origin,direct ? "Begin Stringing upon the COB" : "Reopen the COB Consoling Surface",
+          {[direct ? "data-author-purchase" : "data-consoling-purchase"]:cob.id,
+            "aria-controls":direct ? "embodied-author" : "embodied-surface","aria-expanded":String(expanded)},
+          {action:direct ? "author" : "consoling"})
         const left=at.x>540
         text(at.x+(left?-20:20),at.y+4,"COB",{class:"embodied-cob-label","text-anchor":left?"end":"start"})
-        candidates.push({id,points:[cob.origin],action:"consoling",screenPurchase:17})
       }
+    }
+  }
+  if (assembly && !full && phase!=="closed") {
+    const view=registeredAssembly(), adapt=useTable ? table.place : point=>point
+    const show=(points,closed=false)=>course(points.map(adapt),camera,"ordinary-assembly-geometry",closed,
+      {"data-assembly-joint":assembly,"data-assembly-sample":sample})
+    if (assembly==="embodied") {
+      show([view.embodied.origin,view.embodied.monitor.origin,view.embodied.mainProjectioning])
+      show(view.embodied.reference.corners,true)
+    } else if (assembly==="coiling") {
+      view.coiling.standing.paths.forEach(points=>show(points))
+      show(geometry.operating.assembly.coil)
+    } else if (assembly==="cloth") {
+      const id=view.cloth.source[sample] ?? view.cloth.source[0]
+      const section=geometry.operating.route.ribbon.find(item=>item.id===id)
+      show(section.vertices,true)
+      for (const points of view.cloth.glass.way) show(points)
+      show([view.cloth.collar.collar.origin,section.point,view.cloth.cloth.anchor])
+    } else if (assembly==="seam") {
+      show((view.seam.fold[sample] ?? view.seam.fold[0]).vertices,true)
+      show(view.seam.seam.endpoints)
     }
   }
   drawing.dataset.constitutionalView=JSON.stringify({camera,office,registration,fixedTable})

@@ -135,3 +135,7 @@ Before authorization, Regard the reference and exact Return, decide which signed
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../../constitutional-invariants/round-three.md)
+
+[Fourth corrective ordinary Human Using](../../constitutional-invariants/round-four.md#ordinary-human-using)
+
+[Fifth ordinary two-TERM continuity and PRETEND assembly](../../constitutional-invariants/round-five.md)
