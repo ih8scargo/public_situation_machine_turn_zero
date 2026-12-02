@@ -515,3 +515,7 @@ The [Bill Eleven succession package](docs/architecture/inspectioning/one-working
 ## Permanent architectural inheritance
 
 [The Architectural Inheritance Ledger](docs/architecture/inspectioning/one-working-machine/architectural-inheritance.json) and [Second COMPOSEMENTING](docs/architecture/inspectioning/one-working-machine/second-composition-return.md) govern applicable Atlas and appliance work. At pre/post Circumambulationing compare each affected Thing and Relationing against prior pinned source and the applicable generated and rendered geometry. Run the [architecture and actual-route gates](docs/architecture/inspectioning/one-working-machine/verification.md#second-composementing-architecture-and-viewer-gates), including deliberate omissions, substitutions and Viewer defects. A name, point, label or redefined generated expectation cannot certify a required form or directed joint. Disclose source conflicts, missing geometry, schematic substitutions and YELLOW. Carry VWR-25–34 and APL-08 with the earlier identities. The Human must authorize changes to appointed requirements and publication.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit records the governing dependencies, ordinary Human Using gaps and prospective verification gate. It awaits Human Appointmenting. Constructioning and Gobbs remain HELD. [Proposed Constitutional Invariant Register](docs/architecture/constitutional-invariants/README.md)

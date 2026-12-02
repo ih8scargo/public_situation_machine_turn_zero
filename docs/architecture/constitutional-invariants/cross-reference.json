@@ -1,0 +1,3706 @@
+{
+  "baseline": "63a2f876402c80eafea1233a8653b13ed306d6dc",
+  "mappingScope": "Direct mappings and preserved inherited identities. Native source scopes persist.",
+  "historicalThings": {
+    "AI:world": {
+      "name": "Native World EIGHT",
+      "CI": [
+        "CI-009"
+      ]
+    },
+    "AI:six": {
+      "name": "Rigid SIX at rest",
+      "CI": [
+        "CI-010"
+      ]
+    },
+    "AI:seat": {
+      "name": "THIS ONE TRAVERSALING SEAT",
+      "CI": [
+        "CI-011",
+        "CI-014"
+      ]
+    },
+    "AI:axle": {
+      "name": "Square axle",
+      "CI": [
+        "CI-068"
+      ]
+    },
+    "AI:groundward-zero": {
+      "name": "Groundward ZERO",
+      "CI": [
+        "CI-011"
+      ]
+    },
+    "AI:world-zero": {
+      "name": "World ZERO",
+      "CI": [
+        "CI-011"
+      ]
+    },
+    "AI:seated-one": {
+      "name": "Seated UP ONE",
+      "CI": [
+        "CI-011"
+      ]
+    },
+    "AI:seat-contact": {
+      "name": "Seat contact · synthetic witness",
+      "CI": []
+    },
+    "AI:sacral": {
+      "name": "Sacral PITTONING · proposed",
+      "CI": [
+        "CI-013",
+        "CI-014",
+        "CI-044"
+      ]
+    },
+    "AI:hip": {
+      "name": "Hip · archived proxy",
+      "CI": [
+        "CI-015"
+      ]
+    },
+    "AI:neck": {
+      "name": "Neck · PIVOTING proxy",
+      "CI": [
+        "CI-015"
+      ]
+    },
+    "AI:head": {
+      "name": "Head · anatomical proxy",
+      "CI": [
+        "CI-015"
+      ]
+    },
+    "AI:eye": {
+      "name": "Eye · anatomical proxy",
+      "CI": [
+        "CI-015"
+      ]
+    },
+    "AI:conjunction": {
+      "name": "Human seated conjunction",
+      "CI": [
+        "CI-012"
+      ]
+    },
+    "AI:cup": {
+      "name": "Rear Sounding Cup",
+      "CI": [
+        "CI-022"
+      ]
+    },
+    "AI:cup-variance": {
+      "name": "Sounding Cup · displaced section",
+      "CI": [
+        "CI-022"
+      ]
+    },
+    "AI:sail": {
+      "name": "Sail Cloth",
+      "CI": [
+        "CI-025"
+      ]
+    },
+    "AI:sail-purchase-1": {
+      "name": "Sail Cloth purchase 1",
+      "CI": [
+        "CI-023"
+      ]
+    },
+    "AI:sail-purchase-2": {
+      "name": "Sail Cloth purchase 2",
+      "CI": [
+        "CI-023"
+      ]
+    },
+    "AI:sail-purchase-3": {
+      "name": "Sail Cloth purchase 3",
+      "CI": [
+        "CI-023"
+      ]
+    },
+    "AI:sail-purchase-4": {
+      "name": "Sail Cloth purchase 4",
+      "CI": [
+        "CI-023"
+      ]
+    },
+    "AI:purchase": {
+      "name": "Retained purchase",
+      "CI": []
+    },
+    "AI:hook": {
+      "name": "Hook · RE-SOUNDING proxy",
+      "CI": []
+    },
+    "AI:voice": {
+      "name": "THIS ONE VOICING BOXING THING",
+      "CI": []
+    },
+    "AI:inkwell": {
+      "name": "Inkwell · historical Pointing proxy",
+      "CI": []
+    },
+    "AI:inkwell-conjoint": {
+      "name": "Inkwell · FROM UNDER comparison",
+      "CI": []
+    },
+    "AI:collar": {
+      "name": "Collar",
+      "CI": [
+        "CI-023"
+      ]
+    },
+    "AI:staging-bend": {
+      "name": "Particular bend · FOR STAGING",
+      "CI": []
+    },
+    "AI:monitor": {
+      "name": "Actual flat monitor",
+      "CI": [
+        "CI-026"
+      ]
+    },
+    "AI:near-plane": {
+      "name": "Near plane · Shell reference",
+      "CI": []
+    },
+    "AI:square": {
+      "name": "Square FOR Regarding",
+      "CI": []
+    },
+    "AI:regarding-ray": {
+      "name": "Ray FOR Regarding",
+      "CI": [
+        "CI-038"
+      ]
+    },
+    "AI:wedging": {
+      "name": "Swept WEDGING · Square samples",
+      "CI": [
+        "CI-056"
+      ]
+    },
+    "AI:ball": {
+      "name": "Bug-Eyed Regarding Ball · Crossing comparison",
+      "CI": []
+    },
+    "AI:slate": {
+      "name": "Slate",
+      "CI": []
+    },
+    "AI:lower-crossing": {
+      "name": "Lower monitor crossing",
+      "CI": []
+    },
+    "AI:glass": {
+      "name": "Looking THROUGHING THROUGHING Glass",
+      "CI": [
+        "CI-035"
+      ]
+    },
+    "AI:glass-reference": {
+      "name": "Plump Croissant Glass Pair · reference",
+      "CI": [
+        "CI-035"
+      ]
+    },
+    "AI:glass-particular": {
+      "name": "Plump Croissant Glass Pair · particular COB excursion",
+      "CI": [
+        "CI-035"
+      ]
+    },
+    "AI:main-projection": {
+      "name": "Main Projectioning Thing",
+      "CI": [
+        "CI-036"
+      ]
+    },
+    "AI:staging-projection": {
+      "name": "THIS ONE PRETEND PROJECTIONING-ER THING · shoulder-side",
+      "CI": []
+    },
+    "AI:cage-projection": {
+      "name": "Cage TOWARD monitor · Projectioning comparison",
+      "CI": []
+    },
+    "AI:computer": {
+      "name": "THIS ONE TERRESTRIAL COMPUTER FROM HERE",
+      "CI": [
+        "CI-093"
+      ]
+    },
+    "AI:rp-computer": {
+      "name": "Real Pretend Terrestrial Computer",
+      "CI": [
+        "CI-094"
+      ]
+    },
+    "AI:pp-computer": {
+      "name": "THREE-by-THREE-by-THREE Pretend Pretend Terrestrial Computer",
+      "CI": [
+        "CI-095"
+      ]
+    },
+    "AI:cage": {
+      "name": "CUBICAL Letter Cage",
+      "CI": []
+    },
+    "AI:pointer": {
+      "name": "Pointer · extent of the extent",
+      "CI": [
+        "CI-072"
+      ]
+    },
+    "AI:seven": {
+      "name": "Particular SEVEN",
+      "CI": []
+    },
+    "AI:here-square": {
+      "name": "HERE Square · appointed FOUR × FOUR",
+      "CI": [
+        "CI-004"
+      ]
+    },
+    "AI:fold": {
+      "name": "HERE Square · folding witness",
+      "CI": [
+        "CI-042"
+      ]
+    },
+    "AI:hinge": {
+      "name": "Retained Stage Apron hinge",
+      "CI": [
+        "CI-042",
+        "CI-043"
+      ]
+    },
+    "AI:stage-apron": {
+      "name": "Stage Apron · stationary stock",
+      "CI": [
+        "CI-043"
+      ]
+    },
+    "AI:bridge": {
+      "name": "Bridge TOWARD LONGHOUSE",
+      "CI": [
+        "CI-064"
+      ]
+    },
+    "AI:bridge-gap": {
+      "name": "Bridge / receiver · unresolved registration",
+      "CI": [
+        "CI-123"
+      ]
+    },
+    "AI:gallery-floor": {
+      "name": "Gallery Floor",
+      "CI": [
+        "CI-053"
+      ]
+    },
+    "AI:gallery-door": {
+      "name": "Gallery Door · native Slate opening",
+      "CI": [
+        "CI-054"
+      ]
+    },
+    "AI:lower-door": {
+      "name": "Gallery Door · lower Cage receiver",
+      "CI": []
+    },
+    "AI:longhouse-wall": {
+      "name": "LONGHOUSE Gallery Wall · receiver candidate",
+      "CI": [
+        "CI-064"
+      ]
+    },
+    "AI:roundabout-gallery": {
+      "name": "ROUNDABOUT Gallery",
+      "CI": [
+        "CI-055"
+      ]
+    },
+    "AI:table": {
+      "name": "RE-Surfacing Table OVER ACROSS",
+      "CI": [
+        "CI-065",
+        "CI-066",
+        "CI-068"
+      ]
+    },
+    "AI:measure-here": {
+      "name": "ONE-AND-A-HALF FOR HERE",
+      "CI": []
+    },
+    "AI:measure-over": {
+      "name": "ONE-AND-A-HALF OVER ACROSS",
+      "CI": []
+    },
+    "AI:measure-three": {
+      "name": "THREE OVER ACROSS · subsequent Regarding",
+      "CI": []
+    },
+    "AI:one-up": {
+      "name": "ONE UP and ONE OUT · Bridge comparison",
+      "CI": [
+        "CI-069"
+      ]
+    },
+    "AI:head-string": {
+      "name": "Head of String",
+      "CI": [
+        "CI-084"
+      ]
+    },
+    "AI:initial-tail": {
+      "name": "Initial Tail of String",
+      "CI": [
+        "CI-084"
+      ]
+    },
+    "AI:interim-tail": {
+      "name": "Interim Tail of String",
+      "CI": [
+        "CI-084"
+      ]
+    },
+    "AI:aperture": {
+      "name": "Appointed aperture and Closure reference",
+      "CI": []
+    },
+    "AI:appointment-ray": {
+      "name": "Ray FOR Appointmenting",
+      "CI": []
+    },
+    "AI:stringing-line": {
+      "name": "Issued Stringing Line · comparison",
+      "CI": [
+        "CI-106"
+      ]
+    },
+    "AI:bowstring": {
+      "name": "Authored Bowstring variance",
+      "CI": []
+    },
+    "AI:tube": {
+      "name": "Pocketing IS the Tube",
+      "CI": [
+        "CI-062"
+      ]
+    },
+    "AI:occupied": {
+      "name": "Occupied finite material envelope · .06 trial",
+      "CI": [
+        "CI-083"
+      ]
+    },
+    "AI:wind-bag": {
+      "name": "Wind Bag",
+      "CI": []
+    },
+    "AI:mixing": {
+      "name": "Mixing Chamber",
+      "CI": []
+    },
+    "AI:pan": {
+      "name": "Pan Valve · native stock",
+      "CI": [
+        "CI-123"
+      ]
+    },
+    "AI:rail": {
+      "name": "XT RAIL LINE FROM HERE",
+      "CI": [
+        "CI-064"
+      ]
+    },
+    "AI:seam": {
+      "name": "Constitutional Transverse SEAM and physical monitor witness",
+      "CI": [
+        "CI-040"
+      ]
+    },
+    "AI:fresh": {
+      "name": "Fresh IN-Stringing-Mentings · YELLOW material",
+      "CI": [
+        "CI-117"
+      ]
+    },
+    "AI:staged": {
+      "name": "Material UP FOR STAGING",
+      "CI": [
+        "CI-117"
+      ]
+    },
+    "AI:secured": {
+      "name": "Previously secured material Standing",
+      "CI": [
+        "CI-117"
+      ]
+    },
+    "AI:needle": {
+      "name": "THIS ONE QUILLING STITCHING NEEDLE",
+      "CI": [
+        "CI-076"
+      ]
+    },
+    "AI:doll": {
+      "name": "THIS ONE CO-SITUATIONING DOLL · stitching locality",
+      "CI": [
+        "CI-078"
+      ]
+    },
+    "AI:cob": {
+      "name": "THIS STEWARDLY CO-CAPTAIN COB",
+      "CI": [
+        "CI-070",
+        "CI-071"
+      ]
+    },
+    "AI:cob-trace": {
+      "name": "COB tracing and Pointing · specimen R",
+      "CI": [
+        "CI-072"
+      ]
+    },
+    "AI:letter": {
+      "name": "Particular letter R · specimen:R:1",
+      "CI": [
+        "CI-085"
+      ]
+    },
+    "AI:leading-toe": {
+      "name": "Letter R · leading Toe",
+      "CI": [
+        "CI-085"
+      ]
+    },
+    "AI:trailing-toe": {
+      "name": "Letter R · trailing Toe",
+      "CI": [
+        "CI-085"
+      ]
+    },
+    "AI:upper-loop": {
+      "name": "Letter R · upper carriage loop",
+      "CI": []
+    },
+    "AI:ribbon-return": {
+      "name": "JANUSITE Ribbon · return Fashioning inquiry",
+      "CI": []
+    },
+    "AI:return-interval": {
+      "name": "N TOWARD M · 25-letter return inquiry",
+      "CI": [
+        "CI-086"
+      ]
+    },
+    "AI:return-edges": {
+      "name": "JANUSITE Ribbon · ordered return edges",
+      "CI": [
+        "CI-086"
+      ]
+    },
+    "AI:return-head": {
+      "name": "N18 · interval entrance",
+      "CI": [
+        "CI-086"
+      ]
+    },
+    "AI:return-tail": {
+      "name": "M19 · interval exit",
+      "CI": [
+        "CI-086"
+      ]
+    },
+    "AI:return-toes": {
+      "name": "N TOWARD M · ordered toe comparison",
+      "CI": [
+        "CI-086"
+      ]
+    },
+    "AI:letter-g": {
+      "name": "G · readable-face comparison",
+      "CI": [
+        "CI-085"
+      ]
+    },
+    "AI:pan-refusal": {
+      "name": "Native Pan · measured refusal",
+      "CI": [
+        "CI-083"
+      ]
+    },
+    "AI:relieved-pan": {
+      "name": "Relieved Pan · bounded Ribbon comparison",
+      "CI": [
+        "CI-083"
+      ]
+    },
+    "AI:ray-bounds": {
+      "name": "Direct signed Ray · unseparated bounds",
+      "CI": []
+    },
+    "AI:twist-table": {
+      "name": "Terminal half-twist · Table interference",
+      "CI": [
+        "CI-086"
+      ]
+    },
+    "AI:table-bore": {
+      "name": "Table central bore and UP axle reference",
+      "CI": [
+        "CI-068"
+      ]
+    },
+    "AI:quadrangling": {
+      "name": "FOUR-by-FOUR-by-FOUR Lawful Quadrangling-Menting CUBICAL",
+      "CI": [
+        "CI-004"
+      ]
+    },
+    "AI:table-supports": {
+      "name": "Four independent directed Table supports",
+      "CI": [
+        "CI-067"
+      ]
+    },
+    "AI:table-camera": {
+      "name": "Invariant overhead Camera",
+      "CI": [
+        "CI-034"
+      ]
+    },
+    "AI:cob-table-through": {
+      "name": "COB · UP ONE and THROUGH comparison",
+      "CI": [
+        "CI-069"
+      ]
+    },
+    "AI:rear-support-trial": {
+      "name": "Table extension · v13 pair of supports",
+      "CI": [
+        "CI-017"
+      ]
+    },
+    "AI:table-receiver": {
+      "name": "Native Table-side receiving footprint trial",
+      "CI": [
+        "CI-065"
+      ]
+    },
+    "AI:transverse-support": {
+      "name": "Transverse swing support · retained span",
+      "CI": [
+        "CI-016"
+      ]
+    },
+    "AI:mobile-regarding": {
+      "name": "ROUNDABOUT Regarding · alternate Snail House Stand",
+      "CI": [
+        "CI-031"
+      ]
+    },
+    "AI:staging-segmentation": {
+      "name": "Segmentationing · STAGING FOR STANDING",
+      "CI": []
+    },
+    "AI:human": {
+      "name": "Constitutioning Human · seated anatomical witness",
+      "CI": []
+    },
+    "AI:posture-attachment": {
+      "name": "CLASPING · near reference attachment",
+      "CI": []
+    },
+    "AI:human-bearing": {
+      "name": "Human bearing FOR Regarding",
+      "CI": []
+    },
+    "AI:regarding-volume": {
+      "name": "Volume FOR Regarding · candidate boundary Rays",
+      "CI": []
+    },
+    "AI:pointing": {
+      "name": "Pointing-able Thing · retained bend",
+      "CI": [
+        "CI-072"
+      ]
+    },
+    "AI:regarding-extent": {
+      "name": "IN-Stringing-Menting · candidate terminal extent",
+      "CI": []
+    },
+    "AI:illumination-ray": {
+      "name": "Ray of Light · incident comparison",
+      "CI": [
+        "CI-038"
+      ]
+    },
+    "AI:illuminating-wedging": {
+      "name": "Illuminating WEDGING · shoulder-side comparison",
+      "CI": [
+        "CI-038"
+      ]
+    },
+    "AI:regarding-boundary-1": {
+      "name": "Regarding boundary Ray 1",
+      "CI": []
+    },
+    "AI:regarding-boundary-2": {
+      "name": "Regarding boundary Ray 2",
+      "CI": []
+    },
+    "AI:regarding-boundary-3": {
+      "name": "Regarding boundary Ray 3",
+      "CI": []
+    },
+    "AI:regarding-boundary-4": {
+      "name": "Regarding boundary Ray 4",
+      "CI": []
+    },
+    "AI:light-boundary-1": {
+      "name": "Illuminating boundary Ray 1",
+      "CI": []
+    },
+    "AI:light-boundary-2": {
+      "name": "Illuminating boundary Ray 2",
+      "CI": []
+    },
+    "AI:light-boundary-3": {
+      "name": "Illuminating boundary Ray 3",
+      "CI": []
+    },
+    "AI:light-boundary-4": {
+      "name": "Illuminating boundary Ray 4",
+      "CI": []
+    },
+    "AI:material-normal": {
+      "name": "Material face normal · ordered R witness",
+      "CI": []
+    },
+    "AI:light-received": {
+      "name": "Surface TOWARD Eye · received-course inquiry",
+      "CI": [
+        "CI-038"
+      ]
+    },
+    "AI:globe-obstruction": {
+      "name": "Native Glass and monitor · optical envelope controls",
+      "CI": []
+    },
+    "AI:outbearing-45": {
+      "name": "FORTY-FIVE-degree inherited outbearing",
+      "CI": []
+    },
+    "AI:ordinary-folder": {
+      "name": "Ordinary File Folder · chair source fixture",
+      "CI": [
+        "CI-096"
+      ]
+    },
+    "AI:groundward-file": {
+      "name": "GROUNDING EN-STANDING-MENTING File Folder · FROM",
+      "CI": [
+        "CI-096"
+      ]
+    },
+    "AI:chair": {
+      "name": "C-H-A-I-R · ordinary draft / retained THERE comparison",
+      "CI": []
+    },
+    "AI:corner-reference": {
+      "name": "Invariant SIX · THREE square face comparison",
+      "CI": [
+        "CI-121"
+      ]
+    },
+    "AI:table-corner-1": {
+      "name": "Invariant corner 1",
+      "CI": []
+    },
+    "AI:table-corner-2": {
+      "name": "Invariant corner 2",
+      "CI": []
+    },
+    "AI:table-corner-3": {
+      "name": "Invariant corner 3",
+      "CI": []
+    },
+    "AI:table-corner-4": {
+      "name": "Invariant corner 4",
+      "CI": []
+    },
+    "AI:table-edge-1": {
+      "name": "Invariant THREE face edge 1",
+      "CI": []
+    },
+    "AI:table-edge-2": {
+      "name": "Invariant THREE face edge 2",
+      "CI": []
+    },
+    "AI:table-edge-3": {
+      "name": "Invariant THREE face edge 3",
+      "CI": []
+    },
+    "AI:table-edge-4": {
+      "name": "Invariant THREE face edge 4",
+      "CI": []
+    },
+    "AI:corner-radial": {
+      "name": "Radial corner excess · four bearings",
+      "CI": [
+        "CI-121"
+      ]
+    },
+    "AI:corner-diagonal": {
+      "name": "Square diagonals · equal-scale comparison",
+      "CI": [
+        "CI-121"
+      ]
+    },
+    "AI:corner-particular": {
+      "name": "SEVEN · particular corner registration comparison",
+      "CI": [
+        "CI-121"
+      ]
+    },
+    "AI:distributed-staging": {
+      "name": "Interior Segmentationing · distributed WEDGING comparison",
+      "CI": []
+    },
+    "AI:distributed-wedging": {
+      "name": "Architectural WEDGING standing OUT FROM THREE",
+      "CI": [
+        "CI-056"
+      ]
+    },
+    "AI:camera-height-study": {
+      "name": "Camera heights ONE / TWO / THREE / FOUR",
+      "CI": [
+        "CI-031"
+      ]
+    },
+    "AI:standing-sector-1": {
+      "name": "Groundward Landinging · sector 1",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-2": {
+      "name": "Groundward Landinging · sector 2",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-3": {
+      "name": "Groundward Landinging · sector 3",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-4": {
+      "name": "Groundward Landinging · sector 4",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-5": {
+      "name": "Groundward Landinging · sector 5",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-6": {
+      "name": "Groundward Landinging · sector 6",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-7": {
+      "name": "Groundward Landinging · sector 7",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-sector-8": {
+      "name": "Groundward Landinging · sector 8",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:landinging": {
+      "name": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "CI": [
+        "CI-001",
+        "CI-049"
+      ]
+    },
+    "AI:here-approaching": {
+      "name": "THIS HERE APPROACHING LANDINGING",
+      "CI": [
+        "CI-002"
+      ]
+    },
+    "AI:next-approaching": {
+      "name": "THIS NEXT APPROACHING LANDINGING",
+      "CI": [
+        "CI-003"
+      ]
+    },
+    "AI:groundward-column": {
+      "name": "Continuous HERE pillar · native reference",
+      "CI": [
+        "CI-010"
+      ]
+    },
+    "AI:groundward-wedging": {
+      "name": "Groundward WEDGING",
+      "CI": [
+        "CI-001"
+      ]
+    },
+    "AI:standing-footing-1": {
+      "name": "Little ROUNDING Footing /12",
+      "CI": [
+        "CI-082"
+      ]
+    },
+    "AI:standing-footing-2": {
+      "name": "Little ROUNDING Footing /24",
+      "CI": [
+        "CI-082"
+      ]
+    },
+    "AI:standing-footing-3": {
+      "name": "Little ROUNDING Footing /36",
+      "CI": [
+        "CI-082"
+      ]
+    },
+    "AI:standing-footing-4": {
+      "name": "Little ROUNDING Footing /48",
+      "CI": [
+        "CI-082"
+      ]
+    },
+    "AI:table-six-wedging": {
+      "name": "THREE circle THROUGHBY SIX · Table WEDGING comparison",
+      "CI": [
+        "CI-121"
+      ]
+    },
+    "AI:en-throning-wheel": {
+      "name": "EN-THRONING Wheel · Groundward office",
+      "CI": [
+        "CI-124"
+      ]
+    },
+    "AI:groundward-wedging-mount": {
+      "name": "Mounted Groundward WEDGING through the floor",
+      "CI": []
+    },
+    "AI:table-footings": {
+      "name": "Four surveyed Table footings and load path",
+      "CI": [
+        "CI-067"
+      ]
+    },
+    "AI:quadrangling-pittoning": {
+      "name": "Mounted FOUR CUBICAL PITTONING",
+      "CI": [
+        "CI-013"
+      ]
+    },
+    "AI:main-projection-hardware": {
+      "name": "Main Projectioning Thing · mounted optical body",
+      "CI": [
+        "CI-036"
+      ]
+    },
+    "AI:shoulder-mount": {
+      "name": "Shoulder-side illuminating hardware mount",
+      "CI": [
+        "CI-037"
+      ]
+    },
+    "AI:common-onward-fit": {
+      "name": "COMMON ONWARD · mounted attachment and return",
+      "CI": [
+        "CI-019"
+      ]
+    },
+    "AI:seam-common-mount": {
+      "name": "Full-width constitutional SEAM · common mount",
+      "CI": [
+        "CI-040"
+      ]
+    },
+    "AI:table-camera-optics": {
+      "name": "Invariant Camera · calibrated optical readback",
+      "CI": [
+        "CI-034"
+      ]
+    },
+    "AX:theatre": {
+      "name": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE",
+      "CI": [
+        "CI-052"
+      ]
+    },
+    "AX:one-place-from-here": {
+      "name": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "CI": [
+        "CI-049"
+      ]
+    },
+    "AX:toward-square": {
+      "name": "TOWARD Square OVER ACROSS",
+      "CI": [
+        "CI-004"
+      ]
+    },
+    "AX:grounding-en-standing": {
+      "name": "GROUNDING EN-STANDING-MENTING",
+      "CI": [
+        "CI-096"
+      ]
+    },
+    "AX:tuple-ship": {
+      "name": "THIS ONE TUPLE SHIP FROM HERE",
+      "CI": [
+        "CI-119"
+      ]
+    },
+    "AX:grounding-folder": {
+      "name": "FORM OF GROUNDING Folder File FROM",
+      "CI": [
+        "CI-096"
+      ]
+    },
+    "AX:rooming-file": {
+      "name": "ROOMING File File TOWARD",
+      "CI": [
+        "CI-097"
+      ]
+    },
+    "AX:pocketing-file": {
+      "name": "Pocketing File File TOWARD",
+      "CI": [
+        "CI-097"
+      ]
+    },
+    "AX:source-stringing": {
+      "name": "Never-Ending Stringing Thing",
+      "CI": [
+        "CI-106"
+      ]
+    },
+    "AX:road-unscrolling": {
+      "name": "NEVER ENDING ROAD UNSCROLLING, ROAD RE-ROLLING THING",
+      "CI": []
+    },
+    "AX:nine-tunnel": {
+      "name": "NINE TOWARD ZERO Tunnel",
+      "CI": [
+        "CI-124"
+      ]
+    },
+    "AX:six-wheel": {
+      "name": "SIX Wheel",
+      "CI": [
+        "CI-124"
+      ]
+    },
+    "AX:hamster-operator": {
+      "name": "Hamster Wheel · Going UP",
+      "CI": [
+        "CI-124"
+      ]
+    },
+    "AX:eighth-native": {
+      "name": "EIGHTH · retained and corrected bearing",
+      "CI": [
+        "CI-009"
+      ]
+    },
+    "AX:nine-eighth": {
+      "name": "EIGHT angular addresses on the NINE comparator",
+      "CI": [
+        "CI-026"
+      ]
+    },
+    "AX:ninth-upper": {
+      "name": "Upper NINTH · Bug-Eyed Regarding",
+      "CI": [
+        "CI-026"
+      ]
+    },
+    "AX:terrestrial-globe": {
+      "name": "Terrestrial Globe · occluding surface",
+      "CI": []
+    },
+    "AX:holly-tree": {
+      "name": "Holly Tree",
+      "CI": []
+    },
+    "AX:gimbalizing": {
+      "name": "Gimbalizing PITON",
+      "CI": [
+        "CI-013"
+      ]
+    },
+    "AX:rail-first-door": {
+      "name": "First native RAIL Door",
+      "CI": [
+        "CI-054"
+      ]
+    },
+    "AX:invariant-paper": {
+      "name": "Invariant Paper · Looking THROUGHING THROUGHING Glass Wall",
+      "CI": [
+        "CI-035"
+      ]
+    },
+    "AX:ft-bearing": {
+      "name": "Fashioning TOWARD · FROM HERE",
+      "CI": []
+    },
+    "AX:tf-bearing": {
+      "name": "Traversaling FROM OVER ACROSS · TOWARD HERE",
+      "CI": []
+    },
+    "AX:re-step-wall": {
+      "name": "RE-STEP Wall · FOUR–FIVE seam",
+      "CI": []
+    },
+    "AX:purchase-surface-five": {
+      "name": "FIVE Purchase Surface",
+      "CI": []
+    },
+    "AX:regarding-five": {
+      "name": "FIVE Reciprocal Regarding Stand",
+      "CI": []
+    },
+    "AX:six-return-reference": {
+      "name": "SIX Standing Stand · calibrated return",
+      "CI": []
+    },
+    "AX:chaining-account": {
+      "name": "COB Chaining · allowable and secured extent",
+      "CI": [
+        "CI-106"
+      ]
+    },
+    "AX:stringing-account": {
+      "name": "Human Stringing · withdrawal and gathering",
+      "CI": [
+        "CI-106"
+      ]
+    },
+    "AX:down-under-relay": {
+      "name": "DOWN UNDER Projectioning relay",
+      "CI": []
+    },
+    "AX:v13-under-table-real": {
+      "name": "v13 Real TC · under-Table cabinet specimen",
+      "CI": []
+    },
+    "AX:v13-paired-channel": {
+      "name": "v13 paired finite registration channel",
+      "CI": []
+    }
+  },
+  "historicalDirectedRelationings": {
+    "AR-01": {
+      "office": "OVER · independent support",
+      "CI": [
+        "CI-065",
+        "CI-067",
+        "CI-095"
+      ]
+    },
+    "AR-02": {
+      "office": "UPON four independent contacts",
+      "CI": [
+        "CI-067"
+      ]
+    },
+    "AR-03": {
+      "office": "THREE UP FROM table datum",
+      "CI": [
+        "CI-034"
+      ]
+    },
+    "AR-04": {
+      "office": "Shared FOUR face metric; common mounting YELLOW",
+      "CI": [
+        "CI-004",
+        "CI-122"
+      ]
+    },
+    "AR-05": {
+      "office": "Holds STAGING FOR STANDING; common mounting YELLOW",
+      "CI": [
+        "CI-052",
+        "CI-056"
+      ]
+    },
+    "AR-06": {
+      "office": "Conjoint WEDGING FOR fashioning; optical origin YELLOW",
+      "CI": [
+        "CI-039",
+        "CI-056",
+        "CI-065"
+      ]
+    },
+    "AR-07": {
+      "office": "UP ONE FROM Table datum",
+      "CI": [
+        "CI-069"
+      ]
+    },
+    "AR-08": {
+      "office": "AT REST .50 directed comparison",
+      "CI": [
+        "CI-065",
+        "CI-121",
+        "CI-122"
+      ]
+    },
+    "AR-09": {
+      "office": "v13 separate cabinet retains axle bore",
+      "CI": [
+        "CI-067",
+        "CI-068",
+        "CI-095",
+        "CI-122"
+      ]
+    },
+    "AR-10": {
+      "office": "Corner-to-circle · invariant radial excess and signed corner bearings",
+      "CI": [
+        "CI-121"
+      ]
+    },
+    "AR-11": {
+      "office": "SIX reference to SEVEN registration · bounded comparison",
+      "CI": [
+        "CI-009",
+        "CI-010",
+        "CI-116"
+      ]
+    },
+    "AR-12": {
+      "office": "Distributed architectural WEDGING stands OUT FROM THREE",
+      "CI": [
+        "CI-056",
+        "CI-121"
+      ]
+    },
+    "AR-13": {
+      "office": "Seated ONE UP from circular Groundward axle locality",
+      "CI": [
+        "CI-001",
+        "CI-011",
+        "CI-014"
+      ]
+    },
+    "AR-14": {
+      "office": "Eight circular sectors supply Groundward WEDGING reference",
+      "CI": [
+        "CI-001",
+        "CI-056"
+      ]
+    },
+    "AR-15": {
+      "office": "THREE circumference within centered SIX · bounded WEDGING plan",
+      "CI": [
+        "CI-065",
+        "CI-121"
+      ]
+    },
+    "AR-16": {
+      "office": "Two distinct circular localities FROM Groundward toward OVER ACROSS",
+      "CI": [
+        "CI-001",
+        "CI-065",
+        "CI-121"
+      ]
+    },
+    "AR-17": {
+      "office": "Directed A and B on retained FOUR comparison",
+      "CI": [
+        "CI-004",
+        "CI-008",
+        "CI-122"
+      ]
+    },
+    "AR-18": {
+      "office": "Closure retains exact Head and interim Tail",
+      "CI": [
+        "CI-075",
+        "CI-084"
+      ]
+    },
+    "AR-19": {
+      "office": "Separate Shell and monitor · signed depth",
+      "CI": [
+        "CI-017",
+        "CI-026",
+        "CI-035"
+      ]
+    },
+    "AR-20": {
+      "office": "Independent Bridge and LONGHOUSE receiver · unjoined",
+      "CI": [
+        "CI-051",
+        "CI-064",
+        "CI-123"
+      ]
+    },
+    "AR-21": {
+      "office": "Ordered trailing-to-leading letter remains addressed",
+      "CI": [
+        "CI-085",
+        "CI-086"
+      ]
+    },
+    "AR-22": {
+      "office": "Groundward circle precedes qualified Footing · separate witnesses",
+      "CI": [
+        "CI-001",
+        "CI-082"
+      ]
+    },
+    "AR-23": {
+      "office": "Constitutional SEAM FOUR and physical transverse comparator",
+      "CI": [
+        "CI-040",
+        "CI-041"
+      ]
+    },
+    "A-24": {
+      "office": "FROM Groundward furnishes the ROUND FOR Theatre",
+      "CI": [
+        "CI-001",
+        "CI-049",
+        "CI-052"
+      ]
+    },
+    "A-25": {
+      "office": "FROM HERE UPON this Landinging",
+      "CI": [
+        "CI-001",
+        "CI-002",
+        "CI-007"
+      ]
+    },
+    "A-26": {
+      "office": "FROM HERE TOWARD NEXT OVER ACROSS",
+      "CI": [
+        "CI-002",
+        "CI-003",
+        "CI-004"
+      ]
+    },
+    "A-27": {
+      "office": "FROM source FOUR TOWARD receiver FOUR",
+      "CI": [
+        "CI-004",
+        "CI-043"
+      ]
+    },
+    "A-28": {
+      "office": "FROM seated originating place TOWARD Fashioning/Traversaling furnishing",
+      "CI": [
+        "CI-014",
+        "CI-051",
+        "CI-076"
+      ]
+    },
+    "A-29": {
+      "office": "FROM OVER ACROSS TOWARD HERE, receiving originating material",
+      "CI": [
+        "CI-051",
+        "CI-065",
+        "CI-075"
+      ]
+    },
+    "A-30": {
+      "office": "FROM Theatre bays THROUGH THREE STAGING FOR STANDING",
+      "CI": [
+        "CI-052",
+        "CI-056",
+        "CI-065"
+      ]
+    },
+    "A-31": {
+      "office": "FROM XT TOWARD XT",
+      "CI": [
+        "CI-008",
+        "CI-080"
+      ]
+    },
+    "A-32": {
+      "office": "FROM XT TOWARD YT",
+      "CI": [
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-074"
+      ]
+    },
+    "A-33": {
+      "office": "FROM YT TOWARD YT",
+      "CI": [
+        "CI-008",
+        "CI-075"
+      ]
+    },
+    "A-34": {
+      "office": "FROM YT TOWARD XT",
+      "CI": [
+        "CI-008",
+        "CI-051",
+        "CI-090"
+      ]
+    },
+    "A-35": {
+      "office": "FROM four retained Cloth purchases TOWARD succeeding support/Collar",
+      "CI": [
+        "CI-023",
+        "CI-024",
+        "CI-025"
+      ]
+    },
+    "A-36": {
+      "office": "FROM FOUR Resolutioning TOWARD specific THREE STAGING office",
+      "CI": [
+        "CI-004",
+        "CI-095",
+        "CI-122"
+      ]
+    },
+    "A-37": {
+      "office": "FROM qualified Framing through two distinct Little ROUNDING Footings",
+      "CI": [
+        "CI-081",
+        "CI-082",
+        "CI-088"
+      ]
+    },
+    "A-38": {
+      "office": "FROM seated PIVOTING TOWARD reciprocal NINE–ZERO Regarding",
+      "CI": [
+        "CI-013",
+        "CI-021",
+        "CI-029",
+        "CI-030",
+        "CI-126"
+      ]
+    },
+    "A-39": {
+      "office": "FROM durable Groundward authority TOWARD paired Cargo offices",
+      "CI": [
+        "CI-093",
+        "CI-118",
+        "CI-119",
+        "CI-120"
+      ]
+    },
+    "A-40": {
+      "office": "FROM Folder File TOWARD File File under one ROOMING",
+      "CI": [
+        "CI-049",
+        "CI-050",
+        "CI-096",
+        "CI-097"
+      ]
+    },
+    "A-41": {
+      "office": "FROM finite native Door TOWARD qualifying occupied material",
+      "CI": [
+        "CI-051",
+        "CI-083",
+        "CI-088",
+        "CI-123"
+      ]
+    },
+    "A-42": {
+      "office": "FROM retained N18 TOWARD M19, original G face",
+      "CI": [
+        "CI-085",
+        "CI-086"
+      ]
+    },
+    "A-43": {
+      "office": "FROM independent early Staging Presentationing TOWARD monitor",
+      "CI": [
+        "CI-026",
+        "CI-036",
+        "CI-037"
+      ]
+    },
+    "A-44": {
+      "office": "FROM upper NINTH THROUGH full-width SEAM TOWARD lower Stage Apron",
+      "CI": [
+        "CI-040",
+        "CI-042",
+        "CI-043",
+        "CI-048"
+      ]
+    },
+    "A-45": {
+      "office": "FROM invariant Glass/Paper THROUGHBY COB tracing",
+      "CI": [
+        "CI-035",
+        "CI-070",
+        "CI-072",
+        "CI-078"
+      ]
+    },
+    "A-46": {
+      "office": "FROM native Groundward and Seat TOWARD under-Seat Real Pretend aperture",
+      "CI": [
+        "CI-011",
+        "CI-014",
+        "CI-094",
+        "CI-096"
+      ]
+    },
+    "A-47": {
+      "office": "FROM OVER ACROSS native Table to Gallery presentation witness",
+      "CI": [
+        "CI-051",
+        "CI-064",
+        "CI-065"
+      ]
+    },
+    "A-48": {
+      "office": "FROM material source and retained purchase THROUGHBY threaded Head/Tail",
+      "CI": [
+        "CI-074",
+        "CI-075",
+        "CI-084",
+        "CI-106"
+      ]
+    },
+    "A-49": {
+      "office": "Independent Main Projectioning and fixed overhead Camera",
+      "CI": [
+        "CI-031",
+        "CI-034",
+        "CI-036",
+        "CI-038"
+      ]
+    },
+    "A-50": {
+      "office": "Constitutional directed five-step succession begins XT TO XT",
+      "CI": [
+        "CI-008",
+        "CI-039",
+        "CI-080"
+      ]
+    },
+    "A-51": {
+      "office": "FROM same Human TOWARD Going UP",
+      "CI": [
+        "CI-012",
+        "CI-014",
+        "CI-021",
+        "CI-126"
+      ]
+    },
+    "A-52": {
+      "office": "FROM differentiated EIGHTH bearings TOWARD NINTH",
+      "CI": [
+        "CI-026",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-126"
+      ]
+    },
+    "A-53": {
+      "office": "Distributed WEDGING relative to Gate and separate optical ray",
+      "CI": [
+        "CI-038",
+        "CI-056",
+        "CI-073"
+      ]
+    },
+    "A-54": {
+      "office": "Cob excurses FROM FOUR–FIVE Wall THROUGH Gimbalizing PITON TOWARD FIVE purchase",
+      "CI": [
+        "CI-013",
+        "CI-082",
+        "CI-126"
+      ]
+    },
+    "A-55": {
+      "office": "FROM SIX calibrated return TOWARD retained Wall standing",
+      "CI": [
+        "CI-081",
+        "CI-082",
+        "CI-116",
+        "CI-126"
+      ]
+    },
+    "A-56": {
+      "office": "FROM withdrawal and gathering TOWARD separate authorized receipt",
+      "CI": [
+        "CI-051",
+        "CI-088",
+        "CI-090",
+        "CI-117"
+      ]
+    },
+    "A-57": {
+      "office": "One subject THROUGH Groundward, Field-side and Projectioning Crossing",
+      "CI": [
+        "CI-039",
+        "CI-051",
+        "CI-099",
+        "CI-113"
+      ]
+    }
+  },
+  "historicalToyBoxOffices": {
+    "landing": "THIS ONE STANDINGING LANDINGING FROM HERE",
+    "here": "THIS HERE APPROACHING LANDINGING",
+    "next": "THIS NEXT APPROACHING LANDINGING FROM HERE",
+    "ground": "Groundward Standing",
+    "seat": "THIS ONE TRAVERSALING SEAT",
+    "cushion": "Seat Cushion",
+    "bag": "Wind Bag",
+    "inkwell": "Inkwell",
+    "needle": "THIS ONE QUILLING STITCHING NEEDLE",
+    "cage": "CUBICAL Letter Cage",
+    "unvan": "UN-VANISHING Point",
+    "yt_end": "Vanishing Point",
+    "cup": "Rear Sounding Cup",
+    "sail": "Sail Cloth",
+    "pedal": "RE-STEPPING Pedal",
+    "rest": "THIS ONE FOOT-RESTINGING THING",
+    "button": "Protected RE-STEP button inscription",
+    "contraption": "THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION",
+    "ball": "Bug-Eyed Regarding Ball",
+    "unicycle": "Little Spooling Unicycle",
+    "bug": "Little ROUNDING Footings Lanterning Bug",
+    "cob": "THIS STEWARDLY CO-CAPTAIN COB",
+    "snail": "Snail House",
+    "cross": "Projection Cross",
+    "crossing": "Projectioning Crossing",
+    "glass": "Glass CUBICALS",
+    "seam": "SEAM",
+    "flat": "Flat Presentationing",
+    "up": "45° UP-relationing screen",
+    "floor": "Gallery Floor",
+    "longhouse": "LONGHOUSE Gallery",
+    "string": "String · Head and Tail",
+    "open": "Held-open aperture",
+    "wedging": "Groundward WEDGINGS",
+    "pitton": "PITTONING furnishings",
+    "ceiling": "Ceiling and prospective next entrance",
+    "xt": "XT TO XT TUNNELING Regarding",
+    "yt": "Additional YT TOWARD YT",
+    "footings": "Little ROUNDING Footings",
+    "roundabout": "Fixed ROUNDABOUT Coiling",
+    "roundline": "Emerging Continuity Line",
+    "toy": "Toy Box of Affordmentings",
+    "doll": "THIS ONE CO-SITUATIONING DOLL",
+    "stick": "THIS ONE PRETENDINGING STICK FOR POINTING THINGS OUT",
+    "reg-square": "Square FOR Regarding",
+    "pointing": "THIS ONE POINTINGABLE THING",
+    "spindle": "Spindle and Track Rail Line",
+    "fountain": "Fountainhead / XT",
+    "slate": "Slate",
+    "feather": "Feather Quilling pen",
+    "telephone": "COB’s old Telephone Box",
+    "mouth": "Mouth Cup and Mouthpiece",
+    "ear": "Ear Cup and inquiry-side PITTONING",
+    "wheel": "Steering Wheel and RE-SOUND inscription",
+    "membrane": "Correspondencing membrane exchange",
+    "table": "RE-Surfacing Table",
+    "foot-time": "Piece of Time",
+    "pin": "PINNING / tail of the Tail",
+    "zip": "COB RE-ZIPPERING / PENDING UN-BUTTONING",
+    "tablecob": "COB on Snail House / alongside Sight",
+    "tc": "Terrestrial Computer / Real Pretend Terrestrial Computer",
+    "seatfix": "Little Square Chair / Traversaling Craft",
+    "ring": "PULL ring and Puffer bellows",
+    "smallneedle": "THIS ONE LITTLE POCKET POOFING NEEDLE",
+    "shoe": "Three Traversaling Shoes / Rocking Horse rails",
+    "gate": "Gallery Door / T-H-E lock / Clasp",
+    "lever": "Leveraging / pivot trial",
+    "doorfloor": "Door 1 radial Floor",
+    "floor7": "Floor of SEVEN",
+    "helmet": "Donut Helmet Thing / LOOKING-THROUGHING THROUGHING Glass",
+    "gauge": "Oscillationing Airiness Gauge",
+    "wall": "RE-STEPPING Wall",
+    "janusite": "JANUSITE ribbonating substrationing infrastructioning",
+    "surfacing": "THIS ONE SURFACING STAND STANDING TOWARD STAGING WITHIN THIS ONE SITUATIONING FROM HERE",
+    "cabinettool": "Toy Box cabinet and retained tool availabilities",
+    "voice": "THIS ONE VOICING BOXING THING",
+    "tube": "Pocketing · the Tube",
+    "closure": "Closure and the interim Tail",
+    "line": "Appointed Stringing Line",
+    "valve": "Groundward Selectioning Valve",
+    "hook": "Hook and RE-SOUNDING",
+    "peri": "Plump Croissant Glass Pair",
+    "hamster": "Hamster Wheel",
+    "airplane": "Little RE-ZIPPERING Airplane",
+    "alcove": "THIS ONE SOME SUCH QUIET ALCOVE",
+    "cartridge": "Situationing Cartridge"
+  },
+  "priorAcceptance": {
+    "HU-01": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-105"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-02": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-004",
+        "CI-105",
+        "CI-125"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-03": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-105",
+        "CI-125"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-04": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-043",
+        "CI-048",
+        "CI-079",
+        "CI-096",
+        "CI-100",
+        "CI-102"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-05": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-012",
+        "CI-018",
+        "CI-020",
+        "CI-024",
+        "CI-070",
+        "CI-076",
+        "CI-079",
+        "CI-098",
+        "CI-100"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-06": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-052",
+        "CI-103"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-07": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-098"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-08": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-040",
+        "CI-041",
+        "CI-106"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-09": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "HU-10": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-099",
+        "CI-106",
+        "CI-113"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-11": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-107",
+        "CI-109"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-12": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-108",
+        "CI-110"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-13": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-082",
+        "CI-083",
+        "CI-088",
+        "CI-117"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-14": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "HU-H1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [
+        "CI-093",
+        "CI-111",
+        "CI-112",
+        "CI-119",
+        "CI-120"
+      ],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "HU-Y1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/human-using/acceptance.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "REG-01": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-059",
+        "CI-061"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-02": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-016",
+        "CI-017",
+        "CI-019",
+        "CI-026",
+        "CI-032",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-045",
+        "CI-067",
+        "CI-126"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-03": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-033",
+        "CI-105"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-04": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-100",
+        "CI-101",
+        "CI-102"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-05": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-012",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-078"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-06": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-025",
+        "CI-032",
+        "CI-040",
+        "CI-051",
+        "CI-072",
+        "CI-123"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-07": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-019",
+        "CI-020",
+        "CI-021",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-091"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-08": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-053",
+        "CI-061",
+        "CI-096",
+        "CI-118"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-09": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-050",
+        "CI-059",
+        "CI-062",
+        "CI-065",
+        "CI-066",
+        "CI-075",
+        "CI-084",
+        "CI-094",
+        "CI-097",
+        "CI-099",
+        "CI-101",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-113"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-10": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-088",
+        "CI-090",
+        "CI-098",
+        "CI-099",
+        "CI-117"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-11": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "REG-H1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [
+        "CI-111",
+        "CI-112",
+        "CI-119",
+        "CI-120"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "REG-Y1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/registered-machine/acceptance.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-100",
+        "CI-105",
+        "CI-120"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-01": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [
+        "CI-055"
+      ],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ]
+    },
+    "VWR-02": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-03": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-04": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-05": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-06": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-07": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-08": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-09": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-10": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-11": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-12": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-13": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-14": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-15": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-16": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-17": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-18": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-19": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-20": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-21": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-22": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-23": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-24": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-25": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-26": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-27": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-28": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [
+        "CI-057"
+      ],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ]
+    },
+    "VWR-29": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-30": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [
+        "CI-089"
+      ],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ]
+    },
+    "VWR-31": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-32": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-33": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "VWR-34": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-055",
+        "CI-057",
+        "CI-105",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-01": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-02": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-03": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-04": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-05": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-06": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-07": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "APL-08": {
+      "source": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "ci": [
+        "CI-125"
+      ],
+      "retainedFamilyContext": [
+        "CI-103",
+        "CI-105",
+        "CI-120",
+        "CI-125"
+      ]
+    },
+    "DOL-01": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-002",
+        "CI-004",
+        "CI-043",
+        "CI-044",
+        "CI-046",
+        "CI-047",
+        "CI-048",
+        "CI-103"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-02": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-027",
+        "CI-030",
+        "CI-031",
+        "CI-033",
+        "CI-052",
+        "CI-054",
+        "CI-055"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-03": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-026",
+        "CI-028",
+        "CI-032",
+        "CI-037",
+        "CI-065",
+        "CI-095"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-04": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-003",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-061",
+        "CI-063"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-05": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-039",
+        "CI-087",
+        "CI-092"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-06": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-062",
+        "CI-073",
+        "CI-077",
+        "CI-087"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-07": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-069",
+        "CI-075",
+        "CI-076",
+        "CI-079",
+        "CI-098",
+        "CI-101"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-08": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-049",
+        "CI-050",
+        "CI-093",
+        "CI-094",
+        "CI-096",
+        "CI-097",
+        "CI-103"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-09": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-016",
+        "CI-017",
+        "CI-042",
+        "CI-045",
+        "CI-051",
+        "CI-086",
+        "CI-116"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-10": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-064",
+        "CI-089",
+        "CI-090",
+        "CI-091",
+        "CI-099",
+        "CI-118"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-11": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-105"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-12": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-081",
+        "CI-082",
+        "CI-104",
+        "CI-117"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-13": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ],
+      "interpretation": "Inherited context retained. No independent result for this exact gate inferred here."
+    },
+    "DOL-H1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-120"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "DOL-Y1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md",
+      "ci": [
+        "CI-067"
+      ],
+      "retainedFamilyContext": [
+        "CI-052",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-01": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-009",
+        "CI-014",
+        "CI-022",
+        "CI-041",
+        "CI-043",
+        "CI-044",
+        "CI-080"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-02": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-018",
+        "CI-046",
+        "CI-047",
+        "CI-048"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-03": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-027",
+        "CI-028",
+        "CI-030",
+        "CI-031",
+        "CI-033",
+        "CI-040",
+        "CI-049",
+        "CI-050",
+        "CI-052",
+        "CI-054",
+        "CI-055",
+        "CI-077",
+        "CI-087",
+        "CI-092",
+        "CI-096",
+        "CI-103",
+        "CI-104"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-04": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-006",
+        "CI-008",
+        "CI-034",
+        "CI-062",
+        "CI-065",
+        "CI-066",
+        "CI-068",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-074",
+        "CI-075",
+        "CI-076",
+        "CI-079",
+        "CI-084",
+        "CI-097"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-05": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-053",
+        "CI-056",
+        "CI-073",
+        "CI-100",
+        "CI-102",
+        "CI-105"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-06": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-051",
+        "CI-064",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-099",
+        "CI-118"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    },
+    "EMB-H1": {
+      "source": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md",
+      "ci": [
+        "CI-104",
+        "CI-119",
+        "CI-120"
+      ],
+      "retainedFamilyContext": [
+        "CI-004",
+        "CI-105",
+        "CI-120"
+      ]
+    }
+  },
+  "originalNumberedRules": {
+    "R01": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-007",
+        "CI-046"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R02": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-010",
+        "CI-011",
+        "CI-014"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R03": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-002",
+        "CI-004",
+        "CI-007",
+        "CI-042",
+        "CI-045"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R04": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R05": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-007",
+        "CI-008",
+        "CI-039",
+        "CI-074",
+        "CI-080",
+        "CI-092",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R06": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R07": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R08": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-008",
+        "CI-051",
+        "CI-080",
+        "CI-084",
+        "CI-088"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R09": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-008",
+        "CI-051",
+        "CI-080",
+        "CI-084",
+        "CI-088"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R10": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-081",
+        "CI-082"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R11": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R12": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-058",
+        "CI-060",
+        "CI-081",
+        "CI-082",
+        "CI-089",
+        "CI-107"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R13": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R14": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R15": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-039"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R16": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-063",
+        "CI-124"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R17": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R18": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R19": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R20": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-006",
+        "CI-008",
+        "CI-039",
+        "CI-074",
+        "CI-075",
+        "CI-083",
+        "CI-084",
+        "CI-092",
+        "CI-106"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R21": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R22": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R23": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R24": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-124"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R25": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-010",
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-060",
+        "CI-063",
+        "CI-116"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R26": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-010",
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-060",
+        "CI-063",
+        "CI-116"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R27": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R28": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-023",
+        "CI-083"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R29": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R30": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R31": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R32": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R33": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-017",
+        "CI-025",
+        "CI-027",
+        "CI-035",
+        "CI-036",
+        "CI-038",
+        "CI-040",
+        "CI-041"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R34": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R35": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R36": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R37": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R38": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R39": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R40": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R41": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R42": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R43": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-025"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R44": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-021",
+        "CI-054",
+        "CI-055",
+        "CI-064"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R45": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-021",
+        "CI-054",
+        "CI-055",
+        "CI-064"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R46": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-021",
+        "CI-054",
+        "CI-055",
+        "CI-064"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R47": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-021",
+        "CI-054",
+        "CI-055",
+        "CI-064"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R48": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R49": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R50": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R51": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-068"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R52": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-051"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R53": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-051"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R54": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R55": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R56": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R57": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R58": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R59": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R60": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R61": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R62": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-013",
+        "CI-081",
+        "CI-082",
+        "CI-085",
+        "CI-086",
+        "CI-088",
+        "CI-116"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R63": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R64": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R65": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R66": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R67": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R68": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R69": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R70": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-001",
+        "CI-009",
+        "CI-011",
+        "CI-018",
+        "CI-029"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R71": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-066",
+        "CI-083",
+        "CI-121",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R72": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-066",
+        "CI-083",
+        "CI-121",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R73": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-066",
+        "CI-083",
+        "CI-121",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R74": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-066",
+        "CI-083",
+        "CI-121",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R75": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-066",
+        "CI-083",
+        "CI-121",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R76": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-066",
+        "CI-083",
+        "CI-121",
+        "CI-122"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R77": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-008",
+        "CI-085"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R78": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-008",
+        "CI-085"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R79": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [
+        "CI-008",
+        "CI-085"
+      ],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R80": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R81": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R82": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    },
+    "R83": {
+      "geometryTable": "docs/architecture/geometry/README.md",
+      "CI": [],
+      "interpretation": "Earlier source scope retained. An empty mapping adds no new correspondence."
+    }
+  },
+  "otherExactCitations": {
+    "R01": [
+      "CI-001",
+      "CI-002",
+      "CI-003",
+      "CI-007",
+      "CI-046"
+    ],
+    "R63–R70": [
+      "CI-001",
+      "CI-009",
+      "CI-011",
+      "CI-018",
+      "CI-029"
+    ],
+    "R03": [
+      "CI-002",
+      "CI-004",
+      "CI-007",
+      "CI-042",
+      "CI-045"
+    ],
+    "R05": [
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-007",
+      "CI-008",
+      "CI-039",
+      "CI-074",
+      "CI-080",
+      "CI-092",
+      "CI-122"
+    ],
+    "R20": [
+      "CI-006",
+      "CI-008",
+      "CI-039",
+      "CI-074",
+      "CI-075",
+      "CI-083",
+      "CI-084",
+      "CI-092",
+      "CI-106"
+    ],
+    "R08": [
+      "CI-008",
+      "CI-051",
+      "CI-080",
+      "CI-084",
+      "CI-088"
+    ],
+    "R09": [
+      "CI-008",
+      "CI-051",
+      "CI-080",
+      "CI-084",
+      "CI-088"
+    ],
+    "R77–R79": [
+      "CI-008",
+      "CI-085"
+    ],
+    "R02": [
+      "CI-010",
+      "CI-011",
+      "CI-014"
+    ],
+    "R25": [
+      "CI-010",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-060",
+      "CI-063",
+      "CI-116"
+    ],
+    "R26": [
+      "CI-010",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-060",
+      "CI-063",
+      "CI-116"
+    ],
+    "R62": [
+      "CI-013",
+      "CI-081",
+      "CI-082",
+      "CI-085",
+      "CI-086",
+      "CI-088",
+      "CI-116"
+    ],
+    "R33": [
+      "CI-017",
+      "CI-025",
+      "CI-027",
+      "CI-035",
+      "CI-036",
+      "CI-038",
+      "CI-040",
+      "CI-041"
+    ],
+    "R44–R47": [
+      "CI-021",
+      "CI-054",
+      "CI-055",
+      "CI-064"
+    ],
+    "R28": [
+      "CI-023",
+      "CI-083"
+    ],
+    "R37–R43": [
+      "CI-025"
+    ],
+    "R15": [
+      "CI-039"
+    ],
+    "R52": [
+      "CI-051"
+    ],
+    "R53": [
+      "CI-051"
+    ],
+    "R12": [
+      "CI-058",
+      "CI-060",
+      "CI-081",
+      "CI-082",
+      "CI-089",
+      "CI-107"
+    ],
+    "R16": [
+      "CI-063",
+      "CI-124"
+    ],
+    "R71–R76": [
+      "CI-066",
+      "CI-083",
+      "CI-121",
+      "CI-122"
+    ],
+    "R51": [
+      "CI-068"
+    ],
+    "R10": [
+      "CI-081",
+      "CI-082"
+    ],
+    "R24": [
+      "CI-124"
+    ],
+    "VWR-25–VWR-34": [
+      "CI-125"
+    ]
+  }
+}

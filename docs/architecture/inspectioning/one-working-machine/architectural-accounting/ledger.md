@@ -231,3 +231,7 @@ Retain all native source records and their byte fingerprints. The [Theatre offse
 ## Originating conjoint extension
 
 Keep the [embodied registrations](../engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) with the unchanged source geometry. Four new composed offices retain the HERE/NEXT pair, common ZEROETH and the conjoint seated section. A proper rigid comparison carries them together; isolated displacement refuses.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit cross-references these Things and directed Relationings. The exact historically scoped entries remain in their standing custody. [Proposed Constitutional Invariant Register](../../../constitutional-invariants/README.md)

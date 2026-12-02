@@ -249,3 +249,7 @@ The [Theatre](../inspectioning/one-working-machine/engineering-storybooking/foll
 ### December 1 · Conjoint origin and one working Table
 
 The [embodied Relationings](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) furnish an inspectable signed section, bounded native Table mount and measured sacral-to-monitor PRETEND comparison. Original stock, Bridge-to-Tube refusal and distinct optical mount retain the prior gates.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit supplements the impact history with current consumer discrepancies and outstanding mounted joints. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)

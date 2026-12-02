@@ -112,3 +112,7 @@ The ordinary Bug-Eyed Regarding Ball carries source-backed Theatre, directional 
 ## December 1 · The embodied and continuing appliance
 
 [Conjoint origin and first working Table](engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) continue the Alignmenting-Menting. Preserve the circular Landinging, standing source frames, both FOUR × FOUR Squares, ZEROETH centers, central PINNING, situated working surface and qualified material succession. [Ordinary and AT REST witness](engineering-storybooking/follow-the-material/dollhouse/embodied.md)
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit records the affected cross-references and recommends an independently verifiable Constructioning gate for Human Appointmenting. [Proposed Constitutional Invariant Register](../../constitutional-invariants/README.md)

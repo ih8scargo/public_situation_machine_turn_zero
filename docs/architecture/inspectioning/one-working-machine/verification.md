@@ -191,3 +191,7 @@ Maintain DOL-01–13 with the inherited HU, REG, VWR and APL gates. [Actual Huma
 ## Embodied and continuing appliance
 
 [EMB-01–06](engineering-storybooking/follow-the-material/dollhouse/embodied-acceptance.md) extend the inherited HU, REG, DOL and applicable VWR/APL gates. Keep source substitution and central PINNING refusals, the original tab, quiet ordinary sequence, visible actual material law and matched AT REST and inaugurated readbacks.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit separates independent reproduction from inherited reports, and records the missing ordinary consumer checks. [Proposed Constitutional Invariant Register](../../constitutional-invariants/README.md)

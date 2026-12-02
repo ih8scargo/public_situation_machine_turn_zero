@@ -66,3 +66,7 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 - [Bug-Eyed Regarding Ball · Alignmenting-Menting](one-working-machine/engineering-storybooking/follow-the-material/dollhouse/alignmenting-menting.md) records the appliance Inspectioning and the questions for its next commission.
 
 - [The embodied and continuing appliance](one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md) furnishes the originating conjoint reference and the first working Table.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit gives the constitutional inventory, coverage and independently reproduced ordinary-route evidence. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)

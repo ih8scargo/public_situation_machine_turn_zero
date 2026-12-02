@@ -26,3 +26,7 @@ The Machine Atlas accumulates accepted Registrationings. Identity, form, referen
 ## Originating conjoint embodiment
 
 [The ordinary inaugurated and expressly PRETEND AT REST occasions](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md) preserve the two PUFFINGs, one POOFING, their differentiated qualifications and exact material custody.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit cross-references these Operationings to the exact source and actual ordinary consumer. The existing constitutional appointments retain their authority. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)

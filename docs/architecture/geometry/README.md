@@ -152,3 +152,7 @@ The [authoritative Registrationing and directed attachments](../inspectioning/on
 ## Originating conjoint embodiment
 
 [Two FOUR × FOUR Squares and the first working Table](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md) distinguish the established common ZEROETH relation from the particular numerical mounting. Keep inherited physical dimensions, source paths and refusals.
+
+## Constitutional Invariant Reconciliationing
+
+The proposed audit relates this Table to registered and provisional charts, accountable movements and ordinary consumers. [Proposed Constitutional Invariant Register](../constitutional-invariants/README.md)
