@@ -1,3 +1,4 @@
+import {graphemes,reserveCharacters} from "./reservations.mjs"
 import {add, cross, look, projection, scale, subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {apertureIncidence, turnAbout} from "../../../../../../../assets/js/workshop/floatationing/aperture.js"
 import {screenRay} from "../../../../../../../assets/js/workshop/floatationing/inspection.js"
@@ -23,7 +24,6 @@ const samplesPerTurn = 96
 const step = samplesPerTurn / roomingsPerTurn
 const pad = number => String(number).padStart(2, "0")
 const riseBy = height => scale(up, height)
-const graphemes = new Intl.Segmenter(undefined, {granularity: "grapheme"})
 const letters = ["R", "O1", "O2", "M"]
 const slots = ["r1", "o1", "o2", "m1"]
 export const cob = "THIS ONE NEVER-ENDING BOBBINING STRINGING THING"
@@ -176,7 +176,7 @@ export function takeNeedle(state, target) {
   const number = file.terms.length + 1
   const term = {
     id: target.key + "/term/" + number, number, text: "", revision: 0, revisions: [],
-    material: target.room === "rooming:pretend/01" && target.ordinal === 1 ? "room-string/1" : target.key + "/string/1",
+    material: (target.room === "rooming:pretend/01" && target.ordinal === 1 ? "room-string" : target.key + "/string") + "/" + number,
     status: "held",
     ...(receiving ? {fashioning: {level: locality.fashionLevel, receivingRoom: receiving, originRoom: target.room}} : {}),
   }
@@ -201,7 +201,7 @@ export function settleHeld(state, term) {
 }
 
 export function stringExtent(target, term) {
-  const length = Math.hypot(.045 * [...graphemes.segment(term.text)].length, .14)
+  const length = Math.hypot(.045 * graphemes(term.text).length, .14)
   const head = {distance: target.distance, point: target.center}
   const interimTail = {distance: head.distance + length, point: add(head.point, scale(target.signedRay, length))}
   const id = term.id + "/extent/" + term.revision
@@ -215,7 +215,7 @@ export function fashion(state, text) {
   if (!state.aboard || !term || term.inputMode === "well" || state.view.pocket !== state.held.pocket ||
       state.view.presentation !== "Square" || term.text === text) return state
   const revision = term.revision + 1
-  const next = {...term, text, revision, revisions: [...term.revisions, {revision, text}]}
+  const next = {...term, ...reserveCharacters(term,text), text, revision, revisions: [...term.revisions, {revision, text}]}
   return updateTerm(state, {...next, extent: stringExtent(state.grounding[state.held.pocket], next)})
 }
 

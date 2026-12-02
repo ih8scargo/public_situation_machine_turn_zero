@@ -1,0 +1,463 @@
+{
+  "revision": "originating-relationings/7",
+  "authority": "../constitutional-operationings/round-seven-appointmenting.txt",
+  "authoritySHA256": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+  "baseline": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
+  "expectedAuthority": "expectations-v7.json",
+  "maintainedWording": "../constitutional-operationings/seventh-constitutional-succession.md",
+  "requirements": [
+    {
+      "id": "morphology",
+      "appointmentingSection": "THREE",
+      "authorityWords": "UP ONE THROUGHBY OUT BY ONE",
+      "invariants": [
+        "CI-012",
+        "CI-013",
+        "CI-072",
+        "CI-076",
+        "CI-096"
+      ],
+      "office": "Preserve exact contemporary forms and witnessed historical variants.",
+      "operativeSources": [
+        "../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/index.html"
+      ],
+      "consumers": [
+        "Maintained laws and ordinary disclosed Inscriptionings"
+      ],
+      "independent": "Source-backed canonical names and exact retained authority bytes.",
+      "positive": "Protection register checks canonical forms against the exact Human source and standing register.",
+      "negative": "Altered morphology and replaced originating authority refuse.",
+      "gates": [
+        "seventh-source-and-protection-register"
+      ],
+      "disposition": "ESTABLISHED",
+      "openEvidence": "Historical source wording has its own immutable custody."
+    },
+    {
+      "id": "segmentationings",
+      "appointmentingSection": "FOUR–FIVE",
+      "authorityWords": "THE POCKETING IS THE TUBE.",
+      "invariants": [
+        "CI-039",
+        "CI-062",
+        "CI-072",
+        "CI-125",
+        "CI-127",
+        "CI-129",
+        "CI-142",
+        "CI-143"
+      ],
+      "office": "Preserve distinct TWO through NINE offices, invariant framing and directed Regarding. Keep developer Furnishmentings and Human Situationing distinct.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/sixth-geometry.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs"
+      ],
+      "consumers": [
+        "Ordinary Toy Box, reciprocal FIVE, SIXTH/SEVENTH material and COB EIGHTH"
+      ],
+      "independent": "Signed R59 antecedent and unchanged ordered succession. Flat presentation resolves to the registered Thing through EIGHTH.",
+      "positive": "Inherited R59 and same-material browser, source-resolving EIGHTH ordinary readback.",
+      "negative": "Omitted EIGHTH, unrelated source, new acquisition and historical replacement refuse.",
+      "gates": [
+        "sixth-derived-geometry-and-refusals",
+        "seventh-actual-cob-eighth-and-glass"
+      ],
+      "disposition": "ESTABLISHED",
+      "openEvidence": "Mounted optical and occupied material geometry retains separate evidence."
+    },
+    {
+      "id": "at-rest-and-retained-material",
+      "appointmentingSection": "SIX",
+      "authorityWords": "AT REST IS THE INAUGURAL REFERENCE.",
+      "invariants": [
+        "CI-025",
+        "CI-039",
+        "CI-085",
+        "CI-090",
+        "CI-099",
+        "CI-127",
+        "CI-129",
+        "CI-143"
+      ],
+      "office": "Keep original SIXTH, particular SEVENTH and the new Fashioning independently addressable across TERMs and TURNs.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-use.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/computation.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs"
+      ],
+      "consumers": [
+        "Ordinary held and retained material, earlier historical NAV and reciprocal Regarding"
+      ],
+      "independent": "Exact v5/v6 historical scope and Seventh invariant reference versus signed retained record.",
+      "positive": "Continuing stored material, separate prospective authorship and a same-letter reciprocal readback.",
+      "negative": "Historical overwrite, unrelated projection, erasure of earlier Footing and forced acquisition refuse.",
+      "gates": [
+        "sixth-ordinary-pointer-touch",
+        "seventh-actual-cob-eighth-and-glass"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Loaded constitutive Cloth response and occupied transfer remain YELLOW."
+    },
+    {
+      "id": "embodiment",
+      "appointmentingSection": "SEVEN",
+      "authorityWords": "ONE conjoint bodily frame.",
+      "invariants": [
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-038"
+      ],
+      "office": "One originating sacral purchase, locked differentiated hips and separately particularized Head Regarding.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-embodiment.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs"
+      ],
+      "consumers": [
+        "Ordinary seated Holding and source-attached embodied Regarding poses"
+      ],
+      "independent": "Exact inherited landmarks and signed origin and pose expectations.",
+      "positive": "AT REST and bounded signed Regarding keep the conjoint hips and sacral origin registered.",
+      "negative": "One displaced hip, Head-driven sacral origin and external Camera substitution refuse.",
+      "gates": [
+        "seventh-signed-embodiment-and-reach",
+        "seventh-actual-embodiment"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Anatomical dimensions and fitted bodily constraints remain YELLOW."
+    },
+    {
+      "id": "collar",
+      "appointmentingSection": "EIGHT",
+      "authorityWords": "THE JANUSITE COLLAR STANDS THROUGH THE SACRAL PITTONING POINT AND THROUGH UPON THE SAIL CLOTH.",
+      "invariants": [
+        "CI-013",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-129"
+      ],
+      "office": "Originating WEDGING stands through the sacral purchase, and the Collar and Cloth have differentiated particular offices.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-embodiment.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/impression.mjs"
+      ],
+      "consumers": [
+        "Signed THROUGH incidence and ordinary embodied readback"
+      ],
+      "independent": "Exact sacral point incidence and retained purchased Cloth support. Preserve native Cup and signed section.",
+      "positive": "Recover source-aligned incidence alongside the retained particular Cloth chart.",
+      "negative": "Detached Collar and independently moved WEDGING origin refuse.",
+      "gates": [
+        "seventh-signed-embodiment-and-reach",
+        "seventh-actual-embodiment"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Loaded bearing, part-to-part transfer and fitted JANUSITE contact remain YELLOW."
+    },
+    {
+      "id": "illumination",
+      "appointmentingSection": "NINE",
+      "authorityWords": "It remains aligned with the aperture.",
+      "invariants": [
+        "CI-015",
+        "CI-031",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-130",
+        "CI-131"
+      ],
+      "office": "Keep originating Standing, Head Regarding, illumination, active reach, the two Camera datums and actual device separate.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-embodiment.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs"
+      ],
+      "consumers": [
+        "Ordinary embodied pose and aperture comparison"
+      ],
+      "independent": "Inherited 45-degree PRETEND bearing, distinct CUBICAL diagonal and unchanged independently pinned Camera references.",
+      "positive": "Head Regarding leaves illumination fixed. Lawful aperture variation carries the light and returns through its inverse.",
+      "negative": "Independent Head-driven light, extra rotation and Camera substitution refuse.",
+      "gates": [
+        "seventh-signed-embodiment-and-reach",
+        "seventh-actual-embodiment"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Installed mount, optical azimuth and beam incidence retain their independently measured limits."
+    },
+    {
+      "id": "here-reach-and-voicing",
+      "appointmentingSection": "TEN–ELEVEN",
+      "authorityWords": "THIS ONE VOICING BOXING THING",
+      "invariants": [
+        "CI-013",
+        "CI-035",
+        "CI-053",
+        "CI-072",
+        "CI-076",
+        "CI-096",
+        "CI-136"
+      ],
+      "office": "Distinct registered HERE-side Pointing reach and Human-authored material path THROUGH Voicing Boxing and Inkwelling.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-embodiment.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/computation.mjs"
+      ],
+      "consumers": [
+        "Ordinary typed material and embodied stationed reach"
+      ],
+      "independent": "Inherited perpendicular planes, exact source-addressed input, no autonomous authoring. Five historical Mouth-to-Staging clauses retain native wording.",
+      "positive": "Recover the HERE reach, source-addressed input, and exact antecedent clauses.",
+      "negative": "Floating input, disconnected or substituted reach and replacement of Human-authored source refuse.",
+      "gates": [
+        "seventh-signed-embodiment-and-reach",
+        "seventh-actual-embodiment",
+        "seventh-actual-cob-eighth-and-glass"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Installed shelf, actual bodily reach and acoustic transfer are YELLOW. Contemporary spoken reconciliation remains PROPOSED."
+    },
+    {
+      "id": "same-letter-and-passage",
+      "appointmentingSection": "TWELVE–FOURTEEN",
+      "authorityWords": "THE PUBLIC SITUATION MACHINE",
+      "invariants": [
+        "CI-062",
+        "CI-072",
+        "CI-076",
+        "CI-078",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-123",
+        "CI-129",
+        "CI-136"
+      ],
+      "office": "Preserve one exact letter through Human Tracing, ordered extent, COB Pointing, Toe Stitching, purchase and subsequent Regarding.",
+      "operativeSources": [
+        "native-inscription.json",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/reservations.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/sixth-geometry.mjs"
+      ],
+      "consumers": [
+        "Ordinary held and then secured R correspondence, signed native passage"
+      ],
+      "independent": "Exact native R and word allocations 3/6/9/7 alongside distinct Human authored source and exact term addresses.",
+      "positive": "Read bounded R through its differentiated laboring stages and keep the station-24 Pan refusal.",
+      "negative": "Source/letter substitution, inappropriate acquisition and unauthorized Pan relief refuse.",
+      "gates": [
+        "seventh-actual-cob-eighth-and-glass",
+        "seventh-signed-embodiment-and-reach",
+        "sixth-derived-geometry-and-refusals"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Loaded Stitching and N18→M19 RETURN remain YELLOW. The measured direct Bridge-to-Cage mate is NOT APPLICABLE."
+    },
+    {
+      "id": "glass-and-view-bearings",
+      "appointmentingSection": "FIFTEEN–SIXTEEN",
+      "authorityWords": "ANYTHING ALREADY FURNISHED FOR TRAVERSALING MAY BE APPOINTED FOR REGARDING.",
+      "invariants": [
+        "CI-035",
+        "CI-062",
+        "CI-072",
+        "CI-082",
+        "CI-105",
+        "CI-108",
+        "CI-125",
+        "CI-142"
+      ],
+      "office": "Appoint reciprocal source-defined Glass using actual Shoe and Footing. Keep FOUR, SIX and EIGHT distinct as view bearings.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-controls.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs"
+      ],
+      "consumers": [
+        "Ordinary Thing affordance, both source orders and prospective comparison"
+      ],
+      "independent": "Exact registered identities, revisions, source geometry and retained state. Comparison keeps the invariant dimensional framing.",
+      "positive": "Swapped elections and a prospective read preserve both Things and material custody.",
+      "negative": "Unqualified, disconnected, substituted, mutated or consequential reference refuses.",
+      "gates": [
+        "seventh-actual-cob-eighth-and-glass"
+      ],
+      "disposition": "ESTABLISHED",
+      "openEvidence": "Loaded Shoe–Footing contact and operative Airiness law remain YELLOW."
+    },
+    {
+      "id": "lanterning",
+      "appointmentingSection": "SEVENTEEN",
+      "authorityWords": "THE INAUGURAL LANTERNING BUG APPOINTMENTING IS ALWAYS TWO.",
+      "invariants": [
+        "CI-018",
+        "CI-082",
+        "CI-107",
+        "CI-140"
+      ],
+      "office": "Inaugural TWO, voluntary RE-Appointmenting, respective Footholding, and two lights distinct from capacity and acquisition.",
+      "operativeSources": [
+        "../../../priv/floatationing/lanterning.json",
+        "../../../assets/js/workshop/floatationing/diorama.js",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-seventh-lanterning.mjs"
+      ],
+      "consumers": [
+        "Ordinary Toy Box",
+        "Current Phoenix aperture and selected adjuncts"
+      ],
+      "independent": "Human-appointed exact ONE/TWO/THREE association, no numerical threshold, retained authorized Return and zero acquisitions.",
+      "positive": "Actual contemporary inauguration, explicit re-appointments and Return to the selected appointment.",
+      "negative": "Inaugural ONE, swapped Inscriptioning, inferred threshold and acquired Footing refuse.",
+      "gates": [
+        "seventh-numerical-lanterning-and-further-fold",
+        "seventh-actual-ordinary-lanterning",
+        "seventh-actual-phoenix-lanterning"
+      ],
+      "disposition": "ESTABLISHED",
+      "openEvidence": "The medium-sized Shoe is a registered comparison. Physical comfort and loaded fit remain separate."
+    },
+    {
+      "id": "by-inquiry",
+      "appointmentingSection": "EIGHTEEN",
+      "authorityWords": "BY may afford the retention of the particular Lanterning Bug Appointmenting",
+      "invariants": [
+        "CI-065",
+        "CI-066",
+        "CI-082",
+        "CI-107",
+        "CI-108",
+        "CI-140"
+      ],
+      "office": "Trace signed Table, explicit appointment, Traverse and conditional consequence without inferring an operative BY law.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/restep.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/verify-computation.mjs"
+      ],
+      "consumers": [
+        "Bounded numerical audit and inherited ordered conditional operation"
+      ],
+      "independent": "Retain the separate concentric measures and existing conditional authority.",
+      "positive": "Trace ZERO TOWARD TWO, Table center and retained choice through the independent trial.",
+      "negative": "Ring number, pressure/comfort and Airiness threshold substitutions are unappointed.",
+      "gates": [
+        "seventh-numerical-lanterning-and-further-fold"
+      ],
+      "disposition": "PROPOSED",
+      "openEvidence": "Additional source-backed BY meaning, IF–THEN coupling and settled installation require Human authority and exact geometry."
+    },
+    {
+      "id": "further-footings",
+      "appointmentingSection": "NINETEEN",
+      "authorityWords": "EACH LITTLE ROUNDING FOOTING STANDS THROUGH THE CENTER OF THE APERTURE AND FOLDS UNDER FROM WITHIN.",
+      "invariants": [
+        "CI-002",
+        "CI-049",
+        "CI-082",
+        "CI-083",
+        "CI-107",
+        "CI-140",
+        "CI-141"
+      ],
+      "office": "Preserve initial two-source resolution, unshrunk finite material, common center, earlier history and acquisition qualification.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/footing-geometry.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/sixth-ordinary.mjs"
+      ],
+      "consumers": [
+        "Sixth first two ordinary Footings",
+        "Independent third and later numerical comparison"
+      ],
+      "independent": "Eighth local and quarter Framinging TURN, initial capacity TWO, no constitutional maximum, zero fabricated source/additional space.",
+      "positive": "Protected first two, exact unshrunk third trial and separate observed later occupied conflict.",
+      "negative": "Suppressed earlier record, changed fixed support, invented station and occupied insufficient fit refuse.",
+      "gates": [
+        "sixth-ordinary-pointer-touch",
+        "seventh-numerical-lanterning-and-further-fold"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "A further applicable actual occupied fold and its exact native source interval remain YELLOW."
+    },
+    {
+      "id": "eighth-and-cob",
+      "appointmentingSection": "TWENTY–TWENTY-ONE",
+      "authorityWords": "EIGHTH AFFORDS THE EN-VIZIONIZING-MENTING OF THE PUBLIC-SITUATION-MACHINE-'S OWN CONSTITUTED FURNISHMENTINGS.",
+      "invariants": [
+        "CI-004",
+        "CI-026",
+        "CI-027",
+        "CI-035",
+        "CI-072",
+        "CI-105",
+        "CI-125",
+        "CI-142"
+      ],
+      "office": "COB-mediated source selection, UPSTANDING and registered OUT-Reading-Menting through EIGHTH for NINTH.",
+      "operativeSources": [
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-controls.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs"
+      ],
+      "consumers": [
+        "Actual ordinary pointable geometry and registered Flat Presentationing"
+      ],
+      "independent": "Signed ONE source, exact registered geometry/revision and reversible NINE/EIGHT references with no new Standing.",
+      "positive": "Pick constituted geometry and derive the Flat witness from its same source, then read the reciprocal direction.",
+      "negative": "Omitted EIGHTH or unrelated Thing, disconnected illustration, mutable view or new Standing refuse.",
+      "gates": [
+        "seventh-actual-cob-eighth-and-glass"
+      ],
+      "disposition": "ESTABLISHED",
+      "openEvidence": "The bounded first registered receipts and addressed source traces do not establish every physical optical transfer."
+    },
+    {
+      "id": "voluntary-resounding",
+      "appointmentingSection": "TWENTY-TWO",
+      "authorityWords": "Retaining material privately shall not imply RE-SOUNDING.",
+      "invariants": [
+        "CI-091",
+        "CI-099",
+        "CI-112",
+        "CI-118",
+        "CI-119",
+        "CI-120",
+        "CI-142"
+      ],
+      "office": "Explicit own-source offer, distinct receiving ASSENT and regard-only presentation through independent apertures.",
+      "operativeSources": [
+        "seventh-resounding-pretend.mjs",
+        "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/sixth_custody.py"
+      ],
+      "consumers": [
+        "Disposable computational inquiry",
+        "Inherited independent browser/process own Tuple Ship Return"
+      ],
+      "independent": "Exact one source/address/revision/TURN, two signed FOUR apertures, zero Return writes/acquisitions or wider private permissions.",
+      "positive": "Two independent fixture identities regard the same geometry following explicit authority. Private state is unchanged.",
+      "negative": "Inferred RE-SOUNDING, different Human/revision, erased privacy, uninvited reader and acquisition refuse.",
+      "gates": [
+        "sixth-disposable-retained-standing",
+        "seventh-voluntary-resounding-pretend"
+      ],
+      "disposition": "BOUNDED PRETEND",
+      "openEvidence": "Production identity, consent persistence, revocation, discovery and sharing remain HELD."
+    }
+  ],
+  "inheritedYellow": [
+    "installed-ceiling-optics",
+    "ordinarily-qualified-physical-theatre-entry",
+    "fitted-table-to-tube",
+    "manufactured-cob-janusite-receiving-join",
+    "constitutive-seventh-law",
+    "exact-installed-flooring-zero",
+    "first-character-physical-transfer"
+  ]
+}

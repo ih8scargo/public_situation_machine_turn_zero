@@ -21,6 +21,21 @@ const roundTwoCheckpoint = "f337c85c1d1baeb7ea92b20c27a4dc103782259b"
 const thirdRevision = "originating-relationings/3"
 const thirdHumanAppointment = "b3a0f04edea282c29e0d6b963155eda3a94afa600847891068fad63991600363"
 const thirdReceipt = "59626e61ca67ce576bb40bd97bb98f7f5825842f15dc594bd129298fa213b3c1"
+const roundThreeCheckpoint = "885e34efa6288e259414961ed10263298ea3e01a"
+const fourthRevision = "originating-relationings/4"
+const fourthHumanAppointment = "a592591615b672ec55d3053b65bdf1973102c33e3f86b4f984063d88fe3c7c32"
+const fourthReceipt = "ee4826ddca4101840d890b1ee7a12076e19f0647b5f8cec556a89682f88daf0b"
+const fourthCandidate = "71027f19581b098c8e5f230976de9ceb93b031ab"
+const fifthRevision = "originating-relationings/5"
+const fifthReceipt = "561465ad72954fd9754cfceb5cd15659fdafdf1e4ab7bcb487ef92666118706e"
+const fifthCandidate = "e235b004e9b5cbeac9932f1a6ee9f113282413f8"
+const sixthRevision = "originating-relationings/6"
+const sixthHumanAppointment = "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b"
+const sixthReceipt = "ce93299fa224eef51c86c28e8543aa460054d511117ac6c48a60f319325abc69"
+const sixthCandidate = "565fa88419a94bfb15edb2111db9f97b54c1f3f1"
+const seventhRevision = "originating-relationings/7"
+const seventhHumanAppointment = "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371"
+const seventhReceipt = "473f9fe703da1f0ba6a363b8032bf9a26e3f4124ccc7506f9c772e6125ef7959"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -38,7 +53,11 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
-const governingLaws = round.appointedRegister === thirdRevision
+const embodiedSuccession = round.appointedRegister === seventhRevision
+const localSuccession = embodiedSuccession || round.appointedRegister === sixthRevision
+const continuity = localSuccession || round.appointedRegister === fifthRevision
+const ordinaryFurnishmenting = continuity || round.appointedRegister === fourthRevision
+const governingLaws = ordinaryFurnishmenting || round.appointedRegister === thirdRevision
 const successor = governingLaws || round.appointedRegister === pretendRevision
 const protectedLegacy = ["expectations.json","verify-constitution.mjs","browser-constitution.mjs"]
 const protectedSuccessor = ["expectations-v2.json","authority-succession.json","native-inscription.json","verify-pretend.mjs","browser-pretend.mjs","constructioning-gate.mjs"]
@@ -90,6 +109,27 @@ function authoritativeRecords() {
     if (requestedBase === roundTwoCheckpoint) {
       assert.equal(round.appointment,thirdHumanAppointment,"governing laws require their pinned exact Human Appointmenting")
       assert.deepEqual(current.records.slice(recorded.records.length).map(item=>item.id),json("expectations-v3.json").protectedRecords)
+    } else if (ordinaryFurnishmenting) {
+      const receipt = json("authority-furnishmenting-succession.json")
+      assert.equal(digest(read("authority-furnishmenting-succession.json")),fourthReceipt,"independent Furnishmenting succession receipt changed")
+      assert.equal(receipt.checkpoint,roundThreeCheckpoint)
+      assert.equal(receipt.authority,fourthHumanAppointment)
+      assert.equal(receipt.predecessor,thirdRevision)
+      assert.equal(receipt.successor,fourthRevision)
+      for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+        assert.equal(digest(read(path)),expected,"independent Furnishmenting source or expectation changed: "+path)
+      for (const path of ["authority-operationing-succession.json","expectations-v3.json","verify-operationing.mjs","browser-ordinary-regarding.mjs"])
+        samePrior(directory+path)
+      if (continuity) {
+        verifyContinuity(current)
+      } else if (requestedBase===roundThreeCheckpoint) {
+        assert.equal(round.appointment,receipt.authority,"Furnishmenting requires its pinned exact Human Appointmenting")
+        assert.deepEqual(current.records.slice(recorded.records.length).map(item=>item.id),json("expectations-v4.json").newRecords)
+      } else {
+        for (const path of [...receipt.authorizedAssuranceEdits,"authority-furnishmenting-succession.json","expectations-v4.json",
+          "verify-furnishmenting.mjs","browser-coming-aboard.mjs"]) samePrior(directory+path)
+        assert.equal(current.records.length,recorded.records.length,"new constitutional demands require an authorized succession")
+      }
     } else {
       for (const path of [...appointment.authorizedAssuranceEdits,"authority-operationing-succession.json","expectations-v3.json",
         "verify-operationing.mjs","browser-ordinary-regarding.mjs"]) samePrior(directory+path)
@@ -103,11 +143,114 @@ function authoritativeRecords() {
   return current
 }
 
+function verifyContinuity(current) {
+  const receipt=json("authority-continuity-succession.json")
+  const wanted=json("expectations-v5.json")
+  assert.equal(digest(read("authority-continuity-succession.json")),fifthReceipt,"independent Fifth succession receipt changed")
+  assert.equal(receipt.governing,roundThreeCheckpoint)
+  assert.equal(requestedBase,receipt.governing,"reconcile any newly admitted Engineering predecessor")
+  assert.equal(receipt.inheritedCandidate,fourthCandidate)
+  assert.equal(round.inheritedCandidate,fourthCandidate)
+  assert.equal(receipt.predecessor,fourthRevision)
+  assert.equal(receipt.successor,fifthRevision)
+  if (!localSuccession) assert.equal(round.appointment,receipt.authority)
+  assert.equal(wanted.appointment,receipt.authority)
+  git("merge-base","--is-ancestor",fourthCandidate,"HEAD")
+  for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+    assert.equal(digest(read(path)),expected,"independent Fifth source or expectation changed: "+path)
+  const prior=JSON.parse(git("show",fourthCandidate+":"+directory+"register.json"))
+  assert.deepEqual(current.records,prior.records,"inherited Fourth records and stable identities changed")
+  assert.deepEqual(current.roundFiveCoverage.authorizedDependencyAdditions,wanted.refinements)
+  for (const file of ["browser-coming-aboard.mjs","verify-furnishmenting.mjs"])
+    assert.equal(git("diff","--name-only",fourthCandidate,"--",directory+file),"","protected Fourth witness changed: "+file)
+  if (localSuccession) verifyLocalSuccession(current)
+}
+
+function verifyLocalSuccession(current) {
+  const receipt = json("authority-local-succession.json")
+  const wanted = json("expectations-v6.json")
+  assert.equal(digest(read("authority-local-succession.json")),sixthReceipt,"independent Sixth succession receipt changed")
+  assert.equal(requestedBase,receipt.governing,"reconcile any newly admitted Engineering predecessor")
+  assert.equal(round.inheritedFifthCandidate,fifthCandidate)
+  assert.equal(receipt.inheritedFifthCandidate,fifthCandidate)
+  assert.equal(wanted.inheritedFifthCandidate,fifthCandidate)
+  assert.equal(receipt.predecessor,fifthRevision)
+  assert.equal(receipt.successor,sixthRevision)
+  assert.equal(wanted.revision,sixthRevision)
+  if (!embodiedSuccession) assert.equal(round.appointment,sixthHumanAppointment)
+  assert.equal(receipt.authority,sixthHumanAppointment)
+  assert.equal(wanted.appointment,sixthHumanAppointment)
+  git("merge-base","--is-ancestor",fifthCandidate,"HEAD")
+  for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+    assert.equal(digest(read(path)),expected,"independent Sixth source or expectation changed: "+path)
+  const prior = JSON.parse(git("show",fifthCandidate+":"+directory+"register.json"))
+  const priorRound = JSON.parse(git("show",fifthCandidate+":"+directory+"round.json"))
+  const {roundSixCoverage,roundSevenCoverage,...inherited} = current
+  assert.deepEqual(inherited,prior,"inherited Fifth register, records or stable identities changed")
+  if (!embodiedSuccession) {
+    assert.equal(roundSevenCoverage,undefined,"unexpected successor coverage without Human authority")
+    assert.deepEqual(round.allowedPaths,priorRound.allowedPaths,"candidate publication path scope changed")
+  }
+  assert.equal(inherited.records.length,wanted.records)
+  assert.equal(roundSixCoverage.register,sixthRevision)
+  assert.equal(receipt.expectedSHA256[roundSixCoverage.appointment],sixthHumanAppointment)
+  assert.deepEqual(roundSixCoverage.authorizedDependencyAdditions,wanted.refinements)
+  assert.deepEqual(roundSixCoverage.scopedSuccessor,wanted.scopedSuccessor)
+  assert.ok(read(wanted.scopedSuccessor.historicalFile).includes(wanted.scopedSuccessor.historicalAssertion),
+    "historical TERM-only Footing assertion missing")
+  assert.deepEqual(roundSixCoverage.engineeringWitnesses,wanted.mandatoryWitnesses)
+  if (!embodiedSuccession) assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
+  for (const witness of wanted.mandatoryWitnesses)
+    assert.ok(round.verification.includes(witness),"mandatory Sixth witness removed: "+witness)
+  if (embodiedSuccession) verifyEmbodiedSuccession(current,roundSevenCoverage)
+}
+
+function verifyEmbodiedSuccession(current,coverage) {
+  const receipt = json("authority-embodied-succession.json")
+  const wanted = json("expectations-v7.json")
+  assert.equal(digest(read("authority-embodied-succession.json")),seventhReceipt,"independent Seventh succession receipt changed")
+  assert.equal(requestedBase,receipt.governing,"reconcile any newly admitted Engineering predecessor")
+  assert.equal(round.inheritedSixthCandidate,sixthCandidate)
+  assert.equal(receipt.inheritedSixthCandidate,sixthCandidate)
+  assert.equal(wanted.inheritedSixthCandidate,sixthCandidate)
+  assert.equal(receipt.predecessor,sixthRevision)
+  assert.equal(receipt.successor,seventhRevision)
+  assert.equal(wanted.revision,seventhRevision)
+  assert.equal(round.appointment,seventhHumanAppointment)
+  assert.equal(receipt.authority,seventhHumanAppointment)
+  assert.equal(wanted.appointment,seventhHumanAppointment)
+  git("merge-base","--is-ancestor",sixthCandidate,"HEAD")
+  for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+    assert.equal(digest(read(path)),expected,"independent Seventh source or expectation changed: "+path)
+  const prior = JSON.parse(git("show",sixthCandidate+":"+directory+"register.json"))
+  assert.deepEqual({...current,roundSevenCoverage:undefined},{...prior,roundSevenCoverage:undefined},
+    "inherited Sixth register, records and stable identities changed")
+  const priorRound = JSON.parse(git("show",sixthCandidate+":"+directory+"round.json"))
+  assert.deepEqual(round.allowedPaths,[...priorRound.allowedPaths,...wanted.authorizedAdditionalPaths],
+    "candidate publication path scope changed")
+  assert.equal(git("rev-parse",sixthCandidate+":test/public_situation_machine_turn_zero/coming_aboard_appliance_test.exs").trim(),
+    "4c2008dea7cc676c3f05497e18eb7282449ac080","historical inaugural ONE witness must remain retrievable")
+  assert.equal(current.records.length,wanted.records)
+  assert.equal(coverage.register,seventhRevision)
+  assert.equal(receipt.expectedSHA256[coverage.appointment],seventhHumanAppointment)
+  assert.ok(receipt.expectedSHA256[coverage.protectionRegister],"unregistered Seventh Protection Register")
+  assert.deepEqual(coverage.authorizedDependencyAdditions,wanted.refinements)
+  assert.deepEqual(coverage.authorizedCorrections,wanted.authorizedCorrections)
+  assert.deepEqual(coverage.engineeringWitnesses,wanted.mandatoryWitnesses)
+  assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
+  for (const witness of wanted.mandatoryWitnesses)
+    assert.ok(round.verification.includes(witness),"mandatory Seventh witness removed: "+witness)
+}
+
 function preflight() {
-  assert.ok(["preflight","local","browser","postflight"].includes(mode),"Choose the applicable Constructioning gate")
+  assert.ok(["preflight","local","browser","phoenix","postflight"].includes(mode),"Choose the applicable Constructioning gate")
   assert.match(requestedBase,/^[a-f0-9]{40}$/,"an exact governing Machine checkpoint is required")
   assert.equal(requestedBase,round.governingMachineCheckpoint,"the pre-Round declaration must identify the actual governing Machine checkpoint")
   git("merge-base","--is-ancestor",requestedBase,"HEAD")
+  if (run("git",["merge-base","--is-ancestor",fifthCandidate,"HEAD"]).status === 0)
+    assert.ok(localSuccession,"retain the appointed Sixth successor revision")
+  if (run("git",["merge-base","--is-ancestor",sixthCandidate,"HEAD"]).status === 0)
+    assert.ok(embodiedSuccession,"retain the appointed Seventh successor revision")
   assert.match(round.appointment,/^[a-f0-9]{64}$/,"pinned Human authority required")
   assert.equal(expectation.predecessor,originalAudit,"appointing predecessor must be retained")
   const recorded=authoritativeRecords()
@@ -122,6 +265,9 @@ function preflight() {
     if (closure.has(id)) continue
     closure.add(id)
     frontier.push(...item.supportingThings)
+    if (continuity) frontier.push(...(recorded.roundFiveCoverage.authorizedDependencyAdditions[id] ?? []))
+    if (localSuccession) frontier.push(...(recorded.roundSixCoverage.authorizedDependencyAdditions[id] ?? []))
+    if (embodiedSuccession) frontier.push(...(recorded.roundSevenCoverage.authorizedDependencyAdditions[id] ?? []))
   }
   assert.deepEqual([...closure].sort(),round.dependencyClosure,"missing inherited dependency closure")
   const movements = new Set(JSON.parse(git("show",originalAudit+":"+directory+"movements.json")).movements.map(item=>item.id))
@@ -142,6 +288,13 @@ function preflight() {
       assert.ok(round.verification.includes(witness),"mandatory governing law witness removed: "+witness)
     }
   }
+  if (ordinaryFurnishmenting) {
+    for (const witness of ["furnishmenting-laws","ordinary-coming-aboard"])
+      assert.ok(round.verification.includes(witness),"mandatory Furnishmenting witness removed: "+witness)
+  }
+  if (continuity)
+    for (const witness of ["fifth-signed-assembly-and-material","fifth-ordinary-continuity"])
+      assert.ok(round.verification.includes(witness),"mandatory Fifth witness removed: "+witness)
   for (const when of ["before","after"]) {
     const [file,anchor] = round.circumambulationing[when].split("#")
     const heading = when === "before" ? "Pre-Round Circumambulationing" : "Post-Round Circumambulationing"
@@ -153,8 +306,8 @@ function preflight() {
     "changed path outside declared round: "+paths.filter(path=>!round.allowedPaths.some(rule=>rule.endsWith("/") ? path.startsWith(rule) : path===rule)).join(", "))
   console.log("Constructioning preflight passed · "+round.id+" · "+closure.size+" originating dependencies")
 }
-function check(path) {
-  const result = run(process.execPath,[path],{stdio:"inherit"})
+function check(path,...args) {
+  const result = run(process.execPath,[path,...args],{stdio:"inherit"})
   assert.equal(result.status,0,"applicable check failed: "+path)
 }
 async function browserChecks() {
@@ -171,6 +324,17 @@ async function browserChecks() {
     check(steering+"browser-embodied.mjs")
     if (successor) check(directory+"browser-pretend.mjs")
     if (governingLaws) check(directory+"browser-ordinary-regarding.mjs")
+    if (ordinaryFurnishmenting) check(directory+"browser-coming-aboard.mjs")
+    if (continuity) check(directory+"browser-continuity.mjs")
+    if (localSuccession) {
+      check(steering+"browser-sixth-ordinary.mjs")
+      check(steering+"browser-custody-sixth.mjs")
+    }
+    if (embodiedSuccession) {
+      check(steering+"browser-seventh-embodiment.mjs")
+      check(steering+"browser-seventh-ordinary.mjs")
+      check(steering+"browser-seventh-lanterning.mjs")
+    }
   } finally {
     server.kill()
   }
@@ -186,5 +350,17 @@ if (mode === "local" || mode === "postflight") {
     for (const path of [atlas+"verify-motor.mjs",atlas+"verify-operating.mjs",steering+"verify-restep.mjs",steering+"verify-computation.mjs"])
       check(path)
   }
+}
+if (ordinaryFurnishmenting && ["local","postflight"].includes(mode)) check(directory+"verify-furnishmenting.mjs")
+if (continuity && ["local","postflight"].includes(mode)) check(directory+"verify-continuity.mjs")
+if (localSuccession && ["local","postflight"].includes(mode)) check(directory+"verify-sixth-geometry.mjs")
+if (embodiedSuccession && ["local","postflight"].includes(mode)) {
+  check(steering+"verify-particular.mjs")
+  for (const path of ["verify-seventh-protection.mjs","verify-seventh-embodiment.mjs","verify-seventh-lanterning.mjs",
+    "verify-seventh-resounding.mjs"]) check(directory+path)
+}
+if (mode === "phoenix") {
+  assert.ok(embodiedSuccession && process.env.SEVENTH_PHOENIX_URL,"start the private Seventh Phoenix route and set SEVENTH_PHOENIX_URL")
+  check(steering+"browser-seventh-lanterning.mjs","--phoenix")
 }
 if (mode === "browser" || mode === "postflight") await browserChecks()

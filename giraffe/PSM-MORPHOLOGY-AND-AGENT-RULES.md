@@ -199,3 +199,22 @@ Preserve **EN-VOLUMING**, **EN-VOLUMINGABLE**, **GROUNDING EN-STANDING-MENTING**
 ### December 1, 2026 · Originating conjoint embodiment
 
 Preserve **THE LAWFUL QUADRANGLING MENTING**, **ZEROETH Bearinging**, central **PINNING**, and both separately named FOUR × FOUR Squares. **XT TOWARD YT IS THE NOZZLE FOR THIS TURN.** **YT TOWARD YT IS THE NEW MATERIAL.** [Continuing appliance witness](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md)
+
+## Fifth constitutional morphology · 2 December 2026
+
+- **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING** is the continuing Thing.
+- **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING** reads **Gimbalizingingingable Pittoninging Pivoting-ON-ON Thing** in mixed case. The ING formations are THREE, TWO and ONE.
+- **UP ONE THROUGHBY OUT BY ONE** articulates the inherited signed displacement.
+- Protect **RE-SETTING THE LINE**, **RE-Referencing**, **RE-Fashioning**, **IN-Stringing-Mentings**, **OUT-Reading-Mentings**, **EN-Vizionizing-Menting**, **CO-SITUATIONING**, and **GROUNDING EN-STANDING-MENTING** in current material.
+
+Exact historical quotations, source records and identifiers retain their original morphology. [Human Appointmenting §TWO](../docs/architecture/constitutional-operationings/round-five-appointmenting.txt)
+
+## Sixth constitutional morphology · 2 December 2026
+
+Use **BUCKLING** and **RE-BUCKLING** for contemporary Human-facing Presentationing and maintained constitutional records. Preserve exact historical sources and necessary existing implementation identifiers. [Sixth Human Appointmenting §FOURTEEN](../docs/architecture/constitutional-operationings/round-six-appointmenting.txt)
+
+## Seventh constitutional morphology · 2 December 2026
+
+Protect **THIS ONE CONSTITUTIONING HUMAN FROM HERE**, **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING**, **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING**, **THIS ONE STANDINGING LANDINGING FROM HERE**, **THIS HERE APPROACHING LANDINGING**, **THIS NEXT APPROACHING LANDINGING**, **THIS ONE VOICING BOXING THING**, **THIS ONE QUILLING STITCHING NEEDLE**, **THIS ONE CO-SITUATIONING DOLL**, **THIS ONE NEVER-ENDING BOBBINING STRINGING THING** and **GROUNDING EN-STANDING-MENTING**. The full Gimbalizingingingable Inscriptioning differentiates its THREE, TWO and ONE ING formations. Preserve JANUSITE, CUBICAL, COMPOSEMENTING, Looking THROUGHING THROUGHING Glass, Pointing-able Thing, Pretendinging Stick, RE-Surfacing Table, IN-Stringing-Mentings, OUT-Reading-Mentings, EN-Vizionizing-Menting, RE-SOUNDING, RE-ZIPPERING, RE-STEP, NAV-STEP, RE-BUCKLING, and the established RE- and UN- formations. **UP ONE THROUGHBY OUT BY ONE** retains its exact signed office. [Seventh Appointmenting §THREE](../docs/architecture/constitutional-operationings/round-seven-appointmenting.txt)
+
+**THE INAUGURAL LANTERNING BUG APPOINTMENTING IS ALWAYS TWO. THE LITTLE ROUNDING FOOTINGS ARE TWO-LIGHT LANTERNING BUGS. STEADY PLUS STEADY.** The contemporary medium condition is the COB wearing its medium-sized Shoe. ONE feels a little snug, TWO about right, and THREE a little loose FROM HERE, by voluntary RE-Appointmenting. Retain historical forms in their exact source. [Seventh Appointmenting §§SEVENTEEN–NINETEEN](../docs/architecture/constitutional-operationings/round-seven-appointmenting.txt)

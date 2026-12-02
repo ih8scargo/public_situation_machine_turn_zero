@@ -32,3 +32,11 @@ The Machine Atlas accumulates accepted Registrationings. Identity, form, referen
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Continuing authored Diorama](continuing-diorama.md) · [Fourth Human Appointmenting](round-four-appointmenting.txt)
+
+[Fifth constitutional succession](fifth-constitutional-succession.md) · [Proposed constitutional Prepositioning Register](prepositioning-register.md)
+
+[Sixth constitutional succession · retained ROOMING, TWO/FIVE and RE-BUCKLING](sixth-constitutional-succession.md) · [Exact Sixth Human Appointmenting](round-six-appointmenting.txt)
+
+[Seventh constitutional succession · conjoint embodied Standing, Lanterning TWO and the COB through EIGHTH](seventh-constitutional-succession.md) · [Exact Seventh Appointmenting](round-seven-appointmenting.txt)
