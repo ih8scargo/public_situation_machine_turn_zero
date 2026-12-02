@@ -8,7 +8,7 @@ import {embodied,collarTransfer} from "../inspectioning/one-working-machine/engi
 import {assemblyComparison,roadToPhase,phaseToRoad,successorRelation,humanOffice,contraption} from "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/assembly-comparison.mjs"
 import {projectAddress,quarterProjection,finiteSection,recoverSection,calibratedSquare} from "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/projectioning.mjs"
 import {graphemes,reserveCharacters,termProjection} from "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/reservations.mjs"
-import {nativeSealBoundary} from "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-use.mjs"
+import {nativeSealBoundary,termTurn} from "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-use.mjs"
 import {composePretend} from "./pretend-registration.mjs"
 
 const root=new URL("../../../",import.meta.url)
@@ -115,6 +115,13 @@ assert.notEqual(material.head.id,material.spaces[0].id)
 assert.notEqual(material.tail.id,material.spaces.at(-1).trailingToe.id)
 assert.equal(material.accounts.gatheredPhysical,null)
 assert.equal(termProjection({...term,text:""},{key:"P",road:"RAIL"},p.profile).chart,null)
+const pocketingTurn={id:"turn/1",target:"P",mode:"pocket",openedFrame:"frame/1",authority:"one Human-appointed discrete TURN"}
+const heldAtOpening={theatre:{turns:[pocketingTurn]},framework:{registers:{current:{id:"frame/1"}}}}
+assert.equal(termTurn(heldAtOpening,"P"),pocketingTurn)
+assert.equal(termTurn(heldAtOpening,"different-Pocketing"),null)
+const withNextFrame={...heldAtOpening,framework:{registers:{current:{id:"frame/2"}}}}
+assert.equal(termTurn(withNextFrame,"P"),null,"a qualified TURN from an earlier frame cannot authorize a further TERM")
+
 const exported=new URL("fifth-assembly-witness.json",import.meta.url)
 const serialized=JSON.stringify(assembly,null,2)+"\n"
 if (process.argv.includes("--write")) await writeFile(exported,serialized)
