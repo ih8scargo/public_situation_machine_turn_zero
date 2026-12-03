@@ -35,7 +35,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SnailGalleryPanel do
           CLEARANCE UNRESOLVED: the current central spindle is a zero-width line, not a dimensioned cylinder. A centered solid stand and solid cylinder occupying the same axial interval would overlap. No radius, bore, mount, profile or offset is invented to clear them.
         </p>
         <p id="sgr-footing-constraints">
-          In the two-footing RE-STEPPING Room, each Little ROUNDING Footing stands TOWARD half the extent TOWARD the original NEXT. Each has ONE Lanterning Bug by default, reconfigurable to TWO or THREE. Footing geometry, Bug appointmenting and SIX-unit extent are separate. Subsequent Footings accrete FROM WITHIN folding geometry in the 0-to-1 region HERE; two initial Footings are not an accretion cap.
+          In the two-footing RE-STEPPING Room, each Little ROUNDING Footing stands TOWARD half the extent TOWARD the original NEXT. The inaugural Lanterning Bug Appointmenting is TWO, with voluntary RE-Appointmenting toward ONE or THREE. Little ROUNDING Footings are two-light Lanterning Bugs. Footing geometry, Bug appointmenting and SIX-unit extent are separate. Subsequent Footings accrete FROM WITHIN folding geometry in the 0-to-1 region HERE; two initial Footings are not an accretion cap.
         </p>
         <p>
           These are recorded requirements, not a new Room, Footing acquisition or Bug assignment. The existing local Scooping Footing records are not reinterpreted as the recovered Room.

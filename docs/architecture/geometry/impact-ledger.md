@@ -255,3 +255,19 @@ The [embodied Relationings](../inspectioning/one-working-machine/engineering-sto
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective round · Stage apron and aperture, fixed and mobile Camera offices, exact remaining fitments](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+Fifth authorized local quarter-circle now feeds the ordinary held, retained and reciprocal material render. Independent native helix and refusal, unmounted split and surveyed support remain held in their original scopes. [Signed assembly export and measured limits](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning)
+
+Sixth distinguishes the local Footing advance from invariant Ground, ROOMING floor and Framinging. It carries the same registered Projectioning through TWO and FIVE, and resolves the evidentiary offices of the ideal HERE Fold and the direct Bridge–Cage comparison. [Signed dimensional and fit report](../constitutional-invariants/round-six-geometry.md)
+
+Seventh maintains the exact inaugural reference and traces the particular attained material and ordinary Regard from it. Conjoint hips, independent Head, Collar incidence, aperture-relative light and registered HERE reach hold their own signed scope. Further Footing geometry and loaded relations require separate evidence. [Signed embodiment](../constitutional-invariants/round-seven-embodiment.md) · [Seventh Lanterning and finite coiling](../constitutional-invariants/round-seven-lanterning.md)
+
+Eighth differentiates the TWO Projectioning Cross, THREE working SEAM and FOUR HERE aperture without displacing the Human or source Thing. The signed held-reference comparison, two Floors and common originating registration retain their own evidence. [Eighth geometry](../constitutional-invariants/round-eight-geometry.md)
+
+Ninth brings the TWO Cross, FOUR Crossing, THREE working SEAM and Table, little platform and Tube into signed PRETEND correspondence. The bilateral HALF comparison, registered Gauge, Diagonal B, exact reference Camera and occupied refusals hold their distinct evidence. [Ninth geometry and open fit](../constitutional-invariants/round-nine-geometry.md)
+
+## December 2 · Tenth ordinary Phoenix Machine
+
+The Human identifies **THE LITTLE RECEIVING PLATFORM IS A Little ROUNDING Footing.** Its exact Ninth anchor and signed HALF comparison remain independent of the realized eighth-within-quarter disposition. The signed Sectional Regard preserves native World identity and mounts. The CUBICAL's complementary offices share known extent while the appointed association of signed halves and common mounting remains YELLOW. Preserve the Pan at station 24 with margin −0.15 extent. [Exact succession](../constitutional-operationings/tenth-constitutional-succession.md) · [Tenth witness](../constitutional-invariants/round-ten-verification.md)
