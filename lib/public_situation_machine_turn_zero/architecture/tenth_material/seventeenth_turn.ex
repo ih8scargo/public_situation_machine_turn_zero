@@ -30,12 +30,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.SeventeenthT
 
   def continue("rehearse", previous, %{origin: origin, reference: reference, source: source}) do
     case previous["seventeenthHolding"] do
-      %{"origin" => ^origin, "reference" => ^reference, "fountainSource" => ^source} -> :ok
-      %{"origin" => other} when other != origin -> {:error, :pittoning_changed}
-      %{"reference" => other} when other != reference -> {:error, :reference_changed}
-      nil when is_nil(reference) -> :ok
-      nil -> {:error, :reference_changed}
-      _ -> {:error, :holding_source_changed}
+      %{"origin" => ^origin, "reference" => ^reference, "fountainSource" => ^source} ->
+        :ok
+
+      %{"origin" => other} when other != origin ->
+        {:error, :pittoning_changed}
+
+      %{"reference" => other} when other != reference ->
+        {:error, :reference_changed}
+
+      nil when is_nil(reference) ->
+        if previous["fashioningGrounding"] == origin, do: :ok, else: {:error, :pittoning_changed}
+
+      nil ->
+        {:error, :reference_changed}
+
+      _ ->
+        {:error, :holding_source_changed}
     end
   end
 

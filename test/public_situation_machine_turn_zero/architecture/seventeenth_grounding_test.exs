@@ -203,6 +203,27 @@ defmodule PublicSituationMachineTurnZero.SeventeenthGroundingTest do
              staged["seventeenthHolding"]["pin"]["turnAddress"]
   end
 
+  test "rehearsing an inherited draft cannot silently replace its bound originating PITTONING", %{
+    owner: owner
+  } do
+    advance(owner, "ground", %{"scope" => "personal"})
+    advance(owner, "navigate", %{"folder" => "garden"})
+    origin = ground_file(owner)
+    draft = prepare(owner, 0, origin["revision"])
+    assert draft["fashioningGrounding"] == origin["pittoning"]
+    refute draft["seventeenthHolding"]
+
+    next =
+      advance(owner, "appoint_pittoning", %{"file" => "garden-notes", "bearing" => "OVER ACROSS"})
+
+    rehearsal =
+      Map.put(material_command(draft, "rehearse"), "changes", %{"words" => "A further prospect"})
+
+    assert {:error, :pittoning_changed} = run(owner, rehearsal, next["revision"])
+    assert {:ok, ^draft} = TenthMaterial.read(owner)
+    assert {:ok, ^next} = Grounding.read(owner)
+  end
+
   defp ground_file(owner) do
     advance(owner, "appoint_pittoning", %{"file" => "garden-notes", "bearing" => "XT TOWARD YT"})
   end

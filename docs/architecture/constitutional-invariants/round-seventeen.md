@@ -40,7 +40,7 @@ All 86 inherited office identities and 66 signed Sixteenth card addresses remain
 
 ### Verification and private recovery
 
-The [64 appointments and evidence dispositions](seventeenth-protection-register.json), [changed-source inventory](seventeenth-changed-sources.json) and [conformity command](seventeenth-conformity.mjs) carry the Sixteenth, Fifteenth and Fourteenth checks through the exact current revision. The initial scoped Repo test caught an attempt to treat a rehearse command's material identity as form fields. The corrected guard distinguishes the original signed TERM identity from a new authored form. The inherited pinned morphology and protection registers retain their exact bytes.
+The [64 appointments and evidence dispositions](seventeenth-protection-register.json), [changed-source inventory](seventeenth-changed-sources.json) and [conformity command](seventeenth-conformity.mjs) carry the Sixteenth, Fifteenth and Fourteenth checks through the exact current revision. The initial scoped Repo test caught an attempt to treat a rehearse command's material identity as form fields. The corrected guard distinguishes the original signed TERM identity from a new authored form. A separate regression checks that rehearsing an inherited draft without a new HERE-HERE cannot adopt a later PITTONING. The earlier Holding and the new Groundward appointment stay exact when the operation refuses. The inherited pinned morphology and protection registers retain their exact bytes.
 
 Use the [repository prerequisites](../../development.md) with a separate local PostgreSQL service. From a clean checkout of the verified `codex/seventeenth-composementing` candidate, choose an isolated disposable development database and a different test database.
 
