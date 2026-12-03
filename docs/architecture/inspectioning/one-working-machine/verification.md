@@ -197,3 +197,13 @@ Maintain DOL-01–13 with the inherited HU, REG, VWR and APL gates. [Actual Huma
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and verification](../../constitutional-invariants/round-three-verification.md)
+
+[Fourth corrective verification and enforcement](../../constitutional-invariants/round-four-verification.md)
+
+[Fifth ordinary continuity, material and protected refusal verification](../../constitutional-invariants/round-five-verification.md)
+
+[Sixth independent geometry, ordinary pointer/touch and disposable Return witnesses](../../constitutional-invariants/round-six-verification.md)
+
+[Seventh Protection Register, actual pointer/touch, inherited custody and deliberate violations](../../constitutional-invariants/round-seven-verification.md)
+
+[Eighth protection, held frames, Fieldside continuation and reciprocal Glass witnesses](../../constitutional-invariants/round-eight-verification.md)
