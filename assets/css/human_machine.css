@@ -11,7 +11,7 @@
   background: var(--machine-bg);
   color: var(--machine-ink);
   max-width: 100%;
-  padding: clamp(1.1rem, 4vw, 3rem) max(1rem, calc((100% - 95rem) / 2));
+  padding: .6rem max(.6rem, calc((100% - 76rem) / 2)) 2rem;
   font: 1rem/1.5 system-ui,sans-serif;
   color-scheme: dark;
 }
@@ -29,11 +29,11 @@
 
 .machine-header {
   display: flex;
-  gap: .7rem 2rem;
+  gap: .15rem .9rem;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  padding-bottom: 1.25rem;
+  padding-bottom: .3rem;
   border-bottom: 1px solid var(--machine-line);
 }
 .machine-intro { min-width: 0; }
@@ -41,14 +41,18 @@
   color: var(--machine-accent);
   font: 650 .73rem/1.4 ui-monospace,monospace;
   letter-spacing: .13em;
-  margin: 0 0 .6rem;
+  margin: 0;
 }
 .machine-header h1 {
-  font: 450 clamp(1.9rem, 4vw, 3.75rem)/1.05 Georgia,serif;
+  font: 500 clamp(1rem, 2.4vw, 1.45rem)/1.15 Georgia,serif;
   letter-spacing: -.022em;
   margin: 0;
 }
-.machine-standing { max-width: min(100%,29rem); }
+.machine-standing {
+  position:relative;
+  z-index:3;
+  max-width:min(100%,29rem);
+}
 .machine-standing summary {
   border: 1px solid var(--machine-line);
   border-radius: 999px;
@@ -58,6 +62,13 @@
   cursor: pointer;
 }
 .machine-standing dl {
+  position:absolute;
+  inset-block-start:calc(100% + .35rem);
+  inset-inline-end:0;
+  width:min(28rem, calc(100vw - 1.5rem));
+  max-height:min(24rem, 58svh);
+  overflow:auto;
+  border:1px solid var(--machine-line);
   padding: .7rem .85rem;
   margin: 0;
   border-radius: .65rem;
@@ -71,7 +82,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: .2rem 1.4rem;
-  margin-bottom: clamp(1.2rem,2.6vw,2.35rem);
+  margin-bottom: .35rem;
 }
 .machine-nav a {
   display: inline-flex;
@@ -95,8 +106,13 @@
 .machine-story .machine-material-panel summary { cursor: pointer; }
 .machine-gallery { border-top: 1px solid var(--machine-line); margin-top: 1.75rem; padding-top: 1.35rem; }
 
-.human-machine #machine-viewer .conjoint-shell { padding: clamp(.58rem,1.8vw,1rem); }
-.human-machine #machine-viewer .conjoint-workspace { grid-template-columns:minmax(0,1fr); }
+.human-machine #machine-viewer .conjoint-shell { padding: .35rem; }
+.human-machine #machine-viewer .conjoint-workspace {
+  grid-template-columns:minmax(0,1fr);
+  width:min(100%, 81svh);
+  margin-inline:auto;
+}
+.human-machine #machine-viewer .conjoint-viewport { position:relative; }
 .human-machine #machine-viewer #conjoint-scene { aspect-ratio: 1; }
 .human-machine #machine-viewer #conjoint-readback {
   border: 0;
@@ -130,12 +146,9 @@
 }
 .human-machine #machine-viewer .conjoint-story-station { fill:#fff0bb; stroke:#163530; stroke-width:2; pointer-events:none; }
 
-@media (min-width: 1050px) {
-  .machine-use { grid-template-columns:minmax(0,1fr) minmax(19rem,23rem); align-items:start; }
-}
 @media (max-width: 520px) {
-  .machine-header { padding-bottom: .8rem; }
-  .machine-nav { margin-bottom: .9rem; }
+  .machine-header { padding-bottom: .25rem; }
+  .machine-nav { margin-bottom: .25rem; }
   .human-machine #machine-viewer .conjoint-controls > * { font-size: .87rem; }
   .human-machine #machine-viewer .conjoint-shell { border-radius: .7rem; }
   .human-machine #machine-viewer #conjoint-readback { max-height: none; }
@@ -182,3 +195,89 @@
   .machine-nav { gap:.1rem .85rem; }
   .human-machine #machine-viewer #conjoint-pose { order:-1; flex-basis:100%; }
 }
+
+
+/* Human aperture. These overlay marks project through the registered World;
+   the adjacent comparisons and controls keep the square independent. */
+.human-machine #appliance-registered-stage {
+  pointer-events:none;
+}
+.human-machine #appliance-registered-stage polyline {
+  fill:none;
+  stroke-width:1.55;
+}
+.human-machine #appliance-ninth { stroke:#a1c3c1; }
+.human-machine #appliance-ninth-perch { stroke:#97b6bd; stroke-dasharray:5 4; }
+.human-machine #appliance-ninth-inscription {
+  fill:#d1e5d8;
+  stroke:#122328;
+  paint-order:stroke fill;
+  stroke-width:3;
+  font:650 19px system-ui,sans-serif;
+}
+.human-machine #appliance-registered-stage > circle { fill:#f6e2af; stroke:#163530; }
+.human-machine #appliance-seam { stroke:#e8b972; stroke-width:3; }
+.human-machine #appliance-transverse-bar { stroke:#fff2b7; stroke-width:4; }
+.human-machine #appliance-projectioning-cross { stroke:#a6dbcc; stroke-dasharray:5 4; }
+.human-machine #appliance-projectioning-crossing { stroke:#9eaacf; stroke-dasharray:3 7; }
+.human-machine #appliance-xt-toward-yt { stroke:#dcc6ee; stroke-dasharray:10 4; }
+.human-machine #cob-stringing { stroke:#fff2b7; stroke-width:2.35; }
+.human-machine #cob-wedging { stroke:#a4c5ef; stroke-dasharray:2 6; }
+.human-machine #cob-wedging-volume polyline {
+  stroke:#9dbbce;
+  stroke-dasharray:3 4;
+  opacity:.63;
+}
+.human-machine .cob-postures { display:flex; flex-wrap:wrap; gap:.2rem; }
+.human-machine .cob-postures button { font-size:.8rem; }
+.human-machine #cob-wedging[data-shimmer="available"] { stroke:#f7e4a1; stroke-width:3; }
+.human-machine #cob-wedging[data-shimmer="withheld"] { stroke:#71a3b0; }
+.human-machine #cob-world-projection polyline { stroke:#a7f5da; stroke-width:2.2; }
+.human-machine #cob-world-projection circle { fill:#a7f5da; }
+.human-machine #cob-authored-words {
+  fill:#fff0c1;
+  stroke:#132729;
+  paint-order:stroke fill;
+  stroke-width:5;
+  font:650 25px system-ui,sans-serif;
+  white-space:pre;
+}
+.human-machine .cob-pocketing, .human-machine .cob-common-pair {
+  position:absolute;
+  z-index:1;
+  border:1px solid var(--machine-line);
+  background:#0d2126eb;
+  color:var(--machine-ink);
+  border-radius:.5rem;
+  overflow:auto;
+}
+.human-machine .cob-pocketing {
+  inset-block-start:.65rem;
+  inset-inline-end:.65rem;
+  width:min(65%,24rem);
+  max-height:49%;
+  padding:.65rem;
+}
+.human-machine .cob-pocketing h3 { font:650 clamp(.9rem,2vw,1.3rem)/1.16 system-ui,sans-serif; margin:0 0 .2rem; }
+.human-machine .cob-pocketing p { font-size:.82rem; margin:.28rem 0; }
+.human-machine .cob-pocketing details summary { padding:.36rem 0; color:var(--machine-accent); }
+.human-machine .cob-pocketing #cob-exact-reading { overflow-wrap:anywhere; font-size:.8rem; }
+.human-machine .cob-relations { display:flex; flex-wrap:wrap; gap:.25rem; }
+.human-machine .cob-relations button { font-size:.8rem; }
+.human-machine .cob-common-pair {
+  inset-inline: .65rem;
+  inset-block-end:.65rem;
+  max-height:61%;
+  padding:.45rem;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.45rem;
+}
+.human-machine .cob-common-pair article { border:1px solid var(--machine-line); padding:.35rem; }
+.human-machine .cob-common-pair strong { display:block; font-size:clamp(.67rem, 1.5vw, .9rem); }
+.human-machine .cob-common-pair svg { width:100%; max-height:6rem; }
+.human-machine .cob-common-pair svg polyline { fill:none; stroke:#d7ecd1; stroke-width:3; }
+.human-machine .cob-common-pair p { font-size:.75rem; margin:.13rem 0; }
+.human-machine .cob-common-scope { grid-column:1/-1; }
+.human-machine .inhabiting-help { color:var(--machine-muted); flex-basis:100%; font-size:.85rem; }
+.human-machine #cob-thumb { touch-action:none; }

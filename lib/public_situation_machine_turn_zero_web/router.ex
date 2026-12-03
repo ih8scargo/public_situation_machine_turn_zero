@@ -66,6 +66,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       pipe_through [:browser, :private_machine]
 
       get "/status", PrivateMachine, :status
+      get "/gallery/specimen", HistoricalGallery, :show
 
       live_session :private_machine do
         live "/", HumanApplianceLive, :ft
@@ -109,12 +110,13 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       end
     end
 
-    defp private_machine_browser(%Plug.Conn{host: "127.0.0.1", port: 4310} = conn, _opts) do
-      with [database: database, build: build] <-
+    defp private_machine_browser(%Plug.Conn{host: "127.0.0.1", port: port} = conn, _opts) do
+      with settings when is_list(settings) <-
              Application.get_env(:public_situation_machine_turn_zero, :private_machine),
-           true <-
-             database != "" and
-               database == PublicSituationMachineTurnZero.Repo.config()[:database] do
+           true <- port == Keyword.get(settings, :port, 4310),
+           database when is_binary(database) and database != "" <- settings[:database],
+           true <- database == PublicSituationMachineTurnZero.Repo.config()[:database],
+           build when is_binary(build) <- settings[:build] do
         owner = get_session(conn, :tenth_machine_owner) || Ecto.UUID.generate()
 
         conn

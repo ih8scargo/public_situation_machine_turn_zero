@@ -6,7 +6,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralInspectioning do
   has no application permissioning, network, production or material effects.
   """
 
-  alias PublicSituationMachineTurnZero.Architecture.{NinthConjoint, Record}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    MorphologicalInspectioning,
+    NinthConjoint,
+    Record
+  }
+
   alias PublicSituationMachineTurnZero.Repo
 
   @version "tenth-inaugural-inspectioning/1"
@@ -28,6 +33,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralInspectioning do
   @requests %{
     "commission" => "Furnish the appointed PRETEND commissioning",
     "labor" => "Undertake the corresponding PRETEND laboring",
+    "incoming" => "Furnish PRETEND commissioning as incoming Correspondencing Mobs",
     "external" => "Start external Observationing"
   }
 
@@ -97,6 +103,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralInspectioning do
     {:ok, refresh_decision(%{state | "inspection" => standing})}
   end
 
+  def inspect_morphologies(state) do
+    evidence = MorphologicalInspectioning.inspect_morphologies()
+    {:ok, refresh_decision(Map.put(state, "morphology", evidence))}
+  end
+
   def request(state, work) when is_map_key(@requests, work) do
     {:ok, %{state | "decision" => decide(state, work)}}
   end
@@ -111,12 +122,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralInspectioning do
         "standing" => "objection",
         "overrideable" => true
       } = original ->
+        {authority, scope, checkpoint} = override_scope(work)
+
         inscription = %{
           "reference" => "IA-02",
-          "authority" => @authority,
-          "scope" => @scope,
+          "authority" => authority,
+          "scope" => scope,
           "work" => work,
-          "checkpoint" => @checkpoint,
+          "checkpoint" => checkpoint,
           "original_objection" => original,
           "inspection_standing" => "incomplete"
         }
@@ -152,13 +165,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralInspectioning do
     }
   end
 
+  defp decide(state, "incoming" = work) do
+    inherited = complete?(state["inspection"])
+    morphological = MorphologicalInspectioning.complete?(state["morphology"])
+    inspected = inherited and morphological
+    overridden = overridden?(state, work)
+
+    %{
+      "work" => work,
+      "laboring" => @requests[work],
+      "reference" => "IA-03 · Eleventh §TWENTY-ONE",
+      "required_evidence" =>
+        "Complete IA-01 and verify both exact morphology registers, their appointed and historical sources, and the differentiated recognizable specimens.",
+      "inspection_standing" => if(inspected, do: "complete", else: "incomplete"),
+      "inherited_standing" => if(inherited, do: "complete", else: "incomplete"),
+      "morphological_standing" => if(morphological, do: "complete", else: "incomplete"),
+      "continuation" =>
+        cond do
+          inspected ->
+            "The scoped incoming PRETEND commissioning is available through completed IA-01 and IA-03."
+
+          overridden ->
+            "The scoped incoming PRETEND commissioning is available under its recorded IA-02 override. Unfinished Inspectioning retains its Standing."
+
+          true ->
+            "Execute the inherited source checks and Morphological Inspectioning. An expressly bounded IA-02 Human fixture override can continue only the named PRETEND request."
+        end,
+      "standing" => if(inspected or overridden, do: "available", else: "objection"),
+      "overrideable" => not (inspected or overridden)
+    }
+  end
+
   defp decide(state, work) do
     inspected = complete?(state["inspection"])
-
-    overridden =
-      Enum.any?(state["overrides"], fn inscription ->
-        inscription["work"] == work and inscription["checkpoint"] == @checkpoint
-      end)
+    overridden = overridden?(state, work)
 
     %{
       "work" => work,
@@ -181,6 +221,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralInspectioning do
       "overrideable" => not (inspected or overridden)
     }
   end
+
+  defp overridden?(state, work) do
+    {_authority, _scope, checkpoint} = override_scope(work)
+
+    Enum.any?(state["overrides"], fn inscription ->
+      inscription["work"] == work and inscription["checkpoint"] == checkpoint
+    end)
+  end
+
+  defp override_scope("incoming") do
+    {"Eleventh Human §TWENTY-ONE · PRETEND Human fixture",
+     "One disposable Eleventh incoming Correspondencing Mobs commissioning",
+     MorphologicalInspectioning.checkpoint()}
+  end
+
+  defp override_scope(_work), do: {@authority, @scope, @checkpoint}
 
   defp complete?(%{"checkpoint" => @checkpoint, "sources" => sources}) when is_list(sources) do
     measured = Map.new(sources, fn source -> {source["path"], source["sha256"]} end)

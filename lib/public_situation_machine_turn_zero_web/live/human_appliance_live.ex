@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         page_title: "The Machine AT REST",
         build: session["appliance_build"] || System.get_env("PSM_APPLIANCE_BUILD"),
         snapshot: snapshot,
+        gallery: HumanApplianceGallery.initial(),
         geometry_register: geometry_register(NinthConjoint.geometry())
       )
 
@@ -47,6 +48,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     TenthMaterialPanel.handle_event(event, params, socket)
   end
 
+  def handle_event("gallery_" <> _ = event, params, socket) do
+    gallery = HumanApplianceGallery.update(socket.assigns.gallery, event, params)
+    {:noreply, assign(socket, :gallery, gallery)}
+  end
+
   @impl true
   def handle_info(:tenth_material_changed, socket),
     do: {:noreply, TenthMaterialPanel.refresh(socket)}
@@ -59,6 +65,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       platform: data["platform"],
       foot_turn: data["turning"]["footing"],
       frame_turn: data["turning"]["framing"],
+      seam: data["optics"]["seam"],
+      outbearing: data["optics"]["outbearing"],
+      measures: data["measures"],
       optics: data["optics"]["eyes"]
     })
   end

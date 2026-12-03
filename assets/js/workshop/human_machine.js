@@ -21,6 +21,10 @@ export const HumanMachine = {
       humanAppliance: true,
     })
 
+    this.input = event => {
+      if (event.target.id === "machine-words") this.viewer.previewWords(event.target.value)
+    }
+    document.addEventListener("input", this.input)
     this.material = document.getElementById("machine-material-state")
     if (this.material) {
       this.readMaterial()
@@ -32,6 +36,7 @@ export const HumanMachine = {
   readMaterial() {
     this.viewer.setRegard(this.material.dataset.regard)
     this.viewer.regardFieldside(JSON.parse(this.material.dataset.state))
+    this.viewer.previewWords(document.getElementById("machine-words")?.value)
   },
 
   disconnected() {
@@ -44,6 +49,7 @@ export const HumanMachine = {
   },
 
   destroyed() {
+    document.removeEventListener("input", this.input)
     this.observer?.disconnect()
     this.viewer.destroy()
   },

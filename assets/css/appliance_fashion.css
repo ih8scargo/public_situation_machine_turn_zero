@@ -1,0 +1,37 @@
+.human-machine .machine-use {
+  position: relative;
+}
+.human-machine #appliance-fashion-open,
+.human-machine #appliance-fashion-close {
+  background: var(--machine-surface);
+  color: var(--machine-ink);
+  border: 1px solid var(--machine-line);
+  border-radius: .4rem;
+  padding: .35rem .65rem;
+  min-height: 44px;
+}
+.human-machine #appliance-fashion-close {
+  margin-bottom: .4rem;
+}
+.human-machine #machine-story[data-in-aperture="true"] {
+  position: absolute;
+  z-index: 12;
+  display: block;
+  inset-inline-start: var(--fashion-x);
+  inset-block-start: calc(var(--fashion-y) + var(--fashion-side) * .06);
+  transform: translateX(-50%);
+  inline-size: min(calc(var(--fashion-side) * .86), 33rem);
+  max-block-size: calc(var(--fashion-side) * .41);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--machine-bg);
+  border: 1px solid var(--machine-line);
+  border-radius: .55rem;
+  padding: .65rem;
+}
+.human-machine #machine-story[data-in-aperture="true"] .machine-story-heading > :is(h2,p) {
+  display: none;
+}
+.human-machine #machine-story[data-in-aperture="true"] .machine-material-panel {
+  padding: .6rem;
+}

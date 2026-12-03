@@ -17487,5 +17487,35 @@
       "IA-01",
       "IA-02"
     ]
+  },
+  "roundElevenCoverage": {
+    "register": "originating-relationings/11",
+    "appointment": "../constitutional-operationings/round-eleven-appointmenting.txt",
+    "addendum": "../constitutional-operationings/round-eleven-addendum-one.txt",
+    "protectionRegister": "eleventh-protection-register.json",
+    "applianceReferences": [
+      "APL-09",
+      "APL-10",
+      "APL-11",
+      "APL-12",
+      "APL-13",
+      "APL-14",
+      "APL-15",
+      "APL-16",
+      "APL-17",
+      "APL-18",
+      "APL-19"
+    ],
+    "engineeringWitnesses": [
+      "eleventh-source-protection",
+      "eleventh-actual-appliance-conformity",
+      "eleventh-roundabout-history",
+      "eleventh-inaugural-morphology"
+    ],
+    "inauguralReferences": [
+      "IA-01",
+      "IA-02",
+      "IA-03"
+    ]
   }
 }

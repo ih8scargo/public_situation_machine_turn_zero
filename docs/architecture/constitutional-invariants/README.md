@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Eleventh Constitutional COMPOSEMENTING](round-eleven.md) protects the actual upper square and continuing STAGING through APL-09–19. [Protection Register](eleventh-protection-register.json) · [Actual gate](round-eleven-verification.md)
+
 [Tenth Constitutional COMPOSEMENTING](round-ten.md) continues the exact Ninth through one Phoenix Human entrance. [Protection Register](tenth-protection-register.json) · [Actual Using and verification](round-ten-verification.md)
 
 **Accepted governing correspondence · originating-relationings/2 · Engineering CO-Captain Bill Eleven**

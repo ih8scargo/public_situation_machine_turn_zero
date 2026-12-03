@@ -7,26 +7,39 @@ defmodule PublicSituationMachineTurnZero.Application do
 
   @impl true
   def start(_type, _args) do
-    children = [
-      PublicSituationMachineTurnZeroWeb.Telemetry,
-      PublicSituationMachineTurnZero.Repo,
-      {DNSCluster,
-       query:
-         Application.get_env(:public_situation_machine_turn_zero, :dns_cluster_query) || :ignore},
-      {Phoenix.PubSub, name: PublicSituationMachineTurnZero.PubSub},
-      Place,
-      {PublicSituationMachineTurnZero.Refolding.MemoryStore,
-       name: PublicSituationMachineTurnZero.Refolding.MemoryStore},
-      # Start a worker by calling: PublicSituationMachineTurnZero.Worker.start_link(arg)
-      # {PublicSituationMachineTurnZero.Worker, arg},
-      # Start to serve requests, typically the last entry
-      PublicSituationMachineTurnZeroWeb.Endpoint
-    ]
+    children =
+      private_gallery() ++
+        [
+          PublicSituationMachineTurnZeroWeb.Telemetry,
+          PublicSituationMachineTurnZero.Repo,
+          {DNSCluster,
+           query:
+             Application.get_env(:public_situation_machine_turn_zero, :dns_cluster_query) ||
+               :ignore},
+          {Phoenix.PubSub, name: PublicSituationMachineTurnZero.PubSub},
+          Place,
+          {PublicSituationMachineTurnZero.Refolding.MemoryStore,
+           name: PublicSituationMachineTurnZero.Refolding.MemoryStore},
+          # Start a worker by calling: PublicSituationMachineTurnZero.Worker.start_link(arg)
+          # {PublicSituationMachineTurnZero.Worker, arg},
+          # Start to serve requests, typically the last entry
+          PublicSituationMachineTurnZeroWeb.Endpoint
+        ]
 
     # See https://elixir.hexdocs.pm/Supervisor.html
     # for other strategies and supported options
     opts = [strategy: :one_for_one, name: PublicSituationMachineTurnZero.Supervisor]
     Supervisor.start_link(children, opts)
+  end
+
+  defp private_gallery do
+    case Application.get_env(:public_situation_machine_turn_zero, :private_machine) do
+      settings when is_list(settings) ->
+        [PublicSituationMachineTurnZero.Architecture.HistoricalGallery]
+
+      _ ->
+        []
+    end
   end
 
   # Tell Phoenix to update the endpoint configuration

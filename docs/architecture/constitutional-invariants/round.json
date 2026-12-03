@@ -1,9 +1,9 @@
 {
-  "id": "tenth-constitutional-one-working-phoenix-machine",
+  "id": "eleventh-constitutional-inhabiting-situationing-staging",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/10",
-  "appointment": "7908c6064c405e45853f6c11f14ebc7b53b306e7c948bf19d213f3e5f55a036b",
-  "scope": "Fixed private Phoenix Human entrance and recovery, registered frozen poses and signed material Storybooking, one native FT/TF authority, PENDING UN-BUTTONING Return, differentiated Gallery, inaugural Inspectioning and scoped override witness.",
+  "appointedRegister": "originating-relationings/11",
+  "appointment": "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c",
+  "scope": "Dominant upper square and continuing NINTH; signed SEAM, native Fashioning, COB mediation and Return; qualified scope for historical Gallery, SHIMMERING and IA-03.",
   "affectedInvariants": [
     "CI-004",
     "CI-005",
@@ -81,7 +81,11 @@
     "Little ROUNDING Footing",
     "PENDING UN-BUTTONING",
     "IA-01",
-    "IA-02"
+    "IA-02",
+    "Native World EIGHT",
+    "NINTH PERCH",
+    "APL-09–19",
+    "IA-03"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -249,7 +253,8 @@
     "EIGHTH inspection from the same exact appointed source and directed interval",
     "Existing Eighth ordinary authored Fieldside encounter with Ninth accounting and signed geometry",
     "Existing development-only conjoint FT and TF, one private optimistic custody row",
-    "Private fixed Phoenix /machine, companion /machine/tf and same-origin Gallery and inaugural Inspectioning"
+    "Private fixed Phoenix /machine, companion /machine/tf and same-origin Gallery and inaugural Inspectioning",
+    "Standing private Phoenix /machine, same-aperture COB and historical Gallery, native authored readback and IA-03"
   ],
   "verification": [
     "preflight",
@@ -290,7 +295,11 @@
     "tenth-appliance-protection",
     "tenth-connected-human-using",
     "tenth-material-authority",
-    "tenth-inaugural-inspectioning"
+    "tenth-inaugural-inspectioning",
+    "eleventh-source-protection",
+    "eleventh-actual-appliance-conformity",
+    "eleventh-roundabout-history",
+    "eleventh-inaugural-morphology"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
@@ -310,12 +319,13 @@
     "Bounded articulated Table-to-Tube course, little receiving platform and matched Gauge",
     "Indexed source Road material and separate developed, projected, Stringing and Chaining readback",
     "Exact protected physical occupied-route refusals and independently scoped PRETEND",
-    "Registered frozen Atlas poses and section plane, exact sampled authoring, scoped consent witness"
+    "Registered frozen Atlas poses and section plane, exact sampled authoring, scoped consent witness",
+    "Registered finite bar and separate full SEAM; exact-address bounded WEDGING; one COB's two COMMON ONWARD offices; exact Eighth Python historical comparison"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-ten.md#pre-round-circumambulationing",
-    "after": "round-ten.md#post-round-circumambulationing"
+    "before": "round-eleven.md#pre-round-circumambulationing",
+    "after": "round-eleven.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -373,12 +383,35 @@
     "test/browser/tenth_material.mjs",
     "test/js/registered_section_test.mjs",
     "test/public_situation_machine_turn_zero/architecture/inaugural_inspectioning_test.exs",
-    "test/public_situation_machine_turn_zero/architecture/tenth_material_test.exs"
+    "test/public_situation_machine_turn_zero/architecture/tenth_material_test.exs",
+    "assets/css/appliance_fashion.css",
+    "assets/css/eleventh_gallery.css",
+    "assets/js/workshop/appliance_fashion.js",
+    "docs/architecture/inspectioning/one-working-machine/inhabiting-stage.mjs",
+    "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+    "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md",
+    "lib/public_situation_machine_turn_zero/application.ex",
+    "lib/public_situation_machine_turn_zero/architecture/historical_gallery.ex",
+    "lib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+    "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex",
+    "lib/public_situation_machine_turn_zero_web/components/roundabout_gallery.ex",
+    "lib/public_situation_machine_turn_zero_web/controllers/historical_gallery.ex",
+    "priv/gallery/eleventh-historical-workshop.json",
+    "priv/gallery/eleventh-roundabout.json",
+    "scripts/build-eleventh-gallery.py",
+    "scripts/serve-eleventh-historical.py",
+    "test/browser/eleventh_appliance.mjs",
+    "test/browser/eleventh_gallery.mjs",
+    "test/browser/eleventh_morphology.mjs",
+    "test/js/inhabiting_stage_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/morphological_inspectioning_test.exs"
   ],
   "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
   "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
   "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
   "inheritedSeventhCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3",
   "inheritedEighthCandidate": "4d0738317bdd3875db2c9468a7b8a1238442677a",
-  "inheritedNinthCandidate": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3"
+  "inheritedNinthCandidate": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3",
+  "inheritedTenthCandidate": "fcbdeb70a81486c3ab4114d2e4eb767c571323a4",
+  "correctiveAddendum": "3070a41030b61c9240e6f38d89c762ba891e01b79c68c08277d9182eadad2494"
 }

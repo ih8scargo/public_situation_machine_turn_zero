@@ -2,6 +2,7 @@ import { add, sub } from "./model.mjs";
 import { ledgerPresentation } from "./composition-ledger-view.mjs";
 import { cameraControls, makeRoundabout } from "./roundabout.mjs";
 import { sectionPlane } from "./registered-section.mjs";
+import { mountInhabitingStage } from "./inhabiting-stage.mjs";
 
 const svgNS = "http://www.w3.org/2000/svg";
 const fmt = number => String(Number(number.toFixed(6)));
@@ -143,6 +144,34 @@ export function mountComposition(root, snapshot, {
   const viewport = element("div",{class:"conjoint-viewport"});
   viewport.append(chart,picks,cursor);
   const workspace = element("div",{class:"conjoint-workspace"});
+  const stage = humanAppliance ? mountInhabitingStage({
+    root,chart,viewport,snapshot,registration:geometryRegister,redraw:draw,
+    reading:()=>({material:fieldside?.particular,bearing:reversed()?"NINE TOWARD ZERO":"ZERO TOWARD NINE"}),
+    selectedAddress:()=>state.selection,
+    presentPose:id=>{
+      const index=poses.findIndex(pose=>pose.id===id);
+      if (index>=0) navigate(index);
+    },
+    saveRegard:()=>({view:{...state},offset:camera.offset(),section:sectional.values(),
+      corner:{...cornerState},visibility:visibility.mode,bearing:showBearing,surface:surface.value,
+      relation:shownRelation,traceIndex,speed:speed.value}),
+    restoreRegard:location=>{
+      pause(); pauseTrace(); clearPicks();
+      Object.assign(state,location.view);
+      Object.assign(cornerState,location.corner);
+      visibility.mode=location.visibility;
+      showBearing=location.bearing;
+      bearing.setAttribute("aria-pressed",String(showBearing));
+      surface.value=location.surface;
+      shownRelation=location.relation;
+      traceIndex=location.traceIndex;
+      speed.value=location.speed;
+      sectional.restore(location.section);
+      camera.restore(location.offset);
+      setPose(state.index,true);
+    },
+    element,makeSvg,sourceURL
+  }) : null;
   if (humanAppliance) {
     workspace.append(viewport);
     const inspection = element("details",{class:"conjoint-readback-details"});
@@ -167,7 +196,7 @@ export function mountComposition(root, snapshot, {
       entrances,cornerControls,visibilityBar,comparisons,spotlight,apparatus);
     const materialControls = element("div",{class:"conjoint-controls","aria-label":"Particular material"});
     materialControls.append(materialInView,sampleNext,tracePlay);
-    shell.append(heading,note,workspace,navigation,materialControls,storyStatus,cameraHost,sectional.details,
+    shell.append(workspace,stage.controls,heading,note,navigation,materialControls,storyStatus,cameraHost,sectional.details,
       references,inspection,options,roleLabel,authority,shared);
   } else {
     workspace.append(viewport,readback);
@@ -189,7 +218,7 @@ export function mountComposition(root, snapshot, {
   const reversed = () => state.reciprocal || Boolean(alternate()?.reciprocal && role==="atlas");
   const transform = p => toChart(p,reciprocalOrigin,reversed());
   const selected = () => current(state.selection);
-  const activeChart = () => state.worldOverview ? undefined : selected().chart;
+  const activeChart = () => humanAppliance || state.worldOverview ? undefined : selected().chart;
   let timer;
   let traceTimer;
   let traceIndex = null;
@@ -211,8 +240,10 @@ export function mountComposition(root, snapshot, {
     "pan","tube","rail","bridge","longhouse-wall","table","cob"];
   function visibleThings() {
     const selection = selected();
-    if (state.isolated) return !showBearing && selection.id==="human-bearing" ? [] : [selection];
+    if (state.isolated) return (!showBearing && selection.id==="human-bearing") ||
+      (humanAppliance && selection.chart) ? [] : [selection];
     const active = new Set([...pose().spotlight,state.selection,...selection.related??[]]);
+    if (humanAppliance) for (const id of ["landinging","here-approaching","next-approaching"]) active.add(id);
     const sameChart = things.filter(item=>item.chart === activeChart());
     if (activeChart()) return sameChart.map(item=>current(item.id));
     const focusedEntrance = [corner?.pose,snapshot.groundward,"clasping","un-clasping","common-onward"].includes(pose().id);
@@ -256,6 +287,11 @@ export function mountComposition(root, snapshot, {
     for (const record of available) {
       const shape = makeSvg("g", {"class":"conjoint-shape","data-thing":record.id, "data-group":record.group,
         "data-standing":record.standing,"data-form":record.form??"Signed geometry","aria-label":record.name});
+      if (humanAppliance) {
+        shape.dataset.outReading = "atlas:thing/"+record.id;
+        shape.dataset.source = record.source;
+        shape.dataset.sourceChart = record.chart ?? "native World";
+      }
       if (record.id==="fresh") shape.classList.add("is-fresh");
       if (record.id==="staged") shape.classList.add("is-staged");
       if (record.id==="secured") shape.classList.add("is-secured");
@@ -338,6 +374,7 @@ export function mountComposition(root, snapshot, {
       }
     }
     paintLabels();
+    stage?.draw(project);
     chart.dataset.pose=pose().id;
     chart.dataset.selected=state.selection;
     chart.dataset.revision=revision;
@@ -591,7 +628,8 @@ export function mountComposition(root, snapshot, {
     next.disabled=state.index===poses.length-1;
     isolate.disabled=state.isolated||selected().paths.length===0;
     restore.disabled=!state.isolated;
-    focus.disabled=selected().paths.length===0;
+    focus.disabled=selected().paths.length===0 || Boolean(humanAppliance && selected().chart);
+    if (humanAppliance && selected().chart) isolate.disabled=true;
     roleLabel.textContent = (role==="atlas"?"Atlas":role.toUpperCase()) + " · " + (reversed()?"NINE TOWARD ZERO":"ZERO TOWARD NINE");
     direction.setAttribute("aria-pressed",String(reversed()));
     fields();
@@ -605,7 +643,7 @@ export function mountComposition(root, snapshot, {
     state.selection=id;
     shownRelation=null;
     visibility.preview=null;
-    if (changedChart || state.isolated) {
+    if ((changedChart || state.isolated) && (!humanAppliance || !selected().chart)) {
       state.focused=true;
       camera.focus(selected().chart ? selected().anchor : transform(selected().anchor));
     }
@@ -645,6 +683,7 @@ export function mountComposition(root, snapshot, {
   }
   function selectAt(id, x, y) {
     if (!id) return;
+    stage?.activate(id);
     choose(id);
     const options = new Set([id]);
     document.elementsFromPoint(x,y).forEach(node=>{
@@ -701,6 +740,7 @@ export function mountComposition(root, snapshot, {
     const id=event.target.closest(".conjoint-inscription")?.dataset.thing;
     if (id && [" ","Enter"].includes(event.key)) {
       event.preventDefault();
+      stage?.activate(id);
       choose(id);
       chart.focus();
     }
@@ -828,6 +868,7 @@ export function mountComposition(root, snapshot, {
   });
   home.addEventListener("click",()=>{
     pause(); pauseTrace(); clearPicks();
+    stage?.reset();
     traceIndex=null;
     visibility.mode="hover";
     visibility.hover=null;
@@ -859,10 +900,12 @@ export function mountComposition(root, snapshot, {
   reconnect();
   const size = new ResizeObserver(draw);
   size.observe(chart);
-  return {destroy(){size.disconnect(); pause(); pauseTrace();}, reconnect,
+  return {destroy(){size.disconnect(); pause(); pauseTrace(); stage?.destroy();}, reconnect,
+    previewWords(value){stage?.selectText(value);},
     setRegard(next) {
       if (!humanAppliance || next===role || !["ft","tf"].includes(next)) return;
       pause(); pauseTrace(); clearPicks();
+      stage?.reset();
       bearings.set(role,{traceIndex,view:{...state},offset:camera.offset(),surface:surface.value,
         section:sectional.values(),mode:visibility.mode,relation:shownRelation,corner:{...cornerState},
         bearing:showBearing});
@@ -892,6 +935,7 @@ export function mountComposition(root, snapshot, {
         traceIndex=null;
       }
       fieldside = particular ? {particular,qualified:particular===standing.standing} : null;
+      stage?.update();
       draw();
     }};
 }

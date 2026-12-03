@@ -2,7 +2,7 @@
 
 **PUBLIC-SITUATION-MACHINE-**
 
-[Come aboard the private Machine](http://127.0.0.1:4310/machine) from the appointed workstation. Use the **Public Situation Machine** desktop shortcut to open or recover the same entrance. The Machine houses AT REST, the continuing Storybooking and the Engineering Gallery. [Exact installation and Human Using](docs/architecture/constitutional-invariants/round-ten-verification.md) · [Tenth Constitutional return](docs/architecture/constitutional-invariants/round-ten.md)
+[Come aboard the private Machine](http://127.0.0.1:4310/machine) from the appointed workstation. Use the **Public Situation Machine** desktop shortcut to open or recover the same entrance. The dominant aperture houses continuing STAGING and the COB's particular Regarding. The ROUNDABOUT Gallery affords exact historical comparison. [Human Using and retained startup](docs/architecture/constitutional-invariants/round-eleven-verification.md) · [Eleventh Constitutional return](docs/architecture/constitutional-invariants/round-eleven.md)
 
 The `development` branch is the published engineering baseline. The tag `pre-appliance-shell-2026-11-27` pins the standing Diorama at Rest before the next appliance shell constructioning. **Gobbs constructioning remains HELD for Human issuance.**
 

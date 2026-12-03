@@ -1,6 +1,13 @@
 defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceGallery do
   use PublicSituationMachineTurnZeroWeb, :html
 
+  alias PublicSituationMachineTurnZeroWeb.RoundaboutGallery
+
+  defdelegate initial(), to: RoundaboutGallery
+  defdelegate update(state, event, params), to: RoundaboutGallery
+  defdelegate eleventh_gallery(assigns), to: RoundaboutGallery
+  defdelegate historical_comparison(assigns), to: RoundaboutGallery
+
   @repository "https://github.com/ih8scargo/public_situation_machine_turn_zero"
   @ninth "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3"
   @public_sources @repository <> "/blob/" <> @ninth <> "/"

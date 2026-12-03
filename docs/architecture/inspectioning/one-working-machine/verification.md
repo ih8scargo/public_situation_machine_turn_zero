@@ -211,3 +211,7 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Eighth protection, held frames, Fieldside continuation and reciprocal Glass witnesses](../../constitutional-invariants/round-eight-verification.md)
 
 [Ninth protection, current ordinary source, actual connected Phoenix and refusal witnesses](../../constitutional-invariants/round-nine-verification.md)
+
+## Eleventh Constitutional appliance gate
+
+[APL-09–19](viewer-requirements.md#eleventh-consecutive-appliance-protections) are independently tested at the actual private Phoenix route. The wholly numerical and historical gates retain their exact configured scopes. The [Eleventh actual Human Using procedure](../../constitutional-invariants/round-eleven-verification.md) distinguishes dominant upper placement, persistent NINTH, signed SEAM and bar, native material, deliberate appliance defects, and the actual historical/current comparison.

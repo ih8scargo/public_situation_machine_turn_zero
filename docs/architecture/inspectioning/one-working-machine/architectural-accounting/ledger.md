@@ -249,3 +249,7 @@ The Seventh preserves all exact antecedent offices and adds source-addressed con
 The Eighth successor holds the source Thing and seated origin fixed during ordinary Observationary Netting, retains the same ROOMING through new prospective and secured records, and recovers the signed two-frame relation and reciprocal Glass attribution. [Authority, exact sources and report](../../../constitutional-invariants/round-eight.md)
 
 The Ninth review accounts for all 57 directed Relationings in their original registers and connects the applicable current source, geometry, Road, accounting and FT/TF custody to the actual Ninth consumers. Its seven scoped families retain each individual source, prior dispositions and fit evidence. [Ninth directed review](../../../constitutional-invariants/ninth-relationing-review.json)
+
+## Eleventh continuing architectural accounting
+
+[Source-to-consumer and refusal chains](../../../constitutional-invariants/eleventh-protection-register.json) inherit the 207 source Things, 57 directed Relationings and exact Tenth runtime. The registered NINTH, Constitutional FOUR transverse SEAM and measured native bar retain distinct sources. Bind any elected World or directed Gallery reading to its existing source chart and scope. The COB affords particular bounded Presentationing. Qualified installed mounting, body/optical sites and the exact original and current material authorities remain independently classified.

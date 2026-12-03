@@ -97,3 +97,23 @@ VWR-01–24 and APL-01–07 retain scope. OFF intentionally hides labels while V
 ## Human Using Arrangementing
 
 The [HU-01–14 acceptance register](engineering-storybooking/follow-the-material/human-using/acceptance.md) is required on the actual Human Using route, alongside the separately named [VWR/APL scopes](engineering-storybooking/follow-the-material/human-using/viewer-cross-reference.md). Verify an immediately present central COB, exact square, associated controls and lawful readiness in the rendered apparatus. Supporting Engineering projection does not substitute for that gate. Actual appliance operationing remains HELD.
+
+## Eleventh consecutive appliance protections
+
+[Corrective Addendum ONE §§ TWO–SEVENTEEN](../../constitutional-operationings/round-eleven-addendum-one.txt) establishes independently exercised appliance requirements. [Protection Register and proof chains](../../constitutional-invariants/eleventh-protection-register.json) · [Actual browser and deliberate refusals](../../../../test/browser/eleventh_appliance.mjs)
+
+| Reference | Required native appliance witness |
+| --- | --- |
+| APL-09 | Invariant principal square aperture. |
+| APL-10 | Dominant upper locality sized within the device's shorter available dimension. |
+| APL-11 | One STAGING and downstage controls. Elected native Fashioning is available within the square. |
+| APL-12 | Continuing NINTH, PERCH witness and the independent Landinging references. |
+| APL-13 | Registered transverse FOUR SEAM and distinct transverse bar. |
+| APL-14 | Actual XT TOWARD YT Furnishmenting, TWO Cross and separate FOUR Crossing. |
+| APL-15 | The COB mediates elected particular Presentationing. |
+| APL-16 | Visible registered Stringing from the prior locality to the prospective address and HERE. |
+| APL-17 | Deterministic OUT-Reading-Mentings grounded in actual registered sources. |
+| APL-18 | Relinquish, continue or Return without altering constitutional custody. |
+| APL-19 | Common constitutional Human Using and Engineering Inspectioning through one standing appliance. |
+
+An aspect-ratio pass alone leaves APL-10 and APL-11 unevidenced. Required conformities and the remaining physical or signed YELLOW inquiries have independent dispositions.

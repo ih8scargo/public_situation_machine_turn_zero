@@ -1,3 +1,5 @@
+# THE CONSTITUTIONINGABLY COMPUTATIONINGABLE EN-FRANCHISINGMENTINGABLE RAIL LINE FROM HERE
+
 This is a web application written using the Phoenix web framework.
 
 ## Development standing
@@ -535,3 +537,5 @@ Inherit the [Eighth maintained constitutional succession](docs/architecture/cons
 Inherit the [Ninth maintained succession](docs/architecture/constitutional-operationings/ninth-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/ninth-protection-register.json) and [Circumambulationing](docs/architecture/constitutional-invariants/round-nine.md). Protect the actual conjoint Relationing and its evidence scope. Keep the measured and indexed Road, authored TERM and discrete TURN, independent accounts, prior ROOMING and one connected FT/TF authority separately verifiable.
 
 Inherit the [Tenth maintained succession](docs/architecture/constitutional-operationings/tenth-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/tenth-protection-register.json) and [actual Human Using gate](docs/architecture/constitutional-invariants/round-ten-verification.md). The private Human address at `http://127.0.0.1:4310/machine` and its single recovery route retain their appointed locality across later authorized COMPOSEMENTINGS. The earlier Engineering routes keep their own scopes. IA-01 and IA-02 record the bounded inaugural Inspectioning and inscription witness while permissions remain independently governed.
+
+The [Eleventh maintained succession](docs/architecture/constitutional-operationings/eleventh-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/eleventh-protection-register.json), [Protected Morphologies](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) and [Recognizable Deformationings](giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md) govern the standing private aperture and incoming IA-03 Inspectioning. APL-09–19 independently protect constitutional staging through the actual Human Using route. Prior numerical and historical gates retain their own authority.

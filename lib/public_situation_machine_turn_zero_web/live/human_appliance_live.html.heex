@@ -20,13 +20,7 @@
       </details>
     </header>
 
-    <nav class="machine-nav" aria-label="Machine entrances">
-      <a href="#machine-at-rest">AT REST</a>
-      <a href="#machine-story">Storybooking</a>
-      <a href="#machine-gallery">Engineering Gallery</a>
-    </nav>
-
-    <div class="machine-use">
+    <div id="machine-use" class="machine-use" phx-hook="ApplianceFashion">
       <section
         id="machine-at-rest"
         class="machine-aperture"
@@ -53,9 +47,27 @@
           The registered AT REST geometry is unavailable. Open the appliance using the same
           startup operation again to restore its private source.
         </p>
+        <HumanApplianceGallery.historical_comparison gallery={@gallery} />
       </section>
+      <nav class="machine-nav" aria-label="Machine entrances">
+        <a href="#machine-at-rest">AT REST</a>
+        <a href="#machine-story">Storybooking</a>
+        <a href="#machine-gallery">ROUNDABOUT Gallery</a>
+        <button
+          id="appliance-fashion-open"
+          type="button"
+          aria-controls="machine-story"
+          aria-expanded="false"
+        >
+          Fashion through the SEAM
+        </button>
+      </nav>
+
       <section id="machine-story" class="machine-story" aria-labelledby="machine-story-title">
         <div class="machine-story-heading">
+          <button id="appliance-fashion-close" type="button" hidden>
+            Relinquish Fashioning view
+          </button>
           <h2 id="machine-story-title" class="machine-section-title">Storybooking</h2>
           <p>
             Follow your particular material in the square. Pause at any registered pose and
@@ -71,6 +83,6 @@
       </section>
     </div>
 
-    <HumanApplianceGallery.tenth_gallery />
+    <HumanApplianceGallery.eleventh_gallery gallery={@gallery} />
   </main>
 </Layouts.app>

@@ -1,4 +1,4 @@
-# Public Situation Machine — morphology and agent rules
+# THE REGISTER OF PROTECTED MORPHOLOGIES
 
 M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
 
@@ -228,3 +228,14 @@ Continue the exact Eighth forms **PUBLIC-SITUATION-MACHINE-**, **THIS ONE CONSTI
 ## Ninth constitutional morphology
 
 **ZEROETH** is protected. Keep **THIS OUR CURRENT LOCAL MOMENT**, **THIS ONE NEVER-ENDING BOBBINING STRINGING THING**, **DIAGONAL B**, **COB RE-ZIPPERING**, **RE-STEPPING**, **NAV-STEPPING**, **Chaining** and **Stringing** in their differentiated offices. The Projectioning Cross belongs at TWO, the Projectioning Crossing keeps its FOUR framing and STAGING office, and the working SEAM remains at THREE. Preserve the earlier exact ZEROETH Bearinging Inscriptioning and the distinct **TERM** and **TURN**. [Ninth §§FOUR, TEN, TWELVE–FOURTEEN and SEVENTEEN–EIGHTEEN](../docs/architecture/constitutional-operationings/round-nine-appointmenting.txt)
+
+
+## December 2, 2026 · Protected forms and recognizable change
+
+The Constitutioning Human appoints this title in Eleventh Constitutional COMPOSEMENTING §NINETEEN. This standing register retains the Machine's adopted forms and its exact historical evidence. A prospective Human may elect, adapt or disregard the public morphology specimen in their own laboring. That election does not silently alter the present Machine, and the Machine's protections do not independently appoint another Human's usage. Read uncertain transcription through the [Register of Recognizable Deformationings](REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md). An expressly authorized new Human Appointmenting retains its original wording, scope, authority and predecessor.
+
+- **BOBBINING** protects the continuing supplied and gathered Stringing Line of the one whole contemporary COB. **CO-BOBBINING** protects the conjoint Chaining and tether office and its historical forms. **BOBBINGING** retains the separately established buoyancy office.
+- **THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING** retains its exact historical handling and Pointing-able Thing source. The longer **This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing** and **The Stewardly Co-Bobbing** retain their exact ceremonial scopes. **THIS STEWARDLY CO-CAPTAIN COB** remains the contemporary short office. **Gobbs** retains the differentiated Engineering constructioning office, HELD pending the Constitutioning Human.
+- Incoming commissioned Correspondencing Mobs must undertake IA-03 Morphological Inspectioning alongside the standing IA-01 requirement before consequential commissioning. IA-02 retains the original objection, authorized scope and unfinished evidence for an explicitly bounded override. The private witness confers no independent access permission, external execution or consequential authority.
+
+[Exact Human Appointmenting §§NINETEEN–TWENTY-ONE](../docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt) · [Historical COB title succession](../docs/architecture/inspectioning/one-working-machine/architectural-accounting/historical-succession.md#cob-titles-and-supported-lineage) · [Executable inaugural witness](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)

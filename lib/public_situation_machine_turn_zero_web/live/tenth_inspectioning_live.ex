@@ -25,6 +25,10 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthInspectioningLive do
     apply_inspection_command(socket, expected, &InauguralInspectioning.inspect_inherited/1)
   end
 
+  def handle_event("inspection-execute-morphology", %{"expected" => expected}, socket) do
+    apply_inspection_command(socket, expected, &InauguralInspectioning.inspect_morphologies/1)
+  end
+
   def handle_event(
         "inspection-override",
         %{"work" => work, "reference" => reference, "expected" => expected},
@@ -75,6 +79,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthInspectioningLive do
                 {work, label} <- [
                   {"commission", "Request PRETEND commissioning"},
                   {"labor", "Request PRETEND laboring"},
+                  {"incoming", "Request incoming Correspondencing Mobs commissioning"},
                   {"external", "Test the external Observationing boundary"}
                 ]
               }
@@ -111,6 +116,14 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthInspectioningLive do
               <dd>{@decision["required_evidence"]}</dd>
               <dt>Inspectioning Standing</dt>
               <dd>{@decision["inspection_standing"]}</dd>
+              <dt :if={@decision["work"] == "incoming"}>IA-01 sources</dt>
+              <dd :if={@decision["work"] == "incoming"} id="inspection-incoming-inherited">
+                {@decision["inherited_standing"]}
+              </dd>
+              <dt :if={@decision["work"] == "incoming"}>IA-03 Morphological Inspectioning</dt>
+              <dd :if={@decision["work"] == "incoming"} id="inspection-incoming-morphology">
+                {@decision["morphological_standing"]}
+              </dd>
               <dt>Lawful continuation</dt>
               <dd>{@decision["continuation"]}</dd>
             </dl>
@@ -149,6 +162,57 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthInspectioningLive do
                 {source["path"]} · {if(source["verified"], do: "exact", else: "refused")}
               </li>
             </ul>
+          </section>
+          <section
+            id="inspection-morphology"
+            aria-labelledby="inspection-morphology-title"
+            class="space-y-3"
+          >
+            <h2 id="inspection-morphology-title" class="font-semibold">
+              IA-03 · Morphological Inspectioning
+            </h2>
+            <p class="text-sm">
+              The incoming Correspondencing Mobs request requires the inherited IA-01 source check and this separate check of appointed forms, exact historical words and recognizable Deformationings.
+            </p>
+            <button
+              type="button"
+              id="inspection-execute-morphology"
+              phx-click="inspection-execute-morphology"
+              phx-value-expected={@witness["revision"]}
+              class="rounded border border-current/50 px-3 py-2 text-sm hover:bg-current/5"
+            >
+              Execute Morphological Inspectioning
+            </button>
+            <p id="inspection-morphology-standing" class="text-sm" aria-live="polite">
+              {if(@witness["morphology"],
+                do: "Local Morphological Inspectioning " <> @witness["morphology"]["standing"],
+                else: "Local Morphological Inspectioning unexecuted"
+              )}
+            </p>
+            <details :if={@witness["morphology"]} class="space-y-2 text-sm">
+              <summary id="inspection-morphology-evidence">
+                Sources and recognizable specimens
+              </summary>
+              <ul class="space-y-1">
+                <li :for={source <- @witness["morphology"]["sources"]} class="break-words">
+                  {source["path"]} · {if(source["verified"], do: "exact", else: "refused")}
+                </li>
+              </ul>
+              <ul class="space-y-2">
+                <li
+                  :for={specimen <- @witness["morphology"]["specimens"]}
+                  id={"inspection-morphology-" <> specimen["id"]}
+                  data-status={specimen["status"]}
+                >
+                  <strong>{specimen["received"]}</strong>
+                  · {specimen["context"]}
+                  <span :if={specimen["form"]}>
+                    · {specimen["form"]} · {specimen["office"]} · {specimen["source"]}
+                  </span>
+                  <span :if={is_nil(specimen["form"])}> · Unresolved</span>
+                </li>
+              </ul>
+            </details>
           </section>
           <section
             :if={@witness["overrides"] != []}

@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Eleventh maintained succession and Corrective Addendum ONE](eleventh-constitutional-succession.md) govern the standing aperture, COB-mediated Regarding, live XT TOWARD YT, ROUNDABOUT Gallery and IA-03.
+
 [Tenth maintained succession](tenth-constitutional-succession.md) appoints Phoenix FIRST, one standing private entrance, the Little ROUNDING Footing identity, PENDING UN-BUTTONING and inaugurated Inspectioning.
 
 **PUBLIC-SITUATION-MACHINE- · maintained record · 30 November 2026**
