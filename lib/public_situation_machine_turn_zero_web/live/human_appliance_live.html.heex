@@ -153,6 +153,10 @@
           form={@material_form}
           fourteenth={@ordinary}
           authoring={@ordinary}
+          purchase_reference={
+            if @fountain_state && @fountain_state["referenceUsable"],
+              do: @fountain_state["particularReference"]
+          }
         />
       </section>
     </div>

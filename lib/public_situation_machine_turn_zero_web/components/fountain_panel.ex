@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
   use Phoenix.Component
 
   alias PublicSituationMachineTurnZero.Grounding
+  alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
   import PublicSituationMachineTurnZeroWeb.CoreComponents, only: [input: 1]
 
   def mount(socket, session) do
@@ -71,10 +72,11 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
         standing_form: assigns.form || appointment_form(),
         ground_form: to_form(%{"scope" => state["scope"]}),
         pittoning_form: to_form(%{"file" => nil, "bearing" => "XT TOWARD YT"}),
+        purchase_form: purchase_form(state["particularReference"]),
         reading:
           Map.take(
             state,
-            ~w(revision scope poofed fountain folder lockings gauge alongside harbor holding earlierHoldings trace approach pittoning earlierPittonings fileChoices)
+            ~w(revision scope poofed fountain folder lockings gauge alongside harbor holding earlierHoldings trace approach pittoning earlierPittonings fileChoices particularReference earlierReferences referenceUsable)
           )
       )
 
@@ -219,6 +221,12 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
           </details>
         </div>
       </details>
+      <.purchase_reference
+        :if={@state["pittoning"]}
+        state={@state}
+        editing={@editing}
+        form={@purchase_form}
+      />
       <p :if={@notice} id="fountain-refusal" role="status">{@notice}</p>
       <div :if={@poofed} id="fountain-two">
         <p id="fountain-poof-standing" role="status">
@@ -322,6 +330,129 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
       </div>
     </section>
     """
+  end
+
+  attr :state, :map, required: true
+  attr :editing, :boolean, required: true
+  attr :form, :any, required: true
+
+  defp purchase_reference(assigns) do
+    assigns = assign(assigns, reference: assigns.state["particularReference"])
+
+    ~H"""
+    <details id="fountain-purchase-reference" class="fountain-leaf">
+      <summary>Appoint HERE-HERE on the Projectioning CROSS</summary>
+      <div class="fountain-leaf-content">
+        <p
+          :if={@reference}
+          id="fountain-reference-standing"
+          data-reference={@reference["id"]}
+          data-usable={to_string(@state["referenceUsable"])}
+        >
+          Signed HERE-HERE {Enum.join(@reference["address"], ", ")} · {@reference["operativeFoot"]} foot operative
+          · {@reference["lanterning"]}.
+        </p>
+        <p :if={@reference && !@state["referenceUsable"]}>
+          The earlier reference is retained. Appoint FROM this File File to use a new reference.
+        </p>
+        <.form
+          :if={@editing}
+          for={@form}
+          id="fountain-reference-form"
+          phx-submit="fountain_appoint_reference"
+          class="fountain-inline"
+        >
+          <input type="hidden" name="expected" value={@state["revision"]} />
+          <input type="hidden" name="pittoning" value={@state["pittoning"]["id"]} />
+          <.input
+            field={@form[:u]}
+            id="fountain-purchase-u"
+            type="number"
+            label="HERE-HERE U"
+            min="-0.5"
+            max="0.5"
+            step="0.01"
+            required
+          />
+          <.input
+            field={@form[:v]}
+            id="fountain-purchase-v"
+            type="number"
+            label="HERE-HERE V"
+            min="-0.5"
+            max="0.5"
+            step="0.01"
+            required
+          />
+          <.input
+            field={@form[:operativeFoot]}
+            id="fountain-purchase-foot"
+            type="select"
+            label="Operative foot"
+            options={[{"Left", "left"}, {"Right", "right"}]}
+            required
+          />
+          <.input
+            field={@form[:scissor]}
+            id="fountain-purchase-scissor"
+            type="number"
+            label="WEDGING comparison"
+            min="-1"
+            max="1"
+            step="0.05"
+            required
+          />
+          <.input
+            field={@form[:bias]}
+            id="fountain-purchase-bias"
+            type="number"
+            label="Directed comparison"
+            min="-1"
+            max="1"
+            step="0.05"
+            required
+          />
+          <.input
+            field={@form[:lanterning]}
+            id="fountain-purchase-lanterning"
+            type="select"
+            label="Lanterning Footing"
+            options={SeventeenthReference.footings()}
+            required
+          />
+          <button id="fountain-purchase-appoint" type="submit">
+            {if @reference, do: "Appoint a succeeding reference", else: "Appoint HERE-HERE"}
+          </button>
+        </.form>
+        <details :if={@state["earlierReferences"] != []} id="fountain-reference-ancestry">
+          <summary>Earlier signed references</summary>
+          <ol>
+            <li :for={entry <- @state["earlierReferences"]} id={"fountain-reference-" <> entry["id"]}>
+              {entry["file"]["label"]} · {Enum.join(entry["address"], ", ")} · {entry["operativeFoot"]}
+            </li>
+          </ol>
+        </details>
+      </div>
+    </details>
+    """
+  end
+
+  defp purchase_form(nil) do
+    to_form(%{
+      "u" => 0,
+      "v" => 0,
+      "operativeFoot" => "left",
+      "scissor" => 0,
+      "bias" => 0,
+      "lanterning" => hd(SeventeenthReference.footings())
+    })
+  end
+
+  defp purchase_form(%{"address" => [u, v]} = reference) do
+    reference
+    |> Map.take(~w(operativeFoot scissor bias lanterning))
+    |> Map.merge(%{"u" => u, "v" => v})
+    |> to_form()
   end
 
   attr :state, :map, required: true
@@ -761,6 +892,18 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
 
   defp refusal(:pittoning_bearing), do: "Choose a registered Groundward Bearinging."
   defp refusal(:same_pittoning), do: "This exact Groundward Standing continues."
+
+  defp refusal(:reference_origin),
+    do: "Appoint HERE-HERE FROM the currently registered File File and PITTONING."
+
+  defp refusal(:pocket_boundary),
+    do:
+      "The finite Pointing footprint extends beyond this WEDGING. Move it inward before appointing."
+
+  defp refusal(:purchase_fields),
+    do: "Use a signed WEDGING, operative foot and registered Lanterning Footing."
+
+  defp refusal(:same_reference), do: "This exact HERE-HERE reference continues standing."
   defp refusal(:held_capability), do: "That resource has no appointed callable capability."
 
   defp refusal(:incoming_closed),

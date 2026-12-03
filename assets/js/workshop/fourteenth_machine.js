@@ -9,6 +9,7 @@ import {composeFifteenthTheatre} from "../../../docs/architecture/inspectioning/
 import {fifteenthOffices} from "./fifteenth-appliance"
 import {sixteenthOffices} from "./sixteenth-offices"
 import {sixteenthObservationing} from "./sixteenth-observationing"
+import {seventeenthRegarding} from "./seventeenth-regarding"
 
 const repository = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/"
 const sourceRevision = "0c60b2060dbafde7f9c3eb10f46922f3256a1902"
@@ -202,6 +203,7 @@ export const FourteenthMachine = {
   ...fifteenthOffices,
   ...sixteenthOffices,
   ...sixteenthObservationing,
+  ...seventeenthRegarding,
 
   mounted() {
     this.app = this.el.closest("#human-machine")
@@ -225,6 +227,7 @@ export const FourteenthMachine = {
     this.prepareFifteenth()
     this.prepareSixteenth()
     this.prepareObservationing()
+    this.prepareSeventeenth()
     this.click = event => {
       if (this.suppressPointerClick && event.detail !== 0) {
         this.suppressPointerClick = false
@@ -314,7 +317,7 @@ export const FourteenthMachine = {
 
   use(action) {
     if (!action) return
-    if (this.useObservationingAction(action) || this.useSixteenthAction(action)) return
+    if (this.useSeventeenthAction(action) || this.useObservationingAction(action) || this.useSixteenthAction(action)) return
     switch (action.fourteenthAction) {
       case "pull": this.sync("pull", null, "puff"); break
       case "puff": this.sync("puff", null, "cob"); break
@@ -384,7 +387,7 @@ export const FourteenthMachine = {
 
   keys(event) {
     if (event.key === "Enter" || event.key === " ") {
-      if (event.target.matches(".fourteenth-door,.fifteenth-disc,.sixteenth-route-station,.sixteenth-stand-pick")) {
+      if (event.target.matches(".fourteenth-door,.fifteenth-disc,.sixteenth-route-station,.sixteenth-stand-pick,.seventeenth-pick")) {
         event.preventDefault()
         this.use(event.target.dataset)
       }
@@ -393,6 +396,7 @@ export const FourteenthMachine = {
     if (event.key === "Escape") {
       if (this.diorama) this.regardDiorama(false)
       else if (this.rehearsal) this.requestContraption("return")
+      else if (this.isSeventeenthVisible()) this.use({fourteenthAction:"seventeenth-return"})
       else if (this.reading?.kind === "observationing") this.returnObservationing()
       else if (this.sixteenthIsVisible?.()) this.use({fourteenthAction:"working-return"})
       else if (this.reading) this.reader(this.reading.kind, this.reading.subject, false)
@@ -408,7 +412,7 @@ export const FourteenthMachine = {
 
   hold(event) {
     this.suppressPointerClick = false
-    if (this.rehearsal || this.reading?.kind === "observationing") return
+    if (this.rehearsal || this.isSeventeenthVisible() || this.reading?.kind === "observationing") return
     if (event.button !== 0 || event.target.closest("button:not(#fourteenth-cob, #fourteenth-pull), input")) return
     const action = event.target.closest("[data-fourteenth-action]")?.dataset.fourteenthAction
     const opening = this.root.getBoundingClientRect()
@@ -508,6 +512,7 @@ export const FourteenthMachine = {
   draw() {
     const active = this.pose.phase
     const title = this.rehearsal ? "RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION"
+      : this.isSeventeenthVisible() ? "Particular WEDGING and continuing Standing"
       : this.reading?.kind === "observationing" ? "Observe the same Machine AT REST and in its elected posture"
       : active === "within" ? "Standing FROM WITHIN the octagonal Theatre comparison"
       : "Centered NINTH · XT TOWARD YT"
@@ -537,6 +542,7 @@ export const FourteenthMachine = {
     this.drawToyBox(canvas)
     this.drawSixteenthOffice(canvas)
     this.drawObservationing(canvas)
+    this.drawSeventeenth(canvas)
     this.scene.append(canvas)
   },
 
@@ -639,7 +645,7 @@ export const FourteenthMachine = {
   refreshActions() {
     const active = this.pose.phase
     const actions = []
-    if (this.rehearsal || this.observationWorking ||
+    if (this.rehearsal || this.isSeventeenthVisible() || this.observationWorking ||
         ["observationing","working-cards","working-card","working-accounts","exterior-stand"].includes(this.reading?.kind)) {
       if (this.reading?.kind === "working-cards") {
         actions.push(button("cob", "COB", {class:"fourteenth-cob", "aria-label":"Take hold of the COB toward a signed Exterior Stand"}))
@@ -715,7 +721,8 @@ export const FourteenthMachine = {
     const notice = text => children.push(element("p", {}, text))
     const source = (href, text = "Exact source") => children.push(element("a", {href, target:"_blank", rel:"noopener"}, text))
     const builders = {heading,notice,source,button,element}
-    if (this.observationingReader(reading, children, builders) ||
+    if (this.seventeenthReader(reading, children, builders) ||
+        this.observationingReader(reading, children, builders) ||
         this.sixteenthReader(reading, children, builders)) {
       this.readback.replaceChildren(...children)
       return
@@ -759,6 +766,7 @@ export const FourteenthMachine = {
       children.push(button("toybox","Open the Toy Box of Affordmentings",{id:"fifteenth-open-toy-box"}))
       children.push(button("working-cards","Working-ABLE cards & Exterior Stands",{id:"sixteenth-open-working-cards"}))
       children.push(button("observation-open","Observe the Walking Contraption",{id:"sixteenth-open-observationing"}))
+      children.push(button("seventeenth-open","Particular WEDGING and continuing Standing",{id:"seventeenth-open"}))
       const field = element("input", {type:"search", placeholder:"Find an inherited Thing", "aria-label":"Find an inherited Thing"})
       const results = element("ul", {class:"fourteenth-stations"})
       this.populateStations(results, "")

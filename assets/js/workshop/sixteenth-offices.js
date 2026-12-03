@@ -312,6 +312,8 @@ export const sixteenthOffices = {
       cite(stand.source,"Exact originating source")
       cite(this.sixteenth.refs.tuple,"Constitutional Tuple")
       cite(this.sixteenth.refs.segmentationings,"Signed enclosure antecedent")
+      const joining = this.seventeenthAt(stand.id)
+      if (joining) children.push(button("seventeenth-open","Regard this finite face and RAIL LINE",joining))
       children.push(button("working-cards","Find another Stand"))
     } else {
       const card = this.sixteenth.byCard.get(reading.subject)
@@ -341,6 +343,9 @@ export const sixteenthOffices = {
       }
       for (const edge of card.antecedents) cite(edge.source,`${edge.directedOffice} · ${edge.from}`)
       cite(card.source,"Exact constituent source")
+      for (const particular of this.seventeenthCardsAt(card.id)) {
+        children.push(button("seventeenth-open",particular.label,particular.attributes))
+      }
       const observation = card.exterior ?? ({
         valve:"pedal", pan:"pedal", cross:"crossing", ankle:"knee", "foot-purchase":"knee",
         "upper-leg":"knee", "hip-placementings":"knee", collar:"cup", cushioning:"cup",

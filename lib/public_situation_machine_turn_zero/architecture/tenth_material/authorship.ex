@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   """
 
   alias PublicSituationMachineTurnZero.Architecture.{Composition, NinthConjoint}
+  alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
 
   @docs Path.expand("../../../../docs/architecture", __DIR__)
   @origin_path Path.join(@docs, "constitutional-invariants/expectations.json")
@@ -176,15 +177,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
 
   def rehearse(draft, changes, earlier) do
     previous_inputs = inputs(draft)
-    next_inputs = Map.merge(previous_inputs, Map.take(changes, ~w(words wedging)))
-    revision = draft["revision"] + if(next_inputs == previous_inputs, do: 0, else: 1)
 
-    with {:ok, ^draft} <- build(previous_inputs, draft["ordinal"], earlier, draft["revision"]) do
+    with {:ok, changes} <- rehearsal_changes(previous_inputs, changes),
+         {:ok, ^draft} <- build(previous_inputs, draft["ordinal"], earlier, draft["revision"]) do
+      next_inputs = Map.merge(previous_inputs, changes)
+      revision = draft["revision"] + if(next_inputs == previous_inputs, do: 0, else: 1)
       build(next_inputs, draft["ordinal"], earlier, revision)
     else
+      {:error, :reference_changed} = error -> error
       _ -> {:error, :source}
     end
   end
+
+  defp rehearsal_changes(%{registered_purchase: _}, %{"wedging" => choice})
+       when choice != "particular",
+       do: {:error, :reference_changed}
+
+  defp rehearsal_changes(_inputs, changes), do: {:ok, Map.take(changes, ~w(words wedging))}
 
   def qualify(draft, earlier) do
     case build(inputs(draft), draft["ordinal"], earlier, draft["revision"]) do
@@ -262,28 +271,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
 
   defp placementing(prospect, _registered, _revision), do: prospect
 
+  defp wedging(%{registered_purchase: reference}, cross, crossing, road) do
+    case reference do
+      %{"id" => id, "address" => [u, v] = address, "hereHere" => here_here}
+      when is_binary(id) and is_number(u) and is_number(v) ->
+        if cross["id"] == here_here && SeventeenthReference.bounded_address?(address) do
+          witness =
+            wedging_witness("particular", "Appointed HERE-HERE", address, cross, crossing, road)
+
+          {:ok, put_in(witness, ["wedging", "purchase"], reference)}
+        else
+          {:error, :wedging}
+        end
+
+      _ ->
+        {:error, :wedging}
+    end
+  end
+
   defp wedging(%{"wedging" => choice}, cross, crossing, road) do
     case Map.fetch(@regions, choice) do
       {:ok, {label, address}} ->
-        {:ok,
-         %{
-           "registration" => @wedging_registration,
-           "wedging" => %{
-             "choice" => choice,
-             "label" => label,
-             "address" => address,
-             "anchor" => signed_anchor(cross, address),
-             "bearing" => "XT TOWARD YT FROM HERE OVER ACROSS",
-             "cross" => wedging_chart(cross, address),
-             "crossing" => wedging_chart(crossing, address),
-             "road" =>
-               Map.take(
-                 road,
-                 ~w(id source revision frame bearing origin from toward axis length unit index interval)
-               ),
-             "disposition" => "Bounded signed PRETEND · installed chart join YELLOW"
-           }
-         }}
+        {:ok, wedging_witness(choice, label, address, cross, crossing, road)}
 
       :error ->
         {:error, :wedging}
@@ -291,6 +300,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   end
 
   defp wedging(_historical_fields, _cross, _crossing, _road), do: {:ok, %{}}
+
+  defp wedging_witness(choice, label, address, cross, crossing, road) do
+    %{
+      "registration" => @wedging_registration,
+      "wedging" => %{
+        "choice" => choice,
+        "label" => label,
+        "address" => address,
+        "anchor" => signed_anchor(cross, address),
+        "bearing" => "XT TOWARD YT FROM HERE OVER ACROSS",
+        "cross" => wedging_chart(cross, address),
+        "crossing" => wedging_chart(crossing, address),
+        "road" =>
+          Map.take(
+            road,
+            ~w(id source revision frame bearing origin from toward axis length unit index interval)
+          ),
+        "disposition" => "Bounded signed PRETEND · installed chart join YELLOW"
+      }
+    }
+  end
 
   defp wedging_chart(chart, address) do
     chart
@@ -301,6 +331,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   defp signed_anchor(%{"center" => center, "basis" => [u_axis, v_axis | _]}, [u, v]) do
     add(center, add(scale(u_axis, u), scale(v_axis, v)))
   end
+
+  defp restore_wedging(inputs, %{"wedging" => %{"choice" => "particular", "purchase" => purchase}}),
+       do: Map.merge(inputs, %{"wedging" => "particular", registered_purchase: purchase})
 
   defp restore_wedging(inputs, %{"wedging" => %{"choice" => choice}}),
     do: Map.put(inputs, "wedging", choice)

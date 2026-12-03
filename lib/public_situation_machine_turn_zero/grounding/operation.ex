@@ -2,7 +2,13 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
   @moduledoc false
 
   alias PublicSituationMachineTurnZero.Architecture.FifteenthContraption
-  alias PublicSituationMachineTurnZero.Grounding.{Program, Resources, SixteenthApproach}
+
+  alias PublicSituationMachineTurnZero.Grounding.{
+    Program,
+    Resources,
+    SeventeenthReference,
+    SixteenthApproach
+  }
 
   @period 1_250
   @empty %{
@@ -34,6 +40,12 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
     |> Map.put("pittoning", lane["pittoning"])
     |> Map.put("earlierPittonings", Map.get(lane, "earlierPittonings", []))
     |> Map.put("fileChoices", SixteenthApproach.file_choices(lane["folder"]))
+    |> Map.put("particularReference", lane["particularReference"])
+    |> Map.put("earlierReferences", Map.get(lane, "earlierReferences", []))
+    |> Map.put(
+      "referenceUsable",
+      SeventeenthReference.current?(lane["particularReference"], lane["pittoning"])
+    )
   end
 
   def advance(data, %{"action" => "ground", "scope" => scope}, _now) do
@@ -115,6 +127,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
 
   defp change(lane, scope, %{"action" => "appoint_pittoning"} = command, _now),
     do: SixteenthApproach.appoint(lane, scope, command)
+
+  defp change(lane, scope, %{"action" => "appoint_reference"} = command, _now),
+    do: SeventeenthReference.appoint(lane, scope, command)
 
   defp change(lane, _scope, %{"action" => "poof"}, _now) do
     {:ok, %{lane | "poofed" => true}}

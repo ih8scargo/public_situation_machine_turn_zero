@@ -148,3 +148,7 @@ Begin with the exact Twelfth `787be856957804af74a3c8da7da05d545326a966`. Carry P
 ## December 3 · Sixteenth standing toward consequences
 
 Begin from `5d84af1f19711082018fcbd3a933f8d075259af1` and the separately held Fifteenth candidate. Preserve its Table, Stationings and Pan/Valve witnesses. The [Sixteenth pre- and post-round record](../../constitutional-invariants/round-sixteen.md) binds the conjoint origin, continuing READying-Menting, signed walking comparison, existing Floor and Door, exterior cards and ordinary Observationing. Retain every measured floor and Needle obstruction through further constructioning.
+
+## December 3 · Seventeenth particular WEDGING and Holding
+
+Begin from exact `c59efae0b1d03854ef98fb531097f2e4571cab32` in the separate Sixteenth draft. Keep the authoritative signed origin, its protected approach, native Needle and Pan refusals, and actual ordinary acceptance paths. The [before-and-after record](../../constitutional-invariants/round-seventeen.md) carries the evolved reference, pinned Wall, retained material and continuing exterior comparison. The [YELLOW joint register](seventeenth-joints.md) separates appointed offices from remaining material fits and missing qualified support.

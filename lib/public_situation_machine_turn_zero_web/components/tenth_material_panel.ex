@@ -122,6 +122,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
             :stale -> refresh(socket)
             :grounding_stale -> PublicSituationMachineTurnZeroWeb.FountainPanel.refresh(socket)
             :pittoning_changed -> PublicSituationMachineTurnZeroWeb.FountainPanel.refresh(socket)
+            :reference_changed -> PublicSituationMachineTurnZeroWeb.FountainPanel.refresh(socket)
             _ -> socket
           end
 
@@ -130,7 +131,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   end
 
   defp run_command(socket, command) do
-    TenthMaterial.command_sixteenth(
+    TenthMaterial.command_seventeenth(
       socket.assigns.material_owner,
       socket.assigns.material_role,
       command,
@@ -145,6 +146,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   attr :authoring, :boolean, default: true
   attr :fourteenth, :boolean, default: false
   attr :form, :any, default: nil
+  attr :purchase_reference, :map, default: nil
 
   def material_panel(assigns) do
     assigns =
@@ -213,6 +215,20 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           </dd>
         </dl>
       </details>
+      <p
+        :if={(@state || %{})["seventeenthHolding"]}
+        id="machine-seventeenth-holding"
+        data-turn={@state["seventeenthHolding"]["pin"]["turnAddress"]}
+      >
+        This TERM stands held within the Mixing Region. The RE-STEP Wall holds its exact Tail.
+      </p>
+      <p
+        :if={@standing && @standing["seventeenth"]}
+        id="machine-seventeenth-consequence"
+        data-turn={@standing["seventeenth"]["pin"]["turnAddress"]}
+      >
+        Reciprocal Regarding is available UP ONE, THROUGHBY, OUT BY ONE from the retained Standing.
+      </p>
       <.form
         :if={@eligible}
         for={@author_form}
@@ -267,6 +283,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           rows="2"
         />
         <.input
+          :if={is_nil(@purchase_reference)}
           field={@author_form[:wedging]}
           id="machine-wedging"
           type="select"
@@ -274,6 +291,13 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           options={TenthMaterial.regions()}
           required
         />
+        <p
+          :if={@purchase_reference}
+          id="machine-appointed-wedging"
+          data-reference={@purchase_reference["id"]}
+        >
+          Appointed HERE-HERE · {numbers(@purchase_reference["address"])}
+        </p>
         <button id="machine-prepare" type="submit" class="machine-button">
           Retain this prospective TERM
         </button>
@@ -314,6 +338,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           <input type="hidden" name="term" value={@draft["term"]} />
           <input type="hidden" name="identity" value={@draft["material"]} />
           <.input
+            :if={is_nil(get_in(@draft, ["wedging", "purchase"]))}
             field={@rehearsal_form[:wedging]}
             id="machine-rehearse-wedging"
             type="select"
@@ -522,6 +547,21 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   defp notice(:pittoning_changed),
     do:
       "The draft holds an earlier PITTONING. You may retain it for Regarding or withdraw the draft and Fashion FROM the new appointment."
+
+  defp notice(:reference_changed),
+    do:
+      "The appointed HERE-HERE has changed. The pinned Tail, held TERM and previous B continue; withdraw this prospect to Fashion from the succeeding reference."
+
+  defp notice(:reference_origin),
+    do:
+      "The retained HERE-HERE belongs to a previous PITTONING. Appoint the reference FROM the current File File."
+
+  defp notice(:holding_source_changed),
+    do: "The scoped incoming source of this Holding changed. The Valve and material remain held."
+
+  defp notice(:wall_pin),
+    do:
+      "The authored Tail and pinned RE-STEP Wall must refer to the same TERM, source and TURN. The Valve and previous B remain held."
 
   defp notice(:seam),
     do: "Refused outside the appointed directed SEAM operation. The prior B continues."

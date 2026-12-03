@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+The [Seventeenth evidence register](../../constitutional-invariants/seventeenth-protection-register.json) preserves the exact Sixteenth lineage and independently checks finite geometry, scoped Repo custody and the ordinary aperture.
+
 The [Sixteenth Protection Register](../../constitutional-invariants/sixteenth-protection-register.json) and [Engineering witness](../../constitutional-invariants/round-sixteen.md#verification-and-dispositions) carry the Fifteenth and Fourteenth through the actual continuing route.
 
 The [Tenth actual Human Using gate](../../constitutional-invariants/round-ten-verification.md#applicable-acceptance) continues the inherited independent routes through the standing private Phoenix entrance, with actual pointer, touch, native material, accountable Return and inaugural objections.

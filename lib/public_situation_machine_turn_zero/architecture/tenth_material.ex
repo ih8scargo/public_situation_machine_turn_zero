@@ -8,7 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
 
   alias PublicSituationMachineTurnZero.{Grounding, PubSub, Repo}
   alias PublicSituationMachineTurnZero.Architecture.{FifteenthContraption, NinthConjoint, Record}
-  alias __MODULE__.{Authorship, Passage}
+  alias __MODULE__.{Authorship, Passage, SeventeenthTurn}
 
   @version "tenth-ordinary-material/1"
   @empty %{
@@ -63,16 +63,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
   def command_sixteenth(owner, role, command, pose, _grounding_revision),
     do: command_fourteenth(owner, role, command, pose)
 
+  def command_seventeenth(owner, role, %{"action" => action} = command, pose, grounding_revision)
+      when action in ["prepare", "rehearse", "furnish"] do
+    if Passage.elected?(pose) do
+      transact(owner, role, command, {:seventeenth, pose, grounding_revision})
+    else
+      {:error, :pocketing}
+    end
+  end
+
+  def command_seventeenth(owner, role, command, pose, _grounding_revision),
+    do: command_fourteenth(owner, role, command, pose)
+
   defp transact(owner, :ft, %{"action" => action, "expected" => expected} = command, context)
        when is_binary(expected) or is_integer(expected) do
     with {revision, ""} <- Integer.parse(to_string(expected)),
          {:ok, %Record{lock_version: ^revision} = previous} <- fetch(owner),
-         {:ok, next} <- authorize(previous.standing, action, command, context),
-         :ok <- persist(previous, next, action, context) do
+         :ok <- write(previous, action, command, context) do
       Phoenix.PubSub.broadcast(PubSub, topic(previous.id), :tenth_material_changed)
 
       if action == "furnish" &&
-           match?({round, _, _} when round in [:fifteenth, :sixteenth], context),
+           match?({round, _, _} when round in [:fifteenth, :sixteenth, :seventeenth], context),
          do: Grounding.announce_restep(owner)
 
       read(owner)
@@ -84,6 +95,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
   end
 
   defp transact(_owner, _role, _command, _context), do: {:error, :unauthorized}
+
+  defp write(previous, action, command, {:seventeenth, pose, grounding_revision})
+       when action in ["prepare", "rehearse"] do
+    transact_custody(fn ->
+      state = previous.standing
+
+      with {:ok, snapshot} <- Grounding.capture_seventeenth(previous.id, grounding_revision),
+           :ok <- SeventeenthTurn.continue(action, state, snapshot),
+           command = SeventeenthTurn.appoint_input(command, snapshot),
+           {:ok, next} <- authorize(state, action, command, {:fourteenth, pose}),
+           {:ok, held} <- SeventeenthTurn.hold(next, snapshot, state["seventeenthHolding"]) do
+        save(previous, held)
+      end
+    end)
+  end
+
+  defp write(previous, action, command, context) do
+    with {:ok, next} <- authorize(previous.standing, action, command, context) do
+      persist(previous, next, action, context)
+    end
+  end
 
   defp persist(previous, next, "prepare", {:sixteenth, _, grounding_revision}) do
     transact_custody(fn ->
@@ -97,6 +129,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
     origin = previous.standing["fashioningGrounding"]
     next = next |> Map.delete("fashioningGrounding") |> register_origin(origin)
     persist_closure(previous, next, grounding_revision, {:sixteenth, origin})
+  end
+
+  defp persist(previous, next, "furnish", {:seventeenth, _, grounding_revision}) do
+    origin = previous.standing["fashioningGrounding"]
+    next = next |> Map.delete("fashioningGrounding") |> register_origin(origin)
+
+    with {:ok, furnished, authority} <- SeventeenthTurn.retain(next, previous.standing) do
+      persist_closure(previous, furnished, grounding_revision, authority)
+    end
   end
 
   defp persist(previous, next, "furnish", {:fifteenth, _, grounding_revision}),
@@ -147,6 +188,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
     do: authorize(previous, "prepare", command, {:fourteenth, pose})
 
   defp authorize(previous, "furnish", command, {:sixteenth, pose, grounding_revision}),
+    do: authorize(previous, "furnish", command, {:fifteenth, pose, grounding_revision})
+
+  defp authorize(previous, "furnish", command, {:seventeenth, pose, grounding_revision}),
     do: authorize(previous, "furnish", command, {:fifteenth, pose, grounding_revision})
 
   defp authorize(
@@ -258,7 +302,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
       {"cancel", phase} when phase in ["staging", "confirmed"] ->
         next_phase = if previous["standing"], do: "qualified", else: "available"
         next = %{previous | "phase" => next_phase, "draft" => nil}
-        {:ok, Map.drop(next, ["rehearsal", "fashioningGrounding"])}
+        {:ok, Map.drop(next, ["rehearsal", "fashioningGrounding", "seventeenthHolding"])}
 
       {"qualify", "confirmed"} ->
         qualify(previous, draft, nil)

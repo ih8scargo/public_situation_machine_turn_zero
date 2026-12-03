@@ -10,7 +10,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
   alias PublicSituationMachineTurnZero.Architecture.NinthConjoint
-  alias __MODULE__.{Operation, SixteenthApproach, Standing}
+  alias __MODULE__.{Operation, SeventeenthReference, SixteenthApproach, Standing}
 
   def enabled?, do: NinthConjoint.enabled?()
 
@@ -51,6 +51,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   def capture_pittoning(owner, expected) do
     with {:ok, _, _, data} <- lock_revision(owner, expected) do
       {:ok, SixteenthApproach.active(data)}
+    end
+  end
+
+  @doc false
+  def capture_seventeenth(owner, expected) do
+    with {:ok, _, _, data} <- lock_revision(owner, expected) do
+      snapshot = seventeenth_snapshot(data)
+
+      if is_nil(snapshot.reference) or
+           SeventeenthReference.current?(snapshot.reference, snapshot.origin),
+         do: {:ok, snapshot},
+         else: {:error, :reference_origin}
     end
   end
 
@@ -126,6 +138,29 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp exact_origin(data, {:sixteenth, origin}) do
     if SixteenthApproach.active(data) == origin, do: :ok, else: {:error, :pittoning_changed}
+  end
+
+  defp exact_origin(data, {:seventeenth, origin, nil, nil}) do
+    with :ok <- exact_origin(data, {:sixteenth, origin}) do
+      if is_nil(SeventeenthReference.active(data)), do: :ok, else: {:error, :reference_changed}
+    end
+  end
+
+  defp exact_origin(data, {:seventeenth, origin, reference, source}) do
+    case seventeenth_snapshot(data) do
+      %{origin: ^origin, reference: ^reference, source: ^source} -> :ok
+      %{origin: other} when other != origin -> {:error, :pittoning_changed}
+      %{reference: other} when other != reference -> {:error, :reference_changed}
+      _ -> {:error, :holding_source_changed}
+    end
+  end
+
+  defp seventeenth_snapshot(%{"scope" => scope, "lanes" => lanes} = data) do
+    %{
+      origin: SixteenthApproach.active(data),
+      reference: SeventeenthReference.active(data),
+      source: get_in(lanes, [scope, "fountain"])
+    }
   end
 
   defp turn_due(nil, _now), do: :unchanged
