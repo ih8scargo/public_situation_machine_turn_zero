@@ -6,8 +6,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
   TF and PENDING UN-BUTTONING read the same material without changing its Standing.
   """
 
-  alias PublicSituationMachineTurnZero.{PubSub, Repo}
-  alias PublicSituationMachineTurnZero.Architecture.{NinthConjoint, Record}
+  alias PublicSituationMachineTurnZero.{Grounding, PubSub, Repo}
+  alias PublicSituationMachineTurnZero.Architecture.{FifteenthContraption, NinthConjoint, Record}
   alias __MODULE__.{Authorship, Passage}
 
   @version "tenth-ordinary-material/1"
@@ -43,13 +43,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
       else: {:error, :pocketing}
   end
 
+  def command_fifteenth(owner, :ft, %{"action" => "furnish"} = command, pose, grounding_revision) do
+    if Passage.elected?(pose),
+      do: transact(owner, :ft, command, {:fifteenth, pose, grounding_revision}),
+      else: {:error, :pocketing}
+  end
+
+  def command_fifteenth(_, _, _, _, _), do: {:error, :unauthorized}
+
   defp transact(owner, :ft, %{"action" => action, "expected" => expected} = command, context)
        when is_binary(expected) or is_integer(expected) do
     with {revision, ""} <- Integer.parse(to_string(expected)),
          {:ok, %Record{lock_version: ^revision} = previous} <- fetch(owner),
          {:ok, next} <- authorize(previous.standing, action, command, context),
-         :ok <- save(previous, next) do
+         :ok <- persist(previous, next, context) do
       Phoenix.PubSub.broadcast(PubSub, topic(previous.id), :tenth_material_changed)
+      if match?({:fifteenth, _, _}, context), do: Grounding.announce_restep(owner)
       read(owner)
     else
       {:ok, %Record{}} -> {:error, :stale}
@@ -59,6 +68,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
   end
 
   defp transact(_owner, _role, _command, _context), do: {:error, :unauthorized}
+
+  defp persist(previous, next, {:fifteenth, _, grounding_revision}) do
+    Repo.transaction(fn ->
+      witness = get_in(next, ["standing", "contraption"])
+
+      with {:ok, closure} <-
+             Grounding.close_from_restep(previous.id, grounding_revision, witness),
+           :ok <-
+             save(previous, put_in(next, ["standing", "contraption", "valveClosure"], closure)) do
+        :saved
+      else
+        {:error, reason} -> Repo.rollback(reason)
+      end
+    end)
+    |> case do
+      {:ok, :saved} -> :ok
+      {:error, _} = error -> error
+    end
+  end
+
+  defp persist(previous, next, _context), do: save(previous, next)
+
+  defp authorize(
+         %{"draft" => %{"term" => term, "material" => material} = draft, "phase" => phase} =
+           previous,
+         "furnish",
+         %{"term" => term, "material" => material},
+         {:fifteenth, pose, _grounding_revision}
+       )
+       when phase in ["staging", "confirmed"] do
+    with {:ok, crossing} <- Passage.witness(draft, pose),
+         {:ok, contact} <- FifteenthContraption.witness(draft),
+         {:ok, next} <- qualify(previous, draft, crossing) do
+      {:ok, put_in(next, ["standing", "contraption"], contact)}
+    end
+  end
+
+  defp authorize(_previous, _action, _command, {:fifteenth, _, _}),
+    do: {:error, :unrelated}
 
   defp authorize(previous, action, command, :historical), do: advance(previous, action, command)
 

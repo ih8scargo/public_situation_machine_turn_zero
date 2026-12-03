@@ -1,6 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Grounding.Operation do
   @moduledoc false
 
+  alias PublicSituationMachineTurnZero.Architecture.FifteenthContraption
   alias PublicSituationMachineTurnZero.Grounding.{Program, Resources}
 
   @period 1_250
@@ -20,7 +21,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
 
   def initial, do: %{"scope" => nil, "lanes" => %{"personal" => @empty, "work" => @empty}}
 
-  def readback(%{"scope" => scope, "lanes" => lanes}, revision) do
+  def readback(%{"scope" => scope, "lanes" => lanes} = data, revision) do
     lane = Map.get(lanes, scope, @empty)
 
     lane
@@ -28,6 +29,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
     |> Map.put("revision", revision)
     |> Map.put("scope", scope)
     |> Map.put("scopes", Resources.scopes())
+    |> Map.put("pedalClosure", if(scope, do: lane["pedalClosure"], else: data["pedalClosure"]))
   end
 
   def advance(data, %{"action" => "ground", "scope" => scope}, _now) do
@@ -46,6 +48,46 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
   def advance(%{"scope" => scope} = data, command, now) do
     with {:ok, lane} <- change(data["lanes"][scope], scope, command, now) do
       {:ok, put_in(data, ["lanes", scope], lane)}
+    end
+  end
+
+  def close_from_restep(
+        %{"scope" => scope} = data,
+        %{"appointedContact" => contact, "originatingTerm" => term, "originatingSource" => source}
+      )
+      when is_binary(term) and byte_size(term) > 0 and is_binary(source) and byte_size(source) > 0 do
+    case FifteenthContraption.terminal_contact(FifteenthContraption.authority()) do
+      {:ok, %{"appointedContact" => ^contact}} ->
+        record_closure(data, scope, contact, term, source)
+
+      _ ->
+        {:error, :pedal_contact}
+    end
+  end
+
+  def close_from_restep(_data, _witness), do: {:error, :pedal_contact}
+
+  defp record_closure(data, scope, contact, term, source) do
+    lane = if scope, do: get_in(data, ["lanes", scope]), else: @empty
+    lockings = lane["lockings"]
+
+    record = %{
+      "term" => term,
+      "source" => source,
+      "contact" => contact,
+      "valve" => "groundward:selectioning-valve",
+      "scope" => scope,
+      "incomingBefore" => lockings["incoming"],
+      "incomingAfter" => false,
+      "outgoing" => lockings["outgoing"],
+      "receipt" => nil
+    }
+
+    if scope do
+      next = lane |> Map.put("pedalClosure", record) |> put_in(["lockings", "incoming"], false)
+      {:ok, put_in(data, ["lanes", scope], next), record}
+    else
+      {:ok, Map.put(data, "pedalClosure", record), record}
     end
   end
 

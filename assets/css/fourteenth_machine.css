@@ -234,3 +234,68 @@
 .fourteenth-gauge-section { width:min(100%, 23rem); }
 
 .fourteenth-two-cross { stroke:#f1d8a3; stroke-width:1.5; stroke-dasharray:3 5; }
+
+.fifteenth-disc { cursor:pointer; }
+.fifteenth-disc:focus-visible { outline:none; }
+.fifteenth-disc-thread { stroke:#709a8b; stroke-width:2.5; }
+.fifteenth-disc-shell { fill:#294946; stroke:#b2cdb7; stroke-width:2; }
+.fifteenth-disc-center { fill:#f7e0ae; }
+.fifteenth-disc-selected,
+.fifteenth-disc:focus-visible .fifteenth-disc-shell,
+.fifteenth-disc:hover .fifteenth-disc-shell { fill:#786a42; stroke:#ffdf9e; stroke-width:3; }
+.fifteenth-disc:focus-visible .fifteenth-disc-thread { stroke:#ffdf9e; }
+.fifteenth-toy-stations {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));
+  gap:.35rem;
+  margin:.5rem 0 1rem;
+  padding:0;
+  list-style:none;
+}
+.fifteenth-toy-stations button {
+  inline-size:100%;
+  min-block-size:44px;
+  text-align:start;
+}
+.fifteenth-measurements {
+  display:grid;
+  grid-template-columns:max-content 1fr;
+  gap:.12rem .8rem;
+  margin:.7rem 0;
+}
+.fifteenth-measurements dt { color:#b3d5bd; }
+.fifteenth-measurements dd { overflow-wrap:anywhere; }
+.fifteenth-section-backplate { fill:#132c32; }
+.fifteenth-world-path {
+  stroke:#9ec5b9;
+  stroke-width:1.6;
+  fill:none;
+  stroke-linejoin:round;
+  vector-effect:non-scaling-stroke;
+}
+.fifteenth-world-path[data-part="projectioning-cross"] { stroke:#9ee2c3; }
+.fifteenth-world-path[data-part="table-gap"],
+.fifteenth-world-path[data-part="contraption-line"],
+.fifteenth-world-path[data-part="restep-pedal"] { stroke:#ffe0a1; stroke-width:2.5; }
+.fifteenth-world-path[data-part="table-camera"] { stroke:#d8e8ba; stroke-dasharray:5 4; }
+.fifteenth-world-path[data-part="human-regarding-ray"] { stroke:#8ec2e4; stroke-dasharray:8 5; }
+.fifteenth-world-path[data-part="projectioning-light"] { stroke:#e9a989; stroke-dasharray:2 5; }
+.fifteenth-camera-mark { fill:#f3eeba; stroke:#3b5951; stroke-width:1.5; }
+.fifteenth-geometry-label {
+  fill:#fff0d1;
+  stroke:#132c32;
+  stroke-width:3px;
+  paint-order:stroke;
+  font:550 16px/1.15 system-ui,sans-serif;
+}
+.fifteenth-gauge-office { margin:1rem 0; }
+.fifteenth-gauge-office summary { font-weight:650; cursor:pointer; }
+#fifteenth-gauge-comparison {
+  display:block;
+  inline-size:min(100%,22.5rem);
+  block-size:auto;
+  margin:.4rem 0;
+  border:1px solid #688e81;
+}
+.fifteenth-gauge-actual { fill:none; stroke:#e7bd80; stroke-width:3; }
+.fifteenth-gauge-projected { fill:none; stroke:#acdecd; stroke-width:2; stroke-dasharray:5 3; }

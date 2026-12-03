@@ -5,6 +5,8 @@ import {
 } from "../../../docs/architecture/inspectioning/one-working-machine/fourteenth-geometry.mjs"
 import {fountainGaugeGeometry} from "../../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 import {fourteenthAccount} from "../../../docs/architecture/inspectioning/one-working-machine/fourteenth-relationings.mjs"
+import {composeFifteenthTheatre} from "../../../docs/architecture/inspectioning/one-working-machine/fifteenth-theatre.mjs"
+import {fifteenthOffices} from "./fifteenth-appliance"
 
 const repository = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/"
 const sourceRevision = "0c60b2060dbafde7f9c3eb10f46922f3256a1902"
@@ -13,7 +15,7 @@ const size = 600
 const center = size / 2
 const half = 243
 const radius = half * .9
-const theatre = composeFourteenthGeometry().theatre
+const theatre = composeFifteenthTheatre(composeFourteenthGeometry().theatre)
 const rooms = theatre.doors
 const roomStart = rooms[0].angle
 const radians = degrees => degrees * Math.PI / 180
@@ -195,6 +197,8 @@ function parseMaterial() {
 }
 
 export const FourteenthMachine = {
+  ...fifteenthOffices,
+
   mounted() {
     this.app = this.el.closest("#human-machine")
     this.root = this.el.querySelector("#fourteenth-opening")
@@ -214,6 +218,7 @@ export const FourteenthMachine = {
     this.reading = null
     const accounting = fourteenthAccount(this.snapshot.things)
     this.stations = new Map(accounting.things.map(thing => [thing.thing, thing]))
+    this.prepareFifteenth()
     this.click = event => {
       if (this.suppressPointerClick && event.detail !== 0) {
         this.suppressPointerClick = false
@@ -248,7 +253,9 @@ export const FourteenthMachine = {
 
   reconnected() {
     this.pending = false
+    this.fifteenthPending = false
     this.sync("read")
+    if (this.rehearsal) this.requestContraption("read")
   },
 
   destroyed() {
@@ -289,8 +296,10 @@ export const FourteenthMachine = {
   },
 
   reader(kind, subject = null, focus = true) {
+    const hadToyBox = this.toyIsVisible()
     this.reading = this.reading?.kind === kind && this.reading.subject === subject
       ? null : {kind, subject}
+    if (hadToyBox || this.toyIsVisible()) this.draw()
     this.refreshReader()
     if (focus && this.reading) this.readback.querySelector("h2")?.focus({preventScroll:true})
   },
@@ -312,12 +321,18 @@ export const FourteenthMachine = {
       case "pan": this.reader("pan"); break
       case "gauge-step":
         this.gaugeAddress = Math.max(0, Math.min(24, this.gaugeAddress + Number(action.step)))
+        if (this.rehearsal) this.draw()
         this.refreshReader()
         this.readback.querySelector(`[data-fourteenth-action="gauge-step"][data-step="${action.step}"]`)?.focus({preventScroll:true})
         break
       case "diorama": this.regardDiorama(true); break
       case "poof": this.sync("poof", this.pose.room, this.pose.room === "ROOMING/01" ? "fashion" : "return-theatre"); break
       case "silent-return": this.reader(this.reading?.kind, this.reading?.subject, false); break
+      case "toybox": this.openToyBox(); break
+      case "toy-station": this.selectToy(action.office, action.address); break
+      case "contraption-camera": this.regardContraption(); break
+      case "contraption": this.requestContraption("start"); break
+      case "contraption-step": this.requestContraption(action.step); break
       case "alcove": this.reader("story", "quiet"); break
       case "sitting": this.reader("story", "sitting"); break
       case "historical-card": this.reader("story", action.notice); break
@@ -356,7 +371,7 @@ export const FourteenthMachine = {
 
   keys(event) {
     if (event.key === "Enter" || event.key === " ") {
-      if (event.target.matches(".fourteenth-door")) {
+      if (event.target.matches(".fourteenth-door,.fifteenth-disc")) {
         event.preventDefault()
         this.use(event.target.dataset)
       }
@@ -364,6 +379,7 @@ export const FourteenthMachine = {
     }
     if (event.key === "Escape") {
       if (this.diorama) this.regardDiorama(false)
+      else if (this.rehearsal) this.requestContraption("return")
       else if (this.reading) this.reader(this.reading.kind, this.reading.subject, false)
       return
     }
@@ -377,6 +393,7 @@ export const FourteenthMachine = {
 
   hold(event) {
     this.suppressPointerClick = false
+    if (this.rehearsal) return
     if (event.button !== 0 || event.target.closest("button:not(#fourteenth-cob, #fourteenth-pull), input")) return
     const action = event.target.closest("[data-fourteenth-action]")?.dataset.fourteenthAction
     const opening = this.root.getBoundingClientRect()
@@ -420,6 +437,10 @@ export const FourteenthMachine = {
     if (!state.moved) return
     this.suppressPointerClick = true
     if (state.grip) {
+      if (this.releaseToyAt(this.cob)) {
+        this.paintCob()
+        return
+      }
       if (this.pose.phase === "within" && this.selectDoorAt(event.clientX, event.clientY)) return
       const [x,y] = this.cob.map(value => value - center)
       if (Math.hypot(x,y) >= radius && Math.abs(x) > half/2 && Math.abs(y) > half/2) {
@@ -471,8 +492,8 @@ export const FourteenthMachine = {
 
   draw() {
     const active = this.pose.phase
-    const title = active === "within"
-      ? "Standing FROM WITHIN the octagonal Theatre comparison"
+    const title = this.rehearsal ? "RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION"
+      : active === "within" ? "Standing FROM WITHIN the octagonal Theatre comparison"
       : "Centered NINTH · XT TOWARD YT"
     const titleNode = svg("title", {id:"fourteenth-aperture-title"}, [document.createTextNode(title)])
     this.scene.replaceChildren(titleNode)
@@ -485,14 +506,19 @@ export const FourteenthMachine = {
     canvas.append(svg("rect", {x:center-half, y:center-half, width:half*2, height:half*2, class:"fourteenth-square"}))
     canvas.append(svg("circle", {cx:center, cy:center, r:radius, class:"fourteenth-circle"}))
     const inside = svg("g", {"clip-path":"url(#fourteenth-circle)"})
-    if (active === "within") {
-      this.geometry = composeFourteenthGeometry({phase:"within",snapshot:this.snapshot})
-      this.drawRooms(inside)
-    } else this.drawFourteenth(inside)
-    lowerRibbon(inside, this.geometry)
+    if (this.rehearsal) {
+      this.drawContraption(inside)
+    } else {
+      if (active === "within") {
+        this.geometry = composeFourteenthGeometry({phase:"within",snapshot:this.snapshot})
+        this.drawRooms(inside)
+      } else this.drawFourteenth(inside)
+      lowerRibbon(inside, this.geometry)
+    }
     canvas.append(inside)
     canvas.append(svg("circle",{cx:center,cy:center,r:radius, class:"fourteenth-rim"}))
     this.drawWedges(canvas)
+    this.drawToyBox(canvas)
     this.scene.append(canvas)
   },
 
@@ -577,6 +603,8 @@ export const FourteenthMachine = {
       layer.append(group)
     }
     layer.append(label(center, 211, "FROM WITHIN", "fourteenth-room-label"))
+    layer.setAttribute("data-fifteenth-envelope", String(theatre.nativeCommonEnvelope))
+    layer.setAttribute("data-inherited-conflicts",JSON.stringify(theatre.inheritedConflicts.map(row => row.id ?? row)))
   },
 
   drawWedges(canvas) {
@@ -593,6 +621,10 @@ export const FourteenthMachine = {
   refreshActions() {
     const active = this.pose.phase
     const actions = []
+    if (this.rehearsal) {
+      this.actions.replaceChildren()
+      return
+    }
     if (this.diorama) {
       actions.push(button("leave-diorama", "Return from Diorama"))
       actions.push(button("diorama-rail","Regard this Thing’s RAIL LINE"))
@@ -659,6 +691,12 @@ export const FourteenthMachine = {
     const heading = title => children.push(element("h2", {tabindex:"-1"}, title))
     const notice = text => children.push(element("p", {}, text))
     const source = (href, text = "Exact source") => children.push(element("a", {href, target:"_blank", rel:"noopener"}, text))
+    if (this.fifteenthReader(reading, children, {heading,notice,source,button,element})) {
+      if (reading.kind !== "contraption")
+        children.push(button("silent-return", "Return to Regarding"))
+      this.readback.replaceChildren(...children)
+      return
+    }
     if (reading.kind === "question") {
       heading("What is available FROM HERE?")
       notice(this.announcement())
@@ -685,6 +723,7 @@ export const FourteenthMachine = {
     }
     if (reading.kind === "rail") {
       heading("RAIL LINE · Particular Stationings")
+      children.push(button("toybox","Open the Toy Box of Affordmentings",{id:"fifteenth-open-toy-box"}))
       const field = element("input", {type:"search", placeholder:"Find an inherited Thing", "aria-label":"Find an inherited Thing"})
       const results = element("ul", {class:"fourteenth-stations"})
       this.populateStations(results, "")

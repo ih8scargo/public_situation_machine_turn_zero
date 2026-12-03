@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Fifteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-fifteen.md) furnishes the continuing RE-STEP Contraption, invariant Camera and source-bound Toy Box. [Signed Camera plate](fifteenth-contraption.svg) · [Toy Box and Theatre](fifteenth-toy-box.md) · [Fifteenth protection](../../constitutional-invariants/fifteenth-protection-register.json)
+
 [Fourteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-fourteen.md) follows the composed private Machine AT REST, canonical postures, source-directed Rail, signed A/B and independent refusals. [Fourteenth protection](../../constitutional-invariants/fourteenth-protection-register.json) · [Composed signed geometry](fourteenth-geometry.md) · [THIS ONE OSCILLATIONING AIRINESS GAUGE](fourteenth-gauge.md) · [Gauge plate](fourteenth-gauge.svg)
 
 [Show us what the WEDGING affords](second-appliance-aligning/README.md) opens the Second Constitutional Appliance Aligning-Menting, its fourteen geometrical plates and directed constituent account. Engineering STOP remains standing.

@@ -100,12 +100,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   end
 
   defp reply(socket, command) do
-    case TenthMaterial.command_fourteenth(
-           socket.assigns.material_owner,
-           socket.assigns.material_role,
-           command,
-           socket.assigns[:fourteenth_pose]
-         ) do
+    case run_command(socket, command) do
       {:ok, state} ->
         {:noreply,
          assign(socket,
@@ -115,9 +110,34 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
          )}
 
       {:error, reason} ->
-        socket = if reason == :stale, do: refresh(socket), else: socket
+        socket =
+          case reason do
+            :stale -> refresh(socket)
+            :grounding_stale -> PublicSituationMachineTurnZeroWeb.FountainPanel.refresh(socket)
+            _ -> socket
+          end
+
         {:noreply, assign(socket, :material_notice, notice(reason))}
     end
+  end
+
+  defp run_command(socket, %{"action" => "furnish"} = command) do
+    TenthMaterial.command_fifteenth(
+      socket.assigns.material_owner,
+      socket.assigns.material_role,
+      command,
+      socket.assigns[:fourteenth_pose],
+      get_in(socket.assigns.fountain_state || %{}, ["revision"])
+    )
+  end
+
+  defp run_command(socket, command) do
+    TenthMaterial.command_fourteenth(
+      socket.assigns.material_owner,
+      socket.assigns.material_role,
+      command,
+      socket.assigns[:fourteenth_pose]
+    )
   end
 
   attr :state, :map, required: true
@@ -333,6 +353,17 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
         The COB holds View B TOWARD View A in a CLASP. The same TERM retains its source and
         received Back Plane after the private computational passage.
       </p>
+      <p
+        :if={get_in(@standing || %{}, ["contraption", "appointedContact"])}
+        id="machine-fifteenth-contact"
+        data-course={Jason.encode!(@standing["contraption"]["crossCourse"])}
+        data-contact={Jason.encode!(@standing["contraption"]["appointedContact"]["point"])}
+        data-valve-closed={to_string(!@standing["contraption"]["valveClosure"]["incomingAfter"])}
+        data-term={@standing["term"]}
+      >
+        The finite RE-STEP pedal reaches its appointed Seat Pan contact. The
+        Groundward Selectioning Valve is closed for this computational RE-STEP.
+      </p>
       <p :if={@notice} id="machine-material-notice" role="status">{@notice}</p>
 
       <div
@@ -470,6 +501,13 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   defp notice(:field_source), do: "Refused an unregistered originating Thing."
   defp notice(:region), do: "Appoint a region on the registered Projectioning Cross."
   defp notice(:pocketing), do: "Refused without the elected and particularized ROOMING opening."
+
+  defp notice(:pedal_contact),
+    do:
+      "The particular pedal missed its appointed finite receiving contact. The Valve and prior B are held."
+
+  defp notice(:grounding_stale),
+    do: "Groundward Standing changed. Regard its current Valve before another RE-STEP."
 
   defp notice(:seam),
     do: "Refused outside the appointed directed SEAM operation. The prior B continues."

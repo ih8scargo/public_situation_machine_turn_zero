@@ -48,6 +48,36 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   def command(_owner, _role, _command), do: {:error, :unauthorized}
 
   @doc false
+  def close_from_restep(owner, expected, witness) when is_integer(expected) do
+    with true <- Repo.in_transaction?(),
+         {:ok, id} <- owner_id(owner) do
+      row = locked(id)
+      revision = if row, do: row.revision, else: 0
+
+      if revision == expected do
+        data = if row, do: row.standing, else: Operation.initial()
+
+        with {:ok, next, contact} <- Operation.close_from_restep(data, witness) do
+          saved = save(row, id, next, revision + 1, DateTime.utc_now())
+          {:ok, Map.put(contact, "revision", saved.revision)}
+        end
+      else
+        {:error, :grounding_stale}
+      end
+    else
+      false -> {:error, :pedal_contact}
+      {:error, _} = error -> error
+    end
+  end
+
+  def close_from_restep(_, _, _), do: {:error, :grounding_stale}
+
+  @doc false
+  def announce_restep(owner) do
+    with {:ok, id} <- owner_id(owner), do: notify(id)
+  end
+
+  @doc false
   def run_due(%DateTime{} = now) do
     if enabled?() do
       due =

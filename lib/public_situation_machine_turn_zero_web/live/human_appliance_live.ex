@@ -1,7 +1,11 @@
 defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   use Phoenix.LiveView, log: false
 
-  alias PublicSituationMachineTurnZero.Architecture.{Composition, NinthConjoint}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    Composition,
+    FifteenthContraption,
+    NinthConjoint
+  }
 
   alias PublicSituationMachineTurnZeroWeb.{
     FountainPanel,
@@ -27,6 +31,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         snapshot: snapshot,
         ordinary: true,
         fourteenth_pose: %{phase: :rest, room: nil},
+        fifteenth_rehearsal: FifteenthContraption.inactive(),
         gallery: HumanApplianceGallery.initial(),
         geometry_register: geometry_register(NinthConjoint.geometry())
       )
@@ -81,6 +86,32 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   def handle_event("fourteenth_pose", _params, socket),
     do: {:reply, %{ok: false, pose: socket.assigns.fourteenth_pose}, socket}
+
+  def handle_event("fifteenth_rehearsal", %{"action" => action}, socket) do
+    current = socket.assigns.fifteenth_rehearsal
+
+    material =
+      if socket.assigns.material_role == :tf,
+        do: get_in(socket.assigns.material_state || %{}, ["standing"]),
+        else: TenthMaterialPanel.current(socket.assigns.material_state)
+
+    result =
+      if socket.assigns.ordinary,
+        do: FifteenthContraption.advance(current, action, material),
+        else: {:error, :pose}
+
+    case result do
+      {:ok, next} ->
+        {:reply, FifteenthContraption.readback(next, true),
+         assign(socket, :fifteenth_rehearsal, next)}
+
+      {:error, _} ->
+        {:reply, FifteenthContraption.readback(current, false), socket}
+    end
+  end
+
+  def handle_event("fifteenth_rehearsal", _, socket),
+    do: {:reply, FifteenthContraption.readback(socket.assigns.fifteenth_rehearsal, false), socket}
 
   def handle_event(event, params, socket)
       when event in [
