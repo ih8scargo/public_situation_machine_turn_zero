@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Sixteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-sixteen.md) carries the registered Approach and signed walking comparisons into one ordinary aperture. [Origin and body](sixteenth-origin-body.svg) · [Walking and incidence](sixteenth-walking-incidence.svg) · [Exterior Stands and cards](sixteenth-offices.md)
+
 [Fifteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-fifteen.md) furnishes the continuing RE-STEP Contraption, invariant Camera and source-bound Toy Box. [Signed Camera plate](fifteenth-contraption.svg) · [Toy Box and Theatre](fifteenth-toy-box.md) · [Fifteenth protection](../../constitutional-invariants/fifteenth-protection-register.json)
 
 [Fourteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-fourteen.md) follows the composed private Machine AT REST, canonical postures, source-directed Rail, signed A/B and independent refusals. [Fourteenth protection](../../constitutional-invariants/fourteenth-protection-register.json) · [Composed signed geometry](fourteenth-geometry.md) · [THIS ONE OSCILLATIONING AIRINESS GAUGE](fourteenth-gauge.md) · [Gauge plate](fourteenth-gauge.svg)

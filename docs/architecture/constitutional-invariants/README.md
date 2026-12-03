@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Sixteenth Constitutional COMPOSEMENTING](round-sixteen.md) registers the originating PITTONING and paired Observationing through the constituted Phoenix aperture. [Protection Register](sixteenth-protection-register.json)
+
 [Thirteenth Constitutional COMPOSEMENTING](round-thirteen.md) furnishes the Fountain, separate LOCKINGS, retained Harbor, finite local Holdings and reciprocal Table Back Plane. [FOUNTAIN-01–12](thirteenth-protection-register.json) · [Actual Using and verification](round-thirteen-verification.md)
 
 [Twelfth Constitutional COMPOSEMENTING](round-twelve.md) furnishes the signed same-square COB passage and protects native A-to-B material custody. [VAMP-01–08](twelfth-protection-register.json) · [Actual Using and verification](round-twelve-verification.md)

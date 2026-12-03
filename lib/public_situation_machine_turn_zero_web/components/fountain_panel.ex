@@ -70,10 +70,11 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
         editing: assigns.role == :ft && assigns.state != nil,
         standing_form: assigns.form || appointment_form(),
         ground_form: to_form(%{"scope" => state["scope"]}),
+        pittoning_form: to_form(%{"file" => nil, "bearing" => "XT TOWARD YT"}),
         reading:
           Map.take(
             state,
-            ~w(revision scope poofed fountain folder lockings gauge alongside harbor holding earlierHoldings trace)
+            ~w(revision scope poofed fountain folder lockings gauge alongside harbor holding earlierHoldings trace approach pittoning earlierPittonings fileChoices)
           )
       )
 
@@ -140,10 +141,10 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
           prompt="Choose a provided resource structure"
           required
         />
-        <button type="submit" id="fountain-ground">Appoint FROM</button>
+        <button type="submit" id="fountain-ground">Open Folder File</button>
       </.form>
       <details :if={@editing && @folder} id="fountain-ground-switch" class="fountain-leaf">
-        <summary>Change Groundward purchase</summary>
+        <summary>Choose another Folder File</summary>
         <.form
           for={@ground_form}
           id="fountain-scope-switch-form"
@@ -159,12 +160,65 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
             options={options(@state["scopes"])}
             required
           />
-          <button type="submit" id="fountain-switch-ground">Appoint FROM</button>
+          <button type="submit" id="fountain-switch-ground">Open Folder File</button>
         </.form>
       </details>
       <p :if={@folder} id="fountain-ground-standing" data-folder={@folder["id"]}>
         {@folder["label"]} · <span id="fountain-scope-standing">{scope_label(@state["scope"])}</span>
       </p>
+      <details :if={@state["approach"]} id="fountain-approach" class="fountain-leaf">
+        <summary>ZERO and ONE · THERE-HERE ENGAGEMENTING</summary>
+        <div class="fountain-leaf-content">
+          <p>T · H · E · Opening FROM ZERO TOWARD ONE.</p>
+          <p
+            :if={@state["pittoning"]}
+            id="fountain-pittoning-standing"
+            data-appointment={@state["pittoning"]["id"]}
+          >
+            Appointed FROM {@state["pittoning"]["folder"]["label"]} · {@state["pittoning"]["file"][
+              "label"
+            ]} · {@state["pittoning"]["bearing"]}
+          </p>
+          <p :if={is_nil(@state["pittoning"])} id="fountain-pittoning-prepared">
+            Prepared at the sacral PITTONING. If you wish, choose a particular File File and appoint FROM it.
+          </p>
+          <.form
+            :if={@editing && @state["fileChoices"] != []}
+            for={@pittoning_form}
+            id="fountain-pittoning-form"
+            phx-submit="fountain_appoint_pittoning"
+            class="fountain-inline"
+          >
+            <input type="hidden" name="expected" value={@state["revision"]} />
+            <.input
+              field={@pittoning_form[:file]}
+              id="fountain-pittoning-file"
+              type="select"
+              label="File File"
+              options={options(@state["fileChoices"])}
+              prompt="Choose a registered File File"
+              required
+            />
+            <.input
+              field={@pittoning_form[:bearing]}
+              id="fountain-pittoning-bearing"
+              type="select"
+              label="Appointed Bearinging"
+              options={["XT TOWARD YT", "OVER ACROSS"]}
+              required
+            />
+            <button type="submit" id="fountain-pittoning-appoint">Appoint PITTONING</button>
+          </.form>
+          <details :if={@state["earlierPittonings"] != []} id="fountain-pittoning-ancestry">
+            <summary>Earlier appointed Standings</summary>
+            <ol>
+              <li :for={record <- @state["earlierPittonings"]} id={"fountain-origin-" <> record["id"]}>
+                {record["folder"]["label"]} · {record["file"]["label"]} · {record["bearing"]}
+              </li>
+            </ol>
+          </details>
+        </div>
+      </details>
       <p :if={@notice} id="fountain-refusal" role="status">{@notice}</p>
       <div :if={@poofed} id="fountain-two">
         <p id="fountain-poof-standing" role="status">
@@ -701,6 +755,12 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
     do: "This reciprocal Regarding has no Groundward command authority."
 
   defp refusal(:resource), do: "That resource is outside the appointed private authority."
+
+  defp refusal(:pittoning_file),
+    do: "Choose a registered File File directly within the current Folder File."
+
+  defp refusal(:pittoning_bearing), do: "Choose a registered Groundward Bearinging."
+  defp refusal(:same_pittoning), do: "This exact Groundward Standing continues."
   defp refusal(:held_capability), do: "That resource has no appointed callable capability."
 
   defp refusal(:incoming_closed),

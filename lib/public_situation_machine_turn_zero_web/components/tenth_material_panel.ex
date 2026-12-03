@@ -114,6 +114,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           case reason do
             :stale -> refresh(socket)
             :grounding_stale -> PublicSituationMachineTurnZeroWeb.FountainPanel.refresh(socket)
+            :pittoning_changed -> PublicSituationMachineTurnZeroWeb.FountainPanel.refresh(socket)
             _ -> socket
           end
 
@@ -121,22 +122,13 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
     end
   end
 
-  defp run_command(socket, %{"action" => "furnish"} = command) do
-    TenthMaterial.command_fifteenth(
+  defp run_command(socket, command) do
+    TenthMaterial.command_sixteenth(
       socket.assigns.material_owner,
       socket.assigns.material_role,
       command,
       socket.assigns[:fourteenth_pose],
       get_in(socket.assigns.fountain_state || %{}, ["revision"])
-    )
-  end
-
-  defp run_command(socket, command) do
-    TenthMaterial.command_fourteenth(
-      socket.assigns.material_owner,
-      socket.assigns.material_role,
-      command,
-      socket.assigns[:fourteenth_pose]
     )
   end
 
@@ -194,6 +186,11 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
       <details :if={@state} id="machine-grounding-folder">
         <summary>GROUNDING EN-STANDING-MENTING Folder</summary>
         <p>Registered Chair furnishing · <code>{Authorship.field_source()}</code></p>
+        <p :if={@state["fashioningGrounding"]} id="machine-draft-pittoning">
+          Fashioning FROM {@state["fashioningGrounding"]["file"]["label"]} · {@state[
+            "fashioningGrounding"
+          ]["bearing"]}
+        </p>
         <dl :if={@standing} id="machine-grounding-source" data-term={@standing["term"]}>
           <dt>Qualified TERM</dt><dd>{@standing["term"]}</dd>
           <dt>Original source</dt><dd>{@standing["source"]}</dd>
@@ -201,6 +198,12 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           <dt>Authored material</dt><dd class="whitespace-pre-wrap">{@standing["text"]}</dd>
           <dt :if={@standing["wedging"]}>Original WEDGING locality</dt>
           <dd :if={@standing["wedging"]}>{numbers(@standing["wedging"]["anchor"])}</dd>
+          <dt :if={@standing["grounding"]}>Originating appointed File File</dt>
+          <dd :if={@standing["grounding"]} id="machine-consequent-pittoning">
+            {@standing["grounding"]["appointment"]["file"]["label"]} · {@standing["grounding"][
+              "appointment"
+            ]["bearing"]}
+          </dd>
         </dl>
       </details>
       <.form
@@ -508,6 +511,10 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
 
   defp notice(:grounding_stale),
     do: "Groundward Standing changed. Regard its current Valve before another RE-STEP."
+
+  defp notice(:pittoning_changed),
+    do:
+      "The draft holds an earlier PITTONING. You may retain it for Regarding or withdraw the draft and Fashion FROM the new appointment."
 
   defp notice(:seam),
     do: "Refused outside the appointed directed SEAM operation. The prior B continues."

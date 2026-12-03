@@ -10,7 +10,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
   alias PublicSituationMachineTurnZero.Architecture.NinthConjoint
-  alias __MODULE__.{Operation, Standing}
+  alias __MODULE__.{Operation, SixteenthApproach, Standing}
 
   def enabled?, do: NinthConjoint.enabled?()
 
@@ -48,29 +48,21 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   def command(_owner, _role, _command), do: {:error, :unauthorized}
 
   @doc false
-  def close_from_restep(owner, expected, witness) when is_integer(expected) do
-    with true <- Repo.in_transaction?(),
-         {:ok, id} <- owner_id(owner) do
-      row = locked(id)
-      revision = if row, do: row.revision, else: 0
-
-      if revision == expected do
-        data = if row, do: row.standing, else: Operation.initial()
-
-        with {:ok, next, contact} <- Operation.close_from_restep(data, witness) do
-          saved = save(row, id, next, revision + 1, DateTime.utc_now())
-          {:ok, Map.put(contact, "revision", saved.revision)}
-        end
-      else
-        {:error, :grounding_stale}
-      end
-    else
-      false -> {:error, :pedal_contact}
-      {:error, _} = error -> error
+  def capture_pittoning(owner, expected) do
+    with {:ok, _, _, data} <- lock_revision(owner, expected) do
+      {:ok, SixteenthApproach.active(data)}
     end
   end
 
-  def close_from_restep(_, _, _), do: {:error, :grounding_stale}
+  @doc false
+  def close_from_restep(owner, expected, witness, origin \\ :fifteenth) do
+    with {:ok, row, id, data} <- lock_revision(owner, expected),
+         :ok <- exact_origin(data, origin),
+         {:ok, next, contact} <- Operation.close_from_restep(data, witness) do
+      saved = save(row, id, next, expected + 1, DateTime.utc_now())
+      {:ok, Map.put(contact, "revision", saved.revision)}
+    end
+  end
 
   @doc false
   def announce_restep(owner) do
@@ -102,13 +94,38 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     if revision == expected do
       data = if row, do: row.standing, else: Operation.initial()
 
-      case Operation.advance(data, command, now) do
+      case Operation.advance(data, Map.put(command, "expected", expected), now) do
         {:ok, next} -> save(row, id, next, revision + 1, now)
         {:error, reason} -> Repo.rollback(reason)
       end
     else
       Repo.rollback(:stale)
     end
+  end
+
+  defp lock_revision(owner, expected) when is_integer(expected) do
+    with true <- Repo.in_transaction?(),
+         {:ok, id} <- owner_id(owner) do
+      row = locked(id)
+      revision = if row, do: row.revision, else: 0
+
+      if revision == expected do
+        {:ok, row, id, if(row, do: row.standing, else: Operation.initial())}
+      else
+        {:error, :grounding_stale}
+      end
+    else
+      false -> {:error, :pedal_contact}
+      {:error, _} = error -> error
+    end
+  end
+
+  defp lock_revision(_owner, _expected), do: {:error, :grounding_stale}
+
+  defp exact_origin(_data, :fifteenth), do: :ok
+
+  defp exact_origin(data, {:sixteenth, origin}) do
+    if SixteenthApproach.active(data) == origin, do: :ok, else: {:error, :pittoning_changed}
   end
 
   defp turn_due(nil, _now), do: :unchanged

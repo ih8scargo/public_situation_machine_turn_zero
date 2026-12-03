@@ -144,3 +144,7 @@ Begin with the exact Eleventh `25650d7375841c7dc54010e89cdffdff72828cb6`. At the
 ## December 3 · Thirteenth GIVE THE COB A FOUNTAIN
 
 Begin with the exact Twelfth `787be856957804af74a3c8da7da05d545326a966`. Carry Personal and workplace fixture purchase as separate scoped standings through the same upper square. Register exact programmed inputs, held and released LOCKINGS, Harbor receipt, optional Gauge, prospective Table Back Plane, fixed Seat and the unresolved native handoff support. [Thirteenth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-thirteen.md)
+
+## December 3 · Sixteenth standing toward consequences
+
+Begin from `5d84af1f19711082018fcbd3a933f8d075259af1` and the separately held Fifteenth candidate. Preserve its Table, Stationings and Pan/Valve witnesses. The [Sixteenth pre- and post-round record](../../constitutional-invariants/round-sixteen.md) binds the conjoint origin, continuing READying-Menting, signed walking comparison, existing Floor and Door, exterior cards and ordinary Observationing. Retain every measured floor and Needle obstruction through further constructioning.

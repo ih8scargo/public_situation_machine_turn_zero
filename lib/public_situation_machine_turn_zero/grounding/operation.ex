@@ -2,7 +2,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
   @moduledoc false
 
   alias PublicSituationMachineTurnZero.Architecture.FifteenthContraption
-  alias PublicSituationMachineTurnZero.Grounding.{Program, Resources}
+  alias PublicSituationMachineTurnZero.Grounding.{Program, Resources, SixteenthApproach}
 
   @period 1_250
   @empty %{
@@ -30,6 +30,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
     |> Map.put("scope", scope)
     |> Map.put("scopes", Resources.scopes())
     |> Map.put("pedalClosure", if(scope, do: lane["pedalClosure"], else: data["pedalClosure"]))
+    |> Map.put("approach", SixteenthApproach.approach())
+    |> Map.put("pittoning", lane["pittoning"])
+    |> Map.put("earlierPittonings", Map.get(lane, "earlierPittonings", []))
+    |> Map.put("fileChoices", SixteenthApproach.file_choices(lane["folder"]))
   end
 
   def advance(data, %{"action" => "ground", "scope" => scope}, _now) do
@@ -108,6 +112,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
       {:ok, %{lane | "folder" => folder}}
     end
   end
+
+  defp change(lane, scope, %{"action" => "appoint_pittoning"} = command, _now),
+    do: SixteenthApproach.appoint(lane, scope, command)
 
   defp change(lane, _scope, %{"action" => "poof"}, _now) do
     {:ok, %{lane | "poofed" => true}}

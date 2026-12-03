@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Sixteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-sixteen.md) furnishes the conjoint opening, signed walking comparison and actual Observationing through the ordinary Machine.
+
 [Thirteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-thirteen.md) brings actual bounded local computation through the private Phoenix Machine. [Ordinary Human Using and refusal witnesses](../constitutional-invariants/round-thirteen-verification.md)
 
 [Twelfth Constitutional COMPOSEMENTING](../constitutional-invariants/round-twelve.md) continues the ordinary Phoenix Machine with directional A-to-B material and the signed COB passage. [Human Using and Engineering flares](../constitutional-invariants/round-twelve-verification.md)
