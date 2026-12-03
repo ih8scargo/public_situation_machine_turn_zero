@@ -293,7 +293,7 @@ export const seventeenthRegarding = {
       }))
     }
     const letter = item?.plate ?? (item ? "J" : null)
-    layer.append(graphic("text",{x:center,y:458,class:"seventeenth-caption"},
+    layer.append(graphic("text",{x:center,y:420,class:"seventeenth-caption"},
       letter ? `${letter} · ${plateNames[letter]}` : "Exterior Gathering Stands"))
     canvas.append(layer)
   },

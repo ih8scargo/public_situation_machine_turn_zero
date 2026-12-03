@@ -95,6 +95,14 @@ async function plainRegarding(page,press) {
   await press(index);
   await press("#seventeenth-elect-lanterning");
   const lanterning = await atCard(page,"lanterning");
+  const captionFits = await lanterning.locator(".seventeenth-caption").evaluate(caption => {
+    const bounds = caption.getBBox();
+    const circle = caption.ownerSVGElement.querySelector("#fourteenth-circle circle");
+    const {cx,cy,r} = Object.fromEntries(["cx","cy","r"].map(key => [key,Number(circle.getAttribute(key))]));
+    return [bounds.x,bounds.x + bounds.width].every(x =>
+      [bounds.y,bounds.y + bounds.height].every(y => Math.hypot(x - cx,y - cy) + 2 <= r));
+  });
+  assert.ok(captionFits,"The full Lanterning title must remain legible inside the appointed circle.");
   const ray = await lanterning.locator('[data-part="human-regarding-ray"]').getAttribute("data-world-path");
   const light = await lanterning.locator('[data-part="accompanying-light"]').getAttribute("data-world-path");
   assert.notEqual(ray,light);
