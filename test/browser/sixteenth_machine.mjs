@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
+import {setTimeout as delay} from "node:timers/promises";
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const machine = new URL(process.env.SIXTEENTH_MACHINE_URL || "http://127.0.0.1:4327/machine");
@@ -132,7 +133,23 @@ async function observe(page, press, onGeometry = false) {
   assert.deepEqual(await grounding(page),fountain);
 }
 
-async function author(page, press) {
+function holdNativeFurnishing(page) {
+  let observed;
+  const waiting = new Promise(resolve => { observed = resolve; });
+  const route = page.routeWebSocket("**/live/websocket*", socket => {
+    const server = socket.connectToServer();
+    socket.onMessage(message => {
+      if (typeof message === "string" && message.includes('"material_stage_native"')) {
+        observed(() => server.send(message));
+      } else {
+        server.send(message);
+      }
+    });
+  });
+  return {route, waiting};
+}
+
+async function author(page, press, nativeFurnishing) {
   await press("#fourteenth-pull");
   await press("#fourteenth-ground");
   await page.locator("#fountain-scope").selectOption("personal");
@@ -156,9 +173,19 @@ async function author(page, press) {
   await press("#fourteenth-poof");
   await page.locator('#fourteenth-machine[data-phase="pocketing"]').waitFor();
   await press("#fourteenth-fashion");
+  const release = await Promise.race([
+    nativeFurnishing.waiting,
+    delay(10_000, null, {ref:false}).then(() => { throw new Error("Phoenix did not receive the native Seat furnishing request."); }),
+  ]);
+  assert.notEqual(await page.locator("#machine-story").getAttribute("data-in-aperture"),"true");
+  release();
+  await page.locator('#machine-story[data-in-aperture="true"]').waitFor({state:"visible"});
+  assert.equal(await page.locator("#machine-native-field").inputValue(),"seat");
   await page.locator("#machine-words").fill("Sixteenth exact ordinary Human witness");
   await press("#machine-prepare");
-  await page.locator('#machine-material-state[data-phase="staging"]').waitFor({state:"attached"});
+  await page.locator('#machine-material-state[data-phase="staging"], #machine-material-notice').first()
+    .waitFor({state:"attached"});
+  assert.equal((await material(page)).phase,"staging",await page.locator("#machine-material-notice").allTextContents());
   const retained = (await material(page)).draft;
   await press("#machine-qualify");
   await page.locator("#machine-fifteenth-contact").waitFor();
@@ -192,6 +219,8 @@ try {
   ]) {
     const context = await browser.newContext(scenario);
     const page = await context.newPage();
+    const nativeFurnishing = scenario.hasTouch ? null : holdNativeFurnishing(page);
+    if (nativeFurnishing) await nativeFurnishing.route;
     const problems = [];
     page.on("pageerror",error => problems.push(error.message));
     const press = selector => scenario.hasTouch ? page.locator(selector).tap() : page.locator(selector).click();
@@ -202,7 +231,7 @@ try {
         "THE MACHINE STANDS TOWARD THIS ONE CONSTITUTIONING HUMAN FROM HERE WITHIN THIS ONE READying-MENTING POSTURE.");
       assert.equal(await page.locator(observation).count(),0);
       await observe(page,press,true);
-      if (!scenario.hasTouch) await author(page,press);
+      if (nativeFurnishing) await author(page,press,nativeFurnishing);
       assert.deepEqual(problems,[]);
       console.log(`Sixteenth connected appliance ${scenario.viewport.width}×${scenario.viewport.height}: exact Observationing and Return${scenario.hasTouch ? "" : " with authored A / reciprocal B"}.`);
     } finally {

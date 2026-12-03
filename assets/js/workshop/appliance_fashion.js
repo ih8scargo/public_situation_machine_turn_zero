@@ -52,8 +52,9 @@ export const ApplianceFashion = {
       if (event.detail?.thing !== "seat" || this.regard() === "tf") return
       const ordinary = this.app.querySelector("#fourteenth-machine")
       if (ordinary && !(ordinary.dataset.phase === "pocketing" && ordinary.dataset.room === "ROOMING/01")) return
-      this.pushEvent("material_stage_native", {thing: "seat"})
-      this.show(event)
+      this.pushEvent("material_stage_native", {thing: "seat"}, reply => {
+        if (reply?.ready) this.show(event)
+      })
     }
     this.returnNative = () => {
       this.localOffice = null

@@ -42,22 +42,29 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   def handle_event("material_stage_native", %{"thing" => "seat"}, socket) do
     if socket.assigns.material_role == :ft &&
          Passage.elected?(socket.assigns[:fourteenth_pose]) &&
-         match?(%{"draft" => nil}, socket.assigns.material_state) do
-      fields = %{
-        "field" => "seat",
-        "name" => "THIS ONE TRAVERSALING SEAT",
-        "where" => "FROM the native Seat UP OVER ACROSS",
-        "region" => "center",
-        "wedging" => "center"
-      }
+         is_map(socket.assigns.material_state) do
+      socket =
+        if socket.assigns.material_state["draft"] do
+          socket
+        else
+          fields = %{
+            "field" => "seat",
+            "name" => "THIS ONE TRAVERSALING SEAT",
+            "where" => "FROM the native Seat UP OVER ACROSS",
+            "region" => "center",
+            "wedging" => "center"
+          }
 
-      {:noreply, assign(socket, material_form: material_form(fields), material_notice: nil)}
+          assign(socket, material_form: material_form(fields), material_notice: nil)
+        end
+
+      {:reply, %{ready: true}, socket}
     else
-      {:noreply, socket}
+      {:reply, %{ready: false}, socket}
     end
   end
 
-  def handle_event("material_stage_native", _, socket), do: {:noreply, socket}
+  def handle_event("material_stage_native", _, socket), do: {:reply, %{ready: false}, socket}
 
   def handle_event("material_prepare", %{"material" => fields, "expected" => revision}, socket)
       when is_map(fields) do
