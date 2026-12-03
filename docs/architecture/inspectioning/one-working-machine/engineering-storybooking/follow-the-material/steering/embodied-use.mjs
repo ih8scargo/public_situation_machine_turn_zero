@@ -1,10 +1,14 @@
 import {nativePocketChart, requireOriginUse, squareUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
 import {subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
-import {currentTerm, appoint, choosePocket, pocket as candidatePocket} from "./model.mjs"
+import {currentTerm, appoint, choosePocket, pocket as candidatePocket, reregard, updateTerm} from "./model.mjs"
 import {enter} from "./inhabit.mjs"
-import {reading} from "./computation.mjs"
+import {beginStringing, confirmStringing, enterStringing, reading} from "./computation.mjs"
 import {reStandCob, moveCob} from "./appliance.mjs"
-import {prepareApproach, registerTurn, selectDoor, standWithin} from "./theatre.mjs"
+import {inauguralPassage, prepareApproach, registerTurn, selectDoor, standWithin} from "./theatre.mjs"
+import {embodiedAddress} from "./assembly-comparison.mjs"
+import {sectionProfile,termProjection} from "./reservations.mjs"
+import {securedNinthMaterial} from "./ninth-material.mjs"
+import {qualifyLocalFooting, retainedOrdinaryTerms} from "./sixth-ordinary.mjs"
 import {pinnedLine, pullLabor, reappointMeasure, validatePin} from "./embodied-geometry.mjs"
 
 function originatingUse(origin, consumer) {
@@ -15,7 +19,7 @@ export function installEmbodied(state, atRest, origin) {
   const next = atRest ? {...enter(state),theatre:{...state.theatre,opened:{premise:"Expressly PRETEND AT REST"}}} : state
   return {...next, embodied: {phase: atRest ? "interior" : "closed", viewing:0, labor:null, occasions:[],
     premise: atRest ? "Expressly PRETEND AT REST · applicable inaugural exterior work presumed" : null,
-    nozzle:null, successor:null, arrivals:0, registration:originatingUse(origin,"ordinary state")}}
+    inaugural:null, nozzle:null, successor:null, arrivals:0, registration:originatingUse(origin,"ordinary state")}}
 }
 
 function change(state, values) {
@@ -52,11 +56,16 @@ export function inauguralAct(state, geometry, theatre, origin, action) {
   requireOriginUse(registration,originatingUse(origin,"ordinary interaction"),"ordinary interaction")
   requireOriginUse(theatre.originUse,registration,"ordinary Theatre interaction")
   if (phase === "exterior" && action === "puff-theatre") {
-    return record(state,"theatre-puffed","First PUFFING · Ribbon FOR Tunneling",origin.seam.id,"M06")
+    const comparison=inauguralPassage(theatre.stage,origin,state.embodied.labor)
+    if (!comparison || state.theatre.opened?.id!==comparison.pull) return state
+    return record(change(state,{inaugural:comparison}),"theatre-puffed",
+      "First PUFFING · Ribbon FOR Tunneling",origin.seam.id,"M06")
   }
   if (phase === "theatre-puffed" && action === "step-within") {
     const opening = state.embodied.occasions.at(-1)
-    return opening?.witness === origin.seam.id ?
+    const passage=inauguralPassage(theatre.stage,origin,state.embodied.labor)
+    return passage && opening?.witness === origin.seam.id &&
+      JSON.stringify(state.embodied.inaugural)===JSON.stringify(passage) && state.theatre.opened?.id===passage.pull ?
       record(enter(state),"interior","Qualified local RE-STEP · Standing FROM WITHIN",opening.id,"M06") : state
   }
   const door = theatre.gallery[viewing]
@@ -65,6 +74,7 @@ export function inauguralAct(state, geometry, theatre, origin, action) {
     // Regard may reach all eight doors. The sparse next-use path binds the current opportunity.
     if (!selected.theatre.choice?.available) return state
     const approached = prepareApproach(selected,geometry,theatre,"room")
+    if (approached.theatre.approval?.mode!=="room") return state
     return record(approached,"door-puffed","Second PUFFING · TOWARD Gallery Door",door.id,"M08")
   }
   if (phase === "door-puffed" && action === "step-groundward") {
@@ -74,23 +84,118 @@ export function inauguralAct(state, geometry, theatre, origin, action) {
   }
   if (phase === "grounded" && action === "poof-pocket") {
     const next = prepareApproach(state,geometry,theatre,"pocket")
-    return next !== state ? record(next,"pocket-poofed","Particular POOFING THROUGH the COB",next.theatre.approval.target,"M06") : state
+    return next!==state && next.theatre.approval?.mode==="pocket" ? record(next,"pocket-poofed","Particular POOFING THROUGH the COB",next.theatre.approval.target,"M06") : state
   }
   if (phase === "pocket-poofed" && action === "step-table") {
     const {approval,choice} = state.theatre
-    requireOriginUse(approval?.originUse,registration,"ordinary Pocketing qualification")
+    if (approval?.mode!=="pocket" || approval.authority!=="STAGING only" || approval.source!==choice?.id ||
+        approval.revision!==choice.revision) return state
+    requireOriginUse(approval.originUse,registration,"ordinary Pocketing qualification")
     const aperture = reading(state,geometry)
     // The previous authorized Room furnishes the source of this exact prospective Pocketing.
     const address = geometry.addresses.find(candidate=>candidate.key===choice.room)
     const target = aperture.target?.key === approval.target ? aperture.target :
       state.grounding[approval.target] ?? theatrePocket(geometry,address)
     if (!target || target.key !== approval.target || !state.inhabitation.rooms[target.room]) return state
-    const next = registerTurn(appoint(choosePocket(state,target),target),approval)
+    const next = registerTurn(appoint(choosePocket(state,target),target),
+      {...approval,openedFrame:state.framework.registers.current.id})
     const nozzle = pinnedLine(origin,origin.next.center)
     validatePin(origin,nozzle)
     return record(change(next,{nozzle}),"table","Qualified Pocketing RE-STEP · Table available",target.key,"M06")
   }
   return state
+}
+
+export function eligibleCobEdit(state) {
+  const target=state.grounding[state.view.pocket]
+  return state.embodied.phase==="table" && state.aboard && !state.held && !state.computing.operation &&
+    target && state.inhabitation.rooms[target.room] && termTurn(state,target.key)
+}
+
+export function beginOrdinaryStringing(state,geometry,theatre,antecedent=null) {
+  if (!eligibleCobEdit(state)) return state
+  const from=state.grounding[state.view.pocket]
+  const heldRecord=antecedent && retainedOrdinaryTerms(state,from.room).find(term=>term.id===antecedent)
+  if (antecedent && !heldRecord) return state
+  const framing=state.framework.registers.current.id
+  const successor=state.embodied.localSuccessions?.findLast(item=>item.rooming.id===from.room && item.framing.id===framing)?.nextPocketing
+  const pocket=heldRecord?.secured.placement.pocketing ?? successor?.key ?? from.key
+  const destination=state.grounding[pocket]
+  if (!destination || destination.room!==from.room) return state
+  const selected=reregard(state,geometry,pocket)
+  const sourceTurn=termTurn(state,from.key)
+  const appointing=Boolean(heldRecord || destination.key!==from.key)
+  let next=selected
+  if (appointing) {
+    const choice={...selected.theatre.choice,pocket}
+    const prepared=prepareApproach({...selected,theatre:{...selected.theatre,choice}},geometry,theatre,"pocket")
+    const approval=prepared.theatre.approval
+    if (approval?.authority!=="STAGING only" || approval.target!==pocket) return state
+    next=registerTurn(prepared,{...approval,openedFrame:state.framework.registers.current.id,
+      priorStanding:heldRecord?.secured.turn ?? sourceTurn.id})
+  }
+  const begun=beginStringing(next,geometry,"fresh")
+  if (currentTerm(begun)?.id===currentTerm(state)?.id || begun.held?.pocket!==pocket) return state
+  if (!appointing) return begun
+  const term=currentTerm(begun)
+  const refashioning=heldRecord ? {
+    office:"RE-Fashioning", term:heldRecord.id, turn:heldRecord.secured.turn, revision:heldRecord.revision,
+    material:heldRecord.material, source:heldRecord.source, placement:heldRecord.secured.placement,
+    predecessor:heldRecord.refashioning?.term ?? null,
+  } : null
+  return updateTerm(begun,{...term,ordinaryTurn:termTurn(next,pocket).id,...(refashioning ? {refashioning} : {})})
+}
+
+export function authorAtCob(state,geometry,text,theatre) {
+  if (typeof text!=="string" || !text.trim()) return state
+  const begun=beginOrdinaryStringing(state,geometry,theatre)
+  return begun===state ? state : enterStringing(begun,text)
+}
+
+export function stageLocalFooting(state,geometry) {
+  if (state.embodied.phase!=="table") return state
+  const target=state.grounding[state.view.pocket]
+  const term=currentTerm(state)
+  const footing=qualifyLocalFooting(state,geometry,target,termTurn(state,target?.key,term?.ordinaryTurn))
+  return footing ? change(state,{localFootingQualification:footing}) : state
+}
+
+export function termTurn(state,pocket,identity=null) {
+  return state.theatre.turns.findLast(turn=>(!identity || turn.id===identity) && turn.mode==="pocket" && turn.target===pocket &&
+    turn.openedFrame===state.framework.registers.current.id && turn.authority==="one Human-appointed discrete TURN") ?? null
+}
+
+export function nativeSealBoundary(geometry) {
+  const pose=geometry.operating.nativePoses[24]
+  return pose?.index===24 && pose.refusal?.solid==="cb:seat" && Math.abs(pose.refusal.margin+.15)<1e-8
+}
+
+export function sealOrdinaryTerm(state,geometry,origin,explain=()=>{}) {
+  const term=currentTerm(state)
+  const {target}=reading(state,geometry)
+  const turn=termTurn(state,target?.key,term?.ordinaryTurn)
+  const comparison=termProjection(term,target,sectionProfile(geometry))
+  const unavailable=message=>{explain(message);return state}
+  if (state.embodied.phase!=="table" || !state.aboard || state.computing.operation)
+    return unavailable("The working Table must be available for a new PRETEND RE-STEP.")
+  if (!term?.embodiedOrigin || !term.text.trim() || !comparison?.chart)
+    return unavailable("The exact authored revision has no registered material Head, Tail and Projectioning chart.")
+  if (!turn || state.held.pocket!==target.key)
+    return unavailable("The discrete TURN must furnish this exact receiving Pocketing.")
+  if (term.extent.interimTail.distance>target.limit-.10)
+    return unavailable("The interim Tail exceeds the receiving Pocketing limit with its .10 extent reserve.")
+  if (!nativeSealBoundary(geometry))
+    return unavailable("The native Seat Pan refusal at station 24 with −.15 extent margin must remain registered.")
+  validatePin(origin,term.embodiedOrigin)
+  const pending=state.embodied.localFootingQualification
+  const footing=pending?.term===term.id && pending.revision===term.revision && pending.turn===turn.id ? pending : null
+  const seal={turn:turn.id,frame:state.framework.registers.current.id,projection:comparison,
+    bodily:embodiedAddress(origin,target,term),nativeRefusal:geometry.operating.nativePoses[24].refusal,footing}
+  if (!term.ninth) return confirmStringing(state,geometry,"computational",seal)
+  const ninth=securedNinthMaterial(term.ninth,term,seal)
+  if (!ninth) return unavailable("The prospective Road and Chaining record must match this exact TERM, TURN and revision.")
+  const next=confirmStringing(state,geometry,"computational",{...seal,ninth})
+  return next.computing.operation ? next : unavailable(next.computing.notice)
 }
 
 function theatrePocket(geometry,address) {
@@ -114,7 +219,9 @@ export function currentMaterial(state, geometry, origin) {
   const antecedent=term?.embodiedOrigin?.toward
   const issuance = start && antecedent ? {antecedent, head:start, gap:Math.hypot(...subtract(start,antecedent)),
     scope:"source endpoints; physical joining remains separate"} : null
-  return {term, nozzle, terminal, issuance, registration,
+  const projection=termProjection(term,local.target,sectionProfile(geometry))
+  return {term, nozzle, terminal, issuance, registration,projection,
+    embodied:embodiedAddress(origin,local.target,term),
     newMaterial: start && terminal ? {id:term.material, revision:term.revision, from:start, toward:terminal,
       office:"YT TOWARD YT · new material", pocketing:local.target?.key} : null}
 }

@@ -1,0 +1,229 @@
+.human-machine .vamp-controls {
+  min-width: 0;
+  color: var(--machine-ink);
+  padding-block: .1rem .2rem;
+}
+
+.human-machine .vamp-entry {
+  display: flex;
+  justify-content: center;
+}
+
+.human-machine .vamp-controls button,
+.human-machine .vamp-cross-handle {
+  min-height: 44px;
+  min-width: 44px;
+  border: 1px solid #668783;
+  border-radius: .4rem;
+  padding: .4rem .65rem;
+  background: #1d3436;
+  color: #e8f5ed;
+  font-size: .86rem;
+  line-height: 1.22;
+  cursor: pointer;
+}
+
+.human-machine .vamp-controls button:hover,
+.human-machine .vamp-cross-handle:hover {
+  background: #2e4b47;
+  border-color: #badfd0;
+}
+
+.human-machine .vamp-controls button[aria-pressed="true"] {
+  background: #aed6c6;
+  border-color: #c4eadb;
+  color: #112825;
+  font-weight: 650;
+}
+
+.human-machine .vamp-controls button:disabled {
+  opacity: .48;
+  cursor: default;
+}
+
+.human-machine #vamp-start,
+.human-machine .vamp-cross-handle {
+  border-color: #cfa976;
+  color: #ffe1a2;
+  background: #332d27;
+}
+
+.human-machine .vamp-cross-handle {
+  position: absolute;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 3px 12px #091619cc;
+  white-space: nowrap;
+}
+
+.human-machine .vamp-operating {
+  display: grid;
+  gap: .45rem;
+  border: 1px solid #456562;
+  border-radius: .55rem;
+  background: #111f21;
+  padding: .65rem;
+}
+
+.human-machine .vamp-bearings,
+.human-machine .vamp-movement {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .36rem;
+}
+
+.human-machine .vamp-timeline {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: .65rem;
+}
+
+.human-machine .vamp-timeline label {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: .3rem;
+  align-items: center;
+  font-size: .82rem;
+  color: #c3d8d0;
+}
+
+.human-machine .vamp-timeline input {
+  grid-column: 1 / -1;
+  margin: 0;
+  width: 100%;
+  height: 44px;
+  accent-color: #b5dfce;
+  cursor: ew-resize;
+}
+
+.human-machine #vamp-grip {
+  touch-action: none;
+  user-select: none;
+  color: #e4f3ea;
+  border: 1px dashed #789c92;
+  background: repeating-linear-gradient(106deg, #203733 0, #203733 5px, #1b302e 5px, #1b302e 10px);
+  cursor: grab;
+}
+
+.human-machine #vamp-grip:active { cursor: grabbing; }
+
+.human-machine .vamp-status {
+  color: #c2d8d0;
+  font-size: .82rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.human-machine .vamp-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.human-machine #conjoint-scene[data-vamp-active="true"] > #conjoint-geometry { opacity: .21; }
+.human-machine #conjoint-scene[data-vamp-active="true"] > #conjoint-relation { opacity: .34; }
+.human-machine #conjoint-scene[data-vamp-active="true"] > #conjoint-inscriptions { opacity: .37; }
+.human-machine #conjoint-scene[data-vamp-active="true"] > #appliance-registered-stage { opacity: .62; }
+.human-machine #conjoint-scene[data-vamp-active="true"] #cob-authored-words { opacity: 0; }
+.human-machine #conjoint-scene #vamp-presentation {
+  pointer-events: none;
+  --vamp-a: #c4efd8;
+  --vamp-b: #ffc59d;
+  --vamp-seam: #f5d479;
+  --vamp-coil: #9fc6ef;
+}
+
+.human-machine #vamp-presentation :is(polyline, polygon, circle, line) { vector-effect: non-scaling-stroke; }
+.human-machine #vamp-surface-a { --vamp-side: var(--vamp-a); }
+.human-machine #vamp-surface-b { --vamp-side: var(--vamp-b); }
+.human-machine #vamp-presentation[data-view="a"] #vamp-surface-b,
+.human-machine #vamp-presentation[data-view="b"] #vamp-surface-a { opacity: .2; }
+.human-machine #vamp-presentation[data-view="a"] #vamp-surface-b .vamp-label,
+.human-machine #vamp-presentation[data-view="b"] #vamp-surface-a .vamp-label { opacity: 0; }
+.human-machine #vamp-presentation .vamp-face {
+  fill: color-mix(in srgb, var(--vamp-side) 20%, transparent);
+  stroke: var(--vamp-side);
+  stroke-width: 2.1;
+}
+.human-machine #vamp-presentation .vamp-plane-cross {
+  fill: color-mix(in srgb, var(--vamp-side) 23%, transparent);
+  stroke: var(--vamp-side);
+  stroke-width: 1.65;
+}
+.human-machine #vamp-presentation .vamp-joint {
+  stroke: var(--vamp-side);
+  stroke-width: .95;
+  stroke-dasharray: 4 3;
+}
+.human-machine #vamp-presentation :is(.vamp-seam, .vamp-string, .vamp-coil, .vamp-wedging-edge) { fill: none; }
+.human-machine #vamp-presentation .vamp-seam { stroke: var(--vamp-seam); stroke-width: 2.4; stroke-dasharray: 5 2; }
+.human-machine #vamp-presentation .vamp-string { stroke-linecap: round; stroke-width: 2.4; }
+.human-machine #vamp-presentation .vamp-string-here { stroke: var(--vamp-a); }
+.human-machine #vamp-presentation .vamp-string-across { stroke: var(--vamp-b); stroke-dasharray: 8 3; }
+.human-machine #vamp-presentation .vamp-coil { stroke: var(--vamp-coil); stroke-width: 1.65; opacity: .82; }
+.human-machine #vamp-presentation .vamp-rounded-footing { fill: #f2d595; stroke: #302b1f; stroke-width: 1.5; }
+.human-machine #vamp-presentation .vamp-footing-platform { fill: #f2d59528; stroke: #f2d595; stroke-width: 1.65; }
+.human-machine #vamp-presentation .vamp-bellows-section { fill: #efd29816; stroke: #d0c495; stroke-width: 1.4; }
+.human-machine #vamp-presentation .vamp-wedging-face { fill: #b8e5d847; stroke: var(--vamp-a); stroke-width: 1.4; }
+.human-machine #vamp-presentation .vamp-wedging-face.reciprocal { fill: #ffc59d55; stroke: var(--vamp-b); }
+.human-machine #vamp-presentation .vamp-wedging-face.joint { fill: #f6d68058; stroke: var(--vamp-seam); }
+.human-machine #vamp-presentation .vamp-wedging-edge { stroke: #c4e9dc; stroke-width: 1; }
+.human-machine #vamp-presentation .vamp-cob-stem { stroke: #eddcae; stroke-width: 1.4; stroke-dasharray: 4 3; }
+.human-machine #vamp-presentation .vamp-cob-locator { fill: #f7d882; stroke: #102426; stroke-width: 1.5; }
+.human-machine #vamp-presentation .vamp-circle { fill: #0b1b20ed; stroke: #f1d293; stroke-width: 1.45; }
+.human-machine #vamp-presentation .vamp-circle-inner { fill: none; stroke: #70968b; stroke-width: .75; }
+.human-machine #vamp-presentation .vamp-circle-sections { fill: none; stroke: #c4eadc; stroke-width: 2; stroke-dasharray: 3 7 22 5; }
+.human-machine #vamp-presentation[data-wardrobe="joint"] .vamp-circle { fill: #28261bed; stroke: #f0d08b; }
+.human-machine #vamp-presentation[data-wardrobe="reciprocal"] .vamp-circle { fill: #261d1ced; stroke: var(--vamp-b); }
+.human-machine #vamp-presentation .vamp-inside-cross { stroke: #bcf1dd; stroke-width: 1.45; stroke-linecap: round; }
+.human-machine #vamp-presentation #vamp-world-copy polyline { fill: none; stroke: #a8d6c2; stroke-width: 1.45; }
+.human-machine #vamp-presentation #vamp-world-copy polyline:nth-child(3n) { stroke: #e7d5ad; }
+.human-machine #vamp-presentation .vamp-label {
+  fill: #f3f5e8;
+  stroke: #101c1e;
+  stroke-width: 6;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+  font: 640 22px system-ui, sans-serif;
+}
+.human-machine #vamp-presentation .vamp-surface-label { fill: var(--vamp-side); font-size: 24px; }
+.human-machine #vamp-presentation .vamp-seam-caption { fill: var(--vamp-seam); }
+.human-machine #vamp-presentation .vamp-course-word { fill: #bfdad3; font-size: 17px; opacity: .32; }
+.human-machine #vamp-presentation .vamp-joint-label { fill: #e6e0c3; font-size: 18px; }
+.human-machine #vamp-presentation .vamp-ring-inscription { fill: #ffe4a6; font: 670 24px system-ui, sans-serif; letter-spacing: .055em; }
+.human-machine #vamp-presentation .vamp-circle-title { letter-spacing: .04em; font-size: 18.5px; fill: #c6dfd0; }
+.human-machine #vamp-presentation .vamp-circle-material { font-size: 21px; }
+
+@media (max-width: 520px) {
+  .human-machine .vamp-operating { padding: .45rem; }
+  .human-machine .vamp-controls button { font-size: .78rem; padding-inline: .45rem; }
+  .human-machine #vamp-presentation .vamp-joint-label { font-size: 22px; }
+  .human-machine #vamp-presentation .vamp-ring-inscription { font-size: 30px; }
+  .human-machine #vamp-presentation :is(.vamp-surface-label, .vamp-material-label, .vamp-circle-material) { font-size: 25px; }
+}
+
+.human-machine #vamp-presentation .vamp-signed-seat { fill: #101f21; stroke: var(--vamp-side); stroke-width: 1.4; }
+.human-machine #vamp-presentation .vamp-signed-eye { fill: var(--vamp-side); stroke: #101f21; stroke-width: 1; }
+.human-machine #vamp-presentation .vamp-view-bearing { fill: none; stroke: var(--vamp-side); stroke-width: 1; stroke-dasharray: 2 4; }
+.human-machine #vamp-presentation .vamp-material-anchor { fill: #101f21; stroke: var(--vamp-side); stroke-width: 2; }
+
+.human-machine #vamp-presentation .vamp-surface-leader { stroke: var(--vamp-side); stroke-width: .75; stroke-dasharray: 2 4; opacity: .62; }
+.human-machine #vamp-presentation .vamp-inside-cross { fill: none; }
+.human-machine #vamp-presentation #vamp-half-here polyline { stroke: #9be1bb; }
+.human-machine #vamp-presentation #vamp-half-projected polyline { stroke: #ffc59d; stroke-dasharray: 4 3; }
+.human-machine #vamp-presentation:not([data-phase="coiling"]) #vamp-footing-caption-0,
+.human-machine #vamp-presentation:not([data-phase="ceiling"]) #vamp-ceiling,
+.human-machine #vamp-presentation:not([data-phase="receiving"]):not([data-phase="coiling"]):not([data-phase="ceiling"]) #vamp-bellows-caption {
+  opacity: 0;
+}
+.human-machine #vamp-presentation:not([data-phase^="string"]) #vamp-seam-caption { opacity: .47; }
+
+.human-machine #vamp-presentation .vamp-wedge-clothing-face { fill: #c4efd83d; stroke: #c4efd8; stroke-width: 1.6; }
+.human-machine #vamp-presentation .vamp-wedge-clothing-edge { fill: none; stroke: #e9ddae; stroke-width: 1.2; }
+.human-machine #vamp-presentation[data-wardrobe="joint"] .vamp-wedge-clothing-face { fill: #f5d4794d; stroke: #f5d479; }
+.human-machine #vamp-presentation[data-station="12"] #vamp-rounded-footing-0 { fill: #f9df9d; stroke: #fff3d0; stroke-width: 2.5; }

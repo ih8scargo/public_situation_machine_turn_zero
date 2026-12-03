@@ -1,0 +1,181 @@
+{
+  "comparison": "25650d7375841c7dc54010e89cdffdff72828cb6",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "status": "M"
+    },
+    {
+      "path": "README.md",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/app.css",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/vamp-stage.css",
+      "status": "A"
+    },
+    {
+      "path": "assets/js/workshop/human_machine.js",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/authority-vamp-succession.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/expectations-v12.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-twelve-geometry.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-twelve-verification.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-twelve.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/twelfth-changed-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/twelfth-directional-material.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/twelfth-protection-register.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-twelfth-protection.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-twelve-appointmenting.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/twelfth-constitutional-succession.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/geometry/impact-ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/inhabiting-stage.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/vamp-geometry.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/vamp-motor.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/vamp-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/vamp-stage.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/verification.md",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material/directional.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/roundabout_gallery.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/eleventh_gallery.mjs",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/twelfth_material.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/twelfth_vamp.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/js/vamp_geometry_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/js/vamp_motor_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/public_situation_machine_turn_zero/architecture/twelfth_material_test.exs",
+      "status": "A"
+    }
+  ]
+}

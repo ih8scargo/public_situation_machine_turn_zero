@@ -1,5 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
   @moduledoc "Source-preserving ROOM inspection, interlocked pose rehearsals and course-relative seam Regardings. No acquisition adapter."
+  alias PublicSituationMachineTurnZero.Workshop.Lanterning
+
   alias PublicSituationMachineTurnZero.Workshop.{
     RoomToyBox,
     OneCubicalDoorway,
@@ -883,7 +885,12 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
       bisection: :measured_chord_candidate_not_constitutional_law,
       footing_count: 0,
       acquired_turns: 0,
-      lanterning: %{default: 1, options: [1, 2, 3], caps_footings: false},
+      lanterning: %{
+        default: Lanterning.inaugural(),
+        options: [1, 2, 3],
+        footing_lights: Lanterning.footing_lights(),
+        caps_footings: false
+      },
       operations: ~w(RE-STEP NAV-STEP ACCRETIONING SCOOPING LANTERNING RE-ZIPPERING),
       status: :prospective_unmounted_not_successive_acquisition
     }
