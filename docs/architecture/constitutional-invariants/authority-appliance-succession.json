@@ -9,7 +9,7 @@
     "expectations-v10.json": "8e67e2de4d69dc6a7e861f986aabf466602ab339b5e506ab63135091ba966921",
     "tenth-changed-sources.json": "ab8a8bda2e36fd0a25a47aa55982bee6f2da62346fc5d5bf7c7d75893d5f2dc6",
     "verify-tenth-protection.mjs": "f722f4e468a64a84aec3b6e2c59c9560ebcc6a1faf63e79bcc1aa430790d0184",
-    "../../../scripts/psm-machine": "a1311e69dea082612e217582a432bdb8a4811c80aa213791665db3e5e911dbff",
+    "../../../scripts/psm-machine": "f8f1d52a7fdf84b9c293ff769e71f217a82a5ec81ea1095b70fcb572e7f2c5bc",
     "../../../config/runtime.exs": "d7d2b87cee4633e6b98f3c63f2eaf778bbd4714e0005bb39f8189688a23460e0",
     "../../../lib/public_situation_machine_turn_zero_web/router.ex": "baafa0c29c6218467379a2f05d17657ada71a73ab615979097dcd45834cc8b99",
     "../../../test/js/registered_section_test.mjs": "ca6dd186ed3415d109c9e5d4e62dce6a1e8707cb279d68d6716f11668b3e184c",
