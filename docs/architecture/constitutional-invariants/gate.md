@@ -64,3 +64,17 @@ Each corrective return starts from the accepted protected predecessor, updates p
 ## Third corrective succession
 
 The [third authority receipt](authority-operationing-succession.json) and [v3 independent expectations](expectations-v3.json) bind CI-139–142 to the exact second checkpoint. The [declaration](round.json) names the inherited dependency closure, applicable paths and actual ordinary verification. The workflow uses the existing status name with the unchanged GitHub Actions entry point. Local numerical postflight also runs the inherited Motor, Operating, RE-STEPPING and computation checks. Browser postflight includes the actual ordinary Human Using and independent refusal witness alongside both earlier constitutional suites. [Verification and existing administrative dependency](round-three-verification.md)
+
+## Fourth corrective succession
+
+[Authority receipt](authority-furnishmenting-succession.json) · [Independent v4 expectation](expectations-v4.json) · [Actual ordinary Coming Aboard](browser-coming-aboard.mjs) · [Independent signed geometry and qualification](verify-furnishmenting.mjs) · [Required GitHub enforcement](round-four-verification.md#github-enforcement-held)
+
+The Fifth successor checks both the exact actual Engineering predecessor and the separate exact Fourth draft candidate. Its pinned source receipt, prior record identities and added directed dependencies are mandatory. It runs both [the signed numerical witness](verify-continuity.mjs) and [ordinary browser continuity witness](browser-continuity.mjs).
+
+The Sixth gate preserves the complete Fifth register and v1–v5 independent expectations, and adds a scoped v6 local Footing and Return expectation. Both the Fifth TERM-securing witness and the Sixth separately qualified local successor run. The same gate admits the numerical, ordinary pointer/touch and disposable Return checks to its applicable test inventory. [Sixth receipt](authority-local-succession.json) · [Sixth verification](round-six-verification.md)
+
+Seventh pins the complete Sixth register and preserves exact independent expectations ONE through SIX. Its v7 receipt carries the Protection Register, widened contemporary Lanterning consumer paths under the exact Seventh authority, and named actual-consumer checks for embodiment, COB/Glass and Lanterning. The Gate also retains the v6 separate local Footing and durable Return tests. [Seventh receipt](authority-embodied-succession.json) · [Reproduction](round-seven-verification.md)
+
+The Eighth retains the exact Seventh Protection Register and expectations ONE through SEVEN. The Eighth receipt pins contemporary corrections at TWO, THREE and FOUR and mandates independent signed geometry and actual ordinary Observationary Netting and Glass consumer refusals, and the exact Fieldside custody restart. The earlier free-Regarding and two-direction computational tests retain their exact scopes. [Eighth receipt](authority-fieldside-succession.json) · [Verification](round-eight-verification.md)
+
+Ninth continues the exact Eighth registers, expectations ONE through EIGHT and the Eighth changed-source inventory at its exact historical revision. The Ninth gate adds signed conjoint geometry, indexed and measured Road, actual ordinary authorized TERM and a separate actual private Phoenix FT/TF witness. The hosted ordinary workflow and private connected Phoenix evidence have distinct scopes. [Ninth receipt](authority-conjoint-succession.json) · [Verification](round-nine-verification.md)

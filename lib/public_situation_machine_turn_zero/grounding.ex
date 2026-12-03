@@ -1,0 +1,182 @@
+defmodule PublicSituationMachineTurnZero.Grounding do
+  @moduledoc """
+  Signed private session authority for Groundward appointments and the LOCKINGS.
+
+  This context owns only Grounding Standing. Harbor arrivals cannot write the
+  material row, appoint an aperture, or qualify physical passage.
+  """
+
+  import Ecto.Query
+
+  alias PublicSituationMachineTurnZero.{PubSub, Repo}
+  alias PublicSituationMachineTurnZero.Architecture.NinthConjoint
+  alias __MODULE__.{Operation, Standing}
+
+  def enabled?, do: NinthConjoint.enabled?()
+
+  def read(owner) do
+    with {:ok, id} <- owner_id(owner) do
+      case Repo.get(Standing, id, log: false) do
+        nil -> {:ok, Operation.readback(Operation.initial(), 0)}
+        row -> {:ok, Operation.readback(row.standing, row.revision)}
+      end
+    end
+  end
+
+  def subscribe(owner) do
+    with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, topic(id))
+  end
+
+  def command(owner, :ft, %{"expected" => expected} = command) do
+    with {:ok, id} <- owner_id(owner),
+         {:ok, expected} <- revision(expected) do
+      now = DateTime.utc_now()
+
+      result = Repo.transaction(fn -> authorize(id, expected, command, now) end)
+
+      case result do
+        {:ok, %Standing{} = row} ->
+          notify(id)
+          {:ok, Operation.readback(row.standing, row.revision)}
+
+        {:error, _} = error ->
+          error
+      end
+    end
+  end
+
+  def command(_owner, _role, _command), do: {:error, :unauthorized}
+
+  @doc false
+  def close_from_restep(owner, expected, witness) when is_integer(expected) do
+    with true <- Repo.in_transaction?(),
+         {:ok, id} <- owner_id(owner) do
+      row = locked(id)
+      revision = if row, do: row.revision, else: 0
+
+      if revision == expected do
+        data = if row, do: row.standing, else: Operation.initial()
+
+        with {:ok, next, contact} <- Operation.close_from_restep(data, witness) do
+          saved = save(row, id, next, revision + 1, DateTime.utc_now())
+          {:ok, Map.put(contact, "revision", saved.revision)}
+        end
+      else
+        {:error, :grounding_stale}
+      end
+    else
+      false -> {:error, :pedal_contact}
+      {:error, _} = error -> error
+    end
+  end
+
+  def close_from_restep(_, _, _), do: {:error, :grounding_stale}
+
+  @doc false
+  def announce_restep(owner) do
+    with {:ok, id} <- owner_id(owner), do: notify(id)
+  end
+
+  @doc false
+  def run_due(%DateTime{} = now) do
+    if enabled?() do
+      due =
+        from(s in Standing, where: s.due_at <= ^now, order_by: s.due_at, limit: 48, select: s.id)
+
+      Repo.all(due, log: false)
+      |> Enum.each(fn id ->
+        case Repo.transaction(fn -> turn_due(locked(id), now) end) do
+          {:ok, :changed} -> notify(id)
+          _ -> :ok
+        end
+      end)
+    end
+
+    :ok
+  end
+
+  defp authorize(id, expected, command, now) do
+    row = locked(id)
+    revision = if row, do: row.revision, else: 0
+
+    if revision == expected do
+      data = if row, do: row.standing, else: Operation.initial()
+
+      case Operation.advance(data, command, now) do
+        {:ok, next} -> save(row, id, next, revision + 1, now)
+        {:error, reason} -> Repo.rollback(reason)
+      end
+    else
+      Repo.rollback(:stale)
+    end
+  end
+
+  defp turn_due(nil, _now), do: :unchanged
+  defp turn_due(%Standing{due_at: nil}, _now), do: :unchanged
+
+  defp turn_due(%Standing{} = row, now) do
+    if DateTime.compare(row.due_at, now) in [:lt, :eq] do
+      next = Operation.tick(row.standing, now)
+      save(row, row.id, next, row.revision + 1, now)
+      :changed
+    else
+      :unchanged
+    end
+  end
+
+  defp save(nil, id, data, revision, now) do
+    state = %{
+      id: id,
+      standing: data,
+      revision: revision,
+      due_at: Operation.next_due(data),
+      inserted_at: now,
+      updated_at: now
+    }
+
+    case Repo.insert_all(Standing, [state], on_conflict: :nothing, returning: true, log: false) do
+      {1, [row]} -> row
+      {0, _} -> Repo.rollback(:stale)
+    end
+  end
+
+  defp save(row, _id, data, revision, now) do
+    row
+    |> Ecto.Changeset.change(
+      standing: data,
+      revision: revision,
+      due_at: Operation.next_due(data),
+      updated_at: now
+    )
+    |> Repo.update!(log: false)
+  end
+
+  defp locked(id) do
+    Repo.one(from(s in Standing, where: s.id == ^id, lock: "FOR UPDATE"), log: false)
+  end
+
+  defp owner_id(owner) do
+    if enabled?() do
+      case Ecto.UUID.cast(owner) do
+        {:ok, _} = valid -> valid
+        :error -> {:error, :unauthorized}
+      end
+    else
+      {:error, :unavailable}
+    end
+  end
+
+  defp revision(value) when is_integer(value) and value >= 0, do: {:ok, value}
+
+  defp revision(value) when is_binary(value) and byte_size(value) <= 10 do
+    case Integer.parse(value) do
+      {number, ""} -> revision(number)
+      _ -> {:error, :revision}
+    end
+  end
+
+  defp revision(_), do: {:error, :revision}
+
+  defp notify(id), do: Phoenix.PubSub.broadcast(PubSub, topic(id), :grounding_changed)
+  defp topic(owner), do: "grounding:" <> owner
+end
