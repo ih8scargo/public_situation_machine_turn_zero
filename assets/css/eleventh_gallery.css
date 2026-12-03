@@ -1,0 +1,174 @@
+.roundabout-gallery {
+  display: grid;
+  gap: 1rem;
+  max-width: 64rem;
+  margin: 2rem auto 0;
+  border-top: 1px solid #395259;
+  padding-block: 1.25rem 2rem;
+  color: #e2eee9;
+}
+
+.roundabout-gallery-header {
+  border-inline-start: 3px solid #73a99c;
+  padding-inline-start: .8rem;
+}
+
+.roundabout-gallery h2 {
+  font-size: clamp(1.25rem, 3.5vw, 1.65rem);
+  color: #efede0;
+}
+
+.roundabout-gallery-header p,
+.roundabout-gallery-detail p,
+.roundabout-gallery-custody p {
+  margin-block: .4rem;
+}
+
+.roundabout-bearing {
+  display: grid;
+  gap: .4rem;
+  max-width: 45rem;
+}
+
+.roundabout-bearing fieldset {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .4rem .7rem;
+  margin: .4rem 0 0;
+  padding: .8rem;
+  border: 1px solid #395259;
+}
+
+.roundabout-gallery button,
+.roundabout-gallery select,
+.roundabout-gallery input,
+.gallery-aperture-comparison button {
+  box-sizing: border-box;
+  min-height: 2.75rem;
+  color: #e2eee9;
+  background: #173137;
+  border: 1px solid #4d7473;
+  border-radius: .3rem;
+  padding: .45rem .7rem;
+}
+
+.roundabout-gallery button {
+  margin-block: .2rem;
+}
+
+.roundabout-gallery button:hover,
+.gallery-aperture-comparison button:hover {
+  border-color: #79b8a7;
+}
+
+.roundabout-gallery button:focus-visible,
+.roundabout-gallery a:focus-visible,
+.roundabout-gallery select:focus-visible,
+.gallery-aperture-comparison button:focus-visible {
+  outline: 2px solid #f6d38e;
+  outline-offset: 2px;
+}
+
+.roundabout-gallery #gallery-occurrences {
+  list-style: none;
+  display: grid;
+  margin: .7rem 0;
+  padding-inline-start: 0;
+  border-inline-start: 2px solid #4d7473;
+}
+
+.roundabout-gallery #gallery-occurrences li {
+  display: grid;
+  padding-inline-start: .8rem;
+}
+
+.roundabout-gallery #gallery-occurrences button {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem;
+  text-align: start;
+}
+
+.roundabout-gallery #gallery-occurrences button span:nth-child(2) {
+  color: #bccfc9;
+  font-size: .85rem;
+}
+
+.roundabout-gallery-detail,
+.roundabout-gallery-custody {
+  border: 1px solid #395259;
+  padding: .8rem;
+  min-width: 0;
+}
+
+.roundabout-gallery a {
+  color: #a9e5d4;
+  text-decoration: underline;
+}
+
+.roundabout-source code {
+  display: block;
+  overflow-wrap: anywhere;
+  margin-block: .35rem;
+}
+
+.roundabout-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+}
+
+.roundabout-pagination button:disabled {
+  opacity: .55;
+}
+
+/* An elected comparison occupies one bounded part of the remembered aperture.
+   It does not resize, replace, or move the current SVG. */
+.machine-aperture {
+  position: relative;
+}
+
+.gallery-aperture-comparison {
+  position: absolute;
+  z-index: 6;
+  top: clamp(4.5rem, 19vh, 9rem);
+  inset-inline-end: clamp(.4rem, 1.25vw, .9rem);
+  width: min(49%, 24rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  background: #101e25;
+  border: 2px solid #77ac9f;
+  border-radius: .4rem;
+  box-shadow: 0 .4rem 1.4rem #070f15c9;
+}
+
+.gallery-aperture-comparison header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem;
+  padding: .15rem .3rem .15rem .55rem;
+  color: #efede0;
+  background: #183b40;
+}
+
+.gallery-aperture-comparison h3 {
+  font-size: clamp(.64rem, 1.5vw, .95rem);
+  line-height: 1.15;
+}
+
+.gallery-aperture-comparison button {
+  font-size: clamp(.68rem, 1.35vw, .95rem);
+  padding-inline: .4rem;
+}
+
+.gallery-aperture-comparison iframe {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 100%;
+}

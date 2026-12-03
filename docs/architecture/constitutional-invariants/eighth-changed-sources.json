@@ -1,0 +1,173 @@
+{
+  "comparison": "f4913fae2b40c9b8b720b500b359734053bee7d3",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/authority-fieldside-succession.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eighth-changed-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eighth-geometry-expectations.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eighth-glass-expectations.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eighth-ordinary-expectations.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eighth-protection-register.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/expectations-v8.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/gate.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eight-geometry.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eight-glass.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eight-verification.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eight.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-eighth-geometry.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-eighth-protection.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/eighth-constitutional-succession.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-eight-appointmenting.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/geometry/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/geometry/impact-ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/architectural-accounting/ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/appliance.css",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-eighth-custody.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-eighth-glass.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-eighth-ordinary.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/eighth-geometry.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/eighth-netting.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-controls.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-interaction.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/index.html",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/serve.py",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/verification.md",
+      "status": "M"
+    },
+    {
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "status": "M"
+    }
+  ]
+}

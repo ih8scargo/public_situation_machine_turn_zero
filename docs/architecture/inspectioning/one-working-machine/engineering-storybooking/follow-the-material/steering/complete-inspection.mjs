@@ -1,3 +1,5 @@
+import {projectAddress} from "./projectioning.mjs"
+import {sectionProfile,termProjection} from "./reservations.mjs"
 import {add,near,scale} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {
   bodyPlacement,foldedNinth,registeredCamera,verifyConsumer,
@@ -116,6 +118,11 @@ export function connectComplete({geometry,origin,registeredPretend,read,draw,orb
     records.push(...bodyRows)
     const targets=[]
     svg("rect",{x:8,y:8,width:584,height:584,rx:17,class:"embodied-field"})
+    const actual=termProjection(term,read().grounding[read().held?.pocket],sectionProfile(geometry))
+    if (actual?.chart) {
+      course(Array.from({length:33},(_,i)=>projectAddress(actual.chart,i/32).curved),camera,"ordinary-projectioning",false,
+        {"data-corresponding-projection":actual.term,"data-material-revision":actual.revision,"data-projection-law":actual.chart.law})
+    }
     for (const record of records) {
       for (const [index,points] of record.paths.entries()) {
         const style=["complete-path",record.mode,record.id===selected?"focused":""].join(" ")
