@@ -33,3 +33,5 @@ The maintained public source archive remains in place. Private Correspondencing 
 [Sixth constitutional refinement of 145 inherited invariants](round-six.md) · [Independent expectations v6](expectations-v6.json) · [Verification](round-six-verification.md)
 
 [Seventh constitutional COMPOSEMENTING](round-seven.md) · [Protection Register](seventh-protection-register.json) · [Independent expectations v7](expectations-v7.json)
+
+[Eighth Constitutional COMPOSEMENTING](round-eight.md) · [Eighth Protection Register](eighth-protection-register.json) · [Independent expectations v8](expectations-v8.json)

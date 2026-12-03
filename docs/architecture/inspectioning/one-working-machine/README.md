@@ -143,3 +143,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Sixth pre-Round baseline, continuing ordinary Using and bounded Return](../../constitutional-invariants/round-six.md)
 
 [Seventh pre-Round baseline, ordinary COB and reciprocal Glass](../../constitutional-invariants/round-seven.md)
+
+[Eighth pre-Round source, ordinary Fieldside encounter and independently protected Glass](../../constitutional-invariants/round-eight.md)

@@ -205,3 +205,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Sixth independent geometry, ordinary pointer/touch and disposable Return witnesses](../../constitutional-invariants/round-six-verification.md)
 
 [Seventh Protection Register, actual pointer/touch, inherited custody and deliberate violations](../../constitutional-invariants/round-seven-verification.md)
+
+[Eighth protection, held frames, Fieldside continuation and reciprocal Glass witnesses](../../constitutional-invariants/round-eight-verification.md)

@@ -76,7 +76,8 @@ export function glassComparison(subjects,reversed=false,prospective=false) {
   const basis=reversed ? [scale(reference.frame[0],-1),reference.frame[1],scale(reference.frame[2],-1)] : reference.frame
   return {office:"Looking THROUGHING THROUGHING Glass",reference,subject,basis,
     signed:subject.paths.map(path=>path.map(point=>basis.map(axis=>dot(subtract(point,reference.point),axis)))),
-    prospective:prospective ? {office:"PRETEND reciprocal impression",source:subject.source,revision:subject.revision,
+    prospective:prospective ? {office:"PRETEND reciprocal impression",id:shoe.id,name:shoe.name,
+      source:shoe.source,revision:shoe.revision,
       support:footing.section,plane:basis[2],offset:shoe.offsetTrial,
       paths:shoe.paths.map(path=>path.map(point=>add(point,scale(shoe.frame[0],shoe.offsetTrial)))),
       condition:"Inherited offset comparison · no appointed installed displacement"} : null,

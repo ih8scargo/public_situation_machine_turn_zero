@@ -1,38 +1,41 @@
 {
-  "id": "seventh-constitutional-embodiment-and-cob-regarding",
+  "id": "eighth-constitutional-observationary-netting-and-fieldside",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/7",
-  "appointment": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
-  "scope": "Conjoint embodied Standing and HERE reach, retained material, mandatory inaugural Lanterning TWO, actual reciprocal Glass and COB-mediated EIGHTH, and bounded further fit and voluntary RE-SOUNDING.",
+  "appointedRegister": "originating-relationings/8",
+  "appointment": "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3",
+  "scope": "Ordinary source-preserving Fieldside Observationary Netting and HERE HERE, continuing ROOMING, signed two frames and Groundward lineage, separately confirmed and qualified disposition, and reciprocal Glass attribution.",
   "affectedInvariants": [
-    "CI-012",
+    "CI-004",
     "CI-013",
-    "CI-015",
-    "CI-018",
-    "CI-023",
-    "CI-025",
-    "CI-031",
+    "CI-019",
     "CI-035",
-    "CI-037",
+    "CI-038",
     "CI-039",
+    "CI-040",
+    "CI-049",
     "CI-053",
+    "CI-056",
+    "CI-058",
+    "CI-061",
     "CI-062",
+    "CI-065",
     "CI-072",
-    "CI-076",
-    "CI-078",
     "CI-082",
     "CI-085",
-    "CI-091",
+    "CI-086",
+    "CI-088",
+    "CI-089",
     "CI-096",
-    "CI-107",
-    "CI-108",
-    "CI-112",
+    "CI-097",
+    "CI-099",
+    "CI-105",
+    "CI-109",
+    "CI-113",
+    "CI-117",
     "CI-118",
+    "CI-123",
     "CI-125",
-    "CI-127",
-    "CI-129",
-    "CI-136",
-    "CI-140",
+    "CI-139",
     "CI-142",
     "CI-143"
   ],
@@ -60,7 +63,13 @@
     "CI-018",
     "CI-082",
     "CI-107",
-    "CI-140"
+    "CI-140",
+    "N18→M19",
+    "CI-004",
+    "CI-039",
+    "CI-061",
+    "CI-109",
+    "CI-113"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -81,6 +90,8 @@
     "CI-016",
     "CI-017",
     "CI-018",
+    "CI-019",
+    "CI-020",
     "CI-021",
     "CI-022",
     "CI-023",
@@ -120,6 +131,7 @@
     "CI-058",
     "CI-059",
     "CI-060",
+    "CI-061",
     "CI-062",
     "CI-063",
     "CI-064",
@@ -218,7 +230,10 @@
     "Opt-in ordinary own Tuple Ship Return and RE-BUCKLING on loopback",
     "Ordinary retained Regarding square, embodied bearings, reciprocal and EIGHTH COB readback",
     "Current Phoenix Diorama and ordinary Toy Box Lanterning",
-    "Bounded further finite local Fold and explicit owner-to-recipient PRETEND Regarding"
+    "Bounded further finite local Fold and explicit owner-to-recipient PRETEND Regarding",
+    "Ordinary Fieldside encounter in the Bug-Eyed Regarding Ball and same COB",
+    "Ordinary reciprocal Glass in both source roles with a prospective Shoe variation",
+    "EIGHTH inspection from the same exact appointed source and directed interval"
   ],
   "verification": [
     "preflight",
@@ -245,7 +260,12 @@
     "seventh-numerical-lanterning-and-further-fold",
     "seventh-actual-ordinary-lanterning",
     "seventh-actual-phoenix-lanterning",
-    "seventh-voluntary-resounding-pretend"
+    "seventh-voluntary-resounding-pretend",
+    "eighth-source-and-protection-register",
+    "eighth-signed-geometry-and-refusals",
+    "eighth-ordinary-observationary-netting",
+    "eighth-actual-reciprocal-glass-attribution",
+    "eighth-disposable-fieldside-custody"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
@@ -258,12 +278,15 @@
     "Conjoint seated body, Head and independently anchored aperture-relative illumination",
     "Signed THROUGH incidence and HERE-side Offices, loaded and optical fit independently YELLOW",
     "Further finite Footing requires source and occupied clearance",
-    "Receiver-only PRETEND RE-SOUNDING GIVING and ASSENT, no production authority"
+    "Receiver-only PRETEND RE-SOUNDING GIVING and ASSENT, no production authority",
+    "TWO-by-TWO working Cross and FOUR-by-FOUR reference, held-frame Return and distinct Groundward supports",
+    "Common Table ancestry and exact fixed camera, scoped source readings with mounting and finite transfer YELLOW",
+    "Seventh reciprocal Glass source/revision corrected, same shaped offset and unproved loaded Shoe"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-seven.md#pre-round-circumambulationing",
-    "after": "round-seven.md#post-round-circumambulationing"
+    "before": "round-eight.md#pre-round-circumambulationing",
+    "after": "round-eight.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -295,5 +318,6 @@
   ],
   "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
   "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
-  "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1"
+  "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
+  "inheritedSeventhCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3"
 }

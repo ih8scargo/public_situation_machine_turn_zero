@@ -80,3 +80,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Sixth Constitutional COMPOSEMENTING · retained ROOMING, TWO/FIVE and disposable Return](../constitutional-invariants/round-six.md)
 
 [Seventh Constitutional COMPOSEMENTING · embodied Standing and the Machine through EIGHTH](../constitutional-invariants/round-seven.md)
+
+[Eighth constitutional Observationary Netting and continuing Fieldside Standing](../constitutional-invariants/round-eight.md)

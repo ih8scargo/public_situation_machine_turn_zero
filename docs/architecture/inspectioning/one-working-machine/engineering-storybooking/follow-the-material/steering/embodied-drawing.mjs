@@ -6,6 +6,7 @@ import {currentMaterial,eligibleCobEdit} from "./embodied-use.mjs"
 import {retainedOrdinaryTerms,stagingSource} from "./sixth-ordinary.mjs"
 import {tunnelingReadings} from "./sixth-geometry.mjs"
 import {eighthEncounter,eighthOffice,embodimentViewing,footingSubjects,glassComparison,letterContinuity,letterSubject,tableSubject} from "./seventh-regarding.mjs"
+import {nettingView} from "./eighth-netting.mjs"
 import {recoveredCob} from "./registration.mjs"
 import {approachPoint} from "./theatre.mjs"
 
@@ -75,6 +76,7 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
   let office = {revision, chart:originChart, cameraRole:"section-comparison", id:"section-regarding",
     ceiling:origin.references.ceiling, appointsCeiling:false}
   const useTable=phase==="table"
+  const netting=useTable && !full ? controls.netting : null
   const doorFrame={center:door.origin, right:unit(cross(localForward,Y)),up:Y,normal:localForward,
     halfSpans:geometry.joints.exchange.door.half_spans}
   if (phase==="closed") {
@@ -115,7 +117,12 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
     camera=embodimentViewing(seventh.embodiment.paths,orbit)
     office={revision,chart:"Seventh signed native source fit",cameraRole:"transient-regarding",id:"seventh-embodied-regarding"}
   }
-  const expectedRole=seventh.embodiment && !full && useTable ? "transient-regarding" : phase==="closed" ? "opening-specimen" : full ? "transient-regarding" :
+  if (netting) {
+    const {thing,frames,commonOnward}=netting.registered
+    camera=nettingView(orbit,[...thing.paths,frames.outer.corners,frames.inner.corners],netting.commonOnward ? commonOnward.direction : null)
+    office={revision,chart:"Source-addressed Fieldside comparison",cameraRole:"transient-regarding",id:"eighth-fieldside-regarding"}
+  }
+  const expectedRole=netting || seventh.embodiment && !full && useTable ? "transient-regarding" : phase==="closed" ? "opening-specimen" : full ? "transient-regarding" :
     useTable ? (orbit.atRest() ? "native-table" : "transient-regarding") :
       ["exterior","theatre-puffed"].includes(phase) ? "section-comparison" : "addressed-door"
   verifyCameraUse(camera,office,"ordinary renderer",expectedRole)
@@ -266,6 +273,61 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       course([place,door.origin],camera,"embodied-pointer",false)
     }
     mark(door.id,add(door.origin,[0,.28,0]),"Gallery Door "+door.ordinal)
+  } else if (netting) {
+    const {thing,frames,floors,commonOnward,origins}=netting.registered
+    const particular=netting.configuration
+    const frame=particular?.frames?.inner ?? frames.inner
+    const source={id:thing.id,source:thing.source,revision:thing.revision}
+    for (const [index,path] of thing.paths.entries())
+      course(path,camera,"eighth-source",false,{"data-eighth-thing":thing.id,"data-eighth-source":thing.source,
+        "data-eighth-revision":thing.revision,"data-eighth-path":index})
+    const anchor=project(thing.center,camera,600)
+    if (!netting.selected && !netting.settled && anchor.depth>near) {
+      purchaseAt("eighth:thing",thing.center,"Appoint the marked Thing",{"data-eighth-purchase":thing.id},{netting:source})
+      text(anchor.x+17,anchor.y-13,thing.name,{class:"embodied-caption"})
+    }
+    if (netting.selected || netting.settled) {
+      course(frame.corners,camera,"eighth-cross",true,{"data-eighth-frame":"inner","data-eighth-frame-id":frame.id})
+      if (!netting.settled) {
+        const [right,up,normal]=frame.basis
+        const face={center:frame.center,right,up,normal,halfSpans:[frame.width/2,frame.width/2]}
+        faceHit("eighth:region",face,{addressAt:point=>{
+          const displacement=subtract(point,face.center)
+          return {...source,selection:[dot(displacement,right),dot(displacement,up)].map(value=>Math.max(-1,Math.min(1,value)))}
+        }})
+      }
+    }
+    if (netting.disposition && anchor.depth>near)
+      text(anchor.x,anchor.y+24,netting.disposition.words,{class:"eighth-words","text-anchor":"middle","data-eighth-word":thing.id})
+    if (netting.inspect) {
+      const working=particular?.frames ?? frames
+      course(working.outer.corners,camera,"eighth-reference",true,{"data-eighth-frame":"outer","data-eighth-frame-id":working.outer.id})
+      for (const [index,rail] of (particular?.wedging?.railPairs ?? []).entries())
+        course(rail,camera,"eighth-wedging",false,{"data-eighth-wedging":index})
+      for (const floor of Object.values(floors))
+        course(floor.path,camera,"eighth-floor",true,{"data-eighth-floor":floor.id})
+      for (const [index,path] of origins.tableRings.entries())
+        course(path,camera,"eighth-floor",true,{"data-eighth-table-ring":index})
+      course(origins.bridge,camera,"eighth-floor",false,{"data-eighth-bridge":"AI:bridge"})
+      for (const [index,panel] of origins.apron.panels.entries())
+        course(panel,camera,"eighth-floor",true,{"data-eighth-apron":origins.apron.id,"data-eighth-apron-panel":index})
+      const {reach,ray,light}=particular ?? {}
+      for (const [office,record] of [["reach",reach],["ray",ray],["light",light],["onward",commonOnward]]) {
+        if (record?.from && record?.toward)
+          course([record.from,record.toward],camera,"eighth-"+office,false,{"data-eighth-line":office})
+      }
+      const slices=particular?.slices ?? []
+      const slice=slices[netting.settled ? slices.length-1-netting.sliceIndex : netting.sliceIndex]
+      if (slice) for (const [index,path] of slice.world.entries())
+        course(path,camera,"eighth-slice",false,{"data-eighth-slice":slice.id,"data-eighth-slice-path":index,
+          "data-eighth-slice-source":slice.source})
+    }
+    if (particular?.region?.world) {
+      const selected=project(particular.region.world,camera,600)
+      const cross=project(particular.region.cross,camera,600)
+      if (selected.depth>near) svg("circle",{cx:selected.x,cy:selected.y,r:6,class:"eighth-region","data-eighth-region":thing.id})
+      if (cross.depth>near) svg("circle",{cx:cross.x,cy:cross.y,r:5,class:"eighth-region","data-eighth-cross-region":frame.id})
+    }
   } else {
     const tableFace=table.face
     course(table.rings.at(-1).points,camera,"embodied-table-surface",true,{"data-working-table":table.id})
@@ -390,7 +452,14 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
           for (const path of record.paths)
             course(path,camera,style,false,{"data-seventh-glass-source":record.id,"data-seventh-glass-revision":record.revision})
         if (glass.prospective) for (const path of glass.prospective.paths)
-          course(path,camera,"seventh-prospective",false,{"data-seventh-prospective":glass.prospective.support})
+          course(path,camera,"seventh-prospective",false,{
+            "data-seventh-prospective":glass.prospective.support,
+            "data-seventh-variation":glass.prospective.id,
+            "data-seventh-variation-source":glass.prospective.source,
+            "data-seventh-variation-revision":glass.prospective.revision,
+            "data-seventh-variation-reference":glass.reference.id,
+            "data-seventh-variation-subject":glass.subject.id,
+          })
       }
       for (const subject of subjects) {
         const points=subject===standingTable ? subject.paths[0] : [subject.point]

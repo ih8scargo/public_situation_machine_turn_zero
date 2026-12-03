@@ -418,3 +418,36 @@
 #geometry .seventh-embodied[data-seventh-role="illumination"] { stroke: #f5c46c; stroke-dasharray: 7 3; }
 #geometry .seventh-letter { stroke: #ecd77a; stroke-width: 3; fill: none; pointer-events: none; }
 #geometry [data-seventh-purchase] { pointer-events: all; }
+
+#eighth-netting {
+  border-top: 1px solid #536850;
+  padding: .65rem;
+  font-size: .86rem;
+  color: #e7dab0;
+}
+#eighth-netting[hidden], #eighth-netting [hidden] { display: none; }
+#eighth-netting summary { cursor: pointer; padding-block: .25rem; }
+#eighth-netting label { display: inline-flex; flex-direction: column; gap: .25rem; min-width: 0; }
+#eighth-netting button { min-height: 2.5rem; touch-action: manipulation; }
+#eighth-netting output { display: block; padding-block: .35rem; }
+#eighth-netting [aria-pressed="true"] { color: #173b39; background: #b0d6c2; }
+.eighth-appointments { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; margin-block: .55rem; }
+.eighth-appointments label { flex: 1 1 11rem; }
+#geometry :is(.eighth-source,.eighth-reference,.eighth-cross,.eighth-wedging,.eighth-floor,.eighth-ray,.eighth-light,.eighth-reach,.eighth-onward,.eighth-slice) {
+  fill: none;
+  stroke-width: 2;
+  pointer-events: none;
+}
+#geometry .eighth-source { stroke: #ebd793; stroke-width: 3; }
+#geometry .eighth-cross { stroke: #aee1d4; }
+#geometry .eighth-reference { stroke: #a8a9db; }
+#geometry .eighth-wedging { stroke: #b699c5; stroke-dasharray: 5 4; }
+#geometry .eighth-floor { stroke: #96a987; }
+#geometry .eighth-reach { stroke: #f4cf9b; }
+#geometry .eighth-ray { stroke: #b4d6e8; }
+#geometry .eighth-light { stroke: #f2c447; stroke-dasharray: 6 4; }
+#geometry .eighth-onward { stroke: #cbd49f; }
+#geometry .eighth-slice { stroke: #f0b3de; stroke-width: 3; }
+#geometry .eighth-region { fill: #d3e8b0; stroke: #173b39; stroke-width: 2; pointer-events: none; }
+#geometry .eighth-words { fill: #fff0c7; font-size: 18px; paint-order: stroke; stroke: #192920; stroke-width: 4px; pointer-events: none; }
+#geometry [data-eighth-purchase] { pointer-events: all; }

@@ -24,7 +24,8 @@ export function hitEmbodied(view, point, project, {press = false} = {}) {
     if (target.face) {
       const hit=apertureIncidence(target.face,view.camera.eye,ray)
       if (hit.admitted && (!target.accept || target.accept(hit))) {
-        candidates.push({target,depth:dot(subtract(hit.point,view.camera.eye),view.camera.forward), rank:0})
+        const addressed=target.addressAt ? {...target,netting:target.addressAt(hit.point)} : target
+        candidates.push({target:addressed,depth:dot(subtract(hit.point,view.camera.eye),view.camera.forward), rank:0})
         continue
       }
       // A registered WEDGING seen edge-on can still be held by its actual visible edge.

@@ -7,6 +7,7 @@ import {nextLocalFootingSource, ordinaryReferences, retainedOrdinaryTerms, stagi
 import {r59Stands,tunnelingReadings,upOnePair} from "./sixth-geometry.mjs"
 import {tabSource} from "./embodied-geometry.mjs"
 import {installLanterning} from "./seventh-lanterning.mjs"
+import {installObservationaryNetting} from "./eighth-netting.mjs"
 
 const $=id=>document.getElementById(id)
 const steps={
@@ -24,7 +25,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   const aperture=$("diorama"), controls=$("embodied-controls")
   const proof=$("embodied-proof"), surface=$("embodied-surface")
   aperture.append(controls,$("embodied-disclosure"),$("embodied-regard-buttons"),$("embodied-thing"),$("continuing-material"),
-    $("seventh-regarding"),$("seventh-embodiment"))
+    $("seventh-regarding"),$("seventh-embodiment"),$("eighth-netting"))
   const lanterning=installLanterning({node:$("seventh-lanterning"),read,apply})
   drawing.setAttribute("role","group")
   aperture.after($("embodied-apron"))
@@ -112,6 +113,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   let frameTime=null, approach=1, withdrawnTerm=null, selectedThing=null
   const authorInput=$("embodied-author")
   const ownCustody=()=>!custodyStatus()?.enabled || custodyStatus().covered
+  const observationary=installObservationaryNetting({geometry,theatre,origin,read,apply,redraw:repaintRegarding,custody:ownCustody})
   function author(event) {
     if (event.isComposing || !ownCustody()) return
     regarded=null
@@ -206,6 +208,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
       glassReciprocal=false
       repaintRegarding()
     }
+    else if (target.netting) observationary.selectedThing(target.netting)
     else if (target.readback) inspectThing(target)
     else if (target.neighbor) {neighbor=target.neighbor;paint()}
     else if (target.registration && full) {
@@ -471,6 +474,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     $("embodied-voice").textContent=heldTerm ? "INTO · WITHIN · FROM the registered COB. JANUSITE connections shown in PRETEND. What shall this Stringing stand TOWARD?" :
       "Retained material. JANUSITE connections shown in PRETEND."
     paintContinuity(state,material,table && !full && !auxiliary)
+    observationary.paint(state,table && !full && !auxiliary)
     $("seventh-embodiment").hidden=auxiliary || full || !table
     const embodied=view()?.embodiment
     $("seventh-embodiment-data").textContent=embodied ? JSON.stringify(embodied) : ""
@@ -495,7 +499,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
     $("seventh-glass").hidden=!glass
     $("seventh-glass-reading").textContent=glass ?
       "Regard "+glass.subject.name+" THROUGH "+glass.reference.name+" · "+glass.reference.section+
-      " · loaded fit YELLOW" : ""
+      (glass.prospective ? " · PRETEND "+glass.prospective.name+" offset" : "")+" · loaded fit YELLOW" : ""
     $("seventh-glass-prospective").setAttribute("aria-pressed",String(Boolean(glass?.prospective)))
     $("seventh-letter").hidden=auxiliary || full || !table
     const letter=view()?.letter
@@ -600,6 +604,7 @@ export function connectEmbodied({drawing,geometry,theatre,origin,view,project,re
   }
   return {paint,alignPurchase,presentation:()=>({full,held,displacement,labelMotion,neighbor,approach,disclosureOpen,selectedThing,regarded,showMouths,
     assembly:$("assembly-family").value,sample:$("assembly-sample").valueAsNumber,canAuthor:ownCustody(),
+    netting:observationary.model(read()),
     seventh:{enabled:$("seventh-regarding").open,subject:seventhSubject,eighthReciprocal,glassReciprocal,prospectiveGlass,
       letter:$("seventh-letter").open,embodiment:seventhPresentation(read(),currentMaterial(read(),geometry,origin))}}),resolve}
 }

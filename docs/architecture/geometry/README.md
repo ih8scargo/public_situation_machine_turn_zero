@@ -166,3 +166,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Sixth signed geometry and occupied comparisons](../constitutional-invariants/round-six-geometry.md) · [Current Sixth Constitutional Operationings](../constitutional-operationings/sixth-constitutional-succession.md)
 
 [Seventh signed embodiment, Collar, aperture-relative illumination and HERE reach](../constitutional-invariants/round-seven-embodiment.md) · [Seventh maintained Operationings](../constitutional-operationings/seventh-constitutional-succession.md)
+
+[Eighth signed frame, source, Floor, WEDGING and Projectioning correspondence](../constitutional-invariants/round-eight-geometry.md)
