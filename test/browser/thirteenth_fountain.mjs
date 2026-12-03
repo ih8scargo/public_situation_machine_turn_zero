@@ -288,6 +288,10 @@ async function run(mode) {
     assert.deepEqual(await material(page), exact);
     assert.equal((await fountain(page)).fountain.resource.id, "garden-meter");
 
+    // Return from Engineering-equivalent controls before using the ordinary Diorama.
+    await press('#machine-equivalent-controls[aria-expanded="true"]');
+    await field(page, '#machine-equivalent-controls[aria-expanded="false"]').waitFor();
+    assert.equal(await field(page, "#vamp-from-cross").isVisible(), false);
     // Select the actual Seat in the ordinary Diorama. Its STAGING furnishes the native record.
     await press("#cob-native-hit-seat");
     await field(page, '#cob-native-reading[data-thing="seat"][data-phase="pittoning"]').waitFor({state:"attached"});

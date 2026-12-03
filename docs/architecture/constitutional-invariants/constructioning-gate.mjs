@@ -58,7 +58,7 @@ const twelfthReceipt = "2dd7d659e8dd8e4590c728280ad24a25f515e11ad59486dc48cf7766
 const twelfthHumanAppointment = "1dd3bd2d3a21ec9843db7e266cc63b65c8f6b70066324de59ddb5e09520770e5"
 const twelfthCandidate = "787be856957804af74a3c8da7da05d545326a966"
 const thirteenthRevision = "originating-relationings/13"
-const thirteenthReceipt = "06a64d2308cefa57c4deaabc42f8ea0236c189e4d262dd9e2c6ce52da9ccbaf0"
+const thirteenthReceipt = "42c62b61916e9b4e14468d1de8d435c161ad4308bc0cc657b75f78b7a6f7f45e"
 const thirteenthAuthorities = [
   "726d923948300605f43f218bb179bc0ba732b48e4c499c9e20a9c219ddf8fb62",
   "da096228bbbf5388bce715b95ae139eb2333f4cdee0b5d5200263c459e23076f",

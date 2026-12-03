@@ -21,6 +21,8 @@ Open the [standing private Machine](http://127.0.0.1:4310/machine) through the *
 
 Run `scripts/codex-development verify` with the distinct development and test databases. The Constructioning `postflight` covers the numerical and detached browser gates. The connected `phoenix` gate consumes `THIRTEENTH_MACHINE_URL`, `SEVENTH_PHOENIX_URL` and `NINTH_CONJOINT_URL` at the running private appliance. `THIRTEENTH_EXPECT_BUILD` pins the exact installed commit.
 
+The connected witness deliberately closes the equivalent Engineering controls before exercising the ordinary native Seat tap. This keeps the constitutionally distinct signed-passage and ordinary Navigationing checks executable through their own actual entry points.
+
 The repository verification completed 414 ExUnit tests with zero failures and one inherited skip. All 136 JavaScript tests passed. The read-only Diorama modes and connected Phoenix witnesses retain separate scope. The historical IA-03 source digests and transcripts remain byte-exact.
 
 The lock chamber model controls computational passage. The native Pan remains at station 24 and −0.15 extent. The raised alternative exercises the inherited half-turn and leaves the new raised supporting carrier and relinquishment unresolved. Governing admission, development integration, public deployment, actual external acquisition, production sharing and Gobbs remain HELD.
