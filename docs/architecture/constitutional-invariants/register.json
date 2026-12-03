@@ -17517,5 +17517,26 @@
       "IA-02",
       "IA-03"
     ]
+  },
+  "roundTwelveCoverage": {
+    "register": "originating-relationings/12",
+    "appointment": "../constitutional-operationings/round-twelve-appointmenting.txt",
+    "protectionRegister": "twelfth-protection-register.json",
+    "references": [
+      "VAMP-01",
+      "VAMP-02",
+      "VAMP-03",
+      "VAMP-04",
+      "VAMP-05",
+      "VAMP-06",
+      "VAMP-07",
+      "VAMP-08"
+    ],
+    "engineeringWitnesses": [
+      "twelfth-source-protection",
+      "twelfth-signed-geometry-and-motor",
+      "twelfth-directional-material-refusals",
+      "twelfth-actual-human-using"
+    ]
   }
 }

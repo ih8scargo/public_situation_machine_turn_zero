@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Twelfth Constitutional COMPOSEMENTING](round-twelve.md) furnishes the signed same-square COB passage and protects native A-to-B material custody. [VAMP-01–08](twelfth-protection-register.json) · [Actual Using and verification](round-twelve-verification.md)
+
 [Eleventh Constitutional COMPOSEMENTING](round-eleven.md) protects the actual upper square and continuing STAGING through APL-09–19. [Protection Register](eleventh-protection-register.json) · [Actual gate](round-eleven-verification.md)
 
 [Tenth Constitutional COMPOSEMENTING](round-ten.md) continues the exact Ninth through one Phoenix Human entrance. [Protection Register](tenth-protection-register.json) · [Actual Using and verification](round-ten-verification.md)

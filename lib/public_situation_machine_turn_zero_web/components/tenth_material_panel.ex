@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   use Phoenix.Component
 
   alias PublicSituationMachineTurnZero.Architecture.TenthMaterial
+  alias TenthMaterial.{Authorship, Directional}
   import PublicSituationMachineTurnZeroWeb.CoreComponents, only: [input: 1]
 
   def mount(socket, session, role) do
@@ -95,6 +96,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
       id="machine-material-state"
       class="machine-material-panel"
       data-state={Jason.encode!(@state)}
+      data-vamp-authority={Jason.encode!(Directional.readback(@state))}
       data-regard={@role}
       data-phase={(@state || %{})["phase"]}
       data-revision={(@state || %{})["revision"]}
@@ -111,6 +113,18 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           Private PRETEND Standing is unavailable. Open the standing Machine through its private launcher.
         </p>
       </div>
+      <details :if={@state} id="machine-grounding-folder">
+        <summary>GROUNDING EN-STANDING-MENTING Folder</summary>
+        <p>Registered Chair furnishing · <code>{Authorship.field_source()}</code></p>
+        <dl :if={@standing} id="machine-grounding-source" data-term={@standing["term"]}>
+          <dt>Qualified TERM</dt><dd>{@standing["term"]}</dd>
+          <dt>Original source</dt><dd>{@standing["source"]}</dd>
+          <dt>Signed TURN · Pocketing</dt><dd>{@standing["turn"]} · {@standing["pocket"]}</dd>
+          <dt>Authored material</dt><dd class="whitespace-pre-wrap">{@standing["text"]}</dd>
+          <dt :if={@standing["wedging"]}>Original WEDGING locality</dt>
+          <dd :if={@standing["wedging"]}>{numbers(@standing["wedging"]["anchor"])}</dd>
+        </dl>
+      </details>
       <.form
         :if={@eligible}
         for={@author_form}
@@ -153,6 +167,14 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           required
           rows="2"
         />
+        <.input
+          field={@author_form[:wedging]}
+          id="machine-wedging"
+          type="select"
+          label="Appoint the signed WEDGING for this TERM"
+          options={TenthMaterial.regions()}
+          required
+        />
         <button id="machine-prepare" type="submit" class="machine-button">
           Stage this TERM
         </button>
@@ -172,6 +194,16 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           {label}
         </button>
       </div>
+      <p :if={@role == :tf && @draft && @draft["wedging"]} id="machine-b-prospective">
+        Prospective on B · {@draft["term"]} · WEDGING {numbers(@draft["wedging"]["anchor"])}. {if @state[
+                                                                                                    "phase"
+                                                                                                  ] ==
+                                                                                                    "confirmed",
+                                                                                                  do:
+                                                                                                    "PRETEND Projectioning is available.",
+                                                                                                  else:
+                                                                                                    "Awaiting the A appointment."}
+      </p>
       <p :if={@notice} id="machine-material-notice" role="status">{@notice}</p>
 
       <div
@@ -190,6 +222,12 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
             <dt>TERM</dt><dd>{@record["term"]} · revision {@record["revision"]}</dd>
             <dt>TURN</dt><dd>{@record["turn"]}</dd>
             <dt>ROOMING / Pocketing</dt><dd>{@record["pocket"]}</dd>
+            <dt :if={@record["wedging"]}>Signed WEDGING</dt>
+            <dd :if={@record["wedging"]} id="machine-wedging-readback">
+              TWO Cross {numbers(@record["wedging"]["anchor"])} · FOUR Crossing comparison {numbers(
+                @record["wedging"]["crossing"]["anchor"]
+              )} · {@record["wedging"]["bearing"]} · {@record["wedging"]["disposition"]}
+            </dd>
             <dt>Diagonal B Road</dt>
             <dd>
               Index {inspect(@record["road"]["index"])} · {number(@record["road"]["length"])} extents available originally
@@ -275,8 +313,13 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
 
   defp notice(:fields), do: "Furnish a name, HERE HERE and up to 64 authored marks for this TERM."
   defp notice(:region), do: "Appoint a region on the registered Projectioning Cross."
+  defp notice(:wedging), do: "Refused WEDGING outside the signed appointed choices."
   defp notice(:stale), do: "Refused stale authoritative revision. Regard the current Standing."
   defp notice(:unauthorized), do: "Refused outside the FT Fashioning office."
+
+  defp notice(:reverse_held),
+    do: "Refused material reversal. An explicit Human appointment is HELD."
+
   defp notice(:unrelated), do: "Refused an unrelated TERM or material identity."
   defp notice(:phase), do: "Refused outside the appointed phase. The prior Standing is retained."
 
@@ -296,8 +339,9 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   defp material_form(params) do
     retained =
       params
-      |> Map.take(~w(name where words region))
+      |> Map.take(~w(name where words region wedging))
       |> Map.filter(fn {_key, value} -> is_binary(value) && byte_size(value) <= 1024 end)
+      |> Map.put_new("wedging", "center")
 
     to_form(retained, as: :material)
   end

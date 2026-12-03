@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[LET THE COB VAMP](twelfth-constitutional-succession.md) registers the continuing Twelfth Appointmenting, directional material custody, signed A and B, the two Strings and the bounded movable COB.
+
 [Eleventh maintained succession and Corrective Addendum ONE](eleventh-constitutional-succession.md) govern the standing aperture, COB-mediated Regarding, live XT TOWARD YT, ROUNDABOUT Gallery and IA-03.
 
 [Tenth maintained succession](tenth-constitutional-succession.md) appoints Phoenix FIRST, one standing private entrance, the Little ROUNDING Footing identity, PENDING UN-BUTTONING and inaugurated Inspectioning.

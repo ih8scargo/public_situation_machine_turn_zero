@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Twelfth Constitutional COMPOSEMENTING](../constitutional-invariants/round-twelve.md) continues the ordinary Phoenix Machine with directional A-to-B material and the signed COB passage. [Human Using and Engineering flares](../constitutional-invariants/round-twelve-verification.md)
+
 [Eleventh Constitutional COMPOSEMENTING](../constitutional-invariants/round-eleven.md) is the current STAGING, same-aperture historical/current comparison and actual protected Human Using gate.
 
 [Tenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-ten.md) is the current private Human entrance, continuing AT REST Storybooking and Engineering Gallery. [Start and verify](../constitutional-invariants/round-ten-verification.md)

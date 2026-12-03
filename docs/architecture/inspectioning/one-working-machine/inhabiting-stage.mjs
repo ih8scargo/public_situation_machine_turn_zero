@@ -92,7 +92,7 @@ export function wedgingComparison(from,toward,stage,cone=82) {
 }
 
 export function mountInhabitingStage({root,chart,viewport,snapshot,registration,redraw,
-    reading, selectedAddress, saveRegard, restoreRegard, presentPose, element, makeSvg, sourceURL}) {
+    reading, selectedAddress, enlargeWorld, becomeCross, relinquishVamp, saveRegard, restoreRegard, presentPose, element, makeSvg, sourceURL}) {
   const records = new Map(snapshot.things.map(record=>[record.id,record]));
   const inheritance = new Map((snapshot.ledger?.things ?? []).map(row=>[row.thing,row]));
   const stage = apertureRegistration(snapshot,registration);
@@ -247,12 +247,18 @@ export function mountInhabitingStage({root,chart,viewport,snapshot,registration,
   };
   root.addEventListener("human-machine-regard",pointAt);
   elect.addEventListener("click",()=>activate(selectedAddress()));
-  world.addEventListener("click",()=>activate("world"));
+  world.addEventListener("click",event=>{
+    activate("world");
+    enlargeWorld?.(event);
+  });
   forward.addEventListener("click",()=>step(1));
   reverse.addEventListener("click",()=>step(-1));
-  release.addEventListener("click",()=>clear(false));
-  returnButton.addEventListener("click",()=>clear(true));
-  fashion.addEventListener("click",()=>chart.dispatchEvent(new CustomEvent("machine:open-fashion",{bubbles:true})));
+  release.addEventListener("click",()=>{clear(false);relinquishVamp?.();});
+  returnButton.addEventListener("click",()=>{clear(true);relinquishVamp?.();});
+  fashion.addEventListener("click",event=>{
+    becomeCross?.(event);
+    chart.dispatchEvent(new CustomEvent("machine:open-fashion",{bubbles:true}));
+  });
   common.addEventListener("click",()=>{
     comparison=!comparison;
     pair.hidden=!comparison;

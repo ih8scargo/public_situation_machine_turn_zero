@@ -65,15 +65,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
     end
   end
 
+  defp advance(_previous, "reverse_material", _command), do: {:error, :reverse_held}
+
   defp advance(%{"draft" => nil, "nextTerm" => number} = previous, "prepare", %{
          "material" => input
        }) do
-    case Authorship.build(input, number, retained(previous)) do
-      {:ok, draft} ->
-        {:ok, %{previous | "phase" => "staging", "draft" => draft, "nextTerm" => number + 1}}
-
-      {:error, _} = error ->
-        error
+    with %{"wedging" => choice} when is_binary(choice) <- input,
+         {:ok, draft} <- Authorship.build(input, number, retained(previous)) do
+      {:ok, %{previous | "phase" => "staging", "draft" => draft, "nextTerm" => number + 1}}
+    else
+      {:error, _} = error -> error
+      _ -> {:error, :wedging}
     end
   end
 

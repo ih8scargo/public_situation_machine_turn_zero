@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Twelfth Human Using from the standing Machine](../../constitutional-invariants/round-twelve-verification.md) follows the signed A-to-B passage, two Strings and coil in the principal square. [Constitutional and geometrical return](../../constitutional-invariants/round-twelve.md)
+
 [Eleventh Human Using from the standing Machine](../../constitutional-invariants/round-eleven-verification.md) reads this Atlas through the dominant upper aperture, continuing NINTH, signed SEAM and COB-mediated Presentationings. [Current proof and open inquiries](../../constitutional-invariants/round-eleven.md)
 
 [Come aboard one private Phoenix Machine](http://127.0.0.1:4310/machine) at the appointed workstation. Its AT REST Storybooking and Gallery consume the standing Atlas. [Tenth Circumambulationing and custody](../../constitutional-invariants/round-ten.md) · [Human Using](../../constitutional-invariants/round-ten-verification.md)

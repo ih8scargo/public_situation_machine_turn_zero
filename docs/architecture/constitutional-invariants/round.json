@@ -1,9 +1,9 @@
 {
-  "id": "eleventh-constitutional-inhabiting-situationing-staging",
+  "id": "twelfth-constitutional-let-the-cob-vamp",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/11",
-  "appointment": "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c",
-  "scope": "Dominant upper square and continuing NINTH; signed SEAM, native Fashioning, COB mediation and Return; qualified scope for historical Gallery, SHIMMERING and IA-03.",
+  "appointedRegister": "originating-relationings/12",
+  "appointment": "1dd3bd2d3a21ec9843db7e266cc63b65c8f6b70066324de59ddb5e09520770e5",
+  "scope": "One standing Phoenix Machine. Exact A-to-B PRETEND material custody, signed apertures and Interpolationing Strings, placed coil and rounded Footing Regarding, hand-controlled COB passage and exact Return.",
   "affectedInvariants": [
     "CI-004",
     "CI-005",
@@ -85,7 +85,11 @@
     "Native World EIGHT",
     "NINTH PERCH",
     "APL-09–19",
-    "IA-03"
+    "IA-03",
+    "VAMP-01–08",
+    "TWO Cross",
+    "FOUR Crossing",
+    "Little ROUNDING Footing"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -254,7 +258,8 @@
     "Existing Eighth ordinary authored Fieldside encounter with Ninth accounting and signed geometry",
     "Existing development-only conjoint FT and TF, one private optimistic custody row",
     "Private fixed Phoenix /machine, companion /machine/tf and same-origin Gallery and inaugural Inspectioning",
-    "Standing private Phoenix /machine, same-aperture COB and historical Gallery, native authored readback and IA-03"
+    "Standing private Phoenix /machine, same-aperture COB and historical Gallery, native authored readback and IA-03",
+    "Native Phoenix /machine and /machine/tf with signed A-to-B readback and a freely driven same-aperture COB passage"
   ],
   "verification": [
     "preflight",
@@ -299,7 +304,11 @@
     "eleventh-source-protection",
     "eleventh-actual-appliance-conformity",
     "eleventh-roundabout-history",
-    "eleventh-inaugural-morphology"
+    "eleventh-inaugural-morphology",
+    "twelfth-source-protection",
+    "twelfth-signed-geometry-and-motor",
+    "twelfth-directional-material-refusals",
+    "twelfth-actual-human-using"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
@@ -320,12 +329,13 @@
     "Indexed source Road material and separate developed, projected, Stringing and Chaining readback",
     "Exact protected physical occupied-route refusals and independently scoped PRETEND",
     "Registered frozen Atlas poses and section plane, exact sampled authoring, scoped consent witness",
-    "Registered finite bar and separate full SEAM; exact-address bounded WEDGING; one COB's two COMMON ONWARD offices; exact Eighth Python historical comparison"
+    "Registered finite bar and separate full SEAM; exact-address bounded WEDGING; one COB's two COMMON ONWARD offices; exact Eighth Python historical comparison",
+    "Signed PRETEND comparison and native Seat Pan refusal at station 24"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-eleven.md#pre-round-circumambulationing",
-    "after": "round-eleven.md#post-round-circumambulationing"
+    "before": "round-twelve.md#pre-round-circumambulationing",
+    "after": "round-twelve.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -404,7 +414,18 @@
     "test/browser/eleventh_gallery.mjs",
     "test/browser/eleventh_morphology.mjs",
     "test/js/inhabiting_stage_test.mjs",
-    "test/public_situation_machine_turn_zero/architecture/morphological_inspectioning_test.exs"
+    "test/public_situation_machine_turn_zero/architecture/morphological_inspectioning_test.exs",
+    "assets/css/vamp-stage.css",
+    "docs/architecture/inspectioning/one-working-machine/vamp-geometry.mjs",
+    "docs/architecture/inspectioning/one-working-machine/vamp-motor.mjs",
+    "docs/architecture/inspectioning/one-working-machine/vamp-sources.json",
+    "docs/architecture/inspectioning/one-working-machine/vamp-stage.mjs",
+    "lib/public_situation_machine_turn_zero/architecture/tenth_material/directional.ex",
+    "test/browser/twelfth_material.mjs",
+    "test/browser/twelfth_vamp.mjs",
+    "test/js/vamp_geometry_test.mjs",
+    "test/js/vamp_motor_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/twelfth_material_test.exs"
   ],
   "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
   "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
@@ -413,5 +434,6 @@
   "inheritedEighthCandidate": "4d0738317bdd3875db2c9468a7b8a1238442677a",
   "inheritedNinthCandidate": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3",
   "inheritedTenthCandidate": "fcbdeb70a81486c3ab4114d2e4eb767c571323a4",
-  "correctiveAddendum": "3070a41030b61c9240e6f38d89c762ba891e01b79c68c08277d9182eadad2494"
+  "correctiveAddendum": "3070a41030b61c9240e6f38d89c762ba891e01b79c68c08277d9182eadad2494",
+  "inheritedEleventhCandidate": "25650d7375841c7dc54010e89cdffdff72828cb6"
 }

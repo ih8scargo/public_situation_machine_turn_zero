@@ -136,3 +136,7 @@ The [Tenth return](../../constitutional-invariants/round-ten.md) begins from the
 ## December 2 · Eleventh continuing STAGING
 
 Begin with the [exact Eleventh and Addendum ONE audit](../../constitutional-invariants/round-eleven.md#pre-round-circumambulationing). Retain the Tenth independent registered apparatus and predecessor. Preserve the actual upper aperture, NINTH, signed SEAM, transverse bar, directed COB and one authoritative Phoenix encounter across the Gallery and material Storybooking. Register applicable APL-09–19 and the [exact measured and bounded return](../../constitutional-invariants/round-eleven-verification.md).
+
+## December 2 · Twelfth LET THE COB VAMP
+
+Begin with the exact Eleventh `25650d7375841c7dc54010e89cdffdff72828cb6`. At the same private entrance, retain the quiet dominant aperture, NINTH and signed inherited sources. Account for A-to-B native material, the signed geometry and undo-free motion as separate offices. [Twelfth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-twelve.md) · [Actual continuing witness](../../constitutional-invariants/round-twelve-verification.md)

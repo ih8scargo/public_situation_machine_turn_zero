@@ -215,3 +215,7 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 ## Eleventh Constitutional appliance gate
 
 [APL-09–19](viewer-requirements.md#eleventh-consecutive-appliance-protections) are independently tested at the actual private Phoenix route. The wholly numerical and historical gates retain their exact configured scopes. The [Eleventh actual Human Using procedure](../../constitutional-invariants/round-eleven-verification.md) distinguishes dominant upper placement, persistent NINTH, signed SEAM and bar, native material, deliberate appliance defects, and the actual historical/current comparison.
+
+## Twelfth COB passage and directional custody
+
+Preserve [VAMP-01–08](../../constitutional-invariants/twelfth-protection-register.json), the complete inherited actual appliance and the separate native Pan refusal. The [Twelfth Engineering flares](../../constitutional-invariants/round-twelve-verification.md) join actual desktop and touch witnesses, source and motor checks and native material refusals. Use the same private Phoenix entrance, directed A-to-B material and one path for forward travel, Footing and Return.

@@ -63,7 +63,7 @@ function sectionalControls(changed) {
 }
 
 export function mountComposition(root, snapshot, {
-  role = "atlas", sourceURL, confirm, initialThing, initialPose, inspection, ninthHandoff, geometryRegister, humanAppliance = false
+  role = "atlas", sourceURL, confirm, initialThing, initialPose, inspection, ninthHandoff, geometryRegister, humanAppliance = false, mountVamp = null
 } = {}) {
   const { things, poses, material, revision, reciprocalOrigin, groups } = snapshot;
   const registry = new Map(things.map(record => [record.id,record]));
@@ -148,6 +148,9 @@ export function mountComposition(root, snapshot, {
     root,chart,viewport,snapshot,registration:geometryRegister,redraw:draw,
     reading:()=>({material:fieldside?.particular,bearing:reversed()?"NINE TOWARD ZERO":"ZERO TOWARD NINE"}),
     selectedAddress:()=>state.selection,
+    enlargeWorld: event => vamp?.regardWorld(event.currentTarget),
+    becomeCross: event => vamp?.becomeCross(event.currentTarget),
+    relinquishVamp: () => vamp?.relinquish(),
     presentPose:id=>{
       const index=poses.findIndex(pose=>pose.id===id);
       if (index>=0) navigate(index);
@@ -172,8 +175,14 @@ export function mountComposition(root, snapshot, {
     },
     element,makeSvg,sourceURL
   }) : null;
+  const vamp = humanAppliance && mountVamp?.({root, chart, viewport, snapshot,
+    saveCamera: () => ({role, offset: camera.offset()}),
+    restoreCamera: previous => { if (previous?.role === role) camera.restore(previous.offset); },
+    alignCamera: standing => camera.align(transform(standing.aperture.center),
+      sub(transform(standing.eye), transform(standing.aperture.center)), false, 19),
+    element, makeSvg});
   if (humanAppliance) {
-    workspace.append(viewport);
+    workspace.append(viewport, ...(vamp ? [vamp.controls] : []));
     const inspection = element("details",{class:"conjoint-readback-details"});
     inspection.append(element("summary",{},"Selected Thing and its Relationings"),readback);
     const references = element("div",{class:"conjoint-controls","aria-label":"Constitutional localities"});
@@ -375,6 +384,7 @@ export function mountComposition(root, snapshot, {
     }
     paintLabels();
     stage?.draw(project);
+    vamp?.draw(project);
     chart.dataset.pose=pose().id;
     chart.dataset.selected=state.selection;
     chart.dataset.revision=revision;
@@ -869,6 +879,7 @@ export function mountComposition(root, snapshot, {
   home.addEventListener("click",()=>{
     pause(); pauseTrace(); clearPicks();
     stage?.reset();
+    vamp?.reset();
     traceIndex=null;
     visibility.mode="hover";
     visibility.hover=null;
@@ -900,8 +911,9 @@ export function mountComposition(root, snapshot, {
   reconnect();
   const size = new ResizeObserver(draw);
   size.observe(chart);
-  return {destroy(){size.disconnect(); pause(); pauseTrace(); stage?.destroy();}, reconnect,
-    previewWords(value){stage?.selectText(value);},
+  return {destroy(){size.disconnect(); pause(); pauseTrace(); stage?.destroy(); vamp?.destroy();}, reconnect,
+    previewWords(value){stage?.selectText(value); vamp?.previewWords(value);},
+    regardVamp(authority){vamp?.readMaterial(authority);},
     setRegard(next) {
       if (!humanAppliance || next===role || !["ft","tf"].includes(next)) return;
       pause(); pauseTrace(); clearPicks();

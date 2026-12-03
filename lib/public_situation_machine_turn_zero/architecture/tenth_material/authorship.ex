@@ -35,9 +35,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   @room "rooming:pretend/01"
   @pocket @room <> "/pocketing/01"
   @turn @room <> "/TURN/pocket/2"
+  @field_source "composition.json#/things/id=chair"
   @world_basis [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
   @cob "THIS ONE NEVER-ENDING BOBBINING STRINGING THING"
   @law "CI-139 · directed quarter-circle/1"
+  @wedging_registration "twelfth-signed-wedging/1"
   @quarter :math.pi() / 4
   @regions %{
     "center" => {"Center", [0, 0]},
@@ -54,15 +56,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
     end)
   end
 
+  def field_source, do: @field_source
+
   def build(
-        %{"name" => name, "where" => where, "words" => words, "region" => region},
+        %{"name" => name, "where" => where, "words" => words, "region" => region} = fields,
         number,
         earlier
       ) do
     with :ok <- validate(name, where, words),
          {:ok, {region_name, selection}} <- Map.fetch(@regions, region),
          {:ok, snapshot} <- Composition.fetch(),
-         %{"road" => reference, "measures" => %{"cross" => cross}} <- NinthConjoint.geometry(),
+         %{"road" => reference, "measures" => %{"cross" => cross, "crossing" => crossing}} <-
+           NinthConjoint.geometry(),
+         {:ok, wedging} <- wedging(fields, cross, crossing, reference),
          %{"paths" => paths, "anchor" => anchor} <-
            Enum.find(snapshot["things"], &(&1["id"] == "chair")) do
       term = @pocket <> "/term/" <> Integer.to_string(number)
@@ -111,7 +117,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
             },
             "fieldside" => %{
               "observation" => "chair",
-              "source" => "composition.json#/things/id=chair",
+              "source" => @field_source,
               "sourceRevision" => snapshot["revision"],
               "sourcePaths" => paths,
               "sourceOrientation" => @world_basis,
@@ -140,11 +146,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
             "actualAcquisitionDelta" => 0
           }
 
-          {:ok, prospect}
+          {:ok, Map.merge(prospect, wedging)}
       end
     else
       :error -> {:error, :region}
       {:error, :fields} -> {:error, :fields}
+      {:error, :wedging} -> {:error, :wedging}
       _ -> {:error, :source}
     end
   end
@@ -152,12 +159,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   def build(_, _, _), do: {:error, :fields}
 
   def qualify(draft, earlier) do
-    inputs = %{
-      "name" => draft["fieldside"]["name"],
-      "where" => draft["fieldside"]["hereHere"],
-      "words" => draft["text"],
-      "region" => draft["fieldside"]["inputRegion"]
-    }
+    inputs =
+      %{
+        "name" => draft["fieldside"]["name"],
+        "where" => draft["fieldside"]["hereHere"],
+        "words" => draft["text"],
+        "region" => draft["fieldside"]["inputRegion"]
+      }
+      |> restore_wedging(draft)
 
     case build(inputs, draft["ordinal"], earlier) do
       {:ok, exact} when exact == draft ->
@@ -190,6 +199,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
         {:error, :source}
     end
   end
+
+  defp wedging(%{"wedging" => choice}, cross, crossing, road) do
+    case Map.fetch(@regions, choice) do
+      {:ok, {label, address}} ->
+        {:ok,
+         %{
+           "registration" => @wedging_registration,
+           "wedging" => %{
+             "choice" => choice,
+             "label" => label,
+             "address" => address,
+             "anchor" => signed_anchor(cross, address),
+             "bearing" => "XT TOWARD YT FROM HERE OVER ACROSS",
+             "cross" => wedging_chart(cross, address),
+             "crossing" => wedging_chart(crossing, address),
+             "road" =>
+               Map.take(
+                 road,
+                 ~w(id source revision frame bearing origin from toward axis length unit index interval)
+               ),
+             "disposition" => "Bounded signed PRETEND · installed chart join YELLOW"
+           }
+         }}
+
+      :error ->
+        {:error, :wedging}
+    end
+  end
+
+  defp wedging(_historical_fields, _cross, _crossing, _road), do: {:ok, %{}}
+
+  defp wedging_chart(chart, address) do
+    chart
+    |> Map.take(~w(id source revision center width basis corners))
+    |> Map.put("anchor", signed_anchor(chart, address))
+  end
+
+  defp signed_anchor(%{"center" => center, "basis" => [u_axis, v_axis | _]}, [u, v]) do
+    add(center, add(scale(u_axis, u), scale(v_axis, v)))
+  end
+
+  defp restore_wedging(inputs, %{"wedging" => %{"choice" => choice}}),
+    do: Map.put(inputs, "wedging", choice)
+
+  defp restore_wedging(inputs, _legacy), do: inputs
 
   defp validate(name, where, words) do
     if field?(name, 40, 320) and field?(where, 80, 640) and field?(words, 64, 512),
@@ -266,7 +320,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
       "id" => "chair/selection",
       "label" => name,
       "address" => selected,
-      "source" => "composition.json#/things/id=chair",
+      "source" => @field_source,
       "revision" => revision,
       "cross" => add(cross["center"], add(scale(cross_u, u), scale(cross_v, v))),
       "world" => [

@@ -275,3 +275,7 @@ The Human identifies **THE LITTLE RECEIVING PLATFORM IS A Little ROUNDING Footin
 ## December 2 · Eleventh STAGING and directed COB
 
 The registered native monitor/finite bar, constitutional FOUR SEAM, TWO Cross and separate FOUR Crossing retain their own signed paths. The upper PERCH remains a prospective signed comparison. Native World EIGHT, the displayed exact-address Stringing and bounded prospective WEDGING do not shift the originating World. Numerical eye/mount, qualified bridge passage and actual optical response retain their named YELLOW. [Maintained succession](../constitutional-operationings/eleventh-constitutional-succession.md) · [Actual registered witness](../constitutional-invariants/round-eleven-stage.md)
+
+## Twelfth signed COB passage
+
+The signed A and B planes, divided PRETEND depth across THREE, separate Strings, exact placed coil stations, separate Footing contacts and independent Bellows are joined as a bounded specimen in the continuing Phoenix aperture. The operating model and Ninth optical source retain their exact bytes. The actual native Seat Pan refusal persists at station 24 and −0.15 extent. Installed partition, grip pressure, exact mounted optics, and loaded Table-to-Tube clearance remain unqualified. [Twelfth signed geometry and dispositions](../constitutional-invariants/round-twelve-geometry.md)
