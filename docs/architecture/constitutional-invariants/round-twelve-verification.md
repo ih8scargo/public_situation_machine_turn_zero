@@ -19,6 +19,8 @@ The current Geometry Engineering flare follows the signed A/B plane, two Strings
 
 Use `scripts/codex-development verify` with separate development and test databases. Use Constructioning `postflight` for the detached numerical and browser suite. Set `TWELFTH_MACHINE_URL`, `SEVENTH_PHOENIX_URL` and `NINTH_CONJOINT_URL` to the running private Machine and use Constructioning `phoenix` for the connected actual browser route. `TWELFTH_EXPECT_BUILD` pins the process's exact source checkpoint.
 
+The installed inherited Ninth witness exposed a hook error when the COB passage is absent from its FT/TF route. The consumer now represents an absent passage explicitly, and the inherited connected Ninth witness exercises the resulting upload, refusal and Return. In the ordinary Gallery, structured Constitutional Office entries are read back as their exact office and scope strings. The browser Gallery checks rigid SIX together with the held and resumed COB.
+
 The repository verification run completed 405 ExUnit tests with zero failures and one inherited skip for naming stitches. The JavaScript run passed 121 tests with no skips. Both inherited read-only Diorama modes executed. The connected Phoenix route and the hosted Constructioning gate retain independent witnesses.
 
 Installed physical passage, embodied reciprocal mounts, exact physical pressure and roof Standing retain the limits in the [geometry and custody return](round-twelve.md#post-round-circumambulationing).

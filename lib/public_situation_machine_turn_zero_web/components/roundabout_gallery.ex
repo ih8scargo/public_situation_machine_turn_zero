@@ -105,7 +105,10 @@ defmodule PublicSituationMachineTurnZeroWeb.RoundaboutGallery do
         </button>
         <h3>{@gallery.detail.label}</h3>
         <p>{@gallery.detail.summary}</p>
-        <p :if={@gallery.detail.office}>{@gallery.detail.office}</p>
+        <p :if={@gallery.detail.office} id="gallery-office">{@gallery.detail.office}</p>
+        <p :if={@gallery.detail.office_scope} id="gallery-office-scope">
+          {@gallery.detail.office_scope}
+        </p>
         <p :if={@gallery.detail.geometry}>{@gallery.detail.geometry}</p>
         <p :if={@gallery.detail.standing}>{@gallery.detail.standing}</p>
         <button

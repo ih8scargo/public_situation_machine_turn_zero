@@ -175,12 +175,12 @@ export function mountComposition(root, snapshot, {
     },
     element,makeSvg,sourceURL
   }) : null;
-  const vamp = humanAppliance && mountVamp?.({root, chart, viewport, snapshot,
+  const vamp = humanAppliance ? mountVamp?.({root, chart, viewport, snapshot,
     saveCamera: () => ({role, offset: camera.offset()}),
     restoreCamera: previous => { if (previous?.role === role) camera.restore(previous.offset); },
     alignCamera: standing => camera.align(transform(standing.aperture.center),
       sub(transform(standing.eye), transform(standing.aperture.center)), false, 19),
-    element, makeSvg});
+    element, makeSvg}) : null;
   if (humanAppliance) {
     workspace.append(viewport, ...(vamp ? [vamp.controls] : []));
     const inspection = element("details",{class:"conjoint-readback-details"});

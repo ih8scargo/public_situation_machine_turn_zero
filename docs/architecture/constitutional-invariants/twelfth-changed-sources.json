@@ -130,6 +130,10 @@
       "status": "M"
     },
     {
+      "path": "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex",
+      "status": "M"
+    },
+    {
       "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
       "status": "M"
     },
@@ -142,7 +146,15 @@
       "status": "A"
     },
     {
+      "path": "lib/public_situation_machine_turn_zero_web/components/roundabout_gallery.ex",
+      "status": "M"
+    },
+    {
       "path": "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/eleventh_gallery.mjs",
       "status": "M"
     },
     {

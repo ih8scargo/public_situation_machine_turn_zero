@@ -5,7 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutGallery do
   """
   @root Path.expand("../../..", __DIR__)
   @index Path.join(@root, "priv/gallery/eleventh-roundabout.json")
-  @cache {__MODULE__, :first_registration}
+  @cache {__MODULE__, :scoped_offices}
   @bearing [
     {"Workshop and activity", "activity"},
     {"Thing", "thing"},
@@ -330,6 +330,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutGallery do
   defp read(path), do: path |> File.read!() |> Jason.decode!()
 
   defp row(id, label, summary, opts) do
+    {office, office_scope} =
+      case opts[:office] do
+        %{"scopedOffice" => office, "scope" => scope} -> {office, scope}
+        office -> {office, nil}
+      end
+
     %{
       id: id,
       label: label || id,
@@ -344,7 +350,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutGallery do
       through: opts[:through],
       things: opts[:things] || [],
       renderable: opts[:renderable],
-      office: opts[:office],
+      office: office,
+      office_scope: office_scope,
       geometry: opts[:geometry],
       comparison: opts[:comparison] == true,
       route: opts[:route],
