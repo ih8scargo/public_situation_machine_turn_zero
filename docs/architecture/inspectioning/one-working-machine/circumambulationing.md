@@ -140,3 +140,7 @@ Begin with the [exact Eleventh and Addendum ONE audit](../../constitutional-inva
 ## December 2 · Twelfth LET THE COB VAMP
 
 Begin with the exact Eleventh `25650d7375841c7dc54010e89cdffdff72828cb6`. At the same private entrance, retain the quiet dominant aperture, NINTH and signed inherited sources. Account for A-to-B native material, the signed geometry and undo-free motion as separate offices. [Twelfth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-twelve.md) · [Actual continuing witness](../../constitutional-invariants/round-twelve-verification.md)
+
+## December 3 · Thirteenth GIVE THE COB A FOUNTAIN
+
+Begin with the exact Twelfth `787be856957804af74a3c8da7da05d545326a966`. Carry Personal and workplace fixture purchase as separate scoped standings through the same upper square. Register exact programmed inputs, held and released LOCKINGS, Harbor receipt, optional Gauge, prospective Table Back Plane, fixed Seat and the unresolved native handoff support. [Thirteenth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-thirteen.md)

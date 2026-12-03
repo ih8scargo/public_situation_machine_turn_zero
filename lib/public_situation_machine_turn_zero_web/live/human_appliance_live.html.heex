@@ -49,7 +49,29 @@
         </p>
         <HumanApplianceGallery.historical_comparison gallery={@gallery} />
       </section>
-      <nav class="machine-nav" aria-label="Machine entrances">
+      <div id="machine-fountain-pathway" data-appliance-office="fountain">
+        <FountainPanel.panel
+          state={@fountain_state}
+          form={@fountain_form}
+          notice={@fountain_notice}
+          role={@material_role}
+        />
+      </div>
+      <button
+        id="machine-equivalent-controls"
+        class="machine-equivalent-controls"
+        type="button"
+        aria-expanded="false"
+        aria-controls="machine-equivalent-entrances"
+      >
+        Inspectioning and equivalent controls
+      </button>
+      <nav
+        id="machine-equivalent-entrances"
+        class="machine-nav"
+        data-appliance-office="equivalents"
+        aria-label="Engineering Inspectioning entrances"
+      >
         <a href="#machine-at-rest">AT REST</a>
         <a href="#machine-story">Storybooking</a>
         <a href="#machine-gallery">ROUNDABOUT Gallery</a>
@@ -63,7 +85,12 @@
         </button>
       </nav>
 
-      <section id="machine-story" class="machine-story" aria-labelledby="machine-story-title">
+      <section
+        id="machine-story"
+        class="machine-story"
+        data-appliance-office="story"
+        aria-labelledby="machine-story-title"
+      >
         <div class="machine-story-heading">
           <button id="appliance-fashion-close" type="button" hidden>
             Relinquish Fashioning view
@@ -83,6 +110,8 @@
       </section>
     </div>
 
-    <HumanApplianceGallery.eleventh_gallery gallery={@gallery} />
+    <div id="machine-gallery-pathway" data-appliance-office="gallery">
+      <HumanApplianceGallery.eleventh_gallery gallery={@gallery} />
+    </div>
   </main>
 </Layouts.app>

@@ -279,3 +279,7 @@ The registered native monitor/finite bar, constitutional FOUR SEAM, TWO Cross an
 ## Twelfth signed COB passage
 
 The signed A and B planes, divided PRETEND depth across THREE, separate Strings, exact placed coil stations, separate Footing contacts and independent Bellows are joined as a bounded specimen in the continuing Phoenix aperture. The operating model and Ninth optical source retain their exact bytes. The actual native Seat Pan refusal persists at station 24 and −0.15 extent. Installed partition, grip pressure, exact mounted optics, and loaded Table-to-Tube clearance remain unqualified. [Twelfth signed geometry and dispositions](../constitutional-invariants/round-twelve-geometry.md)
+
+## Thirteenth prospective Back Plane and bounded handoff
+
+The recovered Back Plane is prospective STAGING UPON the Table. Appointed WEDGING produces a new bounded signed frame through the same Seat and retains earlier constituted material. Confirm Table Y 3.02, upright +.008, terminal half-twist −.016, raised trial and distinct Pan refusal. Maintain the known exact Rail, native support and invariant Camera. The geometrical mount of two LOCKINGS and a fitted loaded receiving carrier remain open. [Signed engineering evidence and obstruction](../constitutional-invariants/round-thirteen-geometry.md)

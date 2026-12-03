@@ -16,13 +16,13 @@ defmodule PublicSituationMachineTurnZero.Application do
            query:
              Application.get_env(:public_situation_machine_turn_zero, :dns_cluster_query) ||
                :ignore},
-          {Phoenix.PubSub, name: PublicSituationMachineTurnZero.PubSub},
+          {Phoenix.PubSub, name: PublicSituationMachineTurnZero.PubSub}
+        ] ++
+        private_holdings() ++
+        [
           Place,
           {PublicSituationMachineTurnZero.Refolding.MemoryStore,
            name: PublicSituationMachineTurnZero.Refolding.MemoryStore},
-          # Start a worker by calling: PublicSituationMachineTurnZero.Worker.start_link(arg)
-          # {PublicSituationMachineTurnZero.Worker, arg},
-          # Start to serve requests, typically the last entry
           PublicSituationMachineTurnZeroWeb.Endpoint
         ]
 
@@ -40,6 +40,12 @@ defmodule PublicSituationMachineTurnZero.Application do
       _ ->
         []
     end
+  end
+
+  defp private_holdings do
+    if is_list(Application.get_env(:public_situation_machine_turn_zero, :private_machine)),
+      do: [PublicSituationMachineTurnZero.Grounding.Continuing],
+      else: []
   end
 
   # Tell Phoenix to update the endpoint configuration

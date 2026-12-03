@@ -82,6 +82,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
   defp advance(
          %{"draft" => %{"term" => term, "material" => material} = draft, "phase" => phase} =
            previous,
+         "rehearse",
+         %{"term" => term, "material" => material, "changes" => changes}
+       )
+       when phase in ["staging", "confirmed"] and is_map(changes) do
+    with {:ok, revised} <- Authorship.rehearse(draft, changes, retained(previous)) do
+      count = get_in(previous, ["rehearsal", "count"]) || 0
+
+      next =
+        previous
+        |> Map.merge(%{"phase" => "confirmed", "draft" => revised})
+        |> Map.put("rehearsal", %{"count" => count + 1, "draftRevision" => revised["revision"]})
+
+      {:ok, next}
+    end
+  end
+
+  defp advance(
+         %{"draft" => %{"term" => term, "material" => material} = draft, "phase" => phase} =
+           previous,
          action,
          %{"term" => term, "material" => material}
        ) do
@@ -91,23 +110,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
 
       {"cancel", phase} when phase in ["staging", "confirmed"] ->
         next_phase = if previous["standing"], do: "qualified", else: "available"
-        {:ok, %{previous | "phase" => next_phase, "draft" => nil}}
+        next = %{previous | "phase" => next_phase, "draft" => nil}
+        {:ok, Map.delete(next, "rehearsal")}
 
       {"qualify", "confirmed"} ->
-        case Authorship.qualify(draft, retained(previous)) do
-          {:ok, qualified} ->
-            {:ok,
-             %{
-               previous
-               | "phase" => "qualified",
-                 "draft" => nil,
-                 "standing" => qualified,
-                 "earlier" => retained(previous)
-             }}
+        qualify(previous, draft)
 
-          {:error, _} = error ->
-            error
-        end
+      {"restep", phase} when phase in ["staging", "confirmed"] ->
+        qualify(previous, draft)
 
       _ ->
         {:error, :phase}
@@ -122,6 +132,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
 
   defp advance(%{"draft" => nil}, _, _), do: {:error, :phase}
   defp advance(_previous, _action, _command), do: {:error, :unrelated}
+
+  defp qualify(previous, draft) do
+    earlier = retained(previous)
+
+    with {:ok, qualified} <- Authorship.qualify(draft, earlier) do
+      next = %{
+        previous
+        | "phase" => "qualified",
+          "draft" => nil,
+          "standing" => qualified,
+          "earlier" => earlier
+      }
+
+      {:ok, Map.delete(next, "rehearsal")}
+    end
+  end
 
   defp retained(%{"standing" => nil, "earlier" => earlier}), do: earlier
   defp retained(%{"earlier" => earlier, "standing" => standing}), do: earlier ++ [standing]

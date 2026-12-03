@@ -35,3 +35,21 @@
 .human-machine #machine-story[data-in-aperture="true"] .machine-material-panel {
   padding: .6rem;
 }
+
+
+/* The Diorama is the ordinary entrance. Equivalent Engineering controls remain available. */
+.human-machine:not([data-inspection-equivalents="true"]) [data-appliance-office]:not([data-appliance-open="true"]):not([data-in-aperture="true"]) {
+  display: none;
+}
+.human-machine:not([data-inspection-equivalents="true"]) :is(.vamp-entry, #vamp-from-cross, #machine-viewer .conjoint-readback-details) {
+  display: none;
+}
+.human-machine .machine-equivalent-controls {
+  justify-self: start;
+  border: 0;
+  background: none;
+  color: var(--machine-muted, #536069);
+  text-decoration: underline;
+  min-height: 2.75rem;
+  padding: .35rem .5rem;
+}

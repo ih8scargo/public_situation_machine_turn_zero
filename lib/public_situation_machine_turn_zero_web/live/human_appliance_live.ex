@@ -2,7 +2,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   use Phoenix.LiveView, log: false
 
   alias PublicSituationMachineTurnZero.Architecture.{Composition, NinthConjoint}
-  alias PublicSituationMachineTurnZeroWeb.{HumanApplianceGallery, Layouts, TenthMaterialPanel}
+
+  alias PublicSituationMachineTurnZeroWeb.{
+    FountainPanel,
+    HumanApplianceGallery,
+    Layouts,
+    TenthMaterialPanel
+  }
 
   @impl true
   def mount(_params, session, socket) do
@@ -21,7 +27,12 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         geometry_register: geometry_register(NinthConjoint.geometry())
       )
 
-    {:ok, TenthMaterialPanel.mount(socket, session, socket.assigns.live_action)}
+    socket =
+      socket
+      |> TenthMaterialPanel.mount(session, socket.assigns.live_action)
+      |> FountainPanel.mount(session)
+
+    {:ok, socket}
   end
 
   @impl true
@@ -44,9 +55,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event(event, params, socket)
-      when event in ["material_prepare", "material_command"] do
+      when event in [
+             "material_prepare",
+             "material_rehearse",
+             "material_command",
+             "material_stage_native"
+           ] do
     TenthMaterialPanel.handle_event(event, params, socket)
   end
+
+  def handle_event("fountain_" <> _ = event, params, socket),
+    do: FountainPanel.handle_event(event, params, socket)
 
   def handle_event("gallery_" <> _ = event, params, socket) do
     gallery = HumanApplianceGallery.update(socket.assigns.gallery, event, params)
@@ -56,6 +75,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   @impl true
   def handle_info(:tenth_material_changed, socket),
     do: {:noreply, TenthMaterialPanel.refresh(socket)}
+
+  def handle_info(:grounding_changed, socket), do: {:noreply, FountainPanel.refresh(socket)}
 
   defp geometry_register(nil), do: nil
 

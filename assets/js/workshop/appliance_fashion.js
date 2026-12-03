@@ -1,12 +1,17 @@
 export const ApplianceFashion = {
   mounted() {
     this.open = false
+    this.inspectionEquivalents = false
+    this.app = this.el.closest("#human-machine")
+    const entryOffices = {"#machine-gallery": "gallery", "#machine-story":"story", "#machine-fountain-pathway":"fountain"}
+    this.localOffice = entryOffices[window.location.hash] ?? null
     this.wasRegard = this.regard()
     this.place = () => this.placeFashioning()
-    this.show = () => {
+    this.show = event => {
       const scene = this.el.querySelector("#conjoint-scene")
       if (!scene) return
       this.open = true
+      this.originAffordment = event?.target?.closest?.("button")
       scene.scrollIntoView({block:"nearest",behavior:"instant"})
       this.placeFashioning()
       this.el.querySelector("#machine-words, #appliance-fashion-close")?.focus({preventScroll:true})
@@ -14,7 +19,10 @@ export const ApplianceFashion = {
     this.close = () => {
       this.open = false
       this.placeFashioning()
-      this.el.querySelector("#appliance-fashion-open")?.focus({preventScroll:true})
+      const trigger = this.originAffordment?.isConnected
+        ? this.originAffordment
+        : this.el.querySelector("#appliance-fashion-open")
+      trigger?.focus({preventScroll:true})
     }
     this.compare = () => {
       if (this.open) {
@@ -22,8 +30,41 @@ export const ApplianceFashion = {
         this.placeFashioning()
       }
     }
-    this.click = ({target}) => {
-      if (target.closest("#appliance-fashion-open")) this.open ? this.close() : this.show()
+    this.nativeOffice = event => {
+      const office = event.detail?.office
+      if (office === "fashion") {
+        this.show(event)
+        return
+      }
+      if (office === "at-rest") {
+        this.el.querySelector("#machine-at-rest")?.scrollIntoView({block:"nearest"})
+        return
+      }
+      if (!["fountain", "gallery", "story"].includes(office)) return
+      this.localOffice = office
+      this.placeOffices()
+      const local = this.app?.querySelector(`[data-appliance-office="${office}"]`)
+      if (office === "fountain" && event.detail?.room)
+        local?.querySelector("#fountain-room")?.setAttribute("open", "")
+      local?.scrollIntoView({block:"nearest"})
+    }
+    this.stageNativeThing = event => {
+      if (event.detail?.thing !== "seat" || this.regard() === "tf") return
+      this.pushEvent("material_stage_native", {thing: "seat"})
+      this.show(event)
+    }
+    this.returnNative = () => {
+      this.localOffice = null
+      this.placeOffices()
+    }
+    this.click = event => {
+      const {target} = event
+      if (target.closest("#machine-equivalent-controls")) {
+        this.inspectionEquivalents = !this.inspectionEquivalents
+        this.placeOffices()
+      }
+
+      if (target.closest("#appliance-fashion-open")) this.open ? this.close() : this.show(event)
       if (target.closest("#appliance-fashion-close")) this.close()
       if (target.closest("[data-gallery-compare]")) this.compare()
     }
@@ -36,10 +77,14 @@ export const ApplianceFashion = {
     this.el.addEventListener("click",this.click)
     this.el.addEventListener("keydown",this.escape)
     this.el.addEventListener("machine:open-fashion",this.show)
+    this.el.addEventListener("machine:open-native-office",this.nativeOffice)
+    this.el.addEventListener("machine:stage-native-thing",this.stageNativeThing)
+    this.el.addEventListener("machine:native-return",this.returnNative)
     this.el.addEventListener("machine:historical-comparison",this.compare)
     this.resize = new ResizeObserver(this.place)
     this.resize.observe(this.el.querySelector("#machine-at-rest"))
     this.placeFashioning()
+    this.placeOffices()
   },
 
   updated() {
@@ -49,6 +94,18 @@ export const ApplianceFashion = {
       this.open = false
     }
     this.placeFashioning()
+    this.placeOffices()
+  },
+
+  placeOffices() {
+    if (!this.app) return
+    this.app.dataset.inspectionEquivalents = String(this.inspectionEquivalents)
+    this.el.querySelector("#machine-equivalent-controls")?.setAttribute("aria-expanded", String(this.inspectionEquivalents))
+    for (const office of this.app.querySelectorAll("[data-appliance-office]")) {
+      const corresponding = office.dataset.applianceOffice
+      const native = corresponding === this.localOffice || (corresponding === "story" && this.regard() === "tf")
+      office.dataset.applianceOpen = String(native)
+    }
   },
 
   regard() {
@@ -77,6 +134,9 @@ export const ApplianceFashion = {
     this.el.removeEventListener("click",this.click)
     this.el.removeEventListener("keydown",this.escape)
     this.el.removeEventListener("machine:open-fashion",this.show)
+    this.el.removeEventListener("machine:open-native-office",this.nativeOffice)
+    this.el.removeEventListener("machine:stage-native-thing",this.stageNativeThing)
+    this.el.removeEventListener("machine:native-return",this.returnNative)
     this.el.removeEventListener("machine:historical-comparison",this.compare)
     this.resize.disconnect()
   }

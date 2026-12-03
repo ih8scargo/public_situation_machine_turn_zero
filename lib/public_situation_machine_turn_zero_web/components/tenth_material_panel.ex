@@ -39,12 +39,50 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   def regarding(state, :tf), do: state["standing"] || state["draft"]
   def regarding(state, _role), do: current(state)
 
+  def handle_event("material_stage_native", %{"thing" => "seat"}, socket) do
+    if socket.assigns.material_role == :ft &&
+         match?(%{"draft" => nil}, socket.assigns.material_state) do
+      fields = %{
+        "field" => "seat",
+        "name" => "THIS ONE TRAVERSALING SEAT",
+        "where" => "FROM the native Seat UP OVER ACROSS",
+        "words" => "THIS ONE TRAVERSALING SEAT",
+        "region" => "center",
+        "wedging" => "center"
+      }
+
+      {:noreply, assign(socket, material_form: material_form(fields), material_notice: nil)}
+    else
+      {:noreply, socket}
+    end
+  end
+
+  def handle_event("material_stage_native", _, socket), do: {:noreply, socket}
+
   def handle_event("material_prepare", %{"material" => fields, "expected" => revision}, socket)
       when is_map(fields) do
     socket
     |> assign(:material_form, material_form(fields))
     |> reply(%{"action" => "prepare", "expected" => revision, "material" => fields})
   end
+
+  def handle_event(
+        "material_rehearse",
+        %{"rehearsal" => changes, "expected" => revision, "term" => term, "identity" => identity},
+        socket
+      )
+      when is_map(changes) do
+    reply(socket, %{
+      "action" => "rehearse",
+      "expected" => revision,
+      "term" => term,
+      "material" => identity,
+      "changes" => changes
+    })
+  end
+
+  def handle_event("material_rehearse", _params, socket),
+    do: {:noreply, assign(socket, :material_notice, notice(:fields))}
 
   def handle_event("material_command", command, socket), do: reply(socket, command)
 
@@ -91,6 +129,8 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
             is_nil(assigns.state["draft"])
       )
 
+    assigns = assign(assigns, :rehearsal_form, rehearsal_form(assigns.draft))
+
     ~H"""
     <section
       id="machine-material-state"
@@ -99,6 +139,8 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
       data-vamp-authority={Jason.encode!(Directional.readback(@state))}
       data-regard={@role}
       data-phase={(@state || %{})["phase"]}
+      data-pretending={pretending(@state)}
+      data-table-fashioning={if @standing, do: "qualified-term", else: "unavailable"}
       data-revision={(@state || %{})["revision"]}
       aria-labelledby="machine-material-heading"
     >
@@ -133,11 +175,22 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
         class="machine-form-grid"
       >
         <input type="hidden" name="expected" value={@state["revision"]} />
+        <input
+          :if={@author_form[:field].value == "seat"}
+          id="machine-native-field"
+          type="hidden"
+          name="material[field]"
+          value="seat"
+        />
         <.input
           field={@author_form[:region]}
           id="machine-region"
           type="select"
-          label="Region of the registered Chair on the Projectioning Cross"
+          label={
+            if @author_form[:field].value == "seat",
+              do: "Region of the registered Traversaling Seat",
+              else: "Region of the registered Chair on the Projectioning Cross"
+          }
           prompt="Choose the particular region"
           options={TenthMaterial.regions()}
           required
@@ -163,7 +216,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           id="machine-words"
           type="textarea"
           label="Author the words for this TERM"
-          maxlength="256"
+          maxlength="64"
           required
           rows="2"
         />
@@ -176,23 +229,66 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
           required
         />
         <button id="machine-prepare" type="submit" class="machine-button">
-          Stage this TERM
+          Retain this prospective TERM
         </button>
       </.form>
-      <div :if={@role == :ft && @draft && @authoring} class="flex flex-wrap items-center gap-2">
-        <button
-          :for={{action, label} <- actions(@state["phase"])}
-          id={"machine-" <> action}
-          type="button"
-          class="machine-button"
-          phx-click="material_command"
-          phx-value-action={action}
-          phx-value-expected={@state["revision"]}
-          phx-value-term={@draft["term"]}
-          phx-value-material={@draft["material"]}
+      <div :if={@role == :ft && @draft && @authoring} class="machine-staging">
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            id="machine-qualify"
+            type="button"
+            class="machine-button"
+            phx-click="material_command"
+            phx-value-action="restep"
+            phx-value-expected={@state["revision"]}
+            phx-value-term={@draft["term"]}
+            phx-value-material={@draft["material"]}
+          >
+            RE-STEP
+          </button>
+          <button
+            id="machine-cancel"
+            type="button"
+            class="machine-button"
+            phx-click="material_command"
+            phx-value-action="cancel"
+            phx-value-expected={@state["revision"]}
+            phx-value-term={@draft["term"]}
+            phx-value-material={@draft["material"]}
+          >
+            Cancel this prospect
+          </button>
+        </div>
+        <.form
+          for={@rehearsal_form}
+          id="machine-rehearsal"
+          phx-submit="material_rehearse"
+          class="machine-form-grid"
         >
-          {label}
-        </button>
+          <input type="hidden" name="expected" value={@state["revision"]} />
+          <input type="hidden" name="term" value={@draft["term"]} />
+          <input type="hidden" name="identity" value={@draft["material"]} />
+          <.input
+            field={@rehearsal_form[:wedging]}
+            id="machine-rehearse-wedging"
+            type="select"
+            label="Prospective WEDGING"
+            options={TenthMaterial.regions()}
+            required
+          />
+          <.input
+            field={@rehearsal_form[:words]}
+            id="machine-rehearse-words"
+            type="textarea"
+            label="Prospective authored words"
+            maxlength="64"
+            required
+            rows="2"
+          />
+          <button id="machine-confirm" type="submit" class="machine-button">
+            PRETENDING FOR PRETENDING
+          </button>
+        </.form>
       </div>
       <p :if={@role == :tf && @draft && @draft["wedging"]} id="machine-b-prospective">
         Prospective on B · {@draft["term"]} · WEDGING {numbers(@draft["wedging"]["anchor"])}. {if @state[
@@ -216,6 +312,14 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
       >
         <p id="machine-authored-words" class="whitespace-pre-wrap font-semibold">{@record["text"]}</p>
         <p>{@record["fieldside"]["name"]} · HERE HERE {@record["fieldside"]["hereHere"]}</p>
+        <p
+          :if={@record["placementing"]}
+          id="machine-native-placementing"
+          data-world={Jason.encode!(@record["placementing"]["nativeOrigin"])}
+          data-thing={@record["placementing"]["thing"]}
+        >
+          STAGING through TWO and THREE · Little ROUNDING Footing opportunity 0.5 extent.
+        </p>
         <details id="machine-material-accounts">
           <summary>Regard the material accounts</summary>
           <dl>
@@ -286,32 +390,41 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
     do: "FIVE · Tail TOWARD Head. The same qualified PRETEND Standing."
 
   defp phase_text(%{"draft" => draft}, :tf) when is_map(draft),
-    do: "Prospective Regarding. Standing awaits qualified PRETEND RE-STEP in FT."
+    do: "JUST FOR PRETENDING · A may deliberately rehearse or elect RE-STEP."
 
-  defp phase_text(%{"phase" => "staging"}, _role), do: "TWO · STAGING FOR STANDING"
+  defp phase_text(%{"phase" => "staging"}, _role), do: "JUST FOR PRETENDING · prospective TERM"
 
   defp phase_text(%{"phase" => "confirmed"}, _role),
-    do: "TWO · Appointed HERE HERE. Ready for a separate PRETEND RE-STEP."
+    do: "PRETENDING FOR PRETENDING · prospective STAGING UPON the Table."
 
   defp phase_text(%{"phase" => "qualified"}, _role),
-    do: "Qualified PRETEND Standing · COB RE-ZIPPERING"
+    do: "PRETENDING FOR REAL · qualified computational Standing."
 
   defp phase_text(_, _role), do: "Available for Fashioning in the registered ROOMING."
 
-  defp actions("staging"),
-    do: [{"confirm", "Confirm HERE HERE"}, {"cancel", "Cancel this prospect"}]
+  defp pretending(%{"phase" => "confirmed"}), do: "pretending-for-pretending"
+  defp pretending(%{"phase" => "qualified"}), do: "pretending-for-real"
+  defp pretending(_), do: "just-for-pretending"
 
-  defp actions("confirmed"),
-    do: [{"qualify", "Qualify PRETEND RE-STEP"}, {"cancel", "Cancel this prospect"}]
+  defp rehearsal_form(nil), do: to_form(%{}, as: :rehearsal)
 
-  defp actions(_), do: []
+  defp rehearsal_form(draft) do
+    to_form(
+      %{"words" => draft["text"], "wedging" => get_in(draft, ["wedging", "choice"]) || "center"},
+      as: :rehearsal
+    )
+  end
 
   defp command_notice(%{"action" => "cancel"}),
     do: "Prospect withdrawn. The ROOMING and prior Standing continue."
 
+  defp command_notice(%{"action" => "rehearse"}),
+    do: "Prospective Back Plane appointed. The prior Standing and TURN continue."
+
   defp command_notice(_), do: nil
 
   defp notice(:fields), do: "Furnish a name, HERE HERE and up to 64 authored marks for this TERM."
+  defp notice(:field_source), do: "Refused an unregistered originating Thing."
   defp notice(:region), do: "Appoint a region on the registered Projectioning Cross."
   defp notice(:wedging), do: "Refused WEDGING outside the signed appointed choices."
   defp notice(:stale), do: "Refused stale authoritative revision. Regard the current Standing."
@@ -339,7 +452,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   defp material_form(params) do
     retained =
       params
-      |> Map.take(~w(name where words region wedging))
+      |> Map.take(~w(name where words region wedging field))
       |> Map.filter(fn {_key, value} -> is_binary(value) && byte_size(value) <= 1024 end)
       |> Map.put_new("wedging", "center")
 

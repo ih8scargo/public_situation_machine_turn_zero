@@ -25,7 +25,7 @@ const words = {
 
 const shortContact = "PRETEND Bellows Camera witness · actual passage, roof Standing and acquisition HELD.";
 
-export function mountVampStage({root, chart, viewport, snapshot, saveCamera, restoreCamera, alignCamera, element, makeSvg}) {
+export function mountVampStage({root, chart, viewport, snapshot, saveCamera, restoreCamera, alignCamera, motionReading, element, makeSvg}) {
   const records = new Map(snapshot.things.map(record => [record.id, record]));
   const nativeWorld = records.get("world");
   const scope = element("section", {class: "vamp-controls", "aria-label": "COB passage"});
@@ -36,7 +36,7 @@ export function mountVampStage({root, chart, viewport, snapshot, saveCamera, res
   const movement = group("vamp-movement", "PRETEND motion");
   const timeline = group("vamp-timeline", "Motion rate and progress");
   const theButton = (id, text, attributes = {}) => element("button", {id: "vamp-" + id, type: "button", ...attributes}, text);
-  const start = theButton("start", "Let the COB vamp", {"aria-controls": controls.id, "aria-expanded": "false"});
+  const start = theButton("start", "Inspect the signed passage", {"aria-controls": controls.id, "aria-expanded": "false"});
   const fromCross = theButton("from-cross", "Regard WEDGING", {class: "vamp-cross-handle", hidden: "",
     "aria-controls": controls.id});
   const viewA = theButton("view-a", "View A · HERE");
@@ -361,8 +361,10 @@ export function mountVampStage({root, chart, viewport, snapshot, saveCamera, res
   function updateControls() {
     fromCross.hidden = active || !A()?.wedging || !visibleAnchor(visualAnchor);
     if (!fromCross.hidden) {
-      fromCross.style.left = chart.offsetLeft + chart.clientWidth * bound(visualAnchor[0], 110, 670) / 780 + "px";
-      fromCross.style.top = chart.offsetTop + chart.clientHeight * bound(visualAnchor[1] + 28, 42, 730) / 780 + "px";
+      const aperture = chart.getBoundingClientRect();
+      const holder = viewport.getBoundingClientRect();
+      fromCross.style.left = aperture.left - holder.left + chart.clientWidth * bound(visualAnchor[0], 110, 670) / 780 + "px";
+      fromCross.style.top = aperture.top - holder.top + chart.clientHeight * bound(visualAnchor[1] + 28, 42, 730) / 780 + "px";
     }
     controls.hidden = !active;
     start.hidden = active;
@@ -402,6 +404,7 @@ export function mountVampStage({root, chart, viewport, snapshot, saveCamera, res
     layer.dataset.scope = "Regard-only · PRETEND";
     if (staticDirty) drawRegistered();
     drawMoving(sample);
+    motionReading?.(sample, motor);
     const aText = A() ? "A " + A().term + "." : "A can Fashion.";
     const bText = B() ? "B retains " + B().term + "." : proposal() ? "B is prospective." : "B awaits qualified inheritance.";
     const phaseLabel = geometry.phases.find(item => item.id === phase)?.label;
@@ -644,7 +647,8 @@ export function mountVampStage({root, chart, viewport, snapshot, saveCamera, res
     paint();
   };
   root.addEventListener("human-machine-regard", regardThing);
-  return {controls: scope, readMaterial, draw, reset, regardWorld, becomeCross, relinquish, previewWords(value) {
+  return {controls: scope, readMaterial, draw, reset, regardWorld, becomeCross, relinquish,
+    hold() { if (active && frame !== undefined) park(motor.progress, "held"); }, previewWords(value) {
     textPreview = String(value ?? "");
     paint();
   }, destroy() {

@@ -189,6 +189,8 @@ async function occasion(browser,width,height,touch) {
     page.on("pageerror",error=>errors.push(error.message))
     await page.goto(entrance.href)
     await ordinary(page)
+    if (await page.locator("#machine-equivalent-controls").count())
+      await page.locator("#machine-equivalent-controls").click();
     await page.getByText("Shared Repo revision confirmed",{exact:true}).waitFor()
     if (process.env.ELEVENTH_EXPECT_BUILD)
       assert.equal(await page.locator("#human-machine").getAttribute("data-build"),process.env.ELEVENTH_EXPECT_BUILD)
@@ -255,7 +257,7 @@ async function occasion(browser,width,height,touch) {
     const closeFashion=page.locator("#appliance-fashion-close")
     if (await closeFashion.isVisible()) await press(page,"#appliance-fashion-close",touch)
 
-    await press(page,'nav[aria-label="Machine entrances"] a[href="#machine-gallery"]',touch)
+    await press(page,'nav:is(#machine-equivalent-entrances,[aria-label="Machine entrances"]) a[href="#machine-gallery"]',touch)
     assert.equal(new URL(page.url()).pathname,"/machine","APL-19 · Engineering and ordinary STAGING share the route")
     await ordinary(page)
     assert.deepEqual(await record(page),secured,"APL-19 · Gallery does not change material authority")

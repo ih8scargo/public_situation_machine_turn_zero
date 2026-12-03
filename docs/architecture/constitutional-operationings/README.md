@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[GIVE THE COB A FOUNTAIN](thirteenth-constitutional-succession.md) registers the named Groundward FROM, two LOCKINGS, optional PRETENDING FOR PRETENDING, ordinary RE-STEP and the reciprocal Table Back Plane.
+
 [LET THE COB VAMP](twelfth-constitutional-succession.md) registers the continuing Twelfth Appointmenting, directional material custody, signed A and B, the two Strings and the bounded movable COB.
 
 [Eleventh maintained succession and Corrective Addendum ONE](eleventh-constitutional-succession.md) govern the standing aperture, COB-mediated Regarding, live XT TOWARD YT, ROUNDABOUT Gallery and IA-03.

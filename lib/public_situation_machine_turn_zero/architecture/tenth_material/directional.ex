@@ -4,7 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Directional 
   View B has no command, receipt or independently stored material.
   """
 
-  @fields ~w(term turn source material text room pocket revision placement wedging)
+  @fields ~w(term turn source material text room pocket revision placement wedging placementing)
 
   def readback(nil), do: nil
 

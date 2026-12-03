@@ -10,7 +10,7 @@ const read = (page, key) => page.locator(panel).getAttribute(key).then(JSON.pars
 const authority = page => read(page, "data-vamp-authority");
 const custody = page => read(page, "data-state");
 const phase = (page, name) => page.locator(`${panel}[data-phase="${name}"]`).waitFor();
-const ready = page => page.locator(`.phx-connected ${panel}`).waitFor();
+const ready = page => page.locator(`.phx-connected ${panel}`).waitFor({state: "attached"});
 const notice = (page, expression) => page.locator("#machine-material-notice").getByText(expression).waitFor();
 
 async function furnish(page, words, wedging) {
@@ -42,9 +42,14 @@ async function inspect({width, height, touch}) {
   try {
     const a = await context.newPage();
     const b = await context.newPage();
+    for (const page of [a,b]) await page.route("**/phoenix/live_reload/**", route=>route.abort());
     await a.goto(ftAddress.href);
     await b.goto(tfAddress.href);
     await Promise.all([ready(a), ready(b)]);
+    if (await a.locator("#machine-equivalent-controls").count()) {
+      await a.locator(".phx-connected #machine-equivalent-controls").click();
+      await a.locator('#machine-equivalent-controls[aria-expanded="true"]').waitFor();
+    }
     const original = await custody(a);
     assert.equal(original.revision, 0);
     assert.deepEqual(await custody(b), original);
@@ -58,9 +63,14 @@ async function inspect({width, height, touch}) {
     assert.deepEqual(await custody(a), original);
     await a.reload();
     await ready(a);
+    if (await a.locator("#machine-equivalent-controls").count()) {
+      await a.locator(".phx-connected #machine-equivalent-controls").click();
+      await a.locator('#machine-equivalent-controls[aria-expanded="true"]').waitFor();
+    }
 
     await furnish(a, words, "below");
     await press(a, "#machine-prepare");
+    await phase(a, "staging");
     await phase(b, "staging");
     const staged = await authority(a);
     assert.deepEqual(await authority(b), staged);
@@ -84,6 +94,7 @@ async function inspect({width, height, touch}) {
     assert.deepEqual(await custody(b), beforeRefusals);
 
     await press(a, "#machine-confirm");
+    await phase(a, "confirmed");
     await phase(b, "confirmed");
     const confirmed = await authority(b);
     assert.equal(confirmed.b.projectionAvailable, true);
@@ -91,6 +102,7 @@ async function inspect({width, height, touch}) {
     assert.equal(confirmed.b.standing, null);
     await press(a, "#machine-qualify");
     await phase(b, "qualified");
+    await phase(a, "qualified");
     const held = await custody(a);
     const projection = await authority(b);
     assert.deepEqual(projection.b.standing, {...draft, phase: "qualified"});
@@ -108,6 +120,7 @@ async function inspect({width, height, touch}) {
 
     await furnish(a, "Next TERM", "above");
     await press(a, "#machine-prepare");
+    await phase(a, "staging");
     await phase(b, "staging");
     const continuing = await authority(b);
     const continuedCustody = await custody(a);

@@ -1,9 +1,9 @@
 {
-  "id": "twelfth-constitutional-let-the-cob-vamp",
+  "id": "thirteenth-constitutional-give-the-cob-a-fountain",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/12",
-  "appointment": "1dd3bd2d3a21ec9843db7e266cc63b65c8f6b70066324de59ddb5e09520770e5",
-  "scope": "One standing Phoenix Machine. Exact A-to-B PRETEND material custody, signed apertures and Interpolationing Strings, placed coil and rounded Footing Regarding, hand-controlled COB passage and exact Return.",
+  "appointedRegister": "originating-relationings/13",
+  "appointment": "726d923948300605f43f218bb179bc0ba732b48e4c499c9e20a9c219ddf8fb62",
+  "scope": "Private Phoenix Groundward resources, LOCKINGS, Observationing Harbor/Gauge and bounded Holdings, repeated prospective Table Back Plane and ordinary guarded RE-STEP.",
   "affectedInvariants": [
     "CI-004",
     "CI-005",
@@ -89,7 +89,13 @@
     "VAMP-01–08",
     "TWO Cross",
     "FOUR Crossing",
-    "Little ROUNDING Footing"
+    "Little ROUNDING Footing",
+    "FOUNTAIN-01–12",
+    "Groundward Selectioning Valve",
+    "Mixing Region",
+    "Gallery Door",
+    "Observationing Harbor",
+    "Reliable Reference Arc"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -259,7 +265,8 @@
     "Existing development-only conjoint FT and TF, one private optimistic custody row",
     "Private fixed Phoenix /machine, companion /machine/tf and same-origin Gallery and inaugural Inspectioning",
     "Standing private Phoenix /machine, same-aperture COB and historical Gallery, native authored readback and IA-03",
-    "Native Phoenix /machine and /machine/tf with signed A-to-B readback and a freely driven same-aperture COB passage"
+    "Native Phoenix /machine and /machine/tf with signed A-to-B readback and a freely driven same-aperture COB passage",
+    "Stationary Seat and reciprocal Back Plane in the existing private Phoenix aperture. Grounds, resources, LOCKINGS and Harbor share the same encounter."
   ],
   "verification": [
     "preflight",
@@ -308,7 +315,14 @@
     "twelfth-source-protection",
     "twelfth-signed-geometry-and-motor",
     "twelfth-directional-material-refusals",
-    "twelfth-actual-human-using"
+    "twelfth-actual-human-using",
+    "thirteenth-source-protection",
+    "thirteenth-grounding-lockings-holdings",
+    "thirteenth-reciprocal-pretending",
+    "thirteenth-signed-fountain-geometry",
+    "thirteenth-actual-human-using",
+    "thirteenth-thing-navigation",
+    "thirteenth-native-inscriptioning"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
@@ -330,12 +344,13 @@
     "Exact protected physical occupied-route refusals and independently scoped PRETEND",
     "Registered frozen Atlas poses and section plane, exact sampled authoring, scoped consent witness",
     "Registered finite bar and separate full SEAM; exact-address bounded WEDGING; one COB's two COMMON ONWARD offices; exact Eighth Python historical comparison",
-    "Signed PRETEND comparison and native Seat Pan refusal at station 24"
+    "Signed PRETEND comparison and native Seat Pan refusal at station 24",
+    "Separate computational Locking offices and signed finite handoff trial, retained native Pan refusal and Table controls."
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-twelve.md#pre-round-circumambulationing",
-    "after": "round-twelve.md#post-round-circumambulationing"
+    "before": "round-thirteen.md#pre-round-circumambulationing",
+    "after": "round-thirteen.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -425,7 +440,34 @@
     "test/browser/twelfth_vamp.mjs",
     "test/js/vamp_geometry_test.mjs",
     "test/js/vamp_motor_test.mjs",
-    "test/public_situation_machine_turn_zero/architecture/twelfth_material_test.exs"
+    "test/public_situation_machine_turn_zero/architecture/twelfth_material_test.exs",
+    "assets/css/fountain-panel.css",
+    "assets/js/workshop/fountain_disclosures.js",
+    "docs/architecture/inspectioning/one-working-machine/fountain-geometry-sources.json",
+    "docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs",
+    "docs/architecture/inspectioning/one-working-machine/fountain-stage.mjs",
+    "docs/architecture/inspectioning/one-working-machine/inscription-placement.mjs",
+    "docs/architecture/inspectioning/one-working-machine/native-cob-stage.mjs",
+    "docs/architecture/inspectioning/one-working-machine/thing-navigation.mjs",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero/grounding/continuing.ex",
+    "lib/public_situation_machine_turn_zero/grounding/operation.ex",
+    "lib/public_situation_machine_turn_zero/grounding/program.ex",
+    "lib/public_situation_machine_turn_zero/grounding/resources.ex",
+    "lib/public_situation_machine_turn_zero/grounding/standing.ex",
+    "lib/public_situation_machine_turn_zero_web/components/fountain_panel.ex",
+    "priv/grounding/garden-log.json",
+    "priv/grounding/garden-notes.txt",
+    "priv/grounding/work-instructions.txt",
+    "priv/grounding/work-ledger.json",
+    "priv/repo/migrations/20261203000000_create_grounding_stands.exs",
+    "test/browser/thirteenth_fountain.mjs",
+    "test/browser/thirteenth_navigation.mjs",
+    "test/js/fountain_geometry_test.mjs",
+    "test/js/inscription_placement_test.mjs",
+    "test/js/thing_navigation_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/thirteenth_grounding_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/thirteenth_pretending_test.exs"
   ],
   "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
   "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
@@ -435,5 +477,12 @@
   "inheritedNinthCandidate": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3",
   "inheritedTenthCandidate": "fcbdeb70a81486c3ab4114d2e4eb767c571323a4",
   "correctiveAddendum": "3070a41030b61c9240e6f38d89c762ba891e01b79c68c08277d9182eadad2494",
-  "inheritedEleventhCandidate": "25650d7375841c7dc54010e89cdffdff72828cb6"
+  "inheritedEleventhCandidate": "25650d7375841c7dc54010e89cdffdff72828cb6",
+  "inheritedTwelfthCandidate": "787be856957804af74a3c8da7da05d545326a966",
+  "thirteenthAddenda": [
+    "da096228bbbf5388bce715b95ae139eb2333f4cdee0b5d5200263c459e23076f",
+    "efebb56791be7d947a3233e569843e36eb221a423e5b260a70dc489c7f2127e7",
+    "df1e64a85bdc3a8e2ae8f8b13f4831ca7de02c132eefe58e47f720f2fae4bfd0",
+    "31483e1f6447008640a05463f92a81d3b35cf082f3617b6a89023e29b457107e"
+  ]
 }

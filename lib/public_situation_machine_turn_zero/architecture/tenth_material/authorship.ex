@@ -36,6 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   @pocket @room <> "/pocketing/01"
   @turn @room <> "/TURN/pocket/2"
   @field_source "composition.json#/things/id=chair"
+  @seat_source "composition.json#/things/id=seat"
   @world_basis [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
   @cob "THIS ONE NEVER-ENDING BOBBINING STRINGING THING"
   @law "CI-139 · directed quarter-circle/1"
@@ -58,19 +59,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
 
   def field_source, do: @field_source
 
+  def build(input, number, earlier, revision \\ 1)
+
   def build(
         %{"name" => name, "where" => where, "words" => words, "region" => region} = fields,
         number,
-        earlier
-      ) do
+        earlier,
+        revision
+      )
+      when is_integer(revision) and revision > 0 do
     with :ok <- validate(name, where, words),
+         {:ok, field, source_path} <- field_address(fields["field"]),
          {:ok, {region_name, selection}} <- Map.fetch(@regions, region),
          {:ok, snapshot} <- Composition.fetch(),
          %{"road" => reference, "measures" => %{"cross" => cross, "crossing" => crossing}} <-
            NinthConjoint.geometry(),
          {:ok, wedging} <- wedging(fields, cross, crossing, reference),
-         %{"paths" => paths, "anchor" => anchor} <-
-           Enum.find(snapshot["things"], &(&1["id"] == "chair")) do
+         %{"paths" => paths, "anchor" => anchor} = registered <-
+           Enum.find(snapshot["things"], &(&1["id"] == field)) do
       term = @pocket <> "/term/" <> Integer.to_string(number)
       source = term <> "/authored-string"
       material = "room-string/" <> Integer.to_string(number)
@@ -98,7 +104,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
             "material" => material,
             "source" => source,
             "text" => words,
-            "revision" => 1,
+            "revision" => revision,
             "room" => @room,
             "pocket" => @pocket,
             "turn" => @turn,
@@ -108,7 +114,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
             "sixth" => sixth(),
             "seventh" => %{
               "source" => source,
-              "revision" => 1,
+              "revision" => revision,
               "material" => material,
               "chart" => placement["chart"],
               "profile" => @profile,
@@ -116,13 +122,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
               "reservationMeasure" => placement["developed"]
             },
             "fieldside" => %{
-              "observation" => "chair",
-              "source" => @field_source,
+              "observation" => field,
+              "source" => source_path,
               "sourceRevision" => snapshot["revision"],
               "sourcePaths" => paths,
               "sourceOrientation" => @world_basis,
               "location" => anchor,
-              "region" => region_id(region_name, selection, paths, cross, snapshot["revision"]),
+              "region" =>
+                region_id(
+                  field,
+                  source_path,
+                  region_name,
+                  selection,
+                  paths,
+                  cross,
+                  snapshot["revision"]
+                ),
               "inputRegion" => region,
               "name" => name,
               "hereHere" => where,
@@ -139,36 +154,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
               "interval" => [1.5, 1.5 + placement["projected"]],
               "availableRoad" => road["length"]
             },
-            "zeroeth" => zeroeth(term, material, words),
-            "accounts" => accounts(road, placement, source, words, deposit, final),
+            "zeroeth" => zeroeth(term, material, words, revision),
+            "accounts" => accounts(road, placement, source, words, deposit, final, revision),
             "earlier" => Enum.map(earlier, &previous/1),
             "receipt" => nil,
             "actualAcquisitionDelta" => 0
           }
 
-          {:ok, Map.merge(prospect, wedging)}
+          {:ok, prospect |> Map.merge(wedging) |> placementing(registered, snapshot["revision"])}
       end
     else
       :error -> {:error, :region}
       {:error, :fields} -> {:error, :fields}
       {:error, :wedging} -> {:error, :wedging}
+      {:error, :field_source} -> {:error, :field_source}
       _ -> {:error, :source}
     end
   end
 
-  def build(_, _, _), do: {:error, :fields}
+  def build(_, _, _, _), do: {:error, :fields}
+
+  def rehearse(draft, changes, earlier) do
+    previous_inputs = inputs(draft)
+    next_inputs = Map.merge(previous_inputs, Map.take(changes, ~w(words wedging)))
+    revision = draft["revision"] + if(next_inputs == previous_inputs, do: 0, else: 1)
+
+    with {:ok, ^draft} <- build(previous_inputs, draft["ordinal"], earlier, draft["revision"]) do
+      build(next_inputs, draft["ordinal"], earlier, revision)
+    else
+      _ -> {:error, :source}
+    end
+  end
 
   def qualify(draft, earlier) do
-    inputs =
-      %{
-        "name" => draft["fieldside"]["name"],
-        "where" => draft["fieldside"]["hereHere"],
-        "words" => draft["text"],
-        "region" => draft["fieldside"]["inputRegion"]
-      }
-      |> restore_wedging(draft)
-
-    case build(inputs, draft["ordinal"], earlier) do
+    case build(inputs(draft), draft["ordinal"], earlier, draft["revision"]) do
       {:ok, exact} when exact == draft ->
         qualified =
           draft
@@ -199,6 +218,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
         {:error, :source}
     end
   end
+
+  defp inputs(draft) do
+    %{
+      "name" => draft["fieldside"]["name"],
+      "where" => draft["fieldside"]["hereHere"],
+      "words" => draft["text"],
+      "region" => draft["fieldside"]["inputRegion"]
+    }
+    |> restore_wedging(draft)
+    |> restore_field(draft)
+  end
+
+  defp restore_field(inputs, %{"fieldside" => %{"observation" => "seat"}}),
+    do: Map.put(inputs, "field", "seat")
+
+  defp restore_field(inputs, _), do: inputs
+
+  defp field_address(nil), do: {:ok, "chair", @field_source}
+  defp field_address("chair"), do: {:ok, "chair", @field_source}
+  defp field_address("seat"), do: {:ok, "seat", @seat_source}
+  defp field_address(_), do: {:error, :field_source}
+
+  defp placementing(prospect, %{"id" => "seat"} = seat, revision) do
+    placement = %{
+      "thing" => seat["id"],
+      "source" => @seat_source,
+      "sourceRevision" => revision,
+      "nativeOrigin" => get_in(seat, ["frame", "origin"]),
+      "surface" => seat["paths"],
+      "office" => "The originating Human furnishes the exact Traversaling Seat OVER ACROSS",
+      "seam" => %{"between" => [2, 3], "reference" => "constitutional:seam"},
+      "footingOpportunity" => %{
+        "extent" => 0.5,
+        "station" => 12,
+        "source" => "operating-witness.json#/assembly/footings/0",
+        "qualification" => "prospective-only"
+      }
+    }
+
+    Map.put(prospect, "placementing", placement)
+  end
+
+  defp placementing(prospect, _registered, _revision), do: prospect
 
   defp wedging(%{"wedging" => choice}, cross, crossing, road) do
     case Map.fetch(@regions, choice) do
@@ -306,7 +368,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
     add(chart["head"], add(scale(chart["axis"], along), scale(chart["across"], rise)))
   end
 
-  defp region_id(name, [u, v] = selected, paths, cross, revision) do
+  defp region_id(field, source, name, [u, v] = selected, paths, cross, revision) do
     extents =
       paths
       |> Enum.concat()
@@ -317,10 +379,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
     [cross_u, cross_v | _] = cross["basis"]
 
     %{
-      "id" => "chair/selection",
+      "id" => field <> "/selection",
       "label" => name,
       "address" => selected,
-      "source" => @field_source,
+      "source" => source,
       "revision" => revision,
       "cross" => add(cross["center"], add(scale(cross_u, u), scale(cross_v, v))),
       "world" => [
@@ -361,7 +423,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
     }
   end
 
-  defp zeroeth(term, material, text) do
+  defp zeroeth(term, material, text, revision) do
     square = @origin["squares"]
 
     %{
@@ -375,7 +437,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
       "currentLocalMoment" => "FROM WITHIN THIS OUR CURRENT LOCAL MOMENT",
       "provenance" => [
         %{
-          "revision" => 1,
+          "revision" => revision,
           "source" => term <> "/authored-string",
           "material" => material,
           "text" => text
@@ -429,7 +491,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
     }
   end
 
-  defp accounts(road, placement, source, words, deposit, occupied) do
+  defp accounts(road, placement, source, words, deposit, occupied, revision) do
     %{
       "road" => %{
         "chart" => road["id"],
@@ -462,7 +524,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
         "office" => "Human IN-Stringing-Mentings",
         "source" => source,
         "text" => words,
-        "revision" => 1,
+        "revision" => revision,
         "projected" => placement["projected"],
         "developed" => placement["developed"],
         "head" => placement["head"],

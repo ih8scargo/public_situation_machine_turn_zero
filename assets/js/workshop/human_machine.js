@@ -1,3 +1,6 @@
+import {mountFountainStage} from "../../../docs/architecture/inspectioning/one-working-machine/fountain-stage.mjs"
+import {registeredInscriptionThings} from "../../../docs/architecture/inspectioning/one-working-machine/inscription-placement.mjs"
+import {mountNativeCobStage} from "../../../docs/architecture/inspectioning/one-working-machine/native-cob-stage.mjs"
 import {mountVampStage} from "../../../docs/architecture/inspectioning/one-working-machine/vamp-stage.mjs"
 import {mountComposition} from "../../../docs/architecture/inspectioning/one-working-machine/composition-view.mjs"
 
@@ -11,6 +14,8 @@ export const HumanMachine = {
       "/docs/architecture/inspectioning/one-working-machine/"
     )
 
+    const inscriptionThings = Object.values(registeredInscriptionThings(snapshot) ?? {}).map(record => ({...record,
+      standing: "Registered reference", group: "Projectioning", nativeOffice: true}))
     this.viewer = mountComposition(this.el, snapshot, {
       role: this.el.dataset.regard,
       sourceURL,
@@ -21,6 +26,9 @@ export const HumanMachine = {
       confirm: callback => this.pushEvent("confirm_readback", {}, callback),
       humanAppliance: true,
       mountVamp: mountVampStage,
+      mountFountain: mountFountainStage,
+      mountNativeCob: mountNativeCobStage,
+      inscriptionThings,
     })
 
     this.input = event => {
@@ -28,11 +36,26 @@ export const HumanMachine = {
     }
     document.addEventListener("input", this.input)
     this.material = document.getElementById("machine-material-state")
+    this.fountain = document.getElementById("machine-fountain")
+    if (this.fountain) {
+      this.readFountain()
+      this.fountainObserver = new MutationObserver(() => this.readFountain())
+      this.fountainObserver.observe(this.fountain, {attributes: true, attributeFilter: ["data-fountain-reading"]})
+    }
+    const story = document.getElementById("machine-story")
+    if (story) {
+      this.fashionObserver = new MutationObserver(() => this.viewer.fountainFashion(story.dataset.inAperture === "true"))
+      this.fashionObserver.observe(story, {attributes: true, attributeFilter: ["data-in-aperture"]})
+    }
     if (this.material) {
       this.readMaterial()
       this.observer = new MutationObserver(() => this.readMaterial())
       this.observer.observe(this.material, {attributes:true, attributeFilter:["data-state", "data-regard", "data-vamp-authority"]})
     }
+  },
+
+  readFountain() {
+    this.viewer.regardFountain(JSON.parse(this.fountain.dataset.fountainReading || "null"))
   },
 
   readMaterial() {
@@ -49,11 +72,14 @@ export const HumanMachine = {
   reconnected() {
     this.viewer.reconnect()
     if (this.material) this.readMaterial()
+    if (this.fountain) this.readFountain()
   },
 
   destroyed() {
     document.removeEventListener("input", this.input)
     this.observer?.disconnect()
+    this.fountainObserver?.disconnect()
+    this.fashionObserver?.disconnect()
     this.viewer.destroy()
   },
 }

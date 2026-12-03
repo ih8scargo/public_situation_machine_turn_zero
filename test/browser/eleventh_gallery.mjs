@@ -27,6 +27,10 @@ async function exercise(viewport, touch) {
     const visible = selector => page.locator(selector).waitFor()
     const current = page.locator("#machine-viewer")
     await page.goto(machine.href)
+    if (await page.locator("#machine-equivalent-controls").count()) {
+      await page.locator(".phx-connected #machine-equivalent-controls").waitFor()
+      await page.locator("#machine-equivalent-controls").click()
+    }
     await visible(".phx-connected #machine-gallery")
     await visible("#conjoint-scene")
     const svg = page.locator("#conjoint-scene")
@@ -116,6 +120,7 @@ async function exercise(viewport, touch) {
       await page.locator("#machine-words").fill("SIX")
       await press("#machine-prepare")
       await press("#machine-confirm")
+      await visible(`${panel}[data-phase="confirmed"]`)
       await press("#machine-qualify")
       await visible(`${panel}[data-phase="qualified"]`)
       await press("#vamp-start")

@@ -2,7 +2,7 @@
 
 **PUBLIC-SITUATION-MACHINE-**
 
-[Come aboard the private Machine](http://127.0.0.1:4310/machine) from the appointed workstation. Use the **Public Situation Machine** desktop shortcut to open or recover the same entrance. In the upper square, keep Fashioning in A while B retains the previous qualified Standing. Choose **Let the COB vamp** to inspect the signed passage and travel back to the same aperture. [Twelfth Human Using and recovery](docs/architecture/constitutional-invariants/round-twelve-verification.md) · [Twelfth Constitutional return](docs/architecture/constitutional-invariants/round-twelve.md)
+[Come aboard the private Machine](http://127.0.0.1:4310/machine) from the appointed workstation. Use the existing **Public Situation Machine** shortcut to open or recover it. Appoint a Groundward FROM and POOF toward TWO. The Fountain, LOCKINGS, Harbor and continuing COB share the same private encounter. [Thirteenth Human Using and recovery](docs/architecture/constitutional-invariants/round-thirteen-verification.md) · [Thirteenth Constitutional return](docs/architecture/constitutional-invariants/round-thirteen.md)
 
 The `development` branch is the published engineering baseline. The tag `pre-appliance-shell-2026-11-27` pins the standing Diorama at Rest before the next appliance shell constructioning. **Gobbs constructioning remains HELD for Human issuance.**
 

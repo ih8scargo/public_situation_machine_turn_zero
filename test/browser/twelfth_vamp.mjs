@@ -76,6 +76,8 @@ async function witness({width, height, touch}) {
     await page.route("**/phoenix/live_reload/frame", route => route.abort());
     await page.goto(entrance.href);
     await ready(page);
+    if (await page.locator("#machine-equivalent-controls").count())
+      await page.locator("#machine-equivalent-controls").click();
     if (process.env.TWELFTH_EXPECT_BUILD)
       assert.equal(await page.locator("#human-machine").getAttribute("data-build"), process.env.TWELFTH_EXPECT_BUILD);
     await page.locator("#vamp-start").waitFor();

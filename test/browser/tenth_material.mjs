@@ -42,12 +42,18 @@ async function check({width, height, touch}) {
   const context = await browser.newContext({viewport:{width,height},hasTouch:touch,isMobile:touch});
   try {
     const ft = await context.newPage();
+    await ft.route("**/phoenix/live_reload/**", route => route.abort());
     await ft.goto(ftAddress.href);
     await ready(ft);
+    if (await ft.locator("#machine-equivalent-controls").count()) {
+      await ft.locator(".phx-connected #machine-equivalent-controls").click();
+      await ft.locator('#machine-equivalent-controls[aria-expanded="true"]').waitFor();
+    }
     await phase(ft, "available");
     assert.equal((await read(ft)).revision, 0);
 
     const tf = await context.newPage();
+    await tf.route("**/phoenix/live_reload/**", route => route.abort());
     await tf.goto(tfAddress.href);
     await ready(tf);
     assert.equal(await tf.locator("#machine-author").count(), 0);
@@ -70,6 +76,7 @@ async function check({width, height, touch}) {
     assert.deepEqual(await read(ft), initial);
 
     await press(ft, "#machine-confirm", touch);
+    await phase(ft, "confirmed");
     await phase(tf, "confirmed");
     assert.equal((await read(tf)).standing, null);
     await press(ft, "#machine-qualify", touch);

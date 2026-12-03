@@ -219,3 +219,7 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 ## Twelfth COB passage and directional custody
 
 Preserve [VAMP-01–08](../../constitutional-invariants/twelfth-protection-register.json), the complete inherited actual appliance and the separate native Pan refusal. The [Twelfth Engineering flares](../../constitutional-invariants/round-twelve-verification.md) join actual desktop and touch witnesses, source and motor checks and native material refusals. Use the same private Phoenix entrance, directed A-to-B material and one path for forward travel, Footing and Return.
+
+## Thirteenth Fountain, two LOCKINGS and settled material
+
+Preserve [FOUNTAIN-01–12](../../constitutional-invariants/thirteenth-protection-register.json) and the inherited actual apparatus, material and fitted refusal checks. Exercise actual scoped computation, a browser-free supervised turn, explicit Harbor and Gauge, optional PRETENDING FOR PRETENDING, direct RE-STEP and the independent signed geometry. [Human Using, signed evidence and refusal witnesses](../../constitutional-invariants/round-thirteen-verification.md)
