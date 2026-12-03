@@ -1,0 +1,155 @@
+defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
+  @moduledoc """
+  One private authoritative material row for both Tenth LiveView Presentationings.
+
+  The signed browser session identifies the row. Only FT authors or secures it.
+  TF and PENDING UN-BUTTONING read the same material without changing its Standing.
+  """
+
+  alias PublicSituationMachineTurnZero.{PubSub, Repo}
+  alias PublicSituationMachineTurnZero.Architecture.{NinthConjoint, Record}
+  alias __MODULE__.Authorship
+
+  @version "tenth-ordinary-material/1"
+  @empty %{
+    "version" => @version,
+    "phase" => "available",
+    "draft" => nil,
+    "standing" => nil,
+    "earlier" => [],
+    "nextTerm" => 1
+  }
+
+  def read(owner) do
+    case fetch(owner) do
+      {:ok, row} -> {:ok, readback(row)}
+      error -> error
+    end
+  end
+
+  def regions, do: Authorship.regions()
+
+  def subscribe(owner) do
+    with {:ok, id} <- Ecto.UUID.cast(owner) do
+      Phoenix.PubSub.subscribe(PubSub, topic(id))
+    end
+  end
+
+  def command(owner, :ft, %{"action" => action, "expected" => expected} = command)
+      when is_binary(expected) or is_integer(expected) do
+    with {revision, ""} <- Integer.parse(to_string(expected)),
+         {:ok, %Record{lock_version: ^revision} = previous} <- fetch(owner),
+         {:ok, next} <- advance(previous.standing, action, command),
+         :ok <- save(previous, next) do
+      Phoenix.PubSub.broadcast(PubSub, topic(previous.id), :tenth_material_changed)
+      read(owner)
+    else
+      {:ok, %Record{}} -> {:error, :stale}
+      {:error, _} = error -> error
+      _ -> {:error, :unrelated}
+    end
+  end
+
+  def command(_owner, _role, _command), do: {:error, :unauthorized}
+
+  defp fetch(owner) do
+    with true <- NinthConjoint.enabled?(),
+         {:ok, id} <- Ecto.UUID.cast(owner) do
+      case Repo.get(Record, id, log: false) do
+        nil -> {:ok, %Record{id: id, lock_version: 0, standing: @empty}}
+        %Record{standing: %{"version" => @version}} = row -> {:ok, row}
+        _ -> {:error, :unauthorized}
+      end
+    else
+      _ -> {:error, :unavailable}
+    end
+  end
+
+  defp advance(_previous, "reverse_material", _command), do: {:error, :reverse_held}
+
+  defp advance(%{"draft" => nil, "nextTerm" => number} = previous, "prepare", %{
+         "material" => input
+       }) do
+    with %{"wedging" => choice} when is_binary(choice) <- input,
+         {:ok, draft} <- Authorship.build(input, number, retained(previous)) do
+      {:ok, %{previous | "phase" => "staging", "draft" => draft, "nextTerm" => number + 1}}
+    else
+      {:error, _} = error -> error
+      _ -> {:error, :wedging}
+    end
+  end
+
+  defp advance(
+         %{"draft" => %{"term" => term, "material" => material} = draft, "phase" => phase} =
+           previous,
+         action,
+         %{"term" => term, "material" => material}
+       ) do
+    case {action, phase} do
+      {"confirm", "staging"} ->
+        {:ok, %{previous | "phase" => "confirmed"}}
+
+      {"cancel", phase} when phase in ["staging", "confirmed"] ->
+        next_phase = if previous["standing"], do: "qualified", else: "available"
+        {:ok, %{previous | "phase" => next_phase, "draft" => nil}}
+
+      {"qualify", "confirmed"} ->
+        case Authorship.qualify(draft, retained(previous)) do
+          {:ok, qualified} ->
+            {:ok,
+             %{
+               previous
+               | "phase" => "qualified",
+                 "draft" => nil,
+                 "standing" => qualified,
+                 "earlier" => retained(previous)
+             }}
+
+          {:error, _} = error ->
+            error
+        end
+
+      _ ->
+        {:error, :phase}
+    end
+  end
+
+  defp advance(%{"standing" => %{"term" => term, "material" => material}}, "qualify", %{
+         "term" => term,
+         "material" => material
+       }),
+       do: {:error, :phase}
+
+  defp advance(%{"draft" => nil}, _, _), do: {:error, :phase}
+  defp advance(_previous, _action, _command), do: {:error, :unrelated}
+
+  defp retained(%{"standing" => nil, "earlier" => earlier}), do: earlier
+  defp retained(%{"earlier" => earlier, "standing" => standing}), do: earlier ++ [standing]
+
+  defp readback(%Record{standing: data, lock_version: revision}) do
+    Map.put(data, "revision", revision)
+  end
+
+  defp save(%Record{id: id, lock_version: 0}, standing) do
+    now = DateTime.utc_now() |> DateTime.truncate(:second)
+    row = %{id: id, standing: standing, lock_version: 1, inserted_at: now, updated_at: now}
+
+    case Repo.insert_all(Record, [row], on_conflict: :nothing, log: false) do
+      {1, _} -> :ok
+      {0, _} -> {:error, :stale}
+    end
+  end
+
+  defp save(%Record{} = old, standing) do
+    old
+    |> Ecto.Changeset.change(standing: standing)
+    |> Ecto.Changeset.optimistic_lock(:lock_version)
+    |> Repo.update(stale_error_field: :lock_version, log: false)
+    |> case do
+      {:ok, _} -> :ok
+      {:error, _} -> {:error, :stale}
+    end
+  end
+
+  defp topic(owner), do: "tenth-material:" <> owner
+end

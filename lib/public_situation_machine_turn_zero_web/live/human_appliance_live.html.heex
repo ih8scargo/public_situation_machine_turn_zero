@@ -1,0 +1,88 @@
+<Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <main id="human-machine" class="human-machine" data-build={@build}>
+    <a href="#machine-at-rest" class="machine-skip">Skip to the Machine AT REST</a>
+    <header class="machine-header">
+      <div class="machine-intro">
+        <p class="machine-name">PUBLIC-SITUATION-MACHINE-</p>
+        <h1>One working Machine from HERE</h1>
+      </div>
+      <details class="machine-standing">
+        <summary id="machine-build-status">
+          Private PRETEND
+          <code :if={@build} class="machine-build-short">{String.slice(@build, 0, 12)}</code>
+        </summary>
+        <dl>
+          <dt>Furnished build</dt>
+          <dd><code>{@build || "Unregistered working checkout"}</code></dd>
+          <dt>Standing</dt>
+          <dd>Computational PRETEND · Gobbs HELD</dd>
+        </dl>
+      </details>
+    </header>
+
+    <div id="machine-use" class="machine-use" phx-hook="ApplianceFashion">
+      <section
+        id="machine-at-rest"
+        class="machine-aperture"
+        aria-labelledby="machine-at-rest-title"
+      >
+        <h2 id="machine-at-rest-title" class="sr-only">The Machine AT REST</h2>
+        <div
+          :if={@snapshot}
+          id="machine-viewer"
+          phx-hook="HumanMachine"
+          phx-update="ignore"
+          data-snapshot={Jason.encode!(@snapshot)}
+          data-geometry-register={@geometry_register}
+          data-regard={@material_role}
+        >
+          <p role="status">Opening the registered AT REST pose…</p>
+        </div>
+        <p
+          :if={is_nil(@snapshot)}
+          id="machine-fixture-unavailable"
+          role="alert"
+          class="machine-inquiry"
+        >
+          The registered AT REST geometry is unavailable. Open the appliance using the same
+          startup operation again to restore its private source.
+        </p>
+        <HumanApplianceGallery.historical_comparison gallery={@gallery} />
+      </section>
+      <nav class="machine-nav" aria-label="Machine entrances">
+        <a href="#machine-at-rest">AT REST</a>
+        <a href="#machine-story">Storybooking</a>
+        <a href="#machine-gallery">ROUNDABOUT Gallery</a>
+        <button
+          id="appliance-fashion-open"
+          type="button"
+          aria-controls="machine-story"
+          aria-expanded="false"
+        >
+          Fashion through the SEAM
+        </button>
+      </nav>
+
+      <section id="machine-story" class="machine-story" aria-labelledby="machine-story-title">
+        <div class="machine-story-heading">
+          <button id="appliance-fashion-close" type="button" hidden>
+            Relinquish Fashioning view
+          </button>
+          <h2 id="machine-story-title" class="machine-section-title">Storybooking</h2>
+          <p>
+            Follow your particular material in the square. Pause at any registered pose and
+            continue Fashioning from the same Bearing.
+          </p>
+        </div>
+        <TenthMaterialPanel.material_panel
+          state={@material_state}
+          role={@material_role}
+          notice={@material_notice}
+          form={@material_form}
+        />
+      </section>
+    </div>
+
+    <HumanApplianceGallery.eleventh_gallery gallery={@gallery} />
+  </main>
+</Layouts.app>

@@ -1,0 +1,36 @@
+{
+  "revision": "originating-relationings/12",
+  "inheritedEleventhCandidate": "25650d7375841c7dc54010e89cdffdff72828cb6",
+  "appointment": "../constitutional-operationings/round-twelve-appointmenting.txt",
+  "protectionRegister": "twelfth-protection-register.json",
+  "records": 145,
+  "references": [
+    "VAMP-01",
+    "VAMP-02",
+    "VAMP-03",
+    "VAMP-04",
+    "VAMP-05",
+    "VAMP-06",
+    "VAMP-07",
+    "VAMP-08"
+  ],
+  "mandatoryWitnesses": [
+    "twelfth-source-protection",
+    "twelfth-signed-geometry-and-motor",
+    "twelfth-directional-material-refusals",
+    "twelfth-actual-human-using"
+  ],
+  "authorizedAdditionalPaths": [
+    "assets/css/vamp-stage.css",
+    "docs/architecture/inspectioning/one-working-machine/vamp-geometry.mjs",
+    "docs/architecture/inspectioning/one-working-machine/vamp-motor.mjs",
+    "docs/architecture/inspectioning/one-working-machine/vamp-sources.json",
+    "docs/architecture/inspectioning/one-working-machine/vamp-stage.mjs",
+    "lib/public_situation_machine_turn_zero/architecture/tenth_material/directional.ex",
+    "test/browser/twelfth_material.mjs",
+    "test/browser/twelfth_vamp.mjs",
+    "test/js/vamp_geometry_test.mjs",
+    "test/js/vamp_motor_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/twelfth_material_test.exs"
+  ]
+}

@@ -4,9 +4,11 @@ defmodule PublicSituationMachineTurnZeroWeb.StringRibbonLive do
   alias PublicSituationMachineTurnZero.Workshop.{
     StringRibbon,
     StringRibbonGeometry,
-    MaterialRibbon
+    MaterialRibbon,
+    Lanterning
   }
 
+  @impl true
   def mount(_, _, socket),
     do:
       {:ok,
@@ -21,6 +23,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StringRibbonLive do
          motor: PublicSituationMachineTurnZero.Workshop.PairedMotor.new()
        )}
 
+  @impl true
   def handle_event("cubical-inspect", %{"kind" => kind, "revision" => revision} = p, socket) do
     command =
       case kind do
@@ -388,6 +391,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StringRibbonLive do
     end
   end
 
+  @impl true
   def render(assigns) do
     s = assigns.state
     objects = StringRibbonGeometry.objects(s)
@@ -718,9 +722,10 @@ defmodule PublicSituationMachineTurnZeroWeb.StringRibbonLive do
                 field={@bugs[:count]}
                 type="select"
                 label="Lanterning Bug appointmenting"
-                options={[1, 2, 3]}
+                options={Lanterning.choices()}
               />
             </.form>
+            <output id="sr-footholding">{Lanterning.inscription(@state.bugs)}</output>
             <p>
               Presence witness only. No illumination, Footing cap, acquisition, PINNING, RE-STEP or constitutional RE-ZIPPERING is performed.
             </p>

@@ -1,4 +1,8 @@
-# PUBLIC-SITUATION-MACHINE-
+# THE CONSTITUTIONINGABLY COMPUTATIONINGABLE EN-FRANCHISINGMENTINGABLE RAIL LINE FROM HERE
+
+**PUBLIC-SITUATION-MACHINE-**
+
+[Come aboard the private Machine](http://127.0.0.1:4310/machine) from the appointed workstation. Use the **Public Situation Machine** desktop shortcut to open or recover the same entrance. In the upper square, keep Fashioning in A while B retains the previous qualified Standing. Choose **Let the COB vamp** to inspect the signed passage and travel back to the same aperture. [Twelfth Human Using and recovery](docs/architecture/constitutional-invariants/round-twelve-verification.md) · [Twelfth Constitutional return](docs/architecture/constitutional-invariants/round-twelve.md)
 
 The `development` branch is the published engineering baseline. The tag `pre-appliance-shell-2026-11-27` pins the standing Diorama at Rest before the next appliance shell constructioning. **Gobbs constructioning remains HELD for Human issuance.**
 
@@ -9,6 +13,8 @@ The `development` branch is the published engineering baseline. The tag `pre-app
 | Current appliance standing | [Diorama at Rest engineering record](docs/architecture/floatationing/README.md) and [Bill Ten’s recent Inspectionings](docs/architecture/inspectioning/README.md) |
 | Local and private Codex Cloud setup | [Development and verification runbook](docs/development.md) and [AGENTS.md](AGENTS.md) |
 | Engineering Hall working arrangement | [Repository-first delivery and ChatGPT returns](AGENTS.md#repository-first-engineering-hall-working-arrangement) |
+
+## Engineering development and historical witnesses
 
 With the runbook’s prerequisites in place, from a checkout of `development` run
 

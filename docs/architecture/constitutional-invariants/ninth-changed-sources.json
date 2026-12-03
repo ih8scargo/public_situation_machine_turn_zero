@@ -1,0 +1,217 @@
+{
+  "comparison": "4d0738317bdd3875db2c9468a7b8a1238442677a",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/app.js",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/workshop/machine_composition.js",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/authority-conjoint-succession.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/expectations-v9.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/gate.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/ninth-changed-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/ninth-geometry-expectations.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/ninth-geometry-witness.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/ninth-material-expectations.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/ninth-protection-register.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/ninth-relationing-review.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-nine-geometry.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-nine-liveviews.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-nine-material.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-nine-verification.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-nine.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-ninth-gate-refusals.py",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-ninth-geometry.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-ninth-material.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-ninth-protection.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/ninth-constitutional-succession.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-nine-appointmenting.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/geometry/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/geometry/impact-ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/architectural-accounting/ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/appliance.css",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-ninth-conjoint.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-ninth-ordinary.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/computation.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/eighth-netting.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-drawing.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/embodied-use.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/index.html",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/model.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/ninth-geometry.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/ninth-material.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/registration.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/serve.py",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/verification.md",
+      "status": "M"
+    },
+    {
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/ninth_conjoint.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/machine_composition_live.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/router.ex",
+      "status": "M"
+    }
+  ]
+}
