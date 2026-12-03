@@ -58,6 +58,22 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       plug :conjoint_browser
     end
 
+    pipeline :private_machine do
+      plug :private_machine_browser
+    end
+
+    scope "/machine", PublicSituationMachineTurnZeroWeb do
+      pipe_through [:browser, :private_machine]
+
+      get "/status", PrivateMachine, :status
+
+      live_session :private_machine do
+        live "/", HumanApplianceLive, :ft
+        live "/tf", HumanApplianceLive, :tf
+        live "/inaugural-inspectioning", TenthInspectioningLive, :index
+      end
+    end
+
     scope "/workshop", PublicSituationMachineTurnZeroWeb do
       pipe_through [:browser, :storybooking]
 
@@ -91,6 +107,31 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       else
         conn
       end
+    end
+
+    defp private_machine_browser(%Plug.Conn{host: "127.0.0.1", port: 4310} = conn, _opts) do
+      with [database: database, build: build] <-
+             Application.get_env(:public_situation_machine_turn_zero, :private_machine),
+           true <-
+             database != "" and
+               database == PublicSituationMachineTurnZero.Repo.config()[:database] do
+        owner = get_session(conn, :tenth_machine_owner) || Ecto.UUID.generate()
+
+        conn
+        |> put_resp_header("cache-control", "no-store")
+        |> put_session(:tenth_machine_owner, owner)
+        |> put_session(:appliance_build, build)
+      else
+        _ -> unavailable_private_machine(conn)
+      end
+    end
+
+    defp private_machine_browser(conn, _opts), do: unavailable_private_machine(conn)
+
+    defp unavailable_private_machine(conn) do
+      conn
+      |> send_resp(:not_found, "The private Machine entrance is unavailable.")
+      |> halt()
     end
 
     defp storybooking_browser(conn, _opts) do

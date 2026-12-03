@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Tenth conjoint geometry](../constitutional-invariants/round-ten.md) registers the receiving platform as a Little ROUNDING Footing, preserves the signed Ninth trial as a comparison and brings the CUBICAL HALVES and World section into the ordinary Phoenix Machine. [Open geometrical scopes](../constitutional-invariants/round-ten-gallery.md)
+
 Maintained current architectural locality for the PUBLIC-SITUATION-MACHINE-. Principal operator and architectural author: **Richard Songbird**. Geometry contract: **`geometry-table-2026-11-16.v11`**, retaining the 13 November source commissions and addenda and incorporating the 14 November JANUSITE and 15 November inscribed CUBICAL / Projectioning Crossing commissions. Engineering implementation evidence is recorded separately; this is not a declaration of completed constitutional operation.
 
 **STANDING AHEAD OF OPERATIONING. BODY AHEAD OF THEORY.**

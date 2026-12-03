@@ -17472,5 +17472,20 @@
     ],
     "protectionRegister": "ninth-protection-register.json",
     "directedReview": "ninth-relationing-review.json"
+  },
+  "roundTenCoverage": {
+    "register": "originating-relationings/10",
+    "appointment": "../constitutional-operationings/tenth-constitutional-succession.md",
+    "protectionRegister": "tenth-protection-register.json",
+    "engineeringWitnesses": [
+      "tenth-appliance-protection",
+      "tenth-connected-human-using",
+      "tenth-material-authority",
+      "tenth-inaugural-inspectioning"
+    ],
+    "inauguralReferences": [
+      "IA-01",
+      "IA-02"
+    ]
   }
 }

@@ -128,3 +128,7 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Eighth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-eight.md)
 
 [Ninth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-nine.md)
+
+## December 2 · Tenth one private Phoenix Machine
+
+The [Tenth return](../../constitutional-invariants/round-ten.md) begins from the exact Ninth and carries all 145 constitutional identities and 57 directed records. The ordinary Human address is fixed to the private [Machine entrance](http://127.0.0.1:4310/machine). The native authored TERM, AT REST, reciprocal Return, and discovered Gallery now share one Human entrance. Preserve the older actual read-only, separately served and measurement evidence in its own custody. Start with the [current source and applicable verification](../../constitutional-invariants/round-ten-verification.md).

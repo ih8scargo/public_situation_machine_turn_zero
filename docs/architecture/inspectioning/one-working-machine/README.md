@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Come aboard one private Phoenix Machine](http://127.0.0.1:4310/machine) at the appointed workstation. Its AT REST Storybooking and Gallery consume the standing Atlas. [Tenth Circumambulationing and custody](../../constitutional-invariants/round-ten.md) · [Human Using](../../constitutional-invariants/round-ten-verification.md)
+
 **PUBLIC-SITUATION-MACHINE- · Engineering CO-Captain Bill Ten · 30 November 2026**
 
 **The standing Machine Atlas FOR Human Regarding. Gobbs constructioning remains HELD.**

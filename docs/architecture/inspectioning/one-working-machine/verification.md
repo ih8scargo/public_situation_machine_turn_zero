@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+The [Tenth actual Human Using gate](../../constitutional-invariants/round-ten-verification.md#applicable-acceptance) continues the inherited independent routes through the standing private Phoenix entrance, with actual pointer, touch, native material, accountable Return and inaugural objections.
+
 **PUBLIC-SITUATION-MACHINE- · 30 November 2026**
 
 Use the [Atlas entry](README.md) and [Circumambulationing](circumambulationing.md) before verification. Each test protects its stated source relation. Keep a pinned historical test available when a successor legitimately changes its model.

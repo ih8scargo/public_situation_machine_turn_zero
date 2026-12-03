@@ -1,9 +1,9 @@
 {
-  "id": "ninth-constitutional-conjoint-standing-and-measured-term",
+  "id": "tenth-constitutional-one-working-phoenix-machine",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/9",
-  "appointment": "efcc4d3ac565fee508fe476032a17cf787c6fbe81c71e14f222e21dbcc429d22",
-  "scope": "Conjoint signed PRETEND geometry, one particular indexed and measured Road TERM, independent accounts and the continuing COB, ordinary reciprocal ZEROETH and one-authority connected private Phoenix FT/TF.",
+  "appointedRegister": "originating-relationings/10",
+  "appointment": "7908c6064c405e45853f6c11f14ebc7b53b306e7c948bf19d213f3e5f55a036b",
+  "scope": "Fixed private Phoenix Human entrance and recovery, registered frozen poses and signed material Storybooking, one native FT/TF authority, PENDING UN-BUTTONING Return, differentiated Gallery, inaugural Inspectioning and scoped override witness.",
   "affectedInvariants": [
     "CI-004",
     "CI-005",
@@ -77,7 +77,11 @@
     "AR-17",
     "A-28–29",
     "A-56",
-    "CI-106"
+    "CI-106",
+    "Little ROUNDING Footing",
+    "PENDING UN-BUTTONING",
+    "IA-01",
+    "IA-02"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -244,7 +248,8 @@
     "Ordinary reciprocal Glass in both source roles with a prospective Shoe variation",
     "EIGHTH inspection from the same exact appointed source and directed interval",
     "Existing Eighth ordinary authored Fieldside encounter with Ninth accounting and signed geometry",
-    "Existing development-only conjoint FT and TF, one private optimistic custody row"
+    "Existing development-only conjoint FT and TF, one private optimistic custody row",
+    "Private fixed Phoenix /machine, companion /machine/tf and same-origin Gallery and inaugural Inspectioning"
   ],
   "verification": [
     "preflight",
@@ -281,7 +286,11 @@
     "ninth-conjoint-signed-geometry",
     "ninth-measured-road-and-accounting",
     "ninth-ordinary-continuing-term",
-    "ninth-connected-phoenix-ft-tf"
+    "ninth-connected-phoenix-ft-tf",
+    "tenth-appliance-protection",
+    "tenth-connected-human-using",
+    "tenth-material-authority",
+    "tenth-inaugural-inspectioning"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
@@ -300,12 +309,13 @@
     "Seventh reciprocal Glass source/revision corrected, same shaped offset and unproved loaded Shoe",
     "Bounded articulated Table-to-Tube course, little receiving platform and matched Gauge",
     "Indexed source Road material and separate developed, projected, Stringing and Chaining readback",
-    "Exact protected physical occupied-route refusals and independently scoped PRETEND"
+    "Exact protected physical occupied-route refusals and independently scoped PRETEND",
+    "Registered frozen Atlas poses and section plane, exact sampled authoring, scoped consent witness"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-nine.md#pre-round-circumambulationing",
-    "after": "round-nine.md#post-round-circumambulationing"
+    "before": "round-ten.md#pre-round-circumambulationing",
+    "after": "round-ten.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -339,11 +349,36 @@
     "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
     "lib/public_situation_machine_turn_zero/architecture/ninth_conjoint.ex",
     "lib/public_situation_machine_turn_zero_web/live/machine_composition_live.ex",
-    "lib/public_situation_machine_turn_zero_web/router.ex"
+    "lib/public_situation_machine_turn_zero_web/router.ex",
+    "README.md",
+    "assets/css/app.css",
+    "assets/css/human_machine.css",
+    "assets/js/workshop/human_machine.js",
+    "config/runtime.exs",
+    "docs/architecture/inspectioning/one-working-machine/registered-section.mjs",
+    "docs/architecture/inspectioning/one-working-machine/roundabout.mjs",
+    "docs/architecture/inspectioning/one-working-machine/serve.py",
+    "lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex",
+    "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
+    "lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex",
+    "lib/public_situation_machine_turn_zero_web/components/human_appliance_gallery.ex",
+    "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex",
+    "lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex",
+    "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "lib/public_situation_machine_turn_zero_web/live/tenth_inspectioning_live.ex",
+    "scripts/psm-machine",
+    "test/browser/tenth_inspectioning.mjs",
+    "test/browser/tenth_machine.mjs",
+    "test/browser/tenth_material.mjs",
+    "test/js/registered_section_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/inaugural_inspectioning_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/tenth_material_test.exs"
   ],
   "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
   "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
   "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
   "inheritedSeventhCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3",
-  "inheritedEighthCandidate": "4d0738317bdd3875db2c9468a7b8a1238442677a"
+  "inheritedEighthCandidate": "4d0738317bdd3875db2c9468a7b8a1238442677a",
+  "inheritedNinthCandidate": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3"
 }

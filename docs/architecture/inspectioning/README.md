@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Tenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-ten.md) is the current private Human entrance, continuing AT REST Storybooking and Engineering Gallery. [Start and verify](../constitutional-invariants/round-ten-verification.md)
+
 This index retains the **27 November 2026** development standing and subsequent isolated Inspectionings at their named checkpoints. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
 
 | Record | Use |
