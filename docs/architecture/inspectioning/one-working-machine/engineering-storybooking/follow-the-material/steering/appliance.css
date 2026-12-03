@@ -451,3 +451,16 @@
 #geometry .eighth-region { fill: #d3e8b0; stroke: #173b39; stroke-width: 2; pointer-events: none; }
 #geometry .eighth-words { fill: #fff0c7; font-size: 18px; paint-order: stroke; stroke: #192920; stroke-width: 4px; pointer-events: none; }
 #geometry [data-eighth-purchase] { pointer-events: all; }
+#ninth-inspection { margin-block: .6rem; }
+.ninth-accounts { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .5rem; margin-block: .5rem; }
+.ninth-accounts div { border-top: 1px solid #536850; padding-top: .35rem; }
+.ninth-accounts dt { font-weight: 650; }
+.ninth-accounts dd { margin: 0; }
+#geometry :is(.ninth-platform,.ninth-tube,.ninth-bend,.ninth-road,.ninth-gauge,.ninth-stringing,.ninth-reservation) { fill: none; stroke-width: 2; pointer-events: none; }
+#geometry .ninth-platform { stroke: #ace4dc; }
+#geometry .ninth-tube { stroke: #f7da80; }
+#geometry .ninth-bend { stroke: #e3abc0; stroke-dasharray: 4 4; }
+#geometry .ninth-road { stroke: #eee0a9; }
+#geometry .ninth-gauge { stroke: #9db0cf; stroke-dasharray: 4 2; }
+#geometry .ninth-stringing { stroke: #eba1bc; stroke-dasharray: 7 3; }
+#geometry .ninth-reservation { stroke: #e5ffa8; stroke-width: 5; }

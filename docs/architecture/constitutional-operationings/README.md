@@ -42,3 +42,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Seventh constitutional succession · conjoint embodied Standing, Lanterning TWO and the COB through EIGHTH](seventh-constitutional-succession.md) · [Exact Seventh Appointmenting](round-seven-appointmenting.txt)
 
 [Eighth Constitutional Operationings · Observationary Netting, TWO Cross and Fieldside Standing](eighth-constitutional-succession.md) · [Exact Eighth Human Appointmenting](round-eight-appointmenting.txt)
+
+[Ninth constitutional succession · one conjoint Machine, measured Road, accounts and ZEROETH](ninth-constitutional-succession.md) · [Exact Ninth Human Appointmenting](round-nine-appointmenting.txt)

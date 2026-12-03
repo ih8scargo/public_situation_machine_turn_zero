@@ -13,6 +13,7 @@ export const sources = {
   composition: oneWorkingMachine + "/composition.json",
   cubical: "docs/architecture/geometry/diagrams/cubical-witness.json",
   ninth: "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/measurements.json",
+  perch: "docs/architecture/inspectioning/machine-atlas/third/perch-plates/measurements.json",
   mixing: "docs/architecture/inspectioning/mixing-chamber-witness.json",
 }
 
@@ -28,7 +29,7 @@ const letters = ["R", "O1", "O2", "M"]
 const slots = ["r1", "o1", "o2", "m1"]
 export const cob = "THIS ONE NEVER-ENDING BOBBINING STRINGING THING"
 
-export function prepare({atlas, joints, operating, motor, room, composition, cubical, ninth, mixing}, {minLevel = 0} = {}) {
+export function prepare({atlas, joints, operating, motor, room, composition, cubical, ninth, perch, mixing}, {minLevel = 0} = {}) {
   const rooms = atlas.reinspection.roomings
   const coil = operating.assembly.coil
   const pitch = coil[0][1] - coil[samplesPerTurn][1]
@@ -61,7 +62,7 @@ export function prepare({atlas, joints, operating, motor, room, composition, cub
     points: [...coil].reverse(), purchases: [120, 96, 72, 48, 24, 0],
     scope: "Reciprocal reference readback with an unfitted physical return join",
   }
-  return {atlas, joints, operating, motor, room, composition, cubical, ninth, mixing, pitch, helix, addresses, returnArc,
+  return {atlas, joints, operating, motor, room, composition, cubical, ninth, perch, mixing, pitch, helix, addresses, returnArc,
     levels, minLevel, maxLevel, byIndex: new Map(addresses.map(address => [address.index, address]))}
 }
 

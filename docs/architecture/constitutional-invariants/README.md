@@ -35,3 +35,5 @@ The maintained public source archive remains in place. Private Correspondencing 
 [Seventh constitutional COMPOSEMENTING](round-seven.md) · [Protection Register](seventh-protection-register.json) · [Independent expectations v7](expectations-v7.json)
 
 [Eighth Constitutional COMPOSEMENTING](round-eight.md) · [Eighth Protection Register](eighth-protection-register.json) · [Independent expectations v8](expectations-v8.json)
+
+[Ninth Constitutional COMPOSEMENTING](round-nine.md) · [Ninth Protection Register](ninth-protection-register.json) · [Independent expectations v9](expectations-v9.json)

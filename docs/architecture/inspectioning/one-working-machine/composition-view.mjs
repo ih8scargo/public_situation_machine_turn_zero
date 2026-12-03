@@ -27,7 +27,7 @@ export function toChart(point, origin, reciprocal) {
   return add(origin,[-x,y,-z]);
 }
 
-export function mountComposition(root, snapshot, { role = "atlas", sourceURL, confirm, initialThing, inspection } = {}) {
+export function mountComposition(root, snapshot, { role = "atlas", sourceURL, confirm, initialThing, inspection, ninthHandoff } = {}) {
   const { things, poses, material, revision, reciprocalOrigin, groups } = snapshot;
   const registry = new Map(things.map(record => [record.id,record]));
   const state = {index:0, alternative:0, selection:"seat", group:"Overview", isolated:false, focused:false, worldOverview:false, reciprocal:role==="tf"};
@@ -116,6 +116,7 @@ export function mountComposition(root, snapshot, { role = "atlas", sourceURL, co
   const measure = document.createElement("canvas").getContext("2d");
   let drawnThings = [];
   let labelLayout;
+  let fieldside;
   const camera = makeRoundabout(chart,snapshot.center,draw,"conjoint");
 
   const neighborhoods = {
@@ -193,6 +194,33 @@ export function mountComposition(root, snapshot, { role = "atlas", sourceURL, co
       }
     }
 
+    if (ninthHandoff && !activeChart()) for (const [office, world] of Object.entries(ninthHandoff)) {
+      const points = world.map(project);
+      if (points.every(Boolean)) shapes.append(makeSvg("polyline",{
+        points:points.map(coord).join(" "),fill:"none",stroke:"#8a5e09","stroke-width":2.5,
+        "stroke-dasharray":"5 4","vector-effect":"non-scaling-stroke","pointer-events":"none",
+        "data-ninth-handoff":office,"data-world":JSON.stringify(world)
+      }));
+    }
+
+    if (fieldside && !activeChart()) {
+      const {particular, qualified} = fieldside;
+      const {road, placement, term, material: authoredMaterial, revision: authoredRevision} = particular;
+      const reciprocal = role==="tf" && qualified;
+      for (const [office, world, color] of [
+        ["road",[road.from,road.toward],"#8a5e09"],
+        ["string",placement.path,"#0e665d"],
+      ]) {
+        const comparable = (reciprocal ? [...world].reverse() : world).map(project);
+        if (comparable.every(Boolean)) shapes.append(makeSvg("polyline",{
+          points:comparable.map(coord).join(" "), fill:"none",stroke:color,
+          "stroke-width":office==="road" ? 2.5 : 4.5,"vector-effect":"non-scaling-stroke",
+          "pointer-events":"none","data-ninth-projection":office,"data-term":term,
+          "data-material":authoredMaterial,"data-authored-revision":authoredRevision,
+          "data-direction":reciprocal ? "tail-to-head" : "head-to-tail","data-world":JSON.stringify(world)
+        }));
+      }
+    }
     geometry.replaceChildren(shapes);
     geometry.querySelector(".is-selected")?.parentElement.append(geometry.querySelector(".is-selected"));
     relationLayer.replaceChildren();
@@ -620,5 +648,10 @@ export function mountComposition(root, snapshot, { role = "atlas", sourceURL, co
   reconnect();
   const size = new ResizeObserver(draw);
   size.observe(chart);
-  return {destroy(){size.disconnect(); pause();}, reconnect};
+  return {destroy(){size.disconnect(); pause();}, reconnect,
+    regardFieldside(standing){
+      const particular = standing?.standing ?? standing?.draft;
+      fieldside = particular ? {particular,qualified:standing.phase==="qualified"} : null;
+      draw();
+    }};
 }

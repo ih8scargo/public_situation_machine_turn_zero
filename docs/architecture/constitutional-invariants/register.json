@@ -16954,5 +16954,523 @@
       "eighth-disposable-fieldside-custody"
     ],
     "protectionRegister": "eighth-protection-register.json"
+  },
+  "roundNineCoverage": {
+    "appointment": "../constitutional-operationings/round-nine-appointmenting.txt",
+    "register": "originating-relationings/9",
+    "authorizedDependencyAdditions": {
+      "CI-004": [
+        "CI-005",
+        "CI-008",
+        "CI-039",
+        "CI-040",
+        "CI-065",
+        "CI-066",
+        "CI-072",
+        "CI-125"
+      ],
+      "CI-005": [
+        "CI-004",
+        "CI-006",
+        "CI-008",
+        "CI-012",
+        "CI-039",
+        "CI-098",
+        "CI-142"
+      ],
+      "CI-008": [
+        "CI-004",
+        "CI-005",
+        "CI-021",
+        "CI-039",
+        "CI-074",
+        "CI-081",
+        "CI-082",
+        "CI-092",
+        "CI-142"
+      ],
+      "CI-031": [
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-040",
+        "CI-123",
+        "CI-130",
+        "CI-131",
+        "CI-144"
+      ],
+      "CI-039": [
+        "CI-004",
+        "CI-005",
+        "CI-008",
+        "CI-040",
+        "CI-062",
+        "CI-065",
+        "CI-072",
+        "CI-081",
+        "CI-082",
+        "CI-085",
+        "CI-098",
+        "CI-129"
+      ],
+      "CI-062": [
+        "CI-039",
+        "CI-040",
+        "CI-064",
+        "CI-065",
+        "CI-069",
+        "CI-082",
+        "CI-123",
+        "CI-126",
+        "CI-136"
+      ],
+      "CI-065": [
+        "CI-004",
+        "CI-031",
+        "CI-034",
+        "CI-062",
+        "CI-066",
+        "CI-068",
+        "CI-069",
+        "CI-072",
+        "CI-126"
+      ],
+      "CI-069": [
+        "CI-062",
+        "CI-065",
+        "CI-068",
+        "CI-070",
+        "CI-072",
+        "CI-082",
+        "CI-126",
+        "CI-132"
+      ],
+      "CI-072": [
+        "CI-013",
+        "CI-019",
+        "CI-035",
+        "CI-038",
+        "CI-039",
+        "CI-065",
+        "CI-069",
+        "CI-081",
+        "CI-092",
+        "CI-098"
+      ],
+      "CI-078": [
+        "CI-072",
+        "CI-076",
+        "CI-082",
+        "CI-083",
+        "CI-085",
+        "CI-086",
+        "CI-088",
+        "CI-090",
+        "CI-136"
+      ],
+      "CI-081": [
+        "CI-004",
+        "CI-008",
+        "CI-039",
+        "CI-065",
+        "CI-074",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-092",
+        "CI-106"
+      ],
+      "CI-082": [
+        "CI-002",
+        "CI-008",
+        "CI-039",
+        "CI-058",
+        "CI-062",
+        "CI-065",
+        "CI-081",
+        "CI-092",
+        "CI-106",
+        "CI-126",
+        "CI-141"
+      ],
+      "CI-083": [
+        "CI-074",
+        "CI-081",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-090",
+        "CI-106",
+        "CI-123",
+        "CI-139"
+      ],
+      "CI-084": [
+        "CI-005",
+        "CI-072",
+        "CI-081",
+        "CI-083",
+        "CI-085",
+        "CI-090",
+        "CI-098",
+        "CI-106",
+        "CI-133",
+        "CI-139"
+      ],
+      "CI-088": [
+        "CI-039",
+        "CI-062",
+        "CI-078",
+        "CI-081",
+        "CI-082",
+        "CI-090",
+        "CI-098",
+        "CI-099",
+        "CI-106",
+        "CI-117",
+        "CI-129",
+        "CI-141"
+      ],
+      "CI-089": [
+        "CI-005",
+        "CI-056",
+        "CI-061",
+        "CI-081",
+        "CI-082",
+        "CI-092",
+        "CI-098",
+        "CI-106",
+        "CI-142"
+      ],
+      "CI-090": [
+        "CI-025",
+        "CI-062",
+        "CI-070",
+        "CI-078",
+        "CI-081",
+        "CI-084",
+        "CI-085",
+        "CI-088",
+        "CI-099",
+        "CI-106",
+        "CI-127",
+        "CI-129",
+        "CI-133"
+      ],
+      "CI-092": [
+        "CI-005",
+        "CI-012",
+        "CI-039",
+        "CI-058",
+        "CI-072",
+        "CI-081",
+        "CI-082",
+        "CI-088",
+        "CI-089",
+        "CI-098",
+        "CI-117"
+      ],
+      "CI-098": [
+        "CI-005",
+        "CI-012",
+        "CI-039",
+        "CI-069",
+        "CI-072",
+        "CI-081",
+        "CI-092",
+        "CI-099",
+        "CI-105",
+        "CI-118",
+        "CI-142"
+      ],
+      "CI-099": [
+        "CI-005",
+        "CI-056",
+        "CI-061",
+        "CI-072",
+        "CI-081",
+        "CI-084",
+        "CI-090",
+        "CI-092",
+        "CI-098",
+        "CI-106",
+        "CI-118",
+        "CI-143"
+      ],
+      "CI-105": [
+        "CI-005",
+        "CI-026",
+        "CI-035",
+        "CI-056",
+        "CI-061",
+        "CI-072",
+        "CI-098",
+        "CI-099",
+        "CI-118",
+        "CI-125",
+        "CI-142"
+      ],
+      "CI-106": [
+        "CI-070",
+        "CI-074",
+        "CI-078",
+        "CI-081",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-098",
+        "CI-099",
+        "CI-129",
+        "CI-133"
+      ],
+      "CI-108": [
+        "CI-008",
+        "CI-021",
+        "CI-039",
+        "CI-065",
+        "CI-066",
+        "CI-082",
+        "CI-129"
+      ],
+      "CI-117": [
+        "CI-039",
+        "CI-072",
+        "CI-081",
+        "CI-088",
+        "CI-090",
+        "CI-098",
+        "CI-106",
+        "CI-129",
+        "CI-139"
+      ],
+      "CI-118": [
+        "CI-005",
+        "CI-056",
+        "CI-061",
+        "CI-096",
+        "CI-098",
+        "CI-099",
+        "CI-105",
+        "CI-119",
+        "CI-120",
+        "CI-142",
+        "CI-143"
+      ],
+      "CI-123": [
+        "CI-031",
+        "CI-039",
+        "CI-040",
+        "CI-062",
+        "CI-065",
+        "CI-078",
+        "CI-082",
+        "CI-088"
+      ],
+      "CI-126": [
+        "CI-039",
+        "CI-058",
+        "CI-062",
+        "CI-065",
+        "CI-069",
+        "CI-072",
+        "CI-081",
+        "CI-082"
+      ],
+      "CI-127": [
+        "CI-005",
+        "CI-025",
+        "CI-039",
+        "CI-081",
+        "CI-090",
+        "CI-092",
+        "CI-098",
+        "CI-129",
+        "CI-143"
+      ],
+      "CI-129": [
+        "CI-025",
+        "CI-039",
+        "CI-048",
+        "CI-081",
+        "CI-084",
+        "CI-088",
+        "CI-090",
+        "CI-098",
+        "CI-106",
+        "CI-117",
+        "CI-127",
+        "CI-139"
+      ],
+      "CI-132": [
+        "CI-062",
+        "CI-070",
+        "CI-078",
+        "CI-081",
+        "CI-083",
+        "CI-090",
+        "CI-106",
+        "CI-133"
+      ],
+      "CI-133": [
+        "CI-012",
+        "CI-070",
+        "CI-072",
+        "CI-081",
+        "CI-084",
+        "CI-090",
+        "CI-098",
+        "CI-106",
+        "CI-132"
+      ],
+      "CI-139": [
+        "CI-004",
+        "CI-039",
+        "CI-062",
+        "CI-072",
+        "CI-081",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-090",
+        "CI-106",
+        "CI-129"
+      ],
+      "CI-142": [
+        "CI-005",
+        "CI-008",
+        "CI-026",
+        "CI-035",
+        "CI-039",
+        "CI-062",
+        "CI-072",
+        "CI-081",
+        "CI-088",
+        "CI-090",
+        "CI-098",
+        "CI-099",
+        "CI-105",
+        "CI-118"
+      ],
+      "CI-143": [
+        "CI-005",
+        "CI-056",
+        "CI-062",
+        "CI-081",
+        "CI-088",
+        "CI-090",
+        "CI-092",
+        "CI-098",
+        "CI-099",
+        "CI-106",
+        "CI-118",
+        "CI-129",
+        "CI-142"
+      ]
+    },
+    "authorizedCorrections": {
+      "cross": {
+        "office": "TWO",
+        "extents": [
+          2,
+          2
+        ]
+      },
+      "crossing": {
+        "office": "FOUR",
+        "framing": [
+          4,
+          4
+        ]
+      },
+      "workingSeam": {
+        "office": "THREE",
+        "center": [
+          3,
+          2.4,
+          -1
+        ],
+        "endpoints": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ]
+        ]
+      },
+      "centeredHalfExtents": {
+        "cross": 1,
+        "table": 1.5,
+        "crossing": 2,
+        "intervals": [
+          0.5,
+          0.5
+        ]
+      },
+      "tableCamera": {
+        "table": [
+          6,
+          3,
+          -2
+        ],
+        "eye": [
+          6,
+          6,
+          -2
+        ]
+      },
+      "gauge": {
+        "radii": [
+          1,
+          1.5,
+          2
+        ],
+        "variance": [
+          -0.5,
+          0,
+          0.5
+        ],
+        "reference": "SIX"
+      },
+      "road": {
+        "office": "Diagonal B",
+        "bearing": "XT TOWARD YT",
+        "referenceChord": 5.656854249492381,
+        "historicalSixChord": 8.48528137423857,
+        "automaticContinuation": null
+      },
+      "footing": "Eighth TURN",
+      "framing": "Quarter TURN",
+      "cob": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+      "zeroeth": "ZEROETH",
+      "qualifiedPremises": {
+        "actualAcquisition": false,
+        "receipt": null,
+        "protectedPanStation": 24,
+        "protectedPanMargin": -0.15
+      },
+      "accounting": "Index, measured Road, developed occupation, projected extent, Stringing, Chaining, authored material and NAV-STEPPING retain distinct measures.",
+      "livePresentationings": {
+        "FT": "ZERO TOWARD NINE, furnishing",
+        "TF": "NINE TOWARD ZERO, receiving",
+        "sharedAuthority": 1
+      }
+    },
+    "engineeringWitnesses": [
+      "ninth-source-protection-and-directed-register",
+      "ninth-conjoint-signed-geometry",
+      "ninth-measured-road-and-accounting",
+      "ninth-ordinary-continuing-term",
+      "ninth-connected-phoenix-ft-tf"
+    ],
+    "protectionRegister": "ninth-protection-register.json",
+    "directedReview": "ninth-relationing-review.json"
   }
 }

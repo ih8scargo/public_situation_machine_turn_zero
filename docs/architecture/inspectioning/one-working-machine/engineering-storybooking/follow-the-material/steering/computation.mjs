@@ -279,6 +279,7 @@ export function advanceComputing(state, geometry) {
         const settled=seal && furnished.embodied.localFootingQualification ?
           {...furnished,embodied:{...furnished.embodied,localFootingQualification:null}} : furnished
         next = settleHeld(settled, {...term, staging:eligible,...(secured ? {secured,localProjection:seal.projection} : {}),
+          ...(seal?.ninth ? {ninth:seal.ninth} : {}),
           status:secured ? "SEVENTH · secured computational PRETEND" : "UPSTANDING FOR STAGING · computational PRETEND", ...scope})
         status=secured ? "secured-pretend" : "staged"
         notice=seal?.footing ? "COB RE-ZIPPERS. Exact TERM and qualified local Footing stand together in PRETEND." :

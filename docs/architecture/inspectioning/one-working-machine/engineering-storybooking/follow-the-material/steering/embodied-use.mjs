@@ -7,6 +7,7 @@ import {reStandCob, moveCob} from "./appliance.mjs"
 import {inauguralPassage, prepareApproach, registerTurn, selectDoor, standWithin} from "./theatre.mjs"
 import {embodiedAddress} from "./assembly-comparison.mjs"
 import {sectionProfile,termProjection} from "./reservations.mjs"
+import {securedNinthMaterial} from "./ninth-material.mjs"
 import {qualifyLocalFooting, retainedOrdinaryTerms} from "./sixth-ordinary.mjs"
 import {pinnedLine, pullLabor, reappointMeasure, validatePin} from "./embodied-geometry.mjs"
 
@@ -169,20 +170,32 @@ export function nativeSealBoundary(geometry) {
   return pose?.index===24 && pose.refusal?.solid==="cb:seat" && Math.abs(pose.refusal.margin+.15)<1e-8
 }
 
-export function sealOrdinaryTerm(state,geometry,origin) {
+export function sealOrdinaryTerm(state,geometry,origin,explain=()=>{}) {
   const term=currentTerm(state)
   const {target}=reading(state,geometry)
   const turn=termTurn(state,target?.key,term?.ordinaryTurn)
   const comparison=termProjection(term,target,sectionProfile(geometry))
-  if (state.embodied.phase!=="table" || !state.aboard || state.computing.operation || !term?.embodiedOrigin ||
-      !term.text.trim() || !turn || !comparison?.chart || term.extent.interimTail.distance>target.limit-.10 ||
-      state.held.pocket!==target.key || !nativeSealBoundary(geometry)) return state
+  const unavailable=message=>{explain(message);return state}
+  if (state.embodied.phase!=="table" || !state.aboard || state.computing.operation)
+    return unavailable("The working Table must be available for a new PRETEND RE-STEP.")
+  if (!term?.embodiedOrigin || !term.text.trim() || !comparison?.chart)
+    return unavailable("The exact authored revision has no registered material Head, Tail and Projectioning chart.")
+  if (!turn || state.held.pocket!==target.key)
+    return unavailable("The discrete TURN must furnish this exact receiving Pocketing.")
+  if (term.extent.interimTail.distance>target.limit-.10)
+    return unavailable("The interim Tail exceeds the receiving Pocketing limit with its .10 extent reserve.")
+  if (!nativeSealBoundary(geometry))
+    return unavailable("The native Seat Pan refusal at station 24 with −.15 extent margin must remain registered.")
   validatePin(origin,term.embodiedOrigin)
   const pending=state.embodied.localFootingQualification
   const footing=pending?.term===term.id && pending.revision===term.revision && pending.turn===turn.id ? pending : null
   const seal={turn:turn.id,frame:state.framework.registers.current.id,projection:comparison,
     bodily:embodiedAddress(origin,target,term),nativeRefusal:geometry.operating.nativePoses[24].refusal,footing}
-  return confirmStringing(state,geometry,"computational",seal)
+  if (!term.ninth) return confirmStringing(state,geometry,"computational",seal)
+  const ninth=securedNinthMaterial(term.ninth,term,seal)
+  if (!ninth) return unavailable("The prospective Road and Chaining record must match this exact TERM, TURN and revision.")
+  const next=confirmStringing(state,geometry,"computational",{...seal,ninth})
+  return next.computing.operation ? next : unavailable(next.computing.notice)
 }
 
 function theatrePocket(geometry,address) {

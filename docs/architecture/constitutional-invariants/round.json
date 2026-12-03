@@ -1,40 +1,41 @@
 {
-  "id": "eighth-constitutional-observationary-netting-and-fieldside",
+  "id": "ninth-constitutional-conjoint-standing-and-measured-term",
   "governingMachineCheckpoint": "885e34efa6288e259414961ed10263298ea3e01a",
-  "appointedRegister": "originating-relationings/8",
-  "appointment": "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3",
-  "scope": "Ordinary source-preserving Fieldside Observationary Netting and HERE HERE, continuing ROOMING, signed two frames and Groundward lineage, separately confirmed and qualified disposition, and reciprocal Glass attribution.",
+  "appointedRegister": "originating-relationings/9",
+  "appointment": "efcc4d3ac565fee508fe476032a17cf787c6fbe81c71e14f222e21dbcc429d22",
+  "scope": "Conjoint signed PRETEND geometry, one particular indexed and measured Road TERM, independent accounts and the continuing COB, ordinary reciprocal ZEROETH and one-authority connected private Phoenix FT/TF.",
   "affectedInvariants": [
     "CI-004",
-    "CI-013",
-    "CI-019",
-    "CI-035",
-    "CI-038",
+    "CI-005",
+    "CI-008",
+    "CI-031",
     "CI-039",
-    "CI-040",
-    "CI-049",
-    "CI-053",
-    "CI-056",
-    "CI-058",
-    "CI-061",
     "CI-062",
     "CI-065",
+    "CI-069",
     "CI-072",
+    "CI-078",
+    "CI-081",
     "CI-082",
-    "CI-085",
-    "CI-086",
+    "CI-083",
+    "CI-084",
     "CI-088",
     "CI-089",
-    "CI-096",
-    "CI-097",
+    "CI-090",
+    "CI-092",
+    "CI-098",
     "CI-099",
     "CI-105",
-    "CI-109",
-    "CI-113",
+    "CI-106",
+    "CI-108",
     "CI-117",
     "CI-118",
     "CI-123",
-    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-132",
+    "CI-133",
     "CI-139",
     "CI-142",
     "CI-143"
@@ -69,7 +70,14 @@
     "CI-039",
     "CI-061",
     "CI-109",
-    "CI-113"
+    "CI-113",
+    "R05",
+    "R20",
+    "A04",
+    "AR-17",
+    "A-28–29",
+    "A-56",
+    "CI-106"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -119,6 +127,7 @@
     "CI-045",
     "CI-046",
     "CI-047",
+    "CI-048",
     "CI-049",
     "CI-050",
     "CI-051",
@@ -233,7 +242,9 @@
     "Bounded further finite local Fold and explicit owner-to-recipient PRETEND Regarding",
     "Ordinary Fieldside encounter in the Bug-Eyed Regarding Ball and same COB",
     "Ordinary reciprocal Glass in both source roles with a prospective Shoe variation",
-    "EIGHTH inspection from the same exact appointed source and directed interval"
+    "EIGHTH inspection from the same exact appointed source and directed interval",
+    "Existing Eighth ordinary authored Fieldside encounter with Ninth accounting and signed geometry",
+    "Existing development-only conjoint FT and TF, one private optimistic custody row"
   ],
   "verification": [
     "preflight",
@@ -265,7 +276,12 @@
     "eighth-signed-geometry-and-refusals",
     "eighth-ordinary-observationary-netting",
     "eighth-actual-reciprocal-glass-attribution",
-    "eighth-disposable-fieldside-custody"
+    "eighth-disposable-fieldside-custody",
+    "ninth-source-protection-and-directed-register",
+    "ninth-conjoint-signed-geometry",
+    "ninth-measured-road-and-accounting",
+    "ninth-ordinary-continuing-term",
+    "ninth-connected-phoenix-ft-tf"
   ],
   "fitments": [
     "Shared SEAM-to-Stage and cursor material fit YELLOW",
@@ -281,12 +297,15 @@
     "Receiver-only PRETEND RE-SOUNDING GIVING and ASSENT, no production authority",
     "TWO-by-TWO working Cross and FOUR-by-FOUR reference, held-frame Return and distinct Groundward supports",
     "Common Table ancestry and exact fixed camera, scoped source readings with mounting and finite transfer YELLOW",
-    "Seventh reciprocal Glass source/revision corrected, same shaped offset and unproved loaded Shoe"
+    "Seventh reciprocal Glass source/revision corrected, same shaped offset and unproved loaded Shoe",
+    "Bounded articulated Table-to-Tube course, little receiving platform and matched Gauge",
+    "Indexed source Road material and separate developed, projected, Stringing and Chaining readback",
+    "Exact protected physical occupied-route refusals and independently scoped PRETEND"
   ],
   "departures": [],
   "circumambulationing": {
-    "before": "round-eight.md#pre-round-circumambulationing",
-    "after": "round-eight.md#post-round-circumambulationing"
+    "before": "round-nine.md#pre-round-circumambulationing",
+    "after": "round-nine.md#post-round-circumambulationing"
   },
   "allowedPaths": [
     "docs/architecture/constitutional-invariants/",
@@ -314,10 +333,17 @@
     "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
     "lib/public_situation_machine_turn_zero_web/live/string_ribbon_live.ex",
     "priv/floatationing/lanterning.json",
-    "test/public_situation_machine_turn_zero/coming_aboard_appliance_test.exs"
+    "test/public_situation_machine_turn_zero/coming_aboard_appliance_test.exs",
+    "assets/js/app.js",
+    "assets/js/workshop/machine_composition.js",
+    "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
+    "lib/public_situation_machine_turn_zero/architecture/ninth_conjoint.ex",
+    "lib/public_situation_machine_turn_zero_web/live/machine_composition_live.ex",
+    "lib/public_situation_machine_turn_zero_web/router.ex"
   ],
   "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
   "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
   "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
-  "inheritedSeventhCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3"
+  "inheritedSeventhCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3",
+  "inheritedEighthCandidate": "4d0738317bdd3875db2c9468a7b8a1238442677a"
 }

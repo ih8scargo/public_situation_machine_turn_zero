@@ -207,3 +207,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Seventh Protection Register, actual pointer/touch, inherited custody and deliberate violations](../../constitutional-invariants/round-seven-verification.md)
 
 [Eighth protection, held frames, Fieldside continuation and reciprocal Glass witnesses](../../constitutional-invariants/round-eight-verification.md)
+
+[Ninth protection, current ordinary source, actual connected Phoenix and refusal witnesses](../../constitutional-invariants/round-nine-verification.md)

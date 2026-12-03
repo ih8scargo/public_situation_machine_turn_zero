@@ -1,10 +1,12 @@
 import {add,scale,subtract,unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {eighthGeometry,eighthParticular} from "./eighth-geometry.mjs"
-import {authorAtCob,bindMaterial,eligibleCobEdit,sealOrdinaryTerm} from "./embodied-use.mjs"
+import {authorAtCob,bindMaterial,eligibleCobEdit,sealOrdinaryTerm,termTurn} from "./embodied-use.mjs"
 import {relinquishComputing} from "./computation.mjs"
 import {currentTerm,updateTerm} from "./model.mjs"
 import {retainedOrdinaryTerms} from "./sixth-ordinary.mjs"
 import {tunnelingReadings} from "./sixth-geometry.mjs"
+import {ninthGeometry} from "./ninth-geometry.mjs"
+import {ordinaryNinthMaterial} from "./ninth-material.mjs"
 
 export function nettingView(orbit,paths,bearing=null) {
   const points=paths.flat()
@@ -46,8 +48,10 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
   const fields=$("eighth-fields")
   const form=$("eighth-form")
   const inspection=$("eighth-inspection")
+  const conjoint=$("ninth-inspection")
+  const platform=$("ninth-platform")
   const history=$("eighth-history")
-  let registered,draft,confirmed,prepared,earlierId,antecedentId,notice,sliceIndex=0,commonOnward=false
+  let registered,draft,confirmed,confirmedNinth,prepared,earlierId,antecedentId,notice,sliceIndex=0,commonOnward=false
   let sequenceKey=""
 
   const roomOf=state=>state.grounding[state.view.pocket]?.room
@@ -55,10 +59,11 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
   const currentDraft=()=>({selected:false,selection:[0,0],held:"outer",variation:0,name:"",hereHere:"",words:""})
   function reset() {
     draft=currentDraft()
-    confirmed=prepared=earlierId=antecedentId=null
+    confirmed=confirmedNinth=prepared=earlierId=antecedentId=null
     notice=""
     sliceIndex=0
     commonOnward=false
+    platform.value="0"
     form.reset()
     history.value=""
   }
@@ -66,7 +71,7 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
   function revise(values) {
     if (prepared) return
     draft={...draft,...values}
-    confirmed=earlierId=null
+    confirmed=confirmedNinth=earlierId=null
     notice=""
     redraw()
   }
@@ -75,11 +80,16 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
     revise({selected:true,selection:selection ?? [0,0]})
   }
   function refresh() {
-    if (panel.open && !registered) registered=eighthGeometry(geometry,origin,theatre)
+    if (panel.open && !registered) {
+      const inherited=eighthGeometry(geometry,origin,theatre)
+      registered={...inherited,ninth:ninthGeometry(geometry,origin,theatre,{inherited})}
+    }
     redraw()
   }
   panel.ontoggle=refresh
   inspection.ontoggle=redraw
+  conjoint.ontoggle=redraw
+  platform.onchange=redraw
   for (const [id,key] of [["eighth-name","name"],["eighth-here","hereHere"],["eighth-words","words"]])
     $(id).oninput=()=>revise({[key]:$(id).value})
   $("eighth-frame").onchange=()=>revise({held:$("eighth-frame").value})
@@ -103,6 +113,28 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
     if (relinquished) apply(relinquished)
     else redraw()
   }
+  function contemplate(state,words) {
+    const next=authorAtCob(state,geometry,words,theatre)
+    if (next===state) return null
+    const prospective=bindMaterial(state,next,geometry,origin)
+    const term=currentTerm(prospective)
+    const turn=termTurn(prospective,prospective.held.pocket,term.ordinaryTurn)
+    const material=ordinaryNinthMaterial(prospective,geometry,origin,registered,turn)
+    return material ? {state:prospective,material} : null
+  }
+  function carried() {
+    return confirmed && confirmedNinth ? {...confirmedNinth,fieldside:{...confirmed,receivingPocketing:confirmedNinth.pocket}} : null
+  }
+  $("ninth-carry-fieldside").onclick=()=>{
+    const transfer=carried()
+    if (!transfer || prepared) return
+    const url=URL.createObjectURL(new Blob([JSON.stringify(transfer)],{type:"application/json"}))
+    const link=document.createElement("a")
+    link.href=url
+    link.download="ninth-fieldside-term.json"
+    link.click()
+    setTimeout(()=>URL.revokeObjectURL(url),0)
+  }
   form.onsubmit=event=>{
     event.preventDefault()
     if (prepared || !custody() || !eligibleCobEdit(read())) return
@@ -110,6 +142,7 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
     const terms=retained(state)
     const earlier=terms.find(term=>term.id===antecedentId) ?? terms.at(-1)
     confirmed=confirmObservation(registered,draft,roomOf(state),state.view.pocket,earlier)
+    confirmedNinth=confirmed ? contemplate(state,confirmed.words)?.material ?? null : null
     earlierId=null
     notice=confirmed ? "" : "Appoint a region, name the Thing and furnish HERE HERE."
     redraw()
@@ -120,19 +153,22 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
     if (!custody() || state.computing.operation) return
     if (!prepared) {
       if (!confirmed || confirmed.room!==roomOf(state) || confirmed.pocket!==state.view.pocket || !eligibleCobEdit(state)) return
-      const next=authorAtCob(state,geometry,confirmed.words,theatre)
-      const term=currentTerm(next)
-      if (!term || next===state) return
-      prospective=bindMaterial(state,updateTerm(next,{...term,fieldside:{...confirmed,term:term.id,material:term.material,
-        authoredRevision:term.revision,receivingPocketing:next.held.pocket}}),geometry,origin)
+      const proposed=contemplate(state,confirmed.words)
+      if (!proposed || JSON.stringify(proposed.material)!==JSON.stringify(confirmedNinth)) {
+        notice="The signed Road cannot reserve this exact TERM in the current TURN. The authored prospect remains."
+        redraw()
+        return
+      }
+      const term=currentTerm(proposed.state)
+      prospective=updateTerm(proposed.state,{...term,ninth:proposed.material,
+        fieldside:{...confirmed,term:term.id,material:term.material,authoredRevision:term.revision,
+          receivingPocketing:proposed.state.held.pocket}})
     }
     const held=currentTerm(prospective)
     if (!held?.fieldside || (prepared && held.id!==prepared) || held.revision!==held.fieldside.authoredRevision) return
-    const next=sealOrdinaryTerm(prospective,geometry,origin)
-    if (prospective===next) {
-      notice="PRETEND RE-STEP has no qualified passage for this exact TERM."
-      redraw()
-    } else {
+    const next=sealOrdinaryTerm(prospective,geometry,origin,reason=>{notice=reason})
+    if (prospective===next) redraw()
+    else {
       prepared=held.id
       apply(next)
     }
@@ -159,8 +195,11 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
       state.grounding[settled.secured.placement.pocketing],state.embodied.nozzle) : null
     const configuration=settled?.fieldside ?? (draft.selected ? eighthParticular(registered,draft) : null)
     const disposition=settled ? settled.fieldside : confirmed
+    const material=settled?.ninth ?? currentTerm(state)?.ninth ?? confirmedNinth ??
+      (draft.selected ? contemplate(state,draft.words.trim() || draft.name.trim())?.material ?? null : null)
     return {registered,configuration,selected:draft.selected,inspect:inspection.open,settled,retainedReading,disposition,
-      region:draft.selection,commonOnward,sliceIndex}
+      region:draft.selection,commonOnward,sliceIndex,material,ninthInspect:conjoint.open,
+      ninth:conjoint.open ? ninthGeometry(geometry,origin,theatre,{slide:Number(platform.value),inherited:registered}) : null}
   }
   function paint(state,visible) {
     panel.hidden=!visible
@@ -191,6 +230,7 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
       child.disabled=Boolean(prepared) || !state.aboard
     $("eighth-step").hidden=(!confirmed && !prepared) || Boolean(settled)
     $("eighth-step").disabled=running || !state.aboard || !custody()
+    $("ninth-carry-fieldside").hidden=!carried() || Boolean(prepared)
     $("eighth-new").hidden=!settled
     $("eighth-rereference").hidden=!settled
     $("eighth-cancel").disabled=running || !state.aboard
@@ -211,12 +251,29 @@ export function installObservationaryNetting({geometry,origin,theatre,read,apply
       "TWO · Projectioning Cross. THREE · working SEAM. FOUR · HERE Square. Held "+entry.configuration.held+
       ". COMMON ONWARD · TOWARD the Gallery Door."+
       (currentSlice ? " Bellows Camera · "+currentSlice.angle+"° source slice. " : "") : "Point to the Thing first."
+    paintNinth(entry)
     $("eighth-data").textContent=JSON.stringify({room:roomOf(state),pocket:state.view.pocket,origins:registered.origins,
       thing:registered.thing,frames:registered.frames,floors:registered.floors,commonOnward:registered.commonOnward,
       bellows:registered.bellows,bellowsCamera:registered.bellowsCamera,particular:entry.configuration,confirmed,settled,reading:entry.retainedReading,
       commonOnwardActive:commonOnward,sliceIndex,
       held:state.held,turns:state.theatre.turns,footings:state.framework.footings,
-      localSuccessions:state.embodied.localSuccessions ?? [],acquisition:state.computing.last?.actualAcquisitionDelta ?? 0})
+      localSuccessions:state.embodied.localSuccessions ?? [],acquisition:state.computing.last?.actualAcquisitionDelta ?? 0,
+      ninth:entry.material,conjoint:entry.ninth,transfer:prepared ? null : carried()})
+  }
+  function paintNinth({material,ninth,settled}) {
+    const measure=n=>n.toFixed(3)+" extents"
+    $("ninth-geometry-reading").textContent=ninth ? "TWO Cross · THREE Table · FOUR Crossing. " +
+      "Platform slide " + measure(ninth.platform.slide.amount) + ". " + ninth.handoff.disposition + ". " +
+      "Airiness variance −.5 / 0 / +.5. Native Seat Pan refusal −.15." : ""
+    $("ninth-road").textContent=material ? measure(material.road.length)+" available on signed B for this TURN. " +
+      (settled ? measure(material.accounts.road.occupied)+" retained in the developed Road comparison." :
+        measure(material.accounts.road.occupied)+" in the developed prospective Road comparison.") : "Appoint material to the selected region."
+    $("ninth-authored").textContent=material ? material.text+" · revision "+material.revision+" · projected "+
+      measure(material.placement.projected)+" · developed "+measure(material.placement.developed) : ""
+    $("ninth-stringing").textContent=material ? "The COB · THIS ONE NEVER-ENDING BOBBINING STRINGING THING · physical issue and gather unmeasured." : ""
+    $("ninth-chaining").textContent=material ? material.accounts.chaining.reservations.length+" signed reservations · "+material.accounts.chaining.disposition : ""
+    $("ninth-zeroeth").textContent=material ? "FROM WITHIN THIS OUR CURRENT LOCAL MOMENT · the same ROOMING"+
+      (settled ? " · exact earlier TERM available reciprocally." : " · prospective TERM in its current TURN.") : ""
   }
   return {paint,model,selectedThing}
 }

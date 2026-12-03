@@ -54,6 +54,10 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       plug :storybooking_browser
     end
 
+    pipeline :conjoint do
+      plug :conjoint_browser
+    end
+
     scope "/workshop", PublicSituationMachineTurnZeroWeb do
       pipe_through [:browser, :storybooking]
 
@@ -62,7 +66,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
     end
 
     scope "/workshop/conjoint", PublicSituationMachineTurnZeroWeb do
-      pipe_through :browser
+      pipe_through [:browser, :conjoint]
 
       live "/ft", MachineCompositionLive, :ft
       live "/tf", MachineCompositionLive, :tf
@@ -77,6 +81,18 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
   end
 
   if Application.compile_env(:public_situation_machine_turn_zero, :dev_routes) do
+    defp conjoint_browser(conn, _opts) do
+      conn = fetch_query_params(conn)
+
+      if conn.query_params["pretend"] == "1" and
+           PublicSituationMachineTurnZero.Architecture.NinthConjoint.enabled?() and
+           is_nil(get_session(conn, :ninth_conjoint_owner)) do
+        put_session(conn, :ninth_conjoint_owner, Ecto.UUID.generate())
+      else
+        conn
+      end
+    end
+
     defp storybooking_browser(conn, _opts) do
       case get_session(conn, :storybooking_id) do
         nil -> put_session(conn, :storybooking_id, Ecto.UUID.generate())

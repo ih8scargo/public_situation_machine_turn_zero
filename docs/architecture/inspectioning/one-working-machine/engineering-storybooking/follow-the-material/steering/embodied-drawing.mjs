@@ -119,7 +119,8 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
   }
   if (netting) {
     const {thing,frames,commonOnward}=netting.registered
-    camera=nettingView(orbit,[...thing.paths,frames.outer.corners,frames.inner.corners],netting.commonOnward ? commonOnward.direction : null)
+    const evidence=netting.ninth ? [netting.ninth.platform.path,netting.ninth.handoff.path] : []
+    camera=nettingView(orbit,[...thing.paths,frames.outer.corners,frames.inner.corners,...evidence],netting.commonOnward ? commonOnward.direction : null)
     office={revision,chart:"Source-addressed Fieldside comparison",cameraRole:"transient-regarding",id:"eighth-fieldside-regarding"}
   }
   const expectedRole=netting || seventh.embodiment && !full && useTable ? "transient-regarding" : phase==="closed" ? "opening-specimen" : full ? "transient-regarding" :
@@ -321,6 +322,21 @@ export function drawEmbodied({state,geometry,theatre,origin,targets,controls,orb
       if (slice) for (const [index,path] of slice.world.entries())
         course(path,camera,"eighth-slice",false,{"data-eighth-slice":slice.id,"data-eighth-slice-path":index,
           "data-eighth-slice-source":slice.source})
+    }
+    if (netting.ninth) {
+      const {handoff,road,platform,gauge,optics}=netting.ninth
+      course(platform.path,camera,"ninth-platform",false,{"data-ninth-part":"platform"})
+      course(handoff.path,camera,"ninth-tube",false,{"data-ninth-part":"table-to-tube","data-ninth-fit":"unqualified"})
+      course(handoff.comparativeBend.path,camera,"ninth-bend",false,{"data-ninth-part":"refused-bend"})
+      course([road.from,road.toward],camera,"ninth-road",false,{"data-ninth-part":"diagonal-B"})
+      course([optics.seam.from,optics.seam.toward],camera,"ninth-platform",false,{"data-ninth-part":"seam"})
+      for (const sample of gauge.references)
+        course(sample.overlay,camera,"ninth-gauge",false,{"data-ninth-gauge":sample.bearing})
+      const stringing=netting.material?.accounts.stringing.course
+      if (stringing) course(stringing.points,camera,"ninth-stringing",false,{"data-ninth-stringing-source":stringing.source})
+      for (const slot of netting.material?.accounts.chaining.reservations ?? [])
+        course([slot.leadingToe.road,slot.trailingToe.road],camera,"ninth-reservation",false,
+          {"data-ninth-reservation":slot.id,"data-ninth-material":netting.material.material})
     }
     if (particular?.region?.world) {
       const selected=project(particular.region.world,camera,600)

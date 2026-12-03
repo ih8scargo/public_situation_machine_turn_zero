@@ -168,3 +168,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Seventh signed embodiment, Collar, aperture-relative illumination and HERE reach](../constitutional-invariants/round-seven-embodiment.md) · [Seventh maintained Operationings](../constitutional-operationings/seventh-constitutional-succession.md)
 
 [Eighth signed frame, source, Floor, WEDGING and Projectioning correspondence](../constitutional-invariants/round-eight-geometry.md)
+
+[Ninth signed Table, platform, Tube, Gauge and Camera correspondence](../constitutional-invariants/round-nine-geometry.md)

@@ -40,6 +40,10 @@ const seventhCandidate = "f4913fae2b40c9b8b720b500b359734053bee7d3"
 const eighthRevision = "originating-relationings/8"
 const eighthHumanAppointment = "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3"
 const eighthReceipt = "ea887b1af8aef6b3e0d534603e22dc1dcf7ae238eb1fc9cf887af54743e7f276"
+const eighthCandidate = "4d0738317bdd3875db2c9468a7b8a1238442677a"
+const ninthRevision = "originating-relationings/9"
+const ninthHumanAppointment = "efcc4d3ac565fee508fe476032a17cf787c6fbe81c71e14f222e21dbcc429d22"
+const ninthReceipt = "8738b8eda02591c19d4b488715f5717b5aebf50dbac2c4624e9a7724cc2c98fc"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
@@ -57,7 +61,8 @@ const digest = input => createHash("sha256").update(input).digest("hex")
 const round = json("round.json")
 const mode = process.argv[2] ?? "preflight"
 const requestedBase = process.argv[3] ?? round.governingMachineCheckpoint
-const fieldsideSuccession = round.appointedRegister === eighthRevision
+const conjointSuccession = round.appointedRegister === ninthRevision
+const fieldsideSuccession = conjointSuccession || round.appointedRegister === eighthRevision
 const embodiedSuccession = fieldsideSuccession || round.appointedRegister === seventhRevision
 const localSuccession = embodiedSuccession || round.appointedRegister === sixthRevision
 const continuity = localSuccession || round.appointedRegister === fifthRevision
@@ -190,11 +195,12 @@ function verifyLocalSuccession(current) {
     assert.equal(digest(read(path)),expected,"independent Sixth source or expectation changed: "+path)
   const prior = JSON.parse(git("show",fifthCandidate+":"+directory+"register.json"))
   const priorRound = JSON.parse(git("show",fifthCandidate+":"+directory+"round.json"))
-  const {roundSixCoverage,roundSevenCoverage,roundEightCoverage,...inherited} = current
+  const {roundSixCoverage,roundSevenCoverage,roundEightCoverage,roundNineCoverage,...inherited} = current
   assert.deepEqual(inherited,prior,"inherited Fifth register, records or stable identities changed")
   if (!embodiedSuccession) {
     assert.equal(roundSevenCoverage,undefined,"unexpected successor coverage without Human authority")
     assert.equal(roundEightCoverage,undefined,"unexpected Fieldside coverage without Human authority")
+    assert.equal(roundNineCoverage,undefined,"unexpected conjoint coverage without Human authority")
     assert.deepEqual(round.allowedPaths,priorRound.allowedPaths,"candidate publication path scope changed")
   }
   assert.equal(inherited.records.length,wanted.records)
@@ -229,11 +235,12 @@ function verifyEmbodiedSuccession(current,coverage) {
   for (const [path,expected] of Object.entries(receipt.expectedSHA256))
     assert.equal(digest(read(path)),expected,"independent Seventh source or expectation changed: "+path)
   const prior = JSON.parse(git("show",sixthCandidate+":"+directory+"register.json"))
-  const {roundSevenCoverage,roundEightCoverage,...inherited} = current
+  const {roundSevenCoverage,roundEightCoverage,roundNineCoverage,...inherited} = current
   assert.deepEqual(inherited,prior,"inherited Sixth register, records and stable identities changed")
   const priorRound = JSON.parse(git("show",sixthCandidate+":"+directory+"round.json"))
   if (!fieldsideSuccession) {
     assert.equal(roundEightCoverage,undefined,"unexpected Fieldside coverage without Human authority")
+    assert.equal(roundNineCoverage,undefined,"unexpected conjoint coverage without Human authority")
     assert.deepEqual(round.allowedPaths,[...priorRound.allowedPaths,...wanted.authorizedAdditionalPaths],
       "candidate publication path scope changed")
     assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
@@ -263,24 +270,23 @@ function verifyFieldsideSuccession(current,coverage) {
   assert.equal(receipt.predecessor,seventhRevision)
   assert.equal(receipt.successor,eighthRevision)
   assert.equal(wanted.revision,eighthRevision)
-  assert.equal(round.appointment,eighthHumanAppointment)
+  if (!conjointSuccession) assert.equal(round.appointment,eighthHumanAppointment)
   assert.equal(receipt.authority,eighthHumanAppointment)
   assert.equal(wanted.appointment,eighthHumanAppointment)
   git("merge-base","--is-ancestor",seventhCandidate,"HEAD")
   for (const [path,expected] of Object.entries(receipt.expectedSHA256))
     assert.equal(digest(read(path)),expected,"independent Eighth source or expectation changed: "+path)
   const prior = JSON.parse(git("show",seventhCandidate+":"+directory+"register.json"))
-  const {roundEightCoverage,...inherited} = current
+  const {roundEightCoverage,roundNineCoverage,...inherited} = current
   assert.deepEqual(inherited,prior,"inherited Seventh register, records and stable identities changed")
   const priorRound = JSON.parse(git("show",seventhCandidate+":"+directory+"round.json"))
-  assert.deepEqual(round.allowedPaths,[...priorRound.allowedPaths,...wanted.authorizedAdditionalPaths],
-    "candidate publication path scope changed")
-  const sourceInventory = json("eighth-changed-sources.json")
-  assert.equal(sourceInventory.comparison,seventhCandidate)
-  const priorDiff = git("diff","--name-status","--no-renames",seventhCandidate,"--").trim().split("\n").filter(Boolean)
-  const newPaths = git("ls-files","--others","--exclude-standard").trim().split("\n").filter(Boolean)
-  assert.deepEqual([...priorDiff,...newPaths.map(path=>"A\t"+path)].sort(),
-    sourceInventory.sources.map(({status,path})=>status+"\t"+path).sort(),"Eighth changed-source inventory differs from the candidate")
+  if (!conjointSuccession) {
+    assert.equal(roundNineCoverage,undefined,"unexpected conjoint coverage without Human authority")
+    assert.deepEqual(round.allowedPaths,[...priorRound.allowedPaths,...wanted.authorizedAdditionalPaths],
+      "candidate publication path scope changed")
+    assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
+  }
+  verifySourceInventory("eighth-changed-sources.json",seventhCandidate,conjointSuccession ? eighthCandidate : null)
   assert.equal(current.records.length,wanted.records)
   assert.equal(coverage.register,eighthRevision)
   assert.equal(receipt.expectedSHA256[coverage.appointment],eighthHumanAppointment)
@@ -288,9 +294,56 @@ function verifyFieldsideSuccession(current,coverage) {
   assert.deepEqual(coverage.authorizedDependencyAdditions,wanted.refinements)
   assert.deepEqual(coverage.authorizedCorrections,wanted.authorizedCorrections)
   assert.deepEqual(coverage.engineeringWitnesses,wanted.mandatoryWitnesses)
-  assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
   for (const witness of wanted.mandatoryWitnesses)
     assert.ok(round.verification.includes(witness),"mandatory Eighth witness removed: "+witness)
+  if (conjointSuccession) verifyConjointSuccession(current,roundNineCoverage)
+}
+
+function verifySourceInventory(file,comparison,target = null) {
+  const sourceInventory = json(file)
+  assert.equal(sourceInventory.comparison,comparison)
+  const references = target ? [comparison,target] : [comparison]
+  const priorDiff = git("diff","--name-status","--no-renames",...references,"--").trim().split("\n").filter(Boolean)
+  const newPaths = target ? [] : git("ls-files","--others","--exclude-standard").trim().split("\n").filter(Boolean)
+  assert.deepEqual([...priorDiff,...newPaths.map(path=>"A\t"+path)].sort(),
+    sourceInventory.sources.map(({status,path})=>status+"\t"+path).sort(),"changed-source inventory differs from the candidate: "+file)
+}
+
+function verifyConjointSuccession(current,coverage) {
+  const receipt = json("authority-conjoint-succession.json")
+  const wanted = json("expectations-v9.json")
+  assert.equal(digest(read("authority-conjoint-succession.json")),ninthReceipt,"independent Ninth succession receipt changed")
+  assert.equal(requestedBase,receipt.governing,"reconcile any newly admitted Engineering predecessor")
+  assert.equal(round.inheritedEighthCandidate,eighthCandidate)
+  assert.equal(receipt.inheritedEighthCandidate,eighthCandidate)
+  assert.equal(wanted.inheritedEighthCandidate,eighthCandidate)
+  assert.equal(receipt.predecessor,eighthRevision)
+  assert.equal(receipt.successor,ninthRevision)
+  assert.equal(wanted.revision,ninthRevision)
+  assert.equal(round.appointment,ninthHumanAppointment)
+  assert.equal(receipt.authority,ninthHumanAppointment)
+  assert.equal(wanted.appointment,ninthHumanAppointment)
+  git("merge-base","--is-ancestor",eighthCandidate,"HEAD")
+  for (const [path,expected] of Object.entries(receipt.expectedSHA256))
+    assert.equal(digest(read(path)),expected,"independent Ninth source or expectation changed: "+path)
+  const prior = JSON.parse(git("show",eighthCandidate+":"+directory+"register.json"))
+  const {roundNineCoverage,...inherited} = current
+  assert.deepEqual(inherited,prior,"inherited Eighth register, records and stable identities changed")
+  const priorRound = JSON.parse(git("show",eighthCandidate+":"+directory+"round.json"))
+  assert.deepEqual(round.allowedPaths,[...priorRound.allowedPaths,...wanted.authorizedAdditionalPaths],
+    "candidate publication path scope changed")
+  verifySourceInventory("ninth-changed-sources.json",eighthCandidate)
+  assert.equal(current.records.length,wanted.records)
+  assert.equal(coverage.register,ninthRevision)
+  assert.equal(receipt.expectedSHA256[coverage.appointment],ninthHumanAppointment)
+  assert.ok(receipt.expectedSHA256[coverage.protectionRegister],"unregistered Ninth Protection Register")
+  assert.ok(receipt.expectedSHA256[coverage.directedReview],"unregistered Ninth directed review")
+  assert.deepEqual(coverage.authorizedDependencyAdditions,wanted.refinements)
+  assert.deepEqual(coverage.authorizedCorrections,wanted.authorizedCorrections)
+  assert.deepEqual(coverage.engineeringWitnesses,wanted.mandatoryWitnesses)
+  assert.deepEqual(round.affectedInvariants,Object.keys(wanted.refinements))
+  for (const witness of wanted.mandatoryWitnesses)
+    assert.ok(round.verification.includes(witness),"mandatory Ninth witness removed: "+witness)
 }
 
 function preflight() {
@@ -304,6 +357,8 @@ function preflight() {
     assert.ok(embodiedSuccession,"retain the appointed Seventh successor revision")
   if (run("git",["merge-base","--is-ancestor",seventhCandidate,"HEAD"]).status === 0)
     assert.ok(fieldsideSuccession,"retain the appointed Eighth successor revision")
+  if (run("git",["merge-base","--is-ancestor",eighthCandidate,"HEAD"]).status === 0)
+    assert.ok(conjointSuccession,"retain the appointed Ninth successor revision")
   assert.match(round.appointment,/^[a-f0-9]{64}$/,"pinned Human authority required")
   assert.equal(expectation.predecessor,originalAudit,"appointing predecessor must be retained")
   const recorded=authoritativeRecords()
@@ -322,6 +377,7 @@ function preflight() {
     if (localSuccession) frontier.push(...(recorded.roundSixCoverage.authorizedDependencyAdditions[id] ?? []))
     if (embodiedSuccession) frontier.push(...(recorded.roundSevenCoverage.authorizedDependencyAdditions[id] ?? []))
     if (fieldsideSuccession) frontier.push(...(recorded.roundEightCoverage.authorizedDependencyAdditions[id] ?? []))
+    if (conjointSuccession) frontier.push(...(recorded.roundNineCoverage.authorizedDependencyAdditions[id] ?? []))
   }
   assert.deepEqual([...closure].sort(),round.dependencyClosure,"missing inherited dependency closure")
   const movements = new Set(JSON.parse(git("show",originalAudit+":"+directory+"movements.json")).movements.map(item=>item.id))
@@ -394,6 +450,7 @@ async function browserChecks() {
       check(steering+"browser-eighth-glass.mjs")
       check(steering+"browser-eighth-custody.mjs")
     }
+    if (conjointSuccession) check(steering+"browser-ninth-ordinary.mjs")
   } finally {
     server.kill()
   }
@@ -422,8 +479,16 @@ if (fieldsideSuccession && ["local","postflight"].includes(mode)) {
   check(directory+"verify-eighth-protection.mjs")
   check(directory+"verify-eighth-geometry.mjs")
 }
+if (conjointSuccession && ["local","postflight"].includes(mode)) {
+  for (const witness of ["verify-ninth-protection.mjs","verify-ninth-geometry.mjs","verify-ninth-material.mjs"])
+    check(directory+witness)
+}
 if (mode === "phoenix") {
   assert.ok(embodiedSuccession && process.env.SEVENTH_PHOENIX_URL,"start the private Seventh Phoenix route and set SEVENTH_PHOENIX_URL")
   check(steering+"browser-seventh-lanterning.mjs","--phoenix")
+  if (conjointSuccession) {
+    assert.ok(process.env.NINTH_CONJOINT_URL,"start the private Ninth conjoint Phoenix route and set NINTH_CONJOINT_URL")
+    check(steering+"browser-ninth-conjoint.mjs")
+  }
 }
 if (mode === "browser" || mode === "postflight") await browserChecks()

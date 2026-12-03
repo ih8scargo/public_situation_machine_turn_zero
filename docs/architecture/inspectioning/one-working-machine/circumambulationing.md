@@ -126,3 +126,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../..
 [Seventh pre- and post-Round Circumambulationing](../../constitutional-invariants/round-seven.md)
 
 [Eighth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-eight.md)
+
+[Ninth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-nine.md)
