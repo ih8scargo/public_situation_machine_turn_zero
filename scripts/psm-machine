@@ -134,7 +134,12 @@ install_shortcut() {
       $shortcut = $shell.CreateShortcut((Join-Path $desktop "Public Situation Machine.lnk"))
       $shortcut.TargetPath = Join-Path $env:WINDIR "System32/wsl.exe"
       $shortcut.WorkingDirectory = $env:USERPROFILE
-      $shortcut.Arguments = (("--distribution {0}{1}{0} --cd ~ --exec {0}{2}{0} recover") -f [char]34, $env:PSM_MACHINE_LINK_DISTRO, $env:PSM_MACHINE_LINK_LAUNCHER)
+      $parts = @("--distribution", $env:PSM_MACHINE_LINK_DISTRO, "--cd", "~", "--exec",
+                 $env:PSM_MACHINE_LINK_LAUNCHER, "recover")
+      $shortcut.Arguments = (($parts | ForEach-Object {
+        if ($_ -match "\s") { [char]34 + $_ + [char]34 } else { $_ }
+      }) -join " ")
+      $shortcut.WindowStyle = 1
       $shortcut.Description = "Come aboard or recover the one private Public Situation Machine"
       $shortcut.Save()
       Write-Output "Public Situation Machine shortcut available on the desktop."
