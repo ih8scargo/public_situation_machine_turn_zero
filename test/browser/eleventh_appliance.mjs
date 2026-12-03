@@ -23,25 +23,37 @@ async function press(page,id,touch) {
   else await target.click()
 }
 
-function frozenLayout(page) {
-  return page.evaluate(() => {
+function frozenLayout(page,defect) {
+  return page.evaluate(defect => {
     function bounds(selector) {
       const item=document.querySelector(selector)
       if (!item) return null
       const r=item.getBoundingClientRect()
       return {left:r.left+scrollX,top:r.top+scrollY,width:r.width,height:r.height,right:r.right+scrollX,bottom:r.bottom+scrollY}
     }
-    return {width:innerWidth,height:innerHeight,
-      square:bounds("#conjoint-scene"),story:bounds("#machine-story"),form:bounds("#machine-author"),
-      rail:bounds("#machine-use"),gallery:bounds("#machine-gallery"),
-      columns:getComputedStyle(document.querySelector("#machine-use")).gridTemplateColumns.trim().split(/\s+/).length}
-  })
+    const changed=defect==="sidebar" ? document.querySelector("#machine-use") :
+      defect==="small-square" ? document.querySelector("#conjoint-scene") : null
+    const original=changed?.getAttribute("style")
+    if (defect==="sidebar") changed.style.gridTemplateColumns="1fr 1fr"
+    if (defect==="small-square") {
+      changed.style.width="200px"
+      changed.style.height="200px"
+    }
+    try {
+      return {width:innerWidth,height:innerHeight,
+        square:bounds("#conjoint-scene"),story:bounds("#machine-story"),form:bounds("#machine-author"),
+        rail:bounds("#machine-use"),gallery:bounds("#machine-gallery"),
+        columns:getComputedStyle(document.querySelector("#machine-use")).gridTemplateColumns.trim().split(/\s+/).length}
+    } finally {
+      if (changed) original===null ? changed.removeAttribute("style") : changed.setAttribute("style",original)
+    }
+  },defect)
 }
 const inside = (inner,outer) => inner.left>=outer.left-1 && inner.right<=outer.right+1 &&
   inner.top>=outer.top-1 && inner.bottom<=outer.bottom+1
 
-async function verifyLayout(page,fashion=false) {
-  const {width,height,square,story,rail,gallery,columns} = await frozenLayout(page)
+async function verifyLayout(page,fashion=false,defect) {
+  const {width,height,square,story,rail,gallery,columns} = await frozenLayout(page,defect)
   assert.ok(square?.width > 0,"APL-09 · operative square")
   assert.ok(Math.abs(square.width-square.height)<1.5,"APL-09 · invariant square")
   assert.ok(square.top<=Math.min(125,height*.29),"APL-10 · upper locality")
@@ -56,42 +68,88 @@ async function verifyLayout(page,fashion=false) {
   assert.ok(square.right<=width+1,"ordinary viewport has no horizontal overflow")
 }
 
-async function verifyAnchors(page) {
-  for (const id of stageIds) {
-    assert.equal(await page.locator(scene+" "+id).count(),1,"APL-12–14 · anchored "+id)
-    assert.notEqual(await page.locator(id).getAttribute("data-source"),null,id+" exact source")
+async function verifyAnchors(page,defect) {
+  // Capture the live DOM in the same browser task as a deliberate substitution.
+  // An intervening ResizeObserver may legitimately repaint an altered SVG.
+  const {paths,landings} = await page.evaluate(({scene,stageIds,defect})=>{
+    const square=document.querySelector(scene)
+    const displaced=defect==="ninth" ? square.querySelector("#appliance-ninth") : null
+    const before=displaced?.nextSibling
+    const parent=displaced?.parentNode
+    if (displaced) displaced.remove()
+    const seam=square.querySelector("#appliance-seam")
+    const old=seam.dataset.world
+    if (defect==="seam") seam.dataset.world=JSON.stringify([[0,0,0],[4,0,0]])
+    try {
+      return {
+        paths:stageIds.map(id=>{
+          const elements=square.querySelectorAll(id)
+          const element=elements[0]
+          return {count:elements.length,source:element?.dataset.source,world:element?.dataset.world,
+            rendered:element?.getAttribute("points")}
+        }),
+        landings:["landinging","here-approaching","next-approaching"].map(id=>
+          square.querySelectorAll('[data-thing="'+id+'"][data-out-reading]').length)
+      }
+    } finally {
+      seam.dataset.world=old
+      if (displaced) parent.insertBefore(displaced,before)
+    }
+  },{scene,stageIds,defect})
+  for (const [index,entry] of paths.entries()) {
+    const id=stageIds[index]
+    assert.equal(entry.count,1,"APL-12–14 · anchored "+id)
+    assert.ok(entry.source,id+" exact source")
+    assert.equal(entry.rendered.trim().split(/\s+/).length,JSON.parse(entry.world).length,id+" painted vertices")
   }
+  const worlds=paths.map(entry=>JSON.parse(entry.world))
   const monitor=atlas.things.find(item=>item.id==="monitor")
-  const theatre=await raw(page,"#appliance-ninth")
+  const [theatre,seam,bar,cross,crossing,road]=worlds
   assert.equal(theatre.length,5,"APL-12 · monitor enclosure forms the native plane")
   assert.deepEqual(theatre[0],theatre.at(-1))
   assert.ok(theatre.every(vertex=>close(vertex[2],monitor.frame.origin[2])))
   const {from,toward,midpoint} = geometry.optics.seam
-  assert.deepEqual(await raw(page,"#appliance-seam"),[from,toward],"APL-13 · signed FOUR SEAM")
+  assert.deepEqual(seam,[from,toward],"APL-13 · signed FOUR SEAM")
   assert.ok(close(Math.hypot(...from.map((point,i)=>toward[i]-point)),4))
   assert.deepEqual(from.map((point,i)=>(point+toward[i])/2),midpoint)
-  assert.deepEqual(await raw(page,"#appliance-transverse-bar"),
-    atlas.things.find(item=>item.id==="seam").paths[0],"APL-13 · independent transverse bar")
-  assert.deepEqual(await raw(page,"#appliance-projectioning-cross"),[...geometry.measures.cross.corners,geometry.measures.cross.corners[0]],"APL-14 · TWO Cross source")
-  assert.deepEqual(await raw(page,"#appliance-projectioning-crossing"),[...geometry.measures.crossing.corners,geometry.measures.crossing.corners[0]],"APL-14 · separate FOUR Crossing")
-  assert.deepEqual(await raw(page,"#appliance-xt-toward-yt"),[geometry.road.from,geometry.road.toward],"APL-14 · signed Diagonal B")
-  for (const id of ["landinging","here-approaching","next-approaching"])
-    assert.equal(await page.locator(scene+` [data-thing="${id}"][data-out-reading]`).count(),1,"APL-17 · "+id)
+  assert.deepEqual(bar,atlas.things.find(item=>item.id==="seam").paths[0],"APL-13 · independent transverse bar")
+  assert.deepEqual(cross,[...geometry.measures.cross.corners,geometry.measures.cross.corners[0]],"APL-14 · TWO Cross source")
+  assert.deepEqual(crossing,[...geometry.measures.crossing.corners,geometry.measures.crossing.corners[0]],"APL-14 · separate FOUR Crossing")
+  assert.deepEqual(road,[geometry.road.from,geometry.road.toward],"APL-14 · signed Diagonal B")
+  assert.deepEqual(landings,[1,1,1],"APL-17 · three source-bound Landinging readbacks")
 }
 
-async function verifyCurrent(page,id,prior=id) {
-  assert.equal(await page.locator(scene).getAttribute("data-cob-particular"),id,"APL-15 · mediation identity")
-  assert.equal(await page.locator("#cob-world-projection").getAttribute("data-thing-source"),id,"APL-15 · actual subject geometry")
+async function verifyCurrent(page,id,prior=id,defect) {
+  const reading=await page.evaluate(({scene,defect})=>{
+    const square=document.querySelector(scene)
+    const shown=square.querySelector("#cob-world-projection")
+    const string=square.querySelector("#cob-stringing")
+    const read=document.querySelector("#cob-exact-reading")
+    const source=string.dataset.sourceThing
+    const children=[...read.childNodes]
+    if (defect==="string") string.dataset.sourceThing="unrelated-source"
+    if (defect==="reading") read.replaceChildren(document.createTextNode("Generic name with no directed correspondence"))
+    try {
+      return {subject:square.dataset.cobParticular,shown:shown.dataset.thingSource,
+        origin:JSON.parse(shown.dataset.sourceWorld),string:JSON.parse(string.dataset.world),
+        prior:string.dataset.sourceThing,destination:string.dataset.targetThing,words:read.textContent,
+        sources:read.querySelectorAll("a[href^='https://github.com/']").length}
+    } finally {
+      if (defect==="string") string.dataset.sourceThing=source
+      if (defect==="reading") read.replaceChildren(...children)
+    }
+  },{scene,defect})
+  assert.equal(reading.subject,id,"APL-15 · mediation identity")
+  assert.equal(reading.shown,id,"APL-15 · actual subject geometry")
   const vertex = address=>atlas.things.find(item=>item.id===address).anchor
-  assert.deepEqual(await page.locator("#cob-world-projection").getAttribute("data-source-world").then(JSON.parse),
-    vertex(id),"APL-15 · originating Thing stays in its registered locality")
+  assert.deepEqual(reading.origin,vertex(id),"APL-15 · originating Thing stays in its registered locality")
   const points = [vertex(prior),vertex(id),geometry.measures.cross.center]
   const expected=points.filter((point,index)=>!index || point.some((value,axis)=>value!==points[index-1][axis]))
-  assert.deepEqual(await raw(page,"#cob-stringing"),expected,"APL-16 · source to destination Stringing")
-  assert.equal(await page.locator("#cob-stringing").getAttribute("data-source-thing"),prior,"APL-16 · prior source where appropriate")
-  assert.equal(await page.locator("#cob-stringing").getAttribute("data-target-thing"),id,"APL-16 · elected locality")
-  assert.match(await page.locator("#cob-exact-reading").textContent(),/FROM .*native World.*STANDING.*HERE.*NEXT/s,"APL-17 · directed OUT reading")
-  assert.equal(await page.locator("#cob-exact-reading a[href^='https://github.com/']").count(),1,"APL-17 · exact provenance")
+  assert.deepEqual(reading.string,expected,"APL-16 · source to destination Stringing")
+  assert.equal(reading.prior,prior,"APL-16 · prior source where appropriate")
+  assert.equal(reading.destination,id,"APL-16 · elected locality")
+  assert.match(reading.words,/FROM .*native World.*STANDING.*HERE.*NEXT/s,"APL-17 · directed OUT reading")
+  assert.equal(reading.sources,1,"APL-17 · exact provenance")
 }
 
 async function thumbSweep(context,page,touch) {
@@ -114,53 +172,13 @@ async function thumbSweep(context,page,touch) {
   }
 }
 
-async function altered(page,body,assertion,error) {
-  await page.evaluate(body)
-  try {
-    await assert.rejects(assertion,error)
-  } finally {
-    await page.evaluate(()=>window.eleventhUndo())
-  }
-}
-
 async function omissions(page) {
-  await altered(page,()=>{
-    const frame=document.querySelector("#machine-use")
-    const value=frame.getAttribute("style")
-    frame.style.gridTemplateColumns="1fr 1fr"
-    window.eleventhUndo=()=>value===null ? frame.removeAttribute("style") : frame.setAttribute("style",value)
-  },()=>verifyLayout(page),/APL-10|APL-11/)
-  await altered(page,()=>{
-    const svg=document.querySelector("#conjoint-scene")
-    const value=svg.getAttribute("style")
-    svg.style.width="200px"
-    svg.style.height="200px"
-    window.eleventhUndo=()=>value===null ? svg.removeAttribute("style") : svg.setAttribute("style",value)
-  },()=>verifyLayout(page),/APL-10/)
-  await altered(page,()=>{
-    const node=document.querySelector("#appliance-ninth")
-    const parent=node.parentNode
-    node.remove()
-    window.eleventhUndo=()=>parent.prepend(node)
-  },()=>verifyAnchors(page),/APL-12–14/)
-  await altered(page,()=>{
-    const node=document.querySelector("#appliance-seam")
-    const value=node.dataset.world
-    node.dataset.world=JSON.stringify([[0,0,0],[4,0,0]])
-    window.eleventhUndo=()=>node.dataset.world=value
-  },()=>verifyAnchors(page),/APL-13/)
-  await altered(page,()=>{
-    const string=document.querySelector("#cob-stringing")
-    const source=string.dataset.sourceThing
-    string.dataset.sourceThing="unrelated-source"
-    window.eleventhUndo=()=>string.dataset.sourceThing=source
-  },()=>verifyCurrent(page,"world"),/APL-16/)
-  await altered(page,()=>{
-    const read=document.querySelector("#cob-exact-reading")
-    const children=[...read.childNodes]
-    read.replaceChildren(document.createTextNode("Generic name with no directed correspondence"))
-    window.eleventhUndo=()=>read.replaceChildren(...children)
-  },()=>verifyCurrent(page,"world"),/APL-17/)
+  await assert.rejects(()=>verifyLayout(page,false,"sidebar"),/APL-10|APL-11/)
+  await assert.rejects(()=>verifyLayout(page,false,"small-square"),/APL-10/)
+  await assert.rejects(()=>verifyAnchors(page,"ninth"),/APL-12–14/)
+  await assert.rejects(()=>verifyAnchors(page,"seam"),/APL-13/)
+  await assert.rejects(()=>verifyCurrent(page,"world","world","string"),/APL-16/)
+  await assert.rejects(()=>verifyCurrent(page,"world","world","reading"),/APL-17/)
   console.log("Eleventh appliance expected refusals · adjacent sidebar, undersized square, omitted NINTH, substituted SEAM, unregistered Stringing and generic OUT reading")
 }
 

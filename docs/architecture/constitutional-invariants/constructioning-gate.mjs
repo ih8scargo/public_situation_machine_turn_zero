@@ -51,7 +51,7 @@ const tenthRevision = "originating-relationings/10"
 const tenthReceipt = "83b65720745c21bcfd5b296f7a2b0fe71b179258cf5b6947126f5e023f6fe1b7"
 const tenthCandidate = "fcbdeb70a81486c3ab4114d2e4eb767c571323a4"
 const eleventhRevision = "originating-relationings/11"
-const eleventhReceipt = "87d011ebd43316aeaba1a8ab281bfd25be6918b808c280cac2db4dcce43d0046"
+const eleventhReceipt = "070c697162a81f5de4d7e9ed7c52da24a113441f923c46ee61584d879f1c3a93"
 const read = path => readFileSync(new URL(path,import.meta.url))
 const json = path => JSON.parse(read(path))
 
