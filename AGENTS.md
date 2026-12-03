@@ -1,5 +1,11 @@
 # THE CONSTITUTIONINGABLY COMPUTATIONINGABLE EN-FRANCHISINGMENTINGABLE RAIL LINE FROM HERE
 
+## Inaugural constitutional appliance charge
+
+Begin from the whole constituted PUBLIC-SITUATION-MACHINE- standing AT REST. Undertake the standing Circumambulationing and required inaugural Inspectioning before consequential Engineering labor. Record the exact Human issuance, source revisions, inherited Things and Relationings, applicable Human Using gates, actual baseline encounter, and authorized scope. Follow the constitutionally appointed appliance through the ordinary Human entrance. Geometry, Material, Bearing and Human Appointmenting govern the implementation. A diagnostic, historical witness or numerical result carries its own named scope. If required Inspectioning, authorization or correspondence is missing, inscribe the objection with its source, required evidence and lawful continuation before consequential labor.
+
+**AN ESTABLISHED CONSTITUTIONAL RELATIONING IS AN OBLIGATION TO COMPOSE AND TEST.** Record Appointmenting, mathematical Standing, actual implementation conformity, occupied passage and support, and consequential authority independently. Compose established Relationings from their actual sources and use observable failures to locate a contradiction. If the sources genuinely compete, furnish the exact appointments, the signed conflict and the best bounded reconciliation. Retain the established Appointmenting when implementation fails.
+
 This is a web application written using the Phoenix web framework.
 
 ## Development standing
@@ -547,3 +553,10 @@ Carry [VAMP-01–08](docs/architecture/constitutional-invariants/twelfth-protect
 ## Thirteenth Fountain, LOCKINGS and reciprocal PRETENDINGINGS
 
 Carry [FOUNTAIN-01–12](docs/architecture/constitutional-invariants/thirteenth-protection-register.json) through the standing private appliance. Preserve the exact originating resource, active private scope, source custody, independent Locking offices and Harbor arrival without Upstaging. Give PRETENDING FOR PRETENDING its exact optional Inscriptioning and keep RE-STEP independently guarded. WEDGING recalculates the prospective Table Back Plane while earlier material and the fixed Seat continue. Preserve the native Pan, both signed terminal controls, and separate receiving support. [Actual Human Using, scope and verification](docs/architecture/constitutional-invariants/round-thirteen-verification.md)
+
+
+## Constitutional conformity of the actual appliance
+
+Begin the return from the exact ordinary Human entrance and intended installation. For every applicable requirement, furnish pinned governing source, positive ordinary encounter, independently measured deliberate refusal, retained custody and full candidate revision. Record each passed, failed, unexecuted, unresolved or Human-appointed exception disposition explicitly. Engineering may return incomplete evidence as such. Accepted conformity requires all applicable mandatory gates and the Constitutioning Human's explicit acceptance of the actual appliance for that exact candidate and environment.
+
+Maintain the inherited Protection Registers. At the return, account separately for constitutional Appointmenting, mathematical Standing, implementation conformity, occupied passage and support, and consequential authority. Keep exact independent positive and contrary witnesses. Preserve the appointed requirements when an implementation or finite fit fails. Amend a requirement or exception only through explicit Human Appointmenting with the prior record retained. Commit and publish the authorized Engineering return on its designated branch and verify remote retrieval. Governing admission, development integration, installation changes and deployment require their separate authority.

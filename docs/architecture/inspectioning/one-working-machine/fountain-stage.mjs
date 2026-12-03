@@ -24,7 +24,7 @@ export function mountFountainStage({chart, makeSvg, saveCamera, restoreCamera, o
   let waist = 0;
   let gaze = 0;
   let slice = 0;
-  let pivot = 0;
+  let gauge = fountainGaugeGeometry();
   let transfer = "upright";
   let progress = 0;
   let shapeOverride = null;
@@ -160,17 +160,35 @@ export function mountFountainStage({chart, makeSvg, saveCamera, restoreCamera, o
   }
 
   function showGauge() {
-    const gauge = fountainGaugeGeometry(pivot);
-    const basis = {"data-appointment": reading.gauge.receipt, "data-pivot": gauge.pivot,
-      "data-axis": encoded(gauge.axis), "data-center": encoded(gauge.center), "data-reference": reading.gauge.reference,
-      "data-current": reading.gauge.value, "data-successive-delta": reading.gauge.successiveDelta ?? ""};
+    const {address} = gauge.station;
+    const comparison = reading.gauge;
+    const basis = {"data-gauge": gauge.id, "data-source": gauge.source, "data-appointment": comparison?.receipt ?? "",
+      "data-pivot": gauge.pivot, "data-axis": encoded(gauge.axis), "data-center": encoded(gauge.center),
+      "data-reference": comparison?.reference ?? "", "data-current": comparison?.value ?? "",
+      "data-successive-delta": comparison?.successiveDelta ?? ""};
     line("fountain-gauge-native-arc", gauge.reference.points, "fountain-gauge-native", basis);
     line("fountain-reference-arc", gauge.reference.pivoted, "fountain-gauge-raised", basis);
-    for (const comparison of gauge.samples.filter(sample => sample.bearing !== 6)) {
-      line(`fountain-gauge-${comparison.bearing}`, comparison.pivoted, "fountain-gauge-native", {"data-source": comparison.id});
+    const bearingLine = [gauge.center, gauge.station.readings.at(-1).toward];
+    line("fountain-gauge-current-bearing", bearingLine, "fountain-gauge-raised",
+      {"data-address": address, "data-angle": numeric(gauge.station.angle), "data-source": gauge.source});
+    for (const sample of gauge.samples) {
+      if (sample.bearing !== 6) {
+        line(`fountain-gauge-${sample.bearing}`, sample.pivoted, "fountain-gauge-native", {"data-source": sample.id});
+      }
+      const station = gauge.station.readings.find(value => value.bearing === sample.bearing);
+      mark(`fountain-gauge-mark-${sample.bearing}`, station.toward, "fountain-eye",
+        {"data-delta": numeric(station.delta), "data-address": address, "data-source": sample.id}, 4);
     }
-    label("fountain-gauge-caption", gauge.center, `Reference ${reading.gauge.reference} · observed ${reading.gauge.value}`,
-      {dx: 67, dy: -59, className: "fountain-caption"});
+    if (inspect) {
+      for (const direction of ["fromThere", "fromTwo"]) {
+        const section = gauge.returnInspection[direction];
+        const provenance = {"data-stock": gauge.returnInspection.stock.id,
+          "data-margin": numeric(section.topGap), "data-scope": "finite Seat-back · return-inspection"};
+        line(`fountain-gauge-seat-back-${direction}`, [section.from, section.point], "fountain-projection", provenance);
+        mark(`fountain-gauge-seat-back-hit-${direction}`, section.point, "fountain-eye", provenance, 3);
+      }
+    }
+    label("fountain-gauge-caption", gauge.center, gauge.id, {dx: 67, dy: -59, className: "fountain-caption", width: 245});
   }
 
   function cobShape() {
@@ -226,8 +244,14 @@ export function mountFountainStage({chart, makeSvg, saveCamera, restoreCamera, o
       ? "Expand COB FROM retained Standing" : "Compress COB for Navigationing";
     const conduct = controls("conduct");
     if (conduct) conduct.setAttribute("aria-pressed", String(Boolean(conducted && conducted === receipt()?.id)));
-    if (controls("arc")) controls("arc").disabled = !reading.gauge;
     if (!geometry) return;
+    const gaugeOutput = controls("gauge-geometry-reading");
+    if (gaugeOutput) {
+      const {station} = gauge;
+      const [four, , eight] = station.readings.map(reading => numeric(reading.delta));
+      const words = `Address ${station.address} · ${numeric(station.angle)}° · FOUR ${four} · SIX fixed · EIGHT +${eight} extent · Bellows ${geometry.bellows.current.angle}°`;
+      if (gaugeOutput.textContent !== words) gaugeOutput.textContent = words;
+    }
     if (controls("bellows")) {
       controls("bellows").max = geometry.bellows.sections.length - 1;
       controls("bellows").value = slice;
@@ -266,7 +290,7 @@ export function mountFountainStage({chart, makeSvg, saveCamera, restoreCamera, o
       showPassage();
       showCob();
     }
-    if (reading.gauge) showGauge();
+    if (inspect || reading.gauge) showGauge();
   }
 
   function recompute() {
@@ -287,7 +311,8 @@ export function mountFountainStage({chart, makeSvg, saveCamera, restoreCamera, o
     }
     else if (id === "fountain-handoff") progress = value;
     else if (id === "fountain-transfer") transfer = event.target.value;
-    else if (id === "fountain-arc") pivot = value;
+    else if (id === "fountain-arc") gauge = fountainGaugeGeometry(value, gauge.station.address);
+    else if (id === "fountain-gauge-address") gauge = fountainGaugeGeometry(gauge.pivot, value);
     else return;
     recompute();
   }

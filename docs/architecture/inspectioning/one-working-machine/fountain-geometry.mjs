@@ -1,3 +1,4 @@
+import gaugeOffice from "./fourteenth-gauge-office.json" with {type: "json"};
 import inherited from "./fountain-geometry-sources.json" with {type: "json"};
 import { add, cross, distance, dot, norm, pitch, sub, times, yaw } from "./model.mjs";
 import { createVampGeometry, VAMP_SOURCES } from "./vamp-geometry.mjs";
@@ -261,16 +262,48 @@ export function createFountainGeometry({prospective = null, standing = null, obs
   });
 }
 
-/** Exact source overlay and reversible, non-operative pivot UP about the Table's signed U. */
-export function fountainGaugeGeometry(pivot = 0) {
+const gaugeReturn = (() => {
+  const {fromThere, towardTwo, seatBack} = gaugeOffice.returnSection;
+  const [lower, upper] = seatBack.bounds;
+  const faceEntry = (from, toward, z) => {
+    const fraction = (z - from[2]) / (toward[2] - from[2]);
+    const point = mix(from, toward, fraction);
+    const topGap = upper[1] - point[1];
+    const edgeMargin = Math.min(point[0] - lower[0], upper[0] - point[0], point[1] - lower[1], topGap);
+    return {from, toward, point, topGap, edgeMargin,
+      interior: fraction >= 0 && fraction <= 1 && edgeMargin > 0};
+  };
+  const raised = [0, .1, 0];
+  return freeze({stock: seatBack, fromThere: faceEntry(fromThere, towardTwo, lower[2]),
+    fromTwo: faceEntry(towardTwo, fromThere, upper[2]),
+    raisedControl: faceEntry(add(fromThere, raised), add(towardTwo, raised), lower[2])});
+})();
+
+/** FOUR reads one matched A04 address. Pivot changes the readback while the source stays fixed. */
+export function fountainGaugeGeometry(pivot = 0, address = 12) {
   inRange(pivot, 0, 90, "Reference Arc pivot is bounded from 0° to 90°");
-  const {gauge: {id, references, threshold}} = FOUNTAIN_GEOMETRY_SOURCES;
+  const {gauge: {id, source, fixed, reading, references, threshold}} = FOUNTAIN_GEOMETRY_SOURCES;
+  if (!reading.addresses.includes(address)) {
+    throw new RangeError("Select a registered A04 angular address");
+  }
+
   const center = table.surface;
   const axis = table.basis[0];
   const samples = references.map(({overlay, ...sample}) => ({...sample, points: overlay,
     pivoted: pivot === 0 ? overlay : overlay.map(value => turnAbout(value, center, axis, radians(pivot)))}));
-  return freeze({id, pivot, center, axis, samples, reference: samples.find(sample => sample.bearing === 6),
-    thresholds: threshold, mount: null});
+  const reference = samples.find(sample => sample.bearing === 6);
+  const from = reference.pivoted[address];
+  const offset = sub(reference.points[address], center);
+  const angle = degrees(Math.atan2(dot(offset, table.basis[1]), dot(offset, axis)));
+  const readings = samples.map(sample => {
+    const toward = sample.pivoted[address];
+    return {bearing: sample.bearing, radius: distance(toward, center),
+      delta: dot(sub(toward, from), norm(sub(from, center))), from, toward};
+  });
+  const station = {address, angle, reference: from, readings};
+
+  return freeze({id, source, office: gaugeOffice, fixed, pivot, center, axis, samples, reference, station,
+    returnInspection: gaugeReturn, thresholds: threshold, mount: null});
 }
 
 /** Smaller signed readback for the ordinary in-place inspection controls. */

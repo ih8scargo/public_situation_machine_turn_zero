@@ -12,8 +12,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   @handling "docs/machine-instructionings/cob-alongside-source.txt"
   @chaining "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md"
   @authority "docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt"
+  @gauge_office "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
+  @gauge "THIS ONE OSCILLATIONING AIRINESS GAUGE"
   @sources %{
-    @protected => "6fbb3237c41d89048f17b018038bd5b25e90857741e761ba7e9c9bd008e3a49c",
+    @gauge_office => "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
+    @protected => "8b5fcf9b68bbf4d1100f1ebb55129e9231717a12ee42a73be618d113933ee23c",
     @recognizable => "ab6a5a97a490f62d8f50a6e05469ee28df5fa43a7c79132e4d1251944351dee8",
     @adjudications => "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
     @handling => "9afec9b4d910003dfb4b6f5a5758d808b3cee6a87748d50845dac44a946534a0",
@@ -37,6 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
      [~w(handling stewardly), ~w(pointing grasp)]},
     {"THIS STEWARDLY CO-CAPTAIN COB", "contemporary stewardly COB", @protected,
      [~w(contemporary), ~w(cob stewardly)]},
+    {@gauge, "appointed Oscillationing and Airiness", @gauge_office, []},
     {"Gobbs", "HELD Engineering constructioning", @protected, []}
   ]
 
@@ -56,11 +60,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     {"competing-offices", "bobbinning", "The Stringing Line supply and buoyant water apparatus.",
      "unresolved", nil},
     {"no-new-gobbs", "Gobs", "Engineering constructioning and the Stringing Line supply.",
-     "unresolved", nil}
+     "unresolved", nil},
+    {"gauge-appointed", @gauge, "Signed Reliable Reference Arc and successive Sectionings.",
+     "protected", @gauge},
+    {"gauge-transcription", "Oscillationaryness Gauge", "Retained erroneous transcription.",
+     "superseded", @gauge}
   ]
 
   def checkpoint, do: @checkpoint
   def source_expectations, do: @sources
+
+  def recognize(received, _context)
+      when received in [
+             "Oscillationaryness Gauge",
+             "OSCILLATIONARYNESS GAUGE",
+             "THIS ONE OSCILLATIONARYNESS GAUGE"
+           ],
+      do: reading(received, "superseded", @gauge, "unappointed transcription", @gauge_office)
 
   def recognize(received, context)
       when is_binary(received) and is_binary(context) and byte_size(received) <= 240 and

@@ -10,6 +10,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     TenthMaterialPanel
   }
 
+  @rooms Enum.map(1..8, &"ROOMING/0#{&1}")
+
   @impl true
   def mount(_params, session, socket) do
     snapshot =
@@ -23,6 +25,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         page_title: "The Machine AT REST",
         build: session["appliance_build"] || System.get_env("PSM_APPLIANCE_BUILD"),
         snapshot: snapshot,
+        ordinary: true,
+        fourteenth_pose: %{phase: :rest, room: nil},
         gallery: HumanApplianceGallery.initial(),
         geometry_register: geometry_register(NinthConjoint.geometry())
       )
@@ -36,8 +40,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
-  def handle_params(_params, _uri, socket) do
-    {:noreply, assign(socket, material_role: socket.assigns.live_action)}
+  def handle_params(_params, uri, socket) do
+    ordinary = String.trim_trailing(URI.parse(uri).path, "/") in ["/machine", "/machine/tf"]
+
+    {:noreply,
+     assign(socket,
+       ordinary: ordinary,
+       material_role: socket.assigns.live_action
+     )}
   end
 
   @impl true
@@ -54,18 +64,52 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:reply, reply, socket}
   end
 
+  def handle_event("fourteenth_pose", %{"action" => action} = params, socket) do
+    current = socket.assigns.fourteenth_pose
+
+    next =
+      if socket.assigns.ordinary,
+        do: next_pose(current, action, params["room"]),
+        else: nil
+
+    if next do
+      {:reply, %{ok: true, pose: next}, assign(socket, :fourteenth_pose, next)}
+    else
+      {:reply, %{ok: false, pose: current}, socket}
+    end
+  end
+
+  def handle_event("fourteenth_pose", _params, socket),
+    do: {:reply, %{ok: false, pose: socket.assigns.fourteenth_pose}, socket}
+
   def handle_event(event, params, socket)
       when event in [
              "material_prepare",
              "material_rehearse",
              "material_command",
-             "material_stage_native"
+             "material_stage_native",
+             "material_furnish_fourteenth"
            ] do
-    TenthMaterialPanel.handle_event(event, params, socket)
+    if socket.assigns.ordinary do
+      TenthMaterialPanel.handle_event(event, params, socket)
+    else
+      {:noreply,
+       assign(socket, :material_notice, "Engineering Inspectioning reads the retained material.")}
+    end
   end
 
-  def handle_event("fountain_" <> _ = event, params, socket),
-    do: FountainPanel.handle_event(event, params, socket)
+  def handle_event("fountain_" <> _ = event, params, socket) do
+    if socket.assigns.ordinary do
+      FountainPanel.handle_event(event, params, socket)
+    else
+      {:noreply,
+       assign(
+         socket,
+         :fountain_notice,
+         "Engineering Inspectioning reads the retained Groundward Standing."
+       )}
+    end
+  end
 
   def handle_event("gallery_" <> _ = event, params, socket) do
     gallery = HumanApplianceGallery.update(socket.assigns.gallery, event, params)
@@ -77,6 +121,23 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     do: {:noreply, TenthMaterialPanel.refresh(socket)}
 
   def handle_info(:grounding_changed, socket), do: {:noreply, FountainPanel.refresh(socket)}
+
+  defp next_pose(current, "read", _), do: current
+  defp next_pose(%{phase: :rest} = pose, "pull", _), do: %{pose | phase: :pulled}
+  defp next_pose(%{phase: :pulled} = pose, "puff", _), do: %{pose | phase: :within}
+
+  defp next_pose(%{phase: phase} = pose, "select", room)
+       when phase in [:within, :rooming, :pocketing] and room in @rooms,
+       do: %{pose | phase: :rooming, room: room}
+
+  defp next_pose(%{phase: :rooming, room: room} = pose, "poof", room),
+    do: %{pose | phase: :pocketing}
+
+  defp next_pose(%{phase: phase} = pose, "return", _)
+       when phase in [:rooming, :pocketing],
+       do: %{pose | phase: :within, room: nil}
+
+  defp next_pose(_pose, _action, _room), do: nil
 
   defp geometry_register(nil), do: nil
 

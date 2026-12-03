@@ -246,11 +246,24 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
               <option value="raised-half-twist">Raised half-twist comparison</option>
             </select>
           </label>
-          <label for="fountain-arc">
-            Pivot UP the Reliable Reference Arc
-            <input id="fountain-arc" type="range" min="0" max="90" step="1" value="0" disabled />
-          </label>
         </div>
+        <section id="fountain-airiness-gauge" aria-labelledby="fountain-airiness-gauge-title">
+          <h3 id="fountain-airiness-gauge-title">THIS ONE OSCILLATIONING AIRINESS GAUGE</h3>
+          <div class="fountain-ranges">
+            <label for="fountain-gauge-address">
+              Matched address on FOUR, SIX and EIGHT
+              <input id="fountain-gauge-address" type="range" min="0" max="24" step="1" value="12" />
+            </label>
+            <label for="fountain-arc">
+              Pivot UP the Reliable Reference Arc
+              <input id="fountain-arc" type="range" min="0" max="90" step="1" value="0" />
+            </label>
+          </div>
+          <output id="fountain-gauge-geometry-reading" aria-live="polite"></output>
+          <p>
+            The Bellows Regards the material elected ALONGSIDE WITH. The Harbor comparison has its own elected receipt.
+          </p>
+        </section>
         <output id="fountain-geometry-reading" aria-live="polite"></output>
       </div>
     </section>
@@ -514,7 +527,7 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
           <button id="fountain-conduct" type="button" aria-pressed="false">Conduct through the COB</button>
         </div>
         <details :if={@receipts != []} id="fountain-gauge-open">
-          <summary>Appoint the Oscillationaryness Gauge</summary>
+          <summary>Elect a Harbor observation for comparison</summary>
           <.form
             :if={@editing}
             for={@gauge_form}
@@ -542,10 +555,10 @@ defmodule PublicSituationMachineTurnZeroWeb.FountainPanel do
               step="1"
               required
             />
-            <button id="fountain-gauge-appoint" type="submit">Appoint Gauge ALONGSIDE WITH</button>
+            <button id="fountain-gauge-appoint" type="submit">Compare this Harbor observation</button>
           </.form>
           <div :if={@gauge} id="fountain-gauge-reading">
-            <p>Oscillationaryness Gauge appointed for a particular arrival.</p>
+            <p>THIS ONE OSCILLATIONING AIRINESS GAUGE · Harbor arithmetic comparison</p>
             <pre>{pretty(@gauge)}</pre>
           </div>
         </details>

@@ -4,7 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   use Phoenix.Component
 
   alias PublicSituationMachineTurnZero.Architecture.TenthMaterial
-  alias TenthMaterial.{Authorship, Directional}
+  alias TenthMaterial.{Authorship, Directional, Passage}
   import PublicSituationMachineTurnZeroWeb.CoreComponents, only: [input: 1]
 
   def mount(socket, session, role) do
@@ -41,12 +41,12 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
 
   def handle_event("material_stage_native", %{"thing" => "seat"}, socket) do
     if socket.assigns.material_role == :ft &&
+         Passage.elected?(socket.assigns[:fourteenth_pose]) &&
          match?(%{"draft" => nil}, socket.assigns.material_state) do
       fields = %{
         "field" => "seat",
         "name" => "THIS ONE TRAVERSALING SEAT",
         "where" => "FROM the native Seat UP OVER ACROSS",
-        "words" => "THIS ONE TRAVERSALING SEAT",
         "region" => "center",
         "wedging" => "center"
       }
@@ -84,17 +84,27 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   def handle_event("material_rehearse", _params, socket),
     do: {:noreply, assign(socket, :material_notice, notice(:fields))}
 
-  def handle_event("material_command", command, socket), do: reply(socket, command)
+  def handle_event("material_command", %{"action" => "cancel"} = command, socket),
+    do: reply(socket, command)
+
+  def handle_event("material_command", _params, socket),
+    do: {:noreply, assign(socket, :material_notice, notice(:seam))}
+
+  def handle_event("material_furnish_fourteenth", params, socket) do
+    command = Map.take(params, ~w(expected term material))
+    reply(socket, Map.put(command, "action", "furnish"))
+  end
 
   def handle_event("material_prepare", _params, socket) do
     {:noreply, assign(socket, :material_notice, notice(:fields))}
   end
 
   defp reply(socket, command) do
-    case TenthMaterial.command(
+    case TenthMaterial.command_fourteenth(
            socket.assigns.material_owner,
            socket.assigns.material_role,
-           command
+           command,
+           socket.assigns[:fourteenth_pose]
          ) do
       {:ok, state} ->
         {:noreply,
@@ -114,6 +124,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   attr :role, :atom, required: true
   attr :notice, :string, default: nil
   attr :authoring, :boolean, default: true
+  attr :fourteenth, :boolean, default: false
   attr :form, :any, default: nil
 
   def material_panel(assigns) do
@@ -124,12 +135,17 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
         record: regarding(assigns.state, assigns.role),
         draft: (assigns.state || %{})["draft"],
         standing: (assigns.state || %{})["standing"],
+        passage: get_in(assigns.state || %{}, ["standing", "passage"]),
         eligible:
           assigns.authoring && assigns.role == :ft && assigns.state &&
             is_nil(assigns.state["draft"])
       )
 
-    assigns = assign(assigns, :rehearsal_form, rehearsal_form(assigns.draft))
+    assigns =
+      assign(assigns,
+        rehearsal_form: rehearsal_form(assigns.draft),
+        prospective_plane: prospective_plane(assigns.draft)
+      )
 
     ~H"""
     <section
@@ -238,8 +254,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
             id="machine-qualify"
             type="button"
             class="machine-button"
-            phx-click="material_command"
-            phx-value-action="restep"
+            phx-click="material_furnish_fourteenth"
             phx-value-expected={@state["revision"]}
             phx-value-term={@draft["term"]}
             phx-value-material={@draft["material"]}
@@ -299,6 +314,24 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
                                                                                                     "PRETEND Projectioning is available.",
                                                                                                   else:
                                                                                                     "Awaiting the A appointment."}
+      </p>
+      <p
+        :if={@fourteenth && @draft && @prospective_plane}
+        id="machine-prospective-back-plane"
+        data-origin={Jason.encode!(@prospective_plane["origin"])}
+        data-tangent={Jason.encode!(@prospective_plane["tangent"])}
+      >
+        Prospective Back Plane FROM the exact WEDGING · {numbers(@prospective_plane["origin"])}.
+      </p>
+      <p
+        :if={@passage}
+        id="machine-fourteenth-clasp"
+        data-course={Jason.encode!(@passage["course"])}
+        data-origin={Jason.encode!(@passage["backPlane"]["origin"])}
+        data-term={@passage["term"]}
+      >
+        The COB holds View B TOWARD View A in a CLASP. The same TERM retains its source and
+        received Back Plane after the private computational passage.
       </p>
       <p :if={@notice} id="machine-material-notice" role="status">{@notice}</p>
 
@@ -421,11 +454,26 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
   defp command_notice(%{"action" => "rehearse"}),
     do: "Prospective Back Plane appointed. The prior Standing and TURN continue."
 
+  defp command_notice(%{"action" => "furnish"}),
+    do: "Qualified computational PRETEND through the signed SEAM. Physical receipt remains held."
+
   defp command_notice(_), do: nil
+
+  defp prospective_plane(draft) do
+    case Passage.back_plane(draft) do
+      {:ok, plane} -> plane
+      _ -> nil
+    end
+  end
 
   defp notice(:fields), do: "Furnish a name, HERE HERE and up to 64 authored marks for this TERM."
   defp notice(:field_source), do: "Refused an unregistered originating Thing."
   defp notice(:region), do: "Appoint a region on the registered Projectioning Cross."
+  defp notice(:pocketing), do: "Refused without the elected and particularized ROOMING opening."
+
+  defp notice(:seam),
+    do: "Refused outside the appointed directed SEAM operation. The prior B continues."
+
   defp notice(:wedging), do: "Refused WEDGING outside the signed appointed choices."
   defp notice(:stale), do: "Refused stale authoritative revision. Regard the current Standing."
   defp notice(:unauthorized), do: "Refused outside the FT Fashioning office."
@@ -459,12 +507,20 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthMaterialPanel do
     to_form(retained, as: :material)
   end
 
-  defp next_fields(%{"standing" => %{"fieldside" => fieldside}}) do
-    %{
+  defp next_fields(%{"standing" => %{"fieldside" => fieldside} = standing}) do
+    fields = %{
       "name" => fieldside["name"],
       "where" => fieldside["hereHere"],
       "region" => fieldside["inputRegion"]
     }
+
+    if fieldside["observation"] == "seat" do
+      fields
+      |> Map.put("field", "seat")
+      |> Map.put("wedging", get_in(standing, ["wedging", "choice"]) || "center")
+    else
+      fields
+    end
   end
 
   defp next_fields(_), do: %{}

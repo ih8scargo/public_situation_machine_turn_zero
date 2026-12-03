@@ -71,6 +71,8 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       live_session :private_machine do
         live "/", HumanApplianceLive, :ft
         live "/tf", HumanApplianceLive, :tf
+        live "/inspectioning", HumanApplianceLive, :ft, metadata: %{ordinary: false}
+        live "/tf/inspectioning", HumanApplianceLive, :tf, metadata: %{ordinary: false}
         live "/inaugural-inspectioning", TenthInspectioningLive, :index
       end
     end

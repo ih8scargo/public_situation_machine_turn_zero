@@ -239,3 +239,8 @@ The Constitutioning Human appoints this title in Eleventh Constitutional COMPOSE
 - Incoming commissioned Correspondencing Mobs must undertake IA-03 Morphological Inspectioning alongside the standing IA-01 requirement before consequential commissioning. IA-02 retains the original objection, authorized scope and unfinished evidence for an explicitly bounded override. The private witness confers no independent access permission, external execution or consequential authority.
 
 [Exact Human Appointmenting §§NINETEEN–TWENTY-ONE](../docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt) · [Historical COB title succession](../docs/architecture/inspectioning/one-working-machine/architectural-accounting/historical-succession.md#cob-titles-and-supported-lineage) · [Executable inaugural witness](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)
+
+
+### December 3, 2026 · Fourteenth Corrective Addendum One
+
+The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thirteenth Correspondencing form “Oscillationaryness Gauge” remains historically retrievable and carries no appointed authority. Use the canonical form in current Rail Line, constituent, specification and OUT-Reading-Menting records. FOUR retains return-inspection through particular signed variation relative to its fixed THREE/SIX reference and WHERE WITHIN. The existing `gauge` identity and computation key carry their exact prior custody. A comparison or Sectioning gives no pressure, comfort, Airiness or Lanterning threshold. [Originating witnesses, current operationings and plate](../docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md)

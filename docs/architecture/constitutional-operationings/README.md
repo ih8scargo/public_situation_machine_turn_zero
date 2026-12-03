@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+The [Fourteenth constitutional succession](../constitutional-invariants/round-fourteen.md) registers the established appointment, signed consequences, measured candidate conformity, finite support and separate authority. [THIS ONE OSCILLATIONING AIRINESS GAUGE](../inspectioning/one-working-machine/fourteenth-gauge.md) carries the Human's corrected morphology and exact inherited office.
+
 [GIVE THE COB A FOUNTAIN](thirteenth-constitutional-succession.md) registers the named Groundward FROM, two LOCKINGS, optional PRETENDING FOR PRETENDING, ordinary RE-STEP and the reciprocal Table Back Plane.
 
 [LET THE COB VAMP](twelfth-constitutional-succession.md) registers the continuing Twelfth Appointmenting, directional material custody, signed A and B, the two Strings and the bounded movable COB.

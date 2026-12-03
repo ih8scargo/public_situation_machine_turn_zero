@@ -8,7 +8,7 @@ export const ApplianceFashion = {
     this.wasRegard = this.regard()
     this.place = () => this.placeFashioning()
     this.show = event => {
-      const scene = this.el.querySelector("#conjoint-scene")
+      const scene = this.activeAperture()
       if (!scene) return
       this.open = true
       this.originAffordment = event?.target?.closest?.("button")
@@ -50,6 +50,8 @@ export const ApplianceFashion = {
     }
     this.stageNativeThing = event => {
       if (event.detail?.thing !== "seat" || this.regard() === "tf") return
+      const ordinary = this.app.querySelector("#fourteenth-machine")
+      if (ordinary && !(ordinary.dataset.phase === "pocketing" && ordinary.dataset.room === "ROOMING/01")) return
       this.pushEvent("material_stage_native", {thing: "seat"})
       this.show(event)
     }
@@ -103,7 +105,8 @@ export const ApplianceFashion = {
     this.el.querySelector("#machine-equivalent-controls")?.setAttribute("aria-expanded", String(this.inspectionEquivalents))
     for (const office of this.app.querySelectorAll("[data-appliance-office]")) {
       const corresponding = office.dataset.applianceOffice
-      const native = corresponding === this.localOffice || (corresponding === "story" && this.regard() === "tf")
+      const diagnosticTF = this.app.dataset.fourteenthOrdinary !== "true" && this.regard() === "tf"
+      const native = corresponding === this.localOffice || (corresponding === "story" && diagnosticTF)
       office.dataset.applianceOpen = String(native)
     }
   },
@@ -112,14 +115,20 @@ export const ApplianceFashion = {
     return this.el.querySelector("#machine-material-state")?.dataset.regard
   },
 
+  activeAperture() {
+    if (this.app?.dataset.fourteenthOrdinary === "true" && this.app.dataset.fourteenthDiorama !== "true")
+      return this.el.querySelector("#fourteenth-aperture")
+    return this.el.querySelector("#conjoint-scene")
+  },
+
   placeFashioning() {
     const story = this.el.querySelector("#machine-story")
-    const scene = this.el.querySelector("#conjoint-scene")
+    const scene = this.activeAperture()
     const trigger = this.el.querySelector("#appliance-fashion-open")
     const close = this.el.querySelector("#appliance-fashion-close")
-    if (!(story && scene && trigger && close)) return
+    if (!(story && scene && close)) return
     story.dataset.inAperture = String(this.open)
-    trigger.setAttribute("aria-expanded",String(this.open))
+    trigger?.setAttribute("aria-expanded",String(this.open))
     close.hidden = !this.open
     if (!this.open) return
 

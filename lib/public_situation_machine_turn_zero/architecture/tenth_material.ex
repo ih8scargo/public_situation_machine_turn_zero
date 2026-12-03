@@ -8,7 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
   alias PublicSituationMachineTurnZero.Architecture.{NinthConjoint, Record}
-  alias __MODULE__.Authorship
+  alias __MODULE__.{Authorship, Passage}
 
   @version "tenth-ordinary-material/1"
   @empty %{
@@ -35,11 +35,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
     end
   end
 
-  def command(owner, :ft, %{"action" => action, "expected" => expected} = command)
-      when is_binary(expected) or is_integer(expected) do
+  def command(owner, role, command), do: transact(owner, role, command, :historical)
+
+  def command_fourteenth(owner, role, command, pose) do
+    if Passage.elected?(pose),
+      do: transact(owner, role, command, {:fourteenth, pose}),
+      else: {:error, :pocketing}
+  end
+
+  defp transact(owner, :ft, %{"action" => action, "expected" => expected} = command, context)
+       when is_binary(expected) or is_integer(expected) do
     with {revision, ""} <- Integer.parse(to_string(expected)),
          {:ok, %Record{lock_version: ^revision} = previous} <- fetch(owner),
-         {:ok, next} <- advance(previous.standing, action, command),
+         {:ok, next} <- authorize(previous.standing, action, command, context),
          :ok <- save(previous, next) do
       Phoenix.PubSub.broadcast(PubSub, topic(previous.id), :tenth_material_changed)
       read(owner)
@@ -50,7 +58,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
     end
   end
 
-  def command(_owner, _role, _command), do: {:error, :unauthorized}
+  defp transact(_owner, _role, _command, _context), do: {:error, :unauthorized}
+
+  defp authorize(previous, action, command, :historical), do: advance(previous, action, command)
+
+  defp authorize(
+         %{"draft" => %{"term" => term, "material" => material} = draft, "phase" => phase} =
+           previous,
+         "furnish",
+         %{"term" => term, "material" => material},
+         {:fourteenth, pose}
+       )
+       when phase in ["staging", "confirmed"] do
+    with {:ok, crossing} <- Passage.witness(draft, pose) do
+      qualify(previous, draft, crossing)
+    end
+  end
+
+  defp authorize(
+         previous,
+         "prepare",
+         %{"material" => %{"field" => "seat"}} = command,
+         {:fourteenth, _}
+       ),
+       do: advance(previous, "prepare", command)
+
+  defp authorize(_previous, "prepare", _command, {:fourteenth, _}), do: {:error, :field_source}
+
+  defp authorize(previous, action, command, {:fourteenth, _})
+       when action in ["rehearse", "cancel"],
+       do: advance(previous, action, command)
+
+  defp authorize(_previous, "furnish", _command, {:fourteenth, _}), do: {:error, :unrelated}
+  defp authorize(_previous, _action, _command, {:fourteenth, _}), do: {:error, :seam}
 
   defp fetch(owner) do
     with true <- NinthConjoint.enabled?(),
@@ -114,10 +154,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
         {:ok, Map.delete(next, "rehearsal")}
 
       {"qualify", "confirmed"} ->
-        qualify(previous, draft)
+        qualify(previous, draft, nil)
 
       {"restep", phase} when phase in ["staging", "confirmed"] ->
-        qualify(previous, draft)
+        qualify(previous, draft, nil)
 
       _ ->
         {:error, :phase}
@@ -133,10 +173,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial do
   defp advance(%{"draft" => nil}, _, _), do: {:error, :phase}
   defp advance(_previous, _action, _command), do: {:error, :unrelated}
 
-  defp qualify(previous, draft) do
+  defp qualify(previous, draft, crossing) do
     earlier = retained(previous)
 
     with {:ok, qualified} <- Authorship.qualify(draft, earlier) do
+      qualified = if crossing, do: Map.put(qualified, "passage", crossing), else: qualified
+
       next = %{
         previous
         | "phase" => "qualified",

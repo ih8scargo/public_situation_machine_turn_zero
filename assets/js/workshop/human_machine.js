@@ -31,6 +31,10 @@ export const HumanMachine = {
       inscriptionThings,
     })
 
+    this.station = event => this.viewer.regardStation(event.detail)
+    this.composed = event => this.viewer.regardFourteenth(event.detail)
+    this.el.addEventListener("machine:composed-regarding", this.composed)
+    this.el.addEventListener("machine:regard-station", this.station)
     this.input = event => {
       if (event.target.id === "machine-words") this.viewer.previewWords(event.target.value)
     }
@@ -77,6 +81,8 @@ export const HumanMachine = {
 
   destroyed() {
     document.removeEventListener("input", this.input)
+    this.el.removeEventListener("machine:regard-station", this.station)
+    this.el.removeEventListener("machine:composed-regarding", this.composed)
     this.observer?.disconnect()
     this.fountainObserver?.disconnect()
     this.fashionObserver?.disconnect()

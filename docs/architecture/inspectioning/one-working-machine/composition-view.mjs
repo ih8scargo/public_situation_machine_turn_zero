@@ -271,6 +271,8 @@ export function mountComposition(root, snapshot, {
     return sameChart.filter(item=>showCorner(item.id)&&(active.has(item.id)||item.group===state.group||state.group==="All World Things"))
       .map(item=>current(item.id)).filter(item=>showBearing||item.id!=="human-bearing");
   }
+  let fourteenth = null;
+
   function draw() {
     const compact = chart.getBoundingClientRect().width < 550;
     const textSize = compact ? 25 : 13.5;
@@ -372,6 +374,24 @@ export function mountComposition(root, snapshot, {
         const point = address && retained(address) && project(address);
         if (point) shapes.append(makeSvg("circle",{cx:point[0],cy:point[1],r:6,class:"conjoint-story-station",
           "data-story-address":JSON.stringify(address),"data-story-sample":traceIndex ?? "reference","aria-label":label}));
+      }
+    }
+    if (fourteenth && !activeChart()) {
+      for (const record of fourteenth.paths.filter(item => item.type !== "native")) {
+        const attributes = {fill:"none",stroke:record.type === "refusal" ? "#efad88" : "#bbdcc5",
+          "stroke-width":record.type === "ribbon" ? 3 : 1.2,
+          "stroke-dasharray":record.type === "refusal" ? "4 4" : "",
+          "vector-effect":"non-scaling-stroke","pointer-events":"none",
+          "data-fourteenth-geometry":record.id};
+        for (const path of record.paths) {
+          const projected = path.map(point => retained(point) ? project(point) : null);
+          if (projected.length === 1 && projected[0]) {
+            const [cx,cy] = projected[0];
+            shapes.append(makeSvg("circle",{...attributes,cx,cy,r:5}));
+          } else if (projected.length > 1 && projected.every(Boolean)) {
+            shapes.append(makeSvg("polyline",{...attributes,points:projected.map(coord).join(" ")}));
+          } else if (cut) paintSegments(shapes,path,attributes);
+        }
       }
     }
     geometry.replaceChildren(shapes);
@@ -951,6 +971,15 @@ export function mountComposition(root, snapshot, {
   const size = new ResizeObserver(draw);
   size.observe(chart);
   return {destroy(){size.disconnect(); pause(); pauseTrace(); stage?.destroy(); vamp?.destroy(); fountain?.destroy(); nativeCob?.reset();}, reconnect,
+    regardFourteenth(design) {
+      fourteenth = design;
+      draw();
+    },
+    regardStation(id) {
+      if (!registry.has(id)) return false;
+      if (!nativeCob?.start(id)) choose(id);
+      return true;
+    },
     previewWords(value){stage?.selectText(value); vamp?.previewWords(value);},
     regardVamp(authority){vamp?.readMaterial(authority); fountain?.material(authority); nativeCob?.material(authority, role);},
     regardFountain(reading){fountain?.resource(reading); nativeCob?.resource(reading);},

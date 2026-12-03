@@ -1,10 +1,16 @@
 <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
-  <main id="human-machine" class="human-machine" data-build={@build}>
+  <main
+    id="human-machine"
+    class="human-machine"
+    data-build={@build}
+    data-fourteenth-ordinary={to_string(@ordinary)}
+  >
     <a href="#machine-at-rest" class="machine-skip">Skip to the Machine AT REST</a>
     <header class="machine-header">
       <div class="machine-intro">
         <p class="machine-name">PUBLIC-SITUATION-MACHINE-</p>
-        <h1>One working Machine from HERE</h1>
+        <h1 :if={@ordinary}>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.</h1>
+        <h1 :if={!@ordinary}>One working Machine from HERE</h1>
       </div>
       <details class="machine-standing">
         <summary id="machine-build-status">
@@ -27,6 +33,27 @@
         aria-labelledby="machine-at-rest-title"
       >
         <h2 id="machine-at-rest-title" class="sr-only">The Machine AT REST</h2>
+        <div
+          :if={@snapshot && @ordinary}
+          id="fourteenth-machine"
+          phx-hook="FourteenthMachine"
+          phx-update="ignore"
+          data-phase="rest"
+        >
+          <div id="fourteenth-opening" class="fourteenth-opening">
+            <svg
+              id="fourteenth-aperture"
+              viewBox="0 0 600 600"
+              role="img"
+              aria-labelledby="fourteenth-aperture-title"
+            >
+              <title id="fourteenth-aperture-title">Centered NINTH constitutional aperture</title>
+            </svg>
+            <div id="fourteenth-affordments"></div>
+          </div>
+          <div id="fourteenth-readback" class="fourteenth-readback" hidden></div>
+          <p id="fourteenth-announcement" class="sr-only" role="status"></p>
+        </div>
         <div
           :if={@snapshot}
           id="machine-viewer"
@@ -58,6 +85,7 @@
         />
       </div>
       <button
+        :if={!@ordinary}
         id="machine-equivalent-controls"
         class="machine-equivalent-controls"
         type="button"
@@ -67,6 +95,7 @@
         Inspectioning and equivalent controls
       </button>
       <nav
+        :if={!@ordinary}
         id="machine-equivalent-entrances"
         class="machine-nav"
         data-appliance-office="equivalents"
@@ -106,6 +135,8 @@
           role={@material_role}
           notice={@material_notice}
           form={@material_form}
+          fourteenth={@ordinary}
+          authoring={@ordinary}
         />
       </section>
     </div>
@@ -113,5 +144,11 @@
     <div id="machine-gallery-pathway" data-appliance-office="gallery">
       <HumanApplianceGallery.eleventh_gallery gallery={@gallery} />
     </div>
+    <footer :if={@ordinary} class="fourteenth-footer">
+      <.link href={if @material_role == :tf, do: "/machine", else: "/machine/tf"}>
+        {if @material_role == :tf, do: "Return to View A", else: "Regard View B"}
+      </.link>
+      <.link href="/machine/inspectioning">Engineering Inspectioning</.link>
+    </footer>
   </main>
 </Layouts.app>
