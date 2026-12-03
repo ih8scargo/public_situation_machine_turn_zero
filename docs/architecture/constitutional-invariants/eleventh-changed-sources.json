@@ -1,0 +1,245 @@
+{
+  "comparison": "fcbdeb70a81486c3ab4114d2e4eb767c571323a4",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "status": "M"
+    },
+    {
+      "path": "README.md",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/app.css",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/appliance_fashion.css",
+      "status": "A"
+    },
+    {
+      "path": "assets/css/eleventh_gallery.css",
+      "status": "A"
+    },
+    {
+      "path": "assets/css/human_machine.css",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/app.js",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/workshop/appliance_fashion.js",
+      "status": "A"
+    },
+    {
+      "path": "assets/js/workshop/human_machine.js",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/authority-staging-succession.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eleventh-changed-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/eleventh-protection-register.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/expectations-v11.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eleven-gallery.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eleven-morphology.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eleven-stage.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eleven-verification.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-eleven.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-eleventh-protection.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/eleventh-constitutional-succession.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-eleven-addendum-one.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/geometry/impact-ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/architectural-accounting/ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/inhabiting-stage.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/serve.py",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/verification.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+      "status": "M"
+    },
+    {
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "status": "M"
+    },
+    {
+      "path": "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/application.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/historical_gallery.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/human_appliance_gallery.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/roundabout_gallery.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/controllers/historical_gallery.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/tenth_inspectioning_live.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/router.ex",
+      "status": "M"
+    },
+    {
+      "path": "priv/gallery/eleventh-historical-workshop.json",
+      "status": "A"
+    },
+    {
+      "path": "priv/gallery/eleventh-roundabout.json",
+      "status": "A"
+    },
+    {
+      "path": "scripts/build-eleventh-gallery.py",
+      "status": "A"
+    },
+    {
+      "path": "scripts/serve-eleventh-historical.py",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/eleventh_appliance.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/eleventh_gallery.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/eleventh_morphology.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/js/inhabiting_stage_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/public_situation_machine_turn_zero/architecture/morphological_inspectioning_test.exs",
+      "status": "A"
+    }
+  ]
+}

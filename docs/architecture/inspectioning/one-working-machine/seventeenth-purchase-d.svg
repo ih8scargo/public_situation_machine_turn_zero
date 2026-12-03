@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+<title id="title">Lanterning and apparent Bearing</title>
+<desc id="description">The fixed COB and Footing course stand in an oblique world view. Two separately directed sight readbacks arise from one selected Footing, with a third steady readback at the center. The physical members do not roll.</desc>
+<style>
+  .paper{fill:#f3f6f2}.panel{fill:#fff;stroke:#c3d0c9}.axis{stroke:#a1b4ac;stroke-width:1}
+  .shape{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.dot{stroke-width:2;fill:white}
+  .blue{stroke:#1a5778}.green{stroke:#27735b}.red{stroke:#aa492c}.violet{stroke:#6c587c}.gray{stroke:#80958b}
+  .dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#75877e;stroke-width:1}
+  text{fill:#233a33;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:17px;font-weight:670}
+  .label{font-size:13px;font-weight:620}.small{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+</style>
+<rect class="paper" width="960" height="668"/>
+<text x="34" y="48" class="title">Lanterning and apparent Bearing</text>
+<text x="35" y="75" class="mono">SEVENTEENTH CONSTITUTIONAL COMPOSEMENTING · PLATE D</text>
+<rect x="28" y="96" width="584" height="462" rx="12" class="panel"/>
+<rect x="632" y="96" width="300" height="462" rx="12" class="panel"/>
+<text x="47" y="125" class="head">Conjoint center, fixed COB and Footing references</text>
+<text x="651" y="125" class="head">Apparent Bearing comparators</text>
+<polyline points="250.60,490.75 431.40,490.75 431.40,321.25 250.60,321.25 250.60,490.75" class="shape gray"/>
+<polyline points="471.18,149.21 470.85,146.07 469.87,143.05 468.28,140.26 466.15,137.82 463.54,135.82 460.57,134.33 457.35,133.41 454.00,133.10 450.65,133.41 447.43,134.33 444.46,135.82 441.85,137.82 439.72,140.26 438.13,143.05 437.15,146.07 436.82,149.21 437.15,152.35 438.13,155.37 439.72,158.15 441.85,160.59 444.46,162.60 447.43,164.08 450.65,165.00 454.00,165.31 457.35,165.00 460.57,164.08 463.54,162.60 466.15,160.59 468.28,158.15 469.87,155.37 470.85,152.35 471.18,149.21" class="shape blue"/>
+<polyline points="454.00,133.10 455.68,134.29 457.29,136.06 458.77,138.32 460.07,141.01 461.14,144.01 461.93,147.21 462.42,150.49 462.59,153.72 462.42,156.77 461.93,159.54 461.14,161.90 460.07,163.78 458.77,165.10 457.29,165.81 455.68,165.88 454.00,165.31 452.32,164.12 450.71,162.36 449.23,160.09 447.93,157.41 446.86,154.40 446.07,151.20 445.58,147.93 445.41,144.70 445.58,141.64 446.07,138.88 446.86,136.51 447.93,134.63 449.23,133.31 450.71,132.61 452.32,132.53 454.00,133.10" class="shape blue"/>
+<polyline points="462.59,153.72 465.77,153.63 468.51,153.37 470.68,152.96 472.22,152.40 473.05,151.71 473.16,150.93 472.52,150.09 471.18,149.21 469.17,148.33 466.58,147.48 463.51,146.70 460.07,146.02 456.40,145.46 452.64,145.04 448.93,144.79 445.41,144.70 442.23,144.79 439.49,145.04 437.32,145.46 435.78,146.02 434.95,146.70 434.84,147.48 435.48,148.33 436.82,149.21 438.83,150.09 441.42,150.93 444.49,151.71 447.93,152.40 451.60,152.96 455.36,153.37 459.07,153.63 462.59,153.72" class="shape blue"/>
+<polyline points="430.07,471.72 452.67,471.72 463.97,477.65 441.37,477.65 430.07,471.72" class="shape green"/>
+<circle cx="447.02" cy="474.68" r="4" class="dot green"/>
+<polyline points="455.58,426.99 478.18,426.99 489.48,432.93 466.88,432.93 455.58,426.99" class="shape violet"/>
+<circle cx="472.53" cy="429.96" r="4" class="dot violet"/>
+<polyline points="366.55,384.72 389.15,384.72 400.45,390.65 377.85,390.65 366.55,384.72" class="shape violet"/>
+<circle cx="383.50" cy="387.69" r="4" class="dot violet"/>
+<polyline points="365.18,342.22 387.78,342.22 399.08,348.15 376.48,348.15 365.18,342.22" class="shape violet"/>
+<circle cx="382.13" cy="345.19" r="4" class="dot violet"/>
+<polyline points="341.00,406.00 447.02,474.68" class="shape green dash"/>
+<polyline points="341.00,406.00 359.52,388.64" class="shape blue"/>
+<polyline points="341.00,406.00 438.22,497.15" class="shape red"/>
+<circle cx="341.00" cy="406.00" r="4" class="dot blue"/>
+<line x1="454.00" y1="149.21" x2="490.00" y2="170.00" class="leader"/>
+<text x="492" y="167" class="label">COB fixed</text>
+<line x1="447.02" y1="474.68" x2="503.00" y2="489.00" class="leader"/>
+<text x="504" y="508" class="label">Selected /12</text>
+<text x="651" y="196" class="mono">RE-STEPPING STEADY   0.000°</text>
+<text x="651" y="244" class="mono">LEAN XT              7.698°</text>
+<text x="651" y="292" class="mono">LEAN YT             35.363°</text>
+<text x="651" y="350" class="label">Four retained Footing stations</text>
+<text x="651" y="377" class="small">One elected station in this comparison</text>
+<text x="651" y="403" class="small">Two lights per retained Footing office</text>
+<text x="651" y="451" class="label">COB and Traversaler roll: 0°</text>
+<text x="651" y="483" class="small">Historical inaugural TWO stays in custody.</text>
+<text x="35" y="593" class="small">The bounded angles come from the particular Lanterning locality and signed diagonal clamp bearings.</text>
+<text x="35" y="616" class="small">The value and selected Footing may change through Regarding. The COB, Traversaler, ROOMING and Camera retain their positions.</text>
+<text x="35" y="639" class="small">The light's loaded mounting and a constitutional magnitude of apparent LEAN beyond this comparison remain YELLOW.</text>
+</svg>

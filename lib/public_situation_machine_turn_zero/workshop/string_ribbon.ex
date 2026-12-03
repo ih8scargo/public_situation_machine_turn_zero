@@ -2,7 +2,12 @@ defmodule PublicSituationMachineTurnZero.Workshop.StringRibbon do
   # Geometry reconciliation: Authored provide/take remains rehearsal; it does not satisfy the revised physical acquisition contract.
   # Current authority: docs/architecture/geometry/README.md; see impact-ledger.md.
   @moduledoc "One bounded SnailWeave provide/take rehearsal. Inspection and software revisions are not constitutional turns."
-  alias PublicSituationMachineTurnZero.Workshop.{SnailWeave, SnailBody, ComingAboardMachine}
+  alias PublicSituationMachineTurnZero.Workshop.{
+    SnailWeave,
+    SnailBody,
+    ComingAboardMachine,
+    Lanterning
+  }
 
   def new do
     source = SnailWeave.new()
@@ -18,7 +23,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.StringRibbon do
       progress: 0.0,
       fold: 0.0,
       taken?: false,
-      bugs: 1,
+      bugs: Lanterning.inaugural(),
       from: "THIS HERE APPROACHING LANDINGING",
       next: "THIS NEXT APPROACHING LANDINGING"
     }
