@@ -1,5 +1,9 @@
 # Standing Engineering verification
 
+The [Sixteenth Protection Register](../../constitutional-invariants/sixteenth-protection-register.json) and [Engineering witness](../../constitutional-invariants/round-sixteen.md#verification-and-dispositions) carry the Fifteenth and Fourteenth through the actual continuing route.
+
+The [Tenth actual Human Using gate](../../constitutional-invariants/round-ten-verification.md#applicable-acceptance) continues the inherited independent routes through the standing private Phoenix entrance, with actual pointer, touch, native material, accountable Return and inaugural objections.
+
 **PUBLIC-SITUATION-MACHINE- · 30 November 2026**
 
 Use the [Atlas entry](README.md) and [Circumambulationing](circumambulationing.md) before verification. Each test protects its stated source relation. Keep a pinned historical test available when a successor legitimately changes its model.
@@ -197,3 +201,27 @@ Maintain DOL-01–13 with the inherited HU, REG, VWR and APL gates. [Actual Huma
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and verification](../../constitutional-invariants/round-three-verification.md)
+
+[Fourth corrective verification and enforcement](../../constitutional-invariants/round-four-verification.md)
+
+[Fifth ordinary continuity, material and protected refusal verification](../../constitutional-invariants/round-five-verification.md)
+
+[Sixth independent geometry, ordinary pointer/touch and disposable Return witnesses](../../constitutional-invariants/round-six-verification.md)
+
+[Seventh Protection Register, actual pointer/touch, inherited custody and deliberate violations](../../constitutional-invariants/round-seven-verification.md)
+
+[Eighth protection, held frames, Fieldside continuation and reciprocal Glass witnesses](../../constitutional-invariants/round-eight-verification.md)
+
+[Ninth protection, current ordinary source, actual connected Phoenix and refusal witnesses](../../constitutional-invariants/round-nine-verification.md)
+
+## Eleventh Constitutional appliance gate
+
+[APL-09–19](viewer-requirements.md#eleventh-consecutive-appliance-protections) are independently tested at the actual private Phoenix route. The wholly numerical and historical gates retain their exact configured scopes. The [Eleventh actual Human Using procedure](../../constitutional-invariants/round-eleven-verification.md) distinguishes dominant upper placement, persistent NINTH, signed SEAM and bar, native material, deliberate appliance defects, and the actual historical/current comparison.
+
+## Twelfth COB passage and directional custody
+
+Preserve [VAMP-01–08](../../constitutional-invariants/twelfth-protection-register.json), the complete inherited actual appliance and the separate native Pan refusal. The [Twelfth Engineering flares](../../constitutional-invariants/round-twelve-verification.md) join actual desktop and touch witnesses, source and motor checks and native material refusals. Use the same private Phoenix entrance, directed A-to-B material and one path for forward travel, Footing and Return.
+
+## Thirteenth Fountain, two LOCKINGS and settled material
+
+Preserve [FOUNTAIN-01–12](../../constitutional-invariants/thirteenth-protection-register.json) and the inherited actual apparatus, material and fitted refusal checks. Exercise actual scoped computation, a browser-free supervised turn, explicit Harbor and Gauge, optional PRETENDING FOR PRETENDING, direct RE-STEP and the independent signed geometry. [Human Using, signed evidence and refusal witnesses](../../constitutional-invariants/round-thirteen-verification.md)

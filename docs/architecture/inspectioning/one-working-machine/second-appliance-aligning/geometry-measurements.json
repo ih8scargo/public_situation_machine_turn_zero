@@ -1,0 +1,124 @@
+{
+  "composition_revision": "be8424bd27acba5e1537deab7f073b5f0fc7c1946f2262c89323d1df408a6cfa",
+  "local_four": {
+    "side": 4,
+    "directed_screen_endpoints": [
+      [
+        0.0,
+        -2.828427125
+      ],
+      [
+        0.0,
+        2.828427125
+      ]
+    ]
+  },
+  "normalized_apron_trial_tip": [
+    0.5,
+    0.5,
+    -0.707106781
+  ],
+  "default_oblique": {
+    "camera_yaw_pitch_degrees": [
+      -34,
+      -18
+    ],
+    "center": [
+      4.5,
+      3,
+      -2.5
+    ],
+    "eye": [
+      15.136481094,
+      9.180339887,
+      13.269231713
+    ],
+    "central_ray": [
+      -0.531824055,
+      -0.309016994,
+      -0.788461586
+    ],
+    "native_monitor_center": [
+      3,
+      2.4,
+      -1
+    ],
+    "native_bar_x_bounds": [
+      1.8,
+      4.2
+    ],
+    "ray_hit_at_monitor_z": [
+      5.511762775,
+      3.587885954,
+      -1.0
+    ],
+    "bar_center_miss": 2.778493347
+  },
+  "separate_perch_trial": {
+    "from": [
+      4.5,
+      8,
+      0
+    ],
+    "toward": [
+      4.5,
+      6.5,
+      1.5
+    ],
+    "vector": [
+      0.0,
+      -1.5,
+      1.5
+    ],
+    "forced_old_slate_start": [
+      3.0,
+      8.0,
+      -6.635
+    ]
+  },
+  "seat_facet_fit_trial": {
+    "registered_embodied_eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "anchor": [
+      3,
+      1,
+      -3
+    ],
+    "pixel_square": 390,
+    "pixel_half_budget": 140.4,
+    "k": 1020,
+    "native_points": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        2.65,
+        1.1,
+        -3.35
+      ],
+      [
+        2.65,
+        1.1,
+        -2.65
+      ],
+      [
+        2.65,
+        1.04,
+        -2.65
+      ],
+      [
+        2.65,
+        1.04,
+        -3.35
+      ]
+    ],
+    "minimum_front_offset": 2.892735043,
+    "shortened_by": 0.001,
+    "shortened_offset_refused": true
+  }
+}

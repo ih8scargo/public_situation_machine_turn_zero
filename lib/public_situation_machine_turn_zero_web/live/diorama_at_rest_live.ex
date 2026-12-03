@@ -8,7 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
     StorybookingStaging
   }
 
-  alias PublicSituationMachineTurnZero.Workshop.GeometryExploration
+  alias PublicSituationMachineTurnZero.Workshop.{GeometryExploration, Lanterning}
 
   @impl true
   def mount(_params, %{"storybooking_id" => browser_id}, socket) do
@@ -78,6 +78,8 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
 
   @impl true
   def render(assigns) do
+    assigns = assign(assigns, :lanterning, Lanterning.registry())
+
     ~H"""
     <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
       <main
@@ -91,6 +93,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         data-groundward={@groundward}
         data-comparisons={@comparisons}
         data-storybooking={@story_seed}
+        data-lanterning={Jason.encode!(@lanterning)}
       >
         <header class="diorama-heading">
           <p class="diorama-overline">Engineering Hall · Storybooking</p>
@@ -214,7 +217,35 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                     data-aperture="assistance"
                     hidden
                   >Assisted COB Card preview</button>
-                  <button id="diorama-lanterns" type="button" data-aperture="lanterns">Lanterning · ONE</button>
+                  <button
+                    id="diorama-lanterns"
+                    type="button"
+                    data-aperture="lanterns"
+                    aria-controls="diorama-lanterning-appointments"
+                    aria-expanded="false"
+                  >
+                    Lanterning · {Lanterning.appointment(Lanterning.inaugural())["label"]}
+                  </button>
+                  <div
+                    id="diorama-lanterning-appointments"
+                    class="diorama-controls"
+                    role="group"
+                    aria-label="RE-Appoint Lanterning FROM HERE"
+                    hidden
+                  >
+                    <button
+                      :for={{label, count} <- Lanterning.choices()}
+                      id={"diorama-lanterning-#{count}"}
+                      type="button"
+                      data-lantern-count={count}
+                      aria-pressed={to_string(count == Lanterning.inaugural())}
+                    >
+                      {label}
+                    </button>
+                  </div>
+                  <output id="diorama-footholding" aria-live="polite">
+                    {Lanterning.inscription(Lanterning.inaugural())}
+                  </output>
                 </div>
                 <p id="diorama-aperture-reading" aria-live="polite"></p>
               </details>

@@ -1,0 +1,173 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+readonly machine_address=http://127.0.0.1:4310/machine
+readonly machine_service=public-situation-machine.service
+readonly machine_disabled_status="The private Machine is unavailable. Use the Machine desktop shortcut again to recover it."
+readonly machine_data="${XDG_DATA_HOME:-$HOME/.local/share}/public-situation-machine"
+readonly machine_config="${XDG_CONFIG_HOME:-$HOME/.config}/public-situation-machine"
+readonly machine_env="${PSM_MACHINE_ENV_FILE:-$machine_config/environment}"
+readonly machine_checkout="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)"
+
+database_settings() {
+  if [[ ! -r "$machine_env" ]]; then
+    printf '%s\n' "The Machine's private database settings have not been furnished." >&2
+    return 1
+  fi
+  set -a
+  # This is the operator-owned, private environment file.
+  source "$machine_env"
+  set +a
+  : "${PSM_DEV_DATABASE:?Set the private Machine development database}"
+  : "${PSM_TEST_DATABASE:?Set a separate Machine test database}"
+  : "${PSM_APPLIANCE_SECRET:?Set a private Phoenix session secret}"
+  if [[ "$PSM_DEV_DATABASE" == "$PSM_TEST_DATABASE" ]]; then
+    printf '%s\n' "The Machine and verification require separate databases." >&2
+    return 1
+  fi
+}
+
+ready() {
+  local status
+  status=$(curl --silent --show-error --fail --max-time 2 --noproxy '*' "$machine_address/status" 2>/dev/null) || return 1
+  [[ "$status" == "PSM private appliance $1" ]]
+}
+
+build() {
+  git -C "$machine_checkout" rev-parse --verify HEAD
+}
+
+await_ready() {
+  local expected="$1"
+  for (( attempt=0; attempt<60; attempt+=1 )); do
+    if ready "$expected"; then return 0; fi
+    sleep 1
+  done
+  return 1
+}
+
+open_machine() {
+  if [[ -n "${WSL_INTEROP:-}" ]] && command -v explorer.exe >/dev/null; then
+    # Explorer may return 1 after handing a URL to the default Windows browser.
+    explorer.exe "$machine_address" >/dev/null 2>&1 || :
+  else
+    xdg-open "$machine_address"
+  fi
+}
+
+report_unavailable() {
+  printf '%s\n' "$machine_disabled_status" >&2
+  if [[ -n "${WSL_INTEROP:-}" ]] && command -v powershell.exe >/dev/null; then
+    powershell.exe -NoProfile -NonInteractive -Command \
+      '(New-Object -ComObject Wscript.Shell).Popup("The private Machine could not recover. Keep this entrance and tell Engineering that the Machine did not start.", 0, "Public Situation Machine", 48)' >/dev/null
+  fi
+}
+
+install_machine() {
+  local revision release unit_dir next_link current_link previous
+  revision=$(build)
+  if [[ -n "$(git -C "$machine_checkout" status --porcelain)" ]]; then
+    printf '%s\n' "Install a clean, exact Engineering candidate." >&2
+    return 1
+  fi
+  database_settings
+  if [[ "$machine_env" != "$machine_config/environment" ]]; then
+    printf '%s\n' "Install from the standing private environment file in $machine_config." >&2
+    return 1
+  fi
+  release="$machine_data/releases/$revision"
+  unit_dir="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
+  mkdir -p -- "$machine_data/releases" "$unit_dir"
+  if [[ ! -d "$release/.git" ]]; then
+    git clone --quiet --no-local --no-checkout "$machine_checkout" "$release"
+    git -C "$release" checkout --quiet --detach "$revision"
+  fi
+  (
+    cd -- "$release"
+    scripts/codex-development setup
+    PSM_COMPOSITION_FIXTURE_DB="$PSM_DEV_DATABASE" MIX_ENV=dev mix run -e '{:ok, _snapshot} = PublicSituationMachineTurnZero.Architecture.Composition.install_local_fixture()'
+  )
+  next_link="$machine_data/current.$$.link"
+  current_link="$machine_data/current"
+  previous=$(readlink -- "$current_link" || :)
+  ln -s -- "$release" "$next_link"
+  mv -Tf -- "$next_link" "$current_link"
+  cat > "$unit_dir/$machine_service" <<UNIT
+[Unit]
+Description=Public Situation Machine private appliance
+StartLimitIntervalSec=120
+
+[Service]
+Type=simple
+WorkingDirectory=$current_link
+ExecStart=$current_link/scripts/psm-machine serve
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
+UNIT
+  systemctl --user daemon-reload
+  systemctl --user enable "$machine_service"
+  if ! systemctl --user restart "$machine_service" || ! await_ready "$revision"; then
+    if [[ -n "$previous" ]]; then
+      ln -s -- "$previous" "$next_link"
+      mv -Tf -- "$next_link" "$current_link"
+      systemctl --user restart "$machine_service"
+    fi
+    printf '%s\n' "The new Machine did not report its exact build as ready." >&2
+    return 1
+  fi
+  printf 'Machine ready at %s\n' "$machine_address"
+  if [[ -n "${WSL_DISTRO_NAME:-}" ]] && command -v powershell.exe >/dev/null; then
+    install_shortcut "$current_link/scripts/psm-machine"
+  fi
+}
+
+install_shortcut() {
+  PSM_MACHINE_LINK_DISTRO="$WSL_DISTRO_NAME" PSM_MACHINE_LINK_LAUNCHER="$1" \
+    WSLENV="${WSLENV:+$WSLENV:}PSM_MACHINE_LINK_DISTRO/w:PSM_MACHINE_LINK_LAUNCHER/w" \
+    powershell.exe -NoProfile -NonInteractive -Command '
+      $ErrorActionPreference = "Stop"
+      $desktop = [Environment]::GetFolderPath("Desktop")
+      $shell = New-Object -ComObject WScript.Shell
+      $shortcut = $shell.CreateShortcut((Join-Path $desktop "Public Situation Machine.lnk"))
+      $shortcut.TargetPath = Join-Path $env:WINDIR "System32/wsl.exe"
+      $shortcut.WorkingDirectory = $env:USERPROFILE
+      $parts = @("--distribution", $env:PSM_MACHINE_LINK_DISTRO, "--cd", "~", "--exec",
+                 $env:PSM_MACHINE_LINK_LAUNCHER, "recover")
+      $shortcut.Arguments = (($parts | ForEach-Object {
+        if ($_ -match "\s") { [char]34 + $_ + [char]34 } else { $_ }
+      }) -join " ")
+      $shortcut.WindowStyle = 1
+      $shortcut.Description = "Come aboard or recover the one private Public Situation Machine"
+      $shortcut.Save()
+      Write-Output "Public Situation Machine shortcut available on the desktop."
+    '
+}
+
+case "${1:-recover}" in
+  serve)
+    database_settings
+    cd -- "$machine_checkout"
+    export PSM_MACHINE_DB="$PSM_DEV_DATABASE" PSM_COMPOSITION_FIXTURE_DB="$PSM_DEV_DATABASE"
+    export PSM_APPLIANCE_BUILD="$(build)" PORT=4310
+    exec scripts/codex-development start
+    ;;
+  install) install_machine ;;
+  status) ready "$(build)" && printf '%s\n' "$machine_address" ;;
+  recover)
+    wanted=$(build)
+    if ! ready "$wanted"; then
+      systemctl --user reset-failed "$machine_service" >/dev/null 2>&1 || :
+      if ! systemctl --user start "$machine_service" || ! await_ready "$wanted"; then
+        if ! systemctl --user restart "$machine_service" || ! await_ready "$wanted"; then
+          report_unavailable
+          exit 1
+        fi
+      fi
+    fi
+    open_machine
+    ;;
+  *) printf 'Usage: %s {recover|status|install|serve}\n' "$0" >&2; exit 2 ;;
+esac
