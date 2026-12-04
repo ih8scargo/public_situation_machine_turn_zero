@@ -193,6 +193,60 @@ async function inheritedConsequence(page,press,reference) {
   return held;
 }
 
+async function recoverReturnBearing(page,press,standing) {
+  await select(page,press,"seat-cup-collar-sailcloth");
+  const matched = await at(page,"seat-cup-collar-sailcloth","tf");
+  await press("#seventeenth-b-plan");
+  const bearing = matched.locator("#seventeenth-b-return-bearing");
+  const line = bearing.locator('[data-return-part="rail"][data-world-bearing]').first();
+  assert.equal(await bearing.getAttribute("data-turn"),standing.turn);
+  assert.equal(await bearing.getAttribute("data-term"),standing.term);
+  const signedPath = JSON.parse(await line.getAttribute("data-world"));
+  const world = JSON.parse(await line.getAttribute("data-world-bearing"));
+  const projected = JSON.parse(await line.getAttribute("data-regarded-bearing"));
+  const address = await matched.getAttribute("data-reference");
+  const old = await matched.getAttribute("data-basis");
+  const inheritedResidual = JSON.parse(await bearing.getAttribute("data-native-needle-residual"));
+  assert.ok(Math.hypot(...inheritedResidual) > .7);
+  assert.equal(world[0],1);
+  assert.equal(projected[0],-1);
+  await press("#seventeenth-b-axis-lineOnly");
+  assert.equal(await bearing.getAttribute("data-axis"),"lineOnly");
+  assert.equal(await bearing.locator('[data-return-part="reciprocal-candidate"]').count(),0);
+  assert.match(await page.locator(readback).textContent(),/same finite line admits different Needle directions/);
+  await press("#seventeenth-b-axis-signedReference");
+  assert.equal(await bearing.getAttribute("data-axis"),"signedReference");
+  assert.ok(Number(await bearing.getAttribute("data-inverse-residual")) < 1e-8);
+  await press("#seventeenth-b-axis-centerAndLine");
+  assert.equal(await bearing.getAttribute("data-axis"),"centerAndLine");
+  assert.match(await page.locator(readback).textContent(),/candidate direction \(0, 1, 0\).*upper mark sign 1/);
+  await press("#seventeenth-b-axis-signedReference");
+  await cross(page,press,"/machine");
+  const reciprocal = await at(page,"seat-cup-collar-sailcloth","ft","plan");
+  assert.equal(await reciprocal.getAttribute("data-reference"),address);
+  assert.equal(await reciprocal.getAttribute("data-basis"),old);
+  const retained = reciprocal.locator("#seventeenth-b-return-bearing");
+  const returnLine = retained.locator('[data-return-part="rail"][data-world-bearing]').first();
+  assert.deepEqual(JSON.parse(await returnLine.getAttribute("data-world")),signedPath);
+  assert.deepEqual(JSON.parse(await returnLine.getAttribute("data-world-bearing")),world);
+  assert.deepEqual(JSON.parse(await returnLine.getAttribute("data-regarded-bearing")),
+    [-projected[0] || 0,projected[1],-projected[2] || 0]);
+  assert.deepEqual(JSON.parse(await retained.getAttribute("data-native-needle-residual")),inheritedResidual);
+  await cross(page,press,"/machine/tf");
+  await at(page,"seat-cup-collar-sailcloth","tf","plan");
+  await select(page,press,"needle-centers");
+  const needle = await at(page,"needle-centers","tf");
+  assert.equal(await needle.getAttribute("data-basis"),old);
+  await needle.locator('[data-return-part="retained-needle"][data-world-bearing]').first().waitFor();
+  assert.match(await page.locator(readback).textContent(),
+    /finite shaft misses the lower rear Sounding Cup center by 2\.408672 extents/);
+  assert.match(await page.locator(readback).textContent(),
+    /Retained Collar glyph.*36\.699225°/);
+  assert.match(await page.locator(readback).textContent(),/direction residual 0 and endpoint residual 0/);
+  assert.match(await page.locator(readback).textContent(),/monitor issuing center.*separation 2\.753943 extents/);
+  assert.match(await page.locator(readback).textContent(),/retained TURN carries no signed Collar Purchase angle/);
+}
+
 async function retainedAddress(page,press) {
   await press("#fourteenth-pull");
   await press("#fourteenth-ground");

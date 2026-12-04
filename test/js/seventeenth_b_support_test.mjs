@@ -6,7 +6,7 @@ import originalSurvey from "../../docs/architecture/inspectioning/mixing-chamber
 import joints from "../../docs/architecture/inspectioning/machine-atlas/third/joints-witness.json" with {type:"json"};
 import {composeSeventeenthBAtRest} from "../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-at-rest.mjs";
 import {
-  composeSeventeenthBSupport,retainedSailCloth,SUPPORT_PREDECESSOR,
+  composeSeventeenthBSupport,measureSeventeenthBReturnBearing,retainedSailCloth,SUPPORT_PREDECESSOR,
 } from "../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs";
 
 const abs=(found,expected,tolerance=1e-9)=>assert.ok(Math.abs(found-expected)<tolerance,
@@ -155,7 +155,100 @@ test("17B-14 · Plate E carries accessible signed source geometry and measured l
   const plate=await readFile(new URL("../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-plate-e.svg",import.meta.url),"utf8");
   assert.match(plate,/role="img" aria-labelledby="title desc"/);
   assert.match(plate,/archived curved Sail Cloth has 32 faces/);
+  assert.match(plate,/View A · lower rail and reciprocal Bearing/);
+  assert.match(plate,/View B · same signed references/);
+  assert.match(plate,/2.408671833 extents/);
   assert.match(plate,/YELLOW/);
   assert.match(plate,new RegExp(SUPPORT_PREDECESSOR));
   assert.doesNotMatch(plate,/undefined|NaN|Infinity/);
+});
+
+test("17B Needle and Cloth · the numbered mounting rail leaves roll free but the counterpart fixes its UP sign",()=>{
+  const {rail,axisOffers,reversal,centers}=model.returnBearing;
+  assert.deepEqual(rail.acquisitions,["Cloth /1","Cloth /3"]);
+  assert.deepEqual(rail.upperAcquisitions,["Cloth /2","Cloth /4"]);
+  point(rail.from,[2.52,1.81,-3.49]);
+  point(rail.midpoint,[3,1.81,-3.49]);
+  point(rail.toward,[3.48,1.81,-3.49]);
+  point(rail.direction,[1,0,0]);
+  abs(rail.length,.96);
+  assert.equal(axisOffers.lineOnly.rollFixed,false);
+  assert.deepEqual(axisOffers.lineOnly.rollAlternatives,[[0,0,1],[0,0,-1]]);
+  point(centers.rear,[3,1.81,-3.69]);
+  point(axisOffers.centerAndLine.upperMidpoint,[3,2.03,-3.49]);
+  abs(axisOffers.centerAndLine.distance,.20);
+  assert.equal(axisOffers.centerAndLine.rollFixed,true);
+  assert.equal(axisOffers.centerAndLine.upperCheck,1);
+  assert.deepEqual(axisOffers.centerAndLine.candidateNeedle,[0,1,0]);
+  assert.equal(reversal.switchedRailUpperCheck,-1);
+  assert.equal(reversal.reflectedDeterminant,-1);
+  const frame=composeSeventeenthBAtRest();
+  const cloth=model.things.cloth;
+  assert.throws(()=>measureSeventeenthBReturnBearing(frame,{...cloth,archivedPurchases:[...cloth.archivedPurchases].reverse()},model.needle),
+    /acquisition order/);
+  assert.throws(()=>measureSeventeenthBReturnBearing(frame,{...cloth,registeredCup:centers.lowerRailMidpoint},model.needle),
+    /lower rear center/);
+  assert.throws(()=>measureSeventeenthBReturnBearing(frame,cloth,{...model.needle,issuance:centers.rear}),
+    /separate optical issuance/);
+});
+
+test("17B Needle and Cloth · center-bearing recovers direction and retains both old and new native physical misses",()=>{
+  const {needle,axisOffers,centers}=model.returnBearing;
+  point(needle.nativeAxis,[0,1,0]);
+  abs(axisOffers.centerAndLine.angleToNative,0);
+  abs(axisOffers.signedReference.inverseResidual,0);
+  assert.equal(axisOffers.signedReference.determinant,1);
+  assert.equal(axisOffers.signedReference.reciprocalDeterminant,1);
+  assert.deepEqual(needle.nativeShaft,[[2.3,1.2,-1.4],[2.3,1.55,-1.4]]);
+  point(needle.incidences.rearCenter.finite,[2.3,1.55,-1.4]);
+  abs(needle.incidences.rearCenter.distance,2.3945980873624704);
+  abs(needle.incidences.rearCenter.finiteDistance,2.4086718331894033);
+  assert.equal(needle.incidences.rearCenter.incident,false);
+  abs(needle.incidences.rail.angle,90);
+  abs(needle.incidences.rail.skewDistance,2.09);
+  abs(needle.incidences.rail.finiteDistance,2.117569361319718);
+  assert.ok(needle.incidences.rail.railParameter<0 && needle.incidences.rail.needleParameter>1);
+  point(needle.oldResidual,[.7,.3125,-.3125]);
+  point(needle.twoPlaneMiss,[.7,.625,0]);
+  point(centers.issuing,[3,2.4,-1]);
+  point(centers.issuingFromRear,[0,.59,2.69]);
+  abs(centers.issuingDistance,2.753942628);
+  point(centers.table,[6,3,-2]);
+  point(centers.camera,[6,6,-2]);
+  abs(needle.opticalCounterpart.angleToNative,21.014096323205454);
+  abs(needle.opticalCounterpart.centeredVerticalAxisMiss,.806225774829855);
+  point(needle.opticalCounterpart.nativePlane.point,[3,3.441269841269841,-1.4]);
+});
+
+test("17B Needle and Cloth · the exact Collar glyph returns independently through both signed charts",()=>{
+  const record=model.returnBearing;
+  const {glyph,retainedPose,comparison}=record.collar;
+  point(glyph.localA,[-.5345224838248479,.8017837257372732,-.2672612419124259]);
+  point(glyph.localB,[.5345224838248479,.8017837257372732,.2672612419124259]);
+  point(glyph.fromA,glyph.direction);
+  point(glyph.fromB,glyph.direction);
+  glyph.path.forEach((p,i)=>{point(glyph.pointsFromA[i],p);point(glyph.pointsFromB[i],p);});
+  assert.ok(glyph.directionInverseResidual<1e-12 && glyph.pointInverseResidual<1e-12);
+  abs(glyph.signedAxialPitch,-18.43494882292211);
+  abs(glyph.angleToNeedle,36.69922520048988);
+  abs(comparison.projectedSignedPitch,-21.014096323205454);
+  abs(comparison.historicalSignedPurchase,35);
+  assert.equal(retainedPose.explicitPurchaseAngle,null);
+  assert.equal(record.receipt,null);
+  assert.deepEqual(record.originatingPITTONING,model.things.traversalingCup.point);
+  const qualified={
+    term:"source-term/7",material:"material/7",source:"authored-string/7",turn:"particular-turn/2",revision:3,rezippered:true,
+    road:{predecessor:"source-term/6"},grounding:{appointment:{id:"appointed-origin/2"}},
+  };
+  const exactPose={...qualified,signedPurchase:{transfer:{particularPurchase:-12}}};
+  const retained=composeSeventeenthBSupport(undefined,{retainedStanding:{...qualified,collar:{retained:exactPose}}}).returnBearing;
+  assert.equal(retained.lineage.turn,"particular-turn/2");
+  assert.equal(retained.lineage.predecessor,"source-term/6");
+  assert.equal(retained.lineage.originatingPITTONING,"appointed-origin/2");
+  assert.equal(retained.collar.retainedPose.explicitPurchaseAngle,-12);
+  const otherTurn=composeSeventeenthBSupport(undefined,{retainedStanding:{...qualified,collar:{
+    retained:{...exactPose,turn:"elsewhere"},
+  }}}).returnBearing;
+  assert.equal(otherTurn.collar.retainedPose.explicitPurchaseAngle,null);
+  assert.equal(composeSeventeenthBSupport(undefined,{retainedStanding:{...qualified,rezippered:false}}).returnBearing.lineage,null);
 });

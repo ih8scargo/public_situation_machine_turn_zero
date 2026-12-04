@@ -3,7 +3,7 @@ import {readFile, writeFile} from "node:fs/promises";
 import {composeSeventeenthBSupport} from "./seventeenth-b-support.mjs";
 
 const model=composeSeventeenthBSupport();
-const {things,staging}=model;
+const {things,staging,returnBearing}=model;
 const format=n=>(Math.round(n*1e9)/1e9).toString().replace("-","−");
 const coordinate=point=>point.map(format).join(", ");
 const escape=value=>String(value).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll('"',"&quot;");
@@ -47,15 +47,35 @@ const figures=[
     [staging.seat.toward,"UP ONE plan"],
   ]),
 ];
+const reciprocalFigures=[
+  ["View A · lower rail and reciprocal Bearing",returnBearing.axisOffers.signedReference.basisA],
+  ["View B · same signed references",returnBearing.axisOffers.signedReference.basisB],
+].map(([label,basis])=>{
+  const center=returnBearing.axisOffers.centerAndLine.center;
+  const signed=point=>basis.map(axis=>axis.reduce((sum,value,i)=>sum+value*(point[i]-center[i]),0));
+  const projection=point=>{
+    const [u,v,n]=signed(point);
+    return [u+.40*n,-v+.10*n];
+  };
+  const layers=returnBearing.layers.filter(record=>!["sacral-through-cloth","optical-counterpart"].includes(record.id)).map(record=>
+    geometry(record.id,record.kind==="comparison"?"trial":record.kind,record.paths));
+  const markers=[
+    [center,"Lower rear center"],
+    [returnBearing.rail.from,"Cloth /1"],
+    [returnBearing.rail.toward,"Cloth /3"],
+    [returnBearing.needle.nativeShaft[1],"Native Needle"],
+  ];
+  return chart(label,projection,layers,markers);
+});
 
-function renderFigure(figure,index){
+function renderFigure(figure,index,box=[30+340*index,157,324,410]){
   const all=figure.layers.flatMap(item=>item.paths.flat()).map(figure.projection);
   const low=[0,1].map(i=>Math.min(...all.map(point=>point[i])));
   const high=[0,1].map(i=>Math.max(...all.map(point=>point[i])));
-  const x=30+340*index;
-  const scale=Math.min(245/Math.max(.05,high[0]-low[0]),320/Math.max(.05,high[1]-low[1]));
+  const [x,y,width,height]=box;
+  const scale=Math.min((width-79)/Math.max(.05,high[0]-low[0]),(height-90)/Math.max(.05,high[1]-low[1]));
   const map=vertex=>figure.projection(vertex).map((n,i)=>
-    (i===0?x+162:386)+(n-(high[i]+low[i])/2)*scale);
+    (i===0?x+width/2:y+height/2+24)+(n-(high[i]+low[i])/2)*scale);
   const lines=figure.layers.flatMap(record=>record.paths.map(path=>{
     const css=' class="'+record.style+'" data-constituent="'+escape(record.label)+'"';
     const desc="<title>"+escape(record.label)+" · "+escape(path.map(coordinate).join(" / "))+"</title>";
@@ -66,8 +86,8 @@ function renderFigure(figure,index){
     const [px,py]=map(point);
     return '<circle cx="'+px+'" cy="'+py+'" r="3" class="marker"/><text x="'+(px+7)+'" y="'+(py-6)+'" class="annotation">'+escape(label)+'</text>';
   });
-  return '<g role="group" aria-label="'+escape(figure.label)+'"><rect class="panel" x="'+x+'" y="157" width="324" height="410" rx="11"/>'+
-    '<text class="panel-title" x="'+(x+17)+'" y="189">'+escape(figure.label)+'</text>'+[...lines,...markers].join("\n")+'</g>';
+  return '<g role="group" aria-label="'+escape(figure.label)+'"><rect class="panel" x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" rx="11"/>'+
+    '<text class="panel-title" x="'+(x+17)+'" y="'+(y+32)+'">'+escape(figure.label)+'</text>'+[...lines,...markers].join("\n")+'</g>';
 }
 
 const narrative=[
@@ -75,14 +95,16 @@ const narrative=[
   "The four Cloth purchases and the trial Seat-back connector retain separate signed localities. Fitted attachment and load remain YELLOW.",
   "The surveyed under-Seat gross and selected free extents are .46720 and .35512 cubic extents.",
   "The UP-ONE seat-side material stands over the survey. The LONGHOUSE-side STAGING footprint retains its own plan locality.",
+  "The directed /1→/3 rail and off-rail center recover the signed +Y Needle Bearing. The lower rail alone leaves roll free.",
+  "The native finite Needle misses the lower rear center by 2.408671833 extents. The Collar glyph returns independently through both views.",
 ];
 const citations=references.map(([record,label],i)=>{
   const href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/"+record.revision+"/"+record.path+
     (record.fragment?"#"+record.fragment:"");
-  return '<a href="'+href+'"><text class="reference" x="31" y="'+(716+22*i)+'">'+escape(label)+'</text></a>';
+  return '<a href="'+href+'"><text class="reference" x="31" y="'+(1043+22*i)+'">'+escape(label)+'</text></a>';
 });
 
-const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 810" lang="en" role="img" aria-labelledby="title desc">
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 1140" lang="en" role="img" aria-labelledby="title desc">
 <title id="title">Plate E · Conjoint supporting and Holding architecture</title>
 <desc id="desc">${escape(narrative.join(" "))}</desc>
 <style>
@@ -96,7 +118,7 @@ const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 810" lang="
   .annotation { font-size:12px; paint-order:stroke fill; stroke:#101e30; stroke-width:3px; }
   .marker { fill:#f7cf7f; }
 </style>
-<rect class="background" width="1064" height="810"/>
+<rect class="background" width="1064" height="1140"/>
 <text class="title" x="30" y="58">Plate E · Conjoint supporting and Holding architecture</text>
 <text x="30" y="88">Seventeenth B · Signed common AT REST geometry and the differentiated material Standing</text>
 <g aria-label="Geometry legend">
@@ -105,8 +127,9 @@ const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 810" lang="
   <line class="trial" x1="290" x2="317" y1="125" y2="125"/><text x="326" y="129">Comparison</text>
   <line class="refusal" x1="480" x2="507" y1="125" y2="125"/><text x="516" y="129">Refusal</text>
 </g>
-${figures.map(renderFigure).join("\n")}
-${narrative.map((line,i)=>'<text x="30" y="'+(604+23*i)+'">'+escape(line)+'</text>').join("\n")}
+${figures.map((figure,index)=>renderFigure(figure,index)).join("\n")}
+${reciprocalFigures.map((figure,index)=>renderFigure(figure,index,[30+510*index,583,494,275])).join("\n")}
+${narrative.map((line,i)=>'<text x="30" y="'+(892+23*i)+'">'+escape(line)+'</text>').join("\n")}
 ${citations.join("\n")}
 </svg>
 `;

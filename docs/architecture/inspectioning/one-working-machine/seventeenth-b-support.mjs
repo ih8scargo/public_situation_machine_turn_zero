@@ -22,6 +22,8 @@ const refs=Object.freeze({
   namedCloth:cite("docs/architecture/constitutional-operationings/round-seven-appointmenting.txt","L358"),
   succession:cite(atlasRoot+"one-working-machine/seventeenth-succession.mjs"),
   impression:cite(atlasRoot+"one-working-machine/engineering-storybooking/follow-the-material/toward-next/specificationings.md","particular-contour-and-the-retained-occupied-joint"),
+  turnCollar:cite(atlasRoot+"one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-embodiment.mjs"),
+  turnExample:cite(atlasRoot+"one-working-machine/engineering-storybooking/follow-the-material/toward-next/specificationings.md","from-the-sounding-cup-toward-the-janusite-collar"),
 });
 const epsilon=1e-9;
 const up=[0,1,0];
@@ -35,6 +37,8 @@ const unit=a=>scale(a,1/size(a));
 const norm=(a,b)=>size(sub(a,b));
 const cross=([x,y,z],[a,b,c])=>[y*c-z*b,z*a-x*c,x*b-y*a];
 const same=(a,b)=>point(a)&&point(b)&&norm(a,b)<=epsilon;
+const degrees=radians=>radians*180/Math.PI;
+const angle=(a,b)=>degrees(Math.acos(Math.max(-1,Math.min(1,dot(a,b)))));
 const close=path=>[...path,path[0]];
 const midpoint=(a,b)=>scale(add(a,b),.5);
 const native=id=>atlas.things.find(item=>item.id===id);
@@ -214,18 +218,183 @@ function onwardFor(staging) {
     support:null,thresholdFit:null,relinquishment:null};
 }
 
+function nearestOnLine(p,from,toward) {
+  const axis=sub(toward,from);
+  const t=dot(sub(p,from),axis)/dot(axis,axis);
+  const location=add(from,scale(axis,t));
+  const finite=add(from,scale(axis,Math.max(0,Math.min(1,t))));
+  return {location,finite,t,distance:norm(p,location),finiteDistance:norm(p,finite)};
+}
+
+function retainedTurn(standing,frame) {
+  if (standing?.rezippered !== true || !["turn","term","source","material"].every(key=>
+    typeof standing[key] === "string" && standing[key].length) || !Number.isSafeInteger(standing.revision)) return null;
+  const appointment=standing.grounding?.appointment;
+  const retained=standing.collar?.retained;
+  const exact=retained && ["turn","term","source","material","revision"].every(key=>retained[key]===standing[key]);
+  const purchase=retained?.signedPurchase?.transfer?.particularPurchase ?? retained?.signedPurchase;
+  return {turn:standing.turn,term:standing.term,source:standing.source,material:standing.material,
+    revision:standing.revision,predecessor:standing.road?.predecessor ?? null,
+    turnAddress:standing.seventeenth?.pin?.turnAddress ?? null,
+    originatingPITTONING:appointment?.id ?? null,
+    matchesViewingPITTONING:appointment?.id && frame.groundward?.id ? appointment.id===frame.groundward.id : null,
+    sourceCollarPose:exact && Number.isFinite(purchase) ? purchase : null,receipt:standing.receipt ?? null};
+}
+
+/** Reconstruct one signed RETURN chart without repositioning any native constituent. */
+export function measureSeventeenthBReturnBearing(frame,cloth,needle,retainedStanding=null) {
+  const marks=cloth.archivedPurchases;
+  const exactMarks=marks?.length===4 && marks.every(({id,point},index)=>
+    id==="Cloth /"+(index+1) && same(point,convergence.geometry.cloth.four_points[index]));
+  if (!exactMarks || !same(cloth.registeredCup,fountain.voice.rear) ||
+      !same(frame.origin.sacral,fountain.body.sacral) || !same(needle.issuance,VAMP_SOURCES.cross.center)) {
+    throw new RangeError("Retain the authored acquisition order, lower rear center, originating PITTONING and separate optical issuance.");
+  }
+  const [lowerLeft,upperLeft,lowerRight,upperRight]=marks;
+  const a=lowerLeft.point, b=lowerRight.point;
+  const origin=cloth.registeredCup;
+  const railMidpoint=midpoint(a,b);
+  const upperMidpoint=midpoint(upperLeft.point,upperRight.point);
+  const u=unit(sub(b,a));
+  const depth=sub(railMidpoint,origin);
+  const w=unit(sub(depth,scale(u,dot(depth,u))));
+  const v=unit(cross(w,u));
+  const upper=unit(sub(upperMidpoint,railMidpoint));
+  const nativeShaft=native("needle").paths[0];
+  const [n0,n1]=nativeShaft;
+  const needleAxis=unit(sub(n1,n0));
+  const shaftLength=norm(n0,n1);
+  const centered=[add(origin,scale(v,-shaftLength/2)),add(origin,scale(v,shaftLength/2))];
+  const centerMiss=nearestOnLine(origin,n0,n1);
+  const mountingMidpointMiss=nearestOnLine(railMidpoint,n0,n1);
+  // For these perpendicular native axes the unique unrestricted approach uses the needle's Y and
+  // the rail's X. The two signed parameters also show why this approach lies beyond both segments.
+  const railOnShaft=nearestOnLine(railMidpoint,n0,n1);
+  const shaftOnRail=nearestOnLine(n0,a,b);
+  const skewDistance=norm(railOnShaft.location,shaftOnRail.location);
+  const finiteRailDistance=norm(railOnShaft.finite,shaftOnRail.finite);
+  const collar=native("collar");
+  const [c0,c1]=collar.paths[0];
+  const recordedGlyph=unit(sub(c1,c0));
+  const signedLocal=(basis,direction)=>basis.map(axis=>dot(axis,direction)||0);
+  const restore=(basis,local)=>basis.reduce((p,axis,index)=>add(p,scale(axis,local[index])),[0,0,0]);
+  const approachA=[u,v,w];
+  const approachB=[scale(u,-1),v,scale(w,-1)];
+  const glyphA=signedLocal(approachA,recordedGlyph);
+  const glyphB=signedLocal(approachB,recordedGlyph);
+  const glyphFromA=restore(approachA,glyphA);
+  const glyphFromB=restore(approachB,glyphB);
+  const returnGlyph=(basis)=>[c0,c1].map(p=>add(origin,restore(basis,signedLocal(basis,sub(p,origin)))));
+  const glyphPointsA=returnGlyph(approachA);
+  const glyphPointsB=returnGlyph(approachB);
+  const localA=signedLocal(approachA,needleAxis);
+  const localB=signedLocal(approachB,needleAxis);
+  const fromA=restore(approachA,localA);
+  const fromB=restore(approachB,localB);
+  const poseTurn=retainedTurn(retainedStanding,frame);
+  const rewind=scale(v,-1).map(n=>n||0);
+  const reflectedDeterminant=dot(cross(scale(u,-1),v),w);
+  const collarFromSacral=cloth.sourceAxis;
+  const sourceAngle=degrees(Math.atan2(collarFromSacral.direction[2],collarFromSacral.direction[1]));
+  const galleryAngle=degrees(Math.atan2(glyphA[2],glyphA[1]));
+  const historicA=10*Math.PI/180;
+  const historicalCup=[Math.sin(historicA),0,Math.cos(historicA)];
+  const historicalApproach=[Math.SQRT1_2,0,Math.SQRT1_2];
+  const uRotation=degrees(Math.atan2(dot(cross(historicalCup,historicalApproach),v),dot(historicalCup,historicalApproach)));
+  const opticalCenter=needle.issuance;
+  const opticalBearing=collarFromSacral.direction;
+  const opticalRayAtNativePlane=(n0[2]-opticalCenter[2])/opticalBearing[2];
+  const opticalAtNativePlane=add(opticalCenter,scale(opticalBearing,opticalRayAtNativePlane));
+  const opticalCandidate={center:opticalCenter,direction:opticalBearing,
+    localA:signedLocal(approachA,opticalBearing),localB:signedLocal(approachB,opticalBearing),
+    inferredSpan:[add(opticalCenter,scale(opticalBearing,-shaftLength/2)),add(opticalCenter,scale(opticalBearing,shaftLength/2))],
+    nativePlane:{point:opticalAtNativePlane,address:opticalRayAtNativePlane,
+      nearestFiniteShaft:nearestOnLine(opticalAtNativePlane,n0,n1).finite,
+      finiteMiss:nearestOnLine(opticalAtNativePlane,n0,n1).finiteDistance},
+    angleToNative:angle(opticalBearing,needleAxis),
+    centeredVerticalAxisMiss:nearestOnLine(opticalCenter,n0,n1).distance,
+    scope:"Comparative direction carried to the separate optical issuing center."};
+  const causes=[
+    layer("rail","native",[[a,railMidpoint,b],[upperLeft.point,upperRight.point]]),
+    layer("rear-center","native",[[origin]]),
+    layer("rail-to-center","derived",[[railMidpoint,origin]]),
+    layer("reciprocal-candidate","comparison",[centered]),
+    layer("retained-needle","native",[nativeShaft]),
+    layer("native-center-miss","refusal",[[origin,centerMiss.finite]]),
+    layer("retained-collar","native",[collar.paths[0]]),
+    layer("sacral-through-cloth","comparison",[[collarFromSacral.from,collarFromSacral.toward]]),
+    layer("optical-counterpart","comparison",[opticalCandidate.inferredSpan]),
+  ];
+  return {
+    source:refs.cloth,
+    authority:"Regarding only · finite analysis and exact readback",
+    appointment:"THIS ONE QUILLING STITCHING NEEDLE stands directly THROUGH the center. The Collar registers its particular Purchase angle. The Sail Cloth affords the reciprocal Bearing TOWARD the next TURN.",
+    originatingPITTONING:frame.origin.sacral,
+    lineage:poseTurn,
+    centers:{rear:origin,lowerRailMidpoint:railMidpoint,clothChord:cloth.chordCenter,
+      issuing:opticalCenter,table:needle.table,tableSurface:needle.surface,camera:needle.camera,
+      issuingFromRear:sub(opticalCenter,origin),issuingDistance:norm(opticalCenter,origin)},
+    rail:{id:"sail-cloth:acquisitions/1-to-3",acquisitions:[lowerLeft.id,lowerRight.id],
+      upperAcquisitions:[upperLeft.id,upperRight.id],from:a,midpoint:railMidpoint,
+      toward:b,direction:u,length:norm(a,b),source:refs.cloth,paths:[[a,railMidpoint,b]]},
+    axisOffers:{
+      lineOnly:{axis:u,rollFixed:false,rollAlternatives:[w,scale(w,-1).map(n=>n||0)],
+        reasoning:"Both signed quarter-turn directions keep the same finite rail and its two acquired endpoints."},
+      centerAndLine:{center:origin,upperMidpoint,distance:norm(origin,railMidpoint),rollFixed:true,
+        upperCheck:dot(v,upper),candidateNeedle:v,angleToNative:angle(v,needleAxis),
+        scope:"Directed rail and off-rail center fix the signed comparison frame. The upper acquisitions independently fix the UP sign."},
+      signedReference:{basisA:approachA,basisB:approachB,forward:localA,reciprocal:localB,
+        fromForward:fromA,fromReciprocal:fromB,determinant:dot(cross(...approachA.slice(0,2)),w),
+        reciprocalDeterminant:dot(cross(...approachB.slice(0,2)),approachB[2]),
+        inverseResidual:Math.max(norm(fromA,needleAxis),norm(fromB,needleAxis))},
+    },
+    needle:{id:needle.id,nativeAxis:needleAxis,nativeShaft,oldResidual:needle.nativeResidual,
+      twoPlaneMiss:needle.hereHereIncidence.issuanceMiss,candidateShaft:centered,
+      opticalCounterpart:opticalCandidate,incidences:{
+        rearCenter:{...centerMiss,nativeLocal:signedLocal(approachA,sub(needle.anchor,origin)),incident:centerMiss.finiteDistance<=epsilon},
+        mountingMidpoint:mountingMidpointMiss,
+        rail:{skewDistance,finiteDistance:finiteRailDistance,railParameter:shaftOnRail.t,needleParameter:railOnShaft.t,
+          angle:angle(u,needleAxis),incident:finiteRailDistance<=epsilon},
+      }},
+    collar:{
+      retainedPose:{native:collar.anchor,shaft:c0,physicalMount:null,explicitPurchaseAngle:poseTurn?.sourceCollarPose ?? null,
+        turn:poseTurn,source:refs.turnCollar},
+      glyph:{path:[c0,c1],direction:recordedGlyph,localA:glyphA,localB:glyphB,angleToNeedle:angle(recordedGlyph,needleAxis),
+        fromA:glyphFromA,fromB:glyphFromB,pointsFromA:glyphPointsA,pointsFromB:glyphPointsB,
+        directionInverseResidual:Math.max(norm(glyphFromA,recordedGlyph),norm(glyphFromB,recordedGlyph)),
+        pointInverseResidual:Math.max(...[glyphPointsA,glyphPointsB].flatMap(points=>
+          points.map((p,i)=>norm(p,collar.paths[0][i])))),
+        signedAxialPitch:galleryAngle,locality:signedLocal(approachA,sub(collar.anchor,origin)),source:refs.joints},
+      comparison:{sacral:collarFromSacral,projectedSignedPitch:sourceAngle,
+        historicalSignedPurchase:uRotation,retainedExample:"AMBER · historical authored comparison",source:refs.turnExample,
+        scope:"The historical Collar glyph and earlier signed Purchase have differentiated measured offices."},
+    },
+    reversal:{
+      orderedRailRetained:dot(u,unit(sub(b,a))),
+      switchedRailUpperCheck:dot(rewind,upper),
+      switchedRailNeedleDirection:rewind,
+      reflectedDeterminant,
+      connection:null,
+    },
+    layers:causes,
+    standing:"The signed Sail Cloth frame recovers the Needle Bearing. Native Needle stock still misses the identified center, and the retained particular Collar Purchase keeps its own source.",
+    receipt:null,
+  };
+}
+
 const reading=(name,value,unit="extent")=>({name,value,unit});
 
 const station=(id,name,point,source,standing,layers,type)=>({
   id,name,title:name,point,source,standing,layers,paths:layers.flatMap(entry=>entry.paths),type,
 });
 
-export function composeSeventeenthBSupport(frame=composeSeventeenthBAtRest()) {
+export function composeSeventeenthBSupport(frame=composeSeventeenthBAtRest(),{retainedStanding=null}={}) {
   const cloth=retainedSailCloth();
   const things=supportThings(frame,cloth);
   const staging=stagingFor(frame,things);
   const wall=wallFor(frame);
   const needle=needleFor(frame);
+  const returnBearing=measureSeventeenthBReturnBearing(frame,cloth,needle,retainedStanding);
   const onward=onwardFor(staging);
   const stages=[
     station("seat-cup-collar-sailcloth","Seat, Cup, Collar and Sail Cloth",things.seat.datum,refs.cloth,
@@ -306,6 +475,9 @@ export function composeSeventeenthBSupport(frame=composeSeventeenthBAtRest()) {
     {id:"parallel-optical-axes",subject:"needle-centers",source:refs.succession,
       things:["needle","table-camera"],value:needle.physicalAxis.perpendicularOffset,
       statement:"The Needle and Camera axes share a vertical direction with opposite senses and separate centers."},
+    {id:"acquisition-line-and-needle",subject:"needle-centers",source:refs.cloth,
+      things:["cup","collar","needle","sail"],value:returnBearing.axisOffers.centerAndLine.candidateNeedle,
+      statement:"The directed lower acquisitions and off-rail Sounding Cup recover the Needle Bearing with the independent upper sign."},
   ];
   const measurements = {
     "seat-cup-collar-sailcloth":[
@@ -313,6 +485,7 @@ export function composeSeventeenthBSupport(frame=composeSeventeenthBAtRest()) {
       reading("Sail Cloth width, height and rear depth",[cloth.width,cloth.height,cloth.rearDepth]),
       reading("Inherited Seat-back connector",cloth.originalConnector.length),
       reading("Signed Collar-to-Tube comparison",things.collar.earlierDownstream.signedIncidence,""),
+      reading("Mounting-line midpoint to lower rear center",returnBearing.axisOffers.centerAndLine.distance),
     ],
     "staging-over-mixing":[
       reading("Cushioning UP-ONE terminal above the survey",staging.comparison.upOverYGap),
@@ -331,6 +504,8 @@ export function composeSeventeenthBSupport(frame=composeSeventeenthBAtRest()) {
       reading("TWO-plane issuing miss",needle.hereHereIncidence.issuanceMiss),
       reading("Needle and invariant Camera axes separation",needle.physicalAxis.perpendicularOffset),
       reading("Table-chart radial comparison",needle.properChartComparison.tableRadial),
+      reading("Native Needle closest finite distance from the lower rear center",returnBearing.needle.incidences.rearCenter.finiteDistance),
+      reading("Native Collar glyph angle to the Needle",returnBearing.collar.glyph.angleToNeedle,"degrees"),
     ],
     "onward-stage":[
       reading("Native low Floor-to-Door displacement",onward.gallery.displacement),
@@ -339,9 +514,12 @@ export function composeSeventeenthBSupport(frame=composeSeventeenthBAtRest()) {
       reading("Native Ribbon station 24 margin",things.pan.nativeRefusal.margin),
     ],
   };
-  const readable=stages.map(item=>({...item,measurements:measurements[item.id]}));
+  const reciprocalSubjects=["seat-cup-collar-sailcloth","needle-centers"];
+  const readable=stages.map(item=>({...item,measurements:measurements[item.id],
+    ...(reciprocalSubjects.includes(item.id)?{returnBearing}:{}),
+  }));
   return {
-    revision:SUPPORT_PREDECESSOR,frame:frame.identity,things,staging,wall,needle,onward,joints:remaining,discoveries,
+    revision:SUPPORT_PREDECESSOR,frame:frame.identity,things,staging,wall,needle,onward,returnBearing,joints:remaining,discoveries,
     stations:readable,paths:readable.map(({id,type,paths})=>({id,type,paths})),
     authority:{regarding:true,fitted:false,acquisition:null,receipt:null},
   };

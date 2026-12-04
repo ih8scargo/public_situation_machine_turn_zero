@@ -34,3 +34,17 @@
 .seventeenth-b-controls [aria-pressed="true"] { color:#ffdb9c; text-decoration-thickness:2px; }
 #seventeenth-b-other-subjects { border-block:1px solid #537971; padding-block:.6rem; }
 #seventeenth-b-other-subjects summary { cursor:pointer; }
+.seventeenth-b-return-trace {
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  vector-effect:non-scaling-stroke;
+  pointer-events:none;
+  stroke:#ffe5a8;
+  stroke-width:2.3;
+}
+.seventeenth-b-return-trace.native,
+.seventeenth-b-return-trace.retained { stroke:#b5ecd3; }
+.seventeenth-b-return-trace.refusal { stroke:#f3a6a9; stroke-dasharray:4 3; }
+.seventeenth-b-return-trace.candidate,
+.seventeenth-b-return-trace.comparison { stroke:#c5d8f4; stroke-dasharray:6 3; }

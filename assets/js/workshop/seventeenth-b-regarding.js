@@ -6,6 +6,11 @@ const SVG = "http://www.w3.org/2000/svg"
 const reader = "seventeenth-b-regarding"
 const repository = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/"
 const titles = {plan:"Plan",elevation:"Elevation",section:"Perpendicular Sectioning"}
+const axisTitles = {
+  lineOnly:"Mounting acquisition line",
+  centerAndLine:"Sounding Cup center and mounting line",
+  signedReference:"Retained signed Needle Bearing",
+}
 const connectedCards = {
   originating:["seated-pittoning","unit-volume"], groundward:["groundward"], seat:["seat-cup-collar-sailcloth","unit-volume"],
   cup:["seat-cup-collar-sailcloth"], collar:["seat-cup-collar-sailcloth"], cushioning:["cushioning","material-seat"],
@@ -93,8 +98,8 @@ function counterparts(role,record) {
   })
 }
 
-function allSubjects(model) {
-  const support = composeSeventeenthBSupport(model)
+function allSubjects(model,retainedStanding = null) {
+  const support = composeSeventeenthBSupport(model,{retainedStanding})
   return new Map([...model.subjects,...support.stations].map(subject => [subject.id,subject]))
 }
 function worldPaths(item) {
@@ -119,7 +124,8 @@ function focusHome(owner,id = null) {
 function freezePreferences(value,role) {
   const fallback = role === "tf" ? "elevation" : "plan"
   return {view:views.includes(value?.view) ? value.view : fallback,
-    comparison:value?.comparison === true,detail:value?.detail === true}
+    comparison:value?.comparison === true,detail:value?.detail === true,
+    returnAxis:Object.hasOwn(axisTitles,value?.returnAxis) ? value.returnAxis : "signedReference"}
 }
 
 function ellipseProjection(perspective,referencePaths,centered) {
@@ -132,6 +138,15 @@ function ellipseProjection(perspective,referencePaths,centered) {
     const [u,v] = perspective.signed(point)
     return [300+(u-center[0])*ratio,300-(v-center[1])*ratio]
   }
+}
+
+function finiteBearing(path) {
+  if (!Array.isArray(path) || path.length < 2) return null
+  const from = path[0]
+  const toward = path.at(-1)
+  const delta = toward.map((value,index)=>value-from[index])
+  const length = Math.hypot(...delta)
+  return length > 0 ? {from,toward,length,direction:delta.map(value=>value/length)} : null
 }
 
 function line(layer,paths,project,attrs) {
@@ -175,7 +190,10 @@ export const seventeenthBRegarding = {
     const baseline = appointment ? composeSeventeenthBAtRest({appointment}) : this.reciprocalBase
     const active = this.reciprocal.comparison
       ? composeSeventeenthBAtRest({appointment,deformation:particularDeformation}) : baseline
-    return {baseline,active,subjects:appointment ? allSubjects(baseline) : this.reciprocalSubjects}
+    const material = this.app.querySelector("#machine-material-state")?.dataset.state
+    const retainedStanding = material ? JSON.parse(material)?.standing : null
+    const subjects = appointment || retainedStanding ? allSubjects(baseline,retainedStanding) : this.reciprocalSubjects
+    return {baseline,active,subjects}
   },
 
   electReciprocal(registration,focus = true) {
@@ -249,7 +267,8 @@ export const seventeenthBRegarding = {
       saved[profileKey(this.role,registration)] = freezePreferences(this.reciprocal,this.role)
       const peer = this.role === "ft" ? "tf" : "ft"
       const key = profileKey(peer,registration)
-      saved[key] = {...freezePreferences(saved[key],peer),comparison:this.reciprocal.comparison}
+      saved[key] = {...freezePreferences(saved[key],peer),comparison:this.reciprocal.comparison,
+        returnAxis:this.reciprocal.returnAxis}
       saveProfile(Object.fromEntries(Object.entries(saved).slice(-64)))
       return true
     }
@@ -259,6 +278,8 @@ export const seventeenthBRegarding = {
       this.reciprocal.comparison = !this.reciprocal.comparison
     if (verb === "seventeenth-b-detail")
       this.reciprocal.detail = !this.reciprocal.detail
+    if (verb === "seventeenth-b-return-axis" && Object.hasOwn(axisTitles,action.axis))
+      this.reciprocal.returnAxis = action.axis
     this.paint()
     focusHome(this,action.focus)
     return true
@@ -277,7 +298,7 @@ export const seventeenthBRegarding = {
   drawSeventeenthB(canvas) {
     if (!this.isSeventeenthBVisible() || !this.reciprocal) return
     const {baseline,active,subjects} = this.reciprocalModels()
-    const {view,comparison,detail,registration} = this.reciprocal
+    const {view,comparison,detail,registration,returnAxis} = this.reciprocal
     const subject = subjects.get(registration.subject)
     const changed = active.subjects.find(item => item.id === "knee-wedging")
     const resting = baseline.subjects.find(item => item.id === "knee-wedging")
@@ -288,7 +309,8 @@ export const seventeenthBRegarding = {
     const project = composePerspective({view,role:this.role,origin:subject.point,
       registered,exercised,context:context.flatMap(worldPaths)})
     const projectedLocality = projectSigned(subject.point,baseline.origin.sacral,project.basis)
-    const fit = detail ? registered : [...registered,...project.context]
+    const returnPaths = subject.returnBearing?.layers.flatMap(trace=>trace.paths) ?? []
+    const fit = detail ? [...registered,...returnPaths] : [...registered,...returnPaths,...project.context]
     const coordinates = ellipseProjection(project,fit,detail)
     const viewGroup = graphic("g",{
       id:"seventeenth-b-aperture","clip-path":"url(#fourteenth-circle)",
@@ -317,6 +339,7 @@ export const seventeenthBRegarding = {
     line(viewGroup,exercised,coordinates,{class:"seventeenth-b-exercised","data-part":subject.id,"data-posture":"particular"})
     line(viewGroup,project.section,coordinates,{class:"seventeenth-b-section","data-part":subject.id,"data-finite-section":"AT REST"})
     line(viewGroup,project.sectionExercised,coordinates,{class:"seventeenth-b-exercised","data-part":subject.id,"data-finite-section":"particular"})
+    if (subject.returnBearing) this.drawReturnBearing(viewGroup,subject.returnBearing,returnAxis,project,coordinates)
     const [cx,cy] = coordinates(subject.point)
     viewGroup.append(graphic("circle",{cx,cy,r:5,class:"seventeenth-b-marker","data-reference-anchor":subject.id}))
     if (registration.reference?.anchor) line(viewGroup,[[registration.reference.anchor]],coordinates,{
@@ -326,13 +349,93 @@ export const seventeenthBRegarding = {
     canvas.append(viewGroup)
   },
 
+  drawReturnBearing(viewGroup,record,axis,project,coordinates) {
+    const signedReference = record.axisOffers.signedReference
+    const layer = graphic("g",{
+      id:"seventeenth-b-return-bearing","data-axis":axis,
+      "data-forward-bearing":JSON.stringify(signedReference.forward),
+      "data-reciprocal-bearing":JSON.stringify(signedReference.reciprocal),
+      "data-inverse-residual":signedReference.inverseResidual,
+      "data-native-needle-residual":JSON.stringify(record.needle.oldResidual),
+      "data-turn":record.lineage?.turn ?? "",
+      "data-term":record.lineage?.term ?? "",
+    })
+    const traces = record.layers ?? []
+    for (const trace of traces) {
+      if (trace.axis && trace.axis !== axis) continue
+      if (trace.id === "reciprocal-candidate" && axis === "lineOnly") continue
+      const attrs = {class:`seventeenth-b-return-trace ${trace.kind}`,"data-return-part":trace.id}
+      for (const path of trace.paths) {
+        const bearing = finiteBearing(path)
+        const data = bearing ? {
+          "data-finite-length":bearing.length,
+          "data-world-bearing":JSON.stringify(bearing.direction),
+          "data-regarded-bearing":JSON.stringify(projectSigned(bearing.direction,[0,0,0],project.basis)),
+        } : {}
+        line(layer,[path],coordinates,{...attrs,...data})
+      }
+    }
+    viewGroup.append(layer)
+  },
+
+  readReturnBearing(record,axis,children,{notice,source,button,element}) {
+    notice("The Collar retains the centered Needle and its Purchase angle. The Sail Cloth affords a separately tested reciprocal Bearing TOWARD the next TURN.")
+    notice(record.standing)
+    if (record.lineage) {
+      const {turn,term,turnAddress,predecessor} = record.lineage
+      notice(`Retained material ${term} · TURN ${turnAddress ?? turn}${predecessor ? " · predecessor " + predecessor : ""}.`)
+      const purchase = record.collar.retainedPose.explicitPurchaseAngle
+      if (Number.isFinite(purchase)) notice(`Exact signed Collar Purchase for this TURN ${signed(purchase)}°.`)
+      else notice("The retained TURN carries no signed Collar Purchase angle. The observed glyph and historical Purchase remain distinct comparisons.")
+    }
+    const {rear,issuing,issuingDistance} = record.centers
+    notice(`Rear Sounding Cup center ${tuple(rear)} · monitor issuing center ${tuple(issuing)} · separation ${signed(issuingDistance)} extents.`)
+    notice(`The native finite shaft misses the lower rear Sounding Cup center by ${signed(record.needle.incidences.rearCenter.finiteDistance)} extents. The inherited signed Needle residual ${measured(record.needle.oldResidual)} and TWO-plane issuing miss ${measured(record.needle.twoPlaneMiss)} retain their original references.`)
+    if (record.rail) {
+      const {from,toward,direction,length} = record.rail
+      notice(`Sail Cloth acquisition line ${tuple(from)} → ${tuple(toward)} · direction ${tuple(direction)} · ${signed(length)} extent.`)
+      const url = sourceURL(record.rail.source)
+      if (url) source(url,"Exact Sail Cloth mounting source")
+      const acquisitions = sourceURL({...record.rail.source,
+        path:"docs/architecture/inspectioning/convergence/witness.json",fragment:"L79",
+      })
+      if (acquisitions) source(acquisitions,"Exact ordered Sail Cloth acquisitions")
+    }
+    const options = element("nav",{class:"seventeenth-b-controls","aria-label":"Finite return-bearing witnesses"})
+    for (const [id,name] of Object.entries(axisTitles)) {
+      const offer = record.axisOffers?.[id]
+      if (!offer) continue
+      const buttonId = `seventeenth-b-axis-${id}`
+      options.append(button("seventeenth-b-return-axis",name,{id:buttonId,
+        "data-axis":id,"data-focus":buttonId,"aria-pressed":String(id===axis),
+      }))
+      if (id !== axis) continue
+      if (offer.standing) notice(offer.standing)
+      if (id === "lineOnly" && offer.rollAlternatives?.length) {
+        notice(`The same finite line admits different Needle directions ${offer.rollAlternatives.map(tuple).join(" and ")}.`)
+      }
+      if (id === "centerAndLine") {
+        const direction = offer.candidateNeedle?.direction ?? offer.candidateNeedle
+        notice(`The center and mounting line give a candidate direction ${measured(direction)} · upper mark sign ${signed(offer.upperCheck)}. A fitted return remains YELLOW.`)
+      }
+      if (id === "signedReference") {
+        notice(`In the retained frame ${tuple(offer.forward)} · in the reciprocal frame ${tuple(offer.reciprocal)} · inverse residual ${signed(offer.inverseResidual)} extent.`)
+        const glyph = record.collar.glyph
+        notice(`Retained Collar glyph · A ${tuple(glyph.localA)} · reciprocal B ${tuple(glyph.localB)} · angular separation from the Needle ${signed(glyph.angleToNeedle)}°.`)
+        notice(`The Collar glyph returns with direction residual ${signed(glyph.directionInverseResidual)} and endpoint residual ${signed(glyph.pointInverseResidual)} extent.`)
+        notice(`Historical authored Purchase ${signed(record.collar.comparison.historicalSignedPurchase)}° in its original signed chart. Actual finite Collar-to-Needle mounting remains YELLOW.`)
+      }
+    }
+    if (options.childElementCount) children.push(options)
+  },
+
   seventeenthBReader(reading,children,{heading,notice,source,button,element}) {
     if (reading.kind !== reader) return false
     const control = (verb,title,attrs) => button("seventeenth-b-"+verb,title,attrs)
     if (this.reciprocalNotice) notice("The exact signed Regarding address is unavailable or does not match its constituent source.")
     if (this.reciprocal) {
       const {baseline,active,subjects} = this.reciprocalModels()
-      const {view,comparison,detail,registration} = this.reciprocal
+      const {view,comparison,detail,registration,returnAxis} = this.reciprocal
       const subject = subjects.get(registration.subject)
       heading(subject.name)
       notice(`View ${this.role === "ft" ? "A" : "B"} · ${registration.address}`)
@@ -340,6 +443,8 @@ export const seventeenthBRegarding = {
       for (const {name,value,unit} of subject.measurements ?? []) {
         notice(`${name} · ${measured(value)}${unit ? " " + unit : ""}.`)
       }
+      if (subject.returnBearing)
+        this.readReturnBearing(subject.returnBearing,returnAxis,children,{notice,source,button,element})
       if (registration.groundward) notice(`Groundward origin ${registration.groundward.id}.`)
       else notice("Prepared AT REST source. A particular Human Groundward PITTONING has its own Standing.")
       if (registration.reference) {
