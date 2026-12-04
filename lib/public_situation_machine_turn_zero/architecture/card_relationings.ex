@@ -3,11 +3,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
   @source_file Path.expand("../../../priv/grounding/twentieth/lawful-relationings.json", __DIR__)
   @external_resource @source_file
   @source @source_file |> File.read!() |> Jason.decode!()
+  @continuing_file Path.expand(
+                     "../../../priv/grounding/twentieth/continuing-relationings.json",
+                     __DIR__
+                   )
+  @external_resource @continuing_file
+  @continuing @continuing_file |> File.read!() |> Jason.decode!()
+  @joints Map.new(@continuing["joints"], &{&1["id"], &1})
   @cards Map.new(@source["cards"], &{&1["id"], &1})
-  @common ~w(card chamber waist cross distance eye hold volume tunnel return observe history square machine pose reciprocal)
+  @common ~w(card chamber waist cross distance eye hold volume tunnel return observe history square machine pose reciprocal regard re_reference return_reference joint)
   @reserved ~w(fashion select)
 
   def source, do: @source
+  def continuing, do: @continuing
+  def joint(id), do: @joints[id]
+  def center, do: @continuing["wedging"]["center"]
+
+  def references(side) do
+    %{
+      "seat" => @source["seat"],
+      "originatingHere" => Enum.at(@source["squares"], 1)["center"],
+      "commonSacral" => @source["pivot"],
+      "wedgingCenter" => center(),
+      "wedgingChart" => point(center(), side)
+    }
+  end
 
   def account(card, view),
     do:
@@ -59,7 +79,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
   def piece(optics) do
     machine = @source["piece"]
     fixed = Enum.map(machine["fixed"], fn {id, paths} -> {"piece-" <> id, paths} end)
-    fitted = Enum.map(machine["fittings"], fn {id, paths} -> {"yellow-" <> id, paths} end)
+
+    fitted =
+      machine["fittings"]
+      |> Map.drop(~w(cage human-bearing main-projection))
+      |> Enum.map(fn {id, paths} -> {"yellow-" <> id, paths} end)
 
     fixed ++
       fitted ++
@@ -78,6 +102,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
       end)
 
     machine = if read.state["machine"] != false, do: piece(read.optics), else: []
+
+    continuing =
+      Enum.map(@continuing["paths"], fn
+        {"human-eye-ray", paths} -> {"human-eye-ray", rotate(paths, read.optics["cross"], :upper)}
+        entry -> entry
+      end)
+
     elected = read.state["pose"]
 
     frozen =
@@ -91,7 +122,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
     foot = @source["foot"]
 
     round =
-      if n in [6, 7, 9] do
+      if n in [6, 7, 9] || read.optics["joint"] == "footing-join" do
         [
           {"footing-coil-reference",
            [foot["coil"]["platform"] ++ [hd(foot["coil"]["platform"])]]},
@@ -107,7 +138,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
     threshold = @source["threshold"]
 
     ready =
-      if n in [3, 5, 9] do
+      if n in [3, 5, 9] || read.optics["joint"] == "tongue-lockings" do
         [
           {"threshold-mixing", threshold["mixing"]},
           {"threshold-apertures", threshold["apertures"]},
@@ -131,7 +162,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
         Enum.map(path, &Enum.zip_with(&1, delta, fn a, b -> a + b end))
       end)
 
-    machine ++ square_geometry ++ [{"table-cob", cob_paths}] ++ round ++ ready ++ frozen
+    machine ++
+      square_geometry ++ continuing ++ [{"table-cob", cob_paths}] ++ round ++ ready ++ frozen
+  end
+
+  def eye(upper_degrees) do
+    [[[x, y, z]]] = rotate([[@continuing["wedging"]["eye"]]], upper_degrees, :upper)
+    [x, y, z]
   end
 
   defp rotate(paths, degrees, axis) do

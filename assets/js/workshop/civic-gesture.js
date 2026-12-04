@@ -13,10 +13,11 @@ export const CivicGesture={
       const leaf=event.target.closest("[data-responsive-door]")
       const handle=event.target.closest("[data-cross-handle]")
       const cob=event.target.closest("#responsive-cob")
+      const cardRegarding=this.el.dataset.cardActive&&!leaf&&!handle&&!cob
       const bounds=this.el.getBoundingClientRect()
       this.start={id:event.pointerId,x:event.clientX,y:event.clientY,
         reserved:event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
-        travel:0, card, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
+        travel:0, card, cardRegarding, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
       this.el.setPointerCapture(event.pointerId)
       if(card) this.pushEvent("card-purchase",{thing:card})
     },options)
@@ -24,7 +25,7 @@ export const CivicGesture={
       const start=this.start
       if(start?.id===event.pointerId) {
         start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
-        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card) this.respond(event,start)
+        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding) this.respond(event,start)
       } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
         this.point(event)
       }
@@ -46,6 +47,10 @@ export const CivicGesture={
           this.pushEvent("card-motor",{operation:start.card,...(rotation?{delta:across>=0?rotation:-rotation}:{})})
         }
       } else if(start.reserved&&down>30&&Math.abs(across)<down) this.pushEvent("civic-card",{})
+      else if(start.cardRegarding&&travel>=10){
+        const delta=Math.round(Math.max(-90,Math.min(90,180*across/this.el.clientWidth)))
+        if(delta) this.pushEvent("card-motor",{operation:"regard",delta})
+      }
       else if(this.el.dataset.responsive){
         if(travel<10&&start.leaf) this.move(start.leaf.operation,{id:start.leaf.responsiveDoor})
         else if(travel<10&&start.cob) this.move("consoles")

@@ -35,13 +35,60 @@ try {
       assert.equal(await bounds.count(),6);
       await a.locator("#card-computatorium").click();
       assert.equal(await a.locator('#card-motor-geometry [data-card-geometrical-office^="square-"]').count(),4);
+      const geometry=a.locator("#card-motor-geometry");
+      const atRest=a.locator('[data-card-geometrical-office="at-rest-projection"] polyline').first();
+      assert.equal(await geometry.getAttribute("data-bearing"),"25");
+      const projection=await atRest.getAttribute("points");
+      await a.locator("#card-regard-left").click();
+      await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.bearing==="10");
+      assert.notEqual(await atRest.getAttribute("points"),projection);
+      const freeBearing=await atRest.getAttribute("points");
+      await a.locator("#card-rereference").click();
+      await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.regardingCenter==="[3,2.4,-1]");
+      await a.locator("#card-reference-return").click();
+      await a.waitForFunction(points=>document.querySelector('[data-card-geometrical-office="at-rest-projection"] polyline')?.getAttribute("points")===points,freeBearing);
+      await a.locator("#card-regard-right").click();
+      await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.bearing==="25");
+      await glass.scrollIntoViewIfNeeded();
+      const sweep=await glass.evaluate(node=>{
+        const box=node.getBoundingClientRect();
+        for(const [u,v] of [[.28,.43],[.12,.39],[.25,.6],[.13,.56]]){
+          const from={x:Math.round(box.x+box.width*u),y:Math.round(box.y+box.height*v)};
+          const to={x:Math.round(from.x+box.width*.16),y:from.y};
+          const target=document.elementFromPoint(from.x,from.y);
+          if(node.contains(target)&&!target.closest("[data-card-thing],button")) return {from,to};
+        }
+        throw new Error("No available part of the Card aperture for a Regarding sweep.");
+      });
+      const sweepOccasion=await geometry.getAttribute("data-sequence");
+      if(touch){
+        const cdp=await c.newCDPSession(a);
+        await cdp.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[sweep.from]});
+        await cdp.send("Input.dispatchTouchEvent",{type:"touchMove",touchPoints:[sweep.to]});
+        await cdp.send("Input.dispatchTouchEvent",{type:"touchEnd",touchPoints:[]});
+        await cdp.detach();
+      }else{
+        await a.mouse.move(sweep.from.x,sweep.from.y);
+        await a.mouse.down();
+        await a.mouse.move(sweep.to.x,sweep.to.y,{steps:4});
+        await a.mouse.up();
+      }
+      await a.waitForFunction(occasion=>{
+        const g=document.querySelector("#card-motor-geometry");
+        return g.dataset.sequence!==occasion&&Number(g.dataset.bearing)>25;
+      },sweepOccasion);
+      await a.locator("#card-return").click();
+      await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.bearing==="25");
       await a.locator("#card-square-3").click();
       await a.waitForFunction(()=>document.querySelector("#card-square-standing")?.textContent.includes("THROUGH FROM HERE"));
       await a.locator("#card-reciprocal").click();
       await a.waitForFunction(()=>document.querySelector("#card-square-standing")?.textContent.includes("HERE HERE"));
+      const heldProjection=await atRest.getAttribute("points");
       await a.locator("#card-lock").click();
       await a.locator("#card-waist").click();
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry").dataset.waist==="90");
+      await a.locator("#card-deformation").waitFor();
+      assert.equal(await atRest.getAttribute("points"),heldProjection);
       const grip=a.locator('[data-card-thing="cross"]');
       await grip.scrollIntoViewIfNeeded();
       const handle=await grip.boundingBox();
@@ -61,6 +108,8 @@ try {
       }
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry").dataset.cross==="45");
       assert.equal(await a.locator("#card-motor-geometry").getAttribute("data-waist"),"90");
+      assert.equal(await geometry.getAttribute("data-bearing"),"25");
+      assert.equal(await atRest.getAttribute("points"),heldProjection);
       const prior=await a.locator("#card-motor").getAttribute("data-occasion");
       await a.locator("#card-through").click();
       await a.locator('#card-motor-geometry [data-card-geometrical-office="pointing"]').waitFor();
@@ -81,6 +130,10 @@ try {
       await b.waitForFunction(()=>document.querySelector("#card-material")?.textContent.trim()==="First PRETEND α");
       assert.equal(await b.locator("#card-motor-geometry").getAttribute("data-side"),"B");
       assert.equal(await b.locator("#card-motor-geometry").getAttribute("data-cross"),"0");
+      assert.equal(await b.locator("#card-motor-geometry").getAttribute("data-bearing"),"25");
+      await b.locator("#card-reciprocal").click();
+      await b.locator("#card-reading summary").first().click();
+      await b.waitForFunction(()=>document.querySelector("#card-purchases")?.textContent.includes("6.000, 4.020, -2.000"));
       await b.locator("#card-eye").click();
       for(let n=0;n<10;n++){
         await b.locator("#card-elect-"+n).click();
@@ -97,6 +150,15 @@ try {
       await a.locator("#card-elect-6").click();
       await a.locator("#card-one-tenth").waitFor();
       assert.equal(await a.locator('[data-card-geometrical-office="footing-tenth"]').count(),1);
+      await a.locator("#card-reading summary").first().click();
+      for(const joint of ["ground-optical","hinge-glass","occupied-mount","load-path","field-side","wedging-optical","footing-join","tongue-lockings","tail-pinning"]){
+        await a.locator("#card-joint-"+joint).click();
+        const reading=a.locator(`#card-joint-reading[data-joint="${joint}"]`);
+        await reading.waitFor();
+        assert.match(await reading.textContent(),/YELLOW/);
+        const paths=a.locator('#card-motor-geometry [data-inspected="true"] polyline');
+        assert.ok(await paths.count()>0);
+      }
       await a.locator("#card-next").click();
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.ordinal==="7");
       await a.locator("#card-elect-9").click();
@@ -108,7 +170,7 @@ try {
       assert.equal(squares.length,3);
       assert.ok(squares.every(x=>Math.abs(x-squares[0])<1));
       assert.deepEqual(errors,[]);
-      console.log(`Twentieth ${viewport.width}×${viewport.height}: twenty Faces at one square, held purchase, prospective Threshold and returning signed Theatre`);
+      console.log(`Twentieth ${viewport.width}×${viewport.height}: twenty Faces, independent aperture sweep and both pivots, nine joint readbacks, prospective Threshold and signed Return`);
     }finally{await c.close();}
   }
 }finally{await browser.close();}

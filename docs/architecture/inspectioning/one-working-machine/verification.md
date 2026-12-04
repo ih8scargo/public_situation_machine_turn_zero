@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+[Continuing Twentieth B](../../constitutional-invariants/round-twenty-b-continuing.md) exercises the independent appointed Bearing, two concurrent body registers, exact WEDGING Return, and the live signed YELLOW register through the ordinary Cards.
+
 The [Eighteenth Engineering witness](../../constitutional-invariants/round-eighteen.md#verification-and-dispositions) exercises the same derived geometry through a connected ordinary Phoenix route. [Independent refusal register](../../constitutional-invariants/eighteenth-protection-register.json)
 
 [Seventeenth F Viewer inheritance](../../constitutional-invariants/seventeenth-f-viewer-inheritance.md) witnesses the same elected state through actual gestures and visibly alongside the consequence.

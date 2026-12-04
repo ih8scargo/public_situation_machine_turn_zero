@@ -47,13 +47,24 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       data-authority="HELD"
       data-waist={@read.optics["waist"]}
       data-cross={@read.optics["cross"]}
+      data-bearing={@read.regarding.bearing}
+      data-sacral={Jason.encode!(@read.regarding.references["commonSacral"])}
+      data-wedging={Jason.encode!(@read.regarding.references["wedgingCenter"])}
+      data-regarding-center={Jason.encode!(@read.regarding.center)}
       data-rest-four={Jason.encode!(@registration["frame"]["face"])}
     >
-      <g :for={{thing, strands} <- @paths} data-card-geometrical-office={thing}>
+      <g
+        :for={{thing, strands} <- @paths}
+        data-card-geometrical-office={thing}
+        data-inspected={
+          thing in (get_in(CardRelationings.joint(@read.optics["joint"]), ["geometry"]) || []) &&
+            "true"
+        }
+      >
         <polyline
           :for={path <- strands}
           :if={is_list(path) and match?([[_, _, _] | _], path)}
-          points={CivicInstrument.points(CardMotor.project(path, @side, @read, thing))}
+          points={CivicInstrument.points(CardMotor.project(path, @side, @read))}
         />
       </g>
       <.inscription />
@@ -65,7 +76,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
         <polyline
           :for={path <- for({"apron", paths} <- @paths, path <- paths, do: path)}
           class="card-direct-line"
-          points={CivicInstrument.points(CardMotor.project(path, @side, @read, "apron"))}
+          points={CivicInstrument.points(CardMotor.project(path, @side, @read))}
         />
       </g>
       <g :if={@state["engaged"]} id="card-operated-instruments">
@@ -73,26 +84,32 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
           <polyline
             :for={path <- @read.card["paths"]}
             class="card-direct-line"
-            points={CivicInstrument.points(CardMotor.project(path, @side, @read, "card"))}
+            points={CivicInstrument.points(CardMotor.project(path, @side, @read))}
           />
-          <% [x, y] = @read.cob.upon |> then(&CardMotor.project([&1], @side, @read, "card")) |> hd() %>
+          <% [x, y] = @read.cob.upon |> then(&CardMotor.project([&1], @side, @read)) |> hd() %>
           <circle cx={x} cy={y} r="12" class="card-direct-target" />
         </g>
         <% [[cx, cy], [tx, ty]] =
-          CardMotor.project([@read.from.purchase, @read.toward], @side, @read, "card") %>
-        <circle cx={cx} cy={cy} r="6" class="card-origin" />
+          CardMotor.project([@read.from.purchase, @read.toward], @side, @read) %>
+        <circle cx={cx} cy={cy} r="6" class="card-origin">
+          <title>Common sacral PITTONING for both embodied pivots</title>
+        </circle>
+        <% [rx, ry] = CardMotor.project([CardRelationings.center()], @side, @read) |> hd() %>
+        <circle id="card-wedging-center" cx={rx} cy={ry} r="5" class="card-wedging-center">
+          <title>Center of THIS WEDGING · retained RE-Referencing purchase</title>
+        </circle>
         <circle cx={tx} cy={ty} r="6" class="card-toward" />
-        <% [wx, wy] = CardMotor.project([@read.cob.upon], @side, @read, "card") |> hd() %>
+        <% [wx, wy] = CardMotor.project([@read.cob.upon], @side, @read) |> hd() %>
         <g data-card-thing="waist" aria-label="Sweep the Bobbining Thing Waistband">
           <circle cx={wx} cy={wy} r="24" class="card-direct-target" />
           <polyline
             :for={path <- CardMotor.cob_paths(@read)}
             class="card-waist"
-            points={CivicInstrument.points(CardMotor.project(path, @side, @read, "card"))}
+            points={CivicInstrument.points(CardMotor.project(path, @side, @read))}
           />
         </g>
-        <% [ex, ey] = CardMotor.project([@read.eye], @side, @read, "card") |> hd()
-        [hx, hy] = CardMotor.project([@read.handle], @side, @read, "cross") |> hd() %>
+        <% [ex, ey] = CardMotor.project([@read.eye], @side, @read) |> hd()
+        [hx, hy] = CardMotor.project([@read.handle], @side, @read) |> hd() %>
         <circle
           data-card-thing="eye"
           aria-label="Take up the circular Camera Eye"
@@ -103,7 +120,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
         />
         <circle
           data-card-thing="cross"
-          aria-label="Pivot the Projectioning Cross by its lower Handle"
+          aria-label="Take the Projectioning Cross Handle for the upper embodied pivot"
           cx={hx}
           cy={hy}
           r="16"
@@ -131,7 +148,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
         ordinals: Enum.with_index(@ordinals),
         source: CardMotor.source(),
         lawful: CardRelationings.source(),
-        latest: List.first(assigns.state["events"]),
+        latest: Enum.find(assigns.state["events"], &(&1["side"] == assigns.side)),
+        continuing: CardRelationings.continuing(),
+        joint: CardRelationings.joint(read.optics["joint"]),
         history: Enum.take(assigns.state["events"], 40),
         form:
           to_form(%{"text" => get_in(assigns.state, ["piece", "text"]) || ""}, as: :inscription)
@@ -249,9 +268,61 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
           </button>
         </div>
         <p>THIS ONE STEWARDLY CO-CAPTAIN COB stands UP FROM HERE, UP UPON the Table.</p>
+        <div id="card-regarding">
+          <p>
+            <strong>Transverse Regarding {@read.regarding.bearing}°.</strong>
+            The appointed +{@continuing["bearing"]["degrees"]}° Bearing is {@continuing["bearing"][
+              "office"
+            ]}
+          </p>
+          <div class="card-actions" aria-label="Independent Regarding">
+            <button
+              id="card-regard-left"
+              type="button"
+              phx-click="card-motor"
+              phx-value-operation="regard"
+              phx-value-delta="-15"
+            >
+              Regard left
+            </button>
+            <button
+              id="card-regard-right"
+              type="button"
+              phx-click="card-motor"
+              phx-value-operation="regard"
+              phx-value-delta="15"
+            >
+              Regard right
+            </button>
+            <button
+              id="card-rereference"
+              type="button"
+              phx-click="card-motor"
+              phx-value-operation="re_reference"
+            >
+              Regard FROM the center of THIS WEDGING
+            </button>
+            <button
+              :if={@read.optics["reference_return"]}
+              id="card-reference-return"
+              type="button"
+              phx-click="card-motor"
+              phx-value-operation="return_reference"
+            >
+              Return from the WEDGING purchase
+            </button>
+          </div>
+          <p :if={@latest && @latest["operation"] in ["waist", "cross"]} id="card-deformation">
+            OUT-Reading-Menting · {@latest["reading"]["office"]}. {signed(@latest["reading"]["axis"])} axis · {@latest[
+              "reading"
+            ]["fromAngle"]}° → {@latest["reading"]["towardAngle"]}° ·
+            retained {@latest["reading"]["held"]} {@latest["reading"]["heldValue"]}°.
+          </p>
+        </div>
         <p :if={@read.card["ordinal"] in [6, 7, 9]} id="card-one-tenth">
           THIS ONE LITTLE ROUNDING FOOTING FROM HERE. · .90 TO ONE · signed one-tenth reference.
-          Finite fit YELLOW · {@lawful["foot"]["framing"]}.
+          Native /{@continuing["foot"]["station"]} · {@continuing["foot"]["phase"]}° ·
+          eighth-TURN in the quarter-TURN RE-STEPPING Framing. Receiving surface and occupied clearance YELLOW.
         </p>
         <div :if={@read.card["ordinal"] in [3, 5, 9]} id="card-readying">
           <p>
@@ -284,7 +355,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             phx-value-operation="cross"
             phx-value-delta="45"
           >
-            Draw Cross OUT 45°
+            Pivot upper body 45° through the Cross Handle
           </button>
           <button id="card-eye" type="button" phx-click="card-motor" phx-value-operation="eye">
             Take up or reseat Eye
@@ -474,11 +545,32 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
           <dd>
             {if @read.previous, do: @read.previous["id"], else: "ZEROETH"} / {@read.counterpart["id"]}
           </dd>
+          <dt>AT REST transverse Projectioning</dt>
+          <dd id="card-rest-projection">
+            Signed inherited HERE inclination {quantity(@continuing["wedging"]["inclination"])}° about +X.
+            Native curvature, Projectioning path and letter Caging stay on their source references.
+          </dd>
+          <dt>Field-side Resolutioning</dt>
+          <dd id="card-field-side">
+            THIS ONE CONSTITUTIONING HUMAN furnishes Resolutioning through the existing body.
+            The Eye affords Regarding FROM HERE at {signed(@read.regarding.body_eye)}.
+            The Projectioning Thing furnishes Projectioning TOWARD HERE from its source reference {signed(
+              @continuing["wedging"]["projector"]
+            )}.
+          </dd>
+          <dt>Retained purchases THROUGH the Four Squares</dt>
+          <dd id="card-purchases">
+            Seat at TWO {signed(@read.from.seat)} · common sacral datum {signed(@read.from.purchase)} ·
+            center of THIS WEDGING {signed(CardRelationings.center())} ·
+            local chart {signed(@read.regarding.references["wedgingChart"])}.
+          </dd>
           <dt>Signed Regardings</dt>
           <dd>
-            Waist {@read.optics["waist"]}° · Cross {@read.optics["cross"]}° · {@read.optics["eye"]}
+            Regarding {@read.regarding.bearing}° · lower {@read.optics["waist"]}° · upper {@read.optics[
+              "cross"
+            ]}° · {@read.optics["eye"]}
           </dd>
-          <dt>Constitutional Time</dt>
+          <dt>Regarding occasion</dt>
           <dd>
             {if @read.history, do: @read.history["occasion"], else: @state["sequence"]} · Regarding preserves originating Standing
           </dd>
@@ -489,6 +581,33 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             ]} World extent
           </dd>
         </dl>
+        <div id="card-joints">
+          <h3>Inspect the remaining YELLOW joints</h3>
+          <div class="card-actions">
+            <button
+              :for={joint <- @continuing["joints"]}
+              id={"card-joint-" <> joint["id"]}
+              type="button"
+              phx-click="card-motor"
+              phx-value-operation="joint"
+              phx-value-id={joint["id"]}
+              aria-pressed={to_string(@read.optics["joint"] == joint["id"])}
+            >{joint["name"]}</button>
+          </div>
+          <dl :if={@joint} id="card-joint-reading" data-joint={@joint["id"]}>
+            <dt>{@joint["name"]} · WHAT-FOR</dt>
+            <dd>{@joint["office"]}</dd>
+            <dt>Appointed Things</dt>
+            <dd>{@joint["things"]}</dd>
+            <dt>Human Appointmenting</dt>
+            <dd>{@joint["appointment"]}</dd>
+            <dt>Composed in the aperture</dt>
+            <dd>{@joint["composed"]}</dd>
+            <dt>Residual</dt>
+            <dd>{@joint["remaining"]}</dd>
+            <dd><a href="#civic-glass">Regard the elected joint in the aperture</a></dd>
+          </dl>
+        </div>
         <a href={source_href(@read.card["source"])}>Exact Card source</a>
         <p :if={@latest} id="card-event" data-consequence={to_string(@latest["consequential"])}>
           Occasion {@latest["occasion"]} · {@latest["thing"]} · {@latest["operation"]}
@@ -523,10 +642,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
     """
   end
 
+  defp quantity(number), do: :erlang.float_to_binary(number * 1.0, decimals: 3)
+
   defp signed(nil), do: "YELLOW"
 
   defp signed(point),
-    do: Enum.map_join(point, ", ", &:erlang.float_to_binary(&1 * 1.0, decimals: 3))
+    do: Enum.map_join(point, ", ", &quantity/1)
 
   defp source_href(source),
     do:

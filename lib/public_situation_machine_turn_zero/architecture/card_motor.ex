@@ -17,7 +17,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     "distance" => 1.0,
     "held" => nil,
     "history" => nil,
-    "focus" => nil
+    "focus" => nil,
+    "bearing_offset" => 0,
+    "reference_return" => nil,
+    "joint" => nil
   }
 
   def source, do: @source
@@ -51,7 +54,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def face(n, "B"), do: Map.fetch!(@cards, {n, "across"})
 
   def view(state, side) do
-    optics = state["views"][side]
+    optics = Map.merge(@rest, state["views"][side])
     earlier = Enum.find(state["events"], &(&1["occasion"] == optics["history"]))
 
     effective =
@@ -93,6 +96,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       cob: %{upon: origin, toward: cob},
       history: earlier,
       optics: optics,
+      regarding: %{
+        bearing:
+          wrap(CardRelationings.continuing()["bearing"]["degrees"] + optics["bearing_offset"]),
+        center: optics["focus"] || CardRelationings.continuing()["bearing"]["origin"],
+        body_eye: CardRelationings.eye(optics["cross"]),
+        references: CardRelationings.references(side)
+      },
       state: effective,
       subject: subject,
       floor: @filing["things"]["gallery-floor"],
@@ -132,6 +142,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           "from" => before,
           "toward" => snapshot(next),
           "reading" => reading,
+          "references" => CardRelationings.references(side),
           "consequential" => false
         }
 
@@ -195,11 +206,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "field" => field,
       "seat" => CardRelationings.source()["seat"],
       "chart" => CardRelationings.point(center, side),
-      "counterpart" => face(state["ordinal"], other(side))["id"]
+      "counterpart" => face(state["ordinal"], other(side))["id"],
+      "fieldChart" => CardRelationings.point(field, side),
+      "purchase" => CardRelationings.references(side)
     }
 
-    locked = state |> Map.put("square", 2) |> put_in(["views", side, "focus"], center)
+    locked = state |> Map.put("square", 2) |> rereference(side)
     changed(locked, "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING", record)
+  end
+
+  defp change(state, _, side, "regard", %{"delta" => delta})
+       when is_integer(delta) and delta in -90..90 and delta != 0 do
+    before = view(state, side).regarding
+    next = update_in(state, ["views", side, "bearing_offset"], &wrap((&1 || 0) + delta))
+
+    changed(next, "Transverse Regarding", %{
+      "fromBearing" => before.bearing,
+      "towardBearing" => view(next, side).regarding.bearing,
+      "reference" => before.references,
+      "office" => "Regarding"
+    })
+  end
+
+  defp change(state, _, side, "re_reference", _) do
+    changed(rereference(state, side), "Center of THIS WEDGING", CardRelationings.references(side))
+  end
+
+  defp change(state, _, side, "return_reference", _) do
+    case state["views"][side]["reference_return"] do
+      nil ->
+        {:error, "No earlier Regarding is held at the WEDGING purchase."}
+
+      held ->
+        next =
+          update_in(
+            state,
+            ["views", side],
+            &(&1 |> Map.merge(held) |> Map.put("reference_return", nil))
+          )
+
+        changed(next, "Return from the WEDGING purchase", held)
+    end
+  end
+
+  defp change(state, _, side, "joint", %{"id" => id}) when is_binary(id) do
+    case CardRelationings.joint(id) do
+      nil ->
+        {:error, "This joint has no inherited Card reference."}
+
+      joint ->
+        next =
+          update_in(state, ["views", side], fn view ->
+            view |> Map.put("focus", joint["focus"]) |> Map.put("joint", id)
+          end)
+
+        changed(next, joint["name"], Map.take(joint, ~w(office focus composed remaining)))
+    end
   end
 
   defp change(state, _, _, "machine", _),
@@ -222,10 +284,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       held = if axis == "waist", do: "cross", else: "waist"
 
       turned =
-        update_in(state, ["views", side, axis], &(Integer.mod(&1 + delta + 180, 360) - 180))
+        update_in(state, ["views", side, axis], &wrap(&1 + delta))
 
       changed(turned, axis, %{
         "signedQuarterDegrees" => delta,
+        "axis" =>
+          CardRelationings.continuing()["pivot"][if(axis == "waist", do: "lower", else: "upper")][
+            "axis"
+          ],
+        "fromAngle" => state["views"][side][axis],
+        "towardAngle" => turned["views"][side][axis],
+        "office" => "PRETEND embodied Deformationing",
         "held" => held,
         "heldValue" => state["views"][side][held]
       })
@@ -359,6 +428,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp change(state, _, side, "return", _),
     do:
       changed(put_in(state, ["views", side], @rest), "AT REST Regarding", %{
+        "office" => "Return to the appointed Regarding and embodied AT REST",
         "held" => "Material and originating HERE"
       })
 
@@ -449,18 +519,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
-  def project(path, side, read, geometry) do
-    [a, b, c] = read.optics["focus"] || @filing["things"]["here-square"]["point"]
-    [p, _q, r] = @filing["things"]["cross"]["point"]
-    yaw = (read.optics["waist"] + 25) * :math.pi() / 180
-    cross = if geometry == "cross", do: read.optics["cross"] * :math.pi() / 180, else: 0
+  def project(path, side, read) do
+    [a, b, c] = read.regarding.center
+    yaw = read.regarding.bearing * :math.pi() / 180
     sign = if side == "A", do: 1, else: -1
     eye = if read.optics["eye"] == "carried", do: 0.50, else: 0.30
     gain = 59 / read.optics["distance"]
 
     Enum.map(path, fn [x, y, z] ->
-      dx = p + (x - p) * :math.cos(cross) - (z - r) * :math.sin(cross) - a
-      dz = r + (x - p) * :math.sin(cross) + (z - r) * :math.cos(cross) - c
+      dx = x - a
+      dz = z - c
       horizontal = dx * :math.cos(yaw) - dz * :math.sin(yaw)
       depth = dx * :math.sin(yaw) + dz * :math.cos(yaw)
       [300 + sign * gain * (horizontal + 0.20 * depth), 320 - gain * (y - b + sign * eye * depth)]
@@ -478,6 +546,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   defp apron(%{"apron" => true}), do: @filing["folding"]["down"]
   defp apron(_), do: @filing["folding"]["folded"]
+
+  defp rereference(state, side) do
+    update_in(state, ["views", side], fn view ->
+      saved =
+        view["reference_return"] ||
+          Map.take(Map.merge(@rest, view), ~w(focus bearing_offset eye distance joint))
+
+      view
+      |> Map.put("reference_return", saved)
+      |> Map.put("focus", CardRelationings.center())
+      |> Map.put("joint", nil)
+    end)
+  end
+
+  defp wrap(degrees), do: Integer.mod(degrees + 180, 360) - 180
 
   defp other("A"), do: "B"
   defp other("B"), do: "A"

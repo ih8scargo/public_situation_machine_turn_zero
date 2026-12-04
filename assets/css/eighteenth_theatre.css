@@ -343,3 +343,27 @@
 #card-motor-geometry [data-card-geometrical-office="square-field-side"] polyline { stroke: #ead098; }
 #card-motor-geometry [data-card-geometrical-office^="yellow-"] polyline { opacity: .55; stroke: #e9bf78; stroke-dasharray: 3 3; }
 #card-motor-geometry [data-card-geometrical-office="footing-tenth"] polyline { stroke: #ffe29e; stroke-width: 4; }
+
+#card-motor-geometry [data-card-geometrical-office^="at-rest-"] polyline {
+  stroke: #8abcc9;
+  opacity: .8;
+}
+#card-motor-geometry [data-card-geometrical-office="human-eye-ray"] polyline,
+#card-motor-geometry [data-card-geometrical-office="sacral-and-center"] polyline {
+  stroke: #a7d8d2;
+  opacity: .8;
+}
+#card-motor-geometry [data-card-geometrical-office="reviewed-here-hinge"] polyline,
+#card-motor-geometry [data-card-geometrical-office="section-bearing-block"] polyline {
+  stroke: #e9bf78;
+  stroke-dasharray: 3 3;
+}
+#card-motor-geometry [data-inspected="true"] polyline {
+  stroke-width: 2.5;
+  opacity: 1;
+}
+#card-motor-geometry .card-wedging-center {
+  fill: #0b171a;
+  stroke: #a7d8d2;
+  stroke-width: 2;
+}

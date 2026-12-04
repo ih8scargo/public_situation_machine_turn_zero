@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
 [Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers signed Cup/Needle, finite Bridge, HERE hinge and reciprocal Resolutioning boundary comparisons.
 
 [Seventeenth E](../constitutional-invariants/round-seventeen-e.md) connects equal cages, two finite fold comparisons, carried ZERO and the revised signed obstructions.

@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Continuing Twentieth B](../../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
 [Twentieth B lawful Card Relationings](../../constitutional-invariants/round-twenty-b.md) carries the whole Machine Piece, four Squares, reciprocal Bearing and the Little ROUNDING Footing.
 
 [Twentieth Cards and Build Eleven Human Furnishing](../../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
