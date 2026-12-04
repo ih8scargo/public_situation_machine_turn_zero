@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" role="img" aria-labelledby="title desc">
+<title id="title">Plate 10. Where HERE-HERE stands</title><desc id="desc">A left section traces an elected location on its Pocketing through its room and floor. A right inquiry shows Rail reference and Tuple Ship Groundward continuity from the same selection. Common Onward is separate from the route the Human currently chooses.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#146a66"/></marker>
+<marker id="trial" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#995820"/></marker>
+<marker id="quiet" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435d64"/></marker>
+<marker id="refuse" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#963c42"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="860" rx="0" fill="#f4f5ef" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1400" height="118" rx="0" fill="#102027" stroke="none" stroke-width="1"/>
+<text x="50" y="43" font-family="system-ui, sans-serif" font-size="15" fill="#a8d2cb" font-weight="650" text-anchor="start">MACHINE ATLAS   /   SECOND APPLIANCE ALIGNING-MENTING</text>
+<text x="50" y="92" font-family="system-ui, sans-serif" font-size="38" fill="#fbfaf2" font-weight="650" text-anchor="start">Where HERE-HERE stands</text>
+<text x="1350" y="84" font-family="system-ui, sans-serif" font-size="22" fill="#efd5b4" font-weight="650" text-anchor="end">PLATE 10</text>
+<text x="50" y="151" font-family="system-ui, sans-serif" font-size="18" fill="#435d64" font-weight="400" text-anchor="start">The near reading follows the same signed reference through Pocketing, ROOMING, FLOORING and Groundward</text>
+<text x="50" y="201" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Local section · addressed Thing and surrounding Relations</text>
+<text x="802" y="201" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Available affordments from that same locality</text>
+<rect x="58" y="222" width="701" height="480" rx="0" fill="#e8f0eb" stroke="#9db2b0" stroke-width="1"/>
+<polygon points="123.00,553.00 243.00,646.00 698.00,625.00 576.00,539.00" fill="#daece7" stroke="#146a66" stroke-width="2"/>
+<path d="M181 597 L181 381 Q294 304 477 337 L604 435 L604 552" fill="none" stroke="#995820" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M341 400 C392 415 429 445 487 492 L514 533" fill="none" stroke="#146a66" stroke-width="3"/>
+<path d="M378 379 C431 404 463 422 527 471 L556 513" fill="none" stroke="#146a66" stroke-width="3"/>
+<ellipse cx="535" cy="524" rx="26" ry="12" fill="#daece7" stroke="#146a66" stroke-width="2"/>
+<polygon points="284.00,381.00 358.00,363.00 406.00,394.00 334.00,414.00" fill="#f1dec5" stroke="#995820" stroke-width="2"/>
+<circle cx="341.00" cy="388.00" r="6" fill="#995820" stroke="none" stroke-width="1"/>
+<line x1="340.00" y1="387.00" x2="233.00" y2="311.00" stroke="#995820" stroke-width="1.6"/>
+<text x="119" y="300" font-family="system-ui, sans-serif" font-size="19" fill="#995820" font-weight="700" text-anchor="start">HERE-HERE</text>
+<text x="119" y="322" font-family="system-ui, sans-serif" font-size="14" fill="#435d64" font-weight="400" text-anchor="start">Appointed point on the elected material</text>
+<line x1="511.00" y1="448.00" x2="626.00" y2="416.00" stroke="#146a66" stroke-width="1.5"/>
+<text x="614" y="389" font-family="system-ui, sans-serif" font-size="16" fill="#146a66" font-weight="700" text-anchor="start">POCKETING</text>
+<text x="614" y="409" font-family="system-ui, sans-serif" font-size="14" fill="#435d64" font-weight="400" text-anchor="start">Tube bounds</text>
+<line x1="191.00" y1="492.00" x2="102.00" y2="492.00" stroke="#995820" stroke-width="1.6"/>
+<text x="72" y="473" font-family="system-ui, sans-serif" font-size="15" fill="#995820" font-weight="700" text-anchor="start">ROOMING</text>
+<line x1="267.00" y1="590.00" x2="148.00" y2="638.00" stroke="#146a66" stroke-width="1.5"/>
+<text x="76" y="659" font-family="system-ui, sans-serif" font-size="16" fill="#146a66" font-weight="700" text-anchor="start">FLOORING</text>
+<text x="275" y="657" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Section triangulated in a schematic receiving chart</text>
+<line x1="350.00" y1="541.00" x2="566.00" y2="574.00" stroke="#435d64" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#quiet)"/>
+<text x="397" y="595" font-family="system-ui, sans-serif" font-size="14" fill="#435d64" font-weight="400" text-anchor="start">COMMON ONWARD · NINTH bearing to Door</text>
+<line x1="759.00" y1="403.00" x2="798.00" y2="403.00" stroke="#995820" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#trial)"/>
+<rect x="800" y="225" width="545" height="161" rx="0" fill="#daece7" stroke="none" stroke-width="1"/>
+<text x="820" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#146a66" font-weight="700" text-anchor="start">REGARD FROM THE PARTICULAR THING</text>
+<text x="820" y="278" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">This material → this Pocketing → this ROOMING → its FLOORING.</text>
+<text x="820" y="301" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Carry retained source coordinates, authored Placementing,</text>
+<text x="820" y="324" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">originating and receiving references, revision and Term custody.</text>
+<text x="820" y="347" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Stop or Return to exactly this purchase.</text>
+<rect x="800" y="399" width="545" height="125" rx="0" fill="#f1dec5" stroke="none" stroke-width="1"/>
+<text x="820" y="427" font-family="system-ui, sans-serif" font-size="16" fill="#995820" font-weight="700" text-anchor="start">REGARD VIA THE RAIL LINE STATIONING</text>
+<text x="820" y="455" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Take the signed Station/Thing edge in either direction.</text>
+<text x="820" y="478" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">An adjoining WEDGING leaves the Thing fixed.</text>
+<text x="820" y="501" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">COMMON ONWARD and the elected pathway stay independent.</text>
+<rect x="800" y="537" width="545" height="161" rx="0" fill="#e5edeb" stroke="none" stroke-width="1"/>
+<text x="820" y="563" font-family="system-ui, sans-serif" font-size="16" fill="#146a66" font-weight="700" text-anchor="start">REGARD DOWN UNDER</text>
+<text x="820" y="590" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Groundward readback resolves the actual authorized Folder/File.</text>
+<text x="820" y="613" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Tuple Ship affords exact Return to the originating context.</text>
+<text x="820" y="636" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">A missing or foreign slot refuses with the previous context held.</text>
+<text x="820" y="659" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">No duplicate panel or automatic source appointment.</text>
+<text x="58" y="724" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">The same material may fill the Netting; the Rail and Groundward directions remain available near its actual bearing.</text>
+<line x1="50.00" y1="754.00" x2="1350.00" y2="754.00" stroke="#9db2b0" stroke-width="1"/>
+<text x="50" y="781" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">SOURCE 4d0738317bdd3875db2c9468a7b8a1238442677a  constitutional-operationings/round-eight-appointmenting.txt:413–466</text>
+<text x="50" y="801" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">SOURCE 565fa88419a94bfb15edb2111db9f97b54c1f3f1  constitutional-operationings/sixth-constitutional-succession.md</text>
+<text x="50" y="821" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">New Human appointment §§VIII, XVIII, XXVII · section and edge docking are proposed; no single joined World transform is claimed.</text>
+</svg>

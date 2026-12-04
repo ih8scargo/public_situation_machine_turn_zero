@@ -1,0 +1,40 @@
+{
+  "authority": {
+    "source": "../constitutional-operationings/round-seven-appointmenting.txt",
+    "sha256": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+    "sections": ["SEVENTEEN", "EIGHTEEN", "NINETEEN"]
+  },
+  "inaugural": 2,
+  "footingLights": 2,
+  "inscriptions": {
+    "1": "The particular Footholding feels a little snug FROM HERE.",
+    "2": "STEADY PLUS STEADY. The particular Footholding feels about right FROM HERE.",
+    "3": "The particular Footholding feels a little loose FROM HERE."
+  },
+  "mediumShoe": "The COB wears its medium-sized Shoe.",
+  "originalFrame": {
+    "id": "restep-frame/1",
+    "origin": [4.5, 1.1, -2.09],
+    "groundward": [3, 0, -2],
+    "center": [4.5, 4.1, -2.09],
+    "normal": [0, 0, 1],
+    "nativeStations": [12, 24],
+    "localTurn": 0.125,
+    "framingTurn": 0.25,
+    "initialCapacity": 2
+  },
+  "fold": {
+    "profile": [0.16, 0.04],
+    "feedMargins": [0.01, 0.05],
+    "commonCenterDepth": 0.125,
+    "thirdComparativeSourceLength": 7.296456735152641,
+    "thirdComparativeClearance": 0.2591875008064118,
+    "firstSampledOccupiedRefusal": {
+      "fold": 6,
+      "progress": 0.9375,
+      "signedClearance": -0.00034260059562370854
+    },
+    "nativeOperatingSha256": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+    "historicalFoldSha256": "6599853360eda48d1de35aa3a8aaed8ce0ef01c1443efb283c667a6e29fbaf93"
+  }
+}

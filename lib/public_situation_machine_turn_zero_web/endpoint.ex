@@ -12,8 +12,8 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
   ]
 
   socket "/live", Phoenix.LiveView.Socket,
-    websocket: [connect_info: [session: @session_options]],
-    longpoll: [connect_info: [session: @session_options]]
+    websocket: [connect_info: [session: {__MODULE__, :session_options, []}]],
+    longpoll: [connect_info: [session: {__MODULE__, :session_options, []}]]
 
   # Serve at "/" the static files from "priv/static" directory.
   #
@@ -49,6 +49,46 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
 
   plug Plug.MethodOverride
   plug Plug.Head
-  plug Plug.Session, @session_options
+  plug :private_session
+  plug :eighteenth_route
   plug PublicSituationMachineTurnZeroWeb.Router
+
+  def session_options do
+    settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+
+    cond do
+      settings[:standing_entrance] -> @session_options
+      settings[:responsive] -> Keyword.put(@session_options, :key, "_psm_responsive_appliance")
+      settings[:civic_instrument] -> Keyword.put(@session_options, :key, "_psm_civic_instrument")
+      settings[:direct_arrival] -> Keyword.put(@session_options, :key, "_psm_direct_arrival")
+      true -> @session_options
+    end
+  end
+
+  defp private_session(conn, _opts),
+    do: Plug.Session.call(conn, Plug.Session.init(session_options()))
+
+  defp eighteenth_route(conn, _opts) do
+    settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+
+    if settings[:presentation] == "eighteenth" and conn.host == "127.0.0.1" and
+         conn.port == settings[:port] do
+      case {conn.method, conn.path_info} do
+        {"GET", ["machine" | rest]} when rest in [[], ["tf"], ["status"]] ->
+          conn
+
+        {"GET", path}
+        when path in [[], ["machine", "inspectioning"], ["machine", "tf", "inspectioning"]] ->
+          to = if path == ["machine", "tf", "inspectioning"], do: "/machine/tf", else: "/machine"
+          conn |> Phoenix.Controller.redirect(to: to) |> Plug.Conn.halt()
+
+        _ ->
+          conn
+          |> Plug.Conn.send_resp(:not_found, "The Eighteenth private entrance is /machine.")
+          |> Plug.Conn.halt()
+      end
+    else
+      conn
+    end
+  end
 end
