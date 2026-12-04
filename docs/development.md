@@ -38,6 +38,16 @@ DIORAMA_URL=http://127.0.0.1:4001/workshop/engineering-quarry/diorama-at-rest \
 
 Preserve differentiated TD sectioning, all four TF negative-control cases, both NAV-STEPPING comparisons and the frozen consequential operationing pose. Keep browser and numerical verification distinct from physically embodied EIGHTH correspondence and actual material acquisition.
 
+## Standing Appliance
+
+[Public Situation Machine](http://127.0.0.1:4310/machine) is the permanent private Windows workstation entrance. The existing **Public Situation Machine** desktop shortcut starts or recovers it and opens the default browser. Windows sign-in starts the private user service. The sign-in launcher keeps Ubuntu available, and the service manager restarts the appliance after failure. [Current Standing](http://127.0.0.1:4310/machine/standing) displays availability, the exact checkpoint, candidate or accepted status, and the available predecessor. If the HTTP listener is stopped, the desktop shortcut recovers it and the Engineering status operation reports the last appointment even while offline.
+
+The standing database and signing configuration stay in private workstation custody. Candidate preparation compiles a clean, exact release alongside the running version. Appointment checks that the candidate and qualified predecessor share the same migration files, and uses the same database, session cookie and signing configuration. Review a reversible compatibility plan separately when migration files change. Development and hosted verification use their own databases. The current appointment and predecessor are written together. Failed startup automatically restores the preceding appointment.
+
+Engineering operates the installed launcher at `~/.local/share/public-situation-machine/bin/psm-machine`. Use `scripts/psm-machine bootstrap` from the maintained checkout when installing or updating the launcher. Use `appoint CHECKPOINT EXACT_CHECKOUT responsive` for the Eighteenth Responsive candidate, and `legacy` for applicable older ordinary builds. Use `stop`, `start`, `restart`, `status` or `return` as needed. Run `accept CHECKPOINT` only upon explicit Human acceptance of that exact checkpoint.
+
+Before returning a build, check the Windows browser at the standing address, read the status and confirm the appointed checkpoint and predecessor. Exercise the relevant browser route, stop and start or restart it, return to the recorded predecessor, then reappoint the requested candidate. Verify signed owner continuity and retained data through these operations. Record the actual observed result and any unexecuted check. A private Engineering witness alone does not qualify the ordinary entrance.
+
 ## Separate production build and runtime
 
 Development uses the local development database and the code-reload endpoint. A future production release uses the existing `MIX_ENV=prod` configuration and a separate datastore and credentials. For a build-only check, use a separate checkout or build job with `MIX_ENV=prod mix deps.get --only prod`, `MIX_ENV=prod mix assets.deploy` and `MIX_ENV=prod mix release`. Building alone does not start the endpoint, migrate a production database or publish a deployment.

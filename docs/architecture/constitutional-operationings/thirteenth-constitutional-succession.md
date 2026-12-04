@@ -1,0 +1,21 @@
+# GIVE THE COB A FOUNTAIN · continuing constitutional succession
+
+The standing private Phoenix entrance now brings the Grounding Holding Stand, connected resource structure and Observationing Harbor alongside the upper square. The December 3 commissioning and its four addenda govern which passage, material, Perspective and consequence may change. [Thirteenth Appointmenting](round-thirteen-appointmenting.txt) · [LOCKINGS](round-thirteen-addendum-one.txt) · [PRETENDING FOR PRETENDING and the Back Plane](round-thirteen-addendum-two.txt) · [Navigationing through the COB](round-thirteen-addendum-three.txt) · [Human-appointed Placementing](round-thirteen-addendum-four.txt)
+
+| Name and office | Continuing succession |
+| --- | --- |
+| THIS ONE GROUNDING HOLDING STAND and the Fountain | The same private Human may elect a personal or furnished fixture Groundward purchase. Name an exact resource FROM a scoped local structure and retain its revision, authority, direction, WHAT-FOR and TOWARD locality. POOF brings TWO into availability. Table-center availability through a consequent appointment belongs to RE-STEP. |
+| LOCKINGS and Observationing Harbor | Incoming can admit material to the chamber. When the incoming opening closes, exact material may be retained and regarded. The succeeding opening is independently governed. Arrival at the Harbor affords selection alongside the existing material. The Gauge requires its own appointment. |
+| JUST FOR PRETENDING | An authored prospective TERM or computational arrival can be regarded while its consequential Standing is held. |
+| PRETENDING FOR PRETENDING | Elect the exact button to revise the prospective WEDGING and inspect its reciprocal Back Plane. The Human may repeat this operation. The previously constituted material and native TURN continue. |
+| PRETENDING FOR REAL | RE-STEP qualifies the intended authored material through the same guarded source and exact authority. It may proceed directly from JUST FOR PRETENDING. The physical Pan refusal and held receipt remain protected. |
+| Back Plane and reciprocal aperture | The operative prospective Back Plane is STAGING UPON the Table. It has a signed FROM the seated Human and an OVER ACROSS receiving locality. Current A and retained B are correlated from their own exact WEDGING. Independent Regarding and waist reach keep the same Seat. Mounted deformationing remains YELLOW. |
+| Continuing Holdings | An expressly appointed finite callable can continue while the signed Human is away. IF–THEN controls what is withheld or furnished and retains an exact local trace. Reopening the fixed entrance gives access to the same scoped Standing. |
+| Ordinary Navigationing | Hover identifies the selected Thing. Its ordinary election starts the COB approach and affords an exact in-square PITTONING. Inscriptionings, the String, Exact Relationings and Source belong to that registered Thing and continue through Return. |
+| Human-appointed native Placementing | The registered surface, line or supported relation carries its own exact inscriptions. The inaugural Traversaling Seat may be expressly STAGED through TWO and THREE, inspected in the prospective office, and furnished OVER ACROSS on RE-STEP. Independent receiving bearings reread the origin. The invariant transverse bar and FOUR SEAM keep their separate geometries and offices. |
+
+## Continuing morphology
+
+Use **LOCKINGS** for the distinct incoming and succeeding Mixing Region offices. The navigational lock antecedent and the recorded incoming form belong to the Human's exact corrective source. Preserve **THIS ONE GROUNDING HOLDING STAND**, **A REGARDING HOLDING**, **A CONCURRENTING HOLDING**, **A HOLDINGING IN STANDINGING**, and the three differentiated PRETENDINGINGS. The protected morphology and recognizable deformationing registers continue in their exact inherited IA-03 custody. [Corrective Addendum ONE](round-thirteen-addendum-one.txt) · [Standing protected forms](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [Standing recognizable deformationings](../../../giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md)
+
+[Protection Register](../constitutional-invariants/thirteenth-protection-register.json) · [Consequential offices and Human Using](../constitutional-invariants/round-thirteen-verification.md)

@@ -1,0 +1,45 @@
+{
+  "authority": "Seventh Constitutional COMPOSEMENTING §§VII–XI and XIV",
+  "appointment": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+  "source": {
+    "body": {
+      "path": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "revision": "21eb2f57cf57fb39f92441b6f63052ef894249d2",
+      "sha256": "c4c32ae9f88a1e82707e33a7b7aed35dd0996366b982df7fc32e66c51cc4cc12"
+    },
+    "mouthToStaging": {
+      "path": "docs/architecture/inspectioning/machine-atlas/third/reinspection.js",
+      "revision": "c1c745c81953b912f3b8ec1e218be31b771bb17b",
+      "sha256": "1638e0b447cd47b82c99315b5279153dc07c55de0d59b2af46c9043c3c6df10a"
+    }
+  },
+  "seat": [3, 1, -3],
+  "sacral": [3, 1.1, -3.175],
+  "hipCenter": [3, 1.18, -3.09],
+  "leftHip": [3.175, 1.18, -3.09],
+  "rightHip": [2.825, 1.18, -3.09],
+  "hipSpacing": 0.35,
+  "hipInSacralChart": [0, 0.08, 0.085],
+  "neutralHead": [3, 1.6, -3.045],
+  "neutralEarBar": [[2.926, 1.6, -3.045], [3.074, 1.6, -3.045]],
+  "neutralRegarding": [0, 0, 1],
+  "cloth": [[2.52, 1.81, -3.49], [3.48, 1.81, -3.49], [3.48, 2.03, -3.49], [2.52, 2.03, -3.49]],
+  "clothCenter": [3, 1.92, -3.49],
+  "inheritedIlluminationAzimuth": 45,
+  "inauguralIlluminationElevation": 45,
+  "inauguralShoulderOrigin": [3.38, 1.86, -3.34],
+  "twelveDegreeApertureOrigin": [3.019667159339575, 2.4, -0.8478794782640164],
+  "cubicElevation": 35.264389682754654,
+  "fixedMainProjectioning": [3, 3.63, -1],
+  "fixedSnailHouseEye": [3, 2.4, -1],
+  "fixedTableCamera": [6, 6, -2],
+  "voicingOrigin": [3, 1.568, -2.957],
+  "inkwell": [2.25, 1.275, -1.425],
+  "galleryFloor": [3.85, -0.32, -2.60],
+  "registeredDoorPlane": [3, 2.4, -1.035],
+  "receivingCage": [4.34, 0.62, -3],
+  "pointingFrom": [3, 1.63, -3],
+  "pointingToward": [3, 1.63, -2.5],
+  "pointingExtent": 0.5,
+  "quillingNeedleExtent": 0.35
+}

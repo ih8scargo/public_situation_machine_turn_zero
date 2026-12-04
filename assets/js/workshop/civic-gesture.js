@@ -1,0 +1,101 @@
+export const CivicGesture={
+  mounted(){
+    this.input=new AbortController()
+    this.key="psm:civic-regarding:"+this.el.dataset.custody
+    try{
+      const saved=JSON.parse(localStorage.getItem(this.key))
+      if(saved&&this.el.dataset.holding) this.pushEvent("civic-restore",saved)
+    }catch{}
+    const options={signal:this.input.signal}
+    this.el.addEventListener("pointerdown",event=>{
+      if(event.button!==0||event.target.closest("button")||this.start) return
+      const card=event.target.closest("[data-card-thing]")?.dataset.cardThing
+      const leaf=event.target.closest("[data-responsive-door]")
+      const handle=event.target.closest("[data-cross-handle]")
+      const cob=event.target.closest("#responsive-cob")
+      const bounds=this.el.getBoundingClientRect()
+      this.start={id:event.pointerId,x:event.clientX,y:event.clientY,
+        reserved:event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
+        travel:0, card, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
+      this.el.setPointerCapture(event.pointerId)
+      if(card) this.pushEvent("card-purchase",{thing:card})
+    },options)
+    this.el.addEventListener("pointermove",event=>{
+      const start=this.start
+      if(start?.id===event.pointerId) {
+        start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
+        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card) this.respond(event,start)
+      } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
+        this.point(event)
+      }
+    },options)
+    this.el.addEventListener("pointerup",event=>{
+      const start=this.start
+      if(start?.id!==event.pointerId) return
+      this.start=null
+      const down=event.clientY-start.y
+      const across=event.clientX-start.x
+      const travel=Math.max(start.travel,Math.hypot(down,across))
+      if(start.card) {
+        const rotation={waist:90,cross:45}[start.card]
+        if(rotation&&travel<10) return
+        if(start.card==="apron"&&Math.abs(across)>=18) {
+          const index=Math.max(0,Math.min(3,Math.round(Math.abs(across)/28)))
+          this.pushEvent("card-motor",{operation:"slice",index})
+        } else {
+          this.pushEvent("card-motor",{operation:start.card,...(rotation?{delta:across>=0?rotation:-rotation}:{})})
+        }
+      } else if(start.reserved&&down>30&&Math.abs(across)<down) this.pushEvent("civic-card",{})
+      else if(this.el.dataset.responsive){
+        if(travel<10&&start.leaf) this.move(start.leaf.operation,{id:start.leaf.responsiveDoor})
+        else if(travel<10&&start.cob) this.move("consoles")
+        else if(travel<10) this.point(event)
+        else this.respond(event,start,true)
+      } else if(travel<10) this.pushEvent("civic-puff",{})
+    },options)
+    this.el.addEventListener("keydown",event=>{
+      if(!event.target.closest("[data-cross-handle]")) return
+      const delta={ArrowLeft:-18,ArrowRight:18}[event.key]
+      if(delta){event.preventDefault();this.move("roundabout",{delta})}
+      if(event.key==="Home"){event.preventDefault();this.move("return")}
+    },options)
+    for(const event of ["pointercancel","lostpointercapture"]){
+      this.el.addEventListener(event,()=>{this.start=null},options)
+    }
+  },
+  move(operation,values={}){
+    this.pushEvent("responsive",{operation,...values})
+  },
+  point(event){
+    const now=performance.now()
+    if(this.pointed&&now-this.pointed<65) return
+    this.pointed=now
+    const box=this.el.getBoundingClientRect()
+    const bound=n=>Math.max(0,Math.min(600,n))
+    this.move("point",{x:bound((event.clientX-box.left)*600/box.width),y:bound((event.clientY-box.top)*600/box.height)})
+  },
+  respond(event,start,finished=false){
+    const dx=event.clientX-start.sentX
+    const dy=event.clientY-start.sentY
+    if(start.handle||(start.cob&&Math.abs(event.clientX-start.x)>Math.abs(event.clientY-start.y))){
+      if(Math.abs(dx)>=3||finished&&dx!==0) {
+        this.move("roundabout",{delta:Math.max(-90,Math.min(90,dx*.52))})
+        start.sentX=event.clientX
+      }
+    } else if(start.cob){
+      if(Math.abs(dy)>=3||finished&&dy!==0) {
+        this.move("draw",{delta:Math.max(-1,Math.min(1,dy/240))})
+        start.sentY=event.clientY
+      }
+    } else this.point(event)
+  },
+  updated(){
+    if(!this.el.dataset.holding) return
+    try{
+      localStorage.setItem(this.key,JSON.stringify({
+        election:this.el.dataset.election,inspection:this.el.dataset.inspection==="true"
+      }))
+    }catch{}
+  },
+  destroyed(){this.input.abort()},
+}

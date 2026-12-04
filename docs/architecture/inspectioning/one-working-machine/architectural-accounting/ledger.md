@@ -235,3 +235,21 @@ Keep the [embodied registrations](../engineering-storybooking/follow-the-materia
 ## Constitutional Invariant Reconciliationing
 
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
+
+## Fourth corrective ordinary inheritance
+
+Retained · originating tab, FOUR HERE and NEXT, both fixed Camera offices, native Pan/Bridge negatives, signed Gallery, exact Head/Tail and authored TERM, qualified material succession, v1–v3 records. Furnished · integral ordinary Stage/aperture and immediate original COB, exact local inaugural qualification, direct eligible Fashioning and situated Inspectioning. The compulsory visible Needle prerequisite on the principal eligible route yields to first accepted edit. The inherited explicit Needle action remains available for existing occasions. Gallery step buttons retain discrete Door selection while free dragging Regards independently. YELLOW · mounted HERE/SEAM Fold and clearance, exact common-origin cursor transfer, loaded COB, full accumulated and fitted material. [Constitutional custody and provenance](../../../constitutional-invariants/round-four.md)
+
+The Fifth return retains inaugural, predecessor and Fourth candidate sources. It furnishes signed comparative geometry and ordinary continued material custody while preserving the seven earlier YELLOW entries. [Fifth four-family signed assembly and retained refusals](../../../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning)
+
+The Sixth refinement retains the exact Fifth candidate and all inherited identities. It differentiates Ground, Framinging, ROOMING floor, local Footing and Pocketing, and registers the same secured material read reciprocally through two offices. It also distinguishes the unrequired direct Bridge–Cage comparison from actual occupied passage and retains protected Pan stock. [Sixth source, geometry and exact dispositions](../../../constitutional-invariants/round-six.md)
+
+The Seventh preserves all exact antecedent offices and adds source-addressed conjoint Standing, HERE reach, EIGHTH and mandatory inaugural Lanterning TWO. The first two local Footings remain a bounded witness, and the inherited seven YELLOW entries retain their exact dispositions. [Seventh scope, origin and witnesses](../../../constitutional-invariants/round-seven.md)
+
+The Eighth successor holds the source Thing and seated origin fixed during ordinary Observationary Netting, retains the same ROOMING through new prospective and secured records, and recovers the signed two-frame relation and reciprocal Glass attribution. [Authority, exact sources and report](../../../constitutional-invariants/round-eight.md)
+
+The Ninth review accounts for all 57 directed Relationings in their original registers and connects the applicable current source, geometry, Road, accounting and FT/TF custody to the actual Ninth consumers. Its seven scoped families retain each individual source, prior dispositions and fit evidence. [Ninth directed review](../../../constitutional-invariants/ninth-relationing-review.json)
+
+## Eleventh continuing architectural accounting
+
+[Source-to-consumer and refusal chains](../../../constitutional-invariants/eleventh-protection-register.json) inherit the 207 source Things, 57 directed Relationings and exact Tenth runtime. The registered NINTH, Constitutional FOUR transverse SEAM and measured native bar retain distinct sources. Bind any elected World or directed Gallery reading to its existing source chart and scope. The COB affords particular bounded Presentationing. Qualified installed mounting, body/optical sites and the exact original and current material authorities remain independently classified.

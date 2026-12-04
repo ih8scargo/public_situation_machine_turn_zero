@@ -1,0 +1,27 @@
+{
+  "governing": "885e34efa6288e259414961ed10263298ea3e01a",
+  "inheritedTenthCandidate": "fcbdeb70a81486c3ab4114d2e4eb767c571323a4",
+  "predecessor": "originating-relationings/10",
+  "successor": "originating-relationings/11",
+  "expectedSHA256": {
+    "../constitutional-operationings/round-eleven-appointmenting.txt": "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c",
+    "../constitutional-operationings/round-eleven-addendum-one.txt": "3070a41030b61c9240e6f38d89c762ba891e01b79c68c08277d9182eadad2494",
+    "eleventh-protection-register.json": "245286b493cb7fc21d8fdf7a6b6c3a9add4dc91ea8e3e5cd06d9b251ff4cdae1",
+    "expectations-v11.json": "76b033cc9bc9e3b5ad05477557f2b653ecbc7d3ab84845e9c0c3c2d7893fd446",
+    "eleventh-changed-sources.json": "a04fd22dd4e3e7f5b790866fa8edc9d6b8cd99eb70ac1e2749e8d42a2cc80963",
+    "verify-eleventh-protection.mjs": "fe3f25a570b8e733b0283ca77245823b10b39e421bba4f90028e16a43a59753e",
+    "../../../assets/css/human_machine.css": "1712013a9305156a0b5ed5585882395adf6130da07f4cf96bc8bb2d6d231c35a",
+    "../../../assets/js/workshop/appliance_fashion.js": "f4e04b50346db82a96c097a5580b36fed823327fae09f1391b12be985e4253e9",
+    "../../../docs/architecture/inspectioning/one-working-machine/inhabiting-stage.mjs": "17a1c6c7eb068f7201ed6c597ce21f7b2156116c10cd89098448fb47e30762bb",
+    "../../../docs/architecture/inspectioning/one-working-machine/composition-view.mjs": "514c9800a25479d8cd9378ebbb808ea3c8e80da7345903219d742d11b9f8ba37",
+    "../../../lib/public_situation_machine_turn_zero/architecture/historical_gallery.ex": "8bb2105d878846ccfb903a66fbe8050be6d61e6910195c61c65e27e393daa95c",
+    "../../../scripts/serve-eleventh-historical.py": "370a584fb9eec34d1fef9ae79d10379abdf649699c94c0830531678d9ccac72d",
+    "../../../lib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex": "b66f33ecae56eb0a68eeb116129e95cd71bd5c0147de733ae84d8761ccacf674",
+    "../../../priv/gallery/eleventh-roundabout.json": "95420733986392cd2de4ed8b6777cec59b8fe6fcce423b024537b312fa9c3563",
+    "../../../priv/gallery/eleventh-historical-workshop.json": "d85f68c4951f48d01c47798aea723e8f33140a52bfbd4b64d177a2f4b1166d4d",
+    "../../../test/browser/eleventh_appliance.mjs": "a94bd12579a24ab2501564c2efa627b06343c797d83a6057f386bb1479e9ed9e",
+    "../../../test/browser/eleventh_gallery.mjs": "739f84274644d567f004ada4480ca317170a344f2fd16c3b00a76500e87e6027",
+    "../../../test/browser/eleventh_morphology.mjs": "7d811988ad6b408a4db6d24b3fba4d9725b18a231e0cc876fba60387c838ead2",
+    "../../../test/js/inhabiting_stage_test.mjs": "0cb558091527bdad81603041063b0889d711b53bd0ab32eddb15e9e20e4b841e"
+  }
+}
