@@ -18,7 +18,7 @@
 .eighteenth :focus-visible { outline: 2px solid var(--e18-warm); outline-offset: 3px; }
 .eighteenth h1, .eighteenth h2, .eighteenth h3, .eighteenth p { margin: 0; }
 .eighteenth-header, .eighteenth-stage { width: var(--e18-width); max-width: 100%; margin-inline: auto; }
-.eighteenth-header { position: relative; display: flex; align-items: center; justify-content: space-between; gap: .55rem; padding-block: .22rem .46rem; }
+.eighteenth-header { position: relative; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: .55rem; padding-block: .22rem .46rem; }
 .eighteenth h1 { margin-top: .18rem; font: 500 clamp(.98rem, 2.1vw, 1.55rem)/1.08 Georgia, serif; text-wrap: balance; }
 .eighteenth-wordmark, .eighteenth-course h3 { font: 650 .62rem/1.2 system-ui, sans-serif; color: var(--e18-mint); letter-spacing: .1em; }
 .eighteenth-custody { flex: none; display: grid; justify-items: end; gap: .17rem; text-align: right; font: .7rem/1.2 system-ui, sans-serif; color: var(--e18-muted); z-index: 6; }

@@ -161,6 +161,10 @@ try{
       assert.throws(()=>ordinary({...ordinaryScope,viewer:ordinaryScope.viewer.filter(name=>!name.endsWith("-home"))}),/missing inherited/);
       const bounds=await page.locator(id("square")).boundingBox();
       assert.ok(bounds.width<=viewport.width&&Math.abs(bounds.width-bounds.height)<1,"The appointed square survives rotation.");
+      await activate(".eighteenth-custody summary");
+      assert.deepEqual(await page.locator(id("square")).boundingBox(),bounds,"Build disclosure preserves the appointed square.");
+      await activate(".eighteenth-custody summary");
+      assert.equal(await page.locator(".eighteenth-custody details").evaluate(details=>details.open),false);
       assert.equal(await page.locator('button[data-stage-operation="configuration"]').count(),20);
       assert.ok((await page.locator('button[data-span]').evaluateAll(rows=>rows.map(row=>row.dataset.span))).every(n=>n==="1"));
       const begin=await optics(page);
