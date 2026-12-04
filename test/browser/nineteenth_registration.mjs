@@ -20,7 +20,7 @@ try {
       const boxBefore=await glass.boundingBox();
       const disclosure=page.locator("#reciprocal-registration");
       if (!await disclosure.count()) await glass.press("Enter");
-      await disclosure.locator("summary").click();
+      await disclosure.locator("#reciprocal-disclosure").click();
       const correspondence=page.locator("#reciprocal-correspondence");
       const [a,b]=["A","B"].map(side=>page.locator("#reciprocal-aperture-"+side));
       const select=async (label, occasion)=>{

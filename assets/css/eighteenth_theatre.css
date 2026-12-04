@@ -247,7 +247,7 @@
   color: #f6efdc;
 }
 
-#reciprocal-registration summary {
+#reciprocal-registration #reciprocal-disclosure {
   cursor: pointer;
   color: #efd09a;
   padding: .35rem;

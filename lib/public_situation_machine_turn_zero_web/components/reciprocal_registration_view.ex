@@ -17,10 +17,20 @@ defmodule PublicSituationMachineTurnZeroWeb.ReciprocalRegistrationView do
       )
 
     ~H"""
-    <details id="reciprocal-registration">
-      <summary>Regard the two Landingings and the responsive Door</summary>
+    <section id="reciprocal-registration">
+      <button
+        id="reciprocal-disclosure"
+        type="button"
+        phx-click="reciprocal-registration"
+        phx-value-operation="toggle"
+        aria-controls="reciprocal-correspondence"
+        aria-expanded={to_string(@state.open)}
+      >
+        Regard the two Landingings and the responsive Door
+      </button>
       <div
         id="reciprocal-correspondence"
+        hidden={!@state.open}
         data-occasion={@registration.occasion}
         data-term={@registration.material["term"]}
         data-turn={@registration.material["turn"]}
@@ -141,7 +151,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ReciprocalRegistrationView do
           </figure>
         </div>
       </div>
-    </details>
+    </section>
     """
   end
 

@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
 
   def initial do
     %{
+      open: false,
       occasion: "square",
       plane: "grounded-HERE",
       door: "lower-door",
@@ -56,7 +57,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
   def command(state, "return-view", %{"side" => side}) when side in @sides,
     do: put_in(state.views[side], @camera)
 
-  def command(_state, "return", _), do: initial()
+  def command(state, "toggle", _), do: %{state | open: !state.open}
+  def command(state, "return", _), do: %{initial() | open: state.open}
   def command(state, _, _), do: state
 
   def read(state) do
