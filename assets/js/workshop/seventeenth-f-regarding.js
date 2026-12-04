@@ -198,7 +198,8 @@ export const particularRegarding={
     const trace=(layer,paths)=>line(group,paths.map(transfer),project,
       {class:"seventeenth-f-trace "+layer,"data-f-trace":layer})
     const card=scene.card.index
-    if(card<=3 || card===9) trace("needle",[needle.shaft,[needle.cup,needle.cupToNeedle.finite],[needle.collar,needle.collarToNeedle.finite]])
+    const needleApplicable=card<=3 || card===9
+    if(needleApplicable) trace("needle",[needle.shaft,[needle.cup,needle.cupToNeedle.finite],[needle.collar,needle.collarToNeedle.finite]])
     if(card===4 || card===7) trace("hinge",[[material.seam.hinge.from,material.seam.hinge.toward],
       ...material.seam.wedging.faces,material.seam.receiver.route])
     if(card>=8) {
@@ -208,8 +209,13 @@ export const particularRegarding={
     }
     if(card===9) trace("bridge",scene.state.bridge?[...material.bridge.sections,material.bridge.stages]:[])
     const s=scene.state
-    local.querySelector("#"+prefix+"-needle").textContent=s.needle==="refashion"?"New Pocketing":"Retain Needle Bearing"
+    const needleControl=local.querySelector("#"+prefix+"-needle")
+    needleControl.hidden=!needleApplicable
+    needleControl.textContent=s.needle==="refashion"?"New Pocketing":"Retain Needle Bearing"
     local.querySelector("#"+prefix+"-sheet").textContent=s.sheet===15?"Return sheet to 0°":"Set sheet +15°"
+    const boundary=local.querySelector("#"+prefix+"-boundary")
+    boundary.textContent=s.moment==="at-step"?"B qualified · Compare before":"Compare at RE-STEP"
+    boundary.title=scene.comparison.name
     labels.querySelectorAll('button[id^="seventeenth-f-label-"]').forEach((n,i)=>n.setAttribute("aria-pressed",String(modes[i]===mode)))
     group.dataset.isolated=String(controls.isolated)
     group.dataset.surface=String(controls.surface)

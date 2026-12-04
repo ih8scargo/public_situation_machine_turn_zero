@@ -101,6 +101,7 @@ try {
       assert.equal(held.moment,"at-step");
       assert.equal(boundary.boundary,"at-step");
       assert.equal(boundary.revision,held.revision);
+      assert.match(await page.locator(id("boundary")).innerText(),/B qualified/);
       const initial=await cameraState(page);
       const initialGeometry=await rendered(page);
 
@@ -184,6 +185,9 @@ try {
       assert.equal((await cameraState(page)).eye,initial.eye);
       assert.deepEqual(await live(page),original);
       assert.deepEqual(await live(peer),original);
+      await activate("#seventeenth-e-card-4",peer);
+      assert.equal(await peer.locator(id("needle")).isHidden(),true);
+      assert.equal(await peer.locator(atlas+' [data-f-trace="needle"]').count(),0);
       assert.deepEqual(errors,[]);
       console.log("Seventeenth F "+viewport.width+"×"+viewport.height+
         " · actual alongside controls, "+(touch?"touch":"pointer")+" orbit, independent optics, situated inscription, exact custody and Return.");
