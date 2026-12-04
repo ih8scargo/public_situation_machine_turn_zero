@@ -1,5 +1,7 @@
 # Eighteenth maintained Constitutional Operationings
 
+[Corrective Build THREE](../constitutional-invariants/eighteenth-corrective-three.md) registers the Cross Handle, direct 90-degree TAMPING Regarding, finite Pointing, same-law responsive geometry and CLASPING. The invariant continues within elected localities. Selectioning and RE-Seating retain separate constitutional offices from material RE-STEP.
+
 [Corrective Build TWO](../constitutional-invariants/eighteenth-corrective-two.md) governs the ordinary Civic Instrument. Retain **THE PUBLIC-SITUATION-MACHINE-**, the complete THE / PUBLIC / SITUATION / MACHINE curvature, **THERE-HERE ENGAGING-MENTING**, **YT TOWARD YT TOWARD HERE ON HERE AT HERE**, **XT TOWARD YT FROM XT TO XT FOR HERE UP UPON FROM HERE FOR NOW**, **WHAT-FOR UPON WHAT-FOR**, and **PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE HERE.** The earlier inscriptionings remain in their own historical custody.
 
 Authority is the Constitutioning Human’s December 3 Eighteenth commissioning, which is retained privately under SHA-256 `9657ff53c592f22ce7b2e82a8ee1ace1e750a5e57e976cd12164a7044acb2860`. This is the successor to [the retained Seventeenth F Appointmentings](seventeenth-f-succession.md). It registers current Human authority, operative read-only evidence and its independent bounds.

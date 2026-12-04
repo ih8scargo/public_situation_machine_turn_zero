@@ -76,3 +76,22 @@
 .civic-instrument footer { margin-top: 1.4rem; font: 650 .68rem/1.3 system-ui,sans-serif; letter-spacing: .15em; color: #a3d4c4; }
 .civic-card-frame { fill: #21383a; stroke: #8baaa0; stroke-width: 1; }
 .civic-card-label { fill: #f1d1a1; font: 600 9px system-ui,sans-serif; }
+.responsive-leaf { fill: #21494b; stroke: #a1ccb9; stroke-width: 1.1; cursor: pointer; }
+.responsive-leaf.selected { stroke: #f4d3a0; stroke-width: 1.7; }
+.responsive-door-number { fill: #f3d9ae; font: 600 13px system-ui,sans-serif; pointer-events: none; paint-order: stroke; stroke: #12272a; stroke-width: 2; }
+.responsive-reciprocal { fill: none; stroke: #efc389; stroke-width: 2; stroke-dasharray: 5 3; pointer-events: none; }
+.responsive-cylinder { fill: #b2d0c1; stroke: #315c5d; cursor: pointer; }
+#responsive-finite-pointing { pointer-events: none; }
+#responsive-cob { cursor: grab; }
+#responsive-surfaces svg { display: block; width: 100%; aspect-ratio: 1; margin-top: 1.1rem; }
+#responsive-apron { cursor: pointer; }
+.responsive-extent-title { fill: #edd0a4; font: 600 20px Georgia,serif; }
+.responsive-handle { fill: #234b4b; stroke: #f2ce94; stroke-width: 1.2; cursor: grab; }
+#responsive-over-across { pointer-events: none; opacity: .75; }
+#responsive-over-across .responsive-reciprocal { stroke-width: 1.3; }
+.responsive-cabinet { fill: none; stroke: #527b78; stroke-width: 1; }
+#responsive-cross polyline { pointer-events: none; }
+@media (pointer: coarse) {
+  .responsive-door-number { font-size: 19px; }
+  .responsive-handle { r: 22; }
+}

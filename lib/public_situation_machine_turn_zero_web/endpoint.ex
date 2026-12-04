@@ -57,6 +57,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
     settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
 
     cond do
+      settings[:responsive] -> Keyword.put(@session_options, :key, "_psm_responsive_appliance")
       settings[:civic_instrument] -> Keyword.put(@session_options, :key, "_psm_civic_instrument")
       settings[:direct_arrival] -> Keyword.put(@session_options, :key, "_psm_direct_arrival")
       true -> @session_options

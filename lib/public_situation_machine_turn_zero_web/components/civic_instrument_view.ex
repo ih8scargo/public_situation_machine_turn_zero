@@ -2,7 +2,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
+  alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
 
+  attr :responsive, :map, default: nil
   attr :owner, :string
   attr :build, :string
   attr :filing, :map
@@ -43,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         <div
           id="civic-aperture"
           phx-hook="CivicGesture"
+          data-responsive={@responsive && @folder && "true"}
           data-custody={@custody}
           data-holding={@folder && @folder["id"]}
           data-election={@regarding.election}
@@ -76,7 +79,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 points={Civic.points(points)}
               />
             </g>
-            <g :if={@folder} id="civic-theatre">
+            <Responsive.stage
+              :if={@folder && @responsive}
+              state={@responsive}
+              identity={@identity}
+              specimen={@source["specimen"]}
+            />
+            <g :if={@folder && !@responsive} id="civic-theatre">
               <g id="civic-cross" data-world={Jason.encode!(@source["cross"]["point"])}>
                 <polyline
                   :for={points <- Civic.cross_paths()}
@@ -136,6 +145,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             <span aria-hidden="true">◈</span>
           </button>
         </div>
+        <Responsive.extents
+          :if={@folder && @responsive && @responsive.consoles}
+          state={@responsive}
+        />
         <aside :if={@card} id="civic-card" aria-labelledby="civic-card-title">
           <h2 id="civic-card-title">{@source["card"]["label"]}</h2>
           <p>{@source["card"]["office"]}</p>
@@ -150,6 +163,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               do: "Standing FROM WITHIN · ROUNDABOUT readying",
               else: "STEADY + STEADY · COB at rest"}
           </p>
+          <Responsive.readback :if={@responsive} state={@responsive} />
           <dl>
             <dt>Sacral PITTONING</dt><dd>{coordinates(@identity["sacral"])}</dd>
             <dt>HIP localities</dt><dd>

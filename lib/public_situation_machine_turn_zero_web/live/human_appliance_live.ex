@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     EighteenthFiling,
     FifteenthContraption,
     NinthConjoint,
+    ResponsiveApproach,
     SeventeenthBRegarding
   }
 
@@ -52,6 +53,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      assign(socket,
        eighteenth: true,
        civic: civic,
+       responsive: if(session["responsive"] == true, do: ResponsiveApproach.initial()),
        civic_folder: civic_folder,
        civic_inspection: false,
        civic_card: false,
@@ -177,6 +179,34 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        civic_inspection: inspection,
        civic_regarding: CivicInstrument.regard(election)
      )}
+  end
+
+  def handle_event(
+        "responsive",
+        %{"operation" => method} = data,
+        %{assigns: %{responsive: state, civic_folder: folder, toy_box_opening: false}} = socket
+      )
+      when is_map(state) and is_map(folder) do
+    {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, method, data))}
+  end
+
+  def handle_event(
+        "responsive-control",
+        %{"operation" => method} = data,
+        %{assigns: %{responsive: state, civic_folder: folder, toy_box_opening: false}} = socket
+      )
+      when is_map(state) and is_map(folder) do
+    command =
+      case method do
+        "left" -> {"roundabout", %{"delta" => -24}}
+        "right" -> {"roundabout", %{"delta" => 24}}
+        "near" -> {"draw", %{"delta" => -0.18}}
+        "away" -> {"draw", %{"delta" => 0.18}}
+        other -> {other, data}
+      end
+
+    {operation, values} = command
+    {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, operation, values))}
   end
 
   def handle_event("civic-card", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
