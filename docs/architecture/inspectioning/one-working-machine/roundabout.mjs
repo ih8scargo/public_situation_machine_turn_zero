@@ -4,8 +4,9 @@ const original=Object.freeze({yaw:-34,pitch:-18,zoom:1,distance:20,x:0,y:0,cente
 const wrap=a=>((a+180)%360+360)%360-180;
 const clamp=(value,lo,hi)=>Math.min(hi,Math.max(lo,value));
 
-export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
-  let state={...original};
+export function makeRoundabout(svg, defaultCenter, refresh, prefix, {width=780,height=520,starting={},enabled=()=>true} = {}) {
+  let state={...original,...starting};
+  const defaultState=()=>({...original,...starting});
   const pointers=new Map();
   const btn=id=>document.getElementById(prefix+"-"+id);
   const notify=()=>{describe();refresh();};
@@ -35,7 +36,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
       "Flat "+state.projection+" · "+Math.round(state.zoom*100)+"%";
   }
   svg.addEventListener("pointerdown",event=>{
-    if (![0,1].includes(event.button)) return;
+    if (!enabled(event)||![0,1].includes(event.button)) return;
     pointers.set(event.pointerId,{x:event.clientX,y:event.clientY,pan:event.shiftKey||event.button===1});
     svg.setPointerCapture(event.pointerId);
   });
@@ -51,7 +52,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
       if (before>5 && after>5) approach(before/after);
     } else if (pointers.size===1) {
       if (last.pan) {
-        const ratio=780/svg.getBoundingClientRect().width;
+        const ratio=width/svg.getBoundingClientRect().width;
         change(dx*ratio,dy*ratio,true);
       } else change(dx,dy,false);
     }
@@ -63,12 +64,14 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
   svg.addEventListener("pointercancel",done);
   svg.addEventListener("lostpointercapture",done);
   svg.addEventListener("wheel",event=>{
+    if (!enabled(event)) return;
     event.preventDefault();
     const delta=clamp(event.deltaY*(event.deltaMode===1 ? 16 : 1)/550,-.55,.55);
     if (event.ctrlKey) zoom(Math.exp(-delta));
     else approach(Math.exp(delta));
   },{passive:false});
   svg.addEventListener("keydown",event=>{
+    if (!enabled(event)) return;
     const dirs={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]};
     if (dirs[event.key]) change(...dirs[event.key],event.shiftKey);
     else if (["=","+"].includes(event.key)) zoom(1.18);
@@ -85,7 +88,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
   btn("withdraw").addEventListener("click",()=>approach(1/.78));
   btn("home").addEventListener("click",reset);
   btn("projection").addEventListener("change",event=>{state.projection=event.target.value;notify();});
-  function reset() {state={...original};notify();}
+  function reset() {state=defaultState();notify();}
   function focus(center) {state={...original,center,distance:center ? 5 : original.distance};notify();}
   describe();
   function align(center,direction,reciprocal=false, distance) {
@@ -111,7 +114,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
       const d=state.distance-z;
       if (vol && d<near-1e-8) return null;
       const gain=scale*state.zoom*(vol ? original.distance/d : 1);
-      return [390+state.x+x*gain,260+state.y-y*gain];
+      return [width/2+state.x+x*gain,height/2+state.y-y*gain];
     };
     project.clip=(a,b)=>{
       if (!vol) return [a,b];
@@ -123,7 +126,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
     };
     return project;
   }
-  return {reset,focus,align,projection};
+  return {reset,focus,align,projection,pan:(x,y)=>change(x,y,true),offset:()=>({...state}),restore(offset){state={...offset};notify();}};
 }
 
 export function cameraControls(prefix) {
