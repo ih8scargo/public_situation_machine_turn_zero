@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Seventeenth B Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen-b.md) carries the common AT REST survey into the actual reciprocal ordinary Views. [Discovering-Menting and YELLOW joints](seventeenth-b-discoveries.md) · [Conjoint support](seventeenth-b-support.md)
+
 [Seventeenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen.md) carries signed WEDGING, pinned Wall and material Holding into the continuing aperture. [Purchase plates](seventeenth-purchase.md) · [Succession plates](seventeenth-succession.md) · [Exterior Gathering](seventeenth-exterior-gathering.svg) · [YELLOW joints](seventeenth-joints.md)
 
 [Sixteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-sixteen.md) carries the registered Approach and signed walking comparisons into one ordinary aperture. [Origin and body](sixteenth-origin-body.svg) · [Walking and incidence](sixteenth-walking-incidence.svg) · [Exterior Stands and cards](sixteenth-offices.md)

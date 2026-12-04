@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Seventeenth B Constitutional COMPOSEMENTING](round-seventeen-b.md) protects native and projected charts, a deterministic Regarding address and the retained Groundward basis. [Protection Register](seventeenth-b-protection-register.json)
+
 [Seventeenth Constitutional COMPOSEMENTING](round-seventeen.md) registers particular HERE-HERE, the pinned Wall and the same material through reciprocal B. [Protection Register](seventeenth-protection-register.json)
 
 [Sixteenth Constitutional COMPOSEMENTING](round-sixteen.md) registers the originating PITTONING and paired Observationing through the constituted Phoenix aperture. [Protection Register](sixteenth-protection-register.json)

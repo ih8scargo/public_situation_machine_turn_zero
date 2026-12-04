@@ -343,6 +343,11 @@ export const sixteenthOffices = {
       }
       for (const edge of card.antecedents) cite(edge.source,`${edge.directedOffice} · ${edge.from}`)
       cite(card.source,"Exact constituent source")
+      for (const subject of this.reciprocalLinks(card.id)) {
+        children.push(button("seventeenth-b-open",`Match ${subject.name} through both Views`,{
+          id:`seventeenth-b-from-${subject.id}`,"data-subject":subject.id,
+        }))
+      }
       for (const particular of this.seventeenthCardsAt(card.id)) {
         children.push(button("seventeenth-open",particular.label,particular.attributes))
       }

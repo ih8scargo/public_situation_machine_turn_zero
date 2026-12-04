@@ -1,10 +1,13 @@
 defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   use Phoenix.LiveView, log: false
 
+  alias PublicSituationMachineTurnZero.Grounding
+
   alias PublicSituationMachineTurnZero.Architecture.{
     Composition,
     FifteenthContraption,
-    NinthConjoint
+    NinthConjoint,
+    SeventeenthBRegarding
   }
 
   alias PublicSituationMachineTurnZeroWeb.{
@@ -30,6 +33,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         build: session["appliance_build"] || System.get_env("PSM_APPLIANCE_BUILD"),
         snapshot: snapshot,
         ordinary: true,
+        rest_regarding: nil,
         fourteenth_pose: %{phase: :rest, room: nil},
         fifteenth_rehearsal: FifteenthContraption.inactive(),
         gallery: HumanApplianceGallery.initial(),
@@ -45,17 +49,44 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
-  def handle_params(_params, uri, socket) do
+  def handle_params(params, uri, socket) do
     ordinary = String.trim_trailing(URI.parse(uri).path, "/") in ["/machine", "/machine/tf"]
+
+    rest_regarding =
+      if ordinary && Map.has_key?(params, "regarding") do
+        case params do
+          %{"regarding" => subject, "basis" => basis, "address" => address}
+          when is_binary(subject) and is_binary(basis) and is_binary(address) ->
+            regarding_reply(socket, subject, basis, address)
+
+          _ ->
+            %{error: "regarding_match_incomplete"}
+        end
+      end
 
     {:noreply,
      assign(socket,
        ordinary: ordinary,
-       material_role: socket.assigns.live_action
+       material_role: socket.assigns.live_action,
+       rest_regarding: rest_regarding
      )}
   end
 
   @impl true
+  def handle_event("seventeenth_b_regard", params, socket) when is_map(params) do
+    reply =
+      if socket.assigns.ordinary do
+        regarding_reply(socket, params["subject"], params["basis"], params["address"])
+      else
+        %{error: "ordinary_view_required"}
+      end
+
+    {:reply, reply, socket}
+  end
+
+  def handle_event("seventeenth_b_regard", _params, socket),
+    do: {:reply, %{error: "regarding_payload"}, socket}
+
   def handle_event("confirm_readback", _, socket) do
     reply =
       case Composition.fetch() do
@@ -152,6 +183,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     do: {:noreply, TenthMaterialPanel.refresh(socket)}
 
   def handle_info(:grounding_changed, socket), do: {:noreply, FountainPanel.refresh(socket)}
+
+  defp regarding_reply(socket, subject, basis, address) do
+    with {:ok, grounding} <- Grounding.read(socket.assigns.fountain_owner),
+         {:ok, registration} <- SeventeenthBRegarding.resolve(grounding, subject, basis, address) do
+      %{registration: registration}
+    else
+      {:error, reason} -> %{error: Atom.to_string(reason)}
+    end
+  end
 
   defp next_pose(current, "read", _), do: current
   defp next_pose(%{phase: :rest} = pose, "pull", _), do: %{pose | phase: :pulled}

@@ -348,6 +348,10 @@ export const seventeenthRegarding = {
       notice(item.standing)
       cite(item.source,"Exact geometrical antecedent")
       cite(item.predecessor.source,"Exact inherited card source")
+      const matched = this.reciprocalComposedCard(item.id)
+      if (matched) children.push(button("seventeenth-b-open",`Match ${matched.name} through both Views`,{
+        id:`seventeenth-b-from-${matched.id}`,"data-subject":matched.id,
+      }))
       const edition = this.app.dataset.build
       if (/^[0-9a-f]{40}$/.test(edition)) cite({revision:edition,
         path:`docs/architecture/inspectioning/one-working-machine/seventeenth-${item.model}.mjs`},"Contemporary exact comparison source")

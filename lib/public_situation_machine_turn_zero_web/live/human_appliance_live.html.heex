@@ -4,6 +4,7 @@
     class="human-machine"
     data-build={@build}
     data-fourteenth-ordinary={to_string(@ordinary)}
+    data-rest-regarding={if @rest_regarding, do: Jason.encode!(@rest_regarding)}
   >
     <a href="#machine-at-rest" class="machine-skip">Skip to the Machine AT REST</a>
     <header class="machine-header">

@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+The [Seventeenth B evidence register](../../constitutional-invariants/seventeenth-b-protection-register.json) links the exact inherited candidate to the signed plane comparisons and connected matched Regarding.
+
 The [Seventeenth evidence register](../../constitutional-invariants/seventeenth-protection-register.json) preserves the exact Sixteenth lineage and independently checks finite geometry, scoped Repo custody and the ordinary aperture.
 
 The [Sixteenth Protection Register](../../constitutional-invariants/sixteenth-protection-register.json) and [Engineering witness](../../constitutional-invariants/round-sixteen.md#verification-and-dispositions) carry the Fifteenth and Fourteenth through the actual continuing route.
