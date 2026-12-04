@@ -244,3 +244,8 @@ The Constitutioning Human appoints this title in Eleventh Constitutional COMPOSE
 ### December 3, 2026 · Fourteenth Corrective Addendum One
 
 The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thirteenth Correspondencing form “Oscillationaryness Gauge” remains historically retrievable and carries no appointed authority. Use the canonical form in current Rail Line, constituent, specification and OUT-Reading-Menting records. FOUR retains return-inspection through particular signed variation relative to its fixed THREE/SIX reference and WHERE WITHIN. The existing `gauge` identity and computation key carry their exact prior custody. A comparison or Sectioning gives no pressure, comfort, Airiness or Lanterning threshold. [Originating witnesses, current operationings and plate](../docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md)
+
+
+### Twentieth Particular Addendum Two
+
+**THE COMPUTATORIUM** names the constituted Diorama, the inherited **EIGHT × EIGHT × EIGHT CUBICAL**, as a locality for reckoning and rendering an account. Its inscribed Human entrance reads **YOUR VERY OWN COMPUTATORIUM FROM HERE.** Maintain REGARDING, TOWARD, WITHIN and FROM HERE as distinct constitutional Standings. **THE TERRESTRIAL COMPUTER** remains the Computering apparatus. **THIS EN-COUNTERING-MENTING WHARF** is the public Affordmenting for encounters between independently situated tuple ships. Retain earlier Wharf wording in historical source custody. This named Registrationing retains all earlier approvals, HELD offices and the original World coordinates. [Appointmenting and evidence](../docs/architecture/constitutional-invariants/round-twenty.md#the-computatorium)

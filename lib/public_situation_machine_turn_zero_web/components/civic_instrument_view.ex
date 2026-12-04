@@ -44,7 +44,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       data-election={@visible_regarding.election}
     >
       <header>
-        <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
+        <h1>
+          {if @cards,
+            do: "YOUR VERY OWN COMPUTATORIUM FROM HERE.",
+            else: "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE"}
+        </h1>
       </header>
       <div class="toy-box-apparatus">
         <div
@@ -77,8 +81,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               id="civic-rest"
               aria-label="THE PUBLIC SITUATION MACHINE"
             >
+              <CardMotorView.inscription :if={@cards} />
               <polyline
                 :for={points <- Civic.inscription()}
+                :if={!@cards}
                 class="arrival-letter"
                 points={Civic.points(points)}
               />

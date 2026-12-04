@@ -76,7 +76,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        eighteenth_topic: topic,
        filing: filing,
        eighteenth_state: if(filing, do: EighteenthFiling.initial(filing)),
-       page_title: "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE",
+       page_title:
+         if(cards,
+           do: "YOUR VERY OWN COMPUTATORIUM FROM HERE.",
+           else: "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE"
+         ),
        build: session["appliance_build"],
        material_role: socket.assigns.live_action
      )}

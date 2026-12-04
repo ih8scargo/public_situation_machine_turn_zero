@@ -74,11 +74,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.CivicInstrument do
 
   def inscription do
     Enum.map(@source["registration"]["inscription"]["letters"], fn letter ->
-      Enum.map(letter["samples"], fn %{"point" => [x, y, z]} ->
-        [300 + 38 * (x - 0.65 * z), 160 + 38 * (-y - 0.32 * z)]
-      end)
+      Enum.map(letter["samples"], &inscription_point(&1["point"]))
     end)
   end
+
+  def caged_inscription do
+    Enum.map(@source["registration"]["inscription"]["letters"], fn letter ->
+      samples = letter["samples"]
+      [near, far] = samples |> Enum.map(& &1["edges"]) |> Enum.zip_with(&Function.identity/1)
+      outline = near ++ Enum.reverse(far) ++ [hd(near)]
+
+      %{
+        id: letter["id"],
+        index: letter["index"],
+        word: letter["word"],
+        letter: letter["letter"],
+        outline: Enum.map(outline, &inscription_point/1),
+        center: Enum.map(samples, &inscription_point(&1["point"]))
+      }
+    end)
+  end
+
+  defp inscription_point([x, y, z]),
+    do: [300 + 38 * (x - 0.65 * z), 160 + 38 * (-y - 0.32 * z)]
 
   def points(points),
     do: Enum.map_join(points, " ", fn point -> Enum.map_join(point, ",", &to_string/1) end)

@@ -13,6 +13,8 @@ try {
       await a.goto(url);
       await a.waitForFunction(()=>window.liveSocket?.isConnected());
       if(process.env.EIGHTEENTH_EXPECT_BUILD) assert.equal(await a.locator("#civic-instrument").getAttribute("data-build"),process.env.EIGHTEENTH_EXPECT_BUILD);
+      assert.equal(await a.locator("#civic-instrument h1").textContent().then(text=>text.trim()),
+        "YOUR VERY OWN COMPUTATORIUM FROM HERE.");
       const glass=a.locator("#civic-glass");
       const standing=(await a.locator("#civic-instrument").getAttribute("data-standing"));
       const before=await glass.boundingBox();
@@ -27,6 +29,11 @@ try {
       const after=await glass.boundingBox();
       assert.ok(Math.abs(before.width-after.width)<1&&Math.abs(after.width-after.height)<1);
       await a.locator("#card-elect-2").click();
+      await a.locator("#card-computatorium").click();
+      const bounds=a.locator('[data-card-geometrical-office="computatorium"] polyline');
+      await bounds.first().waitFor();
+      assert.equal(await bounds.count(),6);
+      await a.locator("#card-computatorium").click();
       await a.locator("#card-lock").click();
       await a.locator("#card-waist").click();
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry").dataset.waist==="90");
@@ -85,7 +92,7 @@ try {
       await a.locator("#card-elect-9").click();
       await a.locator("#card-apron").click();
       await a.locator("#card-resources").waitFor();
-      await a.locator("#card-understage").getByRole("button",{name:"Open the three equal extents"}).click();
+      if(!await a.locator("#responsive-apron").count()) await a.locator("#card-understage").getByRole("button",{name:"Open the three equal extents"}).click();
       await a.locator("#responsive-apron").waitFor();
       const squares=await a.locator("#civic-glass,#responsive-apron,#responsive-consoling").evaluateAll(nodes=>nodes.map(node=>node.getBoundingClientRect().width));
       assert.equal(squares.length,3);

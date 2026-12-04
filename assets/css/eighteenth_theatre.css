@@ -326,3 +326,11 @@
 #card-motor-geometry .card-waist { fill: none; stroke: #efd19a; pointer-events: none; }
 #card-motor-geometry .card-origin { fill: #89af9d; }
 #card-motor-geometry .card-toward { fill: #efd19a; }
+#card-motor-geometry [data-card-geometrical-office="computatorium"] polyline {
+  stroke: #85b6aa;
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+#card-letter-curvature .card-inscription-caption { fill: #efd19a; font: 11px/1 system-ui, sans-serif; }
+#card-letter-curvature .card-cage-outline { fill: #d6ba7e10; stroke: #95b9ab; stroke-width: .65; }
+#card-letter-curvature [data-word="PUBLIC"] .card-cage-outline { stroke: #efd19a; }

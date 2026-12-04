@@ -22,6 +22,13 @@ const {composition,ribbon,operating,filing,civic,reciprocal}=records;
 const volume=composition.things.find(t=>t.id==="quadrangling");
 assert.deepEqual([0,1,2].map(axis=>Math.max(...volume.paths.flat().map(p=>p[axis]))-Math.min(...volume.paths.flat().map(p=>p[axis]))),[4,4,4]);
 assert.equal(volume.paths.length,6);
+const computatorium=composition.things.find(t=>t.id==="world");
+assert.equal(computatorium.paths.length,6);
+assert.deepEqual([0,1,2].map(axis=>{
+  const coords=computatorium.paths.flat().map(p=>p[axis]);
+  return [Math.min(...coords),Math.max(...coords)];
+}),[[0.5,8.5],[0,8],[-6.5,1.5]]);
+
 assert.equal(filing.configuration.length,20);
 assert.deepEqual(filing.configuration.map(x=>x.span),Array(20).fill(1));
 const ids=new Set(filing.configuration.map(c=>c.id));
@@ -40,7 +47,7 @@ const census=[
   {source:files.filing,office:"Operative Card faces",ids:filing.configuration.map(p=>p.id)},
 ];
 const evidence={
-  predecessor:"f3df7897a526339fccbb3492983ded620df7125c", sources, volume, census, cages,
+  predecessor:"f3df7897a526339fccbb3492983ded620df7125c", sources, volume, computatorium, census, cages,
   frame:operating.assembly.frames[0], bow:ribbon.bow,
   slice:ribbon.slices.registrations.map(({index,angle,reference,section,basis,occlusions})=>({index,angle,reference,section,basis,occlusions})),
   wall:ribbon.wall, pairedEyes:reciprocal.eyes, pairedSeats:reciprocal.seats,

@@ -5,6 +5,25 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
 
   @ordinals ~w(ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINTH)
 
+  def inscription(assigns) do
+    assigns = assign(assigns, :letters, CivicInstrument.caged_inscription())
+
+    ~H"""
+    <g id="card-letter-curvature" aria-label="THE PUBLIC-SITUATION-MACHINE-">
+      <text x="300" y="26" text-anchor="middle" class="card-inscription-caption">
+        THE PUBLIC-SITUATION-MACHINE-
+      </text>
+      <g transform="translate(0 41)">
+        <g :for={cage <- @letters} id={cage.id} data-letter-cage={cage.index} data-word={cage.word}>
+          <title>{cage.letter} · {cage.word} · {cage.index}</title>
+          <polyline points={CivicInstrument.points(cage.outline)} class="card-cage-outline" />
+          <polyline points={CivicInstrument.points(cage.center)} class="arrival-letter" />
+        </g>
+      </g>
+    </g>
+    """
+  end
+
   attr :state, :map, required: true
   attr :side, :string, required: true
 
@@ -37,14 +56,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
           points={CivicInstrument.points(CardMotor.project(path, @side, @read, thing))}
         />
       </g>
-      <g id="card-letter-curvature" aria-label="THE PUBLIC-SITUATION-MACHINE-">
-        <polyline
-          :for={{points, index} <- Enum.with_index(CivicInstrument.inscription(), 1)}
-          data-letter-cage={index}
-          class="arrival-letter"
-          points={CivicInstrument.points(points)}
-        />
-      </g>
+      <.inscription />
       <g
         :if={@read.card["ordinal"] == 9}
         data-card-thing="apron"
@@ -150,6 +162,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
         </button>
       </nav>
 
+      <p id="card-computatorium-standing" data-from="retained Seat">
+        {cond do
+          @state["tunnel"] -> "TOWARD THE COMPUTATORIUM · PRETEND"
+          @folder && @state["engaged"] -> "WITHIN THE COMPUTATORIUM · signed Groundward Holding"
+          true -> "REGARDING THE COMPUTATORIUM"
+        end}
+      </p>
+
       <section
         :if={@state["engaged"]}
         id="card-active"
@@ -205,6 +225,15 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             phx-value-delta={0.25}
           >
             Withdraw
+          </button>
+          <button
+            id="card-computatorium"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="volume"
+            aria-pressed={to_string(@state["volume"] == true)}
+          >
+            Regard THE COMPUTATORIUM · EIGHT
           </button>
           <button id="card-through" type="button" phx-click="card-motor" phx-value-operation="tunnel">
             Point ALONG THROUGH
@@ -306,6 +335,20 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       <details :if={@state["engaged"]} id="card-reading">
         <summary>OUT-Reading-Menting · this Card</summary>
         <dl>
+          <dt>THE COMPUTATORIUM</dt>
+          <dd>EIGHT × EIGHT × EIGHT CUBICAL · the constituted Diorama</dd>
+          <dt>REGARDING · TOWARD · WITHIN · FROM HERE</dt>
+          <dd>
+            The present Bearing · prospective COB relation · {if @folder,
+              do: "signed Groundward Holding",
+              else: "no introductory Holding yet"} ·
+            the retained originating Seat.
+          </dd>
+          <dt>Distinct offices</dt>
+          <dd>
+            THE TERRESTRIAL COMPUTER performs Computering. THIS EN-COUNTERING-MENTING WHARF affords public encounters between independently situated tuple ships.
+          </dd>
+
           <dt>FROM · Human Seat / Eye / sacral PITTONING</dt>
           <dd>
             {signed(@read.from.seat)} / {signed(@read.from.eye)} / {signed(@read.from.purchase)}

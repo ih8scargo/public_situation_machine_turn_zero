@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "ordinal" => 0,
       "engaged" => false,
       "apron" => false,
+      "volume" => false,
       "reservation" => %{"head" => nil, "terminal" => "YT far Wall", "terminalPin" => nil},
       "piece" => nil,
       "filing" => nil,
@@ -123,7 +124,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     do:
       Map.take(
         state,
-        ~w(ordinal engaged apron reservation piece filing tunnel slice threshold views)
+        ~w(ordinal engaged apron volume reservation piece filing tunnel slice threshold views)
       )
 
   defp changed(state, thing, reading \\ %{}), do: {:ok, state, thing, reading}
@@ -193,6 +194,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     changed(put_in(state, ["views", side, "held"], held), "FOUR reference", %{"held" => held})
   end
+
+  defp change(state, _, _, "volume", _),
+    do:
+      changed(Map.put(state, "volume", !state["volume"]), "THE COMPUTATORIUM", %{
+        "source" => "Native World EIGHT",
+        "authority" => "Regarding"
+      })
 
   defp change(state, _, _, "apron", _),
     do: changed(%{state | "apron" => !state["apron"]}, "Stage Apron")
@@ -349,6 +357,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
               {"pointing", [[read.cob.upon, read.cob.toward]]},
               {"bar", @filing["things"]["bar"]["paths"]}
             ],
+        else: paths
+
+    paths =
+      if state["volume"],
+        do: [{"computatorium", @source["computatorium"]["paths"]} | paths],
         else: paths
 
     case state["slice"] do
