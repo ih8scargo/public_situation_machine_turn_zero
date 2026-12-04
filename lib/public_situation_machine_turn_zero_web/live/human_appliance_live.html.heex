@@ -24,6 +24,7 @@
     :if={@eighteenth && @toy_box_opening}
     filing={@filing}
     build={@build}
+    card_events={is_map(@cards)}
     return_to={if @direct_arrival || @civic, do: "/machine"}
     circular_to={if @civic, do: "http://127.0.0.1:4338/machine"}
     inscription={

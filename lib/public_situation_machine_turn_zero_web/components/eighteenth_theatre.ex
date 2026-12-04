@@ -70,6 +70,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
   attr :filing, :map, required: true
   attr :build, :string, required: true
 
+  attr :card_events, :boolean, default: false
   attr :return_to, :string, default: nil
   attr :circular_to, :string, default: nil
 
@@ -84,6 +85,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
       data-build={@build}
       data-registration={@filing["revision"]}
       data-standing="closed"
+      data-card-events={if @card_events, do: "true"}
       phx-hook="ToyBoxOpening"
       phx-update="ignore"
     >

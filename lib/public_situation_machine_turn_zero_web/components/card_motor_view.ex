@@ -45,6 +45,17 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
           points={CivicInstrument.points(points)}
         />
       </g>
+      <g
+        :if={@read.card["ordinal"] == 9}
+        data-card-thing="apron"
+        aria-label="Draw or slide along the Stage Apron"
+      >
+        <polyline
+          :for={path <- for({"apron", paths} <- @paths, path <- paths, do: path)}
+          class="card-direct-line"
+          points={CivicInstrument.points(CardMotor.project(path, @side, @read, "apron"))}
+        />
+      </g>
       <g :if={@state["engaged"]} id="card-operated-instruments">
         <g data-card-thing="tunnel" aria-label="Take up the Bar and point THROUGH">
           <polyline
@@ -128,6 +139,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       <nav class="card-context" aria-label="Reciprocal Regarding">
         <.link :if={@side == "A"} href="/machine/tf" id="card-view-b">View B · OVER ACROSS</.link>
         <.link :if={@side == "B"} href="/machine" id="card-view-a">View A · FROM HERE</.link>
+        <.link :if={@side == "A"} href="/machine?toy_box=1" id="card-toy-box">Toy Box</.link>
         <button
           :if={@state["engaged"]}
           type="button"
@@ -231,6 +243,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             Open the three equal extents
           </button>
           <section :if={@state["apron"]} id="card-resources">
+            <p>Equal Presentationing offices · T THERE · H HERE · E ENGAGING-MENTING</p>
             <h3>UNDERSTAGE PROJECTIONING COMPOSEMENTING RESOURCE ROOM</h3>
             <p>
               Groundward Folder File · {if @folder,

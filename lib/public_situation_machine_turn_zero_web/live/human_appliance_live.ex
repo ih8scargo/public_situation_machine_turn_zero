@@ -189,6 +189,23 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event(
+        "card-toy-regarding",
+        %{"action" => action, "from" => from, "toward" => toward},
+        %{assigns: %{cards: cards, toy_box_opening: true}} = socket
+      )
+      when is_map(cards) and action in ["taken", "groundward", "return"] and
+             is_number(from) and is_number(toward) and from >= 300 and from <= 1000 and
+             toward >= 300 and toward <= 1000 do
+    next =
+      apply_card(socket, "observe", %{
+        "thing" => "HERE Square Tab · " <> action,
+        "reading" => %{"from" => from, "toward" => toward, "unit" => "aperture drawing ordinate"}
+      })
+
+    {:noreply, next}
+  end
+
+  def handle_event(
         "card-fashion",
         %{"inscription" => %{"text" => text}},
         %{assigns: %{cards: cards}} = socket

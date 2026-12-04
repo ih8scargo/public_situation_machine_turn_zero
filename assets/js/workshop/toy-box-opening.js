@@ -50,6 +50,7 @@ export const ToyBoxOpening={
       if(this.el.dataset.standing==="groundward"||event.button!==0||this.drag) return
       this.drag={id:event.pointerId,y:event.clientY+window.scrollY,clientY:event.clientY,width:this.aperture.getBoundingClientRect().width}
       this.tab.setPointerCapture(event.pointerId)
+      this.record("taken",300,300)
       this.el.dataset.standing="drawing"
       this.region.hidden=false
     })
@@ -107,7 +108,15 @@ export const ToyBoxOpening={
     this.tab.dataset.screenY=String(y)
   },
 
+  record(action,from,toward){
+    if(this.el.dataset.cardEvents==="true") {
+      this.pushEvent("card-toy-regarding",{action,from,toward})
+    }
+  },
+
   finish(open){
+    const before=Number(this.tab.dataset.screenY)
+    this.record(open?"groundward":"return",before,open?target:300)
     this.el.dataset.standing=open?"groundward":"closed"
     this.tab.setAttribute("aria-expanded",String(open))
     this.region.hidden=!open

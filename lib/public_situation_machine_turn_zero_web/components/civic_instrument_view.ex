@@ -50,7 +50,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         <div
           id="civic-aperture"
           phx-hook="CivicGesture"
-          data-responsive={@responsive && @folder && !(@cards && @cards["engaged"]) && "true"}
+          data-responsive={
+            @responsive && @folder && (!(@cards && @cards["engaged"]) || @cards["ordinal"] == 9) &&
+              "true"
+          }
           data-card-active={@cards && @cards["engaged"] && "true"}
           data-custody={@custody}
           data-holding={@folder && @folder["id"]}
@@ -91,7 +94,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               side={@card_side}
             />
             <Responsive.stage
-              :if={@folder && @responsive && !(@cards && @cards["engaged"])}
+              :if={
+                @folder && @responsive && (!(@cards && @cards["engaged"]) || @cards["ordinal"] == 9)
+              }
               state={@responsive}
               identity={@identity}
               specimen={@source["specimen"]}

@@ -23,7 +23,7 @@ export const CivicGesture={
       const start=this.start
       if(start?.id===event.pointerId) {
         start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
-        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved) this.respond(event,start)
+        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card) this.respond(event,start)
       } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
         this.point(event)
       }
@@ -38,7 +38,12 @@ export const CivicGesture={
       if(start.card) {
         const rotation={waist:90,cross:45}[start.card]
         if(rotation&&travel<10) return
-        this.pushEvent("card-motor", {operation:start.card, ...(rotation?{delta:across>=0?rotation:-rotation}:{})})
+        if(start.card==="apron"&&Math.abs(across)>=18) {
+          const index=Math.max(0,Math.min(3,Math.round(Math.abs(across)/28)))
+          this.pushEvent("card-motor",{operation:"slice",index})
+        } else {
+          this.pushEvent("card-motor",{operation:start.card,...(rotation?{delta:across>=0?rotation:-rotation}:{})})
+        }
       } else if(start.reserved&&down>30&&Math.abs(across)<down) this.pushEvent("civic-card",{})
       else if(this.el.dataset.responsive){
         if(travel<10&&start.leaf) this.move(start.leaf.operation,{id:start.leaf.responsiveDoor})
