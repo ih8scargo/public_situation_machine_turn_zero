@@ -1,0 +1,24 @@
+{
+  "governing": "885e34efa6288e259414961ed10263298ea3e01a",
+  "inheritedFifthCandidate": "e235b004e9b5cbeac9932f1a6ee9f113282413f8",
+  "inheritedDraft": 2,
+  "authority": "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b",
+  "predecessor": "originating-relationings/5",
+  "successor": "originating-relationings/6",
+  "authorizedAssuranceEdits": [
+    "constructioning-gate.mjs"
+  ],
+  "expectedSHA256": {
+    "expectations.json": "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86169ccaa700afc",
+    "expectations-v2.json": "6a721dca82a952531c5e724d25ac75438fb8b7166b77d8ce51e83eb8df6b3a53",
+    "expectations-v3.json": "75140851c5d4c25f3f2853706d4b3d6de1e4e4c8533aa7965635ddc87696e15f",
+    "expectations-v4.json": "e9a0b06af669d97286c1a3f5c311a25494e6a02ba7a8e5c7286ca1950341ff66",
+    "expectations-v5.json": "22e2520f12573ed9b720a6404b500a55ce62d7d1d9a17b8194a173bbcc22c9a8",
+    "authority-continuity-succession.json": "561465ad72954fd9754cfceb5cd15659fdafdf1e4ab7bcb487ef92666118706e",
+    "fifth-assembly-witness.json": "f3489708729fbad4a297f3ac64014450bebbde32905adefb8db53eafbb49181b",
+    "browser-continuity.mjs": "a9f2e76cf688a02cfbde0fa320fa7a6fe4d7aed92b0dc7db7f3d0df0acb3f24e",
+    "verify-continuity.mjs": "8a11c65ad471c778b8f97fdcf8ff8db5e884d4d69d4fd84f80442252ac1582dd",
+    "expectations-v6.json": "84c4e4afb18a35151f29013fad810188f0dfcfcf0f97592f781ed05ca1a078d8",
+    "../constitutional-operationings/round-six-appointmenting.txt": "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b"
+  }
+}

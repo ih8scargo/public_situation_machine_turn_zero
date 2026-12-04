@@ -1,5 +1,19 @@
 # Constitutional Operationings · FROM HERE
 
+[Seventeenth F maintained Registrationing and succession](seventeenth-f-succession.md) keeps Human Appointmenting, constrained PRETEND evidence, bounded approvals and physical correspondence separately available.
+
+The [Fifteenth constitutional succession](../constitutional-invariants/round-fifteen.md) registers the TWO Projectioning CROSS, exercised CROSSING and appointed pedal contact furnishing the Groundward Valve closure. The [Toy Box and Rail](../inspectioning/one-working-machine/fifteenth-toy-box.md) carry those same offices through continuing PRETEND.
+
+The [Fourteenth constitutional succession](../constitutional-invariants/round-fourteen.md) registers the established appointment, signed consequences, measured candidate conformity, finite support and separate authority. [THIS ONE OSCILLATIONING AIRINESS GAUGE](../inspectioning/one-working-machine/fourteenth-gauge.md) carries the Human's corrected morphology and exact inherited office.
+
+[GIVE THE COB A FOUNTAIN](thirteenth-constitutional-succession.md) registers the named Groundward FROM, two LOCKINGS, optional PRETENDING FOR PRETENDING, ordinary RE-STEP and the reciprocal Table Back Plane.
+
+[LET THE COB VAMP](twelfth-constitutional-succession.md) registers the continuing Twelfth Appointmenting, directional material custody, signed A and B, the two Strings and the bounded movable COB.
+
+[Eleventh maintained succession and Corrective Addendum ONE](eleventh-constitutional-succession.md) govern the standing aperture, COB-mediated Regarding, live XT TOWARD YT, ROUNDABOUT Gallery and IA-03.
+
+[Tenth maintained succession](tenth-constitutional-succession.md) appoints Phoenix FIRST, one standing private entrance, the Little ROUNDING Footing identity, PENDING UN-BUTTONING and inaugurated Inspectioning.
+
 **PUBLIC-SITUATION-MACHINE- · maintained record · 30 November 2026**
 
 Start here when recovering the Human's current appointments for HERE, THERE, the inaugural aperture and Coming Aboard. This is the operative reading within [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md). The Table keeps rule IDs, historical architecture, engineering versions and scope. The [standing morphology register](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) governs canonical spelling. The [Third Special Architectural RE-Inspectioning](../inspectioning/machine-atlas/third/registering-from-here/README.md) supplies the historical audit, detached evidence and Human determinations. Gobbs constructioning is HELD.
@@ -32,3 +46,15 @@ The Machine Atlas accumulates accepted Registrationings. Identity, form, referen
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Continuing authored Diorama](continuing-diorama.md) · [Fourth Human Appointmenting](round-four-appointmenting.txt)
+
+[Fifth constitutional succession](fifth-constitutional-succession.md) · [Proposed constitutional Prepositioning Register](prepositioning-register.md)
+
+[Sixth constitutional succession · retained ROOMING, TWO/FIVE and RE-BUCKLING](sixth-constitutional-succession.md) · [Exact Sixth Human Appointmenting](round-six-appointmenting.txt)
+
+[Seventh constitutional succession · conjoint embodied Standing, Lanterning TWO and the COB through EIGHTH](seventh-constitutional-succession.md) · [Exact Seventh Appointmenting](round-seven-appointmenting.txt)
+
+[Eighth Constitutional Operationings · Observationary Netting, TWO Cross and Fieldside Standing](eighth-constitutional-succession.md) · [Exact Eighth Human Appointmenting](round-eight-appointmenting.txt)
+
+[Ninth constitutional succession · one conjoint Machine, measured Road, accounts and ZEROETH](ninth-constitutional-succession.md) · [Exact Ninth Human Appointmenting](round-nine-appointmenting.txt)

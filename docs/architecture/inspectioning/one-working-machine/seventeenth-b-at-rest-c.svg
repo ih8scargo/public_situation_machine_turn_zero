@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+<title id="title">Reliable planes and Projectioning extent</title>
+<desc id="description">A side section locates the seated references, Eye, independent issuing line, pointing reach, glass and monitor. The plan establishes the extended Table and monitor intersection and the finite gap between their true bounds. The fixed Table Camera is located on the Table axis.</desc>
+<style>
+  .paper{fill:#f3f6f2}.panel{fill:#fff;stroke:#c4d0c9}.axis{stroke:#a1b4ac;stroke-width:1}
+  .geometry{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.point{stroke-width:2;fill:#fff}
+  .blue{stroke:#205e84}.green{stroke:#266d58}.red{stroke:#ae4c31}.violet{stroke:#725683}.gray{stroke:#6d8a80}
+  .dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#71877d;stroke-width:1}
+  text{fill:#243b34;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:17px;font-weight:680}
+  .label{font-size:13px;font-weight:610}.small{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+</style>
+<rect class="paper" width="960" height="668"/>
+<text x="34" y="48" class="title">Reliable planes and Projectioning extent</text>
+<text x="35" y="74" class="mono">SEVENTEENTH B · CONJOINT AT REST REGISTRATIONING · PLATE C</text>
+<rect x="28" y="96" width="470" height="464" rx="12" class="panel"/>
+<rect x="518" y="96" width="414" height="464" rx="12" class="panel"/>
+<text x="46" y="125" class="head">Seated reference and monitor</text>
+<text x="536" y="125" class="head">Table and monitor · finite section</text>
+<polyline points="161.50,431.00 134.38,417.10 147.55,405.98" class="geometry violet"/>
+<polyline points="161.50,343.43 471.50,236.40" class="geometry blue"/>
+<polyline points="152.97,361.50 168.16,352.05 471.50,163.30" class="geometry red dash"/>
+<polyline points="161.50,343.43 239.00,343.43" class="geometry green"/>
+<polyline points="471.50,361.50 471.50,111.30" class="geometry gray"/>
+<polyline points="466.23,326.75 466.23,146.05" class="geometry violet"/>
+<circle cx="161.50" cy="343.43" r="4" class="point blue"/>
+<circle cx="147.55" cy="405.98" r="4" class="point violet"/>
+<circle cx="471.50" cy="163.30" r="4" class="point red"/>
+<circle cx="471.50" cy="236.40" r="4" class="point blue"/>
+<path d="M161.50 343.43 L112.00 327.00" class="leader"/>
+<text x="57" y="314" class="label">Embodied Eye</text>
+<path d="M147.55 405.98 L103.00 424.00" class="leader"/>
+<text x="55" y="445" class="label">HIP proxy</text>
+<path d="M471.50 163.30 L426.00 151.00" class="leader"/>
+<text x="271" y="150" class="label">Extended issuing chord</text>
+<path d="M471.50 236.40 L408.00 238.00" class="leader"/>
+<text x="289" y="220" class="label">Screen center</text>
+<text x="46" y="488" class="mono">Signed Eye depth 2.00 · reach .50</text>
+<text x="46" y="511" class="mono">Issuing chord center miss .525918367</text>
+<polyline points="901.40,371.00 900.60,383.14 898.23,395.07 894.32,406.59 888.94,417.50 882.18,427.61 874.16,436.76 865.01,444.78 854.90,451.54 843.99,456.92 832.47,460.83 820.54,463.20 808.40,464.00 796.26,463.20 784.33,460.83 772.81,456.92 761.90,451.54 751.79,444.78 742.64,436.76 734.62,427.61 727.86,417.50 722.48,406.59 718.57,395.07 716.20,383.14 715.40,371.00 716.20,358.86 718.57,346.93 722.48,335.41 727.86,324.50 734.62,314.39 742.64,305.24 751.79,297.22 761.90,290.46 772.81,285.08 784.33,281.17 796.26,278.80 808.40,278.00 820.54,278.80 832.47,281.17 843.99,285.08 854.90,290.46 865.01,297.22 874.16,305.24 882.18,314.39 888.94,324.50 894.32,335.41 898.23,346.93 900.60,358.86 901.40,371.00" class="geometry blue"/>
+<polyline points="739.08,309.00 877.72,309.00" class="geometry green"/>
+<polyline points="548.00,309.00 696.80,309.00" class="geometry violet"/>
+<polyline points="696.80,309.00 739.08,309.00" class="geometry red dash"/>
+<circle cx="808.40" cy="371.00" r="4" class="point blue"/>
+<path d="M808.40 371.00 L852.00 416.00" class="leader"/>
+<text x="777" y="440" class="label">Camera axis in plan</text>
+<path d="M739.08 309.00 L751.00 277.00" class="leader"/>
+<text x="729" y="259" class="label">Finite gap</text>
+<text x="535" y="176" class="small">Extended planes meet at 90°.</text>
+<text x="535" y="198" class="small">They share no finite section here.</text>
+<text x="535" y="508" class="mono">Projected chart gap   .681966011</text>
+<text x="535" y="532" class="mono">Native face gap       .673101602</text>
+<text x="35" y="596" class="small">The signed planes share a common coordinate system. Parallel faces retain actual offsets and thickness.</text>
+<text x="35" y="619" class="small">The Table Camera remains at (6, 6, −2), THREE above the independent Table datum. Neither moves with Regarding.</text>
+<text x="35" y="642" class="small">Native issuing, Human Eye Regarding, accompanying light and Pointing retain their distinct bearings.</text>
+</svg>

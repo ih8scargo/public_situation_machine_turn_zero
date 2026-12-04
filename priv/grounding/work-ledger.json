@@ -1,0 +1,6 @@
+{
+  "records": [
+    {"id": "work-line-1", "label": "Posted work line", "observed": 8, "unit": "marks"}
+  ],
+  "programInput": {"start": 4, "increment": 3, "unit": "marks"}
+}
