@@ -18,6 +18,7 @@ export const CivicGesture={
         reserved:event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
         travel:0, card, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
       this.el.setPointerCapture(event.pointerId)
+      if(card) this.pushEvent("card-purchase",{thing:card})
     },options)
     this.el.addEventListener("pointermove",event=>{
       const start=this.start

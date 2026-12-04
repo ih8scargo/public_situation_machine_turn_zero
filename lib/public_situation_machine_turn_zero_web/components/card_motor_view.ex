@@ -1,7 +1,7 @@
 defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
   use PublicSituationMachineTurnZeroWeb, :html
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CivicInstrument}
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardRelationings, CivicInstrument}
 
   @ordinals ~w(ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINTH)
 
@@ -123,11 +123,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
   def panel(assigns) do
     read = CardMotor.view(assigns.state, assigns.side)
 
+    read = put_in(read.account["folder"], assigns.folder && assigns.folder["id"])
+
     assigns =
       assign(assigns,
         read: read,
         ordinals: Enum.with_index(@ordinals),
         source: CardMotor.source(),
+        lawful: CardRelationings.source(),
         latest: List.first(assigns.state["events"]),
         history: Enum.take(assigns.state["events"], 40),
         form:
@@ -179,6 +182,76 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       >
         <h2 id="card-name">{@read.card["title"]}</h2>
         <p>{@read.card["office"]} · {@read.card["standing"]}</p>
+        <p
+          id="card-lawful-face"
+          data-previous={@read.account["previous"]}
+          data-reciprocal={@read.account["reciprocal"]}
+        >
+          {@read.account["bearing"]} · {@read.account["office"]}
+        </p>
+        <nav class="card-actions" aria-label="Four Square Relationings">
+          <button
+            :for={{square, index} <- Enum.with_index(@lawful["squares"])}
+            id={"card-square-#{index}"}
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="square"
+            phx-value-index={index}
+            aria-pressed={to_string((@state["square"] || 0) == index)}
+          >{square["office"]}</button>
+        </nav>
+        <p id="card-square-standing">
+          {Enum.at(@lawful["squares"], @state["square"] || 0)["office"]} · {signed(
+            Enum.at(@lawful["squares"], @state["square"] || 0)["center"]
+          )}
+        </p>
+        <div class="card-actions">
+          <button
+            id="card-reciprocal"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="reciprocal"
+          >
+            Lock HERE HERE BY WAY OF THERE OVER ACROSS
+          </button>
+          <button
+            id="card-machine"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="machine"
+            aria-pressed={to_string(@state["machine"] != false)}
+          >
+            Whole Machine Piece
+          </button>
+          <button
+            :if={"next" in @read.account["accepted"]}
+            id="card-next"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="next"
+          >
+            Regard the next Card THROUGH the present Face
+          </button>
+        </div>
+        <p>THIS ONE STEWARDLY CO-CAPTAIN COB stands UP FROM HERE, UP UPON the Table.</p>
+        <p :if={@read.card["ordinal"] in [6, 7, 9]} id="card-one-tenth">
+          THIS ONE LITTLE ROUNDING FOOTING FROM HERE. · .90 TO ONE · signed one-tenth reference.
+          Finite fit YELLOW · {@lawful["foot"]["framing"]}.
+        </p>
+        <div :if={@read.card["ordinal"] in [3, 5, 9]} id="card-readying">
+          <p>
+            READYING-MENTING FOR the Tongue at the Threshold · incoming and outgoing LOCKINGS remain separate.
+          </p>
+          <p>
+            Groundward Folder File · {if @folder, do: @folder["id"], else: "available from the Glass"}.
+            TOWARD File File · {if @read.state["filing"],
+              do: @read.state["filing"]["title"],
+              else: "no File elected"}.
+          </p>
+          <p>
+            Recorded incoming Valve open → closed at the qualified TURN. Outgoing remains closed. Passage HELD.
+          </p>
+        </div>
         <div class="card-actions">
           <button
             id="card-waist"
@@ -335,6 +408,33 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       <details :if={@state["engaged"]} id="card-reading">
         <summary>OUT-Reading-Menting · this Card</summary>
         <dl>
+          <dt>Operative Thing · predecessor · reciprocal Face</dt>
+          <dd>
+            {@read.account["thing"]} · {@read.account["previous"] || "ZEROETH"} · {@read.account[
+              "reciprocal"
+            ]}
+          </dd>
+          <dt>Available and refused operationings</dt>
+          <dd>{Enum.join(@read.account["accepted"], " · ")}</dd>
+          <dd>{Enum.join(@read.account["refused"], " · ")}</dd>
+          <dt>Groundward Folder File · TOWARD File File</dt>
+          <dd>
+            {@read.account["folder"] || "available from the Glass"} · {get_in(@read.account, [
+              "filing",
+              "id"
+            ]) || "none elected"}
+          </dd>
+          <dt>FROM UP UPON THIS HERE SQUARE</dt>
+          <dd>
+            Groundward {signed(@read.account["groundward"])} · fixed Traversaling Seat {signed(
+              @read.account["seat"]
+            )}
+          </dd>
+          <dt>UP YT TOWARD YT BY WAY OF YT TOWARD HERE</dt>
+          <dd>
+            HERE HERE transverse center {signed(Enum.at(@lawful["squares"], 2)["center"])}. The field-side Square is its separately shown proper-chart comparison.
+          </dd>
+
           <dt>THE COMPUTATORIUM</dt>
           <dd>EIGHT × EIGHT × EIGHT CUBICAL · the constituted Diorama</dd>
           <dt>REGARDING · TOWARD · WITHIN · FROM HERE</dt>
@@ -378,6 +478,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
         <p :if={@latest} id="card-event" data-consequence={to_string(@latest["consequential"])}>
           Occasion {@latest["occasion"]} · {@latest["thing"]} · {@latest["operation"]}
         </p>
+        <div class="card-actions" aria-label="Established frozen comparisons">
+          <button
+            :for={id <- @read.account["poses"]}
+            id={"card-pose-#{id}"}
+            phx-click="card-motor"
+            phx-value-operation="pose"
+            phx-value-id={id}
+            type="button"
+          >
+            {@lawful["frozen"][id]["label"]}
+          </button>
+        </div>
         <details :if={@latest} id="card-event-record">
           <summary>Signed FROM and TOWARD record</summary>
           <pre>{Jason.encode!(@latest, pretty: true)}</pre>

@@ -1,6 +1,8 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @moduledoc "Signed inherited Card faces and the non-consequential personal Theatre register."
 
+  alias PublicSituationMachineTurnZero.Architecture.CardRelationings
+
   @path Path.expand("../../../priv/grounding/twentieth/card-sources.json", __DIR__)
   @filing_path Path.expand("../../../priv/grounding/eighteenth/configurationings.json", __DIR__)
   @external_resource @path
@@ -25,6 +27,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "engaged" => false,
       "apron" => false,
       "volume" => false,
+      "machine" => true,
+      "square" => 0,
+      "pose" => nil,
       "reservation" => %{"head" => nil, "terminal" => "YT far Wall", "terminalPin" => nil},
       "piece" => nil,
       "filing" => nil,
@@ -69,10 +74,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     %{
       card: card,
+      account:
+        CardRelationings.account(card, %{
+          "side" => side,
+          "filing" => effective["filing"],
+          "piece" => effective["piece"],
+          "turn" => state["sequence"]
+        }),
       previous: previous,
       counterpart: face(card["ordinal"], other(side)),
       from: %{
-        seat: @source["pairedSeats"][side],
+        seat: CardRelationings.source()["seat"],
         eye: @source["pairedEyes"][side],
         purchase: @filing["things"]["sacral"]["point"]
       },
@@ -94,7 +106,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     side = side(role)
     before = snapshot(state)
 
-    case change(state, role, side, operation, data) do
+    result =
+      if operation in CardRelationings.available(state["ordinal"], side, state["piece"]),
+        do: change(state, role, side, operation, data),
+        else:
+          {:error,
+           "This Card affords Regarding. The requested operation has no registered passage or authority here."}
+
+    case result do
       {:ok, next, thing, reading} ->
         occasion = state["sequence"] + 1
         elected = face(next["ordinal"], side)
@@ -107,6 +126,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           "reference" => elected["id"],
           "source" => elected["source"],
           "rest" => face(0, side)["id"],
+          "bearing" => CardRelationings.account(elected, %{"side" => side})["bearing"],
+          "heldReference" => before["views"][side]["held"] || CardRelationings.source()["pivot"],
           "from" => before,
           "toward" => snapshot(next),
           "reading" => reading,
@@ -124,7 +145,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     do:
       Map.take(
         state,
-        ~w(ordinal engaged apron volume reservation piece filing tunnel slice threshold views)
+        ~w(ordinal engaged apron volume machine square pose reservation piece filing tunnel slice threshold views)
       )
 
   defp changed(state, thing, reading \\ %{}), do: {:ok, state, thing, reading}
@@ -132,9 +153,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp change(state, _, _, "card", %{"ordinal" => n}) when n in 0..9,
     do:
       changed(
-        %{state | "ordinal" => n, "engaged" => true, "slice" => nil, "tunnel" => false},
+        Map.put(
+          %{state | "ordinal" => n, "engaged" => true, "slice" => nil, "tunnel" => false},
+          "pose",
+          nil
+        ),
         "Card"
       )
+
+  defp change(state, _, side, "next", _) do
+    prior = face(state["ordinal"], side)["id"]
+    next = %{state | "ordinal" => state["ordinal"] + 1, "engaged" => true, "tunnel" => true}
+
+    changed(Map.put(next, "pose", nil), "Adjacent Card Reservationing", %{
+      "fromFace" => prior,
+      "authority" => "PRETEND Regarding"
+    })
+  end
+
+  defp change(state, _, side, "square", %{"index" => index}) when index in 0..3 do
+    square = Enum.at(CardRelationings.source()["squares"], index)
+
+    changed(Map.put(state, "square", index), square["office"], %{
+      "from" => state["square"] || 0,
+      "toward" => square["center"],
+      "chart" => CardRelationings.point(square["center"], side)
+    })
+  end
+
+  defp change(state, _, side, "reciprocal", _) do
+    squares = CardRelationings.source()["squares"]
+    center = Enum.at(squares, 2)["center"]
+    field = Enum.at(squares, 3)["center"]
+
+    record = %{
+      "hereHere" => center,
+      "field" => field,
+      "seat" => CardRelationings.source()["seat"],
+      "chart" => CardRelationings.point(center, side),
+      "counterpart" => face(state["ordinal"], other(side))["id"]
+    }
+
+    changed(Map.put(state, "square", 2), "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING", record)
+  end
+
+  defp change(state, _, _, "machine", _),
+    do: changed(Map.put(state, "machine", state["machine"] == false), "One Machine Piece")
+
+  defp change(state, _, side, "pose", %{"id" => id}) do
+    account = CardRelationings.account(face(state["ordinal"], side), %{"side" => side})
+
+    if id in account["poses"],
+      do: changed(Map.put(state, "pose", id), "Frozen source pose", %{"pose" => id}),
+      else: {:error, "This frozen pose has no registered correspondence on the elected Card."}
+  end
 
   defp change(state, _, _, "chamber", _),
     do: changed(%{state | "engaged" => false}, "ROUNDABOUT Gallery")
@@ -364,6 +436,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         do: [{"computatorium", @source["computatorium"]["paths"]} | paths],
         else: paths
 
+    paths = CardRelationings.geometry(read) ++ paths
+
     case state["slice"] do
       nil -> paths
       index -> paths ++ [{"bellows", [Enum.at(@source["slice"], index)["section"]]}]
@@ -373,7 +447,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def project(path, side, read, geometry) do
     [a, b, c] = @filing["things"]["here-square"]["point"]
     [p, _q, r] = @filing["things"]["cross"]["point"]
-    yaw = read.optics["waist"] * :math.pi() / 180
+    yaw = (read.optics["waist"] + 25) * :math.pi() / 180
     cross = if geometry == "cross", do: read.optics["cross"] * :math.pi() / 180, else: 0
     sign = if side == "A", do: 1, else: -1
     eye = if read.optics["eye"] == "carried", do: 0.50, else: 0.30

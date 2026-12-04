@@ -171,6 +171,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
+  def handle_event("card-purchase", %{"thing" => thing}, %{assigns: %{cards: cards}} = socket)
+      when is_map(cards) and thing in ["cross", "waist", "eye", "apron", "tunnel"] do
+    {:noreply,
+     apply_card(socket, "observe", %{
+       "thing" => "Direct purchase · " <> thing,
+       "reading" => %{"standing" => "taken up", "consequential" => false}
+     })}
+  end
+
   def handle_event(
         "card-motor",
         %{"operation" => operation} = data,

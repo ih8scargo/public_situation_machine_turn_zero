@@ -1,0 +1,23 @@
+{
+  "comparison": "a8ac84ab68c5f98b5ee759ddd54e801e74b58f91",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/round-twenty-b.md",
+    "A\tdocs/architecture/constitutional-invariants/twentieth-b-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/one-working-machine/twentieth-b-sources.mjs",
+    "A\tlib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+    "A\tpriv/grounding/twentieth/lawful-relationings.json",
+    "A\ttest/public_situation_machine_turn_zero/architecture/card_relationings_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tAGENTS.md",
+    "M\tassets/css/eighteenth_theatre.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/inspectioning/one-working-machine/README.md",
+    "M\tgiraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/twentieth_cards.mjs"
+  ]
+}

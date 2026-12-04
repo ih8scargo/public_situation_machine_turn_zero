@@ -46,8 +46,13 @@ assert.equal(twentieth.comparison,"f3df7897a526339fccbb3492983ded620df7125c");
 run("git",["merge-base","--is-ancestor",twentieth.comparison,"HEAD"]);
 assert.deepEqual(changed(nineteenth.comparison,twentieth.comparison),nineteenth.sources,
   "The exact Nineteenth comparison stays in custody.");
-assert.deepEqual(changed(twentieth.comparison),twentieth.sources,
-  "The Twentieth changes must match their own source register.");
+const b=read(invariants+"/twentieth-b-changed-sources.json");
+assert.equal(b.comparison,"a8ac84ab68c5f98b5ee759ddd54e801e74b58f91");
+run("git",["merge-base","--is-ancestor",b.comparison,"HEAD"]);
+assert.deepEqual(changed(twentieth.comparison,b.comparison),twentieth.sources,
+  "The exact Twentieth comparison stays in custody.");
+assert.deepEqual(changed(b.comparison),b.sources,
+  "The Twentieth B changes must match their own source register.");
 for(const record of preserve){
   const blob=run("git",["rev-parse","--verify",record.revision+":"+record.path],{capture:true}).trim();
   assert.equal(blob,record.blob,record.path);
@@ -59,6 +64,7 @@ run("git",["diff","--exit-code",predecessor,"--",...historical.filter(record=>!s
 run(process.execPath,[atlas+"/eighteenth-filing.mjs","--check"]);
 run(process.execPath,[atlas+"/nineteenth-registration.mjs"]);
 run(process.execPath,[atlas+"/twentieth-sources.mjs"]);
+run(process.execPath,[atlas+"/twentieth-b-sources.mjs"]);
 
 if(mode==="local"||mode==="postflight"){
   const scratch=mkdtempSync(join(tmpdir(),"psm-eighteenth-inherited-"));

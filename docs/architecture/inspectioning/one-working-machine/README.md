@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Twentieth B lawful Card Relationings](../../constitutional-invariants/round-twenty-b.md) carries the whole Machine Piece, four Squares, reciprocal Bearing and the Little ROUNDING Footing.
+
 [Twentieth Cards and Build Eleven Human Furnishing](../../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
 
 [Nineteenth Registrationing and continuing Appliance acceptance](../../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.

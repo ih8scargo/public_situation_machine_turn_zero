@@ -34,6 +34,11 @@ try {
       await bounds.first().waitFor();
       assert.equal(await bounds.count(),6);
       await a.locator("#card-computatorium").click();
+      assert.equal(await a.locator('#card-motor-geometry [data-card-geometrical-office^="square-"]').count(),4);
+      await a.locator("#card-square-3").click();
+      await a.waitForFunction(()=>document.querySelector("#card-square-standing")?.textContent.includes("THROUGH FROM HERE"));
+      await a.locator("#card-reciprocal").click();
+      await a.waitForFunction(()=>document.querySelector("#card-square-standing")?.textContent.includes("HERE HERE"));
       await a.locator("#card-lock").click();
       await a.locator("#card-waist").click();
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry").dataset.waist==="90");
@@ -89,6 +94,11 @@ try {
       await a.locator("#card-return").click();
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry").dataset.cross==="0");
       assert.equal(await a.locator("#card-material").textContent().then(x=>x.trim()),"First PRETEND α");
+      await a.locator("#card-elect-6").click();
+      await a.locator("#card-one-tenth").waitFor();
+      assert.equal(await a.locator('[data-card-geometrical-office="footing-tenth"]').count(),1);
+      await a.locator("#card-next").click();
+      await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.ordinal==="7");
       await a.locator("#card-elect-9").click();
       await a.locator("#card-apron").click();
       await a.locator("#card-resources").waitFor();

@@ -16,7 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   @gauge "THIS ONE OSCILLATIONING AIRINESS GAUGE"
   @sources %{
     @gauge_office => "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
-    @protected => "fba778e60a62dfbb80918af3733f52325b41b05b27ad1294ae3f6533652fe701",
+    @protected => "d5ab07966258e0b443b944a8171177719f3bec0dcbf8d2adbea59041349d652d",
     @recognizable => "37f56cf45c0f747f1d389c101ae5d4ca53f452289ed6b7ddccc213f2ab3c789a",
     @adjudications => "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
     @handling => "9afec9b4d910003dfb4b6f5a5758d808b3cee6a87748d50845dac44a946534a0",
@@ -31,6 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   }
 
   @offices [
+    {"THIS ONE STEWARDLY CO-CAPTAIN COB", "appointed bodily COB", @protected, []},
     {"THE COMPUTATORIUM", "constituted EIGHT CUBICAL locality", @protected, []},
     {"BOBBINING", "continuing Stringing Line", @adjudications,
      [~w(line stringing), ~w(supply wheel gathering)]},

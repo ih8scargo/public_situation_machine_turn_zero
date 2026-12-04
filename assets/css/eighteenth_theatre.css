@@ -334,3 +334,12 @@
 #card-letter-curvature .card-inscription-caption { fill: #efd19a; font: 11px/1 system-ui, sans-serif; }
 #card-letter-curvature .card-cage-outline { fill: #d6ba7e10; stroke: #95b9ab; stroke-width: .65; }
 #card-letter-curvature [data-word="PUBLIC"] .card-cage-outline { stroke: #efd19a; }
+
+#card-motor-geometry [data-card-geometrical-office^="piece-"] polyline { opacity: .26; stroke-width: 1; }
+#card-motor-geometry [data-card-geometrical-office="piece-lower"] polyline,
+#card-motor-geometry [data-card-geometrical-office="piece-upper"] polyline,
+#card-motor-geometry [data-card-geometrical-office="table-cob"] polyline { opacity: 1; stroke: #f4d28c; }
+#card-motor-geometry [data-card-geometrical-office^="square-"] polyline { opacity: .7; stroke: #9abfaf; }
+#card-motor-geometry [data-card-geometrical-office="square-field-side"] polyline { stroke: #ead098; }
+#card-motor-geometry [data-card-geometrical-office^="yellow-"] polyline { opacity: .55; stroke: #e9bf78; stroke-dasharray: 3 3; }
+#card-motor-geometry [data-card-geometrical-office="footing-tenth"] polyline { stroke: #ffe29e; stroke-width: 4; }

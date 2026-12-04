@@ -249,3 +249,8 @@ The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thir
 ### Twentieth Particular Addendum Two
 
 **THE COMPUTATORIUM** names the constituted Diorama, the inherited **EIGHT × EIGHT × EIGHT CUBICAL**, as a locality for reckoning and rendering an account. Its inscribed Human entrance reads **YOUR VERY OWN COMPUTATORIUM FROM HERE.** Maintain REGARDING, TOWARD, WITHIN and FROM HERE as distinct constitutional Standings. **THE TERRESTRIAL COMPUTER** remains the Computering apparatus. **THIS EN-COUNTERING-MENTING WHARF** is the public Affordmenting for encounters between independently situated tuple ships. Retain earlier Wharf wording in historical source custody. This named Registrationing retains all earlier approvals, HELD offices and the original World coordinates. [Appointmenting and evidence](../docs/architecture/constitutional-invariants/round-twenty.md#the-computatorium)
+
+
+### Twentieth B particular Appointmentings
+
+Use **THIS ONE STEWARDLY CO-CAPTAIN COB** for the current Machine Piece relation. CO-CAPTAIN retains its full appointed office. Preserve the preceding shorter form and historical ceremonial and handling inscriptions in their exact custody. The .90-to-ONE signed reference stands FOR **THIS ONE LITTLE ROUNDING FOOTING FROM HERE.** Its occupied fit retains a separate disposition.
