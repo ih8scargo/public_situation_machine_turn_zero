@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" role="img" aria-labelledby="title desc">
+<title id="title">Plate 06. The Hamster-Wheel correspondence</title><desc id="desc">The ring plots the exact irregular signed bearings of eight World Stationing candidates. A controlled thumb trial advances 45 degrees while maintaining the same retained purchase. A historical NINE half-circle is a separate inset.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#146a66"/></marker>
+<marker id="trial" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#995820"/></marker>
+<marker id="quiet" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435d64"/></marker>
+<marker id="refuse" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#963c42"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="860" rx="0" fill="#f4f5ef" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1400" height="118" rx="0" fill="#102027" stroke="none" stroke-width="1"/>
+<text x="50" y="43" font-family="system-ui, sans-serif" font-size="15" fill="#a8d2cb" font-weight="650" text-anchor="start">MACHINE ATLAS   /   SECOND APPLIANCE ALIGNING-MENTING</text>
+<text x="50" y="92" font-family="system-ui, sans-serif" font-size="38" fill="#fbfaf2" font-weight="650" text-anchor="start">The Hamster-Wheel correspondence</text>
+<text x="1350" y="84" font-family="system-ui, sans-serif" font-size="22" fill="#efd5b4" font-weight="650" text-anchor="end">PLATE 06</text>
+<text x="50" y="151" font-family="system-ui, sans-serif" font-size="18" fill="#435d64" font-weight="400" text-anchor="start">Continuous thumb Navigationing · discrete geometric TURN indices and authorized Human acts stay separate</text>
+<text x="50" y="201" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Address the actual bearing rather than an equal-angle menu</text>
+<text x="715" y="201" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">One normalized thumb trial</text>
+<circle cx="365.00" cy="447.00" r="198" fill="#e4eeea" stroke="#146a66" stroke-width="2"/>
+<circle cx="365.00" cy="447.00" r="171" fill="none" stroke="#9db2b0" stroke-width="1"/>
+<line x1="508.96" y1="329.22" x2="523.66" y2="317.19" stroke="#146a66" stroke-width="2"/>
+<circle cx="518.24" cy="321.62" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="538.3664350215439" y="311.15473498237316" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">01</text>
+<line x1="423.82" y1="270.54" x2="429.83" y2="252.52" stroke="#146a66" stroke-width="2"/>
+<circle cx="427.61" cy="259.16" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="435.8350195877717" y="240.49494123668492" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">02</text>
+<line x1="274.67" y1="284.41" x2="265.44" y2="267.80" stroke="#146a66" stroke-width="2"/>
+<circle cx="268.84" cy="273.92" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="256.21598341598644" y="257.1887701487755" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">03</text>
+<line x1="182.61" y1="410.52" x2="163.98" y2="406.80" stroke="#146a66" stroke-width="2"/>
+<circle cx="170.85" cy="408.17" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="145.3499286452339" y="409.0699857290468" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">04</text>
+<line x1="256.89" y1="598.35" x2="245.85" y2="613.82" stroke="#146a66" stroke-width="2"/>
+<circle cx="249.91" cy="608.12" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="234.8026446069224" y="635.2762975503086" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">05</text>
+<line x1="438.27" y1="617.96" x2="445.75" y2="635.42" stroke="#146a66" stroke-width="2"/>
+<circle cx="443.00" cy="628.99" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="453.23792288173354" y="658.8884867240449" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">06</text>
+<line x1="521.92" y1="546.86" x2="537.95" y2="557.06" stroke="#146a66" stroke-width="2"/>
+<circle cx="532.04" cy="553.30" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="553.980173251992" y="573.2601102512676" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">07</text>
+<line x1="550.24" y1="430.16" x2="569.16" y2="428.44" stroke="#146a66" stroke-width="2"/>
+<circle cx="562.19" cy="429.07" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="588.0800782487656" y="432.71999288647584" font-family="system-ui, sans-serif" font-size="17" fill="#19333b" font-weight="700" text-anchor="middle">08</text>
+<circle cx="365.00" cy="447.00" r="7" fill="#19333b" stroke="none" stroke-width="1"/>
+<text x="365" y="471" font-family="system-ui, sans-serif" font-size="18" fill="#19333b" font-weight="700" text-anchor="middle">P fixed · PITTONING</text>
+<text x="365" y="500" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="middle">Q changes · STATIONING</text>
+<line x1="382.80" y1="432.44" x2="508.96" y2="329.22" stroke="#995820" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M525.983 315.287 A 208 208 0 0 0 385.697 240.032" fill="none" stroke="#995820" stroke-width="3" marker-end="url(#trial)"/>
+<path d="M376.091 288.387 A 159 159 0 0 0 283.109 310.710" fill="none" stroke="#146a66" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M516.218 397.866 A 159 159 0 0 1 515.337 498.765" fill="none" stroke="#146a66" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="268" y="310" font-family="system-ui, sans-serif" font-size="16" fill="#146a66" font-weight="700" text-anchor="start">YT trial</text>
+<text x="474" y="474" font-family="system-ui, sans-serif" font-size="16" fill="#146a66" font-weight="700" text-anchor="start">XT trial</text>
+<line x1="385.70" y1="240.03" x2="550.00" y2="240.00" stroke="#995820" stroke-width="1"/>
+<text x="555" y="244" font-family="system-ui, sans-serif" font-size="14" fill="#995820" font-weight="700" text-anchor="start">45° endpoint</text>
+<text x="50" y="713" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Signed source azimuth θ = atan2(+X,+Z). Screen gesture directions are appointed.</text>
+<line x1="683.00" y1="182.00" x2="683.00" y2="729.00" stroke="#9db2b0" stroke-width="1"/>
+<rect x="715" y="227" width="630" height="76" rx="0" fill="#daece7" stroke="none" stroke-width="1"/>
+<text x="735" y="255" font-family="system-ui, sans-serif" font-size="17" fill="#146a66" font-weight="700" text-anchor="start">RIGHT → LEFT  affords YT</text>
+<text x="735" y="281" font-family="system-ui, sans-serif" font-size="17" fill="#146a66" font-weight="700" text-anchor="start">LEFT → RIGHT  affords XT</text>
+<text x="715" y="339" font-family="system-ui, sans-serif" font-size="17" fill="#435d64" font-weight="400" text-anchor="start">q* = q₀ − 2π Δx/W, where W is aperture width.</text>
+<text x="715" y="366" font-family="system-ui, sans-serif" font-size="17" fill="#435d64" font-weight="400" text-anchor="start">Mapping +q to decreasing World azimuth is a trial.</text>
+<text x="715" y="393" font-family="system-ui, sans-serif" font-size="17" fill="#435d64" font-weight="400" text-anchor="start">One W/8 stroke left: +45°, from Door 01 toward 03.</text>
+<text x="715" y="420" font-family="system-ui, sans-serif" font-size="17" fill="#435d64" font-weight="400" text-anchor="start">Pass Door 02 at +32.276°; stop at azimuth +5.711°.</text>
+<text x="715" y="447" font-family="system-ui, sans-serif" font-size="17" fill="#435d64" font-weight="400" text-anchor="start">No change to the held Thing, ROOMING, TURN or TERM.</text>
+<text x="715" y="501" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Accelerationing and reversible stop</text>
+<text x="715" y="528" font-family="system-ui, sans-serif" font-size="16" fill="#435d64" font-weight="400" text-anchor="start">Rate follows signed target error under a bounded acceleration.</text>
+<text x="715" y="551" font-family="system-ui, sans-serif" font-size="16" fill="#435d64" font-weight="400" text-anchor="start">Park freezes the actual address; cancel restores the saved pose.</text>
+<text x="715" y="574" font-family="system-ui, sans-serif" font-size="16" fill="#435d64" font-weight="400" text-anchor="start">Showing an adjoining WEDGING does not relinquish purchase.</text>
+<line x1="715.00" y1="607.00" x2="1345.00" y2="607.00" stroke="#9db2b0" stroke-width="1"/>
+<text x="715" y="638" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Distinct historical NINE half-circle</text>
+<text x="715" y="666" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Eye TWO (3, 1.63, −3), axis +Y, R = 9; endpoints</text>
+<text x="715" y="688" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">(3, 1.63, +6) and (3, 1.63, −12), scope return/reference.</text>
+<text x="715" y="710" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">The Wheel UP office and geometric TURN remain independently named.</text>
+<line x1="50.00" y1="754.00" x2="1350.00" y2="754.00" stroke="#9db2b0" stroke-width="1"/>
+<text x="50" y="781" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">SOURCE c1c745c81953b912f3b8ec1e218be31b771bb17b  machine-atlas/third/measurements.json#/reinspection/roomings</text>
+<text x="50" y="801" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">91d5f5db2c156bfc16cf97ce3e0949b4cc0094a9 docs/cob-alongside.md:93–130 · signed control antecedent</text>
+<text x="50" y="821" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">STOP checkpoint 3eb98bfa37b3431eed2a72486cda7059b9d9837d  round-twelve-appointmenting.txt:501–537 · ninth-perch-seam-and-table.md:31</text>
+</svg>

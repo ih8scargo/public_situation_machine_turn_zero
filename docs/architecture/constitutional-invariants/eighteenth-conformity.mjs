@@ -1,0 +1,92 @@
+import assert from "node:assert/strict";
+import {spawnSync} from "node:child_process";
+import {mkdtempSync,readFileSync,rmSync} from "node:fs";
+import {tmpdir} from "node:os";
+import {join} from "node:path";
+import {fileURLToPath} from "node:url";
+import {protections} from "./eighteenth-registration.mjs";
+
+const root=fileURLToPath(new URL("../../../",import.meta.url));
+const invariants="docs/architecture/constitutional-invariants";
+const atlas="docs/architecture/inspectioning/one-working-machine";
+const predecessor="eff574df390b8af1c31dbe432a3658f17ce2b8aa";
+const governance="885e34efa6288e259414961ed10263298ea3e01a";
+const mode=process.argv[2]??"preflight";
+assert.ok(["preflight","local","postflight","phoenix"].includes(mode));
+assert.equal(process.argv[3]??governance,governance);
+const read=path=>JSON.parse(readFileSync(join(root,path),"utf8"));
+
+function run(program,args,{cwd=root,capture=false}={}) {
+  const result=spawnSync(program,args,{cwd,stdio:capture?"pipe":"inherit",encoding:"utf8"});
+  if(result.error) throw result.error;
+  assert.equal(result.status,0,result.stderr||[program,...args].join(" "));
+  return result.stdout;
+}
+
+run("git",["merge-base","--is-ancestor",predecessor,"HEAD"]);
+run("git",["merge-base","--is-ancestor",governance,"HEAD"]);
+protections(read(invariants+"/eighteenth-protection-register.json"));
+const inventory=read(invariants+"/eighteenth-changed-sources.json");
+assert.equal(inventory.comparison,predecessor);
+const preserve=read(atlas+"/eighteenth-sources.json");
+const nineteenth=read(invariants+"/nineteenth-changed-sources.json");
+const historical=preserve.filter(record=>record.path!=="AGENTS.md");
+const supersededMorphology=new Set([
+  "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+  "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md"
+]);
+const changed=(from,to)=>run("git",["diff","--name-status","--no-renames",from,...(to?[to]:[]),"--"],{capture:true})
+  .trim().split("\n").sort();
+assert.equal(nineteenth.comparison,"d722abf78618bef60daf5954392a64299ee9b414");
+run("git",["merge-base","--is-ancestor",nineteenth.comparison,"HEAD"]);
+assert.deepEqual(changed(predecessor,nineteenth.comparison),inventory.sources,
+  "The exact Eighteenth comparison stays in custody.");
+const twentieth=read(invariants+"/twentieth-changed-sources.json");
+assert.equal(twentieth.comparison,"f3df7897a526339fccbb3492983ded620df7125c");
+run("git",["merge-base","--is-ancestor",twentieth.comparison,"HEAD"]);
+assert.deepEqual(changed(nineteenth.comparison,twentieth.comparison),nineteenth.sources,
+  "The exact Nineteenth comparison stays in custody.");
+const b=read(invariants+"/twentieth-b-changed-sources.json");
+assert.equal(b.comparison,"a8ac84ab68c5f98b5ee759ddd54e801e74b58f91");
+run("git",["merge-base","--is-ancestor",b.comparison,"HEAD"]);
+assert.deepEqual(changed(twentieth.comparison,b.comparison),twentieth.sources,
+  "The exact Twentieth comparison stays in custody.");
+const continuing=read(invariants+"/twentieth-b-continuing-changed-sources.json");
+assert.equal(continuing.comparison,"ed6c050047802724769c963ee4d6b7b94095fac5");
+run("git",["merge-base","--is-ancestor",continuing.comparison,"HEAD"]);
+assert.deepEqual(changed(b.comparison,continuing.comparison),b.sources,
+  "The exact Twentieth B comparison stays in custody.");
+assert.deepEqual(changed(continuing.comparison),continuing.sources,
+  "The continuing Twentieth B changes match their own source register.");
+const continuity=read("priv/grounding/twentieth/continuing-relationings.json").source;
+assert.equal(continuity.revision,continuing.comparison);
+const {revision,rendering,...retainedInputs}=continuity;
+run("git",["cat-file","-e",revision+":"+rendering]);
+run("git",["diff","--exit-code",revision,"--",...Object.values(retainedInputs)]);
+for(const record of preserve){
+  const blob=run("git",["rev-parse","--verify",record.revision+":"+record.path],{capture:true}).trim();
+  assert.equal(blob,record.blob,record.path);
+}
+run("git",["diff","--exit-code",predecessor,nineteenth.comparison,"--",...historical.map(record=>record.path)]);
+run("git",["diff","--exit-code",predecessor,"--",...historical.filter(record=>!supersededMorphology.has(record.path)).map(record=>record.path),
+  invariants+"/expectations.json",invariants+"/seventeenth-f-protection-register.json",
+  invariants+"/seventeenth-f-conformity.mjs",atlas+"/seventeenth-f-ledger.json",atlas+"/seventeenth-f-viewer.json"]);
+run(process.execPath,[atlas+"/eighteenth-filing.mjs","--check"]);
+run(process.execPath,[atlas+"/nineteenth-registration.mjs"]);
+run(process.execPath,[atlas+"/twentieth-sources.mjs"]);
+run(process.execPath,[atlas+"/twentieth-b-sources.mjs"]);
+run(process.execPath,[atlas+"/twentieth-b-continuing-sources.mjs"]);
+
+if(mode==="local"||mode==="postflight"){
+  const scratch=mkdtempSync(join(tmpdir(),"psm-eighteenth-inherited-"));
+  try{
+    run("git",["clone","--quiet","--shared","--no-checkout",root,scratch]);
+    run("git",["checkout","--quiet","--detach",predecessor],{cwd:scratch});
+    run(process.execPath,[invariants+"/seventeenth-f-conformity.mjs",mode,governance],{cwd:scratch});
+  }finally{
+    rmSync(scratch,{recursive:true,force:true});
+  }
+  run(process.execPath,["--test","test/js/eighteenth_filing_test.mjs"]);
+}
+if(mode==="phoenix") run(process.execPath,["test/browser/eighteenth_machine.mjs"]);
+console.log("Eighteenth conformity · "+mode+" evidence. Human Furnishing acceptance is separate.");

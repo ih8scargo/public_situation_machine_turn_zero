@@ -1,0 +1,252 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+
+readonly address=http://127.0.0.1:4310/machine
+readonly service=public-situation-machine.service
+readonly data="${XDG_DATA_HOME:-$HOME/.local/share}/public-situation-machine"
+readonly config="${XDG_CONFIG_HOME:-$HOME/.config}/public-situation-machine"
+readonly unit_dir="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"
+readonly appointment="$data/appointment"
+readonly bootstrap_dir="$data/bin"
+readonly source_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+readonly checkpoint_pattern='^[a-f0-9]{40}$'
+
+fail() { printf '%s\n' "$*" >&2; exit 1; }
+
+load_appointment() {
+  read -r selected profile designation previous previous_profile previous_designation < "$appointment"
+  [[ "$selected" =~ $checkpoint_pattern ]] || fail "Invalid appointed checkpoint."
+  [[ "$previous" == - || "$previous" =~ $checkpoint_pattern ]] || fail "Invalid predecessor checkpoint."
+  [[ "$(git -C "$data/releases/$selected" rev-parse HEAD)" == "$selected" ]] ||
+    fail "The installed checkout differs from the appointment."
+}
+
+write_appointment() {
+  local pending
+  pending=$(mktemp "$data/appointment.XXXXXX")
+  printf '%s %s %s %s %s %s\n' "$@" > "$pending"
+  mv -Tf -- "$pending" "$appointment"
+}
+
+database_settings() {
+  set -a
+  source "$config/environment"
+  set +a
+  : "${PSM_DEV_DATABASE:?Set the standing private database}"
+  : "${PSM_TEST_DATABASE:?Set a separate verification database}"
+  : "${PSM_APPLIANCE_SECRET:?Retain the standing Phoenix session secret}"
+  [[ "$PSM_DEV_DATABASE" != "$PSM_TEST_DATABASE" ]] || fail "The Appliance and verification require separate databases."
+}
+
+readback() { curl -fsS --max-time 3 --noproxy '*' "$address/standing"; }
+
+ready() {
+  local status
+  status=$(curl -fsS --max-time 3 --noproxy '*' "$address/status" 2>/dev/null) || return 1
+  [[ "$status" == "PSM private appliance $1" ]] || return 1
+  if [[ -n "${2:-}" ]]; then
+    status=$(readback 2>/dev/null) || return 1
+    [[ "$status" == *"Standing: $2"$'\n'"Predecessor: $3" ||
+       ( "$3" == - && "$status" == *"Standing: $2"$'\n'"Predecessor: none appointed" ) ]]
+  fi
+}
+
+await_ready() {
+  for ((attempt=0; attempt<40; attempt+=1)); do
+    ready "$@" && return 0
+    sleep 1
+  done
+  return 1
+}
+
+windows_ready() {
+  local curl_exe=/mnt/c/Windows/System32/curl.exe status
+  [[ -x "$curl_exe" ]] || return 0
+  for ((attempt=0; attempt<20; attempt+=1)); do
+    status=$("$curl_exe" --noproxy '*' -fsS --max-time 2 "$address/status" 2>/dev/null) || status=
+    [[ "$status" == "PSM private appliance $1" ]] && return 0
+    sleep 1
+  done
+  fail "The Appliance is running in Ubuntu but Windows could not reach the permanent address."
+}
+
+refresh() {
+  systemctl --user reset-failed "$service" >/dev/null 2>&1 || true
+  systemctl --user restart "$service" && await_ready "$@"
+}
+
+link_current() {
+  local next="$data/current.$$.link"
+  ln -s -- "$data/releases/$1" "$next"
+  mv -Tf -- "$next" "$data/current"
+}
+
+switch_release() {
+  local target="$1" target_profile="$2" target_designation="$3" fallback="$4" fallback_profile="$5" fallback_designation="$6"
+  local original
+  original=$(<"$appointment")
+  write_appointment "$target" "$target_profile" "$target_designation" "$fallback" "$fallback_profile" "$fallback_designation"
+  if ! refresh "$target" "$target_designation" "$fallback"; then
+    local old old_profile old_standing old_previous old_previous_profile old_previous_standing
+    read -r old old_profile old_standing old_previous old_previous_profile old_previous_standing <<< "$original"
+    write_appointment "$old" "$old_profile" "$old_standing" "$old_previous" "$old_previous_profile" "$old_previous_standing"
+    refresh "$old" "$old_standing" "$old_previous" || fail "Both startup and recovery failed. The previous appointment is retained."
+    fail "The requested build failed to start. The previous appointment is available again."
+  fi
+  link_current "$target"
+  readback
+}
+
+prepare() {
+  local revision="$1" checkout="$2" release="$data/releases/$1"
+  [[ "$revision" =~ $checkpoint_pattern ]] || fail "Use a full Engineering checkpoint."
+  [[ "$(git -C "$checkout" rev-parse HEAD)" == "$revision" ]] || fail "Use the checkout for the requested checkpoint."
+  [[ -z "$(git -C "$checkout" status --porcelain)" ]] || fail "Use a clean Engineering checkout."
+  local qualified="$selected"
+  [[ "$designation" == candidate ]] && qualified="$previous"
+  if ! git -C "$checkout" diff --quiet "$qualified" "$revision" -- priv/repo/migrations; then
+    fail "Schema changes require a verified reversible migration before appointment."
+  fi
+  if [[ ! -d "$release/.git" ]]; then
+    local incoming
+    incoming=$(mktemp -d "$data/releases/.preparing.XXXXXX")
+    if ! (git clone --quiet --no-checkout "$checkout" "$incoming" &&
+          git -C "$incoming" checkout --quiet --detach "$revision" &&
+          cd -- "$incoming" && MIX_ENV=dev mix setup); then
+      fail "Preparation failed. The running appointment is intact."
+    fi
+    mv -T -- "$incoming" "$release"
+  fi
+  [[ -z "$(git -C "$release" status --porcelain)" ]] || fail "The prepared checkout has local changes."
+}
+
+bootstrap() {
+  mkdir -p "$bootstrap_dir" "$unit_dir"
+  if [[ ! -e "$appointment" ]]; then
+    local incumbent
+    incumbent=$(git -C "$data/current" rev-parse HEAD)
+    ready "$incumbent" || fail "The standing predecessor must answer at the permanent entrance."
+    write_appointment "$incumbent" legacy accepted - - -
+  fi
+  load_appointment
+  install -m 700 "$source_dir/psm-machine" "$bootstrap_dir/psm-machine"
+  install -m 600 "$source_dir/standing-appliance.exs" "$bootstrap_dir/standing-appliance.exs"
+  cat > "$unit_dir/$service" <<UNIT
+[Unit]
+Description=Public Situation Machine private appliance
+StartLimitIntervalSec=120
+
+[Service]
+Type=simple
+ExecStart=$bootstrap_dir/psm-machine serve
+Environment="ERL_AFLAGS=+S 4:4"
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
+UNIT
+  systemctl --user daemon-reload
+  systemctl --user enable "$service"
+  refresh "$selected" "$designation" "$previous" || fail "The standing appliance did not recover."
+  if command -v powershell.exe >/dev/null; then
+    PSM_LAUNCHER="$bootstrap_dir/psm-machine" PSM_DISTRO="${WSL_DISTRO_NAME:-Ubuntu}" \
+      WSLENV="${WSLENV:+$WSLENV:}PSM_LAUNCHER/w:PSM_DISTRO/w" \
+      powershell.exe -NoProfile -NonInteractive -Command '
+      $ErrorActionPreference = "Stop"
+      $shell = New-Object -ComObject WScript.Shell
+      $link = $shell.CreateShortcut((Join-Path ([Environment]::GetFolderPath("Desktop")) "Public Situation Machine.lnk"))
+      $link.TargetPath = Join-Path $env:WINDIR "System32/wsl.exe"
+      $link.Arguments = "--distribution `"$env:PSM_DISTRO`" --cd ~ --exec `"$env:PSM_LAUNCHER`" recover"
+      $link.WorkingDirectory = $env:USERPROFILE
+      $link.Description = "Start and open the one private Public Situation Machine"
+      $link.Save()
+      $startup = $shell.CreateShortcut((Join-Path ([Environment]::GetFolderPath("Startup")) "Public Situation Machine.lnk"))
+      $startup.TargetPath = $link.TargetPath
+      $startup.Arguments = $link.Arguments -replace " recover$", " keep-available"
+      $startup.WorkingDirectory = $env:USERPROFILE
+      $startup.WindowStyle = 7
+      $startup.Description = "Keep the private Appliance available after Windows sign-in"
+      $startup.Save()'
+  fi
+  readback
+}
+
+command="${1:-recover}"
+case "$command" in
+  bootstrap|appoint|return|accept)
+    mkdir -p "$data"
+    exec 9>"$data/appointment.lock"
+    flock -n 9 || fail "An Appliance operation is already in progress."
+    ;;
+esac
+
+case "$command" in
+  bootstrap) bootstrap ;;
+  serve)
+    load_appointment
+    database_settings
+    cd -- "$data/releases/$selected"
+    export MIX_ENV=dev PORT=4310
+    export PSM_MACHINE_DB="$PSM_DEV_DATABASE" PSM_COMPOSITION_FIXTURE_DB="$PSM_DEV_DATABASE"
+    export PSM_APPLIANCE_BUILD="$selected" PSM_PREVIOUS_BUILD="$previous"
+    export PSM_BUILD_PROFILE="$profile" PSM_BUILD_STANDING="$designation"
+    exec mix run --no-start --no-halt "$bootstrap_dir/standing-appliance.exs"
+    ;;
+  appoint)
+    [[ $# == 4 && ( "$4" == responsive || "$4" == legacy ) ]] ||
+      fail "Usage: psm-machine appoint CHECKPOINT EXACT_CHECKOUT {responsive|legacy}"
+    load_appointment
+    [[ "$selected" != "$2" ]] || fail "That checkpoint is already appointed."
+    prepare "$2" "$3"
+    if [[ "$designation" == accepted ]]; then
+      switch_release "$2" "$4" candidate "$selected" "$profile" "$designation"
+    else
+      switch_release "$2" "$4" candidate "$previous" "$previous_profile" "$previous_designation"
+    fi
+    ;;
+  return)
+    load_appointment
+    [[ "$previous_designation" == accepted ]] ||
+      fail "There is no accepted predecessor to return to."
+    switch_release "$previous" "$previous_profile" accepted - - -
+    ;;
+  accept)
+    [[ $# == 2 ]] || fail "Usage after explicit Human acceptance: psm-machine accept CHECKPOINT"
+    load_appointment
+    [[ "$designation" == candidate && "$2" == "$selected" ]] || fail "Accept only the exact appointed candidate."
+    switch_release "$selected" "$profile" accepted "$previous" "$previous_profile" "$previous_designation"
+    ;;
+  status)
+    if ! readback; then
+      load_appointment
+      printf 'Availability: unavailable\nCheckpoint: %s\nStanding: %s\nPredecessor: %s\n' "$selected" "$designation" "$previous"
+      exit 1
+    fi
+    ;;
+  stop) systemctl --user stop "$service" ;;
+  start|restart|recover|keep-available)
+    load_appointment
+    if [[ "$command" == restart ]]; then
+      refresh "$selected" "$designation" "$previous" || fail "The Appliance did not restart."
+    elif ! ready "$selected" "$designation" "$previous"; then
+      systemctl --user start "$service" && await_ready "$selected" "$designation" "$previous" ||
+        refresh "$selected" "$designation" "$previous" || fail "The Appliance did not recover. Tell Engineering the desktop entrance could not start it."
+    fi
+    if [[ "$command" == keep-available ]]; then
+      windows_ready "$selected"
+      exec sleep infinity
+    elif [[ "$command" == recover ]]; then
+      if command -v explorer.exe >/dev/null; then
+        windows_ready "$selected"
+        explorer.exe "$address" >/dev/null 2>&1 || true
+      else
+        xdg-open "$address"
+      fi
+    else
+      readback
+    fi
+    ;;
+  *) fail "Usage: psm-machine {bootstrap|appoint|return|accept|start|stop|restart|recover|status}" ;;
+esac

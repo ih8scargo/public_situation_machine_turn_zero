@@ -1,0 +1,341 @@
+{
+  "schema": "psm-sixteenth-conjoint-approach/1",
+  "revision": "5d84af1f19711082018fcbd3a933f8d075259af1",
+  "authority": "Sixteenth Constitutional COMPOSEMENTING §§ VIII–X and Corrective Addendum One §§ ZERO–FIVE",
+  "standing": "PREPARED · exact inherited references / bounded opening-curvature construction",
+  "zero": [
+    3,
+    0,
+    -2
+  ],
+  "one": [
+    3,
+    1,
+    -3
+  ],
+  "ground": [
+    3,
+    0,
+    -3
+  ],
+  "seat": [
+    3,
+    1,
+    -3
+  ],
+  "sacral": [
+    3,
+    1.0999999999999999,
+    -3.175
+  ],
+  "relation": "THERE-HERE ENGAGEMENTING",
+  "antecedents": {
+    "zero": "fountain-geometry-sources.json#/body/worldZero",
+    "one": "fountain-geometry-sources.json#/body/seat",
+    "ground": "fountain-geometry-sources.json#/body/ground",
+    "sacral": "fountain-geometry-sources.json#/body/sacral",
+    "segmentation": "composition.json#/returnLetters · CI-085 · ordered 25-letter source"
+  },
+  "opening": {
+    "shape": "quadratic Bezier; constructed preparation, not a native rail mount",
+    "from": [
+      3,
+      0,
+      -2
+    ],
+    "control": [
+      3,
+      0,
+      -3
+    ],
+    "toward": [
+      3,
+      1,
+      -3
+    ],
+    "fromBearing": [
+      0,
+      0,
+      -1
+    ],
+    "towardBearing": [
+      0,
+      1,
+      0
+    ],
+    "segmentationParameters": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "segmentation": [
+    "T",
+    "H",
+    "E"
+  ],
+  "letterIdentity": [
+    {
+      "id": "inscription-letter-1",
+      "index": 1,
+      "letter": "T",
+      "word": "THE"
+    },
+    {
+      "id": "inscription-letter-2",
+      "index": 2,
+      "letter": "H",
+      "word": "THE"
+    },
+    {
+      "id": "inscription-letter-3",
+      "index": 3,
+      "letter": "E",
+      "word": "THE"
+    }
+  ],
+  "canonicalLetterCount": 25,
+  "issuance": {
+    "relation": "XT TOWARD YT",
+    "centerHere": [
+      3,
+      2.4,
+      -1
+    ],
+    "centerOverAcross": [
+      3,
+      2.4,
+      -1
+    ],
+    "hereOffice": "the screen's originating center",
+    "overAcrossOffice": "its corresponding center of Projectioning within the complementary HALF",
+    "source": "fourteenth-geometry-authority.json#/seam/center · CI-005 and CI-074 · Human Addendum One § FOUR",
+    "witness": "one signed display locality with separately retained architectural offices; reciprocal mounting remains YELLOW"
+  },
+  "optics": {
+    "eye": {
+      "id": "embodied:eye",
+      "point": [
+        3,
+        1.63,
+        -3
+      ],
+      "source": "motor-witness.json#/composition/eye"
+    },
+    "regarding": {
+      "id": "human:ray-for-regarding",
+      "from": [
+        3,
+        1.63,
+        -3
+      ],
+      "to": [
+        3,
+        2.4,
+        -1
+      ],
+      "standing": "bounded sight-line to the appointed issuance point"
+    },
+    "light": {
+      "id": "AI:illumination-ray",
+      "from": [
+        3.38,
+        1.8599999999999999,
+        -3.34
+      ],
+      "toward": [
+        3,
+        1.63,
+        -1.2
+      ],
+      "source": "composition.json#/things/id=illumination-ray"
+    },
+    "pointing": {
+      "id": "embodied:near",
+      "point": [
+        3,
+        1.63,
+        -2.5
+      ],
+      "from": [
+        3,
+        1.63,
+        -3
+      ],
+      "extent": 0.5,
+      "source": "AR-08"
+    },
+    "main": {
+      "id": "AI:main-projection",
+      "point": [
+        3,
+        3.63,
+        -1
+      ]
+    },
+    "pretend": {
+      "id": "AI:staging-projection",
+      "point": [
+        3.38,
+        1.8599999999999999,
+        -3.34
+      ]
+    },
+    "snail": {
+      "id": "snail-house:ceiling-camera",
+      "point": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "Inherited constitutional SEAM center"
+    },
+    "table": {
+      "id": "AI:table-camera",
+      "point": [
+        6,
+        6,
+        -2
+      ],
+      "offset": [
+        0,
+        3,
+        0
+      ],
+      "source": "AR-03"
+    },
+    "bellows": {
+      "id": "eighth:bellows-camera-comparison",
+      "office": "Macaroni Tunnel Bellows Camera · successive Flat sections",
+      "aperture": [
+        3,
+        2.4,
+        -1.035
+      ],
+      "sectionAngles": [
+        0,
+        12,
+        24,
+        36
+      ],
+      "source": "theatre.mjs#/furnishTheatre · inherited signed U/V/N sections",
+      "eye": null,
+      "mount": null,
+      "sections": [
+        {
+          "center": [
+            3,
+            2.4,
+            -1.035
+          ],
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "center": [
+            3.019667159339575,
+            2.4,
+            -0.8478794782640166
+          ],
+          "basis": [
+            [
+              0.9781476007338057,
+              0,
+              -0.20791169081775931
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.20791169081775931,
+              0,
+              0.9781476007338057
+            ]
+          ]
+        },
+        {
+          "center": [
+            3.077809088121659,
+            2.4,
+            -0.6689370212317798
+          ],
+          "basis": [
+            [
+              0.9135454576426009,
+              0,
+              -0.40673664307580015
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.40673664307580015,
+              0,
+              0.9135454576426009
+            ]
+          ]
+        },
+        {
+          "center": [
+            3.1718847050625474,
+            2.4,
+            -0.5059932729367741
+          ],
+          "basis": [
+            [
+              0.8090169943749475,
+              0,
+              -0.5877852522924731
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.5877852522924731,
+              0,
+              0.8090169943749475
+            ]
+          ]
+        }
+      ]
+    },
+    "glass": {
+      "atZ": -1,
+      "source": "fourteenth-geometry-authority.json#/enclosure"
+    },
+    "upBearing": {
+      "from": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "standing": "prepared upright reference with separately retained Groundward purchase"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "AGENTS.md",
+    "blob": "9e1e2bee4f5da39e8a0ed29e873caacc2ca23f25"
+  },
+  {
+    "revision": "60a1beea2a4691b2612032300b51808af29576f8",
+    "path": "giraffe/toykitassemblementing/toy-kit-moving-image",
+    "blob": "9e5205a2f8b595551cf76c61f5aa9ab9ece896e4"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+    "blob": "de512ec30d93276741bfde8d2516ff29bf2db0d6"
+  },
+  {
+    "revision": "ec05d91d3ba186a3c92db8abbc339e3a3f46bd7b",
+    "path": "docs/architecture/inspectioning/one-working-machine/bill-eleven.md",
+    "blob": "6de0647afdfed204afaf747d5eff2c0a57719fb2"
+  },
+  {
+    "revision": "ec05d91d3ba186a3c92db8abbc339e3a3f46bd7b",
+    "path": "docs/architecture/inspectioning/one-working-machine/conjoint-build-plan.md",
+    "blob": "d7670822af31511d996a10a265495a31b85b93ed"
+  },
+  {
+    "revision": "f7f92af14503f040576e502c0723b0310730b49e",
+    "path": "docs/architecture/inspectioning/machine-atlas/third/reciprocal-offices/README.md",
+    "blob": "4c170124643dbef9987998d8761d7a3a2842dea4"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "priv/tuple/canonical_tuple_positions.md",
+    "blob": "58aadeea7dd09834ace4678d379fee219e9ecef9"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/geometry/layering-zero-round-one.md",
+    "blob": "410a053e9ec915256d1c07098e1908d88e7afb88"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/geometry/layering-zero-continuation.md",
+    "blob": "839fe9633e29931b5eb451fbcd50bf93b8efcedf"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/geometry/six-extent-framing.md",
+    "blob": "8e2c601ebbcac4beb39cbbca2ce3952edc1eb96e"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-architecture.mjs",
+    "blob": "1882321ea4585c472ff05f723869ffea06716aa0"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+    "blob": "cb2224f9e17dbab9c7facbc9106c9fffb3dcd793"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+    "blob": "d14d69fe5eac23820c587ce77bd8560abc89495f"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-frozen-ledger.json",
+    "blob": "dc24a4810f63340410cc1986e24016e3e543c9e5"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-authority.json",
+    "blob": "46e273c12e87097c7e3b2961d94aae6ad5122192"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+    "blob": "d361d8703133b353edd05d3a499bed1c0a4d4bc2"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+    "blob": "759a47818fb67aa9bf53590e3548e2807866e961"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+    "blob": "3bd6c76f980429b0dd8a39b532ef7034970cc7f5"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+    "blob": "8405363656748c9fe4725798470f8238dc0826bb"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+    "blob": "327cb949e26bc18187b5b95cf3e93407e2ff1ceb"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+    "blob": "90796c812f3979e11e4c0553b0b89830b9152527"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+    "blob": "1196d15d06b3f5737da3b34137fed6743d51021d"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "docs/architecture/constitutional-invariants/seventeenth-d-protection-register.json",
+    "blob": "d503466e828c6f6688a950adccdfa4c889bc0467"
+  },
+  {
+    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+    "path": "lib/public_situation_machine_turn_zero/workshop/layering_zero_opening.ex",
+    "blob": "1219e095e23bd7c0906e34b2f8097eadd4575967"
+  }
+]

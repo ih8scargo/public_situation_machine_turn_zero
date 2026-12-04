@@ -1,0 +1,80 @@
+{
+  "schema": "psm.fourteenth.signed-geometry/1",
+  "revision": "fourteenth:composed/1",
+  "source": "3eb98bfa37b3431eed2a72486cda7059b9d9837d",
+  "authorities": {
+    "human": "Fourteenth Corrective Addendum Two, §§1–18",
+    "landing": "constitutional-invariants/origin-registration.mjs + R01 + CI-001",
+    "signedPassage": "constitutional-invariants/round-twelve-geometry.md",
+    "embodied": "one-working-machine/fountain-geometry-sources.json",
+    "native": "one-working-machine/composition.json"
+  },
+  "bearings": {
+    "transverse": [1, 0, 0],
+    "down": [0, -1, 1],
+    "up": [0, 1, 1],
+    "rotationDegrees": -90,
+    "inverseDegrees": 90
+  },
+  "landing": {
+    "id": "AI:landinging",
+    "nativeId": "landinging",
+    "center": [3, 0, -3],
+    "radius": 4,
+    "historicRadius": 1.5,
+    "hereId": "constitutional:HERE",
+    "nextId": "constitutional:NEXT",
+    "hereApproach": "here-approaching",
+    "nextApproach": "next-approaching",
+    "side": 4,
+    "seat": [3, 1, -3],
+    "groundNormal": [0, 1, 0],
+    "outward": [0, 0, -1],
+    "nextRise": [0, 1, 1],
+    "zeroeth": "zeroeth:xt-toward-yt"
+  },
+  "seam": {
+    "id": "AI:seam",
+    "nearAperture": "near-aperture:monitor-center",
+    "from": [1, 2.4, -1],
+    "toward": [5, 2.4, -1],
+    "center": [3, 2.4, -1],
+    "normal": [0, 0, 1],
+    "comparisonFrom": [3, 2.4, -2.5],
+    "comparisonToward": [3, 2.4, 0.5]
+  },
+  "barring": {
+    "id": "seam",
+    "from": [1.8, 2.4, -1],
+    "toward": [4.2, 2.4, -1],
+    "hereFace": "transverse-barring:HERE",
+    "hereNormal": [0, 0, -1],
+    "cameraEye": "snail-house:ceiling-camera",
+    "commonOnwardReceiver": [3, 2.4, -1.035]
+  },
+  "enclosure": {
+    "id": "world",
+    "low": [0.5, 0, -6.5],
+    "high": [8.5, 8, 1.5],
+    "splitZ": -2.5,
+    "glassZ": -1
+  },
+  "table": {
+    "id": "table",
+    "receiverId": "AI:table-receiver",
+    "center": [6, 3, -2],
+    "top": 3.02,
+    "receiver": [6.75, 3.02, -2]
+  },
+  "controls": {
+    "station": 24,
+    "panMargin": -0.15,
+    "panHit": [3.18, 1.04, -3.02],
+    "obliqueMiss": 2.778493347,
+    "cornerHalfSide": 2,
+    "cornerRadius": 1.8,
+    "shoeWidth": 0.1,
+    "shoeReceiverWidth": 0.12,
+    "shoeOffset": 0.018
+  }
+}

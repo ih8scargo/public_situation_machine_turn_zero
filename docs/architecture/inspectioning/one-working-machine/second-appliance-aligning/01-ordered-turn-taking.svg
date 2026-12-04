@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1176 815" role="img" aria-labelledby="title description"><title id="title">01. The ordered TURN-taking</title><desc id="description">A directed diagram shows readiness, draft, guarded Human furnishing from A into B, the COB clasp, and the next accepted edit. A nil receipt and independent COMMON ONWARD are maintained.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L3 5Z" fill="#166963"/></marker>
+<marker id="proposed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L3 5Z" fill="#94521e"/></marker>
+<marker id="refused" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L3 5Z" fill="#a72f30"/></marker>
+</defs><g font-family="system-ui, sans-serif">
+<rect x="0" y="0" width="1176" height="815" rx="0" fill="#f5f3eb" stroke="#f5f3eb"/>
+<text x="42" y="41" font-size="14" font-weight="700" fill="#166963" text-anchor="start">PUBLIC-SITUATION-MACHINE-    /    ATLAS    /    PLATE 01</text>
+<text x="42" y="88" font-size="42" font-weight="750" fill="#132930" text-anchor="start">The ordered TURN-taking</text>
+<text x="42" y="122" font-size="17" font-weight="400" fill="#405862" text-anchor="start">Authority section · in order of inheritance · elapsed Time and geometric index are independent.</text>
+<line x1="42" y1="146" x2="1134" y2="146" stroke="#c7d2cb" stroke-width="1"/>
+<rect x="42" y="181" width="192" height="220" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<text x="55" y="214" font-size="16" font-weight="700" fill="#132930" text-anchor="start">Computer</text>
+<text x="55" y="252" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Preparatory TURN</text>
+<text x="55" y="276" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Readies the whole Machine</text>
+<text x="55" y="300" font-size="13" font-weight="400" fill="#405862" text-anchor="start">AT REST for the Human.</text>
+<text x="55" y="324" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Human material absent.</text>
+<rect x="267" y="181" width="192" height="220" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<text x="280" y="214" font-size="16" font-weight="700" fill="#132930" text-anchor="start">The Human · A</text>
+<text x="280" y="252" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Brings the Bearinging.</text>
+<text x="280" y="276" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Takes up eligible drafting.</text>
+<text x="280" y="300" font-size="13" font-weight="400" fill="#405862" text-anchor="start">May linger, withhold or</text>
+<text x="280" y="324" font-size="13" font-weight="400" fill="#405862" text-anchor="start">PRETEND again.</text>
+<rect x="492" y="181" width="192" height="220" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<text x="505" y="214" font-size="16" font-weight="700" fill="#132930" text-anchor="start">The Human · passage</text>
+<text x="505" y="252" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Exact authorized revision.</text>
+<text x="505" y="276" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Qualified RE-STEP.</text>
+<text x="505" y="300" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Ribbon through its SEAM</text>
+<text x="505" y="324" font-size="13" font-weight="400" fill="#405862" text-anchor="start">toward the receiver.</text>
+<rect x="717" y="181" width="192" height="220" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<text x="730" y="214" font-size="16" font-weight="700" fill="#132930" text-anchor="start">The COB · B</text>
+<text x="730" y="252" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Awaits A’s furnishing.</text>
+<text x="730" y="276" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Holds B toward A in a CLASP.</text>
+<text x="730" y="300" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Shows the same origin</text>
+<text x="730" y="324" font-size="13" font-weight="400" fill="#405862" text-anchor="start">and signed Placementing.</text>
+<rect x="942" y="181" width="192" height="220" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<text x="955" y="214" font-size="16" font-weight="700" fill="#132930" text-anchor="start">Next Fashioning</text>
+<text x="955" y="252" font-size="13" font-weight="400" fill="#405862" text-anchor="start">First accepted typed edit</text>
+<text x="955" y="276" font-size="13" font-weight="400" fill="#405862" text-anchor="start">takes up the Quilling</text>
+<text x="955" y="300" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Stitching Needle again.</text>
+<text x="955" y="324" font-size="13" font-weight="400" fill="#405862" text-anchor="start">The earlier B persists.</text>
+<line x1="235" y1="290" x2="264" y2="290" stroke="#166963" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="460" y1="290" x2="489" y2="290" stroke="#166963" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="685" y1="290" x2="714" y2="290" stroke="#166963" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="910" y1="290" x2="939" y2="290" stroke="#166963" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="54" y="383" font-size="13" font-weight="680" fill="#166963" text-anchor="start">Readiness record</text>
+<text x="280" y="383" font-size="13" font-weight="680" fill="#166963" text-anchor="start">Draft + exact origin</text>
+<text x="505" y="383" font-size="13" font-weight="680" fill="#166963" text-anchor="start">Guarded conjunction</text>
+<text x="730" y="383" font-size="13" font-weight="680" fill="#166963" text-anchor="start">B inherits A</text>
+<text x="955" y="383" font-size="13" font-weight="680" fill="#166963" text-anchor="start">New draft, prior B</text>
+<rect x="42" y="440" width="530" height="224" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<rect x="598" y="440" width="536" height="224" rx="10" fill="#fffdf7" stroke="#c7d2cb"/>
+<text x="60" y="473" font-size="23" font-weight="680" fill="#132930" text-anchor="start">Parallel constitutional offices</text>
+<text x="60" y="509" font-size="16" font-weight="400" fill="#405862" text-anchor="start">COMMON ONWARD retains Eye → NINTH Gallery Door.</text>
+<text x="60" y="537" font-size="16" font-weight="400" fill="#405862" text-anchor="start">UN-CLASPING releases Regarding under its own authority.</text>
+<text x="60" y="565" font-size="16" font-weight="400" fill="#405862" text-anchor="start">A separately appointed BEAM Holding keeps its own lane.</text>
+<text x="60" y="593" font-size="16" font-weight="400" fill="#405862" text-anchor="start">Scan, view and typing do not increment the geometric index.</text>
+<text x="617" y="473" font-size="23" font-weight="680" fill="#132930" text-anchor="start">Deliberate refusals</text>
+<text x="617" y="509" font-size="16" font-weight="400" fill="#405862" text-anchor="start">Early B, wrong SEAM, stale or alternate source → refuse.</text>
+<text x="617" y="537" font-size="16" font-weight="400" fill="#405862" text-anchor="start">Questions, PRETENDING and new drafting leave earlier B.</text>
+<text x="617" y="565" font-size="16" font-weight="400" fill="#405862" text-anchor="start">Native Pan at station 24 remains −0.15 extent.</text>
+<text x="617" y="593" font-size="16" font-weight="400" fill="#405862" text-anchor="start">A qualified PRETEND keeps the physical receipt nil.</text>
+<line x1="42" y1="715" x2="1134" y2="715" stroke="#c7d2cb" stroke-width="1"/>
+<text x="42" y="738" font-size="14" font-weight="400" fill="#405862" text-anchor="start">Human Appointmenting · Second Aligning-Menting §§III–VII; Coming Aboard §§8–10; Eighth signed geometry.</text>
+<text x="42" y="759" font-size="14" font-weight="400" fill="#405862" text-anchor="start">Authority arrows are successive evidence; position and spacing on this drawing are ordinal.</text>
+<text x="42" y="780" font-size="13" font-weight="400" fill="#405862" text-anchor="start">Exact inspected repository tree  662462c87401adb4e1728086b01f88db5412515b    ·    Source links and limits in Atlas index.</text>
+</g></svg>

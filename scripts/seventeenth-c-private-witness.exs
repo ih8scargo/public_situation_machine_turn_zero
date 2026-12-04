@@ -1,0 +1,34 @@
+# Run with mix run --no-start --no-halt after provisioning a separate fixture DB.
+app = :public_situation_machine_turn_zero
+endpoint = PublicSituationMachineTurnZeroWeb.Endpoint
+port = 4330
+address = "http://127.0.0.1:#{port}"
+database = System.fetch_env!("PSM_COMPOSITION_FIXTURE_DB")
+build = System.fetch_env!("SEVENTEENTH_C_EXPECT_BUILD")
+{head, 0} = System.cmd("git", ["rev-parse", "HEAD"])
+{worktree, 0} = System.cmd("git", ["status", "--porcelain"])
+
+unless Mix.env() == :dev and database == System.fetch_env!("PSM_DEV_DATABASE") and
+         database != System.get_env("PSM_TEST_DATABASE") and
+         String.starts_with?(database, "psm_seventeenth_c_candidate_") and
+         Regex.match?(~r/^[a-f0-9]{40}$/, build) and String.trim(head) == build and worktree == "" do
+  raise "Use an exact Seventeenth C candidate and its separate disposable witness database."
+end
+
+Application.put_env(app, :private_machine, database: database, build: build, port: port)
+
+Application.put_env(
+  app,
+  endpoint,
+  Keyword.merge(Application.fetch_env!(app, endpoint),
+    server: true,
+    http: [ip: {127, 0, 0, 1}, port: port],
+    url: [host: "127.0.0.1", port: port],
+    check_origin: [address],
+    secret_key_base: Base.encode64(:crypto.strong_rand_bytes(64)),
+    watchers: [],
+    code_reloader: false
+  )
+)
+
+{:ok, _} = Application.ensure_all_started(app)
