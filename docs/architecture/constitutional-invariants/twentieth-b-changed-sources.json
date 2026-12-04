@@ -18,6 +18,7 @@
     "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
     "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
-    "M\ttest/browser/twentieth_cards.mjs"
+    "M\ttest/browser/twentieth_cards.mjs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/card_motor_test.exs"
   ]
 }

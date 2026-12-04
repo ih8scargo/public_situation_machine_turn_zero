@@ -11,7 +11,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotorTest do
       assert a.card["returnTo"] == b.card["id"]
       assert b.card["returnTo"] == a.card["id"]
       assert a.card["paths"] != []
-      assert a.from.seat != b.from.seat
+      assert a.from.seat == b.from.seat
+      assert a.from.eye != b.from.eye
       assert a.authority == "HELD"
       if n > 0, do: assert(a.previous["ordinal"] == n - 1)
     end
