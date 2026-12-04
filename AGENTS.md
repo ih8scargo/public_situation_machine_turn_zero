@@ -1,6 +1,20 @@
+# THE CONSTITUTIONINGABLY COMPUTATIONINGABLE EN-FRANCHISINGMENTINGABLE RAIL LINE FROM HERE
+
+## Inaugural constitutional appliance charge
+
+Begin from the whole constituted PUBLIC-SITUATION-MACHINE- standing AT REST. Undertake the standing Circumambulationing and required inaugural Inspectioning before consequential Engineering labor. Record the exact Human issuance, source revisions, inherited Things and Relationings, applicable Human Using gates, actual baseline encounter, and authorized scope. Follow the constitutionally appointed appliance through the ordinary Human entrance. Geometry, Material, Bearing and Human Appointmenting govern the implementation. A diagnostic, historical witness or numerical result carries its own named scope. If required Inspectioning, authorization or correspondence is missing, inscribe the objection with its source, required evidence and lawful continuation before consequential labor.
+
+**AN ESTABLISHED CONSTITUTIONAL RELATIONING IS AN OBLIGATION TO COMPOSE AND TEST.** Record Appointmenting, mathematical Standing, actual implementation conformity, occupied passage and support, and consequential authority independently. Compose established Relationings from their actual sources and use observable failures to locate a contradiction. If the sources genuinely compete, furnish the exact appointments, the signed conflict and the best bounded reconciliation. Retain the established Appointmenting when implementation fails.
+
 This is a web application written using the Phoenix web framework.
 
 ## Development standing
+
+[Responsive Approaching](docs/architecture/constitutional-invariants/eighteenth-corrective-three.md) is required wherever a registered Thing has this applicable Affordmenting. Test the Cross Handle and its 90-degree TAMPING relation, finite Pointing, deterministic native Door response, continuing CLASPING and recursive local Regarding through the same LiveView geometry and readback. Keep actual material RE-STEP separately HELD.
+
+The [Civic Instrument requirements](docs/architecture/constitutional-invariants/eighteenth-corrective-two.md) govern contemporary Coming Aboard. The displayed Thing, live OUT-Reading-Menting and elected Comparison consume the same registered state. The medium Human and Monitor references are required on every applicable build. Keep ordinary PUFFING separate from optional Inspectioning and consequential material. Exercise the [actual Civic browser gate](test/browser/eighteenth_civic.mjs) for these surfaces.
+
+The [Eighteenth maintained Appointmentings](docs/architecture/constitutional-operationings/eighteenth-succession.md) govern contemporary Human Furnishing and Human Furnishing Enablingmenting, the one ordinary private candidate, and the originating Groundward Filing and offices that each constituted Thing carries. Retain the original Human Using source wording and the stable HU gate addresses.
 
 `development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**
 
@@ -521,3 +535,55 @@ The [Bill Eleven succession package](docs/architecture/inspectioning/one-working
 The Constitutioning Human accepted the [Constitutional Invariant Register](docs/architecture/constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](docs/architecture/constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 The current bounded ordinary witness and four governing Operationings stand in the [third corrective Engineering return](docs/architecture/constitutional-invariants/round-three.md). Earlier expectation revisions and Human authority retain their registered scopes.
+
+Inherit the [Fourth Human Appointmenting, maintained Operationings and ordinary acceptance](docs/architecture/constitutional-invariants/round-four.md). Engineering candidates targeting `codex/engineering-succession` proceed by pull request through the named check and appointed independent review. [Administrative enforcement dependency](docs/architecture/constitutional-invariants/round-four-verification.md#github-enforcement-held)
+
+Inherit the [Fifth constitutional succession and exact originating Appointmenting](docs/architecture/constitutional-operationings/fifth-constitutional-succession.md) and the [Fifth preflight, reciprocal assembly and continuity witness](docs/architecture/constitutional-invariants/round-five.md). The current canonical morphology stands in the protected register. Pending candidates require explicit independent admission.
+
+Inherit the [Sixth maintained constitutional succession](docs/architecture/constitutional-operationings/sixth-constitutional-succession.md) and [Sixth Circumambulationing](docs/architecture/constitutional-invariants/round-six.md). Keep ordinary TERM securing, separately qualified local Footing advancement, consequential acquisition, reciprocal Regarding and own Tuple Ship Return independently verifiable. The Fourth and Fifth drafts keep their exact custody.
+
+Inherit the [Seventh maintained constitutional succession](docs/architecture/constitutional-operationings/seventh-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/seventh-protection-register.json) and [Circumambulationing](docs/architecture/constitutional-invariants/round-seven.md). Protect the eight-part source-to-refusal chain for each successor requirement. Current Human-facing Lanterning always inaugurates TWO. Footing capacity, actual acquisition, appointed count and view remain independent. The ordinary COB and EIGHTH read the actual registered source.
+
+Inherit the [Eighth maintained constitutional succession](docs/architecture/constitutional-operationings/eighth-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/eighth-protection-register.json) and [Circumambulationing](docs/architecture/constitutional-invariants/round-eight.md). Preserve the source Thing, originating Human and ROOMING through Fieldside Appointmenting. Keep held frames, ordinary confirmation, qualified securing, reciprocal Regarding and the varied Glass source independently verifiable.
+
+Inherit the [Ninth maintained succession](docs/architecture/constitutional-operationings/ninth-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/ninth-protection-register.json) and [Circumambulationing](docs/architecture/constitutional-invariants/round-nine.md). Protect the actual conjoint Relationing and its evidence scope. Keep the measured and indexed Road, authored TERM and discrete TURN, independent accounts, prior ROOMING and one connected FT/TF authority separately verifiable.
+
+Inherit the [Tenth maintained succession](docs/architecture/constitutional-operationings/tenth-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/tenth-protection-register.json) and [actual Human Using gate](docs/architecture/constitutional-invariants/round-ten-verification.md). The private Human address at `http://127.0.0.1:4310/machine` and its single recovery route retain their appointed locality across later authorized COMPOSEMENTINGS. The earlier Engineering routes keep their own scopes. IA-01 and IA-02 record the bounded inaugural Inspectioning and inscription witness while permissions remain independently governed.
+
+The [Eleventh maintained succession](docs/architecture/constitutional-operationings/eleventh-constitutional-succession.md), [Protection Register](docs/architecture/constitutional-invariants/eleventh-protection-register.json), [Protected Morphologies](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) and [Recognizable Deformationings](giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md) govern the standing private aperture and incoming IA-03 Inspectioning. APL-09–19 independently protect constitutional staging through the actual Human Using route. Prior numerical and historical gates retain their own authority.
+
+## Twelfth directional material and COB passage
+
+Carry [VAMP-01–08](docs/architecture/constitutional-invariants/twelfth-protection-register.json) through the standing private appliance. A furnishes, B inherits, and an earlier qualified B persists during further A. Regardings, grip, motion, pause, parking, reversal and same-trail dismissal keep material custody and the established aperture exact. Preserve the separate signed A/B planes, TWO Cross, FOUR Crossing, two Strings, registered coil, native Footing station and contact, and Pan refusal. [Actual Human Using, scope and verification](docs/architecture/constitutional-invariants/round-twelve-verification.md)
+
+## Thirteenth Fountain, LOCKINGS and reciprocal PRETENDINGINGS
+
+Carry [FOUNTAIN-01–12](docs/architecture/constitutional-invariants/thirteenth-protection-register.json) through the standing private appliance. Preserve the exact originating resource, active private scope, source custody, independent Locking offices and Harbor arrival without Upstaging. Give PRETENDING FOR PRETENDING its exact optional Inscriptioning and keep RE-STEP independently guarded. WEDGING recalculates the prospective Table Back Plane while earlier material and the fixed Seat continue. Preserve the native Pan, both signed terminal controls, and separate receiving support. [Actual Human Using, scope and verification](docs/architecture/constitutional-invariants/round-thirteen-verification.md)
+
+
+## Constitutional conformity of the actual appliance
+
+Begin the return from the exact ordinary Human entrance and intended installation. For every applicable requirement, furnish pinned governing source, positive ordinary encounter, independently measured deliberate refusal, retained custody and full candidate revision. Record each passed, failed, unexecuted, unresolved or Human-appointed exception disposition explicitly. Engineering may return incomplete evidence as such. Accepted conformity requires all applicable mandatory gates and the Constitutioning Human's explicit acceptance of the actual appliance for that exact candidate and environment.
+
+Maintain the inherited Protection Registers. At the return, account separately for constitutional Appointmenting, mathematical Standing, implementation conformity, occupied passage and support, and consequential authority. Keep exact independent positive and contrary witnesses. Preserve the appointed requirements when an implementation or finite fit fails. Amend a requirement or exception only through explicit Human Appointmenting with the prior record retained. Commit and publish the authorized Engineering return on its designated branch and verify remote retrieval. Governing admission, development integration, installation changes and deployment require their separate authority.
+
+## Pre-commissioning morphology and succession
+
+Before furnishing any Human-requested commissioning, addendum, corrective commissioning or succession package TOWARD Engineering, undertake the [source-grounded morphology Inspectioning](docs/architecture/constitutional-operationings/pre-commissioning-morphology.md). Reopen the canonical sources, applicable Human Appointmentings and morphology register. Furnish the concise readback with exact source anchors, corrections, unresolved questions, proposed expressions and access limits. The attested RAIL LINE inscription and its distinct FROM XT and TOWARD YT offices retain their exact forms. Carry 17E-39 and 17E-40 into each subsequent succession.
+
+## Continuing Regarding inheritance
+
+For each new interactive geometrical Presentationing FOR Human Inspectioning, account for applicable HU, VWR and APL protections before furnishing. Exercise the actual route with spatial approach and independent magnification, ROUNDABOUT, exact custody and Return, situated Inscriptionings, and simultaneous visibility of the operative control and its affected geometry. A separate inherited route is insufficient evidence for the new Presentationing. Disclose applicable missing or unexecuted affordmentings as objections. [Seventeenth F succession](docs/architecture/constitutional-operationings/seventeenth-f-succession.md)
+
+
+## Twentieth Cards-native Appliance and Human Furnishing
+
+Operate through the ten Cards and twenty reciprocal Faces at the standing address. THE COMPUTATORIUM is the inherited EIGHT CUBICAL locality, with REGARDING, TOWARD, WITHIN and FROM HERE independently legible. Preserve the separately appointed Terrestrial Computer and THIS EN-COUNTERING-MENTING WHARF. The dominant Bug-Eyed Aperture, direct purchase, embodied reference, three equal extents, Stage Apron, Groundward Filing and accessibility gates continue. Register Regarding through the operated Thing with its inherited reference, FROM/TOWARD, held counterpart, occasion and return. A Regarding record is separate from material consequences. Check each appointed Affordmenting at the actual desktop and both mobile orientations, keep the named GitHub Verification gate, and disclose failed and unexecuted mandatory gates. Only the Constitutioning Human accepts Human Furnishing. [Twentieth source and Build Eleven account](docs/architecture/constitutional-invariants/round-twenty.md)
+
+## Nineteenth Registrationing
+
+Use the Human-appointed **tuple ship** in current wording. Preserve exact historical forms and addresses. The [Nineteenth ledger and executable gates](docs/architecture/constitutional-invariants/round-nineteen.md) qualify the universal responsive mechanical law with inherited finite 0.5 World extent, signed ±45-degree bound and applicable proximity attenuation. All reciprocal Regarding retains the two originating HEREs and shares the registered material, Door and CLASPING correspondence. The Nineteenth supplements the Eighteenth protections and requires actual Human Using at the standing entrance. Occupied qualification and consequential authority retain their separate gates.
+
+## One continuing local Appliance
+
+The ordinary Human entrance is [the private Appliance](http://127.0.0.1:4310/machine), with [its status](http://127.0.0.1:4310/machine/standing) and the existing Public Situation Machine desktop shortcut. Temporary checkouts and alternate ports are Engineering evidence. Appoint an exact prepared candidate at the standing entrance, retain the preceding qualified release and keep Human acceptance explicit. Preserve the standing database, Groundward Holdings, private settings and session signing across appointment, stop, restart and return. Before each Human return, verify the actual permanent address from the workstation, the exact checkpoint and designation, the available predecessor, live browser operation, and restart and lawful return. [Standing Appliance gate and operations](docs/development.md#standing-appliance)

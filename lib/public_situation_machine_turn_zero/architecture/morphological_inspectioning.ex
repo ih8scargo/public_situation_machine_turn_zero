@@ -1,0 +1,201 @@
+defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning do
+  @moduledoc """
+  Local evidence for IA-03. Recognized forms retain their received words and
+  inherited office. The witness makes no consequential Appointmenting.
+  """
+
+  @checkpoint "fcbdeb70a81486c3ab4114d2e4eb767c571323a4"
+  @root Path.expand("../../..", __DIR__)
+  @protected "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md"
+  @recognizable "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md"
+  @adjudications "giraffe/GIRAFFE-M01-M18-ADJUDICATIONS.md"
+  @handling "docs/machine-instructionings/cob-alongside-source.txt"
+  @chaining "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md"
+  @authority "docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt"
+  @gauge_office "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
+  @gauge "THIS ONE OSCILLATIONING AIRINESS GAUGE"
+  @sources %{
+    @gauge_office => "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
+    @protected => "fba778e60a62dfbb80918af3733f52325b41b05b27ad1294ae3f6533652fe701",
+    @recognizable => "37f56cf45c0f747f1d389c101ae5d4ca53f452289ed6b7ddccc213f2ab3c789a",
+    @adjudications => "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
+    @handling => "9afec9b4d910003dfb4b6f5a5758d808b3cee6a87748d50845dac44a946534a0",
+    @chaining => "39b118e7cc8ab4c525ad965c0f0dff55ec0a51cbe4dfc7097ecf063cd16832bd",
+    @authority => "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c"
+  }
+  @historical %{
+    "This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing" =>
+      "ceremonial",
+    "The Stewardly Co-Bobbing" => "ceremonial",
+    "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING" => "historical handling"
+  }
+
+  @offices [
+    {"THE COMPUTATORIUM", "constituted EIGHT CUBICAL locality", @protected, []},
+    {"BOBBINING", "continuing Stringing Line", @adjudications,
+     [~w(line stringing), ~w(supply wheel gathering)]},
+    {"CO-BOBBINING", "conjoint Chaining and tether", @chaining,
+     [~w(chaining chain), ~w(tether touring reciprocal)]},
+    {"BOBBINGING", "buoyancy", @adjudications, [~w(buoyancy buoyant), ~w(water floatationing)]},
+    {"THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING", "historical handling", @handling,
+     [~w(handling stewardly), ~w(pointing grasp)]},
+    {"THIS STEWARDLY CO-CAPTAIN COB", "contemporary stewardly COB", @protected,
+     [~w(contemporary), ~w(cob stewardly)]},
+    {@gauge, "appointed Oscillationing and Airiness", @gauge_office, []},
+    {"Gobbs", "HELD Engineering constructioning", @protected, []}
+  ]
+
+  @probes [
+    {"computatorium", "THE COMPUTATORIUM", "Inherited EIGHT CUBICAL locality.", "protected",
+     "THE COMPUTATORIUM"},
+    {"tuple-ship-appointed", "tuple ship", "Distinct originating Standing.", "protected",
+     "tuple ship"},
+    {"tuple-ship-deformation", "Tupleship", "Distinct originating Standing.", "recognized",
+     "tuple ship"},
+    {"supplied-line", "bobbinning", "The Stringing Line takes supply from the wheel.",
+     "recognized", "BOBBINING"},
+    {"cooperative-tether", "co bobinning", "Chaining retains the tether in reciprocal touring.",
+     "recognized", "CO-BOBBINING"},
+    {"historical-handling", "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING",
+     "Retain the historical handling Inscriptioning.", "historical",
+     "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING"},
+    {"ceremonial-scope", "The Stewardly Co-Bobbing", "The ceremonial source retains its title.",
+     "historical", "The Stewardly Co-Bobbing"},
+    {"buoyant-office", "bobbinging", "The buoyant apparatus moves on water.", "protected",
+     "BOBBINGING"},
+    {"underdetermined", "co-bob", "A thing nearby.", "unresolved", nil},
+    {"competing-offices", "bobbinning", "The Stringing Line supply and buoyant water apparatus.",
+     "unresolved", nil},
+    {"no-new-gobbs", "Gobs", "Engineering constructioning and the Stringing Line supply.",
+     "unresolved", nil},
+    {"gauge-appointed", @gauge, "Signed Reliable Reference Arc and successive Sectionings.",
+     "protected", @gauge},
+    {"gauge-transcription", "Oscillationaryness Gauge", "Retained erroneous transcription.",
+     "superseded", @gauge}
+  ]
+
+  def checkpoint, do: @checkpoint
+  def source_expectations, do: @sources
+
+  def recognize(received, _context) when received in ["tuple ship", "Tuple Ship", "TUPLE SHIP"],
+    do:
+      reading(received, "protected", "tuple ship", "independent originating Standing", @protected)
+
+  def recognize(received, _context) when received in ["tupleship", "Tupleship", "TUPLESHIP"],
+    do:
+      reading(
+        received,
+        "recognized",
+        "tuple ship",
+        "independent originating Standing",
+        @recognizable
+      )
+
+  def recognize(received, _context)
+      when received in [
+             "Oscillationaryness Gauge",
+             "OSCILLATIONARYNESS GAUGE",
+             "THIS ONE OSCILLATIONARYNESS GAUGE"
+           ],
+      do: reading(received, "superseded", @gauge, "unappointed transcription", @gauge_office)
+
+  def recognize(received, context)
+      when is_binary(received) and is_binary(context) and byte_size(received) <= 240 and
+             byte_size(context) <= 600 do
+    case @historical[received] do
+      nil ->
+        recognize_office(received, context)
+
+      office ->
+        source = if office == "historical handling", do: @handling, else: @protected
+        reading(received, "historical", received, office, source)
+    end
+  end
+
+  def recognize(received, _context), do: reading(received, "unresolved", nil, nil, nil)
+
+  def inspect_morphologies(root \\ @root) do
+    sources =
+      Enum.map(Enum.sort(@sources), fn {path, expected} ->
+        actual =
+          case File.read(Path.join(root, path)) do
+            {:ok, source} -> Base.encode16(:crypto.hash(:sha256, source), case: :lower)
+            {:error, _} -> nil
+          end
+
+        %{"path" => path, "sha256" => actual, "verified" => actual == expected}
+      end)
+
+    specimens =
+      Enum.map(@probes, fn {id, form, context, status, identity} ->
+        result = recognize(form, context)
+
+        Map.merge(result, %{
+          "id" => id,
+          "context" => context,
+          "verified" => {result["status"], result["form"]} == {status, identity}
+        })
+      end)
+
+    evidence = %{"checkpoint" => @checkpoint, "sources" => sources, "specimens" => specimens}
+    Map.put(evidence, "standing", if(complete?(evidence), do: "complete", else: "incomplete"))
+  end
+
+  def complete?(%{"checkpoint" => @checkpoint, "sources" => sources, "specimens" => specimens})
+      when is_list(sources) and is_list(specimens) do
+    measured_sources = Map.new(sources, &{&1["path"], &1["sha256"]})
+    measured_specimens = Map.new(specimens, &{&1["id"], {&1["status"], &1["form"]}})
+    required_specimens = Map.new(@probes, fn {id, _, _, status, form} -> {id, {status, form}} end)
+
+    length(sources) == map_size(@sources) and measured_sources == @sources and
+      length(specimens) == length(@probes) and measured_specimens == required_specimens
+  end
+
+  def complete?(_evidence), do: false
+
+  defp recognize_office(received, context) do
+    words = MapSet.new(Regex.scan(~r/[\p{L}]+/u, context), fn [word] -> String.downcase(word) end)
+    comparable = word_shape(received)
+    supported = Enum.filter(@offices, &supported?(&1, words))
+
+    exact =
+      @offices
+      |> Enum.reject(fn {_form, office, _source, _support} -> office == "historical handling" end)
+      |> Enum.find(fn {form, _, _, _} -> String.downcase(form) == String.downcase(received) end)
+
+    case {exact, supported} do
+      {{form, office, source, _}, []} ->
+        reading(received, "protected", form, office, source)
+
+      {{form, office, source, _}, [^exact]} ->
+        reading(received, "protected", form, office, source)
+
+      {nil, [{form, office, source, _}]} ->
+        if String.jaro_distance(comparable, word_shape(form)) >= 0.83 do
+          reading(received, "recognized", form, office, source)
+        else
+          reading(received, "unresolved", nil, nil, nil)
+        end
+
+      _ ->
+        reading(received, "unresolved", nil, nil, nil)
+    end
+  end
+
+  defp supported?({_, _, _, []}, _words), do: false
+
+  defp supported?({_, _, _, groups}, words),
+    do: Enum.all?(groups, fn group -> Enum.any?(group, &MapSet.member?(words, &1)) end)
+
+  defp word_shape(text), do: text |> String.downcase() |> String.replace(~r/[^\p{L}]/u, "")
+
+  defp reading(received, status, form, office, source) do
+    %{
+      "received" => received,
+      "status" => status,
+      "form" => form,
+      "office" => office,
+      "source" => source
+    }
+  end
+end

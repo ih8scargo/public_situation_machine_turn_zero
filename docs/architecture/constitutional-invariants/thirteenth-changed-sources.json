@@ -1,0 +1,305 @@
+{
+  "comparison": "787be856957804af74a3c8da7da05d545326a966",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "status": "M"
+    },
+    {
+      "path": "README.md",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/app.css",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/appliance_fashion.css",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/fountain-panel.css",
+      "status": "A"
+    },
+    {
+      "path": "assets/js/app.js",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/workshop/appliance_fashion.js",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/workshop/fountain_disclosures.js",
+      "status": "A"
+    },
+    {
+      "path": "assets/js/workshop/human_machine.js",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/authority-fountain-succession.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/expectations-v13.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-thirteen-geometry.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-thirteen-navigation.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-thirteen-placementing.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-thirteen-verification.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-thirteen.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/thirteenth-changed-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/thirteenth-grounding-custody.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/thirteenth-protection-register.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-thirteenth-protection.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-thirteen-addendum-four.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-thirteen-addendum-one.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-thirteen-addendum-three.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-thirteen-addendum-two.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/round-thirteen-appointmenting.txt",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/thirteenth-constitutional-succession.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/geometry/impact-ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/fountain-geometry-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/fountain-stage.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/inscription-placement.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/native-cob-stage.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/thing-navigation.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/vamp-stage.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/verification.md",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/application.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material/directional.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding/continuing.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding/operation.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding/program.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding/resources.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding/standing.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/fountain_panel.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+      "status": "M"
+    },
+    {
+      "path": "priv/grounding/garden-log.json",
+      "status": "A"
+    },
+    {
+      "path": "priv/grounding/garden-notes.txt",
+      "status": "A"
+    },
+    {
+      "path": "priv/grounding/work-instructions.txt",
+      "status": "A"
+    },
+    {
+      "path": "priv/grounding/work-ledger.json",
+      "status": "A"
+    },
+    {
+      "path": "priv/repo/migrations/20261203000000_create_grounding_stands.exs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/eleventh_appliance.mjs",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/eleventh_gallery.mjs",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/tenth_material.mjs",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/thirteenth_fountain.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/thirteenth_navigation.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/twelfth_material.mjs",
+      "status": "M"
+    },
+    {
+      "path": "test/browser/twelfth_vamp.mjs",
+      "status": "M"
+    },
+    {
+      "path": "test/js/fountain_geometry_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/js/inscription_placement_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/js/thing_navigation_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/public_situation_machine_turn_zero/architecture/thirteenth_grounding_test.exs",
+      "status": "A"
+    },
+    {
+      "path": "test/public_situation_machine_turn_zero/architecture/thirteenth_pretending_test.exs",
+      "status": "A"
+    }
+  ]
+}

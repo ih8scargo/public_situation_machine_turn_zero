@@ -1,0 +1,30 @@
+{
+  "comparison": "d722abf78618bef60daf5954392a64299ee9b414",
+  "sources": [
+    "A\tassets/js/workshop/reciprocal-regarding.js",
+    "A\tdocs/architecture/constitutional-invariants/nineteenth-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/round-nineteen.md",
+    "A\tdocs/architecture/inspectioning/one-working-machine/nineteenth-registration.mjs",
+    "A\tlib/public_situation_machine_turn_zero/architecture/reciprocal_registration.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/reciprocal_registration_view.ex",
+    "A\tpriv/grounding/nineteenth-registration.json",
+    "A\ttest/browser/nineteenth_registration.mjs",
+    "A\ttest/public_situation_machine_turn_zero/architecture/reciprocal_registration_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tAGENTS.md",
+    "M\tassets/css/eighteenth_theatre.css",
+    "M\tassets/js/app.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+    "M\tgiraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+    "M\tgiraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "M\ttest/browser/eighteenth_responsive.mjs"
+  ]
+}

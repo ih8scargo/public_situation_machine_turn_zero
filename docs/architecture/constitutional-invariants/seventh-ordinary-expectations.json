@@ -1,0 +1,55 @@
+{
+  "authority": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+  "sections": ["FOUR", "SIX", "TWELVE", "THIRTEEN", "FIFTEEN", "TWENTY", "TWENTY-ONE"],
+  "sourceSHA256": {
+    "docs/architecture/inspectioning/machine-atlas/third/measurements.json": "7318d72b180ce53b513543024ffdc42f11b03a3c563cd22c166d5f97fe54bacd",
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+    "docs/architecture/inspectioning/one-working-machine/composition.json": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9",
+    "docs/architecture/inspectioning/one-working-machine/motor-witness.json": "46d5609a069030a25e729d3e0c0ea9e2549346fe44b67ec48cc954a4a007b4a6",
+    "docs/architecture/geometry/diagrams/opening-slice-projection-v15-witness.json": "1d0adce64a5e14872bc11e427bd36b254526d15b9c9ef7d53d1190409371fc83"
+  },
+  "eighth": {
+    "office": "EIGHTH · EN-Vizionizing-Menting of the constituted Machine",
+    "directions": ["NINE TO ZERO", "ZERO TO NINE"],
+    "from": ["FROM NINE TOWARD ZERO", "FROM ZERO TOWARD NINE"],
+    "cob": "AI:cob",
+    "pointing": "AI:pointing",
+    "sacral": [3, 1.1, -3.175],
+    "inscription": "THE COB STANDS UP OVER ACROSS FROM THERE TOWARD HERE, FROM MY REGARDING FROM HERE OVER ACROSS TOWARD THERE.",
+    "table": {
+      "id": "AI:table",
+      "revision": "be8424bd27acba5e1537deab7f073b5f0fc7c1946f2262c89323d1df408a6cfa",
+      "source": "motor-witness.json#/composition/table; measurements.json#/reinspection/roomings",
+      "nativeDatum": [6, 3, -2],
+      "nativeCenter": [6, 3.02, -2],
+      "doorToward": [4.1609359488049815, 1.63, -2.0501433146141057],
+      "doorForward": [0.773957299203321, 0, 0.6332377902572627],
+      "ringRadius": 1.5,
+      "pointCount": 33
+    }
+  },
+  "glass": {
+    "shoe": "atlas:medium-shoe",
+    "shoeSource": "measurements.json#/shoeTrial/widths/1",
+    "shoeRevision": "eab9ac18c565112252dd8808f3a69eb2a38b7908",
+    "shoeWidth": 0.1,
+    "offset": 0.018,
+    "footing": "restep-frame/1/ordinary-local-footing/1",
+    "section": "snail:coil/12",
+    "footingPoint": [4.2803300858899105, 1.5293595512902538, -1.2150000000000007],
+    "ribbonCenter": [4.2803300858899105, 1.535660171779821, -1.2150000000000007]
+  },
+  "letter": {
+    "native": "doorway:letter-R",
+    "reservation": "ROOM/wedge-1",
+    "marking": "specimen:R:1",
+    "sourceHash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+    "source": "b7b94872c80b8dfedb7f733c5f867b095dff3a21100562533de9bf0c7426d408",
+    "allocation": [1, 1, 1],
+    "inscription": "THE PUBLIC SITUATION MACHINE",
+    "allocations": [3, 6, 9, 7],
+    "return": ["inscription-letter-18", "inscription-letter-19"],
+    "retainedLanding": [3, 0, -3],
+    "toeAddressesForRoom": [0, 0.25]
+  }
+}

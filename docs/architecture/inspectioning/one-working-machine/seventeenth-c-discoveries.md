@@ -1,0 +1,21 @@
+# Seventeenth C discoveries and material joint dispositions
+
+The Constitutioning Human's Seventeenth C Appointmenting fixes four matters recovered during Seventeenth B. The source authority for the change is the supplied Human issuance at SHA-256 `6da8ad104f810ae36fa60ae2c5bffdf7a2edde76f696af0c14c97bea815abe22`. The predecessor's original records and classification remain in their exact revision. [Prior register](seventeenth-b-discoveries.md) · [Engineering succession](../../constitutional-invariants/round-seventeen-c.md)
+
+| Constitutionally appointed | Mathematical or computational evidence | Independent remaining joint |
+| --- | --- | --- |
+| The FOUR Reliable Points stand in Relationing WITH the Table. Their +Z ONE displacement furnishes RE-STEPPING framing. | `(+3,+3,+1)` between Groundward and Table carries the inherited World ZERO to `(6,3,−1)`. Table remains `(6,3,−2)`. | Two finite clamp envelopes miss the annulus. Actual mounting or load path must respect the intentional displacement. |
+| The seated UP-ONE relation belongs to originating Fashioning FROM WITHIN NINTH. | `.64` square extent overlaps the Mixing Region envelope in plan. | Find the two closing surfaces and finite basin before claiming a material seal. |
+| The LONGHOUSE-side STAGING stands in its differentiated locality. | Zero plan overlap with the original Mixing survey. | The `.90` native receiver falls `.10` short of the comparative ONE. Locate any supported receiving interface on its own. |
+| The particular prospective Placementing carries through qualified furnishing. | The two explicitly exercised Table B Surface placements `(6.795,3.02,−1.975)` and `(6.69,3.02,−2.04)` each retain their own prospective coordinates, authoring source and TURN after RE-STEP. | An actual mounting law linking that exact computational placement and the native finite LONGHOUSE stock remains YELLOW. |
+
+| Discovering-Menting | Scope and remaining obstruction |
+| --- | --- |
+| The ONE-UP Table comparison shares Y `4.02` with the rear R71 unit's top. | The nearest sampled quarter stock is at least `2.44` extents away in X. The transported Cushioning stands `+.08` above the Table-side ONE. These differences identify separate charts and a missing mounted ceiling incidence. |
+| Two origin-derived FOURs meet at right angles with a four-extent shared finite line. The native TWO CROSS has a proper Table correspondence. | The proper `−90°` map and ONE-UP shift preserve exact inverse. The native `2.4` bar and the derived `2.0` bar have `2.065042372` finite distance. The receiving optical and mounted material joins remain YELLOW. |
+| The directed CI-139 samples furnish an offset pair of quarter arcs. | Their paired finite gap reaches `2.643591255` at the last sample. At the common start the stock meets the monitor. The OVER ACROSS profile meets casing again at three quarters, and TOWARD HERE meets the Seat Pan at its end. A fitted conduit needs actual joint evidence. |
+| The same relative lower-left is recoverable at independently addressed Flats. | The signed inverse restores the local coordinates. The original authored arc, forward Collar, optical issuance and native Needle keep their own datums. The Collar misses the native vertical Needle in plan by `.160484203`. A forward fitted center still requires an appointed metrical connection. |
+| The Banner's ordinal FIVE-by-FIVE centers U13 and retains N18→M19 RETURN. | The native reconstructed Sailcloth has its own curvature and `.20` rear depth. Native clamp centers span `1.30 × 1.30` in plan and the Table has diameter THREE. A common finite transform from the letter chart to those stocks is unqualified. |
+| The valve is measured relative to the signed reference plane as well as the finite pin. | The small normal residual `+.002269234` coexists with a `.641864278` finite separation. Existing qualified computational incoming closure and separately authorized outgoing Locking remain distinguishable. The actual throat and fitted seal remain YELLOW. |
+
+The ordinary connected witnesses preserve the authoritative Holding when a Human changes Regarding or returns. Loaded material passage, installed support and the CEILING, Valve and Needle interfaces retain their measured limits. [Finite geometry](seventeenth-c-quarter.md) · [Authored material and existing authorities](seventeenth-c-passage.md)

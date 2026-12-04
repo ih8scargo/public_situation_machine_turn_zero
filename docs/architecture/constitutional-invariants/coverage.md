@@ -252,3 +252,15 @@ The second-round rows above retain their original scope and date. The new [gover
 | <a id="ci-140"></a> CI-140 | ENABLING-MENTING | Required scoped evidence, exact current/next Frame, material and authored-revision binding | Actual apparatus supplying the scoped evidence |
 | <a id="ci-141"></a> CI-141 | Succession THROUGH the Motor | Predecessor and inherited scope, protected offsets and once-consumed qualified entry | Joined actual-evidence PRETEND witness |
 | <a id="ci-142"></a> CI-142 | Reciprocal Presentationing | One shared held state, invariant Table Camera measured during ordinary mobile Regard, earlier exact SEAM and shared-Body views | Production LiveView integration and physical optics |
+
+## Fourth corrective coverage update
+
+[Exact Human authority](../constitutional-operationings/round-four-appointmenting.txt) · [Maintained continuing Diorama](../constitutional-operationings/continuing-diorama.md) · [New and extended identity correspondence](round-four.md#constitutional-custody)
+
+| CI | Constitutional office | Protected scope |
+| --- | --- | --- |
+| CI-143 | Continuing authored Diorama | Existing ordinary signed material and readback, exact NAV and provenance. Complete accumulated Projectioning still YELLOW. |
+| CI-144 | Conjoint SEAM issuance and Snail House Eye | FOUR midpoint, retained directed opening, distinct Table Eye and Nozzle. Installed transfer and full-width XT transformation YELLOW. |
+| CI-145 | RESETTING THE LINE | Narrow prospective WEDGING withdrawal with originating directed Line and secured history in custody. Uncommitted-TERM disposal awaits authority. |
+
+[Fifth identity refinements and ordinary coverage](round-five.md#constitutional-registrationing). The Fourth 145 invariant records remain immutable snapshots. The Fifth authority supplies directed additions under those same identities.

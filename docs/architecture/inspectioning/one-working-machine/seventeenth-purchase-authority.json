@@ -1,0 +1,27 @@
+{
+  "schema": "psm-seventeenth-purchase/1",
+  "predecessor": "c59efae0b1d03854ef98fb531097f2e4571cab32",
+  "commission": "Seventeenth Constitutional COMPOSEMENTING §§ THREE–TWENTY-ONE",
+  "quadranglement": {
+    "source": "lib/public_situation_machine_turn_zero/workshop/co_building.ex",
+    "rule": "November 15 §3.3 / CoBuilding.model base_points and four finite clamp envelopes",
+    "offsets": [[-0.65, 0, -0.65], [0.65, 0, -0.65], [0.65, 0, 0.65], [-0.65, 0, 0.65]],
+    "stockLow": [-0.065, -0.18, -0.065],
+    "stockHigh": [0.065, 0.02, 0.065],
+    "cylinderRadii": [0.45, 0.58]
+  },
+  "pocketing": {
+    "sourceId": "eighth:TWO-projectioning-cross",
+    "sourceRevision": "originating-relationings/1",
+    "receivingId": "constitutional:HERE",
+    "addressHalf": 0.5,
+    "stockHalf": [0.03, 0.03],
+    "office": "Particular finite POINTING reservation in the inherited WEDGING span"
+  },
+  "footing": {
+    "default": "Little ROUNDING Footing /12",
+    "lightsPerFooting": 2,
+    "historicalInauguralAppointments": 2,
+    "source": "vamp-sources.json#/coil/footings"
+  }
+}

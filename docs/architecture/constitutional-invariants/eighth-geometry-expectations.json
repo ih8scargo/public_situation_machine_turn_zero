@@ -1,0 +1,78 @@
+{
+  "authority": "Eighth Constitutional COMPOSEMENTING §§VI–X, XIII–XIV and XVII–XXI",
+  "appointment": "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3",
+  "predecessor": "f4913fae2b40c9b8b720b500b359734053bee7d3",
+  "sourceSHA256": {
+    "docs/architecture/inspectioning/one-working-machine/composition.json": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9",
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+    "docs/architecture/inspectioning/one-working-machine/motor-witness.json": "46d5609a069030a25e729d3e0c0ea9e2549346fe44b67ec48cc954a4a007b4a6",
+    "docs/architecture/inspectioning/machine-atlas/third/joints-witness.json": "2e59f95a3e14e5d41a6437b3e285215db905781ecfce00f0bfa36f4c7301866e",
+    "docs/architecture/geometry/diagrams/opening-slice-projection-v15-witness.json": "1d0adce64a5e14872bc11e427bd36b254526d15b9c9ef7d53d1190409371fc83",
+    "docs/architecture/constitutional-invariants/native-inscription.json": "5f0f3f19de90b0e978525786f4e3d38397175811924080ffa353324e4e2949df"
+  },
+  "frameAuthority": {
+    "outer": {"id":"constitutional:HERE","width":4,"center":[3,1.75,-2.0875]},
+    "inner": {"id":"eighth:TWO-projectioning-cross","width":2,"center":[3,2.4,-1]},
+    "centered": {"center":[0,0],"outer":[-2,2],"inner":[-1,1],"eachSide":1},
+    "signedComparisonAxis": [0,0,1],
+    "comparisonExtent": 1,
+    "neutralSignedSpan": 1.0875,
+    "commonTable": [6,3,-2],
+    "tableCamera": [6,6,-2],
+    "tableRings": [1,2,3],
+    "HEREFloor": [3,0,-2],
+    "littleFloor": [3.85,-0.32,-2.6],
+    "HEREFloorTableAddress": [-3,0,-3],
+    "littleFloorTableAddress": [-2.15,0.6,-3.32]
+  },
+  "COMMON_ONWARD": {
+    "from": [3,1.63,-3],
+    "toward": [3,2.4,-1.035],
+    "direction": [0,0.3648459458403098,0.9310679007483231]
+  },
+  "body": {
+    "seat": [3,1,-3],
+    "sacral": [3,1.1,-3.175],
+    "eye": [3,1.63,-3],
+    "pointingPurchase": [3,1.63,-2.5],
+    "finiteReach": 0.5,
+    "pointingRayOffset": [0,0,0.5],
+    "mainProjectioning": [3,3.63,-1],
+    "pretendProjectioning": [3.38,1.86,-3.34]
+  },
+  "sourceThing": {
+    "id": "chair",
+    "source": "composition.json#/things/id=chair",
+    "revision": "be8424bd27acba5e1537deab7f073b5f0fc7c1946f2262c89323d1df408a6cfa",
+    "pointCount": 11,
+    "anchor": [2.91,3.5545584412271576,-0.7454415587728429],
+    "center": [3.195,3.7645584412271575,-0.7454415587728429],
+    "GroundwardDatum": [2.91,0,-0.7454415587728429],
+    "GroundwardAddress": [-0.09,1.254558441227157,-3.5545584412271576]
+  },
+  "slices": {
+    "bellowsAngles": [0,12,24,36],
+    "bellowsRadius": 0.9,
+    "bellowsWidth": 0.62,
+    "sliceEdgeIntervals": [[0,2],[2,5],[5,7],[7,10]],
+    "letterAllocation": [["THE",3],["PUBLIC",6],["SITUATION",9],["MACHINE",7]],
+    "returnLetters": [[18,"N"],[19,"M"]],
+    "preciseOpticalTwist": null,
+    "SEAM": {
+      "z": -1,
+      "segmentIndex": 2,
+      "point": [2.761314340831694,2.330461650850046,-1],
+      "prefix": 2.1391313113653245,
+      "remaining": 1.274193403277967,
+      "total": 3.4133247146432915
+    }
+  },
+  "heldNative": {
+    "panStation": 24,
+    "panMargin": -0.15,
+    "firstFootingStation": 12,
+    "extraMaterialRotation": 0,
+    "acquisitionDelta": 0,
+    "receipt": null
+  }
+}

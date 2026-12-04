@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+<title id="title">Scissoring and Table staging</title>
+<desc id="description">A plan places the Table, radial THREE, native knee line, widened knee line, and four exact transformed clamp registrations in one shared horizontal comparison. The finite original clamp origins remain available in the model.</desc>
+<style>
+  .paper{fill:#f3f6f2}.panel{fill:#fff;stroke:#c3d0c9}.axis{stroke:#a1b4ac;stroke-width:1}
+  .shape{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.dot{stroke-width:2;fill:white}
+  .blue{stroke:#1a5778}.green{stroke:#27735b}.red{stroke:#aa492c}.violet{stroke:#6c587c}.gray{stroke:#80958b}
+  .dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#75877e;stroke-width:1}
+  text{fill:#233a33;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:17px;font-weight:670}
+  .label{font-size:13px;font-weight:620}.small{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+</style>
+<rect class="paper" width="960" height="668"/>
+<text x="34" y="48" class="title">Scissoring and Table staging</text>
+<text x="35" y="75" class="mono">SEVENTEENTH CONSTITUTIONAL COMPOSEMENTING · PLATE B</text>
+<rect x="28" y="96" width="585" height="462" rx="12" class="panel"/>
+<rect x="633" y="96" width="299" height="462" rx="12" class="panel"/>
+<text x="46" y="126" class="head">Common signed plan · U = +X, V = −Z</text>
+<text x="650" y="126" class="head">Residual from radius THREE</text>
+<line x1="111.00" y1="333.00" x2="556.00" y2="333.00" class="axis"/>
+<line x1="333.00" y1="140.00" x2="333.00" y2="530.00" class="axis"/>
+<polyline points="522.00,333.00 521.09,314.47 518.37,296.13 513.86,278.14 507.61,260.67 499.68,243.91 490.15,228.00 479.10,213.10 466.64,199.36 452.90,186.90 438.00,175.85 422.09,166.32 405.33,158.39 387.86,152.14 369.87,147.63 351.53,144.91 333.00,144.00 314.47,144.91 296.13,147.63 278.14,152.14 260.67,158.39 243.91,166.32 228.00,175.85 213.10,186.90 199.36,199.36 186.90,213.10 175.85,228.00 166.32,243.91 158.39,260.67 152.14,278.14 147.63,296.13 144.91,314.47 144.00,333.00 144.91,351.53 147.63,369.87 152.14,387.86 158.39,405.33 166.32,422.09 175.85,438.00 186.90,452.90 199.36,466.64 213.10,479.10 228.00,490.15 243.91,499.68 260.67,507.61 278.14,513.86 296.13,518.37 314.47,521.09 333.00,522.00 351.53,521.09 369.87,518.37 387.86,513.86 405.33,507.61 422.09,499.68 438.00,490.15 452.90,479.10 466.64,466.64 479.10,452.90 490.15,438.00 499.68,422.09 507.61,405.33 513.86,387.86 518.37,369.87 521.09,351.53 522.00,333.00" class="shape gray dash"/>
+<polyline points="427.50,333.00 425.68,314.56 420.31,296.84 411.57,280.50 399.82,266.18 385.50,254.43 369.16,245.69 351.44,240.32 333.00,238.50 314.56,240.32 296.84,245.69 280.50,254.43 266.18,266.18 254.43,280.50 245.69,296.84 240.32,314.56 238.50,333.00 240.32,351.44 245.69,369.16 254.43,385.50 266.18,399.82 280.50,411.57 296.84,420.31 314.56,425.68 333.00,427.50 351.44,425.68 369.16,420.31 385.50,411.57 399.82,399.82 411.57,385.50 420.31,369.16 425.68,351.44 427.50,333.00" class="shape blue"/>
+<polyline points="132.98,380.34 155.02,380.34" class="shape green"/>
+<polyline points="121.95,383.41 166.05,383.41" class="shape violet"/>
+<line x1="333.00" y1="333.00" x2="292.05" y2="310.95" class="leader"/>
+<polyline points="287.96,315.05 296.14,315.05 296.14,306.86 287.96,306.86 287.96,315.05" class="shape green"/>
+<circle cx="292.05" cy="310.95" r="2" class="dot green"/>
+<text x="299.04999999999995" y="324.95" class="mono">Q1</text>
+<line x1="333.00" y1="333.00" x2="373.95" y2="310.95" class="leader"/>
+<polyline points="369.86,315.05 378.04,315.05 378.04,306.86 369.86,306.86 369.86,315.05" class="shape green"/>
+<circle cx="373.95" cy="310.95" r="2" class="dot green"/>
+<text x="380.95000000000005" y="324.95" class="mono">Q2</text>
+<line x1="333.00" y1="333.00" x2="373.95" y2="229.05" class="leader"/>
+<polyline points="369.86,233.14 378.04,233.14 378.04,224.96 369.86,224.96 369.86,233.14" class="shape red"/>
+<circle cx="373.95" cy="229.05" r="2" class="dot red"/>
+<text x="380.95000000000005" y="223.05" class="mono">Q3</text>
+<line x1="333.00" y1="333.00" x2="292.05" y2="229.05" class="leader"/>
+<polyline points="287.96,233.14 296.14,233.14 296.14,224.96 287.96,224.96 287.96,233.14" class="shape red"/>
+<circle cx="292.05" cy="229.05" r="2" class="dot red"/>
+<text x="299.04999999999995" y="223.05" class="mono">Q4</text>
+<circle cx="333.00" cy="333.00" r="4" class="dot blue"/>
+<line x1="144.00" y1="380.34" x2="104.00" y2="393.00" class="leader"/>
+<text x="55" y="417" class="label">Native knee line</text>
+<line x1="150.02" y1="380.34" x2="155.00" y2="340.00" class="leader"/>
+<text x="54" y="319" class="label">Finite ring incidence</text>
+<circle cx="150.02" cy="380.34" r="4" class="dot green"/>
+<line x1="427.50" y1="333.00" x2="460.00" y2="295.00" class="leader"/>
+<text x="465" y="288" class="label">Table rim</text>
+<line x1="522.00" y1="333.00" x2="533.00" y2="333.00" class="leader"/>
+<text x="501" y="357" class="label">Radius THREE</text>
+<text x="650" y="178" class="mono">+X knee       −0.076786</text>
+<text x="650" y="212" class="mono">Knee midpoint +0.092661</text>
+<text x="650" y="246" class="mono">−X knee       +0.262695</text>
+<text x="650" y="314" class="head">Native clamp footprints</text>
+<text x="650" y="345" class="mono">Q1 and Q2  −0.761759 from rim</text>
+<text x="650" y="371" class="mono">Q3 and Q4  +0.273415 from rim</text>
+<text x="650" y="417" class="small">The aperture root maps one extent from</text>
+<text x="650" y="438" class="small">the Table center in the inherited chart.</text>
+<text x="650" y="481" class="label">Mounting remains YELLOW.</text>
+<text x="35" y="593" class="small">The knee line straddles the outer 1.5 + 1.5 extent construction with one finite plan incidence.</text>
+<text x="35" y="616" class="small">The four native clamp identities and finite dimensions are recovered. The Table correspondence preserves their measured mismatch.</text>
+<text x="35" y="639" class="small">The Table’s center, upper surface, collar geometry and invariant Camera retain their source standing.</text>
+</svg>

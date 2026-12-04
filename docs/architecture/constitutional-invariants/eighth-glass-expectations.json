@@ -1,0 +1,22 @@
+{
+  "authority": "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3",
+  "section": "TWENTY-THREE",
+  "sourceSHA256": {
+    "docs/architecture/inspectioning/machine-atlas/third/measurements.json": "7318d72b180ce53b513543024ffdc42f11b03a3c563cd22c166d5f97fe54bacd",
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27"
+  },
+  "varied": {
+    "id": "atlas:medium-shoe",
+    "name": "Medium Shoe",
+    "source": "measurements.json#/shoeTrial/widths/1",
+    "revision": "eab9ac18c565112252dd8808f3a69eb2a38b7908",
+    "width": 0.1,
+    "offset": 0.018
+  },
+  "footing": {
+    "id": "restep-frame/1/ordinary-local-footing/1",
+    "source": "operating-witness.json#/assembly/ribbon/12",
+    "station": 12,
+    "section": "snail:coil/12"
+  }
+}
