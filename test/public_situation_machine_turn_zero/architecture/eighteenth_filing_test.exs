@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EighteenthFilingTest do
 
   alias PublicSituationMachineTurnZero.Architecture.EighteenthFiling, as: Filing
   alias PublicSituationMachineTurnZeroWeb.HumanApplianceLive, as: Appliance
+  alias PublicSituationMachineTurnZeroWeb.PrivateMachine
 
   setup do
     {:ok, filing} = Filing.fetch()
@@ -91,6 +92,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.EighteenthFilingTest do
 
       assert message =~ "HELD"
     end
+  end
+
+  test "private build status reads the Eighteenth filing without the older database fixture" do
+    conn =
+      Plug.Test.conn(:get, "/machine/status")
+      |> Plug.Test.init_test_session(%{
+        "appliance_presentation" => "eighteenth",
+        "appliance_build" => "eighteenth-fixture-witness"
+      })
+      |> PrivateMachine.status(%{})
+
+    assert conn.status == 200
+    assert conn.resp_body == "PSM private appliance eighteenth-fixture-witness"
   end
 
   defp inspect_operation(context, operation, fields, state \\ nil) do
