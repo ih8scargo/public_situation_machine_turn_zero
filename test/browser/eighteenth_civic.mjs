@@ -61,6 +61,14 @@ try{
       await page.reload();
       await wait("election","approach");
       assert.deepEqual(await state(),near);
+      await page.locator("#civic-inspection").click();
+      await wait("election","reference");
+      assert.equal(await projection.count(),0);
+      assert.equal(await page.locator("#civic-specimen-width").count(),0);
+      assert.equal(await page.locator("#civic-distance").textContent(),initialReading);
+      await page.locator("#civic-inspection").click();
+      await wait("election","approach");
+      assert.deepEqual(await state(),near);
       await page.locator("#civic-withdraw").click();
       await wait("election","withdraw");
       assert.ok((await state()).span<initial.span);

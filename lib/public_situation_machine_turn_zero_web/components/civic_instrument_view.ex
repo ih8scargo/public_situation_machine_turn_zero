@@ -18,6 +18,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     assigns =
       assign(assigns,
         custody: custody,
+        visible_regarding:
+          if(assigns.inspection, do: assigns.regarding, else: Civic.regard("reference")),
         source: source,
         identity: source["registration"],
         registered: assigns.filing && assigns.filing["revision"] == source["filing"]
@@ -32,7 +34,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       data-medium={@identity["id"]}
       data-holding={@folder && @folder["id"]}
       data-standing={if @folder, do: "ready", else: "arrival"}
-      data-election={@regarding.election}
+      data-election={@visible_regarding.election}
     >
       <header>
         <h1>YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE</h1>
@@ -172,7 +174,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               {coordinates(@source["cross"]["point"])} · FROM HERE TOWARD UP OVER ACROSS
             </dd>
             <dt>Current Regarding distance</dt><dd id="civic-distance">
-              {rounded(@regarding.distance)} World extents
+              {rounded(@visible_regarding.distance)} World extents
             </dd>
             <dt>Elected Bearing / TURN index</dt>
             <dd>
@@ -180,8 +182,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 do: "YT TOWARD YT TOWARD HERE ON HERE AT HERE",
                 else: "FROM HERE · medium"} · fixed TURN
             </dd>
-            <dt>Monitor angle / specimen projected width</dt><dd id="civic-span">
-              {rounded(@regarding.angle)}° · {rounded(@regarding.optical_span)} projection units
+            <dt>Monitor angle</dt><dd id="civic-span">
+              {rounded(@visible_regarding.angle)}°
+            </dd>
+            <dt :if={@inspection}>Specimen projected width</dt>
+            <dd :if={@inspection} id="civic-specimen-width">
+              {rounded(@regarding.optical_span)} projection units
             </dd>
           </dl>
           <p :if={@folder} id="civic-holding">GROUNDING EN-STANDING-MENTING · {@folder["id"]}</p>
