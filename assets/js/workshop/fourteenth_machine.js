@@ -273,6 +273,7 @@ export const FourteenthMachine = {
   },
 
   destroyed() {
+    this.closeRibbonPair()
     this.fountainObserver.disconnect()
     this.materialObserver.disconnect()
     this.el.removeEventListener("click", this.click)

@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Seventeenth E](round-seventeen-e.md) · [40 added dispositions](seventeenth-e-protection-register.json) and the [pre-commissioning morphology protection](../constitutional-operationings/pre-commissioning-morphology.md).
+
 [Seventeenth D Inspectioning](round-seventeen-d.md) records the discrete TURN, common frozen poses, HERE lip and reciprocal UPSTANDING inquiry. [24 dispositions](seventeenth-d-protection-register.json)
 
 [Seventeenth C Constitutional COMPOSEMENTING](round-seventeen-c.md) carries the signed quarter-turn and particular material into matched ordinary Regardings. [Protection Register](seventeenth-c-protection-register.json)

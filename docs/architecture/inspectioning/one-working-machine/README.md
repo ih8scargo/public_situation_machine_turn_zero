@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Seventeenth E RAIL LINE ribbon Atlas](../../constitutional-invariants/round-seventeen-e.md) furnishes the TEN equal cages, live two-sided ribbons, carried ZERO and paired readbacks. [YELLOW joints](seventeenth-e-joints.md)
+
 [Seventeenth D Inspectioning](../../constitutional-invariants/round-seventeen-d.md) furnishes the signed before/after pose ledger and optional matched readback. [Revised YELLOW joints](seventeenth-d-joints.md)
 
 [Seventeenth C Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen-c.md) carries signed framing, material passage and corrected Gallery Navigationing into the existing reciprocal Views. [Revised joint register](seventeenth-c-discoveries.md)

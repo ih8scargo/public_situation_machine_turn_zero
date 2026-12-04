@@ -4,11 +4,17 @@ alias TenthMaterial.Passage
 
 database = System.fetch_env!("PSM_COMPOSITION_FIXTURE_DB")
 
+prefix =
+  case System.get_env("SEVENTEENTH_CAPTURE_SCOPE", "d") do
+    "d" -> "psm_seventeenth_d_candidate_"
+    "e" -> "psm_seventeenth_e_candidate_"
+  end
+
 unless Mix.env() == :dev and database == System.fetch_env!("PSM_DEV_DATABASE") and
          database == Repo.config()[:database] and
          database != System.get_env("PSM_TEST_DATABASE") and
-         String.starts_with?(database, "psm_seventeenth_d_candidate_") do
-  raise "Use the separate disposable Seventeenth D fixture database."
+         String.starts_with?(database, prefix) do
+  raise "Use the separate disposable fixture database for this Seventeenth capture scope."
 end
 
 owner = Ecto.UUID.generate()

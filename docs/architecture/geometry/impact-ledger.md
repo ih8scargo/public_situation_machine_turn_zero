@@ -287,3 +287,7 @@ The signed A and B planes, divided PRETEND depth across THREE, separate Strings,
 ## Thirteenth prospective Back Plane and bounded handoff
 
 The recovered Back Plane is prospective STAGING UPON the Table. Appointed WEDGING produces a new bounded signed frame through the same Seat and retains earlier constituted material. Confirm Table Y 3.02, upright +.008, terminal half-twist −.016, raised trial and distinct Pan refusal. Maintain the known exact Rail, native support and invariant Camera. The geometrical mount of two LOCKINGS and a fitted loaded receiving carrier remain open. [Signed engineering evidence and obstruction](../constitutional-invariants/round-thirteen-geometry.md)
+
+## Seventeenth E · same finite ribbons in the two courses
+
+The [E common ledger](../inspectioning/one-working-machine/seventeenth-e-ledger.json) retains distinct equal and developed measures, the carried ZERO and historical stationary datums, and the distinct Pan and HIP axes. The [E YELLOW register](../inspectioning/one-working-machine/seventeenth-e-joints.md) carries the originals beside their comparative chart readings. Installed fitting and receipt stay in their inherited dispositions.

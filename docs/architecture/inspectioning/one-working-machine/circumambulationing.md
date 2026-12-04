@@ -164,3 +164,7 @@ Begin from exact `d97abd638e9f83c5d45fe5e491b0fd50e2e7fcba`, the separate Sevent
 ## December 3 · Seventeenth D frozen poses and HERE lip
 
 Exact Seventeenth C e8d121315138be09cc35c2a4fa30f787cc5b95fc, Draft #16, governs the bounded turn reconstruction. The Human appoints the lip as the folded HERE Square and the Stage Apron as PASSAGING WAY. The earlier live entrances and the atomic material authority remain in their own custody. The [before-and-after report](../../constitutional-invariants/round-seventeen-d.md) retains the eight sheets and companion evidence, signed frozen ledger, measured refusals and scope of the optional paired readback.
+
+## December 3 · Seventeenth E RAIL LINE
+
+Begin from D at 2916b5d2aeb5fe956376867b9f5e847ea8648a12, with the exact separate C, B and Seventeenth Published antecedents. The E commissioning and Particular Addendum One appoint the private finite ribbon workshop and pre-commissioning morphology protection. The [E return](../../constitutional-invariants/round-seventeen-e.md) retains signed plates, actual private Regarding readiness, revised YELLOW joints and the independent continuing verification. Earlier accepted witnesses and separate authorities remain in their source custody.

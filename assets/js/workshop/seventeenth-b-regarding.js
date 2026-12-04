@@ -5,6 +5,7 @@ import {composeSeventeenthCRegistration} from "../../../docs/architecture/inspec
 import {composeSeventeenthCQuarter} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs"
 import {composeSeventeenthCPassage} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs"
 import {frozenRegarding} from "./seventeenth-d-frozen.js"
+import {ribbonRegarding} from "./seventeenth-e-atlas.js"
 
 const SVG = "http://www.w3.org/2000/svg"
 const reader = "seventeenth-b-regarding"
@@ -194,6 +195,7 @@ function line(layer,paths,project,attrs) {
 
 export const seventeenthBRegarding = {
   ...frozenRegarding,
+  ...ribbonRegarding,
   prepareSeventeenthB() {
     this.reciprocalOrigin = null
     this.reciprocal = null
@@ -247,6 +249,7 @@ export const seventeenthBRegarding = {
     const preferences = profile()[profileKey(this.role,registration)]
     this.reciprocal = {registration,...freezePreferences(preferences,this.role)}
     this.selectFrozenFromURL(registration)
+    this.selectRibbonFromURL(registration)
     this.reciprocalNotice = null
     this.reading = {kind:reader,subject:subject.id}
     if (focus) {
@@ -283,6 +286,8 @@ export const seventeenthBRegarding = {
       this.reciprocalNotice = null
       this.reciprocalOrigin = null
       this.frozenTurn = null
+      this.ribbonAtlas = null
+      this.closeRibbonPair()
       this.reading = retained?.reading ?? null
       if (retained) {
         this.cob = retained.cob
@@ -291,7 +296,7 @@ export const seventeenthBRegarding = {
       }
       const url = new URL(location.href)
       if (url.searchParams.has("regarding")) {
-        for (const key of ["regarding","basis","address","17d-pose","17d-specimen"]) url.searchParams.delete(key)
+        for (const key of ["regarding","basis","address","17d-pose","17d-specimen","17e","17e-session"]) url.searchParams.delete(key)
         history.replaceState(history.state,"",url)
       }
       this.paint()
@@ -299,7 +304,7 @@ export const seventeenthBRegarding = {
       return true
     }
     if (!this.reciprocal) return true
-    if (this.useFrozenTurn(action)) {
+    if (this.useRibbonAtlas(action) || this.useFrozenTurn(action)) {
       this.paint()
       focusHome(this,action.focus)
       return true
@@ -342,6 +347,7 @@ export const seventeenthBRegarding = {
 
   drawSeventeenthB(canvas) {
     if (!this.isSeventeenthBVisible() || !this.reciprocal) return
+    if (this.ribbonAtlas) return this.drawRibbonAtlas(canvas,{graphic,line,ellipseProjection})
     if (this.frozenTurn) return this.drawFrozenTurn(canvas,{graphic,line,ellipseProjection})
     const {baseline,active,subjects} = this.reciprocalModels()
     const {view,comparison,detail,registration,returnAxis,passageStep} = this.reciprocal
@@ -533,6 +539,10 @@ export const seventeenthBRegarding = {
   seventeenthBReader(reading,children,{heading,notice,source,button,element}) {
     if (reading.kind !== reader) return false
     const control = (verb,title,attrs) => button("seventeenth-b-"+verb,title,attrs)
+    if (this.reciprocal && this.ribbonAtlas) {
+      this.readRibbonAtlas(children,{heading,notice,source,button,element},counterparts(this.role,this.reciprocal.registration))
+      return true
+    }
     if (this.reciprocal && this.frozenTurn) {
       this.readFrozenTurn(children,{heading,notice,source,button,element},counterparts(this.role,this.reciprocal.registration))
       return true
@@ -551,8 +561,11 @@ export const seventeenthBRegarding = {
       if (subject.returnBearing)
         this.readReturnBearing(subject.returnBearing,returnAxis,children,{notice,source,button,element})
       if (subject.course) this.readPassage(subject.course,passageStep,children,{notice,source,button,element})
-      if (subject.id === "material-throughing")
+      if (subject.id === "material-throughing") {
+        if (this.ribbonRefusal) notice(this.ribbonRefusal)
+        children.push(control("ribbon-open","Open the RAIL LINE ribbon Atlas",{id:"seventeenth-e-open","data-focus":"seventeenth-e-card-0"}))
         children.push(control("frozen-open","Regard the frozen TURN",{id:"seventeenth-d-open","data-focus":"seventeenth-d-rest"}))
+      }
       if (subject.holding?.originalBearing) {
         const {rooming,pocketing,anchor,bearing} = subject.holding.originalBearing
         notice(`Held FROM ${rooming} TOWARD ${pocketing} · signed anchor ${tuple(anchor)}${typeof bearing === "string" ? ` · ${bearing}` : ""}.`)

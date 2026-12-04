@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+[Seventeenth E](../../constitutional-invariants/round-seventeen-e.md) carries forty added dispositions, actual paired Office checks and the [pre-commissioning morphology Inspectioning](../../constitutional-operationings/pre-commissioning-morphology.md).
+
 The [Seventeenth D register](../../constitutional-invariants/seventeenth-d-protection-register.json) and its paired ordinary browser witness retain the prior dispositions, exact recorded atomic boundary, comparative frozen stages and refused substitutions.
 
 The [Seventeenth C evidence register](../../constitutional-invariants/seventeenth-c-protection-register.json) carries the 20 Seventeenth B and 64 Seventeenth gates and adds the 28 scoped framing, passage, and ordinary Gallery witnesses.
