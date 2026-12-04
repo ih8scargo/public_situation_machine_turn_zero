@@ -45,6 +45,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:ok,
      assign(socket,
        eighteenth: true,
+       direct_arrival: session["direct_arrival"] == true,
+       arrival_owner: session["tenth_machine_owner"],
        toy_box_opening: session["toy_box_opening"] == true,
        eighteenth_topic: topic,
        filing: filing,
@@ -85,7 +87,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
-  def handle_params(_, uri, %{assigns: %{eighteenth: true}} = socket) do
+  def handle_params(params, uri, %{assigns: %{eighteenth: true}} = socket) do
+    socket =
+      if socket.assigns.direct_arrival do
+        assign(socket, :toy_box_opening, params["toy_box"] == "1")
+      else
+        socket
+      end
+
     case String.trim_trailing(URI.parse(uri).path, "/") do
       path when path in ["/machine", "/machine/tf"] ->
         {:noreply, socket}
@@ -120,6 +129,47 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_event(
+        "arrival-puff",
+        _,
+        %{assigns: %{direct_arrival: true, toy_box_opening: false}} = socket
+      ) do
+    owner = socket.assigns.arrival_owner
+
+    result =
+      case Grounding.read(owner) do
+        {:ok, %{"folder" => folder}} when not is_nil(folder) ->
+          {:ok, folder}
+
+        {:ok, %{"revision" => revision}} when socket.assigns.material_role == :ft ->
+          with {:ok, _} <-
+                 Grounding.command(owner, :ft, %{
+                   "expected" => revision,
+                   "action" => "ground",
+                   "scope" => "personal"
+                 }),
+               {:ok, %{"folder" => folder}} <- Grounding.read(owner) do
+            {:ok, folder}
+          end
+
+        _ ->
+          {:error, :arrival}
+      end
+
+    case result do
+      {:ok, folder} ->
+        {:reply, %{folder: folder["id"]}, socket}
+
+      {:error, _} ->
+        {:reply,
+         %{error: "The introductory Holding is unavailable. Try PUFFING again from HERE."},
+         socket}
+    end
+  end
+
+  def handle_event(_, _, %{assigns: %{direct_arrival: true}} = socket),
+    do: {:reply, %{error: "Coming Aboard carries no consequential material operation."}, socket}
+
   def handle_event(_, _, %{assigns: %{toy_box_opening: true}} = socket),
     do:
       {:reply, %{error: "The introductory Groundward Holding gives no material authority."},

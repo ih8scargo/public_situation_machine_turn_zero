@@ -1,11 +1,18 @@
 <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <EighteenthTheatre.arrival
+    :if={@eighteenth && @direct_arrival && !@toy_box_opening}
+    filing={@filing}
+    build={@build}
+    owner={@arrival_owner}
+  />
   <EighteenthTheatre.opening
     :if={@eighteenth && @toy_box_opening}
     filing={@filing}
     build={@build}
+    return_to={if @direct_arrival, do: "/machine"}
   />
   <EighteenthTheatre.appliance
-    :if={@eighteenth && !@toy_box_opening}
+    :if={@eighteenth && !@toy_box_opening && !@direct_arrival}
     filing={@filing}
     state={@eighteenth_state}
     build={@build}

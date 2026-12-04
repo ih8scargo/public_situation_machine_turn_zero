@@ -12,8 +12,8 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
   ]
 
   socket "/live", Phoenix.LiveView.Socket,
-    websocket: [connect_info: [session: @session_options]],
-    longpoll: [connect_info: [session: @session_options]]
+    websocket: [connect_info: [session: {__MODULE__, :session_options, []}]],
+    longpoll: [connect_info: [session: {__MODULE__, :session_options, []}]]
 
   # Serve at "/" the static files from "priv/static" directory.
   #
@@ -49,9 +49,22 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
 
   plug Plug.MethodOverride
   plug Plug.Head
-  plug Plug.Session, @session_options
+  plug :private_session
   plug :eighteenth_route
   plug PublicSituationMachineTurnZeroWeb.Router
+
+  def session_options do
+    if Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])[
+         :direct_arrival
+       ] do
+      Keyword.put(@session_options, :key, "_psm_direct_arrival")
+    else
+      @session_options
+    end
+  end
+
+  defp private_session(conn, _opts),
+    do: Plug.Session.call(conn, Plug.Session.init(session_options()))
 
   defp eighteenth_route(conn, _opts) do
     settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])

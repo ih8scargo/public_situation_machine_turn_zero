@@ -114,3 +114,15 @@ jobs:
           fi
           export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
           node test/browser/eighteenth_opening.mjs
+      - name: Exercise registered Direct Coming Aboard and exact Return
+        run: |
+          export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+          mix run --no-start --no-halt scripts/eighteenth-arrival-private.exs > "$RUNNER_TEMP/direct-arrival.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:4338/machine/status; then
+            cat "$RUNNER_TEMP/direct-arrival.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node test/browser/eighteenth_arrival.mjs

@@ -3,6 +3,74 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
 
   attr :filing, :map, required: true
   attr :build, :string, required: true
+  attr :owner, :string, required: true
+
+  def arrival(assigns) do
+    key = :crypto.hash(:sha256, assigns.owner) |> Base.url_encode64(padding: false)
+    assigns = assign(assigns, :arrival_key, key)
+
+    ~H"""
+    <main
+      :if={@filing}
+      id="direct-arrival"
+      class="toy-box-opening direct-arrival"
+      data-build={@build}
+      data-key={@arrival_key}
+      data-registration={@filing["revision"]}
+      phx-hook="DirectArrival"
+      phx-update="ignore"
+    >
+      <header>
+        <p>PUBLIC-SITUATION-MACHINE-</p>
+        <h1>Your Very Own Situationing Dollhouse Theatre From Here</h1>
+      </header>
+      <div class="toy-box-apparatus">
+        <svg
+          id="arrival-glass"
+          viewBox="0 0 600 600"
+          tabindex="0"
+          role="group"
+          aria-label="Bug-Eyed Glass. Tap to PUFF or draw a circle to stand FROM WITHIN."
+        >
+          <rect class="toy-box-frame" x="1" y="1" width="598" height="598" rx="9" />
+          <circle class="toy-box-outer" cx="300" cy="300" r="284" />
+          <g id="arrival-theatre"></g>
+          <g
+            id="arrival-insignia"
+            aria-label="Established THE PUBLIC SITUATION MACHINE lettering curvature"
+          >
+          </g>
+          <g id="arrival-cob"></g>
+          <g id="arrival-projection"></g>
+          <polyline id="arrival-trace" points="" />
+        </svg>
+        <p id="arrival-bearing" aria-live="polite">STEADY + STEADY · COB AT REST</p>
+        <nav class="arrival-affordments" aria-label="Coming Aboard">
+          <button id="arrival-puff" type="button">Tap to PUFF</button>
+          <button id="arrival-within" type="button">Stand FROM WITHIN</button>
+          <a href="/machine?toy_box=1">Open the Toy Box</a>
+        </nav>
+        <div id="arrival-holding" hidden></div>
+        <div id="arrival-particular" hidden>
+          <button :for={file <- @filing["materials"]} type="button" data-arrival-file={file["id"]}>
+            {file["title"]}
+          </button>
+          <button id="arrival-reciprocal" type="button">Regard OVER ACROSS</button>
+        </div>
+        <details id="arrival-registration">
+          <summary>Medium STEADY + STEADY · OUT-Reading-Menting</summary>
+          <dl id="arrival-registration-reading"></dl>
+        </details>
+      </div>
+    </main>
+    <p :if={!@filing} role="alert">The registered Groundward Filing is unavailable.</p>
+    """
+  end
+
+  attr :filing, :map, required: true
+  attr :build, :string, required: true
+
+  attr :return_to, :string, default: nil
 
   def opening(assigns) do
     ~H"""
@@ -19,6 +87,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
       <header>
         <p>PUBLIC-SITUATION-MACHINE-</p>
         <h1>Your Very Own Situationing Dollhouse Theatre From Here</h1>
+        <a :if={@return_to} href={@return_to}>Return to Coming Aboard</a>
       </header>
       <div class="toy-box-apparatus">
         <div id="toy-box-aperture" class="toy-box-aperture">

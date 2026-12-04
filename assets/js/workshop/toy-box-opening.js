@@ -1,6 +1,8 @@
 import atlas from "../../../docs/architecture/inspectioning/one-working-machine/composition.json"
 import filing from "../../../priv/grounding/eighteenth/configurationings.json"
 
+import medium from "../../../priv/grounding/eighteenth/direct-arrival.json"
+
 const find=(id)=>atlas.things.find(thing=>thing.id===id)
 const cube=find("quadrangling")
 const {ninth,zero,seam,bar,cross,seat}=filing.things
@@ -20,6 +22,7 @@ const line=(points,style)=>{
 
 export const ToyBoxOpening={
   mounted(){
+    this.el.dataset.medium=medium.id
     this.aperture=this.el.querySelector("#toy-box-aperture")
     this.tab=this.el.querySelector("#toy-box-tab")
     this.region=this.el.querySelector("#toy-box-ground")
