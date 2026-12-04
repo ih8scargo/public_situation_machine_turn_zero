@@ -43,6 +43,7 @@ assert.throws(()=>validate({...register,humanAcceptance:"accepted by Engineering
 run("git",["merge-base","--is-ancestor",predecessor,"HEAD"]);
 run("git",["merge-base","--is-ancestor",governance,"HEAD"]);
 run("git",["diff","--exit-code",predecessor,"--","AGENTS.md",
+  "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
   invariants+"/round-seventeen-c.md",invariants+"/seventeenth-c-conformity.mjs",
   invariants+"/seventeenth-c-protection-register.json",invariants+"/seventeenth-b-protection-register.json",
   invariants+"/seventeenth-protection-register.json",invariants+"/expectations.json",
