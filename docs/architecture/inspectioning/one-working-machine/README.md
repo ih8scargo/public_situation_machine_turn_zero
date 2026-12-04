@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Corrective Build TWO](../../constitutional-invariants/eighteenth-corrective-two.md) carries ordinary PUFFING, the live Civic Instrument and one elected RAIL LINE Stationing.
+
 [Corrective Build ONE](../../constitutional-invariants/eighteenth-corrective-one.md) furnishes the registered medium Coming Aboard, COB at rest, and exact browser Return.
 
 [Corrective Build ZERO](../../constitutional-invariants/eighteenth-corrective-zero.md) furnishes only the inaugural Toy Box, centered Tab and introductory Groundward Holding.

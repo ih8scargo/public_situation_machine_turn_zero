@@ -54,12 +54,12 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
   plug PublicSituationMachineTurnZeroWeb.Router
 
   def session_options do
-    if Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])[
-         :direct_arrival
-       ] do
-      Keyword.put(@session_options, :key, "_psm_direct_arrival")
-    else
-      @session_options
+    settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+
+    cond do
+      settings[:civic_instrument] -> Keyword.put(@session_options, :key, "_psm_civic_instrument")
+      settings[:direct_arrival] -> Keyword.put(@session_options, :key, "_psm_direct_arrival")
+      true -> @session_options
     end
   end
 

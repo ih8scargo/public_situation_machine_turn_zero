@@ -1,4 +1,14 @@
 <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <CivicInstrumentView.appliance
+    :if={@eighteenth && @civic && !@toy_box_opening}
+    build={@build}
+    filing={@filing}
+    folder={@civic_folder}
+    inspection={@civic_inspection}
+    card={@civic_card}
+    regarding={@civic_regarding}
+    owner={@arrival_owner}
+  />
   <EighteenthTheatre.arrival
     :if={@eighteenth && @direct_arrival && !@toy_box_opening}
     filing={@filing}
@@ -9,10 +19,16 @@
     :if={@eighteenth && @toy_box_opening}
     filing={@filing}
     build={@build}
-    return_to={if @direct_arrival, do: "/machine"}
+    return_to={if @direct_arrival || @civic, do: "/machine"}
+    circular_to={if @civic, do: "http://127.0.0.1:4338/machine"}
+    inscription={
+      if @civic,
+        do: "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE HERE.",
+        else: "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE."
+    }
   />
   <EighteenthTheatre.appliance
-    :if={@eighteenth && !@toy_box_opening && !@direct_arrival}
+    :if={@eighteenth && !@toy_box_opening && !@direct_arrival && !@civic}
     filing={@filing}
     state={@eighteenth_state}
     build={@build}

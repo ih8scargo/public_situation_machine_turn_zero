@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   alias PublicSituationMachineTurnZero.Grounding
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    CivicInstrument,
     Composition,
     EighteenthFiling,
     FifteenthContraption,
@@ -12,6 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   }
 
   alias PublicSituationMachineTurnZeroWeb.{
+    CivicInstrumentView,
     EighteenthTheatre,
     FountainPanel,
     HumanApplianceGallery,
@@ -42,9 +44,18 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         {:error, :filing_unavailable} -> nil
       end
 
+    civic = session["civic_instrument"] == true
+    owner = session["tenth_machine_owner"]
+    civic_folder = if civic, do: current_arrival_folder(owner)
+
     {:ok,
      assign(socket,
        eighteenth: true,
+       civic: civic,
+       civic_folder: civic_folder,
+       civic_inspection: false,
+       civic_card: false,
+       civic_regarding: if(civic, do: CivicInstrument.regard("reference")),
        direct_arrival: session["direct_arrival"] == true,
        arrival_owner: session["tenth_machine_owner"],
        toy_box_opening: session["toy_box_opening"] == true,
@@ -89,7 +100,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   @impl true
   def handle_params(params, uri, %{assigns: %{eighteenth: true}} = socket) do
     socket =
-      if socket.assigns.direct_arrival do
+      if socket.assigns.direct_arrival || socket.assigns.civic do
         assign(socket, :toy_box_opening, params["toy_box"] == "1")
       else
         socket
@@ -129,32 +140,60 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_event("civic-puff", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
+    case ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role) do
+      {:ok, folder} -> {:noreply, assign(socket, :civic_folder, folder)}
+      _ -> {:noreply, put_flash(socket, :error, "The introductory Holding is unavailable.")}
+    end
+  end
+
+  def handle_event(
+        "civic-inspection",
+        _,
+        %{assigns: %{civic: true, civic_folder: folder, toy_box_opening: false}} = socket
+      )
+      when is_map(folder) do
+    {:noreply, assign(socket, :civic_inspection, !socket.assigns.civic_inspection)}
+  end
+
+  def handle_event(
+        "civic-distance",
+        %{"election" => election},
+        %{assigns: %{civic: true, civic_inspection: true, toy_box_opening: false}} = socket
+      )
+      when election in ["reference", "approach", "withdraw"] do
+    {:noreply, assign(socket, :civic_regarding, CivicInstrument.regard(election))}
+  end
+
+  def handle_event(
+        "civic-restore",
+        %{"election" => election, "inspection" => inspection},
+        %{assigns: %{civic: true, civic_folder: folder, toy_box_opening: false}} = socket
+      )
+      when election in ["reference", "approach", "withdraw"] and is_boolean(inspection) and
+             is_map(folder) do
+    {:noreply,
+     assign(socket,
+       civic_inspection: inspection,
+       civic_regarding: CivicInstrument.regard(election)
+     )}
+  end
+
+  def handle_event("civic-card", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
+    {:noreply, assign(socket, :civic_card, !socket.assigns.civic_card)}
+  end
+
+  def handle_event(_, _, %{assigns: %{civic: true}} = socket),
+    do:
+      {:reply, %{error: "Civic Inspectioning carries no material acquisition or RE-STEP."},
+       socket}
+
   def handle_event(
         "arrival-puff",
         _,
         %{assigns: %{direct_arrival: true, toy_box_opening: false}} = socket
       ) do
-    owner = socket.assigns.arrival_owner
-
-    result =
-      case Grounding.read(owner) do
-        {:ok, %{"folder" => folder}} when not is_nil(folder) ->
-          {:ok, folder}
-
-        {:ok, %{"revision" => revision}} when socket.assigns.material_role == :ft ->
-          with {:ok, _} <-
-                 Grounding.command(owner, :ft, %{
-                   "expected" => revision,
-                   "action" => "ground",
-                   "scope" => "personal"
-                 }),
-               {:ok, %{"folder" => folder}} <- Grounding.read(owner) do
-            {:ok, folder}
-          end
-
-        _ ->
-          {:error, :arrival}
-      end
+    result = ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role)
 
     case result do
       {:ok, folder} ->
@@ -374,5 +413,37 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       measures: data["measures"],
       optics: data["optics"]["eyes"]
     })
+  end
+
+  defp current_arrival_folder(owner) do
+    case Grounding.read(owner) do
+      {:ok, %{"folder" => folder}} -> folder
+      _ -> nil
+    end
+  end
+
+  defp ensure_arrival_folder(owner, role) do
+    case Grounding.read(owner) do
+      {:ok, %{"folder" => folder}} when is_map(folder) ->
+        {:ok, folder}
+
+      {:ok, %{"revision" => revision}} when role == :ft ->
+        result =
+          Grounding.command(owner, :ft, %{
+            "expected" => revision,
+            "action" => "ground",
+            "scope" => "personal"
+          })
+
+        with true <- match?({:ok, _}, result) || result == {:error, :stale},
+             folder when is_map(folder) <- current_arrival_folder(owner) do
+          {:ok, folder}
+        else
+          _ -> {:error, :arrival}
+        end
+
+      _ ->
+        {:error, :arrival}
+    end
   end
 end

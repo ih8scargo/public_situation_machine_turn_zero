@@ -71,6 +71,9 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
   attr :build, :string, required: true
 
   attr :return_to, :string, default: nil
+  attr :circular_to, :string, default: nil
+
+  attr :inscription, :string, default: "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE."
 
   def opening(assigns) do
     ~H"""
@@ -88,6 +91,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
         <p>PUBLIC-SITUATION-MACHINE-</p>
         <h1>Your Very Own Situationing Dollhouse Theatre From Here</h1>
         <a :if={@return_to} href={@return_to}>Return to Coming Aboard</a>
+        <a :if={@circular_to} href={@circular_to}>Earlier circular Toy Box Inspectioning</a>
       </header>
       <div class="toy-box-apparatus">
         <div id="toy-box-aperture" class="toy-box-aperture">
@@ -111,7 +115,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
           type="button"
           class="toy-box-tab"
           aria-describedby="toy-box-invitation"
-          aria-label="PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE."
+          aria-label={@inscription}
           aria-controls="toy-box-ground"
           aria-expanded="false"
         >
@@ -120,7 +124,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
             <circle cx="44" cy="44" r="18" />
           </svg>
         </button>
-        <p id="toy-box-invitation">PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.</p>
+        <p id="toy-box-invitation">{@inscription}</p>
         <section id="toy-box-ground" class="toy-box-ground" aria-labelledby="toy-box-folder" hidden>
           <h2 id="toy-box-folder">GROUNDING EN-STANDING-MENTING</h2>
           <p id="toy-box-receiving">HERE Square · introductory Holding</p>
