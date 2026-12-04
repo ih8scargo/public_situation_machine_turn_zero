@@ -2,6 +2,69 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
   use PublicSituationMachineTurnZeroWeb, :html
 
   attr :filing, :map, required: true
+  attr :build, :string, required: true
+
+  def opening(assigns) do
+    ~H"""
+    <main
+      :if={@filing}
+      id="toy-box-opening"
+      class="toy-box-opening"
+      data-build={@build}
+      data-registration={@filing["revision"]}
+      data-standing="closed"
+      phx-hook="ToyBoxOpening"
+      phx-update="ignore"
+    >
+      <header>
+        <p>PUBLIC-SITUATION-MACHINE-</p>
+        <h1>Your Very Own Situationing Dollhouse Theatre From Here</h1>
+      </header>
+      <div class="toy-box-apparatus">
+        <div id="toy-box-aperture" class="toy-box-aperture">
+          <svg
+            viewBox="0 0 600 600"
+            aria-label="The centered Projectioning Cross and FOUR CUBICAL"
+            role="img"
+          >
+            <rect class="toy-box-frame" x="1" y="1" width="598" height="598" rx="9" />
+            <circle class="toy-box-outer" cx="300" cy="300" r="285" />
+            <path class="toy-box-cross" d="M15 300H585 M300 15V585" />
+            <g id="toy-box-four"></g>
+            <g id="toy-box-seam"></g>
+          </svg>
+        </div>
+        <svg id="toy-box-passage" class="toy-box-passage" aria-hidden="true" hidden>
+          <g id="toy-box-projection"></g>
+        </svg>
+        <button
+          id="toy-box-tab"
+          type="button"
+          class="toy-box-tab"
+          aria-describedby="toy-box-invitation"
+          aria-label="PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE."
+          aria-controls="toy-box-ground"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 88 88" aria-hidden="true">
+            <rect x="2" y="2" width="84" height="84" rx="3" />
+            <circle cx="44" cy="44" r="18" />
+          </svg>
+        </button>
+        <p id="toy-box-invitation">PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.</p>
+        <section id="toy-box-ground" class="toy-box-ground" aria-labelledby="toy-box-folder" hidden>
+          <h2 id="toy-box-folder">GROUNDING EN-STANDING-MENTING</h2>
+          <p id="toy-box-receiving">HERE Square · introductory Holding</p>
+          <button id="toy-box-return" type="button">Return to the closed Toy Box</button>
+        </section>
+        <output id="toy-box-notice" class="sr-only" aria-live="polite"></output>
+      </div>
+    </main>
+    <p :if={!@filing} role="alert">The registered Groundward Filing is unavailable.</p>
+    """
+  end
+
+  attr :filing, :map, required: true
   attr :state, :map, required: true
   attr :build, :string, required: true
   attr :role, :atom, required: true

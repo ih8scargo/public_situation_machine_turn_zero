@@ -45,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:ok,
      assign(socket,
        eighteenth: true,
+       toy_box_opening: session["toy_box_opening"] == true,
        eighteenth_topic: topic,
        filing: filing,
        eighteenth_state: if(filing, do: EighteenthFiling.initial(filing)),
@@ -119,6 +120,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_event(_, _, %{assigns: %{toy_box_opening: true}} = socket),
+    do:
+      {:reply, %{error: "The introductory Groundward Holding gives no material authority."},
+       socket}
+
   def handle_event(
         "eighteenth",
         params,

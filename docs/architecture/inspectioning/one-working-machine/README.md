@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Corrective Build ZERO](../../constitutional-invariants/eighteenth-corrective-zero.md) furnishes only the inaugural Toy Box, centered Tab and introductory Groundward Holding.
+
 [Eighteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-eighteen.md) opens the centered private read-only Phoenix Theatre, two courses and the same Groundward Filing through both offices. [Continuing Operationings](../../constitutional-operationings/eighteenth-succession.md) · [Exact filed Configurationings](../../../../priv/grounding/eighteenth/configurationings.json)
 
 [Seventeenth F](../../constitutional-invariants/round-seventeen-f.md) carries forward the finite ribbon Atlas, the signed Resolutioning boundary, and Regarding alongside the elected consequence.

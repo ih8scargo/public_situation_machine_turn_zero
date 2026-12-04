@@ -1,6 +1,11 @@
 <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <EighteenthTheatre.opening
+    :if={@eighteenth && @toy_box_opening}
+    filing={@filing}
+    build={@build}
+  />
   <EighteenthTheatre.appliance
-    :if={@eighteenth}
+    :if={@eighteenth && !@toy_box_opening}
     filing={@filing}
     state={@eighteenth_state}
     build={@build}

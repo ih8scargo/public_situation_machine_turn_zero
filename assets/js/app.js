@@ -26,6 +26,7 @@ import {hooks as colocatedHooks} from "phoenix-colocated/public_situation_machin
 import {FountainDisclosures} from "./workshop/fountain_disclosures"
 import {ApplianceFashion} from "./workshop/appliance_fashion"
 import {HumanMachine} from "./workshop/human_machine"
+import {ToyBoxOpening} from "./workshop/toy-box-opening"
 import {EighteenthTheatre} from "./workshop/eighteenth-theatre"
 import {FourteenthMachine} from "./workshop/fourteenth_machine"
 import {MachineComposition, NinthConjoint} from "./workshop/machine_composition"
@@ -48,7 +49,7 @@ const csrfToken = document.querySelector("meta[name='csrf-token']").getAttribute
 const liveSocket = new LiveSocket("/live", Socket, {
   longPollFallbackMs: 2500,
   params: {_csrf_token: csrfToken},
-  hooks: {...colocatedHooks, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
+  hooks: {...colocatedHooks, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
 })
 
 // Show progress bar on live navigation and form submits
