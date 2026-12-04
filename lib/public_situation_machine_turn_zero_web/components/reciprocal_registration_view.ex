@@ -162,7 +162,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ReciprocalRegistrationView do
           <dt>Bow retained native middle</dt><dd>{coordinates(@registration.bow.native_mid)}</dd>
         <% occasion when occasion in ["door", "through"] -> %>
           <dt>Point UPON</dt><dd>{coordinates(@registration.point_upon)}</dd>
-          <dt>Point TOWARD</dt><dd>{coordinates(@registration.point_toward)}</dd>
+          <dt>Point TOWARD · native Door face</dt><dd>{coordinates(@registration.point_toward)}</dd>
+          <dt>Receiving threshold</dt><dd>{coordinates(@registration.receiving_threshold)}</dd>
           <dt>Pointing-able Thing</dt><dd>{@registration.pointer.extent} World extent</dd>
           <dt>Door · qualified responsive law</dt>
           <dd data-door-angle={@registration.door.angle}>

@@ -74,9 +74,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
 
     extent = @source["pointer"]["extent"]
     bearing = unit(door["bearing"])
-    threshold = door["threshold"]
+    [low, _, high, _] = door["points"]
+    face = scale(add(low, high), 0.5)
     offset_from_door = if state.presence == "approaching", do: -0.75, else: -4
-    upon = add(threshold, scale(bearing, offset_from_door * extent))
+    upon = add(face, scale(bearing, offset_from_door * extent))
     tip = add(upon, scale(bearing, extent))
     pointer = %{cob: upon, tip: tip, extent: extent}
 
@@ -101,7 +102,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
         rise: rise
       },
       point_upon: upon,
-      point_toward: threshold,
+      point_toward: face,
+      receiving_threshold: door["threshold"],
       pointer: pointer,
       door: ResponsiveApproach.articulation(door, pointer),
       landings: %{
@@ -134,7 +136,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
       {"door-jamb", read.door.jamb},
       {"responsive-door", read.door.points},
       {"pointing-able", [read.pointer.cob, read.pointer.tip]},
-      {"staging-for-standing", [read.point_upon, read.point_toward]}
+      {"staging-for-standing", [read.point_upon, read.point_toward]},
+      {"registered-threshold", [read.point_toward, read.receiving_threshold]}
     ]
 
     mixing = @source["mixing"]
@@ -158,7 +161,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
         {"three-seam", @source["seam"]},
         {"two-cross", [@source["cross"]]},
         {"reciprocal-bearing", [@source["eyes"]["B"], @source["cross"]]},
-        {"door-reference", [read.point_toward, @source["cross"]]},
+        {"door-reference", [read.point_toward, read.receiving_threshold, @source["cross"]]},
         {"four-transverse-square",
          Enum.find(@source["planes"], &(&1["id"] == "constitutional:HERE"))["boundary"]}
       ] ++ meridians("cob-a", read.cob.a) ++ meridians("cob-b", read.cob.b)
