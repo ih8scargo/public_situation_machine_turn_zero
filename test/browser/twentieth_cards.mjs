@@ -156,6 +156,7 @@ try {
         const reading=a.locator(`#card-joint-reading[data-joint="${joint}"]`);
         await reading.waitFor();
         assert.match(await reading.textContent(),/YELLOW/);
+        assert.equal(await a.locator("#card-reading").evaluate(node=>node.open),true);
         const paths=a.locator('#card-motor-geometry [data-inspected="true"] polyline');
         assert.ok(await paths.count()>0);
       }

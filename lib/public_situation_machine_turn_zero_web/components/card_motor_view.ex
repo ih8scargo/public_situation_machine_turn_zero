@@ -491,7 +491,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       </section>
       <p :if={@objection} id="card-objection" role="status">{@objection}</p>
 
-      <details :if={@state["engaged"]} id="card-reading">
+      <details
+        :if={@state["engaged"]}
+        id="card-reading"
+        phx-mounted={JS.ignore_attributes(["open"])}
+      >
         <summary>OUT-Reading-Menting · this Card</summary>
         <dl>
           <dt>Operative Thing · predecessor · reciprocal Face</dt>
