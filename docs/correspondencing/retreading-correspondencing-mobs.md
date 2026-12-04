@@ -399,3 +399,12 @@ Human expressly appoints the ONE-TENTH extent reference TOWARD its STANDING FOR 
 ### December 4, 2026 · Field-side carrier — embodied Resolutioning
 
 Following Inspectioning of Twentieth B `ed6c050047802724769c963ee4d6b7b94095fac5` (PR23; hosted run47433103619, both constituent jobs and aggregate successful), Human expressly corrects the outstanding field-side carrier office: the field-side carrier IS THIS ONE CONSTITUTIONING HUMAN. It Resolutionings THROUGH the Human's body. Do not seek an additional detached mechanical carrier to fulfill this office. Retain the invariant seated Machine Piece, differentiated upper/lower pivotings, four Squares and reciprocal Bearing. The carrier's constitutional identity is settled; the exact embodied transformation, finite fitting and operative verification remain to be inspected, not presumed qualified. No Engineering write or transmission by Correspondencing Mobs.
+
+
+### December 4, 2026 · Incoming Correspondencing Mobs — succession access Inspectioning
+
+- **WHAT-FOR.** Independently establish the incoming Mobs' read and bounded maintenance Standing at the Human-appointed RE-TREADING address.
+- **Human Appointmenting THROUGH durable custody.** Human expressly confirmed inspection and writing authority. GitHub repository permissions report pull and push granted. Opening live branch head `7568a71c60f6b04c77b834a956b678b23ba07208`; opening file blob `c1daed186c0ad6a9c625af5318d09023a585b012`. Preserve existing Lanternings; this append exercises only the appointed maintenance record.
+- **Inherited Inspectioning THROUGH morphological custody.** Retrieved the D checkpoint's repository charge, Circumambulationing, IA-01 and IA-03 executable sources, both registers and all eleven required source materials. Independent SHA-256 calculation remains incomplete because the attempted execution interface lacked the cryptographic function. Ten specimen execution and independent hosted Engineering execution qualification remain outstanding. No IA-02 override presumed; consequential commissioning remains held pending applicable Inspectioning.
+- **Standing Down.** Retain the prior field-side carrier Appointmenting and the TWO Lanterning Bugs. No Engineering changes or governing register changes.
+- **Continuing Questioning-Menting.** Independently read back this maintenance commit and complete the remaining inaugural evidence checks.
