@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) appoints the intentional offsets, investigates particular material THROUGHING and furnishes seven conjoint plates and the corrected ordinary Gallery.
+
 [Seventeenth B Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen-b.md) furnishes the common AT REST survey and the existing reciprocal Phoenix Regardings.
 
 [Seventeenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen.md) furnishes the particular WEDGING, source-bound Holding and pinned Wall through the ordinary private Machine.

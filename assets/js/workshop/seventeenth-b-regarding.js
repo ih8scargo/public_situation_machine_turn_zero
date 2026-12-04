@@ -1,6 +1,9 @@
 import {composeSeventeenthBAtRest} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-at-rest.mjs"
 import {composeSeventeenthBSupport} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs"
 import {composePerspective,particularDeformation,projectSigned,views} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-perspectives.mjs"
+import {composeSeventeenthCRegistration} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-registration.mjs"
+import {composeSeventeenthCQuarter} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs"
+import {composeSeventeenthCPassage} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs"
 
 const SVG = "http://www.w3.org/2000/svg"
 const reader = "seventeenth-b-regarding"
@@ -13,11 +16,11 @@ const axisTitles = {
 }
 const connectedCards = {
   originating:["seated-pittoning","unit-volume"], groundward:["groundward"], seat:["seat-cup-collar-sailcloth","unit-volume"],
-  cup:["seat-cup-collar-sailcloth"], collar:["seat-cup-collar-sailcloth"], cushioning:["cushioning","material-seat"],
+  cup:["seat-cup-collar-sailcloth","c-banner-cage"], collar:["seat-cup-collar-sailcloth"], cushioning:["cushioning","material-seat","c-down-under-seat"],
   "hip-placementings":["hip-reference"], "resting-knee":["knee-wedging"], "upper-leg":["knee-wedging"],
-  "here-wedging":["here-square"], cross:["here-here"], needle:["needle-centers","issue"], glass:["glass"],
+  "here-wedging":["here-square","c-three-squares"], cross:["here-here","c-three-squares"], needle:["needle-centers","issue","needle-correspondence"], glass:["glass"],
   projectioning:["issue","material-stage"], camera:["table-camera"], table:["table","reliable-points"],
-  pedal:["wall-valve"], valve:["wall-valve"], mixing:["staging-over-mixing"], lockings:["staging-over-mixing"],
+  pedal:["wall-valve","c-particular-wall"], valve:["wall-valve","mixing-lockings"], mixing:["staging-over-mixing","material-throughing"], lockings:["staging-over-mixing","mixing-lockings"],
   floor:["onward-stage"], "gallery-door":["longhouse-wall","onward-stage"],
 }
 const planeNames = {
@@ -98,12 +101,37 @@ function counterparts(role,record) {
   })
 }
 
-function allSubjects(model,retainedStanding = null) {
-  const support = composeSeventeenthBSupport(model,{retainedStanding})
-  return new Map([...model.subjects,...support.stations].map(subject => [subject.id,subject]))
+function allSubjects(model,materialState = null,grounding = null,reference = null,includeQuarter = true) {
+  const support = composeSeventeenthBSupport(model,{retainedStanding:materialState?.standing})
+  const existing = [...model.subjects,...support.stations]
+  if (!includeQuarter) return new Map(existing.map(subject=>[subject.id,subject]))
+  const registration = composeSeventeenthCRegistration({frame:model,support})
+  const passage = composeSeventeenthCPassage({materialState,grounding,reference})
+  const selected = [materialState?.draft,materialState?.standing,...(materialState?.earlier ?? [])]
+    .find(record=>record && record.term===passage.material?.term && record.revision===passage.material?.revision)
+  const custody = selected === materialState?.draft ? materialState?.seventeenthHolding : selected?.seventeenth
+  const quarter = composeSeventeenthCQuarter({material:selected,custody,appointment:reference})
+  const passageSubjects = passage.stations.map(subject=>{
+    if (subject.id === "material-throughing") return {...subject,course:passage.course}
+    if (subject.id === "mixing-lockings") return {...subject,holding:passage.holding}
+    if (subject.id === "two-pocketings") return {...subject,pocketings:passage.pocketings}
+    return subject
+  })
+  const stations = [...registration.stations,...quarter.stations,...passageSubjects]
+    .map(subject=>({...subject,quarterTurn:true}))
+  return new Map([...existing,...stations].map(subject=>[subject.id,subject]))
 }
 function worldPaths(item) {
   return item?.paths ?? []
+}
+
+function finitePassageSteps(course) {
+  return course.quarter.map((section,index)=>({
+    id:`quarter-${index}`,name:`Section ${signed(section.fraction)} of the quarter`,
+    from:section.sourcePoint ?? section.towardHere.point,
+    paths:[section.towardHere.path,section.overAcross.path,...(section.sourcePoint ? [[section.sourcePoint]] : [])],
+    section,
+  }))
 }
 
 function boundsExtent(paths) {
@@ -125,7 +153,8 @@ function freezePreferences(value,role) {
   const fallback = role === "tf" ? "elevation" : "plan"
   return {view:views.includes(value?.view) ? value.view : fallback,
     comparison:value?.comparison === true,detail:value?.detail === true,
-    returnAxis:Object.hasOwn(axisTitles,value?.returnAxis) ? value.returnAxis : "signedReference"}
+    returnAxis:Object.hasOwn(axisTitles,value?.returnAxis) ? value.returnAxis : "signedReference",
+    passageStep:typeof value?.passageStep === "string" ? value.passageStep : ""}
 }
 
 function ellipseProjection(perspective,referencePaths,centered) {
@@ -191,8 +220,13 @@ export const seventeenthBRegarding = {
     const active = this.reciprocal.comparison
       ? composeSeventeenthBAtRest({appointment,deformation:particularDeformation}) : baseline
     const material = this.app.querySelector("#machine-material-state")?.dataset.state
-    const retainedStanding = material ? JSON.parse(material)?.standing : null
-    const subjects = appointment || retainedStanding ? allSubjects(baseline,retainedStanding) : this.reciprocalSubjects
+    const fountain = this.app.querySelector("#machine-fountain")?.dataset.fountainReading
+    const materialState = material ? JSON.parse(material) : null
+    const grounding = fountain ? JSON.parse(fountain) : null
+    const {subject,reference} = this.reciprocal.registration
+    const pairedPassage = this.reciprocalSubjects.get(subject)?.quarterTurn === true
+    const subjects = appointment || materialState || grounding
+      ? allSubjects(baseline,materialState,grounding,reference,pairedPassage) : this.reciprocalSubjects
     return {baseline,active,subjects}
   },
 
@@ -268,7 +302,7 @@ export const seventeenthBRegarding = {
       const peer = this.role === "ft" ? "tf" : "ft"
       const key = profileKey(peer,registration)
       saved[key] = {...freezePreferences(saved[key],peer),comparison:this.reciprocal.comparison,
-        returnAxis:this.reciprocal.returnAxis}
+        returnAxis:this.reciprocal.returnAxis,passageStep:this.reciprocal.passageStep}
       saveProfile(Object.fromEntries(Object.entries(saved).slice(-64)))
       return true
     }
@@ -280,6 +314,8 @@ export const seventeenthBRegarding = {
       this.reciprocal.detail = !this.reciprocal.detail
     if (verb === "seventeenth-b-return-axis" && Object.hasOwn(axisTitles,action.axis))
       this.reciprocal.returnAxis = action.axis
+    if (verb === "seventeenth-b-passage-step")
+      this.reciprocal.passageStep = action.step
     this.paint()
     focusHome(this,action.focus)
     return true
@@ -298,17 +334,20 @@ export const seventeenthBRegarding = {
   drawSeventeenthB(canvas) {
     if (!this.isSeventeenthBVisible() || !this.reciprocal) return
     const {baseline,active,subjects} = this.reciprocalModels()
-    const {view,comparison,detail,registration,returnAxis} = this.reciprocal
+    const {view,comparison,detail,registration,returnAxis,passageStep} = this.reciprocal
     const subject = subjects.get(registration.subject)
+    const step = subject.course &&
+      [...subject.course.sections,...finitePassageSteps(subject.course)].find(item=>item.id===passageStep)
     const changed = active.subjects.find(item => item.id === "knee-wedging")
     const resting = baseline.subjects.find(item => item.id === "knee-wedging")
     const showDeformation = comparison && subject.id === "knee-wedging"
-    const context = [...subjects.values()].filter(item => item.id !== subject.id)
-    const registered = worldPaths(subject)
+    const context = [...subjects.values()].filter(item => item.id !== subject.id && !item.quarterTurn)
+    const registered = step?.paths.length ? step.paths : worldPaths(subject)
     const exercised = showDeformation ? worldPaths(changed) : []
-    const project = composePerspective({view,role:this.role,origin:subject.point,
+    const localOrigin = step?.from ?? step?.toward ?? subject.point
+    const project = composePerspective({view,role:this.role,origin:localOrigin,
       registered,exercised,context:context.flatMap(worldPaths)})
-    const projectedLocality = projectSigned(subject.point,baseline.origin.sacral,project.basis)
+    const projectedLocality = projectSigned(localOrigin,baseline.origin.sacral,project.basis)
     const returnPaths = subject.returnBearing?.layers.flatMap(trace=>trace.paths) ?? []
     const fit = detail ? [...registered,...returnPaths] : [...registered,...returnPaths,...project.context]
     const coordinates = ellipseProjection(project,fit,detail)
@@ -323,6 +362,12 @@ export const seventeenthBRegarding = {
       "data-projection":JSON.stringify(projectedLocality),"data-sacro":JSON.stringify(baseline.origin.sacral),
       "data-camera":JSON.stringify(baseline.optics.table.point),"data-geometry-revision":baseline.revision,
     })
+    if (subject.course) {
+      viewGroup.dataset.passage = step?.id ?? "whole"
+      viewGroup.dataset.material = subject.course.material?.material ?? ""
+      viewGroup.dataset.term = subject.course.material?.term ?? ""
+      viewGroup.dataset.turn = subject.course.material?.turn ?? ""
+    }
     viewGroup.append(graphic("circle",{cx:300,cy:300,r:219,class:"seventeenth-b-field"}))
     for (const other of context) {
       const cls = view === "section" ? "seventeenth-b-context section-context" : "seventeenth-b-context"
@@ -340,13 +385,59 @@ export const seventeenthBRegarding = {
     line(viewGroup,project.section,coordinates,{class:"seventeenth-b-section","data-part":subject.id,"data-finite-section":"AT REST"})
     line(viewGroup,project.sectionExercised,coordinates,{class:"seventeenth-b-exercised","data-part":subject.id,"data-finite-section":"particular"})
     if (subject.returnBearing) this.drawReturnBearing(viewGroup,subject.returnBearing,returnAxis,project,coordinates)
-    const [cx,cy] = coordinates(subject.point)
+    const [cx,cy] = coordinates(localOrigin)
     viewGroup.append(graphic("circle",{cx,cy,r:5,class:"seventeenth-b-marker","data-reference-anchor":subject.id}))
     if (registration.reference?.anchor) line(viewGroup,[[registration.reference.anchor]],coordinates,{
       class:"seventeenth-b-appointed","data-part":"appointed-regarding-address",
     })
     viewGroup.append(graphic("text",{x:300,y:457,class:"seventeenth-b-caption"},titles[view]))
     canvas.append(viewGroup)
+  },
+
+  readPassage(course,active,children,{notice,source,button,element}) {
+    const material = course.material
+    if (material) {
+      notice(`TERM ${material.term} · TURN ${material.turn} · authored revision ${material.revision}.`)
+      notice(`Native Head ${tuple(material.head)} · retained Tail ${tuple(material.tail)}.`)
+    } else {
+      notice("Prepared passage references. Open a held or furnished TERM through its matching signed reference to regard its originating material.")
+    }
+    const items = [{id:"",name:"Whole passage"},...course.sections]
+    const controls = element("nav",{class:"seventeenth-b-controls","aria-label":"Particular passage localities"})
+    const action = item => {
+      const id = `seventeenth-c-passage-${item.id || "whole"}`
+      return button("seventeenth-b-passage-step",item.name,{
+        id,"data-step":item.id,"data-focus":id,"aria-pressed":String(item.id===active),
+      })
+    }
+    for (const item of items) controls.append(action(item))
+    const finite = finitePassageSteps(course)
+    const sections = element("details",{id:"seventeenth-c-section-stations"})
+    sections.open = active.startsWith("quarter-")
+    sections.append(element("summary",{},"Finite stations in the quarter-turn"))
+    const choices = element("nav",{class:"seventeenth-b-controls","aria-label":"Paired finite Sections"})
+    for (const item of finite) choices.append(action(item))
+    sections.append(choices)
+    const selected = [...course.sections,...finite].find(item=>item.id===active)
+    if (selected?.section) {
+      const {sourcePoint,developedAddress,towardHere,overAcross,centerSeparation,hold} = selected.section
+      if (sourcePoint) notice(`Authored station ${tuple(sourcePoint)} · developed address ${signed(developedAddress)} extent.`)
+      notice(`Paired center separation ${signed(centerSeparation)} extent. ${hold}`)
+      for (const [name,section] of [["TOWARD HERE",towardHere],["OVER ACROSS",overAcross]]) {
+        notice(`${name} · receiving center ${tuple(section.point)} · Bearing ${tuple(section.bearing)}.`)
+        if (section.authoredComparison)
+          notice(`Signed normal residual ${signed(section.authoredComparison.normalResidual)} · finite miss ${signed(section.authoredComparison.finiteMiss)} extent.`)
+      }
+    }
+    if (selected && !selected.section) {
+      notice(selected.condition)
+      if (selected.from) notice(`Signed FROM locality ${tuple(selected.from)}.`)
+      if (selected.bearing) notice(`Directed Bearing ${tuple(selected.bearing)}.`)
+      if (selected.toward) notice(`Signed TOWARD locality ${tuple(selected.toward)}.`)
+      const evidence = sourceURL(selected.source)
+      if (evidence) source(evidence,"Exact passage source")
+    }
+    children.push(controls,sections)
   },
 
   drawReturnBearing(viewGroup,record,axis,project,coordinates) {
@@ -435,7 +526,7 @@ export const seventeenthBRegarding = {
     if (this.reciprocalNotice) notice("The exact signed Regarding address is unavailable or does not match its constituent source.")
     if (this.reciprocal) {
       const {baseline,active,subjects} = this.reciprocalModels()
-      const {view,comparison,detail,registration,returnAxis} = this.reciprocal
+      const {view,comparison,detail,registration,returnAxis,passageStep} = this.reciprocal
       const subject = subjects.get(registration.subject)
       heading(subject.name)
       notice(`View ${this.role === "ft" ? "A" : "B"} · ${registration.address}`)
@@ -445,6 +536,19 @@ export const seventeenthBRegarding = {
       }
       if (subject.returnBearing)
         this.readReturnBearing(subject.returnBearing,returnAxis,children,{notice,source,button,element})
+      if (subject.course) this.readPassage(subject.course,passageStep,children,{notice,source,button,element})
+      if (subject.holding?.originalBearing) {
+        const {rooming,pocketing,anchor,bearing} = subject.holding.originalBearing
+        notice(`Held FROM ${rooming} TOWARD ${pocketing} · signed anchor ${tuple(anchor)}${typeof bearing === "string" ? ` · ${bearing}` : ""}.`)
+      }
+      if (subject.pocketings?.length) {
+        const elected = element("nav",{class:"seventeenth-b-controls","aria-label":"Exact particular Pocketing addresses"})
+        subject.pocketings.forEach(({reference,phase},index)=>elected.append(control("open",`Regard ${phase} Pocketing address`,{
+          id:`seventeenth-c-pocketing-${index+1}`,"data-subject":subject.id,
+          "data-basis":reference.id,"aria-pressed":String(reference.id===registration.basis),
+        })))
+        children.push(elected)
+      }
       if (registration.groundward) notice(`Groundward origin ${registration.groundward.id}.`)
       else notice("Prepared AT REST source. A particular Human Groundward PITTONING has its own Standing.")
       if (registration.reference) {
@@ -495,11 +599,18 @@ export const seventeenthBRegarding = {
       const list = element("details",{id:"seventeenth-b-other-subjects"})
       list.append(element("summary",{},"Other registered Things"))
       const links = element("nav",{class:"seventeenth-b-controls","aria-label":"Registered Things"})
-      for (const item of subjects.values()) links.append(control("open",item.name,{
-        id:`seventeenth-b-subject-${item.id}`,"data-subject":item.id,"data-basis":registration.basis,
-      }))
+      for (const item of subjects.values()) {
+        if (item.quarterTurn !== subject.quarterTurn) continue
+        links.append(control("open",item.name,{
+          id:`seventeenth-b-subject-${item.id}`,"data-subject":item.id,"data-basis":registration.basis,
+        }))
+      }
       list.append(links)
       children.push(list)
+      children.push(control("open",subject.quarterTurn ? "Common AT REST registration" : "Quarter-turn and material THROUGHING",{
+        id:"seventeenth-c-related","data-subject":subject.quarterTurn ? "seated-pittoning" : "material-throughing",
+        "data-basis":registration.basis,
+      }))
     }
     children.push(control("return","Return to the retained Regard",{id:"seventeenth-b-return"}))
     return true

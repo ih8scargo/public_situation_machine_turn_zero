@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Seventeenth C Constitutional COMPOSEMENTING](round-seventeen-c.md) carries the signed quarter-turn and particular material into matched ordinary Regardings. [Protection Register](seventeenth-c-protection-register.json)
+
 [Seventeenth B Constitutional COMPOSEMENTING](round-seventeen-b.md) protects native and projected charts, a deterministic Regarding address and the retained Groundward basis. [Protection Register](seventeenth-b-protection-register.json)
 
 [Seventeenth Constitutional COMPOSEMENTING](round-seventeen.md) registers particular HERE-HERE, the pinned Wall and the same material through reciprocal B. [Protection Register](seventeenth-protection-register.json)

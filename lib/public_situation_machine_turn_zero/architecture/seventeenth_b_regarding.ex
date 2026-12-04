@@ -16,16 +16,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventeenthBRegarding do
   @subjects Map.fetch!(@data, "subjects")
   @revision Map.fetch!(@data, "revision")
   @version Map.fetch!(@data, "schema")
+  @passage_inventory Path.expand(
+                       "../../../" <> @atlas <> "seventeenth-c-regarding-sources.json",
+                       __DIR__
+                     )
+  @external_resource @passage_inventory
+  @passage_data @passage_inventory |> File.read!() |> Jason.decode!()
+  @passage_subjects Map.fetch!(@passage_data, "subjects")
+  @passage_revision Map.fetch!(@passage_data, "revision")
+  @passage_version Map.fetch!(@passage_data, "schema")
 
-  def subjects, do: Map.keys(@subjects)
+  def subjects, do: Map.keys(@subjects) ++ Map.keys(@passage_subjects)
 
   def resolve(grounding, subject, basis \\ nil, expected_address \\ nil)
 
   def resolve(grounding, subject, basis, expected_address) when is_map(grounding) do
-    with {:ok, [path, fragment, bearing]} <- subject_source(subject),
+    with {:ok, source, bearing, version, prefix} <- subject_source(subject),
          {:ok, elected, groundward, reference} <- basis_record(grounding, basis) do
-      source = %{"path" => @atlas <> path, "fragment" => fragment, "revision" => @revision}
-      address = address(subject, elected, source, bearing, groundward, reference)
+      address = address(subject, elected, source, bearing, groundward, reference, version, prefix)
 
       if is_nil(expected_address) or expected_address == address do
         {:ok,
@@ -50,11 +58,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventeenthBRegarding do
   def resolve(_, _, _, _), do: {:error, :regarding_unavailable}
 
   defp subject_source(subject) do
-    case Map.fetch(@subjects, subject) do
-      {:ok, exact} -> {:ok, exact}
-      :error -> {:error, :regarding_subject}
+    case {@subjects[subject], @passage_subjects[subject]} do
+      {[path, fragment, bearing], nil} ->
+        {:ok, source(@atlas <> path, fragment, @revision), bearing, @version, "17b"}
+
+      {nil, [path, fragment, bearing]} ->
+        {:ok, source(path, fragment, @passage_revision), bearing, @passage_version, "17c"}
+
+      _ ->
+        {:error, :regarding_subject}
     end
   end
+
+  defp source(path, fragment, revision),
+    do: %{"path" => path, "fragment" => fragment, "revision" => revision}
 
   defp basis_record(grounding, nil) do
     case {grounding["referenceUsable"], grounding["particularReference"], grounding["pittoning"]} do
@@ -92,10 +109,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventeenthBRegarding do
     |> Enum.find(&(&1["id"] == id and &1["scope"] == grounding["scope"]))
   end
 
-  defp address(subject, basis, source, bearing, groundward, reference) do
+  defp address(subject, basis, source, bearing, groundward, reference, version, prefix) do
     digest =
       [
-        @version,
+        version,
         subject,
         basis,
         source["revision"],
@@ -111,6 +128,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventeenthBRegarding do
       |> then(&:crypto.hash(:sha256, &1))
       |> Base.encode16(case: :lower)
 
-    "17b:" <> subject <> ":" <> digest
+    prefix <> ":" <> subject <> ":" <> digest
   end
 end

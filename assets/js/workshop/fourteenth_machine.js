@@ -21,10 +21,11 @@ const half = 243
 const radius = half * .9
 const theatre = composeFifteenthTheatre(composeFourteenthGeometry().theatre)
 const rooms = theatre.doors
-const roomStart = rooms[0].angle
 const radians = degrees => degrees * Math.PI / 180
 const screen = ([x, y]) => [center + x * 68, center + y * 68]
 const points = samples => samples.map(point => point.map(value => Number(value.toFixed(3))).join(",")).join(" ")
+const adjacentRoom = (index, step) => (index + step + rooms.length) % rooms.length
+const swipeStep = (dx, dy) => Math.abs(dx) >= 8 && Math.abs(dx) > Math.abs(dy) ? -Math.sign(dx) : 0
 
 const story = [
   {
@@ -219,7 +220,8 @@ export const FourteenthMachine = {
     this.centers = JSON.parse(live.dataset.geometryRegister || "null")?.measures
     this.role = live.dataset.regard
     this.pose = {phase:"rest", room:null}
-    this.azimuth = radians(roomStart)
+    this.regardingDoor = 0
+    this.azimuth = radians(rooms[this.regardingDoor].angle)
     this.cob = [432, 343]
     this.gaugeAddress = 12
     this.currentWedge = null
@@ -243,7 +245,7 @@ export const FourteenthMachine = {
     this.down = event => this.hold(event)
     this.move = event => this.drag(event)
     this.up = event => this.release(event)
-    this.cancel = () => this.cancelDrag()
+    this.cancel = event => this.cancelDrag(event.pointerId)
     this.el.addEventListener("click", this.click)
     this.el.addEventListener("keydown", this.key)
     this.root.addEventListener("pointerdown", this.down)
@@ -300,11 +302,32 @@ export const FourteenthMachine = {
   announcement() {
     switch (this.pose.phase) {
       case "pulled": return "The Toy Box stands open. HERE is available."
-      case "within": return "Standing FROM WITHIN the Theatre."
+      case "within": return this.galleryAnnouncement()
       case "rooming": return `${this.pose.room} is selected through its WEDGING.`
       case "pocketing": return `The Pocketing through ${this.pose.room} is available FOR prospective Regarding.`
       default: return "The Machine stands AT REST in NINTH."
     }
+  },
+
+  galleryAnnouncement() {
+    return this.regardingDoor === 0
+      ? "Standing FROM WITHIN, regarding Door ONE of FLOORING ZERO."
+      : `Standing FROM WITHIN, regarding Gallery Door ${rooms[this.regardingDoor].id.slice(-2)}.`
+  },
+
+  regardAdjacentDoor(step, focus = false) {
+    this.regardingDoor = adjacentRoom(this.regardingDoor, step)
+    const room = rooms[this.regardingDoor]
+    this.azimuth = radians(room.angle)
+    this.notice.textContent = this.galleryAnnouncement()
+    this.draw()
+    if (focus) this.scene.querySelector(`[data-room="${room.id}"]`)?.focus({preventScroll: true})
+  },
+
+  galleryVisible() {
+    return this.pose.phase === "within" && !this.diorama && !this.rehearsal
+      && !this.isSeventeenthBVisible() && !this.isSeventeenthVisible()
+      && !this.sixteenthIsVisible?.() && this.reading?.kind !== "observationing"
   },
 
   reader(kind, subject = null, focus = true) {
@@ -406,25 +429,27 @@ export const FourteenthMachine = {
       else if (this.reading) this.reader(this.reading.kind, this.reading.subject, false)
       return
     }
-    if (this.pose.phase !== "within" || event.target.closest("input,select,textarea")) return
+    if (!this.galleryVisible() || event.target.closest("input,select,textarea")) return
     if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
       event.preventDefault()
-      this.azimuth += event.key === "ArrowLeft" ? -Math.PI / 16 : Math.PI / 16
-      this.draw()
+      this.regardAdjacentDoor(event.key === "ArrowLeft" ? 1 : -1,
+        Boolean(event.target.closest(".fourteenth-door")))
     }
   },
 
   hold(event) {
+    if (!event.isPrimary) return
     this.suppressPointerClick = false
     if (this.rehearsal || this.isSeventeenthBVisible() || this.isSeventeenthVisible() || this.reading?.kind === "observationing") return
     if (event.button !== 0 || event.target.closest("button:not(#fourteenth-cob, #fourteenth-pull), input")) return
-    const action = event.target.closest("[data-fourteenth-action]")?.dataset.fourteenthAction
+    const target = event.target.closest("[data-fourteenth-action]")?.dataset
     const opening = this.root.getBoundingClientRect()
     const grip = event.target.closest("#fourteenth-cob")
     this.dragging = {
       pointer:event.pointerId, x:event.clientX, y:event.clientY,
       azimuth:this.azimuth, grip, origin:this.cob.slice(),
-      action, size:opening.width,
+      action:target?.fourteenthAction, room:target?.room, size:opening.width,
+      gallery:this.galleryVisible() && !grip && this.scene.contains(event.target),
     }
     if (grip) this.el.dataset.gripping = "true"
   },
@@ -437,8 +462,13 @@ export const FourteenthMachine = {
     if (!this.root.hasPointerCapture(event.pointerId)) this.root.setPointerCapture(event.pointerId)
     const dx = event.clientX - state.x
     const dy = event.clientY - state.y
-    if (this.pose.phase === "within") {
-      this.azimuth = state.azimuth + 2 * Math.PI * dx / state.size
+    if (state.gallery) {
+      const step = swipeStep(dx, dy)
+      const target = radians(rooms[adjacentRoom(this.regardingDoor, step)].angle)
+      // Interpolate along the short signed interval, including across the angle wrap.
+      const difference = target - state.azimuth
+      const interval = Math.atan2(Math.sin(difference), Math.cos(difference))
+      this.azimuth = state.azimuth + interval * Math.min(1, Math.abs(dx) / (state.size / 8))
     }
     if (state.grip) {
       const start = state.origin
@@ -448,7 +478,7 @@ export const FourteenthMachine = {
       ]
       this.paintCob()
     }
-    if (this.pose.phase === "within") this.draw()
+    if (state.gallery) this.draw()
   },
 
   release(event) {
@@ -457,9 +487,25 @@ export const FourteenthMachine = {
     this.dragging = null
     this.el.dataset.gripping = "false"
     if (this.root.hasPointerCapture(event.pointerId)) this.root.releasePointerCapture(event.pointerId)
-    if (!state.moved) return
+    if (!state.moved) {
+      // A touch can end on the Door after a swipe without producing a browser click.
+      const tappedDoor = state.gallery && event.pointerType === "touch" && state.action === "door"
+        && event.target.closest(".fourteenth-door")
+      if (tappedDoor && tappedDoor.dataset.room === state.room) {
+        this.suppressPointerClick = true
+        this.use(tappedDoor.dataset)
+      }
+      return
+    }
     this.suppressPointerClick = true
-    if (state.grip) {
+    if (state.gallery) {
+      const step = swipeStep(event.clientX - state.x, event.clientY - state.y)
+      if (step) this.regardAdjacentDoor(step)
+      else {
+        this.azimuth = state.azimuth
+        this.draw()
+      }
+    } else if (state.grip) {
       if (this.releaseSixteenthAt?.(this.cob) || this.releaseToyAt(this.cob)) {
         this.paintCob()
         return
@@ -494,13 +540,15 @@ export const FourteenthMachine = {
     return true
   },
 
-  cancelDrag() {
-    if (this.dragging) {
+  cancelDrag(pointer) {
+    if (this.dragging?.pointer === pointer) {
+      const {gallery} = this.dragging
       this.azimuth = this.dragging.azimuth
       this.cob = this.dragging.origin
       this.dragging = null
       this.el.dataset.gripping = "false"
       this.paintCob()
+      if (gallery) this.draw()
     }
   },
 
@@ -614,6 +662,9 @@ export const FourteenthMachine = {
 
   drawRooms(layer) {
     const visible = roomProjection(this.azimuth)
+    const regarded = rooms[this.regardingDoor]
+    layer.setAttribute("data-regarding-door", regarded.id)
+    if (this.regardingDoor === 0) layer.setAttribute("data-flooring-office", "flooring:0")
     for (const result of visible) {
       if (result.floor.length) layer.append(svg("polygon", {points:points(result.floor), class:"fourteenth-flooring"}))
     }
@@ -624,15 +675,17 @@ export const FourteenthMachine = {
         class:"fourteenth-door",
         role:"button", tabindex:"0",
         "aria-label":`Select Gallery Door ${result.source.id.slice(-2)}`,
+        "aria-current":String(result.source.id === regarded.id),
         "data-fourteenth-action":"door", "data-room":result.source.id,
         "data-source-bearing":result.source.angle,
+        "data-world":JSON.stringify(result.source.corners),
       })
       const x = result.door.reduce((sum, entry) => sum + entry[0], 0)/result.door.length
       const y = result.door.reduce((sum, entry) => sum + entry[1], 0)/result.door.length
       group.append(svg("polygon", {points:points(result.door)}), label(x, y, result.source.id.slice(-2)))
       layer.append(group)
     }
-    layer.append(label(center, 211, "FROM WITHIN", "fourteenth-room-label"))
+    layer.append(label(center, 211, this.regardingDoor === 0 ? "FLOORING ZERO" : "FROM WITHIN", "fourteenth-room-label"))
     layer.setAttribute("data-fifteenth-envelope", String(theatre.nativeCommonEnvelope))
     layer.setAttribute("data-inherited-conflicts",JSON.stringify(theatre.inheritedConflicts.map(row => row.id ?? row)))
   },
@@ -776,6 +829,9 @@ export const FourteenthMachine = {
       children.push(button("seventeenth-open","Particular WEDGING and continuing Standing",{id:"seventeenth-open"}))
       children.push(button("seventeenth-b-open","Regard the common AT REST registration",{
         id:"seventeenth-b-open","data-subject":"seated-pittoning",
+      }))
+      children.push(button("seventeenth-b-open","Regard the quarter-turn and material passage",{
+        id:"seventeenth-c-open","data-subject":"material-throughing",
       }))
       const field = element("input", {type:"search", placeholder:"Find an inherited Thing", "aria-label":"Find an inherited Thing"})
       const results = element("ul", {class:"fourteenth-stations"})

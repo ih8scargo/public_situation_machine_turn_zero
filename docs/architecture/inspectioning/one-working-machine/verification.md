@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+The [Seventeenth C evidence register](../../constitutional-invariants/seventeenth-c-protection-register.json) carries the 20 Seventeenth B and 64 Seventeenth gates and adds the 28 scoped framing, passage, and ordinary Gallery witnesses.
+
 The [Seventeenth B evidence register](../../constitutional-invariants/seventeenth-b-protection-register.json) links the exact inherited candidate to the signed plane comparisons and connected matched Regarding.
 
 The [Seventeenth evidence register](../../constitutional-invariants/seventeenth-protection-register.json) preserves the exact Sixteenth lineage and independently checks finite geometry, scoped Repo custody and the ordinary aperture.

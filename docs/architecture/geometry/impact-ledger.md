@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+**December 3 Seventeenth C.** The Human appoints the existing +Z ONE Reliable displacement and the two distinct STAGING footprints. The current signed comparison also retains the differentiated local ceiling, three Squares, two Macaroni arcs and forward Needle offsets. The operative Placementing keeps its exact prior signed reference. See the [revised joint dispositions](../inspectioning/one-working-machine/seventeenth-c-discoveries.md).
+
 [Geometry RE-surfacing Table](README.md) · `geometry-table-2026-11-13.v4`. This is an inspection inventory, not an automatic migration plan. “Retain” means retain under the named source version, not endorse its old coordinates as current canon. New architectural requirements govern future construction.
 
 **29 November Human confirmation.** Preserve the five ordered relations and the separate fourfold architecture. Geometry Exploration's existing R05 crossed-pair endpoints remain valid in their source chart. Preserve the common center and A/B offices through resizing. Actual installation of the square aperture, separate from the detached rectangular CAB cutaway, remains YELLOW. [Relationings and executable evidence](../inspectioning/machine-atlas/third/opening-the-tuple/acceptance-register.md#five-ordered-relations)

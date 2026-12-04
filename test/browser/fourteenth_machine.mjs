@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
+import {composeFourteenthGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fourteenth-geometry.mjs";
+import {composeFifteenthTheatre} from "../../docs/architecture/inspectioning/one-working-machine/fifteenth-theatre.mjs";
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const office = new URL(process.env.FOURTEENTH_MACHINE_URL || "http://127.0.0.1:4326/machine");
@@ -17,6 +19,7 @@ const measures = JSON.parse(await readFile(new URL(
   "../../docs/architecture/inspectioning/machine-atlas/third/measurements.json",import.meta.url
 )));
 const doors = measures.reinspection.roomings;
+const gallery = composeFifteenthTheatre(composeFourteenthGeometry().theatre);
 const launch = {executablePath: process.env.STEERING_CHROMIUM};
 if (process.env.FOURTEENTH_CHROMIUM_NO_SANDBOX === "1") launch.args = ["--no-sandbox"];
 const browser = await chromium.launch(launch);
@@ -80,14 +83,91 @@ async function rest(page) {
   assert.ok(await page.locator("#fourteenth-pull").isVisible());
 }
 
-async function pointerStroke(page,direction) {
+async function stroke(page,direction,touch = null) {
+  await page.locator(scene).scrollIntoViewIfNeeded();
   const bounds = await page.locator(scene).boundingBox();
   const startX = bounds.x + bounds.width * .5;
   const startY = bounds.y + bounds.height * .44;
-  await page.mouse.move(startX,startY);
-  await page.mouse.down();
-  await page.mouse.move(startX+direction[0]*bounds.width/8,startY+direction[1]*bounds.height/8,{steps:8});
-  await page.mouse.up();
+  const deltaX = direction[0] * bounds.width / 8;
+  const deltaY = direction[1] * bounds.height / 8;
+  if (touch) {
+    const send = (type, touchPoints) => touch.send("Input.dispatchTouchEvent",{type,touchPoints});
+    await send("touchStart",[{x:startX,y:startY}]);
+    for (let offset = 1; offset <= 4; offset++) {
+      await send("touchMove",[{x:startX + deltaX * offset / 4,y:startY + deltaY * offset / 4}]);
+    }
+    await send("touchEnd",[]);
+  } else {
+    await page.mouse.move(startX,startY);
+    await page.mouse.down();
+    await page.mouse.move(startX+deltaX,startY+deltaY,{steps:8});
+    await page.mouse.up();
+  }
+}
+
+async function expectGalleryDoor(page, index) {
+  const expected = doors[index];
+  await waitPhase(page,"within");
+  assert.equal(await page.locator(surface).getAttribute("data-room"),"","Regarding leaves the Door unselected.");
+  await page.locator(`${scene} [data-regarding-door="${expected.id}"]`).waitFor({state:"attached"});
+  const focused = page.locator(`${scene} .fourteenth-door[aria-current="true"]`);
+  await focused.waitFor({state:"visible"});
+  assert.equal(await focused.getAttribute("data-room"),expected.id);
+  assert.equal(Number(await focused.getAttribute("data-source-bearing")),expected.angle);
+  assert.deepEqual(JSON.parse(await focused.getAttribute("data-world")),gallery.doors[index].corners);
+  const angle = Number(await page.locator(scene).getAttribute("data-azimuth"));
+  assert.ok(Math.abs(angle-expected.angle)<1e-6,"The viewing direction snaps to the actual signed Door bearing.");
+  const projectedCenter = await focused.locator("polygon").evaluate(node => {
+    const box = node.getBBox();
+    return box.x + box.width / 2 - node.ownerSVGElement.viewBox.baseVal.width / 2;
+  });
+  assert.ok(Math.abs(projectedCenter)<.01,"The painted Door jamb faces the center of the aperture.");
+}
+
+async function groundingRegister(page) {
+  return JSON.parse(await page.locator("#machine-fountain").getAttribute("data-fountain-reading"));
+}
+
+async function navigateGallery(page, touch, fullRing = true) {
+  const before = await termRegister(page);
+  const beforeGrounding = await groundingRegister(page);
+  const input = touch ? await page.context().newCDPSession(page) : null;
+  try {
+    await expectGalleryDoor(page,0);
+    assert.equal(await page.locator(`${scene} [data-flooring-office="flooring:0"] .fourteenth-room-label`).textContent(),
+      "FLOORING ZERO");
+    assert.match(await page.locator("#fourteenth-announcement").textContent(),/Door ONE of FLOORING ZERO/);
+    if (fullRing) {
+      for (const index of [1,2,3,4,5,6,7,0]) {
+        await stroke(page,[-1,0],input);
+        await expectGalleryDoor(page,index);
+      }
+      for (const index of [7,6,5,4,3,2,1,0]) {
+        await stroke(page,[1,0],input);
+        await expectGalleryDoor(page,index);
+      }
+    } else {
+      await stroke(page,[1,0],input);
+      await expectGalleryDoor(page,7);
+      await stroke(page,[-1,0],input);
+      await expectGalleryDoor(page,0);
+    }
+    if (!touch && fullRing) {
+      await stroke(page,[0,1]);
+      await expectGalleryDoor(page,0);
+      await page.locator(".fourteenth-door[aria-current='true']").focus();
+      await page.keyboard.press("ArrowLeft");
+      await expectGalleryDoor(page,1);
+      assert.equal(await page.locator(":focus").getAttribute("data-room"),"ROOMING/02");
+      await page.keyboard.press("ArrowRight");
+      await expectGalleryDoor(page,0);
+    }
+    assert.deepEqual(await termRegister(page),before,"Gallery NAVigation preserves the complete material record.");
+    assert.deepEqual(await groundingRegister(page),beforeGrounding,"Gallery NAVigation preserves the complete Groundward record.");
+    assert.equal(await page.locator("#fourteenth-poof, #fourteenth-fashion, #machine-qualify:visible").count(),0);
+  } finally {
+    await input?.detach();
+  }
 }
 
 async function startThroughRoom(page, press, touch) {
@@ -96,20 +176,12 @@ async function startThroughRoom(page, press, touch) {
   const graph = await page.locator("#fourteenth-here-face").getAttribute("data-world");
   assert.equal(JSON.parse(graph).length,5,"Pulled HERE is the complete registered face.");
   if (!touch) {
-    await pointerStroke(page,[0,-1]);
+    await stroke(page,[0,-1]);
     await waitPhase(page,"pulled");
   }
   await press("#fourteenth-puff");
   await waitPhase(page,"within");
-  if (!touch) {
-    const start = Number(await page.locator(scene).getAttribute("data-azimuth"));
-    await pointerStroke(page,[-1,0]);
-    const yt = Number(await page.locator(scene).getAttribute("data-azimuth"));
-    assert.ok(Math.abs(yt-(start-45)) < .25,"Actual YT motion consumes the signed aperture extent.");
-    await pointerStroke(page,[1,0]);
-    const returned = Number(await page.locator(scene).getAttribute("data-azimuth"));
-    assert.ok(Math.abs(returned-start) < .25,"XT returns to the same signed source address.");
-  }
+  await navigateGallery(page,touch);
   const portal = ".fourteenth-door[data-room='ROOMING/01']";
   await page.locator(portal).waitFor({state:"visible"});
   assert.equal(Number(await page.locator(portal).getAttribute("data-source-bearing")),doors[0].angle);
@@ -214,6 +286,12 @@ async function examineOrdinary(page, mode) {
   } finally {
     await second.close();
   }
+
+  await connected(page);
+  assert.equal((await termRegister(page)).standing.term,qualified.standing.term);
+  await press("#fourteenth-pull");
+  await press("#fourteenth-puff");
+  await navigateGallery(page,false,false);
 }
 
 try {
@@ -225,7 +303,7 @@ try {
     try {
       await examineOrdinary(page,mode);
       assert.deepEqual(failures,[]);
-      console.log(`Fourteenth ordinary ${mode.width}x${mode.height}, ${mode.touch ? "touch" : "pointer"} verified.`);
+      console.log(`Fourteenth ordinary ${mode.width}x${mode.height}, ${mode.touch ? "touch" : "pointer"} verified · Gallery Door 01 at FLOORING ZERO · both exact eight-Door swipes and wraparounds · separate entry and custody.`);
     } finally {
       await context.close();
     }
