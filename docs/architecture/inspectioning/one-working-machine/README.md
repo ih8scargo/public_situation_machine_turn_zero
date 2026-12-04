@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Seventeenth D Inspectioning](../../constitutional-invariants/round-seventeen-d.md) furnishes the signed before/after pose ledger and optional matched readback. [Revised YELLOW joints](seventeenth-d-joints.md)
+
 [Seventeenth C Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen-c.md) carries signed framing, material passage and corrected Gallery Navigationing into the existing reciprocal Views. [Revised joint register](seventeenth-c-discoveries.md)
 
 [Seventeenth B Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen-b.md) carries the common AT REST survey into the actual reciprocal ordinary Views. [Discovering-Menting and YELLOW joints](seventeenth-b-discoveries.md) · [Conjoint support](seventeenth-b-support.md)

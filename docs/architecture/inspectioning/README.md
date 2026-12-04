@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Seventeenth D Inspectioning](../constitutional-invariants/round-seventeen-d.md) furnishes the shared frozen TURN, eight plate families and the particular HERE Square folding investigation.
+
 [Seventeenth C](../constitutional-invariants/round-seventeen-c.md) appoints the intentional offsets, investigates particular material THROUGHING and furnishes seven conjoint plates and the corrected ordinary Gallery.
 
 [Seventeenth B Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen-b.md) furnishes the common AT REST survey and the existing reciprocal Phoenix Regardings.

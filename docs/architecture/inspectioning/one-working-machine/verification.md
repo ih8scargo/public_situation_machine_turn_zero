@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+The [Seventeenth D register](../../constitutional-invariants/seventeenth-d-protection-register.json) and its paired ordinary browser witness retain the prior dispositions, exact recorded atomic boundary, comparative frozen stages and refused substitutions.
+
 The [Seventeenth C evidence register](../../constitutional-invariants/seventeenth-c-protection-register.json) carries the 20 Seventeenth B and 64 Seventeenth gates and adds the 28 scoped framing, passage, and ordinary Gallery witnesses.
 
 The [Seventeenth B evidence register](../../constitutional-invariants/seventeenth-b-protection-register.json) links the exact inherited candidate to the signed plane comparisons and connected matched Regarding.

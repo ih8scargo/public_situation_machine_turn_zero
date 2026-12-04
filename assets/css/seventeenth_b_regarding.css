@@ -48,3 +48,15 @@
 .seventeenth-b-return-trace.refusal { stroke:#f3a6a9; stroke-dasharray:4 3; }
 .seventeenth-b-return-trace.candidate,
 .seventeenth-b-return-trace.comparison { stroke:#c5d8f4; stroke-dasharray:6 3; }
+
+.seventeenth-d-trace { fill: none; stroke-width: 1.2; vector-effect: non-scaling-stroke; pointer-events: none; }
+.seventeenth-d-trace.fixed { stroke: #6ca198; opacity: .48; }
+.seventeenth-d-trace.body { stroke: #f1c489; }
+.seventeenth-d-trace.body-particular { stroke: #fff2c5; stroke-width: 2; }
+.seventeenth-d-trace.seven { stroke: #aebcf1; }
+.seventeenth-d-trace.material { stroke: #bcebe0; }
+.seventeenth-d-trace.authored { stroke: #ffc57d; stroke-width: 2; }
+.seventeenth-d-trace.consequent { stroke: #dbfba4; fill: #dbfba4; }
+.seventeenth-d-trace.section { stroke: #fff; fill: #fff; }
+
+.seventeenth-d-trace.lip { stroke: #f9a7a5; stroke-width: 1.7; }

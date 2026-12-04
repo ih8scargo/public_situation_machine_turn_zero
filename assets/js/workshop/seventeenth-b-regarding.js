@@ -4,6 +4,7 @@ import {composePerspective,particularDeformation,projectSigned,views} from "../.
 import {composeSeventeenthCRegistration} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-registration.mjs"
 import {composeSeventeenthCQuarter} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs"
 import {composeSeventeenthCPassage} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs"
+import {frozenRegarding} from "./seventeenth-d-frozen.js"
 
 const SVG = "http://www.w3.org/2000/svg"
 const reader = "seventeenth-b-regarding"
@@ -192,6 +193,7 @@ function line(layer,paths,project,attrs) {
 }
 
 export const seventeenthBRegarding = {
+  ...frozenRegarding,
   prepareSeventeenthB() {
     this.reciprocalOrigin = null
     this.reciprocal = null
@@ -244,6 +246,7 @@ export const seventeenthBRegarding = {
     }
     const preferences = profile()[profileKey(this.role,registration)]
     this.reciprocal = {registration,...freezePreferences(preferences,this.role)}
+    this.selectFrozenFromURL(registration)
     this.reciprocalNotice = null
     this.reading = {kind:reader,subject:subject.id}
     if (focus) {
@@ -279,6 +282,7 @@ export const seventeenthBRegarding = {
       this.reciprocal = null
       this.reciprocalNotice = null
       this.reciprocalOrigin = null
+      this.frozenTurn = null
       this.reading = retained?.reading ?? null
       if (retained) {
         this.cob = retained.cob
@@ -287,7 +291,7 @@ export const seventeenthBRegarding = {
       }
       const url = new URL(location.href)
       if (url.searchParams.has("regarding")) {
-        for (const key of ["regarding","basis","address"]) url.searchParams.delete(key)
+        for (const key of ["regarding","basis","address","17d-pose","17d-specimen"]) url.searchParams.delete(key)
         history.replaceState(history.state,"",url)
       }
       this.paint()
@@ -295,6 +299,11 @@ export const seventeenthBRegarding = {
       return true
     }
     if (!this.reciprocal) return true
+    if (this.useFrozenTurn(action)) {
+      this.paint()
+      focusHome(this,action.focus)
+      return true
+    }
     const {registration} = this.reciprocal
     if (verb === "seventeenth-b-match") {
       const saved = profile()
@@ -333,6 +342,7 @@ export const seventeenthBRegarding = {
 
   drawSeventeenthB(canvas) {
     if (!this.isSeventeenthBVisible() || !this.reciprocal) return
+    if (this.frozenTurn) return this.drawFrozenTurn(canvas,{graphic,line,ellipseProjection})
     const {baseline,active,subjects} = this.reciprocalModels()
     const {view,comparison,detail,registration,returnAxis,passageStep} = this.reciprocal
     const subject = subjects.get(registration.subject)
@@ -523,6 +533,10 @@ export const seventeenthBRegarding = {
   seventeenthBReader(reading,children,{heading,notice,source,button,element}) {
     if (reading.kind !== reader) return false
     const control = (verb,title,attrs) => button("seventeenth-b-"+verb,title,attrs)
+    if (this.reciprocal && this.frozenTurn) {
+      this.readFrozenTurn(children,{heading,notice,source,button,element},counterparts(this.role,this.reciprocal.registration))
+      return true
+    }
     if (this.reciprocalNotice) notice("The exact signed Regarding address is unavailable or does not match its constituent source.")
     if (this.reciprocal) {
       const {baseline,active,subjects} = this.reciprocalModels()
@@ -537,6 +551,8 @@ export const seventeenthBRegarding = {
       if (subject.returnBearing)
         this.readReturnBearing(subject.returnBearing,returnAxis,children,{notice,source,button,element})
       if (subject.course) this.readPassage(subject.course,passageStep,children,{notice,source,button,element})
+      if (subject.id === "material-throughing")
+        children.push(control("frozen-open","Regard the frozen TURN",{id:"seventeenth-d-open","data-focus":"seventeenth-d-rest"}))
       if (subject.holding?.originalBearing) {
         const {rooming,pocketing,anchor,bearing} = subject.holding.originalBearing
         notice(`Held FROM ${rooming} TOWARD ${pocketing} · signed anchor ${tuple(anchor)}${typeof bearing === "string" ? ` · ${bearing}` : ""}.`)

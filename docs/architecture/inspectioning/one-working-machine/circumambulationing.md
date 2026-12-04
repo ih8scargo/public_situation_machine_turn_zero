@@ -160,3 +160,7 @@ Begin from exact Seventeenth B `5d34439084a15e2b5db13210a8967f3d01388377`, Draft
 ## December 3 · Seventeenth B conjoint AT REST and reciprocal Regarding
 
 Begin from exact `d97abd638e9f83c5d45fe5e491b0fd50e2e7fcba`, the separate Seventeenth Draft #14 and its 64 protected gates. Retain the reliable geometry, native refuses and authorized custody. The [before-and-after return](../../constitutional-invariants/round-seventeen-b.md) records the corrected HIP proxy, native and projected planes, two independently registered Standings and their ordinary connected inspection. Preserve the [measured limits and newly discovered correspondences](seventeenth-b-discoveries.md) through further Engineering.
+
+## December 3 · Seventeenth D frozen poses and HERE lip
+
+Exact Seventeenth C e8d121315138be09cc35c2a4fa30f787cc5b95fc, Draft #16, governs the bounded turn reconstruction. The Human appoints the lip as the folded HERE Square and the Stage Apron as PASSAGING WAY. The earlier live entrances and the atomic material authority remain in their own custody. The [before-and-after report](../../constitutional-invariants/round-seventeen-d.md) retains the eight sheets and companion evidence, signed frozen ledger, measured refusals and scope of the optional paired readback.

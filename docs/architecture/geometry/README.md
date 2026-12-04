@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Seventeenth D](../constitutional-invariants/round-seventeen-d.md) compares developed half intervals, the retained HERE Square and its folded Projectioning, and the arc toward the Table-side COB.
+
 [Seventeenth C](../constitutional-invariants/round-seventeen-c.md) registers the intentional Reliable Points displacement, differentiated framing, three Squares, finite quarter-turn comparisons and particular material limits.
 
 [Tenth conjoint geometry](../constitutional-invariants/round-ten.md) registers the receiving platform as a Little ROUNDING Footing, preserves the signed Ninth trial as a comparison and brings the CUBICAL HALVES and World section into the ordinary Phoenix Machine. [Open geometrical scopes](../constitutional-invariants/round-ten-gallery.md)

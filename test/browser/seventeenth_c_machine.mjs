@@ -5,7 +5,10 @@ const route=new URL(process.env.SEVENTEENTH_C_MACHINE_URL || "http://127.0.0.1:4
 const build=process.env.SEVENTEENTH_C_EXPECT_BUILD ?? "";
 assert.equal(route.hostname,"127.0.0.1");
 assert.equal(route.pathname,"/machine");
-assert.equal(route.port,"4330","Use the separate Seventeenth C witness");
+const successorPort=process.env.SEVENTEENTH_C_SUCCESSOR_PORT;
+assert.notEqual(route.port,"4310");
+assert.notEqual(route.port,"4329");
+assert.equal(route.port,successorPort || "4330","Use the separate candidate witness");
 assert.match(build,process.env.SEVENTEENTH_C_ALLOW_DEVELOPING==="1" ? /^seventeenth-c-developing$/ : /^[a-f0-9]{40}$/);
 const browser=await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,
   args:process.env.SEVENTEENTH_C_CHROMIUM_NO_SANDBOX==="1" ? ["--no-sandbox"] : []});

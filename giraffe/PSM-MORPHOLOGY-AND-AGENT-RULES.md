@@ -1,5 +1,7 @@
 # THE REGISTER OF PROTECTED MORPHOLOGIES
 
+**THE LIP IS THE HERE SQUARE.** The folded Projectioning retains the reliable FOUR-by-FOUR HERE Square identity. **STAGE APRON** affords the **PASSAGING WAY TOWARD the LONGHOUSE Gallery FROM HERE**. The **UNDERSTAGE PROJECTIONING COMPOSEMENTING RESOURCE ROOM** stands DOWN UNDER the SEAM. [Seventeenth D Particular Addendum record](../docs/architecture/constitutional-invariants/round-seventeen-d.md#the-here-square-arc-and-upstanding-cob)
+
 M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
 
 ## Settled / high-confidence current forms
