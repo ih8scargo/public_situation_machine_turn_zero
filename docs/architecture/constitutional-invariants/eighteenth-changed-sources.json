@@ -39,6 +39,7 @@
     "A\tscripts/eighteenth-opening-private.exs",
     "A\tscripts/eighteenth-private-witness.exs",
     "A\tscripts/eighteenth-responsive-private.exs",
+    "A\tscripts/standing-appliance.exs",
     "A\ttest/browser/eighteenth_arrival.mjs",
     "A\ttest/browser/eighteenth_civic.mjs",
     "A\ttest/browser/eighteenth_machine.mjs",
@@ -60,11 +61,13 @@
     "M\tdocs/architecture/inspectioning/one-working-machine/README.md",
     "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
     "M\tdocs/architecture/inspectioning/one-working-machine/verification.md",
+    "M\tdocs/development.md",
     "M\tlib/public_situation_machine_turn_zero_web/controllers/private_machine.ex",
     "M\tlib/public_situation_machine_turn_zero_web/endpoint.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
     "M\tlib/public_situation_machine_turn_zero_web/router.ex",
-    "M\tmix.exs"
+    "M\tmix.exs",
+    "M\tscripts/psm-machine"
   ]
 }
