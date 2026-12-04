@@ -1,0 +1,24 @@
+{
+  "inheritedCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3",
+  "humanAppointmentingSHA256": "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3",
+  "sourceSHA256": {
+    "docs/architecture/inspectioning/one-working-machine/composition.json": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9",
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+    "docs/architecture/inspectioning/one-working-machine/motor-witness.json": "46d5609a069030a25e729d3e0c0ea9e2549346fe44b67ec48cc954a4a007b4a6",
+    "docs/architecture/inspectioning/machine-atlas/third/joints-witness.json": "2e59f95a3e14e5d41a6437b3e285215db905781ecfce00f0bfa36f4c7301866e"
+  },
+  "scope": "Human §§IV–XVI, XVIII–XXII and XXIV–XXV. Exact historical C-H-A-I-R coordinates. Selected region, hold either reference, confirmed prospective material and later distinct qualified PRETEND RE-STEP.",
+  "authority": {
+    "thing": "chair",
+    "pathSource": "composition.json#/things/id=chair",
+    "room": "rooming:pretend/01",
+    "pocket": "rooming:pretend/01/pocketing/01",
+    "outer": {"id":"constitutional:HERE","width":4,"signedBounds":[-2,2]},
+    "inner": {"id":"eighth:TWO-projectioning-cross","width":2,"signedBounds":[-1,1]},
+    "centeredMargin":1,
+    "nativePanMargin":-0.15,
+    "readingFromFive": "YT TOWARD XT",
+    "sliceCount":4,
+    "coincidentTarget": "chair/selection"
+  }
+}

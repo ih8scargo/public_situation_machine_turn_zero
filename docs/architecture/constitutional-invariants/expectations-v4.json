@@ -1,0 +1,74 @@
+{
+  "revision": "originating-relationings/4",
+  "predecessor": "originating-relationings/3",
+  "checkpoint": "885e34efa6288e259414961ed10263298ea3e01a",
+  "appointment": "a592591615b672ec55d3053b65bdf1973102c33e3f86b4f984063d88fe3c7c32",
+  "newRecords": [
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "seam": {
+    "id": "AI:seam",
+    "endpoints": [
+      [
+        1,
+        2.4,
+        -1
+      ],
+      [
+        5,
+        2.4,
+        -1
+      ]
+    ],
+    "eye": [
+      3,
+      2.4,
+      -1
+    ],
+    "issuance": [
+      3,
+      2.4,
+      -1
+    ],
+    "span": 4,
+    "fixedTableEye": [
+      6,
+      6,
+      -2
+    ],
+    "separateTableIssuance": [
+      6,
+      3,
+      -2
+    ],
+    "resolvedCursorTransform": null
+  },
+  "apron": {
+    "id": "apron",
+    "support": "AI:seam",
+    "aperture": "stage:ribbon-opening",
+    "mount": null
+  },
+  "ordinary": {
+    "phases": [
+      "closed",
+      "exterior",
+      "theatre-puffed",
+      "interior",
+      "door-puffed",
+      "grounded",
+      "pocket-poofed",
+      "table"
+    ],
+    "cob": "AI:cob",
+    "actualAcquisitionDelta": 0,
+    "editOffice": "Needle and Time on first accepted nonblank edit"
+  },
+  "withdrawal": {
+    "presentation": "retains exact held TERM and material",
+    "reset": "prospective WEDGING only, unresolved held disposal",
+    "qualifiedStep": "securing and retained predecessor"
+  }
+}
