@@ -4,6 +4,7 @@ import {address, coordinate, registry} from "./sources.js"
 import {comparisonLabels, comparisonReadback, comparisonRecords, navAt} from "./commissioning_90544.js"
 import {arrivingCourse, coursePose, flatMonitor} from "./arriving.js"
 import {drawBunting} from "./bunting.js"
+import {lanterningAppointment} from "./lanterning.js"
 import {keyboardNear, keyboardTurn, lockSelection, pick, railChord, railPurchase, screenRay, surfaceHits, sweepRegarding, wheelGain} from "./inspection.js"
 
 // A single grab is a trial quarter-turn. Further turns start at the last admitted view.
@@ -78,6 +79,9 @@ export const DioramaAtRest = {
   mounted() {
     this.workshop = mount(this.el, (request, reply) => this.pushEvent("storybooking", request, reply))
   },
+  updated() {
+    this.workshop?.refreshFieldside()
+  },
   reconnected() {
     this.workshop?.sync()
   },
@@ -119,10 +123,12 @@ function mount(host, sendStory) {
   const aperture = signedAperture(world, flat)
   const stations = apertureCourse(world)
   const framing = framingWitness(world, comparisons)
+  const lanterning = JSON.parse(host.dataset.lanterning)
   let station = 0, crossing = -1, crossingSide = "front", table = null, framingOpen = false
-  let operation = null, entrance = null, lanterns = 1, assistance = false
-  const presentation = () => ({station, crossing, crossingSide, table, framingOpen, entrance, lanterns, assistance})
-  const restorePresentation = saved => { ({station, crossing, crossingSide, table, framingOpen, entrance, lanterns, assistance} = saved) }
+  let operation = null, entrance = null, assistance = false
+  let lanterns = lanterningAppointment(lanterning, lanterning.inaugural)
+  const presentation = () => ({station, crossing, crossingSide, table, framingOpen, entrance, assistance})
+  const restorePresentation = saved => { ({station, crossing, crossingSide, table, framingOpen, entrance, assistance} = saved) }
   const human = world.fixed.zero_one.at(-1)
   const flatImage = document.createElement("canvas")
   Object.assign(flatImage.style, {width: "384px", height: "384px", position: "fixed", left: "-9999px", pointerEvents: "none"})
@@ -293,13 +299,10 @@ function mount(host, sendStory) {
       return sourceStation(0)
     }
     if (action === "lanterns") {
-      lanterns = lanterns % 3 + 1
-      const selected = state.view.selected ?? stations[station]
-      operation = {command: "Lanterning appointment", source: selected.id,
-        regarded: selected.point, count: lanterns, acquiredFootings: framing.acquiredFootings,
-        authority: "Regarding only"}
-      state = {...state, view: {...state.view, presentation: presentation()}}
-      return update()
+      const controls = el("lanterning-appointments")
+      controls.hidden = !controls.hidden
+      el("lanterns").setAttribute("aria-expanded", String(!controls.hidden))
+      return
     }
     if (action === "assistance" && table) {
       assistance = !assistance
@@ -933,7 +936,10 @@ function mount(host, sendStory) {
       el("assistance-preview").hidden = !table
       el("puff").hidden = entrance === null
       el("puff").textContent = ["First PUFFING", "Second PUFFING", "Read opposed depth", "POOFING FROM WITHIN"][entrance] ?? ""
-      el("lanterns").textContent = "Lanterning · " + ["ONE", "TWO", "THREE"][lanterns - 1]
+      el("lanterns").textContent = "Lanterning · " + lanterns.label
+      el("footholding").textContent = [lanterns.inscription, lanterns.shoe].filter(Boolean).join(" ")
+      for (const button of all("[data-lantern-count]"))
+        button.setAttribute("aria-pressed", String(Number(button.dataset.lanternCount) === lanterns.count))
       const entranceText = [
         "Situationing Dollhouse Theatre · Toy Box approach",
         "THIS ONE SOME SUCH QUIET ALCOVE · first screen",
@@ -949,7 +955,9 @@ function mount(host, sendStory) {
         qualification: "View office · constitutional Card and independent FOUR/SIX transform withheld",
         bounds: {SIX: world.six.bounds, FOUR: "YELLOW · no mounted chart transform"},
         aperture, operation, sector: sectorRecord, table, framing: framingOpen ? framing : null,
-        lanterning: {count: lanterns, source: v.selected?.id, Footings: framing.acquiredFootings},
+        lanterning: {count: lanterns.count, source: v.selected?.id, Footings: framing.acquiredFootings,
+          appointment: lanterning.id, inscription: lanterns.inscription, shoe: lanterns.shoe ?? null,
+          footingLights: lanterning.footingLights},
         entrance: entrance === null ? null : {step: entrance, office: entranceText,
           scope: "Digital approach · Alcove mount and embodied optics YELLOW",
           signedDepth: entrance === 3 ? aperture.signedDepth : null},
@@ -1253,6 +1261,12 @@ function mount(host, sendStory) {
     const data = button.dataset, v = state.view
     if (!engineering && button.closest("#diorama-views, #diorama-ball, #diorama-90544, #diorama-trace, #diorama-source-addresses, #diorama-cab-tools")) return
     if (!engineering && !v.chartPurchase) {
+      if (data.lanternCount && !v.arriving) {
+        const next = lanterningAppointment(lanterning, Number(data.lanternCount))
+        if (!next) return
+        lanterns = next
+        return update()
+      }
       if (data.aperture && !v.arriving) return apertureAction(data.aperture)
       if (data.tableHeight && table && !v.arriving) return showTable(Number(data.tableHeight))
     }
@@ -1677,6 +1691,10 @@ function mount(host, sendStory) {
   update()
 
   return {
+    refreshFieldside() {
+      // LiveView patches can remove client-only data attributes from the ignored root.
+      if (!host.hasAttribute("data-fieldside")) fieldside()
+    },
     sync() {
       storyPending = false
       requestStory("sync")

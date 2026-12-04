@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+<title id="title">Plate C · The three Squares and transverse Barring</title>
+<desc id="desc">Preserved four-by-four framing squares and a separate two-by-two Cross have different signed bases and localities.</desc>
+<style>
+text{font-family:Inter,system-ui,sans-serif;fill:#162e3c}.headline{font-size:28px;font-weight:650}.kicker{font-size:12px;letter-spacing:1px;fill:#cbe1e2}.subtitle{font-size:12px;fill:#dbe9ee}.panel-title{font-size:15px;font-weight:650}.copy{font-size:11.4px}.mark{font-size:10px;font-weight:650;paint-order:stroke;stroke:#f6faf8;stroke-width:3}.panel{fill:#fff;stroke:#cbd8da}.field{fill:#f4f8f6}.plots polyline{fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.foot{font:10.5px ui-monospace,monospace;fill:#4f6774}
+</style>
+<path fill="#e7eeed" d="M0 0h1100v760H0z" />
+<path fill="#173747" d="M0 0h1100v109H0z" />
+<text class="kicker" x="29" y="28">PUBLIC-SITUATION-MACHINE- · SEVENTEENTH C · PLATE C</text>
+<text class="headline" x="29" y="63" style="fill:white">The three Squares and transverse Barring</text>
+<text class="subtitle" x="29" y="90">Preserved four-by-four framing squares and a separate two-by-two Cross have different signed bases and localities.</text>
+<g transform="translate(29,126)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">Originating FOUR HERE</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="215.939186,226 385.49188,226 302.53543,99.71683 132.982736,99.71683 215.939186,226" stroke="#225770" /><polyline points="175.091285,48 344.643979,48 295.060814,170.050869 125.50812,170.050869 175.091285,48" stroke="#bd5a35" /></g>
+<text class="mark" x="265.237308" y="157.858415">HERE</text>
+<text class="mark" x="241.076049" y="104.025435">TOWARD</text>
+<text class="copy" x="19" y="253">Seated HERE and complementary TOWARD keep ordered corners.</text>
+<text class="copy" x="19" y="269">The reliable Groundward plane retains its own standing.</text>
+</g>
+<g transform="translate(560,126)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">FOUR TOWARD and transverse TWO CROSS</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="306.250009,197.151948 306.250009,197.151948 169.426276,115.372246 169.426276,115.372246 306.250009,197.151948" stroke="#225770" /><polyline points="238.877764,48 238.877764,48 157.098061,184.823733 157.098061,184.823733 238.877764,48" stroke="#225770" /><polyline points="194.501017,226 194.501017,226 353.901939,226 353.901939,226 194.501017,226" stroke="#225770" /><polyline points="194.501017,170.209678 194.501017,170.209678 194.501017,90.509217 194.501017,90.509217 194.501017,170.209678" stroke="#225770" /><polyline points="194.501017,65.802074 194.501017,65.802074 274.201478,65.802074 274.201478,65.802074 194.501017,65.802074" stroke="#225770" /><polyline points="237.838143,156.262097 197.987913,116.411867" stroke="#225770" /></g>
+
+<text class="copy" x="19" y="253">XT TOWARD YT frames. YT TOWARD YT transverse CROSS.</text>
+<text class="copy" x="19" y="269">Native TWO and Table-side ONE UP are distinct chart placements.</text>
+</g>
+<g transform="translate(29,431)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">Two XT TOWARD XT bars</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="88.456949,138.747734 249.786254,138.747734" stroke="#225770" /><polyline points="341.878399,48 476.319486,48" stroke="#225770" /><polyline points="34.680514,138.747734 303.562689,138.747734" stroke="#225770" /><polyline points="237.552115,226 284.606495,226" stroke="#225770" /><polyline points="169.121601,138.747734 409.098943,48" stroke="#225770" /></g>
+
+<text class="copy" x="19" y="253">Native finite span 2.4. Table-side span 2.</text>
+<text class="copy" x="19" y="269">Midpoints (3, 2.4, -1) → (6, 4.02, -2).</text>
+</g>
+<g transform="translate(560,431)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">Table-side ONE level and invariant Camera</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="318.323529,172.809412 360.205882,172.809412 360.205882,172.809412 318.323529,172.809412 318.323529,172.809412" stroke="#225770" /><polyline points="318.323529,130.927059 360.205882,130.927059 360.205882,130.927059 318.323529,130.927059 318.323529,130.927059" stroke="#225770" /><polyline points="318.323529,172.809412 318.323529,130.927059" stroke="#225770" /><polyline points="360.205882,172.809412 360.205882,130.927059" stroke="#225770" /><polyline points="360.205882,172.809412 360.205882,130.927059" stroke="#225770" /><polyline points="318.323529,172.809412 318.323529,130.927059" stroke="#225770" /><polyline points="318.323529,130.927059 360.205882,130.927059 360.205882,130.927059 318.323529,130.927059 318.323529,130.927059" stroke="#225770" /><polyline points="339.264706,172.809412 339.264706,130.927059" stroke="#225770" /><polyline points="339.264706,130.927059 339.264706,127.576471" stroke="#225770" /><polyline points="163.358824,198.776471 263.876471,198.776471" stroke="#bd5a35" /><polyline points="297.382353,130.927059 381.147059,130.927059" stroke="#bd5a35" /><polyline points="129.852941,198.776471 297.382353,198.776471" stroke="#bd5a35" /><polyline points="198.958824,226 228.276471,226" stroke="#bd5a35" /><polyline points="213.617647,198.776471 339.264706,130.927059" stroke="#bd5a35" /><polyline points="339.264706,48 339.264706,173.647059" stroke="#40857e" /></g>
+
+<text class="copy" x="19" y="253">The nominal monitor plane keeps its differentiated office.</text>
+<text class="copy" x="19" y="269">The measured signed offsets survive the comparison.</text>
+</g>
+<text class="foot" x="29" y="745">Exact Seventeenth B source 5d34439084a15e2b5db13210a8967f3d01388377 · Signed Seventeenth C comparison</text>
+</svg>

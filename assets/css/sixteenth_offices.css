@@ -1,0 +1,80 @@
+.sixteenth-office-geometry {
+  pointer-events: none;
+}
+
+.sixteenth-stand-pick {
+  color: #f8d788;
+  cursor: pointer;
+  pointer-events: auto;
+  outline: none;
+}
+
+.sixteenth-stand-hit {
+  fill: transparent;
+}
+
+.sixteenth-stand-dot {
+  fill: #071c2e;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.sixteenth-stand-pick:is(:hover, :focus-visible) .sixteenth-stand-dot {
+  fill: currentColor;
+}
+
+.sixteenth-exterior-inner,
+.sixteenth-exterior-outer,
+.sixteenth-exterior-string,
+.sixteenth-frozen,
+.sixteenth-constituent {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sixteenth-exterior-string,
+.sixteenth-frozen {
+  stroke: #c6d7ed;
+  stroke-dasharray: 4 5;
+}
+
+.sixteenth-exterior-inner {
+  stroke: #86dfce;
+}
+
+.sixteenth-exterior-outer,
+.sixteenth-exterior-origin {
+  stroke: #f8d788;
+}
+
+.sixteenth-constituent {
+  stroke: #fff7db;
+}
+
+.sixteenth-stand-inscription {
+  fill: #fff7db;
+  stroke: #092235;
+  paint-order: stroke fill;
+  stroke-width: 3;
+  text-anchor: middle;
+  font-size: 18px;
+}
+
+.sixteenth-card-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-block: .6rem;
+}
+
+.sixteenth-office-account-list {
+  list-style: none;
+  padding: 0;
+}
+
+.sixteenth-office-account-list > li {
+  padding-block: .75rem;
+  border-block-end: 1px solid #a6bad35c;
+}

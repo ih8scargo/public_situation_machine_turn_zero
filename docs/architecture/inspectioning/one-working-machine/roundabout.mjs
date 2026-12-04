@@ -4,7 +4,7 @@ const original=Object.freeze({yaw:-34,pitch:-18,zoom:1,distance:20,x:0,y:0,cente
 const wrap=a=>((a+180)%360+360)%360-180;
 const clamp=(value,lo,hi)=>Math.min(hi,Math.max(lo,value));
 
-export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
+export function makeRoundabout(svg, defaultCenter, refresh, prefix, {width=780,height=520} = {}) {
   let state={...original};
   const pointers=new Map();
   const btn=id=>document.getElementById(prefix+"-"+id);
@@ -51,7 +51,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
       if (before>5 && after>5) approach(before/after);
     } else if (pointers.size===1) {
       if (last.pan) {
-        const ratio=780/svg.getBoundingClientRect().width;
+        const ratio=width/svg.getBoundingClientRect().width;
         change(dx*ratio,dy*ratio,true);
       } else change(dx,dy,false);
     }
@@ -111,7 +111,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
       const d=state.distance-z;
       if (vol && d<near-1e-8) return null;
       const gain=scale*state.zoom*(vol ? original.distance/d : 1);
-      return [390+state.x+x*gain,260+state.y-y*gain];
+      return [width/2+state.x+x*gain,height/2+state.y-y*gain];
     };
     project.clip=(a,b)=>{
       if (!vol) return [a,b];
@@ -123,7 +123,7 @@ export function makeRoundabout(svg, defaultCenter, refresh, prefix) {
     };
     return project;
   }
-  return {reset,focus,align,projection};
+  return {reset,focus,align,projection,offset:()=>({...state}),restore(offset){state={...offset};notify();}};
 }
 
 export function cameraControls(prefix) {

@@ -1,0 +1,50 @@
+{
+  "revision": "originating-relationings/11",
+  "inheritedTenthCandidate": "fcbdeb70a81486c3ab4114d2e4eb767c571323a4",
+  "appointment": "../constitutional-operationings/round-eleven-appointmenting.txt",
+  "addendum": "../constitutional-operationings/round-eleven-addendum-one.txt",
+  "protectionRegister": "eleventh-protection-register.json",
+  "records": 145,
+  "applianceReferences": [
+    "APL-09",
+    "APL-10",
+    "APL-11",
+    "APL-12",
+    "APL-13",
+    "APL-14",
+    "APL-15",
+    "APL-16",
+    "APL-17",
+    "APL-18",
+    "APL-19"
+  ],
+  "mandatoryWitnesses": [
+    "eleventh-source-protection",
+    "eleventh-actual-appliance-conformity",
+    "eleventh-roundabout-history",
+    "eleventh-inaugural-morphology"
+  ],
+  "authorizedAdditionalPaths": [
+    "assets/css/appliance_fashion.css",
+    "assets/css/eleventh_gallery.css",
+    "assets/js/workshop/appliance_fashion.js",
+    "docs/architecture/inspectioning/one-working-machine/inhabiting-stage.mjs",
+    "docs/architecture/inspectioning/one-working-machine/viewer-requirements.md",
+    "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md",
+    "lib/public_situation_machine_turn_zero/application.ex",
+    "lib/public_situation_machine_turn_zero/architecture/historical_gallery.ex",
+    "lib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+    "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex",
+    "lib/public_situation_machine_turn_zero_web/components/roundabout_gallery.ex",
+    "lib/public_situation_machine_turn_zero_web/controllers/historical_gallery.ex",
+    "priv/gallery/eleventh-historical-workshop.json",
+    "priv/gallery/eleventh-roundabout.json",
+    "scripts/build-eleventh-gallery.py",
+    "scripts/serve-eleventh-historical.py",
+    "test/browser/eleventh_appliance.mjs",
+    "test/browser/eleventh_gallery.mjs",
+    "test/browser/eleventh_morphology.mjs",
+    "test/js/inhabiting_stage_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/morphological_inspectioning_test.exs"
+  ]
+}

@@ -1,5 +1,11 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Seventeenth D](../constitutional-invariants/round-seventeen-d.md) compares developed half intervals, the retained HERE Square and its folded Projectioning, and the arc toward the Table-side COB.
+
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) registers the intentional Reliable Points displacement, differentiated framing, three Squares, finite quarter-turn comparisons and particular material limits.
+
+[Tenth conjoint geometry](../constitutional-invariants/round-ten.md) registers the receiving platform as a Little ROUNDING Footing, preserves the signed Ninth trial as a comparison and brings the CUBICAL HALVES and World section into the ordinary Phoenix Machine. [Open geometrical scopes](../constitutional-invariants/round-ten-gallery.md)
+
 Maintained current architectural locality for the PUBLIC-SITUATION-MACHINE-. Principal operator and architectural author: **Richard Songbird**. Geometry contract: **`geometry-table-2026-11-16.v11`**, retaining the 13 November source commissions and addenda and incorporating the 14 November JANUSITE and 15 November inscribed CUBICAL / Projectioning Crossing commissions. Engineering implementation evidence is recorded separately; this is not a declaration of completed constitutional operation.
 
 **STANDING AHEAD OF OPERATIONING. BODY AHEAD OF THEORY.**
@@ -158,3 +164,15 @@ The [authoritative Registrationing and directed attachments](../inspectioning/on
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective round · ordinary Stage, HERE and conjoint SEAM reconciliation](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+[Fifth assembly · A/B, coiling, Cloth and finite SEAM](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning). The appointed local quarter-circle and historical helix retain separate metrics.
+
+[Sixth signed geometry and occupied comparisons](../constitutional-invariants/round-six-geometry.md) · [Current Sixth Constitutional Operationings](../constitutional-operationings/sixth-constitutional-succession.md)
+
+[Seventh signed embodiment, Collar, aperture-relative illumination and HERE reach](../constitutional-invariants/round-seven-embodiment.md) · [Seventh maintained Operationings](../constitutional-operationings/seventh-constitutional-succession.md)
+
+[Eighth signed frame, source, Floor, WEDGING and Projectioning correspondence](../constitutional-invariants/round-eight-geometry.md)
+
+[Ninth signed Table, platform, Tube, Gauge and Camera correspondence](../constitutional-invariants/round-nine-geometry.md)

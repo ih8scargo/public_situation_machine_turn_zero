@@ -1,5 +1,29 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Seventeenth D Inspectioning](../../constitutional-invariants/round-seventeen-d.md) furnishes the signed before/after pose ledger and optional matched readback. [Revised YELLOW joints](seventeenth-d-joints.md)
+
+[Seventeenth C Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen-c.md) carries signed framing, material passage and corrected Gallery Navigationing into the existing reciprocal Views. [Revised joint register](seventeenth-c-discoveries.md)
+
+[Seventeenth B Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen-b.md) carries the common AT REST survey into the actual reciprocal ordinary Views. [Discovering-Menting and YELLOW joints](seventeenth-b-discoveries.md) · [Conjoint support](seventeenth-b-support.md)
+
+[Seventeenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-seventeen.md) carries signed WEDGING, pinned Wall and material Holding into the continuing aperture. [Purchase plates](seventeenth-purchase.md) · [Succession plates](seventeenth-succession.md) · [Exterior Gathering](seventeenth-exterior-gathering.svg) · [YELLOW joints](seventeenth-joints.md)
+
+[Sixteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-sixteen.md) carries the registered Approach and signed walking comparisons into one ordinary aperture. [Origin and body](sixteenth-origin-body.svg) · [Walking and incidence](sixteenth-walking-incidence.svg) · [Exterior Stands and cards](sixteenth-offices.md)
+
+[Fifteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-fifteen.md) furnishes the continuing RE-STEP Contraption, invariant Camera and source-bound Toy Box. [Signed Camera plate](fifteenth-contraption.svg) · [Toy Box and Theatre](fifteenth-toy-box.md) · [Fifteenth protection](../../constitutional-invariants/fifteenth-protection-register.json)
+
+[Fourteenth Constitutional COMPOSEMENTING](../../constitutional-invariants/round-fourteen.md) follows the composed private Machine AT REST, canonical postures, source-directed Rail, signed A/B and independent refusals. [Fourteenth protection](../../constitutional-invariants/fourteenth-protection-register.json) · [Composed signed geometry](fourteenth-geometry.md) · [THIS ONE OSCILLATIONING AIRINESS GAUGE](fourteenth-gauge.md) · [Gauge plate](fourteenth-gauge.svg)
+
+[Show us what the WEDGING affords](second-appliance-aligning/README.md) opens the Second Constitutional Appliance Aligning-Menting, its fourteen geometrical plates and directed constituent account. Engineering STOP remains standing.
+
+[Thirteenth Human Using](../../constitutional-invariants/round-thirteen-verification.md) follows the actual Fountain through LOCKINGS, Harbor and continuing Holdings alongside the same COB and signed Table. [Constitutional and geometrical return](../../constitutional-invariants/round-thirteen.md)
+
+[Twelfth Human Using from the standing Machine](../../constitutional-invariants/round-twelve-verification.md) follows the signed A-to-B passage, two Strings and coil in the principal square. [Constitutional and geometrical return](../../constitutional-invariants/round-twelve.md)
+
+[Eleventh Human Using from the standing Machine](../../constitutional-invariants/round-eleven-verification.md) reads this Atlas through the dominant upper aperture, continuing NINTH, signed SEAM and COB-mediated Presentationings. [Current proof and open inquiries](../../constitutional-invariants/round-eleven.md)
+
+[Come aboard one private Phoenix Machine](http://127.0.0.1:4310/machine) at the appointed workstation. Its AT REST Storybooking and Gallery consume the standing Atlas. [Tenth Circumambulationing and custody](../../constitutional-invariants/round-ten.md) · [Human Using](../../constitutional-invariants/round-ten-verification.md)
+
 **PUBLIC-SITUATION-MACHINE- · Engineering CO-Captain Bill Ten · 30 November 2026**
 
 **The standing Machine Atlas FOR Human Regarding. Gobbs constructioning remains HELD.**
@@ -135,3 +159,15 @@ Before authorization, Regard the reference and exact Return, decide which signed
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../../constitutional-invariants/round-three.md)
+
+[Fourth corrective ordinary Human Using](../../constitutional-invariants/round-four.md#ordinary-human-using)
+
+[Fifth ordinary two-TERM continuity and PRETEND assembly](../../constitutional-invariants/round-five.md)
+
+[Sixth pre-Round baseline, continuing ordinary Using and bounded Return](../../constitutional-invariants/round-six.md)
+
+[Seventh pre-Round baseline, ordinary COB and reciprocal Glass](../../constitutional-invariants/round-seven.md)
+
+[Eighth pre-Round source, ordinary Fieldside encounter and independently protected Glass](../../constitutional-invariants/round-eight.md)
+
+[Ninth pre-Round custody, signed conjoint Table and actual FT/TF](../../constitutional-invariants/round-nine.md)
