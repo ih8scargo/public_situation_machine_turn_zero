@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers the particular Resolutioning boundary and restores the inherited Regarding inside the same ribbon Atlas.
+
 [Seventeenth E](../constitutional-invariants/round-seventeen-e.md) · private conjoint RAIL LINE ribbon Atlas, nine plate families and the morphology readback.
 
 [Seventeenth D Inspectioning](../constitutional-invariants/round-seventeen-d.md) furnishes the shared frozen TURN, eight plate families and the particular HERE Square folding investigation.

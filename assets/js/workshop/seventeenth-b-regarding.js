@@ -320,8 +320,10 @@ export const seventeenthBRegarding = {
       saveProfile(Object.fromEntries(Object.entries(saved).slice(-64)))
       return true
     }
-    if (verb === "seventeenth-b-view" && views.includes(action.view))
+    if (verb === "seventeenth-b-view" && views.includes(action.view)) {
       this.reciprocal.view = action.view
+      this.chooseParticularFlat(action.view)
+    }
     if (verb === "seventeenth-b-comparison")
       this.reciprocal.comparison = !this.reciprocal.comparison
     if (verb === "seventeenth-b-detail")
@@ -346,8 +348,12 @@ export const seventeenthBRegarding = {
   },
 
   drawSeventeenthB(canvas) {
-    if (!this.isSeventeenthBVisible() || !this.reciprocal) return
+    if (!this.isSeventeenthBVisible() || !this.reciprocal) {
+      this.hideParticularViewer()
+      return
+    }
     if (this.ribbonAtlas) return this.drawRibbonAtlas(canvas,{graphic,line,ellipseProjection})
+    this.hideParticularViewer()
     if (this.frozenTurn) return this.drawFrozenTurn(canvas,{graphic,line,ellipseProjection})
     const {baseline,active,subjects} = this.reciprocalModels()
     const {view,comparison,detail,registration,returnAxis,passageStep} = this.reciprocal

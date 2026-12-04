@@ -168,3 +168,7 @@ Exact Seventeenth C e8d121315138be09cc35c2a4fa30f787cc5b95fc, Draft #16, governs
 ## December 3 · Seventeenth E RAIL LINE
 
 Begin from D at 2916b5d2aeb5fe956376867b9f5e847ea8648a12, with the exact separate C, B and Seventeenth Published antecedents. The E commissioning and Particular Addendum One appoint the private finite ribbon workshop and pre-commissioning morphology protection. The [E return](../../constitutional-invariants/round-seventeen-e.md) retains signed plates, actual private Regarding readiness, revised YELLOW joints and the independent continuing verification. Earlier accepted witnesses and separate authorities remain in their source custody.
+
+## December 3 · Seventeenth F Registrationing and Regarding
+
+F begins with exact E `803e91d461aaf0455c64cd14881d4269dac548d8`. The December 3 commissioning and its Particular Addendum One authorize the particular finite geometries and the inherited Regarding within the existing ribbon Atlas. Restore approach, magnification, ROUNDABOUT, labels and adjacent controls through the retained instrument. The [F return](../../constitutional-invariants/round-seventeen-f.md) carries the governing signed source, distinct approvals, physical limits, actual inspection route and Engineering verification. Standing installation remains HELD.

@@ -8,6 +8,7 @@ prefix =
   case System.get_env("SEVENTEENTH_CAPTURE_SCOPE", "d") do
     "d" -> "psm_seventeenth_d_candidate_"
     "e" -> "psm_seventeenth_e_candidate_"
+    "f" -> "psm_seventeenth_f_candidate_"
   end
 
 unless Mix.env() == :dev and database == System.fetch_env!("PSM_DEV_DATABASE") and

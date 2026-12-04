@@ -4,7 +4,7 @@ const {chromium}=await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const route=new URL(process.env.SEVENTEENTH_D_MACHINE_URL || "http://127.0.0.1:4332/machine");
 const candidate=process.env.SEVENTEENTH_D_EXPECT_BUILD || "";
 assert.equal(route.hostname,"127.0.0.1");
-assert.equal(route.port,process.env.SEVENTEENTH_D_SUCCESSOR_PORT==="4334" ? "4334" : "4332");
+assert.equal(route.port,["4334","4335"].includes(process.env.SEVENTEENTH_D_SUCCESSOR_PORT) ? process.env.SEVENTEENTH_D_SUCCESSOR_PORT : "4332");
 assert.equal(route.pathname,"/machine");
 assert.match(candidate,process.env.SEVENTEENTH_D_ALLOW_DEVELOPING==="1"
   ? /^seventeenth-d-developing$/ : /^[a-f0-9]{40}$/);

@@ -291,3 +291,7 @@ The recovered Back Plane is prospective STAGING UPON the Table. Appointed WEDGIN
 ## Seventeenth E · same finite ribbons in the two courses
 
 The [E common ledger](../inspectioning/one-working-machine/seventeenth-e-ledger.json) retains distinct equal and developed measures, the carried ZERO and historical stationary datums, and the distinct Pan and HIP axes. The [E YELLOW register](../inspectioning/one-working-machine/seventeenth-e-joints.md) carries the originals beside their comparative chart readings. Installed fitting and receipt stay in their inherited dispositions.
+
+## Seventeenth F signed candidate Registrationings
+
+The [F signed ledger](../inspectioning/one-working-machine/seventeenth-f-ledger.json) carries the separate native and transported Cup distance controls, finite Door/Bridge, HERE hinge and receiving tangent, and reciprocal registered section. The inherited D controls and E figures remain exact. The [four-office constitutional record](../constitutional-operationings/seventeenth-f-registrationings.json) names each remaining fitting and the scope available for Human approval.

@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Seventeenth F maintained Registrationing and succession](seventeenth-f-succession.md) keeps Human Appointmenting, constrained PRETEND evidence, bounded approvals and physical correspondence separately available.
+
 The [Fifteenth constitutional succession](../constitutional-invariants/round-fifteen.md) registers the TWO Projectioning CROSS, exercised CROSSING and appointed pedal contact furnishing the Groundward Valve closure. The [Toy Box and Rail](../inspectioning/one-working-machine/fifteenth-toy-box.md) carry those same offices through continuing PRETEND.
 
 The [Fourteenth constitutional succession](../constitutional-invariants/round-fourteen.md) registers the established appointment, signed consequences, measured candidate conformity, finite support and separate authority. [THIS ONE OSCILLATIONING AIRINESS GAUGE](../inspectioning/one-working-machine/fourteenth-gauge.md) carries the Human's corrected morphology and exact inherited office.

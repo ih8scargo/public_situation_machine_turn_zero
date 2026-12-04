@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 const {chromium}=await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const route=new URL(process.env.SEVENTEENTH_E_MACHINE_URL || "http://127.0.0.1:4334/machine");
 const build=process.env.SEVENTEENTH_E_EXPECT_BUILD || "";
-assert.equal(route.origin,"http://127.0.0.1:4334");
+assert.equal(route.origin,process.env.SEVENTEENTH_E_SUCCESSOR_PORT==="4335" ? "http://127.0.0.1:4335" : "http://127.0.0.1:4334");
 assert.equal(route.pathname,"/machine");
 assert.match(build,process.env.SEVENTEENTH_E_ALLOW_DEVELOPING==="1"?/^seventeenth-e-developing$/:/^[a-f0-9]{40}$/);
 const browser=await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,

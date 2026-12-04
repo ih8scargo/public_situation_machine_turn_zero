@@ -142,3 +142,39 @@
 .seventeenth-e-trace.bearing { stroke: #ffb9a8; stroke-dasharray: 5 5; }
 .seventeenth-e-pick { fill: none; stroke: transparent; stroke-width: 10; cursor: pointer; pointer-events: stroke; }
 .seventeenth-e-pick:hover, .seventeenth-e-pick:focus-visible { stroke: #ffeead; stroke-width: 3; }
+
+#fourteenth-opening[data-f-regarding] #fourteenth-aperture { touch-action: none; }
+#seventeenth-f-viewing { width: min(100% - .65rem, 47rem); margin: .15rem auto .35rem; color: #d5e9e2; }
+#seventeenth-f-viewing[hidden] { display: none; }
+#seventeenth-f-viewing :is(button, select) {
+  padding: .2rem .32rem; border: 1px solid #648681; border-radius: .25rem;
+  color: #e4f0dc; background: #173741; font: 600 .74rem/1.2 system-ui, sans-serif;
+}
+#seventeenth-f-viewing :is(button, select):focus-visible { outline: 2px solid #ffdb9c; outline-offset: 1px; }
+#seventeenth-f-near { display: flex; justify-content: center; gap: .25rem; }
+#seventeenth-f-near button { min-height: 44px; }
+#seventeenth-f-camera, #seventeenth-f-labels { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .21rem; margin-block: .23rem; }
+#seventeenth-f-camera :is(button,select), #seventeenth-f-labels button { min-height: 30px; }
+#seventeenth-f-labels button[aria-pressed="true"] { color: #ffdb9c; border-color: #ffdb9c; }
+#seventeenth-f-bearing, #seventeenth-f-what-for { display: block; font: .75rem/1.25 system-ui, sans-serif; text-align: center; }
+#seventeenth-f-what-for { min-height: 1em; overflow-wrap: anywhere; }
+#seventeenth-f-readback { margin-block: .5rem; padding-block: .35rem; border-block: 1px solid #537971; }
+#seventeenth-f-readback summary { cursor: pointer; color: #ffdb9c; }
+.seventeenth-f-trace { fill: none; stroke-width: 1.6; pointer-events: none; vector-effect: non-scaling-stroke; stroke: #ebbf9a; }
+.seventeenth-f-trace.hinge { stroke: #f1adab; }
+.seventeenth-f-trace.observation { stroke: #ead9ff; stroke-dasharray: 3 3; }
+.seventeenth-f-trace.bridge { stroke: #cbeab9; }
+.seventeenth-f-subject { cursor: pointer; }
+.seventeenth-f-mark { fill: #122c35; stroke: #e9dec3; stroke-width: 1.35; vector-effect: non-scaling-stroke; }
+.seventeenth-f-label { fill: #fff6d5; stroke: #132e35; stroke-width: 3px; paint-order: stroke; font: 650 17px/1.2 system-ui, sans-serif; }
+.seventeenth-f-leader { stroke: #eed5ab; stroke-width: 1px; }
+.seventeenth-f-subject[data-label-mode="OFF"] :is(.seventeenth-f-label,.seventeenth-f-leader),
+.seventeenth-f-subject[data-label-mode="HOVER"]:not(:hover,:focus-visible,[aria-pressed="true"]) :is(.seventeenth-f-label,.seventeenth-f-leader) { visibility: hidden; }
+.seventeenth-f-subject:is(:hover,:focus-visible,[aria-pressed="true"]) .seventeenth-f-mark { fill: #ffdb9c; stroke: #fff9df; }
+@media (max-width: 600px) {
+  .seventeenth-f-label { font-size: 22px; }
+}
+#seventeenth-e-aperture[data-isolated="true"] [data-ribbon-layer="context"] { visibility: hidden; }
+#seventeenth-e-aperture[data-surface="true"] [data-f-surface] { fill: #ead899; fill-opacity: .39; }
+.seventeenth-f-subject[data-label-mode="HOVER"][data-pinned="true"] :is(.seventeenth-f-label,.seventeenth-f-leader) { visibility: visible; }
+.seventeenth-f-subject[data-dismissed="true"]:not(:hover,:focus-visible) :is(.seventeenth-f-label,.seventeenth-f-leader) { visibility: hidden; }

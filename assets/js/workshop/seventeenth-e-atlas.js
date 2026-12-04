@@ -1,5 +1,6 @@
 import {boundedElection,cages,compareRail,defaultElection,foldedModes,railElection,scaleNames,workshop} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-e-rail.mjs"
 import {tableImage} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs"
+import {clipPaths,particularRegarding} from "./seventeenth-f-regarding.js"
 import {composePerspective,views} from "../../../docs/architecture/inspectioning/one-working-machine/seventeenth-b-perspectives.mjs"
 
 const subject="material-throughing"
@@ -73,6 +74,7 @@ function cagePlan(ribbon,scene,course=scene.state.course) {
 }
 
 export const ribbonRegarding = {
+  ...particularRegarding,
   closeRibbonPair() {
     this.ribbonChannel?.close()
     this.ribbonChannel=null
@@ -136,6 +138,7 @@ export const ribbonRegarding = {
     if (verb==="open") {
       this.ribbonAtlas={...defaultElection}
       this.ribbonRefusal=null
+      this.startParticularViewer()
       if (globalThis.crypto?.randomUUID) this.attachRibbonPair(crypto.randomUUID())
       return true
     }
@@ -166,13 +169,14 @@ export const ribbonRegarding = {
     const center=role==="ft"?workshop.origins.pittoning:workshop.world.surface
     const active=[...reading.selected,...reading.joins,...reading.seven,...reading.related,...reading.bow]
     const perspective=composePerspective({view:this.reciprocal.view,role,origin:center,registered:active})
-    const coordinates=ellipseProjection(perspective,context,false)
+    const coordinates=this.particularProjection(scene,ellipseProjection(perspective,context,false))
+    const clipped=(layer,paths,project,attributes)=>line(layer,clipPaths(paths,project),project,attributes)
     const group=graphic("g",{id:plotId,"clip-path":"url(#fourteenth-circle)",role:"group",
       "aria-label":"Registered Snail House context and particular ribbon in View "+(role==="ft"?"A":"B")})
     manifest(group,scene,this)
     group.append(graphic("circle",{cx:300,cy:300,r:219,class:"seventeenth-b-field"}))
     function trace(name,paths) {
-      line(group,paths,coordinates,{class:"seventeenth-e-trace "+name,"data-ribbon-layer":name})
+      clipped(group,paths,coordinates,{class:"seventeenth-e-trace "+name,"data-ribbon-layer":name})
     }
     trace("context",context)
     trace("planes",reading.related)
@@ -187,9 +191,11 @@ export const ribbonRegarding = {
     }
     for (const ribbon of scene.material.ribbons.filter(r=>r.index<=scene.state.gathered)) {
       const path=role==="ft"?ribbon.paths[0]:ribbon.paths[0].map(point=>tableImage(point,scene.out.chart))
-      line(group,[path],coordinates,{class:"seventeenth-e-pick","data-fourteenth-action":"seventeenth-b-ribbon-card",
+      const prior=group.lastElementChild
+      clipped(group,[path],coordinates,{class:"seventeenth-e-pick","data-fourteenth-action":"seventeenth-b-ribbon-card",
         "data-value":ribbon.index,"data-focus":"seventeenth-e-card-"+ribbon.index,"data-ribbon-origin":ribbon.id,
         role:"button",tabindex:"0","aria-label":"Regard folded ribbon "+ribbon.index+" at its originating cage"})
+      if(group.lastElementChild===prior) continue
       group.lastElementChild.addEventListener("keydown",event=>{
         if (!["Enter"," "].includes(event.key)) return
         event.preventDefault()
@@ -203,6 +209,7 @@ export const ribbonRegarding = {
     }
     group.append(graphic("text",{x:300,y:456,class:"seventeenth-b-caption"},
       "RAIL LINE "+scene.card.index+" · "+(role==="ft"?"A":"B")+" · "+titles[this.reciprocal.view]))
+    this.particularTraits(group,scene,coordinates,graphic,clipped)
     canvas.querySelector("#"+plotId)?.remove()
     canvas.append(group)
     this.ribbonPlot={canvas,graphic,line,ellipseProjection}
@@ -339,7 +346,7 @@ export const ribbonRegarding = {
     const inheritedHalves=workshop.scales.halves[state.scale]
     notice("Inherited "+inheritedHalves.length+" signed HALF intervals"+(inheritedHalves.at(-1).corresponding===null?" · final HALF unpaired.":"."))
     const moments=group("Frozen moments",workshop.frozen.map(({id,name})=>select("moment",name,"moment-"+id,id,state.moment===id)))
-    children.push(moments)
+    children.push(moments,this.readParticularBoundary(scene,element))
     notice("Recorded material revision "+scene.authority.recorded.revision+" · "+(scene.authority.recorded.hasQualifiedB?"qualified View B":"B prepared or prospective")+".")
     notice("SIX remains reliable. SEVEN comparison fraction "+number(scene.comparison.seven)+
       " · native Bow String developed samples "+number(scene.bow.sampleLength)+" · finite installation YELLOW.")

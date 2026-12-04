@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+[Seventeenth F Viewer inheritance](../../constitutional-invariants/seventeenth-f-viewer-inheritance.md) witnesses the same elected state through actual gestures and visibly alongside the consequence.
+
 [Seventeenth E](../../constitutional-invariants/round-seventeen-e.md) carries forty added dispositions, actual paired Office checks and the [pre-commissioning morphology Inspectioning](../../constitutional-operationings/pre-commissioning-morphology.md).
 
 The [Seventeenth D register](../../constitutional-invariants/seventeenth-d-protection-register.json) and its paired ordinary browser witness retain the prior dispositions, exact recorded atomic boundary, comparative frozen stages and refused substitutions.

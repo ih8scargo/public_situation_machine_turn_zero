@@ -564,3 +564,7 @@ Maintain the inherited Protection Registers. At the return, account separately f
 ## Pre-commissioning morphology and succession
 
 Before furnishing any Human-requested commissioning, addendum, corrective commissioning or succession package TOWARD Engineering, undertake the [source-grounded morphology Inspectioning](docs/architecture/constitutional-operationings/pre-commissioning-morphology.md). Reopen the canonical sources, applicable Human Appointmentings and morphology register. Furnish the concise readback with exact source anchors, corrections, unresolved questions, proposed expressions and access limits. The attested RAIL LINE inscription and its distinct FROM XT and TOWARD YT offices retain their exact forms. Carry 17E-39 and 17E-40 into each subsequent succession.
+
+## Continuing Regarding inheritance
+
+For each new interactive geometrical Presentationing FOR Human Inspectioning, account for applicable HU, VWR and APL protections before furnishing. Exercise the actual route with spatial approach and independent magnification, ROUNDABOUT, exact custody and Return, situated Inscriptionings, and simultaneous visibility of the operative control and its affected geometry. A separate inherited route is insufficient evidence for the new Presentationing. Disclose applicable missing or unexecuted affordmentings as objections. [Seventeenth F succession](docs/architecture/constitutional-operationings/seventeenth-f-succession.md)

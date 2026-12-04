@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers signed Cup/Needle, finite Bridge, HERE hinge and reciprocal Resolutioning boundary comparisons.
+
 [Seventeenth E](../constitutional-invariants/round-seventeen-e.md) connects equal cages, two finite fold comparisons, carried ZERO and the revised signed obstructions.
 
 [Seventeenth D](../constitutional-invariants/round-seventeen-d.md) compares developed half intervals, the retained HERE Square and its folded Projectioning, and the arc toward the Table-side COB.
