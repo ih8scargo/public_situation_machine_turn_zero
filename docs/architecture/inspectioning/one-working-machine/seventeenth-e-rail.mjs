@@ -12,12 +12,12 @@ export const cageCount = evidence.scales.course;
 export const boundaries = Array.from({length:cageCount+1},(_,i)=>i*evidence.scales.cage);
 const ordinals = boundaries.slice(0,-1);
 export const defaultElection = Object.freeze({card:0,course:"here",face:"front",scale:"six",layer:"card",moment:"rest",
-  perch:9,fold:"here",opened:true,sheet:0,gathered:-1,door:0,bridge:false,needle:"refashion"});
+  perch:9,slice:0,fold:"here",opened:true,sheet:0,gathered:-1,door:0,bridge:false,needle:"refashion"});
 const stateRules = {
   card:value=>ordinals.includes(value),course:value=>["here","across"].includes(value),
   face:value=>["front","back"].includes(value),scale:value=>Object.hasOwn(scaleNames,value),
   layer:value=>["card","gathered"].includes(value),moment:value=>evidence.frozen.some(row=>row.id===value),
-  perch:value=>ordinals.includes(value),fold:value=>Object.hasOwn(foldedModes,value),opened:value=>typeof value==="boolean",
+  perch:value=>ordinals.includes(value),slice:value=>[0,1,2,3].includes(value),fold:value=>Object.hasOwn(foldedModes,value),opened:value=>typeof value==="boolean",
   sheet:value=>Number.isInteger(value)&&Math.abs(value)<=45,
   gathered:value=>Number.isInteger(value)&&value>=-1&&value<cageCount,
   door:value=>[0,1,2,3].includes(value),bridge:value=>typeof value==="boolean",
@@ -50,7 +50,7 @@ export function railElection(previous, action, value) {
       return {...defaultElection,scale:current.scale,moment:current.moment,
         gathered:current.gathered,fold:current.fold};
     default:
-      if (!["card","course","scale","layer","moment","fold","sheet","needle"].includes(action))
+      if (!["card","course","scale","layer","moment","slice","fold","sheet","needle"].includes(action))
         throw new RangeError("That action belongs to a different office.");
       return replace({[action]:value});
   }
@@ -241,7 +241,7 @@ export function compareRail(election=defaultElection) {
       present:{origin:present,head:sub(layer.head,present),bearing:sight,reciprocal:sight.map(project)},
       chart,roundTrip,purchase:evidence.origins.purchase,originTuple:layer.originatingTuple,presentTuple:perch,
     },
-    planes:court,turned,bow:{from:bow[0],toward:bow.at(-1),sampleLength:measure(bow),chord:dist(bow[0],bow.at(-1)),
+    planes:court,turned,slice:evidence.slices.registrations[state.slice],bow:{from:bow[0],toward:bow.at(-1),sampleLength:measure(bow),chord:dist(bow[0],bow.at(-1)),
       original:evidence.bow,loaded:null},
     needle:needleSuccession(state.needle),door:doorComparison(state.door,state.bridge),
   };

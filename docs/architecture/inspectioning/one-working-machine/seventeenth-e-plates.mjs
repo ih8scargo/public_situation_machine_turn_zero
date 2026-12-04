@@ -174,7 +174,7 @@ const output={
       ["Native station 24 retains −.15. The proposed bridge is a centerline control.",".90 native receiver and ONE comparison differ by .10."]),
     frame("Cup, Sailcloth and Collar · carried comparison",plan,[key("trial",lifted.turned.rear),key("mate",[o.nativeNeedle]),points(o.cup,lifted.turned.moved.cup,o.collar)],
       ["Native shaft finite gap "+length(d.cupFinite)+" · axis "+length(d.cupAxis)+".","Collar plan residual .160484203. Mount and signed forward support YELLOW."]),
-    frame("Bellows and bounded temporal evidence",section,[...standard,key("trial",workshop.slices.registrations.map(row=>row.reference?.boundary??[])),key("mate",after.out.reciprocal.seven)],
+    frame("Bellows and bounded temporal evidence",section,[...standard,key("trial",workshop.slices.registrations.map(row=>row.section)),key("mate",after.out.reciprocal.seven)],
       ["0°, 12°, 24°, 36° · zero authored finite plane intersections.","Three center rays occluded. No fitted temporal carrier or receipt."]),
   ]),
 };
@@ -197,12 +197,12 @@ const fileRecords=[
 const records=fileRecords.map(([revision,path])=>({revision,path,
   blob:execFileSync("git",["rev-parse","--verify",revision+":"+path],{encoding:"utf8"}).trim()}));
 
-const sample=({state,card,material,out,authority,planes,turned,bow,needle,door})=>({
+const sample=({state,card,material,out,authority,planes,turned,bow,needle,door,slice})=>({
   state,card:card.id,identity:material.current.id,developed:material.developed,prefix:material.prefix,
   signedCells:material.ribbons.map(({id,station,developed,head,tail,leading,trailing,width,thickness,front,back})=>
     ({id,station,developed,head,tail,leading,trailing,width,thickness,front,back})), axes:material.axis,
   source:out.originTuple,regarding:out.presentTuple,purchase:out.purchase,fieldside:out.fieldside,present:out.present,original:out.original,
-  a:out.here,b:out.reciprocal,authority,planes,turned,bow,needle,door,returnResidual:out.roundTrip,
+  a:out.here,b:out.reciprocal,authority,planes,turned,bow,needle,door,bellows:slice.angle,returnResidual:out.roundTrip,
 });
 const inverse=m=>m.out.roundTrip;
 const hingeMid=scale(add(...d.hingeCandidate),.5);
@@ -221,7 +221,7 @@ const signed={
   cards:workshop.cards,tableRegistration:{tuple:2.5,world:w.table,surface:w.surface},
   developedAndSigned:DComparison(),planes:workshop.planes,
   moments:workshop.frozen,material:workshop.material,scales:dimensions,wall:workshop.wall,
-  comparators:[flat,gathered,alternative,lifted,before,immediate,after,door].map(sample),
+  comparators:[flat,gathered,alternative,lifted,before,immediate,after,door,at({card:9,moment:"at-step",slice:2})].map(sample),
   return:{repeat:JSON.stringify(at(lifted.state))===JSON.stringify(lifted),projectionResidual:inverse(lifted),
     unfoldPrefix:at(railElection(gathered.state,"unfold")).material.prefix,
     refoldMatches:JSON.stringify(at(railElection(railElection(gathered.state,"unfold"),"refold")))===JSON.stringify(gathered),

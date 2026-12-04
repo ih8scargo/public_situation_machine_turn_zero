@@ -147,7 +147,7 @@ export const ribbonRegarding = {
       return true
     }
     if (!this.ribbonAtlas) return true
-    const value=["card","sheet","door"].includes(verb)?Number(action.value):action.value
+    const value=["card","sheet","door","slice"].includes(verb)?Number(action.value):action.value
     try {
       this.ribbonAtlas=railElection(this.ribbonAtlas,verb,value)
       this.ribbonRefusal=null
@@ -167,7 +167,7 @@ export const ribbonRegarding = {
     const active=[...reading.selected,...reading.joins,...reading.seven,...reading.related,...reading.bow]
     const perspective=composePerspective({view:this.reciprocal.view,role,origin:center,registered:active})
     const coordinates=ellipseProjection(perspective,context,false)
-    const group=graphic("g",{id:plotId,"clip-path":"url(#fourteenth-circle)",role:"img",
+    const group=graphic("g",{id:plotId,"clip-path":"url(#fourteenth-circle)",role:"group",
       "aria-label":"Registered Snail House context and particular ribbon in View "+(role==="ft"?"A":"B")})
     manifest(group,scene,this)
     group.append(graphic("circle",{cx:300,cy:300,r:219,class:"seventeenth-b-field"}))
@@ -181,6 +181,10 @@ export const ribbonRegarding = {
     trace("gathered",reading.joins)
     trace("face",reading.selected)
     trace("bearing",[role==="ft"?scene.out.present.bearing:scene.out.present.reciprocal])
+    if (scene.state.card>=8) {
+      const bellows=[scene.slice.section,[scene.slice.observedFrom,scene.slice.reference],...scene.slice.netting.exactSourceSlices]
+      trace("bellows",role==="ft"?bellows:bellows.map(path=>path.map(point=>tableImage(point,scene.out.chart))))
+    }
     for (const ribbon of scene.material.ribbons.filter(r=>r.index<=scene.state.gathered)) {
       const path=role==="ft"?ribbon.paths[0]:ribbon.paths[0].map(point=>tableImage(point,scene.out.chart))
       line(group,[path],coordinates,{class:"seventeenth-e-pick","data-fourteenth-action":"seventeenth-b-ribbon-card",
@@ -339,6 +343,13 @@ export const ribbonRegarding = {
     notice("Recorded material revision "+scene.authority.recorded.revision+" · "+(scene.authority.recorded.hasQualifiedB?"qualified View B":"B prepared or prospective")+".")
     notice("SIX remains reliable. SEVEN comparison fraction "+number(scene.comparison.seven)+
       " · native Bow String developed samples "+number(scene.bow.sampleLength)+" · finite installation YELLOW.")
+    if (card.index>=8) {
+      children.push(group("Bellows Camera and Observationary Netting",workshop.slices.angles.map((angle,i)=>
+        select("slice",angle+"° Bellows","slice-"+i,i,state.slice===i))))
+      notice("Bellows "+scene.slice.angle+"° · "+scene.slice.authoredPlaneIntersections.length+" finite authored intersections · "+
+        (scene.slice.occlusions.length?"center ray occluded.":"center ray clear in this sample.")+
+        " Netting interval "+scene.slice.netting.interval.join(" → ")+" · fitted temporal index YELLOW.")
+    }
     if (card.index===9) {
       const {door}=scene
       notice(door.sourceFolder.label+" · "+door.source.label+" · retained File File through a PRETEND lateral Door.")

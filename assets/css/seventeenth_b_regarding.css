@@ -138,6 +138,7 @@
 }
 #seventeenth-e-mates button[aria-pressed="true"] { color:#ffdb9c; border-color:#ffdb9c; }
 #seventeenth-e-mates svg { width: 100%; fill: none; stroke: #9ecadd; }
+.seventeenth-e-trace.bellows { stroke:#e0c9f5; stroke-dasharray: 2 4; }
 .seventeenth-e-trace.bearing { stroke: #ffb9a8; stroke-dasharray: 5 5; }
 .seventeenth-e-pick { fill: none; stroke: transparent; stroke-width: 10; cursor: pointer; pointer-events: stroke; }
 .seventeenth-e-pick:hover, .seventeenth-e-pick:focus-visible { stroke: #ffeead; stroke-width: 3; }

@@ -146,6 +146,9 @@ try {
       assert.equal(await attr(peer,"revision"),await attr(page,"revision"));
       assert.deepEqual(await state(peer),priorPeer);
       await press(id("card-9"),peer);
+      await press(id("slice-2"),peer);
+      assert.match(await peer.locator("#fourteenth-readback").innerText(),/Bellows 24°.*center ray occluded/s);
+      assert.ok(await peer.locator(frame+' [data-ribbon-layer="bellows"]').count()>0);
       await press(id("door-2"),peer);
       await press(id("bridge"),peer);
       assert.match(await peer.locator("#fourteenth-readback").innerText(),/Bridge route.*Passage and receipt HELD/s);

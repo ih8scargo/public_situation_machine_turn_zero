@@ -26,7 +26,7 @@ const here = [
 
 const over = [
   ["Groundward ancestry", "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW."],
-  ["Seated bearing", "Compare the carried frame and independent ONE ON ONE. Occupied pivot support YELLOW."],
+  ["Seated bearing", "Carried frame and ONE ON ONE. Fitted pivot support YELLOW."],
   ["Projectioning Cross", "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW."],
   ["Particular Table readback", "B's prospective and qualified placements retain the same TERM and TURN."],
   ["Transverse reference", "The several FOURs retain separate signed relations. Material interface YELLOW."],
