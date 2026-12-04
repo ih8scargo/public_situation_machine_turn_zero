@@ -60,6 +60,17 @@ await_ready() {
   return 1
 }
 
+windows_ready() {
+  local curl_exe=/mnt/c/Windows/System32/curl.exe status
+  [[ -x "$curl_exe" ]] || return 0
+  for ((attempt=0; attempt<20; attempt+=1)); do
+    status=$("$curl_exe" --noproxy '*' -fsS --max-time 2 "$address/status" 2>/dev/null) || status=
+    [[ "$status" == "PSM private appliance $1" ]] && return 0
+    sleep 1
+  done
+  fail "The Appliance is running in Ubuntu but Windows could not reach the permanent address."
+}
+
 refresh() {
   systemctl --user reset-failed "$service" >/dev/null 2>&1 || true
   systemctl --user restart "$service" && await_ready "$@"
@@ -224,9 +235,11 @@ case "$command" in
         refresh "$selected" "$designation" "$previous" || fail "The Appliance did not recover. Tell Engineering the desktop entrance could not start it."
     fi
     if [[ "$command" == keep-available ]]; then
+      windows_ready "$selected"
       exec sleep infinity
     elif [[ "$command" == recover ]]; then
       if command -v explorer.exe >/dev/null; then
+        windows_ready "$selected"
         explorer.exe "$address" >/dev/null 2>&1 || true
       else
         xdg-open "$address"
