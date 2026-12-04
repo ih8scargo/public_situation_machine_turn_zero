@@ -36,7 +36,7 @@
 
 [Eleventh Human Using from the standing Machine](../../constitutional-invariants/round-eleven-verification.md) reads this Atlas through the dominant upper aperture, continuing NINTH, signed SEAM and COB-mediated Presentationings. [Current proof and open inquiries](../../constitutional-invariants/round-eleven.md)
 
-[Come aboard one private Phoenix Machine](http://127.0.0.1:4310/machine) at the appointed workstation. Its AT REST Storybooking and Gallery consume the standing Atlas. [Tenth Circumambulationing and custody](../../constitutional-invariants/round-ten.md) · [Human Using](../../constitutional-invariants/round-ten-verification.md)
+[Come aboard one private Phoenix Machine](http://127.0.0.1:4310/machine) at the appointed workstation. [Current Standing](http://127.0.0.1:4310/machine/standing) and the [standing acceptance procedure](../../../development.md#standing-appliance) govern delivery of each appointed candidate. Its AT REST Storybooking and Gallery consume the standing Atlas. [Tenth Circumambulationing and custody](../../constitutional-invariants/round-ten.md) · [Human Using](../../constitutional-invariants/round-ten-verification.md)
 
 **PUBLIC-SITUATION-MACHINE- · Engineering CO-Captain Bill Ten · 30 November 2026**
 

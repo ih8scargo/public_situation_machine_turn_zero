@@ -9,7 +9,7 @@ try{
       const page=await context.newPage();
       const errors=[];
       page.on("pageerror",e=>errors.push(e.message));
-      await page.goto("http://127.0.0.1:4340/machine");
+      await page.goto(process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4340/machine");
       await page.waitForFunction(()=>window.liveSocket?.isConnected());
       assert.equal(await page.locator("#civic-instrument").getAttribute("data-build"),process.env.EIGHTEENTH_EXPECT_BUILD);
       const glass=page.locator("#civic-glass");

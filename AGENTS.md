@@ -574,3 +574,8 @@ Before furnishing any Human-requested commissioning, addendum, corrective commis
 ## Continuing Regarding inheritance
 
 For each new interactive geometrical Presentationing FOR Human Inspectioning, account for applicable HU, VWR and APL protections before furnishing. Exercise the actual route with spatial approach and independent magnification, ROUNDABOUT, exact custody and Return, situated Inscriptionings, and simultaneous visibility of the operative control and its affected geometry. A separate inherited route is insufficient evidence for the new Presentationing. Disclose applicable missing or unexecuted affordmentings as objections. [Seventeenth F succession](docs/architecture/constitutional-operationings/seventeenth-f-succession.md)
+
+
+## One continuing local Appliance
+
+The ordinary Human entrance is [the private Appliance](http://127.0.0.1:4310/machine), with [its status](http://127.0.0.1:4310/machine/standing) and the existing Public Situation Machine desktop shortcut. Temporary checkouts and alternate ports are Engineering evidence. Appoint an exact prepared candidate at the standing entrance, retain the preceding qualified release and keep Human acceptance explicit. Preserve the standing database, Groundward Holdings, private settings and session signing across appointment, stop, restart and return. Before each Human return, verify the actual permanent address from the workstation, the exact checkpoint and designation, the available predecessor, live browser operation, and restart and lawful return. [Standing Appliance gate and operations](docs/development.md#standing-appliance)
