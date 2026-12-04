@@ -63,8 +63,9 @@ defmodule PublicSituationMachineTurnZero.Workshop.ComingAboardApplianceTest do
   end
 
   test "ship isolation, bounded appointmentings and protected operations" do
-    a = A.new()
+    a = A.new(:historical)
     b = A.new()
+    assert {b.bugs, b.restep} == {2, 6}
     refute a.ship == b.ship
     refute a.cob == b.cob
     refute a.here == b.here

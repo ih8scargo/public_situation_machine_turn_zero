@@ -1,0 +1,253 @@
+{
+  "revision": "originating-relationings/5",
+  "predecessor": "originating-relationings/4",
+  "governing": "885e34efa6288e259414961ed10263298ea3e01a",
+  "inheritedCandidate": "71027f19581b098c8e5f230976de9ceb93b031ab",
+  "appointment": "cb3d4ee563f8d326e0498bf616a80ea2687ef8f498e0ac50107f39c17a183622",
+  "records": 145,
+  "refinements": {
+    "CI-013": [
+      "CI-011",
+      "CI-014",
+      "CI-015",
+      "CI-022",
+      "CI-023",
+      "CI-072",
+      "CI-125",
+      "CI-142"
+    ],
+    "CI-082": [
+      "CI-001",
+      "CI-003",
+      "CI-039",
+      "CI-089",
+      "CI-126",
+      "CI-140",
+      "CI-141"
+    ],
+    "CI-084": [
+      "CI-066",
+      "CI-074",
+      "CI-075",
+      "CI-076",
+      "CI-078",
+      "CI-083",
+      "CI-098",
+      "CI-099",
+      "CI-136",
+      "CI-139"
+    ],
+    "CI-097": [
+      "CI-050",
+      "CI-062",
+      "CI-064",
+      "CI-090",
+      "CI-096",
+      "CI-098",
+      "CI-099",
+      "CI-143"
+    ],
+    "CI-126": [
+      "CI-007",
+      "CI-008",
+      "CI-039",
+      "CI-081",
+      "CI-082",
+      "CI-139",
+      "CI-141"
+    ],
+    "CI-139": [
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-035",
+      "CI-039",
+      "CI-078",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-123",
+      "CI-127",
+      "CI-129",
+      "CI-136"
+    ],
+    "CI-140": [
+      "CI-082",
+      "CI-088",
+      "CI-090",
+      "CI-107",
+      "CI-117",
+      "CI-126"
+    ],
+    "CI-141": [
+      "CI-039",
+      "CI-082",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-092",
+      "CI-099",
+      "CI-126",
+      "CI-140"
+    ],
+    "CI-142": [
+      "CI-013",
+      "CI-031",
+      "CI-034",
+      "CI-035",
+      "CI-055",
+      "CI-089",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-125",
+      "CI-130",
+      "CI-138",
+      "CI-139"
+    ],
+    "CI-143": [
+      "CI-012",
+      "CI-013",
+      "CI-039",
+      "CI-064",
+      "CI-084",
+      "CI-089",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-101",
+      "CI-123",
+      "CI-129",
+      "CI-133",
+      "CI-138",
+      "CI-139",
+      "CI-141",
+      "CI-142"
+    ],
+    "CI-144": [
+      "CI-013",
+      "CI-040",
+      "CI-041",
+      "CI-042",
+      "CI-043",
+      "CI-044",
+      "CI-123",
+      "CI-125",
+      "CI-130",
+      "CI-131",
+      "CI-134",
+      "CI-135",
+      "CI-139",
+      "CI-142"
+    ],
+    "CI-145": [
+      "CI-006",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-098",
+      "CI-099",
+      "CI-138",
+      "CI-143",
+      "CI-144"
+    ]
+  },
+  "morphology": {
+    "contraption": "THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING",
+    "embodied": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+    "mixed": "Gimbalizingingingable Pittoninging Pivoting-ON-ON Thing",
+    "successor": "UP ONE THROUGHBY OUT BY ONE",
+    "reset": "RE-SETTING THE LINE"
+  },
+  "projection": {
+    "fixtureHead": [
+      0,
+      0,
+      0
+    ],
+    "fixtureTail": [
+      4,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "radius": 2.8284271247461903,
+    "developed": 4.442882938158366,
+    "halfway": [
+      2,
+      0.8284271247461901,
+      0
+    ],
+    "quarterDegrees": 90,
+    "tangentDegrees": 45,
+    "profile": [
+      0.06,
+      0.01
+    ]
+  },
+  "coiling": {
+    "radius": 4,
+    "diameter": 8,
+    "road": 6,
+    "tableDiameter": 3,
+    "quarterArc": 6.283185307179586,
+    "quarterChord": 5.656854249492381,
+    "footing": 0.125,
+    "opening": 0.25,
+    "offset": [
+      0,
+      1,
+      1
+    ],
+    "nativeHelixRadius": 0.85,
+    "earlierLayeringRadius": 1.5
+  },
+  "mounting": {
+    "seamEndpoints": [
+      [
+        1,
+        2.4,
+        -1
+      ],
+      [
+        5,
+        2.4,
+        -1
+      ]
+    ],
+    "commonCenter": [
+      3,
+      2.4,
+      -1
+    ],
+    "tableEye": [
+      6,
+      6,
+      -2
+    ],
+    "tableNozzle": [
+      6,
+      3,
+      -2
+    ],
+    "axis": [
+      0.7071067811865475,
+      0,
+      -0.7071067811865475
+    ],
+    "angle": 9.735610317245346,
+    "bridgeGap": 2.259756624,
+    "pan": {
+      "station": 24,
+      "solid": "cb:seat",
+      "margin": -0.15
+    }
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "revision": "originating-relationings/8",
+  "predecessor": "originating-relationings/7",
+  "governing": "885e34efa6288e259414961ed10263298ea3e01a",
+  "inheritedSeventhCandidate": "f4913fae2b40c9b8b720b500b359734053bee7d3",
+  "appointment": "68f006cd63ee23155d62756cb6f0cd224422381b48b34788e969629aa69242f3",
+  "records": 145,
+  "refinements": {
+    "CI-004": [
+      "CI-005",
+      "CI-009",
+      "CI-039",
+      "CI-040",
+      "CI-065",
+      "CI-072",
+      "CI-125"
+    ],
+    "CI-013": [
+      "CI-015",
+      "CI-018",
+      "CI-019",
+      "CI-038",
+      "CI-072"
+    ],
+    "CI-019": [
+      "CI-013",
+      "CI-015",
+      "CI-020",
+      "CI-026",
+      "CI-054",
+      "CI-072"
+    ],
+    "CI-035": [
+      "CI-026",
+      "CI-031",
+      "CI-038",
+      "CI-056",
+      "CI-057",
+      "CI-062",
+      "CI-072",
+      "CI-082",
+      "CI-142"
+    ],
+    "CI-038": [
+      "CI-013",
+      "CI-015",
+      "CI-019",
+      "CI-035",
+      "CI-037",
+      "CI-072",
+      "CI-125"
+    ],
+    "CI-039": [
+      "CI-004",
+      "CI-005",
+      "CI-026",
+      "CI-035",
+      "CI-040",
+      "CI-062",
+      "CI-065",
+      "CI-072",
+      "CI-085",
+      "CI-139"
+    ],
+    "CI-040": [
+      "CI-004",
+      "CI-039",
+      "CI-041",
+      "CI-065",
+      "CI-072",
+      "CI-088"
+    ],
+    "CI-049": [
+      "CI-010",
+      "CI-011",
+      "CI-035",
+      "CI-053",
+      "CI-056",
+      "CI-065"
+    ],
+    "CI-053": [
+      "CI-004",
+      "CI-049",
+      "CI-054",
+      "CI-065",
+      "CI-067",
+      "CI-096"
+    ],
+    "CI-056": [
+      "CI-035",
+      "CI-049",
+      "CI-052",
+      "CI-053",
+      "CI-058",
+      "CI-109",
+      "CI-113"
+    ],
+    "CI-058": [
+      "CI-035",
+      "CI-049",
+      "CI-056",
+      "CI-059",
+      "CI-061",
+      "CI-082",
+      "CI-096",
+      "CI-097",
+      "CI-099"
+    ],
+    "CI-061": [
+      "CI-004",
+      "CI-039",
+      "CI-056",
+      "CI-072",
+      "CI-096",
+      "CI-099",
+      "CI-125"
+    ],
+    "CI-062": [
+      "CI-035",
+      "CI-039",
+      "CI-063",
+      "CI-082",
+      "CI-085",
+      "CI-086",
+      "CI-123",
+      "CI-139"
+    ],
+    "CI-065": [
+      "CI-005",
+      "CI-034",
+      "CI-039",
+      "CI-040",
+      "CI-049",
+      "CI-053",
+      "CI-066",
+      "CI-069"
+    ],
+    "CI-072": [
+      "CI-013",
+      "CI-019",
+      "CI-035",
+      "CI-038",
+      "CI-039",
+      "CI-065",
+      "CI-069",
+      "CI-076",
+      "CI-109"
+    ],
+    "CI-082": [
+      "CI-002",
+      "CI-039",
+      "CI-053",
+      "CI-058",
+      "CI-065",
+      "CI-072",
+      "CI-083",
+      "CI-107",
+      "CI-140"
+    ],
+    "CI-085": [
+      "CI-039",
+      "CI-062",
+      "CI-083",
+      "CI-084",
+      "CI-086",
+      "CI-136",
+      "CI-139",
+      "CI-142"
+    ],
+    "CI-086": [
+      "CI-039",
+      "CI-062",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-136",
+      "CI-139",
+      "CI-142"
+    ],
+    "CI-088": [
+      "CI-039",
+      "CI-040",
+      "CI-058",
+      "CI-072",
+      "CI-082",
+      "CI-096",
+      "CI-099",
+      "CI-117",
+      "CI-140",
+      "CI-141"
+    ],
+    "CI-089": [
+      "CI-035",
+      "CI-058",
+      "CI-061",
+      "CI-088",
+      "CI-096",
+      "CI-099",
+      "CI-142"
+    ],
+    "CI-096": [
+      "CI-049",
+      "CI-053",
+      "CI-058",
+      "CI-061",
+      "CI-097",
+      "CI-099",
+      "CI-113",
+      "CI-118",
+      "CI-119"
+    ],
+    "CI-097": [
+      "CI-058",
+      "CI-061",
+      "CI-084",
+      "CI-085",
+      "CI-096",
+      "CI-099",
+      "CI-113"
+    ],
+    "CI-099": [
+      "CI-058",
+      "CI-061",
+      "CI-084",
+      "CI-088",
+      "CI-096",
+      "CI-097",
+      "CI-109",
+      "CI-113",
+      "CI-118"
+    ],
+    "CI-105": [
+      "CI-026",
+      "CI-035",
+      "CI-061",
+      "CI-072",
+      "CI-100",
+      "CI-125",
+      "CI-142"
+    ],
+    "CI-109": [
+      "CI-038",
+      "CI-072",
+      "CI-096",
+      "CI-099",
+      "CI-113",
+      "CI-117"
+    ],
+    "CI-113": [
+      "CI-049",
+      "CI-056",
+      "CI-058",
+      "CI-061",
+      "CI-088",
+      "CI-096",
+      "CI-097",
+      "CI-099",
+      "CI-109",
+      "CI-117",
+      "CI-118"
+    ],
+    "CI-117": [
+      "CI-039",
+      "CI-058",
+      "CI-072",
+      "CI-088",
+      "CI-099",
+      "CI-109",
+      "CI-113",
+      "CI-142"
+    ],
+    "CI-118": [
+      "CI-056",
+      "CI-058",
+      "CI-096",
+      "CI-099",
+      "CI-113",
+      "CI-119",
+      "CI-120",
+      "CI-143"
+    ],
+    "CI-123": [
+      "CI-014",
+      "CI-035",
+      "CI-040",
+      "CI-049",
+      "CI-062",
+      "CI-082",
+      "CI-088"
+    ],
+    "CI-125": [
+      "CI-004",
+      "CI-035",
+      "CI-038",
+      "CI-039",
+      "CI-061",
+      "CI-072",
+      "CI-142"
+    ],
+    "CI-139": [
+      "CI-035",
+      "CI-039",
+      "CI-062",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-099",
+      "CI-142"
+    ],
+    "CI-142": [
+      "CI-004",
+      "CI-008",
+      "CI-035",
+      "CI-039",
+      "CI-061",
+      "CI-062",
+      "CI-072",
+      "CI-088",
+      "CI-099",
+      "CI-125",
+      "CI-139"
+    ],
+    "CI-143": [
+      "CI-035",
+      "CI-056",
+      "CI-058",
+      "CI-082",
+      "CI-088",
+      "CI-096",
+      "CI-099",
+      "CI-113",
+      "CI-118",
+      "CI-142"
+    ]
+  },
+  "mandatoryWitnesses": [
+    "eighth-source-and-protection-register",
+    "eighth-signed-geometry-and-refusals",
+    "eighth-ordinary-observationary-netting",
+    "eighth-actual-reciprocal-glass-attribution",
+    "eighth-disposable-fieldside-custody"
+  ],
+  "authorizedAdditionalPaths": [],
+  "requiredSections": {
+    "protection-and-morphology": "TWO–THREE",
+    "non-displacement": "FOUR",
+    "continuing-rooming-and-glass": "FIVE–SIX",
+    "projectioning-cross-and-seam": "SEVEN",
+    "two-frames-and-exact-return": "EIGHT–NINE",
+    "floors-and-common-origin": "TEN",
+    "netting-here-here": "ELEVEN–TWELVE",
+    "common-onward-and-appointed-reach": "THIRTEEN–FOURTEEN",
+    "prospective-and-reciprocal-standing": "FIFTEEN–SIXTEEN",
+    "local-footing-and-wedging": "SEVENTEEN–EIGHTEEN",
+    "bellows-slices-and-resolved-reciprocal": "NINETEEN–TWENTY",
+    "eighth-and-storage-custody": "TWENTY-ONE–TWENTY-TWO",
+    "reciprocal-glass-attribution": "TWENTY-THREE"
+  },
+  "authorizedCorrections": {
+    "crossOffice": "TWO",
+    "crossInauguralExtents": [
+      2,
+      2
+    ],
+    "workingSeamOffice": "THREE",
+    "hereFramingOffice": "FOUR",
+    "hereReferenceExtents": [
+      4,
+      4
+    ],
+    "centeredBounds": {
+      "four": [
+        -2,
+        2
+      ],
+      "two": [
+        -1,
+        1
+      ],
+      "intervals": [
+        1,
+        1
+      ]
+    },
+    "freeRegarding": "Seventh's independently appointed Pointing and anticipatory directed comparisons retain their applicable historical scope.",
+    "appointedReach": "The optical ray and represented reach keep named origins and exact supported offsets while corresponding to the same appointed region.",
+    "ordinaryConfirmation": "Confirms a prospective HERE HERE without securing material or furnishing a receipt or acquisition.",
+    "ordinaryReciprocal": "FROM FIVE for newly furnished material follows the qualified PRETEND RE-STEP.",
+    "shoeVariation": "The geometry, identity, source and revision of the varied Shoe stay with the Shoe in either reciprocal order.",
+    "firstFootingsAndPan": {
+      "initialFootingCapacity": 2,
+      "inauguralLanterning": 2,
+      "station": 24,
+      "signedMargin": -0.15
+    }
+  }
+}
