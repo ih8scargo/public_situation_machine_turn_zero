@@ -239,3 +239,45 @@
 .eighteenth #eighteenth-home { z-index: 7; }
 .eighteenth-perch-face { stroke: #dbbc83; opacity: .75; }
 .eighteenth-viewer[open] { z-index: 8; }
+
+#reciprocal-registration {
+  width: 100%;
+  padding-block: .75rem;
+  border-top: 1px solid #76978d;
+  color: #f6efdc;
+}
+
+#reciprocal-registration summary {
+  cursor: pointer;
+  color: #efd09a;
+  padding: .35rem;
+}
+
+#reciprocal-registration .reciprocal-views {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+#reciprocal-registration figure { min-width: 0; margin: 0; }
+#reciprocal-registration figcaption { padding: .35rem 0; }
+#reciprocal-registration .reciprocal-options { display: flex; flex-wrap: wrap; gap: .35rem; margin-block: .45rem; }
+#reciprocal-registration button { border: 1px solid #76978d; padding: .25rem .55rem; border-radius: .25rem; }
+#reciprocal-registration button[aria-pressed="true"] { background: #efd09a; color: #10292d; }
+#reciprocal-registration svg { display: block; width: 100%; aspect-ratio: 1; cursor: grab; touch-action: none; }
+#reciprocal-registration svg rect { fill: #10292d; stroke: #76978d; }
+#reciprocal-registration svg text { fill: #f6efdc; font: 24px system-ui; }
+#reciprocal-registration svg polyline { fill: none; stroke: #8cbbad; stroke-width: 2; vector-effect: non-scaling-stroke; }
+#reciprocal-registration svg circle { fill: #efd09a; }
+#reciprocal-registration [data-geometry="landing-b"] polyline,
+#reciprocal-registration [data-geometry="cob-b"] polyline,
+#reciprocal-registration [data-geometry="tamping-plane"] polyline,
+#reciprocal-registration [data-geometry="bow-standing-up"] polyline,
+#reciprocal-registration [data-geometry="pointing-able"] polyline { stroke: #efd09a; }
+#reciprocal-registration [data-geometry="mixing-region"] polyline { opacity: .53; }
+#reciprocal-registration [data-geometry="reciprocal-bearing"] polyline,
+#reciprocal-registration [data-geometry="door-reference"] polyline,
+#reciprocal-registration [data-geometry="throughing"] polyline { stroke-dasharray: 6 4; }
+#reciprocal-registration .reciprocal-reading { margin-block: .65rem; overflow-wrap: anywhere; }
+#reciprocal-registration .reciprocal-reading dt { color: #efd09a; font-weight: 600; }
+#reciprocal-registration .reciprocal-reading dd { margin: 0 0 .3rem; }

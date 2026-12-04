@@ -12,6 +12,7 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 | **This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing** and **The Stewardly Co-Bobbing** | Protected ceremonial forms. Retain their exact words. Their protected scope does not make spoken *Co-Bobbing* a universal variant of functional CO-BOBBINING. | [Ceremonial register](PSM-MORPHOLOGY-AND-AGENT-RULES.md#settled--high-confidence-current-forms) |
 | **BOBBINGING** and independent evidence of buoyancy | The buoyant apparatus or behavior. A near spelling has insufficient authority to move this evidence into the bobbin family. | [M06](GIRAFFE-M01-M18-ADJUDICATIONS.md) |
 | **Gobbs** with Engineering constructioning or commissioning | The appointed Engineering office. No likeness between a transcription of Gobbs and COB creates a relation or a second apparatus. Gobbs constructioning remains **HELD**. | [Standing rules](PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [COB title succession](../docs/architecture/inspectioning/one-working-machine/architectural-accounting/historical-succession.md#cob-titles-and-supported-lineage) |
+| **Tupleship** or **tupleship** | Recover **tuple ship**, always two words in current usage. Preserve each originating Standing separately and keep exact historical spelling in custody. | [Nineteenth § ZERO](../docs/architecture/constitutional-invariants/round-nineteen.md#morphology) |
 
 ## How to recognize a deformationing
 

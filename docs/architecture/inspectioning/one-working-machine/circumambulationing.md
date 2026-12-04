@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Nineteenth Registrationing and continuing Appliance acceptance](../../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
 The [Eighteenth opening and closing Circumambulationing](../../constitutional-invariants/round-eighteen.md) starts at exact Seventeenth F, preserves the separate earlier addresses and accounts for contemporary changes, measured comparisons, YELLOW and HELD.
 
 **PUBLIC-SITUATION-MACHINE- · Standing Engineering register · 30 November 2026**

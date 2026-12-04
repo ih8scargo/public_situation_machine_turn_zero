@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     EighteenthFiling,
     FifteenthContraption,
     NinthConjoint,
+    ReciprocalRegistration,
     ResponsiveApproach,
     SeventeenthBRegarding
   }
@@ -54,6 +55,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        eighteenth: true,
        civic: civic,
        responsive: if(session["responsive"] == true, do: ResponsiveApproach.initial()),
+       reciprocal_registration:
+         if(session["responsive"] == true, do: ReciprocalRegistration.initial()),
        civic_folder: civic_folder,
        civic_inspection: false,
        civic_card: false,
@@ -207,6 +210,29 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
     {operation, values} = command
     {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, operation, values))}
+  end
+
+  def handle_event(
+        "reciprocal-registration",
+        %{"operation" => operation} = data,
+        %{assigns: %{reciprocal_registration: state, civic_folder: folder}} = socket
+      )
+      when is_map(state) and is_map(folder) do
+    {command, values} =
+      case operation do
+        "left" -> {"regard", Map.merge(data, %{"yaw" => -20, "distance" => 0})}
+        "right" -> {"regard", Map.merge(data, %{"yaw" => 20, "distance" => 0})}
+        "near" -> {"regard", Map.merge(data, %{"yaw" => 0, "distance" => -0.18})}
+        "away" -> {"regard", Map.merge(data, %{"yaw" => 0, "distance" => 0.18})}
+        _ -> {operation, data}
+      end
+
+    {:noreply,
+     assign(
+       socket,
+       :reciprocal_registration,
+       ReciprocalRegistration.command(state, command, values)
+     )}
   end
 
   def handle_event("civic-card", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do

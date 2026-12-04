@@ -2,9 +2,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
+  alias PublicSituationMachineTurnZeroWeb.ReciprocalRegistrationView
   alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
 
   attr :responsive, :map, default: nil
+  attr :reciprocal_registration, :map, default: nil
   attr :owner, :string
   attr :build, :string
   attr :filing, :map
@@ -156,6 +158,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <p>Prospective Wayfinding toward the Horn and Mixing Region.</p>
           <a href={card_source(@source["card"]["source"])}>Exact source</a>
         </aside>
+        <ReciprocalRegistrationView.diorama
+          :if={@folder && @reciprocal_registration}
+          state={@reciprocal_registration}
+        />
         <section id="civic-instrument-reading" aria-labelledby="civic-reading-title" hidden={!@folder}>
           <h2 id="civic-reading-title">OUT-Reading-Menting</h2>
           <p id="civic-relation">

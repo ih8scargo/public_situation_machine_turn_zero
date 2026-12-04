@@ -28,18 +28,31 @@ run("git",["merge-base","--is-ancestor",governance,"HEAD"]);
 protections(read(invariants+"/eighteenth-protection-register.json"));
 const inventory=read(invariants+"/eighteenth-changed-sources.json");
 assert.equal(inventory.comparison,predecessor);
-const actual=run("git",["diff","--name-status","--no-renames",predecessor,"--"],{capture:true}).trim().split("\n").sort();
-assert.deepEqual(actual,inventory.sources,"The changed sources must match the registered comparison.");
 const preserve=read(atlas+"/eighteenth-sources.json");
+const nineteenth=read(invariants+"/nineteenth-changed-sources.json");
 const historical=preserve.filter(record=>record.path!=="AGENTS.md");
+const supersededMorphology=new Set([
+  "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+  "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md"
+]);
+const changed=(from,to)=>run("git",["diff","--name-status","--no-renames",from,...(to?[to]:[]),"--"],{capture:true})
+  .trim().split("\n").sort();
+assert.equal(nineteenth.comparison,"d722abf78618bef60daf5954392a64299ee9b414");
+run("git",["merge-base","--is-ancestor",nineteenth.comparison,"HEAD"]);
+assert.deepEqual(changed(predecessor,nineteenth.comparison),inventory.sources,
+  "The exact Eighteenth comparison stays in custody.");
+assert.deepEqual(changed(nineteenth.comparison),nineteenth.sources,
+  "The Nineteenth changes must match their own source register.");
 for(const record of preserve){
   const blob=run("git",["rev-parse","--verify",record.revision+":"+record.path],{capture:true}).trim();
   assert.equal(blob,record.blob,record.path);
 }
-run("git",["diff","--exit-code",predecessor,"--",...historical.map(record=>record.path),
+run("git",["diff","--exit-code",predecessor,nineteenth.comparison,"--",...historical.map(record=>record.path)]);
+run("git",["diff","--exit-code",predecessor,"--",...historical.filter(record=>!supersededMorphology.has(record.path)).map(record=>record.path),
   invariants+"/expectations.json",invariants+"/seventeenth-f-protection-register.json",
   invariants+"/seventeenth-f-conformity.mjs",atlas+"/seventeenth-f-ledger.json",atlas+"/seventeenth-f-viewer.json"]);
 run(process.execPath,[atlas+"/eighteenth-filing.mjs","--check"]);
+run(process.execPath,[atlas+"/nineteenth-registration.mjs"]);
 
 if(mode==="local"||mode==="postflight"){
   const scratch=mkdtempSync(join(tmpdir(),"psm-eighteenth-inherited-"));

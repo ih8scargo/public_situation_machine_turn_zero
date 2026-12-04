@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Nineteenth Registrationing and continuing Appliance acceptance](../../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
 [Corrective Build THREE](../../constitutional-invariants/eighteenth-corrective-three.md) carries the Cross Handle, responsive Door law and three equal Presentationing extents.
 
 [Corrective Build TWO](../../constitutional-invariants/eighteenth-corrective-two.md) carries ordinary PUFFING, the live Civic Instrument and one elected RAIL LINE Stationing.

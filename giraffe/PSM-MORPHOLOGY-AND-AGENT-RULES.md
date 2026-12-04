@@ -56,14 +56,14 @@ Authority: the Constitutioning Human's inaugural commissioning, Addendum One —
 
 | Current form | Superseded form in current use |
 | --- | --- |
-| **Tuple Ship** | `Tupleship` |
+| **tuple ship** | `Tupleship` · recognizable Deformationing |
 | **Toy Box** | `Toybox` |
 | **Theatre** | `Theater` |
 | **Shoppe** | `Shop` |
 | **Gobbs** | `Gobs` |
 | **infrastructioning** | `infrastructuring` |
 
-**Tuple Ship** and **Toy Box** each stand as two words. Preserve **This One Floatationing Tuple Ship**, **Toy Box of Affordmentings**, **Situationing Dollhouse Theatre**, and **Caterpillar Wardrobe Shoppe** exactly in new appliance material. See the [Video One story source](video-one/GIRAFFE-VIDEO-ONE.md), [M06, M07 and M11 adjudications](GIRAFFE-M01-M18-ADJUDICATIONS.md), and the [ROOM Toy Box architectural record](../docs/architecture/geometry/room-toy-box-v11-2026-11-16.md) for source ancestry. The M11 **THIS ONE TUPLE-SHIP DECK GALLERY** entry preserves an exact adjudicated source inscription. Preserve exact source quotations, archival inscriptions, branch and path names, module names and other source identifiers.
+**tuple ship** and **Toy Box** each stand as two words. Nineteenth § ZERO confirms the protected two-word form in current usage. Preserve **This One Floatationing Tuple Ship**, **Toy Box of Affordmentings**, **Situationing Dollhouse Theatre**, and **Caterpillar Wardrobe Shoppe** exactly in new appliance material. See the [Video One story source](video-one/GIRAFFE-VIDEO-ONE.md), [M06, M07 and M11 adjudications](GIRAFFE-M01-M18-ADJUDICATIONS.md), and the [ROOM Toy Box architectural record](../docs/architecture/geometry/room-toy-box-v11-2026-11-16.md) for source ancestry. The M11 **THIS ONE TUPLE-SHIP DECK GALLERY** entry preserves an exact adjudicated source inscription. Preserve exact source quotations, archival inscriptions, branch and path names, module names and other source identifiers.
 
 **AGGRESSIVELY UN-NORMALIZE.** Check talk-to-text substitutions and automated spelling changes against this register and the governing constitutional documentation. Use the latest Human-authorized forms in Correspondencing, engineering documentation, interface inscriptions, material Inscriptioning and subsequent commissionings. Preserve the grammatical office and referent of each term.
 

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
 [Eighteenth inaugural Theatre](../constitutional-invariants/round-eighteen.md) provides the continuing read-only private entrance, Groundward filing, source custody and actual browser witness.
 
 [Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers the particular Resolutioning boundary and restores the inherited Regarding inside the same ribbon Atlas.

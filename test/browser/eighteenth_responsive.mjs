@@ -4,7 +4,7 @@ const browser=await chromium.launch({executablePath:process.env.STEERING_CHROMIU
 try{
   for(const viewport of [{width:1180,height:920},{width:390,height:844},{width:844,height:390}]){
     const touch=viewport.width!==1180;
-    const context=await browser.newContext({viewport,hasTouch:touch,isMobile:touch,reducedMotion:"reduce"});
+    const context=await browser.newContext({viewport,hasTouch:touch,isMobile:touch,reducedMotion:"reduce",storageState:process.env.PSM_BROWSER_STORAGE_STATE||undefined});
     try{
       const page=await context.newPage();
       const errors=[];

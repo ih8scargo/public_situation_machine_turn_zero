@@ -16,8 +16,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   @gauge "THIS ONE OSCILLATIONING AIRINESS GAUGE"
   @sources %{
     @gauge_office => "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
-    @protected => "8b5fcf9b68bbf4d1100f1ebb55129e9231717a12ee42a73be618d113933ee23c",
-    @recognizable => "ab6a5a97a490f62d8f50a6e05469ee28df5fa43a7c79132e4d1251944351dee8",
+    @protected => "d23b20405048ea649891e34f47bc825707a925cdb5025cd491a92e792b7cf0e9",
+    @recognizable => "37f56cf45c0f747f1d389c101ae5d4ca53f452289ed6b7ddccc213f2ab3c789a",
     @adjudications => "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
     @handling => "9afec9b4d910003dfb4b6f5a5758d808b3cee6a87748d50845dac44a946534a0",
     @chaining => "39b118e7cc8ab4c525ad965c0f0dff55ec0a51cbe4dfc7097ecf063cd16832bd",
@@ -45,6 +45,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   ]
 
   @probes [
+    {"tuple-ship-appointed", "tuple ship", "Distinct originating Standing.", "protected",
+     "tuple ship"},
+    {"tuple-ship-deformation", "Tupleship", "Distinct originating Standing.", "recognized",
+     "tuple ship"},
     {"supplied-line", "bobbinning", "The Stringing Line takes supply from the wheel.",
      "recognized", "BOBBINING"},
     {"cooperative-tether", "co bobinning", "Chaining retains the tether in reciprocal touring.",
@@ -69,6 +73,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
 
   def checkpoint, do: @checkpoint
   def source_expectations, do: @sources
+
+  def recognize(received, _context) when received in ["tuple ship", "Tuple Ship", "TUPLE SHIP"],
+    do:
+      reading(received, "protected", "tuple ship", "independent originating Standing", @protected)
+
+  def recognize(received, _context) when received in ["tupleship", "Tupleship", "TUPLESHIP"],
+    do:
+      reading(
+        received,
+        "recognized",
+        "tuple ship",
+        "independent originating Standing",
+        @recognizable
+      )
 
   def recognize(received, _context)
       when received in [
