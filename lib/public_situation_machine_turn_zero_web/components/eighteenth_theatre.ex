@@ -87,6 +87,7 @@ defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
       data-standing="closed"
       data-card-events={if @card_events, do: "true"}
       phx-hook="ToyBoxOpening"
+      phx-mounted={JS.ignore_attributes(~w(data-standing data-medium data-receiving data-gap))}
       phx-update="ignore"
     >
       <header>

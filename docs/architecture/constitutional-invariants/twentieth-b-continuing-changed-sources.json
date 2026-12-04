@@ -16,6 +16,7 @@
     "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
     "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/eighteenth_theatre.ex",
     "M\ttest/browser/twentieth_cards.mjs",
     "M\ttest/public_situation_machine_turn_zero/architecture/card_relationings_test.exs"
   ]

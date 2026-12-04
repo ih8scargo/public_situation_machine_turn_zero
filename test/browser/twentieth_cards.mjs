@@ -170,6 +170,29 @@ try {
       const squares=await a.locator("#civic-glass,#responsive-apron,#responsive-consoling").evaluateAll(nodes=>nodes.map(node=>node.getBoundingClientRect().width));
       assert.equal(squares.length,3);
       assert.ok(squares.every(x=>Math.abs(x-squares[0])<1));
+      await a.locator("#card-toy-box").click();
+      const toy=a.locator("#toy-box-opening");
+      const toyTab=a.locator("#toy-box-tab");
+      await a.waitForFunction(()=>window.liveSocket?.isConnected()&&document.querySelector("#toy-box-opening")?.dataset.medium);
+      const media=await toy.getAttribute("data-medium");
+      const gap=await toy.getAttribute("data-gap");
+      await toyTab.press("Enter");
+      await a.locator("#toy-box-receiving").waitFor();
+      await a.waitForFunction(()=>document.querySelector("#toy-box-opening")?.dataset.standing==="groundward"&&
+        !document.querySelector("#toy-box-opening")?.hasAttribute("data-phx-ref-loading"));
+      assert.equal(await toy.getAttribute("data-medium"),media);
+      assert.equal(await toy.getAttribute("data-gap"),gap);
+      await a.locator("#toy-box-return").click();
+      await a.locator("#toy-box-receiving").waitFor({state:"hidden"});
+      await a.waitForFunction(()=>document.querySelector("#toy-box-opening")?.dataset.standing==="closed"&&
+        !document.querySelector("#toy-box-opening")?.hasAttribute("data-phx-ref-loading"));
+      await a.getByRole("link",{name:"Return to Coming Aboard"}).click();
+      await a.waitForFunction(()=>window.liveSocket?.isConnected());
+      await a.locator("#card-elect-2").click();
+      await a.locator("#card-reading summary").first().click();
+      for(const action of ["groundward","return"]){
+        await a.getByRole("button",{name:new RegExp("HERE Square Tab · "+action)}).first().waitFor();
+      }
       assert.deepEqual(errors,[]);
       console.log(`Twentieth ${viewport.width}×${viewport.height}: twenty Faces, independent aperture sweep and both pivots, nine joint readbacks, prospective Threshold and signed Return`);
     }finally{await c.close();}
