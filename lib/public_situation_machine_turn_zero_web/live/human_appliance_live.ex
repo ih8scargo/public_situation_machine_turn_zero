@@ -5,12 +5,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     Composition,
+    EighteenthFiling,
     FifteenthContraption,
     NinthConjoint,
     SeventeenthBRegarding
   }
 
   alias PublicSituationMachineTurnZeroWeb.{
+    EighteenthTheatre,
     FountainPanel,
     HumanApplianceGallery,
     Layouts,
@@ -20,6 +22,38 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   @rooms Enum.map(1..8, &"ROOMING/0#{&1}")
 
   @impl true
+  def mount(_params, %{"appliance_presentation" => "eighteenth"} = session, socket) do
+    topic = "eighteenth-regarding:" <> session["tenth_machine_owner"]
+
+    if connected?(socket) do
+      Phoenix.PubSub.subscribe(PublicSituationMachineTurnZero.PubSub, topic)
+
+      Phoenix.PubSub.broadcast_from(
+        PublicSituationMachineTurnZero.PubSub,
+        self(),
+        topic,
+        {:eighteenth_joined, self()}
+      )
+    end
+
+    filing =
+      case EighteenthFiling.fetch() do
+        {:ok, record} -> record
+        {:error, :filing_unavailable} -> nil
+      end
+
+    {:ok,
+     assign(socket,
+       eighteenth: true,
+       eighteenth_topic: topic,
+       filing: filing,
+       eighteenth_state: if(filing, do: EighteenthFiling.initial(filing)),
+       page_title: "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE",
+       build: session["appliance_build"],
+       material_role: socket.assigns.live_action
+     )}
+  end
+
   def mount(_params, session, socket) do
     snapshot =
       case Composition.fetch() do
@@ -29,6 +63,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
     socket =
       assign(socket,
+        eighteenth: false,
         page_title: "The Machine AT REST",
         build: session["appliance_build"] || System.get_env("PSM_APPLIANCE_BUILD"),
         snapshot: snapshot,
@@ -49,6 +84,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_params(_, uri, %{assigns: %{eighteenth: true}} = socket) do
+    case String.trim_trailing(URI.parse(uri).path, "/") do
+      path when path in ["/machine", "/machine/tf"] ->
+        {:noreply, socket}
+
+      _ ->
+        entrance = if socket.assigns.material_role == :tf, do: "/machine/tf", else: "/machine"
+        {:noreply, push_navigate(socket, to: entrance)}
+    end
+  end
+
   def handle_params(params, uri, socket) do
     ordinary = String.trim_trailing(URI.parse(uri).path, "/") in ["/machine", "/machine/tf"]
 
@@ -73,6 +119,33 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_event(
+        "eighteenth",
+        params,
+        %{assigns: %{eighteenth: true, filing: filing, eighteenth_state: current}} = socket
+      )
+      when is_map(filing) do
+    case EighteenthFiling.inspect(current, filing, params) do
+      {:ok, proposed} ->
+        next = %{proposed | clock: System.unique_integer([:positive, :monotonic])}
+
+        Phoenix.PubSub.broadcast_from(
+          PublicSituationMachineTurnZero.PubSub,
+          self(),
+          socket.assigns.eighteenth_topic,
+          {:eighteenth_readback, next}
+        )
+
+        {:reply, %{state: next}, assign(socket, :eighteenth_state, next)}
+
+      {:error, reason} ->
+        {:reply, %{error: reason}, socket}
+    end
+  end
+
+  def handle_event(_, _, %{assigns: %{eighteenth: true}} = socket),
+    do: {:reply, %{error: "The inaugural Eighteenth remains read-only."}, socket}
+
   def handle_event("seventeenth_b_regard", params, socket) when is_map(params) do
     reply =
       if socket.assigns.ordinary do
@@ -179,6 +252,28 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_info(
+        {:eighteenth_joined, pid},
+        %{assigns: %{eighteenth: true, eighteenth_state: state}} = socket
+      ) do
+    if state, do: send(pid, {:eighteenth_readback, state})
+    {:noreply, socket}
+  end
+
+  def handle_info(
+        {:eighteenth_readback, proposed},
+        %{assigns: %{eighteenth: true, eighteenth_state: state}} = socket
+      ) do
+    if state && proposed.registration == state.registration && proposed.clock > state.clock do
+      {:noreply,
+       socket
+       |> assign(:eighteenth_state, proposed)
+       |> push_event("eighteenth_readback", proposed)}
+    else
+      {:noreply, socket}
+    end
+  end
+
   def handle_info(:tenth_material_changed, socket),
     do: {:noreply, TenthMaterialPanel.refresh(socket)}
 

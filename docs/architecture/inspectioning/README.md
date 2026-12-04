@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Eighteenth inaugural Theatre](../constitutional-invariants/round-eighteen.md) provides the continuing read-only private entrance, Groundward filing, source custody and actual browser witness.
+
 [Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers the particular Resolutioning boundary and restores the inherited Regarding inside the same ribbon Atlas.
 
 [Seventeenth E](../constitutional-invariants/round-seventeen-e.md) · private conjoint RAIL LINE ribbon Atlas, nine plate families and the morphology readback.

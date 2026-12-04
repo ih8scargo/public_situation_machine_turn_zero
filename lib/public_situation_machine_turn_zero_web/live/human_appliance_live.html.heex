@@ -1,5 +1,13 @@
 <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <EighteenthTheatre.appliance
+    :if={@eighteenth}
+    filing={@filing}
+    state={@eighteenth_state}
+    build={@build}
+    role={@material_role}
+  />
   <main
+    :if={!@eighteenth}
     id="human-machine"
     class="human-machine"
     data-build={@build}

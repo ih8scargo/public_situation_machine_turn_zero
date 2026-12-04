@@ -10,6 +10,8 @@ This is a web application written using the Phoenix web framework.
 
 ## Development standing
 
+The [Eighteenth maintained Appointmentings](docs/architecture/constitutional-operationings/eighteenth-succession.md) govern contemporary Human Furnishing and Human Furnishing Enablingmenting, the one ordinary private candidate, and the originating Groundward Filing and offices that each constituted Thing carries. Retain the original Human Using source wording and the stable HU gate addresses.
+
 `development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**
 
 - Read the [development and Cloud runbook](docs/development.md) for setup, separate development and test databases, startup and verification.

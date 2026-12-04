@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+The [Eighteenth Engineering witness](../../constitutional-invariants/round-eighteen.md#verification-and-dispositions) exercises the same derived geometry through a connected ordinary Phoenix route. [Independent refusal register](../../constitutional-invariants/eighteenth-protection-register.json)
+
 [Seventeenth F Viewer inheritance](../../constitutional-invariants/seventeenth-f-viewer-inheritance.md) witnesses the same elected state through actual gestures and visibly alongside the consequence.
 
 [Seventeenth E](../../constitutional-invariants/round-seventeen-e.md) carries forty added dispositions, actual paired Office checks and the [pre-commissioning morphology Inspectioning](../../constitutional-operationings/pre-commissioning-morphology.md).

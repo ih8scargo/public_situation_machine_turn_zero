@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+The [Eighteenth opening and closing Circumambulationing](../../constitutional-invariants/round-eighteen.md) starts at exact Seventeenth F, preserves the separate earlier addresses and accounts for contemporary changes, measured comparisons, YELLOW and HELD.
+
 **PUBLIC-SITUATION-MACHINE- · Standing Engineering register · 30 November 2026**
 
 Begin each applicable round and end each return here. The current Atlas is the shared build plan. The identified older files remain evidence in their own charts. [Build plan](README.md) · [Current composition](renewal.md) · [Verification register](verification.md) · [Machine-readable inventory](inheritance.json) · [Toy Box register](toy-box.json)

@@ -125,6 +125,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
         |> put_resp_header("cache-control", "no-store")
         |> put_session(:tenth_machine_owner, owner)
         |> put_session(:appliance_build, build)
+        |> put_session(:appliance_presentation, settings[:presentation])
       else
         _ -> unavailable_private_machine(conn)
       end

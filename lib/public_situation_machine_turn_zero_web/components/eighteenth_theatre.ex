@@ -1,0 +1,237 @@
+defmodule PublicSituationMachineTurnZeroWeb.EighteenthTheatre do
+  use PublicSituationMachineTurnZeroWeb, :html
+
+  attr :filing, :map, required: true
+  attr :state, :map, required: true
+  attr :build, :string, required: true
+  attr :role, :atom, required: true
+
+  def appliance(%{filing: nil} = assigns) do
+    ~H"""
+    <main class="eighteenth">
+      <h1>Your Very Own Situationing Dollhouse Theatre From Here</h1>
+      <p id="eighteenth-filing-unavailable" role="alert">
+        The registered Groundward Filing is unavailable. Recover the exact private fixture.
+      </p>
+    </main>
+    """
+  end
+
+  def appliance(assigns) do
+    assigns = assign(assigns, view: if(assigns.role == :tf, do: "B", else: "A"))
+
+    ~H"""
+    <main
+      id="eighteenth-machine"
+      class="eighteenth"
+      phx-hook="EighteenthTheatre"
+      phx-update="ignore"
+      data-build={@build}
+      data-role={@role}
+      data-filing={Jason.encode!(@filing)}
+      data-standing={Jason.encode!(@state)}
+    >
+      <a class="eighteenth-skip" href="#eighteenth-aperture">Skip to the aperture</a>
+      <header class="eighteenth-header">
+        <div>
+          <p class="eighteenth-wordmark">PUBLIC-SITUATION-MACHINE-</p>
+          <h1>Your Very Own Situationing Dollhouse Theatre From Here</h1>
+        </div>
+        <div class="eighteenth-custody">
+          <a
+            id="eighteenth-reciprocal"
+            href={if @role == :tf, do: "/machine", else: "/machine/tf"}
+          >
+            {if @role == :tf, do: "Regard from HERE · A", else: "Regard OVER ACROSS · B"}
+            <.icon name="hero-arrow-up-right" class="size-4" />
+          </a>
+          <details>
+            <summary>Private read-only · View {@view}</summary>
+            <p>Human Furnishing · inaugural PRETEND</p>
+            <code>{@build}</code>
+            <p>
+              <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/pull/19">
+                Seventeenth F · historical custody
+              </a>
+            </p>
+          </details>
+        </div>
+      </header>
+
+      <section class="eighteenth-stage" aria-labelledby="eighteenth-stage-title">
+        <h2 id="eighteenth-stage-title" class="sr-only">The centered Bug-Eyed CROSS</h2>
+        <output id="eighteenth-stage-status" class="sr-only">Centered · NINTH PERCH</output>
+        <div id="eighteenth-square" class="eighteenth-square">
+          <svg
+            id="eighteenth-aperture"
+            viewBox="0 0 600 600"
+            role="group"
+            tabindex="0"
+            aria-labelledby="eighteenth-aperture-title"
+          >
+            <title id="eighteenth-aperture-title">Centered Bug-Eyed Regarding toward NINTH</title>
+            <defs>
+              <clipPath id="eighteenth-lens">
+                <circle cx="300" cy="296" r="254" />
+              </clipPath>
+              <radialGradient id="eighteenth-depth">
+                <stop offset="0" stop-color="#243d41" />
+                <stop offset="1" stop-color="#112528" />
+              </radialGradient>
+            </defs>
+            <rect
+              x="2"
+              y="2"
+              width="596"
+              height="596"
+              rx="8"
+              fill="url(#eighteenth-depth)"
+              class="eighteenth-cross-frame"
+            />
+            <circle cx="300" cy="296" r="254" fill="#173134" />
+            <circle cx="300" cy="296" r="254" class="eighteenth-rim" />
+            <g id="eighteenth-model" clip-path="url(#eighteenth-lens)"></g>
+          </svg>
+          <button
+            id="eighteenth-pull"
+            class="eighteenth-pull"
+            type="button"
+            data-stage-operation="fold"
+            data-direction="down"
+            aria-label="Pull down the Stage Apron"
+          >
+            <.icon name="hero-chevron-down" class="size-4" /> Pull the Apron
+          </button>
+          <div id="eighteenth-apron-folds" class="eighteenth-apron-folds" hidden>
+            <button
+              type="button"
+              id="eighteenth-fold-up"
+              data-stage-operation="fold"
+              data-direction="up"
+            >Fold UP</button>
+            <button
+              type="button"
+              id="eighteenth-refold"
+              data-stage-operation="fold"
+              data-direction="folded"
+            >Re-fold</button>
+            <button type="button" id="eighteenth-return" data-stage-operation="return">Return to NINTH</button>
+          </div>
+          <button
+            type="button"
+            id="eighteenth-board"
+            class="eighteenth-board"
+            data-stage-operation="puff"
+          >
+            Stand FROM WITHIN
+          </button>
+          <button
+            type="button"
+            id="eighteenth-cob-surface"
+            class="eighteenth-cob-surface"
+            aria-controls="eighteenth-perch"
+            aria-expanded="false"
+          >
+            Furnish the NINTH PERCH
+          </button>
+          <details
+            class="eighteenth-readout"
+            id="eighteenth-situated"
+            aria-labelledby="eighteenth-local-title"
+          >
+            <summary id="eighteenth-local-title" aria-label="Read the elected Thing">
+              NINTH PERCH
+            </summary>
+            <div class="eighteenth-inscription">
+              <div id="eighteenth-local"></div>
+              <div id="eighteenth-furnished" hidden></div>
+            </div>
+          </details>
+          <section
+            class="eighteenth-flat"
+            id="eighteenth-perch"
+            aria-labelledby="eighteenth-flat-title"
+            hidden
+          >
+            <div class="eighteenth-flat-head">
+              <div>
+                <h2 id="eighteenth-flat-title">NINTH PERCH</h2>
+                <p id="eighteenth-perch-course" class="eighteenth-perch-course">
+                  ZERO · WEDGING · TWO Cross
+                </p>
+              </div>
+              <div id="eighteenth-adjacent" class="eighteenth-actions">
+                <button type="button" id="eighteenth-globular">Return to globular COB</button>
+                <span id="eighteenth-flat-address">HERE · 09</span>
+              </div>
+            </div>
+            <div class="eighteenth-courses" id="eighteenth-configurations">
+              <%= for course <- ["here", "across"] do %>
+                <div class="eighteenth-course">
+                  <h3>
+                    {if course == "here", do: "FOR HERE", else: "OVER ACROSS TOWARD LANDINGING"}
+                  </h3>
+                  <div class="eighteenth-config-row">
+                    <%= for cell <- Enum.filter(@filing["configuration"], &(&1["course"] == course)) do %>
+                      <button
+                        type="button"
+                        id={"eighteenth-" <> course <> "-" <> to_string(cell["ordinal"])}
+                        data-stage-operation="configuration"
+                        data-course={course}
+                        data-ordinal={cell["ordinal"]}
+                        data-origin={cell["register"]}
+                        data-span={cell["span"]}
+                        title={cell["title"]}
+                        aria-label={"#{cell["ordinal"]} · #{cell["title"]}"}
+                      >
+                        {cell["ordinal"]}
+                      </button>
+                    <% end %>
+                  </div>
+                </div>
+              <% end %>
+            </div>
+            <svg
+              id="eighteenth-flat-sheet"
+              class="eighteenth-flat-plot"
+              viewBox="0 0 340 132"
+              aria-label="Live corresponding Flat Presentationing"
+              role="img"
+            >
+              <g id="eighteenth-flat-model"></g>
+            </svg>
+            <output id="eighteenth-flat-bearing"></output>
+            <details id="eighteenth-file-drawer" class="eighteenth-file-drawer">
+              <summary>Groundward Files</summary>
+              <div class="eighteenth-file-strip" aria-label="Groundward File Files">
+                <%= for file <- @filing["materials"] do %>
+                  <button
+                    id={"eighteenth-file-" <> Path.rootname(file["filename"])}
+                    type="button"
+                    data-stage-operation="point"
+                    data-id={file["id"]}
+                  >
+                    <.icon name="hero-document" class="size-4" /> {file["title"]}
+                  </button>
+                <% end %>
+              </div>
+            </details>
+          </section>
+
+          <details id="eighteenth-viewer" class="eighteenth-viewer">
+            <summary>ROUNDABOUT Regarding</summary>
+            <div id="eighteenth-camera" class="eighteenth-camera" aria-label="Independent Regarding">
+            </div>
+            <nav id="eighteenth-labels" aria-label="Situated Inscriptionings">
+              <button type="button" data-label-mode="OFF">OFF</button>
+              <button type="button" data-label-mode="HOVER" aria-pressed="true">HOVER</button>
+              <button type="button" data-label-mode="ALL">ALL</button>
+            </nav>
+          </details>
+        </div>
+        <output id="eighteenth-notice" class="sr-only" aria-live="polite">Point to a Thing to read its Standing.</output>
+      </section>
+    </main>
+    """
+  end
+end

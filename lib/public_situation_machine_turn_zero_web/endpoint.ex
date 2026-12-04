@@ -50,5 +50,30 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
   plug Plug.MethodOverride
   plug Plug.Head
   plug Plug.Session, @session_options
+  plug :eighteenth_route
   plug PublicSituationMachineTurnZeroWeb.Router
+
+  defp eighteenth_route(conn, _opts) do
+    settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+
+    if settings[:presentation] == "eighteenth" and conn.host == "127.0.0.1" and
+         conn.port == settings[:port] do
+      case {conn.method, conn.path_info} do
+        {"GET", ["machine" | rest]} when rest in [[], ["tf"], ["status"]] ->
+          conn
+
+        {"GET", path}
+        when path in [[], ["machine", "inspectioning"], ["machine", "tf", "inspectioning"]] ->
+          to = if path == ["machine", "tf", "inspectioning"], do: "/machine/tf", else: "/machine"
+          conn |> Phoenix.Controller.redirect(to: to) |> Plug.Conn.halt()
+
+        _ ->
+          conn
+          |> Plug.Conn.send_resp(:not_found, "The Eighteenth private entrance is /machine.")
+          |> Plug.Conn.halt()
+      end
+    else
+      conn
+    end
+  end
 end

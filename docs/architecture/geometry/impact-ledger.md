@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Eighteenth impact and signed comparison](../constitutional-invariants/round-eighteen.md#what-the-appliance-furnishes) retains the native source points and separately accounts for the bounded apron fold, finite WEDGING and physical exclusions.
+
 **December 3 Seventeenth D.** The HERE Square itself furnishes the folded lip, with the reliable plane and projected comparison separately registered. The Stage Apron carries the PASSAGING WAY toward LONGHOUSE while the Wall retains the appointed receiving office. The measured hinge, Table-side arc and retained COB gaps remain traceable in the [conjoint Sectioning](../inspectioning/one-working-machine/seventeenth-d-plate-g2.svg).
 
 **December 3 Seventeenth C.** The Human appoints the existing +Z ONE Reliable displacement and the two distinct STAGING footprints. The current signed comparison also retains the differentiated local ceiling, three Squares, two Macaroni arcs and forward Needle offsets. The operative Placementing keeps its exact prior signed reference. See the [revised joint dispositions](../inspectioning/one-working-machine/seventeenth-c-discoveries.md).
