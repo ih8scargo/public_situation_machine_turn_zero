@@ -33,7 +33,7 @@
 .toy-box-ground p { margin: .35rem 0; color: #b9d9ce; font: .8rem/1.3 system-ui,sans-serif; }
 #toy-box-return { text-decoration: underline; text-underline-offset: 3px; color: #f0cb95; font-size: .76rem; }
 .toy-box-opening[data-standing="drawing"] .toy-box-ground > * { visibility: hidden; }
-.toy-box-passage { position: absolute; top: 100cqw; left: 0; width: 100%; pointer-events: none; }
+.toy-box-passage { position: absolute; top: 100cqw; left: 0; width: 100%; z-index: 1; pointer-events: none; }
 .toy-box-projection-line { fill: none; stroke: #e4c38e; stroke-width: 2; stroke-dasharray: 5 4; }
 @media (orientation: landscape) and (max-height: 520px) {
   .toy-box-opening { --opening-width: min(calc(100vw - 1.25rem), 74svh); padding-top: .25rem; }

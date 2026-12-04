@@ -108,7 +108,7 @@ export const ToyBoxOpening={
     this.el.dataset.standing=open?"groundward":"closed"
     this.tab.setAttribute("aria-expanded",String(open))
     this.region.hidden=!open
-    this.passage.hidden=!open
+    this.passage.toggleAttribute("hidden",!open)
     this.invitation.hidden=open
     this.place(open?target:300)
     this.notice.textContent=open?"HERE Square standing Groundward. Introductory Holding.":""

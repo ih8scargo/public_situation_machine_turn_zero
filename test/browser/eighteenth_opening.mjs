@@ -62,6 +62,7 @@ try{
       assert.equal(await aperture.innerHTML(),fixed);
       assert.equal(await opening.getAttribute("data-registration"),registered);
       assert.equal(await page.locator("#toy-box-projection polyline").count(),2);
+      assert.equal(await page.locator("#toy-box-passage").isVisible(),true,"Both Projectioning lines must be visible across the gap.");
       const upper=await aperture.boundingBox();
       const lower=await ground.boundingBox();
       const landed=await tab.boundingBox();
