@@ -14,14 +14,18 @@ const awaiting={standing:"awaiting-particular-approval",evidence:null,scope:null
 
 export function checkRegistration(rows) {
   assert.deepEqual(rows.map(row=>row.id),original.map(row=>row.id),"Keep each particular Registrationing.");
-  for(const row of rows) {
+  for(const [index,row] of rows.entries()) {
     const {id,appointment,pretend,humanApproval,physical}=row;
-    assert.equal(appointment.standing,"appointed-or-inherited","An unresolved fit cannot demote an established Appointmenting.");
+    assert.ok(["inherited","appointed"].includes(appointment.standing),
+      "An unresolved fit cannot demote an established Appointmenting.");
+    assert.equal(appointment.standing,original[index].appointment.standing);
     assert.equal(appointment.predecessor,predecessor);
     assert.ok(appointment.law && appointment.authority && pretend.witness && physical.remaining,id);
     assert.equal(pretend.standing,"bounded-executable",id);
     assert.deepEqual(humanApproval,recognized[id]??awaiting,"An invented Human approval is refused.");
-    assert.ok(!("receipt" in physical) && physical.standing==="YELLOW-or-HELD","A PRETEND fitting supplies no physical receipt.");
+    assert.ok(!("receipt" in physical) && ["YELLOW","HELD"].includes(physical.standing),
+      "A PRETEND fitting supplies no physical receipt.");
+    assert.equal(physical.standing,original[index].physical.standing);
   }
   return rows;
 }

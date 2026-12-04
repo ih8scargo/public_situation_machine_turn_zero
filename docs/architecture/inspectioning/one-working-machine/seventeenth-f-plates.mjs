@@ -67,7 +67,7 @@ const drawing={
       ["Human approval","The first bounded enforcement remains accepted. The Human recognizes the usable E Atlas."],
       ["Physical correspondence","Fitted support, load and occupying material have independent YELLOW or HELD standing."],
     ].map(([name,line],i)=>rect(18,139+i*57,1103,49,"panel")+txt(32,160+i*57,name,"panelTitle")+txt(280,160+i*57,line)).join("")+
-      registrations.map((r,i)=>txt(22+i%2*553,393+Math.floor(i/2)*19,r.id+" · "+r.humanApproval.standing,"small")).join("")),595),
+      registrations.map((r,i)=>txt(22+i%2*553,393+Math.floor(i/2)*19,r.id+" · "+r.humanApproval.standing+" · "+r.physical.standing,"small")).join("")),595),
   b:plate("b","Reservationing and catch-up","The 25-letter source and the recorded TERM and TURN precede the sampled PRETEND material catch-up.",
     boxes("TEN equal cage addresses independent of developed extent",
       c.letters.map(({letter,index})=>txt(25+(index-1)*44,152,letter+index,"small")).join("")+
