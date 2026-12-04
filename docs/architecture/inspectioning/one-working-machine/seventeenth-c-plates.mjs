@@ -131,7 +131,7 @@ const plates=[
     panel("FIVE-by-FIVE ordinal Banner registration",front,layers(slotPaths),
       ["THE 3 · PUBLIC 6 · SITUATION 9 · MACHINE 7.","U13 at the middle ordinal. N18 → M19 retains RETURN."],slotNames)
   ]],
-  ["F","One particular material THROUGHING","The actual ordinary authored witness keeps its Head and Tail, prospective appointment and authorized consequence. Geometry separates finite refusals from computational custody.",[
+  ["F","One particular material THROUGHING","One retained authored Head and Tail, the exact prospective and qualified Placementing, finite stops and separate LOCKINGS.",[
     panel("Originating authorship and Flat Projectioning",oblique,layers(byCourse("registered-seat"),byCourse("head-projecting"),authored),
       ["“UP OVER” · room-string/1 · authored revision 1.",
         `Projected ${n(witness.placement.projected)}. Developed ${n(witness.placement.developed)} extent.`],
@@ -143,7 +143,7 @@ const plates=[
     panel("Retained Placementing and continuing STAGING",oblique,layers(paths("retained-placement"),byCourse("onward"),retainedTableB),
       [`The exact prospective and qualified B share ${signed(witness.qualifiedTableB)}.`,"Physical ALONGSIDE and occupied transfer remain YELLOW."],[prospect])
   ]],
-  ["G","Ordinary reciprocal Machine Regarding","The same registered material address can be inspected in either existing View with independent perspective, while exact Return and ordinary Gallery Navigationing preserve custody.",[
+  ["G","Ordinary reciprocal Machine Regarding","The matched signed material and independent perspectives retain exact Return and Gallery custody.",[
     panel("View A · plan from the same registration",projected("ft"),layers(paths("material-throughing"),r.support.things.cushion.paths,authored,retainedTableB),
       ["RAIL LINE → Regard the quarter-turn and material passage.","Select a signed locality and retain the exact grounded basis."]),
     panel("View B · independent reciprocal elevation",projected("tf"),layers(paths("material-throughing"),r.support.things.cushion.paths,authored,retainedTableB),

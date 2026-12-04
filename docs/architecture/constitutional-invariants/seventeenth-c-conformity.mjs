@@ -64,7 +64,7 @@ assert.deepEqual(actual,changes.sources,"Exact Seventeenth C changed-source inve
 if (mode==="local" || mode==="postflight") {
   const scratch=mkdtempSync(join(tmpdir(),"psm-seventeenth-c-inherited-"));
   try {
-    run("git",["clone","--quiet","--shared","--no-checkout",root,scratch]);
+    run("git",["clone","--quiet","--no-local","--no-checkout",root,scratch]);
     run("git",["checkout","--quiet","--detach",predecessor],{cwd:scratch});
     run(process.execPath,[`${invariants}/seventeenth-b-conformity.mjs`,mode,governance],{cwd:scratch});
   } finally {
