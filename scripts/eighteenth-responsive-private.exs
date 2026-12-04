@@ -21,6 +21,7 @@ Application.put_env(app, :private_machine,
   port: port,
   presentation: "eighteenth",
   civic_instrument: true,
+  cards: true,
   responsive: true
 )
 

@@ -9,13 +9,14 @@ export const CivicGesture={
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
       if(event.button!==0||event.target.closest("button")||this.start) return
+      const card=event.target.closest("[data-card-thing]")?.dataset.cardThing
       const leaf=event.target.closest("[data-responsive-door]")
       const handle=event.target.closest("[data-cross-handle]")
       const cob=event.target.closest("#responsive-cob")
       const bounds=this.el.getBoundingClientRect()
       this.start={id:event.pointerId,x:event.clientX,y:event.clientY,
         reserved:event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
-        travel:0, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
+        travel:0, card, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
       this.el.setPointerCapture(event.pointerId)
     },options)
     this.el.addEventListener("pointermove",event=>{
@@ -34,7 +35,11 @@ export const CivicGesture={
       const down=event.clientY-start.y
       const across=event.clientX-start.x
       const travel=Math.max(start.travel,Math.hypot(down,across))
-      if(start.reserved&&down>30&&Math.abs(across)<down) this.pushEvent("civic-card",{})
+      if(start.card) {
+        const rotation={waist:90,cross:45}[start.card]
+        if(rotation&&travel<10) return
+        this.pushEvent("card-motor", {operation:start.card, ...(rotation?{delta:across>=0?rotation:-rotation}:{})})
+      } else if(start.reserved&&down>30&&Math.abs(across)<down) this.pushEvent("civic-card",{})
       else if(this.el.dataset.responsive){
         if(travel<10&&start.leaf) this.move(start.leaf.operation,{id:start.leaf.responsiveDoor})
         else if(travel<10&&start.cob) this.move("consoles")

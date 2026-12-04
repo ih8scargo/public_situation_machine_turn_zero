@@ -1,0 +1,28 @@
+{
+  "comparison": "f3df7897a526339fccbb3492983ded620df7125c",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/round-twenty.md",
+    "A\tdocs/architecture/constitutional-invariants/twentieth-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/one-working-machine/twentieth-sources.mjs",
+    "A\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "A\tpriv/grounding/twentieth/card-sources.json",
+    "A\ttest/browser/twentieth_cards.mjs",
+    "A\ttest/public_situation_machine_turn_zero/architecture/card_motor_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tAGENTS.md",
+    "M\tassets/css/eighteenth_theatre.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+    "M\tlib/public_situation_machine_turn_zero/grounding.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "M\tlib/public_situation_machine_turn_zero_web/router.ex",
+    "M\tscripts/eighteenth-responsive-private.exs"
+  ]
+}

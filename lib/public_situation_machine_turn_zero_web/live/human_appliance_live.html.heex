@@ -7,6 +7,9 @@
     inspection={@civic_inspection}
     card={@civic_card}
     regarding={@civic_regarding}
+    cards={@cards}
+    card_side={if @material_role == :tf, do: "B", else: "A"}
+    card_objection={@card_objection}
     responsive={@responsive}
     reciprocal_registration={@reciprocal_registration}
     owner={@arrival_owner}

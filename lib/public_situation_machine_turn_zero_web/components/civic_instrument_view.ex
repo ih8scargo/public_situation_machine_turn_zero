@@ -2,9 +2,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
-  alias PublicSituationMachineTurnZeroWeb.ReciprocalRegistrationView
+  alias PublicSituationMachineTurnZeroWeb.{CardMotorView, ReciprocalRegistrationView}
   alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
 
+  attr :cards, :map, default: nil
+  attr :card_side, :string, default: "A"
+  attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
   attr :reciprocal_registration, :map, default: nil
   attr :owner, :string
@@ -47,7 +50,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         <div
           id="civic-aperture"
           phx-hook="CivicGesture"
-          data-responsive={@responsive && @folder && "true"}
+          data-responsive={@responsive && @folder && !(@cards && @cards["engaged"]) && "true"}
+          data-card-active={@cards && @cards["engaged"] && "true"}
           data-custody={@custody}
           data-holding={@folder && @folder["id"]}
           data-election={@regarding.election}
@@ -65,7 +69,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             <rect class="toy-box-frame" x="1" y="1" width="598" height="598" rx="9" />
             <circle class="toy-box-outer" cx="300" cy="300" r="284" />
             <g
-              :if={!@folder}
+              :if={!@folder && !(@cards && @cards["engaged"])}
               class="civic-bobbining"
               id="civic-rest"
               aria-label="THE PUBLIC SITUATION MACHINE"
@@ -81,8 +85,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 points={Civic.points(points)}
               />
             </g>
+            <CardMotorView.geometry
+              :if={@cards && @cards["engaged"]}
+              state={@cards}
+              side={@card_side}
+            />
             <Responsive.stage
-              :if={@folder && @responsive}
+              :if={@folder && @responsive && !(@cards && @cards["engaged"])}
               state={@responsive}
               identity={@identity}
               specimen={@source["specimen"]}
@@ -147,6 +156,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             <span aria-hidden="true">◈</span>
           </button>
         </div>
+        <CardMotorView.panel
+          :if={@cards}
+          state={@cards}
+          side={@card_side}
+          folder={@folder}
+          filing={@filing}
+          objection={@card_objection}
+        />
         <Responsive.extents
           :if={@folder && @responsive && @responsive.consoles}
           state={@responsive}

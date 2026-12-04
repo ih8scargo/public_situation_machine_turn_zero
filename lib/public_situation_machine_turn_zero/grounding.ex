@@ -9,7 +9,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   import Ecto.Query
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
-  alias PublicSituationMachineTurnZero.Architecture.NinthConjoint
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint}
   alias __MODULE__.{Operation, SeventeenthReference, SixteenthApproach, Standing}
 
   def enabled?, do: NinthConjoint.enabled?()
@@ -25,6 +25,36 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def subscribe(owner) do
     with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, topic(id))
+  end
+
+  def subscribe_cards(owner) do
+    with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, "card-motor:" <> id)
+  end
+
+  def card_event(owner, role, operation, data, inherited) when role in [:ft, :tf] do
+    with {:ok, id} <- owner_id(owner) do
+      result =
+        Repo.transaction(fn ->
+          with %Standing{} = row <- locked(id),
+               scope when is_binary(scope) <- row.standing["scope"],
+               %{"folder" => %{} = _folder} = lane <- get_in(row.standing, ["lanes", scope]),
+               {:ok, next} <-
+                 CardMotor.command(lane["cardMotor"] || inherited, role, operation, data) do
+            saved = put_in(row.standing, ["lanes", scope, "cardMotor"], next)
+            _ = save(row, id, saved, row.revision, DateTime.utc_now())
+            next
+          else
+            {:error, reason} -> Repo.rollback(reason)
+            _ -> Repo.rollback("Stand FROM WITHIN this Groundward Holding first.")
+          end
+        end)
+
+      if match?({:ok, _}, result) do
+        Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, :card_motor_changed)
+      end
+
+      result
+    end
   end
 
   def command(owner, :ft, %{"expected" => expected} = command) do

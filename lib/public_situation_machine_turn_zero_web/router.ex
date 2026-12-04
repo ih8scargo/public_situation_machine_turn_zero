@@ -127,6 +127,11 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
         |> put_session(:appliance_build, build)
         |> put_session(:appliance_presentation, settings[:presentation])
         |> put_session(:responsive, settings[:responsive] == true)
+        |> put_session(
+          :cards,
+          settings[:responsive] == true and
+            (settings[:standing_entrance] == true or settings[:cards] == true)
+        )
         |> put_session(:civic_instrument, settings[:civic_instrument] == true)
         |> put_session(:direct_arrival, settings[:direct_arrival] == true)
         |> put_session(:toy_box_opening, settings[:toy_box_opening] == true)

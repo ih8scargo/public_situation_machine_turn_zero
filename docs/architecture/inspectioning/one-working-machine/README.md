@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Twentieth Cards and Build Eleven Human Furnishing](../../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
+
 [Nineteenth Registrationing and continuing Appliance acceptance](../../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
 
 [Corrective Build THREE](../../constitutional-invariants/eighteenth-corrective-three.md) carries the Cross Handle, responsive Door law and three equal Presentationing extents.

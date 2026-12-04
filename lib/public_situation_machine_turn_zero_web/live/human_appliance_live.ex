@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   alias PublicSituationMachineTurnZero.Grounding
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
     CivicInstrument,
     Composition,
     EighteenthFiling,
@@ -49,15 +50,23 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     civic = session["civic_instrument"] == true
     owner = session["tenth_machine_owner"]
     civic_folder = if civic, do: current_arrival_folder(owner)
+    cards = session["cards"] == true
+    card_state = if cards, do: current_cards(owner)
+    if cards and connected?(socket), do: Grounding.subscribe_cards(owner)
 
     {:ok,
      assign(socket,
        eighteenth: true,
        civic: civic,
-       responsive: if(session["responsive"] == true, do: ResponsiveApproach.initial()),
+       responsive:
+         if(session["responsive"] == true,
+           do: responsive_state(card_state, socket.assigns.live_action)
+         ),
        reciprocal_registration:
          if(session["responsive"] == true, do: ReciprocalRegistration.initial()),
        civic_folder: civic_folder,
+       cards: card_state,
+       card_objection: nil,
        civic_inspection: false,
        civic_card: false,
        civic_regarding: if(civic, do: CivicInstrument.regard("reference")),
@@ -147,9 +156,45 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   @impl true
   def handle_event("civic-puff", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
     case ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role) do
-      {:ok, folder} -> {:noreply, assign(socket, :civic_folder, folder)}
-      _ -> {:noreply, put_flash(socket, :error, "The introductory Holding is unavailable.")}
+      {:ok, folder} ->
+        socket = assign(socket, :civic_folder, folder)
+
+        {:noreply,
+         record_regarding(socket, "Bug-Eyed Glass", nil, %{"standing" => "FROM WITHIN"})}
+
+      _ ->
+        {:noreply, put_flash(socket, :error, "The introductory Holding is unavailable.")}
     end
+  end
+
+  def handle_event(
+        "card-motor",
+        %{"operation" => operation} = data,
+        %{assigns: %{cards: cards}} = socket
+      )
+      when is_map(cards) and operation != "observe" do
+    values =
+      Map.new(data, fn {key, value} ->
+        if key in ~w(ordinal index delta) and is_binary(value) do
+          case Integer.parse(value) do
+            {number, ""} -> {key, number}
+            _ -> {key, value}
+          end
+        else
+          {key, value}
+        end
+      end)
+
+    {:noreply, apply_card(socket, operation, values)}
+  end
+
+  def handle_event(
+        "card-fashion",
+        %{"inscription" => %{"text" => text}},
+        %{assigns: %{cards: cards}} = socket
+      )
+      when is_map(cards) do
+    {:noreply, apply_card(socket, "fashion", %{"text" => text})}
   end
 
   def handle_event(
@@ -158,7 +203,12 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         %{assigns: %{civic: true, civic_folder: folder, toy_box_opening: false}} = socket
       )
       when is_map(folder) do
-    {:noreply, assign(socket, :civic_inspection, !socket.assigns.civic_inspection)}
+    prior = socket.assigns.civic_inspection
+
+    {:noreply,
+     socket
+     |> assign(:civic_inspection, !prior)
+     |> record_regarding("Monitor Inspectioning", prior, !prior)}
   end
 
   def handle_event(
@@ -167,7 +217,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         %{assigns: %{civic: true, civic_inspection: true, toy_box_opening: false}} = socket
       )
       when election in ["reference", "approach", "withdraw"] do
-    {:noreply, assign(socket, :civic_regarding, CivicInstrument.regard(election))}
+    prior = socket.assigns.civic_regarding
+    next = CivicInstrument.regard(election)
+
+    {:noreply,
+     socket
+     |> assign(:civic_regarding, next)
+     |> record_regarding("Human Eye", prior.election, next.election)}
   end
 
   def handle_event(
@@ -190,7 +246,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         %{assigns: %{responsive: state, civic_folder: folder, toy_box_opening: false}} = socket
       )
       when is_map(state) and is_map(folder) do
-    {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, method, data))}
+    {:noreply, apply_responsive(socket, state, method, data)}
   end
 
   def handle_event(
@@ -209,7 +265,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       end
 
     {operation, values} = command
-    {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, operation, values))}
+    {:noreply, apply_responsive(socket, state, operation, values)}
   end
 
   def handle_event(
@@ -227,16 +283,21 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         _ -> {operation, data}
       end
 
+    next = ReciprocalRegistration.command(state, command, values)
+
     {:noreply,
-     assign(
-       socket,
-       :reciprocal_registration,
-       ReciprocalRegistration.command(state, command, values)
-     )}
+     socket
+     |> assign(:reciprocal_registration, next)
+     |> record_regarding("Reciprocal Diorama · " <> command, state, next)}
   end
 
   def handle_event("civic-card", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
-    {:noreply, assign(socket, :civic_card, !socket.assigns.civic_card)}
+    prior = socket.assigns.civic_card
+
+    {:noreply,
+     socket
+     |> assign(:civic_card, !prior)
+     |> record_regarding("RAIL LINE Reservationing", prior, !prior)}
   end
 
   def handle_event(_, _, %{assigns: %{civic: true}} = socket),
@@ -425,6 +486,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
+  def handle_info(:card_motor_changed, %{assigns: %{cards: cards, arrival_owner: owner}} = socket)
+      when is_map(cards) do
+    current = current_cards(owner)
+
+    {:noreply,
+     if(current["sequence"] >= cards["sequence"],
+       do: assign(socket, :cards, current),
+       else: socket
+     )}
+  end
+
   def handle_info(:tenth_material_changed, socket),
     do: {:noreply, TenthMaterialPanel.refresh(socket)}
 
@@ -470,6 +542,79 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       optics: data["optics"]["eyes"]
     })
   end
+
+  defp responsive_state(card_state, role) do
+    original = ResponsiveApproach.initial()
+    saved = get_in(card_state || %{}, ["native", CardMotor.side(role)])
+
+    if is_map(saved) do
+      for {key, default} <- original, into: %{} do
+        value = Map.get(saved, Atom.to_string(key), default)
+
+        value =
+          case {key, value} do
+            {:pointer, %{"cob" => cob, "tip" => tip, "extent" => extent}} ->
+              %{cob: cob, tip: tip, extent: extent}
+
+            {:lock, %{"id" => id, "locality" => locality, "bearing" => bearing}} ->
+              %{id: id, locality: locality, bearing: bearing}
+
+            _ ->
+              value
+          end
+
+        {key, value}
+      end
+    else
+      original
+    end
+  end
+
+  defp current_cards(owner) do
+    case Grounding.read(owner) do
+      {:ok, %{"cardMotor" => state}} when is_map(state) -> state
+      _ -> CardMotor.initial()
+    end
+  end
+
+  defp apply_card(socket, operation, data) do
+    %{arrival_owner: owner, material_role: role, cards: state, civic_folder: folder} =
+      socket.assigns
+
+    result =
+      if is_map(folder) do
+        Grounding.card_event(owner, role, operation, data, state)
+      else
+        if operation in ["fashion", "select"] do
+          {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
+        else
+          CardMotor.command(state, role, operation, data)
+        end
+      end
+
+    case result do
+      {:ok, next} -> assign(socket, cards: next, card_objection: nil)
+      {:error, message} -> assign(socket, :card_objection, message)
+    end
+  end
+
+  defp apply_responsive(socket, state, operation, values) do
+    next = ResponsiveApproach.command(state, operation, values)
+
+    socket
+    |> assign(:responsive, next)
+    |> record_regarding("Responsive Gallery · " <> operation, state, next)
+  end
+
+  defp record_regarding(%{assigns: %{cards: cards}} = socket, thing, before, next)
+       when is_map(cards) and before != next do
+    apply_card(socket, "observe", %{
+      "thing" => thing,
+      "reading" => %{"from" => before, "toward" => next}
+    })
+  end
+
+  defp record_regarding(socket, _, _, _), do: socket
 
   defp current_arrival_folder(owner) do
     case Grounding.read(owner) do

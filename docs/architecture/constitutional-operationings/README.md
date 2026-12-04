@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
+
 [Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
 
 [Eighteenth maintained Registrationings](eighteenth-succession.md) govern the contemporary read-only Appliance, constitutive Groundward Filing and Human Furnishing.
