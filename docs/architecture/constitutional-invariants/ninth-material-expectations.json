@@ -1,0 +1,42 @@
+{
+  "authority": "Ninth Constitutional COMPOSEMENTING §§X–XIV, XVII–XXIII; R05 and R20",
+  "predecessor": "4d0738317bdd3875db2c9468a7b8a1238442677a",
+  "humanAppointmentingSHA256": "efcc4d3ac565fee508fe476032a17cf787c6fbe81c71e14f222e21dbcc429d22",
+  "sourceSHA256": {
+    "docs/architecture/constitutional-operationings/developmental-inscriptionings.md": "801ac45f432443679ad0b70adff771bf41c589b7e9fd71c70df9586dfff755ec",
+    "docs/architecture/geometry/diagonal-b-addendum-2026-11-13.txt": "cb0d97af5926e6830f5ea338fde2e58bf388d3455772b238a9e2fba64f4c1041",
+    "docs/architecture/inspectioning/one-working-machine/motor-witness.json": "46d5609a069030a25e729d3e0c0ea9e2549346fe44b67ec48cc954a4a007b4a6",
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+    "docs/architecture/inspectioning/one-working-machine/composition.json": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9",
+    "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/stringing-joint/specificationings.md": "fac84f9fa510da498157bb4da406dc0c8afa031b2752aa747ad337f1e5dcfb5a"
+  },
+  "road": {
+    "frame": "constitutional:HERE",
+    "index": [0, 1],
+    "width": 4,
+    "from": [1, 2.7760882046863022, -0.370775503697917],
+    "toward": [5, 0.7239117953136975, -3.8042244963020826],
+    "length": 5.656854249492381,
+    "historicalSix": 8.485281374238571,
+    "unit": "extent",
+    "bearing": "XT TOWARD YT FROM HERE"
+  },
+  "current": {
+    "room": "rooming:pretend/01",
+    "termText": "ROOM",
+    "projected": 0.2280350850198276,
+    "developed": 0.2532832971340211,
+    "margin": -0.15,
+    "sixthCenter": [3, 0, -3],
+    "lineComparison": "ONE-AND-A-HALF",
+    "markOrder": ["R", "O", "O", "M"]
+  },
+  "historicalWindow": {
+    "length": 2,
+    "intervals": [[0.1, 0.6], [0.6, 1], [1, 1.4], [1.4, 1.9]],
+    "overlappingComparison": [0.4, 0.8],
+    "occupied": 1.8,
+    "residual": 0.2,
+    "oldProjected": 1.6
+  }
+}

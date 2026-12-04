@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   constitutional-origin:
-    name: Constitutional origin and actual consumer
+    name: Constitutional origin and independent technical evidence
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,7 +27,7 @@ jobs:
         run: |
           base="$PR_BASE"
           if [ -z "$base" ]; then base="$PUSH_BASE"; fi
-          node docs/architecture/constitutional-invariants/constructioning-gate.mjs preflight "$base"
+          node docs/architecture/constitutional-invariants/seventeenth-c-conformity.mjs preflight "$base"
           if git cat-file -e "$base:docs/architecture/constitutional-invariants/constructioning-gate.mjs" 2>/dev/null; then
             git diff --exit-code "$base" -- docs/architecture/constitutional-invariants/expectations.json docs/architecture/constitutional-invariants/browser-constitution.mjs docs/architecture/constitutional-invariants/verify-constitution.mjs
           fi
@@ -41,5 +41,65 @@ jobs:
           base="$PR_BASE"
           if [ -z "$base" ]; then base="$PUSH_BASE"; fi
           export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
-          node docs/architecture/constitutional-invariants/constructioning-gate.mjs postflight "$base"
+          node docs/architecture/constitutional-invariants/seventeenth-c-conformity.mjs postflight "$base"
           node --test test/js/*.mjs
+
+  seventeenth-c-private-phoenix:
+    name: Seventeenth C connected ordinary Using
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: [5432:5432]
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      MIX_ENV: dev
+      PSM_DEV_DATABASE: psm_seventeenth_c_candidate_ci
+      PSM_TEST_DATABASE: psm_seventeenth_c_candidate_ci_test
+      PSM_COMPOSITION_FIXTURE_DB: psm_seventeenth_c_candidate_ci
+      PSM_DB_HOST: '127.0.0.1'
+      SEVENTEENTH_C_MACHINE_URL: http://127.0.0.1:4330/machine
+      SEVENTEENTH_C_EXPECT_BUILD: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124
+        with:
+          elixir-version: '1.18.3'
+          otp-version: '27.3'
+      - run: mix deps.get
+      - run: mix assets.setup && mix assets.build
+      - run: mix ecto.create && mix ecto.migrate
+      - run: mix run -e '{:ok, _} = PublicSituationMachineTurnZero.Architecture.Composition.install_local_fixture()'
+      - name: Exercise Groundward appointment and exact A/B custody
+        env:
+          MIX_ENV: test
+          PSM_COMPOSITION_FIXTURE_DB: psm_seventeenth_c_candidate_ci_test
+        run: |
+          mix ecto.create && mix ecto.migrate
+          mix test test/public_situation_machine_turn_zero/architecture/seventeenth_b_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_passage_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_grounding_test.exs
+      - run: npm install --prefix "$RUNNER_TEMP/constitutional-ui" --no-save --no-package-lock playwright@1.65.1
+      - run: node "$RUNNER_TEMP/constitutional-ui/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Exercise the exact candidate through its private ordinary route
+        run: |
+          mix run --no-start --no-halt scripts/seventeenth-c-private-witness.exs > "$RUNNER_TEMP/seventeenth-c.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused "${SEVENTEENTH_C_MACHINE_URL}/status"; then
+            cat "$RUNNER_TEMP/seventeenth-c.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node docs/architecture/constitutional-invariants/seventeenth-c-conformity.mjs phoenix

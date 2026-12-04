@@ -1,0 +1,372 @@
+{
+  "revision": "originating-relationings/7",
+  "predecessor": "originating-relationings/6",
+  "governing": "885e34efa6288e259414961ed10263298ea3e01a",
+  "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
+  "appointment": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+  "records": 145,
+  "refinements": {
+    "CI-012": [
+      "CI-011",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-018",
+      "CI-072",
+      "CI-093"
+    ],
+    "CI-013": [
+      "CI-015",
+      "CI-017",
+      "CI-023",
+      "CI-024",
+      "CI-037",
+      "CI-072"
+    ],
+    "CI-015": [
+      "CI-012",
+      "CI-014",
+      "CI-017",
+      "CI-035",
+      "CI-038",
+      "CI-072"
+    ],
+    "CI-018": [
+      "CI-011",
+      "CI-013",
+      "CI-014",
+      "CI-107"
+    ],
+    "CI-023": [
+      "CI-013",
+      "CI-014",
+      "CI-022",
+      "CI-024",
+      "CI-025",
+      "CI-129"
+    ],
+    "CI-025": [
+      "CI-023",
+      "CI-024",
+      "CI-090",
+      "CI-127",
+      "CI-129",
+      "CI-139"
+    ],
+    "CI-031": [
+      "CI-035",
+      "CI-036",
+      "CI-037",
+      "CI-038",
+      "CI-130",
+      "CI-131",
+      "CI-144"
+    ],
+    "CI-035": [
+      "CI-026",
+      "CI-028",
+      "CI-038",
+      "CI-062",
+      "CI-072",
+      "CI-082",
+      "CI-125",
+      "CI-142"
+    ],
+    "CI-037": [
+      "CI-015",
+      "CI-026",
+      "CI-028",
+      "CI-031",
+      "CI-035",
+      "CI-036",
+      "CI-038",
+      "CI-130"
+    ],
+    "CI-039": [
+      "CI-004",
+      "CI-005",
+      "CI-050",
+      "CI-062",
+      "CI-075",
+      "CI-082",
+      "CI-127",
+      "CI-129"
+    ],
+    "CI-053": [
+      "CI-027",
+      "CI-049",
+      "CI-054",
+      "CI-072",
+      "CI-076",
+      "CI-096",
+      "CI-136"
+    ],
+    "CI-062": [
+      "CI-039",
+      "CI-054",
+      "CI-064",
+      "CI-123",
+      "CI-127",
+      "CI-129",
+      "CI-142"
+    ],
+    "CI-072": [
+      "CI-013",
+      "CI-015",
+      "CI-035",
+      "CI-038",
+      "CI-076",
+      "CI-090",
+      "CI-126",
+      "CI-138"
+    ],
+    "CI-076": [
+      "CI-035",
+      "CI-053",
+      "CI-054",
+      "CI-072",
+      "CI-084",
+      "CI-085",
+      "CI-096",
+      "CI-136"
+    ],
+    "CI-078": [
+      "CI-025",
+      "CI-072",
+      "CI-076",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-090",
+      "CI-136"
+    ],
+    "CI-082": [
+      "CI-002",
+      "CI-039",
+      "CI-049",
+      "CI-056",
+      "CI-083",
+      "CI-107",
+      "CI-140",
+      "CI-141"
+    ],
+    "CI-085": [
+      "CI-025",
+      "CI-072",
+      "CI-076",
+      "CI-078",
+      "CI-083",
+      "CI-084",
+      "CI-086",
+      "CI-136"
+    ],
+    "CI-091": [
+      "CI-022",
+      "CI-024",
+      "CI-099",
+      "CI-112",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-142"
+    ],
+    "CI-096": [
+      "CI-012",
+      "CI-039",
+      "CI-053",
+      "CI-054",
+      "CI-072",
+      "CI-076",
+      "CI-097"
+    ],
+    "CI-107": [
+      "CI-018",
+      "CI-065",
+      "CI-066",
+      "CI-082",
+      "CI-087",
+      "CI-140"
+    ],
+    "CI-108": [
+      "CI-008",
+      "CI-034",
+      "CI-065",
+      "CI-088",
+      "CI-107",
+      "CI-140",
+      "CI-142"
+    ],
+    "CI-112": [
+      "CI-091",
+      "CI-099",
+      "CI-113",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-142"
+    ],
+    "CI-118": [
+      "CI-091",
+      "CI-096",
+      "CI-099",
+      "CI-112",
+      "CI-119",
+      "CI-120",
+      "CI-143"
+    ],
+    "CI-125": [
+      "CI-026",
+      "CI-035",
+      "CI-038",
+      "CI-072",
+      "CI-127",
+      "CI-137",
+      "CI-142"
+    ],
+    "CI-127": [
+      "CI-001",
+      "CI-025",
+      "CI-039",
+      "CI-062",
+      "CI-090",
+      "CI-129",
+      "CI-143"
+    ],
+    "CI-129": [
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-039",
+      "CI-090",
+      "CI-127",
+      "CI-139",
+      "CI-143"
+    ],
+    "CI-136": [
+      "CI-053",
+      "CI-054",
+      "CI-062",
+      "CI-072",
+      "CI-076",
+      "CI-078",
+      "CI-085"
+    ],
+    "CI-140": [
+      "CI-018",
+      "CI-082",
+      "CI-087",
+      "CI-107",
+      "CI-108",
+      "CI-141"
+    ],
+    "CI-142": [
+      "CI-004",
+      "CI-008",
+      "CI-026",
+      "CI-027",
+      "CI-035",
+      "CI-072",
+      "CI-082",
+      "CI-105",
+      "CI-125",
+      "CI-129"
+    ],
+    "CI-143": [
+      "CI-025",
+      "CI-062",
+      "CI-085",
+      "CI-090",
+      "CI-099",
+      "CI-127",
+      "CI-129",
+      "CI-142"
+    ]
+  },
+  "mandatoryWitnesses": [
+    "seventh-source-and-protection-register",
+    "seventh-signed-embodiment-and-reach",
+    "seventh-actual-embodiment",
+    "seventh-actual-cob-eighth-and-glass",
+    "seventh-numerical-lanterning-and-further-fold",
+    "seventh-actual-ordinary-lanterning",
+    "seventh-actual-phoenix-lanterning",
+    "seventh-voluntary-resounding-pretend"
+  ],
+  "authorizedAdditionalPaths": [
+    "assets/js/workshop/floatationing/diorama.js",
+    "assets/js/workshop/floatationing/lanterning.js",
+    "lib/public_situation_machine_turn_zero/workshop/coming_aboard_appliance.ex",
+    "lib/public_situation_machine_turn_zero/workshop/lanterning.ex",
+    "lib/public_situation_machine_turn_zero/workshop/room_from_here.ex",
+    "lib/public_situation_machine_turn_zero/workshop/string_ribbon.ex",
+    "lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex",
+    "lib/public_situation_machine_turn_zero_web/components/room_from_here_controls.ex",
+    "lib/public_situation_machine_turn_zero_web/components/snail_gallery_panel.ex",
+    "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/string_ribbon_live.ex",
+    "priv/floatationing/lanterning.json",
+    "test/public_situation_machine_turn_zero/coming_aboard_appliance_test.exs"
+  ],
+  "requiredSections": {
+    "morphology": "THREE",
+    "segmentationings": "FOUR–FIVE",
+    "at-rest-and-retained-material": "SIX",
+    "embodiment": "SEVEN",
+    "collar": "EIGHT",
+    "illumination": "NINE",
+    "here-reach-and-voicing": "TEN–ELEVEN",
+    "same-letter-and-passage": "TWELVE–FOURTEEN",
+    "glass-and-view-bearings": "FIFTEEN–SIXTEEN",
+    "lanterning": "SEVENTEEN",
+    "by-inquiry": "EIGHTEEN",
+    "further-footings": "NINETEEN",
+    "eighth-and-cob": "TWENTY–TWENTY-ONE",
+    "voluntary-resounding": "TWENTY-TWO"
+  },
+  "authorizedCorrections": {
+    "inauguralLanterning": 2,
+    "voluntaryReAppointments": [
+      1,
+      2,
+      3
+    ],
+    "lightsPerLittleRoundingFooting": 2,
+    "initialFootingCapacity": 2,
+    "constitutionalMaximumFootings": null,
+    "footholding": {
+      "1": "the particular Footholding feels a little snug FROM HERE.",
+      "2": "STEADY PLUS STEADY; the particular Footholding feels about right FROM HERE.",
+      "3": "the particular Footholding feels a little loose FROM HERE."
+    },
+    "sixthBoundedFootingWitness": "The first TWO local Footings demonstrate the inherited initial capacity. Further native fit remains an independent occupied-section inquiry.",
+    "nativePan": {
+      "station": 24,
+      "body": "cb:seat",
+      "signedMargin": -0.15
+    }
+  },
+  "resounding": {
+    "access": "regard-only",
+    "source": "particular secured revision",
+    "receivingApertures": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        -1
+      ]
+    ],
+    "prohibited": [
+      "author",
+      "acquire",
+      "discover",
+      "read-private-rooming",
+      "infer-consent"
+    ]
+  }
+}

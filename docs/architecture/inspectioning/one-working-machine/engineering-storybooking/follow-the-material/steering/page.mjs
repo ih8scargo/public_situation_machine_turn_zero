@@ -1,3 +1,4 @@
+import {assemblyComparison} from "./assembly-comparison.mjs"
 import {
   addressAt, appoint, choosePocket, comeAboard, currentTerm, fashion, levelName, materialScene, pick,
   prepare, present, project, reference, regard, reregard, reStep, sources, start, takeNeedle, targetsFor, targetVertices,
@@ -17,7 +18,7 @@ import {furnishMark, gatherStringing, panAtRest, relinquishLine} from "./deforma
 import {gaugeReadback, transverseRibbon} from "./reciprocal.mjs"
 import {installOrbit} from "./orbit.mjs"
 
-import {installComputing, reading, windowAtView} from "./computation.mjs"
+import {beginStringing, installComputing, reading, windowAtView} from "./computation.mjs"
 import {connectComputing} from "./mobile-computation.mjs"
 import {installHarbor, executiveStep, qualifyHarborEntry} from "./harbor.mjs"
 import {connectHarbor} from "./harbor-controls.mjs"
@@ -27,7 +28,8 @@ import {connectRegistered} from "./inspection-controls.mjs"
 import {approachPoint, bodyOffsets, furnishTheatre, installTheatre, openingSquare, recordSquare, theatreRegisters} from "./theatre.mjs"
 import {connectTheatre} from "./theatre-controls.mjs"
 import {originate} from "./embodied-geometry.mjs"
-import {afterReturn,bindMaterial,installEmbodied} from "./embodied-use.mjs"
+import {afterReturn,beginOrdinaryStringing,bindMaterial,installEmbodied,termTurn} from "./embodied-use.mjs"
+import {installSixthCustody} from "./sixth-custody.mjs"
 import {embodiedRegisters,drawEmbodied} from "./embodied-drawing.mjs"
 import {connectEmbodied} from "./embodied-controls.mjs"
 import {connectComplete} from "./complete-inspection.mjs"
@@ -37,7 +39,9 @@ const $ = id => document.getElementById(id)
 const drawing = $("geometry")
 const size = 600
 let geometry, material, state, orbit, transverse, gauge, restPan, mobile, harbor, appliance, registers, registered, theatre, theatreControls, origin, embodiedControls, embodiedView, completeInspection
-let pretendModel
+let pretendModel,assemblyModel,sixthCustody
+let custodyCommitPending=false
+const registeredAssembly=()=>assemblyModel ??= assemblyComparison(geometry,origin,theatre,registeredPretend())
 const registeredPretend=()=>pretendModel ??= composePretend(geometry,origin,theatre,
   direction=>collarTransfer(geometry,embodied(geometry),direction,true).transfer)
 let foldProgress = 1
@@ -871,7 +875,7 @@ function renderDrawing(address = addressAt(geometry, state.view.index), targets 
   if (embodiedRoute && scene === "ball" && embodiedControls) {
     embodiedView=completeInspection?.active() ? completeInspection.render({drawing,svg,course,text,project}) : drawEmbodied({state,geometry,theatre,origin,targets,controls:embodiedControls.presentation(),
       orbit,registers,selection:registered.current(),drawing,svg,course,text,project,plotRegistered,
-      tablePlacement:term=>bodyPlacement(registeredPretend(),geometry,"table",term)})
+      tablePlacement:term=>bodyPlacement(registeredPretend(),geometry,"table",term),registeredAssembly})
     embodiedControls.alignPurchase(embodiedView?.consoling)
   } else if (theatreRoute && scene === "ball" && theatreControls) drawTheatre(targets)
   else if (scene === "ball" && state.appliance) drawBall()
@@ -1005,6 +1009,26 @@ function render() {
 }
 
 function update(newState) {
+  if (custodyCommitPending) return
+  const previous=state.computing?.operation
+  const completed=newState.computing?.last
+  if (sixthCustody?.covered && previous?.ordinarySeal && !newState.computing.operation &&
+      completed?.status==="secured-pretend" && completed.term===previous.term) {
+    custodyCommitPending=true
+    sixthCustody.commit(newState).then(()=>{
+      custodyCommitPending=false
+      applyState(newState)
+    },()=>{
+      custodyCommitPending=false
+      applyState({...state,computing:{...state.computing,operation:null,last:{...previous,status:"custody-refused"},
+        notice:"Tuple Ship custody could not confirm this Standing. The exact TERM remains held."}})
+    })
+    return
+  }
+  applyState(newState)
+}
+
+function applyState(newState) {
   const completed = newState.computing?.last
   const exchange = newState.appliance?.exchange
   if (exchange?.receiver && state.computing.operation && !newState.computing.operation &&
@@ -1215,7 +1239,13 @@ async function load() {
         view(humanRoute && returnToBall ? "ball" : name)
         render()
       }}
-    mobile = connectComputing(shared)
+    mobile = connectComputing({...shared,beginFresh:current=>{
+      if (embodiedRoute && scene==="ball" && current.embodied.phase==="table") {
+        if (sixthCustody?.enabled && !sixthCustody.covered) return current
+        if (termTurn(current,current.view.pocket)) return beginOrdinaryStringing(current,geometry,theatre)
+      }
+      return beginStringing(current,geometry,"fresh")
+    }})
     harbor = connectHarbor(shared)
     if (humanRoute) {
       appliance = connectAppliance({...shared, currentScene: () => scene})
@@ -1231,8 +1261,9 @@ async function load() {
           $("diorama").dataset.embodied="closed"
           completeInspection=connectComplete({geometry,origin,registeredPretend,read:()=>state,draw:renderDrawing,orbit,initial:completeRoute})
           embodiedControls=connectEmbodied({...shared,drawing,theatre,origin,completeInspection,initialFull:completeRoute,view:()=>scene==="ball"?embodiedView:null,
-            project, draw:renderDrawing,orbit,register:registered,activeScene:()=>scene,
-            seeBall:()=>{view("ball");render()}})
+            project, draw:renderDrawing,orbit,register:registered,registeredAssembly,activeScene:()=>scene,acceptDirectEdit:mobile.acceptDirectEdit,
+            openPrepared:mobile.openPrepared,custodyStatus:()=>sixthCustody,seeBall:()=>{view("ball");render()}})
+          sixthCustody=installSixthCustody({apply:update,read:()=>state})
         }
       }
       $("human-bearing-appoint").onclick = () => update(registerBodilyStanding(state, geometry, angularSettings, true))

@@ -1,0 +1,50 @@
+.sixteenth-readying-inscription {
+  max-inline-size:60ch;
+  color:#d9e9d2;
+  font-size:clamp(.78rem,1.8vw,.88rem);
+  line-height:1.45;
+}
+.sixteenth-observation-field { fill:#132c32; }
+.sixteenth-reference-path,
+.sixteenth-baseline-path,
+.sixteenth-exercised-path,
+.sixteenth-station-relation {
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  vector-effect:non-scaling-stroke;
+  pointer-events:none;
+}
+.sixteenth-reference-path { stroke:#688b84; stroke-opacity:.45; stroke-width:1; }
+.sixteenth-baseline-path { stroke:#9addc5; stroke-width:1.8; }
+.sixteenth-exercised-path { stroke:#ffe2a5; stroke-width:2.4; stroke-dasharray:6 3; }
+.sixteenth-station-relation { stroke:#b0c7ac; stroke-width:1; stroke-dasharray:2 4; }
+.sixteenth-route-station { cursor:pointer; touch-action:manipulation; }
+.sixteenth-station-purchase { fill:#25494a; stroke:#d7ead3; stroke-width:1.5; }
+.sixteenth-route-station:is(:hover,:focus-visible) .sixteenth-station-purchase { stroke:#ffdfa0; stroke-width:3; }
+.sixteenth-station-point { fill:#e0ead8; }
+.sixteenth-station-elected { fill:#fce0a5; stroke:#304746; stroke-width:2; pointer-events:none; }
+.sixteenth-observation-title {
+  text-anchor:middle;
+  font:600 16px system-ui,sans-serif;
+  stroke:#132c32;
+  stroke-width:3;
+  paint-order:stroke;
+  fill:#fff0d1;
+}
+.sixteenth-postures,.sixteenth-course-relations {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:0 .65rem;
+  padding-block:.2rem;
+}
+.sixteenth-postures button[aria-pressed="true"] { color:#ffe2a5; text-decoration-thickness:.13em; }
+.sixteenth-opening-letter {
+  fill:#ffe2a5;
+  stroke:#132c32;
+  stroke-width:2;
+  paint-order:stroke;
+  font:600 14px system-ui,sans-serif;
+  pointer-events:none;
+}

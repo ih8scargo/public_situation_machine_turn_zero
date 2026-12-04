@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+**December 3 Seventeenth C.** The Human appoints the existing +Z ONE Reliable displacement and the two distinct STAGING footprints. The current signed comparison also retains the differentiated local ceiling, three Squares, two Macaroni arcs and forward Needle offsets. The operative Placementing keeps its exact prior signed reference. See the [revised joint dispositions](../inspectioning/one-working-machine/seventeenth-c-discoveries.md).
+
 [Geometry RE-surfacing Table](README.md) · `geometry-table-2026-11-13.v4`. This is an inspection inventory, not an automatic migration plan. “Retain” means retain under the named source version, not endorse its old coordinates as current canon. New architectural requirements govern future construction.
 
 **29 November Human confirmation.** Preserve the five ordered relations and the separate fourfold architecture. Geometry Exploration's existing R05 crossed-pair endpoints remain valid in their source chart. Preserve the common center and A/B offices through resizing. Actual installation of the square aperture, separate from the detached rectangular CAB cutaway, remains YELLOW. [Relationings and executable evidence](../inspectioning/machine-atlas/third/opening-the-tuple/acceptance-register.md#five-ordered-relations)
@@ -255,3 +257,31 @@ The [embodied Relationings](../inspectioning/one-working-machine/engineering-sto
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective round · Stage apron and aperture, fixed and mobile Camera offices, exact remaining fitments](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+Fifth authorized local quarter-circle now feeds the ordinary held, retained and reciprocal material render. Independent native helix and refusal, unmounted split and surveyed support remain held in their original scopes. [Signed assembly export and measured limits](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning)
+
+Sixth distinguishes the local Footing advance from invariant Ground, ROOMING floor and Framinging. It carries the same registered Projectioning through TWO and FIVE, and resolves the evidentiary offices of the ideal HERE Fold and the direct Bridge–Cage comparison. [Signed dimensional and fit report](../constitutional-invariants/round-six-geometry.md)
+
+Seventh maintains the exact inaugural reference and traces the particular attained material and ordinary Regard from it. Conjoint hips, independent Head, Collar incidence, aperture-relative light and registered HERE reach hold their own signed scope. Further Footing geometry and loaded relations require separate evidence. [Signed embodiment](../constitutional-invariants/round-seven-embodiment.md) · [Seventh Lanterning and finite coiling](../constitutional-invariants/round-seven-lanterning.md)
+
+Eighth differentiates the TWO Projectioning Cross, THREE working SEAM and FOUR HERE aperture without displacing the Human or source Thing. The signed held-reference comparison, two Floors and common originating registration retain their own evidence. [Eighth geometry](../constitutional-invariants/round-eight-geometry.md)
+
+Ninth brings the TWO Cross, FOUR Crossing, THREE working SEAM and Table, little platform and Tube into signed PRETEND correspondence. The bilateral HALF comparison, registered Gauge, Diagonal B, exact reference Camera and occupied refusals hold their distinct evidence. [Ninth geometry and open fit](../constitutional-invariants/round-nine-geometry.md)
+
+## December 2 · Tenth ordinary Phoenix Machine
+
+The Human identifies **THE LITTLE RECEIVING PLATFORM IS A Little ROUNDING Footing.** Its exact Ninth anchor and signed HALF comparison remain independent of the realized eighth-within-quarter disposition. The signed Sectional Regard preserves native World identity and mounts. The CUBICAL's complementary offices share known extent while the appointed association of signed halves and common mounting remains YELLOW. Preserve the Pan at station 24 with margin −0.15 extent. [Exact succession](../constitutional-operationings/tenth-constitutional-succession.md) · [Tenth witness](../constitutional-invariants/round-ten-verification.md)
+
+## December 2 · Eleventh STAGING and directed COB
+
+The registered native monitor/finite bar, constitutional FOUR SEAM, TWO Cross and separate FOUR Crossing retain their own signed paths. The upper PERCH remains a prospective signed comparison. Native World EIGHT, the displayed exact-address Stringing and bounded prospective WEDGING do not shift the originating World. Numerical eye/mount, qualified bridge passage and actual optical response retain their named YELLOW. [Maintained succession](../constitutional-operationings/eleventh-constitutional-succession.md) · [Actual registered witness](../constitutional-invariants/round-eleven-stage.md)
+
+## Twelfth signed COB passage
+
+The signed A and B planes, divided PRETEND depth across THREE, separate Strings, exact placed coil stations, separate Footing contacts and independent Bellows are joined as a bounded specimen in the continuing Phoenix aperture. The operating model and Ninth optical source retain their exact bytes. The actual native Seat Pan refusal persists at station 24 and −0.15 extent. Installed partition, grip pressure, exact mounted optics, and loaded Table-to-Tube clearance remain unqualified. [Twelfth signed geometry and dispositions](../constitutional-invariants/round-twelve-geometry.md)
+
+## Thirteenth prospective Back Plane and bounded handoff
+
+The recovered Back Plane is prospective STAGING UPON the Table. Appointed WEDGING produces a new bounded signed frame through the same Seat and retains earlier constituted material. Confirm Table Y 3.02, upright +.008, terminal half-twist −.016, raised trial and distinct Pan refusal. Maintain the known exact Rail, native support and invariant Camera. The geometrical mount of two LOCKINGS and a fitted loaded receiving carrier remain open. [Signed engineering evidence and obstruction](../constitutional-invariants/round-thirteen-geometry.md)
