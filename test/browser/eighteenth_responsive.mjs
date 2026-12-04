@@ -50,9 +50,13 @@ try{
       const handle=page.locator("#responsive-handle");
       const nativeHandle=await handle.getAttribute("data-position");
       const start=await center(handle);
-      await gesture(start,{x:start.x+78,y:start.y});
-      await wait("phase","sweeping");
-      assert.notEqual(await stage.getAttribute("data-yaw"),"0");
+      const sweepPixels=78;
+      await gesture(start,{x:start.x+sweepPixels,y:start.y});
+      // LiveView reports each drag increment. Read the Door and Civic Instrument after the final Bearing.
+      await page.waitForFunction(expected=>{
+        const current=document.querySelector("#responsive-stage").dataset;
+        return current.phase==="sweeping"&&Math.abs(Number(current.yaw)-expected)<1;
+      },sweepPixels*.52);
       const responding=await leaves.evaluateAll(nodes=>nodes.filter(node=>Math.abs(Number(node.dataset.angle))>.05).map(node=>node.dataset.responsiveDoor));
       assert.ok(responding.length>0,"The actual Handle changes at least one Door leaf.");
       for(const door of responding) assert.equal(
