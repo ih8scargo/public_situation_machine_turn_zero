@@ -16,7 +16,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     "eye" => "seated",
     "distance" => 1.0,
     "held" => nil,
-    "history" => nil
+    "history" => nil,
+    "focus" => nil
   }
 
   def source, do: @source
@@ -174,7 +175,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp change(state, _, side, "square", %{"index" => index}) when index in 0..3 do
     square = Enum.at(CardRelationings.source()["squares"], index)
 
-    changed(Map.put(state, "square", index), square["office"], %{
+    elected =
+      state |> Map.put("square", index) |> put_in(["views", side, "focus"], square["center"])
+
+    changed(elected, square["office"], %{
       "from" => state["square"] || 0,
       "toward" => square["center"],
       "chart" => CardRelationings.point(square["center"], side)
@@ -194,7 +198,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "counterpart" => face(state["ordinal"], other(side))["id"]
     }
 
-    changed(Map.put(state, "square", 2), "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING", record)
+    locked = state |> Map.put("square", 2) |> put_in(["views", side, "focus"], center)
+    changed(locked, "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING", record)
   end
 
   defp change(state, _, _, "machine", _),
@@ -445,7 +450,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   end
 
   def project(path, side, read, geometry) do
-    [a, b, c] = @filing["things"]["here-square"]["point"]
+    [a, b, c] = read.optics["focus"] || @filing["things"]["here-square"]["point"]
     [p, _q, r] = @filing["things"]["cross"]["point"]
     yaw = (read.optics["waist"] + 25) * :math.pi() / 180
     cross = if geometry == "cross", do: read.optics["cross"] * :math.pi() / 180, else: 0

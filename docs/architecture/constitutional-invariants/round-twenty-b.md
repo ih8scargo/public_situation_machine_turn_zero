@@ -1,6 +1,6 @@
 # Twentieth B Constitutional COMPOSEMENTING
 
-The direct candidate is [Twentieth `a8ac84ab68c5f98b5ee759ddd54e801e74b58f91`](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/a8ac84ab68c5f98b5ee759ddd54e801e74b58f91). The Human's positive direction, Four Squares, differentiated Standing and one-tenth Appointmentings govern this return. [Twentieth acceptance and open dispositions](round-twenty.md) · [Circumambulationing](../inspectioning/one-working-machine/circumambulationing.md) · [Geometry Table](../geometry/README.md) · [Embodied registration](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md)
+The Human commissioning in private custody has SHA-256 `7457db140a3d552555d6cd280b1bb34089ad7279530c334dcb4412cb31f02207`. The direct candidate is [Twentieth `a8ac84ab68c5f98b5ee759ddd54e801e74b58f91`](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/a8ac84ab68c5f98b5ee759ddd54e801e74b58f91). The Human's positive direction, Four Squares, differentiated Standing and one-tenth Appointmentings govern this return. [Twentieth acceptance and open dispositions](round-twenty.md) · [Circumambulationing](../inspectioning/one-working-machine/circumambulationing.md) · [Geometry Table](../geometry/README.md) · [Embodied registration](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md)
 
 ## The four Square Relationings
 

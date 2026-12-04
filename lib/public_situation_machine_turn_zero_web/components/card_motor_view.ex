@@ -205,6 +205,21 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             Enum.at(@lawful["squares"], @state["square"] || 0)["center"]
           )}
         </p>
+        <div class="card-square-inscription">
+          <%= case @state["square"] || 0 do %>
+            <% 0 -> %>
+              <p>FROM UP UPON THIS HERE SQUARE.</p>
+            <% 1 -> %>
+              <p>UP YT TOWARD YT BY WAY OF YT TOWARD HERE.</p>
+            <% 2 -> %>
+              <p>HERE HERE furnishes the center of THIS WEDGING FROM HERE.</p>
+            <% 3 -> %>
+              <p>
+                THROUGHBY STANDING TOWARD HERE BY WAY OF STANDING UP FROM HERE OVER ACROSS FROM HERE.
+              </p>
+              <p>THROUGHBY STANDING TOWARD HERE WITHIN THIS RE-STEPPING FRAMING FROM HERE.</p>
+          <% end %>
+        </div>
         <div class="card-actions">
           <button
             id="card-reciprocal"
