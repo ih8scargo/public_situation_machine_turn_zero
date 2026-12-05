@@ -93,7 +93,7 @@ try {
           await open(page,"theatre-en-voluming");
           await click(page,"sheet-appoint");
           await page.locator("#sheet-appointed").waitFor();
-          await click(page,"sheet-panel-1");
+          await click(page,"sheet-globe-panel-1");
           await page.locator('#sheet-panel-office[data-panel="1"]').waitFor();
           await page.locator("#sheet_width").fill("0.9");
           await page.locator("#sheet_out").fill("0.12");

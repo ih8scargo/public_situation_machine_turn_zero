@@ -222,7 +222,11 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
       )
 
     ~H"""
-    <g id="sheet-waistband" aria-label="Four waistband Squares and three transitions">
+    <g
+      id="sheet-waistband"
+      data-diorama-controls
+      aria-label="Four waistband Squares and three transitions"
+    >
       <polyline
         :for={[a, b] <- @wedges}
         points={
