@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" role="img" aria-labelledby="title desc">
+<title id="title">Plate 09. The COB and Observationary Netting</title><desc id="desc">An ordered .30 by .20 local source Netting is shown at the Pocketing and its connected Tunneling. A proposed reciprocal in-aperture display scales the receiving presentation while retaining the source corners, ribbon route, material, orientation and revision.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#146a66"/></marker>
+<marker id="trial" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#995820"/></marker>
+<marker id="quiet" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435d64"/></marker>
+<marker id="refuse" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#963c42"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="860" rx="0" fill="#f4f5ef" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1400" height="118" rx="0" fill="#102027" stroke="none" stroke-width="1"/>
+<text x="50" y="43" font-family="system-ui, sans-serif" font-size="15" fill="#a8d2cb" font-weight="650" text-anchor="start">MACHINE ATLAS   /   SECOND APPLIANCE ALIGNING-MENTING</text>
+<text x="50" y="92" font-family="system-ui, sans-serif" font-size="38" fill="#fbfaf2" font-weight="650" text-anchor="start">The COB and Observationary Netting</text>
+<text x="1350" y="84" font-family="system-ui, sans-serif" font-size="22" fill="#efd5b4" font-weight="650" text-anchor="end">PLATE 09</text>
+<text x="50" y="151" font-family="system-ui, sans-serif" font-size="18" fill="#435d64" font-weight="400" text-anchor="start">The same elected material, with a readable source-bound receiver and visible context</text>
+<text x="50" y="201" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Source chart at the addressed Pocketing</text>
+<text x="750" y="201" font-family="system-ui, sans-serif" font-size="18" fill="#146a66" font-weight="700" text-anchor="start">Receiving COB + physical screen aperture</text>
+<rect x="55" y="224" width="578" height="434" rx="0" fill="#e9efeb" stroke="#9db2b0" stroke-width="1"/>
+<rect x="754" y="224" width="581" height="434" rx="0" fill="#e9efeb" stroke="#9db2b0" stroke-width="1"/>
+<polygon points="122.00,332.00 390.00,312.00 501.00,447.00 220.00,468.00" fill="#dbe9e5" stroke="#146a66" stroke-width="2"/>
+<polygon points="168.00,361.00 374.00,348.00 419.00,418.00 212.00,431.00" fill="#daece7" stroke="#146a66" stroke-width="3"/>
+<circle cx="168.00" cy="361.00" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="174" y="352" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">A</text>
+<circle cx="374.00" cy="348.00" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="380" y="339" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">B</text>
+<circle cx="419.00" cy="418.00" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="425" y="409" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">C</text>
+<circle cx="212.00" cy="431.00" r="5" fill="#146a66" stroke="none" stroke-width="1"/>
+<text x="218" y="422" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">D</text>
+<circle cx="292.00" cy="389.00" r="5" fill="#19333b" stroke="none" stroke-width="1"/>
+<text x="299" y="386" font-family="system-ui, sans-serif" font-size="15" fill="#19333b" font-weight="700" text-anchor="start">C₀</text>
+<line x1="292.00" y1="389.00" x2="355.00" y2="385.00" stroke="#146a66" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+<text x="358" y="385" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">u</text>
+<line x1="292.00" y1="389.00" x2="277.00" y2="361.00" stroke="#146a66" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+<text x="263" y="357" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">v</text>
+<line x1="168.00" y1="347.00" x2="374.00" y2="334.00" stroke="#435d64" stroke-width="1"/>
+<text x="258" y="331" font-family="system-ui, sans-serif" font-size="14" fill="#435d64" font-weight="400" text-anchor="start">0.30</text>
+<line x1="427.00" y1="412.00" x2="381.00" y2="343.00" stroke="#435d64" stroke-width="1"/>
+<text x="435" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#435d64" font-weight="400" text-anchor="start">0.20</text>
+<path d="M412 426 C462 447 483 491 502 568" fill="none" stroke="#146a66" stroke-width="3"/>
+<path d="M461 409 C519 435 534 478 540 556" fill="none" stroke="#146a66" stroke-width="3"/>
+<ellipse cx="521" cy="561" rx="21" ry="9" fill="#dbe9e5" stroke="#146a66" stroke-width="2"/>
+<text x="133" y="503" font-family="system-ui, sans-serif" font-size="20" fill="#146a66" font-weight="700" text-anchor="start">Pocketing = Tube</text>
+<text x="133" y="525" font-family="system-ui, sans-serif" font-size="16" fill="#435d64" font-weight="400" text-anchor="start">Plane P = C₀ + u · α + v · β.</text>
+<text x="133" y="549" font-family="system-ui, sans-serif" font-size="16" fill="#435d64" font-weight="400" text-anchor="start">|α| ≤ .15, |β| ≤ .10; keep exact elected order.</text>
+<text x="133" y="573" font-family="system-ui, sans-serif" font-size="16" fill="#435d64" font-weight="400" text-anchor="start">Keep origin, receiver, revision, Head and Tail.</text>
+<line x1="632.00" y1="422.00" x2="753.00" y2="422.00" stroke="#995820" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#trial)"/>
+<text x="693" y="411" font-family="system-ui, sans-serif" font-size="18" fill="#995820" font-weight="700" text-anchor="middle">Ψ</text>
+<rect x="795" y="258" width="500" height="344" rx="9" fill="#f7f5ed" stroke="#146a66" stroke-width="2"/>
+<path d="M828 450 Q852 338 963 316 Q1121 286 1255 369 L1234 492 Q1148 549 1018 532 Q919 542 828 450Z" fill="#dbe9e5" stroke="#146a66" stroke-width="2.2"/>
+<polygon points="879.00,363.00 1136.00,349.00 1189.00,455.00 932.00,469.00" fill="#f1dec5" stroke="#995820" stroke-width="2.4"/>
+<circle cx="879.00" cy="363.00" r="5" fill="#995820" stroke="none" stroke-width="1"/>
+<text x="885" y="356" font-family="system-ui, sans-serif" font-size="15" fill="#995820" font-weight="700" text-anchor="start">A′</text>
+<circle cx="1136.00" cy="349.00" r="5" fill="#995820" stroke="none" stroke-width="1"/>
+<text x="1142" y="342" font-family="system-ui, sans-serif" font-size="15" fill="#995820" font-weight="700" text-anchor="start">B′</text>
+<circle cx="1189.00" cy="455.00" r="5" fill="#995820" stroke="none" stroke-width="1"/>
+<text x="1195" y="448" font-family="system-ui, sans-serif" font-size="15" fill="#995820" font-weight="700" text-anchor="start">C′</text>
+<circle cx="932.00" cy="469.00" r="5" fill="#995820" stroke="none" stroke-width="1"/>
+<text x="938" y="462" font-family="system-ui, sans-serif" font-size="15" fill="#995820" font-weight="700" text-anchor="start">D′</text>
+<line x1="952.00" y1="403.00" x2="1085.00" y2="395.00" stroke="#995820" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#trial)"/>
+<line x1="972.00" y1="423.00" x2="1136.00" y2="414.00" stroke="#435d64" stroke-width="1.3"/>
+<text x="812" y="291" font-family="system-ui, sans-serif" font-size="17" fill="#146a66" font-weight="700" text-anchor="start">Elected material and receiving chart</text>
+<text x="820" y="569" font-family="system-ui, sans-serif" font-size="15" fill="#146a66" font-weight="700" text-anchor="start">SITUATED OUT-READING · same Pocketing, reciprocal Bearing</text>
+<line x1="1194.00" y1="456.00" x2="1264.00" y2="510.00" stroke="#146a66" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+<text x="1167" y="537" font-family="system-ui, sans-serif" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">Retain context edge</text>
+<text x="55" y="690" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Witness  .30 × .20 source region; plane and ancestry are retained.</text>
+<text x="55" y="712" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Trial  only the receiving projection scales. Preserve signed reciprocity.</text>
+<text x="754" y="690" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Refuse  wrong plane, unexplained mirror, clipping or unrelated circle.</text>
+<text x="754" y="712" font-family="system-ui, sans-serif" font-size="15" fill="#435d64" font-weight="400" text-anchor="start">Any view-only change to authored Placementing also refuses.</text>
+<line x1="50.00" y1="754.00" x2="1350.00" y2="754.00" stroke="#9db2b0" stroke-width="1"/>
+<text x="50" y="781" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">SOURCE 7efbdc22783119876818396c4f39fbc2059e9d4f  one-working-machine/…/continuing-computationing/specificationings.md:19–25</text>
+<text x="50" y="801" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">SOURCE 4d0738317bdd3875db2c9468a7b8a1238442677a  constitutional-operationings/round-eight-appointmenting.txt:377–466</text>
+<text x="50" y="821" font-family="ui-monospace, monospace" font-size="13" fill="#435d64" font-weight="400" text-anchor="start">Human appointment §XVII · receiver shape, fit and comfortable lettering are a proposed chart correspondence and actual Using gate.</text>
+</svg>

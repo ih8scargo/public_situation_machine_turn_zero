@@ -1,0 +1,31 @@
+{
+  "comparison": "b559d6b634e8ce4e8f7a629627a9aaa386ce8c3d",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-third-bearingings-and-custodianship.md",
+    "A\tdocs/architecture/constitutional-invariants/twenty-third-changed-sources.json",
+    "A\tlib/public_situation_machine_turn_zero/architecture/bearingings.ex",
+    "A\tlib/public_situation_machine_turn_zero/architecture/rail_continuity.ex",
+    "A\tlib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+    "A\tlib/public_situation_machine_turn_zero/grounding/continuity.ex",
+    "A\tlib/public_situation_machine_turn_zero/grounding/developed_course.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/continuity_view.ex",
+    "A\ttest/browser/twenty_third_developed.mjs",
+    "A\ttest/public_situation_machine_turn_zero/architecture/twenty_third_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tlib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding/cabinet.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/responsive_approach_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/traversaling_purchase_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex"
+  ]
+}

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1040" role="img" aria-labelledby="title desc">
+<title id="title">Plate Fourteen · The conjoint Machine</title>
+<desc id="desc">A directed composition from a fixed Seat and a Groundward datum through source-bound WEDGING and an independently guarded SEAM to the fixed Table and the retained reciprocal B. Separate measured insets show native Groundward and Seat registration on the left and the Table datum and Camera on the right. Below, Groundward, FLOORING, Rail Stationing and the elected Thing retain a single originating identity through distinct offices. Dotted lines show proposed interfaces with incomplete mounting. The native Pan refusal and terminal half-twist are kept as signed negatives.</desc>
+<metadata>Report baseline 662462c87401adb4e1728086b01f88db5412515b. Structural source docs/architecture/inspectioning/one-working-machine/architectural-accounting/architectural-inheritance-ledger.json, AR-01–23 and A-24–57. Native later controls at 3eb98bfa37b3431eed2a72486cda7059b9d9837d, docs/architecture/constitutional-invariants/round-thirteen-geometry.md.</metadata>
+<defs>
+  <marker id="native-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#14736d"/></marker>
+  <marker id="trial-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#995821"/></marker>
+  <marker id="axis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 Z" fill="#435964"/></marker>
+  <style>
+    text {font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#172e39}
+    .kicker {font-size:14px;font-weight:700;letter-spacing:2px;fill:#34645f}
+    .title {font-size:44px;font-weight:700}
+    .sub {font-size:19px;fill:#31525c}
+    .label {font-size:15px;font-weight:700}
+    .body {font-size:16px}
+    .small {font-size:14px;fill:#435964}
+    .key {font-size:14px;font-weight:700;fill:#34645f}
+    .trialtext {fill:#835019}
+    .no {fill:#972b3c}
+    .native {fill:none;stroke:#14736d;stroke-width:2.5}
+    .arrow {fill:none;stroke:#14736d;stroke-width:2.5;marker-end:url(#native-arrow)}
+    .trial {fill:none;stroke:#995821;stroke-width:2.5;stroke-dasharray:7 5}
+    .proposed {fill:none;stroke:#995821;stroke-width:2.5;stroke-dasharray:7 5;marker-end:url(#trial-arrow)}
+    .both {marker-start:url(#trial-arrow)}
+    .datum {fill:none;stroke:#435964;stroke-width:1.25}
+    .axis {fill:none;stroke:#435964;stroke-width:1.25;marker-end:url(#axis-arrow)}
+    .mark {fill:#14736d;stroke:#fff;stroke-width:1.25}
+    .box {fill:#fff;stroke:#cedad9}
+    .route {fill:#f0f7f4;stroke:#a9c8c0}
+    .open {fill:#fcf6ea;stroke:#dcb889}
+  </style>
+</defs>
+<rect width="1440" height="1040" fill="#f7f8f5"/>
+<path d="M40 144 H1400 M40 943 H1400" stroke="#b9cbca"/>
+<text x="42" y="39" class="kicker">MACHINE ATLAS · PLATE 14 · SECOND ALIGNING-MENTING</text>
+<text x="42" y="94" class="title">The conjoint Machine</text>
+<text x="42" y="126" class="sub">Compose the fixed references first. Carry only the particular office furnished through each adjoining interface.</text>
+
+<!-- Ground/Seat local section -->
+<rect class="box" x="42" y="170" width="410" height="316" rx="12"/>
+<text x="60" y="199" class="key">FIXED GROUND AND SEAT · Y–Z SECTION</text>
+<text x="60" y="222" class="small">Native X=3 · local comparison scale 55 px / extent</text>
+<path class="datum" d="M70 380 H411"/>
+<path class="axis" d="M369 337 V253 M381 350 H430"/>
+<text class="small" x="357" y="248">+Y</text><text class="small" x="419" y="371">+Z</text>
+<path class="arrow" d="M160 375 V330"/>
+<path class="datum" d="M150 325 H170 M150 380 H170 M215 373 V387"/>
+<circle class="mark" cx="160" cy="325" r="5"/><circle class="mark" cx="160" cy="380" r="5"/><circle class="mark" cx="215" cy="380" r="5"/>
+<path class="datum" d="M215 395 V408 H252"/>
+<text class="label" x="179" y="316">Seat [3,1,−3]</text>
+<text class="small" x="61" y="349">UP ONE</text>
+<text class="small" x="60" y="407">Axle [3,0,−3]</text>
+<text class="small" x="255" y="414">World ZERO [3,0,−2]</text>
+<text class="body" x="60" y="446">Native r1.5 · appointed Theatre r4</text>
+<text class="small" x="60" y="469">Separate scopes · AR-13/16, A-24</text>
+
+<!-- Dependencies between fixed witness charts -->
+<rect class="open" x="473" y="170" width="481" height="316" rx="12"/>
+<text x="491" y="199" class="key trialtext">ISSUE THROUGH WEDGING · OFFICE DIAGRAM</text>
+<text x="491" y="222" class="small">Source and receiving frames remain independently registered.</text>
+<rect x="500" y="241" width="424" height="37" rx="7" class="route"/>
+<text x="512" y="265" class="label">Cushioning → sacral/HIP → Voicing and Needle</text>
+<path class="arrow" d="M710 278 V295"/>
+<rect x="500" y="300" width="424" height="37" rx="7" class="route"/>
+<text x="512" y="324" class="label">A carries WEDGING · Head and Tail retained</text>
+<path class="proposed" d="M710 337 V354"/>
+<rect x="500" y="359" width="424" height="37" rx="7" class="open"/>
+<text x="512" y="383" class="label">Tube/Pocketing · guarded Ribbon/SEAM</text>
+<path class="proposed" d="M710 396 V413"/>
+<rect x="500" y="418" width="424" height="43" rx="7" class="route"/>
+<text x="512" y="443" class="label">Exact material in B · COB CLASPS toward A</text>
+
+<!-- Table local section -->
+<rect class="box" x="975" y="170" width="423" height="316" rx="12"/>
+<text x="994" y="199" class="key">TABLE AND CAMERA · X–Y SECTION</text>
+<text x="994" y="222" class="small">Native Z=−2 · local comparison scale 37 px / extent</text>
+<path class="native" d="M1011.5 373 H1122.5"/><path class="datum" d="M1000 374 H1232"/>
+<path class="datum" d="M1067 263 V374" stroke-dasharray="5 4"/>
+<circle cx="1067" cy="263" r="5" class="mark"/><circle cx="1067" cy="374" r="5" class="mark"/>
+<path class="arrow" d="M1035 369 V267"/>
+<text x="1080" y="268" class="label">Fixed Camera [6,6,−2]</text>
+<text x="1092" y="308" class="small">Offset [0,+3,0] from datum</text>
+<text x="1004" y="402" class="small">r1.5 · top Y=3.02 · center [6,3,−2]</text>
+<text x="994" y="443" class="body">AR-03 · preserve datum and top separately.</text>
+<text x="994" y="467" class="small">Carrier support and Camera optics have separate fit.</text>
+
+<!-- Distinct offices below the geometric composition -->
+<text x="42" y="538" class="label">The ordinary Human route and the RAIL LINE carry one particular identity</text>
+<rect class="route" x="42" y="558" width="307" height="116" rx="12"/>
+<text class="key" x="60" y="584">GROUNDWARD · A-39/40</text>
+<text class="body" x="60" y="611">Folder FROM → File TOWARD</text>
+<text class="small" x="60" y="636">Groundward Standing · Tuple Ship</text>
+<text class="small" x="60" y="655">Exact source and lane continue</text>
+
+<path class="arrow" d="M350 617 H376"/>
+<rect class="route" x="380" y="558" width="303" height="116" rx="12"/>
+<text class="key" x="397" y="584">FLOORING · A-24/44</text>
+<text class="body" x="397" y="611">Gallery → Door → ROOMING</text>
+<text class="small" x="397" y="636">Use selected source and threshold</text>
+<text class="small" x="397" y="655">Jambs and common fit YELLOW</text>
+
+<path class="proposed" d="M684 617 H711"/>
+<rect class="open" x="714" y="558" width="316" height="116" rx="12"/>
+<text class="key trialtext" x="731" y="584">RAIL STATIONING · A-41/51</text>
+<text class="body" x="731" y="611">WEDGING and Noticing-Menting</text>
+<text class="small" x="731" y="636">Keep independent ONWARD, exact Return</text>
+<text class="small" x="731" y="655">Proposed fit to the continuing circle</text>
+
+<path class="proposed both" d="M1034 617 H1059"/>
+<rect class="route" x="1062" y="558" width="336" height="116" rx="12"/>
+<text class="key" x="1079" y="584">PARTICULAR THING · COB APPROACH</text>
+<text class="body" x="1079" y="611">Source → retained PITTONING</text>
+<text class="small" x="1079" y="636">Thing ↔ Stationing by eligible edge</text>
+<text class="small" x="1079" y="655">Keep the same particular identity</text>
+
+<text x="42" y="725" class="label">Keep the independent substitutions visible</text>
+<rect class="box" x="42" y="748" width="438" height="118" rx="12"/>
+<text class="key no" x="60" y="778">OCCUPIED NATIVE PAN · −.15</text>
+<text class="body" x="60" y="809">Station 24 refuses passage.</text>
+<text class="small" x="60" y="837">An unoccupied ray can clear its own chart.</text>
+<rect class="box" x="499" y="748" width="442" height="118" rx="12"/>
+<text class="key no" x="518" y="778">TERMINAL HALF-TWIST · −.016</text>
+<text class="body" x="518" y="809">Upright marking clears +.008.</text>
+<text class="small" x="518" y="837">+ .04 lift clears trial sweep · fitted support YELLOW.</text>
+<rect class="box" x="960" y="748" width="438" height="118" rx="12"/>
+<text class="key no" x="979" y="778">SEAM BYPASS · REFUSE B TRANSFER</text>
+<text class="body" x="979" y="809">Require same origin, placement and direction.</text>
+<text class="small" x="979" y="837">Camera movement has no consequential office.</text>
+
+<path d="M42 908 H79" class="arrow"/><text x="88" y="913" class="small">Inherited local reference or directed office</text>
+<path d="M405 908 H443" class="proposed"/><text x="452" y="913" class="small">Proposed or unresolved mounted correspondence</text>
+<circle cx="825" cy="908" r="4" fill="#972b3c"/><text x="838" y="913" class="small">Refusal and negative control</text>
+<text x="42" y="970" class="small">Exact structural source · 662462c87401adb4e1728086b01f88db5412515b · architectural-accounting/architectural-inheritance-ledger.json</text>
+<text x="42" y="994" class="small">Signed datum and refusal source · 3eb98bfa37b3431eed2a72486cda7059b9d9837d · constitutional-invariants/round-thirteen-geometry.md</text>
+<text x="42" y="1018" class="small">Engineering PRETEND for inspection · scales apply within the two local sections. The dependency arrows have no invented common metric.</text>
+</svg>
