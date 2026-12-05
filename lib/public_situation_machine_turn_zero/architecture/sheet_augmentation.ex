@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentation do
   alias PublicSituationMachineTurnZero.Architecture.{
     Bearingings,
     CardRelationings,
+    CardThreshold,
     ClaspedPassage,
     TheatreStanding,
     TraversalingPurchase
@@ -95,8 +96,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentation do
       yt = unit(sub(d, a))
       normal = unit(cross(xt, yt))
       zero = Bearingings.zeroeth("A")
-      out_vector = scale([0, 0, 1], out)
-      up_vector = scale([0, 1, 0], up)
+      direction = CardThreshold.source()["direction"]
+      out_vector = scale(direction["out"]["bearing"], out)
+      up_vector = scale(direction["up"]["bearing"], up)
       across_vector = scale(zero["axis"], across)
 
       positions = %{
@@ -126,6 +128,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentation do
         "frame" => turn["plane"],
         "surface" => origin,
         "zeroeth" => zero,
+        "directionSource" => direction,
         "panel" => panel,
         "upstagingBasis" => [xt, yt, normal],
         "election" => projection && projection.election,

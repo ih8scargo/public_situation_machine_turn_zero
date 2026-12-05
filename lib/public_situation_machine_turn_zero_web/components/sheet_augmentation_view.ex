@@ -1,7 +1,11 @@
 defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
   use PublicSituationMachineTurnZeroWeb, :html
 
-  alias PublicSituationMachineTurnZero.Architecture.{SheetAugmentation, TheatreStanding}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    SheetAugmentation,
+    TheatreStanding
+  }
 
   attr :state, :map, required: true
   attr :side, :string, required: true
@@ -154,7 +158,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
           aria-label="Finite registered Sheet section"
         >
           <polygon
-            :for={face <- section(@sheet["vertices"])}
+            :for={face <- section(Enum.map(@sheet["vertices"], &CardRelationings.point(&1, @side)))}
             points={face}
             fill={@sheet["material"]["color"]}
             fill-opacity=".4"

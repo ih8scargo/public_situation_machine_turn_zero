@@ -45,6 +45,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentationTest do
     assert length(SheetAugmentation.wedges("A")) == 3
     assert sheet["election"]["address"] == [0.08, -0.04]
     assert sheet["dimensions"] == [1.0, 0.8, 0.02]
+    assert sheet["directionSource"] == CardThreshold.source()["direction"]
+    [origin, out_end | _] = sheet["ordered"]["out-up"]
+
+    assert_in_delta Enum.at(out_end, 1) - Enum.at(origin, 1),
+                    0.12 * Enum.at(sheet["directionSource"]["out"]["bearing"], 1),
+                    1.0e-10
+
     assert sheet["ordered"]["out-up"] != sheet["ordered"]["up-out"]
     assert authored["traversaling_purchase"] == inherited["traversaling_purchase"]
 
