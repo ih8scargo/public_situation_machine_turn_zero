@@ -1,0 +1,33 @@
+{
+  "governing": "885e34efa6288e259414961ed10263298ea3e01a",
+  "inheritedSixthCandidate": "565fa88419a94bfb15edb2111db9f97b54c1f3f1",
+  "inheritedDraft": 3,
+  "authority": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+  "predecessor": "originating-relationings/6",
+  "successor": "originating-relationings/7",
+  "authorizedAssuranceEdits": [
+    "constructioning-gate.mjs"
+  ],
+  "expectedSHA256": {
+    "expectations.json": "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86169ccaa700afc",
+    "expectations-v2.json": "6a721dca82a952531c5e724d25ac75438fb8b7166b77d8ce51e83eb8df6b3a53",
+    "expectations-v3.json": "75140851c5d4c25f3f2853706d4b3d6de1e4e4c8533aa7965635ddc87696e15f",
+    "expectations-v4.json": "e9a0b06af669d97286c1a3f5c311a25494e6a02ba7a8e5c7286ca1950341ff66",
+    "expectations-v5.json": "22e2520f12573ed9b720a6404b500a55ce62d7d1d9a17b8194a173bbcc22c9a8",
+    "expectations-v6.json": "84c4e4afb18a35151f29013fad810188f0dfcfcf0f97592f781ed05ca1a078d8",
+    "expectations-v7.json": "0f33f4c5b9234ffadb3924ea751e046d76b0c4ffd959ef78e766000b453fb947",
+    "authority-local-succession.json": "ce93299fa224eef51c86c28e8543aa460054d511117ac6c48a60f319325abc69",
+    "browser-continuity.mjs": "a9f2e76cf688a02cfbde0fa320fa7a6fe4d7aed92b0dc7db7f3d0df0acb3f24e",
+    "verify-continuity.mjs": "8a11c65ad471c778b8f97fdcf8ff8db5e884d4d69d4fd84f80442252ac1582dd",
+    "verify-sixth-geometry.mjs": "59165a5d8f55fc97977b085bd1986cfed609de9a1003a0dc15d83a63b3d19c67",
+    "complete-inventory.json": "29a41d1fe513d7dd09780ad223a4d4f780c5b2e4ec84d001aa549e0b398e314a",
+    "../constitutional-operationings/round-six-appointmenting.txt": "f14e80a233daa801f99582e58dc7150d35c3ccce45cc37d8345e4d15b9b12c5b",
+    "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-sixth-ordinary.mjs": "1dd597148d573f8a1569801726777c88a7e59372ac4544da759c6b30d3c01126",
+    "../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-custody-sixth.mjs": "1f243ded6fba30bb66dac6ec18cf71dca6587bb910aaf17b65edb46eba815446",
+    "../constitutional-operationings/round-seven-appointmenting.txt": "e880b544530ebe80be7a91062f0f24412abd800e221d84f959bd510bd25ae371",
+    "seventh-protection-register.json": "7d384e035e068d50bb368bc854e82729e2cf7473440f1c8f2ba8adf8751bb6e5",
+    "seventh-embodiment-expectations.json": "ff42507b0c037214478bdc779e0340f01eadac67e64a90d793238300c5f0fd63",
+    "seventh-lanterning-expectations.json": "08f5bbaa153847b5181680592b3a84d34911b87c962f1ef5b58d05d68ba1f6ec",
+    "seventh-ordinary-expectations.json": "b9b2fd6211e0faed5d1beff7ef78c21d96bd0d9aa67d3a754a2c45c6ad8c2342"
+  }
+}

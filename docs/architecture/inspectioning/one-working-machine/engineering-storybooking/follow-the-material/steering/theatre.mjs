@@ -1,4 +1,4 @@
-import {nativePocketChart, squareUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
+import {nativePocketChart, samePoint, squareUse} from "../../../../../constitutional-invariants/origin-registration.mjs"
 import {add, cross, dot, scale, subtract, unit} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {turnAbout} from "../../../../../../../assets/js/workshop/floatationing/aperture.js"
 import {embodied} from "./impression.mjs"
@@ -16,6 +16,45 @@ const detachedGalleryBoundary = [[-1,-2],[1,-2],[2,-1],[2,1],[1,2],[-1,2],[-2,1]
 const basis = [x, y, z]
 const baseline = "044cf6ad8c8e41f3cc84f0d6b1625bbe474decc9"
 const column = (point, axes) => axes.map(axis => dot(point, axis))
+
+export function stageFurnishment(geometry,origin) {
+  const [left,right]=origin.seam.projected
+  const along=unit(subtract(right,left)), down=scale(origin.next.basis[1],-1)
+  const span=Math.hypot(...subtract(right,left))
+  const {widths:stock,opening}=geometry.ninth.cursorTrial
+  const center=midpoint(left,right)
+  const edges=[(span-opening[0])/2,(span+opening[0])/2]
+  const point=(u,v)=>add(left,add(scale(along,u),scale(down,v)))
+  const face=(a,b,c,d)=>[point(a,b),point(c,b),point(c,d),point(a,d)]
+  const depth=geometry.operating.appointments.here
+  return {id:"apron", support:origin.seam.id, seam:[left,right], center, span, along, down, depth,
+    panels:[face(0,0,edges[0],depth),face(edges[1],0,span,depth),face(edges[0],opening[1],edges[1],depth)],
+    aperture:{id:"stage:ribbon-opening", vertices:face(edges[0],0,edges[1],opening[1]),
+      size:opening, stock, margins:opening.map((extent,i)=>(extent-stock[i])/2)},
+    issuance:{id:"seam:originating-string-line", origin:center, office:"originating SEAM issuance", cursorTransform:null},
+    eye:{id:origin.references.ceiling.id, origin:center},
+    mount:null, source:"Round-two perpendicular Stage Apron and retained .30 × .16 Ribbon comparison"}
+}
+
+export function inauguralPassage(stage,origin,labor) {
+  if (!stage?.aperture || !labor || !labor.purchase || !Number.isFinite(labor.directed) || labor.directed<=0 ||
+      stage.support!==origin.seam.id || stage.panels?.length!==3 || Math.abs(stage.span-4)>1e-8 ||
+      !stage.seam.every((point,i)=>samePoint(point,origin.seam.projected[i])) ||
+      !samePoint(stage.issuance?.origin,stage.eye?.origin) ||
+      !samePoint(stage.center,midpoint(...stage.seam)) ||
+      !samePoint(stage.eye.origin,stage.center)) return null
+  const {aperture}=stage
+  if (aperture.vertices?.length!==4 || aperture.size?.length!==2 || aperture.stock?.length!==2 ||
+      !aperture.size.every((size,i)=>size>aperture.stock[i] && aperture.stock[i]>0 &&
+        Math.abs(aperture.margins[i]-(size-aperture.stock[i])/2)<1e-8)) return null
+  const [a,b,c,d]=aperture.vertices
+  if (!samePoint(midpoint(a,b),stage.center) ||
+      !samePoint(subtract(b,a),scale(stage.along,aperture.size[0])) ||
+      !samePoint(subtract(d,a),scale(stage.down,aperture.size[1])) ||
+      !samePoint(c,add(b,subtract(d,a)))) return null
+  return {id:stage.aperture.id, support:stage.support, pull:labor.id, center:stage.center,
+    directedOpening:aperture.vertices, scope:"PRETEND signed aperture and Ribbon section comparison", actualAcquisitionDelta:0, receipt:null}
+}
 
 export function furnishTheatre(geometry, origin = null) {
   const door = geometry.joints.exchange.door
@@ -55,6 +94,7 @@ export function furnishTheatre(geometry, origin = null) {
   const returningFrame = squareFrame(next)
   const lifted = expressBetween(hereFrame, returningFrame, bridgeEnd)
   return {gallery, table, rail, eye, bellows, corners, next, aperture, fold,
+    stage:origin ? stageFurnishment(geometry,origin) : null,
     originUse:origin ? {...squareUse(origin,"ordinary Theatre"),receiverChart:nativePocketChart} : null,
     foldWorld: geometry.operating.circularFold,
     fit: {bridgeEnd, tube, interval: Math.hypot(...subtract(tube, bridgeEnd)),

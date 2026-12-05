@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 774" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">Plate G · Intermediate Holding</title>
+<desc id="desc">Actual Survey envelope and differentiated Cup, Collar, Pan and square axle. Surveyed gross 0.46720 and selected free 0.35512 cubic extents. Fitted basin contour remains YELLOW. Incoming closure checks its own authority. The outgoing Locking retains a separate release. Native station 24 refuses at −0.15 extent. Two closing faces, physical seal and actual receipt are unqualified.</desc>
+<style>
+  .paper { fill:#101e30; } .field { fill:#152b40; stroke:#406077; }
+  text { fill:#e3eff5; font:14px system-ui,sans-serif; }
+  .title { font-size:29px; font-weight:700; } .panel { font-size:18px; font-weight:600; }
+  .native,.derived,.trial,.refusal { stroke-width:2.3; stroke-linejoin:round; stroke-linecap:round; fill:none; }
+  .native { stroke:#92e0d5; } .derived { stroke:#a5c9ff; } .trial { stroke:#fbd78d; stroke-dasharray:6 5; }
+  .refusal { stroke:#ffad9d; stroke-dasharray:3 4; }
+  .ref { fill:#a5c9ff; text-decoration:underline; font-size:12px; }
+</style>
+<rect width="908" height="774" class="paper"/>
+<text class="title" x="42" y="59">Plate G · Intermediate Holding</text>
+<text x="42" y="90">Actual Survey envelope and differentiated Cup, Collar, Pan and square axle.</text>
+<g aria-label="Geometry legend">
+<line class="native" x1="43" x2="69" y1="123" y2="123"/><text x="76" y="128">Native</text>
+<line class="derived" x1="159" x2="185" y1="123" y2="123"/><text x="192" y="128">Derived</text>
+<line class="trial" x1="287" x2="312" y1="123" y2="123"/><text x="319" y="128">Comparison</text>
+<line class="refusal" x1="486" x2="511" y1="123" y2="123"/><text x="518" y="128">Refusal or unresolved joint</text>
+</g>
+<g role="group" aria-label="Section through the retained stock"><rect x="42" y="161" width="403" height="398" rx="12" class="field"/><text class="panel" x="62" y="193">Section through the retained stock</text><polyline class="trial" data-constituent="Under-Seat survey outline" points="127.08,481.48 127.08,481.48 237.63,481.48 237.63,481.48 127.08,481.48"><title>Under-Seat survey outline · 2.6000, 0.1200, −3.4000 · 3.4000, 0.1200, −3.4000 · 3.4000, 0.1200, −2.6000 · 2.6000, 0.1200, −2.6000 · 2.6000, 0.1200, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="127.08,380.60 127.08,380.60 237.63,380.60 237.63,380.60 127.08,380.60"><title>Under-Seat survey outline · 2.6000, 0.8500, −3.4000 · 3.4000, 0.8500, −3.4000 · 3.4000, 0.8500, −2.6000 · 2.6000, 0.8500, −2.6000 · 2.6000, 0.8500, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="127.08,481.48 127.08,380.60"><title>Under-Seat survey outline · 2.6000, 0.1200, −3.4000 · 2.6000, 0.8500, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="127.08,481.48 127.08,380.60"><title>Under-Seat survey outline · 3.4000, 0.1200, −3.4000 · 3.4000, 0.8500, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="237.63,481.48 237.63,380.60"><title>Under-Seat survey outline · 3.4000, 0.1200, −2.6000 · 3.4000, 0.8500, −2.6000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="237.63,481.48 237.63,380.60"><title>Under-Seat survey outline · 2.6000, 0.1200, −2.6000 · 2.6000, 0.8500, −2.6000</title></polyline>
+<polyline class="native" data-constituent="sacropelvic-pittoning" points="182.35,498.06 182.35,359.87 158.17,346.05"><title>sacropelvic-pittoning · 3.0000, 0.0000, −3.0000 · 3.0000, 1.0000, −3.0000 · 3.0000, 1.1000, −3.1750</title></polyline>
+<circle class="native" data-constituent="cup" cx="87.00" cy="247.94" r="4"><title>cup · 3.0000, 1.8100, −3.6900</title></circle>
+<polyline class="native" data-constituent="collar" points="400.00,321.87 387.07,283.09"><title>collar · 2.2500, 1.2750, −1.4250 · 2.0629, 1.5556, −1.5185</title></polyline>
+<polyline class="native" data-constituent="seat-contact" points="169.91,346.05 169.91,346.05"><title>seat-contact · 2.8250, 1.1000, −3.0900 · 3.1750, 1.1000, −3.0900</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="133.98,354.34 133.98,354.34 230.72,354.34 230.72,354.34 133.98,354.34"><title>cb:seat · 2.6500, 1.0400, −3.3500 · 3.3500, 1.0400, −3.3500 · 3.3500, 1.0400, −2.6500 · 2.6500, 1.0400, −2.6500 · 2.6500, 1.0400, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="133.98,346.05 133.98,346.05 230.72,346.05 230.72,346.05 133.98,346.05"><title>cb:seat · 2.6500, 1.1000, −3.3500 · 3.3500, 1.1000, −3.3500 · 3.3500, 1.1000, −2.6500 · 2.6500, 1.1000, −2.6500 · 2.6500, 1.1000, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="133.98,354.34 133.98,346.05"><title>cb:seat · 2.6500, 1.0400, −3.3500 · 2.6500, 1.1000, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="133.98,354.34 133.98,346.05"><title>cb:seat · 3.3500, 1.0400, −3.3500 · 3.3500, 1.1000, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="230.72,354.34 230.72,346.05"><title>cb:seat · 3.3500, 1.0400, −2.6500 · 3.3500, 1.1000, −2.6500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="230.72,354.34 230.72,346.05"><title>cb:seat · 2.6500, 1.0400, −2.6500 · 2.6500, 1.1000, −2.6500</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="174.06,498.06 174.06,498.06 190.64,498.06 190.64,498.06 174.06,498.06"><title>cb:square-axle · 2.9400, 0.0000, −3.0600 · 3.0600, 0.0000, −3.0600 · 3.0600, 0.0000, −2.9400 · 2.9400, 0.0000, −2.9400 · 2.9400, 0.0000, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="174.06,368.16 174.06,368.16 190.64,368.16 190.64,368.16 174.06,368.16"><title>cb:square-axle · 2.9400, 0.9400, −3.0600 · 3.0600, 0.9400, −3.0600 · 3.0600, 0.9400, −2.9400 · 2.9400, 0.9400, −2.9400 · 2.9400, 0.9400, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="174.06,498.06 174.06,368.16"><title>cb:square-axle · 2.9400, 0.0000, −3.0600 · 2.9400, 0.9400, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="174.06,498.06 174.06,368.16"><title>cb:square-axle · 3.0600, 0.0000, −3.0600 · 3.0600, 0.9400, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="190.64,498.06 190.64,368.16"><title>cb:square-axle · 3.0600, 0.0000, −2.9400 · 3.0600, 0.9400, −2.9400</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="190.64,498.06 190.64,368.16"><title>cb:square-axle · 2.9400, 0.0000, −2.9400 · 2.9400, 0.9400, −2.9400</title></polyline>
+<polyline class="refusal" data-constituent="Native Ribbon refusal" points="179.59,370.93 179.59,354.34 179.59,333.62"><title>Native Ribbon refusal · 3.1800, 0.9200, −3.0200 · 3.1800, 1.0400, −3.0200 · 3.1800, 1.1900, −3.0200</title></polyline></g>
+<g role="group" aria-label="Plan of the independent boundaries"><rect x="462" y="161" width="403" height="398" rx="12" class="field"/><text class="panel" x="482" y="193">Plan of the independent boundaries</text><polyline class="trial" data-constituent="Under-Seat survey outline" points="645.39,489.05 755.59,489.05 755.59,378.85 645.39,378.85 645.39,489.05"><title>Under-Seat survey outline · 2.6000, 0.1200, −3.4000 · 3.4000, 0.1200, −3.4000 · 3.4000, 0.1200, −2.6000 · 2.6000, 0.1200, −2.6000 · 2.6000, 0.1200, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="645.39,489.05 755.59,489.05 755.59,378.85 645.39,378.85 645.39,489.05"><title>Under-Seat survey outline · 2.6000, 0.8500, −3.4000 · 3.4000, 0.8500, −3.4000 · 3.4000, 0.8500, −2.6000 · 2.6000, 0.8500, −2.6000 · 2.6000, 0.8500, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="645.39,489.05 645.39,489.05"><title>Under-Seat survey outline · 2.6000, 0.1200, −3.4000 · 2.6000, 0.8500, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="755.59,489.05 755.59,489.05"><title>Under-Seat survey outline · 3.4000, 0.1200, −3.4000 · 3.4000, 0.8500, −3.4000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="755.59,378.85 755.59,378.85"><title>Under-Seat survey outline · 3.4000, 0.1200, −2.6000 · 3.4000, 0.8500, −2.6000</title></polyline>
+<polyline class="trial" data-constituent="Under-Seat survey outline" points="645.39,378.85 645.39,378.85"><title>Under-Seat survey outline · 2.6000, 0.1200, −2.6000 · 2.6000, 0.8500, −2.6000</title></polyline>
+<polyline class="native" data-constituent="sacropelvic-pittoning" points="700.49,433.95 700.49,433.95 700.49,458.06"><title>sacropelvic-pittoning · 3.0000, 0.0000, −3.0000 · 3.0000, 1.0000, −3.0000 · 3.0000, 1.1000, −3.1750</title></polyline>
+<circle class="native" data-constituent="cup" cx="700.49" cy="529.00" r="4"><title>cup · 3.0000, 1.8100, −3.6900</title></circle>
+<polyline class="native" data-constituent="collar" points="597.18,217.00 571.41,229.89"><title>collar · 2.2500, 1.2750, −1.4250 · 2.0629, 1.5556, −1.5185</title></polyline>
+<polyline class="native" data-constituent="seat-contact" points="676.39,446.35 724.60,446.35"><title>seat-contact · 2.8250, 1.1000, −3.0900 · 3.1750, 1.1000, −3.0900</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="652.28,482.17 748.70,482.17 748.70,385.74 652.28,385.74 652.28,482.17"><title>cb:seat · 2.6500, 1.0400, −3.3500 · 3.3500, 1.0400, −3.3500 · 3.3500, 1.0400, −2.6500 · 2.6500, 1.0400, −2.6500 · 2.6500, 1.0400, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="652.28,482.17 748.70,482.17 748.70,385.74 652.28,385.74 652.28,482.17"><title>cb:seat · 2.6500, 1.1000, −3.3500 · 3.3500, 1.1000, −3.3500 · 3.3500, 1.1000, −2.6500 · 2.6500, 1.1000, −2.6500 · 2.6500, 1.1000, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="652.28,482.17 652.28,482.17"><title>cb:seat · 2.6500, 1.0400, −3.3500 · 2.6500, 1.1000, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="748.70,482.17 748.70,482.17"><title>cb:seat · 3.3500, 1.0400, −3.3500 · 3.3500, 1.1000, −3.3500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="748.70,385.74 748.70,385.74"><title>cb:seat · 3.3500, 1.0400, −2.6500 · 3.3500, 1.1000, −2.6500</title></polyline>
+<polyline class="native" data-constituent="cb:seat" points="652.28,385.74 652.28,385.74"><title>cb:seat · 2.6500, 1.0400, −2.6500 · 2.6500, 1.1000, −2.6500</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="692.23,442.22 708.76,442.22 708.76,425.69 692.23,425.69 692.23,442.22"><title>cb:square-axle · 2.9400, 0.0000, −3.0600 · 3.0600, 0.0000, −3.0600 · 3.0600, 0.0000, −2.9400 · 2.9400, 0.0000, −2.9400 · 2.9400, 0.0000, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="692.23,442.22 708.76,442.22 708.76,425.69 692.23,425.69 692.23,442.22"><title>cb:square-axle · 2.9400, 0.9400, −3.0600 · 3.0600, 0.9400, −3.0600 · 3.0600, 0.9400, −2.9400 · 2.9400, 0.9400, −2.9400 · 2.9400, 0.9400, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="692.23,442.22 692.23,442.22"><title>cb:square-axle · 2.9400, 0.0000, −3.0600 · 2.9400, 0.9400, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="708.76,442.22 708.76,442.22"><title>cb:square-axle · 3.0600, 0.0000, −3.0600 · 3.0600, 0.9400, −3.0600</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="708.76,425.69 708.76,425.69"><title>cb:square-axle · 3.0600, 0.0000, −2.9400 · 3.0600, 0.9400, −2.9400</title></polyline>
+<polyline class="native" data-constituent="cb:square-axle" points="692.23,425.69 692.23,425.69"><title>cb:square-axle · 2.9400, 0.0000, −2.9400 · 2.9400, 0.9400, −2.9400</title></polyline>
+<circle class="derived" data-constituent="Incoming scoped Pan contact" cx="724.60" cy="433.95" r="4"><title>Incoming scoped Pan contact · 3.1750, 1.1000, −3.0000</title></circle></g>
+<text x="42" y="592">Surveyed gross 0.46720 and selected free 0.35512 cubic extents. Fitted basin contour remains YELLOW.</text>
+<text x="42" y="615">Incoming closure checks its own authority. The outgoing Locking retains a separate release.</text>
+<text x="42" y="638">Native station 24 refuses at −0.15 extent. Two closing faces, physical seal and actual receipt are unqualified.</text>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/inspectioning/mixing-chamber-witness.json" ><text x="42" y="701" class="ref">docs/architecture/inspectioning/mixing-chamber-witness.json</text></a>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/toward-next/specificationings.md" ><text x="42" y="720" class="ref">docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/toward-next/specificationings.md</text></a>
+</svg>

@@ -76,3 +76,7 @@ Keep four unresolved direct-Ray bounding overlaps, native Pan intersection `(3.1
 Recover the exact checkpoint and read the entry points in order. Record current constitutional appointments, Engineering recommendations, affected inherited functionality, old refusals and the authorization boundary before making any change. Run the standing commands and open the actual Atlas. Confirm full ROUNDABOUT and spatial APPROACHING, differentiated magnification, touch/keyboard, temporary center, pause, held identity and exact Return. Reproduce the three deliberately defective cases in disposable copies. Trace the applicable VWR/APL obligations from `AGENTS.md` into the next commissioning template. Compare the stated architecture and numerical scopes against the artifacts and identify discrepancies or incompleteness. Return the results and exact revision FOR Human Regarding.
 
 Your appointment authorizes this independent inheritance acceptance. Later COMPOSEMENTING begins through a separate Human commissioning. **Gobbs stays HELD.**
+
+## Continuing Correspondencing succession
+
+Before printing a Human-requested commissioning, addendum, corrective commissioning or succession package TOWARD Engineering, recover the governing morphology at its exact sources and furnish the mandatory readback. Carry the two differentiated RAIL LINE directions, all explicit Human supersessions and any unresolved morphology through succession. [Pre-commissioning Inspectioning and executable readback](../../constitutional-operationings/pre-commissioning-morphology.md)

@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec python3 "$root/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/serve.py" --port "${1:-4257}"

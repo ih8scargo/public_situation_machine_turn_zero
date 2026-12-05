@@ -1,0 +1,201 @@
+{
+  "comparison": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "status": "M"
+    },
+    {
+      "path": "README.md",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/app.css",
+      "status": "M"
+    },
+    {
+      "path": "assets/css/human_machine.css",
+      "status": "A"
+    },
+    {
+      "path": "assets/js/app.js",
+      "status": "M"
+    },
+    {
+      "path": "assets/js/workshop/human_machine.js",
+      "status": "A"
+    },
+    {
+      "path": "config/runtime.exs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/authority-appliance-succession.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/expectations-v10.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-ten-gallery.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-ten-regarding.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-ten-verification.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round-ten.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/round.json",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/tenth-changed-sources.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/tenth-protection-register.json",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/verify-tenth-protection.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/constitutional-operationings/tenth-constitutional-succession.md",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/geometry/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/geometry/impact-ledger.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/README.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/composition-view.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/registered-section.mjs",
+      "status": "A"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/roundabout.mjs",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/serve.py",
+      "status": "M"
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/verification.md",
+      "status": "M"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/human_appliance_gallery.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/tenth_inspectioning_live.ex",
+      "status": "A"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/router.ex",
+      "status": "M"
+    },
+    {
+      "path": "scripts/psm-machine",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/tenth_inspectioning.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/tenth_machine.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/browser/tenth_material.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/js/registered_section_test.mjs",
+      "status": "A"
+    },
+    {
+      "path": "test/public_situation_machine_turn_zero/architecture/inaugural_inspectioning_test.exs",
+      "status": "A"
+    },
+    {
+      "path": "test/public_situation_machine_turn_zero/architecture/tenth_material_test.exs",
+      "status": "A"
+    }
+  ]
+}
