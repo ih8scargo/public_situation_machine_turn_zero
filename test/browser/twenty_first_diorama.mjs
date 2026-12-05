@@ -233,6 +233,9 @@ try {
       assert.ok(await geometry.locator('[data-purchase-office="wedging-square"]').count() >= 5);
       await geometry.locator('[data-purchase-point="Projected Footing"]').waitFor();
       await geometry.locator('[data-purchase-office="projectioning-backward"]').waitFor();
+      const heading = await a.locator(".diorama-heading").boundingBox();
+      const key = await geometry.locator(".diorama-manifold-key").boundingBox();
+      assert.ok(heading.y + heading.height <= key.y, "The ray key clears the room heading.");
       const drawing = await geometry.locator("#diorama-manifold-drawing").boundingBox();
       const reading = await a.locator("#diorama-reading").boundingBox();
       assert.ok(drawing.y + drawing.height <= reading.y,
