@@ -36,6 +36,9 @@ async function dragDown(page, context, handle, mobile) {
   await handle.scrollIntoViewIfNeeded();
   const bounds = await handle.boundingBox();
   const from = {x: Math.round(bounds.x + bounds.width / 2), y: Math.round(bounds.y + bounds.height / 2)};
+  assert.equal(await page.evaluate(({x, y}) =>
+    document.elementFromPoint(x, y)?.closest("[data-cross-handle]")?.id, from), "responsive-handle",
+    "The occupied Cross handle is directly reachable from the Glass.");
   if (mobile) {
     const input = await context.newCDPSession(page);
     await input.send("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [from]});

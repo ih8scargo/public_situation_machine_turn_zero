@@ -380,3 +380,11 @@
 .diorama-card-shade summary span + span { margin-left: .3rem; }
 #diorama-custody-dirt { margin: .3rem 0; padding-inline-start: 1.15rem; overflow-wrap: anywhere; }
 #diorama-custody-dirt time, #diorama-custody-dirt span { display: block; font-size: .85em; }
+
+/* With the Seat taken, Fashioning sits below the Glass so it cannot intercept the held Cross. */
+.diorama-course #civic-aperture[data-seat-taken="true"] { touch-action: auto; }
+.diorama-course #civic-aperture[data-seat-taken="true"]:not(:has(.diorama-reading)) #civic-glass { touch-action: none; }
+.diorama-course #civic-aperture[data-seat-taken="true"] .diorama-course-controls {
+  position: static;
+  padding: .45rem;
+}
