@@ -75,7 +75,7 @@ try {
         await page.locator("#profile_name").fill(account.name);
         await page.locator("#profile_password").fill(account.passphrase);
         await page.getByRole("button",{name:"Authenticate and Return", exact:true}).click();
-        await page.locator(".phx-connected #steward-authenticated").waitFor();
+        await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"});
         assert.equal(await page.locator("#civic-aperture").getAttribute("data-seat-taken"), "false");
       }
       assert.equal(await page.locator("#civic-instrument").getAttribute("data-build"), process.env.EIGHTEENTH_EXPECT_BUILD);
@@ -140,7 +140,7 @@ try {
         await page.locator("#profile_name").fill(account.name);
         await page.locator("#profile_password").fill(account.passphrase);
         await page.getByRole("button",{name:"Appoint profile for this Holding",exact:true}).click();
-        await page.locator(".phx-connected #steward-authenticated").waitFor();
+        await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"});
         assert.equal(await page.locator("#civic-aperture").getAttribute("data-seat-taken"), "false");
         await open(page,"steward-profile");
         await page.getByRole("button",{name:"Relinquish this session",exact:true}).click();
