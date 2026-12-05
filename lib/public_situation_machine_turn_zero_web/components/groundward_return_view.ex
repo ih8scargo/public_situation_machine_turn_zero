@@ -63,8 +63,6 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
       open={is_binary(@error)}
       phx-hook="GroundwardReturn"
       phx-mounted={JS.ignore_attributes("open")}
-      phx-keydown={close_surface()}
-      phx-key="Escape"
       data-diorama-controls
       data-ground={Jason.encode!(@reference.world)}
       data-seam={Jason.encode!(@reference.seam)}
@@ -88,11 +86,11 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
         <p :if={@error} id="groundward-return-objection" role="alert">{@error}</p>
         <div :if={@name} id="steward-authenticated">
           <p>{@name} · {if @folder, do: "Signed Holding recovered", else: "Authenticated"}</p>
-          <.form id="steward-relinquish" for={@form} action={~p"/machine/profile"}>
+          <.form id="steward-relinquish" for={@form} action="/machine/profile">
             <button type="submit" name="profile[action]" value="relinquish">Relinquish this session</button>
           </.form>
         </div>
-        <.form :if={!@name} id="steward-credentials" for={@form} action={~p"/machine/profile"}>
+        <.form :if={!@name} id="steward-credentials" for={@form} action="/machine/profile">
           <div class="groundward-return-fields">
             <.input
               field={@form[:name]}
