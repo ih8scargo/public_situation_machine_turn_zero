@@ -70,6 +70,9 @@ export const CivicGesture={
       if(!event.target.closest("[data-cross-handle]")) return
       const delta={ArrowLeft:-18,ArrowRight:18}[event.key]
       if(delta){event.preventDefault();this.move("roundabout",{delta})}
+      if(this.el.dataset.seatTaken==="true"&&(event.key==="ArrowDown"||event.key==="ArrowUp")){
+        event.preventDefault();this.move("tip-table",{delta:event.key==="ArrowDown"?45:-45})
+      }
       if(event.key==="Home"){event.preventDefault();this.move("return")}
     },options)
     for(const event of ["pointercancel","lostpointercapture"]){
@@ -96,6 +99,16 @@ export const CivicGesture={
   respond(event,start,finished=false){
     const dx=event.clientX-start.sentX
     const dy=event.clientY-start.sentY
+    if(start.handle&&this.el.dataset.seatTaken==="true") {
+      start.axis ??= Math.abs(event.clientY-start.y)>Math.abs(event.clientX-start.x) ? "table" : "sweep"
+      if(start.axis==="table") {
+        if(Math.abs(dy)>=3||finished&&dy!==0){
+          this.move("tip-table",{delta:Math.max(-90,Math.min(90,dy*.8))})
+          start.sentY=event.clientY
+        }
+        return
+      }
+    }
     if(start.handle||(start.cob&&Math.abs(event.clientX-start.x)>Math.abs(event.clientY-start.y))){
       if(Math.abs(dx)>=3||finished&&dx!==0) {
         this.move("roundabout",{delta:Math.max(-90,Math.min(90,dx*.52))})

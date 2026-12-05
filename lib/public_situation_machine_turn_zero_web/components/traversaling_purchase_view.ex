@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
     CardThreshold,
     CivicInstrument,
     ProjectioningManifold,
+    SeatEqualization,
     TraversalingPurchase
   }
 
@@ -98,6 +99,10 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
       <output :if={@objection} role="status">{@objection}</output>
       <p :if={@side == "A" && !@state["rooming"]}>Stand FROM a named ROOMING to elect a Pocketing.</p>
 
+      <PublicSituationMachineTurnZeroWeb.ContinuityView.seat
+        read={SeatEqualization.read(@state)}
+        side={@side}
+      />
       <details id="diorama-anchored-motor" phx-mounted={JS.ignore_attributes("open")}>
         <summary>Anchored TURN · OSCILLATIONING AIRINESS GAUGE</summary>
         <.gauge gauge={@gauge} />

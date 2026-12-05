@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
+    SeatEqualization,
     CivicInstrument,
     Composition,
     EighteenthFiling,
@@ -68,6 +69,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        diorama_course: session["diorama_course"] == true,
        cob_ready: false,
        diorama_reading: nil,
+       diorama_turn_index: nil,
        cabinet: nil,
        cards: card_state,
        card_objection: nil,
@@ -176,6 +178,42 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       ),
       do: {:noreply, assign(socket, :cob_ready, true)}
 
+  def handle_event(
+        "diorama-develop",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: nil}} = socket
+      ) do
+    case Grounding.developed(socket.assigns.arrival_owner, socket.assigns.material_role) do
+      {:ok, %{"folder" => folder, "cardMotor" => cards}} ->
+        {:noreply,
+         assign(socket,
+           civic_folder: folder,
+           cards: cards,
+           responsive: responsive_state(cards, socket.assigns.live_action),
+           card_objection: nil
+         )}
+
+      {:error, reason} ->
+        {:noreply, assign(socket, :card_objection, reason)}
+    end
+  end
+
+  def handle_event("diorama-develop", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "diorama-rail-turn",
+        %{"index" => raw},
+        %{assigns: %{diorama_course: true}} = socket
+      ) do
+    selection =
+      case is_binary(raw) && Integer.parse(raw) do
+        {number, ""} when number in 1..100_000 -> number
+        _ -> nil
+      end
+
+    {:noreply, assign(socket, :diorama_turn_index, selection)}
+  end
+
   def handle_event("diorama-reading", %{"office" => office}, socket)
       when office in ["cards", "track", "door", "surfaces", "purchase", "cabinet", "close"] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
@@ -245,6 +283,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event("diorama-cabinet", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "civic-puff",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: folder, material_role: :ft}} = socket
+      )
+      when is_map(folder),
+      do: {:noreply, apply_card(socket, "puff_seat", %{})}
 
   def handle_event("civic-puff", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
     case ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role) do
@@ -746,6 +792,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "select",
              "originate_rooming",
              "open_pocket",
+             "take_seat",
+             "puff_seat",
              "appoint_needle_from"
            ] do
           {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
@@ -757,6 +805,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     case result do
       {:ok, next} -> assign(socket, cards: next, card_objection: nil)
       {:error, message} -> assign(socket, :card_objection, message)
+    end
+  end
+
+  defp apply_responsive(socket, state, "tip-table", values) do
+    if socket.assigns.diorama_course &&
+         SeatEqualization.read(socket.assigns.cards || %{})["taken"] do
+      assign(socket, :responsive, ResponsiveApproach.command(state, "tip-table", values))
+    else
+      socket
     end
   end
 

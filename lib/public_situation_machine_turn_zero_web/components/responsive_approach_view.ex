@@ -1,6 +1,8 @@
 defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
   use PublicSituationMachineTurnZeroWeb, :html
 
+  alias PublicSituationMachineTurnZero.Architecture.Bearingings
+  alias PublicSituationMachineTurnZero.Architecture.CardRelationings
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
   alias PublicSituationMachineTurnZero.Architecture.ResponsiveApproach, as: Approach
 
@@ -8,6 +10,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
   attr :identity, :map, required: true
   attr :specimen, :map, required: true
   attr :diorama, :boolean, default: false
+  attr :side, :string, default: "A"
   attr :groundward, :boolean, default: false
   attr :track, :boolean, default: false
   attr :cob_receiving, :boolean, default: false
@@ -15,7 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
   def stage(assigns) do
     state = assigns.state
     doors = Approach.door_readbacks(state)
-    {cob, paths} = Approach.cob(state, assigns.identity["cob"])
+    {cob, paths} = Approach.cob(state, assigns.identity["cob"], assigns.diorama)
     floor = Approach.perimeter(state)
 
     sectors =
@@ -27,6 +30,12 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         |> Enum.map(fn [a, b] -> [Approach.origin(state), a, b, Approach.origin(state)] end)
       end
 
+    room = if assigns.diorama, do: Approach.rooming_section(state)
+
+    presented_table =
+      if room || (assigns.diorama && state.table_tilt > 0),
+        do: Approach.table_section(state, room)
+
     assigns =
       assign(assigns,
         doors: doors,
@@ -36,13 +45,19 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         referent: Approach.source(),
         floor: floor,
         cross: Civic.source()["cross"],
-        room: if(assigns.diorama, do: Approach.rooming_section(state))
+        room: room,
+        presented_table: presented_table,
+        guide: Bearingings.zeroeth(assigns.side),
+        reciprocal_table:
+          presented_table &&
+            Enum.map(presented_table.path, &CardRelationings.point(&1, assigns.side))
       )
 
     ~H"""
     <g
       id="responsive-stage"
       data-yaw={@state.yaw}
+      data-table-tilt={@state.table_tilt}
       data-distance={@state.distance}
       data-phase={@state.phase}
       data-locality={@state.locality || "gallery"}
@@ -160,23 +175,26 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         <text x={x + 13} y={y} class="responsive-door-number">Cylinder</text>
       </g>
       <g
-        :if={@room}
+        :if={@presented_table}
         id="diorama-table"
-        data-office="Situationing Stage"
-        data-registration={@room.table_source["entry"]}
-        data-world={Jason.encode!(@room.table)}
-        data-placement={Jason.encode!(@room.table_point)}
+        data-world={Jason.encode!(@presented_table.path)}
+        data-placement={Jason.encode!(@presented_table.point)}
+        data-chart={Jason.encode!(@reciprocal_table)}
+        data-axis={Jason.encode!(@guide["axis"])}
       >
         <polygon
           class="diorama-tabletop"
-          points={Civic.points(Approach.project(@room.table, @state))}
+          points={Civic.points(Approach.project(@presented_table.path, @state))}
         />
-        <% [[tx, ty]] = Approach.project([@room.table_point], @state) %>
+        <% [[tx, ty]] = Approach.project([@presented_table.point], @state) %>
         <text x={tx} y={ty + 4} text-anchor="middle" class="diorama-table-title">Table</text>
       </g>
       <g
         id="responsive-cross"
         data-center={Jason.encode!(@cross["point"])}
+        data-zeroeth={Jason.encode!(@guide)}
+        data-handle-frame={if @diorama, do: "fixed aperture", else: nil}
+        data-elected-bearing={@state.yaw}
         data-world={Jason.encode!(@cross["paths"])}
       >
         <polyline
@@ -186,25 +204,20 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
           points={
             Civic.points(
               if @diorama,
-                do: Approach.project([@cross["point"], @state.pointer.cob], @state),
+                do: [[300, 303] | Approach.project([Approach.cob_base(@state, true)], @state)],
                 else: Approach.ray(@state)
             )
           }
           class="responsive-reciprocal"
         />
-        <% [native, screen] = [
-          @cross["paths"] |> List.last() |> hd(),
-          if(@diorama,
-            do: @cross["paths"] |> List.last() |> Enum.take(1) |> Approach.project(@state) |> hd(),
-            else: Civic.cross_paths() |> List.last() |> hd()
-          )
-        ] %>
+        <% native = @cross["paths"] |> List.last() |> hd() %>
+        <% [hx, hy] = Civic.cross_paths() |> List.last() |> hd() %>
         <circle
           id="responsive-handle"
           data-cross-handle="true"
           data-position={Jason.encode!(native)}
-          cx={hd(screen)}
-          cy={List.last(screen)}
+          cx={hx}
+          cy={hy}
           r="18"
           class="responsive-handle"
           tabindex="0"
@@ -212,13 +225,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
           aria-label="Sweep the Projectioning Cross Handle"
         />
         <polyline
-          :for={
-            points <-
-              if(@diorama,
-                do: Enum.map(@cross["paths"], &Approach.project(&1, @state)),
-                else: Civic.cross_paths()
-              )
-          }
+          :for={points <- Civic.cross_paths()}
           class="toy-box-cross"
           points={Civic.points(points)}
         />
@@ -230,6 +237,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
       />
       <g
         id="responsive-cob"
+        data-world={Jason.encode!(Approach.cob_base(@state, @diorama))}
+        data-standing={if @diorama && @state.pointer, do: Jason.encode!(@state.pointer.cob)}
         data-receiving={@cob_receiving && "true"}
         data-represents={@referent["table"]["id"]}
         data-table-locality={Jason.encode!(@referent["table"]["point"])}

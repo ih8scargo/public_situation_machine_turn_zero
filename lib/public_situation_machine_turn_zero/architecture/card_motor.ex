@@ -3,7 +3,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
+    Bearingings,
     CardRelationings,
+    SeatEqualization,
     CardThreshold,
     TraversalingPurchase
   }
@@ -114,6 +116,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       optics: optics,
       threshold_c: CardThreshold.read(effective, optics, side),
       side: side,
+      zeroeth: Bearingings.zeroeth(side),
+      equalization: SeatEqualization.read(state),
       regarding: %{
         bearing:
           wrap(CardRelationings.continuing()["bearing"]["degrees"] + optics["bearing_offset"]),
@@ -138,13 +142,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     result =
       cond do
         operation == "open_pocket" and side == "A" ->
-          with {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
-            changed(
-              Map.put(state, "traversaling_purchase", course),
-              "PRETEND aperture opening",
-              turn
-            )
-          end
+          open_aperture(state, data)
+
+        operation in ["take_seat", "puff_seat"] and side == "A" and is_binary(data["holding"]) ->
+          next = SeatEqualization.command(state, operation)
+          changed(next, "Traversaling Seat", SeatEqualization.read(next))
 
         operation == "appoint_needle_from" and side == "A" ->
           with {:ok, purchase} <- TraversalingPurchase.appoint_needle_from(state, data) do
@@ -208,6 +210,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       error ->
         error
     end
+  end
+
+  defp open_aperture(state, data) do
+    seat = SeatEqualization.read(state)
+
+    with true <- state["developed_pretend"] != true || seat["prepared"] != nil,
+         {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
+      case {state["developed_pretend"], turn["index"] > seat["turn"]} do
+        {true, true} ->
+          next =
+            state
+            |> Map.put("traversaling_purchase", course)
+            |> SeatEqualization.qualify(
+              turn,
+              get_in(state, ["open_tunnels", turn["aperture"]]) == nil
+            )
+            |> retain_tunnel(turn)
+
+          changed(next, "Qualified PRETEND RE-STEP", turn)
+
+        _ ->
+          next = state |> Map.put("traversaling_purchase", course) |> retain_tunnel(turn)
+          changed(next, "PRETEND aperture opening", turn)
+      end
+    else
+      false ->
+        {:error, "Take the Seat and furnish PUFFING before the next developed PRETEND opening."}
+
+      error ->
+        error
+    end
+  end
+
+  defp retain_tunnel(state, turn) do
+    archive = state["open_tunnels"] || %{}
+    aperture = turn["aperture"]
+
+    tunnel =
+      Map.get(archive, aperture, %{"openedAt" => turn["index"], "return" => turn["return"]})
+
+    Map.put(state, "open_tunnels", Map.put(archive, aperture, tunnel))
   end
 
   defp appoint_projection_from(state, %{"holding" => holding, "preceding" => preceding})
@@ -598,8 +641,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     Enum.find(state["versions"], &is_map(&1["rooming"]))
   end
 
-  def groundward_track(state, folder) do
-    with %{} = piece <- rooming_piece(state),
+  def groundward_track(state, folder), do: groundward_track(state, folder, rooming_piece(state))
+
+  def groundward_track(state, folder, piece) do
+    with %{} <- piece,
          %{} = event <-
            Enum.find(
              state["events"],

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
   @moduledoc "Deterministic PRETEND registers for the Twenty-Second Projectioning Motor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
     CardRelationings,
     CardThreshold,
     ProjectioningManifold
@@ -22,8 +23,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     inherited = CardThreshold.resolve(local, receiving["center"], receiving["basis"])
     sections = ProjectioningManifold.wedging(prior, receiving["center"])
     path = Enum.map(sections, & &1["center"])
-    developed = length_of(path)
-    chord = norm(sub(receiving["center"], prior["center"]))
+    arc = Bearingings.arc(path, face)
+    developed = arc["developed"]
+    chord = arc["chord"]
     departure = receiving["pocket"]
 
     %{
@@ -34,6 +36,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
              [previous["index"], previous["aperture"], previous["address"] || [0, 0]]),
       "office" => "new aperture · Diagonal A",
       "fromFace" => face,
+      "curvature" => arc,
+      "reciprocalCurvature" => Bearingings.arc(path, if(face == "A", do: "B", else: "A")),
+      "wordStanding" =>
+        Map.new(
+          ["A", "B"],
+          &{&1, Bearingings.word_standing(prior["center"], receiving["center"], &1)}
+        ),
       "fromChart" => appointed,
       "inheritedLocal" => local,
       "inheritedProjectioning" => inherited,

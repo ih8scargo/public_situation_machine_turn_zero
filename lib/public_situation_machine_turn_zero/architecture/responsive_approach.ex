@@ -3,6 +3,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   @file Path.expand("../../../priv/grounding/eighteenth/responsive-registration.json", __DIR__)
   @external_resource @file
   @source @file |> File.read!() |> Jason.decode!()
+  alias PublicSituationMachineTurnZero.Architecture.Bearingings
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
   @pi :math.pi()
 
   def source, do: @source
@@ -11,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
     %{
       yaw: 0,
       distance: 1,
+      table_tilt: 0,
       locality: nil,
       selected: nil,
       phase: "regarding",
@@ -55,6 +59,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def command(state, "draw", %{"delta" => delta}) when is_number(delta) and abs(delta) <= 1,
     do: %{state | distance: clamp(state.distance + delta, 0.65, 1.8), phase: "regarding"}
+
+  def command(state, "tip-table", %{"delta" => delta})
+      when is_number(delta) and abs(delta) <= 90,
+      do: %{state | table_tilt: clamp(state.table_tilt + delta, 0, 90)}
 
   def command(state, "elect", %{"id" => id}) do
     if Enum.any?(doors(state), &(&1["id"] == id)) or
@@ -195,6 +203,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def rooming_section(_), do: nil
 
+  def table_section(state, room) do
+    source = @source["table"]
+    path = if room, do: room.table, else: hd(source["paths"])
+    pivot = if room, do: room.table_point, else: source["point"]
+    axis = Bearingings.zeroeth("A")["axis"]
+    radians = state.table_tilt * @pi / 180
+
+    %{
+      point: pivot,
+      axis: axis,
+      path: Enum.map(path, &add(pivot, RoomRibbon.rotate(sub(&1, pivot), axis, radians)))
+    }
+  end
+
   def articulation(door, pointer) do
     [a, b, _, d] = door["points"]
     axis = unit(sub(d, a))
@@ -258,8 +280,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
     end)
   end
 
-  def cob(state, native) do
-    base = if state.pointer, do: state.pointer.cob, else: add(origin(state), [0, 0.52, 0])
+  def cob_base(%{pointer: %{tip: tip}}, true), do: tip
+  def cob_base(%{pointer: %{cob: anchor}}, false), do: anchor
+
+  def cob_base(state, leading?) do
+    reach =
+      if leading?,
+        do: scale(tamping(state).reading, @source["pointer"]["extent"]),
+        else: [0, 0, 0]
+
+    add(add(origin(state), [0, 0.52, 0]), reach)
+  end
+
+  def cob(state, native, leading? \\ false) do
+    base = cob_base(state, leading?)
     point = project([base], state) |> hd()
 
     paths =

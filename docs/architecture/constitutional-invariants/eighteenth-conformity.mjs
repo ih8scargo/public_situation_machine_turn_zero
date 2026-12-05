@@ -91,8 +91,19 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
         run("git",["merge-base","--is-ancestor",twentySecond.comparison,"HEAD"]);
         assert.deepEqual(changed(manifold.comparison,twentySecond.comparison),manifold.sources,
           "The exact completed Twenty-First keeps its manifold source manifest.");
-        assert.deepEqual(changed(twentySecond.comparison),twentySecond.sources,
-          "The Twenty-Second changes match their own manifest.");
+        const twentyThirdPath=invariants+"/twenty-third-changed-sources.json";
+        if(changed(twentySecond.comparison).includes("A\t"+twentyThirdPath)){
+          const twentyThird=read(twentyThirdPath);
+          assert.equal(twentyThird.comparison,"b559d6b634e8ce4e8f7a629627a9aaa386ce8c3d");
+          run("git",["merge-base","--is-ancestor",twentyThird.comparison,"HEAD"]);
+          assert.deepEqual(changed(twentySecond.comparison,twentyThird.comparison),twentySecond.sources,
+            "The exact completed Twenty-Second keeps its source manifest.");
+          assert.deepEqual(changed(twentyThird.comparison),twentyThird.sources,
+            "The Twenty-Third changes match their own manifest.");
+        }else{
+          assert.deepEqual(changed(twentySecond.comparison),twentySecond.sources,
+            "The Twenty-Second changes match their own manifest.");
+        }
       }else{
         assert.deepEqual(changed(manifold.comparison),manifold.sources,
           "The manifold candidate changes match their own manifest.");

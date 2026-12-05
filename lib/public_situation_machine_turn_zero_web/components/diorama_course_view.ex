@@ -2,7 +2,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardThreshold, ResponsiveApproach}
-  alias PublicSituationMachineTurnZeroWeb.{CardMotorView, TraversalingPurchaseView}
+
+  alias PublicSituationMachineTurnZeroWeb.{
+    CardMotorView,
+    ContinuityView,
+    TraversalingPurchaseView
+  }
 
   attr :state, :map, required: true
   attr :responsive, :map, required: true
@@ -10,6 +15,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
   attr :side, :string, required: true
   attr :reading, :string, default: nil
   attr :cabinet, :map, default: nil
+  attr :turn_index, :integer, default: nil
   attr :objection, :any, default: nil
   attr :filing, :map, required: true
 
@@ -41,6 +47,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
         <strong id="diorama-standing" data-location={@room || "gallery"}>
           {if(@room, do: @room, else: "ROUNDABOUT Gallery")}
         </strong>
+        <span :if={@state["developed_pretend"]} id="diorama-developed-standing">Developed PRETEND</span>
         <span :if={@room == "ROOMING/01" && @rooming} id="diorama-room-name">{@rooming["name"]}</span>
       </div>
       <div class="diorama-actions">
@@ -80,6 +87,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     </div>
 
     <section :if={is_nil(@reading)} class="diorama-course-controls" data-diorama-controls>
+      <ContinuityView.stage_gauge :if={@responsive.table_tilt > 0} cards={@state} side={@side} />
       <div :if={!@room} class="diorama-gallery-controls">
         <div class="diorama-actions" aria-label="ROUNDABOUT Regarding">
           <button
@@ -227,6 +235,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           objection={@objection}
           diorama={true}
         />
+        <details id="diorama-understage" phx-mounted={JS.ignore_attributes("open")}>
+          <summary>Pull down the UNDERSTAGE Rail Line</summary>
+          <ContinuityView.rail
+            cards={@state}
+            side={@side}
+            index={@turn_index}
+          />
+        </details>
       </div>
 
       <div
@@ -289,6 +305,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
               phx-value-scope={@cabinet.receiver}
             >Regard {@cabinet.receiver} Holding</button>
           </div>
+          <ContinuityView.desk desk={@cabinet.desk} />
           <p :if={@cabinet.files == []}>This Holding has no registered material files.</p>
           <details
             :for={file <- @cabinet.files}

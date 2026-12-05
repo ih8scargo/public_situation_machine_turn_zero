@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2]
+  alias PublicSituationMachineTurnZero.Grounding.Continuity
   import Bitwise, only: [band: 2]
 
   @maximum_bytes 65_536
@@ -34,11 +35,13 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
       |> Enum.filter(&(&1["receivedAt"] == folder["id"]))
 
     entries = local_entries(lane) ++ received
+    files = Enum.map(entries, &inspect_file(owner, &1))
 
     %{
       folder: folder["label"],
       register: folder["id"],
-      files: Enum.map(entries, &inspect_file(owner, &1)),
+      files: files,
+      desk: Continuity.desk(lane, files),
       receiver: other(scope),
       consent: lane["cabinet_consent"] == folder["id"],
       ready: lanes[other(scope)]["cabinet_consent"] != nil
@@ -50,8 +53,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
 
     with %{} = cards <- lane["cardMotor"],
          %{"id" => ^reference, "furnishing" => %{"via" => "constitutional:HERE"}} = piece <-
-           CardMotor.rooming_piece(cards),
-         %{} = dirt <- CardMotor.groundward_track(cards, lane["folder"]),
+           Enum.find(cards["versions"], &(&1["id"] == reference)),
+         %{} = dirt <- CardMotor.groundward_track(cards, lane["folder"], piece),
          {:ok, entry} <- preserve(owner, scope, lane, piece, dirt) do
       files = Map.put(lane["cabinet_files"] || %{}, entry["reference"], entry)
       {:ok, put_in(lanes, [scope, "cabinet_files"], files)}

@@ -10,7 +10,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
   alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint}
-  alias __MODULE__.{Cabinet, Operation, SeventeenthReference, SixteenthApproach, Standing}
+
+  alias __MODULE__.{
+    Cabinet,
+    Continuity,
+    DevelopedCourse,
+    Operation,
+    SeventeenthReference,
+    SixteenthApproach,
+    Standing
+  }
 
   def enabled?, do: NinthConjoint.enabled?()
 
@@ -41,7 +50,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         with %Standing{standing: %{"scope" => scope, "lanes" => lanes}} = row <- locked(id),
              %{"folder" => %{"id" => ^expected_folder}} <- lanes[scope],
              {:ok, next} <- Cabinet.change(id, scope, lanes, action, selected) do
-          save(row, id, %{row.standing | "lanes" => next}, row.revision, DateTime.utc_now())
+          now = DateTime.utc_now()
+
+          next =
+            Map.put(next, scope, Continuity.cabinet(lanes, next, scope, action, selected, now))
+
+          save(row, id, %{row.standing | "lanes" => next}, row.revision, now)
           Cabinet.reading(id, scope, next)
         else
           {:error, reason} -> Repo.rollback(reason)
@@ -54,6 +68,48 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   def cabinet(_, _, _, _, _), do: {:error, :unauthorized}
+
+  def developed(owner, :ft) do
+    with true <- DevelopedCourse.enabled?(), {:ok, id} <- owner_id(owner) do
+      Repo.transaction(fn ->
+        now = DateTime.utc_now()
+
+        case locked(id) do
+          nil ->
+            {:ok, work} =
+              Operation.advance(
+                Operation.initial(),
+                %{"action" => "ground", "scope" => "work"},
+                now
+              )
+
+            {:ok, initial} =
+              Operation.advance(work, %{"action" => "ground", "scope" => "personal"}, now)
+
+            case DevelopedCourse.furnish(id, "personal", initial["lanes"], now) do
+              {:ok, lanes} ->
+                row = save(nil, id, %{initial | "lanes" => lanes}, 1, now)
+                {:ok, Operation.readback(row.standing, row.revision)}
+
+              {:error, reason} ->
+                Repo.rollback(reason)
+            end
+
+          _ ->
+            Repo.rollback("The developed PRETEND course requires a fresh isolated Holding.")
+        end
+      end)
+      |> case do
+        {:ok, reply} -> reply
+        error -> error
+      end
+    else
+      _ -> {:error, "Developed PRETEND is available only in its isolated Groundward fixture."}
+    end
+  end
+
+  def developed(_, _),
+    do: {:error, "The reciprocal Face affords Regarding of an existing Holding."}
 
   def subscribe(owner) do
     with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, topic(id))
@@ -77,8 +133,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                    operation,
                    Map.put(data, "holding", holding)
                  ) do
-            saved = put_in(row.standing, ["lanes", scope, "cardMotor"], next)
-            _ = save(row, id, saved, row.revision, DateTime.utc_now())
+            now = DateTime.utc_now()
+            recorded = Continuity.motor(lane, role, operation, next, now)
+            saved = put_in(row.standing, ["lanes", scope], recorded)
+            _ = save(row, id, saved, row.revision, now)
             next
           else
             {:error, reason} -> Repo.rollback(reason)

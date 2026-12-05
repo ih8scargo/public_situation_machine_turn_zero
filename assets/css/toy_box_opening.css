@@ -373,3 +373,10 @@
 #diorama-purchase-geometry [data-purchase-office="tongue-return"] { stroke: #ffcc94; stroke-width: 3; }
 #diorama-groundward-cabinet dd, #diorama-groundward-cabinet pre { overflow-wrap: anywhere; white-space: pre-wrap; }
 .diorama-reading[data-office="purchase"] { max-height: 39%; }
+
+#diorama-rail, #diorama-seat, #diorama-crew-desk { margin-block: .4rem; }
+.diorama-card-shade { margin-block: .18rem; border-bottom: 1px solid #6b8b7c; }
+.diorama-card-shade summary { padding: .36rem .3rem; background: linear-gradient(#284746, #1a3335); }
+.diorama-card-shade summary span + span { margin-left: .3rem; }
+#diorama-custody-dirt { margin: .3rem 0; padding-inline-start: 1.15rem; overflow-wrap: anywhere; }
+#diorama-custody-dirt time, #diorama-custody-dirt span { display: block; font-size: .85em; }

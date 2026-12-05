@@ -2,7 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
-  alias PublicSituationMachineTurnZero.Architecture.CardMotor
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, SeatEqualization}
 
   alias PublicSituationMachineTurnZeroWeb.{
     CardMotorView,
@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :cob_ready, :boolean, default: false
   attr :reading, :string, default: nil
   attr :cabinet, :map, default: nil
+  attr :turn_index, :integer, default: nil
   attr :card_side, :string, default: "A"
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
@@ -86,6 +87,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             @cards && @cards["engaged"] && (!@diorama || @reading == "cards") && "true"
           }
           data-custody={@custody}
+          data-seat-taken={to_string(@cards != nil && SeatEqualization.read(@cards)["taken"])}
           data-holding={@folder && @folder["id"]}
           data-election={@regarding.election}
           data-inspection={to_string(@inspection)}
@@ -138,7 +140,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               side={@card_side}
             />
             <TraversalingPurchaseView.geometry
-              :if={@diorama && @reading == "purchase"}
+              :if={
+                @diorama &&
+                  (@reading == "purchase" ||
+                     (is_nil(@reading) && @responsive.table_tilt > 0))
+              }
               state={@cards}
               side={@card_side}
             />
@@ -153,6 +159,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               identity={@identity}
               specimen={@source["specimen"]}
               diorama={@diorama}
+              side={@card_side}
               groundward={@reading in ["track", "door"]}
               track={@reading == "track" && is_map(@course_track)}
               cob_receiving={
@@ -213,6 +220,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             <button type="button" id="diorama-touch" phx-click="civic-puff">
               {if(@cob_ready, do: "Open ROUNDABOUT", else: "Touch the COB")}
             </button>
+            <button
+              :if={
+                @card_side == "A" &&
+                  PublicSituationMachineTurnZero.Grounding.DevelopedCourse.enabled?()
+              }
+              id="diorama-board-developed"
+              type="button"
+              phx-click="diorama-develop"
+            >Board developed PRETEND</button>
+            <p :if={@card_objection} role="status">{@card_objection}</p>
             <p :if={@cob_ready} role="status">Bobbining · turn or touch again to open.</p>
           </div>
           <DioramaCourseView.controls
@@ -224,6 +241,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             filing={@filing}
             reading={@reading}
             cabinet={@cabinet}
+            turn_index={@turn_index}
             objection={@card_objection}
           />
           <button

@@ -57,6 +57,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       data-waist={@read.optics["waist"]}
       data-cross={@read.optics["cross"]}
       data-bearing={@read.regarding.bearing}
+      data-zeroeth={Jason.encode!(@read.zeroeth)}
       data-sacral={Jason.encode!(@read.regarding.references["commonSacral"])}
       data-wedging={Jason.encode!(@read.regarding.references["wedgingCenter"])}
       data-originating-here={Jason.encode!(CardThreshold.source()["here"]["center"])}
