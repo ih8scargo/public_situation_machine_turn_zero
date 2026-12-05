@@ -98,7 +98,7 @@ try {
         await file.locator("summary").click();
         const letter = file.getByRole("img", {name: "Authored letter G"});
         await letter.waitFor();
-        assert.equal(await letter.textContent(), "G");
+        assert.equal((await letter.textContent()).trim(), "G");
         assert.equal(JSON.parse(await letter.getAttribute("data-orientation")).face, "B");
         assert.equal(await page.locator("#diorama-preserve-string").count(), 0);
 
