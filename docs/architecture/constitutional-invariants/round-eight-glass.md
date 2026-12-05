@@ -1,0 +1,31 @@
+# Eighth Reciprocal Glass and Folder File custody
+
+## XXIII · Eighth attribution correction
+
+The Eighth Human Appointmenting requires the prospective variation to retain the source and revision of the Thing actually varied. In the exact Seventh, both orders correctly drew a translated Medium Shoe. In the reciprocal order the record used the Footing’s revision and source because the Footing had become the subject of Regarding. The current comparison takes the variation identity, source, revision, signed offset and world geometry from the Medium Shoe. The selected reference and subject retain their own independently readable identities. [Eighth Human Appointmenting](../constitutional-operationings/round-eight-appointmenting.txt#L768) · [Exact Seventh implementation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f4913fae2b40c9b8b720b500b359734053bee7d3/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs#L70) · [Eighth operative comparison](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/seventh-regarding.mjs)
+
+| Order in the ordinary Glass | Reference | Subject | Varied Thing |
+| --- | --- | --- | --- |
+| Regard Medium Shoe THROUGH Little ROUNDING Footing | Little ROUNDING Footing | Medium Shoe | Medium Shoe |
+| Regard Little ROUNDING Footing THROUGH Medium Shoe | Medium Shoe | Little ROUNDING Footing | Medium Shoe |
+
+The signed Medium Shoe width is `.10` and its inherited trial offset is `+.018` along the source `snail:coil/12` width axis. This gives the measured World displacement `[+.017870259228840973, 0, +.002157274923143524]`. For both Glass orders the `atlas:medium-shoe` source is `measurements.json#/shoeTrial/widths/1` at `eab9ac18c565112252dd8808f3a69eb2a38b7908`. The source section and original Footing platform retain the operating witness registration. The canonical unshifted Shoe and the translated PRETEND Shoe are both traceable. Loaded contact remains YELLOW. [Width and offset](../inspectioning/machine-atlas/third/measurements.json) · [Section and Footing platform](../inspectioning/one-working-machine/operating-witness.json) · [Independent expected authority](eighth-glass-expectations.json)
+
+In the same ordinary square, **Regard the Machine through EIGHTH** lets the Human point to the first qualified Footing, choose **PRETEND the inherited Shoe offset** and **Exchange Glass references**. The readback names the varied Medium Shoe in both orders. The actual SVG carries its source and revision, the appointed support section and each order’s reference and subject identity. The browser reads the current prospective record and independently calculates its world endpoints and normal presentation coordinates from the exact inherited source geometry. The test exercises desktop pointer, portrait touch and landscape touch, and compares retained material, Footing and TURN before and after. Three actual-consumer specimens refuse a Footing source assigned to unchanged displaced geometry, Footing attribution supplied by the painter alone, and correct attribution on an unshifted mark. The exact Seventh browser and expectation bytes remain in custody with their original geometric checks.
+
+With the local `bin/psm-regard` serve running, use the address selected for that private session. The Constructioning Gate supplies its own loopback address and browser setup.
+
+```sh
+STEERING_URL=http://127.0.0.1:4283/ node docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-eighth-glass.mjs
+```
+
+## XXII · Continuing File offices
+
+| Office | Recovered source Relationing |
+| --- | --- |
+| GROUNDING EN-STANDING-MENTING Folder File | Supplies the antecedent Groundward registration. The continuing computational record connects the appointed ROOMING, World and Atlas revision, ZERO, Eye, signed ray, Pocketing, coordinates and Road. |
+| TOWARD Standing Folder File FROM HERE | Gathers the particular appointment in the same ROOMING through its Grounding key. It carries the addressed material, its TERMs, exact entered revisions and their qualified result and provenance. |
+| Particular Pocketing File File | Has its own address within the appointment and its own material interval. Further TERMs carry their own ancestry within the same File File. An ordinary file, entered text or incoming resource has its own source identity, revision and authority available to the relation. |
+| WORD File | The Eighth source retains the exact name. **YELLOW** for the earlier independently identified Inscriptioning, exact Relationship to the named Folder Files and File File, and any separate handling authority. The tracked repository and predecessor Git history supply the ordinary resource and TERM witnesses. They leave this named office unresolved. |
+
+The files are constitutional offices. Their ordinary implementation keeps the Groundward appointment in `grounding` and the TOWARD record in `towardStanding` under the particular Pocketing, with source address/text revision retained in the TERM. User gestures work from the Thing and appointment. The internal identifiers support independent custody checking. For the first ordinary Footing, the new witness reads back the exact ROOMING, TOWARD folder, Pocketing File File, TERM source and authored `ROOM` revision, then requires their unchanged return through the two Glass orders. The Sixth own-Tuple-Ship mechanism and the Seventh voluntary-receiving scope retain their established custody and tests. [Pinned NINTH Exchange §F](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97ed00df3246a943fe28c9b3382b1cbb1b0f5cfb/docs/architecture/inspectioning/machine-atlas/third/ninth-through-the-exchange.md#f-ordinary-computational-ing-two-folder-files-and-file-file) · [Computational field registration](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/specificationings.md#steering-and-the-two-folder-files) · [Sixth durable Return](round-six-verification.md) · [Seventh voluntary receiving](round-seven.md) · [Eighth exact Inscriptioning](../constitutional-operationings/round-eight-appointmenting.txt#L740)

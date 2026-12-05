@@ -1,0 +1,30 @@
+{
+  "authority": "Seventeenth E Particular Addendum One",
+  "authoritySha256": "24bf7ff307266705ac5359c7b2b116d326e209d2b228a4e4cd1bf64be668ef71",
+  "applies": ["commissioning", "addendum", "corrective commissioning", "succession package"],
+  "requiredBeforePrinting": true,
+  "sources": [
+    {
+      "revision": "60a1beea2a4691b2612032300b51808af29576f8",
+      "path": "giraffe/toykitassemblementing/toy-kit-moving-image",
+      "lines": [132, 134, 372, 376, 378, 380]
+    },
+    {
+      "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+      "path": "docs/architecture/geometry/layering-zero-round-one.md"
+    },
+    {
+      "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md"
+    }
+  ],
+  "inscriptions": [
+    {"office": "The attested protected RAIL LINE", "source": 0, "line": 132, "exact": "THE CONSTITUTIONINGABLY EN-FURNISHINGMENTINGABLE TRACK RAIL LINE RE-LINING, RE-RAILING, RE-TRACTING, RE-TRACTIONING, TRACKING THING"},
+    {"office": "The distinct FROM XT office", "source": 0, "line": 372, "exact": "THIS ONE CURVING EXTENDINGABLE ROAD RE-ROLLING RAIL LINE FROM XT"},
+    {"office": "The distinct TOWARD YT office", "source": 0, "line": 376, "exact": "THIS ONE CURVING RAIL LINE THROUGHING ROAD THROUGHING TOWARD YT"}
+  ],
+  "corrections": ["The unappointed composite formal title in the supplied commissioning is withdrawn. The private antecedent remains in its supplied custody.", "EQUALIZING-able describes equal Segmentationing furnished by THE RAIL LINE."],
+  "unresolved": ["No independent composite directional formal title is attested or Human-adjudicated."],
+  "proposed": [],
+  "obstruction": []
+}

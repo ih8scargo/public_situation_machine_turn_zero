@@ -37,6 +37,7 @@ export function installOrbit(square, refresh, steer, {bind = true} = {}) {
     notify()
   }
   function reset() { state = {...initial}; notify(true) }
+  function restore(snapshot) { state = {...snapshot}; notify(true) }
 
   if (bind) square.addEventListener("pointerdown", event => {
     if (event.button !== 0 && event.button !== 1) return
@@ -107,6 +108,6 @@ export function installOrbit(square, refresh, steer, {bind = true} = {}) {
     const pan = add(scale(axes.right, -state.x * range / 500), scale(axes.up, state.y * range / 500))
     return {...axes, eye: add(movedEye, pan), aspect: 1}
   }
-  return {camera, atRest: () => Object.keys(initial).every(key => state[key] === initial[key]), reset, cancelPending, orbit, scaleBy, magnify: () => scaleBy(1.18, true), reduce: () => scaleBy(1 / 1.18, true),
+  return {camera, atRest: () => Object.keys(initial).every(key => state[key] === initial[key]), snapshot: () => ({...state}), restore, reset, cancelPending, orbit, scaleBy, magnify: () => scaleBy(1.18, true), reduce: () => scaleBy(1 / 1.18, true),
     neutral: () => state.yaw === 0 && state.pitch === 0}
 }

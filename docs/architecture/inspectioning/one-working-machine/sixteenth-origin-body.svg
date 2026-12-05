@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 690" role="img" aria-labelledby="title description">
+  <title id="title">Conjoint Approach and the resting body</title>
+  <desc id="description">Two signed projections show the grounded opening curve, its T-H-E marks, retained Hip and knee, the HERE descent, and the monitor center. World ZERO, Ground purchase, seated ONE and sacral PITTONING remain distinct.</desc>
+  <style>
+    .bg{fill:#f3f6f2}.panel{fill:#fff;stroke:#c9d2cd}.grid{stroke:#e4eae6;stroke-width:1}.axis{stroke:#7c8d87;stroke-width:1}
+    .land{stroke:#246a57}.body{stroke:#195571}.warn{stroke:#a8472d}.subtle{stroke:#847391}.gray{stroke:#65756e}
+    .shape{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#6b7d74;stroke-width:1}
+    .dot{fill:#fff;stroke-width:2.5}.positive{fill:#246a57;stroke:#fff;stroke-width:1.5}.zone{fill:#edf5ef;stroke:#8bad99}
+    text{fill:#233936;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:16px;font-weight:700}
+    .label{font-size:13px;font-weight:580}.fine{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+  </style>
+  <rect class="bg" width="960" height="690"/>
+  <text x="32" y="48" class="title">Conjoint Approach and the resting body</text>
+  <text x="33" y="73" class="mono">SIXTEENTH CONSTITUTIONAL COMPOSEMENTING  ·  signed source coordinates</text>
+  <rect class="panel" x="28" y="96" width="549" height="458" rx="12"/>
+  <rect class="panel" x="596" y="96" width="336" height="458" rx="12"/>
+  <text x="47" y="124" class="head">Side section · +Z toward Glass, +Y upward</text>
+  <text x="614" y="124" class="head">Monitor plane · Z = −1</text>
+  <path class="grid" d="M236.00 515.00 L236.00 195.00"/>
+  <path class="grid" d="M300.00 515.00 L300.00 195.00"/>
+  <path class="grid" d="M364.00 515.00 L364.00 195.00"/>
+  <path class="grid" d="M428.00 515.00 L428.00 195.00"/>
+  <path class="grid" d="M492.00 515.00 L492.00 195.00"/>
+  <path class="grid" d="M556.00 515.00 L556.00 195.00"/>
+  <path class="grid" d="M210.40 515.00 L581.60 515.00"/>
+  <path class="grid" d="M210.40 451.00 L581.60 451.00"/>
+  <path class="grid" d="M210.40 387.00 L581.60 387.00"/>
+  <path class="grid" d="M210.40 323.00 L581.60 323.00"/>
+  <path class="grid" d="M210.40 259.00 L581.60 259.00"/>
+  <path class="grid" d="M210.40 195.00 L581.60 195.00"/>
+  <path class="axis" d="M210.40 515.00 L581.60 515.00"/>
+  <text x="511" y="535" class="mono">+Z</text>
+  <polyline class="shape gray dash" points="428.00,515.00 300.00,515.00 300.00,387.00"/>
+  <polyline class="shape land" points="428.00,515.00 417.55,514.77 407.56,514.11 398.00,513.00 388.89,511.45 380.22,509.45 372.00,507.00 364.22,504.11 356.89,500.78 350.00,497.00 343.56,492.78 337.55,488.11 332.00,483.00 326.89,477.45 322.22,471.44 318.00,465.00 314.22,458.11 310.89,450.77 308.00,443.00 305.55,434.77 303.56,426.11 302.00,417.00 300.89,407.44 300.22,397.45 300.00,387.00"/>
+  <polyline class="shape subtle" points="300.00,515.00 300.00,387.00 277.60,374.20"/>
+  <polyline class="shape body" points="288.48,363.96 331.82,414.47 355.04,483.64 372.32,488.12"/>
+  <polyline class="shape warn dash" points="551.52,303.80 277.60,374.20"/>
+  <circle class="positive" cx="428.00" cy="515.00" r="4"/>
+  <text x="434" y="507" class="mono">T</text>
+  <circle class="positive" cx="332.00" cy="483.00" r="4"/>
+  <text x="337" y="469.5" class="mono">H</text>
+  <circle class="positive" cx="300.00" cy="387.00" r="4"/>
+  <text x="285" y="372" class="mono">E</text>
+  <circle class="dot land" cx="300.00" cy="515.00" r="4"/>
+  <circle class="dot subtle" cx="277.60" cy="374.20" r="4"/>
+  <path class="leader" d="M300.00 515.00 L211.00 530.00"/>
+  <text x="89" y="535" class="label">Ground purchase</text>
+  <path class="leader" d="M428.00 515.00 L449.00 500.00"/>
+  <text x="453" y="504" class="label">World ZERO</text>
+  <path class="leader" d="M331.82 414.47 L394.00 377.00"/>
+  <text x="398" y="381" class="label">Resting knee</text>
+  <path class="leader" d="M277.60 374.20 L213.00 325.00"/>
+  <text x="82" y="327" class="label">Sacral PITTONING</text>
+  <path class="leader" d="M551.52 303.80 L500.00 281.00"/>
+  <text x="420" y="279" class="label">HERE descent</text>
+  <polyline class="shape body" points="696.00,387.60 828.00,387.60 828.00,255.60 696.00,255.60 696.00,387.60"/>
+  <polyline class="shape subtle dash" points="630.00,321.60 894.00,321.60"/>
+  <circle class="positive" cx="762.00" cy="321.60" r="4"/>
+  <path class="leader" d="M762.00 321.60 L734.00 201.00"/>
+  <text x="738" y="205" class="label">HERE and OVER ACROSS</text>
+  <text x="614" y="455" class="label">TWO Cross · TWO extent</text>
+  <text x="614" y="479" class="fine">Native transverse SEAM lies in this plane.</text>
+  <text x="614" y="499" class="fine">A separate signed axial segment crosses once.</text>
+  <text x="614" y="519" class="fine">Optical mounting remains YELLOW.</text>
+  <text x="33" y="591" class="head">Originating references in the native frame</text>
+  <text x="33" y="616" class="mono">World ZERO (3, 0, −2)   ·   Ground (3, 0, −3)   ·   seated ONE (3, 1, −3)</text>
+  <text x="33" y="640" class="fine">The opening curve uses the ordered T–H–E sources and retains both endpoint bearings.</text>
+  <text x="33" y="660" class="fine">The resting HIP and knee stay fixed through subsequent PRETEND comparisons.</text>
+</svg>

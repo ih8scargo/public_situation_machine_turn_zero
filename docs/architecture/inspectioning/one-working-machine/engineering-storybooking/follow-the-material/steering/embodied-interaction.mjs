@@ -1,3 +1,4 @@
+import {calibratedSquare} from "./projectioning.mjs"
 import {add,dot,near,scale,subtract} from "../../../../../../../assets/js/workshop/floatationing/renderer.js"
 import {screenRay} from "../../../../../../../assets/js/workshop/floatationing/inspection.js"
 import {apertureIncidence} from "../../../../../../../assets/js/workshop/floatationing/aperture.js"
@@ -23,7 +24,8 @@ export function hitEmbodied(view, point, project, {press = false} = {}) {
     if (target.face) {
       const hit=apertureIncidence(target.face,view.camera.eye,ray)
       if (hit.admitted && (!target.accept || target.accept(hit))) {
-        candidates.push({target,depth:dot(subtract(hit.point,view.camera.eye),view.camera.forward), rank:0})
+        const addressed=target.addressAt ? {...target,netting:target.addressAt(hit.point)} : target
+        candidates.push({target:addressed,depth:dot(subtract(hit.point,view.camera.eye),view.camera.forward), rank:0})
         continue
       }
       // A registered WEDGING seen edge-on can still be held by its actual visible edge.
@@ -63,7 +65,11 @@ export function bindEmbodiedGestures(svg,{view,project,resolve}) {
   let timer=null
   function coordinate(event) {
     const transform=svg.getScreenCTM()
-    return transform && new DOMPoint(event.clientX,event.clientY).matrixTransform(transform.inverse())
+    if (!transform || transform.a<=0 || Math.abs(transform.a-transform.d)>1e-8 ||
+        Math.abs(transform.b)>1e-8 || Math.abs(transform.c)>1e-8) return null
+    const chart=calibratedSquare({left:transform.e,top:transform.f,side:transform.a*600})
+    const [u,v]=chart.reciprocal([event.clientX,event.clientY])
+    return {x:u*600,y:(1-v)*600}
   }
   function clear() {
     if (timer!==null) clearTimeout(timer)
