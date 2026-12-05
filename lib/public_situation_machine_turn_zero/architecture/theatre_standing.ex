@@ -159,6 +159,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
           ],
           fn {label, p} -> {label, point(p, face)} end
         ),
+      elections:
+        for(
+          %{"theatreElection" => %{"election" => election} = rule} = completed <- course["turns"],
+          do: %{
+            turn: completed["index"],
+            exact: election,
+            condition: rule["if"],
+            effect: rule["then"],
+            anchor: completed["anchored"]["index"],
+            receiving: point(completed["origin"], face),
+            footing: point(completed["projectedFooting"], face)
+          }
+        ),
       publication: to,
       correspondence: correspondence(current, face),
       fold: fold(previous, turn, to && to.plane, pin, face),

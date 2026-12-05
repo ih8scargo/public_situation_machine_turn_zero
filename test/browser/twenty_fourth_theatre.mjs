@@ -46,6 +46,15 @@ async function logic(page, condition, effect) {
   await form.getByRole("button").click();
 }
 
+async function retainedElections(page) {
+  await openDetail(page, "theatre-retained-elections");
+  for (const [turn, address, fraction] of [[8, [0.12, -0.08], "0.5"], [9, [-0.17, 0.1], "0.75"]]) {
+    const record = page.locator("#theatre-election-turn-" + turn);
+    assert.equal(await record.getAttribute("data-address"), JSON.stringify(address));
+    assert.equal(await record.getAttribute("data-fraction"), fraction);
+  }
+}
+
 async function cupboard(page, expectedPrevious) {
   await click(page, "#diorama-cabinet");
   const register = page.locator("#diorama-cabinet-register");
@@ -161,6 +170,8 @@ try {
         await click(a, "#theatre-re-step");
         await turnOnPlate(a, 9);
         await turnOnPlate(b, 9);
+        await retainedElections(a);
+        await retainedElections(b);
         await openDetail(a, "theatre-material-reader");
         assert.equal(await a.locator("#theatre-material-standing").innerText(), "RE-ZIPPERED");
         await b.close();
@@ -180,6 +191,7 @@ try {
         assert.deepEqual(await cupboard(a, expectedPrevious), saved.retained);
         await click(a, "#diorama-theatre");
         await turnOnPlate(a, 9);
+        await retainedElections(a);
         await openDetail(a, "theatre-reference");
         await a.locator('#theatre-locked[data-reference="table"]').waitFor();
         await openDetail(a, "theatre-groundward");

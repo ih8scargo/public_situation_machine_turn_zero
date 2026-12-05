@@ -394,6 +394,27 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </div>
       </details>
 
+      <details
+        :if={@model.elections != []}
+        id="theatre-retained-elections"
+        phx-mounted={JS.ignore_attributes("open")}
+      >
+        <summary>Retained HERE HERE · qualified TURNs</summary>
+        <dl class="theatre-readings">
+          <%= for election <- @model.elections do %>
+            <dt>TURN {election.turn} · FROM TURN {election.exact["from"]}</dt>
+            <dd
+              id={"theatre-election-turn-#{election.turn}"}
+              data-address={Jason.encode!(election.exact["address"])}
+              data-fraction={election.exact["fraction"]}
+            >
+              AT {vector(election.exact["address"])} · SEVEN {metric(election.exact["fraction"])} ·
+              received {vector(election.receiving)} · Footing {vector(election.footing)} ·
+              IF {election.condition} · THEN {election.effect}
+            </dd>
+          <% end %>
+        </dl>
+      </details>
       <details id="theatre-footing" phx-mounted={JS.ignore_attributes("open")}>
         <summary>FROM FIVE · Footings through the fold · receiving purchase</summary>
         <p id="theatre-five">
