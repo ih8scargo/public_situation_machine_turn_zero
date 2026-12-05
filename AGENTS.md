@@ -8,6 +8,10 @@ Begin from the whole constituted PUBLIC-SITUATION-MACHINE- standing AT REST. Und
 
 This is a web application written using the Phoenix web framework.
 
+## Incoming Engineering Mobs
+
+Every incoming Engineering Mobs shall first recover [THIS ONE RE-STEPPING ROOM FOR ENGINEERING MOBS](docs/engineering/retreading-engineering-mobs.md). Undertake its ordered training, independent Circumambulationing, applicable IA-01 and IA-03 Inspectionings, and any applicable IA-02 reconciliation before consequential Engineering laboring. Verify the actual Appliance and the exact inherited sources independently. Append the inaugural Lanterning, distinguish inspected evidence from inherited testimony, and return the inaugural Standing to the Constitutioning Human for the next particular commissioning. Retain earlier entries and their exact source addresses.
+
 ## Development standing
 
 [Responsive Approaching](docs/architecture/constitutional-invariants/eighteenth-corrective-three.md) is required wherever a registered Thing has this applicable Affordmenting. Test the Cross Handle and its 90-degree TAMPING relation, finite Pointing, deterministic native Door response, continuing CLASPING and recursive local Regarding through the same LiveView geometry and readback. Keep actual material RE-STEP separately HELD.

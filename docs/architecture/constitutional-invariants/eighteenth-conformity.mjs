@@ -61,8 +61,22 @@ assert.equal(twentiethC.comparison,"d9e483157e0600b0c3f9a4cce482adc8049966e9");
 run("git",["merge-base","--is-ancestor",twentiethC.comparison,"HEAD"]);
 assert.deepEqual(changed(continuing.comparison,twentiethC.comparison),continuing.sources,
   "The exact continuing Twentieth B comparison stays in custody.");
-assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
-  "Twentieth C changes match their own manifest.");
+const successionRecord="docs/engineering/retreading-engineering-mobs.md";
+const successionParent="579fe908f99a1ed99085c3e96a5e3f653e43d466";
+const successionChanges=changed(successionParent);
+if(successionChanges.includes("A\t"+successionRecord)){
+  run("git",["merge-base","--is-ancestor",successionParent,"HEAD"]);
+  assert.deepEqual(changed(twentiethC.comparison,successionParent),twentiethC.sources,
+    "The operative Twentieth C comparison stays in custody.");
+  assert.deepEqual(successionChanges,[
+    "A\t"+successionRecord,
+    "M\tAGENTS.md",
+    "M\t"+invariants+"/eighteenth-conformity.mjs"
+  ],"The Engineering succession adds its record and direction, with no change to the Appliance.");
+}else{
+  assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
+    "Twentieth C changes match their own manifest.");
+}
 const threshold=read("priv/grounding/twentieth/twentieth-c-relationings.json");
 assert.equal(threshold.revision,twentiethC.comparison);
 run("git",["diff","--exit-code",threshold.revision,"--",...Object.values(threshold.inputs)]);
