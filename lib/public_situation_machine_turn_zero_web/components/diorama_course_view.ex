@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
 
   alias PublicSituationMachineTurnZeroWeb.{
     CardMotorView,
+    ClaspedPassageView,
     ContinuityView,
     TraversalingPurchaseView
   }
@@ -76,6 +77,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           phx-value-office="cabinet"
           aria-expanded={to_string(@reading == "cabinet")}
         >Cabinet</button>
+        <button
+          :if={@state["developed_pretend"] == true}
+          id="diorama-clasped"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="clasped"
+          aria-expanded={to_string(@reading == "clasped")}
+        >CLASPED passage</button>
         <button
           id="diorama-purchase"
           type="button"
@@ -216,6 +225,13 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <.icon name="hero-x-mark" class="size-4" />
         </button>
       </header>
+
+      <ClaspedPassageView.reading
+        :if={@reading == "clasped" && @state["developed_pretend"] == true}
+        state={@state}
+        side={@side}
+        objection={@objection}
+      />
 
       <TraversalingPurchaseView.regarding
         :if={@reading == "purchase"}

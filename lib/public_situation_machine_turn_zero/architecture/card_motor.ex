@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     AnchoredProjectioning,
     Bearingings,
     CardRelationings,
+    ClaspedPassage,
     SeatEqualization,
     CardThreshold,
     TraversalingPurchase
@@ -141,10 +142,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation == "stage_clasped" and side == "A" ->
+          with {:ok, next, record} <- ClaspedPassage.stage(state, data) do
+            changed(next, "CLASPED material STAGING", record)
+          end
+
+        operation == "take_receiving_purchase" and side == "A" ->
+          with {:ok, next, purchase} <- ClaspedPassage.take_receiving(state, data) do
+            changed(next, "COB takes up the receiving Purchase Angle", purchase)
+          end
+
         operation == "open_pocket" and side == "A" ->
           open_aperture(state, data)
 
-        operation in ["take_seat", "puff_seat"] and side == "A" and is_binary(data["holding"]) ->
+        operation in ["take_seat", "puff_seat", "leave_seat"] and side == "A" and
+            is_binary(data["holding"]) ->
           next = SeatEqualization.command(state, operation)
           changed(next, "Traversaling Seat", SeatEqualization.read(next))
 
@@ -215,7 +227,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp open_aperture(state, data) do
     seat = SeatEqualization.read(state)
 
-    with true <- state["developed_pretend"] != true || seat["prepared"] != nil,
+    with :ok <- ClaspedPassage.qualify(state, data),
+         true <- state["developed_pretend"] != true || seat["prepared"] != nil,
          {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
       case {state["developed_pretend"], turn["index"] > seat["turn"]} do
         {true, true} ->
@@ -228,7 +241,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             )
             |> retain_tunnel(turn)
 
-          changed(next, "Qualified PRETEND RE-STEP", turn)
+          prior = TraversalingPurchase.current(TraversalingPurchase.course(state))
+          {next, passage} = ClaspedPassage.advance(next, prior, turn)
+
+          reading = if passage, do: Map.put(turn, "clasped", passage), else: turn
+          changed(next, "Qualified PRETEND RE-STEP", reading)
 
         _ ->
           next = state |> Map.put("traversaling_purchase", course) |> retain_tunnel(turn)

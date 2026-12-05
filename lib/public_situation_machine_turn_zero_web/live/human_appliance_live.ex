@@ -215,7 +215,16 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event("diorama-reading", %{"office" => office}, socket)
-      when office in ["cards", "track", "door", "surfaces", "purchase", "cabinet", "close"] do
+      when office in [
+             "cards",
+             "track",
+             "door",
+             "surfaces",
+             "purchase",
+             "cabinet",
+             "clasped",
+             "close"
+           ] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
       reading =
         if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
@@ -793,6 +802,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "originate_rooming",
              "open_pocket",
              "take_seat",
+             "leave_seat",
+             "stage_clasped",
+             "take_receiving_purchase",
              "puff_seat",
              "appoint_needle_from"
            ] do

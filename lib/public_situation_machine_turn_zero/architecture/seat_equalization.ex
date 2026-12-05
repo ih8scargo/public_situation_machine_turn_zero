@@ -17,6 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatEqualization do
 
     %{
       "available" => true,
+      "standing" => if(taken, do: "Occupied by the Constitutioning Human", else: "Available"),
+      "delegated" => nil,
       "taken" => taken,
       "puffed" => puffed,
       "equalized" => equalized,
@@ -46,6 +48,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatEqualization do
 
   def command(cards, "puff_seat") do
     operation = Map.put(cards["seat_equalization"] || %{}, "puffTurn", read(cards)["turn"])
+    Map.put(cards, "seat_equalization", operation)
+  end
+
+  def command(cards, "leave_seat") do
+    operation = Map.put(cards["seat_equalization"] || %{}, "taken", false)
     Map.put(cards, "seat_equalization", operation)
   end
 

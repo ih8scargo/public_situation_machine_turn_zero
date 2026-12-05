@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     CardRelationings,
     CardThreshold,
     CivicInstrument,
+    ClaspedPassage,
     ProjectioningManifold
   }
 
@@ -267,6 +268,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
             else: election
 
         turn = turn(course, prior, pocket, address, election)
+        held = ClaspedPassage.active(state)
+
+        turn =
+          if held && held["purchaseTaken"] == true do
+            from = Map.put(held["receivingPurchase"], "material", held["material"])
+            Map.put(turn, "claspedPurchaseFrom", from)
+          else
+            turn
+          end
 
         {:ok, update_in(course["turns"], &(&1 ++ [turn])), turn}
     end
@@ -305,6 +315,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
           do: AnchoredProjectioning.append(turn)
         ),
       "needleFrom" => state["needle_from"],
+      "receivingFrom" => turn && turn["claspedPurchaseFrom"],
       "tail" => ProjectioningManifold.prospective_tail(nil),
       "standing" => "Prospective PRETEND",
       "actualPinning" => nil,

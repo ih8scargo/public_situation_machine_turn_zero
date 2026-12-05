@@ -388,3 +388,27 @@
   position: static;
   padding: .45rem;
 }
+
+#diorama-clasped-course article {
+  margin-block: .65rem;
+  padding: .55rem .7rem;
+  border-inline-start: 2px solid var(--diorama-accent);
+}
+
+#diorama-clasped-course > details { margin-block: .55rem; }
+#diorama-clasped-course dt { grid-column: 1; }
+#diorama-clasped-course dd { grid-column: 2; }
+.clasped-inscription { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.clasped-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.75rem, 1fr));
+  gap: .5rem;
+}
+
+.clasped-charts figure { padding: .3rem; background: #151f22; border-radius: .3rem; }
+.clasped-charts svg { display: block; width: 100%; max-height: 10rem; }
+.clasped-charts circle { fill: #f5eee1; }
+.clasped-axis { stroke: #778589; stroke-width: .004; }
+.clasped-closure { fill: #ecb565; fill-opacity: .55; stroke: #ecb565; stroke-width: .006; }
+.clasped-profile { fill: #80c7e1; fill-opacity: .45; stroke: #80c7e1; stroke-width: .004; }
