@@ -10,7 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentationTest do
       CardMotor.initial()
       |> Map.put("developed_pretend", true)
       |> run("originate_rooming", %{"name" => "Test", "door" => "ROOMING/01"})
-      |> run("take_seat")
+      |> run("take_seat", %{})
 
     inherited =
       Enum.reduce(0..8, initial, fn i, cards ->
