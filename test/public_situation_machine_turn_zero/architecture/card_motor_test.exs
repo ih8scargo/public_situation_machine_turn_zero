@@ -3,6 +3,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotorTest do
 
   alias PublicSituationMachineTurnZero.Architecture.CardMotor, as: Motor
 
+  alias PublicSituationMachineTurnZero.Architecture.{
+    FurnishingSurface,
+    ResponsiveApproach,
+    TheatreStanding
+  }
+
   test "all ten Cards retain their exact paired faces and their inherited sequence" do
     for n <- 0..9 do
       {:ok, state} = Motor.command(Motor.initial(), :ft, "card", %{"ordinal" => n})
@@ -78,5 +84,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotorTest do
     assert track.place == named["rooming"]["here"]
     assert track.occasion == authored["piece"]["occasion"]
     refute authored["reservation"]["terminalPin"]
+  end
+
+  test "an authored prospect may open only from its retained working Table" do
+    text = " Exact α "
+    data = %{"holding" => "signed private witness"}
+    at_rest = ResponsiveApproach.initial()
+    table = FurnishingSurface.ordinary_table()
+    approached = ResponsiveApproach.command(at_rest, "arrive", %{"id" => table["door"]})
+
+    assert {:ok, at_table} =
+             Motor.command(Motor.initial(), :ft, "observe", %{
+               "thing" => "Responsive Gallery · arrive",
+               "reading" => %{"toward" => approached}
+             })
+
+    assert {:ok, draft} =
+             Motor.command(at_table, :ft, "ordinary_text", %{"text" => text, "turn" => "0"})
+
+    assert {:ok, seated} = Motor.command(draft, :ft, "take_seat", data)
+    assert {:ok, equalized} = Motor.command(seated, :ft, "puff_seat", data)
+    assert {:ok, four} = Motor.command(equalized, :ft, "ordinary_square", %{"index" => 3})
+    prospect = FurnishingSurface.ordinary_proposal(four)
+    step = Map.put(data, "token", FurnishingSurface.token(four, prospect))
+
+    assert {:ok, away} =
+             Motor.command(four, :ft, "observe", %{
+               "thing" => "Responsive Gallery · return",
+               "reading" => %{"toward" => at_rest}
+             })
+
+    assert {:error, _} = Motor.command(away, :ft, "surface_open", step)
+    assert FurnishingSurface.read(away)["text"] == text
+    assert is_nil(TheatreStanding.current_turn(away))
+
+    assert {:ok, registered} = Motor.command(four, :ft, "surface_open", step)
+    assert %{"index" => 1, "plane" => plane} = TheatreStanding.current_turn(registered)
+    assert plane == prospect["plane"]
+    assert %{"text" => ^text, "ordinaryTable" => ^table} = registered["piece"]
+    assert {:error, _} = Motor.command(registered, :ft, "surface_open", step)
   end
 end

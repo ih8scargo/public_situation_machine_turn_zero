@@ -21,6 +21,7 @@
     "M\tlib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
-    "M\ttest/browser/twenty_first_diorama.mjs"
+    "M\ttest/browser/twenty_first_diorama.mjs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/card_motor_test.exs"
   ]
 }

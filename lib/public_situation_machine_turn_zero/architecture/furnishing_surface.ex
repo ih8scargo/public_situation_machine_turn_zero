@@ -88,7 +88,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_draft(cards, %{"text" => text, "turn" => turn})
       when is_binary(text) and byte_size(text) <= 4096 do
-    if ordinary?(cards) && to_string(SeatEqualization.read(cards)["turn"]) == turn do
+    if ordinary?(cards) && at_working_table?(cards, ordinary_table()["door"]) &&
+         to_string(SeatEqualization.read(cards)["turn"]) == turn do
       state = read(cards)
       square = if state["text"] == "" && text != "", do: 1, else: state["square"]
 
@@ -121,6 +122,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       {:error, "Regard the Square through its signed Sheet."}
     end
   end
+
+  def ordinary_square(_, _), do: {:error, "Elect one of the FOUR Squares."}
 
   def ordinary_proposal(cards) do
     current = TheatreStanding.current_turn(cards)
@@ -163,7 +166,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     state = read(cards)
 
     ordinary?(cards) && state["square"] == 3 && String.trim(state["text"]) != "" &&
+      at_working_table?(cards, proposal["workingTable"]["door"]) &&
       SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"])
+  end
+
+  defp at_working_table?(cards, door) do
+    case get_in(cards, ["native", "A"]) do
+      %{"locality" => locality} -> locality == door
+      %{locality: locality} -> locality == door
+      _ -> false
+    end
   end
 
   def draft(cards, %{"holding" => holding, "text" => text, "turn" => matched})
