@@ -11,12 +11,13 @@ permissions:
 
 jobs:
   constitutional-origin:
-    name: Constitutional origin and actual consumer
+    name: Constitutional origin and independent technical evidence
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -27,7 +28,7 @@ jobs:
         run: |
           base="$PR_BASE"
           if [ -z "$base" ]; then base="$PUSH_BASE"; fi
-          node docs/architecture/constitutional-invariants/constructioning-gate.mjs preflight "$base"
+          node docs/architecture/constitutional-invariants/eighteenth-conformity.mjs preflight "$base"
           if git cat-file -e "$base:docs/architecture/constitutional-invariants/constructioning-gate.mjs" 2>/dev/null; then
             git diff --exit-code "$base" -- docs/architecture/constitutional-invariants/expectations.json docs/architecture/constitutional-invariants/browser-constitution.mjs docs/architecture/constitutional-invariants/verify-constitution.mjs
           fi
@@ -41,5 +42,134 @@ jobs:
           base="$PR_BASE"
           if [ -z "$base" ]; then base="$PUSH_BASE"; fi
           export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
-          node docs/architecture/constitutional-invariants/constructioning-gate.mjs postflight "$base"
+          node docs/architecture/constitutional-invariants/eighteenth-conformity.mjs postflight "$base"
           node --test test/js/*.mjs
+
+  eighteenth-private-phoenix:
+    name: Eighteenth connected ordinary Phoenix witness
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: [5432:5432]
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      MIX_ENV: dev
+      PSM_DEV_DATABASE: psm_eighteenth_candidate_ci
+      PSM_TEST_DATABASE: psm_eighteenth_candidate_ci_test
+      PSM_COMPOSITION_FIXTURE_DB: psm_eighteenth_candidate_ci
+      PSM_DB_HOST: '127.0.0.1'
+      EIGHTEENTH_MACHINE_URL: http://127.0.0.1:4336/machine
+      EIGHTEENTH_EXPECT_BUILD: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124
+        with:
+          elixir-version: '1.18.3'
+          otp-version: '27.3'
+      - run: mix deps.get
+      - run: mix assets.setup && mix assets.build
+      - run: mix ecto.create && mix ecto.migrate
+      - name: Exercise the read-only boundary and inherited Groundward custody
+        env:
+          MIX_ENV: test
+          PSM_COMPOSITION_FIXTURE_DB: psm_eighteenth_candidate_ci_test
+        run: |
+          mix ecto.create && mix ecto.migrate
+          mix test test/public_situation_machine_turn_zero/architecture/seventeenth_b_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_passage_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_grounding_test.exs test/public_situation_machine_turn_zero/architecture/eighteenth_filing_test.exs test/public_situation_machine_turn_zero/architecture/responsive_approach_test.exs test/public_situation_machine_turn_zero/architecture/reciprocal_registration_test.exs test/public_situation_machine_turn_zero/architecture/card_motor_test.exs test/public_situation_machine_turn_zero/architecture/card_relationings_test.exs test/public_situation_machine_turn_zero/architecture/card_threshold_test.exs
+      - run: npm install --prefix "$RUNNER_TEMP/constitutional-ui" --no-save --no-package-lock playwright@1.65.1
+      - run: node "$RUNNER_TEMP/constitutional-ui/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Exercise the exact candidate through its private ordinary route
+        run: |
+          mix run --no-start --no-halt scripts/eighteenth-private-witness.exs > "$RUNNER_TEMP/eighteenth.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused "${EIGHTEENTH_MACHINE_URL}/status"; then
+            cat "$RUNNER_TEMP/eighteenth.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node docs/architecture/constitutional-invariants/eighteenth-conformity.mjs phoenix
+      - name: Exercise only the corrective Toy Box opening
+        run: |
+          mix run --no-start --no-halt scripts/eighteenth-opening-private.exs > "$RUNNER_TEMP/toy-box.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:4337/machine/status; then
+            cat "$RUNNER_TEMP/toy-box.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node test/browser/eighteenth_opening.mjs
+      - name: Exercise registered Direct Coming Aboard and exact Return
+        run: |
+          export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+          mix run --no-start --no-halt scripts/eighteenth-arrival-private.exs > "$RUNNER_TEMP/direct-arrival.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:4338/machine/status; then
+            cat "$RUNNER_TEMP/direct-arrival.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node test/browser/eighteenth_arrival.mjs
+      - name: Exercise the ordinary Civic Instrument and one RAIL LINE card
+        run: |
+          export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+          mix run --no-start --no-halt scripts/eighteenth-civic-private.exs > "$RUNNER_TEMP/civic.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:4339/machine/status; then
+            cat "$RUNNER_TEMP/civic.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          node test/browser/eighteenth_civic.mjs
+      - name: Exercise the standing entrance, candidate readback and recursive Responsive Approaching
+        run: |
+          export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+          export PSM_MACHINE_DB="$PSM_DEV_DATABASE" PSM_APPLIANCE_BUILD="$EIGHTEENTH_EXPECT_BUILD"
+          export PSM_BUILD_PROFILE=responsive PSM_BUILD_STANDING=candidate
+          export PSM_PREVIOUS_BUILD=3eb98bfa37b3431eed2a72486cda7059b9d9837d
+          export PORT=4310 PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4310/machine
+          mix run --no-start --no-halt scripts/standing-appliance.exs > "$RUNNER_TEMP/responsive.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:4310/machine/status; then
+            cat "$RUNNER_TEMP/responsive.log"
+            exit 1
+          fi
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          standing="$(curl --fail --silent "$PSM_BROWSER_MACHINE_URL/standing")"
+          grep -Fx "Availability: available" <<< "$standing"
+          grep -Fx "Checkpoint: $EIGHTEENTH_EXPECT_BUILD" <<< "$standing"
+          grep -Fx "Standing: candidate" <<< "$standing"
+          grep -Fx "Predecessor: $PSM_PREVIOUS_BUILD" <<< "$standing"
+          node test/browser/eighteenth_responsive.mjs
+          node test/browser/nineteenth_registration.mjs
+          node test/browser/twentieth_cards.mjs
+
+  verification:
+    name: Constitutional origin and actual consumer
+    if: always()
+    needs: [constitutional-origin, eighteenth-private-phoenix]
+    runs-on: ubuntu-latest
+    env:
+      CONSTITUTIONAL_ORIGIN: ${{ needs.constitutional-origin.result }}
+      ACTUAL_CONSUMER: ${{ needs.eighteenth-private-phoenix.result }}
+    steps:
+      - name: Require both constitutional and connected verification
+        run: test "$CONSTITUTIONAL_ORIGIN" = success && test "$ACTUAL_CONSUMER" = success

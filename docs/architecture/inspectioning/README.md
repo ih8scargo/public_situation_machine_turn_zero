@@ -1,5 +1,37 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
+[Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
+[Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
+
+[Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
+[Eighteenth inaugural Theatre](../constitutional-invariants/round-eighteen.md) provides the continuing read-only private entrance, Groundward filing, source custody and actual browser witness.
+
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers the particular Resolutioning boundary and restores the inherited Regarding inside the same ribbon Atlas.
+
+[Seventeenth E](../constitutional-invariants/round-seventeen-e.md) · private conjoint RAIL LINE ribbon Atlas, nine plate families and the morphology readback.
+
+[Seventeenth D Inspectioning](../constitutional-invariants/round-seventeen-d.md) furnishes the shared frozen TURN, eight plate families and the particular HERE Square folding investigation.
+
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) appoints the intentional offsets, investigates particular material THROUGHING and furnishes seven conjoint plates and the corrected ordinary Gallery.
+
+[Seventeenth B Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen-b.md) furnishes the common AT REST survey and the existing reciprocal Phoenix Regardings.
+
+[Seventeenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen.md) furnishes the particular WEDGING, source-bound Holding and pinned Wall through the ordinary private Machine.
+
+[Sixteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-sixteen.md) furnishes the conjoint opening, signed walking comparison and actual Observationing through the ordinary Machine.
+
+[Thirteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-thirteen.md) brings actual bounded local computation through the private Phoenix Machine. [Ordinary Human Using and refusal witnesses](../constitutional-invariants/round-thirteen-verification.md)
+
+[Twelfth Constitutional COMPOSEMENTING](../constitutional-invariants/round-twelve.md) continues the ordinary Phoenix Machine with directional A-to-B material and the signed COB passage. [Human Using and Engineering flares](../constitutional-invariants/round-twelve-verification.md)
+
+[Eleventh Constitutional COMPOSEMENTING](../constitutional-invariants/round-eleven.md) is the current STAGING, same-aperture historical/current comparison and actual protected Human Using gate.
+
+[Tenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-ten.md) is the current private Human entrance, continuing AT REST Storybooking and Engineering Gallery. [Start and verify](../constitutional-invariants/round-ten-verification.md)
+
 This index retains the **27 November 2026** development standing and subsequent isolated Inspectionings at their named checkpoints. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
 
 | Record | Use |
@@ -72,3 +104,15 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective Engineering COMPOSEMENTING · ordinary Coming Aboard](../constitutional-invariants/round-four.md)
+
+[Fifth Constitutional COMPOSEMENTING · continuing ordinary Diorama and PRETEND assembly](../constitutional-invariants/round-five.md)
+
+[Sixth Constitutional COMPOSEMENTING · retained ROOMING, TWO/FIVE and disposable Return](../constitutional-invariants/round-six.md)
+
+[Seventh Constitutional COMPOSEMENTING · embodied Standing and the Machine through EIGHTH](../constitutional-invariants/round-seven.md)
+
+[Eighth constitutional Observationary Netting and continuing Fieldside Standing](../constitutional-invariants/round-eight.md)
+
+[Ninth Constitutional COMPOSEMENTING · conjoint Standing and indexed measured TERM](../constitutional-invariants/round-nine.md)

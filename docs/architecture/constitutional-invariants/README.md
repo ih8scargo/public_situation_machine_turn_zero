@@ -1,5 +1,27 @@
 # Constitutional Invariant Register
 
+[Seventeenth F Inspectioning](round-seventeen-f.md) · [46 protection dispositions](seventeenth-f-protection-register.json) · [actual Regarding inheritance](seventeenth-f-viewer-inheritance.md).
+
+[Seventeenth E](round-seventeen-e.md) · [40 added dispositions](seventeenth-e-protection-register.json) and the [pre-commissioning morphology protection](../constitutional-operationings/pre-commissioning-morphology.md).
+
+[Seventeenth D Inspectioning](round-seventeen-d.md) records the discrete TURN, common frozen poses, HERE lip and reciprocal UPSTANDING inquiry. [24 dispositions](seventeenth-d-protection-register.json)
+
+[Seventeenth C Constitutional COMPOSEMENTING](round-seventeen-c.md) carries the signed quarter-turn and particular material into matched ordinary Regardings. [Protection Register](seventeenth-c-protection-register.json)
+
+[Seventeenth B Constitutional COMPOSEMENTING](round-seventeen-b.md) protects native and projected charts, a deterministic Regarding address and the retained Groundward basis. [Protection Register](seventeenth-b-protection-register.json)
+
+[Seventeenth Constitutional COMPOSEMENTING](round-seventeen.md) registers particular HERE-HERE, the pinned Wall and the same material through reciprocal B. [Protection Register](seventeenth-protection-register.json)
+
+[Sixteenth Constitutional COMPOSEMENTING](round-sixteen.md) registers the originating PITTONING and paired Observationing through the constituted Phoenix aperture. [Protection Register](sixteenth-protection-register.json)
+
+[Thirteenth Constitutional COMPOSEMENTING](round-thirteen.md) furnishes the Fountain, separate LOCKINGS, retained Harbor, finite local Holdings and reciprocal Table Back Plane. [FOUNTAIN-01–12](thirteenth-protection-register.json) · [Actual Using and verification](round-thirteen-verification.md)
+
+[Twelfth Constitutional COMPOSEMENTING](round-twelve.md) furnishes the signed same-square COB passage and protects native A-to-B material custody. [VAMP-01–08](twelfth-protection-register.json) · [Actual Using and verification](round-twelve-verification.md)
+
+[Eleventh Constitutional COMPOSEMENTING](round-eleven.md) protects the actual upper square and continuing STAGING through APL-09–19. [Protection Register](eleventh-protection-register.json) · [Actual gate](round-eleven-verification.md)
+
+[Tenth Constitutional COMPOSEMENTING](round-ten.md) continues the exact Ninth through one Phoenix Human entrance. [Protection Register](tenth-protection-register.json) · [Actual Using and verification](round-ten-verification.md)
+
 **Accepted governing correspondence · originating-relationings/2 · Engineering CO-Captain Bill Eleven**
 
 **General appliance Constructioning HELD · Gobbs HELD.** The Constitutioning Human accepted the first bounded enforcement round at d56e75a2ca4cc4c9f365345055cd023e2435a9d5 and appointed the accountable complete PRETEND. [Third corrective Appointmenting and ordinary Regarding](round-three.md) · [Second Appointmenting and tested route](round-two.md) Original Human authorities, historical specimens and numerical fitment dispositions retain their separate scopes. [Appointmenting and executable return](round-one.md)
@@ -25,3 +47,15 @@ The preserved [governing audit](https://github.com/ih8scargo/public_situation_ma
 The appointed constitutional-invariants locality gives the Hall one entry to rules spanning Operations, the Geometry RE-Surfacing Table, Architectural Inheritance, the Atlas and user acceptance. It indexes and relates their appointed sources. The existing two inheritance registers retain canonical historical Things, exact geometry and directed evidence. Prior R, AI, AX, AR, A, HU, REG, VWR, APL, DOL and EMB identifiers keep their scope. The accepted register governs traceability and independent verification by referencing those owners. A changed record here alone cannot re-appoint a Thing or alter the authoritative executable geometry. [Architectural Inheritance](../inspectioning/one-working-machine/architectural-accounting/ledger.md) · [Geometry Impact Ledger](../geometry/impact-ledger.md)
 
 The maintained public source archive remains in place. Private Correspondencing intake is cited by scope and digest. The 126 stable CI entries include the commissioned 105, the continuing offices under §22 and six additional inherited distinctions recovered during the audit. Twelve second-round records and four governing Operationing laws extend the original 126. Subsequent commissions inherit the current revision by reference. Each authorized scope requires preflight, the applicable mandatory checks and postflight.
+
+[Fourth corrective Engineering COMPOSEMENTING](round-four.md) · [Three new governing offices and existing identity extensions](coverage.md#fourth-corrective-coverage-update)
+
+[Fifth constitutional COMPOSEMENTING](round-five.md) · [Independent v5 expectations with same stable identities](expectations-v5.json)
+
+[Sixth constitutional refinement of 145 inherited invariants](round-six.md) · [Independent expectations v6](expectations-v6.json) · [Verification](round-six-verification.md)
+
+[Seventh constitutional COMPOSEMENTING](round-seven.md) · [Protection Register](seventh-protection-register.json) · [Independent expectations v7](expectations-v7.json)
+
+[Eighth Constitutional COMPOSEMENTING](round-eight.md) · [Eighth Protection Register](eighth-protection-register.json) · [Independent expectations v8](expectations-v8.json)
+
+[Ninth Constitutional COMPOSEMENTING](round-nine.md) · [Ninth Protection Register](ninth-protection-register.json) · [Independent expectations v9](expectations-v9.json)
