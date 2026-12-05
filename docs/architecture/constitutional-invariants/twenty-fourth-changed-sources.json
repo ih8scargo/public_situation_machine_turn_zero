@@ -46,6 +46,7 @@
     "M\tlib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/clasped_passage.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
@@ -59,6 +60,7 @@
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
     "M\tlib/public_situation_machine_turn_zero_web/router.ex",
-    "M\tmix.exs"
+    "M\tmix.exs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/morphological_inspectioning_test.exs"
   ]
 }

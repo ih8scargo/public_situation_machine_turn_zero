@@ -24,6 +24,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
              Morphology.recognize("A rectangular frame", "Chaining retains the tether.")
   end
 
+  test "the Twenty-Fourth correction applies to the differentiated reciprocal offices" do
+    assert %{"received" => "COMING ONWARD", "form" => "COMMON ONWARD", "status" => "recognized"} =
+             Morphology.recognize(
+               "COMING ONWARD",
+               "THREE furnishes the occasion with its reciprocal FOUR."
+             )
+
+    assert %{"form" => nil, "status" => "unresolved"} =
+             Morphology.recognize("COMING ONWARD", "The next train is near.")
+  end
+
   test "ceremonial, handling, contemporary and Gobbs offices retain their exact scope" do
     handling = "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING"
     ceremony = "The Stewardly Co-Bobbing"

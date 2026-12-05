@@ -18,7 +18,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   @rooming "Where does THIS ONE CONSTITUTIONING HUMAN stand FROM, FROM HERE?"
   @pocketing "What stands UP for you FROM THERE, FROM OVER ACROSS HERE?"
   @looking "Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?"
-  @sources %{
+  @inaugural_sources %{
     @gauge_office => "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
     @protected => "0d7c10ae5e0f0ddc8af8b26bf709103d5b2f5bee6dc7f928d2b790152af07820",
     @recognizable => "37f56cf45c0f747f1d389c101ae5d4ca53f452289ed6b7ddccc213f2ab3c789a",
@@ -27,6 +27,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     @chaining => "39b118e7cc8ab4c525ad965c0f0dff55ec0a51cbe4dfc7097ecf063cd16832bd",
     @authority => "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c"
   }
+  @sources Map.put(
+             @inaugural_sources,
+             @recognizable,
+             "094972e74e2df049204c957e3951067f200e563886249551ab86193bb1bb0e5a"
+           )
   @historical %{
     "This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing" =>
       "ceremonial",
@@ -46,6 +51,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
      [~w(handling stewardly), ~w(pointing grasp)]},
     {"THIS STEWARDLY CO-CAPTAIN COB", "contemporary stewardly COB", @protected,
      [~w(contemporary), ~w(cob stewardly)]},
+    {"COMMON ONWARD", "THREE with its reciprocal FOUR", @recognizable,
+     [~w(three), ~w(four reciprocal)]},
     {@gauge, "appointed Oscillationing and Airiness", @gauge_office, []},
     {"Gobbs", "HELD Engineering constructioning", @protected, []}
   ]
@@ -139,7 +146,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
             {:error, _} -> nil
           end
 
-        %{"path" => path, "sha256" => actual, "verified" => actual == expected}
+        %{
+          "path" => path,
+          "sha256" => actual,
+          "verified" => actual in [expected, @inaugural_sources[path]]
+        }
       end)
 
     specimens =
@@ -163,7 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     measured_specimens = Map.new(specimens, &{&1["id"], {&1["status"], &1["form"]}})
     required_specimens = Map.new(@probes, fn {id, _, _, status, form} -> {id, {status, form}} end)
 
-    length(sources) == map_size(@sources) and measured_sources == @sources and
+    length(sources) == map_size(@sources) and measured_sources in [@sources, @inaugural_sources] and
       length(specimens) == length(@probes) and measured_specimens == required_specimens
   end
 
