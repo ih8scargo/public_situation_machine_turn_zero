@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
   attr :reciprocal_registration, :map, default: nil
+  attr :profile_name, :string, default: nil
   attr :owner, :string
   attr :build, :string
   attr :filing, :map
@@ -76,6 +77,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           end}
         </h1>
       </header>
+      <.profile :if={@diorama} name={@profile_name} folder={@folder} />
       <div class="toy-box-apparatus">
         <div
           id="civic-aperture"
@@ -408,4 +410,43 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   defp card_source(source),
     do:
       "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/#{source["revision"]}/#{source["path"]}##{source["fragment"]}"
+
+  attr :name, :string, default: nil
+  attr :folder, :map, default: nil
+
+  defp profile(assigns) do
+    assigns = assign(assigns, form: to_form(%{"name" => "", "password" => ""}, as: :profile))
+
+    ~H"""
+    <details id="steward-profile" class="mx-auto my-2 max-w-xl rounded border border-white/20 p-2">
+      <summary class="cursor-pointer">Stewardly CO-OCCUPANCYING Ship</summary>
+      <div :if={@name} id="steward-authenticated">
+        <p>{@name} · persistent private profile</p>
+        <.form id="steward-relinquish" for={@form} action="/machine/profile">
+          <button type="submit" name="profile[action]" value="relinquish">Relinquish this session</button>
+        </.form>
+      </div>
+      <.form :if={!@name} id="steward-credentials" for={@form} action="/machine/profile">
+        <.input
+          field={@form[:name]}
+          type="text"
+          label="Private profile name"
+          autocomplete="username"
+          required
+          maxlength="40"
+        />
+        <.input
+          field={@form[:password]}
+          type="password"
+          label="Passphrase"
+          autocomplete="current-password"
+          required
+          maxlength="256"
+        />
+        <button type="submit" name="profile[action]" value="return">Authenticate and Return</button>
+        <button :if={@folder} type="submit" name="profile[action]" value="appoint">Appoint profile for this Holding</button>
+      </.form>
+    </details>
+    """
+  end
 end

@@ -261,6 +261,10 @@ jobs:
           stop_preview
           start_preview
           node test/browser/twenty_fourth_theatre.mjs verify
+          node test/browser/twenty_fourth_sheet.mjs continue
+          stop_preview
+          start_preview
+          node test/browser/twenty_fourth_sheet.mjs verify
 
   verification:
     name: Constitutional origin and actual consumer

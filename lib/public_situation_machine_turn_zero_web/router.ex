@@ -68,6 +68,8 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       get "/status", PrivateMachine, :status
       get "/gallery/specimen", HistoricalGallery, :show
 
+      post "/profile", StewardProfileController, :update
+
       live_session :private_machine do
         live "/", HumanApplianceLive, :ft
         live "/tf", HumanApplianceLive, :tf
@@ -119,11 +121,26 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
            database when is_binary(database) and database != "" <- settings[:database],
            true <- database == PublicSituationMachineTurnZero.Repo.config()[:database],
            build when is_binary(build) <- settings[:build] do
-        owner = get_session(conn, :tenth_machine_owner) || Ecto.UUID.generate()
+        entrance = get_session(conn, :steward_entrance)
+        prior = get_session(conn, :tenth_machine_owner)
+        profiles = PublicSituationMachineTurnZero.Grounding.StewardProfile
+
+        {owner, profile_name} =
+          case profiles.active(entrance) do
+            %{name: name} ->
+              {entrance, name}
+
+            nil ->
+              case profiles.owner(prior) do
+                {:ok, _} when is_binary(prior) -> {prior, nil}
+                _ -> {Ecto.UUID.generate(), nil}
+              end
+          end
 
         conn
         |> put_resp_header("cache-control", "no-store")
         |> put_session(:tenth_machine_owner, owner)
+        |> put_session(:steward_profile_name, profile_name)
         |> put_session(:appliance_build, build)
         |> put_session(:appliance_presentation, settings[:presentation])
         |> put_session(:responsive, settings[:responsive] == true)

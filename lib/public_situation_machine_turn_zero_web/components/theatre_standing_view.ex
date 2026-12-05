@@ -1,6 +1,8 @@
 defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
   use PublicSituationMachineTurnZeroWeb, :html
 
+  alias PublicSituationMachineTurnZeroWeb.SheetAugmentationView
+
   alias PublicSituationMachineTurnZero.Architecture.{ClaspedPassage, TheatreStanding}
 
   attr :model, :map, required: true
@@ -60,6 +62,11 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </text>
         <title>{station["title"]} · {station["source"]}</title>
       </g>
+      <SheetAugmentationView.waistband
+        :if={@model.turn >= 9}
+        face={@model.face}
+        selected={@model.augmentation_panel}
+      />
       <text
         :for={{label, point} <- @model.labels}
         class="theatre-thing-label"
@@ -189,6 +196,8 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
           </dd>
         </dl>
       </details>
+
+      <SheetAugmentationView.instrument :if={@model.turn >= 9} state={@state} side={@side} />
 
       <details id="theatre-reference" phx-mounted={JS.ignore_attributes("open")}>
         <summary>LOCKING and RE-Referencing</summary>

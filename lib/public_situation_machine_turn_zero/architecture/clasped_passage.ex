@@ -24,9 +24,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
          nil <- active(cards),
          true <- piece && get_in(piece, ["furnishing", "turn"]) == turn["index"],
          false <- Enum.any?(records(cards), &(&1["material"] == id)) do
+      content = if piece["sheet"], do: Jason.encode!(piece["sheet"]), else: piece["text"]
+
       record = %{
         "material" => id,
-        "digest" => Base.encode16(:crypto.hash(:sha256, piece["text"]), case: :lower),
+        "digest" => Base.encode16(:crypto.hash(:sha256, content), case: :lower),
         "source" => piece["source"],
         "head" => piece["head"],
         "tail" => String.last(piece["text"]),

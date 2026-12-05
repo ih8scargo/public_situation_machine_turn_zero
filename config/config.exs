@@ -7,6 +7,8 @@
 # General application configuration
 import Config
 
+config :phoenix, :filter_parameters, ["password", "secret", "steward_entrance"]
+
 config :public_situation_machine_turn_zero,
   ecto_repos: [PublicSituationMachineTurnZero.Repo],
   generators: [timestamp_type: :utc_datetime]

@@ -78,6 +78,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        civic_regarding: if(civic, do: CivicInstrument.regard("reference")),
        direct_arrival: session["direct_arrival"] == true,
        arrival_owner: session["tenth_machine_owner"],
+       profile_name: session["steward_profile_name"],
        toy_box_opening: session["toy_box_opening"] == true,
        eighteenth_topic: topic,
        filing: filing,
@@ -403,6 +404,16 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         %{assigns: %{diorama_reading: "theatre"}} = socket
       ),
       do: {:noreply, apply_card(socket, "theatre_rule", logic)}
+
+  def handle_event(
+        "fashion-sheet",
+        %{"sheet" => values},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "sheet_fashion", values)}
+
+  def handle_event("return-sheet", values, %{assigns: %{diorama_reading: "theatre"}} = socket),
+    do: {:noreply, apply_card(socket, "sheet_return", values)}
 
   def handle_event("card-rooming", %{"rooming" => rooming}, %{assigns: %{cards: cards}} = socket)
       when is_map(cards) and not socket.assigns.diorama_course do
@@ -816,7 +827,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
     result =
       if is_map(folder) do
-        Grounding.card_event(owner, role, operation, data, state)
+        Grounding.card_event(
+          owner,
+          role,
+          operation,
+          Map.put(data, "expected_holding", folder["id"]),
+          state
+        )
       else
         if operation in [
              "fashion",

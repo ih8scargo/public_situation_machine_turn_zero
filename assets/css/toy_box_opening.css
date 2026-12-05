@@ -493,3 +493,11 @@
 .theatre-ground-plan polyline { fill: none; stroke-width: .03; }
 .theatre-ground-plan .folder-ring { stroke: #78938d; }
 .theatre-ground-plan .folder-wire { stroke: #e9b879; stroke-width: .05; }
+
+#sheet-reading { margin-block: .6rem; padding: .55rem 0; }
+#sheet-reading canvas { display: block; width: min(100%, 520px); aspect-ratio: 52 / 29; }
+#sheet-reading canvas[hidden] { display: none; }
+.sheet-section { width: 120px; margin-block: .4rem; }
+#continuing-theatre #sheet-waistband .sheet-waistband-wedge { stroke: #bca577; stroke-width: 1px; }
+#continuing-theatre .sheet-globe-panel { pointer-events: all; cursor: pointer; fill: #284640; stroke: #adceb9; }
+#continuing-theatre .sheet-globe-panel.selected { fill: #698b71; stroke: #fbde9b; }

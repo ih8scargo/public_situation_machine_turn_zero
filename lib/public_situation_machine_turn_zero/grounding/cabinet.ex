@@ -141,6 +141,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
         "tail" => furnishing["tail"]
       })
 
+    snapshot = if piece["sheet"], do: Map.put(snapshot, "sheet", piece["sheet"]), else: snapshot
     contents = Jason.encode!(snapshot)
     digest = digest(contents)
     folder = digest(Enum.join([owner, scope, lane["folder"]["id"]], "/"))

@@ -85,7 +85,11 @@ defmodule PublicSituationMachineTurnZero.MixProject do
   defp aliases do
     [
       setup: ["deps.get", "assets.setup", "assets.build"],
-      "assets.setup": ["tailwind.install --if-missing", "esbuild.install --if-missing"],
+      "assets.setup": [
+        "cmd --cd assets npm ci --ignore-scripts",
+        "tailwind.install --if-missing",
+        "esbuild.install --if-missing"
+      ],
       "assets.build": [
         "compile",
         "tailwind public_situation_machine_turn_zero",

@@ -18,7 +18,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     Operation,
     SeventeenthReference,
     SixteenthApproach,
-    Standing
+    Standing,
+    StewardProfile
   }
 
   def enabled?, do: NinthConjoint.enabled?()
@@ -126,6 +127,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           with %Standing{} = row <- locked(id),
                scope when is_binary(scope) <- row.standing["scope"],
                %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
+               true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding,
                {:ok, next} <-
                  CardMotor.command(
                    lane["cardMotor"] || inherited,
@@ -334,10 +336,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp owner_id(owner) do
     if enabled?() do
-      case Ecto.UUID.cast(owner) do
-        {:ok, _} = valid -> valid
-        :error -> {:error, :unauthorized}
-      end
+      StewardProfile.owner(owner)
     else
       {:error, :unavailable}
     end

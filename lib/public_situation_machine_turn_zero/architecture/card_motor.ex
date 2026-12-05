@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     CardRelationings,
     ClaspedPassage,
     SeatEqualization,
+    SheetAugmentation,
     CardThreshold,
     TheatreMotor,
     TraversalingPurchase
@@ -143,6 +144,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation in SheetAugmentation.operations() ->
+          SheetAugmentation.command(state, side, operation, data)
+
         operation in TheatreMotor.operations() ->
           TheatreMotor.command(state, side, operation, data)
 
@@ -248,6 +252,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
           prior = TraversalingPurchase.current(TraversalingPurchase.course(state))
           {next, passage} = ClaspedPassage.advance(next, prior, turn)
+          next = SheetAugmentation.advance(next, passage)
 
           reading = if passage, do: Map.put(turn, "clasped", passage), else: turn
           changed(next, "Qualified PRETEND RE-STEP", reading)

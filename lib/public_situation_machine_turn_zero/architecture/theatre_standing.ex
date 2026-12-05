@@ -103,6 +103,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
 
     %{
       turn: turn["index"],
+      augmentation_panel: get_in(cards, ["augmentation", "panel"]) || 0,
       face: face,
       chapter: index,
       chain: Enum.map(chain, &Map.update!(&1, "point", fn p -> point(p, face) end)),
