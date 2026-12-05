@@ -622,7 +622,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             <dd>{@joint["composed"]}</dd>
             <dt>Twentieth C Appointmenting and composition</dt>
             <dd>{@c_source["jointDetails"][@joint["id"]]["composed"]}</dd>
-            <dt>Residual</dt>
+            <dt>Residual · YELLOW</dt>
             <dd>{@c_source["jointDetails"][@joint["id"]]["remaining"]}</dd>
             <dd>
               <a href={
