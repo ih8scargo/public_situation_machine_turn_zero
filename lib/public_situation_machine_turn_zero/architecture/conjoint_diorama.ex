@@ -7,8 +7,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
     ClaspedPassage,
     ClaspedSections,
     ProjectioningManifold,
+    ReciprocalRegistration,
     SeatEqualization,
     SheetAugmentation,
+    TenthMaterial.Authorship,
     TraversalingPurchase
   }
 
@@ -283,6 +285,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
       seat: seat,
       valve: valve(cards),
       valve_site: CardRelationings.point(valve_site, face),
+      inkwell: CardRelationings.point(Authorship.inkwell(), face),
       reading: reading,
       footing: ClaspedSections.footing(),
       support: ClaspedSections.table(face),
@@ -309,6 +312,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
     mix = things["mixing"]["point"]
     slate = threshold["slate"]["center"]
     glass = things["glass"]["point"]
+    inkwell = Authorship.inkwell()
+
+    tamping =
+      ReciprocalRegistration.initial()
+      |> ReciprocalRegistration.command("plane", %{"plane" => "constitutional:HERE"})
+      |> ReciprocalRegistration.command("pose", %{"pose" => "tamp"})
+      |> ReciprocalRegistration.read()
+      |> get_in([:tamping, :boundary])
+
     departure = if prospective, do: get_in(prospective.plane, ["needle", "pin"])
     needle = departure || get_in(current, ["plane", "needle", "pin"])
 
@@ -332,12 +344,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
       {"tongue-closing", [[medium["seat"], medium["zero"]]]},
       {"cob-conjoint", [[medium["seat"], cob]]},
       {"slate", threshold["paths"]["c-slate"]},
-      {"tamping", threshold["paths"]["c-slate-square"]},
+      {"slate-mark", threshold["paths"]["c-slate-square"]},
+      {"tamping", [tamping ++ [hd(tamping)]]},
       {"glass", things["glass"]["paths"]},
       {"shoulder-light", [[medium["projectioning"], slate]]},
       {"conjoint-regarding", [[eye, toward]]},
       {"looking-glass", [[slate, glass]]},
-      {"windbag", [model.seat["airCourse"]["windbagPorts"] ++ [mix, medium["soundCup"], slate]]},
+      {"windbag", [model.seat["airCourse"]["windbagPorts"] ++ [mix, inkwell, slate]]},
+      {"sound-cup", [[hip_midpoint, medium["soundCup"]]]},
       {"voicing", [[left_hip, pitton, right_hip], [pitton, hip_midpoint | mouth_to_slate]]},
       {"roundabout-material", [model.course]},
       {"elected-needle", if(needle, do: [[needle, toward]], else: [])},

@@ -59,6 +59,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
   end
 
   def field_source, do: @field_source
+  def inkwell, do: @joints["needle"]["inkwell"]
 
   def build(input, number, earlier, revision \\ 1)
 

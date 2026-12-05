@@ -78,6 +78,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDioramaTest do
     assert a.phase == "AT REST · CONFIRMED"
     assert a.valve == "CLOSED"
     assert a.history == b.history
+    assert a.inkwell == [2.25, 1.275, -1.425]
     assert a.history.record["confirmation"]["turn"] == 13
     assert Enum.map(a.history.turns, & &1["index"]) == [12, 13]
     assert a.history.record["receipt"] == nil

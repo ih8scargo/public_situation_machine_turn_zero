@@ -150,7 +150,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
         </p>
         <p>
           Airiness Gauge · {airiness(@piece, @model.seat)}.
-          VOICING BOXING through Mixing and the Inkwell toward the Slate furnishes the String's relief correspondence.
+          VOICING BOXING through Mixing and the Inkwell at {vector(@model.inkwell)} toward the Slate furnishes the String's relief correspondence.
           Physical transmission and pressure remain unmeasured.
         </p>
         <p>
