@@ -3,6 +3,7 @@
   "sources": [
     "A\tdocs/architecture/constitutional-invariants/twenty-fourth-changed-sources.json",
     "A\tdocs/architecture/constitutional-invariants/twenty-fourth-operationingable-theatre.md",
+    "A\tdocs/architecture/constitutional-operationings/twenty-fourth-supplemental-commissioning.md",
     "A\tlib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
     "A\tlib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
     "A\tlib/public_situation_machine_turn_zero_web/components/theatre_standing_view.ex",
@@ -11,6 +12,7 @@
     "M\t.github/workflows/constitutional-gate.yml",
     "M\tassets/css/toy_box_opening.css",
     "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
     "M\tdocs/architecture/geometry/impact-ledger.md",
     "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/clasped_passage.ex",

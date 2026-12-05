@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twenty-Fourth supplemental commissioning · The Inaugural Ready Augmenting Affordmenting](twenty-fourth-supplemental-commissioning.md) includes the Human’s protected **EN-VOLUMING** correction in Section X. [Morphology reaffirmation](../constitutional-invariants/twenty-fourth-operationingable-theatre.md#protected-morphology-for-the-supplement).
+
 [Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
 
 [Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
