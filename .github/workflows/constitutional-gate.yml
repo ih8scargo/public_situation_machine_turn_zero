@@ -245,6 +245,11 @@ jobs:
             test "$checkpoint" = "PSM private appliance $EIGHTEENTH_EXPECT_BUILD"
           }
           trap stop_preview EXIT
+          export PSM_DEVELOPED_PRETEND_COURSE=false
+          start_preview
+          node test/browser/twenty_fifth_at_rest.mjs
+          stop_preview
+          export PSM_DEVELOPED_PRETEND_COURSE=true
           start_preview
           node test/browser/twenty_third_developed.mjs prepare
           stop_preview

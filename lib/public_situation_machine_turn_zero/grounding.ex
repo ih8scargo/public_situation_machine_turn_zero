@@ -33,6 +33,41 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  def diorama_standing(owner) do
+    case read(owner) do
+      {:ok, standing} ->
+        %{folder: standing["folder"], cards: standing["cardMotor"] || CardMotor.initial()}
+
+      _ ->
+        %{folder: nil, cards: CardMotor.initial()}
+    end
+  end
+
+  def open_personal(owner, role) do
+    case read(owner) do
+      {:ok, %{"folder" => %{} = folder}} ->
+        {:ok, folder}
+
+      {:ok, %{"revision" => revision}} when role == :ft ->
+        result =
+          command(owner, role, %{
+            "expected" => revision,
+            "action" => "ground",
+            "scope" => "personal"
+          })
+
+        with true <- match?({:ok, _}, result) || result == {:error, :stale},
+             %{folder: %{} = folder} <- diorama_standing(owner) do
+          {:ok, folder}
+        else
+          _ -> {:error, :arrival}
+        end
+
+      _ ->
+        {:error, :arrival}
+    end
+  end
+
   def cabinet(owner, role) when role in [:ft, :tf] do
     with true <- Cabinet.enabled?(),
          {:ok, id} <- owner_id(owner),

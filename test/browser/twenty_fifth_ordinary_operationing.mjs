@@ -49,8 +49,8 @@ try {
       assert.equal(await id(page, "civic-instrument").getAttribute("data-build"), build);
       assert.equal(await id(page, "civic-instrument").getAttribute("data-holding"), null);
       assert.equal(await id(page, "civic-instrument").getAttribute("data-readying"), "READYINGMENTING");
-      assert.equal(await id(page, "ordinary-waist-reading").getAttribute("data-turn"), "0");
-      assert.ok(await id(page, "ordinary-string").isVisible());
+      assert.equal(await id(page, "civic-instrument").getAttribute("data-material-turn"), "0");
+      assert.equal(await id(page, "ordinary-string").count(), 0);
       const squares = await page.locator(".shellhouse-motor-squares button").evaluateAll(elements =>
         elements.map(el => ({top:el.getBoundingClientRect().top, left:el.getBoundingClientRect().left})));
       assert.equal(squares.length, 4);
@@ -65,12 +65,16 @@ try {
         await page.locator('#shellhouse-here-tab[aria-expanded="true"]').waitFor();
         assert.equal(await tab.getAttribute("data-ground"), ground);
         assert.equal(await tab.getAttribute("data-bar"), bar);
-        await click(page, "diorama-touch");
-        await click(page, "diorama-touch");
-        await id(page, "responsive-stage").waitFor();
-        await roundaboutFromGlass(page);
-        await page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').click();
       }
+      const glass = id(page, "civic-glass");
+      await glass.press("Enter");
+      await page.locator("#civic-instrument[data-cob-ready=true]").waitFor();
+      await glass.press("Enter");
+      await id(page, "responsive-stage").waitFor();
+      if (!mobile) await roundaboutFromGlass(page);
+      const door = page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]');
+      if (mobile) await door.tap();
+      else await door.click();
       await id(page, "ordinary-string").fill(text);
       const prospective = page.locator(`#ordinary-projection[data-standing="prospective"][data-digest="${digest}"]`);
       await prospective.waitFor();
@@ -82,10 +86,10 @@ try {
       assert.equal(await page.locator("#civic-aperture form, #civic-aperture input, #civic-aperture textarea").count(), 0);
       assert.equal(await id(page, "ordinary-waist-reading").getAttribute("data-draft-digest"), digest);
 
-      for (const [square, posture] of [[0,"CLASPING"],[1,"UN-CLASPING"],[2,"COMMON ONWARD"],[3,"COMMON ONWARD"]]) {
+      for (const square of [0,1,2,3]) {
         await click(page, "sheet-globe-panel-" + square);
         await page.locator(`#sheet-globe-panel-${square}[aria-pressed="true"]`).waitFor();
-        assert.equal(await id(page, "diorama-stage-apron").getAttribute("data-posture"), posture);
+        assert.equal(await id(page, "diorama-stage-apron").getAttribute("data-posture"), "UN-CLASPING");
         assert.equal(await id(page, "ordinary-waist-reading").getAttribute("data-turn"), "0");
       }
       assert.equal(await id(page, "ordinary-re-step").count(), 0);
@@ -109,6 +113,7 @@ try {
       await click(page, "ordinary-re-step");
       const signed = page.locator(`#ordinary-registered[data-turn="1"][data-digest="${digest}"]`);
       await signed.waitFor();
+      assert.equal(await id(page, "diorama-stage-apron").getAttribute("data-posture"), "COMMON ONWARD");
       assert.deepEqual(JSON.parse(await signed.getAttribute("data-plane")), proposedPlane);
       assert.equal(await signed.getAttribute("data-table"), table.table);
       assert.equal(await id(page, "ordinary-string").inputValue(), "");

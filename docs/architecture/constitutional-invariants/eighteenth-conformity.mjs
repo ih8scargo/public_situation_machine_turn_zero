@@ -127,8 +127,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                   if(course){
                     assert.equal(course.comparison,"5794cfbf6ecd9ba49c82dbdbf49ebe42cbc3fe65");
                     run("git",["merge-base","--is-ancestor",course.comparison,"HEAD"]);
-                    assert.deepEqual(changed(course.comparison),course.sources,
-                      "The continuing Twenty-Fifth ordinary Operationing matches its bounded source inventory.");
+                    const restPath=invariants+"/twenty-fifth-at-rest-changed-sources.json";
+                    const rest=changed(course.comparison).includes("A\t"+restPath)?read(restPath):null;
+                    if(rest){
+                      assert.equal(rest.comparison,"dbd115caa55e79dda019b604e2850923f3475666");
+                      run("git",["merge-base","--is-ancestor",rest.comparison,"HEAD"]);
+                      assert.deepEqual(changed(rest.comparison),rest.sources,
+                        "The Twenty-Fifth AT REST witness matches its bounded source inventory.");
+                    }
+                    assert.deepEqual(changed(course.comparison,rest?.comparison),course.sources,
+                      "The continuing Twenty-Fifth ordinary Operationing keeps its bounded source inventory.");
                   }
                   assert.deepEqual(changed(corrective.comparison,course?.comparison),corrective.sources,
                     "The original Twenty-Fifth Shellhouse correction keeps its bounded source inventory.");

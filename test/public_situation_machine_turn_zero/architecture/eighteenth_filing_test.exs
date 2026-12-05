@@ -2,7 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EighteenthFilingTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.EighteenthFiling, as: Filing
-  alias PublicSituationMachineTurnZeroWeb.HumanApplianceLive, as: Appliance
+  alias PublicSituationMachineTurnZeroWeb.EighteenthInspectioningLive, as: Appliance
   alias PublicSituationMachineTurnZeroWeb.PrivateMachine
 
   setup do

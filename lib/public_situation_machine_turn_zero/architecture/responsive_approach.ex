@@ -10,6 +10,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def source, do: @source
 
+  def control("left", _), do: {"roundabout", %{"delta" => -24}}
+  def control("right", _), do: {"roundabout", %{"delta" => 24}}
+  def control("near", _), do: {"draw", %{"delta" => -0.18}}
+  def control("away", _), do: {"draw", %{"delta" => 0.18}}
+  def control(operation, values), do: {operation, values}
+
   def initial do
     %{
       yaw: 0,
@@ -24,6 +30,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       consoles: false,
       return_to: nil
     }
+  end
+
+  def restore(saved) do
+    original = initial()
+
+    if is_map(saved) do
+      for {key, default} <- original, into: %{} do
+        value = Map.get(saved, Atom.to_string(key), default)
+
+        value =
+          case {key, value} do
+            {:pointer, %{"cob" => cob, "tip" => tip, "extent" => extent}} ->
+              %{cob: cob, tip: tip, extent: extent}
+
+            {:return_to, %{"yaw" => yaw, "distance" => distance}} ->
+              %{yaw: yaw, distance: distance}
+
+            {:lock, %{"id" => id, "locality" => locality, "bearing" => bearing}} ->
+              %{id: id, locality: locality, bearing: bearing}
+
+            _ ->
+              value
+          end
+
+        {key, value}
+      end
+    else
+      original
+    end
   end
 
   def command(state, "point", %{"x" => x, "y" => y})

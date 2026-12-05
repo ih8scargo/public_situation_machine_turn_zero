@@ -12,6 +12,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalRegistration do
 
   def source, do: @source
 
+  def control("left", data), do: {"regard", Map.merge(data, %{"yaw" => -20, "distance" => 0})}
+
+  def control("right", data), do: {"regard", Map.merge(data, %{"yaw" => 20, "distance" => 0})}
+
+  def control("near", data), do: {"regard", Map.merge(data, %{"yaw" => 0, "distance" => -0.18})}
+
+  def control("away", data), do: {"regard", Map.merge(data, %{"yaw" => 0, "distance" => 0.18})}
+
+  def control(operation, data), do: {operation, data}
+
   def initial do
     %{
       open: false,

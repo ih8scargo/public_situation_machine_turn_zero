@@ -37,10 +37,10 @@ try {
     try {
       await connected(page);
       if (phase === "prepare") {
-        const touch = page.locator("#diorama-touch");
-        await touch.click();
+        const glass = page.locator("#civic-glass");
+        await glass.press("Enter");
         await page.locator("#civic-instrument[data-cob-ready=true]").waitFor();
-        await touch.click();
+        await glass.press("Enter");
         await page.locator('[data-responsive-door="ROOMING/01"]').press("Enter");
         await page.locator("#diorama-naming input").fill("Twenty-Second disposable cabinet");
         await page.locator("#diorama-naming button").click();

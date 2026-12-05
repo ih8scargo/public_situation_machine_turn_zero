@@ -192,12 +192,14 @@ try {
       await geometry.locator('[data-purchase-office="needle"]').waitFor();
       assert.equal(await geometry.getAttribute("data-needle-from"), firstTarget);
       assert.equal(await geometry.getAttribute("data-tail-width"), "0.12");
+      const actualPosture = await a.locator("#diorama-stage-apron").getAttribute("data-posture");
       await a.locator("#diorama-stage-apron #sheet-globe-panel-0").click();
-      await a.locator('#diorama-stage-apron[data-posture="CLASPING"]').waitFor();
+      await a.locator('#sheet-globe-panel-0[aria-pressed="true"]').waitFor();
       await a.locator("#sheet-globe-panel-1").click();
-      await a.locator('#diorama-stage-apron[data-posture="UN-CLASPING"]').waitFor();
+      await a.locator('#sheet-globe-panel-1[aria-pressed="true"]').waitFor();
       await a.locator("#sheet-globe-panel-2").click();
-      await a.locator('#diorama-stage-apron[data-posture="COMMON ONWARD"]').waitFor();
+      await a.locator('#sheet-globe-panel-2[aria-pressed="true"]').waitFor();
+      assert.equal(await a.locator("#diorama-stage-apron").getAttribute("data-posture"), actualPosture);
       assert.equal(await purchase.getAttribute("data-turn"), "1");
       await b.locator("#diorama-purchase").click();
       const opposite = b.locator("#diorama-purchase-geometry");
@@ -205,7 +207,7 @@ try {
       assert.notEqual(await opposite.getAttribute("data-needle-chart"), firstTarget);
       assert.equal(await b.locator("#diorama-appoint-needle").count(), 0);
       await b.locator("#sheet-globe-panel-0").click();
-      await b.locator('#diorama-stage-apron[data-posture="CLASPING"]').waitFor();
+      await b.locator('#sheet-globe-panel-0[aria-pressed="true"]').waitFor();
       assert.equal(await opposite.getAttribute("data-needle-from"), firstTarget);
       await b.locator("#diorama-reading-close").click();
       await a.locator("#diorama-purchase-regard").click();

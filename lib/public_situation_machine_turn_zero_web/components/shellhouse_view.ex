@@ -113,6 +113,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :signed_selection, :boolean, default: false
   attr :turn, :integer, required: true
   attr :posture, :string, required: true
+  attr :inaugural, :boolean, default: false
 
   def waistband(assigns) do
     native = SheetAugmentation.panels(assigns.face)
@@ -135,6 +136,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       id="diorama-stage-apron"
       class="shellhouse-upper-lip"
       data-posture={@posture}
+      data-occasion={if @inaugural, do: "at-rest"}
       data-cylinder={Jason.encode!(@reference.cylinder["threshold"])}
     >
       <SheetAugmentationView.waistband_elections
@@ -156,7 +158,10 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       </svg>
       <div class="shellhouse-postures" aria-label="THREE WEDGING postures">
         <span
-          :for={office <- ["CLASPING", "UN-CLASPING", "COMMON ONWARD"]}
+          :for={
+            office <-
+              if(@inaugural, do: [@posture], else: ["CLASPING", "UN-CLASPING", "COMMON ONWARD"])
+          }
           data-standing={if office == @posture, do: "current"}
         >{office}</span>
       </div>

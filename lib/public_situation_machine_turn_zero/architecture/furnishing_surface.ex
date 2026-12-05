@@ -110,20 +110,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_square(cards, index) when index in 0..3 do
     if ordinary?(cards) do
-      posture = Enum.at(["CLASPING", "UN-CLASPING", "COMMON ONWARD", "COMMON ONWARD"], index)
-
-      next =
-        cards
-        |> put_in(["views", "A", "posture"], posture)
-        |> store(%{read(cards) | "square" => index})
-
-      stored(next, read(next), "Square election FOR Regarding")
+      stored(cards, %{read(cards) | "square" => index}, "Square election FOR Regarding")
     else
       {:error, "Regard the Square through its signed Sheet."}
     end
   end
 
   def ordinary_square(_, _), do: {:error, "Elect one of the FOUR Squares."}
+
+  def standing_posture(cards) do
+    current = TheatreStanding.current_turn(cards)
+    text = read(cards)["text"]
+
+    cond do
+      String.trim(text) != "" ->
+        "UN-CLASPING"
+
+      current && (current["surface"] || ordinary_registered?(cards, current["index"])) ->
+        "COMMON ONWARD"
+
+      true ->
+        "CLASPING"
+    end
+  end
+
+  defp ordinary_registered?(cards, turn) do
+    Enum.any?(cards["versions"] || [], fn piece ->
+      is_map(piece["ordinaryTable"]) && get_in(piece, ["furnishing", "turn"]) == turn
+    end)
+  end
 
   def ordinary_proposal(cards) do
     current = TheatreStanding.current_turn(cards)
@@ -413,7 +428,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
     %{
       state: surface,
-      posture: posture(surface, acquired),
+      posture: standing_posture(cards),
       current: current["index"],
       face: face,
       proposal: proposal,
@@ -431,14 +446,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   defp line(office, points, color, outline \\ false) do
     %{office: office, points: if(outline, do: points ++ [hd(points)], else: points), color: color}
   end
-
-  defp posture(%{"text" => text}, _) when text != "", do: "UN-CLASPING"
-  defp posture(%{"square" => 1}, _), do: "UN-CLASPING"
-
-  defp posture(%{"square" => square}, acquired) when square in [2, 3] and is_map(acquired),
-    do: "COMMON ONWARD"
-
-  defp posture(_, _), do: "CLASPING"
 
   def preview(cards, proposal) do
     prior = TheatreStanding.current_turn(cards)
