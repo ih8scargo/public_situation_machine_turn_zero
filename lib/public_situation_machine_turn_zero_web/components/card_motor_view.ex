@@ -448,7 +448,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
           </button>
           <section :if={@state["apron"]} id="card-resources">
             <p>Equal Presentationing offices · T THERE · H HERE · E ENGAGING-MENTING</p>
-            <h3>UNDERSTAGE PROJECTIONING COMPOSEMENTING RESOURCE ROOM</h3>
+            <h3>
+              {if(@diorama,
+                do: "UNDERSTAGE PROJECTIONING COMPOSEMENTING RESOURCING ROOM",
+                else: "UNDERSTAGE PROJECTIONING COMPOSEMENTING RESOURCE ROOM"
+              )}
+            </h3>
             <p>
               Groundward Folder File · {if @folder,
                 do: @folder["id"],

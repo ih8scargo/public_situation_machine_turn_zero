@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   }
 
   alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
+  alias PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView
 
   attr :cards, :map, default: nil
   attr :diorama, :boolean, default: false
@@ -76,7 +77,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           data-responsive={
             @responsive && @folder &&
               if(@diorama,
-                do: @reading != "cards",
+                do: @reading not in ["cards", "purchase"],
                 else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
               ) && "true"
           }
@@ -135,11 +136,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               state={@cards}
               side={@card_side}
             />
+            <TraversalingPurchaseView.geometry
+              :if={@diorama && @reading == "purchase"}
+              state={@cards}
+              side={@card_side}
+            />
             <Responsive.stage
               :if={
                 @folder && @responsive &&
                   if @diorama,
-                    do: @reading != "cards",
+                    do: @reading not in ["cards", "purchase"],
                     else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
               }
               state={@responsive}

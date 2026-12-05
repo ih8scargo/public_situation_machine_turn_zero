@@ -2,7 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardThreshold, ResponsiveApproach}
-  alias PublicSituationMachineTurnZeroWeb.CardMotorView
+  alias PublicSituationMachineTurnZeroWeb.{CardMotorView, TraversalingPurchaseView}
 
   attr :state, :map, required: true
   attr :responsive, :map, required: true
@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           Enum.find(ResponsiveApproach.doors(assigns.responsive), fn door ->
             door["id"] == assigns.responsive.locality
           end),
+        cylinder: ResponsiveApproach.source()["cylinder"],
         questions: CardThreshold.questions(),
         naming_form: to_form(%{"name" => ""}, as: :rooming),
         material_form: to_form(%{"text" => ""}, as: :inscription)
@@ -59,6 +60,13 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           phx-value-office="cards"
           aria-expanded={to_string(@reading == "cards")}
         >Cards</button>
+        <button
+          id="diorama-purchase"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="purchase"
+          aria-expanded={to_string(@reading == "purchase")}
+        >Purchase</button>
       </div>
     </div>
 
@@ -99,6 +107,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <span>UP UPON the Table</span>
           <p>{@piece["text"]}</p>
         </div>
+        <p
+          :if={@piece && @piece["furnishing"]}
+          id="diorama-furnishing-course"
+          data-via={@piece["furnishing"]["via"]}
+          data-turn={@piece["furnishing"]["turn"]}
+        >
+          HERE Square · OUT-Reading-Menting · Groundward TOWARD Situationing Stage · Prospective PRETEND
+        </p>
         <div
           :if={@side == "A"}
           id="diorama-cob-exchange"
@@ -124,9 +140,10 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
               :if={@rooming}
               for={@material_form}
               id="diorama-fashioning"
+              data-office="Groundward Fashioning Surface"
               phx-submit="diorama-fashion"
             >
-              <label for="inscription_text">{@questions["pocketing"]}</label>
+              <label for="inscription_text">Groundward Fashioning · {@questions["pocketing"]}</label>
               <div class="diorama-form-row">
                 <.input
                   field={@material_form[:text]}
@@ -176,6 +193,8 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <.icon name="hero-x-mark" class="size-4" />
         </button>
       </header>
+
+      <TraversalingPurchaseView.regarding :if={@reading == "purchase"} state={@state} side={@side} />
 
       <div :if={@reading == "cards"} id="diorama-card-reading" data-face={@read.card["id"]}>
         <h2>{@read.card["title"]}</h2>

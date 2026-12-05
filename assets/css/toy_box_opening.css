@@ -290,3 +290,31 @@
   stroke-width: 2.4px;
   font: 600 14px Georgia, serif;
 }
+
+#diorama-purchase-geometry polyline {
+  fill: none;
+  stroke: #82b5a9;
+  stroke-width: 2;
+}
+
+#diorama-purchase-geometry [data-purchase-office="here-seam"],
+#diorama-purchase-geometry [data-purchase-office="walking"] {
+  stroke: #f4d59d;
+  stroke-width: 3;
+}
+
+#diorama-purchase-geometry [data-purchase-office="projectioning"] { stroke: #c1a6d7; }
+#diorama-purchase-geometry [data-purchase-office="needle"] { stroke-dasharray: 4 4; }
+
+#diorama-furnishing-course {
+  margin: 0;
+  padding: .18rem .35rem;
+  background: #142c2df5;
+  color: var(--diorama-muted);
+  overflow-wrap: anywhere;
+}
+
+#diorama-purchase-geometry [data-purchase-office="seventh"] {
+  stroke: #dfabdb;
+  stroke-width: 2.4;
+}

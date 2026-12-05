@@ -176,7 +176,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       do: {:noreply, assign(socket, :cob_ready, true)}
 
   def handle_event("diorama-reading", %{"office" => office}, socket)
-      when office in ["cards", "track", "door", "surfaces", "close"] do
+      when office in ["cards", "track", "door", "surfaces", "purchase", "close"] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
       reading =
         if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
@@ -217,7 +217,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       when is_map(cards) and operation != "observe" do
     values =
       Map.new(data, fn {key, value} ->
-        if key in ~w(ordinal index delta) and is_binary(value) do
+        if key in ~w(ordinal index delta preceding) and is_binary(value) do
           case Integer.parse(value) do
             {number, ""} -> {key, number}
             _ -> {key, value}
@@ -682,7 +682,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       if is_map(folder) do
         Grounding.card_event(owner, role, operation, data, state)
       else
-        if operation in ["fashion", "select", "originate_rooming"] do
+        if operation in ["fashion", "select", "originate_rooming", "open_pocket"] do
           {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
         else
           CardMotor.command(state, role, operation, data)

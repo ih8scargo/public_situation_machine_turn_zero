@@ -69,8 +69,20 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
   run("git",["merge-base","--is-ancestor",twentyFirstParent,"HEAD"]);
   assert.deepEqual(changed(twentiethC.comparison,twentyFirstParent),twentiethC.sources,
     "The Twentieth C manifest remains pinned to the operative predecessor.");
-  assert.deepEqual(changed(twentyFirstParent),twentyFirst.sources,
-    "The Twenty-First candidate changes match their own manifest.");
+  const continuingPath=invariants+"/continuing-twenty-first-changed-sources.json";
+  const opening="7c47d7fd220c70b8cf719f6f73df53a7ae67416f";
+  if(changed(twentyFirstParent).includes("A\t"+continuingPath)){
+    const continuingFirst=read(continuingPath);
+    assert.equal(continuingFirst.comparison,opening);
+    run("git",["merge-base","--is-ancestor",opening,"HEAD"]);
+    assert.deepEqual(changed(twentyFirstParent,opening),twentyFirst.sources,
+      "The opening Twenty-First manifest stays pinned.");
+    assert.deepEqual(changed(opening),continuingFirst.sources,
+      "The continuing candidate changes match their own manifest.");
+  }else{
+    assert.deepEqual(changed(twentyFirstParent),twentyFirst.sources,
+      "The Twenty-First candidate changes match their own manifest.");
+  }
 }else{
   assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
     "Twentieth C changes match their own manifest.");

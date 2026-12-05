@@ -37,9 +37,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         Repo.transaction(fn ->
           with %Standing{} = row <- locked(id),
                scope when is_binary(scope) <- row.standing["scope"],
-               %{"folder" => %{} = _folder} = lane <- get_in(row.standing, ["lanes", scope]),
+               %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
                {:ok, next} <-
-                 CardMotor.command(lane["cardMotor"] || inherited, role, operation, data) do
+                 CardMotor.command(
+                   lane["cardMotor"] || inherited,
+                   role,
+                   operation,
+                   Map.put(data, "holding", holding)
+                 ) do
             saved = put_in(row.standing, ["lanes", scope, "cardMotor"], next)
             _ = save(row, id, saved, row.revision, DateTime.utc_now())
             next

@@ -1,7 +1,11 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @moduledoc "Signed inherited Card faces and the non-consequential personal Theatre register."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, CardThreshold}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    CardThreshold,
+    TraversalingPurchase
+  }
 
   @path Path.expand("../../../priv/grounding/twentieth/card-sources.json", __DIR__)
   @filing_path Path.expand("../../../priv/grounding/eighteenth/configurationings.json", __DIR__)
@@ -129,6 +133,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation == "open_pocket" and side == "A" ->
+          with {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
+            changed(
+              Map.put(state, "traversaling_purchase", course),
+              "PRETEND aperture opening",
+              turn
+            )
+          end
+
         operation in CardThreshold.operations(side) ->
           CardThreshold.change(state, side, operation, data)
 
@@ -421,7 +434,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
       piece =
         if data["door"] == "ROOMING/01" and is_map(state["rooming"]) do
-          Map.put(piece, "rooming", Map.take(state["rooming"], ~w(name here source)))
+          piece
+          |> Map.put("rooming", Map.take(state["rooming"], ~w(name here source)))
+          |> Map.put("furnishing", TraversalingPurchase.material_course(state))
         else
           piece
         end
