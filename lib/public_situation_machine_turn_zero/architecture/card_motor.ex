@@ -140,7 +140,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   end
 
   def command(state, role, operation, data) do
-    side = side(role)
+    native = side(role)
+    side = if TheatreMotor.regarding?(operation), do: regarding_face(native, data), else: native
     before = snapshot(state)
 
     result =
@@ -157,14 +158,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           ConjointDiorama.open_valve(state, data["holding"])
 
         operation == "conjoint_reference" and is_binary(data["holding"]) ->
-          ConjointDiorama.re_reference(state, regarding_face(side, data), data["id"])
+          ConjointDiorama.re_reference(state, side, data["id"])
 
         operation in SheetAugmentation.operations() ->
           SheetAugmentation.command(state, side, operation, data)
 
         operation in TheatreMotor.operations() ->
-          face = if operation == "theatre_regarding", do: regarding_face(side, data), else: side
-          TheatreMotor.command(state, face, operation, data)
+          TheatreMotor.command(state, side, operation, data)
 
         operation == "stage_clasped" and side == "A" ->
           with {:ok, next, record} <- ClaspedPassage.stage(state, data) do

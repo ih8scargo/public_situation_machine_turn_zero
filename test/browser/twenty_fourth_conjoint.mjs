@@ -148,6 +148,8 @@ try {
         await turn(page, 11);
         await click(page, "conjoint-face-B");
         await turn(page, 11, "B");
+        await click(page, "theatre-nav-next");
+        await page.locator('#continuing-theatre[data-turn="11"][data-face="B"][data-nav="1"]').waitFor();
         assert.equal(await page.locator("#conjoint-standing").getAttribute("data-digest"), digest);
         assert.ok(await page.locator(`[data-office="material-wedging"][data-material="${id}"]`).count());
         assert.equal(await page.locator('[data-office="little-flap"]').count(), 1);

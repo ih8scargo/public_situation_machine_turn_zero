@@ -101,7 +101,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Continuity do
       "occasion" => length(history) + 1,
       "kind" => kind,
       "operation" => operation,
-      "face" => face,
+      "face" => if(kind == "navigation", do: event["side"] || face, else: face),
       "holding" => lane["folder"]["id"],
       "civilTime" => DateTime.to_iso8601(now),
       "turn" => if(turn, do: turn["index"], else: 0),

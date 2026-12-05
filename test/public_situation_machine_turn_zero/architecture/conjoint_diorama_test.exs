@@ -16,6 +16,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDioramaTest do
     cards = inherited()
     from = ConjointDiorama.reference(cards)
     assert ConjointDiorama.read(cards, "A").phase == "AT REST"
+
+    reciprocal = run(cards, "theatre_nav", %{"delta" => 1, "regard_face" => "B"})
+    assert TheatreStanding.read(reciprocal, "A").chapter == 0
+    assert TheatreStanding.read(reciprocal, "B").chapter == 1
+    assert hd(reciprocal["events"])["side"] == "B"
+    assert TraversalingPurchase.course(reciprocal) == TraversalingPurchase.course(cards)
     assert {:error, _} = CardMotor.command(cards, :ft, "puff_seat", %{"holding" => "test"})
 
     voiced =

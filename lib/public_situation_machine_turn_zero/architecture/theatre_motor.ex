@@ -10,11 +10,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     TheatreStanding
   }
 
-  @operations ~w(theatre_nav theatre_lock theatre_unlock theatre_present theatre_elect theatre_rule theatre_regarding)
+  @regarding ~w(theatre_nav theatre_lock theatre_unlock theatre_present theatre_regarding conjoint_reference)
+  @operations (@regarding -- ["conjoint_reference"]) ++ ~w(theatre_elect theatre_rule)
   @conditions ~w(seated purchase)
   @effects ~w(footing return)
 
   def operations, do: @operations
+  def regarding?(operation), do: operation in @regarding
 
   def command(%{"developed_pretend" => true} = cards, side, operation, %{"holding" => _} = data) do
     standing = cards["theatre_standing"] || %{}

@@ -13,7 +13,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     NinthConjoint,
     ReciprocalRegistration,
     ResponsiveApproach,
-    SeventeenthBRegarding
+    SeventeenthBRegarding,
+    TheatreMotor
   }
 
   alias PublicSituationMachineTurnZeroWeb.{
@@ -345,7 +346,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       end)
 
     values =
-      if operation in ["theatre_regarding", "conjoint_reference"] && socket.assigns.theatre_face,
+      if TheatreMotor.regarding?(operation) && socket.assigns.theatre_face,
         do: Map.put(values, "regard_face", socket.assigns.theatre_face),
         else: Map.delete(values, "regard_face")
 
