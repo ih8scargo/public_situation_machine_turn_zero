@@ -223,6 +223,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "purchase",
              "cabinet",
              "clasped",
+             "theatre",
              "close"
            ] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
@@ -381,6 +382,27 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       {:noreply, socket}
     end
   end
+
+  def handle_event(
+        "theatre-wall",
+        %{"wall" => %{"index" => index} = values},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ) do
+    case Integer.parse(index) do
+      {step, ""} ->
+        {:noreply, apply_card(socket, "theatre_elect", Map.put(values, "index", step))}
+
+      _ ->
+        {:noreply, assign(socket, :card_objection, "Elect a registered SEVEN fraction.")}
+    end
+  end
+
+  def handle_event(
+        "theatre-logic",
+        %{"logic" => logic},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "theatre_rule", logic)}
 
   def handle_event("card-rooming", %{"rooming" => rooming}, %{assigns: %{cards: cards}} = socket)
       when is_map(cards) and not socket.assigns.diorama_course do
@@ -819,6 +841,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       {:error, message} -> assign(socket, :card_objection, message)
     end
   end
+
+  defp apply_responsive(%{assigns: %{diorama_reading: "theatre"}} = socket, _, operation, _)
+       when operation not in ["arrive", "return"],
+       do: socket
 
   defp apply_responsive(socket, state, "tip-table", values) do
     if socket.assigns.diorama_course &&

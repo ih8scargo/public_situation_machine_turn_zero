@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ClaspedPassage,
     SeatEqualization,
     CardThreshold,
+    TheatreMotor,
     TraversalingPurchase
   }
 
@@ -142,6 +143,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation in TheatreMotor.operations() ->
+          TheatreMotor.command(state, side, operation, data)
+
         operation == "stage_clasped" and side == "A" ->
           with {:ok, next, record} <- ClaspedPassage.stage(state, data) do
             changed(next, "CLASPED material STAGING", record)
@@ -228,6 +232,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     seat = SeatEqualization.read(state)
 
     with :ok <- ClaspedPassage.qualify(state, data),
+         :ok <- TheatreMotor.qualify(state, data),
          true <- state["developed_pretend"] != true || seat["prepared"] != nil,
          {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
       case {state["developed_pretend"], turn["index"] > seat["turn"]} do

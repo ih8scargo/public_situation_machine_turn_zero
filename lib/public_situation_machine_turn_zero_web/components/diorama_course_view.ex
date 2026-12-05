@@ -7,10 +7,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     CardMotorView,
     ClaspedPassageView,
     ContinuityView,
+    TheatreStandingView,
     TraversalingPurchaseView
   }
 
   attr :state, :map, required: true
+  attr :theatre, :map, default: nil
   attr :responsive, :map, required: true
   attr :folder, :map, required: true
   attr :side, :string, required: true
@@ -77,6 +79,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           phx-value-office="cabinet"
           aria-expanded={to_string(@reading == "cabinet")}
         >Cabinet</button>
+        <button
+          :if={@state["developed_pretend"] == true}
+          id="diorama-theatre"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="theatre"
+          aria-expanded={to_string(@reading == "theatre")}
+        >Surfacing Table</button>
         <button
           :if={@state["developed_pretend"] == true}
           id="diorama-clasped"
@@ -225,6 +235,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <.icon name="hero-x-mark" class="size-4" />
         </button>
       </header>
+
+      <TheatreStandingView.controls
+        :if={@theatre}
+        model={@theatre}
+        state={@state}
+        side={@side}
+        objection={@objection}
+      />
 
       <ClaspedPassageView.reading
         :if={@reading == "clasped" && @state["developed_pretend"] == true}

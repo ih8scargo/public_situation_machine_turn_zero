@@ -1,0 +1,184 @@
+defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
+  @moduledoc "Bounded Navigationing and Wall furnishmenting through the existing signed Card Motor."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardThreshold,
+    ClaspedPassage,
+    SeatEqualization,
+    TheatreStanding
+  }
+
+  @operations ~w(theatre_nav theatre_lock theatre_unlock theatre_present theatre_elect theatre_rule)
+  @conditions ~w(seated purchase)
+  @effects ~w(footing return)
+
+  def operations, do: @operations
+
+  def command(%{"developed_pretend" => true} = cards, side, operation, %{"holding" => _} = data) do
+    standing = cards["theatre_standing"] || %{}
+    turn = TheatreStanding.current_turn(cards)
+    change(cards, standing, turn, side, operation, data)
+  end
+
+  def command(_, _, _, _),
+    do: {:error, "Recover a signed developed PRETEND Holding before operating this Diorama."}
+
+  defp change(cards, standing, turn, side, "theatre_nav", %{"delta" => direction})
+       when direction in [-1, 1] do
+    nav = standing["nav"] || %{}
+    toward = Map.get(nav, side, 0) + direction
+
+    case Enum.fetch(TheatreStanding.stations(), toward) do
+      {:ok, station} when toward >= 0 ->
+        next = Map.put(standing, "nav", Map.put(nav, side, toward))
+        put(cards, next, "NAV-STEP THROUGHBY the COB", Map.put(station, "turn", turn["index"]))
+
+      _ ->
+        {:error, "The COB stands at the end of this appointed Chaining."}
+    end
+  end
+
+  defp change(cards, standing, turn, side, "theatre_lock", %{"id" => id}) do
+    if id in TheatreStanding.subjects() do
+      held = %{"thing" => id, "point" => TheatreStanding.referent(id), "turn" => turn["index"]}
+      locks = Map.put(standing["lock"] || %{}, side, held)
+      put(cards, Map.put(standing, "lock", locks), "LOCKING FOR RE-Referencing", held)
+    else
+      {:error, "Elect an appointed Thing to retain as a reference."}
+    end
+  end
+
+  defp change(cards, standing, _, side, "theatre_unlock", _) do
+    next = Map.update(standing, "lock", %{}, &Map.delete(&1, side))
+    put(cards, next, "Relinquish a Regarding reference", %{"face" => side})
+  end
+
+  defp change(cards, standing, _, side, "theatre_present", %{"office" => office})
+       when office in ["table", "standing", "tail"] do
+    present = Map.put(standing["presentation"] || %{}, side, office)
+
+    put(cards, Map.put(standing, "presentation", present), "Regarding the same Surfacing", %{
+      "office" => office
+    })
+  end
+
+  defp change(cards, standing, turn, "A", "theatre_elect", %{"u" => u, "v" => v, "index" => step})
+       when step in 0..4 do
+    with %{} = pocket <- List.first(ClaspedPassage.elected_pockets(cards)),
+         {:ok, elected, _, _} <-
+           CardThreshold.change(cards, "A", "elect_pocket", %{"id" => pocket["key"]}),
+         {:ok, particular, _, reading} <-
+           CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}),
+         {:ok, selected, _, comparison} <-
+           CardThreshold.change(particular, "A", "interpolate", %{"index" => step}) do
+      record = %{
+        "from" => turn["index"],
+        "preceding" => get_in(turn, ["anchored", "index"]),
+        "pocket" => pocket["key"],
+        "address" => reading["sourceAddress"],
+        "origin" => reading["point"],
+        "fraction" => comparison["fraction"],
+        "surface" => "table",
+        "wall" => "wall"
+      }
+
+      put(
+        selected,
+        Map.put(standing, "election", record),
+        "Particular HERE HERE on the Wall",
+        record
+      )
+    else
+      nil -> {:error, "Recover the next appointed Pocketing."}
+      error -> error
+    end
+  end
+
+  defp change(cards, standing, turn, "A", "theatre_rule", %{
+         "condition" => condition,
+         "effect" => effect
+       })
+       when condition in @conditions and effect in @effects do
+    turn_index = turn["index"]
+
+    case standing["election"] do
+      %{"from" => ^turn_index} = elected ->
+        rule = %{"from" => turn_index, "election" => elected, "if" => condition, "then" => effect}
+        put(cards, Map.put(standing, "rule", rule), "Two Lanterning Bugs · IF–THEN", rule)
+
+      _ ->
+        {:error, "Furnish a particular Wall election for these two Lanterning Bugs first."}
+    end
+  end
+
+  defp change(_, _, _, _, _, _),
+    do:
+      {:error,
+       "The elected office affords Regarding or requires an exact signed Wall appointment."}
+
+  defp put(cards, standing, thing, reading),
+    do: {:ok, Map.put(cards, "theatre_standing", standing), thing, reading}
+
+  def read_rule(cards) do
+    standing = cards["theatre_standing"] || %{}
+    seat = SeatEqualization.read(cards)
+
+    turn_index = seat["turn"]
+    election = standing["election"]
+
+    case standing["rule"] do
+      %{"from" => ^turn_index, "election" => ^election} = rule ->
+        material = ClaspedPassage.active(cards)
+        ready = condition(rule["if"], seat, material)
+        Map.merge(rule, %{"ready" => ready, "result" => if(ready, do: rule["then"])})
+
+      _ ->
+        nil
+    end
+  end
+
+  defp condition("seated", seat, material),
+    do: seat["prepared"] != nil and not is_nil(material)
+
+  defp condition("purchase", _seat, material),
+    do: get_in(material, ["purchaseTaken"]) == true
+
+  def qualify(cards, %{"id" => id}) do
+    seat = SeatEqualization.read(cards)
+
+    turn_index = seat["turn"]
+
+    case get_in(cards, ["theatre_standing", "election"]) do
+      %{"from" => ^turn_index, "pocket" => ^id} = election ->
+        cond do
+          get_in(cards, ["pocket_reference", "address"]) != election["address"] or
+              get_in(cards, ["views", "A", "interpolation"]) != election["fraction"] ->
+            {:error,
+             "The Wall election and SEVEN must retain the same registered address and fraction."}
+
+          match?(%{"ready" => true}, read_rule(cards)) ->
+            :ok
+
+          true ->
+            {:error, "Furnish and satisfy the two Lanterning Bugs for this Wall election."}
+        end
+
+      _ ->
+        :ok
+    end
+  end
+
+  def qualify(_, _), do: :ok
+
+  def bind_opening(cards, turn) do
+    id = turn["aperture"]
+
+    case read_rule(cards) do
+      %{"ready" => true, "election" => %{"pocket" => ^id}} = rule ->
+        Map.put(turn, "theatreElection", rule)
+
+      _ ->
+        turn
+    end
+  end
+end

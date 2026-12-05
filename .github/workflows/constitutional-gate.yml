@@ -89,7 +89,7 @@ jobs:
           PSM_COMPOSITION_FIXTURE_DB: psm_eighteenth_candidate_ci_test
         run: |
           mix ecto.create && mix ecto.migrate
-          mix test test/public_situation_machine_turn_zero/architecture/seventeenth_b_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_passage_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_grounding_test.exs test/public_situation_machine_turn_zero/architecture/eighteenth_filing_test.exs test/public_situation_machine_turn_zero/architecture/responsive_approach_test.exs test/public_situation_machine_turn_zero/architecture/reciprocal_registration_test.exs test/public_situation_machine_turn_zero/architecture/card_motor_test.exs test/public_situation_machine_turn_zero/architecture/card_relationings_test.exs test/public_situation_machine_turn_zero/architecture/card_threshold_test.exs test/public_situation_machine_turn_zero/architecture/clasped_passage_test.exs
+          mix test test/public_situation_machine_turn_zero/architecture/seventeenth_b_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_regarding_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_c_passage_test.exs test/public_situation_machine_turn_zero/architecture/seventeenth_grounding_test.exs test/public_situation_machine_turn_zero/architecture/eighteenth_filing_test.exs test/public_situation_machine_turn_zero/architecture/responsive_approach_test.exs test/public_situation_machine_turn_zero/architecture/reciprocal_registration_test.exs test/public_situation_machine_turn_zero/architecture/card_motor_test.exs test/public_situation_machine_turn_zero/architecture/card_relationings_test.exs test/public_situation_machine_turn_zero/architecture/card_threshold_test.exs test/public_situation_machine_turn_zero/architecture/clasped_passage_test.exs test/public_situation_machine_turn_zero/architecture/theatre_standing_test.exs
       - run: npm install --prefix "$RUNNER_TEMP/constitutional-ui" --no-save --no-package-lock playwright@1.65.1
       - run: node "$RUNNER_TEMP/constitutional-ui/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Exercise the exact candidate through its private ordinary route
@@ -257,6 +257,10 @@ jobs:
           stop_preview
           start_preview
           node test/browser/twenty_third_clasped.mjs verify
+          node test/browser/twenty_fourth_theatre.mjs continue
+          stop_preview
+          start_preview
+          node test/browser/twenty_fourth_theatre.mjs verify
 
   verification:
     name: Constitutional origin and actual consumer

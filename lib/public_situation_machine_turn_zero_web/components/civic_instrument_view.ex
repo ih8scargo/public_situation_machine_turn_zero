@@ -2,12 +2,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, SeatEqualization}
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, SeatEqualization, TheatreStanding}
 
   alias PublicSituationMachineTurnZeroWeb.{
     CardMotorView,
     DioramaCourseView,
-    ReciprocalRegistrationView
+    ReciprocalRegistrationView,
+    TheatreStandingView
   }
 
   alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
@@ -38,6 +39,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     assigns =
       assign(assigns,
         custody: custody,
+        theatre:
+          if(assigns.reading == "theatre" && assigns.cards["developed_pretend"] == true,
+            do: TheatreStanding.read(assigns.cards, assigns.card_side)
+          ),
         course_track:
           if(assigns.diorama && assigns.folder && assigns.responsive.locality == "ROOMING/01",
             do: CardMotor.groundward_track(assigns.cards, assigns.folder)
@@ -79,7 +84,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           data-responsive={
             @responsive && @folder &&
               if(@diorama,
-                do: @reading not in ["cards", "purchase"],
+                do: @reading not in ["cards", "purchase", "theatre"],
                 else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
               ) && "true"
           }
@@ -97,7 +102,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             viewBox="0 0 600 600"
             tabindex="0"
             role="button"
-            phx-keydown="civic-puff"
+            phx-keydown={if(!@theatre, do: "civic-puff")}
             phx-key="Enter"
             aria-label={
               if(@diorama && !@cob_ready && !@folder, do: "Touch the COB", else: "Glass · PUFFING")
@@ -148,11 +153,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               state={@cards}
               side={@card_side}
             />
+            <TheatreStandingView.stage :if={@theatre} model={@theatre} />
             <Responsive.stage
               :if={
                 @folder && @responsive &&
                   if @diorama,
-                    do: @reading not in ["cards", "purchase"],
+                    do: @reading not in ["cards", "purchase", "theatre"],
                     else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
               }
               state={@responsive}
@@ -235,6 +241,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <DioramaCourseView.controls
             :if={@diorama && @folder && @cards && @responsive}
             state={@cards}
+            theatre={@theatre}
             responsive={@responsive}
             side={@card_side}
             folder={@folder}

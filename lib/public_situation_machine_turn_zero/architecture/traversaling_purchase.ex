@@ -7,7 +7,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     CardThreshold,
     CivicInstrument,
     ClaspedPassage,
-    ProjectioningManifold
+    ProjectioningManifold,
+    TheatreMotor
   }
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
@@ -278,6 +279,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
             turn
           end
 
+        turn = TheatreMotor.bind_opening(state, turn)
         {:ok, update_in(course["turns"], &(&1 ++ [turn])), turn}
     end
   end

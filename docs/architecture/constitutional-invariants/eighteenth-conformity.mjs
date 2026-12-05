@@ -105,8 +105,19 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
             run("git",["merge-base","--is-ancestor",clasped.comparison,"HEAD"]);
             assert.deepEqual(changed(twentyThird.comparison,clasped.comparison),twentyThird.sources,
               "The original Twenty-Third candidate keeps its own manifest.");
-            assert.deepEqual(changed(clasped.comparison),clasped.sources,
-              "The CLASPED supplement matches its own source manifest.");
+            const theatrePath=invariants+"/twenty-fourth-changed-sources.json";
+            if(changed(clasped.comparison).includes("A\t"+theatrePath)){
+              const theatre=read(theatrePath);
+              assert.equal(theatre.comparison,"230349afeb5e81efec587df06f311aca1bfff50e");
+              run("git",["merge-base","--is-ancestor",theatre.comparison,"HEAD"]);
+              assert.deepEqual(changed(clasped.comparison,theatre.comparison),clasped.sources,
+                "The completed Twenty-Third supplement keeps its source manifest.");
+              assert.deepEqual(changed(theatre.comparison),theatre.sources,
+                "The Twenty-Fourth changes match their exact source manifest.");
+            }else{
+              assert.deepEqual(changed(clasped.comparison),clasped.sources,
+                "The CLASPED supplement matches its own source manifest.");
+            }
           }else{
             assert.deepEqual(changed(twentyThird.comparison),twentyThird.sources,
               "The Twenty-Third changes match their own manifest.");

@@ -125,7 +125,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
           record
           | "standing" => "PROVISIONALLY PINNED",
             "aperture" => Map.take(turn, ~w(index aperture origin address)),
-            "receivingPurchase" => ClaspedSections.receiving_purchase(prior),
+            "receivingPurchase" => receiving_purchase(prior, turn),
             "interimInterimTail" => %{
               "point" => pin,
               "office" => "YT TOWARD YT · PRETEND appointment",
@@ -153,6 +153,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
 
       _ ->
         {cards, nil}
+    end
+  end
+
+  defp receiving_purchase(prior, turn) do
+    purchase = ClaspedSections.receiving_purchase(prior)
+
+    if election = turn["theatreElection"] do
+      Map.put(purchase, "resolutioning", %{
+        "wallElection" => election["election"],
+        "lanterning" => Map.take(election, ~w(if then result)),
+        "interpolation" => get_in(turn, ["anchored", "seven"]),
+        "receivingFooting" => turn["footingCorrespondence"],
+        "receivingTurn" => turn["index"]
+      })
+    else
+      purchase
     end
   end
 
