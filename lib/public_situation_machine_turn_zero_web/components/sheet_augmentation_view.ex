@@ -210,13 +210,14 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
   attr :selected, :integer, required: true
 
   def waistband(assigns) do
-    squares = SheetAugmentation.panels(assigns.face)
+    %{squares: squares, wedges: wedges} = SheetAugmentation.waistband(assigns.face)
     {x, y} = TheatreStanding.screen(hd(squares)["center"], assigns.face)
 
     assigns =
       assign(assigns,
         squares: squares,
-        wedges: Enum.flat_map(SheetAugmentation.wedges(assigns.face), &Enum.take(&1, 4)),
+        wedges:
+          for(wedge <- wedges, edge <- Enum.take(wedge["edges"], 4), do: {wedge["office"], edge}),
         x: x,
         y: y
       )
@@ -228,7 +229,8 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
       aria-label="Four waistband Squares and three transitions"
     >
       <polyline
-        :for={[a, b] <- @wedges}
+        :for={{office, [a, b]} <- @wedges}
+        data-posture={office}
         points={
           Enum.map_join([a, b], " ", fn point ->
             {x, y} = TheatreStanding.screen(point, @face)
@@ -236,7 +238,9 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
           end)
         }
         class="sheet-waistband-wedge"
-      />
+      >
+        <title>{office}</title>
+      </polyline>
       <g transform={"translate(#{@x - 46} #{@y + 8})"}>
         <g :for={square <- @squares} transform={"translate(#{square["index"] * 24} 0)"}>
           <rect

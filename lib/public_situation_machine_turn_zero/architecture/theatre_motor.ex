@@ -4,11 +4,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardThreshold,
     ClaspedPassage,
+    ConjointDiorama,
     SeatEqualization,
+    SheetAugmentation,
     TheatreStanding
   }
 
-  @operations ~w(theatre_nav theatre_lock theatre_unlock theatre_present theatre_elect theatre_rule)
+  @operations ~w(theatre_nav theatre_lock theatre_unlock theatre_present theatre_elect theatre_rule theatre_regarding)
   @conditions ~w(seated purchase)
   @effects ~w(footing return)
 
@@ -53,6 +55,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     put(cards, next, "Relinquish a Regarding reference", %{"face" => side})
   end
 
+  defp change(cards, standing, _, side, "theatre_regarding", %{"office" => office})
+       when office in ["ninth", "eleventh", "ordinary"] do
+    view = Map.put(standing["regarding"] || %{}, side, office)
+
+    put(cards, Map.put(standing, "regarding", view), "Regard FROM the appointed locality", %{
+      "office" => office
+    })
+  end
+
   defp change(cards, standing, _, side, "theatre_present", %{"office" => office})
        when office in ["table", "standing", "tail"] do
     present = Map.put(standing["presentation"] || %{}, side, office)
@@ -81,6 +92,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
         "surface" => "table",
         "wall" => "wall"
       }
+
+      record =
+        if ConjointDiorama.held?(cards) do
+          index = get_in(cards, ["augmentation", "panel"]) || 0
+          Map.put(record, "waistband", Enum.at(SheetAugmentation.panels("A"), index))
+        else
+          record
+        end
 
       put(
         selected,

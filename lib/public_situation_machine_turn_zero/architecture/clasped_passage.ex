@@ -4,12 +4,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardThreshold,
     ClaspedSections,
+    ConjointDiorama,
     ProjectioningManifold,
     SeatEqualization,
     TraversalingPurchase
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, norm: 1, sub: 2]
 
   def records(cards), do: cards["clasped_passage"] || []
   def active(cards), do: Enum.find(records(cards), &(&1["standing"] != "RE-ZIPPERED"))
@@ -23,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
          true <- course["ship"] == holding && turn && turn["index"] >= 3,
          nil <- active(cards),
          true <- piece && get_in(piece, ["furnishing", "turn"]) == turn["index"],
+         true <- !piece["conjoint"] || SeatEqualization.read(cards)["equalized"],
          false <- Enum.any?(records(cards), &(&1["material"] == id)) do
       content = if piece["sheet"], do: Jason.encode!(piece["sheet"]), else: piece["text"]
 
@@ -120,7 +122,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
   def advance(cards, prior, turn) do
     case records(cards) do
       [%{"standing" => "STAGING FOR STANDING"} = record | rest] ->
-        pin = record["frame"]["yt"]
+        pin = get_in(turn, ["plane", "needle", "toward"]) || record["frame"]["yt"]
         address = CardThreshold.chart(pin, turn["plane"]["center"], turn["plane"]["basis"])
 
         next = %{
@@ -131,6 +133,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
             "interimInterimTail" => %{
               "point" => pin,
               "office" => "YT TOWARD YT · PRETEND appointment",
+              "referenceLine" => reference_line(turn, pin),
               "apertureLocal" => address,
               "distanceFromApertureCenter" => norm(sub(pin, turn["origin"]))
             }
@@ -147,6 +150,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
               "preceding" => turn["preceding"],
               "point" => record["interimInterimTail"]["point"],
               "extent" => record["frame"]["extent"],
+              "nextPin" => next_pin(turn),
               "purchaseFrom" => turn["claspedPurchaseFrom"]
             }
         }
@@ -156,6 +160,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
       _ ->
         {cards, nil}
     end
+  end
+
+  defp next_pin(turn) do
+    if point = get_in(turn, ["plane", "needle", "toward"]),
+      do: %{"point" => point, "referenceLine" => reference_line(turn, point)}
+  end
+
+  defp reference_line(turn, point) do
+    if get_in(turn, ["plane", "needle"]),
+      do: [point, add(point, frame(turn)["along"])]
   end
 
   defp receiving_purchase(prior, turn) do
@@ -199,6 +213,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
     cond do
       cards["developed_pretend"] != true ->
         {:error, "Board the developed PRETEND Holding for the CLASPED passage."}
+
+      ConjointDiorama.available?(cards) ->
+        :ok
 
       get_in(cards, ["views", "A", "posture"]) != "CLASPING" ->
         {:error, "CLASPING is required to stage material and advance its held Tail."}

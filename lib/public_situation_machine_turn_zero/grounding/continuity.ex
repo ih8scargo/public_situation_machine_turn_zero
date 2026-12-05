@@ -3,7 +3,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Continuity do
 
   alias PublicSituationMachineTurnZero.Architecture.TraversalingPurchase
 
-  @motor_operations ~w(take_seat puff_seat leave_seat open_pocket fashion appoint_needle_from stage_clasped take_receiving_purchase theatre_elect theatre_rule sheet_appoint sheet_panel sheet_fashion sheet_return sheet_offer sheet_withdraw)
+  @motor_operations ~w(take_seat puff_seat leave_seat open_pocket fashion appoint_needle_from stage_clasped take_receiving_purchase theatre_elect theatre_rule sheet_appoint sheet_panel sheet_fashion sheet_return sheet_offer sheet_withdraw conjoint_voice conjoint_valve_open)
   @cabinet_operations ~w(preserve consent horn)
 
   def motor(lane, role, operation, cards, now) do
@@ -77,7 +77,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.Continuity do
     if TraversalingPurchase.course(older) != TraversalingPurchase.course(newer), do: "trajectory"
   end
 
-  defp disposition(_, _, "theatre_nav"), do: "navigation"
+  defp disposition(_, _, operation) when operation in ["theatre_nav", "conjoint_reference"],
+    do: "navigation"
 
   defp disposition(older, newer, "observe") do
     if older["native"] != newer["native"], do: "navigation"

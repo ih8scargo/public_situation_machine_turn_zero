@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatEqualization do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
+    ConjointDiorama,
     TraversalingPurchase
   }
 
@@ -42,7 +43,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatEqualization do
   end
 
   def command(cards, "take_seat") do
-    operation = Map.put(cards["seat_equalization"] || %{}, "taken", true)
+    previous = cards["seat_equalization"] || %{}
+    operation = Map.put(previous, "taken", true)
+
+    operation =
+      if previous["taken"] != true && ConjointDiorama.available?(cards),
+        do: Map.put(operation, "conjointValve", "CLOSED"),
+        else: operation
+
     Map.put(cards, "seat_equalization", operation)
   end
 

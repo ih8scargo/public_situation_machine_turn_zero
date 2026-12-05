@@ -23,34 +23,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentation do
   def current(cards), do: get_in(profile(cards), ["drafts", profile(cards)["selected"]])
   def tolerance, do: @tolerance
 
-  def panels(side) do
+  def panels(side), do: waistband(side).squares
+
+  def wedges(side), do: Enum.map(waistband(side).wedges, & &1["edges"])
+
+  def waistband(side) do
     sacral = CardRelationings.continuing()["pivot"]["sacral"]
+    [first | following] = CardRelationings.source()["squares"]
+    offices = ["CLASPING", "UN-CLASPING", "COMING ONWARD"]
+    local = fn square -> Enum.map(square["boundary"], &sub(&1, square["center"])) end
+    place = fn path -> Enum.map(path, &CardRelationings.point(add(sacral, &1), side)) end
+    first_local = local.(first)
 
-    CardRelationings.source()["squares"]
-    |> Enum.with_index()
-    |> Enum.map(fn {square, index} ->
-      placed = Enum.map(square["boundary"], &add(sacral, sub(&1, square["center"])))
+    {transitions, _} =
+      Enum.zip(following, offices)
+      |> Enum.with_index(1)
+      |> Enum.map_reduce({first_local, first_local}, fn {{next, office}, index}, {from, native} ->
+        toward = local.(next)
+        offsets = Enum.zip_with(toward, native, &sub/2)
+        received = Enum.zip_with(from, offsets, &add/2)
+        edges = Enum.zip_with(place.(from), place.(received), &[&1, &2])
+        wedge = %{"office" => office, "from" => index - 1, "toward" => index, "edges" => edges}
+        {{panel(next, place.(received), index, sacral, side, office), wedge}, {received, toward}}
+      end)
 
-      %{
-        "index" => index,
-        "office" => square["office"],
-        "native" => square["boundary"],
-        "waistband" => Enum.map(placed, &CardRelationings.point(&1, side)),
-        "center" => CardRelationings.point(sacral, side)
-      }
-    end)
+    {squares, wedges} = Enum.unzip(transitions)
+
+    %{
+      squares: [panel(first, place.(first_local), 0, sacral, side, nil) | squares],
+      wedges: wedges
+    }
   end
 
-  def wedges(side) do
-    panels("A")
-    |> Enum.chunk_every(2, 1, :discard)
-    |> Enum.map(fn [from, toward] ->
-      Enum.zip_with(
-        from["waistband"],
-        toward["waistband"],
-        &[CardRelationings.point(&1, side), CardRelationings.point(&2, side)]
-      )
-    end)
+  defp panel(square, received, index, sacral, side, wedge) do
+    %{
+      "index" => index,
+      "office" => square["office"],
+      "native" => square["boundary"],
+      "waistband" => received,
+      "center" => CardRelationings.point(sacral, side),
+      "fromWedge" => wedge
+    }
   end
 
   def command(
@@ -75,8 +88,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentation do
   defp change(cards, profile, _turn, "sheet_appoint", _),
     do: saved(cards, Map.put(profile, "appointed", true), "READY AUGMENTING · Three.js", %{})
 
-  defp change(cards, profile, _turn, "sheet_panel", %{"index" => n}) when n in 0..3 do
+  defp change(cards, profile, %{"index" => turn}, "sheet_panel", %{"index" => n})
+       when n in 0..3 do
     panel = Enum.at(panels("A"), n)
+
+    cards =
+      case get_in(cards, ["theatre_standing", "election"]) do
+        %{"from" => from, "waistband" => _} when from == turn ->
+          put_in(cards, ["theatre_standing", "election", "waistband"], panel)
+
+        _ ->
+          cards
+      end
+
     saved(cards, Map.put(profile, "panel", n), "Waistband Resolutioning FOR UPSTAGING", panel)
   end
 

@@ -56,6 +56,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
       relieved_margin: @route["installed"]["minimumSeparatingMargin"],
       relief: [0.30, 0.30],
       gallery_open: true,
+      flap: %{
+        site: valve["point"],
+        lower_edges: swept_section(onward, valve, lower),
+        outline: swept_section(onward, valve, Enum.at(valve["point"], 1))
+      },
       installed_actuation: nil
     }
   end
@@ -66,6 +71,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
       by = Enum.at(b, 1)
       add(a, scale(sub(b, a), (y - ay) / (by - ay)))
     end)
+  end
+
+  def gallery_passage do
+    @route["nativeRoute"]
+    |> Enum.drop_while(&(&1 != @route["floor"]))
+    |> Enum.take_while(&(&1 != @route["longhouse"]))
   end
 
   def course(side) do
@@ -123,6 +134,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
       bore_exclusion: measure["marginFromBore"],
       levels: @route["level"],
       sections: Enum.map(final_sections, &section(&1, side)),
+      cob: point(@route["cobAtTable"], side),
       cob_up: norm(sub(@route["cobAtTable"], @route["tableRim"])),
       upright: 0.008,
       twisted: -0.016,

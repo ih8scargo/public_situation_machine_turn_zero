@@ -69,6 +69,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        diorama_course: session["diorama_course"] == true,
        cob_ready: false,
        diorama_reading: nil,
+       theatre_face: nil,
        diorama_turn_index: nil,
        cabinet: nil,
        cards: card_state,
@@ -343,8 +344,21 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         end
       end)
 
+    values =
+      if operation in ["theatre_regarding", "conjoint_reference"] && socket.assigns.theatre_face,
+        do: Map.put(values, "regard_face", socket.assigns.theatre_face),
+        else: Map.delete(values, "regard_face")
+
     {:noreply, apply_card(socket, operation, values)}
   end
+
+  def handle_event(
+        "theatre-face",
+        %{"face" => face},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      )
+      when face in ["A", "B"],
+      do: {:noreply, assign(socket, :theatre_face, face)}
 
   def handle_event(
         "card-toy-regarding",
@@ -383,6 +397,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       {:noreply, socket}
     end
   end
+
+  def handle_event(
+        "conjoint-voice",
+        %{"voice" => %{"text" => text}},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "conjoint_voice", %{"text" => text})}
 
   def handle_event(
         "theatre-wall",
@@ -845,7 +866,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "stage_clasped",
              "take_receiving_purchase",
              "puff_seat",
-             "appoint_needle_from"
+             "appoint_needle_from",
+             "conjoint_voice",
+             "conjoint_valve_open",
+             "conjoint_reference"
            ] do
           {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
         else

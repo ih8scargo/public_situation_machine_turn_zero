@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     Bearingings,
     CardRelationings,
     CardThreshold,
+    ConjointDiorama,
     ProjectioningManifold
   }
 
@@ -15,7 +16,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     face = election["fromFace"] || "A"
 
     from =
-      if previous, do: previous["projectedFooting"] || previous["origin"], else: prior["center"]
+      get_in(election, ["conjoint", "pin"]) ||
+        if(previous,
+          do: previous["projectedFooting"] || previous["origin"],
+          else: prior["center"]
+        )
+
+    prior = ConjointDiorama.departure(prior, election)
 
     appointed = CardRelationings.point(from, face)
     native = CardRelationings.native_point(appointed, face)
@@ -58,8 +65,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
   def preview(previous, pocket, address, election) do
     prior = ProjectioningManifold.inherited_plane(previous)
 
-    plane =
-      ProjectioningManifold.receiving(pocket, address, election["bearing_offset"] || 0, prior)
+    plane = ConjointDiorama.receiving(pocket, address, election, prior)
 
     registration(((previous && previous["index"]) || 0) + 1, previous, plane, election)
   end

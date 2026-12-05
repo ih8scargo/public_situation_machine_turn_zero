@@ -291,13 +291,16 @@ defmodule PublicSituationMachineTurnZeroWeb.ClaspedPassageView do
           )} · reciprocal residual {metric(@return_reading.arc["reciprocalResidual"])}.
         </p>
         <p>
+          N→M stands through Projectioning and interpolationing. The transported mechanical half-twist trials remain historical.
           Table trial margins · upright +{metric(@table.upright)} · twisted {metric(@table.twisted)} · raised +{metric(
             @table.raised_twist
           )}.
         </p>
         <details :for={comparison <- @orientation} id={"clasped-twist-#{comparison.hand}"}>
           <summary>G marker · {comparison.hand * 180}° transported comparison</summary>
-          <p>Identity-overlay trial margin {metric(comparison.margin)} · handedness YELLOW</p>
+          <p>
+            Identity-overlay trial margin {metric(comparison.margin)} · historical handedness comparison
+          </p>
           <article :for={frame <- comparison.frames}>
             <p>
               {frame.purchase} · roll {metric(frame.roll)}° · leading Toe {coordinates(

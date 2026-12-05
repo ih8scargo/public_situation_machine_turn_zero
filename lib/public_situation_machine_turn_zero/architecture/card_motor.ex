@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     Bearingings,
     CardRelationings,
     ClaspedPassage,
+    ConjointDiorama,
     SeatEqualization,
     SheetAugmentation,
     CardThreshold,
@@ -144,11 +145,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation == "conjoint_voice" and side == "A" ->
+          with :ok <- ConjointDiorama.prepare_voice(state, data["holding"]),
+               {:ok, next, _, _} <-
+                 change(state, role, side, "fashion", Map.put(data, "door", "ROOMING/01")) do
+            {furnished, extent} = ConjointDiorama.furnish(next)
+            changed(furnished, "VOICING BOXING · one exact String", extent)
+          end
+
+        operation == "conjoint_valve_open" and side == "A" ->
+          ConjointDiorama.open_valve(state, data["holding"])
+
+        operation == "conjoint_reference" and is_binary(data["holding"]) ->
+          ConjointDiorama.re_reference(state, regarding_face(side, data), data["id"])
+
         operation in SheetAugmentation.operations() ->
           SheetAugmentation.command(state, side, operation, data)
 
         operation in TheatreMotor.operations() ->
-          TheatreMotor.command(state, side, operation, data)
+          face = if operation == "theatre_regarding", do: regarding_face(side, data), else: side
+          TheatreMotor.command(state, face, operation, data)
 
         operation == "stage_clasped" and side == "A" ->
           with {:ok, next, record} <- ClaspedPassage.stage(state, data) do
@@ -165,8 +181,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
         operation in ["take_seat", "puff_seat", "leave_seat"] and side == "A" and
             is_binary(data["holding"]) ->
-          next = SeatEqualization.command(state, operation)
-          changed(next, "Traversaling Seat", SeatEqualization.read(next))
+          if operation == "puff_seat" && ConjointDiorama.available?(state) &&
+               !SeatEqualization.read(state)["taken"] do
+            {:error, "Take the Seat to furnish PUFFING in this Diorama."}
+          else
+            next = SeatEqualization.command(state, operation)
+            changed(next, "Traversaling Seat", SeatEqualization.read(next))
+          end
 
         operation == "appoint_needle_from" and side == "A" ->
           with {:ok, purchase} <- TraversalingPurchase.appoint_needle_from(state, data) do
@@ -232,10 +253,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
+  defp regarding_face(_, %{"regard_face" => face}) when face in ["A", "B"], do: face
+  defp regarding_face(side, _), do: side
+
   defp open_aperture(state, data) do
     seat = SeatEqualization.read(state)
 
     with :ok <- ClaspedPassage.qualify(state, data),
+         :ok <- ConjointDiorama.qualify(state, data["id"]),
          :ok <- TheatreMotor.qualify(state, data),
          true <- state["developed_pretend"] != true || seat["prepared"] != nil,
          {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
@@ -671,7 +696,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def groundward_track(state, folder), do: groundward_track(state, folder, rooming_piece(state))
 
   def groundward_track(state, folder, piece) do
-    operation = if piece["sheet"], do: "sheet_offer", else: "fashion"
+    operation =
+      cond do
+        piece["sheet"] -> "sheet_offer"
+        piece["conjoint"] -> "conjoint_voice"
+        true -> "fashion"
+      end
 
     with %{} <- piece,
          %{} = event <-

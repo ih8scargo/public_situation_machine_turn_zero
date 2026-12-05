@@ -1,7 +1,7 @@
 defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
   use PublicSituationMachineTurnZeroWeb, :html
 
-  alias PublicSituationMachineTurnZeroWeb.SheetAugmentationView
+  alias PublicSituationMachineTurnZeroWeb.{ConjointDioramaView, SheetAugmentationView}
 
   alias PublicSituationMachineTurnZero.Architecture.{ClaspedPassage, TheatreStanding}
 
@@ -34,13 +34,21 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         :for={path <- @model.geometry}
         points={path_points(path.points, @model.face)}
         data-office={path.office}
+        data-material={
+          if path.office in ["material-wedging", "roundabout-material"] && @model.conjoint,
+            do: get_in(@model.conjoint, [:history, :piece, "id"])
+        }
         marker-end={if(path.office == "ground-arrow", do: "url(#theatre-here-arrow)")}
       />
       <polyline
         id="theatre-navigation-chain"
         points={path_points(Enum.map(@model.chain, & &1["point"]), @model.face)}
       />
-      <polyline id="theatre-regarding-ray" points={path_points(@model.regarding_ray, @model.face)} />
+      <polyline
+        :if={!@model.conjoint}
+        id="theatre-regarding-ray"
+        points={path_points(@model.regarding_ray, @model.face)}
+      />
       <polyline
         :if={@model.reading_ray}
         id="theatre-out-reading-ray"
@@ -92,6 +100,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
   attr :model, :map, required: true
   attr :state, :map, required: true
   attr :side, :string, required: true
+  attr :primary, :boolean, default: true
   attr :objection, :any, default: nil
 
   def controls(assigns) do
@@ -177,6 +186,17 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
       </div>
       <p :if={@objection} role="status" id="theatre-objection">{@objection}</p>
 
+      <ConjointDioramaView.standing
+        :if={@model.conjoint}
+        model={@model.conjoint}
+        side={@side}
+        active={@active}
+        primary={@primary}
+        publication={@model.publication}
+        next={@model.next}
+        turn={@model.turn}
+      />
+
       <details id="theatre-instrument" phx-mounted={JS.ignore_attributes("open")}>
         <summary>Marks UP ON the Surfacing</summary>
         <p>
@@ -197,7 +217,11 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </dl>
       </details>
 
-      <SheetAugmentationView.instrument :if={@model.turn >= 9} state={@state} side={@side} />
+      <SheetAugmentationView.instrument
+        :if={@model.turn >= 9}
+        state={@state}
+        side={if(@primary, do: "A", else: "B")}
+      />
 
       <details id="theatre-reference" phx-mounted={JS.ignore_attributes("open")}>
         <summary>LOCKING and RE-Referencing</summary>
@@ -293,7 +317,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
 
       <details id="theatre-wall" phx-mounted={JS.ignore_attributes("open")}>
         <summary>Wall election · Lanterning Bugs · qualified RE-STEP</summary>
-        <.form :if={@side == "A"} for={@wall_form} id="theatre-wall-form" phx-submit="theatre-wall">
+        <.form :if={@primary} for={@wall_form} id="theatre-wall-form" phx-submit="theatre-wall">
           <div class="theatre-form-grid">
             <.input field={@wall_form[:u]} type="number" label="Signed U" step="any" required />
             <.input field={@wall_form[:v]} type="number" label="Signed V" step="any" required />
@@ -310,12 +334,13 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
           :if={@model.publication}
           id="theatre-wall-election"
           data-address={Jason.encode!(@model.publication.election["address"])}
+          data-needle={Jason.encode!(@model.publication.plane["needle"])}
         >
           Signed HERE HERE {vector(@model.publication.plane["center"])} ·
           SEVEN {metric(@model.publication.election["fraction"])}
         </p>
         <.form
-          :if={@side == "A" && @model.publication}
+          :if={@primary && @model.publication}
           for={@logic_form}
           id="theatre-logic-form"
           phx-submit="theatre-logic"
@@ -349,7 +374,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
             _ -> "Awaiting the elected IF condition."
           end}
         </p>
-        <div :if={@side == "A"} class="diorama-actions">
+        <div :if={@primary && !@model.conjoint} class="diorama-actions">
           <button
             :if={@fresh && !@active && !@staged?}
             id="theatre-stage"

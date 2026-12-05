@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :cabinet, :map, default: nil
   attr :turn_index, :integer, default: nil
   attr :card_side, :string, default: "A"
+  attr :theatre_face, :string, default: nil
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
   attr :reciprocal_registration, :map, default: nil
@@ -42,7 +43,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         custody: custody,
         theatre:
           if(assigns.reading == "theatre" && assigns.cards["developed_pretend"] == true,
-            do: TheatreStanding.read(assigns.cards, assigns.card_side)
+            do: TheatreStanding.read(assigns.cards, assigns.theatre_face || assigns.card_side)
           ),
         course_track:
           if(assigns.diorama && assigns.folder && assigns.responsive.locality == "ROOMING/01",
@@ -269,7 +270,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           :if={@theatre}
           model={@theatre}
           state={@cards}
-          side={@card_side}
+          side={@theatre.face}
+          primary={@card_side == "A" && @theatre.face == "A"}
           objection={@card_objection}
         />
         <CardMotorView.panel

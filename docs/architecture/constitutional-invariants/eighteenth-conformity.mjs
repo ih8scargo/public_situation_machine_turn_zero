@@ -114,6 +114,17 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                 "The completed Twenty-Third supplement keeps its source manifest.");
               assert.deepEqual(changed(theatre.comparison),theatre.sources,
                 "The Twenty-Fourth changes match their exact source manifest.");
+              const conjointPath=invariants+"/twenty-fourth-conjoint-changed-sources.json";
+              if(changed(theatre.comparison).includes("A\t"+conjointPath)){
+                const conjoint=read(conjointPath);
+                assert.equal(conjoint.comparison,"b1d0a2ca064689259d4c23ec1d1315f010466eaa");
+                run("git",["merge-base","--is-ancestor",conjoint.comparison,"HEAD"]);
+                const inherited=JSON.parse(run("git",["show",conjoint.comparison+":"+theatrePath],{capture:true}));
+                assert.deepEqual(changed(theatre.comparison,conjoint.comparison),inherited.sources,
+                  "The exact Sheet checkpoint retains its complete original inventory.");
+                assert.deepEqual(changed(conjoint.comparison),conjoint.sources,
+                  "The conjoint Diorama changes match their exact source manifest.");
+              }
             }else{
               assert.deepEqual(changed(clasped.comparison),clasped.sources,
                 "The CLASPED supplement matches its own source manifest.");

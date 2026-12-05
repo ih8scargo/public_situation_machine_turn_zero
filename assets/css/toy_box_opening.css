@@ -501,3 +501,33 @@
 #continuing-theatre #sheet-waistband .sheet-waistband-wedge { stroke: #bca577; stroke-width: 1px; }
 #continuing-theatre .sheet-globe-panel { pointer-events: all; cursor: pointer; fill: #284640; stroke: #adceb9; }
 #continuing-theatre .sheet-globe-panel.selected { fill: #698b71; stroke: #fbde9b; }
+
+.conjoint-standing { border-block-start: 1px solid #577770; padding-block: .65rem; }
+.conjoint-standing h3 { color: #f4d0a5; font-weight: 600; }
+.conjoint-standing form, .conjoint-standing figure, .conjoint-standing article { margin-block: .65rem; }
+.conjoint-standing figure { border-inline-start: 2px solid #eebf84; padding-inline-start: .65rem; }
+.conjoint-standing figcaption { color: #e7bc89; }
+.conjoint-standing figure p, #conjoint-understage article p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.conjoint-standing details { margin-block: .5rem; }
+#continuing-theatre [data-office="gallery-door"],
+#continuing-theatre [data-office="slate"],
+#continuing-theatre [data-office="tamping"],
+#continuing-theatre [data-office="glass"] { stroke: #94aaba; stroke-opacity: .48; }
+#continuing-theatre [data-office="gallery-wedging-way"] { stroke: #5cd7bc; stroke-width: 2; stroke-dasharray: 3 4; }
+#continuing-theatre [data-office="mixing"] { stroke: #b68065; stroke-opacity: .48; }
+#continuing-theatre [data-office="little-flap"] { stroke: #f5b675; stroke-width: 2.7; }
+#continuing-theatre [data-office="tongue-whole"] { stroke: #df976b; stroke-width: 2; }
+#continuing-theatre [data-office="cob-conjoint"] { stroke: #df976b; stroke-opacity: .6; stroke-dasharray: 2 6; }
+#continuing-theatre [data-office="shoulder-light"] { stroke: #efca81; stroke-opacity: .76; }
+#continuing-theatre [data-office="conjoint-regarding"] { stroke: #ebebed; stroke-dasharray: 5 4; }
+#continuing-theatre [data-office="voicing"] { stroke: #b7a0d0; stroke-width: 1.7; }
+#continuing-theatre [data-office="roundabout-material"] { stroke: #61e7b6; stroke-width: 2.8; }
+#continuing-theatre [data-office="elected-needle"] { stroke: #f8bbb0; stroke-width: 2; }
+#continuing-theatre [data-office="retained-pin-line"] { stroke: #f8bbb0; stroke-dasharray: 1 5; }
+#continuing-theatre [data-office="material-wedging"] { stroke: #f0c384; stroke-width: 2.2; }
+#continuing-theatre [data-office="footing-accumulation"] { stroke: #85eed1; stroke-width: 2.5; }
+#continuing-theatre [data-office="ceiling-condition"],
+#continuing-theatre [data-office="ninth-reference"],
+#continuing-theatre [data-office="eleventh-reference"] { stroke: #c9aaf1; stroke-dasharray: 4 5; stroke-width: 2; }
+#continuing-theatre [data-office="tongue-closing"] { stroke: #f4a16d; stroke-width: 2; stroke-dasharray: 6 4; }
+#continuing-theatre [data-office="windbag"] { stroke: #b7a0d0; stroke-width: 1.7; stroke-dasharray: 2 3; }

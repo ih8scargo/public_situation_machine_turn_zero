@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     CardThreshold,
     ClaspedPassage,
     ClaspedSections,
+    ConjointDiorama,
     ProjectioningManifold,
     RailContinuity,
     ResponsiveApproach,
@@ -100,6 +101,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     rail = RailContinuity.read(cards, face)
     material = material(cards, latest, rail)
     pin = last_pin(cards)
+    conjoint = if ConjointDiorama.available?(cards), do: ConjointDiorama.read(cards, face)
+    base_geometry = geometry(face, presentation, turn, to, material)
+
+    geometry =
+      if conjoint,
+        do: base_geometry ++ ConjointDiorama.paths(conjoint, @things, turn, to, face),
+        else: base_geometry
 
     %{
       turn: turn["index"],
@@ -148,7 +156,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
           acc + norm(sub(b, a))
         end),
       wobbling: if(to, do: "TOWARD", else: "FROM"),
-      geometry: geometry(face, presentation, turn, to, material),
+      geometry: geometry,
+      conjoint: conjoint,
       ground_plan: ground_plan(),
       labels:
         Enum.map(
@@ -197,15 +206,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     case get_in(cards, ["theatre_standing", "election"]) do
       %{"from" => ^turn_index, "pocket" => id, "address" => address} = election ->
         pocket = Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == id))
-        optics = cards["views"]["A"]
-
-        plane =
-          ProjectioningManifold.receiving(
-            pocket,
-            address,
-            optics["bearing_offset"] || 0,
-            turn["plane"]
-          )
+        optics = ConjointDiorama.election(cards, cards["views"]["A"])
+        plane = ConjointDiorama.receiving(pocket, address, optics, turn["plane"])
 
         %{
           election: election,

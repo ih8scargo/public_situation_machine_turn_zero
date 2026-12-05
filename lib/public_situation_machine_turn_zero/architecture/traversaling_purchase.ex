@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     CardThreshold,
     CivicInstrument,
     ClaspedPassage,
+    ConjointDiorama,
     ProjectioningManifold,
     TheatreMotor
   }
@@ -268,7 +269,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
             do: Map.put(election, "fromFace", elected["face"]),
             else: election
 
-        turn = turn(course, prior, pocket, address, election)
+        turn = turn(course, prior, pocket, address, ConjointDiorama.election(state, election))
         held = ClaspedPassage.active(state)
 
         turn =
@@ -330,13 +331,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     pivot = CardRelationings.continuing()["pivot"]
     prior_plane = ProjectioningManifold.inherited_plane(previous)
 
-    plane =
-      ProjectioningManifold.receiving(
-        pocket,
-        address,
-        election["bearing_offset"] || 0,
-        prior_plane
-      )
+    plane = ConjointDiorama.receiving(pocket, address, election, prior_plane)
+    prior_plane = ConjointDiorama.departure(prior_plane, election)
 
     from = prior_plane["center"]
     origin = plane["center"]
