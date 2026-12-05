@@ -1,0 +1,20 @@
+{
+  "checkpoint": "885e34efa6288e259414961ed10263298ea3e01a",
+  "authority": "a592591615b672ec55d3053b65bdf1973102c33e3f86b4f984063d88fe3c7c32",
+  "predecessor": "originating-relationings/3",
+  "successor": "originating-relationings/4",
+  "expectedSHA256": {
+    "expectations.json": "1fdf152a8668f1a959206d2a98631b84a5e0ec9b0bd5660fe86169ccaa700afc",
+    "expectations-v2.json": "6a721dca82a952531c5e724d25ac75438fb8b7166b77d8ce51e83eb8df6b3a53",
+    "expectations-v3.json": "75140851c5d4c25f3f2853706d4b3d6de1e4e4c8533aa7965635ddc87696e15f",
+    "authority-succession.json": "cc82a3a316123b913d1452560fb44798d4bf8dcd821d1de6d15b026793dac858",
+    "authority-operationing-succession.json": "59626e61ca67ce576bb40bd97bb98f7f5825842f15dc594bd129298fa213b3c1",
+    "native-inscription.json": "5f0f3f19de90b0e978525786f4e3d38397175811924080ffa353324e4e2949df",
+    "expectations-v4.json": "e9a0b06af669d97286c1a3f5c311a25494e6a02ba7a8e5c7286ca1950341ff66",
+    "../constitutional-operationings/round-four-appointmenting.txt": "a592591615b672ec55d3053b65bdf1973102c33e3f86b4f984063d88fe3c7c32"
+  },
+  "authorizedAssuranceEdits": [
+    "constructioning-gate.mjs"
+  ],
+  "sourceProvenance": "Exact Fourth Corrective Engineering Composementing, §§ONE–TWELVE."
+}

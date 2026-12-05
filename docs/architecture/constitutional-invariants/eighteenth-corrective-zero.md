@@ -1,0 +1,19 @@
+# Eighteenth Particular Corrective Build ZERO
+
+The Constitutioning Human refused the Eighteenth opening and its overlay. The exact starting candidate was `b70dca186fd4504db9d2985dd0847319714c265f`. The Breezy Opening and Addendum Two govern this bounded successor. It stops with the HERE Square in an introductory Groundward Holding. [Opening and corrective authority](../inspectioning/constitutional-appliance-alignment.md) · [Standing Circumambulationing](../inspectioning/one-working-machine/circumambulationing.md)
+
+## Recovered architecture
+
+The ordinary Phoenix entrance for this witness starts with the outer Circle, centered Cross and lawful FOUR CUBICAL. The six original faces are consumed directly from the `quadrangling` entry of the [composed Atlas](../inspectioning/one-working-machine/composition.json), constructed in the [Second geometry](../inspectioning/one-working-machine/second-geometry.mjs). AR-04 supplies the common FOUR face metric and expressly leaves common mounting YELLOW. The quiet opening uses a centered parallel projection of those same six faces. The appointed central Square and its little Circle travel together. The little Circle's current presentation radius is provisional. The opening retains the exact Eighteenth HERE Square, Cross, SEAM, native bar, NINTH and ZERO records, alongside the recorded Traversaling Seat locality TOWARD TWO. The Fourteenth supplies the exact Tab inscription. The exact common signed corner-to-Tab mounting remains YELLOW. [Earlier inaugural action](../../../assets/js/workshop/fourteenth_machine.js) · [Eighteenth signed filing](../../../priv/grounding/eighteenth/configurationings.json)
+
+The independent SEAM and bar stand at the bottom of the enclosing aperture. The receiving Flat starts 57.6 internal units beyond the square, derived by applying a bounded presentation scale of 24 to the signed NINTH-to-ZERO vertical separation of 2.4 extents. Both Projectioning lines start at the lower SEAM and terminate at the translated HERE Square. This is a reproducible screen comparison. The Flat's finite width relative to the LONGHOUSE Gallery, the HERE/NEXT APPROACHING LANDINGINGS and the NINTH Perch mount remain FOR Inspectioning.
+
+## Actual private Human Furnishing witness
+
+[Open the corrective Toy Box](http://127.0.0.1:4337/machine). Pull the center Square past the aperture's enclosing square and release at the receiving locality. A short pull, cancellation or loss of capture returns the Tab without initiating the Holding. Keyboard activation affords the same bounded opening and Return. The surrounding geometry stays fixed. The lower region identifies the introductory GROUNDING EN-STANDING-MENTING Folder and supplies exact Return. The witness has no material entry, ROOMING or Pocketing operation. At least one semantic IN-Stringing-Menting is required for each later material office, under its own authority. The recoverable optional PRETENDING offices remain in the separately preserved [Eighteenth candidate](http://127.0.0.1:4336/machine).
+
+Use the Eighteenth [private recovery instructions](round-eighteen.md#private-entrance-and-exact-recovery) with the exact corrective checkout and `scripts/eighteenth-opening-private.exs`. The private witness listens at 4337 and verifies the same filed architecture through [build status](http://127.0.0.1:4337/machine/status). [Actual browser and refusal witness](../../../test/browser/eighteenth_opening.mjs)
+
+## Closing Circumambulationing
+
+The earlier Eighteenth geometry, files and connected reciprocal witness remain in custody. The corrective inauguration mounts only the new opening and the one Groundward Holding. Prior and subsequent offices remain outside this bounded Human Furnishing return. The current Holding is transient and read-only. Human Furnishing acceptance, standing installation, governing admission, material operations and Gobbs remain independently governed.

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+<title id="title">The originating Groundward registration</title>
+<desc id="description">Signed sagittal and plan views show the independently held World ZERO, Ground and ONE, the sacral point, Cushioning, Hip centers, knee trial and the proposed unit volume. The dimensional Hip turning proxy is wider than the native anatomical spacing.</desc>
+<style>
+  .paper{fill:#f3f6f2}.panel{fill:#fff;stroke:#c4d0c9}.axis{stroke:#a1b4ac;stroke-width:1}
+  .geometry{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.point{stroke-width:2;fill:#fff}
+  .blue{stroke:#205e84}.green{stroke:#266d58}.red{stroke:#ae4c31}.violet{stroke:#725683}.gray{stroke:#6d8a80}
+  .dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#71877d;stroke-width:1}
+  text{fill:#243b34;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:17px;font-weight:680}
+  .label{font-size:13px;font-weight:610}.small{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+</style>
+<rect class="paper" width="960" height="668"/>
+<text x="34" y="48" class="title">The originating Groundward registration</text>
+<text x="35" y="74" class="mono">SEVENTEENTH B · CONJOINT AT REST REGISTRATIONING · PLATE A</text>
+<rect x="28" y="96" width="477" height="464" rx="12" class="panel"/>
+<rect x="524" y="96" width="408" height="464" rx="12" class="panel"/>
+<text x="45" y="125" class="head">Native side section · +Z, +Y</text>
+<text x="541" y="125" class="head">HIP turning proxy · native ground plan</text>
+<path d="M54.00 511.00 L471.00 511.00" class="axis"/>
+<polyline points="395.00,511.00 238.00,511.00 238.00,354.00 210.53,338.30" class="geometry violet"/>
+<polyline points="228.58,511.00 228.58,363.42 247.42,363.42 247.42,511.00 228.58,511.00" class="geometry gray"/>
+<polyline points="228.58,511.00 228.58,363.42 247.42,363.42 247.42,511.00 228.58,511.00" class="geometry gray"/>
+<polyline points="228.58,511.00 228.58,511.00" class="geometry gray"/>
+<polyline points="228.58,363.42 228.58,363.42" class="geometry gray"/>
+<polyline points="145.37,338.30 302.37,338.30" class="geometry green dash"/>
+<polyline points="145.37,338.30 145.37,181.30" class="geometry green dash"/>
+<polyline points="145.37,338.30 145.37,338.30" class="geometry green dash"/>
+<polyline points="302.37,338.30 302.37,181.30" class="geometry green dash"/>
+<polyline points="302.37,338.30 302.37,338.30" class="geometry green dash"/>
+<polyline points="145.37,181.30 302.37,181.30" class="geometry green dash"/>
+<polyline points="145.37,181.30 145.37,181.30" class="geometry green dash"/>
+<polyline points="302.37,181.30 302.37,181.30" class="geometry green dash"/>
+<polyline points="145.37,338.30 302.37,338.30" class="geometry green dash"/>
+<polyline points="145.37,338.30 145.37,181.30" class="geometry green dash"/>
+<polyline points="302.37,338.30 302.37,181.30" class="geometry green dash"/>
+<polyline points="145.37,181.30 302.37,181.30" class="geometry green dash"/>
+<polyline points="223.87,325.74 277.04,387.70 277.04,387.70" class="geometry blue"/>
+<polyline points="277.04,387.70 305.51,472.54" class="geometry blue"/>
+<path d="M395.00 511.00 L420.00 520.00" class="leader"/>
+<text x="409" y="541" class="label">World ZERO</text>
+<path d="M238.00 511.00 L163.00 520.00" class="leader"/>
+<text x="66" y="535" class="label">Groundward purchase</text>
+<path d="M210.53 338.30 L178.00 310.00" class="leader"/>
+<text x="60" y="298" class="label">Sacral PITTONING</text>
+<path d="M238.00 354.00 L335.00 354.00" class="leader"/>
+<text x="340" y="359" class="label">Seated ONE</text>
+<path d="M223.87 338.30 L151.00 363.00" class="leader"/>
+<text x="67" y="379" class="label">Cushioning</text>
+<path d="M302.37 181.30 L340.00 178.00" class="leader"/>
+<text x="333" y="164" class="label">Unit volume</text>
+<path d="M277.04 387.70 L349.00 405.00" class="leader"/>
+<text x="352" y="420" class="label">Native knee</text>
+<circle cx="223.87" cy="338.30" r="4" class="point green"/>
+<circle cx="210.53" cy="338.30" r="4" class="point violet"/>
+<circle cx="238.00" cy="354.00" r="4" class="point violet"/>
+<circle cx="395.00" cy="511.00" r="4" class="point violet"/>
+<path d="M554.00 328.00 L896.00 328.00" class="axis"/>
+<path d="M723.00 164.00 L723.00 489.00" class="axis"/>
+<polyline points="867.00,328.00 865.77,346.80 862.09,365.27 856.04,383.11 847.71,400.00 837.24,415.66 824.82,429.82 810.66,442.24 795.00,452.71 778.11,461.04 760.27,467.09 741.80,470.77 723.00,472.00 704.20,470.77 685.73,467.09 667.89,461.04 651.00,452.71 635.34,442.24 621.18,429.82 608.76,415.66 598.29,400.00 589.96,383.11 583.91,365.27 580.23,346.80 579.00,328.00 580.23,309.20 583.91,290.73 589.96,272.89 598.29,256.00 608.76,240.34 621.18,226.18 635.34,213.76 651.00,203.29 667.89,194.96 685.73,188.91 704.20,185.23 723.00,184.00 741.80,185.23 760.27,188.91 778.11,194.96 795.00,203.29 810.66,213.76 824.82,226.18 837.24,240.34 847.71,256.00 856.04,272.89 862.09,290.73 865.77,309.20 867.00,328.00" class="geometry gray"/>
+<polyline points="739.80,328.00 706.20,328.00" class="geometry blue"/>
+<circle cx="739.80" cy="328.00" r="4" class="point blue"/>
+<circle cx="706.20" cy="328.00" r="4" class="point blue"/>
+<polyline points="739.80,328.00 753.48,298.51" class="geometry green"/>
+<polyline points="706.20,328.00 696.46,296.98" class="geometry green"/>
+<path d="M723.00 328.00 L666.00 405.00" class="leader"/>
+<text x="561" y="429" class="label">HIP midpoint</text>
+<path d="M739.80 328.00 L803.00 359.00" class="leader"/>
+<text x="801" y="379" class="label">Anatomical HIP</text>
+<text x="541" y="512" class="mono">Turning radius 1.50 · native HIP spacing 0.35</text>
+<text x="35" y="596" class="small">The unit trial is centered at the Cushioning contact and rises exactly ONE into HERE.</text>
+<text x="35" y="619" class="small">The native sacral point lies on its lower face. Knees lie 0.314624653 extent below; installed finite seating remains YELLOW.</text>
+<text x="35" y="642" class="small">Native Ground, ZERO, ONE, square axle and sacral purchase retain distinct sources and offices.</text>
+</svg>

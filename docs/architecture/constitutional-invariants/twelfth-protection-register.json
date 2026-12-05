@@ -1,0 +1,138 @@
+{
+  "predecessor": "25650d7375841c7dc54010e89cdffdff72828cb6",
+  "requirements": [
+    {
+      "ref": "VAMP-01",
+      "authority": "§§ ZERO–II and XXVI–XXVII",
+      "standing": "One quiet, dominant upper square and continuing NINTH",
+      "consumer": "Private Phoenix /machine and same square",
+      "positive": "Desktop, portrait and landscape open at rest, enter native Fashioning and return through the same square",
+      "refusal": "Earlier APL rejects the competing column, shrunken square and missing NINTH",
+      "disposition": "Furnished in private PRETEND",
+      "sources": [
+        "../inspectioning/one-working-machine/viewer-requirements.md"
+      ],
+      "gates": [
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-02",
+      "authority": "§§ III–IX",
+      "standing": "Distinct A and B, signed DOWN and UP through PRETEND THREE",
+      "consumer": "Native FT and TF offices and projected apertures",
+      "positive": "Two source-bearing planar readbacks share one material custody and preserve TWO Cross and FOUR Crossing",
+      "refusal": "Reject substituted axes, same-plane A/B and unqualified mounting",
+      "disposition": "Signed PRETEND comparison. Installed partition and optical mounts YELLOW",
+      "sources": [
+        "ninth-geometry-witness.json",
+        "../inspectioning/one-working-machine/vamp-geometry.mjs"
+      ],
+      "gates": [
+        "twelfth-signed-geometry-and-motor",
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-03",
+      "authority": "§§ III–V and XXVI",
+      "standing": "A-to-B inheritance and retained B while A continues",
+      "consumer": "Native Phoenix WEDGING, FT / TF Repo revision and qualified PRETEND RE-STEP",
+      "positive": "Exact authored TERM, TURN, source, Diagonal B and earlier B survive a second A",
+      "refusal": "Omitted WEDGING, B write, stale or unrelated TERM and reverse transfer refuse",
+      "disposition": "Furnished for the registered private Chair origin",
+      "sources": [
+        "twelfth-directional-material.md"
+      ],
+      "gates": [
+        "twelfth-directional-material-refusals",
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-04",
+      "authority": "§§ VI and XI–XIV",
+      "standing": "Cross and particular Wardrobe Shoppe Presentationing with directed Inscriptionings",
+      "consumer": "COB and elected registered Thing in the upper square",
+      "positive": "Exact material, readback, directed words and particular Presentationing remain on the signed path",
+      "refusal": "Substitute signed path or allow local Regarding to replace held material",
+      "disposition": "Bounded reversible specimen. Further wardrobe embodiments YELLOW",
+      "sources": [
+        "../constitutional-operationings/developmental-inscriptionings.md",
+        "../inspectioning/one-working-machine/vamp-stage.mjs"
+      ],
+      "gates": [
+        "twelfth-signed-geometry-and-motor",
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-05",
+      "authority": "§§ XV–XVIII and XXIII–XXVI",
+      "standing": "Quiet readiness, hand-driven TACKING and signed course",
+      "consumer": "Continuing COB passage and compatible Gallery elections",
+      "positive": "Play, pause, grip, rate, park, reverse and return share one trajectory",
+      "refusal": "Motion must preserve exact held material. Unmeasured pressure remains unmeasured",
+      "disposition": "Furnished in the registered bounded trial",
+      "sources": [
+        "../inspectioning/one-working-machine/vamp-motor.mjs",
+        "../../machine-instructionings/cob-alongside-source.txt"
+      ],
+      "gates": [
+        "twelfth-signed-geometry-and-motor",
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-06",
+      "authority": "§§ VII–X and XXVII",
+      "standing": "Two continuous Interpolationing Strings on either side of PRETEND THREE",
+      "consumer": "Separate anchored paths alongside the registered placed coil",
+      "positive": "Measured signed path and visible negative signed Return restore the ordinary aperture",
+      "refusal": "Executable omission and substitution of the second rendered String",
+      "disposition": "Signed PRETEND. Physical Stringing derivation YELLOW",
+      "sources": [
+        "../inspectioning/one-working-machine/vamp-sources.json",
+        "../inspectioning/one-working-machine/operating-witness.json"
+      ],
+      "gates": [
+        "twelfth-signed-geometry-and-motor",
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-07",
+      "authority": "§§ XIX–XXII and XXVI–XXVII",
+      "standing": "Little ROUNDING Footing, independent Bellows and ceiling approach",
+      "consumer": "Anchored contact in the trial and original signed Pan witness",
+      "positive": "Park at one exact coil station. Recover Bellows sections and measure the difference between approach and contact",
+      "refusal": "Refuse unrelated mounts, hidden Roof promotion, or pass at station 24 with −0.15 extent",
+      "disposition": "Bodied PRETEND. Installed load, roof Standing, and exact Table-to-Tube mount YELLOW or HELD",
+      "sources": [
+        "../inspectioning/one-working-machine/vamp-geometry.mjs",
+        "ninth-geometry-witness.json"
+      ],
+      "gates": [
+        "twelfth-signed-geometry-and-motor",
+        "twelfth-actual-human-using"
+      ]
+    },
+    {
+      "ref": "VAMP-08",
+      "authority": "§§ XXIV–XXVIII",
+      "standing": "Continuing Storybook, Engineering custody and held consequence",
+      "consumer": "Fixed private entrance, protected Atlas and independent Engineering draft",
+      "positive": "Actual native uses, retained Gallery witnesses and exact retrievable published return",
+      "refusal": "Reject wrong authority, missing protection or any unappointed operative side effect",
+      "disposition": "Engineering candidate. Governing admission, development integration, public deployment, actual acquisition and Gobbs HELD",
+      "sources": [
+        "round-twelve.md",
+        "round-twelve-verification.md"
+      ],
+      "gates": [
+        "twelfth-source-protection",
+        "twelfth-actual-human-using"
+      ]
+    }
+  ]
+}
