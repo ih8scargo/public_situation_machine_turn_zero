@@ -68,6 +68,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        diorama_course: session["diorama_course"] == true,
        cob_ready: false,
        diorama_reading: nil,
+       cabinet: nil,
        cards: card_state,
        card_objection: nil,
        civic_inspection: false,
@@ -176,16 +177,74 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       do: {:noreply, assign(socket, :cob_ready, true)}
 
   def handle_event("diorama-reading", %{"office" => office}, socket)
-      when office in ["cards", "track", "door", "surfaces", "purchase", "close"] do
+      when office in ["cards", "track", "door", "surfaces", "purchase", "cabinet", "close"] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
       reading =
         if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
 
-      {:noreply, assign(socket, :diorama_reading, reading)}
+      socket = assign(socket, :diorama_reading, reading)
+      {:noreply, if(reading == "cabinet", do: refresh_cabinet(socket), else: socket)}
     else
       {:noreply, socket}
     end
   end
+
+  def handle_event(
+        "diorama-cabinet",
+        %{"action" => "ground", "scope" => scope},
+        %{assigns: %{material_role: :ft, diorama_reading: "cabinet"}} = socket
+      ) do
+    owner = socket.assigns.arrival_owner
+
+    with true <- Grounding.Cabinet.enabled?(),
+         {:ok, %{"revision" => revision}} <- Grounding.read(owner),
+         {:ok, %{"folder" => folder}} <-
+           Grounding.command(owner, :ft, %{
+             "expected" => revision,
+             "action" => "ground",
+             "scope" => scope
+           }) do
+      cards = current_cards(owner)
+
+      {:noreply,
+       socket
+       |> assign(
+         civic_folder: folder,
+         cards: cards,
+         responsive: responsive_state(cards, socket.assigns.live_action)
+       )
+       |> refresh_cabinet()}
+    else
+      _ ->
+        {:noreply,
+         assign(socket, :card_objection, "The receiving Groundward Holding is unavailable.")}
+    end
+  end
+
+  def handle_event(
+        "diorama-cabinet",
+        %{"action" => action} = params,
+        %{assigns: %{diorama_reading: "cabinet", civic_folder: %{"id" => folder}}} = socket
+      ) do
+    case Grounding.cabinet(
+           socket.assigns.arrival_owner,
+           socket.assigns.material_role,
+           action,
+           params["reference"],
+           folder
+         ) do
+      {:ok, reading} ->
+        {:noreply, assign(socket, cabinet: reading, card_objection: nil)}
+
+      {:error, reason} when is_binary(reason) ->
+        {:noreply, assign(socket, :card_objection, reason)}
+
+      {:error, _} ->
+        {:noreply, assign(socket, :card_objection, "This Face lacks custody for that operation.")}
+    end
+  end
+
+  def handle_event("diorama-cabinet", _, socket), do: {:noreply, socket}
 
   def handle_event("civic-puff", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
     case ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role) do
@@ -732,6 +791,19 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   defp record_regarding(socket, _, _, _), do: socket
+
+  defp refresh_cabinet(socket) do
+    case Grounding.cabinet(socket.assigns.arrival_owner, socket.assigns.material_role) do
+      {:ok, reading} ->
+        assign(socket, cabinet: reading, card_objection: nil)
+
+      {:error, _} ->
+        assign(socket,
+          cabinet: nil,
+          card_objection: "Groundward file custody is unavailable here."
+        )
+    end
+  end
 
   defp current_arrival_folder(owner) do
     case Grounding.read(owner) do

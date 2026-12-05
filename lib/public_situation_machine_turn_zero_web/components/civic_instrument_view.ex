@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :diorama, :boolean, default: false
   attr :cob_ready, :boolean, default: false
   attr :reading, :string, default: nil
+  attr :cabinet, :map, default: nil
   attr :card_side, :string, default: "A"
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
@@ -222,6 +223,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             folder={@folder}
             filing={@filing}
             reading={@reading}
+            cabinet={@cabinet}
             objection={@card_objection}
           />
           <button

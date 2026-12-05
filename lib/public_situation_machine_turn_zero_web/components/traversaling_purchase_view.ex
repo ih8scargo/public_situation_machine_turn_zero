@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardMotor,
     CardRelationings,
     CardThreshold,
@@ -97,6 +98,74 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
       <output :if={@objection} role="status">{@objection}</output>
       <p :if={@side == "A" && !@state["rooming"]}>Stand FROM a named ROOMING to elect a Pocketing.</p>
 
+      <details id="diorama-anchored-motor" phx-mounted={JS.ignore_attributes("open")}>
+        <summary>Anchored TURN · OSCILLATIONING AIRINESS GAUGE</summary>
+        <.gauge gauge={@gauge} />
+        <div :if={@side == "A"} class="diorama-actions" aria-label="Appoint SEVEN">
+          <button
+            :for={{sample, index} <- Enum.with_index(CardThreshold.source()["material"])}
+            id={"diorama-seven-" <> to_string(index)}
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="interpolate"
+            phx-value-index={index}
+            aria-pressed={to_string(@particular_fraction == sample["fraction"])}
+          >{trunc(sample["fraction"] * 100)}%</button>
+        </div>
+        <div class="diorama-actions">
+          <button
+            :if={@side == "B" && @turn}
+            id="diorama-reciprocal-from"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="appoint_projection_from"
+            phx-value-preceding={@index}
+          >Appoint this Face FROM</button>
+          <button
+            :for={action <- if(@regarding_cross, do: ["magnify", "release"], else: ["take"])}
+            id={"diorama-regarding-cross-" <> action}
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="regarding_cross"
+            phx-value-action={action}
+          >{Map.fetch!(
+            %{
+              "take" => "Take Regarding Cross",
+              "magnify" => "TWO ↔ FOUR",
+              "release" => "Relinquish Cross"
+            },
+            action
+          )}</button>
+        </div>
+        <p :if={@regarding_cross} id="diorama-regarding-cross-standing" data-extent={@regarding_cross}>
+          Regarding Cross · {@regarding_cross}
+        </p>
+        <div :if={@side == "A" && @selection} class="diorama-actions">
+          <button
+            id="diorama-use-centre"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="particularize"
+            phx-value-u="0"
+            phx-value-v="0"
+          >Register centre address</button>
+          <button
+            id="diorama-ready-tongue"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="ready_threshold"
+          >Ready Tongue</button>
+          <button
+            id="diorama-threshold-yes"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="threshold_yes"
+          >YES · PRETEND Return</button>
+        </div>
+        <p :if={@threshold} id="diorama-tongue-return" data-seat-residual={@threshold["seatResidual"]}>
+          {@threshold["office"]} · Seat {coordinates(@threshold["seat"])}
+        </p>
+      </details>
       <details id="diorama-purchase-records">
         <summary>Geometry and custody</summary>
         <details
@@ -216,6 +285,66 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
     """
   end
 
+  attr :gauge, :map, required: true
+
+  def gauge(assigns) do
+    assigns =
+      assign(assigns, gauge_record: assigns.gauge["prospective"] || assigns.gauge["current"])
+
+    ~H"""
+    <div
+      id="diorama-airiness-gauge"
+      data-gimbalizing={@gauge["gimbalizing"]}
+      data-regarding={@gauge["regarding"]}
+    >
+      <table>
+        <thead>
+          <tr>
+            <th>Course</th><th>SIX</th><th>Developed</th><th>Available</th><th>Human</th><th>
+              Remaining
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr
+            :for={
+              {label, record} <- [
+                {"Preceding", @gauge["preceding"]},
+                {"Current", @gauge["current"]},
+                {"Prospective", @gauge["prospective"]}
+              ]
+            }
+            :if={record}
+            data-phase={label}
+            data-face={record["fromFace"]}
+          >
+            <th scope="row">{label}</th>
+            <td>{decimal(record["six"])}</td><td>{decimal(record["developed"])}</td>
+            <td>{decimal(record["seven"]["available"])}</td><td>
+              {decimal(record["seven"]["particular"])}
+            </td>
+            <td>{decimal(record["seven"]["remaining"])}</td>
+          </tr>
+        </tbody>
+      </table>
+      <dl :if={@gauge_record}>
+        <dt>THREE · projected</dt><dd>{decimal(@gauge_record["seven"]["three"]["projected"])}</dd>
+        <dt>FOUR · reciprocal Return</dt><dd>{decimal(@gauge_record["seven"]["four"]["return"])}</dd>
+        <dt>XT TO XT furnished</dt><dd>{decimal(@gauge_record["calibrationing"]["medium"])}</dd>
+        <dt>Inherited credit</dt><dd>{decimal(@gauge_record["calibrationing"]["credited"])}</dd>
+        <dt>Two additional sampled Calibrationings</dt>
+        <dd>{coordinates(@gauge_record["calibrationing"]["additional"])}</dd>
+        <dt>Third · success condition</dt><dd>
+          {to_string(@gauge_record["calibrationing"]["success"])}
+        </dd>
+      </dl>
+    </div>
+    """
+  end
+
+  defp decimal(nil), do: "Awaiting election"
+  defp decimal(value), do: :erlang.float_to_binary(value * 1.0, decimals: 6)
+
   attr :state, :map, required: true
   attr :side, :string, required: true
 
@@ -289,6 +418,12 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
       for index <- 0..3,
           do: {"wedging-profile", Enum.map(sections, &Enum.at(&1["corners"], index))}
 
+    paths =
+      case assigns.threshold do
+        %{"path" => path} -> paths ++ [{"tongue-return", path}]
+        _ -> paths
+      end
+
     read = CardMotor.view(assigns.state, assigns.side)
     marks = markers(assigns.medium, optical, turn)
     world_paths = paths ++ profiles
@@ -299,7 +434,8 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
         paths: world_paths,
         sections: sections,
         marks: marks,
-        fit: course_fit(extents, assigns.side, read),
+        fit: course_fit(extents, assigns.side, put_in(read.optics["regarding_cross"], nil)),
+        magnified: read.optics["regarding_cross"] == "FOUR",
         read: read
       )
 
@@ -328,8 +464,14 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
         >
           <path d="M 0 0 L 5 2.5 L 0 5 Z" fill="#ffe6ac" />
         </marker>
+        <clipPath id="diorama-regarding-cross-extent">
+          <rect x="20" y="190" width="560" height="150" />
+        </clipPath>
       </defs>
-      <g class="diorama-manifold-layout">
+      <g
+        class="diorama-manifold-layout"
+        clip-path={if @magnified, do: "url(#diorama-regarding-cross-extent)"}
+      >
         <g transform={@fit} id="diorama-manifold-drawing">
           <polyline
             :for={{office, path} <- @paths}
@@ -407,6 +549,33 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
     address = get_in(assigns.state, ["pocket_reference", "address"]) || [0, 0]
     course = TraversalingPurchase.course(assigns.state)
 
+    current = TraversalingPurchase.current(course)
+    previous = Enum.at((course && course["turns"]) || [], -2)
+    optics = CardMotor.view(assigns.state, assigns.side).optics
+
+    next_pocket =
+      cond do
+        selection && (!current || selection["key"] != current["aperture"]) -> selection
+        current -> Enum.find(pockets, &(&1["key"] != current["aperture"]))
+        true -> hd(pockets)
+      end
+
+    election = assigns.state["views"]["A"]
+    from = assigns.state["projection_from"]
+
+    election =
+      if current && from && from["turn"] == current["index"],
+        do: Map.put(election, "fromFace", "B"),
+        else: election
+
+    preview =
+      AnchoredProjectioning.preview(
+        current,
+        next_pocket,
+        if(next_pocket == selection, do: address, else: [0, 0]),
+        election
+      )
+
     assign(assigns,
       medium: TraversalingPurchase.medium(),
       optical: TraversalingPurchase.correspondence(selection, address, assigns.state),
@@ -414,7 +583,17 @@ defmodule PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView do
       seam: TraversalingPurchase.seam(),
       pockets: pockets,
       selection: selection,
-      turn: TraversalingPurchase.current(course),
+      turn: current,
+      threshold: assigns.state["threshold_return"],
+      particular_fraction: election["interpolation"],
+      regarding_cross: optics["regarding_cross"],
+      gauge:
+        AnchoredProjectioning.gauge(
+          previous && previous["anchored"],
+          current && current["anchored"],
+          preview,
+          election["interpolation"]
+        ),
       index: TraversalingPurchase.index(course),
       comparison_courses: TraversalingPurchase.comparison_courses()
     )

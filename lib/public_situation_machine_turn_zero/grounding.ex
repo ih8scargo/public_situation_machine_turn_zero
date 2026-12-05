@@ -10,7 +10,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
   alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint}
-  alias __MODULE__.{Operation, SeventeenthReference, SixteenthApproach, Standing}
+  alias __MODULE__.{Cabinet, Operation, SeventeenthReference, SixteenthApproach, Standing}
 
   def enabled?, do: NinthConjoint.enabled?()
 
@@ -22,6 +22,38 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       end
     end
   end
+
+  def cabinet(owner, role) when role in [:ft, :tf] do
+    with true <- Cabinet.enabled?(),
+         {:ok, id} <- owner_id(owner),
+         %Standing{standing: %{"scope" => scope, "lanes" => lanes}} <-
+           Repo.get(Standing, id, log: false),
+         %{"folder" => %{}} <- lanes[scope] do
+      {:ok, Cabinet.reading(id, scope, lanes)}
+    else
+      _ -> {:error, :cabinet_unavailable}
+    end
+  end
+
+  def cabinet(owner, :ft, action, selected, expected_folder) do
+    with true <- Cabinet.enabled?(), {:ok, id} <- owner_id(owner) do
+      Repo.transaction(fn ->
+        with %Standing{standing: %{"scope" => scope, "lanes" => lanes}} = row <- locked(id),
+             %{"folder" => %{"id" => ^expected_folder}} <- lanes[scope],
+             {:ok, next} <- Cabinet.change(id, scope, lanes, action, selected) do
+          save(row, id, %{row.standing | "lanes" => next}, row.revision, DateTime.utc_now())
+          Cabinet.reading(id, scope, next)
+        else
+          {:error, reason} -> Repo.rollback(reason)
+          _ -> Repo.rollback(:cabinet_unavailable)
+        end
+      end)
+    else
+      _ -> {:error, :cabinet_unavailable}
+    end
+  end
+
+  def cabinet(_, _, _, _, _), do: {:error, :unauthorized}
 
   def subscribe(owner) do
     with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, topic(id))

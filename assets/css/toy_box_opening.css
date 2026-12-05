@@ -366,3 +366,10 @@
   .diorama-manifold-key { transform: translateY(90px); }
   .diorama-reading[data-office="purchase"] { max-height: 40%; }
 }
+
+#diorama-airiness-gauge table { width: 100%; font-size: .85em; font-variant-numeric: tabular-nums; }
+#diorama-airiness-gauge th, #diorama-airiness-gauge td { padding: .18rem; overflow-wrap: anywhere; }
+#diorama-airiness-gauge tr[data-phase="Current"] { color: #d5ffad; }
+#diorama-purchase-geometry [data-purchase-office="tongue-return"] { stroke: #ffcc94; stroke-width: 3; }
+#diorama-groundward-cabinet dd, #diorama-groundward-cabinet pre { overflow-wrap: anywhere; white-space: pre-wrap; }
+.diorama-reading[data-office="purchase"] { max-height: 39%; }

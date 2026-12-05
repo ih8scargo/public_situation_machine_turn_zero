@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
   attr :folder, :map, required: true
   attr :side, :string, required: true
   attr :reading, :string, default: nil
+  attr :cabinet, :map, default: nil
   attr :objection, :any, default: nil
   attr :filing, :map, required: true
 
@@ -60,6 +61,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           phx-value-office="cards"
           aria-expanded={to_string(@reading == "cards")}
         >Cards</button>
+        <button
+          :if={PublicSituationMachineTurnZero.Grounding.Cabinet.enabled?()}
+          id="diorama-cabinet"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="cabinet"
+          aria-expanded={to_string(@reading == "cabinet")}
+        >Cabinet</button>
         <button
           id="diorama-purchase"
           type="button"
@@ -251,6 +260,86 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
         </details>
       </div>
 
+      <div :if={@reading == "cabinet"} id="diorama-groundward-cabinet">
+        <h2>NINTH Perch · Groundward cabinet</h2>
+        <p :if={@objection} role="status">{@objection}</p>
+        <div :if={@cabinet} id="diorama-cabinet-register" data-register={@cabinet.register}>
+          <p>{@cabinet.folder}</p>
+          <div :if={@side == "A"} class="diorama-actions">
+            <button
+              :if={@piece}
+              id="diorama-preserve-string"
+              type="button"
+              phx-click="diorama-cabinet"
+              phx-value-action="preserve"
+              phx-value-reference={@piece["id"]}
+            >Preserve exact String</button>
+            <button
+              id="diorama-consent"
+              type="button"
+              phx-click="diorama-cabinet"
+              phx-value-action="consent"
+              aria-pressed={to_string(@cabinet.consent)}
+            >Consent to private Regarding</button>
+            <button
+              id="diorama-reciprocal-holding"
+              type="button"
+              phx-click="diorama-cabinet"
+              phx-value-action="ground"
+              phx-value-scope={@cabinet.receiver}
+            >Regard {@cabinet.receiver} Holding</button>
+          </div>
+          <p :if={@cabinet.files == []}>This Holding has no registered material files.</p>
+          <details
+            :for={file <- @cabinet.files}
+            id={"diorama-cabinet-file-" <> file.entry["reference"]}
+            data-reference={file.entry["reference"]}
+            data-digest={file.entry["digest"]}
+            data-turn={file.entry["turn"]}
+            data-status={file.status}
+            data-received-at={file.entry["receivedAt"]}
+          >
+            <summary>{file.entry["material"]} · {file.status}</summary>
+            <dl>
+              <dt>POINTER TO THE POINTER</dt><dd>{file.entry["reference"]}</dd>
+              <dt>Actual folder</dt><dd>{file.entry["directory"]}</dd>
+              <dt>Actual file</dt><dd>{file.entry["file"]}</dd>
+              <dt>Originating Holding / TURN</dt><dd>
+                {file.entry["holding"]} / {file.entry["turn"]}
+              </dd>
+              <dt :if={file.material}>Via</dt><dd :if={file.material}>{file.material["via"]}</dd>
+              <dt :if={file.material}>Dirt Track</dt><dd :if={file.material}>
+                {file.material["dirt"]["from"]} → {file.material["dirt"]["toward"]}
+              </dd>
+            </dl>
+            <pre :if={file.material && file.material["text"] != "G"}>{file.material["text"]}</pre>
+            <svg
+              :if={file.material && file.material["text"] == "G"}
+              viewBox="0 0 64 48"
+              class="h-12 w-16"
+              role="img"
+              aria-label="Authored letter G"
+              data-material={file.entry["material"]}
+              data-orientation={Jason.encode!(file.entry["orientation"] || %{"face" => "A"})}
+            >
+              <text x="22" y="37" font-size="36" fill="currentColor">G</text>
+            </svg>
+            <p :if={file.entry["receivedAt"]}>{file.entry["seam"]}</p>
+            <button
+              :if={
+                @side == "A" && @cabinet.ready && !file.entry["receivedAt"] &&
+                  file.status == :verified && file.entry["turn"] > 0
+              }
+              id={"diorama-horn-" <> file.entry["reference"]}
+              type="button"
+              phx-click="diorama-cabinet"
+              phx-value-action="horn"
+              phx-value-reference={file.entry["reference"]}
+            >Sound the RESOUNDING HORN</button>
+          </details>
+        </div>
+      </div>
+
       <div :if={@reading == "surfaces"}>
         <h2>{if(@room, do: @room, else: "ROUNDABOUT Gallery")}</h2>
         <p>HERE · PRESENT Standing</p>
@@ -275,6 +364,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     ~H"""
     <section
       id="diorama-stage-apron"
+      data-diorama-controls
       aria-label="Stage Apron · Control Surface"
       data-posture={@posture}
     >

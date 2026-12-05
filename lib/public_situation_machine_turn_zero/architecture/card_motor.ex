@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @moduledoc "Signed inherited Card faces and the non-consequential personal Theatre register."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardRelationings,
     CardThreshold,
     TraversalingPurchase
@@ -150,6 +151,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             changed(Map.put(state, "needle_from", purchase), "One Needle FROM purchase", purchase)
           end
 
+        operation == "appoint_projection_from" and side == "B" ->
+          appoint_projection_from(state, data)
+
+        operation == "threshold_yes" and side == "A" ->
+          threshold_yes(state, data)
+
+        operation == "regarding_cross" ->
+          regarding_cross(state, side, data["action"])
+
         operation == "regard_posture" and data["posture"] in @postures ->
           changed(
             put_in(state, ["views", side, "posture"], data["posture"]),
@@ -197,6 +207,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
       error ->
         error
+    end
+  end
+
+  defp appoint_projection_from(state, %{"holding" => holding, "preceding" => preceding})
+       when is_binary(holding) and is_integer(preceding) do
+    course = TraversalingPurchase.course(state)
+    turn = TraversalingPurchase.current(course)
+
+    if turn && course["ship"] == holding && turn["index"] == preceding do
+      coordinate = turn["projectedFooting"] || turn["origin"]
+
+      reference = %{
+        "turn" => preceding,
+        "face" => "B",
+        "point" => CardRelationings.point(coordinate, "B")
+      }
+
+      changed(
+        Map.put(state, "projection_from", reference),
+        "Appointed Projectioning FROM",
+        reference
+      )
+    else
+      {:error, "Recover the exact preceding TURN in this Holding."}
+    end
+  end
+
+  defp appoint_projection_from(_, _), do: {:error, "FROM requires the signed Holding and TURN."}
+
+  defp threshold_yes(state, %{"holding" => holding}) when is_binary(holding) do
+    ready = get_in(state, ["views", "A", "ready_threshold"])
+    reference = state["pocket_reference"]
+    turn = TraversalingPurchase.current(TraversalingPurchase.course(state))
+
+    if ready && ready == reference && (!turn || turn["ship"] == holding) do
+      seam = CardThreshold.source()["seam"]["halfSections"] |> hd() |> Map.fetch!("path") |> hd()
+      seat = CardRelationings.source()["seat"]
+      comparison = AnchoredProjectioning.tongue(seam, seat)
+      reading = Map.put(comparison, "threshold", reference)
+
+      changed(
+        Map.put(state, "threshold_return", reading),
+        "Tongue at the Threshold · PRETEND YES",
+        reading
+      )
+    else
+      {:error, "Ready this exact Pocketing address before the PRETEND threshold YES."}
+    end
+  end
+
+  defp threshold_yes(_, _), do: {:error, "The signed Groundward Holding is required."}
+
+  defp regarding_cross(state, side, action) do
+    held = get_in(state, ["views", side, "regarding_cross"])
+
+    next =
+      case {action, held} do
+        {"take", nil} -> "TWO"
+        {"magnify", "TWO"} -> "FOUR"
+        {"magnify", "FOUR"} -> "TWO"
+        {"release", extent} when is_binary(extent) -> nil
+        _ -> :refused
+      end
+
+    if next == :refused do
+      {:error, "Take up the Regarding Cross before Magnifying or relinquishing it."}
+    else
+      changed(put_in(state, ["views", side, "regarding_cross"], next), "Regarding Cross", %{
+        "from" => held,
+        "toward" => next
+      })
     end
   end
 
@@ -611,7 +692,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     yaw = read.regarding.bearing * :math.pi() / 180
     sign = if side == "A", do: 1, else: -1
     eye = if read.optics["eye"] == "carried", do: 0.50, else: 0.30
-    gain = 59 / read.optics["distance"]
+    magnification = if read.optics["regarding_cross"] == "FOUR", do: 2, else: 1
+    gain = 59 * magnification / read.optics["distance"]
 
     Enum.map(path, fn [x, y, z] ->
       dx = x - a

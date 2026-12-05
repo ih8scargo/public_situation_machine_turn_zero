@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
   @moduledoc "Source-bound PRETEND aperture inheritance within a signed Groundward Holding."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
@@ -257,14 +258,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       true ->
         address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
 
-        turn =
-          turn(
-            course,
-            prior,
-            pocket,
-            address,
-            Map.take(optics, ["bearing_offset", "interpolation" | @fields])
-          )
+        election = Map.take(optics, ["bearing_offset", "interpolation" | @fields])
+        elected = state["projection_from"]
+
+        election =
+          if elected && elected["turn"] == preceding,
+            do: Map.put(election, "fromFace", elected["face"]),
+            else: election
+
+        turn = turn(course, prior, pocket, address, election)
 
         {:ok, update_in(course["turns"], &(&1 ++ [turn])), turn}
     end
@@ -298,6 +300,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       "reference" =>
         if(turn, do: turn["origin"], else: ProjectioningManifold.reliable()["here"]["center"]),
       "address" => turn && (turn["address"] || [0, 0]),
+      "extension" =>
+        if(turn && get_in(state, ["pocket", "key"]) == turn["aperture"],
+          do: AnchoredProjectioning.append(turn)
+        ),
       "needleFrom" => state["needle_from"],
       "tail" => ProjectioningManifold.prospective_tail(nil),
       "standing" => "Prospective PRETEND",
@@ -354,6 +360,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       "seat" => pivot["seat"],
       "sacral" => pivot["sacral"],
       "plane" => plane,
+      "anchored" => AnchoredProjectioning.registration(number, previous, plane, election),
       "precedingPlane" => prior_plane,
       "address" => address,
       "bearing" => plane["bearing"],
