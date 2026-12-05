@@ -13,6 +13,7 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 | **BOBBINGING** and independent evidence of buoyancy | The buoyant apparatus or behavior. A near spelling has insufficient authority to move this evidence into the bobbin family. | [M06](GIRAFFE-M01-M18-ADJUDICATIONS.md) |
 | **Gobbs** with Engineering constructioning or commissioning | The appointed Engineering office. No likeness between a transcription of Gobbs and COB creates a relation or a second apparatus. Gobbs constructioning remains **HELD**. | [Standing rules](PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [COB title succession](../docs/architecture/inspectioning/one-working-machine/architectural-accounting/historical-succession.md#cob-titles-and-supported-lineage) |
 | **Tupleship** or **tupleship** | Recover **tuple ship**, always two words in current usage. Preserve each originating Standing separately and keep exact historical spelling in custody. | [Nineteenth § ZERO](../docs/architecture/constitutional-invariants/round-nineteen.md#morphology) |
+| **COMING ONWARD**, referring to THREE with its reciprocal FOUR | Recover **COMMON ONWARD**. THREE furnishes RE-STEPPING, FOUR furnishes the reciprocal Bearing, and FIVE is the Regarding Stand. | [Twenty-Fourth Reliable Surfacings, §§ III–V and XXVII](../docs/architecture/constitutional-invariants/twenty-fourth-reliable-surfacings.md) |
 
 ## How to recognize a deformationing
 

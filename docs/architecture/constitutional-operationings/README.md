@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Reliable Surfacings FOR Human Furnishing](../constitutional-invariants/twenty-fourth-reliable-surfacings.md) records the appointed FOUR Squares, FIVE Regarding, Table Equalizability and the direct qualified PRETEND Motor.
+
 [Conjoint Standing of the Diorama and Little Flap](../constitutional-invariants/twenty-fourth-conjoint-diorama.md) records the ordinary signed String, Understage, Valve and recursive framing witness.
 
 [Twenty-Fourth supplemental commissioning · The Inaugural Ready Augmenting Affordmenting](twenty-fourth-supplemental-commissioning.md) includes the Human’s protected **EN-VOLUMING** correction in Section X. [Morphology reaffirmation](../constitutional-invariants/twenty-fourth-operationingable-theatre.md#protected-morphology-for-the-supplement).

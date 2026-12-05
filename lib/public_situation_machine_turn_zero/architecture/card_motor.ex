@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     CardRelationings,
     ClaspedPassage,
     ConjointDiorama,
+    FurnishingSurface,
     SeatEqualization,
     SheetAugmentation,
     CardThreshold,
@@ -139,6 +140,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     }
   end
 
+  def command(state, :ft, "surface_text", data), do: FurnishingSurface.draft(state, data)
+
   def command(state, role, operation, data) do
     native = side(role)
     side = if TheatreMotor.regarding?(operation), do: regarding_face(native, data), else: native
@@ -147,12 +150,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     result =
       cond do
         operation == "conjoint_voice" and side == "A" ->
-          with :ok <- ConjointDiorama.prepare_voice(state, data["holding"]),
-               {:ok, next, _, _} <-
-                 change(state, role, side, "fashion", Map.put(data, "door", "ROOMING/01")) do
-            {furnished, extent} = ConjointDiorama.furnish(next)
-            changed(furnished, "VOICING BOXING · one exact String", extent)
-          end
+          voice(state, role, data)
+
+        operation == "surface_open" and side == "A" ->
+          open_surface(state, data)
+
+        operation in ~w(surface_square surface_pair surface_extent surface_order surface_pivot surface_refashion surface_seven) and
+            side == "A" ->
+          FurnishingSurface.command(state, operation, data)
 
         operation == "conjoint_valve_open" and side == "A" ->
           ConjointDiorama.open_valve(state, data["holding"])
@@ -255,6 +260,71 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   defp regarding_face(_, %{"regard_face" => face}) when face in ["A", "B"], do: face
   defp regarding_face(side, _), do: side
+
+  defp voice(state, role, data) do
+    with :ok <- ConjointDiorama.prepare_voice(state, data["holding"]),
+         {:ok, next, _, _} <-
+           change(state, role, "A", "fashion", Map.put(data, "door", "ROOMING/01")) do
+      {furnished, extent} = ConjointDiorama.furnish(next)
+
+      changed(
+        FurnishingSurface.clear_text(furnished),
+        "VOICING BOXING · one exact String",
+        extent
+      )
+    end
+  end
+
+  defp open_surface(state, %{"holding" => holding, "token" => token}) do
+    with true <- FurnishingSurface.eligible?(state, holding),
+         %{} = proposal <- FurnishingSurface.proposal(state),
+         true <- FurnishingSurface.ready?(state),
+         ^token <- FurnishingSurface.token(state, proposal),
+         {:ok, staged, id} <- stage_surface(state, holding, proposal),
+         proposal = Map.put(proposal, "material", id),
+         {:ok, elected, _, _} <- TheatreMotor.qualify_surface(staged, proposal, holding) do
+      data = %{"holding" => holding, "id" => proposal["pocket"], "preceding" => proposal["from"]}
+      open_aperture(elected, data)
+    else
+      {:error, _} = error ->
+        error
+
+      _ ->
+        {:error,
+         "Recover the current FOUR prospect, its prepared Seat and its exact signed references."}
+    end
+  end
+
+  defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
+
+  defp stage_surface(state, holding, proposal) do
+    case ClaspedPassage.active(state) do
+      %{"material" => id} ->
+        {:ok, state, id}
+
+      nil ->
+        with {:ok, voiced, _, _} <-
+               voice(state, :ft, %{
+                 "holding" => holding,
+                 "text" => FurnishingSurface.read(state)["text"]
+               }) do
+          piece =
+            Map.put(
+              voiced["piece"],
+              "surface",
+              Map.take(proposal, ~w(from reference sourceMaterial))
+            )
+
+          [_ | earlier] = voiced["versions"]
+          furnished = %{voiced | "piece" => piece, "versions" => [piece | earlier]}
+
+          with {:ok, staged, _} <-
+                 ClaspedPassage.stage(furnished, %{"holding" => holding, "id" => piece["id"]}) do
+            {:ok, staged, piece["id"]}
+          end
+        end
+    end
+  end
 
   defp open_aperture(state, data) do
     seat = SeatEqualization.read(state)
@@ -699,6 +769,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     operation =
       cond do
         piece["sheet"] -> "sheet_offer"
+        piece["surface"] -> "surface_open"
         piece["conjoint"] -> "conjoint_voice"
         true -> "fashion"
       end

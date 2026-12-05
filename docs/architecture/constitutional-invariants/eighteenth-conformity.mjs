@@ -124,6 +124,17 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                   "The exact Sheet checkpoint retains its complete original inventory.");
                 assert.deepEqual(changed(conjoint.comparison),conjoint.sources,
                   "The conjoint Diorama changes match their exact source manifest.");
+                const surfacingPath=invariants+"/twenty-fourth-reliable-surfacings-changed-sources.json";
+                if(changed(conjoint.comparison).includes("A\t"+surfacingPath)){
+                  const surfacing=read(surfacingPath);
+                  assert.equal(surfacing.comparison,"6d083e69d33d1940525a218bf66f4b606f334e12");
+                  run("git",["merge-base","--is-ancestor",surfacing.comparison,"HEAD"]);
+                  const priorConjoint=JSON.parse(run("git",["show",surfacing.comparison+":"+conjointPath],{capture:true}));
+                  assert.deepEqual(changed(conjoint.comparison,surfacing.comparison),priorConjoint.sources,
+                    "The verified conjoint Diorama retains its exact inventory.");
+                  assert.deepEqual(changed(surfacing.comparison),surfacing.sources,
+                    "The Reliable Surfacings match their exact changed-source inventory.");
+                }
               }
             }else{
               assert.deepEqual(changed(clasped.comparison),clasped.sources,

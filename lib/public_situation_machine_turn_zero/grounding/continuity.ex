@@ -73,7 +73,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Continuity do
 
   defp custody_entry(_, _, _), do: nil
 
-  defp disposition(older, newer, "open_pocket") do
+  defp disposition(older, newer, operation) when operation in ["open_pocket", "surface_open"] do
     if TraversalingPurchase.course(older) != TraversalingPurchase.course(newer), do: "trajectory"
   end
 

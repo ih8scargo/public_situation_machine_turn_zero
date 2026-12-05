@@ -134,6 +134,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
               "point" => pin,
               "office" => "YT TOWARD YT · PRETEND appointment",
               "referenceLine" => reference_line(turn, pin),
+              "four" => four(turn),
               "apertureLocal" => address,
               "distanceFromApertureCenter" => norm(sub(pin, turn["origin"]))
             }
@@ -164,12 +165,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassage do
 
   defp next_pin(turn) do
     if point = get_in(turn, ["plane", "needle", "toward"]),
-      do: %{"point" => point, "referenceLine" => reference_line(turn, point)}
+      do: %{
+        "point" => point,
+        "referenceLine" => reference_line(turn, point),
+        "four" => four(turn)
+      }
+  end
+
+  defp four(turn) do
+    if surface = turn["surface"],
+      do: Map.take(surface, ~w(four five line bearing order material))
   end
 
   defp reference_line(turn, point) do
-    if get_in(turn, ["plane", "needle"]),
-      do: [point, add(point, frame(turn)["along"])]
+    get_in(turn, ["surface", "line"]) ||
+      if(get_in(turn, ["plane", "needle"]), do: [point, add(point, frame(turn)["along"])])
   end
 
   defp receiving_purchase(prior, turn) do

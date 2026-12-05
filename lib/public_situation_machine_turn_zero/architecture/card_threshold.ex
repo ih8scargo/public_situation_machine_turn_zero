@@ -350,15 +350,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   defp difference(a, b), do: Enum.zip_with(a, b, &Kernel.-/2)
   defp dot(a, b), do: Enum.zip_with(a, b, &Kernel.*/2) |> Enum.sum()
 
-  defp ordinate(value) when is_number(value) and value >= -1 and value <= 1,
+  def ordinate(value) when is_number(value) and value >= -1 and value <= 1,
     do: {:ok, Float.round(value * 1.0, 6)}
 
-  defp ordinate(value) when is_binary(value) and byte_size(value) <= 12 do
+  def ordinate(value) when is_binary(value) and byte_size(value) <= 12 do
     case Float.parse(value) do
       {number, ""} -> ordinate(number)
       _ -> :error
     end
   end
 
-  defp ordinate(_), do: :error
+  def ordinate(_), do: :error
 end

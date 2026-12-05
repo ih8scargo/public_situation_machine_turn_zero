@@ -269,6 +269,10 @@ jobs:
           stop_preview
           start_preview
           node test/browser/twenty_fourth_conjoint.mjs verify
+          node test/browser/twenty_fourth_surfacings.mjs continue
+          stop_preview
+          start_preview
+          node test/browser/twenty_fourth_surfacings.mjs verify
 
   verification:
     name: Constitutional origin and actual consumer

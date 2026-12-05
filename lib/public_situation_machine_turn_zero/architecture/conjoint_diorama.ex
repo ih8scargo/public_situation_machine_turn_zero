@@ -120,6 +120,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
             "fromTurn" => (next && record["confirmation"]["turn"]) || turn,
             "pin" => point,
             "referenceLine" => retained["referenceLine"] || [pin, add(pin, along)],
+            "four" => retained["four"],
             "purchase" => purchase
           }
         end
@@ -163,6 +164,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
       elected
       |> Map.put("conjoint", reference(cards))
       |> Map.put("waistband", get_in(cards, ["theatre_standing", "election", "waistband"]))
+      |> Map.put("surfacing", get_in(cards, ["theatre_standing", "election", "surfacing"]))
     else
       elected
     end
@@ -189,11 +191,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
         chosen = unit(sub(b, a))
         inclination = :math.atan2(dot(cross(baseline, chosen), guide), dot(baseline, chosen))
 
+        [across, up, normal] = prior["basis"]
+
+        basis =
+          case inherited["four"] do
+            %{"bearing" => reciprocal} ->
+              transverse = unit(sub(reciprocal, scale(normal, dot(reciprocal, normal))))
+              [transverse, cross(normal, transverse), normal]
+
+            _ ->
+              [across, up, normal]
+          end
+
+        wall_pitch = (get_in(elected, ["surfacing", "wall", "pitch"]) || 0) * :math.pi() / 180
+
         inherited_basis =
-          Enum.map(prior["basis"], fn direction ->
+          Enum.map(basis, fn direction ->
             direction
             |> RoomRibbon.rotate(axis, radians + bearing * :math.pi() / 180)
-            |> RoomRibbon.rotate(guide, inclination)
+            |> RoomRibbon.rotate(guide, inclination + wall_pitch)
           end)
 
         along = unit(sub(plane["center"], pin))
@@ -374,7 +390,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
 
     case model.reading do
       "eleventh" ->
+        curves =
+          Enum.map(model.recursion.curves, &%{office: "registered-footing-curvature", points: &1})
+
         signed ++
+          curves ++
           [
             %{office: "footing-accumulation", points: model.recursion.curve},
             %{
@@ -421,31 +441,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
           point = turn["projectedFooting"],
           do: %{turn: turn["index"], point: point}
 
-    {completed, floor, remaining} = framing(footings, zero, rise, [])
-    high = Enum.max_by(remaining, &Enum.at(&1.point, 1), fn -> %{point: floor, turn: nil} end)
+    {completed, floor} =
+      Enum.reduce(turns, {[], zero}, fn turn, {completed, floor} = acc ->
+        ceiling = add(floor, [0, rise, 0])
+
+        case turn["wholeFraming"] do
+          %{"standing" => "acquired", "floor" => ^floor, "ceiling" => ^ceiling} ->
+            {[%{turn: turn["index"], point: ceiling} | completed], ceiling}
+
+          _ ->
+            acc
+        end
+      end)
+
     ceiling = add(floor, [0, rise, 0])
+    high = Enum.max_by(footings, &Enum.at(&1.point, 1), fn -> %{point: floor, turn: nil} end)
+    project = &CardRelationings.point(&1, face)
+
+    curves =
+      for turn <- turns,
+          %{"curvature" => %{"path" => path}, "fromFace" => registered} <- [turn["anchored"]] do
+        Enum.map(path, &(CardRelationings.native_point(&1, registered) |> project.()))
+      end
 
     %{
-      zero: CardRelationings.point(zero, face),
-      camera: CardRelationings.point(camera, face),
-      floor: CardRelationings.point(floor, face),
-      ceiling: CardRelationings.point(ceiling, face),
-      maximum: %{high | point: CardRelationings.point(high.point, face)},
-      remaining: Enum.at(ceiling, 1) - Enum.at(high.point, 1),
-      completed: completed,
-      curve: Enum.map([zero | Enum.map(footings, & &1.point)], &CardRelationings.point(&1, face))
+      zero: project.(zero),
+      camera: project.(camera),
+      floor: project.(floor),
+      ceiling: project.(ceiling),
+      approaching_floor: project.(ceiling),
+      maximum: %{high | point: project.(high.point)},
+      completed: Enum.reverse(completed),
+      footings: Enum.map(footings, &%{&1 | point: project.(&1.point)}),
+      curves: curves,
+      curve: Enum.map([zero | Enum.map(footings, & &1.point)], project)
     }
-  end
-
-  defp framing(footings, floor, rise, completed) do
-    ceiling = add(floor, [0, rise, 0])
-
-    case Enum.split_while(footings, &(norm(sub(&1.point, ceiling)) > @tolerance)) do
-      {_, [attained | later]} ->
-        framing(later, attained.point, rise, [attained | completed])
-
-      {remaining, []} ->
-        {Enum.reverse(completed), floor, remaining}
-    end
   end
 end

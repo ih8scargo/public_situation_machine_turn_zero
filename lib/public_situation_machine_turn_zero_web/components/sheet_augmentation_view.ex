@@ -216,6 +216,11 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
     assigns =
       assign(assigns,
         squares: squares,
+        colors:
+          Enum.map(
+            PublicSituationMachineTurnZero.Architecture.FurnishingSurface.squares(),
+            &elem(&1, 2)
+          ),
         wedges:
           for(wedge <- wedges, edge <- Enum.take(wedge["edges"], 4), do: {wedge["office"], edge}),
         x: x,
@@ -242,7 +247,12 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
         <title>{office}</title>
       </polyline>
       <g transform={"translate(#{@x - 46} #{@y + 8})"}>
-        <g :for={square <- @squares} transform={"translate(#{square["index"] * 24} 0)"}>
+        <g
+          :for={square <- @squares}
+          data-surface-square={square["index"] + 1}
+          style={"--square-color: #{Enum.at(@colors, square["index"])}"}
+          transform={"translate(#{square["index"] * 24} 0)"}
+        >
           <rect
             id={"sheet-globe-panel-#{square["index"]}"}
             width="19"

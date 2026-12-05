@@ -138,7 +138,7 @@ try {
         await page.locator("#sheet-globe-panel-2.selected").waitFor();
         await turn(page, 11);
         assert.deepEqual(await page.locator("#sheet-waistband [data-posture]").evaluateAll(all =>
-          [...new Set(all.map(el => el.dataset.posture))]), ["CLASPING", "UN-CLASPING", "COMING ONWARD"]);
+          [...new Set(all.map(el => el.dataset.posture))]), ["CLASPING", "UN-CLASPING", "COMMON ONWARD"]);
 
         const first = await wall(page, 0.1, -0.07, "seated");
         const secondLook = await wall(page, 0.08, -0.04, "seated");

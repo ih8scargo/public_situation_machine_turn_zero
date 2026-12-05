@@ -400,6 +400,29 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event(
+        "surface-text",
+        %{"voice" => %{"text" => text, "turn" => turn}},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "surface_text", %{"text" => text, "turn" => turn})}
+
+  def handle_event(
+        "surface-extent",
+        %{"extent" => %{"value" => value, "axis" => axis, "pair" => pair}},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      )
+      when is_binary(value) do
+    case Float.parse(value) do
+      {number, ""} ->
+        {:noreply,
+         apply_card(socket, "surface_extent", %{"axis" => axis, "pair" => pair, "value" => number})}
+
+      _ ->
+        {:noreply, socket}
+    end
+  end
+
+  def handle_event(
         "conjoint-voice",
         %{"voice" => %{"text" => text}},
         %{assigns: %{diorama_reading: "theatre"}} = socket
@@ -870,7 +893,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "appoint_needle_from",
              "conjoint_voice",
              "conjoint_valve_open",
-             "conjoint_reference"
+             "conjoint_reference",
+             "surface_text",
+             "surface_open"
            ] do
           {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
         else

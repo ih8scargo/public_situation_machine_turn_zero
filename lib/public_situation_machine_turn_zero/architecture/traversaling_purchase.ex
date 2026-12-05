@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     CivicInstrument,
     ClaspedPassage,
     ConjointDiorama,
+    FurnishingSurface,
     ProjectioningManifold,
     TheatreMotor
   }
@@ -352,14 +353,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
           Enum.map(frame, &RoomRibbon.rotate(&1, axis, radians))
       end)
 
-    carried_seventh =
-      Enum.map(seventh["corners"], fn corner ->
-        corner
-        |> CardThreshold.chart(rest_origin, c["here"]["basis"])
-        |> CardThreshold.resolve(origin, deformation_basis)
-      end)
+    local_seventh =
+      Enum.map(seventh["corners"], &CardThreshold.chart(&1, rest_origin, c["here"]["basis"]))
 
-    %{
+    partition = get_in(election, ["surfacing", "partition"])
+
+    carried_seventh =
+      Enum.map(
+        local_seventh,
+        &FurnishingSurface.coupled_corner(
+          &1,
+          origin,
+          deformation_basis,
+          partition["interpolation"]
+        )
+      )
+
+    record = %{
       "index" => number,
       "preceding" => number - 1,
       "ship" => course["ship"],
@@ -394,6 +404,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       },
       "consequential" => false
     }
+
+    case election["surfacing"] do
+      nil ->
+        record
+
+      surface ->
+        order = if surface["depth"] < 0, do: ["FOUR", "THREE"], else: ["THREE", "FOUR"]
+
+        projected_remainder =
+          Enum.map(
+            local_seventh,
+            &FurnishingSurface.coupled_corner(
+              &1,
+              origin,
+              deformation_basis,
+              partition["projection"]
+            )
+          )
+
+        record
+        |> Map.put("surface", FurnishingSurface.register(surface, plane))
+        |> update_in(
+          ["deformation"],
+          &Map.merge(&1, %{
+            "signedNormal" => surface["depth"],
+            "partition" => partition,
+            "projectedRemainder" => projected_remainder,
+            "ordered" => order,
+            "reciprocalOrdered" => Enum.reverse(order),
+            "reciprocalCarried" =>
+              Enum.map(carried_seventh, fn point -> CardRelationings.point(point, "B") end)
+          })
+        )
+    end
   end
 
   defp incidence(origin, common, slate) do

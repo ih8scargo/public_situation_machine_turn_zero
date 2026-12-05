@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
   attr :model, :map, required: true
   attr :side, :string, required: true
   attr :primary, :boolean, required: true
+  attr :furnishing, :map, required: true
   attr :active, :map, default: nil
   attr :publication, :map, default: nil
   attr :next, :map, default: nil
@@ -15,7 +16,11 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
     record = if history, do: history.record
 
     assigns =
-      assign(assigns, piece: piece, record: record, voice: to_form(%{"text" => ""}, as: :voice))
+      assign(assigns,
+        piece: piece,
+        record: record,
+        voice: to_form(%{"text" => assigns.furnishing.state["text"]}, as: :voice)
+      )
 
     ~H"""
     <section
@@ -25,6 +30,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
       data-phase={@model.phase}
       data-occupied={to_string(@model.seat["taken"])}
       data-valve={@model.valve}
+      data-posture={@furnishing.posture}
       data-material={@piece && @piece["id"]}
       data-digest={@piece && @piece["conjoint"]["digest"]}
       data-aperture={@record && get_in(@record, ["aperture", "aperture"])}
@@ -80,21 +86,24 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
 
       <.form
         :if={
-          @primary && @model.seat["equalized"] && !@active &&
+          @primary && !@active &&
             @model.phase != "STANDING FOR STAGING"
         }
         id="conjoint-voice"
         for={@voice}
+        phx-change="surface-text"
         phx-submit="conjoint-voice"
       >
+        <input type="hidden" name="voice[turn]" value={@turn} />
         <.input
           field={@voice[:text]}
           type="textarea"
-          label="VOICING BOXING"
+          label="VOICING BOXING · STAGING"
           maxlength="4096"
+          phx-debounce="150"
           required
         />
-        <button type="submit">Furnish this String</button>
+        <button type="submit" disabled={!@model.seat["equalized"]}>Furnish this String</button>
       </.form>
 
       <div :if={@primary} class="diorama-actions">
@@ -134,6 +143,11 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
         <p>{@piece["text"]}</p>
         <p :if={@record && @record["aperture"]}>ROUNDABOUT · FROM DOWN UNDER · qualified PRETEND</p>
       </figure>
+
+      <PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView.table
+        model={@furnishing}
+        primary={@primary}
+      />
 
       <details id="conjoint-valve" phx-mounted={JS.ignore_attributes("open")}>
         <summary>Little flap · Valve · lawful ROUNDABOUT way</summary>
@@ -185,6 +199,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
                 "plane"
               ]["needle"]["square"] + 1}.
             </p>
+            <p :if={held["surface"]} data-surface={Jason.encode!(held["surface"])}>
+              FOUR {vector(held["surface"]["four"])} · Regarded FROM FIVE {vector(
+                held["surface"]["five"]
+              )} · {String.upcase(held["surface"]["order"])} · locked {String.upcase(
+                held["surface"]["pair"]
+              )}.
+            </p>
             <p>
               Inherited Purchase {number(held["plane"]["needle"]["purchase"]["signedDegrees"])}° · SIX {number(
                 held["anchored"]["six"]
@@ -199,6 +220,14 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
             phx-value-operation="conjoint_reference"
             phx-value-id={entry.piece["id"]}
           >RE-Reference this confirmed String</button>
+          <button
+            :if={@primary && !@active && entry.record && entry.record["confirmation"]}
+            type="button"
+            id={"surface-refashion-#{entry.piece["occasion"]}"}
+            phx-click="card-motor"
+            phx-value-operation="surface_refashion"
+            phx-value-id={entry.piece["id"]}
+          >Refashion this exact String</button>
         </article>
       </details>
 
@@ -228,12 +257,12 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
             @model.recursion.ceiling
           )}.
           Highest registered Footing {vector(@model.recursion.maximum.point)} at TURN {@model.recursion.maximum.turn}.
-          Remaining vertical rise {number(@model.recursion.remaining)} extents. {if @model.recursion.completed ==
-                                                                                      [],
-                                                                                    do:
-                                                                                      "The ELEVENTH attained floor and next opening remain unqualified.",
-                                                                                    else:
-                                                                                      "The attained ceiling furnishes the next floor FOR Regarding."}
+          Approaching floor {vector(@model.recursion.approaching_floor)} FOR the next framing. {if @model.recursion.completed ==
+                                                                                                     [],
+                                                                                                   do:
+                                                                                                     "Acquisition of the whole-framing ceiling remains open.",
+                                                                                                   else:
+                                                                                                     "The attained ceiling furnishes the next floor FOR Regarding."}
         </p>
       </details>
     </section>

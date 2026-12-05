@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     CardThreshold,
     ClaspedPassage,
     ClaspedSections,
+    FurnishingSurface,
     ConjointDiorama,
     ProjectioningManifold,
     RailContinuity,
@@ -79,6 +80,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
   def referent("housing"), do: List.last(@source["canopy"]["staging"]["wall"])
   def referent("bar"), do: @things["bar"]["point"]
   def referent("pittoning"), do: @things["sacral"]["point"]
+  def referent("crossing"), do: @things["main-projection"]["point"]
+  def referent("projectioning-cross"), do: @things["cross"]["point"]
+  def five_reference, do: hd(@things["five"]["paths"])
+  def bar_reference, do: hd(@things["bar"]["paths"])
+  def ninth_reference, do: hd(@things["ninth"]["paths"])
 
   def read(cards, face) do
     course = TraversalingPurchase.course(cards)
@@ -158,6 +164,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
       wobbling: if(to, do: "TOWARD", else: "FROM"),
       geometry: geometry,
       conjoint: conjoint,
+      furnishing: if(conjoint, do: FurnishingSurface.presentation(cards, face)),
       ground_plan: ground_plan(),
       labels:
         Enum.map(

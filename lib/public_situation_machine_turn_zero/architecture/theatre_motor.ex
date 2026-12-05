@@ -191,6 +191,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
 
   def qualify(_, _), do: :ok
 
+  def qualify_surface(cards, proposal, holding) do
+    [u, v] = proposal["address"]
+    condition = if ClaspedPassage.active(cards)["purchaseTaken"], do: "purchase", else: "seated"
+
+    with {:ok, elected, _, _} <-
+           command(cards, "A", "theatre_elect", %{
+             "holding" => holding,
+             "u" => u,
+             "v" => v,
+             "index" => proposal["step"]
+           }) do
+      issued = put_in(elected, ["theatre_standing", "election", "surfacing"], proposal)
+
+      command(issued, "A", "theatre_rule", %{
+        "holding" => holding,
+        "condition" => condition,
+        "effect" => "return"
+      })
+    end
+  end
+
   def bind_opening(cards, turn) do
     id = turn["aperture"]
 

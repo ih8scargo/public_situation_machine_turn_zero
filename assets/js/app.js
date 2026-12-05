@@ -49,12 +49,13 @@ import {CrossingRehearsal} from "./crossing_rehearsal"
 import {ElementaryOpening} from "./elementary_opening"
 
 const csrfToken = document.querySelector("meta[name='csrf-token']").getAttribute("content")
+import {FurnishingSurface} from "./workshop/furnishing-surface"
 import {SheetAugmentation} from "./workshop/sheet-augmentation"
 
 const liveSocket = new LiveSocket("/live", Socket, {
   longPollFallbackMs: 2500,
   params: {_csrf_token: csrfToken},
-  hooks: {...colocatedHooks, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
+  hooks: {...colocatedHooks, FurnishingSurface, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
 })
 
 // Show progress bar on live navigation and form submits

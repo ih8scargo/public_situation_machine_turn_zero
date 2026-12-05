@@ -189,6 +189,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
       <ConjointDioramaView.standing
         :if={@model.conjoint}
         model={@model.conjoint}
+        furnishing={@model.furnishing}
         side={@side}
         active={@active}
         primary={@primary}

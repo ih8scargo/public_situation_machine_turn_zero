@@ -30,7 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SheetAugmentation do
   def waistband(side) do
     sacral = CardRelationings.continuing()["pivot"]["sacral"]
     [first | following] = CardRelationings.source()["squares"]
-    offices = ["CLASPING", "UN-CLASPING", "COMING ONWARD"]
+    offices = ["CLASPING", "UN-CLASPING", "COMMON ONWARD"]
     local = fn square -> Enum.map(square["boundary"], &sub(&1, square["center"])) end
     place = fn path -> Enum.map(path, &CardRelationings.point(add(sacral, &1), side)) end
     first_local = local.(first)

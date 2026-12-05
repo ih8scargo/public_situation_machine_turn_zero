@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDioramaTest do
     CardThreshold,
     ClaspedPassage,
     ConjointDiorama,
+    FurnishingSurface,
     SheetAugmentation,
     TheatreStanding,
     TraversalingPurchase
@@ -102,7 +103,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDioramaTest do
   test "native Wedges furnish four ordered Squares and the attained ceiling can become the next floor" do
     a = SheetAugmentation.waistband("A")
     b = SheetAugmentation.waistband("B")
-    assert Enum.map(a.wedges, & &1["office"]) == ["CLASPING", "UN-CLASPING", "COMING ONWARD"]
+    assert Enum.map(a.wedges, & &1["office"]) == ["CLASPING", "UN-CLASPING", "COMMON ONWARD"]
     assert Enum.map(a.squares, & &1["index"]) == [0, 1, 2, 3]
 
     assert Enum.map(a.wedges, fn wedge -> Enum.map(wedge["edges"], &List.last/1) end) ==
@@ -115,15 +116,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDioramaTest do
 
     at_rest = ConjointDiorama.framing([], "A")
     [x, y, z] = at_rest.ceiling
-    trial = [%{"index" => 1, "projectedFooting" => [x, y - 0.001, z]}]
+    trial = [%{"index" => 1, "projectedFooting" => [x, y, z]}]
     assert ConjointDiorama.framing(trial, "A").completed == []
+    assert ConjointDiorama.framing(trial, "A").approaching_floor == at_rest.ceiling
 
     frame =
       ConjointDiorama.framing(
         trial ++
           [
-            %{"index" => 2, "projectedFooting" => at_rest.ceiling},
-            %{"index" => 3, "projectedFooting" => [x, y * 2, z]}
+            %{
+              "index" => 2,
+              "wholeFraming" => %{
+                "standing" => "acquired",
+                "floor" => at_rest.floor,
+                "ceiling" => at_rest.ceiling
+              }
+            },
+            %{
+              "index" => 3,
+              "wholeFraming" => %{
+                "standing" => "acquired",
+                "floor" => at_rest.ceiling,
+                "ceiling" => [x, y * 2, z]
+              }
+            }
           ],
         "A"
       )
@@ -132,6 +148,90 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDioramaTest do
     assert frame.floor == [x, y * 2, z]
     assert Enum.map(frame.completed, & &1.turn) == [2, 3]
     assert frame.camera == [6, 6, -2]
+  end
+
+  test "one signed Table offers both orderings and commits the exact prospective FOUR" do
+    from = inherited()
+    text = "I furnish this material from the reliable Table."
+    draft = run(from, "surface_text", %{"text" => text, "turn" => "11"})
+    assert TheatreStanding.read(draft, "A").furnishing.posture == "UN-CLASPING"
+    assert TraversalingPurchase.course(draft) == TraversalingPurchase.course(from)
+    assert draft["versions"] == from["versions"]
+
+    assert {:error, _} =
+             CardMotor.command(draft, :ft, "surface_extent", %{
+               "holding" => "test",
+               "axis" => "out",
+               "pair" => "out-up",
+               "value" => 1
+             })
+
+    poised =
+      draft
+      |> run("surface_pair", %{"pair" => "up-across"})
+      |> run("surface_extent", %{"axis" => "out", "pair" => "up-across", "value" => 1})
+      |> run("surface_pair", %{"pair" => "across-out"})
+      |> run("surface_extent", %{"axis" => "up", "pair" => "across-out", "value" => 1})
+      |> run("surface_square", %{"index" => 3})
+      |> run("take_seat")
+      |> run("puff_seat")
+
+    first = TheatreStanding.read(poised, "A").furnishing
+    reversed = run(poised, "surface_order", %{"order" => "out-up"})
+    second = TheatreStanding.read(reversed, "A").furnishing
+    assert first.proposal["extents"] == second.proposal["extents"]
+    assert first.proposal["tablePath"] != second.proposal["tablePath"]
+    assert List.last(first.proposal["tablePath"]) == List.last(second.proposal["tablePath"])
+    assert first.geometry.upper == second.geometry.upper
+    refute first.preview.surface["bearing"] == second.preview.surface["bearing"]
+
+    assert {:error, _} =
+             CardMotor.command(reversed, :ft, "surface_open", %{
+               "holding" => "test",
+               "token" => first.token
+             })
+
+    rotated = run(reversed, "surface_pivot", %{"index" => 1})
+    view = TheatreStanding.read(rotated, "A").furnishing
+    assert view.geometry.upper == second.geometry.upper
+    refute view.geometry.pivot_upper == second.geometry.pivot_upper
+    assert view.geometry.bar == second.geometry.bar
+    assert view.geometry.camera == [6, 6, -2]
+    assert Enum.at(view.geometry.seam_center, 1) < Enum.at(view.geometry.chest, 1)
+    assert view.preview.surface["four"] != view.preview.surface["five"]
+
+    opened = run(rotated, "surface_open", %{"token" => view.token})
+    held = ClaspedPassage.active(opened)
+    turn = TheatreStanding.current_turn(opened)
+    assert turn["index"] == 12
+    assert turn["plane"] == view.preview.plane
+    assert turn["surface"]["line"] == view.preview.surface["line"]
+    assert turn["surface"]["material"] == held["material"]
+    assert opened["piece"]["text"] == text
+    assert CardMotor.groundward_track(opened, %{"id" => "test"}).toward == held["material"]
+
+    assert turn["deformation"]["reciprocalOrdered"] ==
+             Enum.reverse(turn["deformation"]["ordered"])
+
+    assert turn["deformation"]["reciprocalCarried"] ==
+             Enum.map(turn["deformation"]["carried"], &CardRelationings.point(&1, "B"))
+
+    poised =
+      opened |> run("take_receiving_purchase", %{"id" => held["material"]}) |> run("puff_seat")
+
+    succeeding = TheatreStanding.read(poised, "A").furnishing
+    assert succeeding.proposal["reference"]["four"]["line"] == turn["surface"]["line"]
+    assert succeeding.preview.plane["needle"]["pin"] == turn["surface"]["four"]
+    confirmed = run(poised, "surface_open", %{"token" => succeeding.token})
+    assert TheatreStanding.current_turn(confirmed)["index"] == 13
+    assert ConjointDiorama.current(confirmed)["text"] == text
+    assert ClaspedPassage.active(confirmed) == nil
+
+    next = run(confirmed, "surface_refashion", %{"id" => held["material"]})
+    assert FurnishingSurface.read(next)["text"] == text
+    assert FurnishingSurface.read(next)["sourceMaterial"] == held["material"]
+    assert next["versions"] == confirmed["versions"]
+    assert TraversalingPurchase.course(next) == TraversalingPurchase.course(confirmed)
   end
 
   defp inherited do
