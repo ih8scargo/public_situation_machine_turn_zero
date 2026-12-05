@@ -65,6 +65,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        reciprocal_registration:
          if(session["responsive"] == true, do: ReciprocalRegistration.initial()),
        civic_folder: civic_folder,
+       diorama_course: session["diorama_course"] == true,
+       cob_ready: false,
+       diorama_reading: nil,
        cards: card_state,
        card_objection: nil,
        civic_inspection: false,
@@ -158,6 +161,32 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_event(
+        "civic-puff",
+        %{"action" => "sweep"},
+        %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
+      ),
+      do: {:noreply, socket}
+
+  def handle_event(
+        "civic-puff",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
+      ),
+      do: {:noreply, assign(socket, :cob_ready, true)}
+
+  def handle_event("diorama-reading", %{"office" => office}, socket)
+      when office in ["cards", "track", "door", "surfaces", "close"] do
+    if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
+      reading =
+        if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
+
+      {:noreply, assign(socket, :diorama_reading, reading)}
+    else
+      {:noreply, socket}
+    end
+  end
+
   def handle_event("civic-puff", _, %{assigns: %{civic: true, toy_box_opening: false}} = socket) do
     case ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role) do
       {:ok, folder} ->
@@ -218,8 +247,29 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, next}
   end
 
+  def handle_event(
+        "diorama-rooming",
+        %{"rooming" => %{"name" => name}},
+        %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}}} = socket
+      ) do
+    {:noreply, apply_card(socket, "originate_rooming", %{"name" => name, "door" => "ROOMING/01"})}
+  end
+
+  def handle_event(
+        "diorama-fashion",
+        %{"inscription" => %{"text" => text}},
+        %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}, cards: cards}} =
+          socket
+      ) do
+    if is_map(cards["rooming"]) and socket.assigns.material_role == :ft do
+      {:noreply, apply_card(socket, "fashion", %{"text" => text, "door" => "ROOMING/01"})}
+    else
+      {:noreply, socket}
+    end
+  end
+
   def handle_event("card-rooming", %{"rooming" => rooming}, %{assigns: %{cards: cards}} = socket)
-      when is_map(cards) do
+      when is_map(cards) and not socket.assigns.diorama_course do
     {:noreply, apply_card(socket, "originate_rooming", rooming)}
   end
 
@@ -237,7 +287,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         %{"inscription" => %{"text" => text}},
         %{assigns: %{cards: cards}} = socket
       )
-      when is_map(cards) do
+      when is_map(cards) and not socket.assigns.diorama_course do
     {:noreply, apply_card(socket, "fashion", %{"text" => text})}
   end
 
@@ -600,6 +650,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
             {:pointer, %{"cob" => cob, "tip" => tip, "extent" => extent}} ->
               %{cob: cob, tip: tip, extent: extent}
 
+            {:return_to, %{"yaw" => yaw, "distance" => distance}} ->
+              %{yaw: yaw, distance: distance}
+
             {:lock, %{"id" => id, "locality" => locality, "bearing" => bearing}} ->
               %{id: id, locality: locality, bearing: bearing}
 
@@ -645,9 +698,23 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   defp apply_responsive(socket, state, operation, values) do
     next = ResponsiveApproach.command(state, operation, values)
 
-    socket
-    |> assign(:responsive, next)
-    |> record_regarding("Responsive Gallery · " <> operation, state, next)
+    if socket.assigns.diorama_course do
+      if operation in ["arrive", "return"] and next != state do
+        result = record_regarding(socket, "Responsive Gallery · " <> operation, state, next)
+
+        if result.assigns.card_objection do
+          result
+        else
+          assign(result, responsive: next, diorama_reading: nil)
+        end
+      else
+        assign(socket, :responsive, next)
+      end
+    else
+      socket
+      |> assign(:responsive, next)
+      |> record_regarding("Responsive Gallery · " <> operation, state, next)
+    end
   end
 
   defp record_regarding(%{assigns: %{cards: cards}} = socket, thing, before, next)

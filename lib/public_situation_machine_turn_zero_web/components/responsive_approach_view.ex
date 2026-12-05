@@ -7,6 +7,10 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
   attr :state, :map, required: true
   attr :identity, :map, required: true
   attr :specimen, :map, required: true
+  attr :diorama, :boolean, default: false
+  attr :groundward, :boolean, default: false
+  attr :track, :boolean, default: false
+  attr :cob_receiving, :boolean, default: false
 
   def stage(assigns) do
     state = assigns.state
@@ -31,7 +35,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         sectors: sectors,
         referent: Approach.source(),
         floor: floor,
-        cross: Civic.source()["cross"]
+        cross: Civic.source()["cross"],
+        room: if(assigns.diorama, do: Approach.rooming_section(state))
       )
 
     ~H"""
@@ -44,6 +49,40 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
       data-selected={@state.selected}
       data-material-authority="held"
     >
+      <g
+        :if={@room}
+        id="diorama-room"
+        data-room={@state.locality}
+        data-threshold={Jason.encode!(@room.threshold)}
+        data-scope="PRETEND"
+      >
+        <polygon
+          class="diorama-room-floor"
+          points={Civic.points(Approach.project(@room.floor, @state))}
+        />
+        <polygon
+          :for={side <- @room.sides}
+          class="diorama-room-wall"
+          points={Civic.points(Approach.project(side, @state))}
+        />
+        <% [[lx, ly]] = Approach.project([@room.landinging], @state) %>
+        <ellipse id="diorama-landinging" cx={lx} cy={ly} rx="18" ry="6" class="diorama-landinging" />
+        <polyline
+          :if={@groundward}
+          class="diorama-floor-bearing"
+          points={Civic.points(Approach.project([@room.landinging, @room.threshold], @state))}
+        />
+        <polyline
+          :if={@track}
+          id="diorama-track-stitch"
+          class="diorama-track-stitch"
+          points={
+            Civic.points(
+              Approach.project([@room.table_point, @room.landinging, @room.threshold], @state)
+            )
+          }
+        />
+      </g>
       <polyline
         :for={{sector, index} <- Enum.with_index(@sectors)}
         class="civic-wedging"
@@ -56,7 +95,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         data-responsive-door={door.id}
         data-jamb={Jason.encode!(door.jamb)}
         data-angle={door.angle}
-        data-operation={Approach.next_operation(@state, door.id)}
+        data-bearing={Jason.encode!(door.bearing)}
+        data-operation={door_operation(@state, door.id, @diorama)}
         data-ground={Jason.encode!(Approach.door_ground(door, @state))}
         data-world={Jason.encode!(door.points)}
         role="button"
@@ -65,7 +105,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         aria-pressed={to_string(@state.selected == door.id)}
         phx-keydown="responsive-control"
         phx-key="Enter"
-        phx-value-operation={Approach.next_operation(@state, door.id)}
+        phx-value-operation={door_operation(@state, door.id, @diorama)}
         phx-value-id={door.id}
       >
         <polygon
@@ -82,7 +122,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         />
       </g>
       <g
-        :if={@state.pointer}
+        :if={@state.pointer && !@diorama}
         id="responsive-over-across"
         data-material={@specimen["id"]}
         data-term={@specimen["term"]}
@@ -103,7 +143,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         />
       </g>
       <g
-        :if={!@state.locality}
+        :if={!@state.locality && !@diorama}
         id="responsive-cylinder"
         data-responsive-door="lower-door"
         data-operation={Approach.next_operation(@state, "lower-door")}
@@ -120,6 +160,21 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         <text x={x + 13} y={y} class="responsive-door-number">Cylinder</text>
       </g>
       <g
+        :if={@room}
+        id="diorama-table"
+        data-office="Situationing Stage"
+        data-registration={@room.table_source["entry"]}
+        data-world={Jason.encode!(@room.table)}
+        data-placement={Jason.encode!(@room.table_point)}
+      >
+        <polygon
+          class="diorama-tabletop"
+          points={Civic.points(Approach.project(@room.table, @state))}
+        />
+        <% [[tx, ty]] = Approach.project([@room.table_point], @state) %>
+        <text x={tx} y={ty + 4} text-anchor="middle" class="diorama-table-title">Table</text>
+      </g>
+      <g
         id="responsive-cross"
         data-center={Jason.encode!(@cross["point"])}
         data-world={Jason.encode!(@cross["paths"])}
@@ -127,12 +182,22 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         <polyline
           :if={@state.pointer}
           id="responsive-ray"
-          points={Civic.points(Approach.ray(@state))}
+          data-origin={if @diorama, do: Jason.encode!(@cross["point"])}
+          points={
+            Civic.points(
+              if @diorama,
+                do: Approach.project([@cross["point"], @state.pointer.cob], @state),
+                else: Approach.ray(@state)
+            )
+          }
           class="responsive-reciprocal"
         />
         <% [native, screen] = [
           @cross["paths"] |> List.last() |> hd(),
-          Civic.cross_paths() |> List.last() |> hd()
+          if(@diorama,
+            do: @cross["paths"] |> List.last() |> Enum.take(1) |> Approach.project(@state) |> hd(),
+            else: Civic.cross_paths() |> List.last() |> hd()
+          )
         ] %>
         <circle
           id="responsive-handle"
@@ -147,20 +212,35 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
           aria-label="Sweep the Projectioning Cross Handle"
         />
         <polyline
-          :for={points <- Civic.cross_paths()}
+          :for={
+            points <-
+              if(@diorama,
+                do: Enum.map(@cross["paths"], &Approach.project(&1, @state)),
+                else: Civic.cross_paths()
+              )
+          }
           class="toy-box-cross"
           points={Civic.points(points)}
         />
       </g>
+      <path
+        :if={@cob_receiving}
+        class="diorama-cob-line"
+        d={"M #{hd(@cob)} #{List.last(@cob)} Q #{hd(@cob)} 440 120 485"}
+      />
       <g
         id="responsive-cob"
+        data-receiving={@cob_receiving && "true"}
         data-represents={@referent["table"]["id"]}
         data-table-locality={Jason.encode!(@referent["table"]["point"])}
         tabindex="0"
         role="button"
         aria-label="COB · Consoling and Stage Apron"
-        phx-keydown="responsive-control"
+        phx-keydown={
+          if !@cob_receiving, do: if(@diorama, do: "diorama-reading", else: "responsive-control")
+        }
         phx-key="Enter"
+        phx-value-office={if @diorama, do: "surfaces"}
         phx-value-operation="consoles"
       >
         <polyline :for={points <- @meridians} class="arrival-meridian" points={Civic.points(points)} />
@@ -178,7 +258,12 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
     """
   end
 
+  defp door_operation(%{locality: nil}, _id, true), do: "arrive"
+  defp door_operation(state, id, _), do: Approach.next_operation(state, id)
+
   attr :state, :map, required: true
+  attr :standing, :string, default: nil
+  attr :apron_reading, :string, default: nil
 
   def extents(assigns) do
     assigns = assign(assigns, screens: Approach.source()["screens"])
@@ -200,6 +285,16 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
       >
         <rect x="1" y="1" width="598" height="598" rx="9" class="toy-box-frame" />
         <text x="300" y="53" text-anchor="middle" class="responsive-extent-title">Stage Apron</text>
+        <text
+          :if={@apron_reading}
+          id="diorama-apron-standing"
+          x="300"
+          y="90"
+          text-anchor="middle"
+          class="responsive-door-number"
+        >
+          {@apron_reading}
+        </text>
         <g data-side-chart={Jason.encode!(@screens["basis"])} data-cabinet-side={@screens["side"]}>
           <polyline
             :for={points <- Approach.cabinet()}
@@ -234,6 +329,16 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         <rect x="1" y="1" width="598" height="598" rx="9" class="toy-box-frame" />
         <text x="300" y="53" text-anchor="middle" class="responsive-extent-title">
           Consoling · HERE
+        </text>
+        <text
+          :if={@standing}
+          id="diorama-here-standing"
+          x="300"
+          y="90"
+          text-anchor="middle"
+          class="responsive-door-number"
+        >
+          {@standing}
         </text>
         <polyline
           :for={points <- Approach.square([loop(@screens["perch"]), @screens["here"]], :consoling)}

@@ -138,7 +138,22 @@ jobs:
           fi
           export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
           node test/browser/eighteenth_civic.mjs
-      - name: Exercise the standing entrance, candidate readback and recursive Responsive Approaching
+      - name: Reproduce the retained Eighteenth, Nineteenth and Twentieth witness profiles
+        run: |
+          export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+          export PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4340/machine
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          mix run --no-start --no-halt scripts/eighteenth-responsive-private.exs > "$RUNNER_TEMP/inherited-cards.log" 2>&1 &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          if ! curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused "$PSM_BROWSER_MACHINE_URL/status"; then
+            cat "$RUNNER_TEMP/inherited-cards.log"
+            exit 1
+          fi
+          node test/browser/eighteenth_responsive.mjs
+          node test/browser/nineteenth_registration.mjs
+          node test/browser/twentieth_cards.mjs
+      - name: Exercise the standing entrance and the complete Twenty-First Human course
         run: |
           export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
           export PSM_MACHINE_DB="$PSM_DEV_DATABASE" PSM_APPLIANCE_BUILD="$EIGHTEENTH_EXPECT_BUILD"
@@ -158,9 +173,7 @@ jobs:
           grep -Fx "Checkpoint: $EIGHTEENTH_EXPECT_BUILD" <<< "$standing"
           grep -Fx "Standing: candidate" <<< "$standing"
           grep -Fx "Predecessor: $PSM_PREVIOUS_BUILD" <<< "$standing"
-          node test/browser/eighteenth_responsive.mjs
-          node test/browser/nineteenth_registration.mjs
-          node test/browser/twentieth_cards.mjs
+          node test/browser/twenty_first_diorama.mjs
 
   verification:
     name: Constitutional origin and actual consumer

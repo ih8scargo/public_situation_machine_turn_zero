@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardThresholdView do
 
   attr :read, :map, required: true
   attr :folder, :map, default: nil
+  attr :diorama, :boolean, default: false
 
   def compose(assigns) do
     active = assigns.read.threshold_c
@@ -58,9 +59,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CardThresholdView do
 
       <section :if={@ordinal in [2, 3, 5, 9]} id="card-pocketing" aria-labelledby="card-cob-questions">
         <h3 id="card-cob-questions">THIS ONE STEWARDLY CO-CAPTAIN COB</h3>
-        <p :if={!@active.rooming} id="card-rooming-inquiry">{@source["questions"]["rooming"]}</p>
+        <p :if={!@active.rooming && !@diorama} id="card-rooming-inquiry">
+          {@source["questions"]["rooming"]}
+        </p>
         <.form
-          :if={!@active.rooming && @side == "A" && @folder}
+          :if={!@active.rooming && @side == "A" && @folder && !@diorama}
           for={@rooming}
           id="card-rooming-form"
           phx-submit="card-rooming"
@@ -78,7 +81,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CardThresholdView do
           Tap the Glass to recover or initiate your Groundward Holding.
         </p>
         <p :if={@active.rooming} id="card-rooming-standing">
-          ROOMING · {@active.rooming["name"]}. {@source["questions"]["pocketing"]}
+          ROOMING · {@active.rooming["name"]}.
+          <span :if={!@diorama}>{@source["questions"]["pocketing"]}</span>
         </p>
         <div :if={@side == "A"} class="card-actions" aria-label="Prospective Pocketings">
           <button

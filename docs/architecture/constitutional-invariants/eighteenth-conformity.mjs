@@ -61,8 +61,20 @@ assert.equal(twentiethC.comparison,"d9e483157e0600b0c3f9a4cce482adc8049966e9");
 run("git",["merge-base","--is-ancestor",twentiethC.comparison,"HEAD"]);
 assert.deepEqual(changed(continuing.comparison,twentiethC.comparison),continuing.sources,
   "The exact continuing Twentieth B comparison stays in custody.");
-assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
-  "Twentieth C changes match their own manifest.");
+const twentyFirstPath=invariants+"/twenty-first-changed-sources.json";
+const twentyFirstParent="579fe908f99a1ed99085c3e96a5e3f653e43d466";
+if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
+  const twentyFirst=read(twentyFirstPath);
+  assert.equal(twentyFirst.comparison,twentyFirstParent);
+  run("git",["merge-base","--is-ancestor",twentyFirstParent,"HEAD"]);
+  assert.deepEqual(changed(twentiethC.comparison,twentyFirstParent),twentiethC.sources,
+    "The Twentieth C manifest remains pinned to the operative predecessor.");
+  assert.deepEqual(changed(twentyFirstParent),twentyFirst.sources,
+    "The Twenty-First candidate changes match their own manifest.");
+}else{
+  assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
+    "Twentieth C changes match their own manifest.");
+}
 const threshold=read("priv/grounding/twentieth/twentieth-c-relationings.json");
 assert.equal(threshold.revision,twentiethC.comparison);
 run("git",["diff","--exit-code",threshold.revision,"--",...Object.values(threshold.inputs)]);

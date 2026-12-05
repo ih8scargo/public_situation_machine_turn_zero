@@ -1,0 +1,234 @@
+defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
+  use PublicSituationMachineTurnZeroWeb, :html
+
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardThreshold, ResponsiveApproach}
+  alias PublicSituationMachineTurnZeroWeb.CardMotorView
+
+  attr :state, :map, required: true
+  attr :responsive, :map, required: true
+  attr :folder, :map, required: true
+  attr :side, :string, required: true
+  attr :reading, :string, default: nil
+  attr :objection, :any, default: nil
+  attr :filing, :map, required: true
+
+  def controls(assigns) do
+    assigns =
+      assign(assigns,
+        read: CardMotor.view(assigns.state, assigns.side),
+        room: assigns.responsive.locality,
+        rooming: assigns.state["rooming"],
+        piece: CardMotor.rooming_piece(assigns.state),
+        track: CardMotor.groundward_track(assigns.state, assigns.folder),
+        selected_door:
+          Enum.find(ResponsiveApproach.doors(assigns.responsive), fn door ->
+            door["id"] == assigns.responsive.locality
+          end),
+        questions: CardThreshold.questions(),
+        naming_form: to_form(%{"name" => ""}, as: :rooming),
+        material_form: to_form(%{"text" => ""}, as: :inscription)
+      )
+
+    ~H"""
+    <div class="diorama-heading" data-diorama-controls>
+      <div>
+        <span class="diorama-kicker">{if(@room,
+          do: "STANDING FROM WITHIN · PRETEND",
+          else: "GO ALONG WITH THE COB"
+        )}</span>
+        <strong id="diorama-standing" data-location={@room || "gallery"}>
+          {if(@room, do: @room, else: "ROUNDABOUT Gallery")}
+        </strong>
+        <span :if={@room == "ROOMING/01" && @rooming} id="diorama-room-name">{@rooming["name"]}</span>
+      </div>
+      <div class="diorama-actions">
+        <button
+          :if={@room}
+          id="diorama-return"
+          type="button"
+          phx-click="responsive-control"
+          phx-value-operation="return"
+          aria-label="Return to ROUNDABOUT Gallery"
+        >
+          <.icon name="hero-arrow-uturn-left" class="size-4" /> Return
+        </button>
+        <button
+          id="diorama-cards"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="cards"
+          aria-expanded={to_string(@reading == "cards")}
+        >Cards</button>
+      </div>
+    </div>
+
+    <section :if={is_nil(@reading)} class="diorama-course-controls" data-diorama-controls>
+      <div :if={!@room} class="diorama-gallery-controls">
+        <div class="diorama-actions" aria-label="ROUNDABOUT Regarding">
+          <button
+            id="diorama-round-left"
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="left"
+            aria-label="Roundabout left"
+          ><.icon name="hero-arrow-left" class="size-4" /></button>
+          <button
+            id="diorama-round-right"
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="right"
+            aria-label="Roundabout right"
+          ><.icon name="hero-arrow-right" class="size-4" /></button>
+          <button
+            id="diorama-near"
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="near"
+          >Draw near</button>
+        </div>
+        <span>Move the Cross Handle or elect a Door.</span>
+      </div>
+
+      <div :if={@room == "ROOMING/01"} id="diorama-furnishing" class="diorama-furnishing">
+        <div
+          :if={@piece}
+          id="diorama-table-material"
+          data-source={@piece["source"]}
+          data-material={@piece["id"]}
+        >
+          <span>UP UPON the Table</span>
+          <p>{@piece["text"]}</p>
+        </div>
+        <div
+          :if={@side == "A"}
+          id="diorama-cob-exchange"
+          class="diorama-cob-exchange"
+          data-affordment="responsive-cob"
+        >
+          <.icon name="hero-chat-bubble-oval-left" class="size-4" />
+          <div>
+            <.form :if={!@rooming} for={@naming_form} id="diorama-naming" phx-submit="diorama-rooming">
+              <label for="rooming_name">{@questions["rooming"]}</label>
+              <div class="diorama-form-row">
+                <.input
+                  field={@naming_form[:name]}
+                  type="text"
+                  maxlength="480"
+                  required
+                  autocomplete="off"
+                />
+                <button type="submit">Name ROOMING</button>
+              </div>
+            </.form>
+            <.form
+              :if={@rooming}
+              for={@material_form}
+              id="diorama-fashioning"
+              phx-submit="diorama-fashion"
+            >
+              <label for="inscription_text">{@questions["pocketing"]}</label>
+              <div class="diorama-form-row">
+                <.input
+                  field={@material_form[:text]}
+                  type="textarea"
+                  rows="2"
+                  maxlength="4096"
+                  required
+                />
+                <button type="submit">Fashion</button>
+              </div>
+            </.form>
+          </div>
+        </div>
+      </div>
+
+      <div :if={@room} class="diorama-actions diorama-room-actions">
+        <button
+          id="diorama-groundward"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="track"
+        >
+          <.icon name="hero-arrow-down" class="size-4" /> Groundward
+        </button>
+        <button
+          id="diorama-door-comparison"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="door"
+        >
+          Regard Door and Landinging
+        </button>
+      </div>
+      <p :if={@objection} class="diorama-objection" role="status">{@objection}</p>
+    </section>
+
+    <section :if={@reading} id="diorama-reading" class="diorama-reading" data-diorama-controls>
+      <header>
+        <span class="diorama-kicker">OUT-Reading-Menting</span>
+        <button
+          id="diorama-reading-close"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="close"
+          aria-label="Return to this Regarding"
+        >
+          <.icon name="hero-x-mark" class="size-4" />
+        </button>
+      </header>
+
+      <div :if={@reading == "cards"} id="diorama-card-reading" data-face={@read.card["id"]}>
+        <h2>{@read.card["title"]}</h2>
+        <p>{@read.card["office"]} · {@read.card["address"]}</p>
+        <CardMotorView.panel
+          state={@state}
+          side={@side}
+          folder={@folder}
+          filing={@filing}
+          objection={@objection}
+          diorama={true}
+        />
+      </div>
+
+      <div
+        :if={@reading == "door" && @selected_door}
+        id="diorama-door-reading"
+        data-source={@selected_door["source"]}
+      >
+        <h2>Door {String.slice(@selected_door["id"], -2, 2)} and its Landinging</h2>
+        <p>FROM OUT OF THE GROUND FROM HERE</p>
+        <p>
+          Same native jamb, signed bearing and threshold. The lit Landinging retains its earlier source address.
+        </p>
+        <p>PRETEND arrival · Occupied passage HELD</p>
+      </div>
+
+      <div :if={@reading == "track"} id="diorama-ground-reading">
+        <h2>DOWN UNDER · Groundward</h2>
+        <p :if={!@track}>No authored String at this ROOMING yet.</p>
+        <details :if={@track} id="diorama-dirt-track" data-occasion={@track.occasion}>
+          <summary>Regard the fashioned String’s Dirt Track</summary>
+          <dl>
+            <dt>FROM File · GROUNDING EN-STANDING-MENTING</dt><dd>{@track.from}</dd>
+            <dt>TOWARD File · authored PRETEND String</dt><dd>{@track.toward}</dd>
+            <dt>Originating HERE HERE</dt><dd>{Enum.join(@track.place, ", ")}</dd>
+            <dt>Source and registered occasion</dt><dd>
+              {@track.source["entry"] || @track.source["path"]} · {@track.occasion}
+            </dd>
+            <dt>interim Head</dt><dd>{@track.head}</dd>
+            <dt>interim interim Tail</dt><dd>{@track.tail} · prospective Reservationing</dd>
+          </dl>
+        </details>
+      </div>
+
+      <div :if={@reading == "surfaces"}>
+        <h2>{if(@room, do: @room, else: "ROUNDABOUT Gallery")}</h2>
+        <p>HERE · PRESENT Standing</p>
+        <p>
+          Stage Apron · Groundward filing {if(@track, do: "holds a PRETEND String", else: "ready")}
+        </p>
+      </div>
+    </section>
+    """
+  end
+end

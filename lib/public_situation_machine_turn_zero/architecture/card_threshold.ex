@@ -92,7 +92,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     }
   end
 
-  def change(state, "A", "originate_rooming", %{"name" => name}) when is_binary(name) do
+  def change(state, "A", "originate_rooming", %{"name" => name} = data) when is_binary(name) do
     name = String.trim(name)
 
     cond do
@@ -108,6 +108,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
           "here" => @source["here"]["center"],
           "source" => hd(@source["pockets"])["room"]
         }
+
+        room =
+          if data["door"] == "ROOMING/01", do: Map.put(room, "door", data["door"]), else: room
 
         {:ok, Map.put(state, "rooming", room),
          "Originating ROOMING · THIS ONE STEWARDLY CO-CAPTAIN COB", room}

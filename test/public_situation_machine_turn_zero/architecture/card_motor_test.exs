@@ -54,4 +54,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotorTest do
     assert Motor.command(historical, :ft, "re-step", %{}) |> elem(0) == :error
     assert Motor.command(historical, :ft, "receipt", %{}) |> elem(0) == :error
   end
+
+  test "a Groundward track has an authored ROOMING, exact originating reference and actual PRETEND occasion" do
+    initial = Motor.initial()
+    folder = %{"id" => "test-floor"}
+    refute Motor.groundward_track(initial, folder)
+
+    {:ok, named} =
+      Motor.command(initial, :ft, "originate_rooming", %{
+        "door" => "ROOMING/01",
+        "name" => "My HERE"
+      })
+
+    {:ok, authored} =
+      Motor.command(named, :ft, "fashion", %{"door" => "ROOMING/01", "text" => " First α "})
+
+    {:ok, older_profile} = Motor.command(authored, :ft, "fashion", %{"text" => "Loose String"})
+    refute Motor.groundward_track(named, folder)
+    assert Motor.rooming_piece(older_profile)["text"] == " First α "
+    track = Motor.groundward_track(older_profile, folder)
+    assert track.from == folder["id"]
+    assert track.toward == authored["piece"]["id"]
+    assert track.place == named["rooming"]["here"]
+    assert track.occasion == authored["piece"]["occasion"]
+    refute authored["reservation"]["terminalPin"]
+  end
 end

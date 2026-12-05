@@ -22,6 +22,7 @@ Application.put_env(app, :private_machine,
   presentation: "eighteenth",
   civic_instrument: true,
   cards: true,
+  diorama_course: System.get_env("PSM_DIORAMA_FIXTURE") == "true",
   responsive: true
 )
 

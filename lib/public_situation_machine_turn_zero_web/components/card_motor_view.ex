@@ -12,13 +12,15 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
 
   @ordinals ~w(ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINTH)
 
+  attr :caption, :string, default: "THE PUBLIC-SITUATION-MACHINE-"
+
   def inscription(assigns) do
     assigns = assign(assigns, :letters, CivicInstrument.caged_inscription())
 
     ~H"""
-    <g id="card-letter-curvature" aria-label="THE PUBLIC-SITUATION-MACHINE-">
+    <g id="card-letter-curvature" aria-label={@caption}>
       <text x="300" y="26" text-anchor="middle" class="card-inscription-caption">
-        THE PUBLIC-SITUATION-MACHINE-
+        {@caption}
       </text>
       <g transform="translate(0 41)">
         <g :for={cage <- @letters} id={cage.id} data-letter-cage={cage.index} data-word={cage.word}>
@@ -146,6 +148,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
   attr :side, :string, required: true
   attr :folder, :map, default: nil
   attr :objection, :any, default: nil
+  attr :diorama, :boolean, default: false
   attr :filing, :map, required: true
 
   def panel(assigns) do
@@ -331,7 +334,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             retained {@latest["reading"]["held"]} {@latest["reading"]["heldValue"]}°.
           </p>
         </div>
-        <CardThresholdView.compose read={@read} folder={@folder} />
+        <CardThresholdView.compose read={@read} folder={@folder} diorama={@diorama} />
         <p :if={@read.card["ordinal"] in [6, 7, 9]} id="card-one-tenth">
           THIS ONE LITTLE ROUNDING FOOTING FROM HERE. · .90 TO ONE · signed one-tenth reference.
           Native /{@continuing["foot"]["station"]} · {@continuing["foot"]["phase"]}° ·
@@ -475,7 +478,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
               else: "Reserved interim Head of String"}
           </p>
           <p>interim interim Tail of String · YT far Wall · fitted PINNING YELLOW</p>
-          <.form :if={@side == "A"} for={@form} id="card-inscription" phx-submit="card-fashion">
+          <.form
+            :if={@side == "A" && !@diorama}
+            for={@form}
+            id="card-inscription"
+            phx-submit="card-fashion"
+          >
             <.input
               field={@form[:text]}
               type="textarea"

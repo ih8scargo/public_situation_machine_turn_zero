@@ -17,7 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       pointer: nil,
       lock: nil,
       apron: false,
-      consoles: false
+      consoles: false,
+      return_to: nil
     }
   end
 
@@ -64,6 +65,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
     end
   end
 
+  def command(%{locality: nil} = state, "arrive", %{"id" => id}) when is_binary(id) do
+    if Enum.any?(@source["doors"], &(&1["id"] == id)) do
+      state
+      |> command("elect", %{"id" => id})
+      |> command("lock", %{"id" => id})
+      |> command("advance", %{"id" => id})
+      |> Map.put(:return_to, Map.take(state, [:yaw, :distance]))
+    else
+      state
+    end
+  end
+
   def command(state, "lock", %{"id" => id}) when is_binary(id) do
     subject = Enum.find(@source["doors"] ++ [@source["cylinder"]], &(&1["id"] == id))
 
@@ -88,6 +101,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def command(state, "apron", _), do: %{state | apron: !state.apron, consoles: true}
   def command(state, "consoles", _), do: %{state | consoles: !state.consoles}
+  def command(%{return_to: %{} = preceding}, "return", _), do: Map.merge(initial(), preceding)
   def command(_state, "return", _), do: initial()
   def command(state, _, _), do: state
 
@@ -143,6 +157,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   def origin(%{locality: nil}), do: @source["origin"]
   def origin(%{locality: "lower-door"}), do: @source["cylinder"]["threshold"]
   def origin(state), do: doors(state) |> hd() |> Map.fetch!("threshold")
+
+  def rooming_section(%{locality: id} = state) when is_binary(id) and id != "lower-door" do
+    [door] = doors(state)
+    [a, b, inside, _] = perimeter(state)
+    [door_a, door_b | _] = door["points"]
+
+    [entry_a, entry_b] =
+      if distance(a, door_a) + distance(b, door_b) <=
+           distance(a, door_b) + distance(b, door_a),
+         do: [door_a, door_b],
+         else: [door_b, door_a]
+
+    floor = [inside, a, entry_a, entry_b, b, inside]
+    lift = &add(&1, [0, door["height"], 0])
+
+    sides =
+      [[entry_a, a, inside], [inside, b, entry_b]]
+      |> Enum.map(fn side -> side ++ Enum.map(Enum.reverse(side), lift) ++ [hd(side)] end)
+
+    table = @source["table"]
+    center = table["point"]
+    # A reversible PRETEND placement of the source tabletop over the elected floor.
+    placement = add(scale(add(add(a, b), inside), 1 / 3), [0, 1.025, 0])
+    table_path = table["paths"] |> hd() |> Enum.map(&add(placement, sub(&1, center)))
+
+    %{
+      floor: floor,
+      sides: sides,
+      threshold: door["threshold"],
+      landinging: door["first"],
+      table: table_path,
+      table_point: placement,
+      table_source: table["filing"]
+    }
+  end
+
+  def rooming_section(_), do: nil
 
   def articulation(door, pointer) do
     [a, b, _, d] = door["points"]

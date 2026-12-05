@@ -2,10 +2,20 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
-  alias PublicSituationMachineTurnZeroWeb.{CardMotorView, ReciprocalRegistrationView}
+  alias PublicSituationMachineTurnZero.Architecture.CardMotor
+
+  alias PublicSituationMachineTurnZeroWeb.{
+    CardMotorView,
+    DioramaCourseView,
+    ReciprocalRegistrationView
+  }
+
   alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
 
   attr :cards, :map, default: nil
+  attr :diorama, :boolean, default: false
+  attr :cob_ready, :boolean, default: false
+  attr :reading, :string, default: nil
   attr :card_side, :string, default: "A"
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
@@ -25,6 +35,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     assigns =
       assign(assigns,
         custody: custody,
+        course_track:
+          if(assigns.diorama && assigns.folder && assigns.responsive.locality == "ROOMING/01",
+            do: CardMotor.groundward_track(assigns.cards, assigns.folder)
+          ),
         visible_regarding:
           if(assigns.inspection, do: assigns.regarding, else: Civic.regard("reference")),
         source: source,
@@ -36,7 +50,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     <main
       :if={@registered}
       id="civic-instrument"
-      class="toy-box-opening civic-instrument"
+      class={["toy-box-opening civic-instrument", @diorama && "diorama-course"]}
+      data-course={@diorama && "diorama"}
+      data-cob-ready={@diorama && to_string(@cob_ready)}
       data-build={@build}
       data-medium={@identity["id"]}
       data-holding={@folder && @folder["id"]}
@@ -45,20 +61,28 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     >
       <header>
         <h1>
-          {if @cards,
-            do: "YOUR VERY OWN COMPUTATORIUM FROM HERE.",
-            else: "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE"}
+          {cond do
+            @diorama -> "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE."
+            @cards -> "YOUR VERY OWN COMPUTATORIUM FROM HERE."
+            true -> "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE"
+          end}
         </h1>
       </header>
       <div class="toy-box-apparatus">
         <div
           id="civic-aperture"
           phx-hook="CivicGesture"
+          data-diorama={@diorama && "true"}
           data-responsive={
-            @responsive && @folder && (!(@cards && @cards["engaged"]) || @cards["ordinal"] == 9) &&
-              "true"
+            @responsive && @folder &&
+              if(@diorama,
+                do: @reading != "cards",
+                else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
+              ) && "true"
           }
-          data-card-active={@cards && @cards["engaged"] && "true"}
+          data-card-active={
+            @cards && @cards["engaged"] && (!@diorama || @reading == "cards") && "true"
+          }
           data-custody={@custody}
           data-holding={@folder && @folder["id"]}
           data-election={@regarding.election}
@@ -71,41 +95,63 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             role="button"
             phx-keydown="civic-puff"
             phx-key="Enter"
-            aria-label="Glass · PUFFING"
+            aria-label={
+              if(@diorama && !@cob_ready && !@folder, do: "Touch the COB", else: "Glass · PUFFING")
+            }
           >
             <rect class="toy-box-frame" x="1" y="1" width="598" height="598" rx="9" />
             <circle class="toy-box-outer" cx="300" cy="300" r="284" />
             <g
-              :if={!@folder && !(@cards && @cards["engaged"])}
+              :if={!@folder && (@diorama || !(@cards && @cards["engaged"]))}
               class="civic-bobbining"
               id="civic-rest"
               aria-label="THE PUBLIC SITUATION MACHINE"
             >
-              <CardMotorView.inscription :if={@cards} />
+              <CardMotorView.inscription
+                :if={@cards}
+                caption={
+                  if(@diorama,
+                    do: "THE PUBLIC SITUATION MACHINE",
+                    else: "THE PUBLIC-SITUATION-MACHINE-"
+                  )
+                }
+              />
               <polyline
                 :for={points <- Civic.inscription()}
                 :if={!@cards}
                 class="arrival-letter"
                 points={Civic.points(points)}
               />
-              <polyline
-                :for={points <- Civic.plot(@identity["cob"]["paths"], :cob)}
-                class="arrival-meridian"
-                points={Civic.points(points)}
-              />
+              <g id="civic-rest-cob" class={[@cob_ready && "diorama-cob-ready"]}>
+                <polyline
+                  :for={points <- Civic.plot(@identity["cob"]["paths"], :cob)}
+                  class="arrival-meridian"
+                  points={Civic.points(points)}
+                />
+              </g>
             </g>
             <CardMotorView.geometry
-              :if={@cards && @cards["engaged"]}
+              :if={@cards && @cards["engaged"] && (!@diorama || @reading == "cards")}
               state={@cards}
               side={@card_side}
             />
             <Responsive.stage
               :if={
-                @folder && @responsive && (!(@cards && @cards["engaged"]) || @cards["ordinal"] == 9)
+                @folder && @responsive &&
+                  if @diorama,
+                    do: @reading != "cards",
+                    else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
               }
               state={@responsive}
               identity={@identity}
               specimen={@source["specimen"]}
+              diorama={@diorama}
+              groundward={@reading in ["track", "door"]}
+              track={@reading == "track" && is_map(@course_track)}
+              cob_receiving={
+                @diorama && !@reading && @card_side == "A" &&
+                  @responsive.locality == "ROOMING/01"
+              }
             />
             <g :if={@folder && !@responsive} id="civic-theatre">
               <g id="civic-cross" data-world={Jason.encode!(@source["cross"]["point"])}>
@@ -156,7 +202,24 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               />
             </g>
           </svg>
+          <div :if={@diorama && !@folder} class="diorama-ready" data-diorama-controls>
+            <button type="button" id="diorama-touch" phx-click="civic-puff">
+              {if(@cob_ready, do: "Open ROUNDABOUT", else: "Touch the COB")}
+            </button>
+            <p :if={@cob_ready} role="status">Bobbining · turn or touch again to open.</p>
+          </div>
+          <DioramaCourseView.controls
+            :if={@diorama && @folder && @cards && @responsive}
+            state={@cards}
+            responsive={@responsive}
+            side={@card_side}
+            folder={@folder}
+            filing={@filing}
+            reading={@reading}
+            objection={@card_objection}
+          />
           <button
+            :if={!@diorama}
             id="civic-reservation"
             type="button"
             phx-click="civic-card"
@@ -168,7 +231,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           </button>
         </div>
         <CardMotorView.panel
-          :if={@cards}
+          :if={@cards && !@diorama}
           state={@cards}
           side={@card_side}
           folder={@folder}
@@ -176,8 +239,17 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           objection={@card_objection}
         />
         <Responsive.extents
-          :if={@folder && @responsive && @responsive.consoles}
+          :if={
+            @folder && @responsive &&
+              if @diorama, do: @reading == "surfaces", else: @responsive.consoles
+          }
           state={@responsive}
+          standing={if @diorama, do: @responsive.locality || "ROUNDABOUT Gallery"}
+          apron_reading={
+            if @diorama,
+              do:
+                if(@course_track, do: "Groundward · PRETEND String filed", else: "Groundward · ready")
+          }
         />
         <aside :if={@card} id="civic-card" aria-labelledby="civic-card-title">
           <h2 id="civic-card-title">{@source["card"]["label"]}</h2>
@@ -187,10 +259,15 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <a href={card_source(@source["card"]["source"])}>Exact source</a>
         </aside>
         <ReciprocalRegistrationView.diorama
-          :if={@folder && @reciprocal_registration}
+          :if={@folder && @reciprocal_registration && !@diorama}
           state={@reciprocal_registration}
         />
-        <section id="civic-instrument-reading" aria-labelledby="civic-reading-title" hidden={!@folder}>
+        <section
+          :if={!@diorama}
+          id="civic-instrument-reading"
+          aria-labelledby="civic-reading-title"
+          hidden={!@folder}
+        >
           <h2 id="civic-reading-title">OUT-Reading-Menting</h2>
           <p id="civic-relation">
             {if @folder,
@@ -277,7 +354,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           </div>
         </section>
       </div>
-      <footer>THE PUBLIC SITUATION MACHINE</footer>
+      <footer :if={!@diorama}>THE PUBLIC SITUATION MACHINE</footer>
     </main>
     <p :if={!@registered} role="alert">
       The Civic Instrument’s required registration is unavailable.

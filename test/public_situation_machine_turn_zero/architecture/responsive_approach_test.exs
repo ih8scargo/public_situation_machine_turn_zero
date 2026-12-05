@@ -53,6 +53,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproachTest do
     assert_in_delta distance(approached.pointer.cob, approached.pointer.tip), 0.5, 1.0e-10
   end
 
+  test "direct ROOMING Navigationing reuses the registered CLASP and ordinary Return" do
+    state = A.command(A.initial(), "roundabout", %{"delta" => 24})
+    state = A.command(state, "draw", %{"delta" => -0.18})
+    assert A.command(state, "arrive", %{"id" => "ROOMING/99"}) == state
+
+    room = A.command(state, "arrive", %{"id" => "ROOMING/01"})
+    [door | _] = A.source()["doors"]
+    assert room.locality == room.selected
+    assert room.lock.locality == door["threshold"]
+    assert room.lock.bearing == door["bearing"]
+    assert room.phase == "re-seated"
+    assert A.rooming_section(room).landinging == door["first"]
+    assert A.rooming_section(room).table_source == A.source()["table"]["filing"]
+
+    restored = A.command(room, "return", %{})
+    assert restored.yaw == state.yaw
+    assert restored.distance == state.distance
+    refute restored.lock
+    refute restored.locality
+  end
+
   defp distance(a, b),
     do: :math.sqrt(Enum.zip_with(a, b, fn x, y -> (x - y) ** 2 end) |> Enum.sum())
 end

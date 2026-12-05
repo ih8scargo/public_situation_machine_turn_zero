@@ -402,7 +402,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
-  defp change(state, :ft, "A", "fashion", %{"text" => text})
+  defp change(state, :ft, "A", "fashion", %{"text" => text} = data)
        when is_binary(text) and byte_size(text) in 1..4096 do
     if String.trim(text) == "" do
       {:error, "The Nozzle retains its interim Head until you furnish a semantical String."}
@@ -418,6 +418,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         "source" => face(state["ordinal"], "A")["id"],
         "staging" => "STAGING FOR STANDING FROM DOWN UNDER"
       }
+
+      piece =
+        if data["door"] == "ROOMING/01" and is_map(state["rooming"]) do
+          Map.put(piece, "rooming", Map.take(state["rooming"], ~w(name here source)))
+        else
+          piece
+        end
 
       next = %{
         state
@@ -473,6 +480,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     do:
       {:error,
        "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD."}
+
+  def rooming_piece(state) do
+    Enum.find(state["versions"], &is_map(&1["rooming"]))
+  end
+
+  def groundward_track(state, folder) do
+    with %{} = piece <- rooming_piece(state),
+         %{} = event <-
+           Enum.find(
+             state["events"],
+             &(&1["occasion"] == piece["occasion"] and
+                 &1["operation"] == "fashion" and &1["consequential"] == false)
+           ) do
+      %{
+        from: folder["id"],
+        toward: piece["id"],
+        occasion: event["occasion"],
+        source: event["source"],
+        place: piece["rooming"]["here"],
+        head: piece["head"],
+        tail: state["reservation"]["terminal"]
+      }
+    end
+  end
 
   def geometry(read) do
     state = read.state
