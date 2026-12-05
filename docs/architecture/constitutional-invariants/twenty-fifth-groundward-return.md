@@ -1,0 +1,19 @@
+# Twenty-Fifth · One · The Groundward Return
+
+The Human's *Inaugural Human Furnishing Commissioning · ONE — THE GROUNDWARD RETURN* has SHA-256 `2915e000236db005d5de4260d9c51607233a9cb42f6bbe326158f7b76b13fcb6`. The build began at `9914ca01bba8cb88befb4fda3c0f2eb3198c7060`, the exact verified Twenty-Fourth draft #30 head. Independent ordinary HTTP and connected Chromium readback on port 4340 identified that same revision before work. The private installed status on port 4310 identified `9004965a38256989fd43fe004f97ba5542e96166`. The intervening published Table/SEVEN and COMMON ONWARD work is the two-commit Reliable Surfacings succession `4622a65bce1957ecbe26ef3d73c5c7a345610bdd` → `9914ca01bba8cb88befb4fda3c0f2eb3198c7060`. See the [Twenty-Fourth Engineering record](twenty-fourth-reliable-surfacings.md) and [its passing hosted verification](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/47568252449/job/145827368143).
+
+## Preliminary Inspectioning
+
+Chromium independently reproduced the profile disclosure and credential form above the Theatre, and the absence of a Groundward Return affordmenting. The obscured Diorama, Stage Apron objections and unclear access to the existing Three.js affordmentings stand as the Human's observations. Their Human Furnishing remains outside One. The Table, Seat, apron and waistband continue through their inherited authority.
+
+The [agent instructions](../../../AGENTS.md), [pre-commissioning morphology](../constitutional-operationings/pre-commissioning-morphology.md), [Protected Morphologies](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md), and [Recognizable Deformationings](../../../giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md) were inspected at the starting checkpoint. This occasion uses the Human-appointed **Groundward Return**, **Stewardly CO-OCCUPANCYING SHIP**, **Holding**, and **Tuple Ship**. **CLASPED** describes the standing Machine. **Taking the Seat** and **PUFFING** retain their differentiated operationings. The established RAIL LINE forms and Recognizable Deformationings remain in their registered source custody.
+
+## One appointed entrance
+
+At the ordinary Machine entrance, **Groundward Return** stands on the registered [Groundward Landinging](../../../priv/grounding/eighteenth/configurationings.json), native point `[3,0,-3]` and inherited outline. The visible affordmenting follows that outline through the ordinary reference projection. Its profile Surfacing opens within the same Diorama beneath the [Twenty-Fourth HERE SEAM](twenty-fourth-reliable-surfacings.md). The profile credentials use the existing private action and Phoenix session. A refused authentication reopens this same lower Surfacing with a local objection. The appointed profile action appears for a signed Holding. Return presents the recovered Standing without taking the Seat. The retained Folder, File, material, draft, Cabinet, qualified geometry and TURN are read through their existing custody.
+
+## Verification and Human Furnishing
+
+The connected browser witness exercises desktop keyboard Return, mobile portrait touch and mobile landscape touch. It checks the actual Groundward mark and form bounding boxes against the projected HERE SEAM, verifies the refusal remains at Groundward, and recovers the same signed Cabinet, exact material, staged draft and TURN 15 while the Seat is available. The draft's [exact changed-source inventory](twenty-fifth-groundward-return-changed-sources.json) is measured from the verified Twenty-Fourth checkpoint. The named **Constitutional origin and actual consumer** job exercises the inherited Twenty-Fourth witnesses and this additional Return.
+
+The Groundward marker is a registered spatial presentation. Recognition and convenience await actual Human USING. The Human Furnishing witness governs succession from One. The next occasion remains with the Constitutioning Human.

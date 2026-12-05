@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   alias PublicSituationMachineTurnZeroWeb.{
     CardMotorView,
     DioramaCourseView,
+    GroundwardReturnView,
     ReciprocalRegistrationView,
     TheatreStandingView
   }
@@ -26,6 +27,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :responsive, :map, default: nil
   attr :reciprocal_registration, :map, default: nil
   attr :profile_name, :string, default: nil
+  attr :profile_error, :string, default: nil
   attr :owner, :string
   attr :build, :string
   attr :filing, :map
@@ -41,6 +43,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     assigns =
       assign(assigns,
         custody: custody,
+        groundward_return:
+          if(assigns.diorama && is_nil(assigns.reading), do: GroundwardReturnView.reference()),
         theatre:
           if(assigns.reading == "theatre" && assigns.cards["developed_pretend"] == true,
             do: TheatreStanding.read(assigns.cards, assigns.theatre_face || assigns.card_side)
@@ -78,7 +82,6 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           end}
         </h1>
       </header>
-      <.profile :if={@diorama} name={@profile_name} folder={@folder} />
       <div class="toy-box-apparatus">
         <div
           id="civic-aperture"
@@ -224,7 +227,15 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 class="arrival-letter"
               />
             </g>
+            <GroundwardReturnView.landing :if={@groundward_return} reference={@groundward_return} />
           </svg>
+          <GroundwardReturnView.surface
+            :if={@groundward_return}
+            reference={@groundward_return}
+            name={@profile_name}
+            folder={@folder}
+            error={@profile_error}
+          />
           <div :if={@diorama && !@folder} class="diorama-ready" data-diorama-controls>
             <button type="button" id="diorama-touch" phx-click="civic-puff">
               {if(@cob_ready, do: "Open ROUNDABOUT", else: "Touch the COB")}
@@ -412,43 +423,4 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   defp card_source(source),
     do:
       "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/#{source["revision"]}/#{source["path"]}##{source["fragment"]}"
-
-  attr :name, :string, default: nil
-  attr :folder, :map, default: nil
-
-  defp profile(assigns) do
-    assigns = assign(assigns, form: to_form(%{"name" => "", "password" => ""}, as: :profile))
-
-    ~H"""
-    <details id="steward-profile" class="mx-auto my-2 max-w-xl rounded border border-white/20 p-2">
-      <summary class="cursor-pointer">Stewardly CO-OCCUPANCYING Ship</summary>
-      <div :if={@name} id="steward-authenticated">
-        <p>{@name} · persistent private profile</p>
-        <.form id="steward-relinquish" for={@form} action="/machine/profile">
-          <button type="submit" name="profile[action]" value="relinquish">Relinquish this session</button>
-        </.form>
-      </div>
-      <.form :if={!@name} id="steward-credentials" for={@form} action="/machine/profile">
-        <.input
-          field={@form[:name]}
-          type="text"
-          label="Private profile name"
-          autocomplete="username"
-          required
-          maxlength="40"
-        />
-        <.input
-          field={@form[:password]}
-          type="password"
-          label="Passphrase"
-          autocomplete="current-password"
-          required
-          maxlength="256"
-        />
-        <button type="submit" name="profile[action]" value="return">Authenticate and Return</button>
-        <button :if={@folder} type="submit" name="profile[action]" value="appoint">Appoint profile for this Holding</button>
-      </.form>
-    </details>
-    """
-  end
 end

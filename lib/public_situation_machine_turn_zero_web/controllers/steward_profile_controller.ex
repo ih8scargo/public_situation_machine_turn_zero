@@ -35,7 +35,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StewardProfileController do
   defp renew(conn, {:error, _}) do
     conn
     |> put_flash(
-      :error,
+      :groundward_profile,
       "The private profile could not be opened. Check the name and passphrase."
     )
     |> redirect(to: "/machine")

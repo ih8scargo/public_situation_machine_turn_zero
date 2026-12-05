@@ -83,6 +83,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
   def referent("crossing"), do: @things["main-projection"]["point"]
   def referent("projectioning-cross"), do: @things["cross"]["point"]
   def five_reference, do: hd(@things["five"]["paths"])
+  def groundward_landing, do: @things["landinging"]
   def bar_reference, do: hd(@things["bar"]["paths"])
   def ninth_reference, do: hd(@things["ninth"]["paths"])
 

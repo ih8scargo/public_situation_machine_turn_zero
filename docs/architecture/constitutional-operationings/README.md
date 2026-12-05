@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twenty-Fifth · One · Groundward Return](../constitutional-invariants/twenty-fifth-groundward-return.md) registers the entrance to the Human’s existing signed Holding through the Groundward Landinging.
+
 [Reliable Surfacings FOR Human Furnishing](../constitutional-invariants/twenty-fourth-reliable-surfacings.md) records the appointed FOUR Squares, FIVE Regarding, Table Equalizability and the direct qualified PRETEND Motor.
 
 [Conjoint Standing of the Diorama and Little Flap](../constitutional-invariants/twenty-fourth-conjoint-diorama.md) records the ordinary signed String, Understage, Valve and recursive framing witness.
