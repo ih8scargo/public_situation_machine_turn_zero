@@ -1,0 +1,119 @@
+{
+  "baseline": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3",
+  "appointment": "../constitutional-operationings/tenth-constitutional-succession.md",
+  "requirements": [
+    {
+      "id": "one-standing-entrance",
+      "authority": "ZERO–FOUR, FIFTEEN–SIXTEEN",
+      "consumer": "One private Phoenix address and installed Human startup and recovery",
+      "positive": "Fixed address, private Repo readiness, exact furnished build, browser entrance and recovery.",
+      "refusal": "Unappointed ingress host and unavailable service do not present the operative Machine.",
+      "disposition": "Private candidate",
+      "sources": [
+        "../../../scripts/psm-machine",
+        "../../../lib/public_situation_machine_turn_zero_web/router.ex"
+      ],
+      "gates": [
+        "tenth-appliance-protection",
+        "tenth-connected-human-using"
+      ]
+    },
+    {
+      "id": "at-rest-registered-storybooking",
+      "authority": "FIVE, EIGHT, FIFTEEN",
+      "consumer": "Whole registered composition and ordered frozen poses on Phoenix",
+      "positive": "Exact pose list and registered Thing, pointer and touch, free orbit, separate optical offices, camera Return.",
+      "refusal": "Read-only changes in camera, pose, navigation and Section must preserve material authority.",
+      "disposition": "Registered computational Regarding",
+      "sources": [
+        "../inspectioning/one-working-machine/composition.json",
+        "../inspectioning/one-working-machine/composition-view.mjs",
+        "../../../assets/js/workshop/human_machine.js"
+      ],
+      "gates": [
+        "tenth-appliance-protection",
+        "tenth-connected-human-using"
+      ]
+    },
+    {
+      "id": "native-authored-one-authority",
+      "authority": "SIX–SEVEN, FIFTEEN",
+      "consumer": "Actual signed authoring form, FT and TF",
+      "positive": "Same non-substituted TERM, TURN, measured Road and authored bytes from staging to PRETEND, two connected readers.",
+      "refusal": "Refuse stale revision, substituted material, duplicate qualification and TF command.",
+      "disposition": "Bounded computational PRETEND",
+      "sources": [
+        "../../../lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
+        "../../../lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex"
+      ],
+      "gates": [
+        "tenth-connected-human-using",
+        "tenth-material-authority"
+      ]
+    },
+    {
+      "id": "registered-footing-and-cubical-halves",
+      "authority": "SEVEN, NINE, ELEVEN",
+      "consumer": "Situated registered geometry and operative Toy Box",
+      "positive": "Little ROUNDING Footing is the same support, borrowed signed platform comparison and 256+256 CUBICAL office readbacks.",
+      "refusal": "Protected Pan station 24 refusal and invariant registered source. Comparison provides no invented signed partition.",
+      "disposition": "Installed receiver, loaded support and assignments YELLOW",
+      "sources": [
+        "ninth-geometry-witness.json",
+        "../inspectioning/one-working-machine/composition-view.mjs"
+      ],
+      "gates": [
+        "tenth-appliance-protection",
+        "tenth-connected-human-using"
+      ]
+    },
+    {
+      "id": "reciprocal-return-and-continuing-fashioning",
+      "authority": "TEN–ELEVEN, FIFTEEN",
+      "consumer": "PENDING UN-BUTTONING on actual Machine TF",
+      "positive": "Receive exact material from FIVE, Return to live FT and author the next particular on the same TURN.",
+      "refusal": "Return cannot manufacture an acquisition, undo a qualification or execute unappointed RE-STOMPING.",
+      "disposition": "Computational Return, conditional RE-STOMPING YELLOW",
+      "sources": [
+        "../../../lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex"
+      ],
+      "gates": [
+        "tenth-connected-human-using",
+        "tenth-material-authority"
+      ]
+    },
+    {
+      "id": "engineering-localities-and-sectional-regarding",
+      "authority": "FOUR, TWELVE–THIRTEEN",
+      "consumer": "Standing Machine Gallery and signed World section",
+      "positive": "Navigable same-origin rehearsals, pinned historical witnesses, exact public reciprocal words and actual signed clipping.",
+      "refusal": "Refuse unrelated frames or geometry evidence; private capture, external Observationing and installed scope remain bounded.",
+      "disposition": "Sectional Regarding furnished, local photograph proposed",
+      "sources": [
+        "../inspectioning/one-working-machine/registered-section.mjs",
+        "../../../lib/public_situation_machine_turn_zero_web/components/human_appliance_gallery.ex"
+      ],
+      "gates": [
+        "tenth-appliance-protection",
+        "tenth-connected-human-using",
+        "tenth-inaugural-inspectioning"
+      ]
+    },
+    {
+      "id": "inaugural-inspectioning-and-bounded-override",
+      "authority": "FOURTEEN",
+      "consumer": "Connected same-origin inaugural Inspectioning LiveView",
+      "positive": "IA-01 returns structured objection, IA-02 inscribes scoped sample Human override and retains incomplete evidence.",
+      "refusal": "Wrong scope, stale mutation, missing or substituted source and unappointed ingress remain refused.",
+      "disposition": "Disposable Human authority witness, general admission HELD",
+      "sources": [
+        "../../../lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex",
+        "../../../lib/public_situation_machine_turn_zero_web/live/tenth_inspectioning_live.ex"
+      ],
+      "gates": [
+        "tenth-appliance-protection",
+        "tenth-inaugural-inspectioning"
+      ]
+    }
+  ]
+}

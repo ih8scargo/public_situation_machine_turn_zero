@@ -1,0 +1,169 @@
+import assert from "node:assert/strict";
+import {spawnSync} from "node:child_process";
+import {mkdtempSync,readFileSync,rmSync} from "node:fs";
+import {tmpdir} from "node:os";
+import {join} from "node:path";
+import {fileURLToPath} from "node:url";
+import {protections} from "./eighteenth-registration.mjs";
+
+const root=fileURLToPath(new URL("../../../",import.meta.url));
+const invariants="docs/architecture/constitutional-invariants";
+const atlas="docs/architecture/inspectioning/one-working-machine";
+const predecessor="eff574df390b8af1c31dbe432a3658f17ce2b8aa";
+const governance="885e34efa6288e259414961ed10263298ea3e01a";
+const mode=process.argv[2]??"preflight";
+assert.ok(["preflight","local","postflight","phoenix"].includes(mode));
+assert.equal(process.argv[3]??governance,governance);
+const read=path=>JSON.parse(readFileSync(join(root,path),"utf8"));
+
+function run(program,args,{cwd=root,capture=false}={}) {
+  const result=spawnSync(program,args,{cwd,stdio:capture?"pipe":"inherit",encoding:"utf8"});
+  if(result.error) throw result.error;
+  assert.equal(result.status,0,result.stderr||[program,...args].join(" "));
+  return result.stdout;
+}
+
+run("git",["merge-base","--is-ancestor",predecessor,"HEAD"]);
+run("git",["merge-base","--is-ancestor",governance,"HEAD"]);
+protections(read(invariants+"/eighteenth-protection-register.json"));
+const inventory=read(invariants+"/eighteenth-changed-sources.json");
+assert.equal(inventory.comparison,predecessor);
+const preserve=read(atlas+"/eighteenth-sources.json");
+const nineteenth=read(invariants+"/nineteenth-changed-sources.json");
+const historical=preserve.filter(record=>record.path!=="AGENTS.md");
+const supersededMorphology=new Set([
+  "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+  "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md"
+]);
+const changed=(from,to)=>run("git",["diff","--name-status","--no-renames",from,...(to?[to]:[]),"--"],{capture:true})
+  .trim().split("\n").sort();
+assert.equal(nineteenth.comparison,"d722abf78618bef60daf5954392a64299ee9b414");
+run("git",["merge-base","--is-ancestor",nineteenth.comparison,"HEAD"]);
+assert.deepEqual(changed(predecessor,nineteenth.comparison),inventory.sources,
+  "The exact Eighteenth comparison stays in custody.");
+const twentieth=read(invariants+"/twentieth-changed-sources.json");
+assert.equal(twentieth.comparison,"f3df7897a526339fccbb3492983ded620df7125c");
+run("git",["merge-base","--is-ancestor",twentieth.comparison,"HEAD"]);
+assert.deepEqual(changed(nineteenth.comparison,twentieth.comparison),nineteenth.sources,
+  "The exact Nineteenth comparison stays in custody.");
+const b=read(invariants+"/twentieth-b-changed-sources.json");
+assert.equal(b.comparison,"a8ac84ab68c5f98b5ee759ddd54e801e74b58f91");
+run("git",["merge-base","--is-ancestor",b.comparison,"HEAD"]);
+assert.deepEqual(changed(twentieth.comparison,b.comparison),twentieth.sources,
+  "The exact Twentieth comparison stays in custody.");
+const continuing=read(invariants+"/twentieth-b-continuing-changed-sources.json");
+assert.equal(continuing.comparison,"ed6c050047802724769c963ee4d6b7b94095fac5");
+run("git",["merge-base","--is-ancestor",continuing.comparison,"HEAD"]);
+assert.deepEqual(changed(b.comparison,continuing.comparison),b.sources,
+  "The exact Twentieth B comparison stays in custody.");
+const twentiethC=read(invariants+"/twentieth-c-changed-sources.json");
+assert.equal(twentiethC.comparison,"d9e483157e0600b0c3f9a4cce482adc8049966e9");
+run("git",["merge-base","--is-ancestor",twentiethC.comparison,"HEAD"]);
+assert.deepEqual(changed(continuing.comparison,twentiethC.comparison),continuing.sources,
+  "The exact continuing Twentieth B comparison stays in custody.");
+const twentyFirstPath=invariants+"/twenty-first-changed-sources.json";
+const twentyFirstParent="579fe908f99a1ed99085c3e96a5e3f653e43d466";
+if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
+  const twentyFirst=read(twentyFirstPath);
+  assert.equal(twentyFirst.comparison,twentyFirstParent);
+  run("git",["merge-base","--is-ancestor",twentyFirstParent,"HEAD"]);
+  assert.deepEqual(changed(twentiethC.comparison,twentyFirstParent),twentiethC.sources,
+    "The Twentieth C manifest remains pinned to the operative predecessor.");
+  const continuingPath=invariants+"/continuing-twenty-first-changed-sources.json";
+  const opening="7c47d7fd220c70b8cf719f6f73df53a7ae67416f";
+  if(changed(twentyFirstParent).includes("A\t"+continuingPath)){
+    const continuingFirst=read(continuingPath);
+    assert.equal(continuingFirst.comparison,opening);
+    run("git",["merge-base","--is-ancestor",opening,"HEAD"]);
+    assert.deepEqual(changed(twentyFirstParent,opening),twentyFirst.sources,
+      "The opening Twenty-First manifest stays pinned.");
+    const manifoldPath=invariants+"/twenty-first-manifold-changed-sources.json";
+    if(changed(opening).includes("A\t"+manifoldPath)){
+      const manifold=read(manifoldPath);
+      assert.equal(manifold.comparison,"9004965a38256989fd43fe004f97ba5542e96166");
+      run("git",["merge-base","--is-ancestor",manifold.comparison,"HEAD"]);
+      assert.deepEqual(changed(opening,manifold.comparison),continuingFirst.sources,
+        "The exact installed Continuing Twenty-First retains its own manifest.");
+      const twentySecondPath=invariants+"/twenty-second-changed-sources.json";
+      if(changed(manifold.comparison).includes("A\t"+twentySecondPath)){
+        const twentySecond=read(twentySecondPath);
+        assert.equal(twentySecond.comparison,"c12d5b3574b597d9a8cc7ca3ccd0f2c1658c141f");
+        run("git",["merge-base","--is-ancestor",twentySecond.comparison,"HEAD"]);
+        assert.deepEqual(changed(manifold.comparison,twentySecond.comparison),manifold.sources,
+          "The exact completed Twenty-First keeps its manifold source manifest.");
+        const twentyThirdPath=invariants+"/twenty-third-changed-sources.json";
+        if(changed(twentySecond.comparison).includes("A\t"+twentyThirdPath)){
+          const twentyThird=read(twentyThirdPath);
+          assert.equal(twentyThird.comparison,"b559d6b634e8ce4e8f7a629627a9aaa386ce8c3d");
+          run("git",["merge-base","--is-ancestor",twentyThird.comparison,"HEAD"]);
+          assert.deepEqual(changed(twentySecond.comparison,twentyThird.comparison),twentySecond.sources,
+            "The exact completed Twenty-Second keeps its source manifest.");
+          const claspedPath=invariants+"/twenty-third-clasped-changed-sources.json";
+          if(changed(twentyThird.comparison).includes("A\t"+claspedPath)){
+            const clasped=read(claspedPath);
+            assert.equal(clasped.comparison,"61c4a9db811f64c39d3261eb55a35ede94cae6e1");
+            run("git",["merge-base","--is-ancestor",clasped.comparison,"HEAD"]);
+            assert.deepEqual(changed(twentyThird.comparison,clasped.comparison),twentyThird.sources,
+              "The original Twenty-Third candidate keeps its own manifest.");
+            assert.deepEqual(changed(clasped.comparison),clasped.sources,
+              "The CLASPED supplement matches its own source manifest.");
+          }else{
+            assert.deepEqual(changed(twentyThird.comparison),twentyThird.sources,
+              "The Twenty-Third changes match their own manifest.");
+          }
+        }else{
+          assert.deepEqual(changed(twentySecond.comparison),twentySecond.sources,
+            "The Twenty-Second changes match their own manifest.");
+        }
+      }else{
+        assert.deepEqual(changed(manifold.comparison),manifold.sources,
+          "The manifold candidate changes match their own manifest.");
+      }
+    }else{
+      assert.deepEqual(changed(opening),continuingFirst.sources,
+        "The continuing candidate changes match their own manifest.");
+    }
+  }else{
+    assert.deepEqual(changed(twentyFirstParent),twentyFirst.sources,
+      "The Twenty-First candidate changes match their own manifest.");
+  }
+}else{
+  assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
+    "Twentieth C changes match their own manifest.");
+}
+const threshold=read("priv/grounding/twentieth/twentieth-c-relationings.json");
+assert.equal(threshold.revision,twentiethC.comparison);
+run("git",["diff","--exit-code",threshold.revision,"--",...Object.values(threshold.inputs)]);
+const continuity=read("priv/grounding/twentieth/continuing-relationings.json").source;
+assert.equal(continuity.revision,continuing.comparison);
+const {revision,rendering,...retainedInputs}=continuity;
+run("git",["cat-file","-e",revision+":"+rendering]);
+run("git",["diff","--exit-code",revision,"--",...Object.values(retainedInputs)]);
+for(const record of preserve){
+  const blob=run("git",["rev-parse","--verify",record.revision+":"+record.path],{capture:true}).trim();
+  assert.equal(blob,record.blob,record.path);
+}
+run("git",["diff","--exit-code",predecessor,nineteenth.comparison,"--",...historical.map(record=>record.path)]);
+run("git",["diff","--exit-code",predecessor,"--",...historical.filter(record=>!supersededMorphology.has(record.path)).map(record=>record.path),
+  invariants+"/expectations.json",invariants+"/seventeenth-f-protection-register.json",
+  invariants+"/seventeenth-f-conformity.mjs",atlas+"/seventeenth-f-ledger.json",atlas+"/seventeenth-f-viewer.json"]);
+run(process.execPath,[atlas+"/eighteenth-filing.mjs","--check"]);
+run(process.execPath,[atlas+"/nineteenth-registration.mjs"]);
+run(process.execPath,[atlas+"/twentieth-sources.mjs"]);
+run(process.execPath,[atlas+"/twentieth-b-sources.mjs"]);
+run(process.execPath,[atlas+"/twentieth-b-continuing-sources.mjs"]);
+run(process.execPath,[atlas+"/twentieth-c-sources.mjs"]);
+
+if(mode==="local"||mode==="postflight"){
+  const scratch=mkdtempSync(join(tmpdir(),"psm-eighteenth-inherited-"));
+  try{
+    run("git",["clone","--quiet","--shared","--no-checkout",root,scratch]);
+    run("git",["checkout","--quiet","--detach",predecessor],{cwd:scratch});
+    run(process.execPath,[invariants+"/seventeenth-f-conformity.mjs",mode,governance],{cwd:scratch});
+  }finally{
+    rmSync(scratch,{recursive:true,force:true});
+  }
+  run(process.execPath,["--test","test/js/eighteenth_filing_test.mjs"]);
+}
+if(mode==="phoenix") run(process.execPath,["test/browser/eighteenth_machine.mjs"]);
+console.log("Eighteenth conformity · "+mode+" evidence. Human Furnishing acceptance is separate.");
