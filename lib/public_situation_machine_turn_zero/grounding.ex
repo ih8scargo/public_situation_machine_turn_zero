@@ -1,0 +1,358 @@
+defmodule PublicSituationMachineTurnZero.Grounding do
+  @moduledoc """
+  Signed private session authority for Groundward appointments and the LOCKINGS.
+
+  This context owns only Grounding Standing. Harbor arrivals cannot write the
+  material row, appoint an aperture, or qualify physical passage.
+  """
+
+  import Ecto.Query
+
+  alias PublicSituationMachineTurnZero.{PubSub, Repo}
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint}
+
+  alias __MODULE__.{
+    Cabinet,
+    Continuity,
+    DevelopedCourse,
+    Operation,
+    SeventeenthReference,
+    SixteenthApproach,
+    Standing,
+    StewardProfile
+  }
+
+  def enabled?, do: NinthConjoint.enabled?()
+
+  def read(owner) do
+    with {:ok, id} <- owner_id(owner) do
+      case Repo.get(Standing, id, log: false) do
+        nil -> {:ok, Operation.readback(Operation.initial(), 0)}
+        row -> {:ok, Operation.readback(row.standing, row.revision)}
+      end
+    end
+  end
+
+  def cabinet(owner, role) when role in [:ft, :tf] do
+    with true <- Cabinet.enabled?(),
+         {:ok, id} <- owner_id(owner),
+         %Standing{standing: %{"scope" => scope, "lanes" => lanes}} <-
+           Repo.get(Standing, id, log: false),
+         %{"folder" => %{}} <- lanes[scope] do
+      {:ok, Cabinet.reading(id, scope, lanes)}
+    else
+      _ -> {:error, :cabinet_unavailable}
+    end
+  end
+
+  def cabinet(owner, :ft, action, selected, expected_folder) do
+    with true <- Cabinet.enabled?(), {:ok, id} <- owner_id(owner) do
+      Repo.transaction(fn ->
+        with %Standing{standing: %{"scope" => scope, "lanes" => lanes}} = row <- locked(id),
+             %{"folder" => %{"id" => ^expected_folder}} <- lanes[scope],
+             {:ok, next} <- Cabinet.change(id, scope, lanes, action, selected) do
+          now = DateTime.utc_now()
+
+          next =
+            Map.put(next, scope, Continuity.cabinet(lanes, next, scope, action, selected, now))
+
+          save(row, id, %{row.standing | "lanes" => next}, row.revision, now)
+          Cabinet.reading(id, scope, next)
+        else
+          {:error, reason} -> Repo.rollback(reason)
+          _ -> Repo.rollback(:cabinet_unavailable)
+        end
+      end)
+    else
+      _ -> {:error, :cabinet_unavailable}
+    end
+  end
+
+  def cabinet(_, _, _, _, _), do: {:error, :unauthorized}
+
+  def developed(owner, :ft) do
+    with true <- DevelopedCourse.enabled?(), {:ok, id} <- owner_id(owner) do
+      Repo.transaction(fn ->
+        now = DateTime.utc_now()
+
+        case locked(id) do
+          nil ->
+            {:ok, work} =
+              Operation.advance(
+                Operation.initial(),
+                %{"action" => "ground", "scope" => "work"},
+                now
+              )
+
+            {:ok, initial} =
+              Operation.advance(work, %{"action" => "ground", "scope" => "personal"}, now)
+
+            case DevelopedCourse.furnish(id, "personal", initial["lanes"], now) do
+              {:ok, lanes} ->
+                row = save(nil, id, %{initial | "lanes" => lanes}, 1, now)
+                {:ok, Operation.readback(row.standing, row.revision)}
+
+              {:error, reason} ->
+                Repo.rollback(reason)
+            end
+
+          _ ->
+            Repo.rollback("The developed PRETEND course requires a fresh isolated Holding.")
+        end
+      end)
+      |> case do
+        {:ok, reply} -> reply
+        error -> error
+      end
+    else
+      _ -> {:error, "Developed PRETEND is available only in its isolated Groundward fixture."}
+    end
+  end
+
+  def developed(_, _),
+    do: {:error, "The reciprocal Face affords Regarding of an existing Holding."}
+
+  def subscribe(owner) do
+    with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, topic(id))
+  end
+
+  def subscribe_cards(owner) do
+    with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, "card-motor:" <> id)
+  end
+
+  def card_event(owner, role, operation, data, inherited) when role in [:ft, :tf] do
+    with {:ok, id} <- owner_id(owner) do
+      result =
+        Repo.transaction(fn ->
+          with %Standing{} = row <- locked(id),
+               scope when is_binary(scope) <- row.standing["scope"],
+               %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
+               true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding,
+               {:ok, next} <-
+                 CardMotor.command(
+                   lane["cardMotor"] || inherited,
+                   role,
+                   operation,
+                   Map.put(data, "holding", holding)
+                 ) do
+            now = DateTime.utc_now()
+            recorded = Continuity.motor(lane, role, operation, next, now)
+            saved = put_in(row.standing, ["lanes", scope], recorded)
+            _ = save(row, id, saved, row.revision, now)
+            next
+          else
+            {:error, reason} -> Repo.rollback(reason)
+            _ -> Repo.rollback("Stand FROM WITHIN this Groundward Holding first.")
+          end
+        end)
+
+      if match?({:ok, _}, result) do
+        Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, :card_motor_changed)
+      end
+
+      result
+    end
+  end
+
+  def command(owner, :ft, %{"expected" => expected} = command) do
+    with {:ok, id} <- owner_id(owner),
+         {:ok, expected} <- revision(expected) do
+      now = DateTime.utc_now()
+
+      result = Repo.transaction(fn -> authorize(id, expected, command, now) end)
+
+      case result do
+        {:ok, %Standing{} = row} ->
+          notify(id)
+          {:ok, Operation.readback(row.standing, row.revision)}
+
+        {:error, _} = error ->
+          error
+      end
+    end
+  end
+
+  def command(_owner, _role, _command), do: {:error, :unauthorized}
+
+  @doc false
+  def capture_pittoning(owner, expected) do
+    with {:ok, _, _, data} <- lock_revision(owner, expected) do
+      {:ok, SixteenthApproach.active(data)}
+    end
+  end
+
+  @doc false
+  def capture_seventeenth(owner, expected) do
+    with {:ok, _, _, data} <- lock_revision(owner, expected) do
+      snapshot = seventeenth_snapshot(data)
+
+      if is_nil(snapshot.reference) or
+           SeventeenthReference.current?(snapshot.reference, snapshot.origin),
+         do: {:ok, snapshot},
+         else: {:error, :reference_origin}
+    end
+  end
+
+  @doc false
+  def close_from_restep(owner, expected, witness, origin \\ :fifteenth) do
+    with {:ok, row, id, data} <- lock_revision(owner, expected),
+         :ok <- exact_origin(data, origin),
+         {:ok, next, contact} <- Operation.close_from_restep(data, witness) do
+      saved = save(row, id, next, expected + 1, DateTime.utc_now())
+      {:ok, Map.put(contact, "revision", saved.revision)}
+    end
+  end
+
+  @doc false
+  def announce_restep(owner) do
+    with {:ok, id} <- owner_id(owner), do: notify(id)
+  end
+
+  @doc false
+  def run_due(%DateTime{} = now) do
+    if enabled?() do
+      due =
+        from(s in Standing, where: s.due_at <= ^now, order_by: s.due_at, limit: 48, select: s.id)
+
+      Repo.all(due, log: false)
+      |> Enum.each(fn id ->
+        case Repo.transaction(fn -> turn_due(locked(id), now) end) do
+          {:ok, :changed} -> notify(id)
+          _ -> :ok
+        end
+      end)
+    end
+
+    :ok
+  end
+
+  defp authorize(id, expected, command, now) do
+    row = locked(id)
+    revision = if row, do: row.revision, else: 0
+
+    if revision == expected do
+      data = if row, do: row.standing, else: Operation.initial()
+
+      case Operation.advance(data, Map.put(command, "expected", expected), now) do
+        {:ok, next} -> save(row, id, next, revision + 1, now)
+        {:error, reason} -> Repo.rollback(reason)
+      end
+    else
+      Repo.rollback(:stale)
+    end
+  end
+
+  defp lock_revision(owner, expected) when is_integer(expected) do
+    with true <- Repo.in_transaction?(),
+         {:ok, id} <- owner_id(owner) do
+      row = locked(id)
+      revision = if row, do: row.revision, else: 0
+
+      if revision == expected do
+        {:ok, row, id, if(row, do: row.standing, else: Operation.initial())}
+      else
+        {:error, :grounding_stale}
+      end
+    else
+      false -> {:error, :pedal_contact}
+      {:error, _} = error -> error
+    end
+  end
+
+  defp lock_revision(_owner, _expected), do: {:error, :grounding_stale}
+
+  defp exact_origin(_data, :fifteenth), do: :ok
+
+  defp exact_origin(data, {:sixteenth, origin}) do
+    if SixteenthApproach.active(data) == origin, do: :ok, else: {:error, :pittoning_changed}
+  end
+
+  defp exact_origin(data, {:seventeenth, origin, nil, nil}) do
+    with :ok <- exact_origin(data, {:sixteenth, origin}) do
+      if is_nil(SeventeenthReference.active(data)), do: :ok, else: {:error, :reference_changed}
+    end
+  end
+
+  defp exact_origin(data, {:seventeenth, origin, reference, source}) do
+    case seventeenth_snapshot(data) do
+      %{origin: ^origin, reference: ^reference, source: ^source} -> :ok
+      %{origin: other} when other != origin -> {:error, :pittoning_changed}
+      %{reference: other} when other != reference -> {:error, :reference_changed}
+      _ -> {:error, :holding_source_changed}
+    end
+  end
+
+  defp seventeenth_snapshot(%{"scope" => scope, "lanes" => lanes} = data) do
+    %{
+      origin: SixteenthApproach.active(data),
+      reference: SeventeenthReference.active(data),
+      source: get_in(lanes, [scope, "fountain"])
+    }
+  end
+
+  defp turn_due(nil, _now), do: :unchanged
+  defp turn_due(%Standing{due_at: nil}, _now), do: :unchanged
+
+  defp turn_due(%Standing{} = row, now) do
+    if DateTime.compare(row.due_at, now) in [:lt, :eq] do
+      next = Operation.tick(row.standing, now)
+      save(row, row.id, next, row.revision + 1, now)
+      :changed
+    else
+      :unchanged
+    end
+  end
+
+  defp save(nil, id, data, revision, now) do
+    state = %{
+      id: id,
+      standing: data,
+      revision: revision,
+      due_at: Operation.next_due(data),
+      inserted_at: now,
+      updated_at: now
+    }
+
+    case Repo.insert_all(Standing, [state], on_conflict: :nothing, returning: true, log: false) do
+      {1, [row]} -> row
+      {0, _} -> Repo.rollback(:stale)
+    end
+  end
+
+  defp save(row, _id, data, revision, now) do
+    row
+    |> Ecto.Changeset.change(
+      standing: data,
+      revision: revision,
+      due_at: Operation.next_due(data),
+      updated_at: now
+    )
+    |> Repo.update!(log: false)
+  end
+
+  defp locked(id) do
+    Repo.one(from(s in Standing, where: s.id == ^id, lock: "FOR UPDATE"), log: false)
+  end
+
+  defp owner_id(owner) do
+    if enabled?() do
+      StewardProfile.owner(owner)
+    else
+      {:error, :unavailable}
+    end
+  end
+
+  defp revision(value) when is_integer(value) and value >= 0, do: {:ok, value}
+
+  defp revision(value) when is_binary(value) and byte_size(value) <= 10 do
+    case Integer.parse(value) do
+      {number, ""} -> revision(number)
+      _ -> {:error, :revision}
+    end
+  end
+
+  defp revision(_), do: {:error, :revision}
+
+  defp notify(id), do: Phoenix.PubSub.broadcast(PubSub, topic(id), :grounding_changed)
+  defp topic(owner), do: "grounding:" <> owner
+end

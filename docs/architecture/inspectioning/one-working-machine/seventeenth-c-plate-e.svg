@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+<title id="title">Plate E · Head of String and the Needle correspondence</title>
+<desc id="desc">The projected lower-left Head, retained native authored Head and the forward and rear Needle-related localities are shown in distinct signed charts.</desc>
+<style>
+text{font-family:Inter,system-ui,sans-serif;fill:#162e3c}.headline{font-size:28px;font-weight:650}.kicker{font-size:12px;letter-spacing:1px;fill:#cbe1e2}.subtitle{font-size:12px;fill:#dbe9ee}.panel-title{font-size:15px;font-weight:650}.copy{font-size:11.4px}.mark{font-size:10px;font-weight:650;paint-order:stroke;stroke:#f6faf8;stroke-width:3}.panel{fill:#fff;stroke:#cbd8da}.field{fill:#f4f8f6}.plots polyline{fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.foot{font:10.5px ui-monospace,monospace;fill:#4f6774}
+</style>
+<path fill="#e7eeed" d="M0 0h1100v760H0z" />
+<path fill="#173747" d="M0 0h1100v109H0z" />
+<text class="kicker" x="29" y="28">PUBLIC-SITUATION-MACHINE- · SEVENTEENTH C · PLATE E</text>
+<text class="headline" x="29" y="63" style="fill:white">Head of String and the Needle correspondence</text>
+<text class="subtitle" x="29" y="90">The projected lower-left Head, retained native authored Head and the forward and rear Needle-related localities are shown in distinct signed charts.</text>
+<g transform="translate(29,126)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">Relative lower-left and the ZEROETH chord</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="252.897885,83.222947 258.102115,83.222947 258.102115,78.018716 252.897885,78.018716 252.897885,83.222947" stroke="#225770" /><circle cx="252.897885" cy="138.335" r="3.8" fill="#225770" /><circle cx="356.196313" cy="147.408462" r="3.8" fill="#225770" /><polyline points="255.5,137 255.5,50.262817" stroke="#225770" /><polyline points="82.025635,48 428.974365,226" stroke="#225770" /></g>
+<text class="mark" x="258.897885" y="78.222947">Flat Head</text>
+<text class="mark" x="362.196313" y="142.408462">Native Head</text>
+<text class="copy" x="19" y="253">The projected Head keeps relative (0,0) in its Flat chart.</text>
+<text class="copy" x="19" y="269">The inherited ZEROETH and Road B are both directed.</text>
+</g>
+<g transform="translate(560,126)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">Rear Cup and forward Inkwell Collar</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="111.730769,226 111.730769,172.752137" stroke="#225770" /><circle cx="460.123932" cy="133.196581" r="3.8" fill="#225770" /><circle cx="122.649733" cy="193.243108" r="3.8" fill="#225770" /><polyline points="429.696581,133.196581 429.696581,133.196581 429.696581,133.196581" stroke="#225770" /><circle cx="50.876068" cy="138.521368" r="3.8" fill="#225770" /><circle cx="50.876068" cy="48" r="3.8" fill="#225770" /><polyline points="122.649733,193.243108 111.730769,193.243108" stroke="#225770" /><polyline points="460.123932,133.196581 111.730769,172.752137" stroke="#bd5a35" /></g>
+<text class="mark" x="466.123932" y="128.196581">Rear Cup</text>
+<text class="mark" x="128.649733" y="188.243108">Collar</text>
+<text class="copy" x="19" y="253">Rear-to-finite centerline 2.408672. Collar plan gap 0.160484.</text>
+<text class="copy" x="19" y="269">The optical issuing and vertical shaft witnesses retain separate loci.</text>
+</g>
+<g transform="translate(29,431)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">Mounted stock and the retained +Y Bearing</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><polyline points="190.263275,158.77047 190.263275,137.858869" stroke="#225770" /><polyline points="77.54031,48 433.45969,226" stroke="#225770" /><polyline points="255.5,137 221.443965,61.120764" stroke="#225770" /><circle cx="333.219556" cy="151.414603" r="3.8" fill="#225770" /><circle cx="375.861226" cy="133.762259" r="3.8" fill="#225770" /><polyline points="218.464062,80.620831 190.263275,137.858869" stroke="#225770" /><polyline points="310.074796,159.266374 190.263275,137.858869" stroke="#225770" /><polyline points="188.127304,154.692708 190.263275,154.289413" stroke="#225770" /><polyline points="184.131269,147.063913 190.263275,145.906122" stroke="#225770" /><polyline points="333.219556,151.414603 190.263275,139.053818" stroke="#225770" /><polyline points="190.263275,158.77047 190.263275,137.858869" stroke="#bd5a35" /><circle cx="310.074796" cy="159.266374" r="3.8" fill="#bd5a35" /><circle cx="184.131269" cy="147.063913" r="3.8" fill="#bd5a35" /><polyline points="274.584823,156.040012 303.263589,156.040012 331.942356,156.040012" stroke="#bd5a35" /><circle cx="176.640861" cy="117.962975" r="3.8" fill="#bd5a35" /><circle cx="216.671639" cy="82.413254" r="3.8" fill="#bd5a35" /><polyline points="184.131269,147.063913 190.263275,145.906122" stroke="#bd5a35" /></g>
+
+<text class="copy" x="19" y="253">The ordered lower acquisitions and upper mark recover +Y.</text>
+<text class="copy" x="19" y="269">The forward optical-to-native fitted Needle center remains YELLOW.</text>
+</g>
+<g transform="translate(560,431)">
+<rect class="panel" width="511" height="294" rx="11" />
+<text class="panel-title" x="19" y="27">FIVE-by-FIVE ordinal Banner registration</text>
+<rect class="field" x="16" y="40" width="479" height="194" rx="6" />
+<g class="plots"><circle cx="166.5" cy="48" r="3.8" fill="#225770" /><circle cx="211" cy="48" r="3.8" fill="#225770" /><circle cx="255.5" cy="48" r="3.8" fill="#225770" /><circle cx="300" cy="48" r="3.8" fill="#225770" /><circle cx="344.5" cy="48" r="3.8" fill="#225770" /><circle cx="166.5" cy="92.5" r="3.8" fill="#225770" /><circle cx="211" cy="92.5" r="3.8" fill="#225770" /><circle cx="255.5" cy="92.5" r="3.8" fill="#225770" /><circle cx="300" cy="92.5" r="3.8" fill="#225770" /><circle cx="344.5" cy="92.5" r="3.8" fill="#225770" /><circle cx="166.5" cy="137" r="3.8" fill="#225770" /><circle cx="211" cy="137" r="3.8" fill="#225770" /><circle cx="255.5" cy="137" r="3.8" fill="#225770" /><circle cx="300" cy="137" r="3.8" fill="#225770" /><circle cx="344.5" cy="137" r="3.8" fill="#225770" /><circle cx="166.5" cy="181.5" r="3.8" fill="#225770" /><circle cx="211" cy="181.5" r="3.8" fill="#225770" /><circle cx="255.5" cy="181.5" r="3.8" fill="#225770" /><circle cx="300" cy="181.5" r="3.8" fill="#225770" /><circle cx="344.5" cy="181.5" r="3.8" fill="#225770" /><circle cx="166.5" cy="226" r="3.8" fill="#225770" /><circle cx="211" cy="226" r="3.8" fill="#225770" /><circle cx="255.5" cy="226" r="3.8" fill="#225770" /><circle cx="300" cy="226" r="3.8" fill="#225770" /><circle cx="344.5" cy="226" r="3.8" fill="#225770" /></g>
+<text class="mark" x="172.5" y="43">T1</text>
+<text class="mark" x="217" y="43">H2</text>
+<text class="mark" x="261.5" y="43">E3</text>
+<text class="mark" x="306" y="43">P4</text>
+<text class="mark" x="350.5" y="43">U5</text>
+<text class="mark" x="172.5" y="87.5">B6</text>
+<text class="mark" x="217" y="87.5">L7</text>
+<text class="mark" x="261.5" y="87.5">I8</text>
+<text class="mark" x="306" y="87.5">C9</text>
+<text class="mark" x="350.5" y="87.5">S10</text>
+<text class="mark" x="172.5" y="132">I11</text>
+<text class="mark" x="217" y="132">T12</text>
+<text class="mark" x="261.5" y="132">U13</text>
+<text class="mark" x="306" y="132">A14</text>
+<text class="mark" x="350.5" y="132">T15</text>
+<text class="mark" x="172.5" y="176.5">I16</text>
+<text class="mark" x="217" y="176.5">O17</text>
+<text class="mark" x="261.5" y="176.5">N18</text>
+<text class="mark" x="306" y="176.5">M19</text>
+<text class="mark" x="350.5" y="176.5">A20</text>
+<text class="mark" x="172.5" y="221">C21</text>
+<text class="mark" x="217" y="221">H22</text>
+<text class="mark" x="261.5" y="221">I23</text>
+<text class="mark" x="306" y="221">N24</text>
+<text class="mark" x="350.5" y="221">E25</text>
+<text class="copy" x="19" y="253">THE 3 · PUBLIC 6 · SITUATION 9 · MACHINE 7.</text>
+<text class="copy" x="19" y="269">U13 at the middle ordinal. N18 → M19 retains RETURN.</text>
+</g>
+<text class="foot" x="29" y="745">Exact Seventeenth B source 5d34439084a15e2b5db13210a8967f3d01388377 · Signed Seventeenth C comparison</text>
+</svg>

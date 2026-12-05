@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+<title id="title">The retained embodied purchase</title>
+<desc id="description">An equal-scale plan shows fixed HIP supports and symmetric knee arcs. An equal-scale section shows the sacropelvic point, square axle, ankle, and independently elected foot offices.</desc>
+<style>
+  .paper{fill:#f3f6f2}.panel{fill:#fff;stroke:#c3d0c9}.axis{stroke:#a1b4ac;stroke-width:1}
+  .shape{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.dot{stroke-width:2;fill:white}
+  .blue{stroke:#1a5778}.green{stroke:#27735b}.red{stroke:#aa492c}.violet{stroke:#6c587c}.gray{stroke:#80958b}
+  .dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#75877e;stroke-width:1}
+  text{fill:#233a33;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:17px;font-weight:670}
+  .label{font-size:13px;font-weight:620}.small{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+</style>
+<rect class="paper" width="960" height="668"/>
+<text x="34" y="48" class="title">The retained embodied purchase</text>
+<text x="35" y="75" class="mono">SEVENTEENTH CONSTITUTIONAL COMPOSEMENTING · PLATE A</text>
+<rect x="28" y="96" width="464" height="463" rx="12" class="panel"/>
+<rect x="512" y="96" width="420" height="463" rx="12" class="panel"/>
+<text x="46" y="127" class="head">Ground plan · fixed HIPs and scissoring</text>
+<text x="530" y="127" class="head">Side section · resting and operative feet</text>
+<line x1="247.00" y1="172.00" x2="247.00" y2="528.00" class="axis"/>
+<line x1="65.00" y1="418.00" x2="432.00" y2="418.00" class="axis"/>
+<text x="255" y="184" class="mono">+Z</text>
+<text x="412" y="410" class="mono">+X</text>
+<polyline points="310.00,504.40 184.00,504.40" class="shape violet"/>
+<polyline points="310.00,504.40 310.00,382.49" class="shape gray dash"/>
+<polyline points="310.00,504.40 373.00,400.03" class="shape blue"/>
+<circle cx="310.00" cy="504.40" r="4" class="dot violet"/>
+<circle cx="373.00" cy="400.03" r="4" class="dot green"/>
+<polyline points="184.00,504.40 184.00,382.49" class="shape gray dash"/>
+<polyline points="184.00,504.40 121.00,400.03" class="shape blue"/>
+<circle cx="184.00" cy="504.40" r="4" class="dot violet"/>
+<circle cx="121.00" cy="400.03" r="4" class="dot green"/>
+<polyline points="310.00,382.49 315.52,382.62 321.02,382.99 326.50,383.61 331.95,384.48 337.35,385.60 342.70,386.96 347.98,388.56 353.18,390.40 358.29,392.47 363.31,394.77 368.21,397.29 373.00,400.03" class="shape green"/>
+<polyline points="184.00,382.49 178.48,382.62 172.98,382.99 167.50,383.61 162.05,384.48 156.65,385.60 151.30,386.96 146.02,388.56 140.82,390.40 135.71,392.47 130.69,394.77 125.79,397.29 121.00,400.03" class="shape green"/>
+<line x1="310.00" y1="504.40" x2="350.00" y2="470.00" class="leader"/>
+<text x="355" y="475" class="label">Fixed HIP</text>
+<line x1="373.00" y1="400.03" x2="411.00" y2="349.00" class="leader"/>
+<text x="413" y="344" class="label">Knee</text>
+<line x1="247.00" y1="535.00" x2="180.00" y2="518.00" class="leader"/>
+<text x="49" y="527" class="label">Sacral PITTONING</text>
+<circle cx="247.00" cy="535.00" r="4" class="dot violet"/>
+<line x1="546.00" y1="518.00" x2="887.00" y2="518.00" class="axis"/>
+<text x="892" y="522" class="mono">+Z</text>
+<polyline points="889.00,518.00 684.00,518.00 684.00,313.00 648.13,292.50" class="shape violet"/>
+<polyline points="671.70,518.00 671.70,325.30 696.30,325.30 696.30,518.00 671.70,518.00" class="shape gray"/>
+<polyline points="671.70,518.00 671.70,325.30 696.30,325.30 696.30,518.00 671.70,518.00" class="shape gray"/>
+<polyline points="671.70,518.00 671.70,518.00" class="shape gray"/>
+<polyline points="671.70,325.30 671.70,325.30" class="shape gray"/>
+<polyline points="665.55,276.10 734.97,357.00 772.15,467.77 799.83,474.95" class="shape blue"/>
+<polyline points="772.15,496.36 793.79,518.00" class="shape green"/>
+<circle cx="793.79" cy="518.00" r="4" class="dot green"/>
+<circle cx="799.83" cy="474.95" r="4" class="dot violet"/>
+<line x1="648.13" y1="292.50" x2="603.00" y2="257.00" class="leader"/>
+<text x="536" y="245" class="label">Sacral PITTONING</text>
+<line x1="684.00" y1="518.00" x2="624.00" y2="503.00" class="leader"/>
+<text x="542" y="501" class="label">Square axle</text>
+<line x1="799.83" y1="474.95" x2="840.00" y2="440.00" class="leader"/>
+<text x="796" y="426" class="label">Resting toe</text>
+<line x1="793.79" y1="518.00" x2="832.00" y2="533.00" class="leader"/>
+<text x="834" y="549" class="label">Floor trial</text>
+<text x="35" y="593" class="small">The two HIPs retain 0.35 extent spacing. Both upper legs keep native length and descent.</text>
+<text x="35" y="616" class="small">The operative foot may be reappointed. The other foot retains its resting office and the Contraption has one pedal.</text>
+<text x="35" y="639" class="small">Projected bilateral toes coincide in this section. Signed transverse separation remains visible in plan and source.</text>
+</svg>

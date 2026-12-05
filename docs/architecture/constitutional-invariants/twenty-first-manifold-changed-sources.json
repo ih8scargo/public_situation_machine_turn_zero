@@ -1,0 +1,19 @@
+{
+  "comparison": "9004965a38256989fd43fe004f97ba5542e96166",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-first-manifold-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-first-manifold.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+    "M\tlib/public_situation_machine_turn_zero/workshop/room_ribbon.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/traversaling_purchase_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/twenty_first_diorama.mjs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/traversaling_purchase_test.exs"
+  ]
+}
