@@ -184,7 +184,35 @@ try {
       assert.equal(await purchase.getAttribute("data-turn"), "0");
       await a.locator("#diorama-open-aperture").click();
       await a.locator('#diorama-purchase-reading[data-turn="1"]').waitFor();
+      const geometry = a.locator("#civic-glass #diorama-purchase-geometry[data-wedging]");
+      const firstTarget = await geometry.getAttribute("data-target");
+      const reliableFrame = await geometry.locator('[data-purchase-office="here"]').getAttribute("points");
+      await a.locator("#diorama-appoint-needle").click();
+      await geometry.locator('[data-purchase-office="needle"]').waitFor();
+      assert.equal(await geometry.getAttribute("data-needle-from"), firstTarget);
+      assert.equal(await geometry.getAttribute("data-tail-width"), "0.12");
+      await a.locator("#diorama-stage-apron").locator("#diorama-posture-1").click();
+      await a.locator('#diorama-stage-apron[data-posture="CLASPING"]').waitFor();
+      await a.locator("#diorama-posture-2").click();
+      await a.locator('#diorama-stage-apron[data-posture="UN-CLASPING"]').waitFor();
+      await a.locator("#diorama-posture-3").click();
+      await a.locator('#diorama-stage-apron[data-posture="COMMON ONWARD"]').waitFor();
+      assert.equal(await purchase.getAttribute("data-turn"), "1");
+      await b.locator("#diorama-purchase").click();
+      const opposite = b.locator("#diorama-purchase-geometry");
+      assert.equal(await opposite.getAttribute("data-needle-from"), firstTarget);
+      assert.notEqual(await opposite.getAttribute("data-needle-chart"), firstTarget);
+      assert.equal(await b.locator("#diorama-appoint-needle").count(), 0);
+      await b.locator("#diorama-posture-1").click();
+      await b.locator('#diorama-stage-apron[data-posture="CLASPING"]').waitFor();
+      assert.equal(await opposite.getAttribute("data-needle-from"), firstTarget);
+      await b.locator("#diorama-reading-close").click();
       await a.locator("#diorama-purchase-regard").click();
+      assert.equal(await geometry.getAttribute("data-target"), firstTarget);
+      await a.waitForFunction(before =>
+        document.querySelector('[data-purchase-office="here"]').getAttribute("points") !== before,
+      reliableFrame);
+      const regardedFrame = await geometry.locator('[data-purchase-office="here"]').getAttribute("points");
       await a.locator("#diorama-purchase-body").click();
       await a.locator("#diorama-purchase-interpolate").click();
       assert.equal(await purchase.getAttribute("data-turn"), "1");
@@ -194,8 +222,21 @@ try {
       await a.locator("#diorama-open-aperture").click();
       await a.locator('#diorama-purchase-reading[data-turn="2"]').waitFor();
       assert.equal(await purchase.getAttribute("data-zero"), zero);
-      await a.locator('#diorama-walking[data-from-turn="1"]').waitFor();
-      const geometry = a.locator("#civic-glass #diorama-purchase-geometry[data-wedging]");
+      await a.locator('#diorama-walking[data-from-turn="1"]').waitFor({state: "attached"});
+      assert.notEqual(await geometry.getAttribute("data-target"), firstTarget);
+      assert.equal(await geometry.getAttribute("data-needle-from"), firstTarget);
+      assert.equal(await geometry.locator('[data-purchase-office="here"]').getAttribute("points"), regardedFrame);
+      for (const office of ["preceding-plane", "current-plane", "prospective-plane", "material-toward-here",
+        "regarding", "projectioning", "pretendProjectioning", "groundward-human", "needle-mount"]) {
+        await geometry.locator('[data-purchase-office="' + office + '"]').waitFor({state: "attached"});
+      }
+      assert.ok(await geometry.locator('[data-purchase-office="wedging-square"]').count() >= 5);
+      await geometry.locator('[data-purchase-point="Projected Footing"]').waitFor();
+      await geometry.locator('[data-purchase-office="projectioning-backward"]').waitFor();
+      const drawing = await geometry.locator("#diorama-manifold-drawing").boundingBox();
+      const reading = await a.locator("#diorama-reading").boundingBox();
+      assert.ok(drawing.y + drawing.height <= reading.y,
+        `The reading starts at ${reading.y}; the ${width}×${height} drawing ends at ${drawing.y + drawing.height}.`);
       await geometry.locator('[data-purchase-office="projectioning"]').waitFor();
       await geometry.locator('[data-purchase-office="here-seam"]').waitFor({state: "attached"});
       await geometry.locator('[data-purchase-office="walking"]').waitFor();
@@ -209,13 +250,25 @@ try {
       await a.locator('#diorama-furnishing-course[data-turn="2"][data-via="constitutional:HERE"]').waitFor();
       await b.locator('#diorama-furnishing-course[data-turn="2"][data-via="constitutional:HERE"]').waitFor();
       assert.equal(await b.locator("#diorama-table-material p").textContent(), secondText);
+      const secondMaterial = await a.locator("#diorama-table-material").getAttribute("data-material");
+      await a.locator("#diorama-purchase").click();
+      assert.equal(await geometry.getAttribute("data-target-source"), secondMaterial);
+      await a.locator("#diorama-purchase-pocket-1").click();
+      await a.locator("#diorama-open-aperture").click();
+      await a.locator('#diorama-purchase-reading[data-turn="3"]').waitFor();
+      await a.locator('#diorama-walking[data-from-turn="2"]').waitFor({state: "attached"});
+      assert.equal(await geometry.getAttribute("data-needle-from"), firstTarget);
+      if (process.env.PSM_MANIFOLD_SCREENSHOTS) {
+        await a.screenshot({path: process.env.PSM_MANIFOLD_SCREENSHOTS + "/" + width + "x" + height + ".png"});
+      }
       await a.reload();
       await connected(a);
       await a.locator("#diorama-purchase").click();
-      await a.locator('#diorama-purchase-reading[data-turn="2"]').waitFor();
+      await a.locator('#diorama-purchase-reading[data-turn="3"]').waitFor();
       assert.equal(await purchase.getAttribute("data-zero"), zero);
+      assert.equal(await geometry.getAttribute("data-needle-from"), firstTarget);
       assert.deepEqual(errors, []);
-      console.log(`Twenty-First ${width}×${height} · quiet COB, ROUNDABOUT, Cross, ROOMING/01, naming, verbatim String, Groundward, comparison, Return, inherited TURNs, ZERO and signed HERE passage passed`);
+      console.log(`Twenty-First ${width}×${height} · quiet COB, ROUNDABOUT, Cross, ROOMING/01, naming, verbatim String, Groundward, comparison, Return, three planes, three postures, FROM custody, rays, ZERO and signed HERE passage passed`);
     } finally {
       await context.close();
     }

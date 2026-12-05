@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @source @path |> File.read!() |> Jason.decode!()
   @filing @filing_path |> File.read!() |> Jason.decode!()
   @cards Map.new(@filing["configuration"], &{{&1["ordinal"], &1["course"]}, &1})
+  @postures ~w(CLASPING UN-CLASPING) ++ ["COMMON ONWARD"]
   @rest %{
     "waist" => 0,
     "cross" => 0,
@@ -29,10 +30,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     "seam_half" => 0,
     "ready_threshold" => nil,
     "tongue_sample" => 0,
-    "preview_aperture" => false
+    "preview_aperture" => false,
+    "posture" => "COMMON ONWARD"
   }
 
   def source, do: @source
+  def postures, do: @postures
 
   def initial do
     %{
@@ -142,6 +145,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             )
           end
 
+        operation == "appoint_needle_from" and side == "A" ->
+          with {:ok, purchase} <- TraversalingPurchase.appoint_needle_from(state, data) do
+            changed(Map.put(state, "needle_from", purchase), "One Needle FROM purchase", purchase)
+          end
+
+        operation == "regard_posture" and data["posture"] in @postures ->
+          changed(
+            put_in(state, ["views", side, "posture"], data["posture"]),
+            "Stage Apron Regarding",
+            %{
+              "posture" => data["posture"]
+            }
+          )
+
         operation in CardThreshold.operations(side) ->
           CardThreshold.change(state, side, operation, data)
 
@@ -187,7 +204,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     do:
       Map.take(
         state,
-        ~w(ordinal engaged apron volume machine square pose reservation piece filing rooming pocket pocket_reference tunnel slice threshold views)
+        ~w(ordinal engaged apron volume machine square pose reservation piece filing rooming pocket pocket_reference tunnel slice threshold views needle_from)
       )
 
   defp changed(state, thing, reading \\ %{}), do: {:ok, state, thing, reading}

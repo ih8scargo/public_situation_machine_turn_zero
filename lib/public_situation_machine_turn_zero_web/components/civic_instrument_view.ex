@@ -236,6 +236,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             <span aria-hidden="true">◈</span>
           </button>
         </div>
+        <DioramaCourseView.apron :if={@diorama && @folder && @cards} state={@cards} side={@card_side} />
         <CardMotorView.panel
           :if={@cards && !@diorama}
           state={@cards}

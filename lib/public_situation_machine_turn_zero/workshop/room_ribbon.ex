@@ -4,6 +4,10 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomRibbon do
   alias CoBuildingGeometry, as: G
   alias MaterialRibbon, as: M
 
+  @width 0.12
+
+  def width, do: @width
+
   def rotate(v, axis, a),
     do:
       M.add(
@@ -91,9 +95,16 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomRibbon do
         }
       end)
 
+    half_width = @width / 2
+
     sections =
       Enum.map(frames, fn f ->
-        for {w, t} <- [{-0.06, -0.01}, {0.06, -0.01}, {0.06, 0.01}, {-0.06, 0.01}],
+        for {w, t} <- [
+              {-half_width, -0.01},
+              {half_width, -0.01},
+              {half_width, 0.01},
+              {-half_width, 0.01}
+            ],
             do: M.add(f.point, M.add(M.scale(f.u, w), M.scale(f.v, t)))
       end)
 
@@ -123,7 +134,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomRibbon do
       points: points,
       frames: frames,
       geometry: mesh,
-      width: 0.12,
+      width: @width,
       thickness: 0.02,
       twist_interval: [twist_start, twist_end],
       twist_degrees: 180,

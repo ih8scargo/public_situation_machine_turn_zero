@@ -682,7 +682,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       if is_map(folder) do
         Grounding.card_event(owner, role, operation, data, state)
       else
-        if operation in ["fashion", "select", "originate_rooming", "open_pocket"] do
+        if operation in [
+             "fashion",
+             "select",
+             "originate_rooming",
+             "open_pocket",
+             "appoint_needle_from"
+           ] do
           {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
         else
           CardMotor.command(state, role, operation, data)

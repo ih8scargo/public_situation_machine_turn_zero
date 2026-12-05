@@ -4,8 +4,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
-    CivicInstrument
+    CivicInstrument,
+    ProjectioningManifold
   }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   @optics_file Path.expand(
                  "../../../docs/architecture/constitutional-invariants/eighth-geometry-expectations.json",
@@ -14,7 +17,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
   @external_resource @optics_file
   @optics @optics_file |> File.read!() |> Jason.decode!()
   @zero @optics["frameAuthority"]["HEREFloor"]
-  @vector_origin [0, 0, 0]
   @fields ~w(waist cross)
 
   def medium do
@@ -49,6 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
   def seam do
     c = CardThreshold.source()
+    reliable = ProjectioningManifold.reliable()
     here = c["here"]
     [_, _, z] = here["center"]
     [_, [_, _, depth], _] = here["basis"]
@@ -73,52 +76,91 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       "sacralToSeam" => sub(middle, here["sacral"]),
       "sacralToLip" => sub(add(middle, delta), here["sacral"]),
       "depths" => Map.take(c["slate"], ~w(monitorPlane nearPlane farPlane)),
-      "actualPinning" => nil
+      "actualPinning" => nil,
+      "reliable" => reliable
     }
   end
 
   def correspondence(pocket, address) do
+    correspondence(pocket, address, %{})
+  end
+
+  def correspondence(pocket, address, state) do
     c = CardThreshold.source()
     datum = medium()
-    landing = CardThreshold.pocket_reference(pocket, address, "A")
+    reliable = ProjectioningManifold.reliable()
+    landing = if pocket, do: CardThreshold.pocket_reference(pocket, address, "A")
+    furnishing = get_in(state, ["piece", "furnishing"])
+    material = material_ancestry(state)
+    retained = state["needle_from"]
 
-    [receiving_u, receiving_v, receiving_depth] =
-      CardThreshold.chart(landing["point"], pocket["center"], pocket["basis"])
+    {common, target_source} =
+      cond do
+        landing && furnishing && furnishing["aperture"] == pocket["key"] &&
+            furnishing["address"] == address ->
+          {furnishing["reference"], material["id"]}
 
-    registered = seam()
-    square = Enum.at(CardRelationings.source()["squares"], 1)
-    monitor = Enum.at(CardRelationings.source()["squares"], 2)
-    corners = Enum.take(square["boundary"], 4)
-    projected = Enum.take(monitor["boundary"], 4)
-    common = @optics["sourceThing"]["center"]
+        landing ->
+          {landing["point"], landing["source"]}
+
+        true ->
+          {reliable["guide"]["origin"], "constitutional:HERE SEAM"}
+      end
+
     table = CardRelationings.continuing()["wedging"]["chart"]["table"]
     table_origin = c["tongue"]["cup"]["centers"]["tableSurface"]
+    native_table = CardRelationings.native_point(table, "B")
+    corners = reliable["here"]["corners"]
+    projected = reliable["monitor"]["corners"]
+    preceding = current(course(state))
+    from_plane = ProjectioningManifold.inherited_plane(preceding)
+    bearing = get_in(state, ["views", "A", "bearing_offset"]) || 0
 
-    cob = %{
-      "table" => table_origin,
-      "standing" => table,
-      "upFrom" => sub(table, table_origin),
-      "outFrom" => sub(landing["point"], CardRelationings.native_point(table, "B")),
-      "native" => CardRelationings.native_point(table, "B")
-    }
+    next_pocket =
+      if pocket && (!preceding || preceding["aperture"] != pocket["key"]),
+        do: pocket,
+        else: preceding && Enum.find(c["pockets"], &(&1["key"] != preceding["aperture"]))
+
+    prospective =
+      if next_pocket do
+        next_address = if next_pocket == pocket, do: address, else: [0, 0]
+        ProjectioningManifold.receiving(next_pocket, next_address, bearing, from_plane)
+      end
+
+    wedging_from =
+      if preceding && pocket && preceding["aperture"] == pocket["key"],
+        do: preceding["precedingPlane"] || reliable["here"],
+        else: from_plane
 
     %{
       "receiving" => landing,
-      "receivingAT" => [receiving_u, receiving_v],
-      "receivingDepth" => receiving_depth,
-      "pinningAT" => registered["at"],
-      "pinning" => registered["line"],
-      "cob" => cob,
+      "receivingAT" => if(landing, do: address),
+      "pinningAT" => [0, -2],
+      "pinning" => reliable["seam"],
+      "tail" => ProjectioningManifold.prospective_tail(material),
+      "cob" => %{
+        "table" => table_origin,
+        "standing" => table,
+        "upFrom" => sub(table, table_origin),
+        "outFrom" => sub(common, native_table),
+        "native" => native_table
+      },
       "framing" => %{
         "corners" => corners,
         "projected" => projected,
         "reciprocal" => Enum.map(corners, &CardRelationings.point(&1, "B")),
         "projectedReciprocal" => Enum.map(projected, &CardRelationings.point(&1, "B")),
-        "basis" => c["here"]["basis"],
-        "projectedBasis" => c["slate"]["basis"]
+        "return" =>
+          Enum.map(
+            corners,
+            &(&1 |> CardRelationings.point("B") |> CardRelationings.native_point("B"))
+          ),
+        "basis" => reliable["here"]["basis"],
+        "projectedBasis" => reliable["monitor"]["basis"]
       },
       "particular" => %{
-        "appointment" => landing["point"],
+        "appointment" => common,
+        "source" => target_source,
         "common" => common,
         "reciprocal" => CardRelationings.point(common, "B"),
         "regarding" => incidence(datum["eye"], common, c["slate"]),
@@ -126,17 +168,68 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         "projectioning" => incidence(datum["projectioning"], common, c["slate"]),
         "pretendProjectioning" =>
           incidence(@optics["body"]["pretendProjectioning"], common, c["slate"]),
-        "needleFollows" => landing["point"]
+        "needleFollows" => common,
+        "retainedFrom" => retained,
+        "historicalTarget" => @optics["sourceThing"]["center"]
       },
       "wedging" => datum["wedging"]["center"],
+      "sections" => ProjectioningManifold.wedging(wedging_from, common),
+      "prospectivePlane" => prospective,
       "orderedExtent" => 4,
-      "head" => %{"office" => "interim Head of String", "reference" => landing["point"]},
-      "tail" => %{
-        "office" => "interim interim Tail of String",
-        "reference" => registered["common"]
-      },
+      "head" => %{"office" => "interim Head of String", "reference" => common},
       "actualPinning" => nil
     }
+  end
+
+  def appoint_needle_from(state, %{"preceding" => preceding, "holding" => holding})
+      when is_integer(preceding) and is_binary(holding) do
+    course = course(state)
+    turn = current(course)
+
+    if turn && course["ship"] == holding && turn["index"] == preceding &&
+         get_in(state, ["pocket", "key"]) == turn["aperture"] do
+      address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
+      reference = CardThreshold.pocket_reference(state["pocket"], address, "A")["point"]
+      datum = medium()
+
+      {:ok,
+       %{
+         "ship" => holding,
+         "turn" => preceding,
+         "aperture" => turn["aperture"],
+         "address" => address,
+         "reference" => reference,
+         "reciprocal" => CardRelationings.point(reference, "B"),
+         "nativeShaft" => datum["needle"],
+         "sacral" => datum["sacral"],
+         "hips" => datum["hips"],
+         "material" => material_ancestry(state),
+         "operation" => "PRETEND FROM Registrationing"
+       }}
+    else
+      {:error, "Register FROM the current open Pocketing and exact TURN in this Holding."}
+    end
+  end
+
+  def appoint_needle_from(_, _),
+    do: {:error, "FROM requires the signed Holding and current TURN."}
+
+  defp material_ancestry(state) do
+    case state["piece"] do
+      nil ->
+        nil
+
+      piece ->
+        piece
+        |> Map.take(~w(id source head occasion))
+        |> Map.put(
+          "course",
+          Map.take(
+            piece["furnishing"] || %{},
+            ~w(from via toward turn aperture address reference)
+          )
+        )
+    end
   end
 
   def course(state), do: state["traversaling_purchase"]
@@ -163,7 +256,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
       true ->
         address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
-        turn = turn(course, prior, pocket, address, Map.take(optics, ["interpolation" | @fields]))
+
+        turn =
+          turn(
+            course,
+            prior,
+            pocket,
+            address,
+            Map.take(optics, ["bearing_offset", "interpolation" | @fields])
+          )
+
         {:ok, update_in(course["turns"], &(&1 ++ [turn])), turn}
     end
   end
@@ -193,7 +295,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       "toward" => "Situationing Stage",
       "turn" => if(turn, do: turn["index"], else: 0),
       "aperture" => turn && turn["aperture"],
-      "reference" => if(turn, do: turn["origin"], else: CardThreshold.source()["here"]["center"]),
+      "reference" =>
+        if(turn, do: turn["origin"], else: ProjectioningManifold.reliable()["here"]["center"]),
+      "address" => turn && (turn["address"] || [0, 0]),
+      "needleFrom" => state["needle_from"],
+      "tail" => ProjectioningManifold.prospective_tail(nil),
       "standing" => "Prospective PRETEND",
       "actualPinning" => nil,
       "receipt" => nil
@@ -203,42 +309,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
   defp turn(course, previous, pocket, address, election) do
     c = CardThreshold.source()
     pivot = CardRelationings.continuing()["pivot"]
-    [lower, upper] = [pivot["lower"]["axis"], pivot["upper"]["axis"]]
-    prior_basis = if previous, do: previous["basis"], else: c["here"]["basis"]
-    from_chart = if previous, do: previous["receivingBasis"], else: c["here"]["basis"]
-    to_chart = pocket["basis"]
-    origin = CardThreshold.pocket_reference(pocket, address, "A")["point"]
-    from = if previous, do: previous["origin"], else: c["here"]["center"]
+    prior_plane = ProjectioningManifold.inherited_plane(previous)
 
-    [waist, cross] =
-      Enum.map(@fields, fn key ->
-        Map.get(election, key, 0) - (get_in(previous || %{}, ["regarding", key]) || 0)
-      end)
+    plane =
+      ProjectioningManifold.receiving(
+        pocket,
+        address,
+        election["bearing_offset"] || 0,
+        prior_plane
+      )
 
-    basis =
-      Enum.map(prior_basis, fn axis ->
-        axis
-        |> CardThreshold.chart(@vector_origin, from_chart)
-        |> CardThreshold.resolve(@vector_origin, to_chart)
-        |> rotate(lower, waist)
-        |> rotate(upper, cross)
-      end)
-
+    from = prior_plane["center"]
+    origin = plane["center"]
+    basis = plane["basis"]
+    prior_basis = prior_plane["basis"]
     number = index(course) + 1
-    hips = CivicInstrument.source()["registration"]["hips"]
-    hip = if rem(number, 2) == 1, do: "left", else: "right"
-    foot = CardRelationings.source()["foot"]["coil"]
-    foot_local = CardThreshold.chart(foot["contact"], pivot["sacral"], c["here"]["basis"])
+    foot = ProjectioningManifold.projected_footing(plane)
     fraction = election["interpolation"] || 0
     seventh = Enum.find(c["material"], &(&1["fraction"] == fraction))
     [rest | _] = c["material"]
     rest_origin = Enum.zip_with(rest["corners"], fn coords -> Enum.sum(coords) / 4 end)
 
+    deformation_basis =
+      Enum.reduce(Enum.zip(@fields, [pivot["lower"]["axis"], pivot["upper"]["axis"]]), basis, fn
+        {field, axis}, frame ->
+          radians = (election[field] || 0) * :math.pi() / 180
+          Enum.map(frame, &RoomRibbon.rotate(&1, axis, radians))
+      end)
+
     carried_seventh =
       Enum.map(seventh["corners"], fn corner ->
         corner
         |> CardThreshold.chart(rest_origin, c["here"]["basis"])
-        |> CardThreshold.resolve(origin, basis)
+        |> CardThreshold.resolve(origin, deformation_basis)
       end)
 
     %{
@@ -250,18 +353,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       "groundwardZero" => @zero,
       "seat" => pivot["seat"],
       "sacral" => pivot["sacral"],
-      "hip" => hip,
-      "hipPurchase" => hips[hip],
-      "precedingHipPurchase" => previous && previous["hipPurchase"],
+      "plane" => plane,
+      "precedingPlane" => prior_plane,
+      "address" => address,
+      "bearing" => plane["bearing"],
       "origin" => origin,
       "precedingOrigin" => from,
       "offsetInPreceding" => CardThreshold.chart(origin, from, prior_basis),
       "precedingBasis" => prior_basis,
-      "receivingBasis" => to_chart,
+      "receivingBasis" => pocket["basis"],
       "basis" => basis,
-      "axes" => [[lower, waist], [upper, cross]],
       "regarding" => election,
-      "projectedFooting" => CardThreshold.resolve(foot_local, origin, basis),
+      "projectedFooting" => foot["receiving"],
+      "footingCorrespondence" => foot,
       "footingSource" => foot["section"],
       "footingIndex" => foot["index"],
       "reciprocal" => CardRelationings.point(origin, "B"),
@@ -284,21 +388,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       planes
       |> Map.put("slate", List.last(slate["center"]))
       |> Map.new(fn {name, z} ->
-        t = (z - List.last(origin)) / List.last(path)
-        {name, %{"point" => add(origin, scale(path, t)), "parameter" => t, "forward" => t >= 0}}
+        dz = List.last(path)
+        depth = z - List.last(origin)
+
+        if abs(dz) < 1.0e-12 do
+          {name,
+           %{
+             "point" => nil,
+             "standing" => if(abs(depth) < 1.0e-12, do: "in plane", else: "parallel")
+           }}
+        else
+          t = depth / dz
+
+          {name,
+           %{
+             "point" => add(origin, scale(path, t)),
+             "parameter" => t,
+             "forward" => t >= 0,
+             "standing" =>
+               cond do
+                 t < 0 -> "behind origin"
+                 t > 1 -> "beyond target"
+                 true -> "forward to target"
+               end
+           }}
+        end
       end)
 
     %{"origin" => origin, "planes" => result}
-  end
-
-  defp rotate(vector, axis, degrees) do
-    angle = degrees * :math.pi() / 180
-    cosine = :math.cos(angle)
-
-    add(
-      add(scale(vector, cosine), scale(cross(axis, vector), :math.sin(angle))),
-      scale(axis, dot(axis, vector) * (1 - cosine))
-    )
   end
 
   defp add(a, b), do: Enum.zip_with(a, b, &Kernel.+/2)
@@ -306,5 +423,4 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
   defp scale(v, n), do: Enum.map(v, &(&1 * n))
   defp dot(a, b), do: Enum.zip_with(a, b, &Kernel.*/2) |> Enum.sum()
   defp norm(a), do: :math.sqrt(dot(a, a))
-  defp cross([x, y, z], [a, b, c]), do: [y * c - z * b, z * a - x * c, x * b - y * a]
 end

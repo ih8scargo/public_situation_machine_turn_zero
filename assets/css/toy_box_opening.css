@@ -318,3 +318,50 @@
   stroke: #dfabdb;
   stroke-width: 2.4;
 }
+
+#diorama-stage-apron {
+  display: grid;
+  gap: .22rem;
+  width: 100%;
+  border-top: 2px solid #f4d59d;
+  padding: .3rem 0;
+  color: #f4d59d;
+  text-align: left;
+  font: 600 .72rem system-ui, sans-serif;
+}
+#diorama-stage-apron > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem; }
+#diorama-stage-apron button[id] { padding-inline: .16rem; font-size: clamp(.57rem, 2cqw, .75rem); }
+#diorama-stage-apron button[aria-pressed="true"] { background: #526c51; border-color: #f4d59d; }
+#diorama-purchase-geometry { color: #c2d8cc; }
+#diorama-purchase-geometry [data-purchase-office="regarding"],
+#diorama-purchase-geometry [data-purchase-office="regarding-backward"] { stroke: #87e3dc; }
+#diorama-purchase-geometry [data-purchase-office="projectioning-backward"] { stroke: #c1a6d7; }
+#diorama-purchase-geometry [data-purchase-office^="pretendProjectioning"] { stroke: #ffc388; }
+#diorama-purchase-geometry [data-purchase-office$="-backward"] { stroke-dasharray: 4 5; opacity: .65; }
+#diorama-purchase-geometry [data-purchase-office="preceding-plane"] { stroke: #a9b4c4; stroke-dasharray: 9 5; }
+#diorama-purchase-geometry [data-purchase-office="current-plane"] { stroke: #d5ffad; stroke-width: 2.8; }
+#diorama-purchase-geometry [data-purchase-office="prospective-plane"] { stroke: #9bbfff; stroke-dasharray: 3 5; }
+#diorama-purchase-geometry [data-purchase-office="material-toward-here"] { stroke: #ffe6ac; }
+#diorama-purchase-geometry [data-purchase-office="groundward-human"] { stroke: #f5dfc1; stroke-width: 3; }
+#diorama-purchase-geometry [data-purchase-office="staging"],
+#diorama-purchase-geometry [data-purchase-office="wedging-profile"] { stroke-opacity: .55; }
+#diorama-purchase-geometry [data-purchase-office="tail-pinning"] { stroke: #fff2cd; stroke-width: 6; }
+#diorama-purchase-geometry circle { fill: #fff2cd; stroke: #163235; }
+.diorama-manifold-key text {
+  fill: currentColor;
+  stroke: #10282b;
+  stroke-width: 3;
+  paint-order: stroke;
+  font: 600 14px system-ui, sans-serif;
+}
+.diorama-manifold-key [data-key="regarding"] { fill: #87e3dc; }
+.diorama-manifold-key [data-key="projectioning"] { fill: #c1a6d7; }
+.diorama-manifold-key [data-key="pretendProjectioning"] { fill: #ffc388; }
+.diorama-manifold-key [data-key="preceding-plane"] { fill: #a9b4c4; }
+.diorama-manifold-key [data-key="current-plane"] { fill: #d5ffad; }
+.diorama-manifold-key [data-key="prospective-plane"] { fill: #9bbfff; }
+
+@media (max-width: 600px), (max-height: 500px) and (orientation: landscape) {
+  .diorama-manifold-layout { transform: translateY(-29px); }
+  .diorama-reading[data-office="purchase"] { max-height: 40%; }
+}
