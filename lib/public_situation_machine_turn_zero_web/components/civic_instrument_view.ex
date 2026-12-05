@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
     CardRelationings,
+    FurnishingSurface,
     ResponsiveApproach,
     SeatEqualization,
     TheatreStanding
@@ -33,6 +34,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :card_side, :string, default: "A"
   attr :theatre_face, :string, default: nil
   attr :shellhouse_square, :integer, default: 0
+  attr :here_open, :boolean, default: false
   attr :retained_regarding, :map, default: nil
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
@@ -71,6 +73,19 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
     turn = if assigns.diorama && assigns.cards, do: TheatreStanding.current_turn(assigns.cards)
     early_square = assigns.shellhouse_square
+    ordinary = assigns.diorama && FurnishingSurface.ordinary?(assigns.cards)
+    working = ordinary && assigns.responsive.locality == "ROOMING/01"
+    surface = if ordinary, do: FurnishingSurface.ordinary_proposal(assigns.cards)
+
+    selected =
+      if ordinary && assigns.folder && assigns.card_side == "A",
+        do: FurnishingSurface.read(assigns.cards)["square"],
+        else: get_in(assigns.cards, ["augmentation", "panel"]) || early_square
+
+    posture =
+      if ordinary && assigns.card_side == "A",
+        do: Enum.at(["CLASPING", "UN-CLASPING", "COMMON ONWARD", "COMMON ONWARD"], selected),
+        else: get_in(assigns.cards, ["views", assigns.card_side, "posture"])
 
     assigns =
       assign(assigns,
@@ -83,7 +98,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         signed_waistband:
           (turn && turn["index"] >= 9 && assigns.cards["developed_pretend"] == true &&
              assigns.card_side == "A" && face == "A") || false,
-        waistband_square: get_in(assigns.cards, ["augmentation", "panel"]) || early_square,
+        waistband_square: selected,
+        waistband_posture: posture || "CLASPING",
+        ordinary: ordinary,
+        working: working,
+        ordinary_surface: surface,
+        ordinary_primary:
+          ordinary && assigns.card_side == "A" && (working || is_nil(assigns.responsive.locality)),
         stand_from:
           if(theatre,
             do: theatre.cob,
@@ -120,6 +141,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       data-medium={@identity["id"]}
       data-holding={@folder && @folder["id"]}
       data-standing={if @folder, do: "ready", else: "arrival"}
+      data-readying={@diorama && "READYINGMENTING"}
       data-election={@visible_regarding.election}
     >
       <header>
@@ -133,10 +155,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       </header>
       <div class={["toy-box-apparatus", @diorama && "shellhouse"]}>
         <section id="situationing-staging" aria-label="Situationing Staging">
+          <p :if={@shellhouse} class="shellhouse-tab-inscription">
+            PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.
+          </p>
           <div
             id="civic-aperture"
             phx-hook="CivicGesture"
             data-diorama={@diorama && "true"}
+            data-shellhouse-grab={@diorama && is_nil(@responsive.locality) && "true"}
             data-responsive={
               @responsive && @folder &&
                 if(@diorama,
@@ -282,6 +308,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 reference={@groundward_return}
                 recovered={is_binary(@profile_name) && not is_nil(@folder)}
               />
+              <ShellhouseView.ordinary_projection
+                :if={@working}
+                proposal={@ordinary_surface}
+                state={@cards}
+                responsive={@responsive}
+              />
+              <ShellhouseView.here_tab :if={@shellhouse} open={@here_open} />
               <ShellhouseView.connection
                 :if={@shellhouse}
                 reference={@shellhouse}
@@ -314,14 +347,23 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             data-world={Jason.encode!(@shellhouse.perch)}
             aria-label="NINTH Perch"
           >
-            <DioramaCourseView.controls :if={@course_ready} {@course} region={:perch} />
             <ShellhouseView.waistband
               reference={@shellhouse}
               face={@face}
               selected={@waistband_square}
               signed_selection={@signed_waistband}
               turn={@turn}
+              posture={@waistband_posture}
             />
+            <ShellhouseView.ordinary_waist
+              :if={@ordinary}
+              proposal={@ordinary_surface}
+              state={@cards}
+              working={@working}
+              primary={@ordinary_primary}
+              regarding={@reading == "understage"}
+            />
+            <DioramaCourseView.controls :if={@course_ready} {@course} region={:perch} />
           </div>
           <section
             :if={@reading && @course_ready}
@@ -340,6 +382,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               objection={@card_objection}
             />
             <DioramaCourseView.controls {@course} region={:consoling} />
+            <ShellhouseView.ordinary_understage
+              :if={@working && @reading == "understage"}
+              proposal={@ordinary_surface}
+            />
             <Responsive.extents
               :if={@reading == "surfaces"}
               state={@responsive}
@@ -370,6 +416,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   folder={@folder}
                   error={@profile_error}
                 />
+                <ShellhouseView.ordinary_input
+                  :if={@ordinary_primary}
+                  proposal={@ordinary_surface}
+                  state={@cards}
+                />
                 <div :if={!@folder} class="diorama-ready" data-diorama-controls>
                   <button type="button" id="diorama-touch" phx-click="civic-puff">
                     {if(@cob_ready, do: "Open ROUNDABOUT", else: "Touch the COB")}
@@ -394,7 +445,6 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   primary={@card_side == "A" && @theatre.face == "A"}
                 />
               </section>
-              <DioramaCourseView.apron :if={@folder && @cards} state={@cards} side={@card_side} />
             </section>
           </section>
         </section>

@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     Composition,
     EighteenthFiling,
     FifteenthContraption,
+    FurnishingSurface,
     NinthConjoint,
     ReciprocalRegistration,
     ResponsiveApproach,
@@ -72,6 +73,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        diorama_reading: nil,
        theatre_face: nil,
        shellhouse_square: 0,
+       here_open: false,
        retained_regarding: nil,
        diorama_turn_index: nil,
        cabinet: nil,
@@ -229,6 +231,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "cabinet",
              "clasped",
              "theatre",
+             "understage",
              "close"
            ] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
@@ -237,15 +240,21 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
       socket =
         case {reading, socket.assigns.retained_regarding} do
-          {nil, %{responsive: retained}} ->
-            assign(socket, diorama_reading: nil, responsive: retained, retained_regarding: nil)
+          {nil, %{responsive: retained, face: face}} ->
+            assign(socket,
+              diorama_reading: nil,
+              responsive: retained,
+              retained_regarding: nil,
+              theatre_face: face
+            )
 
           {office, nil} when is_binary(office) ->
             responsive = socket.assigns.responsive
 
             reference = %{
               responsive: responsive,
-              cob: ResponsiveApproach.cob_base(responsive, true)
+              cob: ResponsiveApproach.cob_base(responsive, true),
+              face: socket.assigns.theatre_face
             }
 
             assign(socket, diorama_reading: office, retained_regarding: reference)
@@ -267,8 +276,61 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       )
       when is_binary(index) do
     case Integer.parse(index) do
-      {n, ""} when n in 0..3 -> {:noreply, assign(socket, :shellhouse_square, n)}
-      _ -> {:noreply, socket}
+      {n, ""} when n in 0..3 ->
+        {:noreply, elect_shellhouse_square(socket, n)}
+
+      _ ->
+        {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "shellhouse-opening",
+        _,
+        %{assigns: %{diorama_course: true, here_open: open}} = socket
+      ) do
+    socket = assign(socket, :here_open, !open)
+    {:noreply, if(open, do: socket, else: push_event(socket, "shellhouse:groundward", %{}))}
+  end
+
+  def handle_event(
+        "ordinary-text",
+        %{"inscription" => %{"text" => text}, "turn" => turn},
+        %{
+          assigns: %{
+            diorama_course: true,
+            material_role: :ft,
+            responsive: %{locality: locality},
+            cards: cards
+          }
+        } = socket
+      )
+      when (is_nil(locality) or locality == "ROOMING/01") and is_binary(text) and
+             byte_size(text) <= 4096 do
+    case {FurnishingSurface.ordinary?(cards), socket.assigns.civic_folder, text} do
+      {true, nil, ""} ->
+        {:noreply, socket}
+
+      {true, folder, _} ->
+        with {:ok, holding} <- ordinary_holding(socket, folder) do
+          next = assign(socket, :civic_folder, holding)
+          table = FurnishingSurface.ordinary_table()
+
+          next =
+            if is_nil(locality),
+              do:
+                apply_responsive(next, next.assigns.responsive, "arrive", %{"id" => table["door"]}),
+              else: next
+
+          {:noreply, apply_card(next, "ordinary_text", %{"text" => text, "turn" => turn})}
+        else
+          _ ->
+            {:noreply,
+             assign(socket, :card_objection, "The originating Groundward Holding is unavailable.")}
+        end
+
+      _ ->
+        {:noreply, socket}
     end
   end
 
@@ -897,6 +959,28 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       _ -> CardMotor.initial()
     end
   end
+
+  defp elect_shellhouse_square(%{assigns: %{civic_folder: nil}} = socket, index),
+    do: assign(socket, :shellhouse_square, index)
+
+  defp elect_shellhouse_square(%{assigns: %{material_role: :ft, cards: cards}} = socket, index) do
+    if FurnishingSurface.ordinary?(cards),
+      do: apply_card(socket, "ordinary_square", %{"index" => index}),
+      else: assign(socket, :shellhouse_square, index)
+  end
+
+  defp elect_shellhouse_square(socket, index) do
+    posture = Enum.at(["CLASPING", "UN-CLASPING", "COMMON ONWARD", "COMMON ONWARD"], index)
+
+    socket
+    |> assign(:shellhouse_square, index)
+    |> apply_card("regard_posture", %{"posture" => posture})
+  end
+
+  defp ordinary_holding(_socket, %{} = folder), do: {:ok, folder}
+
+  defp ordinary_holding(socket, nil),
+    do: ensure_arrival_folder(socket.assigns.arrival_owner, socket.assigns.material_role)
 
   defp apply_card(socket, operation, data) do
     %{arrival_owner: owner, material_role: role, cards: state, civic_folder: folder} =

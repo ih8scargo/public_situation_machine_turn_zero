@@ -6,6 +6,10 @@ export const CivicGesture={
       const saved=JSON.parse(localStorage.getItem(this.key))
       if(saved&&this.el.dataset.holding) this.pushEvent("civic-restore",saved)
     }catch{}
+    this.handleEvent("shellhouse:groundward",()=>{
+      const landing=this.el.closest("#civic-instrument")?.querySelector("#groundward-return")
+      landing?.focus()
+    })
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
       if(event.button!==0||event.target.closest("button, a, input, textarea, select, summary, label, [data-diorama-controls]")||this.start) return
@@ -13,11 +17,13 @@ export const CivicGesture={
       const leaf=event.target.closest("[data-responsive-door]")
       const handle=event.target.closest("[data-cross-handle]")
       const cob=event.target.closest("#responsive-cob")
+      const tab=event.target.closest("#shellhouse-here-tab")
+      const glass=this.el.dataset.shellhouseGrab&&this.el.dataset.responsive&&!leaf&&!card&&!handle&&!cob&&!tab
       const cardRegarding=this.el.dataset.cardActive&&!leaf&&!handle&&!cob
       const bounds=this.el.querySelector("#civic-glass").getBoundingClientRect()
       this.start={id:event.pointerId,x:event.clientX,y:event.clientY,
         reserved:!this.el.dataset.diorama&&event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
-        travel:0, card, cardRegarding, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, sentX:event.clientX, sentY:event.clientY}
+        travel:0, card, cardRegarding, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, tab, glass, sentX:event.clientX, sentY:event.clientY}
       this.el.setPointerCapture(event.pointerId)
       if(card) this.pushEvent("card-purchase",{thing:card})
     },options)
@@ -25,7 +31,7 @@ export const CivicGesture={
       const start=this.start
       if(start?.id===event.pointerId) {
         start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
-        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding) this.respond(event,start)
+        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding&&!start.tab) this.respond(event,start)
       } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
         this.point(event)
       }
@@ -37,7 +43,9 @@ export const CivicGesture={
       const down=event.clientY-start.y
       const across=event.clientX-start.x
       const travel=Math.max(start.travel,Math.hypot(down,across))
-      if(start.card) {
+      if(start.tab) {
+        if(down>=18) this.pushEvent("shellhouse-opening",{})
+      } else if(start.card) {
         const rotation={waist:90,cross:45}[start.card]
         if(rotation&&travel<10) return
         if(start.card==="apron"&&Math.abs(across)>=18) {
@@ -109,12 +117,12 @@ export const CivicGesture={
         return
       }
     }
-    if(start.handle||(start.cob&&Math.abs(event.clientX-start.x)>Math.abs(event.clientY-start.y))){
+    if(start.handle||((start.glass||start.cob)&&Math.abs(event.clientX-start.x)>Math.abs(event.clientY-start.y))){
       if(Math.abs(dx)>=3||finished&&dx!==0) {
         this.move("roundabout",{delta:Math.max(-90,Math.min(90,dx*.52))})
         start.sentX=event.clientX
       }
-    } else if(start.cob){
+    } else if(start.glass||start.cob){
       if(Math.abs(dy)>=3||finished&&dy!==0) {
         this.move("draw",{delta:Math.max(-1,Math.min(1,dy/240))})
         start.sentY=event.clientY

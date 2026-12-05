@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Continuing Twenty-Fifth · Ordinary Operationing](../constitutional-invariants/twenty-fifth-ordinary-operationing.md) binds the live prospective WEDGING and qualified PRETEND TURN to the same registered Pocketing and working Table. The continuing finite handle, cylinder fold and physical clearance retain their separate disposition.
+
 [Twenty-Fifth · One · Shellhouse correction](../constitutional-invariants/twenty-fifth-shellhouse-correction.md) puts the inherited HERE Square, transverse bar, NINTH Perch and Groundward cylinder in correspondence with the presented regions. Its browser witness measures the aperture and Groundward input independently of the rendered SVG.
 
 [Twenty-Fourth Reliable Surfacings](../constitutional-invariants/twenty-fourth-reliable-surfacings.md) carries the FOUR Squares through the signed Table, points the paired PIVOTING to the shared bar, and gives Footing and whole-framing acquisition their differentiated offices.

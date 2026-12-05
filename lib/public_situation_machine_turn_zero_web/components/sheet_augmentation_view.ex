@@ -208,12 +208,40 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
 
   attr :face, :string, required: true
   attr :selected, :integer, required: true
-
   attr :signed_selection, :boolean, default: false
+
+  def waistband_elections(assigns) do
+    assigns =
+      assign(assigns,
+        colors: PublicSituationMachineTurnZero.Architecture.FurnishingSurface.squares(),
+        squares: SheetAugmentation.panels(assigns.face)
+      )
+
+    ~H"""
+    <div class="shellhouse-motor-squares" aria-label="FOUR RE-STEPPING Squares">
+      <button
+        :for={square <- @squares}
+        id={"sheet-globe-panel-#{square["index"]}"}
+        type="button"
+        class={["sheet-globe-panel", square["index"] == @selected && "selected"]}
+        style={"--square-color: #{elem(Enum.at(@colors, square["index"]), 2)}"}
+        data-world={Jason.encode!(square["waistband"])}
+        aria-pressed={to_string(square["index"] == @selected)}
+        phx-click={if @signed_selection, do: "card-motor", else: "shellhouse-square"}
+        phx-value-operation="sheet_panel"
+        phx-value-index={square["index"]}
+      >
+        <span>{square["index"] + 1}</span>
+        <span>{Enum.at(["CLASPING", "UN-CLASPING", "RE-STEP", "Reciprocal Bearing"], square["index"])}</span>
+      </button>
+    </div>
+    """
+  end
+
+  attr :face, :string, required: true
 
   def waistband(assigns) do
     %{squares: squares, wedges: wedges} = SheetAugmentation.waistband(assigns.face)
-    {x, y} = TheatreStanding.screen(hd(squares)["center"], assigns.face)
 
     assigns =
       assign(assigns,
@@ -224,17 +252,11 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
             &elem(&1, 2)
           ),
         wedges:
-          for(wedge <- wedges, edge <- Enum.take(wedge["edges"], 4), do: {wedge["office"], edge}),
-        x: x,
-        y: y
+          for(wedge <- wedges, edge <- Enum.take(wedge["edges"], 4), do: {wedge["office"], edge})
       )
 
     ~H"""
-    <g
-      id="sheet-waistband"
-      data-diorama-controls
-      aria-label="Four waistband Squares and three transitions"
-    >
+    <g id="sheet-waistband" aria-label="Four waistband Squares and three transitions">
       <polyline
         :for={square <- @squares}
         data-waistband-square={square["index"] + 1}
@@ -260,42 +282,6 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
       >
         <title>{office}</title>
       </polyline>
-      <g transform={"translate(#{@x - 46} #{@y + 8})"}>
-        <g
-          :for={square <- @squares}
-          data-surface-square={square["index"] + 1}
-          style={"--square-color: #{Enum.at(@colors, square["index"])}"}
-          transform={"translate(#{square["index"] * 24} 0)"}
-        >
-          <rect
-            id={"sheet-globe-panel-#{square["index"]}"}
-            width="19"
-            height="19"
-            rx="3"
-            class={["sheet-globe-panel", square["index"] == @selected && "selected"]}
-            role="button"
-            tabindex="0"
-            aria-label={
-              Enum.at(
-                [
-                  "ONE · CLASPING",
-                  "TWO · UN-CLASPING",
-                  "THREE · RE-STEP",
-                  "FOUR · Reciprocal Bearing"
-                ],
-                square["index"]
-              )
-            }
-            aria-pressed={to_string(square["index"] == @selected)}
-            phx-click={if @signed_selection, do: "card-motor", else: "shellhouse-square"}
-            phx-keydown={if @signed_selection, do: "card-motor", else: "shellhouse-square"}
-            phx-key="Enter"
-            phx-value-operation="sheet_panel"
-            phx-value-index={square["index"]}
-          />
-          <text x="6" y="13" pointer-events="none">{square["index"] + 1}</text>
-        </g>
-      </g>
     </g>
     """
   end

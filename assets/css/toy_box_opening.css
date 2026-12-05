@@ -294,19 +294,6 @@
   stroke-width: 2.4;
 }
 
-#diorama-stage-apron {
-  display: grid;
-  gap: .22rem;
-  width: 100%;
-  border-top: 2px solid #f4d59d;
-  padding: .3rem 0;
-  color: #f4d59d;
-  text-align: left;
-  font: 600 .72rem system-ui, sans-serif;
-}
-#diorama-stage-apron > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem; }
-#diorama-stage-apron button[id] { padding-inline: .16rem; font-size: clamp(.57rem, 2cqw, .75rem); }
-#diorama-stage-apron button[aria-pressed="true"] { background: #526c51; border-color: #f4d59d; }
 #diorama-purchase-geometry { color: #c2d8cc; }
 #diorama-purchase-geometry [data-purchase-office="regarding"],
 #diorama-purchase-geometry [data-purchase-office="regarding-backward"] { stroke: #87e3dc; }
@@ -660,3 +647,49 @@
 #shellhouse-cylinder { padding-inline: .5rem; border-inline-start: 1px solid #927759; }
 .shellhouse-groundward-filing { margin-block: .5rem; }
 #groundward-return-surface, #diorama-reading { overflow-wrap: anywhere; }
+
+.shellhouse-here-tab polyline {
+  fill: none;
+  stroke: #e7c78e;
+  stroke-width: 3;
+  pointer-events: stroke;
+  cursor: ns-resize;
+}
+.shellhouse-here-tab:focus-visible polyline { stroke: #fff1ce; stroke-width: 6; }
+.shellhouse-tab-inscription { margin-block: 0 .32rem; color: #ead4a9; font: 600 clamp(.61rem, 2.5cqw,.79rem)/1.2 system-ui, sans-serif; }
+.shellhouse-upper-lip { display: grid; gap: .3rem; padding: 0; }
+.shellhouse-motor-squares, .shellhouse-postures { display: grid; gap: .3rem; }
+.shellhouse-motor-squares { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.shellhouse-motor-squares button {
+  display: grid;
+  place-content: center;
+  gap: .35rem;
+  min-height: 3.55rem;
+  aspect-ratio: 1.35;
+  padding: .2rem;
+  border: 1px solid var(--square-color);
+  color: var(--diorama-ink);
+  background: color-mix(in srgb, var(--square-color) 14%, #12272a);
+  font: 550 clamp(.52rem, 2.7cqw, .83rem)/1.2 system-ui, sans-serif;
+  transition: background-color 120ms ease;
+}
+.shellhouse-motor-squares button > :first-child { color: var(--square-color); font-size: 1.65em; }
+.shellhouse-motor-squares button:is(:hover,:focus-visible,.selected) {
+  background: color-mix(in srgb, var(--square-color) 34%, #12272a);
+}
+.shellhouse-motor-squares button:focus-visible { outline: 2px solid #f7dfa6; outline-offset: 2px; }
+.shellhouse-upper-lip #shellhouse-waistband-geometry {
+  width: 100%;
+  max-height: 5.5rem;
+}
+.shellhouse-postures { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: clamp(.55rem, 2.75cqw, .83rem); }
+.shellhouse-postures [data-standing="current"] { color: #f5d493; }
+.ordinary-waist-reading div { display: grid; gap: .3rem; }
+.ordinary-waist-reading .diorama-actions { display: flex; }
+.ordinary-waist-reading p, .ordinary-waist-reading span { color: var(--diorama-muted); font-size: .78rem; }
+.ordinary-fashioning { text-align: left; margin-block: .75rem; }
+.ordinary-projection { fill: none; stroke: #edce88; stroke-width: 2; pointer-events: none; }
+.ordinary-projection[data-standing="prospective"] { stroke-dasharray: 5 4; }
+.ordinary-projection text { fill: #fce8af; stroke: #11282a; stroke-width: 3; paint-order: stroke; font: 16px system-ui, sans-serif; }
+#ordinary-understage-reading svg { display: block; max-height: 16rem; width: 100%; }
+#ordinary-understage-reading polyline { fill: none; stroke: #9bbcbb; stroke-width: 2; }

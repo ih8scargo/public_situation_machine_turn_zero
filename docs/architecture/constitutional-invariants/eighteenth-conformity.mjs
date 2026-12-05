@@ -122,8 +122,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                 if(corrective){
                   assert.equal(corrective.comparison,"471fdb31fc2e451c436d29f2acaebbf37cba9e51");
                   run("git",["merge-base","--is-ancestor",corrective.comparison,"HEAD"]);
-                  assert.deepEqual(changed(corrective.comparison),corrective.sources,
-                    "The Twenty-Fifth Shellhouse correction matches its bounded source inventory.");
+                  const coursePath=invariants+"/twenty-fifth-ordinary-operationing-changed-sources.json";
+                  const course=changed(corrective.comparison).includes("A\t"+coursePath)?read(coursePath):null;
+                  if(course){
+                    assert.equal(course.comparison,"5794cfbf6ecd9ba49c82dbdbf49ebe42cbc3fe65");
+                    run("git",["merge-base","--is-ancestor",course.comparison,"HEAD"]);
+                    assert.deepEqual(changed(course.comparison),course.sources,
+                      "The continuing Twenty-Fifth ordinary Operationing matches its bounded source inventory.");
+                  }
+                  assert.deepEqual(changed(corrective.comparison,course?.comparison),corrective.sources,
+                    "The original Twenty-Fifth Shellhouse correction keeps its bounded source inventory.");
                 }
                 assert.deepEqual(changed(groundward.comparison,corrective?.comparison),groundward.sources,
                   "The original Twenty-Fifth Groundward Return keeps its bounded source inventory.");

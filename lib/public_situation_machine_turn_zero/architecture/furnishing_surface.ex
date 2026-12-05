@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     ClaspedSections,
     ConjointDiorama,
     ProjectioningManifold,
+    ResponsiveApproach,
     SeatEqualization,
     SheetAugmentation,
     TheatreStanding,
@@ -59,6 +60,110 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   def eligible?(cards, holding) do
     ConjointDiorama.available?(cards) && is_binary(holding) &&
       TraversalingPurchase.course(cards)["ship"] == holding
+  end
+
+  def ordinary?(cards), do: is_map(cards) && cards["developed_pretend"] != true
+
+  def ordinary_table do
+    door = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == "ROOMING/01"))
+
+    locality =
+      ResponsiveApproach.command(ResponsiveApproach.initial(), "arrive", %{"id" => door["id"]})
+
+    room = ResponsiveApproach.rooming_section(locality)
+    table = ResponsiveApproach.table_section(locality, room)
+
+    %{
+      "door" => door["id"],
+      "source" => door["source"],
+      "threshold" => door["threshold"],
+      "bearing" => door["bearing"],
+      "table" => table.point,
+      "tablePath" => table.path,
+      "tableSource" => room.table_source,
+      "sourceTable" => TheatreStanding.referent("table"),
+      "reciprocal" => CardRelationings.point(table.point, "B")
+    }
+  end
+
+  def ordinary_draft(cards, %{"text" => text, "turn" => turn})
+      when is_binary(text) and byte_size(text) <= 4096 do
+    if ordinary?(cards) && to_string(SeatEqualization.read(cards)["turn"]) == turn do
+      state = read(cards)
+      square = if state["text"] == "" && text != "", do: 1, else: state["square"]
+
+      next =
+        state
+        |> Map.put("text", text)
+        |> Map.put("square", square)
+        |> Map.put_new_lazy("workingTable", &ordinary_table/0)
+
+      {:ok, store(cards, next)}
+    else
+      {:error, "Return to the exact working Table and material TURN."}
+    end
+  end
+
+  def ordinary_draft(_, _),
+    do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
+
+  def ordinary_square(cards, index) when index in 0..3 do
+    if ordinary?(cards) do
+      posture = Enum.at(["CLASPING", "UN-CLASPING", "COMMON ONWARD", "COMMON ONWARD"], index)
+
+      next =
+        cards
+        |> put_in(["views", "A", "posture"], posture)
+        |> store(%{read(cards) | "square" => index})
+
+      stored(next, read(next), "Square election FOR Regarding")
+    else
+      {:error, "Regard the Square through its signed Sheet."}
+    end
+  end
+
+  def ordinary_proposal(cards) do
+    current = TheatreStanding.current_turn(cards)
+    state = read(cards)
+    table = state["workingTable"] || ordinary_table()
+    pockets = CardThreshold.source()["pockets"]
+
+    pocket =
+      Enum.find(
+        pockets,
+        &(&1["key"] == get_in(cards, ["pocket", "key"]) && &1["key"] != current["aperture"])
+      ) ||
+        Enum.find(pockets, &(&1["key"] != current["aperture"]))
+
+    address =
+      if pocket["key"] == get_in(cards, ["pocket", "key"]),
+        do: get_in(cards, ["pocket_reference", "address"]) || [0, 0],
+        else: [0, 0]
+
+    correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
+
+    %{
+      "from" => (current && current["index"]) || 0,
+      "pocket" => pocket["key"],
+      "address" => address,
+      "workingTable" => table,
+      "draftDigest" => digest(state["text"]),
+      "holdingCourse" => get_in(cards, ["traversaling_purchase", "ship"]),
+      "receiving" => correspondence["receiving"],
+      "plane" => correspondence["prospectivePlane"],
+      "wedgings" => correspondence["sections"],
+      "tail" => correspondence["tail"],
+      "pinning" => correspondence["pinning"],
+      "footing" => ProjectioningManifold.projected_footing(correspondence["prospectivePlane"]),
+      "control" => Map.take(cards["views"]["A"], ~w(cross waist bearing_offset interpolation))
+    }
+  end
+
+  def ordinary_ready?(cards, proposal) do
+    state = read(cards)
+
+    ordinary?(cards) && state["square"] == 3 && String.trim(state["text"]) != "" &&
+      SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"])
   end
 
   def draft(cards, %{"holding" => holding, "text" => text, "turn" => matched})

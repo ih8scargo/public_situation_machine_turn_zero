@@ -142,6 +142,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   def command(state, :ft, "surface_text", data), do: FurnishingSurface.draft(state, data)
 
+  def command(state, :ft, "ordinary_text", data),
+    do: FurnishingSurface.ordinary_draft(state, data)
+
   def command(state, role, operation, data) do
     native = side(role)
     side = if TheatreMotor.regarding?(operation), do: regarding_face(native, data), else: native
@@ -149,6 +152,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation == "ordinary_square" and side == "A" ->
+          FurnishingSurface.ordinary_square(state, data["index"])
+
         operation == "conjoint_voice" and side == "A" ->
           voice(state, role, data)
 
@@ -275,7 +281,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
-  defp open_surface(state, %{"holding" => holding, "token" => token}) do
+  defp open_surface(%{"developed_pretend" => true} = state, %{
+         "holding" => holding,
+         "token" => token
+       }) do
     with true <- FurnishingSurface.eligible?(state, holding),
          %{} = proposal <- FurnishingSurface.proposal(state),
          true <- FurnishingSurface.ready?(state),
@@ -295,7 +304,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
+  defp open_surface(state, %{"holding" => holding, "token" => token}) do
+    proposal = FurnishingSurface.ordinary_proposal(state)
+    inherited_holding = proposal["holdingCourse"]
+    [u, v] = proposal["address"]
+    table = proposal["workingTable"]
+
+    with true <- is_binary(holding) && inherited_holding in [nil, holding],
+         true <- FurnishingSurface.ordinary_ready?(state, proposal),
+         ^token <- FurnishingSurface.token(state, proposal),
+         {:ok, furnished} <- ordinary_rooming(state, table["door"]),
+         {:ok, elected, _, _} <-
+           CardThreshold.change(furnished, "A", "elect_pocket", %{"id" => proposal["pocket"]}),
+         {:ok, addressed, _, _} <-
+           CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}),
+         {:ok, opened, _, turn} <-
+           open_aperture(addressed, %{
+             "holding" => holding,
+             "id" => proposal["pocket"],
+             "preceding" => proposal["from"]
+           }),
+         true <- turn["index"] == proposal["from"] + 1 && turn["plane"] == proposal["plane"],
+         {:ok, authored, _, _} <-
+           change(opened, :ft, "A", "fashion", %{
+             "text" => FurnishingSurface.read(state)["text"],
+             "door" => table["door"]
+           }) do
+      exact =
+        Map.merge(authored["piece"], %{"ordinaryTable" => table, "ordinaryPlane" => turn["plane"]})
+
+      [_ | earlier] = authored["versions"]
+      next = %{authored | "piece" => exact, "versions" => [exact | earlier]}
+
+      changed(
+        FurnishingSurface.clear_text(next),
+        "Qualified PRETEND RE-STEP",
+        Map.put(turn, "material", exact["id"])
+      )
+    else
+      {:error, _} = error ->
+        error
+
+      _ ->
+        {:error,
+         "Recover the current FOUR prospect, its prepared Seat and its exact signed references."}
+    end
+  end
+
   defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
+
+  defp ordinary_rooming(%{"rooming" => %{}} = state, _), do: {:ok, state}
+
+  defp ordinary_rooming(state, door) do
+    with {:ok, next, _, _} <-
+           CardThreshold.change(state, "A", "originate_rooming", %{"name" => door, "door" => door}),
+         do: {:ok, next}
+  end
 
   defp stage_surface(state, holding, proposal) do
     case ClaspedPassage.active(state) do
@@ -769,7 +833,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     operation =
       cond do
         piece["sheet"] -> "sheet_offer"
-        piece["surface"] -> "surface_open"
+        piece["surface"] || piece["ordinaryTable"] -> "surface_open"
         piece["conjoint"] -> "conjoint_voice"
         true -> "fashion"
       end

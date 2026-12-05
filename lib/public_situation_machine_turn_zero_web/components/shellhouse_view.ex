@@ -68,11 +68,51 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     """
   end
 
+  attr :open, :boolean, required: true
+
+  def here_tab(assigns) do
+    square = TheatreStanding.here_square()
+    frame = FurnishingSurface.geometry(if(assigns.open, do: -1, else: 0))
+    origin = FurnishingSurface.geometry(0)
+    paths = if assigns.open, do: [frame.pivot_upper, frame.pivot_lower], else: square["paths"]
+
+    assigns =
+      assign(assigns,
+        paths: Enum.map(paths, &project(&1 ++ [hd(&1)])),
+        native: square["paths"],
+        bar: origin.bar,
+        ground: ResponsiveApproach.source()["origin"],
+        angle: frame.pivot
+      )
+
+    ~H"""
+    <g
+      id="shellhouse-here-tab"
+      class="shellhouse-here-tab"
+      role="button"
+      tabindex="0"
+      aria-label="PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE."
+      aria-controls="shellhouse-cylinder"
+      aria-expanded={to_string(@open)}
+      phx-keydown="shellhouse-opening"
+      phx-key="Enter"
+      data-world={Jason.encode!(@native)}
+      data-bar={Jason.encode!(@bar)}
+      data-ground={Jason.encode!(@ground)}
+      data-angle={@angle}
+    >
+      <title>PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.</title>
+      <polyline :for={path <- @paths} points={path} />
+    </g>
+    """
+  end
+
   attr :reference, :map, required: true
   attr :face, :string, required: true
   attr :selected, :integer, required: true
   attr :signed_selection, :boolean, default: false
   attr :turn, :integer, required: true
+  attr :posture, :string, required: true
 
   def waistband(assigns) do
     native = SheetAugmentation.panels(assigns.face)
@@ -91,22 +131,236 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       )
 
     ~H"""
-    <svg
-      id="shellhouse-waistband-geometry"
-      viewBox={@viewbox}
-      style={"--waistband-proportion: #{@aspect}"}
-      aria-label="FOUR Squares and THREE WEDGING relations"
-      data-perch={Jason.encode!(@reference.perch)}
-      data-computer={Jason.encode!(@reference.reciprocal_computer)}
-      data-material-turn={@turn}
-      data-segmentation="NINTH"
+    <div
+      id="diorama-stage-apron"
+      class="shellhouse-upper-lip"
+      data-posture={@posture}
+      data-cylinder={Jason.encode!(@reference.cylinder["threshold"])}
     >
-      <SheetAugmentationView.waistband
+      <SheetAugmentationView.waistband_elections
         face={@face}
         selected={@selected}
         signed_selection={@signed_selection}
       />
-    </svg>
+      <svg
+        id="shellhouse-waistband-geometry"
+        viewBox={@viewbox}
+        style={"--waistband-proportion: #{@aspect}"}
+        aria-label="THREE WEDGING relations through the FOUR Squares"
+        data-perch={Jason.encode!(@reference.perch)}
+        data-computer={Jason.encode!(@reference.reciprocal_computer)}
+        data-material-turn={@turn}
+        data-segmentation="NINTH"
+      >
+        <SheetAugmentationView.waistband face={@face} />
+      </svg>
+      <div class="shellhouse-postures" aria-label="THREE WEDGING postures">
+        <span
+          :for={office <- ["CLASPING", "UN-CLASPING", "COMMON ONWARD"]}
+          data-standing={if office == @posture, do: "current"}
+        >{office}</span>
+      </div>
+    </div>
+    """
+  end
+
+  attr :proposal, :map, required: true
+  attr :state, :map, required: true
+  attr :responsive, :map, required: true
+
+  def ordinary_projection(assigns) do
+    text = FurnishingSurface.read(assigns.state)["text"]
+    acquired = TheatreStanding.current_turn(assigns.state)
+    plane = if text == "", do: acquired && acquired["plane"], else: assigns.proposal["plane"]
+
+    assigns =
+      assign(assigns,
+        text: text,
+        acquired: acquired,
+        actual: text == "" && is_map(plane),
+        path:
+          plane &&
+            CivicInstrument.points(
+              ResponsiveApproach.project(
+                plane["corners"] ++ [hd(plane["corners"])],
+                assigns.responsive
+              )
+            )
+      )
+
+    ~H"""
+    <g
+      :if={@path}
+      id="ordinary-projection"
+      class="ordinary-projection"
+      data-standing={if @actual, do: "registered-pretend", else: "prospective"}
+      data-turn={@proposal["from"]}
+      data-digest={FurnishingSurface.digest(@text)}
+      data-table={Jason.encode!(@proposal["workingTable"]["table"])}
+    >
+      <polyline points={@path} />
+      <text :if={@text != ""} x="300" y="530" text-anchor="middle">{String.slice(@text, 0, 45)}</text>
+    </g>
+    """
+  end
+
+  attr :proposal, :map, required: true
+  attr :state, :map, required: true
+  attr :working, :boolean, required: true
+  attr :primary, :boolean, required: true
+  attr :regarding, :boolean, required: true
+
+  def ordinary_waist(assigns) do
+    seat = PublicSituationMachineTurnZero.Architecture.SeatEqualization.read(assigns.state)
+    text = FurnishingSurface.read(assigns.state)["text"]
+
+    assigns =
+      assign(assigns,
+        seat: seat,
+        text: text,
+        ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal)
+      )
+
+    ~H"""
+    <section
+      id="ordinary-waist-reading"
+      class="ordinary-waist-reading"
+      data-draft-digest={@proposal["draftDigest"]}
+      data-turn={@proposal["from"]}
+      data-pocket={@proposal["pocket"]}
+      data-table={Jason.encode!(@proposal["workingTable"])}
+      data-receiving={Jason.encode!(@proposal["receiving"])}
+      data-wedging-centers={Jason.encode!(Enum.map(@proposal["wedgings"], & &1["center"]))}
+    >
+      <div :if={@working}>
+        <strong>RE-Surfacing Table · {@proposal["workingTable"]["door"]}</strong>
+        <span>Pocketing {String.slice(@proposal["pocket"], -2, 2)} · TURN {@proposal["from"]}</span>
+        <p :if={@text != ""}>Prospective WEDGING · {length(@proposal["wedgings"])} sections</p>
+        <div class="diorama-actions">
+          <button
+            id="ordinary-understage"
+            type="button"
+            phx-click="diorama-reading"
+            phx-value-office="understage"
+            aria-expanded={to_string(@regarding)}
+          >Understage RESOURCING</button>
+          <button
+            :if={@primary && !@seat["taken"]}
+            id="ordinary-seat"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="take_seat"
+          >Take the Seat</button>
+          <button
+            :if={@primary && @seat["taken"] && !@seat["puffed"]}
+            id="ordinary-puff"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="puff_seat"
+          >PUFF</button>
+          <button
+            :if={@primary && @ready}
+            id="ordinary-re-step"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="surface_open"
+            phx-value-token={FurnishingSurface.token(@state, @proposal)}
+          >PRETEND RE-STEP from FOUR</button>
+        </div>
+      </div>
+    </section>
+    """
+  end
+
+  attr :proposal, :map, required: true
+
+  def ordinary_understage(assigns) do
+    paths =
+      Enum.map(assigns.proposal["wedgings"], fn section ->
+        project(section["corners"] ++ [hd(section["corners"])])
+      end)
+
+    assigns = assign(assigns, :paths, paths)
+
+    ~H"""
+    <section
+      id="ordinary-understage-reading"
+      class="diorama-reading"
+      data-draft-digest={@proposal["draftDigest"]}
+      data-turn={@proposal["from"]}
+      data-table={Jason.encode!(@proposal["workingTable"])}
+      data-plane={Jason.encode!(@proposal["plane"])}
+      data-pinning={Jason.encode!(@proposal["pinning"])}
+      data-footing={Jason.encode!(@proposal["footing"])}
+      data-tail={Jason.encode!(@proposal["tail"])}
+    >
+      <header>
+        <h2>Understage Projectioning Composementing Resourcing Room</h2>
+        <button
+          id="ordinary-understage-return"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="close"
+        >Return to the Table</button>
+      </header>
+      <svg
+        viewBox="0 0 600 600"
+        aria-label="Prospective WEDGING from the retained HERE to the receiving plane"
+        role="img"
+      >
+        <polyline :for={path <- @paths} points={path} />
+      </svg>
+      <p>
+        Retained HERE · Pocketing {String.slice(@proposal["pocket"], -2, 2)} · {length(@paths)} WEDGING sections
+      </p>
+    </section>
+    """
+  end
+
+  attr :proposal, :map, required: true
+  attr :state, :map, required: true
+
+  def ordinary_input(assigns) do
+    text = FurnishingSurface.read(assigns.state)["text"]
+
+    assigns =
+      assign(assigns,
+        form: to_form(%{"text" => text}, as: :inscription),
+        registered:
+          if(get_in(assigns.state, ["piece", "ordinaryTable"]), do: assigns.state["piece"])
+      )
+
+    ~H"""
+    <.form
+      id="ordinary-fashioning"
+      class="ordinary-fashioning"
+      for={@form}
+      phx-change="ordinary-text"
+      phx-submit="ordinary-text"
+    >
+      <input type="hidden" name="turn" value={@proposal["from"]} />
+      <.input
+        field={@form[:text]}
+        id="ordinary-string"
+        type="textarea"
+        label="IN-Stringing-Menting"
+        rows="3"
+        maxlength="4096"
+        phx-debounce="150"
+        autocomplete="off"
+      />
+    </.form>
+    <output
+      :if={@registered}
+      id="ordinary-registered"
+      data-material={@registered["id"]}
+      data-digest={FurnishingSurface.digest(@registered["text"])}
+      data-turn={@registered["furnishing"]["turn"]}
+      data-table={Jason.encode!(@registered["ordinaryTable"])}
+      data-plane={Jason.encode!(@registered["ordinaryPlane"])}
+    >
+      Exact String retained at TURN {@registered["furnishing"]["turn"]}.
+    </output>
     """
   end
 

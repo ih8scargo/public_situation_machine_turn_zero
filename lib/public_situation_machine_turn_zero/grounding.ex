@@ -134,10 +134,19 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                    role,
                    operation,
                    Map.put(data, "holding", holding)
+                 ),
+               now = DateTime.utc_now(),
+               recorded = Continuity.motor(lane, role, operation, next, now),
+               {:ok, lanes} <-
+                 preserve_ordinary(
+                   id,
+                   scope,
+                   put_in(row.standing["lanes"], [scope], recorded),
+                   operation,
+                   next,
+                   now
                  ) do
-            now = DateTime.utc_now()
-            recorded = Continuity.motor(lane, role, operation, next, now)
-            saved = put_in(row.standing, ["lanes", scope], recorded)
+            saved = %{row.standing | "lanes" => lanes}
             _ = save(row, id, saved, row.revision, now)
             next
           else
@@ -153,6 +162,30 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       result
     end
   end
+
+  defp preserve_ordinary(
+         id,
+         scope,
+         lanes,
+         "surface_open",
+         %{"piece" => %{"ordinaryTable" => %{}, "id" => material}},
+         now
+       ) do
+    if Cabinet.enabled?() do
+      with {:ok, saved} <- Cabinet.change(id, scope, lanes, "preserve", material),
+           do:
+             {:ok,
+              Map.put(
+                saved,
+                scope,
+                Continuity.cabinet(lanes, saved, scope, "preserve", material, now)
+              )}
+    else
+      {:ok, lanes}
+    end
+  end
+
+  defp preserve_ordinary(_, _, lanes, _, _, _), do: {:ok, lanes}
 
   def command(owner, :ft, %{"expected" => expected} = command) do
     with {:ok, id} <- owner_id(owner),

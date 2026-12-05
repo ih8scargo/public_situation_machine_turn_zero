@@ -327,7 +327,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <p>{@cabinet.folder}</p>
           <div :if={@side == "A"} class="diorama-actions">
             <button
-              :if={@piece}
+              :if={@piece && !@piece["ordinaryTable"]}
               id="diorama-preserve-string"
               type="button"
               phx-click="diorama-cabinet"
@@ -407,39 +407,6 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
         <p>
           Stage Apron · Groundward filing {if(@track, do: "holds a PRETEND String", else: "ready")}
         </p>
-      </div>
-    </section>
-    """
-  end
-
-  attr :state, :map, required: true
-  attr :side, :string, required: true
-
-  def apron(assigns) do
-    assigns =
-      assign(assigns,
-        postures: CardMotor.postures(),
-        posture: CardMotor.view(assigns.state, assigns.side).optics["posture"]
-      )
-
-    ~H"""
-    <section
-      id="diorama-stage-apron"
-      data-diorama-controls
-      aria-label="Stage Apron · Control Surface"
-      data-posture={@posture}
-    >
-      <span>Stage Apron</span>
-      <div aria-label="Postures">
-        <button
-          :for={{posture, i} <- Enum.with_index(@postures, 1)}
-          id={"diorama-posture-#{i}"}
-          type="button"
-          phx-click="card-motor"
-          phx-value-operation="regard_posture"
-          phx-value-posture={posture}
-          aria-pressed={to_string(@posture == posture)}
-        >{posture}</button>
       </div>
     </section>
     """
