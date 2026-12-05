@@ -475,3 +475,8 @@ Human particularizes the quarter-TURN aperture and eighth of WEDGING, Regarding 
 ### December 4, 2026 · Adoption of current inquiry drafts; UP BY and OUT BY
 
 Human authorizes adoption into the repository of the latest drafted INQUIRING-MENTINGS from this Correspondencing occasion, retaining them unless expressly changed. ROOMING: 'Where does THIS ONE CONSTITUTIONING HUMAN stand FROM, FROM HERE?' Pocketing: 'What stands UP for you FROM THERE, FROM OVER ACROSS HERE?' Looking FOR, Finding and Correspondencing (developing draft): 'Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?' Secondary RE-Referencing remains differentiated from primary invitations. Human expressly differentiates OUT BY FOR Projectioning and UP BY FOR Standing. Recover signed references and respective offices before composing transforms; no numerical equivalence, axis, or finite mapping inferred. Adoption retained here for Engineering inheritance; governing register integration through separately appointed Engineering route, no Engineering write or consequential transition.
+
+
+### December 4, 2026 · Prepositioning morphology RE-Appointmenting
+
+Human expressly removes commas from the continuous Prepositioning course. Adopt **UP BY ONE THROUGHBY OUT BY ONE**, superseding the comma-separated contemporary presentation while preserving historical inscriptions at their source addresses. UP BY remains FOR Standing; OUT BY remains FOR Projectioning. Retain for governing morphology integration through the next appointed Engineering route. No Engineering change.
