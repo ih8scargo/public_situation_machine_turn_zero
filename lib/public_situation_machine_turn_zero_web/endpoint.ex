@@ -74,6 +74,9 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
     if settings[:presentation] == "eighteenth" and conn.host == "127.0.0.1" and
          conn.port == settings[:port] do
       case {conn.method, conn.path_info} do
+        {"POST", ["machine", "profile"]} ->
+          conn
+
         {"GET", ["machine" | rest]} when rest in [[], ["tf"], ["status"]] ->
           conn
 
