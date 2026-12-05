@@ -149,50 +149,27 @@
   to { transform: translateY(-8px) scale(1.045); }
 }
 
-.diorama-ready, .diorama-heading, .diorama-course-controls, .diorama-reading {
-  position: absolute;
-  z-index: 2;
+.diorama-ready, .diorama-heading, .shellhouse-perch-regarding, .diorama-reading {
   color: var(--diorama-ink);
-  font: 500 clamp(.69rem, 2.35cqw, .97rem)/1.3 system-ui, sans-serif;
+  font: 500 clamp(.75rem, 2.35cqw, .97rem)/1.35 system-ui, sans-serif;
   text-align: left;
 }
 
-.diorama-ready {
-  inset: auto 8% 9%;
-  text-align: center;
-  pointer-events: none;
-}
-
-.diorama-ready button { pointer-events: auto; }
-.diorama-ready p { margin: .45rem 0 0; color: var(--diorama-accent); }
+.diorama-ready { margin-block: .45rem; }
+.diorama-ready p { margin: .45rem 0; color: var(--diorama-accent); }
 .diorama-heading {
-  inset: 3% 3% auto;
   display: flex;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: .35rem;
-  pointer-events: none;
-}
-
-.diorama-heading > div:first-child {
-  max-width: 64%;
-  padding: .32rem .44rem;
-  border-radius: .35rem;
-  background: #10282bd9;
+  flex-wrap: wrap;
+  gap: .55rem;
 }
 
 .diorama-heading strong, .diorama-heading span { display: block; overflow-wrap: anywhere; }
 .diorama-heading strong { font: 600 1.18em/1.2 Georgia, serif; }
-.diorama-heading button { pointer-events: auto; }
-
 .diorama-kicker { color: var(--diorama-muted); font-size: .8em; letter-spacing: .045em; }
-.diorama-course-controls, .diorama-reading {
-  inset: auto 3% 3%;
-  display: grid;
-  gap: .25rem;
-}
+.diorama-reading { display: grid; gap: .25rem; }
 
-.diorama-course-controls { pointer-events: none; }
-.diorama-course-controls :is(button, input, textarea) { pointer-events: auto; }
 .diorama-course button:is([id^="diorama-"], [type="submit"]) {
   display: inline-flex;
   align-items: center;
@@ -257,7 +234,6 @@
 #diorama-table-material { max-height: 15cqw; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
 #diorama-table-material span { font-size: .8em; color: var(--diorama-muted); }
 #diorama-table-material p { margin: 0; }
-.diorama-reading { max-height: 43%; overflow: auto; overscroll-behavior: contain; }
 .diorama-reading header { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 0; }
 .diorama-reading h2 { margin: .12rem 0; font: 600 1.2em Georgia, serif; }
 .diorama-reading dl { display: grid; grid-template-columns: 1fr 1fr; gap: .12rem .5rem; }
@@ -280,7 +256,6 @@
 .diorama-cob-line { fill: none; stroke: #f4d59d; stroke-opacity: .7; stroke-width: 1.4; stroke-dasharray: 3 5; }
 #responsive-cob[data-receiving] .arrival-meridian { stroke: #ffe5a5; }
 .diorama-course #diorama-table-material { pointer-events: auto; }
-.diorama-course #civic-aperture:has(.diorama-reading) { touch-action: auto; }
 
 .diorama-room-floor { fill: #365d54; stroke: #a1bfb2; stroke-width: 1.7; }
 .diorama-table-title {
@@ -364,7 +339,6 @@
 @media (max-width: 600px), (max-height: 500px) and (orientation: landscape) {
   .diorama-manifold-layout { transform: translateY(-29px); }
   .diorama-manifold-key { transform: translateY(90px); }
-  .diorama-reading[data-office="purchase"] { max-height: 40%; }
 }
 
 #diorama-airiness-gauge table { width: 100%; font-size: .85em; font-variant-numeric: tabular-nums; }
@@ -372,7 +346,6 @@
 #diorama-airiness-gauge tr[data-phase="Current"] { color: #d5ffad; }
 #diorama-purchase-geometry [data-purchase-office="tongue-return"] { stroke: #ffcc94; stroke-width: 3; }
 #diorama-groundward-cabinet dd, #diorama-groundward-cabinet pre { overflow-wrap: anywhere; white-space: pre-wrap; }
-.diorama-reading[data-office="purchase"] { max-height: 39%; }
 
 #diorama-rail, #diorama-seat, #diorama-crew-desk { margin-block: .4rem; }
 .diorama-card-shade { margin-block: .18rem; border-bottom: 1px solid #6b8b7c; }
@@ -456,7 +429,6 @@
 .theatre-readings dd { grid-column: 2; }
 
 @media (max-width: 480px) {
-  .diorama-reading[data-office="theatre"] { max-height: 49%; }
   #diorama-theatre { order: -1; }
 }
 
@@ -498,13 +470,13 @@
 #sheet-reading canvas { display: block; width: min(100%, 520px); aspect-ratio: 52 / 29; }
 #sheet-reading canvas[hidden] { display: none; }
 .sheet-section { width: 120px; margin-block: .4rem; }
-#continuing-theatre #sheet-waistband .sheet-waistband-wedge { stroke: #bca577; stroke-width: 1px; }
-#continuing-theatre .sheet-globe-panel { pointer-events: all; cursor: pointer; fill: #284640; stroke: #adceb9; }
-#continuing-theatre .sheet-globe-panel.selected { fill: #698b71; stroke: #fbde9b; }
+#sheet-waistband .sheet-waistband-wedge { stroke: #bca577; stroke-width: 1px; }
+#sheet-waistband .sheet-globe-panel { pointer-events: all; cursor: pointer; fill: #284640; stroke: #adceb9; }
+#sheet-waistband .sheet-globe-panel.selected { fill: #698b71; stroke: #fbde9b; }
 
 .conjoint-standing { border-block-start: 1px solid #577770; padding-block: .65rem; }
 .conjoint-standing h3 { color: #f4d0a5; font-weight: 600; }
-.conjoint-standing form, .conjoint-standing figure, .conjoint-standing article { margin-block: .65rem; }
+#conjoint-voice, .conjoint-standing figure, .conjoint-standing article { margin-block: .65rem; }
 .conjoint-standing figure { border-inline-start: 2px solid #eebf84; padding-inline-start: .65rem; }
 .conjoint-standing figcaption { color: #e7bc89; }
 .conjoint-standing figure p, #conjoint-understage article p { white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -568,7 +540,7 @@
 .surface-extents dd { font-size: .77rem; margin: 0; }
 .surface-renderer { color: #a8c2cb; display: block; min-height: 1.2rem; font-size: .72rem; }
 #surface-three [data-surface-view] { padding: .18rem .35rem; font-size: .71rem; }
-#continuing-theatre g[data-surface-square] rect { stroke: var(--square-color); }
+#sheet-waistband g[data-surface-square] rect { stroke: var(--square-color); }
 #continuing-theatre #theatre-cob circle { fill: #3989E8; }
 #continuing-theatre [data-office="registered-footing-curvature"] { stroke: #63b69e; stroke-width: 1.7; }
 #surface-finite [data-office="four-acquired"] { stroke-width: 3.5; }
@@ -579,56 +551,30 @@
   stroke-width: 1.75;
   pointer-events: none;
 }
-.groundward-return {
-  position: absolute;
-  z-index: 4;
-  inset: 0;
-  pointer-events: none;
-  color: #f2e8d6;
-}
+.groundward-return { color: #f2e8d6; }
 .groundward-return > summary {
-  position: absolute;
-  left: var(--ground-x);
-  top: var(--ground-y);
-  transform: translate(-50%, -50%);
   display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem;
   min-height: 44px;
-  width: max-content;
-  max-width: 55%;
-  padding: .25rem .65rem;
+  padding: .65rem .15rem;
   cursor: pointer;
-  pointer-events: auto;
-  border-block-end: 2px solid #cda874;
-  border-radius: .25rem;
-  background: #172b29f2;
+  border-block-end: 1px solid #cda874;
   color: #ffe2b0;
-  font: 650 clamp(.74rem, 2.4cqw, .96rem)/1.2 system-ui, sans-serif;
+  font: 650 clamp(.82rem, 2.6cqw, 1rem)/1.2 system-ui, sans-serif;
 }
 .groundward-return > summary::marker { content: ""; }
 .groundward-return > summary::-webkit-details-marker { display: none; }
 .groundward-return > summary:hover, .groundward-return > summary:focus-visible {
-  background: #294440;
+  color: #fff0d2;
   outline: 2px solid #ffe2b0;
   outline-offset: 2px;
 }
 .groundward-return > summary small { color: #c3dbc9; font-size: .83em; font-weight: 500; }
-.groundward-return[open] > summary { visibility: hidden; }
 #groundward-return-surface {
-  position: absolute;
-  inset: calc(var(--return-seam-y) + .4rem) 4% 4%;
-  pointer-events: auto;
-  overflow: auto;
-  overscroll-behavior: contain;
-  margin-inline: auto;
-  max-width: 29rem;
-  border: 1px solid #a58f6b;
-  border-top: 2px solid #cda874;
-  border-radius: .3rem;
-  padding: .4rem .55rem;
-  background: #172b29f7;
+  padding: .45rem .15rem .65rem;
   color: #f2e8d6;
   text-align: left;
 }
@@ -660,7 +606,57 @@
 .groundward-return-actions { display: flex; flex-wrap: wrap; gap: .3rem; }
 #steward-authenticated p, #groundward-return-objection { font-size: .76rem; margin: 0 0 .25rem; }
 #groundward-return-objection { color: #ffd0a6; }
-.diorama-course #civic-aperture:has(.groundward-return[open]) { touch-action: auto; }
-#civic-aperture:has(.groundward-return[open]) :is(.diorama-ready, .diorama-course-controls) {
-  visibility: hidden;
+/* These registered surfaces share the Stage width and occupy distinct positions in flow. */
+.shellhouse { display: grid; grid-template-columns: minmax(0, 1fr); color: var(--diorama-ink); }
+#situationing-staging, #shellhouse-waistband, #shellhouse-groundward { min-width: 0; }
+#shellhouse-seam {
+  width: min(68%, 26rem);
+  margin: .18rem auto;
+  overflow: visible;
+  fill: none;
 }
+.shellhouse-seam-line { stroke: #769a91; stroke-width: 1.3; }
+.shellhouse-transverse-bar { stroke: #eed0a1; stroke-width: 3; stroke-linecap: square; }
+#shellhouse-perch {
+  display: grid;
+  gap: .5rem;
+  padding: .5rem 0;
+  border-block-end: 1px solid #5e7778;
+}
+#shellhouse-waistband-geometry {
+  display: block;
+  width: min(100%, 21rem);
+  max-height: 10rem;
+  aspect-ratio: var(--waistband-proportion);
+  margin-inline: auto;
+}
+#sheet-waistband text { fill: #f7e9cc; font: 10px system-ui, sans-serif; }
+#sheet-waistband [data-waistband-square] { stroke-width: 1; stroke-opacity: .65; pointer-events: none; }
+#sheet-waistband .sheet-globe-panel:focus-visible { outline: 2px solid #ffe2b0; }
+#shellhouse-consoling-stand {
+  box-shadow: inset 2px 0 #8a9f99;
+  margin-block-start: .5rem;
+}
+.shellhouse-regarding-connection {
+  fill: none;
+  stroke: #e6c38d;
+  stroke-dasharray: 5 4;
+  stroke-width: 1.6;
+  pointer-events: none;
+}
+#shellhouse-groundward { margin-block-start: .65rem; }
+#shellhouse-stage-apron { border-top: 1px solid #927759; }
+#shellhouse-apron-geometry {
+  display: block;
+  width: min(100%, 21rem);
+  max-height: 8rem;
+  aspect-ratio: var(--apron-proportion);
+  margin-inline: auto;
+}
+.shellhouse-apron-fold { fill: #293c35; stroke: #a38e71; stroke-width: 1.5; }
+.shellhouse-cylinder-mouth { fill: #172625; stroke: #e0bb83; stroke-width: 1.7; }
+.shellhouse-groundward-line, .groundward-projected-approach { fill: none; stroke: #b99c75; stroke-dasharray: 3 4; }
+.groundward-projected-reading { fill: #dfc69e; stroke: #102425; paint-order: stroke; stroke-width: 2px; font: 11px system-ui, sans-serif; }
+#shellhouse-cylinder { padding-inline: .5rem; border-inline-start: 1px solid #927759; }
+.shellhouse-groundward-filing { margin-block: .5rem; }
+#groundward-return-surface, #diorama-reading { overflow-wrap: anywhere; }

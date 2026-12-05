@@ -1,6 +1,6 @@
 # Constitutional Operationings · FROM HERE
 
-[Twenty-Fifth · One · Groundward Return](../constitutional-invariants/twenty-fifth-groundward-return.md) registers the entrance to the Human’s existing signed Holding through the Groundward Landinging.
+[Twenty-Fifth · One · Shellhouse correction](../constitutional-invariants/twenty-fifth-shellhouse-correction.md) records the Human’s refusal of the earlier placement and the corrected Groundward Return through the Stage Apron and inherited cylinder. The [first Groundward Return](../constitutional-invariants/twenty-fifth-groundward-return.md) retains its earlier witness.
 
 [Reliable Surfacings FOR Human Furnishing](../constitutional-invariants/twenty-fourth-reliable-surfacings.md) records the appointed FOUR Squares, FIVE Regarding, Table Equalizability and the direct qualified PRETEND Motor.
 

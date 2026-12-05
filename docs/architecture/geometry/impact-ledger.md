@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Fifth · One · Shellhouse correction](../constitutional-invariants/twenty-fifth-shellhouse-correction.md) puts the inherited HERE Square, transverse bar, NINTH Perch and Groundward cylinder in correspondence with the presented regions. Its browser witness measures the aperture and Groundward input independently of the rendered SVG.
+
 [Twenty-Fourth Reliable Surfacings](../constitutional-invariants/twenty-fourth-reliable-surfacings.md) carries the FOUR Squares through the signed Table, points the paired PIVOTING to the shared bar, and gives Footing and whole-framing acquisition their differentiated offices.
 
 [Twenty-Fourth Conjoint Diorama and Little Flap](../constitutional-invariants/twenty-fourth-conjoint-diorama.md) registers the inherited Valve section, whole Tongue, constitutive PIN and Purchase, reciprocal Wedges and ceiling condition. See its finite-joint register for the native refusal and outstanding fitted geometry.

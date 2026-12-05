@@ -70,11 +70,6 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </text>
         <title>{station["title"]} · {station["source"]}</title>
       </g>
-      <SheetAugmentationView.waistband
-        :if={@model.turn >= 9}
-        face={@model.face}
-        selected={@model.augmentation_panel}
-      />
       <text
         :for={{label, point} <- @model.labels}
         class="theatre-thing-label"
@@ -125,7 +120,9 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
     <section id="theatre-standing-controls" data-diorama-controls>
       <div class="theatre-controls-head">
         <div>
-          <span class="diorama-kicker">TURN {@model.turn} · View {@side} · Developed PRETEND</span>
+          <span class="diorama-kicker">TURN {@model.turn} · {if @side == "A",
+            do: "Appointed Regarding",
+            else: "Reciprocal Bearing"} · Developed PRETEND</span>
           <h2>Surfacing Table</h2>
         </div>
         <div class="diorama-actions" aria-label="Navigationing Chaining">

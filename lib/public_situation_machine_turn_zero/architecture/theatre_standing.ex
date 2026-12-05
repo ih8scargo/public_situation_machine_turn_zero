@@ -80,6 +80,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
   def referent("housing"), do: List.last(@source["canopy"]["staging"]["wall"])
   def referent("bar"), do: @things["bar"]["point"]
   def referent("pittoning"), do: @things["sacral"]["point"]
+  def referent("understage"), do: @things["understage"]["point"]
   def referent("crossing"), do: @things["main-projection"]["point"]
   def referent("projectioning-cross"), do: @things["cross"]["point"]
   def five_reference, do: hd(@things["five"]["paths"])

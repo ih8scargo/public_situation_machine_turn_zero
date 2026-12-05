@@ -80,7 +80,7 @@ export const CivicGesture={
     }
   },
   attendCob(){
-    const response=this.el.querySelector("#diorama-cob-exchange input, #diorama-cob-exchange textarea")
+    const response=this.el.closest("#civic-instrument")?.querySelector("#shellhouse-cylinder #diorama-cob-exchange input, #shellhouse-cylinder #diorama-cob-exchange textarea")
     if(response) response.focus()
     else this.pushEvent("diorama-reading",{office:"surfaces"})
   },

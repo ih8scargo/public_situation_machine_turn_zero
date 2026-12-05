@@ -71,6 +71,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        cob_ready: false,
        diorama_reading: nil,
        theatre_face: nil,
+       shellhouse_square: 0,
+       retained_regarding: nil,
        diorama_turn_index: nil,
        cabinet: nil,
        cards: card_state,
@@ -233,10 +235,40 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       reading =
         if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
 
-      socket = assign(socket, :diorama_reading, reading)
+      socket =
+        case {reading, socket.assigns.retained_regarding} do
+          {nil, %{responsive: retained}} ->
+            assign(socket, diorama_reading: nil, responsive: retained, retained_regarding: nil)
+
+          {office, nil} when is_binary(office) ->
+            responsive = socket.assigns.responsive
+
+            reference = %{
+              responsive: responsive,
+              cob: ResponsiveApproach.cob_base(responsive, true)
+            }
+
+            assign(socket, diorama_reading: office, retained_regarding: reference)
+
+          _ ->
+            assign(socket, :diorama_reading, reading)
+        end
+
       {:noreply, if(reading == "cabinet", do: refresh_cabinet(socket), else: socket)}
     else
       {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "shellhouse-square",
+        %{"index" => index},
+        %{assigns: %{diorama_course: true}} = socket
+      )
+      when is_binary(index) do
+    case Integer.parse(index) do
+      {n, ""} when n in 0..3 -> {:noreply, assign(socket, :shellhouse_square, n)}
+      _ -> {:noreply, socket}
     end
   end
 
@@ -932,7 +964,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         if result.assigns.card_objection do
           result
         else
-          assign(result, responsive: next, diorama_reading: nil)
+          assign(result, responsive: next, diorama_reading: nil, retained_regarding: nil)
         end
       else
         assign(socket, :responsive, next)

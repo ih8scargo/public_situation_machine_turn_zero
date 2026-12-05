@@ -23,6 +23,7 @@ async function touchOrClick(page, locator, touch) {
 
 async function dragCross(page, context, touch) {
   const handle = page.locator("#responsive-handle");
+  await handle.scrollIntoViewIfNeeded();
   const bounds = await handle.boundingBox();
   const from = {x: Math.round(bounds.x + bounds.width / 2), y: Math.round(bounds.y + bounds.height / 2)};
   if (touch) {
@@ -115,13 +116,13 @@ try {
       assert.equal(await a.locator('#civic-aperture #responsive-cob[data-receiving="true"]').count(), 1);
       await a.locator("#responsive-cob").press("Enter");
       assert.equal(await a.evaluate(() => document.activeElement.id), "rooming_name");
-      const naming = a.locator("#civic-aperture #diorama-naming");
+      const naming = a.locator("#shellhouse-cylinder #diorama-naming");
       await naming.locator("input").fill(roomName);
       await touchOrClick(a, naming.getByRole("button"), touch);
       await a.locator("#diorama-room-name").waitFor();
       assert.equal(await a.locator("#diorama-room-name").innerText(), roomName);
 
-      const fashioning = a.locator("#civic-aperture #diorama-fashioning");
+      const fashioning = a.locator("#shellhouse-cylinder #diorama-fashioning");
       assert.equal(await fashioning.locator("textarea").inputValue(), "");
       await fashioning.locator("textarea").fill(inscription);
       await touchOrClick(a, fashioning.getByRole("button"), touch);
@@ -132,19 +133,19 @@ try {
 
       await touchOrClick(a, a.locator("#diorama-groundward"), touch);
       await a.locator("#diorama-track-stitch").waitFor();
-      const track = a.locator("#civic-aperture #diorama-dirt-track");
+      const track = a.locator("#shellhouse-cylinder #diorama-dirt-track");
       await touchOrClick(a, track.locator("summary"), touch);
       assert.match(await track.locator("dl").innerText(), new RegExp(materialId));
       const trackOccasion = await track.getAttribute("data-occasion");
       await touchOrClick(a, a.locator("#diorama-reading-close"), touch);
 
       await touchOrClick(a, a.locator("#diorama-door-comparison"), touch);
-      await a.locator("#civic-aperture #diorama-door-reading[data-source]").waitFor();
+      await a.locator("#shellhouse-consoling-stand #diorama-door-reading[data-source]").waitFor();
       assert.equal(await door.getAttribute("data-jamb"), jamb);
       await touchOrClick(a, a.locator("#diorama-reading-close"), touch);
 
       await touchOrClick(a, a.locator("#diorama-cards"), touch);
-      await a.locator("#civic-aperture #card-elect-2").click();
+      await a.locator("#shellhouse-consoling-stand #card-elect-2").click();
       await a.locator('#civic-aperture #card-motor-geometry[data-ordinal="2"]').waitFor();
       const face = await a.locator("#card-motor-geometry").getAttribute("data-face");
       assert.equal(await a.locator("#diorama-card-reading").getAttribute("data-face"), face);
@@ -235,7 +236,7 @@ try {
       await geometry.locator('[data-purchase-office="projectioning-backward"]').waitFor();
       const heading = await a.locator(".diorama-heading").boundingBox();
       const key = await geometry.locator(".diorama-manifold-key").boundingBox();
-      assert.ok(heading.y + heading.height <= key.y, "The ray key clears the room heading.");
+      assert.ok(key.y + key.height <= heading.y + 1, "The Perch heading clears the protected ray key.");
       const drawing = await geometry.locator("#diorama-manifold-drawing").boundingBox();
       const reading = await a.locator("#diorama-reading").boundingBox();
       assert.ok(drawing.y + drawing.height <= reading.y,

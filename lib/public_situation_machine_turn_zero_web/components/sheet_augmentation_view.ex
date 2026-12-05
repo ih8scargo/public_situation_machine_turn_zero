@@ -209,6 +209,8 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
   attr :face, :string, required: true
   attr :selected, :integer, required: true
 
+  attr :signed_selection, :boolean, default: false
+
   def waistband(assigns) do
     %{squares: squares, wedges: wedges} = SheetAugmentation.waistband(assigns.face)
     {x, y} = TheatreStanding.screen(hd(squares)["center"], assigns.face)
@@ -233,6 +235,18 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
       data-diorama-controls
       aria-label="Four waistband Squares and three transitions"
     >
+      <polyline
+        :for={square <- @squares}
+        data-waistband-square={square["index"] + 1}
+        points={
+          Enum.map_join(square["waistband"], " ", fn p ->
+            {x, y} = TheatreStanding.screen(p, @face)
+            "#{x},#{y}"
+          end)
+        }
+        stroke={Enum.at(@colors, square["index"])}
+        fill="none"
+      />
       <polyline
         :for={{office, [a, b]} <- @wedges}
         data-posture={office}
@@ -259,7 +273,23 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
             height="19"
             rx="3"
             class={["sheet-globe-panel", square["index"] == @selected && "selected"]}
-            phx-click={if @face == "A", do: "card-motor"}
+            role="button"
+            tabindex="0"
+            aria-label={
+              Enum.at(
+                [
+                  "ONE · CLASPING",
+                  "TWO · UN-CLASPING",
+                  "THREE · RE-STEP",
+                  "FOUR · Reciprocal Bearing"
+                ],
+                square["index"]
+              )
+            }
+            aria-pressed={to_string(square["index"] == @selected)}
+            phx-click={if @signed_selection, do: "card-motor", else: "shellhouse-square"}
+            phx-keydown={if @signed_selection, do: "card-motor", else: "shellhouse-square"}
+            phx-key="Enter"
             phx-value-operation="sheet_panel"
             phx-value-index={square["index"]}
           />

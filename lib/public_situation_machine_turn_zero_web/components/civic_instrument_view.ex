@@ -2,13 +2,22 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, SeatEqualization, TheatreStanding}
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    CardRelationings,
+    ResponsiveApproach,
+    SeatEqualization,
+    TheatreStanding
+  }
 
   alias PublicSituationMachineTurnZeroWeb.{
     CardMotorView,
+    ConjointDioramaView,
     DioramaCourseView,
     GroundwardReturnView,
     ReciprocalRegistrationView,
+    ShellhouseView,
     TheatreStandingView
   }
 
@@ -23,6 +32,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :turn_index, :integer, default: nil
   attr :card_side, :string, default: "A"
   attr :theatre_face, :string, default: nil
+  attr :shellhouse_square, :integer, default: 0
+  attr :retained_regarding, :map, default: nil
   attr :card_objection, :any, default: nil
   attr :responsive, :map, default: nil
   attr :reciprocal_registration, :map, default: nil
@@ -40,15 +51,53 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     source = Civic.source()
     custody = :crypto.hash(:sha256, assigns.owner) |> Base.url_encode64(padding: false)
 
+    face = assigns.theatre_face || assigns.card_side
+
+    theatre =
+      if assigns.reading == "theatre" && assigns.cards["developed_pretend"] == true,
+        do: TheatreStanding.read(assigns.cards, face)
+
+    course = %{
+      state: assigns.cards,
+      responsive: assigns.responsive,
+      side: assigns.card_side,
+      folder: assigns.folder,
+      filing: assigns.filing,
+      reading: assigns.reading,
+      cabinet: assigns.cabinet,
+      turn_index: assigns.turn_index,
+      objection: assigns.card_objection
+    }
+
+    turn = if assigns.diorama && assigns.cards, do: TheatreStanding.current_turn(assigns.cards)
+    early_square = assigns.shellhouse_square
+
     assigns =
       assign(assigns,
         custody: custody,
-        groundward_return:
-          if(assigns.diorama && is_nil(assigns.reading), do: GroundwardReturnView.reference()),
-        theatre:
-          if(assigns.reading == "theatre" && assigns.cards["developed_pretend"] == true,
-            do: TheatreStanding.read(assigns.cards, assigns.theatre_face || assigns.card_side)
+        groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
+        shellhouse: if(assigns.diorama, do: ShellhouseView.reference()),
+        course: course,
+        course_ready: assigns.diorama && assigns.folder && assigns.cards && assigns.responsive,
+        turn: (turn && turn["index"]) || 0,
+        signed_waistband:
+          (turn && turn["index"] >= 9 && assigns.cards["developed_pretend"] == true &&
+             assigns.card_side == "A" && face == "A") || false,
+        waistband_square: get_in(assigns.cards, ["augmentation", "panel"]) || early_square,
+        stand_from:
+          if(theatre,
+            do: theatre.cob,
+            else:
+              CardRelationings.point(
+                ResponsiveApproach.cob_base(
+                  assigns.responsive || ResponsiveApproach.initial(),
+                  true
+                ),
+                face
+              )
           ),
+        face: face,
+        theatre: theatre,
         course_track:
           if(assigns.diorama && assigns.folder && assigns.responsive.locality == "ROOMING/01",
             do: CardMotor.groundward_track(assigns.cards, assigns.folder)
@@ -82,209 +131,273 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           end}
         </h1>
       </header>
-      <div class="toy-box-apparatus">
-        <div
-          id="civic-aperture"
-          phx-hook="CivicGesture"
-          data-diorama={@diorama && "true"}
-          data-responsive={
-            @responsive && @folder &&
-              if(@diorama,
-                do: @reading not in ["cards", "purchase", "theatre"],
-                else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
-              ) && "true"
-          }
-          data-card-active={
-            @cards && @cards["engaged"] && (!@diorama || @reading == "cards") && "true"
-          }
-          data-custody={@custody}
-          data-seat-taken={to_string(@cards != nil && SeatEqualization.read(@cards)["taken"])}
-          data-holding={@folder && @folder["id"]}
-          data-election={@regarding.election}
-          data-inspection={to_string(@inspection)}
-        >
-          <svg
-            id="civic-glass"
-            viewBox="0 0 600 600"
-            tabindex="0"
-            role="button"
-            phx-keydown={if(!@theatre, do: "civic-puff")}
-            phx-key="Enter"
-            aria-label={
-              if(@diorama && !@cob_ready && !@folder, do: "Touch the COB", else: "Glass · PUFFING")
+      <div class={["toy-box-apparatus", @diorama && "shellhouse"]}>
+        <section id="situationing-staging" aria-label="Situationing Staging">
+          <div
+            id="civic-aperture"
+            phx-hook="CivicGesture"
+            data-diorama={@diorama && "true"}
+            data-responsive={
+              @responsive && @folder &&
+                if(@diorama,
+                  do: @reading not in ["cards", "purchase", "theatre"],
+                  else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
+                ) && "true"
             }
+            data-card-active={
+              @cards && @cards["engaged"] && (!@diorama || @reading == "cards") && "true"
+            }
+            data-custody={@custody}
+            data-seat-taken={to_string(@cards != nil && SeatEqualization.read(@cards)["taken"])}
+            data-holding={@folder && @folder["id"]}
+            data-election={@regarding.election}
+            data-inspection={to_string(@inspection)}
           >
-            <rect class="toy-box-frame" x="1" y="1" width="598" height="598" rx="9" />
-            <circle class="toy-box-outer" cx="300" cy="300" r="284" />
-            <g
-              :if={!@folder && (@diorama || !(@cards && @cards["engaged"]))}
-              class="civic-bobbining"
-              id="civic-rest"
-              aria-label="THE PUBLIC SITUATION MACHINE"
+            <svg
+              id="civic-glass"
+              viewBox="0 0 600 600"
+              tabindex="0"
+              role="button"
+              phx-keydown={if(!@theatre, do: "civic-puff")}
+              phx-key="Enter"
+              aria-label={
+                if(@diorama && !@cob_ready && !@folder, do: "Touch the COB", else: "Glass · PUFFING")
+              }
             >
-              <CardMotorView.inscription
-                :if={@cards}
-                caption={
-                  if(@diorama,
-                    do: "THE PUBLIC SITUATION MACHINE",
-                    else: "THE PUBLIC-SITUATION-MACHINE-"
-                  )
+              <rect class="toy-box-frame" x="1" y="1" width="598" height="598" rx="9" />
+              <circle class="toy-box-outer" cx="300" cy="300" r="284" />
+              <g
+                :if={!@folder && (@diorama || !(@cards && @cards["engaged"]))}
+                class="civic-bobbining"
+                id="civic-rest"
+                aria-label="THE PUBLIC SITUATION MACHINE"
+              >
+                <CardMotorView.inscription
+                  :if={@cards}
+                  caption={
+                    if(@diorama,
+                      do: "THE PUBLIC SITUATION MACHINE",
+                      else: "THE PUBLIC-SITUATION-MACHINE-"
+                    )
+                  }
+                />
+                <polyline
+                  :for={points <- Civic.inscription()}
+                  :if={!@cards}
+                  class="arrival-letter"
+                  points={Civic.points(points)}
+                />
+                <g id="civic-rest-cob" class={[@cob_ready && "diorama-cob-ready"]}>
+                  <polyline
+                    :for={points <- Civic.plot(@identity["cob"]["paths"], :cob)}
+                    class="arrival-meridian"
+                    points={Civic.points(points)}
+                  />
+                </g>
+              </g>
+              <CardMotorView.geometry
+                :if={@cards && @cards["engaged"] && (!@diorama || @reading == "cards")}
+                state={@cards}
+                side={@card_side}
+              />
+              <TraversalingPurchaseView.geometry
+                :if={
+                  @diorama &&
+                    (@reading == "purchase" ||
+                       (is_nil(@reading) && @responsive.table_tilt > 0))
+                }
+                state={@cards}
+                side={@card_side}
+              />
+              <TheatreStandingView.stage :if={@theatre} model={@theatre} />
+              <Responsive.stage
+                :if={
+                  @folder && @responsive &&
+                    if @diorama,
+                      do: @reading not in ["cards", "purchase", "theatre"],
+                      else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
+                }
+                state={@responsive}
+                identity={@identity}
+                specimen={@source["specimen"]}
+                diorama={@diorama}
+                side={@card_side}
+                groundward={@reading in ["track", "door"]}
+                track={@reading == "track" && is_map(@course_track)}
+                cob_receiving={
+                  @diorama && !@reading && @card_side == "A" &&
+                    @responsive.locality == "ROOMING/01"
                 }
               />
-              <polyline
-                :for={points <- Civic.inscription()}
-                :if={!@cards}
-                class="arrival-letter"
-                points={Civic.points(points)}
-              />
-              <g id="civic-rest-cob" class={[@cob_ready && "diorama-cob-ready"]}>
+              <g :if={@folder && !@responsive} id="civic-theatre">
+                <g id="civic-cross" data-world={Jason.encode!(@source["cross"]["point"])}>
+                  <polyline
+                    :for={points <- Civic.cross_paths()}
+                    class="toy-box-cross"
+                    points={Civic.points(points)}
+                  />
+                </g>
+                <g :for={section <- @source["wedgings"]} data-wedging={section["id"]}>
+                  <polyline
+                    :for={points <- Civic.plot([section["floor"], section["opening"]], :theatre)}
+                    points={Civic.points(points)}
+                    class="civic-wedging"
+                  />
+                </g>
+              </g>
+              <g
+                :if={@inspection}
+                id="civic-projection"
+                data-specimen={@source["specimen"]["id"]}
+                data-source={@source["specimen"]["source"]["revision"]}
+                data-locality={Jason.encode!(@source["specimen"]["plane"]["center"])}
+                data-term={@source["specimen"]["term"]}
+                data-turn={@source["specimen"]["turn"]}
+                data-ancestry={Enum.join(@source["specimen"]["ancestry"], " → ")}
+                data-distance={@regarding.distance}
+                data-span={@regarding.optical_span}
+              >
                 <polyline
-                  :for={points <- Civic.plot(@identity["cob"]["paths"], :cob)}
-                  class="arrival-meridian"
+                  :for={points <- @regarding.paths}
                   points={Civic.points(points)}
+                  class="arrival-stringing"
                 />
               </g>
-            </g>
-            <CardMotorView.geometry
-              :if={@cards && @cards["engaged"] && (!@diorama || @reading == "cards")}
-              state={@cards}
-              side={@card_side}
-            />
-            <TraversalingPurchaseView.geometry
-              :if={
-                @diorama &&
-                  (@reading == "purchase" ||
-                     (is_nil(@reading) && @responsive.table_tilt > 0))
-              }
-              state={@cards}
-              side={@card_side}
-            />
-            <TheatreStandingView.stage :if={@theatre} model={@theatre} />
-            <Responsive.stage
-              :if={
-                @folder && @responsive &&
-                  if @diorama,
-                    do: @reading not in ["cards", "purchase", "theatre"],
-                    else: !(@cards && @cards["engaged"]) || @cards["ordinal"] == 9
-              }
-              state={@responsive}
-              identity={@identity}
-              specimen={@source["specimen"]}
-              diorama={@diorama}
-              side={@card_side}
-              groundward={@reading in ["track", "door"]}
-              track={@reading == "track" && is_map(@course_track)}
-              cob_receiving={
-                @diorama && !@reading && @card_side == "A" &&
-                  @responsive.locality == "ROOMING/01"
-              }
-            />
-            <g :if={@folder && !@responsive} id="civic-theatre">
-              <g id="civic-cross" data-world={Jason.encode!(@source["cross"]["point"])}>
+              <g
+                :if={@card}
+                id="civic-card-geometry"
+                data-station={@source["card"]["address"]}
+                data-locality={Jason.encode!(@source["card"]["datum"])}
+              >
+                <rect x="34" y="45" width="114" height="91" rx="4" class="civic-card-frame" />
+                <text x="43" y="127" class="civic-card-label">PUFFING · TUBE</text>
                 <polyline
-                  :for={points <- Civic.cross_paths()}
-                  class="toy-box-cross"
+                  :for={points <- Civic.plot(@source["card"]["paths"], :card)}
                   points={Civic.points(points)}
+                  class="arrival-letter"
                 />
               </g>
-              <g :for={section <- @source["wedgings"]} data-wedging={section["id"]}>
-                <polyline
-                  :for={points <- Civic.plot([section["floor"], section["opening"]], :theatre)}
-                  points={Civic.points(points)}
-                  class="civic-wedging"
-                />
-              </g>
-            </g>
-            <g
-              :if={@inspection}
-              id="civic-projection"
-              data-specimen={@source["specimen"]["id"]}
-              data-source={@source["specimen"]["source"]["revision"]}
-              data-locality={Jason.encode!(@source["specimen"]["plane"]["center"])}
-              data-term={@source["specimen"]["term"]}
-              data-turn={@source["specimen"]["turn"]}
-              data-ancestry={Enum.join(@source["specimen"]["ancestry"], " → ")}
-              data-distance={@regarding.distance}
-              data-span={@regarding.optical_span}
-            >
-              <polyline
-                :for={points <- @regarding.paths}
-                points={Civic.points(points)}
-                class="arrival-stringing"
+              <GroundwardReturnView.landing
+                :if={@groundward_return}
+                reference={@groundward_return}
+                recovered={is_binary(@profile_name) && not is_nil(@folder)}
               />
-            </g>
-            <g
-              :if={@card}
-              id="civic-card-geometry"
-              data-station={@source["card"]["address"]}
-              data-locality={Jason.encode!(@source["card"]["datum"])}
-            >
-              <rect x="34" y="45" width="114" height="91" rx="4" class="civic-card-frame" />
-              <text x="43" y="127" class="civic-card-label">PUFFING · TUBE</text>
-              <polyline
-                :for={points <- Civic.plot(@source["card"]["paths"], :card)}
-                points={Civic.points(points)}
-                class="arrival-letter"
+              <ShellhouseView.connection
+                :if={@shellhouse}
+                reference={@shellhouse}
+                face={@face}
+                from={@stand_from}
+                office={@reading}
               />
-            </g>
-            <GroundwardReturnView.landing :if={@groundward_return} reference={@groundward_return} />
-          </svg>
-          <GroundwardReturnView.surface
-            :if={@groundward_return}
-            reference={@groundward_return}
-            name={@profile_name}
-            folder={@folder}
-            error={@profile_error}
-          />
-          <div :if={@diorama && !@folder} class="diorama-ready" data-diorama-controls>
-            <button type="button" id="diorama-touch" phx-click="civic-puff">
-              {if(@cob_ready, do: "Open ROUNDABOUT", else: "Touch the COB")}
-            </button>
+            </svg>
             <button
-              :if={
-                @card_side == "A" &&
-                  PublicSituationMachineTurnZero.Grounding.DevelopedCourse.enabled?()
-              }
-              id="diorama-board-developed"
+              :if={!@diorama}
+              id="civic-reservation"
               type="button"
-              phx-click="diorama-develop"
-            >Board developed PRETEND</button>
-            <p :if={@card_objection} role="status">{@card_objection}</p>
-            <p :if={@cob_ready} role="status">Bobbining · turn or touch again to open.</p>
+              phx-click="civic-card"
+              aria-expanded={to_string(@card)}
+              aria-controls="civic-card"
+              aria-label="RAIL LINE Reservationing"
+            >
+              <span aria-hidden="true">◈</span>
+            </button>
           </div>
-          <DioramaCourseView.controls
-            :if={@diorama && @folder && @cards && @responsive}
-            state={@cards}
-            responsive={@responsive}
-            side={@card_side}
-            folder={@folder}
-            filing={@filing}
-            reading={@reading}
-            cabinet={@cabinet}
-            turn_index={@turn_index}
-            objection={@card_objection}
-          />
-          <button
-            :if={!@diorama}
-            id="civic-reservation"
-            type="button"
-            phx-click="civic-card"
-            aria-expanded={to_string(@card)}
-            aria-controls="civic-card"
-            aria-label="RAIL LINE Reservationing"
+        </section>
+        <ShellhouseView.seam :if={@shellhouse} reference={@shellhouse} />
+        <section
+          :if={@shellhouse}
+          id="shellhouse-waistband"
+          aria-label="Waistband · PRETEND PRETEND TERRESTRIAL COMPUTER"
+        >
+          <div
+            id="shellhouse-perch"
+            data-world={Jason.encode!(@shellhouse.perch)}
+            aria-label="NINTH Perch"
           >
-            <span aria-hidden="true">◈</span>
-          </button>
-        </div>
-        <DioramaCourseView.apron :if={@diorama && @folder && @cards} state={@cards} side={@card_side} />
-        <TheatreStandingView.controls
-          :if={@theatre}
-          model={@theatre}
-          state={@cards}
-          side={@theatre.face}
-          primary={@card_side == "A" && @theatre.face == "A"}
-          objection={@card_objection}
-        />
+            <DioramaCourseView.controls :if={@course_ready} {@course} region={:perch} />
+            <ShellhouseView.waistband
+              reference={@shellhouse}
+              face={@face}
+              selected={@waistband_square}
+              signed_selection={@signed_waistband}
+              turn={@turn}
+            />
+          </div>
+          <section
+            :if={@reading && @course_ready}
+            id="shellhouse-consoling-stand"
+            aria-label="OUT-Reading-Menting from the appointed Upstanding Stand"
+            data-sign={@reading}
+            data-stand={Jason.encode!(@shellhouse.stand)}
+            data-retained-cob={if(@retained_regarding, do: Jason.encode!(@retained_regarding.cob))}
+          >
+            <TheatreStandingView.controls
+              :if={@theatre}
+              model={@theatre}
+              state={@cards}
+              side={@theatre.face}
+              primary={@card_side == "A" && @theatre.face == "A"}
+              objection={@card_objection}
+            />
+            <DioramaCourseView.controls {@course} region={:consoling} />
+            <Responsive.extents
+              :if={@reading == "surfaces"}
+              state={@responsive}
+              standing={@responsive.locality || "ROUNDABOUT Gallery"}
+              apron_reading={
+                if(@course_track, do: "Groundward · PRETEND String filed", else: "Groundward · ready")
+              }
+            />
+          </section>
+        </section>
+        <section :if={@shellhouse} id="shellhouse-groundward" aria-label="Groundward Standing">
+          <section id="shellhouse-real-computer" aria-label="REAL REAL TERRESTRIAL COMPUTER">
+            <section
+              id="shellhouse-stage-apron"
+              aria-label="Stage Apron"
+              data-world={Jason.encode!(@shellhouse.apron)}
+            >
+              <ShellhouseView.apron reference={@shellhouse} />
+              <section
+                id="shellhouse-cylinder"
+                aria-label="Groundward cylinder FROM OUT OF the ROUNDABOUT Gallery"
+                data-world={Jason.encode!(@shellhouse.cylinder["threshold"])}
+                data-source={@shellhouse.cylinder["source"]["entry"]}
+              >
+                <GroundwardReturnView.surface
+                  reference={@groundward_return}
+                  name={@profile_name}
+                  folder={@folder}
+                  error={@profile_error}
+                />
+                <div :if={!@folder} class="diorama-ready" data-diorama-controls>
+                  <button type="button" id="diorama-touch" phx-click="civic-puff">
+                    {if(@cob_ready, do: "Open ROUNDABOUT", else: "Touch the COB")}
+                  </button>
+                  <button
+                    :if={
+                      @card_side == "A" &&
+                        PublicSituationMachineTurnZero.Grounding.DevelopedCourse.enabled?()
+                    }
+                    id="diorama-board-developed"
+                    type="button"
+                    phx-click="diorama-develop"
+                  >Board developed PRETEND</button>
+                  <p :if={@card_objection} role="status">{@card_objection}</p>
+                  <p :if={@cob_ready} role="status">Bobbining · turn or touch again to open.</p>
+                </div>
+                <DioramaCourseView.controls :if={@course_ready} {@course} region={:groundward} />
+                <ConjointDioramaView.groundward_voice
+                  :if={@theatre && @theatre.conjoint}
+                  model={@theatre}
+                  state={@cards}
+                  primary={@card_side == "A" && @theatre.face == "A"}
+                />
+              </section>
+              <DioramaCourseView.apron :if={@folder && @cards} state={@cards} side={@card_side} />
+            </section>
+          </section>
+        </section>
         <CardMotorView.panel
           :if={@cards && !@diorama}
           state={@cards}
@@ -294,17 +407,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           objection={@card_objection}
         />
         <Responsive.extents
-          :if={
-            @folder && @responsive &&
-              if @diorama, do: @reading == "surfaces", else: @responsive.consoles
-          }
+          :if={!@diorama && @folder && @responsive && @responsive.consoles}
           state={@responsive}
-          standing={if @diorama, do: @responsive.locality || "ROUNDABOUT Gallery"}
-          apron_reading={
-            if @diorama,
-              do:
-                if(@course_track, do: "Groundward · PRETEND String filed", else: "Groundward · ready")
-          }
         />
         <aside :if={@card} id="civic-card" aria-labelledby="civic-card-title">
           <h2 id="civic-card-title">{@source["card"]["label"]}</h2>

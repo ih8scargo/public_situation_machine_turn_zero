@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
   attr :turn_index, :integer, default: nil
   attr :objection, :any, default: nil
   attr :filing, :map, required: true
+  attr :region, :atom, values: [:perch, :consoling, :groundward], required: true
 
   def controls(assigns) do
     assigns =
@@ -39,7 +40,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
       )
 
     ~H"""
-    <div class="diorama-heading" data-diorama-controls>
+    <div :if={@region == :perch} class="diorama-heading" data-diorama-controls>
       <div>
         <span class="diorama-kicker">{if(@room,
           do: "STANDING FROM WITHIN · PRETEND",
@@ -68,15 +69,8 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           phx-click="diorama-reading"
           phx-value-office="cards"
           aria-expanded={to_string(@reading == "cards")}
-        >Cards</button>
-        <button
-          :if={PublicSituationMachineTurnZero.Grounding.Cabinet.enabled?()}
-          id="diorama-cabinet"
-          type="button"
-          phx-click="diorama-reading"
-          phx-value-office="cabinet"
-          aria-expanded={to_string(@reading == "cabinet")}
-        >Cabinet</button>
+          data-thing={@read.card["address"]}
+        >Card · {@read.card["title"]}</button>
         <button
           :if={@state["developed_pretend"] == true}
           id="diorama-theatre"
@@ -99,11 +93,16 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           phx-click="diorama-reading"
           phx-value-office="purchase"
           aria-expanded={to_string(@reading == "purchase")}
-        >Purchase</button>
+          data-thing="re-stepping-motor"
+        >RE-STEP</button>
       </div>
     </div>
 
-    <section :if={is_nil(@reading)} class="diorama-course-controls" data-diorama-controls>
+    <section
+      :if={@region == :perch && is_nil(@reading)}
+      class="shellhouse-perch-regarding"
+      data-diorama-controls
+    >
       <ContinuityView.stage_gauge :if={@responsive.table_tilt > 0} cards={@state} side={@side} />
       <div :if={!@room} class="diorama-gallery-controls">
         <div class="diorama-actions" aria-label="ROUNDABOUT Regarding">
@@ -130,8 +129,26 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
         </div>
         <span>Move the Cross Handle or elect a Door.</span>
       </div>
+    </section>
 
-      <div :if={@room == "ROOMING/01"} id="diorama-furnishing" class="diorama-furnishing">
+    <section :if={@region == :groundward} class="shellhouse-groundward-filing" data-diorama-controls>
+      <div class="diorama-actions">
+        <button
+          :if={PublicSituationMachineTurnZero.Grounding.Cabinet.enabled?()}
+          id="diorama-cabinet"
+          type="button"
+          phx-click="diorama-reading"
+          phx-value-office="cabinet"
+          data-thing="groundward-file"
+          aria-expanded={to_string(@reading == "cabinet")}
+        >Groundward File</button>
+      </div>
+
+      <div
+        :if={@room == "ROOMING/01" && is_nil(@reading)}
+        id="diorama-furnishing"
+        class="diorama-furnishing"
+      >
         <div
           :if={@piece}
           id="diorama-table-material"
@@ -215,7 +232,10 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     </section>
 
     <section
-      :if={@reading && @reading != "theatre"}
+      :if={
+        (@region == :consoling && @reading in ["cards", "door", "surfaces", "purchase", "clasped"]) ||
+          (@region == :groundward && @reading in ["track", "cabinet"])
+      }
       id="diorama-reading"
       class="diorama-reading"
       data-office={@reading}
@@ -301,7 +321,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
       </div>
 
       <div :if={@reading == "cabinet"} id="diorama-groundward-cabinet">
-        <h2>NINTH Perch · Groundward cabinet</h2>
+        <h2>Groundward File</h2>
         <p :if={@objection} role="status">{@objection}</p>
         <div :if={@cabinet} id="diorama-cabinet-register" data-register={@cabinet.register}>
           <p>{@cabinet.folder}</p>

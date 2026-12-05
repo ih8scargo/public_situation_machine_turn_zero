@@ -18,8 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
     assigns =
       assign(assigns,
         piece: piece,
-        record: record,
-        voice: to_form(%{"text" => assigns.furnishing.state["text"]}, as: :voice)
+        record: record
       )
 
     ~H"""
@@ -50,7 +49,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
           phx-click="theatre-face"
           phx-value-face={face}
           aria-pressed={to_string(@side == face)}
-        >View {face}</button>
+        >{if face == "A", do: "Appointed Regarding", else: "Reciprocal Bearing"}</button>
       </div>
 
       <div :if={@primary} class="diorama-actions">
@@ -83,28 +82,6 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
           phx-value-operation="conjoint_valve_open"
         >Reopen Valve</button>
       </div>
-
-      <.form
-        :if={
-          @primary && !@active &&
-            @model.phase != "STANDING FOR STAGING"
-        }
-        id="conjoint-voice"
-        for={@voice}
-        phx-change="surface-text"
-        phx-submit="conjoint-voice"
-      >
-        <input type="hidden" name="voice[turn]" value={@turn} />
-        <.input
-          field={@voice[:text]}
-          type="textarea"
-          label="VOICING BOXING · STAGING"
-          maxlength="4096"
-          phx-debounce="150"
-          required
-        />
-        <button type="submit" disabled={!@model.seat["equalized"]}>Furnish this String</button>
-      </.form>
 
       <div :if={@primary} class="diorama-actions">
         <button
@@ -278,4 +255,41 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
 
   defp number(n) when is_number(n), do: :erlang.float_to_binary(n * 1.0, decimals: 6)
   defp vector(p), do: Enum.map_join(p, ", ", &number/1)
+
+  attr :model, :map, required: true
+  attr :state, :map, required: true
+  attr :primary, :boolean, required: true
+
+  def groundward_voice(assigns) do
+    assigns =
+      assign(assigns,
+        active: PublicSituationMachineTurnZero.Architecture.ClaspedPassage.active(assigns.state),
+        turn: assigns.model.turn,
+        voice: to_form(%{"text" => assigns.model.furnishing.state["text"]}, as: :voice)
+      )
+
+    ~H"""
+    <.form
+      :if={
+        @primary && !@active &&
+          @model.conjoint.phase != "STANDING FOR STAGING"
+      }
+      id="conjoint-voice"
+      for={@voice}
+      phx-change="surface-text"
+      phx-submit="conjoint-voice"
+    >
+      <input type="hidden" name="voice[turn]" value={@turn} />
+      <.input
+        field={@voice[:text]}
+        type="textarea"
+        label="VOICING BOXING · STAGING"
+        maxlength="4096"
+        phx-debounce="150"
+        required
+      />
+      <button type="submit" disabled={!@model.conjoint.seat["equalized"]}>Furnish this String</button>
+    </.form>
+    """
+  end
 end

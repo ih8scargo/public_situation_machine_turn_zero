@@ -3,29 +3,26 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CivicInstrument,
-    FurnishingSurface,
     ResponsiveApproach,
     TheatreStanding
   }
 
   def reference do
     landing = TheatreStanding.groundward_landing()
-    seam = FurnishingSurface.geometry(0).seam
+    cylinder = ResponsiveApproach.source()["cylinder"]
     viewing = ResponsiveApproach.initial()
-    [[x, y] | projected_seam] = ResponsiveApproach.project([landing["point"] | seam], viewing)
 
     %{
       address: landing["registeredAddress"],
       world: landing["point"],
-      x: x,
-      y: y,
-      seam: seam,
-      seam_y: projected_seam |> Enum.map(&List.last/1) |> Enum.max(),
+      cylinder: cylinder["threshold"],
+      approach: ResponsiveApproach.project([landing["point"], cylinder["threshold"]], viewing),
       paths: Enum.map(landing["paths"], &ResponsiveApproach.project(&1, viewing))
     }
   end
 
   attr :reference, :map, required: true
+  attr :recovered, :boolean, required: true
 
   def landing(assigns) do
     ~H"""
@@ -33,9 +30,18 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
       id="groundward-landinging"
       data-world={Jason.encode!(@reference.world)}
       data-source={@reference.address}
+      data-reading={if(@recovered, do: "groundward-holding", else: "groundward-landinging")}
       aria-hidden="true"
     >
       <polyline :for={path <- @reference.paths} points={CivicInstrument.points(path)} />
+      <polyline
+        class="groundward-projected-approach"
+        points={CivicInstrument.points(@reference.approach)}
+      />
+      <% [x, y] = hd(@reference.approach) %>
+      <text class="groundward-projected-reading" x={x} y={y + 31} text-anchor="middle">
+        {if @recovered, do: "Groundward Holding", else: "Groundward Landinging"}
+      </text>
     </g>
     """
   end
@@ -46,26 +52,18 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
   attr :error, :string, default: nil
 
   def surface(assigns) do
-    %{x: x, y: y, seam_y: seam_y} = assigns.reference
-
-    assigns =
-      assign(assigns,
-        position:
-          "--ground-x: #{x / 6}%; --ground-y: #{y / 6}%; --return-seam-y: #{seam_y / 6}%;",
-        form: to_form(%{"name" => "", "password" => ""}, as: :profile)
-      )
+    assigns = assign(assigns, form: to_form(%{"name" => "", "password" => ""}, as: :profile))
 
     ~H"""
     <details
       id="steward-profile"
       class="groundward-return"
-      style={@position}
       open={is_binary(@error)}
       phx-hook="GroundwardReturn"
       phx-mounted={JS.ignore_attributes("open")}
       data-diorama-controls
       data-ground={Jason.encode!(@reference.world)}
-      data-seam={Jason.encode!(@reference.seam)}
+      data-cylinder={Jason.encode!(@reference.cylinder)}
     >
       <summary id="groundward-return" aria-controls="groundward-return-surface">
         <span>Groundward Return</span>

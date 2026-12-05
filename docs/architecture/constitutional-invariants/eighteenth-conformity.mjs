@@ -117,8 +117,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
               if(groundward){
                 assert.equal(groundward.comparison,"9914ca01bba8cb88befb4fda3c0f2eb3198c7060");
                 run("git",["merge-base","--is-ancestor",groundward.comparison,"HEAD"]);
-                assert.deepEqual(changed(groundward.comparison),groundward.sources,
-                  "The Twenty-Fifth Groundward Return matches its bounded source inventory.");
+                const correctivePath=invariants+"/twenty-fifth-shellhouse-correction-changed-sources.json";
+                const corrective=changed(groundward.comparison).includes("A\t"+correctivePath)?read(correctivePath):null;
+                if(corrective){
+                  assert.equal(corrective.comparison,"471fdb31fc2e451c436d29f2acaebbf37cba9e51");
+                  run("git",["merge-base","--is-ancestor",corrective.comparison,"HEAD"]);
+                  assert.deepEqual(changed(corrective.comparison),corrective.sources,
+                    "The Twenty-Fifth Shellhouse correction matches its bounded source inventory.");
+                }
+                assert.deepEqual(changed(groundward.comparison,corrective?.comparison),groundward.sources,
+                  "The original Twenty-Fifth Groundward Return keeps its bounded source inventory.");
               }
               const inheritedHead=groundward?.comparison;
               assert.deepEqual(changed(theatre.comparison,inheritedHead),theatre.sources,
