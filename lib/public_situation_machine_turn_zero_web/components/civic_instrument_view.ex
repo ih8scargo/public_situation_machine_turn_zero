@@ -241,7 +241,6 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <DioramaCourseView.controls
             :if={@diorama && @folder && @cards && @responsive}
             state={@cards}
-            theatre={@theatre}
             responsive={@responsive}
             side={@card_side}
             folder={@folder}
@@ -264,6 +263,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           </button>
         </div>
         <DioramaCourseView.apron :if={@diorama && @folder && @cards} state={@cards} side={@card_side} />
+        <TheatreStandingView.controls
+          :if={@theatre}
+          model={@theatre}
+          state={@cards}
+          side={@card_side}
+          objection={@card_objection}
+        />
         <CardMotorView.panel
           :if={@cards && !@diorama}
           state={@cards}

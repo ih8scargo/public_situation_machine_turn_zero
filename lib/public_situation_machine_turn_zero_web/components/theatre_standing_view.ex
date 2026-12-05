@@ -60,6 +60,15 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </text>
         <title>{station["title"]} · {station["source"]}</title>
       </g>
+      <text
+        :for={{label, point} <- @model.labels}
+        class="theatre-thing-label"
+        transform={position(point, @model.face)}
+        x="7"
+        y="13"
+      >
+        {label}
+      </text>
       <g
         id="theatre-cob"
         transform={position(@model.cob, @model.face)}
@@ -128,6 +137,16 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
           </button>
         </div>
       </div>
+      <button
+        id="diorama-reading-close"
+        type="button"
+        phx-click="diorama-reading"
+        phx-value-office="close"
+        aria-label="Return to ROUNDABOUT"
+        class="theatre-close"
+      >
+        <.icon name="hero-x-mark" class="size-4" />
+      </button>
       <p id="theatre-nav-read">{Enum.at(@model.chain, @model.chapter)["title"]}</p>
       <p id="theatre-wobbling" data-standing={@model.wobbling}>
         Wobbling {@model.wobbling} · presently FROM TURN {@model.turn}
@@ -219,6 +238,26 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </p>
         <p>REAL PRETEND TERRESTRIAL COMPUTER · Groundward segmented Folder</p>
         <p>PRETEND PRETEND TERRESTRIAL COMPUTER · reciprocal WEDGING comparison</p>
+        <figure class="theatre-ground-plan">
+          <svg
+            viewBox="-1 -1 2 2"
+            role="img"
+            aria-label="Copper segmentationing through the Groundward Folder, seen from above"
+          >
+            <polyline
+              :for={ring <- @model.ground_plan.rings}
+              points={ground_points(ring, @model.ground_plan.center)}
+              class="folder-ring"
+            />
+            <polyline
+              points={ground_points(@model.ground_plan.wire, @model.ground_plan.center)}
+              class="folder-wire"
+            />
+          </svg>
+          <figcaption>
+            Groundward Folder from above · copper reference through sacral PITTONING
+          </figcaption>
+        </figure>
         <p id="theatre-groundward-extent">
           FROM (0,0) THROUGH (0,1) · horizontal {metric(
             @model.grounding["roomingCell"]["horizontalExtent"]
@@ -418,6 +457,10 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
       {x, y} = TheatreStanding.screen(p, face)
       "#{x},#{y}"
     end)
+  end
+
+  defp ground_points(points, [cx, _, cz]) do
+    Enum.map_join(points, " ", fn [x, _, z] -> "#{x - cx},#{z - cz}" end)
   end
 
   defp vector(values), do: "(" <> Enum.map_join(values, ", ", &metric/1) <> ")"

@@ -7,12 +7,10 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     CardMotorView,
     ClaspedPassageView,
     ContinuityView,
-    TheatreStandingView,
     TraversalingPurchaseView
   }
 
   attr :state, :map, required: true
-  attr :theatre, :map, default: nil
   attr :responsive, :map, required: true
   attr :folder, :map, required: true
   attr :side, :string, required: true
@@ -217,7 +215,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     </section>
 
     <section
-      :if={@reading}
+      :if={@reading && @reading != "theatre"}
       id="diorama-reading"
       class="diorama-reading"
       data-office={@reading}
@@ -235,14 +233,6 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <.icon name="hero-x-mark" class="size-4" />
         </button>
       </header>
-
-      <TheatreStandingView.controls
-        :if={@theatre}
-        model={@theatre}
-        state={@state}
-        side={@side}
-        objection={@objection}
-      />
 
       <ClaspedPassageView.reading
         :if={@reading == "clasped" && @state["developed_pretend"] == true}

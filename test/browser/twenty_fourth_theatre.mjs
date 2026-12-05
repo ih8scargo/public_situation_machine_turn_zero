@@ -92,6 +92,11 @@ try {
         assert.equal(await a.locator('#continuing-theatre [id^="theatre-station-"]').count(), 6);
         assert.equal(await a.locator("#theatre-regarding-ray").count(), 1);
         const initialChain = await a.locator("#theatre-navigation-chain").getAttribute("points");
+        const station = a.locator("#continuing-theatre");
+        for (let i = Number(await station.getAttribute("data-nav")); i > 0; i--) {
+          await click(a, "#theatre-nav-back");
+          await a.locator('#continuing-theatre[data-nav="' + (i - 1) + '"]').waitFor();
+        }
         const before = await a.locator("#theatre-cob").getAttribute("data-point");
         await openDetail(a, "theatre-reference");
         await click(a, "#theatre-lock-table");
@@ -104,8 +109,11 @@ try {
         assert.equal(await a.locator("#theatre-navigation-chain").getAttribute("points"), initialChain);
         assert.equal(await a.locator("#theatre-out-reading-ray").count(), 1);
         const surface = a.locator('#continuing-theatre [data-office="table"]');
+        await click(a, "#theatre-present-table");
+        await a.locator('#theatre-present-table[aria-pressed="true"]').waitFor();
         const normal = await surface.getAttribute("points");
         await click(a, "#theatre-present-standing");
+        await a.locator('#theatre-present-standing[aria-pressed="true"]').waitFor();
         assert.notEqual(await surface.getAttribute("points"), normal);
         await click(a, "#theatre-present-tail");
         await a.locator('#theatre-present-tail[aria-pressed="true"]').waitFor();

@@ -462,3 +462,34 @@
 
 #continuing-theatre .theatre-footing-lantern { fill: #ecc285; stroke: #f9ead6; stroke-width: 2; }
 #continuing-theatre #theatre-return-lantern { stroke: #ecc285; stroke-width: 2.5; stroke-dasharray: 5 4; }
+
+#theatre-standing-controls {
+  position: relative;
+  display: block;
+  padding: .8rem clamp(.75rem, 3vw, 1.4rem);
+  border: 1px solid #536f71;
+  border-radius: .7rem;
+  background: #14292c;
+  color: #f3ead7;
+}
+
+#theatre-standing-controls button {
+  min-height: 2.15rem;
+  padding: .2rem .55rem;
+  border: 1px solid #627e79;
+  border-radius: .4rem;
+  background: #1d3436;
+}
+
+#theatre-standing-controls button:hover:not(:disabled),
+#theatre-standing-controls button[aria-pressed="true"] { background: #39574e; }
+#theatre-standing-controls button:disabled { opacity: .4; }
+#theatre-standing-controls .theatre-controls-head { padding-inline-end: 2.6rem; }
+#theatre-standing-controls .theatre-close { position: absolute; inset: .8rem .8rem auto auto; }
+#theatre-standing-controls summary { color: #e7bc89; cursor: pointer; }
+#theatre-standing-controls label { color: inherit; }
+.theatre-ground-plan { display: flex; align-items: center; gap: .75rem; margin: .45rem 0; }
+.theatre-ground-plan svg { width: 5rem; height: 5rem; border: 1px solid #536f71; border-radius: .45rem; }
+.theatre-ground-plan polyline { fill: none; stroke-width: .03; }
+.theatre-ground-plan .folder-ring { stroke: #78938d; }
+.theatre-ground-plan .folder-wire { stroke: #e9b879; stroke-width: .05; }

@@ -148,6 +148,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
         end),
       wobbling: if(to, do: "TOWARD", else: "FROM"),
       geometry: geometry(face, presentation, turn, to, material),
+      ground_plan: ground_plan(),
+      labels:
+        Enum.map(
+          [
+            {"Floor", @things["gallery-floor"]["point"]},
+            {"Surfacing", @things["table"]["point"]},
+            {"Stage Apron",
+             midpoint(hd(@source["folding"]["down"]), Enum.at(@source["folding"]["down"], 1))}
+          ],
+          fn {label, p} -> {label, point(p, face)} end
+        ),
       publication: to,
       correspondence: correspondence(current, face),
       fold: fold(previous, turn, to && to.plane, pin, face),
@@ -285,6 +296,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     }
   end
 
+  defp ground_plan do
+    pivot = CardRelationings.continuing()["pivot"]
+    hips = TraversalingPurchase.medium()["hips"]
+    hip_center = midpoint(hips["left"], hips["right"])
+    cabinet = @things["rp-computer"]["point"]
+    panel = Enum.flat_map(@things["rp-computer"]["paths"], & &1)
+    {low, high} = Enum.min_max_by(panel, &hd/1)
+    radius = (hd(high) - hd(low)) / 2
+
+    %{
+      wire: [cabinet, hip_center, pivot["sacral"], @things["zero"]["point"]],
+      rings: Enum.map(@radii, &circle(cabinet, radius * &1 / List.last(@radii))),
+      center: cabinet
+    }
+  end
+
   defp geometry(face, presentation, turn, to, material) do
     table = ResponsiveApproach.table_section(ResponsiveApproach.initial(), nil)
     angle = Map.fetch!(%{"table" => 0, "standing" => 90, "tail" => 45}, presentation)
@@ -296,9 +323,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     end
 
     cup = CardRelationings.continuing()["pivot"]
-    hip = TraversalingPurchase.medium()["hips"]
-    hip_center = midpoint(hip["left"], hip["right"])
-    wire = [@things["rp-computer"]["point"], hip_center, cup["sacral"], @things["zero"]["point"]]
+    wire = ground_plan().wire
     seat = cup["seat"]
     [[min_x, _, _], [max_x, _, _]] = SeatEqualization.read(%{})["airCourse"]["cushionTrial"]
     cushion_radius = (max_x - min_x) / 2
