@@ -20,7 +20,7 @@ async function connected(page, path = "") {
   assert.equal((await page.goto(address + path)).status(), 200);
   await page.waitForFunction(() => window.liveSocket?.isConnected());
   assert.equal(await page.locator("#civic-instrument").getAttribute("data-build"), build);
-  await page.locator("#diorama-developed-standing").waitFor();
+  await page.locator(".phx-connected #diorama-developed-standing").waitFor();
 }
 
 async function fashion(page, material) {
@@ -41,6 +41,11 @@ async function files(page) {
 
 async function cabinet(page, original, added) {
   await click(page, "#diorama-cabinet");
+  const register = page.locator("#diorama-cabinet-register");
+  await register.waitFor();
+  if (await register.getAttribute("data-register") === "work") {
+    await click(page, "#diorama-reciprocal-holding");
+  }
   await page.locator('#diorama-cabinet-register[data-register="personal"]').waitFor();
   const own = await files(page);
   const originalReferences = new Set(original.map(file => file.reference));
