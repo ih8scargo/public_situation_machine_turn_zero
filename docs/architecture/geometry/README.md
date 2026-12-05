@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
 [Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
 
 [Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers signed Cup/Needle, finite Bridge, HERE hinge and reciprocal Resolutioning boundary comparisons.

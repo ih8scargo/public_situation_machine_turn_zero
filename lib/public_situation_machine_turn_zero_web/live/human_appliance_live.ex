@@ -218,6 +218,20 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, next}
   end
 
+  def handle_event("card-rooming", %{"rooming" => rooming}, %{assigns: %{cards: cards}} = socket)
+      when is_map(cards) do
+    {:noreply, apply_card(socket, "originate_rooming", rooming)}
+  end
+
+  def handle_event(
+        "card-particularize",
+        %{"purchase" => purchase},
+        %{assigns: %{cards: cards}} = socket
+      )
+      when is_map(cards) do
+    {:noreply, apply_card(socket, "particularize", purchase)}
+  end
+
   def handle_event(
         "card-fashion",
         %{"inscription" => %{"text" => text}},
@@ -615,7 +629,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       if is_map(folder) do
         Grounding.card_event(owner, role, operation, data, state)
       else
-        if operation in ["fashion", "select"] do
+        if operation in ["fashion", "select", "originate_rooming"] do
           {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
         else
           CardMotor.command(state, role, operation, data)

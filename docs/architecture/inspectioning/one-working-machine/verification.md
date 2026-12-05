@@ -1,5 +1,7 @@
 # Standing Engineering verification
 
+[Twentieth C](../../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
 [Continuing Twentieth B](../../constitutional-invariants/round-twenty-b-continuing.md) exercises the independent appointed Bearing, two concurrent body registers, exact WEDGING Return, and the live signed YELLOW register through the ordinary Cards.
 
 The [Eighteenth Engineering witness](../../constitutional-invariants/round-eighteen.md#verification-and-dispositions) exercises the same derived geometry through a connected ordinary Phoenix route. [Independent refusal register](../../constitutional-invariants/eighteenth-protection-register.json)

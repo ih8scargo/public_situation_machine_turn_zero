@@ -367,3 +367,22 @@
   stroke: #a7d8d2;
   stroke-width: 2;
 }
+
+#card-motor-geometry [data-card-geometrical-office^="c-"] polyline { stroke: #a4c1ae; }
+#card-motor-geometry [data-card-geometrical-office^="c-pane"] polyline { stroke: #8fb4cb; opacity: .72; }
+#card-motor-geometry [data-card-geometrical-office="c-interpolation"] polyline,
+#card-motor-geometry [data-card-geometrical-office="c-half-course"] polyline,
+#card-motor-geometry [data-card-geometrical-office="c-threshold-ready"] polyline { stroke: #ffd58d; stroke-width: 3; }
+#card-motor-geometry [data-card-geometrical-office="c-interpolation-b"] polyline,
+#card-motor-geometry [data-card-geometrical-office="c-pocket-b"] polyline { stroke: #b2d8f0; stroke-width: 2.5; }
+#card-motor-geometry [data-card-geometrical-office="c-rigid-control"] polyline { stroke-dasharray: 4 3; }
+#card-motor-geometry [data-card-geometrical-office="c-footing-interval"] polyline,
+#card-motor-geometry [data-card-geometrical-office="c-axle-interval"] polyline { stroke: #ffd58d; stroke-width: 3; }
+#card-twentieth-c { display: grid; gap: .65rem; margin-block: .85rem; }
+#card-twentieth-c button { margin: .25rem .3rem .25rem 0; }
+#card-twentieth-c button:disabled { opacity: .53; }
+#card-motor-geometry [data-card-geometrical-office="c-open-slate"] polyline,
+#card-motor-geometry [data-card-geometrical-office="c-bellows-material"] polyline { stroke: #b2d8f0; stroke-width: 2.5; }
+#card-motor-geometry [data-card-geometrical-office="c-mouth-to-slate"] polyline { stroke-dasharray: 3 3; }
+#card-motor-geometry [data-card-geometrical-office="c-threshold-ready"] polyline,
+#card-motor-geometry [data-card-geometrical-office="c-pocket-b"] polyline { stroke-dasharray: 5 4; }

@@ -170,6 +170,52 @@ try {
       const squares=await a.locator("#civic-glass,#responsive-apron,#responsive-consoling").evaluateAll(nodes=>nodes.map(node=>node.getBoundingClientRect().width));
       assert.equal(squares.length,3);
       assert.ok(squares.every(x=>Math.abs(x-squares[0])<1));
+      await a.locator("#card-elect-2").click();
+      await a.locator("#card-originating-here").waitFor();
+      assert.equal(await geometry.getAttribute("data-originating-here"),"[3,1.75,-2.0875]");
+      assert.equal(await geometry.getAttribute("data-wedging"),"[3,2.4,-1]");
+      if(await a.locator("#card-rooming-form").count()){
+        await a.locator("#card-pocket-1").click();
+        await a.waitForFunction(()=>document.querySelector("#card-objection")?.textContent.includes("stand FROM, FROM HERE?"));
+        await a.locator("#card-rooming-form input").fill("My FROM Standing");
+        await a.locator("#card-rooming-form button").click();
+      }
+      await a.locator("#card-rooming-standing").waitFor();
+      await a.locator("#card-pocket-1").click();
+      await a.locator("#card-particularize-form").waitFor();
+      await a.locator("#card-particularize-form [name='purchase[u]']").fill("0.18");
+      await a.locator("#card-particularize-form [name='purchase[v]']").fill("-0.10");
+      await a.locator("#card-particularize-form button").click();
+      const particular=a.locator("#card-particular");
+      await particular.waitFor();
+      const preservedWorld=await particular.getAttribute("data-world");
+      assert.notEqual(preservedWorld,"[3,1.75,-2.0875]");
+      const slate=a.locator('[data-card-geometrical-office="c-slate"] polyline').first();
+      const fixedSlate=await slate.getAttribute("points");
+      await a.locator("#card-slate-aperture").click();
+      await a.locator("#card-slate-window").waitFor();
+      await a.locator("#card-interpolate-2").click();
+      await a.locator('#card-interpolation-reading[data-fraction="0.5"]').waitFor();
+      assert.equal(await slate.getAttribute("points"),fixedSlate);
+      assert.equal(await geometry.getAttribute("data-bearing"),"25");
+      await b.waitForFunction(value=>document.querySelector("#card-particular")?.dataset.world===value,preservedWorld);
+      await b.locator("#card-regard-pocket").click();
+      await b.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.regardingCenter!==document.querySelector("#card-particular")?.dataset.world && document.querySelector("#card-motor-geometry")?.dataset.regardingCenter.startsWith("[7"));
+      await b.locator("#card-reference-return").click();
+      await a.locator("#card-elect-5").click();
+      await a.locator("#card-ready-threshold").click();
+      await a.locator("#card-ready-reading").waitFor();
+      assert.match(await a.locator("#card-ready-reading").textContent(),/HELD/);
+      await a.locator("#card-tongue-sample-1").click();
+      await a.locator('#card-tongue-chart[data-parameter="0.5"]').waitFor();
+      assert.match(await a.locator("#card-tongue-chart").textContent(),/0.990/);
+      await a.locator("#card-seam-half").click();
+      await a.locator('#card-seam-reading[data-halves="1"]').waitFor();
+      await a.locator('[data-card-geometrical-office="c-half-course"] polyline').waitFor();
+      await a.locator("#card-seam-back").click();
+      await a.locator('#card-seam-reading[data-halves="0"]').waitFor();
+      await a.locator("#card-return").click();
+      await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.bearing==="25");
       await a.locator("#card-toy-box").click();
       const toy=a.locator("#toy-box-opening");
       const toyTab=a.locator("#toy-box-tab");
@@ -194,7 +240,7 @@ try {
         await a.getByRole("button",{name:new RegExp("HERE Square Tab · "+action)}).first().waitFor();
       }
       assert.deepEqual(errors,[]);
-      console.log(`Twentieth ${viewport.width}×${viewport.height}: twenty Faces, independent aperture sweep and both pivots, nine joint readbacks, prospective Threshold and signed Return`);
+      console.log(`Twentieth ${viewport.width}×${viewport.height}: twenty Faces, independent aperture sweep and both pivots, nine joint readbacks, held Slate, reciprocal Pocketing, Tongue and signed Return`);
     }finally{await c.close();}
   }
 }finally{await browser.close();}

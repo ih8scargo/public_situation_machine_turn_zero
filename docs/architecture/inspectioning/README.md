@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
 [Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
 
 [Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.

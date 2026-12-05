@@ -1,7 +1,14 @@
 defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
   use PublicSituationMachineTurnZeroWeb, :html
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardRelationings, CivicInstrument}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    CardRelationings,
+    CardThreshold,
+    CivicInstrument
+  }
+
+  alias PublicSituationMachineTurnZeroWeb.CardThresholdView
 
   @ordinals ~w(ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINTH)
 
@@ -50,22 +57,26 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       data-bearing={@read.regarding.bearing}
       data-sacral={Jason.encode!(@read.regarding.references["commonSacral"])}
       data-wedging={Jason.encode!(@read.regarding.references["wedgingCenter"])}
+      data-originating-here={Jason.encode!(CardThreshold.source()["here"]["center"])}
       data-regarding-center={Jason.encode!(@read.regarding.center)}
       data-rest-four={Jason.encode!(@registration["frame"]["face"])}
     >
       <g
         :for={{thing, strands} <- @paths}
         data-card-geometrical-office={thing}
-        data-inspected={
-          thing in (get_in(CardRelationings.joint(@read.optics["joint"]), ["geometry"]) || []) &&
-            "true"
-        }
+        data-inspected={inspected?(thing, @read.optics["joint"]) && "true"}
       >
         <polyline
           :for={path <- strands}
           :if={is_list(path) and match?([[_, _, _] | _], path)}
           points={CivicInstrument.points(CardMotor.project(path, @side, @read))}
         />
+      </g>
+      <g :if={@read.card["ordinal"] in [3, 5, 6, 9]} id="card-tongue-markers">
+        <%= for office <- ["footing", "axle"] do %>
+          <% [x, y] = CardMotor.project([@read.threshold_c.tongue[office]], @side, @read) |> hd() %>
+          <circle cx={x} cy={y} r="4" class="card-wedging-center" data-interval={office} />
+        <% end %>
       </g>
       <.inscription />
       <g
@@ -150,6 +161,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
         lawful: CardRelationings.source(),
         latest: Enum.find(assigns.state["events"], &(&1["side"] == assigns.side)),
         continuing: CardRelationings.continuing(),
+        c_source: CardThreshold.source(),
         joint: CardRelationings.joint(read.optics["joint"]),
         history: Enum.take(assigns.state["events"], 40),
         form:
@@ -319,6 +331,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             retained {@latest["reading"]["held"]} {@latest["reading"]["heldValue"]}°.
           </p>
         </div>
+        <CardThresholdView.compose read={@read} folder={@folder} />
         <p :if={@read.card["ordinal"] in [6, 7, 9]} id="card-one-tenth">
           THIS ONE LITTLE ROUNDING FOOTING FROM HERE. · .90 TO ONE · signed one-tenth reference.
           Native /{@continuing["foot"]["station"]} · {@continuing["foot"]["phase"]}° ·
@@ -607,8 +620,20 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
             <dd>{@joint["appointment"]}</dd>
             <dt>Composed in the aperture</dt>
             <dd>{@joint["composed"]}</dd>
+            <dt>Twentieth C Appointmenting and composition</dt>
+            <dd>{@c_source["jointDetails"][@joint["id"]]["composed"]}</dd>
             <dt>Residual</dt>
-            <dd>{@joint["remaining"]}</dd>
+            <dd>{@c_source["jointDetails"][@joint["id"]]["remaining"]}</dd>
+            <dd>
+              <a href={
+                source_href(%{
+                  "revision" => @c_source["revision"],
+                  "path" => @c_source["jointDetails"][@joint["id"]]["source"]
+                })
+              }>
+                Signed source for this joint
+              </a>
+            </dd>
             <dd><a href="#civic-glass">Regard the elected joint in the aperture</a></dd>
           </dl>
         </div>
@@ -644,6 +669,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CardMotorView do
       </details>
     </section>
     """
+  end
+
+  defp inspected?(thing, id) do
+    thing == get_in(CardThreshold.source(), ["jointDetails", id, "geometry"]) ||
+      thing in (get_in(CardRelationings.joint(id), ["geometry"]) || [])
   end
 
   defp quantity(number), do: :erlang.float_to_binary(number * 1.0, decimals: 3)

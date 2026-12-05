@@ -1,5 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
   @moduledoc "Source-addressed Card succession and positive Machine Piece comparisons."
+  alias PublicSituationMachineTurnZero.Architecture.CardThreshold
+
   @source_file Path.expand("../../../priv/grounding/twentieth/lawful-relationings.json", __DIR__)
   @external_resource @source_file
   @source @source_file |> File.read!() |> Jason.decode!()
@@ -48,7 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
       })
 
   def available(n, side, piece) do
-    @common ++
+    (@common ++ CardThreshold.operations(side)) ++
       if(n >= 8, do: ["slice"], else: []) ++
       if(n == 9, do: ["apron"] ++ if(side == "A", do: ["file"], else: []), else: []) ++
       if(n in [0, 2, 3, 5] && side == "A",
@@ -74,6 +76,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardRelationings do
           end)
         )
     end)
+  end
+
+  def native_point(point, "A"), do: point
+
+  def native_point(point, "B") do
+    chart = @source["chart"]
+    offset = Enum.zip_with(point, chart["table"], &Kernel.-/2)
+
+    ordinates =
+      Enum.map(chart["basis"], fn axis ->
+        Enum.zip_with(axis, offset, &Kernel.*/2) |> Enum.sum()
+      end)
+
+    Enum.zip_with(chart["native"], ordinates, &Kernel.+/2)
   end
 
   def piece(optics) do

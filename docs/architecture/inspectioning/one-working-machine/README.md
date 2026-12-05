@@ -1,5 +1,7 @@
 # The Atlas FROM The Same General Machine FROM HERE
 
+[Twentieth C](../../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
 [Continuing Twentieth B](../../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
 
 [Twentieth B lawful Card Relationings](../../constitutional-invariants/round-twenty-b.md) carries the whole Machine Piece, four Squares, reciprocal Bearing and the Little ROUNDING Footing.

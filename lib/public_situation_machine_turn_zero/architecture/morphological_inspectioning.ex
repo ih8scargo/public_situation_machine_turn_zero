@@ -14,9 +14,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   @authority "docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt"
   @gauge_office "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
   @gauge "THIS ONE OSCILLATIONING AIRINESS GAUGE"
+  @up_out "UP BY ONE THROUGHBY OUT BY ONE"
+  @rooming "Where does THIS ONE CONSTITUTIONING HUMAN stand FROM, FROM HERE?"
+  @pocketing "What stands UP for you FROM THERE, FROM OVER ACROSS HERE?"
+  @looking "Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?"
   @sources %{
     @gauge_office => "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
-    @protected => "d5ab07966258e0b443b944a8171177719f3bec0dcbf8d2adbea59041349d652d",
+    @protected => "0d7c10ae5e0f0ddc8af8b26bf709103d5b2f5bee6dc7f928d2b790152af07820",
     @recognizable => "37f56cf45c0f747f1d389c101ae5d4ca53f452289ed6b7ddccc213f2ab3c789a",
     @adjudications => "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
     @handling => "9afec9b4d910003dfb4b6f5a5758d808b3cee6a87748d50845dac44a946534a0",
@@ -47,6 +51,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   ]
 
   @probes [
+    {"up-and-out", @up_out, "Standing and Projectioning.", "protected", @up_out},
+    {"up-and-out-commas", "UP BY ONE, THROUGHBY OUT BY ONE", "", "unresolved", nil},
+    {"rooming-inquiry", @rooming, "", "protected", @rooming},
+    {"pocketing-inquiry", @pocketing, "", "protected", @pocketing},
+    {"looking-inquiry", @looking, "", "developing", @looking},
     {"computatorium", "THE COMPUTATORIUM", "Inherited EIGHT CUBICAL locality.", "protected",
      "THE COMPUTATORIUM"},
     {"tuple-ship-appointed", "tuple ship", "Distinct originating Standing.", "protected",
@@ -77,6 +86,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
 
   def checkpoint, do: @checkpoint
   def source_expectations, do: @sources
+
+  def recognize(received, _context) when received in [@up_out, @rooming, @pocketing],
+    do: reading(received, "protected", received, "Twentieth C Appointmenting", @protected)
+
+  def recognize(@looking, _context),
+    do: reading(@looking, "developing", @looking, "Developing INQUIRING-MENTING", @protected)
 
   def recognize(received, _context) when received in ["tuple ship", "Tuple Ship", "TUPLE SHIP"],
     do:

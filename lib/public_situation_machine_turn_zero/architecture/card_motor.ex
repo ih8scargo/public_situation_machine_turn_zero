@@ -1,7 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @moduledoc "Signed inherited Card faces and the non-consequential personal Theatre register."
 
-  alias PublicSituationMachineTurnZero.Architecture.CardRelationings
+  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, CardThreshold}
 
   @path Path.expand("../../../priv/grounding/twentieth/card-sources.json", __DIR__)
   @filing_path Path.expand("../../../priv/grounding/eighteenth/configurationings.json", __DIR__)
@@ -20,7 +20,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     "focus" => nil,
     "bearing_offset" => 0,
     "reference_return" => nil,
-    "joint" => nil
+    "joint" => nil,
+    "interpolation" => nil,
+    "seam_half" => 0,
+    "ready_threshold" => nil,
+    "tongue_sample" => 0,
+    "preview_aperture" => false
   }
 
   def source, do: @source
@@ -37,6 +42,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "reservation" => %{"head" => nil, "terminal" => "YT far Wall", "terminalPin" => nil},
       "piece" => nil,
       "filing" => nil,
+      "rooming" => nil,
+      "pocket" => nil,
+      "pocket_reference" => nil,
       "versions" => [],
       "tunnel" => false,
       "slice" => nil,
@@ -96,6 +104,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       cob: %{upon: origin, toward: cob},
       history: earlier,
       optics: optics,
+      threshold_c: CardThreshold.read(effective, optics, side),
+      side: side,
       regarding: %{
         bearing:
           wrap(CardRelationings.continuing()["bearing"]["degrees"] + optics["bearing_offset"]),
@@ -118,11 +128,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     before = snapshot(state)
 
     result =
-      if operation in CardRelationings.available(state["ordinal"], side, state["piece"]),
-        do: change(state, role, side, operation, data),
-        else:
+      cond do
+        operation in CardThreshold.operations(side) ->
+          CardThreshold.change(state, side, operation, data)
+
+        operation in CardRelationings.available(state["ordinal"], side, state["piece"]) ->
+          change(state, role, side, operation, data)
+
+        true ->
           {:error,
            "This Card affords Regarding. The requested operation has no registered passage or authority here."}
+      end
 
     case result do
       {:ok, next, thing, reading} ->
@@ -142,7 +158,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           "from" => before,
           "toward" => snapshot(next),
           "reading" => reading,
-          "references" => CardRelationings.references(side),
+          "references" =>
+            Map.merge(CardRelationings.references(side), CardThreshold.here_chart(side)),
           "consequential" => false
         }
 
@@ -157,7 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     do:
       Map.take(
         state,
-        ~w(ordinal engaged apron volume machine square pose reservation piece filing tunnel slice threshold views)
+        ~w(ordinal engaged apron volume machine square pose reservation piece filing rooming pocket pocket_reference tunnel slice threshold views)
       )
 
   defp changed(state, thing, reading \\ %{}), do: {:ok, state, thing, reading}
@@ -348,8 +365,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         "authority" => "Regarding"
       })
 
-  defp change(state, _, _, "apron", _),
-    do: changed(%{state | "apron" => !state["apron"]}, "Stage Apron")
+  defp change(state, _, _, "apron", _) do
+    next = %{state | "apron" => !state["apron"]}
+
+    changed(next, "Stage Apron", %{
+      "office" => "PRETEND Stage Apron folding",
+      "fromGeometry" => apron(state),
+      "towardGeometry" => apron(next)
+    })
+  end
 
   defp change(state, _, _, "slice", %{"index" => index}) when index in 0..3,
     do: changed(%{state | "slice" => index}, "Bellows Camera section", %{"index" => index})
@@ -511,7 +535,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         do: [{"computatorium", @source["computatorium"]["paths"]} | paths],
         else: paths
 
-    paths = CardRelationings.geometry(read) ++ paths
+    paths = CardRelationings.geometry(read) ++ CardThreshold.geometry(read, read.side) ++ paths
 
     case state["slice"] do
       nil -> paths
@@ -547,18 +571,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp apron(%{"apron" => true}), do: @filing["folding"]["down"]
   defp apron(_), do: @filing["folding"]["folded"]
 
-  defp rereference(state, side) do
-    update_in(state, ["views", side], fn view ->
-      saved =
-        view["reference_return"] ||
-          Map.take(Map.merge(@rest, view), ~w(focus bearing_offset eye distance joint))
-
-      view
-      |> Map.put("reference_return", saved)
-      |> Map.put("focus", CardRelationings.center())
-      |> Map.put("joint", nil)
-    end)
-  end
+  defp rereference(state, side),
+    do: CardThreshold.focus(state, side, CardRelationings.center())
 
   defp wrap(degrees), do: Integer.mod(degrees + 180, 360) - 180
 
