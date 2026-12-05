@@ -671,12 +671,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def groundward_track(state, folder), do: groundward_track(state, folder, rooming_piece(state))
 
   def groundward_track(state, folder, piece) do
+    operation = if piece["sheet"], do: "sheet_offer", else: "fashion"
+
     with %{} <- piece,
          %{} = event <-
            Enum.find(
              state["events"],
              &(&1["occasion"] == piece["occasion"] and
-                 &1["operation"] == "fashion" and &1["consequential"] == false)
+                 &1["operation"] == operation and &1["consequential"] == false)
            ) do
       %{
         from: folder["id"],
