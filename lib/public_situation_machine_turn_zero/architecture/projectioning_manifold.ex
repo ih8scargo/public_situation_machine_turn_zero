@@ -179,7 +179,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     end
   end
 
-  defp chord_basis(chord) do
+  def chord_basis(chord) do
     normal = unit(chord)
     axis = if abs(dot(@guide, normal)) > 0.999999, do: @up, else: @guide
     u = unit(sub(axis, scale(normal, dot(axis, normal))))

@@ -618,6 +618,18 @@ try {
         await finalFile.waitFor();
         assert.equal(await finalFile.locator("pre").textContent(),finalText);
         assert.match(await finalFile.locator("summary").textContent(),new RegExp(changed.material.id));
+        const outsideReference = await finalFile.getAttribute("data-reference");
+        const offered = id(page,`mouthing-file-${cabinetReference}-work`);
+        const gaugeA = JSON.parse(await offered.getAttribute("data-gauge"));
+        near(gaugeA.horn.developed,first.seven.four.developed);
+        near(gaugeA.horn.chord,first.sampledChord);
+        near(gaugeA.tongue.developed,2.6513702592);
+        near(gaugeA.stationResidual,0);
+        near(gaugeA.developedResidual,0);
+        near(gaugeA.seatResidual,0);
+        near(gaugeA.chartResidual,0);
+        near(gaugeA.segmentation.available,gaugeA.tongueStations.developed-gaugeA.tongueStations.chord);
+        assert.equal(gaugeA.operativeCoupling,null);
         await click(page,"diorama-reading-close");
         if (!mobile) console.log("Illustrious measured witness " + JSON.stringify({
           first:{chord:first.sampledChord, segments:first.sampledSegments, seven:first.seven},
@@ -630,6 +642,73 @@ try {
         assert.equal(changed.groundwardValve.posture, "CLOSED");
         assert.equal(changed.groundwardValve.upperRouteAvailable, true);
         assert.deepEqual((await data(page,"ninth-aperture-standing","registration")).plane, nearPlane.plane);
+
+        await click(page,"diorama-cabinet");
+        await click(page,"diorama-reciprocal-holding");
+        await page.locator('#diorama-cabinet-register[data-register="work"]').waitFor();
+        assert.equal(await offered.count(),0);
+        await page.reload();
+        await ready(page);
+        await page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').press("Enter");
+        await click(page,"ordinary-seat");
+        await page.locator("#civic-instrument[data-human-standing='RESTFULLYINGINGLYMENT'][data-material-turn='0']").waitFor();
+        assert.equal(await id(page,"ordinary-fashioning").locator('[name="turn"]').inputValue(),"0");
+        await furnishNext(page,"Distinct synthetic receiving Standing.");
+        const recipient = await alignedTurn(page,1);
+        assert.notEqual(recipient.material.id,first.material.id);
+        assert.notEqual(recipient.material.digest,first.material.digest);
+        await click(page,"diorama-cabinet");
+        assert.equal(await offered.count(),0);
+        await click(page,"diorama-consent");
+        await offered.waitFor({state:"attached"});
+        assert.equal(await offered.getAttribute("data-digest"),cabinetDigest);
+        assert.equal(await offered.getAttribute("data-holding"),"personal");
+        assert.equal(await offered.getAttribute("data-toward"),"work");
+        assert.equal(await offered.locator("pre").textContent(),text);
+        assert.equal(await page.locator(`[data-reference="${outsideReference}"]`).count(),0);
+        assert.equal(await page.locator('details[data-received-at="work"]').count(),0);
+        await click(page,"diorama-reading-close");
+        assert.deepEqual(await alignedTurn(page,1),recipient);
+
+        await other.reload();
+        await ready(other);
+        await other.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').press("Enter");
+        const recipientB = await alignedTurn(other,1);
+        assert.equal(recipientB.material.id,recipient.material.id);
+        assert.deepEqual(recipientB.nativePin,recipient.nativePin);
+        await click(other,"diorama-cabinet");
+        const offerB = id(other,`mouthing-file-${cabinetReference}-work`);
+        const gaugeB = JSON.parse(await offerB.getAttribute("data-gauge"));
+        const orientationB = JSON.parse(await offerB.getAttribute("data-orientation"));
+        assert.equal(orientationB.face,"B");
+        const reciprocalZero = reciprocalPoint([0,0,0]);
+        orientationB.nativeBasis.forEach((axis,i) =>
+          nearPoint(orientationB.basis[i],subtract(reciprocalPoint(axis),reciprocalZero)));
+        assert.equal(await offerB.getAttribute("data-digest"),cabinetDigest);
+        nearPoint(gaugeB.mouth,reciprocalPoint(gaugeA.mouth));
+        for (const key of ["horn","tongueStations","tongue"]) {
+          near(gaugeB[key].developed,gaugeA[key].developed);
+          gaugeA[key].path.forEach((p,i)=>nearPoint(gaugeB[key].path[i],reciprocalPoint(p)));
+        }
+        near(gaugeB.stationResidual,0);
+        near(gaugeB.chartResidual,0);
+        assert.equal(await other.locator(`[data-reference="${outsideReference}"]`).count(),0);
+        const stranger = await browser.newContext({viewport:{width,height}});
+        try {
+          const outside = await stranger.newPage();
+          await outside.goto(url + "/tf");
+          await ready(outside);
+          assert.equal(await id(outside,"diorama-cabinet").count(),0);
+        } finally {
+          await stranger.close();
+        }
+        if (!mobile) console.log("Harbor Gauge witness " + JSON.stringify({
+          horn:[gaugeA.horn.chord,gaugeA.horn.developed],
+          tongue:[gaugeA.tongue.chord,gaugeA.tongue.developed],
+          stations:[gaugeA.tongueStations.chord,gaugeA.tongueStations.developed],
+          ratio:gaugeA.chordRatio,seven:gaugeA.segmentation.available,
+          residuals:[gaugeA.stationResidual,gaugeA.developedResidual,gaugeA.seatResidual,gaugeB.chartResidual]
+        }));
       } finally {
         await other.close();
       }

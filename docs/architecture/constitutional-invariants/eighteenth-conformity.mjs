@@ -169,7 +169,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                   if(harbor){
                                     assert.equal(harbor.comparison,"040e259b9a2e7bdc5a96837ae33fe1a9f8c2219e");
                                     run("git",["merge-base","--is-ancestor",harbor.comparison,"HEAD"]);
-                                    assert.deepEqual(changed(harbor.comparison),harbor.sources,
+                                    const gaugePath=invariants+"/twenty-fifth-harbor-gauge-changed-sources.json";
+                                    const gauge=changed(harbor.comparison).includes("A\t"+gaugePath)?read(gaugePath):null;
+                                    if(gauge){
+                                      assert.equal(gauge.comparison,"39f177296bf206d5375bf3638f2867f20c6f06dc");
+                                      run("git",["merge-base","--is-ancestor",gauge.comparison,"HEAD"]);
+                                      assert.deepEqual(changed(gauge.comparison),gauge.sources,
+                                        "The Twenty-Fifth reciprocal Horn and Gauge match their exact source inventory.");
+                                    }
+                                    assert.deepEqual(changed(harbor.comparison,gauge?.comparison),harbor.sources,
                                       "The Twenty-Fifth Mouthing matches its exact source inventory.");
                                   }
                                   assert.deepEqual(changed(joints.comparison,harbor?.comparison),joints.sources,

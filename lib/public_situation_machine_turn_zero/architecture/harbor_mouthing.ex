@@ -46,6 +46,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
         "digest" => FurnishingSurface.digest(text),
         "turn" => index,
         "aperture" => turn["aperture"],
+        "courseAddress" => get_in(turn, ["anchored", "index"]),
         "needlePurchase" => %{"from" => from, "toward" => ConstitutionalAlignment.terminal(turn)},
         "purchaseDegrees" => turn["bearing"],
         "head" => piece["head"],
@@ -69,6 +70,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
       reading =
         Map.merge(selected, %{
           "file" => Map.take(entry, ~w(reference digest)),
+          "towardHolding" => entry["towardHolding"],
           "office" => "FOR CORRESPONDENCING",
           "outing" => "requires a separate Human election",
           "receipt" => nil
@@ -142,7 +144,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
     {@source, hd(@inlet["course"]), @inlet["point"]}
   end
 
-  defp allowed?(cards, material, @operation), do: is_nil(elected(cards, material, @operation))
+  def filed_appointment(cards, entry) do
+    Enum.find_value(cards["events"] || [], fn
+      %{"operation" => @operation, "reading" => %{"file" => file} = reading} ->
+        if file == Map.take(entry, ~w(reference digest)) &&
+             reading["material"] == entry["material"] && reading["turn"] == entry["turn"] &&
+             reading["holding"] == entry["holding"] do
+          reading
+        end
+
+      _ ->
+        nil
+    end)
+  end
+
+  defp allowed?(cards, material, @operation) do
+    is_nil(get_in(elected(cards, material, @operation), ["reading", "towardHolding"]))
+  end
+
   defp allowed?(cards, material, @pinning), do: !is_nil(elected(cards, material, @operation))
 
   defp elected(cards, material, operation) do

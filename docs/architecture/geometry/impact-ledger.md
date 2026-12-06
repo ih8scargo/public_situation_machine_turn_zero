@@ -4,6 +4,8 @@
 
 [Observationing Harbor Mouthing](../constitutional-invariants/twenty-fifth-harbor-mouthing.md) carries an inherited survey address into the NINTH Perch and registers the Human's Tail twist about the acquired YT line FOR Regarding.
 
+[Reciprocal Horn, Tongue and Gauge](../constitutional-invariants/twenty-fifth-harbor-gauge.md) compares six signed Horn stations with the independently retained dense Tongue trace and reads their SEVENTH remainder FROM the Mouthing.
+
 [The Surfacings Projectioning toward their own Standing](../constitutional-invariants/twenty-fifth-instrumented-surfacings.md) carries the curving Rail Line and addressed Surfacings through the signed ordinary Diorama, with UP BY and OUT BY readback through the existing Motor.
 
 [Closing Engineering · The Illustrious Twenty-Fifth](../constitutional-invariants/twenty-fifth-closing.md) furnishes the centered transverse Regarding, prospective signed SEVENTH and finite Valve comparison, and the connected whole-framing PRETEND readback.

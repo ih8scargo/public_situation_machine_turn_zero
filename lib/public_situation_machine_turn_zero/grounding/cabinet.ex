@@ -6,6 +6,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     CardRelationings,
     CardThreshold,
     FurnishingSurface,
+    HarborGauge,
+    HarborMouthing,
     ProjectioningManifold
   }
 
@@ -42,6 +44,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
       folder: folder["label"],
       register: folder["id"],
       files: files,
+      mouthing: mouthing_reading(owner, scope, lanes),
       desk: Continuity.desk(lane, files),
       receiver: other(scope),
       consent: lane["cabinet_consent"] == folder["id"],
@@ -57,7 +60,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
       {:ok,
        entry
        |> Map.take(~w(reference material holding digest turn))
-       |> Map.put("textDigest", FurnishingSurface.digest(text))}
+       |> Map.merge(%{
+         "textDigest" => FurnishingSurface.digest(text),
+         "towardHolding" => other(entry["scope"])
+       })}
     else
       _ -> {:error, "The appointed Groundward File could not be verified for Correspondencing."}
     end
@@ -65,6 +71,58 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
 
   def mouthing_source(_, _, _),
     do: {:error, "Point out a particular Groundward File for Correspondencing."}
+
+  defp mouthing_reading(owner, scope, lanes) do
+    origin = lanes[scope]
+    partner = lanes[other(scope)]
+    receiver = origin["folder"]["id"]
+
+    local = offered(owner, origin, other(scope), "FROM HERE")
+
+    incoming =
+      if origin["cabinet_consent"] == receiver && is_map(partner["folder"]),
+        do: offered(owner, partner, receiver, "TOWARD HERE"),
+        else: []
+
+    local ++ incoming
+  end
+
+  defp offered(owner, lane, toward, direction) do
+    cards = lane["cardMotor"] || %{}
+
+    for entry <- local_entries(lane),
+        %{"towardHolding" => ^toward} = appointment <- [
+          HarborMouthing.filed_appointment(cards, entry)
+        ],
+        %{status: :verified, material: material, entry: file} <- [inspect_file(owner, entry)],
+        FurnishingSurface.digest(material["text"]) == appointment["digest"] do
+      %{
+        direction: direction,
+        file: file,
+        text: material["text"],
+        origin: material["dirt"]["from"],
+        filing: material["dirt"]["toward"],
+        toward: toward,
+        appointment: appointment,
+        gauge: HarborGauge.read(cards, appointment),
+        orientation: mouthing_orientation(entry["origin"])
+      }
+    end
+  end
+
+  defp mouthing_orientation(origin) do
+    reciprocal = outward_chart(origin)
+
+    %{
+      "A" => %{
+        reciprocal
+        | "face" => "A",
+          "basis" => reciprocal["nativeBasis"],
+          "return" => origin
+      },
+      "B" => reciprocal
+    }
+  end
 
   def change(owner, scope, lanes, "preserve", reference) do
     lane = lanes[scope]

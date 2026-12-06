@@ -350,6 +350,46 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
             >Regard {@cabinet.receiver} Holding</button>
           </div>
           <ContinuityView.desk desk={@cabinet.desk} />
+          <section id="mouthing-correspondencing" aria-label="Observationing Harbor Correspondencing">
+            <details
+              :for={offer <- @cabinet.mouthing}
+              id={"mouthing-file-" <> offer.file["reference"] <> "-" <> offer.toward}
+              data-reference={offer.file["reference"]}
+              data-holding={offer.file["holding"]}
+              data-toward={offer.toward}
+              data-gauge={Jason.encode!(offer.gauge && offer.gauge[@side])}
+              data-orientation={Jason.encode!(offer.orientation[@side])}
+              data-digest={offer.file["digest"]}
+            >
+              <summary>FOR CORRESPONDENCING · {offer.direction} · TURN {offer.file["turn"]}</summary>
+              <dl>
+                <dt>Groundward Standings</dt>
+                <dd>{offer.file["holding"]} TOWARD {offer.toward}</dd>
+                <dt>File Relationing</dt><dd>{offer.origin} → {offer.filing}</dd>
+              </dl>
+              <pre>{offer.text}</pre>
+              <%= if offer.gauge do %>
+                <h3>
+                  THIS ONE OSCILLATIONING AIRINESS GAUGE FROM THE MOUTHING OF THIS ONE OBSERVATIONING HARBOR FROM HERE
+                </h3>
+                <dl>
+                  <dt>Tongue</dt>
+                  <dd>
+                    SIX chord {Float.round(offer.gauge[@side]["tongue"]["chord"], 9)} · developed {Float.round(
+                      offer.gauge[@side]["tongue"]["developed"],
+                      9
+                    )}
+                  </dd>
+                  <dt>SEVENTH sampled remainder</dt>
+                  <dd>{Float.round(offer.gauge[@side]["segmentation"]["available"], 9)}</dd>
+                  <dt>Horn-to-Tongue station residual</dt>
+                  <dd>{Float.round(offer.gauge[@side]["stationResidual"], 9)}</dd>
+                </dl>
+              <% else %>
+                <p>Gauge curvature awaits a nonzero registered chord on this pathway.</p>
+              <% end %>
+            </details>
+          </section>
           <p :if={@cabinet.files == []}>This Holding has no registered material files.</p>
           <details
             :for={file <- @cabinet.files}
