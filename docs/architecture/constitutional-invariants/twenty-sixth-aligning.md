@@ -12,7 +12,7 @@ The reliable FOUR-by-FOUR HERE and TOWARD planes share the exact native edge. Fa
 
 Particular Regardings freeze TWO and FIVE under separate signed occasions. Clasping requires both registrations on the exact revision and TURN. Returning releases the prospective election and retains both frozen records and the acquired antecedent. COMMON ONWARD flips the circular aperture and shows eligible acquired material FROM THERE under the inherited reciprocal transform and negative-two XT offset. The ordinary source precedence and exact render-token check still govern acquisition. [Ordinary HEEx](../../../lib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex)
 
-The ordinary Road carries the same twenty-five material addresses at every visual resolution. Word, letter and interval Regarding resample the same ordered interval. SEVEN reports the inherited available difference and the elected fraction independently of Regarding scale. Trial physical twist, Ribbon calibration and full Stitching transport remain open. [InscriptionResolution](../../../lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex)
+The ordinary Road carries the same twenty-five material addresses at every visual resolution. Word, letter and interval Regarding resample that ordered Road. SEVEN resolves the elected projected length from the existing chord and developed Road. Each material ordinate retains its signed deviation direction from the chord, scaled to attain the elected difference. The same addresses furnish the original points and the projected points with both endpoints held. The literal developed length does not change, and qualified RE-STEP records the elected projected length alongside it. Trial physical twist, Ribbon calibration and full Stitching transport remain open. [InscriptionResolution](../../../lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex) · [SEVEN resolution](../../../lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex)
 
 ## Computational receiving witness
 
@@ -27,12 +27,12 @@ The Eye FROM is `[3,1.63,-3]` and the Projectioning-er FROM is `[3,3.63,-1]`. At
 
 ## Actual browser witnesses
 
-| Viewport | AT REST | View A · Cross and STAGING | View B · COMMON ONWARD |
-| --- | --- | --- | --- |
-| 1180 × 920 | [Locked center](../../visual-witnesses/twenty-sixth-aligning/1180x920-at-rest.png) | [Two rays and frozen Regardings](../../visual-witnesses/twenty-sixth-aligning/1180x920-staging.png) | [Acquired material ALONGSIDE WITH](../../visual-witnesses/twenty-sixth-aligning/1180x920-alongside.png) |
-| 390 × 844 | [Locked center](../../visual-witnesses/twenty-sixth-aligning/390x844-at-rest.png) | [Two rays and frozen Regardings](../../visual-witnesses/twenty-sixth-aligning/390x844-staging.png) | [Acquired material ALONGSIDE WITH](../../visual-witnesses/twenty-sixth-aligning/390x844-alongside.png) |
+| Viewport | AT REST | View A · Cross and STAGING | SEVEN · particular interval | View B · COMMON ONWARD |
+| --- | --- | --- | --- | --- |
+| 1180 × 920 | [Locked center](../../visual-witnesses/twenty-sixth-aligning/1180x920-at-rest.png) | [Two rays and frozen Regardings](../../visual-witnesses/twenty-sixth-aligning/1180x920-staging.png) | [Elected projected length](../../visual-witnesses/twenty-sixth-aligning/1180x920-seven.png) | [Acquired material ALONGSIDE WITH](../../visual-witnesses/twenty-sixth-aligning/1180x920-alongside.png) |
+| 390 × 844 | [Locked center](../../visual-witnesses/twenty-sixth-aligning/390x844-at-rest.png) | [Two rays and frozen Regardings](../../visual-witnesses/twenty-sixth-aligning/390x844-staging.png) | [Elected projected length](../../visual-witnesses/twenty-sixth-aligning/390x844-seven.png) | [Acquired material ALONGSIDE WITH](../../visual-witnesses/twenty-sixth-aligning/390x844-alongside.png) |
 
-The six screenshots show the ordinary private browser route using synthetic material at executable checkpoint `2be9e857920e2a8b4343c50fc03a78a6de203c5c`. The connected witness exercises a real COB touch, mouse and touch grip drags, the embodied pivot, aperture scroll, signed Staging, letter address recovery, a prospective Return and qualified RE-STEP.
+The eight screenshots show the ordinary private browser route using synthetic material at executable checkpoint `216770373ce3b569b4c9e4963ccc67de236631c3`. The connected witness exercises a real COB touch, mouse and touch grip drags, the embodied pivot, aperture scroll, signed Staging, letter address recovery, elected spatial interpolation, a prospective Return and qualified RE-STEP.
 
 ## Retained YELLOW joints
 
