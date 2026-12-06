@@ -51,7 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
     if is_map(saved) do
       for {key, default} <- original, into: %{} do
-        value = Map.get(saved, Atom.to_string(key), default)
+        value = Map.get(saved, Atom.to_string(key), Map.get(saved, key, default))
 
         value =
           case {key, value} do
