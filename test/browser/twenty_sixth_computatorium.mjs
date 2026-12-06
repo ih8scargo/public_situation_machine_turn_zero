@@ -79,8 +79,18 @@ try {
       near(corner.across.extent, 0);
       assert.equal(await page.locator("#instrumented-surfacings button[id^='surface-address-']").count(), 20);
 
-      const aboard = get(page, "computatorium-aboard");
-      if (touch) await aboard.tap(); else await aboard.click();
+      const globe = get(page, "civic-rest-cob");
+      await globe.scrollIntoViewIfNeeded();
+      const hit = await globe.evaluate(group => {
+        for (const path of group.querySelectorAll("polyline")) {
+          const point = path.getPointAtLength(path.getTotalLength() / 2).matrixTransform(path.getScreenCTM());
+          if (document.elementFromPoint(point.x, point.y)?.closest("#civic-rest-cob")) {
+            return {x:point.x, y:point.y};
+          }
+        }
+      });
+      assert.ok(hit, "The native globe has a reachable touch point.");
+      if (touch) await page.touchscreen.tap(hit.x, hit.y); else await page.mouse.click(hit.x, hit.y);
       await page.locator("#civic-aperture[data-seat-taken='true']").waitFor();
       await get(page, "ordinary-string").waitFor();
       assert.equal(await get(page, "ordinary-puff").count(), 0);
@@ -94,6 +104,9 @@ try {
       await click(page, "ordinary-swipe-cross");
       await get(page, "ordinary-re-step").waitFor();
       await click(page, "ordinary-understage");
+      await get(page, "transverse-regarding-station").fill("2");
+      await page.waitForFunction(() =>
+        JSON.parse(document.getElementById("ordinary-understage-reading").dataset.curvature).degrees > 0);
       const prospective = await read(page, "ordinary-understage-reading", "curvature");
       assert.equal(prospective.antecedent, 0);
       assert.equal(prospective.lock, "from");
@@ -103,6 +116,8 @@ try {
         JSON.parse(document.getElementById("ordinary-understage-reading").dataset.curvature).lock === "toward");
       const locked = await read(page, "ordinary-understage-reading", "curvature");
       assert.deepEqual(locked.approaching.at(-1), locked.held);
+      assert.notDeepEqual(locked.approaching, prospective.approaching);
+      assert.deepEqual(locked.pinning, prospective.pinning);
       assert.deepEqual(locked.returning, locked.approaching.toReversed());
       assert.equal(await get(page, "station_count").inputValue(), "2");
       assert.equal((await appoint(page, 1, "seated")).status, "satisfied");
@@ -147,13 +162,27 @@ try {
       const acquiredB = await read(other, "ordinary-reciprocal", "reading");
       assert.deepEqual(acquiredA.acquired, acquiredB.acquired);
       assert.equal(await get(other, "flat-ninth-string").textContent().then(text => text.trim()), text);
+      const second = text + " · continued";
+      await get(page, "ordinary-string").fill(second);
+      await heldDraft(page, digestOf(second));
+      await click(page, "ordinary-swipe-cross");
+      await get(page, "ordinary-re-step").waitFor();
+      await swipe(page, context, touch);
+      await turn(page, 2);
+      await turn(other, 2);
+      const continuedA = await read(page, "ordinary-reciprocal", "reading");
+      const continuedB = await read(other, "ordinary-reciprocal", "reading");
+      assert.equal(continuedA.acquired.preceding, acquiredA.acquired.index);
+      assert.deepEqual(continuedA.acquired, continuedB.acquired);
+      assert.equal(await get(page, "ordinary-registered").getAttribute("data-digest"), digestOf(second));
+
       await page.reload();
       await connected(page);
-      await turn(page, 1);
-      assert.deepEqual((await read(page, "ordinary-reciprocal", "reading")).acquired, acquiredA.acquired);
+      await turn(page, 2);
+      assert.deepEqual((await read(page, "ordinary-reciprocal", "reading")).acquired, continuedA.acquired);
 
       assert.deepEqual(failures, []);
-      console.log(`${width}×${height} · exact AT REST world, seated in one touch, station outcomes, reciprocal TURN 1 and Return`);
+      console.log(`${width}×${height} · exact AT REST world, globe touch, signed scan, station outcomes, two reciprocal TURNs and Return`);
     } finally {
       await context.close();
     }

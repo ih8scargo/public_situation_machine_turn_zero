@@ -33,6 +33,7 @@ export const OrdinaryFurnishing = {
 
     cross.addEventListener("pointerdown", event => {
       if (!event.isPrimary || event.button !== 0) return
+      this.swiped = false
       this.start = {id: event.pointerId, x: event.clientX, y: event.clientY}
       cross.setPointerCapture(event.pointerId)
     }, options)
@@ -49,7 +50,7 @@ export const OrdinaryFurnishing = {
 
     cross.addEventListener("pointercancel", () => {this.start = null}, options)
     cross.addEventListener("click", event => {
-      if (!this.swiped) return
+      if (!this.swiped || event.detail === 0) return
       event.stopPropagation()
       this.swiped = false
     }, options)
