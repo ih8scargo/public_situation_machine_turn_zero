@@ -614,6 +614,10 @@ try {
         assert.equal(two.reading.valve.matched,false);
         near(two.reading.valve.nativeThrough.valve.signedIncidence,1);
         near(two.reading.valve.nativeThrough.collarPlane.signedIncidence,0);
+        await other.waitForFunction(occasion => {
+          const staged = document.querySelector("#seventh-standing")?.dataset.stage;
+          return staged && JSON.parse(staged)?.occasion === occasion;
+        }, two.stage.occasion);
         const oppositeStage = await data(other,"seventh-standing","stage");
         assert.deepEqual(oppositeStage,two.stage);
         const oppositeSeven = await data(other,"seventh-standing","reading");
