@@ -68,6 +68,12 @@ try {
       assert.equal(first.directedReceiving, true);
       assert.equal(first.monitorThrough, false);
       assert.notDeepEqual(first.eye.origin, first.projection.origin);
+      await id("prospective-cross-grip").press("ArrowUp");
+      await page.waitForFunction(() => JSON.parse(document.querySelector("#ordinary-aligning").dataset.optics).pivot === 9);
+      const pivoted = await read("ordinary-aligning", "optics");
+      assert.notDeepEqual(pivoted.eye.origin, first.eye.origin);
+      assert.deepEqual(pivoted.projection.origin, first.projection.origin);
+      assert.deepEqual(pivoted.target, first.target);
 
       await open("ordinary-staging-regardings");
       await click("ordinary-freeze-five");

@@ -1118,6 +1118,10 @@
 .ordinary-aligning details { border-top: 1px solid #38515a; padding-block-start: .4rem; }
 .ordinary-aligning details[open] { display: grid; gap: .4rem; }
 .ordinary-aligning button[aria-pressed="true"] { border-color: #d5b17d; }
+.ordinary-aligning select, .ordinary-aligning select option {
+  background-color: #152c36;
+  color: #e4eceb;
+}
 #ordinary-aligning-objection { color: #ffe0af; }
 
 @media (min-width: 800px) {

@@ -560,7 +560,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 >ROUNDABOUT Gallery</button>
               </nav>
               <p id="central-bearing" data-bearing={@middle.evidence.bearing}>
-                Guide 0° · Regarding {@middle.evidence.bearing}°
+                Guide 0° · Regarding {Float.round(@middle.evidence.bearing / 1, 2)}°
               </p>
             </section>
           </div>
