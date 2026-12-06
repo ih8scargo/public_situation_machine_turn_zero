@@ -116,6 +116,15 @@ try {
       await click("ordinary-freeze-two");
       await id("ordinary-frozen-two").waitFor();
       assert.deepEqual(await read("ordinary-frozen-five", "registration"), frozen);
+      await click("ordinary-regard-frozen-five");
+      await id("ordinary-frozen-outline-vertical-rail-5").waitFor();
+      assert.equal((await read("ordinary-aligning", "selected-regarding")).pocket, frozen.pocket);
+      await click("ordinary-regard-frozen-two");
+      await id("ordinary-frozen-outline-vertical-rail-2").waitFor();
+      assert.equal(await id("ordinary-frozen-outline-vertical-rail-5").count(), 0);
+      await turn(0);
+      await click("ordinary-regard-current");
+      await id("ordinary-string").waitFor();
       await click("ordinary-clasp-regardings");
       await page.locator('#ordinary-aligning:not([data-clasp="null"])').waitFor();
       await shot("staging");

@@ -28,7 +28,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     "FOUR · Reciprocal Bearing"
   ]
 
-  def read(cards, approach, proposal, face) do
+  def read(cards, approach, proposal, face, frozen_slot \\ nil) do
     native = CivicInstrument.source()["registration"]
     rail = Computatorium.vertical_rail()
     body = EmbodiedRegarding.read(approach.human_pivot, approach.seated_plane, nil, "A")
@@ -121,6 +121,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     signing = &CardRelationings.point(&1, face)
     view = projector(center, approach, face)
+    frozen = FurnishingSurface.read(cards)["regardings"] || %{}
+    selected_frozen = frozen[frozen_slot]
+    overlays = if(selected_frozen, do: [selected_frozen], else: proposal["regardingClasp"] || [])
 
     divisions =
       case approach.inscription_scale do
@@ -219,6 +222,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         "disposition" => if(optical["directedReceiving"], do: "prospective", else: "refused")
       },
       from_there: from_there,
+      selected_regarding:
+        selected_frozen && Map.take(selected_frozen, ~w(office turn revision bearing pocket)),
       source:
         "source-world.json#/fixed/post → /registration/hips → FurnishingSurface.geometry/1 · SEAM"
     }
@@ -245,6 +250,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           }
         end),
       from_there: from_there && Enum.map(from_there["alongside"], view),
+      frozen_outlines:
+        Enum.map(overlays, fn reading ->
+          %{
+            id: reading["from"]["id"],
+            office: reading["office"],
+            outline: Enum.map(close(reading["plane"]["corners"]), view)
+          }
+        end),
       monitor: Enum.map(monitor_outline, view),
       rooming: view.(door["threshold"]),
       writing: view.(writing),

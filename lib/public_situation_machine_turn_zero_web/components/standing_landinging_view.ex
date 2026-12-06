@@ -13,10 +13,13 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :text, :string, required: true
   attr :posture, :string, required: true
   attr :common_onward, :boolean, required: true
+  attr :frozen_regarding, :string, default: nil
   attr :prospect, :map, default: nil
   attr :occasion, :string, required: true
 
   def geometry(assigns) do
+    assigns = assign(assigns, :operating, assigns.face == "A" && is_nil(assigns.frozen_regarding))
+
     ~H"""
     <g
       id="constitutional-middle"
@@ -67,7 +70,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             data-waistband-square={panel.index + 1}
             points={points(panel.outline)}
             data-constitutional-control
-            phx-click={if(@face == "A", do: "shellhouse-square")}
+            phx-click={if(@operating, do: "shellhouse-square")}
             phx-value-index={panel.index}
             class={["central-panel", "panel-#{panel.index}", panel.index == @selected && "elected"]}
           />
@@ -80,6 +83,15 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polyline id="landinging-here-square" class="central-here" points={points(@model.here)} />
       <polyline id="centered-approach" class="central-approach" points={points(@model.leading)} />
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
+      <polyline
+        :for={outline <- @model.frozen_outlines}
+        id={"ordinary-frozen-outline-" <> outline.id}
+        class="central-frozen-outline"
+        points={points(outline.outline)}
+        data-selected={to_string(not is_nil(@frozen_regarding))}
+      >
+        <title>{outline.office}</title>
+      </polyline>
       <polygon id="rooming-one-floor" class="central-room-floor" points={points(@model.floor)} />
       <polygon id="approaching-rooming-one" points={points(@model.door)} class="central-door" />
       <g :if={@face == "A" && !@prospect} transform={at(@model.rooming)} class="central-rooming-sign">
@@ -151,7 +163,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <text x="-12" y="41" text-anchor="end" class="constitutional-office">{@posture}</text>
       </g>
       <g
-        :if={@face == "A" && !@at_rest}
+        :if={@operating && !@at_rest}
         id="prospective-cross-grip"
         class="central-prospective-grip"
         transform={at(@model.cross)}
@@ -171,11 +183,11 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         transform={at(@model.cross)}
         class="central-cross"
         data-constitutional-control
-        role={if(@face == "A" && !@at_rest, do: "button")}
-        tabindex={if(@face == "A" && !@at_rest, do: "0")}
+        role={if(@operating && !@at_rest, do: "button")}
+        tabindex={if(@operating && !@at_rest, do: "0")}
         aria-label="Projectioning Cross · FOUR"
-        phx-click={if(@face == "A" && !@at_rest, do: "shellhouse-square")}
-        phx-keydown={if(@face == "A" && !@at_rest, do: "shellhouse-square")}
+        phx-click={if(@operating && !@at_rest, do: "shellhouse-square")}
+        phx-keydown={if(@operating && !@at_rest, do: "shellhouse-square")}
         phx-key="Enter"
         phx-value-index="3"
       >
@@ -208,15 +220,15 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         id={"sheet-globe-panel-#{panel.index}"}
         class={["central-election", "panel-#{panel.index}"]}
         transform={at(panel.mark)}
-        tabindex={if(@face == "A", do: "0")}
-        role={if(@face == "A", do: "button")}
+        tabindex={if(@operating, do: "0")}
+        role={if(@operating, do: "button")}
         aria-label={panel.name}
         aria-pressed={if(@face == "A", do: to_string(panel.index == @selected))}
         data-constitutional-control
         data-world={Jason.encode!(panel.signed)}
         data-joining-source={panel.source}
-        phx-click={if(@face == "A", do: "shellhouse-square")}
-        phx-keydown={if(@face == "A", do: "shellhouse-square")}
+        phx-click={if(@operating, do: "shellhouse-square")}
+        phx-keydown={if(@operating, do: "shellhouse-square")}
         phx-key="Enter"
         phx-value-index={panel.index}
       >
@@ -274,6 +286,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :primary, :boolean, required: true
   attr :common_onward, :boolean, required: true
   attr :objection, :any, default: nil
+  attr :frozen_regarding, :string, default: nil
 
   def alignment(assigns) do
     surface = FurnishingSurface.read(assigns.cards)
@@ -304,6 +317,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       data-relation={Jason.encode!(@model.evidence.relation)}
       data-standing={Jason.encode!(@model.evidence.standing)}
       data-from-there={Jason.encode!(@model.evidence.from_there)}
+      data-selected-regarding={Jason.encode!(@model.evidence.selected_regarding)}
     >
       <p :if={@objection} id="ordinary-aligning-objection" role="status">{@objection}</p>
       <div class="center-regarding-controls">
@@ -378,8 +392,22 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             data-registration={Jason.encode!(witness)}
           >
             {witness["office"]} · TURN {witness["turn"]} · {rounded(witness["bearing"])}°
+            <button
+              type="button"
+              id={"ordinary-regard-frozen-" <> slot}
+              phx-click="ordinary-frozen-regarding"
+              phx-value-slot={slot}
+              aria-pressed={to_string(@frozen_regarding == slot)}
+            >Regard</button>
           </li>
         </ul>
+        <button
+          :if={@frozen_regarding}
+          id="ordinary-regard-current"
+          type="button"
+          phx-click="ordinary-frozen-regarding"
+          phx-value-slot="current"
+        >Regard the present occasion</button>
         <p :if={@clasp}>Clasped FOR STAGING.</p>
       </details>
       <details id="ordinary-inscription-resolution" phx-mounted={JS.ignore_attributes("open")}>

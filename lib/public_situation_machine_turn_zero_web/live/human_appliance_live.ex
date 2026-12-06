@@ -47,6 +47,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        theatre_face: nil,
        shellhouse_square: 0,
        common_onward: false,
+       frozen_regarding: nil,
        here_open: false,
        retained_regarding: nil,
        diorama_turn_index: nil,
@@ -193,6 +194,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
             assign(socket, :diorama_reading, reading)
         end
 
+      socket = assign(socket, :frozen_regarding, nil)
       {:noreply, if(reading == "cabinet", do: refresh_cabinet(socket), else: socket)}
     else
       {:noreply, socket}
@@ -202,7 +204,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   def handle_event(
         "shellhouse-square",
         %{"index" => index},
-        %{assigns: %{diorama_course: true}} = socket
+        %{assigns: %{diorama_course: true, frozen_regarding: nil}} = socket
       )
       when is_binary(index) do
     case Integer.parse(index) do
@@ -266,6 +268,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
             material_role: :ft,
             diorama_course: true,
             diorama_reading: nil,
+            frozen_regarding: nil,
             civic_folder: %{},
             responsive: %{locality: "ROOMING/01"} = approach
           }
@@ -316,12 +319,28 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event(
+        "ordinary-frozen-regarding",
+        %{"slot" => slot},
+        %{assigns: %{diorama_course: true, civic_folder: %{}, cards: cards}} = socket
+      )
+      when slot in ["five", "two", "current"] do
+    frozen = FurnishingSurface.read(cards)["regardings"] || %{}
+
+    if cards["ordinary_aboard"] && (slot == "current" || Map.has_key?(frozen, slot)) do
+      {:noreply, assign(socket, :frozen_regarding, if(slot != "current", do: slot))}
+    else
+      {:noreply, socket}
+    end
+  end
+
+  def handle_event(
         "ordinary-text",
         %{"inscription" => %{"text" => text}, "turn" => turn},
         %{
           assigns: %{
             diorama_course: true,
             material_role: :ft,
+            frozen_regarding: nil,
             civic_folder: %{},
             responsive: %{locality: "ROOMING/01"}
           }
@@ -416,6 +435,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        "reading" => %{"standing" => "taken up", "consequential" => false}
      })}
   end
+
+  def handle_event(
+        "card-motor",
+        %{"operation" => operation},
+        %{assigns: %{frozen_regarding: frozen}} = socket
+      )
+      when is_binary(frozen) and operation in ["surface_open", "ordinary_square"],
+      do: {:noreply, socket}
 
   def handle_event(
         "card-motor",

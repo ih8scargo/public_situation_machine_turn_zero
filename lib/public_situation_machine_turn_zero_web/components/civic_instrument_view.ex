@@ -48,6 +48,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :theatre_face, :string, default: nil
   attr :shellhouse_square, :integer, default: 0
   attr :common_onward, :boolean, default: false
+  attr :frozen_regarding, :string, default: nil
   attr :here_open, :boolean, default: false
   attr :retained_regarding, :map, default: nil
   attr :card_objection, :any, default: nil
@@ -155,7 +156,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         middle_face: middle_face,
         middle:
           if(central,
-            do: StandingLandinging.read(assigns.cards, center_approach, surface, middle_face)
+            do:
+              StandingLandinging.read(
+                assigns.cards,
+                center_approach,
+                surface,
+                middle_face,
+                assigns.frozen_regarding
+              )
           ),
         custody: custody,
         copyright_inscription: @copyright_paragraphs,
@@ -334,6 +342,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   model={@middle}
                   face={@middle_face}
                   common_onward={@common_onward}
+                  frozen_regarding={@frozen_regarding}
                   prospect={@ordinary_surface["opticalPurchase"]}
                   occasion={FurnishingSurface.ordinary_occasion(@cards)}
                   at_rest={@inaugural}
@@ -510,13 +519,19 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 <p class="constitutional-kicker">
                   {if @middle_face == "A", do: "VIEW A · FROM HERE", else: "VIEW B · FROM THERE"}
                 </p>
-                <h2>{if @middle_face == "A", do: "HERE Square", else: "OUT-Reading-Menting"}</h2>
+                <h2>
+                  {cond do
+                    @frozen_regarding -> "Frozen Regarding"
+                    @middle_face == "A" -> "HERE Square"
+                    true -> "OUT-Reading-Menting"
+                  end}
+                </h2>
                 <p>
                   ROOMING ONE · POCKETING {if @middle.pocket_ordinal == 1, do: "ONE", else: "TWO"}
                 </p>
               </header>
               <ShellhouseView.ordinary_input
-                :if={@ordinary_primary && !@common_onward}
+                :if={@ordinary_primary && !@common_onward && is_nil(@frozen_regarding)}
                 proposal={@ordinary_surface}
                 state={@cards}
                 anchored={true}
@@ -533,7 +548,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 proposal={@ordinary_surface}
                 cards={@cards}
                 common_onward={@common_onward}
-                primary={@ordinary_primary && !@common_onward}
+                frozen_regarding={@frozen_regarding}
+                primary={@ordinary_primary && !@common_onward && is_nil(@frozen_regarding)}
                 objection={@card_objection}
               />
               <nav class="center-regarding-controls" aria-label="Regard around the held center">
