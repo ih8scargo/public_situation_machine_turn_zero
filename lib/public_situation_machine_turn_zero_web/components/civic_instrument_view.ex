@@ -130,8 +130,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       ordinary && assigns.reading not in ["cards", "purchase", "theatre", "track", "door"] &&
         ((is_nil(assigns.folder) && !assigns.cob_ready) ||
            (assigns.cards["ordinary_aboard"] &&
-              (is_nil(assigns.responsive.locality) ||
-                 assigns.responsive.locality == "ROOMING/01")))
+              (assigns.responsive.locality == "ROOMING/01" ||
+                 (assigns.card_side == "B" && is_nil(assigns.responsive.locality)))))
 
     center_approach =
       if central && assigns.card_side == "B" && assigns.folder do
@@ -528,6 +528,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   phx-click="responsive-control"
                   phx-value-operation={name}
                 >{label}</button>
+                <button
+                  :if={@card_side == "A"}
+                  type="button"
+                  id="center-regard-gallery"
+                  phx-click="responsive-control"
+                  phx-value-operation="return"
+                >ROUNDABOUT Gallery</button>
               </nav>
               <p id="central-bearing" data-bearing={@middle.evidence.bearing}>
                 Guide 0° · Regarding {@middle.evidence.bearing}°

@@ -141,6 +141,13 @@ try {
       await page.waitForFunction(before =>
         document.getElementById("approaching-rooming-one").getAttribute("points") === before, beforeApproach);
 
+      await click(page, "center-regard-gallery");
+      await page.locator('#responsive-stage[data-locality="gallery"]').waitFor();
+      await page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').press("Enter");
+      await get(page, "constitutional-flat").waitFor();
+      assert.deepEqual((await read(page, "constitutional-middle", "configuration")).grounding, standing.grounding);
+      await turn(page, 0);
+
       const text = `Synthetic measured specimen ${width} × ${height}`;
       await get(page, "ordinary-string").fill(text);
       await heldDraft(page, digestOf(text));
