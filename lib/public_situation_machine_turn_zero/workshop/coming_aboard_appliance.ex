@@ -2,10 +2,16 @@ defmodule PublicSituationMachineTurnZero.Workshop.ComingAboardAppliance do
   # Geometry reconciliation: Session approach/configuration is not lawful acquired extent for the revised framing.
   # Current authority: docs/architecture/geometry/README.md; see impact-ledger.md.
   @moduledoc "Bounded Coming Aboard staging witness. No PINNING, acquisition or constitutional turn."
-  alias PublicSituationMachineTurnZero.Workshop.{WedgingGeometry, SnailBody}
+  alias PublicSituationMachineTurnZero.Workshop.{WedgingGeometry, SnailBody, Lanterning}
   alias PublicSituationMachineTurnZero.Architecture
 
-  def new do
+  @doc "Opens the contemporary appliance under the Seventh appointment."
+  def new, do: new_with_bugs(Lanterning.inaugural())
+
+  @doc "Reproduces the inaugural count of the historical reconstruction witness."
+  def new(:historical), do: new_with_bugs(1)
+
+  defp new_with_bugs(bugs) do
     ship = Ecto.UUID.generate()
 
     %{
@@ -35,7 +41,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.ComingAboardAppliance do
       material: %{},
       approach: nil,
       diagonal: "A",
-      bugs: 1,
+      bugs: bugs,
       restep: 6,
       illuminations: 0
     }

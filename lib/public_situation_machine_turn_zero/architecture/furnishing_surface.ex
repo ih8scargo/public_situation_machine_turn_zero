@@ -1,0 +1,625 @@
+defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
+  @moduledoc "Signed Table particularization, reciprocal Regarding and the retained PRETEND resolution."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
+    CardRelationings,
+    CardThreshold,
+    ClaspedPassage,
+    ClaspedSections,
+    ConjointDiorama,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    SeatEqualization,
+    SheetAugmentation,
+    TheatreStanding,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @body_path Path.expand(
+               "../../../docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+               __DIR__
+             )
+  @external_resource @body_path
+  @body File.read!(@body_path) |> Jason.decode!() |> Map.fetch!("landmarks")
+  @axes ~w(out up across)
+  @pairs ~w(out-up up-across across-out)
+  @squares [
+    {"ONE", "CLASPING", "#8393A7"},
+    {"TWO", "UN-CLASPING", "#D3A348"},
+    {"THREE", "RE-STEPPING", "#3989E8"},
+    {"FOUR", "Reciprocal Bearing", "#36A77B"}
+  ]
+
+  def squares, do: @squares
+
+  def appointed_posture(office) when office in ["CLASPING", "CLASPED"], do: "RE-CLASPING"
+  def appointed_posture(office), do: office
+
+  def read(cards) do
+    saved = cards["furnishing_surface"] || %{}
+
+    Map.merge(
+      %{
+        "text" => "",
+        "square" => 0,
+        "pair" => "out-up",
+        "order" => "up-out",
+        "out" => 0,
+        "up" => 0,
+        "across" => 0,
+        "step" => 2,
+        "pivot" => 0
+      },
+      saved
+    )
+  end
+
+  def eligible?(cards, holding) do
+    ConjointDiorama.available?(cards) && is_binary(holding) &&
+      TraversalingPurchase.course(cards)["ship"] == holding
+  end
+
+  def ordinary?(cards), do: is_map(cards) && cards["developed_pretend"] != true
+
+  def ordinary_table do
+    door = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == "ROOMING/01"))
+
+    locality =
+      ResponsiveApproach.command(ResponsiveApproach.initial(), "arrive", %{"id" => door["id"]})
+
+    room = ResponsiveApproach.rooming_section(locality)
+    table = ResponsiveApproach.table_section(locality, room)
+
+    %{
+      "door" => door["id"],
+      "source" => door["source"],
+      "threshold" => door["threshold"],
+      "bearing" => door["bearing"],
+      "table" => table.point,
+      "tablePath" => table.path,
+      "tableSource" => room.table_source,
+      "sourceTable" => TheatreStanding.referent("table"),
+      "reciprocal" => CardRelationings.point(table.point, "B")
+    }
+  end
+
+  def ordinary_draft(cards, %{"text" => text, "turn" => turn})
+      when is_binary(text) and byte_size(text) <= 4096 do
+    if ordinary?(cards) && at_working_table?(cards, ordinary_table()["door"]) &&
+         to_string(SeatEqualization.read(cards)["turn"]) == turn do
+      state = read(cards)
+      square = if state["text"] == "" && text != "", do: 1, else: state["square"]
+
+      next =
+        state
+        |> Map.put("text", text)
+        |> Map.put("square", square)
+        |> Map.put_new_lazy("workingTable", &ordinary_table/0)
+
+      {:ok, store(cards, next)}
+    else
+      {:error, "Return to the exact working Table and material TURN."}
+    end
+  end
+
+  def ordinary_draft(_, _),
+    do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
+
+  def ordinary_square(cards, index) when index in 0..3 do
+    if ordinary?(cards) do
+      stored(cards, %{read(cards) | "square" => index}, "Square election FOR Regarding")
+    else
+      {:error, "Regard the Square through its signed Sheet."}
+    end
+  end
+
+  def ordinary_square(_, _), do: {:error, "Elect one of the FOUR Squares."}
+
+  def normal_order(depth) when depth < 0, do: ["FOUR", "THREE"]
+  def normal_order(_), do: ["THREE", "FOUR"]
+
+  def standing_posture(cards) do
+    current = TheatreStanding.current_turn(cards)
+    text = read(cards)["text"]
+
+    cond do
+      String.trim(text) != "" ->
+        "UN-CLASPING"
+
+      current && (current["surface"] || ordinary_registered?(cards, current["index"])) ->
+        "COMMON ONWARD"
+
+      true ->
+        "CLASPING"
+    end
+  end
+
+  defp ordinary_registered?(cards, turn) do
+    Enum.any?(cards["versions"] || [], fn piece ->
+      is_map(piece["ordinaryTable"]) && get_in(piece, ["furnishing", "turn"]) == turn
+    end)
+  end
+
+  def ordinary_proposal(cards, bearing \\ nil) do
+    current = TheatreStanding.current_turn(cards)
+    state = read(cards)
+    table = state["workingTable"] || ordinary_table()
+    pockets = CardThreshold.source()["pockets"]
+
+    pocket =
+      Enum.find(pockets, &(&1["key"] == get_in(cards, ["pocket", "key"]))) || hd(pockets)
+
+    address =
+      if pocket["key"] == get_in(cards, ["pocket", "key"]),
+        do: get_in(cards, ["pocket_reference", "address"]) || [0, 0],
+        else: [0, 0]
+
+    bearing =
+      bearing || (current && current["bearing"]) ||
+        get_in(cards, ["views", "A", "bearing_offset"]) || 0
+
+    {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
+    correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
+
+    %{
+      "from" => (current && current["index"]) || 0,
+      "pocket" => pocket["key"],
+      "address" => address,
+      "bearing" => bearing,
+      "apertureOffice" => Atom.to_string(office),
+      "workingTable" => table,
+      "draftDigest" => digest(state["text"]),
+      "holdingCourse" => get_in(cards, ["traversaling_purchase", "ship"]),
+      "receiving" => correspondence["receiving"],
+      "plane" => plane,
+      "wedgings" => correspondence["sections"],
+      "tail" => correspondence["tail"],
+      "pinning" => correspondence["pinning"],
+      "footing" => ProjectioningManifold.projected_footing(plane),
+      "control" => Map.take(cards["views"]["A"], ~w(cross waist bearing_offset interpolation))
+    }
+  end
+
+  def ordinary_ready?(cards, proposal) do
+    state = read(cards)
+
+    ordinary?(cards) && state["square"] == 3 && String.trim(state["text"]) != "" &&
+      at_working_table?(cards, proposal["workingTable"]["door"]) &&
+      SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"])
+  end
+
+  defp at_working_table?(cards, door) do
+    case get_in(cards, ["native", "A"]) do
+      %{"locality" => locality} -> locality == door
+      %{locality: locality} -> locality == door
+      _ -> false
+    end
+  end
+
+  def draft(cards, %{"holding" => holding, "text" => text, "turn" => matched})
+      when is_binary(text) and byte_size(text) <= 4096 do
+    if eligible?(cards, holding) && is_nil(ClaspedPassage.active(cards)) &&
+         to_string(SeatEqualization.read(cards)["turn"]) == matched do
+      surface = read(cards)
+      square = if surface["text"] == "" && text != "", do: 1, else: surface["square"]
+      {:ok, store(cards, %{surface | "text" => text, "square" => square})}
+    else
+      {:error, "Recover the uncommitted STAGING occasion at the current TURN."}
+    end
+  end
+
+  def draft(_, _), do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
+
+  def command(cards, operation, %{"holding" => holding} = data) do
+    if eligible?(cards, holding),
+      do: change(cards, read(cards), operation, data),
+      else: {:error, "Return to the signed developed Holding FOR Furnishing."}
+  end
+
+  defp change(cards, surface, "surface_square", %{"index" => index}) when index in 0..3 do
+    {:ok, next, _, _} =
+      SheetAugmentation.command(cards, "A", "sheet_panel", %{
+        "holding" => TraversalingPurchase.course(cards)["ship"],
+        "index" => index
+      })
+
+    stored(next, %{surface | "square" => index}, "Square election FOR Regarding")
+  end
+
+  defp change(cards, surface, "surface_pair", %{"pair" => pair}) when pair in @pairs,
+    do: stored(cards, %{surface | "pair" => pair}, "Two coordinates held in the Table chart")
+
+  defp change(cards, surface, "surface_order", %{"order" => order})
+       when order in ~w(up-out out-up),
+       do: stored(cards, %{surface | "order" => order}, "Ordered Table particularization")
+
+  defp change(cards, surface, "surface_seven", %{"index" => index}) when index in 0..4,
+    do:
+      stored(
+        cards,
+        %{surface | "step" => index},
+        "SEVEN particularization for both sides of the SEAM"
+      )
+
+  defp change(cards, surface, "surface_pivot", %{"index" => index}) when index in [-1, 0, 1],
+    do: stored(cards, %{surface | "pivot" => index}, "Two-Square PIVOTING through the common bar")
+
+  defp change(cards, surface, "surface_extent", %{
+         "value" => value,
+         "axis" => axis,
+         "pair" => pair
+       }) do
+    if pair == surface["pair"] && axis == free_axis(surface) && is_number(value) &&
+         abs(value) <= 1 do
+      stored(cards, Map.put(surface, axis, value), "Equalizable Table particularization")
+    else
+      {:error, "Fashion through the single coordinate left free by the current pair LOCK."}
+    end
+  end
+
+  defp change(cards, surface, "surface_refashion", %{"id" => id}) do
+    with nil <- ClaspedPassage.active(cards),
+         %{} = piece <- Enum.find(cards["versions"], &(&1["id"] == id && &1["conjoint"])),
+         {:ok, referenced, _, _} <- ConjointDiorama.re_reference(cards, "A", id) do
+      next = Map.merge(surface, %{"text" => piece["text"], "square" => 1, "sourceMaterial" => id})
+      stored(referenced, next, "Refashion the exact retained Understage String")
+    else
+      _ -> {:error, "Recover a confirmed String at rest before refashioning it."}
+    end
+  end
+
+  defp change(_, _, _, _),
+    do: {:error, "Recover the appointed Square or bounded Table reference."}
+
+  def free_axis(surface), do: Enum.find(@axes, &(&1 not in String.split(surface["pair"], "-")))
+
+  def clear_text(cards),
+    do: store(cards, Map.merge(read(cards), %{"text" => "", "sourceMaterial" => nil}))
+
+  defp store(cards, surface), do: Map.put(cards, "furnishing_surface", surface)
+
+  defp stored(cards, surface, thing),
+    do:
+      {:ok, store(cards, surface), thing, Map.take(surface, ["square", "pair", "order" | @axes])}
+
+  def proposal(cards) do
+    surface = read(cards)
+    preceding = TheatreStanding.current_turn(cards)
+    pocket = List.first(ClaspedPassage.elected_pockets(cards))
+    material = ClaspedPassage.active(cards)
+    inherited = ConjointDiorama.reference(cards)
+
+    if pocket && inherited do
+      [first, second] = String.split(surface["order"], "-")
+      origin = TheatreStanding.referent("table")
+      axes = axes()
+      displacement = Map.new(@axes, &{&1, scale(axes[&1], surface[&1])})
+      joint = add(displacement["out"], displacement["up"])
+      full = add(joint, displacement["across"])
+      path = [origin, add(origin, displacement[first]), add(origin, joint), add(origin, full)]
+      [x, y, depth] = CardThreshold.chart(full, [0, 0, 0], pocket["basis"])
+      wall = wall_reference(surface["pivot"], inherited["pin"], [x, y])
+      [wx, wy, _] = CardThreshold.chart(wall["terminus"], wall["center"], wall["basis"])
+      [hu, hv] = pocket["halfSpans"]
+      half = wall["extent"] / 2
+      {:ok, u} = CardThreshold.ordinate(wx * hu / half)
+      {:ok, v} = CardThreshold.ordinate(wy * hv / half)
+      address = [u, v]
+      # OUT and UP can be zero independently. The ordered chart axes still furnish Bearing.
+      direction = scale(axes[second], if(surface[second] < 0, do: -1, else: 1))
+
+      %{
+        "from" => preceding["index"],
+        "pocket" => pocket["key"],
+        "address" => address,
+        "order" => surface["order"],
+        "pair" => surface["pair"],
+        "free" => free_axis(surface),
+        "extents" => Map.take(surface, @axes),
+        "tablePath" => path,
+        "wall" => wall,
+        "draftDigest" => digest(surface["text"]),
+        "depth" => depth,
+        "partition" => seven_partition(depth, surface["step"]),
+        "arrow" => CardThreshold.chart(direction, [0, 0, 0], pocket["basis"]),
+        "step" => surface["step"],
+        "waistband" => get_in(cards, ["augmentation", "panel"]) || 0,
+        "optics" => Map.take(cards["views"]["A"], ~w(waist cross bearing_offset)),
+        "projectionFrom" => cards["projection_from"],
+        "pivot" => surface["pivot"],
+        "material" => material && material["material"],
+        "reference" => inherited,
+        "sourceMaterial" => surface["sourceMaterial"],
+        "locks" => get_in(cards, ["theatre_standing", "lock"]) || %{}
+      }
+    end
+  end
+
+  def ready?(cards) do
+    surface = read(cards)
+    seat = SeatEqualization.read(cards)
+
+    surface["square"] == 3 && seat["equalized"] &&
+      case ClaspedPassage.active(cards) do
+        nil ->
+          String.trim(surface["text"]) != ""
+
+        %{"material" => id, "purchaseTaken" => true} ->
+          Enum.any?(cards["versions"], &(&1["id"] == id && is_map(&1["surface"])))
+
+        _ ->
+          false
+      end
+  end
+
+  def digest(""), do: nil
+  def digest(text), do: :crypto.hash(:sha256, text) |> Base.encode16(case: :lower)
+
+  def token(cards, proposal) do
+    value = {proposal, read(cards)["text"]}
+    :crypto.hash(:sha256, :erlang.term_to_binary(value)) |> Base.url_encode64(padding: false)
+  end
+
+  def presentation(cards, face) do
+    current = TheatreStanding.current_turn(cards)
+    surface = read(cards)
+    proposal = proposal(cards)
+    preview = if proposal, do: preview(cards, proposal)
+    acquired = current["surface"]
+    geometry = geometry(surface["pivot"])
+    signed = &CardRelationings.point(&1, face)
+
+    displayed =
+      if surface["square"] in [2, 3] && preview,
+        do: preview.surface,
+        else: acquired
+
+    paths = [
+      line("ninth-region", geometry.upper, "#9cadc1", true),
+      line("pivoted-monitor", geometry.pivot_upper, "#8393A7", true),
+      line("wall", geometry.pivot_lower, "#6e8294", true),
+      line("bar", geometry.bar, "#e1bf71"),
+      line("native-ninth", geometry.old_ninth, "#608394"),
+      line("body", geometry.body, "#a8907a"),
+      line("ground-arc", geometry.ground_arc, "#ab8f78"),
+      line("wall-origin", geometry.wall, "#9e8f82"),
+      line("eighth", geometry.eighth, "#8393A7"),
+      line("ninth", geometry.ninth, "#6888a4")
+    ]
+
+    paths =
+      if preview do
+        paths ++
+          [
+            line("table-ordered", preview.surface["tablePath"], "#e9b879"),
+            line("receiving", preview.plane["corners"], "#3989E8", true),
+            line("wall-terminus", preview.surface["wall"]["line"], "#3989E8"),
+            line("pinning", [preview.plane["needle"]["pin"], preview.surface["four"]], "#3989E8")
+          ]
+      else
+        paths
+      end
+
+    paths =
+      if acquired do
+        paths ++ [line("four-acquired", acquired["line"], "#36A77B")]
+      else
+        paths
+      end
+
+    paths =
+      if displayed do
+        paths ++
+          [
+            line("four-bearing", displayed["line"], "#36A77B"),
+            line("five-regarding", [displayed["five"], displayed["four"]], "#95d7b7")
+          ]
+      else
+        paths
+      end
+
+    marks =
+      [
+        {"crossing", TheatreStanding.referent("crossing")},
+        {"projectioning-cross", TheatreStanding.referent("projectioning-cross")},
+        {"bar", geometry.seam_center},
+        {"camera", geometry.camera},
+        {"aperture", geometry.aperture},
+        {"fifth", geometry.fifth}
+      ] ++
+        if(displayed, do: [{"four", displayed["four"]}, {"five", displayed["five"]}], else: [])
+
+    %{
+      state: surface,
+      posture: standing_posture(cards),
+      current: current["index"],
+      face: face,
+      proposal: proposal,
+      preview: preview,
+      acquired: acquired,
+      token: if(proposal, do: token(cards, proposal)),
+      ready: !!(proposal && ready?(cards)),
+      free: free_axis(surface),
+      geometry: geometry,
+      marks: Map.new(marks, fn {id, point} -> {id, signed.(point)} end),
+      paths: Enum.map(paths, &Map.update!(&1, :points, fn points -> Enum.map(points, signed) end))
+    }
+  end
+
+  defp line(office, points, color, outline \\ false) do
+    %{office: office, points: if(outline, do: points ++ [hd(points)], else: points), color: color}
+  end
+
+  def preview(cards, proposal) do
+    prior = TheatreStanding.current_turn(cards)
+    pocket = Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == proposal["pocket"]))
+    optics = optics(cards, proposal)
+    plane = ConjointDiorama.receiving(pocket, proposal["address"], optics, prior["plane"])
+    anchored = AnchoredProjectioning.registration(prior["index"] + 1, prior, plane, optics)
+    surface = register(proposal, plane)
+
+    %{plane: plane, anchored: anchored, surface: surface}
+  end
+
+  def optics(cards, proposal) do
+    index = proposal["waistband"]
+    application = Enum.at(CardThreshold.source()["material"], proposal["step"])
+    from = cards["projection_from"]
+    face = if from && from["turn"] == proposal["from"], do: from["face"], else: "A"
+
+    cards["views"]["A"]
+    |> Map.merge(%{
+      "fromFace" => face,
+      "conjoint" => proposal["reference"],
+      "waistband" => Enum.at(SheetAugmentation.panels("A"), index),
+      "interpolation" => application["fraction"],
+      "surfacing" => proposal
+    })
+  end
+
+  def register(proposal, plane) do
+    origin = plane["center"]
+    [u, v, normal] = plane["basis"]
+    [x, y, z] = proposal["arrow"]
+    resolved = add(scale(u, x), scale(v, y))
+    bearing = if norm(resolved) > 1.0e-10, do: unit(resolved), else: v
+    [five, previous] = TheatreStanding.five_reference()
+
+    local =
+      CardThreshold.chart(
+        sub(five, previous),
+        [0, 0, 0],
+        ProjectioningManifold.reliable()["here"]["basis"]
+      )
+
+    Map.merge(proposal, %{
+      "four" => origin,
+      "five" => CardThreshold.resolve(local, origin, plane["basis"]),
+      "line" => [origin, add(origin, bearing)],
+      "normal" => normal,
+      "bearing" => bearing,
+      "normalProjection" => z
+    })
+  end
+
+  defp seven_partition(depth, step) do
+    fraction = Enum.at(CardThreshold.source()["material"], step)["fraction"]
+    furnished = depth * fraction
+    %{"interpolation" => furnished, "projection" => depth - furnished}
+  end
+
+  def coupled_corner([_, v, _] = local, point, basis, delta) do
+    [_, _, normal] = basis
+    half = ProjectioningManifold.reliable()["here"]["extent"] / 2
+    # Each signed side carries its normal amount relative to the common zero at the SEAM.
+    CardThreshold.resolve(local, point, basis) |> add(scale(normal, (delta || 0) * v / half))
+  end
+
+  defp wall_reference(pivot, pin, [u, v]) do
+    frame = geometry(pivot)
+    [a, b, c, _] = frame.pivot_lower
+    across = unit(sub(b, a))
+    up = unit(sub(c, b))
+    basis = [across, up, cross(across, up)]
+    center = scale(add(a, c), 0.5)
+    terminus = CardThreshold.resolve([u, v, 0], center, basis)
+
+    %{
+      "center" => center,
+      "basis" => basis,
+      "terminus" => terminus,
+      "extent" => norm(sub(b, a)),
+      "pitch" => frame.pivot,
+      "line" => [pin, terminus]
+    }
+  end
+
+  def geometry(pivot) do
+    atlas = TraversalingPurchase.medium()
+    reliable = ProjectioningManifold.reliable()
+    historic_seam = reliable["guide"]["origin"]
+    pitton = atlas["sacral"]
+    seam = put_y(historic_seam, Enum.at(pitton, 1))
+    axis = reliable["guide"]["axis"]
+    up = [0, 1, 0]
+    basis = [axis, up, cross(axis, up)]
+    extent = reliable["here"]["extent"]
+    centers = Enum.map([extent / 2, -extent / 2], &add(seam, scale(up, &1)))
+
+    [upper, lower] =
+      Enum.map(centers, &ProjectioningManifold.square(&1, basis, extent)["corners"])
+
+    turn = CardRelationings.continuing()["pivot"]["upper"]["step"] * pivot
+    swing = fn p -> add(seam, RoomRibbon.rotate(sub(p, seam), axis, turn * :math.pi() / 180)) end
+    ground = put_y(pitton, 0)
+    hips = atlas["hips"]
+    knees = [@body["Lknee"], @body["Rknee"]]
+    ground_arc = splay(ground, hips["left"], hips["right"])
+    camera = get_in(atlas, ["tongue", "cup", "centers", "camera"])
+    aperture = ClaspedSections.table("A").center
+    outward = unit(sub(aperture, atlas["zero"]))
+    ninth = RoomRibbon.rotate(outward, axis, :math.pi() / 4)
+    span = norm(sub(aperture, seam))
+    [from, toward] = TheatreStanding.five_reference()
+    fifth = add(aperture, scale(ninth, norm(sub(from, toward))))
+    ninth_from = add(aperture, scale(ninth, span))
+    difference = sub(seam, historic_seam)
+
+    %{
+      upper: upper,
+      lower: lower,
+      pivot_upper: Enum.map(upper, swing),
+      pivot_lower: Enum.map(lower, swing),
+      bar: Enum.map(TheatreStanding.bar_reference(), &add(&1, difference)),
+      native_bar: TheatreStanding.bar_reference(),
+      seam: Enum.map(reliable["seam"], &add(&1, difference)),
+      chest: @body["chest"],
+      seam_center: seam,
+      pivot: turn,
+      ground_arc: ground_arc,
+      body: [hd(knees), hips["left"], pitton, hips["right"], List.last(knees)],
+      wall: [ground, pitton, seam],
+      camera: camera,
+      ground: ground,
+      eighth: [add(aperture, scale(outward, span)), aperture, atlas["zero"]],
+      ninth: [ninth_from, fifth, aperture],
+      fifth: fifth,
+      aperture: aperture,
+      old_ninth: TheatreStanding.ninth_reference()
+    }
+  end
+
+  defp splay(pitton, left, right) do
+    [lx, _, lz] = sub(put_y(left, 0), pitton)
+    [rx, _, rz] = sub(put_y(right, 0), pitton)
+    angle = :math.atan2(lx, lz)
+    delta = :math.atan2(rx, rz) - angle
+    start = norm([lx, lz])
+    finish = norm([rx, rz])
+
+    for k <- 0..12 do
+      t = k / 12
+      bearing = angle + t * delta
+      radius = start + t * (finish - start)
+      add(pitton, [radius * :math.sin(bearing), 0, radius * :math.cos(bearing)])
+    end
+  end
+
+  defp put_y([x, _, z], y), do: [x, y, z]
+
+  defp axes do
+    direction = CardThreshold.source()["direction"]
+
+    %{
+      "out" => direction["out"]["bearing"],
+      "up" => direction["up"]["bearing"],
+      "across" => ProjectioningManifold.reliable()["guide"]["axis"]
+    }
+  end
+end

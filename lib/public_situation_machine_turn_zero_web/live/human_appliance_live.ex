@@ -1,0 +1,699 @@
+defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
+  use Phoenix.LiveView, log: false
+
+  alias PublicSituationMachineTurnZero.Grounding
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    SeatEqualization,
+    CivicInstrument,
+    EighteenthFiling,
+    FurnishingSurface,
+    ReciprocalRegistration,
+    ResponsiveApproach,
+    TheatreMotor
+  }
+
+  alias PublicSituationMachineTurnZeroWeb.{CivicInstrumentView, Layouts}
+
+  @impl true
+  def mount(_params, %{"appliance_presentation" => "eighteenth"} = session, socket) do
+    filing =
+      case EighteenthFiling.fetch() do
+        {:ok, record} -> record
+        {:error, :filing_unavailable} -> nil
+      end
+
+    civic = session["civic_instrument"] == true
+    owner = session["tenth_machine_owner"]
+    standing = Grounding.diorama_standing(owner)
+    cards = session["cards"] == true
+    card_state = if cards, do: standing.cards
+    if cards and connected?(socket), do: Grounding.subscribe_cards(owner)
+
+    {:ok,
+     assign(socket,
+       civic: civic,
+       responsive:
+         if(session["responsive"] == true,
+           do: restore_responsive(card_state, socket.assigns.live_action)
+         ),
+       reciprocal_registration:
+         if(session["responsive"] == true, do: ReciprocalRegistration.initial()),
+       civic_folder: standing.folder,
+       diorama_course: session["diorama_course"] == true,
+       cob_ready: false,
+       diorama_reading: nil,
+       theatre_face: nil,
+       shellhouse_square: 0,
+       here_open: false,
+       retained_regarding: nil,
+       diorama_turn_index: nil,
+       cabinet: nil,
+       cards: card_state,
+       card_objection: nil,
+       civic_inspection: false,
+       civic_card: false,
+       civic_regarding: if(civic, do: CivicInstrument.regard("reference")),
+       arrival_owner: session["tenth_machine_owner"],
+       profile_name: session["steward_profile_name"],
+       filing: filing,
+       page_title:
+         if(cards,
+           do: "YOUR VERY OWN COMPUTATORIUM FROM HERE.",
+           else: "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE"
+         ),
+       build: session["appliance_build"],
+       material_role: socket.assigns.live_action
+     )}
+  end
+
+  @impl true
+  def handle_event(
+        "civic-puff",
+        %{"action" => "sweep"},
+        %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
+      ),
+      do: {:noreply, socket}
+
+  def handle_event(
+        "civic-puff",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
+      ),
+      do: {:noreply, assign(socket, :cob_ready, true)}
+
+  def handle_event(
+        "diorama-develop",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: nil}} = socket
+      ) do
+    case Grounding.developed(socket.assigns.arrival_owner, socket.assigns.material_role) do
+      {:ok, %{"folder" => folder, "cardMotor" => cards}} ->
+        {:noreply,
+         assign(socket,
+           civic_folder: folder,
+           cards: cards,
+           responsive: restore_responsive(cards, socket.assigns.live_action),
+           card_objection: nil
+         )}
+
+      {:error, reason} ->
+        {:noreply, assign(socket, :card_objection, reason)}
+    end
+  end
+
+  def handle_event("diorama-develop", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "diorama-rail-turn",
+        %{"index" => raw},
+        %{assigns: %{diorama_course: true}} = socket
+      ) do
+    selection =
+      case is_binary(raw) && Integer.parse(raw) do
+        {number, ""} when number in 1..100_000 -> number
+        _ -> nil
+      end
+
+    {:noreply, assign(socket, :diorama_turn_index, selection)}
+  end
+
+  def handle_event("diorama-reading", %{"office" => office}, socket)
+      when office in [
+             "cards",
+             "track",
+             "door",
+             "surfaces",
+             "purchase",
+             "cabinet",
+             "clasped",
+             "theatre",
+             "understage",
+             "close"
+           ] do
+    if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
+      reading =
+        if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
+
+      socket =
+        case {reading, socket.assigns.retained_regarding} do
+          {nil, %{responsive: retained, face: face}} ->
+            assign(socket,
+              diorama_reading: nil,
+              responsive: retained,
+              retained_regarding: nil,
+              theatre_face: face
+            )
+
+          {office, nil} when is_binary(office) ->
+            responsive = socket.assigns.responsive
+
+            reference = %{
+              responsive: responsive,
+              cob: ResponsiveApproach.cob_base(responsive, true),
+              face: socket.assigns.theatre_face
+            }
+
+            assign(socket, diorama_reading: office, retained_regarding: reference)
+
+          _ ->
+            assign(socket, :diorama_reading, reading)
+        end
+
+      {:noreply, if(reading == "cabinet", do: refresh_cabinet(socket), else: socket)}
+    else
+      {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "shellhouse-square",
+        %{"index" => index},
+        %{assigns: %{diorama_course: true}} = socket
+      )
+      when is_binary(index) do
+    case Integer.parse(index) do
+      {n, ""} when n in 0..3 ->
+        {:noreply, elect_shellhouse_square(socket, n)}
+
+      _ ->
+        {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "shellhouse-opening",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: nil, here_open: open}} = socket
+      ) do
+    socket = assign(socket, :here_open, !open)
+    {:noreply, if(open, do: socket, else: push_event(socket, "shellhouse:groundward", %{}))}
+  end
+
+  def handle_event(
+        "ordinary-text",
+        %{"inscription" => %{"text" => text}, "turn" => turn},
+        %{
+          assigns: %{
+            diorama_course: true,
+            material_role: :ft,
+            civic_folder: %{},
+            responsive: %{locality: "ROOMING/01"}
+          }
+        } = socket
+      ) do
+    {:noreply, apply_card(socket, "ordinary_text", %{"text" => text, "turn" => turn})}
+  end
+
+  def handle_event(
+        "diorama-cabinet",
+        %{"action" => "ground", "scope" => scope},
+        %{assigns: %{material_role: :ft, diorama_reading: "cabinet"}} = socket
+      ) do
+    owner = socket.assigns.arrival_owner
+
+    with true <- Grounding.Cabinet.enabled?(),
+         {:ok, %{"revision" => revision}} <- Grounding.read(owner),
+         {:ok, %{"folder" => folder}} <-
+           Grounding.command(owner, :ft, %{
+             "expected" => revision,
+             "action" => "ground",
+             "scope" => scope
+           }) do
+      cards = Grounding.diorama_standing(owner).cards
+
+      {:noreply,
+       socket
+       |> assign(
+         civic_folder: folder,
+         cards: cards,
+         responsive: restore_responsive(cards, socket.assigns.live_action)
+       )
+       |> refresh_cabinet()}
+    else
+      _ ->
+        {:noreply,
+         assign(socket, :card_objection, "The receiving Groundward Holding is unavailable.")}
+    end
+  end
+
+  def handle_event(
+        "diorama-cabinet",
+        %{"action" => action} = params,
+        %{assigns: %{diorama_reading: "cabinet", civic_folder: %{"id" => folder}}} = socket
+      ) do
+    case Grounding.cabinet(
+           socket.assigns.arrival_owner,
+           socket.assigns.material_role,
+           action,
+           params["reference"],
+           folder
+         ) do
+      {:ok, reading} ->
+        {:noreply, assign(socket, cabinet: reading, card_objection: nil)}
+
+      {:error, reason} when is_binary(reason) ->
+        {:noreply, assign(socket, :card_objection, reason)}
+
+      {:error, _} ->
+        {:noreply, assign(socket, :card_objection, "This Face lacks custody for that operation.")}
+    end
+  end
+
+  def handle_event("diorama-cabinet", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "civic-puff",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: folder, material_role: :ft}} = socket
+      )
+      when is_map(folder),
+      do: {:noreply, apply_card(socket, "puff_seat", %{})}
+
+  def handle_event("civic-puff", _, %{assigns: %{civic: true}} = socket) do
+    case Grounding.open_personal(socket.assigns.arrival_owner, socket.assigns.material_role) do
+      {:ok, folder} ->
+        socket = assign(socket, :civic_folder, folder)
+
+        {:noreply,
+         record_regarding(socket, "Bug-Eyed Glass", nil, %{"standing" => "FROM WITHIN"})}
+
+      _ ->
+        {:noreply, put_flash(socket, :error, "The introductory Holding is unavailable.")}
+    end
+  end
+
+  def handle_event("card-purchase", %{"thing" => thing}, %{assigns: %{cards: cards}} = socket)
+      when is_map(cards) and thing in ["cross", "waist", "eye", "apron", "tunnel"] do
+    {:noreply,
+     apply_card(socket, "observe", %{
+       "thing" => "Direct purchase · " <> thing,
+       "reading" => %{"standing" => "taken up", "consequential" => false}
+     })}
+  end
+
+  def handle_event(
+        "card-motor",
+        %{"operation" => operation} = data,
+        %{assigns: %{cards: cards}} = socket
+      )
+      when is_map(cards) and operation != "observe" do
+    values =
+      Map.new(data, fn {key, value} ->
+        if key in ~w(ordinal index delta preceding) and is_binary(value) do
+          case Integer.parse(value) do
+            {number, ""} -> {key, number}
+            _ -> {key, value}
+          end
+        else
+          {key, value}
+        end
+      end)
+
+    values =
+      if TheatreMotor.regarding?(operation) && socket.assigns.theatre_face,
+        do: Map.put(values, "regard_face", socket.assigns.theatre_face),
+        else: Map.delete(values, "regard_face")
+
+    values =
+      cond do
+        operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
+          Map.merge(values, %{
+            "bearing" => socket.assigns.responsive.yaw,
+            "regarding" => socket.assigns.responsive
+          })
+
+        operation == "stage_seventh" ->
+          Map.put(values, "regarding", socket.assigns.responsive)
+
+        true ->
+          values
+      end
+
+    {:noreply, apply_card(socket, operation, values)}
+  end
+
+  def handle_event("harbor-tail", %{"tail" => data}, socket) when is_map(data),
+    do: {:noreply, apply_card(socket, "reappoint_harbor_tail", data)}
+
+  def handle_event(
+        "theatre-face",
+        %{"face" => face},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      )
+      when face in ["A", "B"],
+      do: {:noreply, assign(socket, :theatre_face, face)}
+
+  def handle_event(
+        "diorama-rooming",
+        %{"rooming" => %{"name" => name}},
+        %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}}} = socket
+      ) do
+    {:noreply, apply_card(socket, "originate_rooming", %{"name" => name, "door" => "ROOMING/01"})}
+  end
+
+  def handle_event(
+        "diorama-fashion",
+        %{"inscription" => %{"text" => text}},
+        %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}, cards: cards}} =
+          socket
+      ) do
+    if is_map(cards["rooming"]) and socket.assigns.material_role == :ft do
+      {:noreply, apply_card(socket, "fashion", %{"text" => text, "door" => "ROOMING/01"})}
+    else
+      {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "surface-text",
+        %{"voice" => %{"text" => text, "turn" => turn}},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "surface_text", %{"text" => text, "turn" => turn})}
+
+  def handle_event(
+        "surface-extent",
+        %{"extent" => %{"value" => value, "axis" => axis, "pair" => pair}},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      )
+      when is_binary(value) do
+    case Float.parse(value) do
+      {number, ""} ->
+        {:noreply,
+         apply_card(socket, "surface_extent", %{"axis" => axis, "pair" => pair, "value" => number})}
+
+      _ ->
+        {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "conjoint-voice",
+        %{"voice" => %{"text" => text}},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "conjoint_voice", %{"text" => text})}
+
+  def handle_event(
+        "theatre-wall",
+        %{"wall" => %{"index" => index} = values},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ) do
+    case Integer.parse(index) do
+      {step, ""} ->
+        {:noreply, apply_card(socket, "theatre_elect", Map.put(values, "index", step))}
+
+      _ ->
+        {:noreply, assign(socket, :card_objection, "Elect a registered SEVEN fraction.")}
+    end
+  end
+
+  def handle_event(
+        "theatre-logic",
+        %{"logic" => logic},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "theatre_rule", logic)}
+
+  def handle_event(
+        "fashion-sheet",
+        %{"sheet" => values},
+        %{assigns: %{diorama_reading: "theatre"}} = socket
+      ),
+      do: {:noreply, apply_card(socket, "sheet_fashion", values)}
+
+  def handle_event("return-sheet", values, %{assigns: %{diorama_reading: "theatre"}} = socket),
+    do: {:noreply, apply_card(socket, "sheet_return", values)}
+
+  def handle_event("card-rooming", %{"rooming" => rooming}, %{assigns: %{cards: cards}} = socket)
+      when is_map(cards) and not socket.assigns.diorama_course do
+    {:noreply, apply_card(socket, "originate_rooming", rooming)}
+  end
+
+  def handle_event(
+        "card-particularize",
+        %{"purchase" => purchase},
+        %{assigns: %{cards: cards}} = socket
+      )
+      when is_map(cards) do
+    {:noreply, apply_card(socket, "particularize", purchase)}
+  end
+
+  def handle_event(
+        "card-fashion",
+        %{"inscription" => %{"text" => text}},
+        %{assigns: %{cards: cards}} = socket
+      )
+      when is_map(cards) and not socket.assigns.diorama_course do
+    {:noreply, apply_card(socket, "fashion", %{"text" => text})}
+  end
+
+  def handle_event(
+        "civic-inspection",
+        _,
+        %{assigns: %{diorama_course: false, civic: true, civic_folder: folder}} = socket
+      )
+      when is_map(folder) do
+    prior = socket.assigns.civic_inspection
+
+    {:noreply,
+     socket
+     |> assign(:civic_inspection, !prior)
+     |> record_regarding("Monitor Inspectioning", prior, !prior)}
+  end
+
+  def handle_event(
+        "civic-distance",
+        %{"election" => election},
+        %{assigns: %{diorama_course: false, civic: true, civic_inspection: true}} = socket
+      )
+      when election in ["reference", "approach", "withdraw"] do
+    prior = socket.assigns.civic_regarding
+    next = CivicInstrument.regard(election)
+
+    {:noreply,
+     socket
+     |> assign(:civic_regarding, next)
+     |> record_regarding("Human Eye", prior.election, next.election)}
+  end
+
+  def handle_event(
+        "civic-restore",
+        %{"election" => election, "inspection" => inspection},
+        %{assigns: %{diorama_course: false, civic: true, civic_folder: folder}} = socket
+      )
+      when election in ["reference", "approach", "withdraw"] and is_boolean(inspection) and
+             is_map(folder) do
+    {:noreply,
+     assign(socket,
+       civic_inspection: inspection,
+       civic_regarding: CivicInstrument.regard(election)
+     )}
+  end
+
+  def handle_event(
+        "responsive",
+        %{"operation" => method} = data,
+        %{assigns: %{responsive: state, civic_folder: folder}} = socket
+      )
+      when is_map(state) and is_map(folder) do
+    {:noreply, apply_responsive(socket, state, method, data)}
+  end
+
+  def handle_event(
+        "responsive-control",
+        %{"operation" => method} = data,
+        %{assigns: %{responsive: state, civic_folder: folder}} = socket
+      )
+      when is_map(state) and is_map(folder) do
+    {operation, values} = ResponsiveApproach.control(method, data)
+    {:noreply, apply_responsive(socket, state, operation, values)}
+  end
+
+  def handle_event(
+        "reciprocal-registration",
+        %{"operation" => operation} = data,
+        %{assigns: %{diorama_course: false, reciprocal_registration: state, civic_folder: folder}} =
+          socket
+      )
+      when is_map(state) and is_map(folder) do
+    {command, values} = ReciprocalRegistration.control(operation, data)
+    next = ReciprocalRegistration.command(state, command, values)
+
+    {:noreply,
+     socket
+     |> assign(:reciprocal_registration, next)
+     |> record_regarding("Reciprocal Diorama · " <> command, state, next)}
+  end
+
+  def handle_event("civic-card", _, %{assigns: %{diorama_course: false, civic: true}} = socket) do
+    prior = socket.assigns.civic_card
+
+    {:noreply,
+     socket
+     |> assign(:civic_card, !prior)
+     |> record_regarding("RAIL LINE Reservationing", prior, !prior)}
+  end
+
+  def handle_event(_, _, %{assigns: %{diorama_course: true}} = socket),
+    do: {:reply, %{error: "This Standing affords no such Operationing."}, socket}
+
+  def handle_event(_, _, %{assigns: %{civic: true}} = socket),
+    do:
+      {:reply, %{error: "Civic Inspectioning carries no material acquisition or RE-STEP."},
+       socket}
+
+  @impl true
+  def handle_info(:card_motor_changed, %{assigns: %{cards: cards, arrival_owner: owner}} = socket)
+      when is_map(cards) do
+    current = Grounding.diorama_standing(owner).cards
+
+    {:noreply,
+     if(current["sequence"] >= cards["sequence"],
+       do: assign(socket, :cards, current),
+       else: socket
+     )}
+  end
+
+  defp restore_responsive(cards, role),
+    do: ResponsiveApproach.restore(get_in(cards, ["native", CardMotor.side(role)]))
+
+  defp elect_shellhouse_square(%{assigns: %{civic_folder: nil}} = socket, index),
+    do: assign(socket, :shellhouse_square, index)
+
+  defp elect_shellhouse_square(%{assigns: %{material_role: :ft, cards: cards}} = socket, index) do
+    if FurnishingSurface.ordinary?(cards),
+      do: apply_card(socket, "ordinary_square", %{"index" => index}),
+      else: assign(socket, :shellhouse_square, index)
+  end
+
+  defp elect_shellhouse_square(socket, index), do: assign(socket, :shellhouse_square, index)
+
+  defp apply_card(socket, operation, data) do
+    %{arrival_owner: owner, material_role: role, cards: state, civic_folder: folder} =
+      socket.assigns
+
+    result =
+      if is_map(folder) do
+        Grounding.card_event(
+          owner,
+          role,
+          operation,
+          Map.put(data, "expected_holding", folder["id"]),
+          state
+        )
+      else
+        if operation in [
+             "fashion",
+             "select",
+             "originate_rooming",
+             "open_pocket",
+             "take_seat",
+             "inspect_whole_framing",
+             "appoint_harbor_mouthing",
+             "reappoint_harbor_tail",
+             "leave_seat",
+             "stage_clasped",
+             "take_receiving_purchase",
+             "puff_seat",
+             "stage_seventh",
+             "elect_horn_tunneling",
+             "release_horn_tunneling",
+             "release_seventh",
+             "appoint_needle_from",
+             "conjoint_voice",
+             "conjoint_valve_open",
+             "conjoint_reference",
+             "surface_text",
+             "surface_open"
+           ] do
+          {:error, "Tap the Glass to recover or initiate your Groundward Holding."}
+        else
+          CardMotor.command(state, role, operation, data)
+        end
+      end
+
+    case result do
+      {:ok, next} -> assign(socket, cards: next, card_objection: nil)
+      {:error, message} -> assign(socket, :card_objection, message)
+    end
+  end
+
+  defp apply_responsive(%{assigns: %{diorama_reading: "theatre"}} = socket, _, operation, _)
+       when operation not in ["arrive", "return", "seated-plane"],
+       do: socket
+
+  defp apply_responsive(
+         %{assigns: %{diorama_course: true, material_role: :ft}} = socket,
+         state,
+         "seated-plane",
+         values
+       ) do
+    if SeatEqualization.read(socket.assigns.cards)["taken"] do
+      next = ResponsiveApproach.command(state, "seated-plane", values)
+      result = record_regarding(socket, "Responsive Gallery · seated plane", state, next)
+      if result.assigns.card_objection, do: result, else: assign(result, :responsive, next)
+    else
+      socket
+    end
+  end
+
+  defp apply_responsive(socket, _, "seated-plane", _), do: socket
+
+  defp apply_responsive(socket, state, operation, values)
+       when operation in ["tip-table", "pivot-human", "bar-regarding", "surface-address"] do
+    if socket.assigns.diorama_course &&
+         SeatEqualization.read(socket.assigns.cards || %{})["taken"] do
+      assign(socket, :responsive, ResponsiveApproach.command(state, operation, values))
+    else
+      socket
+    end
+  end
+
+  defp apply_responsive(socket, state, operation, values) do
+    next = ResponsiveApproach.command(state, operation, values)
+
+    if socket.assigns.diorama_course do
+      if operation in ["arrive", "return"] and next != state do
+        result = record_regarding(socket, "Responsive Gallery · " <> operation, state, next)
+
+        if result.assigns.card_objection do
+          result
+        else
+          assign(result, responsive: next, diorama_reading: nil, retained_regarding: nil)
+        end
+      else
+        assign(socket, :responsive, next)
+      end
+    else
+      socket
+      |> assign(:responsive, next)
+      |> record_regarding("Responsive Gallery · " <> operation, state, next)
+    end
+  end
+
+  defp record_regarding(%{assigns: %{cards: cards}} = socket, thing, before, next)
+       when is_map(cards) and before != next do
+    apply_card(socket, "observe", %{
+      "thing" => thing,
+      "reading" => %{"from" => before, "toward" => next}
+    })
+  end
+
+  defp record_regarding(socket, _, _, _), do: socket
+
+  defp refresh_cabinet(socket) do
+    case Grounding.cabinet(socket.assigns.arrival_owner, socket.assigns.material_role) do
+      {:ok, reading} ->
+        assign(socket, cabinet: reading, card_objection: nil)
+
+      {:error, _} ->
+        assign(socket,
+          cabinet: nil,
+          card_objection: "Groundward file custody is unavailable here."
+        )
+    end
+  end
+end

@@ -1,0 +1,27 @@
+{
+  "comparison": "d9e483157e0600b0c3f9a4cce482adc8049966e9",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/round-twenty-c.md",
+    "A\tdocs/architecture/constitutional-invariants/twentieth-c-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/one-working-machine/twentieth-c-sources.mjs",
+    "A\tlib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/card_threshold_view.ex",
+    "A\tpriv/grounding/twentieth/twentieth-c-relationings.json",
+    "A\ttest/public_situation_machine_turn_zero/architecture/card_threshold_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/eighteenth_theatre.css",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/geometry/README.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/verification.md",
+    "M\tgiraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/twentieth_cards.mjs"
+  ]
+}

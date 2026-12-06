@@ -1,0 +1,188 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
+  @moduledoc "Reliable medium registration and particular, non-consequential Projectionings."
+
+  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, CardThreshold}
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, MaterialRibbon}
+
+  import MaterialRibbon, only: [add: 2, sub: 2, scale: 2, cross: 2, dot: 2, norm: 1, unit: 1]
+
+  @guide [1, 0, 0]
+  @up [0, 1, 0]
+  @toward_here [0, 0, -1]
+  @origin [0, 0, 0]
+  @four 4
+
+  def bearing_axis, do: @up
+
+  def reliable do
+    source = CardThreshold.source()
+    [middle | _] = hd(source["seam"]["halfSections"])["path"]
+    here = from_seam(middle, @toward_here)
+    monitor = from_seam(middle, scale(@up, -1))
+    staging = from_seam(middle, source["direction"]["out"]["bearing"])
+    historical = source["here"]
+    half_excess = (@four - norm(sub(middle, historical["sacral"]))) / 2
+
+    %{
+      "guide" => %{"origin" => middle, "axis" => @guide, "degrees" => 0, "width" => 0},
+      "seam" => [hd(here["corners"]), Enum.at(here["corners"], 1)],
+      "here" => here,
+      "monitor" => monitor,
+      "staging" => staging,
+      "historical" => %{
+        "here" => historical,
+        "inclinedExcess" => half_excess,
+        "inclinedDelta" => scale(Enum.at(historical["basis"], 1), half_excess)
+      }
+    }
+  end
+
+  defp from_seam(middle, inward) do
+    basis = [@guide, inward, cross(@guide, inward)]
+    center = add(middle, scale(inward, @four / 2))
+    square(center, basis, @four)
+  end
+
+  def square(center, basis, extent) do
+    h = extent / 2
+
+    %{
+      "center" => center,
+      "basis" => basis,
+      "extent" => extent,
+      "corners" =>
+        Enum.map(
+          [[-h, -h, 0], [h, -h, 0], [h, h, 0], [-h, h, 0]],
+          &CardThreshold.resolve(&1, center, basis)
+        )
+    }
+  end
+
+  def receiving(pocket, address, bearing, preceding) do
+    native = CardThreshold.pocket_reference(pocket, address, "A")
+    [pocket_u, pocket_v, pocket_normal] = pocket["basis"]
+    # Choose the signed pocket axes against the Guide, turning both transverse and normal.
+    base =
+      if dot(pocket_u, @guide) < 0,
+        do: [scale(pocket_u, -1), pocket_v, scale(pocket_normal, -1)],
+        else: pocket["basis"]
+
+    radians = bearing * :math.pi() / 180
+    elected = Enum.map(base, &RoomRibbon.rotate(&1, @up, radians))
+    relative = Enum.map(elected, &CardThreshold.chart(&1, @origin, preceding["basis"]))
+    basis = Enum.map(relative, &CardThreshold.resolve(&1, @origin, preceding["basis"]))
+
+    square(native["point"], basis, @four)
+    |> Map.merge(%{
+      "bearing" => bearing,
+      "guide" => reliable()["guide"],
+      "pocket" => native,
+      "basisFromPreceding" => relative,
+      "from" => preceding["center"],
+      "materialTowardHERE" => [native["point"], preceding["center"]]
+    })
+  end
+
+  def inherited_plane(nil), do: reliable()["here"]
+
+  def inherited_plane(turn),
+    do: turn["plane"] || square(turn["origin"], turn["basis"], @four)
+
+  def projected_footing(plane) do
+    source = CardRelationings.source()
+    foot = source["foot"]["coil"]
+
+    [u, v, depth] =
+      CardThreshold.chart(
+        foot["contact"],
+        CardRelationings.continuing()["pivot"]["sacral"],
+        reliable()["here"]["basis"]
+      )
+
+    receiving = CardThreshold.resolve([u, v, 0], plane["center"], plane["basis"])
+
+    %{
+      "index" => foot["index"],
+      "section" => foot["section"],
+      "native" => foot["contact"],
+      "localNative" => [u, v, depth],
+      "localReceiving" => [u, v, 0],
+      "receiving" => receiving
+    }
+  end
+
+  def one_tenth do
+    source = CardThreshold.source()
+    [first, last] = projected = source["tongue"]["footing"]
+    groundward_origin = [3, 0.94, -3]
+    groundward = [groundward_origin, add(groundward_origin, [0, 0.10, 0])]
+    rotation = -:math.pi() / 4
+
+    %{
+      "projected" => projected,
+      "groundward" => groundward,
+      "mapped" =>
+        Enum.map(
+          projected,
+          &add(groundward_origin, RoomRibbon.rotate(sub(&1, first), @guide, rotation))
+        ),
+      "extent" => norm(sub(last, first)),
+      "historicalSeparation" => norm(sub(projected_footing(reliable()["here"])["native"], first)),
+      "groundwardRefusal" => source["tongue"]["pan"]
+    }
+  end
+
+  def prospective_tail(material) do
+    registration = reliable()
+    middle = registration["guide"]["origin"]
+    width = RoomRibbon.width()
+
+    %{
+      "source" => "room-ribbon:1",
+      "width" => width,
+      "center" => middle,
+      "edge" => Enum.map([-width / 2, width / 2], &add(middle, scale(@guide, &1))),
+      "material" => material,
+      "actualPinning" => nil
+    }
+  end
+
+  def wedging(from, target) do
+    # Transfer the signed C quarter-trace by a proper chord-to-chord similarity.
+    # Each half-section endpoint is a source station. Sizes follow similitude about the target.
+    halves = CardThreshold.source()["seam"]["halfSections"]
+    stations = [hd(hd(halves)["path"]) | Enum.map(halves, &List.last(&1["path"]))]
+    start = from["center"]
+
+    if norm(sub(target, start)) < 1.0e-10 do
+      [from]
+    else
+      native_start = hd(stations)
+      native_chord = sub(List.last(stations), native_start)
+      chord = sub(target, start)
+      native_basis = chord_basis(native_chord)
+      basis = chord_basis(chord)
+      ratio = norm(chord) / norm(native_chord)
+
+      interior =
+        stations
+        |> Enum.drop(1)
+        |> Enum.drop(-1)
+        |> Enum.map(fn station ->
+          [u, v, depth] = CardThreshold.chart(station, native_start, native_basis)
+          center = CardThreshold.resolve(scale([u, v, depth], ratio), start, basis)
+          extent = from["extent"] * (1 - depth / norm(native_chord))
+          square(center, basis, extent)
+        end)
+
+      [from | interior] ++ [square(target, basis, 0)]
+    end
+  end
+
+  def chord_basis(chord) do
+    normal = unit(chord)
+    axis = if abs(dot(@guide, normal)) > 0.999999, do: @up, else: @guide
+    u = unit(sub(axis, scale(normal, dot(axis, normal))))
+    [u, cross(normal, u), normal]
+  end
+end

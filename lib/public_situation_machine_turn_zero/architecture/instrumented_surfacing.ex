@@ -1,0 +1,158 @@
+defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
+  @moduledoc "Signed ordinary Diorama paths and the addresses available FOR Regarding."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    CardRelationings,
+    CardThreshold,
+    FurnishingSurface,
+    HarborMouthing,
+    HornTunneling,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, scale: 2, sub: 2]
+
+  @operating Path.expand(
+               "../../../docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+               __DIR__
+             )
+  @external_resource @operating
+  @rail @operating |> File.read!() |> Jason.decode!() |> get_in(["assembly", "coil"])
+
+  @addresses ~w(computatorium-corner ninth-five transverse-center inner-aperture harbor-mouthing)
+
+  def addresses, do: @addresses
+
+  def read(reference, transverse, cards, state, face) do
+    world = CardMotor.source()["computatorium"]["paths"]
+    [world_floor, _, world_corner | _] = hd(world)
+    frame = FurnishingSurface.geometry(0)
+    signed = &CardRelationings.point(&1, face)
+    native = &CardRelationings.native_point(&1, face)
+    directions = CardThreshold.source()["direction"]
+    [left, right] = reference.seam
+    center = scale(add(left, right), 0.5)
+    inner = Enum.map(transverse["inner"], native)
+    mark = inner |> Enum.zip_with(fn values -> Enum.sum(values) / length(values) end)
+    latest = TraversalingPurchase.current(TraversalingPurchase.course(cards))
+    {mouth_source, wheel, mouth} = HarborMouthing.inlet_mark()
+
+    points = [
+      {"computatorium-corner", "Computatorium · upper corner",
+       "card-sources.json#/computatorium/paths/0/2", "/computatorium/paths/0/0", world_floor,
+       world_corner},
+      {"ninth-five", "NINTH Perch · toward FIVE", "FurnishingSurface.geometry/1 · fifth",
+       "FurnishingSurface.geometry/1 · aperture", frame.aperture, frame.fifth},
+      {"transverse-center", "Transverse Bar · elected grip", "transverse-regarding · grip",
+       "TransverseRegarding · midpoint of the native SEAM", center, native.(transverse["grip"])},
+      {"inner-aperture", "Inner aperture · center", "transverse-regarding · inner",
+       "TransverseRegarding · signed grip", native.(transverse["grip"]), mark},
+      {"harbor-mouthing", "Harbor Mouthing · surveyed inlet", mouth_source <> "/point",
+       mouth_source <> "/course/0", wheel, mouth}
+    ]
+
+    readings =
+      Enum.map(points, fn {id, label, address, origin_address, origin, point} ->
+        delta = sub(point, origin)
+
+        %{
+          id: id,
+          label: label,
+          address: address,
+          origin_address: origin_address,
+          origin: signed.(origin),
+          point: signed.(point),
+          up: axis_reading(delta, directions["up"]["bearing"], face),
+          out: axis_reading(delta, directions["out"]["bearing"], face)
+        }
+      end)
+
+    paths =
+      Enum.map(world, &line("computatorium", &1, "#718d98")) ++
+        [
+          line("ninth-perch", reference.perch ++ [hd(reference.perch)], "#a8c1d5"),
+          line("bar", reference.bar, "#e1bf71"),
+          line("receiving", inner ++ [hd(inner)], "#63afe3"),
+          line("rail-line", @rail, "#e6b56c")
+        ]
+
+    path = get_in(latest, ["anchored", "curvature", "path"]) || []
+    anchor_face = get_in(latest, ["anchored", "fromFace"])
+
+    paths =
+      if length(path) > 1 do
+        paths ++
+          [
+            line(
+              "acquired-rail",
+              Enum.map(path, &CardRelationings.native_point(&1, anchor_face)),
+              "#53aa88"
+            )
+          ]
+      else
+        paths
+      end
+
+    horn = get_in(cards, ["seventh_staging", "horn"]) || List.last(HornTunneling.history(cards))
+
+    paths =
+      if horn do
+        square = horn["aperture"]["corners"]
+
+        sections =
+          Enum.map(horn["sections"], fn outline ->
+            line("horn-section", outline ++ [hd(outline)], "#83a99b")
+          end)
+
+        paths ++
+          sections ++
+          [
+            line("horn-tunneling", horn["path"], "#86cab0"),
+            line("horn-aperture", square ++ [hd(square)], "#efcd8d"),
+            line("horn-eye", [horn["eye"]["origin"], horn["eye"]["intersection"]], "#76b5ea"),
+            line("preceding-tail", horn["predecessor"]["along"], "#a88e81")
+          ]
+      else
+        paths
+      end
+
+    chosen = Enum.find(readings, &(&1.id == state.surface_address)) || hd(readings)
+
+    camera =
+      add(
+        center,
+        RoomRibbon.rotate(
+          sub(frame.camera, center),
+          directions["up"]["bearing"],
+          state.yaw * :math.pi() / 180
+        )
+      )
+
+    %{
+      readings: readings,
+      active: chosen,
+      address_elected: state.surface_address,
+      face: face,
+      bearing: %{gallery: state.yaw, transverse: transverse["foldDegrees"]},
+      rail_source: "operating-witness.json#/assembly/coil",
+      paths:
+        Enum.map(paths, &Map.update!(&1, :points, fn path -> Enum.map(path, signed) end)) ++
+          [line("from-mark", [chosen.origin, chosen.point], "#73dbb5")],
+      marks: Map.new(readings, &{&1.id, &1.point}) |> Map.put("bar", signed.(center)),
+      camera: signed.(camera)
+    }
+  end
+
+  defp axis_reading(delta, axis, face) do
+    %{
+      extent: dot(delta, axis),
+      direction: sub(CardRelationings.point(axis, face), CardRelationings.point([0, 0, 0], face))
+    }
+  end
+
+  defp line(office, points, color), do: %{office: office, points: points, color: color}
+end
