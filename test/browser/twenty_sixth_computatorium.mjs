@@ -87,7 +87,7 @@ try {
       assert.deepEqual(assembly.intervening.bounds, [[4.5,0,-3.5],[7.5,3,-0.5]]);
       assert.equal(assembly.intervening.faces.length, 6);
       assert.equal(await page.locator("#at-rest-copyright p").count(), 10);
-      await get(page, "instrumented-surfacings").locator("summary").click();
+      await get(page, "instrumented-surfacings").locator(":scope > summary").click();
       const hidden = await read(page, "situated-camera", "optics");
       assert.equal(hidden.available, false);
       assert.equal(hidden.image, null);
@@ -101,7 +101,7 @@ try {
       await click(page, "situated-camera-bar-0");
       await get(page, "situated-camera-image").waitFor({state:"detached"});
       assert.deepEqual(await read(page, "situated-camera", "optics"), hidden);
-      await get(page, "instrumented-surfacings").locator("summary").click();
+      await get(page, "instrumented-surfacings").locator(":scope > summary").click();
       await turn(page, 0);
 
       const globe = get(page, "civic-rest-cob");

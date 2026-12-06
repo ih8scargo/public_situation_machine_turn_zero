@@ -35,6 +35,7 @@
     "M\tlib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
     "M\tlib/public_situation_machine_turn_zero_web/router.ex",
+    "M\ttest/browser/twenty_fifth_ordinary_operationing.mjs",
     "M\ttest/browser/twenty_sixth_computatorium.mjs"
   ]
 }

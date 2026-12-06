@@ -152,7 +152,7 @@ async function surfacedAddress(page, address) {
 }
 
 async function surfaceCourse(page) {
-  await id(page,"instrumented-surfacings").locator("summary").click();
+  await id(page,"instrumented-surfacings").locator(":scope > summary").click();
   const canvas = page.locator("#perch-surface-three canvas[data-registered-points]");
   await canvas.waitFor();
   const scene = await data(page,"perch-surface-three","surface");
@@ -186,7 +186,7 @@ async function surfaceCourse(page) {
   nearPoint(harbor.point,[3.42,1.55,-2.18]);
   near(harbor.up.extent,.05);
   near(harbor.out.extent,.35/Math.SQRT2);
-  await id(page,"instrumented-surfacings").locator("summary").click();
+  await id(page,"instrumented-surfacings").locator(":scope > summary").click();
 }
 
 async function alignedTurn(page, turn) {
@@ -430,7 +430,7 @@ try {
       assert.equal(await id(page,"harbor-appoint-material").count(),0);
       assert.deepEqual(await alignedTurn(page,1),first);
       await id(page,"observationing-harbor").locator("summary").click();
-      await id(page,"instrumented-surfacings").locator("summary").click();
+      await id(page,"instrumented-surfacings").locator(":scope > summary").click();
       await click(page,"surface-address-inner-aperture");
       const apertureCenter = await surfacedAddress(page,"inner-aperture");
       const heldScan = await barStation(page,2);
@@ -444,7 +444,7 @@ try {
       assert.deepEqual(await alignedTurn(page,1),first);
       await barStation(page,0);
       assert.deepEqual(await surfacedAddress(page,"inner-aperture"),apertureCenter);
-      await id(page,"instrumented-surfacings").locator("summary").click();
+      await id(page,"instrumented-surfacings").locator(":scope > summary").click();
       nearPoint(first.material.standingExtent.normal,[0,1,0]);
       const levelOutline = await id(page,"diorama-table").getAttribute("data-world");
       await id(page,"responsive-handle").press("ArrowDown");
@@ -509,7 +509,7 @@ try {
           subtract(reciprocalPoint(mouthing.tailPinning.appointedDirection),reciprocalPoint([0,0,0])));
         assert.equal(await id(other,"harbor-tail-form").count(),0);
         assert.equal(await id(other,"harbor-appoint-material").count(),0);
-        await id(other,"instrumented-surfacings").locator("summary").click();
+        await id(other,"instrumented-surfacings").locator(":scope > summary").click();
         await click(other,"surface-address-computatorium-corner");
         const reciprocalSurface = await surfacedAddress(other,"computatorium-corner");
         near(reciprocalSurface.up.extent,8);
@@ -520,7 +520,7 @@ try {
         nearPoint(reciprocalHarbor.point,oppositeMouthing.inlet);
         near(reciprocalHarbor.up.extent,.05);
         near(reciprocalHarbor.out.extent,.35/Math.SQRT2);
-        await id(other,"instrumented-surfacings").locator("summary").click();
+        await id(other,"instrumented-surfacings").locator(":scope > summary").click();
         const reciprocalScan = await barStation(other,2);
         assert.deepEqual(reciprocalScan.order,heldScan.order.toReversed());
         near(reciprocalScan.signedNormal,heldScan.signedNormal);
