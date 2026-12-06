@@ -38,15 +38,18 @@ async function submit(page, account, passphrase) {
 
 async function regions(page) {
   return page.locator(".shellhouse").evaluate(root => {
-    const box = selector => {
-      const rect = root.querySelector(selector).getBoundingClientRect();
+    const box = element => {
+      const rect = element.getBoundingClientRect();
       return {top:rect.top,bottom:rect.bottom,width:rect.width};
     };
+    const aperture = root.querySelector("#civic-aperture");
+    const waistband = root.querySelector("#shellhouse-waistband-geometry");
     const projected = root.querySelector("#groundward-landinging");
     return {
-      aperture:box("#civic-aperture"), seam:box("#shellhouse-seam"),
-      waistband:box("#shellhouse-waistband"), ground:box("#shellhouse-groundward"),
-      profile:box("#groundward-return-surface"),
+      aperture:box(aperture), seam:box(root.querySelector("#shellhouse-seam")),
+      waistband:box(waistband), ground:box(root.querySelector("#shellhouse-groundward")),
+      profile:box(root.querySelector("#groundward-return-surface")),
+      anchoredWaistband:!!waistband.closest("#constitutional-middle"),
       projection:projected.textContent,
       apertureInputs:root.querySelectorAll("#civic-aperture form, #civic-aperture button, #civic-aperture input, #civic-aperture [data-diorama-controls]").length,
       profileInCylinder:!!root.querySelector("#shellhouse-groundward #shellhouse-stage-apron #shellhouse-cylinder #steward-profile")
@@ -58,8 +61,14 @@ function assertOutside(layout) {
   assert.equal(layout.apertureInputs, 0);
   assert.ok(layout.profileInCylinder);
   assert.ok(layout.aperture.bottom <= layout.seam.top + 1);
-  assert.ok(layout.seam.bottom <= layout.waistband.top + 1);
-  assert.ok(layout.waistband.bottom <= layout.ground.top + 1);
+  assert.ok(layout.seam.bottom <= layout.ground.top + 1);
+  if (layout.anchoredWaistband) {
+    assert.ok(layout.waistband.top >= layout.aperture.top - 1);
+    assert.ok(layout.waistband.bottom <= layout.aperture.bottom + 1);
+  } else {
+    assert.ok(layout.waistband.top >= layout.seam.bottom - 1);
+    assert.ok(layout.waistband.bottom <= layout.ground.top + 1);
+  }
   assert.ok(layout.profile.top >= layout.ground.top);
   assert.ok(layout.profile.bottom <= layout.ground.bottom + 1);
 }
@@ -89,8 +98,9 @@ try {
       assert.equal(await page.locator("#shellhouse-cylinder").getAttribute("data-world"), "[3,0.5215,-2.6087876341103406]");
       assert.equal(await page.locator("#shellhouse-waistband-geometry").getAttribute("data-material-turn"), "0");
       assert.equal(await page.locator("#shellhouse-waistband-geometry").getAttribute("data-segmentation"), "NINTH");
-      await click(page,"sheet-globe-panel-3");
-      await page.locator('#shellhouse-waistband #sheet-globe-panel-3[aria-pressed="true"]').waitFor();
+      const square = page.locator("#civic-aperture #constitutional-middle #sheet-globe-panel-3");
+      await square.locator("circle").click();
+      await square.and(page.locator('[aria-pressed="true"]')).waitFor();
       assert.equal(await connected(page).getAttribute("data-holding"), null);
       assert.equal(await page.locator("#steward-credentials").isVisible(), false);
       assert.equal(await page.locator("#groundward-landinging").getAttribute("data-world"), "[3,0,-3]");
@@ -105,6 +115,7 @@ try {
       await visible(page, "steward-credentials");
       assert.equal(await page.locator("#steward-credentials button[value=appoint]").count(), 0);
       const opened = await regions(page);
+      assert.ok(opened.anchoredWaistband);
       assertOutside(opened);
       assert.match(opened.projection, /Groundward Landinging/);
       assert.equal(opened.projection.includes(account.name), false);
