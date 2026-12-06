@@ -48,22 +48,8 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             points={points(panel.outline)}
             class={["central-panel", "panel-#{panel.index}", panel.index == @selected && "elected"]}
           />
-          <g
-            :for={
-              {from, toward, posture} <- [
-                {0, 1, "RE-CLASPING"},
-                {1, 2, "UN-CLASPING"},
-                {2, 3, "COMMON ONWARD"}
-              ]
-            }
-            data-posture={posture}
-          >
-            <polyline
-              points={
-                points([Enum.at(@model.waistband, from).mark, Enum.at(@model.waistband, toward).mark])
-              }
-              class="central-panel-join"
-            />
+          <g :for={joint <- @model.wedges} data-posture={joint.office}>
+            <polyline :for={edge <- joint.edges} points={points(edge)} class="central-panel-join" />
           </g>
         </g>
       </g>
@@ -71,6 +57,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polyline id="landinging-here-square" class="central-here" points={points(@model.here)} />
       <polyline id="centered-approach" class="central-approach" points={points(@model.leading)} />
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
+      <polygon id="rooming-one-floor" class="central-room-floor" points={points(@model.floor)} />
       <polygon id="approaching-rooming-one" points={points(@model.door)} class="central-door" />
       <g transform={at(@model.rooming)} class="central-rooming-sign">
         <text x="12" y="23">ROOMING ONE</text>
@@ -80,7 +67,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <circle r="8" />
         <circle r="2.5" />
         <text x="19" y="-5">POCKETING ONE</text>
-        <text x="19" y="9">THIS NEXT APPROACHING LANDINGING</text>
+        <text x="19" y="9">
+          <tspan>THIS NEXT APPROACHING</tspan><tspan x="19" dy="11">LANDINGING</tspan>
+        </text>
       </g>
       <g
         id="groundward-landinging"
@@ -94,7 +83,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <g id="constitutional-cross" transform={at(@model.cross)} class="central-cross">
         <circle r="11" />
         <path d="M-17 0H17M0 -17V17" />
-        <text x="-18" y="-14" text-anchor="end">Projectioning Cross</text>
+        <text x="17" y="-22">Projectioning Cross</text>
       </g>
       <g
         id={if(@at_rest, do: "flat-writing-origin", else: "ordinary-projection")}
@@ -104,9 +93,8 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         class="central-writing"
       >
         <circle r="4" />
-        <text x="-8" y="-9" text-anchor="end">
-          {if @text == "", do: "FROM HERE", else: String.slice(@text, 0, 25)}
-        </text>
+        <title>{@text}</title>
+        <text x="-9" y="12" text-anchor="end">FROM HERE</text>
       </g>
       <g
         :if={@model.holding}
@@ -145,8 +133,10 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             <polyline points="-21,9 -10,9 0,-6 9,-6 21,-12" />
           </g>
         </g>
-        <g transform="translate(54 3) scale(.72)" class="central-inscription">
-          <CardMotorView.inscription caption="THE PUBLIC SITUATION MACHINE" />
+        <g transform={at(@model.globe)} class="central-inscription">
+          <g transform="translate(-19 -11) rotate(-58) scale(.51) translate(-303 -96)">
+            <CardMotorView.inscription caption="THE PUBLIC SITUATION MACHINE" />
+          </g>
         </g>
       </g>
       <g

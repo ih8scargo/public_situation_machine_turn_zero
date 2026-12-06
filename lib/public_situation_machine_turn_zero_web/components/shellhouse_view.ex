@@ -1021,11 +1021,14 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         aria-describedby="ordinary-swipe-instruction"
       >Projectioning Cross · FOUR</button>
       <p id="ordinary-swipe-instruction">Elect FOUR, then swipe up here to RE-STEP.</p>
-      <label for="ordinary-book-camera">Regard a book through this device’s Camera</label>
-      <input id="ordinary-book-camera" type="file" accept="image/*" capture="environment" />
-      <img id="ordinary-book-preview" alt="Locally selected book" hidden />
-      <button type="button" id="ordinary-book-appoint" hidden>Appoint this image alongside the String</button>
-      <button type="button" id="ordinary-book-release" hidden>Relinquish Camera preview</button>
+      <details id="ordinary-camera-controls">
+        <summary>Appoint a Camera image</summary>
+        <label for="ordinary-book-camera">Regard a book through this device’s Camera</label>
+        <input id="ordinary-book-camera" type="file" accept="image/*" capture="environment" />
+        <img id="ordinary-book-preview" alt="Locally selected book" hidden />
+        <button type="button" id="ordinary-book-appoint" hidden>Appoint this image alongside the String</button>
+        <button type="button" id="ordinary-book-release" hidden>Relinquish Camera preview</button>
+      </details>
     </section>
     <output
       :if={@proposal["image"]}

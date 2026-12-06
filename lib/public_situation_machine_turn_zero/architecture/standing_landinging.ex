@@ -47,6 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       end
 
     door = hd(ResponsiveApproach.source()["doors"])
+    room = hd(CivicInstrument.source()["wedgings"])
     pocket = proposal["receiving"]["point"]
     section_path = Enum.map(proposal["wedgings"], & &1["center"])
     [here_a, here_b | _] = Computatorium.reference().here
@@ -137,6 +138,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           Map.update!(joint, :edges, &Enum.map(&1, fn line -> Enum.map(line, view) end))
         end),
       door: Enum.map(close(door["points"]), view),
+      floor: Enum.map(room["floor"], view),
       wedge: Enum.map(wedging, view),
       here: Enum.map(Computatorium.reference().here, view),
       leading: Enum.map([cross | section_path] ++ [door["threshold"]], view),
@@ -153,7 +155,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     fn world ->
       [x, y, z] = RoomRibbon.rotate(sub(world, center), [0, 1, 0], -approach_angle)
-      [275 + size * handedness * (x + 0.63 * z), 272 - size * (y - 0.31 * z)]
+      [275 + size * handedness * (x + 0.35 * z), 272 - size * (y - 0.31 * z)]
     end
   end
 

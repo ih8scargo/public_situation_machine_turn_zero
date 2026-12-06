@@ -1038,3 +1038,31 @@
   }
   .constitutional-flat { border-block-start: 0; border-inline-start: 1px solid #4a6771; }
 }
+
+.central-course:not(:has(.constitutional-flat)) .constitutional-instrument {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+}
+.central-course #civic-aperture { display: grid; align-items: center; }
+.central-course #transverse-projectioning { display: none; }
+.central-course:has(#ordinary-understage-reading) #transverse-projectioning {
+  display: block;
+  position: static;
+  margin-inline: auto;
+}
+.central-room-floor { fill: #5ebda815; stroke: #75b9a5; stroke-width: 1px; }
+.central-writing text { fill: #f0c783; }
+.central-inscription { pointer-events: none; }
+.constitutional-flat #ordinary-mobile-furnishing p, #ordinary-camera-controls {
+  font: 500 .75rem/1.45 system-ui, sans-serif;
+  color: #b4c9c7;
+  margin: 0;
+}
+#ordinary-camera-controls summary { color: #d3ddd4; cursor: pointer; }
+#ordinary-camera-controls[open] { display: grid; gap: .45rem; }
+#ordinary-camera-controls input { max-width: 100%; }
+@media (max-width: 630px) {
+  .central-rooming-sign text, .central-pocket text, .central-ground text,
+  .central-cross text, .central-writing text, .central-table text { font-size: 12.5px; }
+  .central-rooming-sign text:last-child, .central-pocket text:last-child { font-size: 10px; }
+}

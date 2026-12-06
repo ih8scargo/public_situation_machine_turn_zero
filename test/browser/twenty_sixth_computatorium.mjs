@@ -133,6 +133,13 @@ try {
       assert.equal(await get(page, "constitutional-flat").getAttribute("data-pocket"), inaugural.pocket);
       assert.equal(await get(page, "approaching-rooming-one").isVisible(), true);
       assert.equal(await get(page, "approaching-pocketing-one").isVisible(), true);
+      const beforeApproach = await get(page, "approaching-rooming-one").getAttribute("points");
+      await click(page, "center-regard-near");
+      await page.waitForFunction(before =>
+        document.getElementById("approaching-rooming-one").getAttribute("points") !== before, beforeApproach);
+      await click(page, "center-regard-away");
+      await page.waitForFunction(before =>
+        document.getElementById("approaching-rooming-one").getAttribute("points") === before, beforeApproach);
 
       const text = `Synthetic measured specimen ${width} × ${height}`;
       await get(page, "ordinary-string").fill(text);
@@ -175,6 +182,7 @@ try {
       await get(page, "ordinary-string").fill(text);
       await heldDraft(page, digestOf(text));
       if (touch) {
+        await get(page, "ordinary-camera-controls").locator("summary").click();
         const png = Buffer.from(
           "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aPioAAAAASUVORK5CYII=",
           "base64"
@@ -189,6 +197,7 @@ try {
           createHash("sha256").update(png).digest("hex"));
         await click(page, "ordinary-book-release");
         assert.equal(await get(page, "ordinary-book-preview").getAttribute("src"), null);
+        await get(page, "ordinary-camera-controls").locator("summary").click();
       }
 
       await click(page, "ordinary-swipe-cross");
