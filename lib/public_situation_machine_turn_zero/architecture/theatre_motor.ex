@@ -218,7 +218,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
   defp station_reading(cards, rule) do
     staged = ClaspedPassage.active(cards) || %{"revision" => rule["revision"]}
     seat = SeatEqualization.read(cards)
-    ground = condition(rule["if"], seat, staged)
     stage = SeventhStaging.current(cards)
 
     tail =
@@ -233,6 +232,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
         _ ->
           false
       end
+
+    ground =
+      if rule["branch"] != "through" || present, do: condition(rule["if"], seat, staged)
 
     {ready, subsequent} = station_branch(rule["branch"], present, ground)
 

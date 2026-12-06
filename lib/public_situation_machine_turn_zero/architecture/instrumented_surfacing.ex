@@ -189,7 +189,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
       readings: readings,
       registration: registration,
       optics: SituatedCamera.read(reference, state, face),
-      embodied: EmbodiedRegarding.read(state.human_pivot, state.seated_plane, nil, face),
+      embodied:
+        if(face == "A",
+          do: body,
+          else: EmbodiedRegarding.read(state.human_pivot, state.seated_plane, nil, face)
+        ),
       active: chosen,
       address_elected: state.surface_address,
       face: face,

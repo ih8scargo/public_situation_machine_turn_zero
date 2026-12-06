@@ -56,6 +56,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       material: @sample_address,
       available: available,
       blocker: blocker,
+      inside_aperture: not is_nil(entrance) && entrance.inside,
+      inside_tamping: not is_nil(exit) && exit.inside,
       aperture_parameter: entrance && entrance.parameter,
       tamping_parameter: exit && exit.parameter,
       image:

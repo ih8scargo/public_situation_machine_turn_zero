@@ -26,7 +26,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
 
     fittings = medium["machinePiece"]["fittings"]
     hips = hip_sections(medium, swing)
-    cup = get_in(CardThreshold.source(), ["tongue", "cup", "center"])
+    cup = medium["soundCup"]
     [[eye, eye_tip] | _] = fittings["human-bearing"]
     [[light, light_tip]] = fittings["main-projection"]
 

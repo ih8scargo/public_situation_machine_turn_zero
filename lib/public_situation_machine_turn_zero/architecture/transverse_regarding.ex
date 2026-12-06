@@ -14,7 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     TraversalingPurchase
   }
 
-  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, SnailBody}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, dot: 2, scale: 2, sub: 2, unit: 1]
@@ -38,6 +38,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     fraction = abs(state.bar_scan) / limit()
     issued = road["developed"] * fraction
 
+    ordered =
+      if state.curvature_lock == "toward", do: Enum.reverse(road["path"]), else: road["path"]
+
+    prefix = if issued > 0, do: SnailBody.prefix(Enum.dedup(ordered), issued), else: [hd(ordered)]
+
     %{
       lock: state.curvature_lock,
       station: state.bar_scan,
@@ -46,6 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
         source_length: road["developed"],
         unscrolled: issued,
         re_rolled: road["developed"] - issued,
+        path: prefix,
         fraction: fraction
       },
       source: "FurnishingSurface.ordinary_proposal/2 · wedgings",

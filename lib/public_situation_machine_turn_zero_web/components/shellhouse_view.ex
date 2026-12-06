@@ -807,6 +807,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       assign(assigns,
         paths: paths,
         curve_path: project(assigns.curve.approaching),
+        issued_path: project(assigns.curve.road.path),
         rule: rule,
         station_form: form,
         roll_form: to_form(%{"station" => to_string(assigns.curve.station)})
@@ -841,6 +842,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       >
         <polyline :for={path <- @paths} points={path} />
         <polyline id="ordinary-locked-path" points={@curve_path} stroke="#e1bf71" fill="none" />
+        <polyline id="ordinary-road-issued" points={@issued_path} stroke="#79d9b4" fill="none" />
       </svg>
       <fieldset>
         <legend>Curvature reference</legend>

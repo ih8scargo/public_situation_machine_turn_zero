@@ -18,7 +18,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
       "revision" => FurnishingSurface.digest(text)
     }
 
-    assert {:ok, appointed, _, %{"throughby" => "withheld before presence", "result" => nil}} =
+    assert {:ok, appointed, _,
+            %{"throughby" => "withheld before presence", "result" => nil, "ground" => nil}} =
              TheatreMotor.appoint_station(cards, rule)
 
     tail = %{
@@ -38,7 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
 
     stale = put_in(staged, ["seventh_staging", "from", "from"], 1)
 
-    assert %{"throughby" => "withheld before presence", "result" => nil} =
+    assert %{"throughby" => "withheld before presence", "result" => nil, "ground" => nil} =
              TheatreMotor.stationary_rule(stale)
   end
 end
