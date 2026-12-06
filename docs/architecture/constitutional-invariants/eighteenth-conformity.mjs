@@ -202,7 +202,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                               if(corrective){
                                                 assert.equal(corrective.comparison,"44199fd55f2fe1d340c7efa11c9a9f2e02bf7b0c");
                                                 run("git",["merge-base","--is-ancestor",corrective.comparison,"HEAD"]);
-                                                assert.deepEqual(changed(corrective.comparison),corrective.sources,
+                                                const aligningPath=invariants+"/twenty-sixth-aligning-changed-sources.json";
+                                                const aligning=changed(corrective.comparison).includes("A\t"+aligningPath)
+                                                  ? read(aligningPath) : null;
+                                                if(aligning){
+                                                  assert.equal(aligning.comparison,"4eb215fcaf5164a08ca1ae49ebdd7c423e7afd79");
+                                                  run("git",["merge-base","--is-ancestor",aligning.comparison,"HEAD"]);
+                                                  assert.deepEqual(changed(aligning.comparison),aligning.sources,
+                                                    "The ordinary Aligning-Menting matches its exact source inventory.");
+                                                }
+                                                assert.deepEqual(changed(corrective.comparison,aligning?.comparison),corrective.sources,
                                                   "The Twenty-Sixth corrective composition matches its exact source inventory.");
                                               }
                                               assert.deepEqual(changed(supplemental.comparison,corrective?.comparison),supplemental.sources,

@@ -325,7 +325,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <p :if={@common_onward && @model.from_there}>
         YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°
       </p>
-      <details id="ordinary-staging-regardings">
+      <details id="ordinary-staging-regardings" phx-mounted={JS.ignore_attributes("open")}>
         <summary>Particular Regardings FOR STAGING</summary>
         <div :if={@primary} class="center-regarding-controls">
           <button
@@ -370,7 +370,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         </ul>
         <p :if={@clasp}>Clasped FOR STAGING.</p>
       </details>
-      <details id="ordinary-inscription-resolution">
+      <details id="ordinary-inscription-resolution" phx-mounted={JS.ignore_attributes("open")}>
         <summary>JANUSITE lettering ALONG THROUGH the Road</summary>
         <div class="center-regarding-controls">
           <button
