@@ -165,7 +165,10 @@ try {
       near(receipt.lettering.presented, receipt.lettering.seven.three.projected);
       assert.equal(receipt.interpolation.fraction, 0.5);
       assert.equal(receipt.predecessor.turn, 0);
-      assert.ok(receipt.needles.entry);
+      assert.deepEqual(receipt.needles.from.address, [0, "constitutional:HERE", [0, 0]]);
+      assert.equal(receipt.needles.toward.address[0], 1);
+      assert.deepEqual(receipt.needles.toward.axis, receipt.needles.aperture.basis.at(-1));
+      assert.equal(receipt.needles.aperture.extent, 4);
       receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));
       await click("ordinary-common-onward");
       await id("ordinary-material-from-there").waitFor();

@@ -92,6 +92,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     assert receipt["opticalPurchase"] == final["opticalPurchase"]
     assert receipt["regardingClasp"] == [five, two]
     assert receipt["fashioningInterval"]["fraction"] == 0.125
+    assert receipt["needles"]["from"]["address"] == [0, "constitutional:HERE", [0, 0]]
+
+    assert receipt["needles"]["toward"]["axis"] ==
+             List.last(receipt["needles"]["aperture"]["basis"])
+
     assert {:error, _} = CardMotor.command(acquired, :ft, "surface_open", election)
   end
 
