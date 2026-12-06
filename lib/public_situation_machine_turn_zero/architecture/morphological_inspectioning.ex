@@ -36,11 +36,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
              @protected => "6ac2b0b46a3b1f69938b840d0d721d119f78242d19b3f19e01518c6d832ee223",
              @recognizable => "399c7063676eae7bb78280574d63fcdef1d03bb244510f85aa6385e2e66203c8"
            })
-  @sources Map.merge(@twenty_fifth_sources, %{
+  @perch_sources Map.merge(@twenty_fifth_sources, %{
              @protected => "d86d228272d8bd94a04cb1bbb44b4ed6d1373009756d64fdf3a5a3451219cd0f",
              @recognizable => "d75b31704da052db8d1f4a1d88e72b39c9207fffb7a30b3bcc31a445a6ff71c0"
            })
-  @source_sets [@sources, @twenty_fifth_sources, @prior_sources, @inaugural_sources]
+  @sources Map.merge(@perch_sources, %{
+             @protected => "80815e41e5c49a1f76092491090fc7ae74d3680470108859fce57160052dfd22",
+             @recognizable => "dbbf4a0546b58e9da7a74f37ddd4bf3c8bb915f02c5bab12b79f198674694f1b"
+           })
+  @source_sets [@sources, @perch_sources, @twenty_fifth_sources, @prior_sources, @inaugural_sources]
   @historical %{
     "This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing" =>
       "ceremonial",
