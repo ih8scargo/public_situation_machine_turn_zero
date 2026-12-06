@@ -711,7 +711,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             aria-expanded={to_string(@regarding)}
           >Understage RESOURCING</button>
           <button
-            :if={@primary && !@seat["taken"]}
+            :if={!@anchored && @primary && !@seat["taken"]}
             id="ordinary-seat"
             type="button"
             phx-click="card-motor"
@@ -978,6 +978,10 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     assigns =
       assign(assigns,
         form: to_form(%{"text" => text}, as: :inscription),
+        seat_taken:
+          PublicSituationMachineTurnZero.Architecture.SeatEqualization.read(assigns.state)[
+            "taken"
+          ],
         ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal),
         registered:
           if(get_in(assigns.state, ["piece", "ordinaryTable"]), do: assigns.state["piece"])
@@ -1036,6 +1040,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       data-image={Jason.encode!(@proposal["image"])}
     >Local Camera image appointed to this String.</output>
     <div :if={@anchored} class="central-furnishing-actions">
+      <button
+        :if={!@seat_taken}
+        id="ordinary-seat"
+        type="button"
+        phx-click="card-motor"
+        phx-value-operation="take_seat"
+      >Take the Seat</button>
       <button
         id="ordinary-understage"
         type="button"
