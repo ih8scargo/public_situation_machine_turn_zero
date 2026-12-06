@@ -61,7 +61,9 @@ try {
 
       const aperture = a.locator("#civic-glass");
       const first = await aperture.boundingBox();
-      assert.ok(Math.abs(first.width - first.height) < 1);
+      assert.equal(await aperture.getAttribute("viewBox"), "0 0 600 435");
+      assert.ok(first.width > first.height);
+      await aperture.locator("#constitutional-middle").waitFor();
       assert.equal(await a.locator("#civic-instrument h1").innerText(),
         "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.");
       assert.equal(await aperture.locator("#card-letter-curvature [data-letter-cage]").count(), 25);
@@ -70,8 +72,7 @@ try {
       assert.equal(await a.locator("#civic-instrument").getAttribute("data-holding"), null);
       assert.equal(await a.locator("#responsive-stage,#card-motor,#diorama-reading").count(), 0);
 
-      if (touch) await aperture.tap();
-      else await aperture.click();
+      await aperture.press("Enter");
       await a.locator("#civic-instrument[data-cob-ready=true]").waitFor();
       assert.equal(await a.locator("#responsive-stage").count(), 0);
       assert.equal(await a.locator("#civic-instrument").getAttribute("data-holding"), null);
@@ -79,6 +80,8 @@ try {
       else await aperture.press("Enter");
 
       await a.locator("#responsive-stage[data-locality=gallery]").waitFor();
+      const legacy = await aperture.boundingBox();
+      assert.ok(Math.abs(legacy.width - legacy.height) < 1);
       const holding = await a.locator("#civic-instrument").getAttribute("data-holding");
       const owner = await a.locator("#civic-aperture").getAttribute("data-custody");
       assert.ok(holding && owner);
