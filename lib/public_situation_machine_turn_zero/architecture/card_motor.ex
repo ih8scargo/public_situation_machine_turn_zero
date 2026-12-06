@@ -485,6 +485,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     frame = turn["plane"]
     a = frame["corners"]
     b = Enum.map(a, &CardRelationings.point(&1, "B"))
+    writing = proposal["writing"]["from"]
+    reciprocal_writing = CardRelationings.point(writing, "B")
 
     witness = %{
       "sequence" => ["A", "B", "A"],
@@ -505,6 +507,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "faceA" => a,
       "faceB" => b,
       "inverseToA" => Enum.map(b, &CardRelationings.native_point(&1, "B")),
+      "writing" => %{
+        "source" => proposal["writing"]["source"],
+        "A" => writing,
+        "B" => reciprocal_writing,
+        "inverseToA" => CardRelationings.native_point(reciprocal_writing, "B")
+      },
       "condition" => TheatreMotor.stationary_rule(previous)
     }
 

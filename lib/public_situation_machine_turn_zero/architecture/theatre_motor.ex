@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     ConjointDiorama,
     SeatEqualization,
     FurnishingSurface,
+    SeventhStaging,
     SheetAugmentation,
     TheatreStanding
   }
@@ -218,7 +219,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     staged = ClaspedPassage.active(cards) || %{"revision" => rule["revision"]}
     seat = SeatEqualization.read(cards)
     ground = condition(rule["if"], seat, staged)
-    tail = get_in(cards, ["seventh_staging", "horn", "tail"])
+    stage = SeventhStaging.current(cards)
+
+    tail =
+      if get_in(stage, ["from", "from"]) == rule["antecedent"],
+        do: get_in(stage, ["horn", "tail"])
 
     present =
       case tail do
@@ -237,7 +242,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
       "presence" => present,
       "ground" => ground,
       "throughby" => subsequent,
-      "entry" => if(present, do: get_in(tail, ["incidence", "intersection"]))
+      "entry" => if(present, do: get_in(tail, ["incidence", "intersection"])),
+      "materialCourse" => if(present, do: tail["address"])
     })
   end
 

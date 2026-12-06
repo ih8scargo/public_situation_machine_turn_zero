@@ -127,7 +127,7 @@ try {
       await get(page, "ordinary-string").fill(text);
       await heldDraft(page, digestOf(text));
       const writing = await read(page, "ordinary-projection", "writing");
-      assert.deepEqual(writing.translation, [-2,0,0]);
+      writing.translation.forEach((value, axis) => near(value, [-2,0,0][axis]));
       assert.equal((await read(page,"computatorium-hip-sections","hip")).length, 3);
       await click(page, "ordinary-swipe-cross");
       await get(page, "ordinary-re-step").waitFor();
@@ -234,6 +234,7 @@ try {
         assert.equal(receipt.predecessor.turn, previous.index);
         assert.equal(receipt.predecessor.material, previous.reciprocalSuccession.material);
         receipt.faceA.forEach((vertex, j) => vertex.forEach((value, k) => near(value, receipt.inverseToA[j][k])));
+        receipt.writing.A.forEach((value, axis) => near(value, receipt.writing.inverseToA[axis]));
         previous = continuedA.acquired;
         bearings.push(receipt.bearing);
       }

@@ -8,6 +8,7 @@
     "A\tlib/public_situation_machine_turn_zero/grounding/co_stewarding_profile.ex",
     "A\tlib/public_situation_machine_turn_zero_web/controllers/co_stewarding_profile_controller.ex",
     "A\tpriv/grounding/twenty-sixth/at-rest-copyright.txt",
+    "A\ttest/public_situation_machine_turn_zero/architecture/twenty_sixth_supplemental_test.exs",
     "A\ttest/public_situation_machine_turn_zero/co_stewarding_profile_test.exs",
     "D\tlib/public_situation_machine_turn_zero/grounding/steward_profile.ex",
     "D\tlib/public_situation_machine_turn_zero_web/controllers/steward_profile_controller.ex",
