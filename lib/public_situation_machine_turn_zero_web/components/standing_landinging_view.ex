@@ -419,7 +419,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <output id="ordinary-letter-registration" data-inscription={Jason.encode!(@inscription)}>
           {@inscription.selected["word"]} · {@inscription.selected["letter"]} · {rounded(
             @inscription.development
-          )} developed · {rounded(@inscription.seven["available"])} available THROUGH SEVEN
+          )} developed · {rounded(@inscription.presented)} presented · {rounded(
+            @inscription.seven["available"]
+          )} available THROUGH SEVEN
         </output>
         <div :if={@primary} class="center-regarding-controls">
           <button

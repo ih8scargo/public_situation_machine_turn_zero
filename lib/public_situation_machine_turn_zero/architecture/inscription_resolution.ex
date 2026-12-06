@@ -12,9 +12,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
   @half_width 0.18
 
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
+  alias PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, unit: 1]
 
-  def transport(path, developed, divisions) when divisions in [2, 4, 8] do
+  def transport(path, developed, divisions, chart \\ nil) when divisions in [2, 4, 8] do
     letters = identities()
     count = length(letters)
     path = Enum.dedup(path)
@@ -26,10 +27,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
       samples =
         for step <- 0..divisions do
           address = from + (toward - from) * step / divisions
+          point = address_point(path, developed * address)
 
           %{
             "address" => address,
-            "point" => address_point(path, developed * address)
+            "point" => point,
+            "projected" =>
+              if(chart,
+                do: AnchoredProjectioning.lettering_point(point, address, chart),
+                else: point
+              )
           }
         end
 
@@ -39,6 +46,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
       |> Map.put("samples", samples)
       |> Map.put("interval", [from, toward])
       |> Map.put("tangent", if(developed > 0, do: unit(sub(b["point"], a["point"]))))
+      |> Map.put(
+        "projectedTangent",
+        if(developed > 0, do: unit(sub(b["projected"], a["projected"])))
+      )
     end)
   end
 

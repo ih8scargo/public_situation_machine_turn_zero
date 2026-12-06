@@ -522,17 +522,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "condition" => TheatreMotor.stationary_rule(previous)
     }
 
+    interval = FurnishingSurface.road_interval(proposal)
+
+    lettering =
+      if elected = proposal["ordinaryInterpolation"] do
+        AnchoredProjectioning.lettering_chart(interval["path"], elected["fraction"])
+      end
+
     witness =
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
         "regardingClasp" => proposal["regardingClasp"],
         "interpolation" => proposal["ordinaryInterpolation"],
+        "lettering" => lettering,
         "needles" => %{
           "entry" => get_in(turn, ["succession", "pin"]),
           "preceding" => prior && prior["plane"]["needle"],
           "acquired" => turn["plane"]["needle"]
         },
-        "fashioningInterval" => FurnishingSurface.road_interval(proposal)
+        "fashioningInterval" => interval
       })
 
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->

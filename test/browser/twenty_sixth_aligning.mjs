@@ -136,6 +136,14 @@ try {
       assert.equal(precise.selected.id, initialLetters[0]);
       await click("ordinary-interpolate-2");
       await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
+      const interpolated = await read("ordinary-letter-registration", "inscription");
+      assert.equal(interpolated.development, precise.development);
+      near(interpolated.presented, interpolated.seven.three.projected);
+      assert.deepEqual(interpolated.selected.samples.map(sample => sample.point),
+        precise.selected.samples.map(sample => sample.point));
+      assert.notDeepEqual(interpolated.selected.samples.map(sample => sample.projected),
+        precise.selected.samples.map(sample => sample.projected));
+      await shot("seven");
       await turn(0);
       await open("ordinary-staging-regardings");
       await click("ordinary-return-regarding");
@@ -146,11 +154,16 @@ try {
       await click("ordinary-address-cross");
       await id("ordinary-light-ray").waitFor();
       const acquired = await read("ordinary-aligning", "optics");
+      await open("ordinary-inscription-resolution");
+      await click("ordinary-interpolate-2");
+      await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
       await id("constitutional-cross").locator("circle").click();
       await id("ordinary-re-step").click();
       await turn(1);
       const receipt = (await read("ordinary-reciprocal", "reading")).acquired.reciprocalSuccession;
       near(receipt.bearing, acquired.bearing);
+      near(receipt.lettering.presented, receipt.lettering.seven.three.projected);
+      assert.equal(receipt.interpolation.fraction, 0.5);
       assert.equal(receipt.predecessor.turn, 0);
       assert.ok(receipt.needles.entry);
       receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));

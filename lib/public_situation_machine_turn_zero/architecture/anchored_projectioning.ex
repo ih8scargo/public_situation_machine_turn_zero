@@ -9,7 +9,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     ProjectioningManifold
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, scale: 2, norm: 1]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, sub: 2, scale: 2, norm: 1]
 
   def registration(index, previous, receiving, election) do
     prior = ProjectioningManifold.inherited_plane(previous)
@@ -176,6 +177,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
       "four" => %{"developed" => developed, "return" => developed - remaining},
       "reciprocalResidual" => abs(chord + (particular || 0) - (developed - remaining))
     }
+  end
+
+  @doc "Resolves the elected SEVEN projection along the material addresses of the native Road."
+  def lettering_chart(path, fraction) do
+    from = hd(path)
+    toward = List.last(path)
+    developed = length_of(path)
+    chord = norm(sub(toward, from))
+    chart = %{"from" => from, "toward" => toward}
+    seven = variance(developed, chord, fraction)
+    addressed = along(path, developed)
+
+    weight =
+      cond do
+        !is_number(fraction) || developed - chord < 1.0e-10 || fraction == 1 ->
+          1.0
+
+        fraction == 0 ->
+          0.0
+
+        true ->
+          # Keep each signed offset's direction while resolving the appointed developed difference.
+          target = seven["three"]["projected"]
+          find_weight(addressed, chart, target, 0.0, 1.0, 40)
+      end
+
+    Map.merge(chart, %{
+      "weight" => weight,
+      "presented" => resolved_length(addressed, chart, weight),
+      "seven" => seven
+    })
+  end
+
+  def lettering_point(point, address, %{"weight" => weight} = chart),
+    do: lettering_point(point, address, chart, weight)
+
+  defp lettering_point(point, address, chart, weight) do
+    reference = add(chart["from"], scale(sub(chart["toward"], chart["from"]), address))
+    add(reference, scale(sub(point, reference), weight))
+  end
+
+  defp along(path, developed) when developed > 0 do
+    {points, _} =
+      path
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.map_reduce(0, fn [a, b], distance ->
+        next = distance + norm(sub(b, a))
+        {{b, next / developed}, next}
+      end)
+
+    [{hd(path), 0} | points]
+  end
+
+  defp along([point | _], _), do: [{point, 0}]
+
+  defp find_weight(_, _, _, low, high, 0), do: (low + high) / 2
+
+  defp find_weight(points, chart, target, low, high, remaining) do
+    middle = (low + high) / 2
+
+    if resolved_length(points, chart, middle) < target do
+      find_weight(points, chart, target, middle, high, remaining - 1)
+    else
+      find_weight(points, chart, target, low, middle, remaining - 1)
+    end
+  end
+
+  defp resolved_length(points, chart, weight) do
+    points
+    |> Enum.map(fn {point, address} -> lettering_point(point, address, chart, weight) end)
+    |> length_of()
   end
 
   defp length_of(path) do

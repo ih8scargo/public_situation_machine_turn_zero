@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardMotor,
     CardRelationings,
     CardThreshold,
@@ -110,6 +111,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
       assert Map.take(a, ~w(id interval relations)) == Map.take(b, ~w(id interval relations))
       assert hd(a["samples"]) == hd(b["samples"])
       assert List.last(a["samples"]) == List.last(b["samples"])
+    end
+  end
+
+  test "every SEVEN election preserves the same addressed letters and resolves the elected projected length" do
+    path = [[0, 0, 0], [1, 0, 0], [1, 2, 0]]
+    native = InscriptionResolution.transport(path, 3, 4)
+
+    for fraction <- [0, 0.25, 0.5, 0.75, 1] do
+      chart = AnchoredProjectioning.lettering_chart(path, fraction)
+      assert_in_delta chart["presented"], :math.sqrt(5) + fraction * (3 - :math.sqrt(5)), 1.0e-9
+      projected = InscriptionResolution.transport(path, 3, 4, chart)
+
+      for {source, elected} <- Enum.zip(native, projected) do
+        assert source["id"] == elected["id"]
+
+        assert Enum.map(source["samples"], & &1["point"]) ==
+                 Enum.map(elected["samples"], & &1["point"])
+      end
+
+      assert hd(hd(projected)["samples"])["projected"] == hd(path)
+      assert List.last(List.last(projected)["samples"])["projected"] == List.last(path)
     end
   end
 

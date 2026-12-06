@@ -129,7 +129,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         _ -> 2
       end
 
-    letters = InscriptionResolution.transport(section_path, road["developed"], divisions)
+    lettering =
+      AnchoredProjectioning.lettering_chart(section_path, proposal["control"]["interpolation"])
+
+    letters =
+      InscriptionResolution.transport(section_path, road["developed"], divisions, lettering)
+
     selected_letter = Enum.at(letters, approach.inscription_index)
     inscription = inscription_scope(letters, selected_letter, approach.inscription_scale)
     from_there = from_there(cards["piece"])
@@ -186,16 +191,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         divisions: divisions,
         scope: approach.inscription_scale,
         development: road["developed"],
+        presented: lettering["presented"],
         selected:
           Map.update!(selected_letter, "samples", fn samples ->
-            Enum.map(samples, &Map.update!(&1, "point", signing))
+            Enum.map(samples, fn sample ->
+              sample |> Map.update!("point", signing) |> Map.update!("projected", signing)
+            end)
           end),
-        seven:
-          AnchoredProjectioning.variance(
-            road["developed"],
-            road["chord"],
-            proposal["control"]["interpolation"]
-          )
+        seven: lettering["seven"]
       },
       relation: %{
         "FROM" => get_in(optical, ["eye", "origin"]),
@@ -236,7 +239,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           %{
             id: letter["id"],
             text: letter["letter"],
-            points: Enum.map(letter["samples"], &view.(&1["point"]))
+            points: Enum.map(letter["samples"], &view.(&1["projected"]))
           }
         end),
       from_there: from_there && Enum.map(from_there["alongside"], view),
