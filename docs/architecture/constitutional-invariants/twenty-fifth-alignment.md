@@ -8,6 +8,8 @@ The Gallery offers prospective Door election through the mark on the Door or the
 
 The current A/B readback keeps the measured chord, developed arc and SEVENTH remainder separate from the six-extent XT TO XT and XT TOWARD YT lines and the nested FOUR and SIX planes. The earlier signed records still preserve the field named six as their sampled chord. No stored TURN is rewritten.
 
+An independent synthetic Motor replay measured five nearly equal first-opening arc segments in the range 0.364980390798–0.365037506449 extent, chord 1.686090151801, and SEVENTH remainder 0.138963900921. At the changed Bearing the two aperture centers coincide. The resulting Purchase Angle is +18°, and the sampled translational chord and remainder are zero. Neither sample resolves the three hypothesized curvature breaks.
+
 At the same Pocketing, address and Bearing the existing signed Motor appends one authored TURN and retains the acquired tunnel and plane. At a changed Bearing it registers a changed aperture at the same signed Pocketing. The preceding terminal supplies the new PIN and the signed axes supply the receiving Purchase Angle. Both chart expressions read the same material. The explicit Motor and current Seat and PUFFING qualifications remain in force. The new Groundward selector particularizes seated distance through the three native slate references and reads the upright NINTH plane beside its independent aperture Bearing.
 
 ## Nine Lanterning Bugs

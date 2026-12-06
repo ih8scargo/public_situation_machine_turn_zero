@@ -154,7 +154,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         do: get_in(cards, ["pocket_reference", "address"]) || [0, 0],
         else: [0, 0]
 
-    bearing = bearing || get_in(cards, ["views", "A", "bearing_offset"]) || 0
+    bearing =
+      bearing || (current && current["bearing"]) ||
+        get_in(cards, ["views", "A", "bearing_offset"]) || 0
+
     {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
     correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
 
