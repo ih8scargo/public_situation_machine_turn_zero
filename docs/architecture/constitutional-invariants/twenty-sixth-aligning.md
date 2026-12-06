@@ -14,6 +14,26 @@ Particular Regardings freeze TWO and FIVE under separate signed occasions. Clasp
 
 The ordinary Road carries the same twenty-five material addresses at every visual resolution. Word, letter and interval Regarding resample the same ordered interval. SEVEN reports the inherited available difference and the elected fraction independently of Regarding scale. Trial physical twist, Ribbon calibration and full Stitching transport remain open. [InscriptionResolution](../../../lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex)
 
+## Computational receiving witness
+
+Zero embodied pivot and centered Pocketing addresses `[0,0]` yield the following native comparisons.
+
+| Receiver | Target | Signed horizontal Bearing | Included ray angle | Developed Road | One-eighth interval |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Pocketing ONE | `[4.160935949, 1.63, -2.050143315]` | 50.710593137° | 84.724427327° | 1.825054053 | 0–0.228131757 |
+| Pocketing TWO | `[5.498361316, 1.63, -0.955886196]` | 50.710593137° | 52.202325960° | 3.592112571 | 0–0.449014071 |
+
+The Eye FROM is `[3,1.63,-3]` and the Projectioning-er FROM is `[3,3.63,-1]`. At a 9° Pivoting the Eye moves and the Projectioning-er still issues from its registered locality. Both rays have forward, interior receiving incidence in the tested poses. The independent Monitor comparison retains the three Z datums `-1.034`, `-1.000` and `-1.025`. The named Table Camera remains `[6,6,-2]`. The test exercises custody-checked ordinary PRETEND acquisition under the existing Motor while the new optical record reports Monitor THROUGH held.
+
+## Actual browser witnesses
+
+| Viewport | AT REST | View A · Cross and STAGING | View B · COMMON ONWARD |
+| --- | --- | --- | --- |
+| 1180 × 920 | [Locked center](../../visual-witnesses/twenty-sixth-aligning/1180x920-at-rest.png) | [Two rays and frozen Regardings](../../visual-witnesses/twenty-sixth-aligning/1180x920-staging.png) | [Acquired material ALONGSIDE WITH](../../visual-witnesses/twenty-sixth-aligning/1180x920-alongside.png) |
+| 390 × 844 | [Locked center](../../visual-witnesses/twenty-sixth-aligning/390x844-at-rest.png) | [Two rays and frozen Regardings](../../visual-witnesses/twenty-sixth-aligning/390x844-staging.png) | [Acquired material ALONGSIDE WITH](../../visual-witnesses/twenty-sixth-aligning/390x844-alongside.png) |
+
+The six screenshots show the ordinary private browser route using synthetic material at executable checkpoint `2be9e857920e2a8b4343c50fc03a78a6de203c5c`. The connected witness exercises a real COB touch, mouse and touch grip drags, the embodied pivot, aperture scroll, signed Staging, letter address recovery, a prospective Return and qualified RE-STEP.
+
 ## Retained YELLOW joints
 
 | Joint | Computational and ordinary evidence | Retained qualification |

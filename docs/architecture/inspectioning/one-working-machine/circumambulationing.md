@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Twenty-Sixth Aligning-Menting](../../constitutional-invariants/twenty-sixth-aligning.md) carries the two rays, finite Pocketing, authored Road interval and frozen Regardings through the ordinary private aperture.
+
 [Twenty-Sixth corrective composition](../../constitutional-invariants/twenty-sixth-corrective.md) carries the constitutional middle through the actual ordinary viewport and preserves the signed supplemental course.
 
 [Twenty-Sixth supplemental](../../constitutional-invariants/twenty-sixth-supplemental.md) recovers the derived vertical Rail, finite Camera, signed ordinary succession and the continuing Co-Stewarding Profile.
