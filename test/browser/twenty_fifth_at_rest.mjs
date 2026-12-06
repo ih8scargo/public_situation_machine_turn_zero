@@ -45,7 +45,7 @@ async function resting(page) {
   assert.equal(await appliance.getAttribute("data-occasion"), "at-rest");
   assert.equal(await appliance.getAttribute("data-holding"), null);
   assert.equal(await appliance.getAttribute("data-material-turn"), "0");
-  assert.equal(await page.locator("#diorama-stage-apron").getAttribute("data-posture"), "RE-CLASPING");
+  assert.equal(await page.locator("#constitutional-middle .constitutional-office").textContent(), "RE-CLASPING");
   assert.equal(await page.locator("#responsive-stage, #diorama-table, #ordinary-string, #ordinary-understage, #diorama-cards, #diorama-cabinet, #diorama-board-developed").count(), 0);
   assert.equal(await page.locator("#civic-aperture :is(form,button,input,textarea)").count(), 0);
 }
