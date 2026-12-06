@@ -31,6 +31,8 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           <stop offset="1" stop-color="#d4a460" stop-opacity=".025" />
         </linearGradient>
       </defs>
+      <polyline id="landinging-post" points={points(@model.post)} class="central-post" />
+      <polyline :if={@at_rest} points={points(@model.globe_support)} class="central-spine" />
       <path class="central-spine-shadow" d={line(@model.spine)} />
       <polyline id="standing-landinging-spine" class="central-spine" points={points(@model.spine)} />
       <polygon id="anchored-circle" points={points(@model.circle)} class="central-circle" />

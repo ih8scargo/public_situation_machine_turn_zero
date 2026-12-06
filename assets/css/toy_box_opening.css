@@ -1082,3 +1082,4 @@
   stroke-width: 3px;
 }
 .central-reciprocal-callouts .secondary-callout { font-size: 8px; fill: #a8cec6; }
+.central-post { fill: none; stroke: #91aeb3; stroke-width: 1px; stroke-dasharray: 2 5; }

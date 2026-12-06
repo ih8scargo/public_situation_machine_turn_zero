@@ -119,11 +119,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       writing_reference: proposal["writing"],
       globe: view.(native["cob"]["point"]),
       circle: Enum.map(circle, view),
-      spine:
-        Enum.map(
-          [rail.pinning, body["seat"], body["sacral"], center, native["cob"]["point"]],
-          view
-        ),
+      post: Enum.map([rail.pinning, rail.roof], view),
+      spine: Enum.map([rail.pinning, body["seat"], body["sacral"], center], view),
+      globe_support: Enum.map([center, native["cob"]["point"]], view),
       hips: Enum.map(body["hipSections"], &Enum.map(&1["vertices"], view)),
       waistband:
         Enum.map(waistband, fn panel ->
