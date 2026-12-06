@@ -84,6 +84,37 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       do: {:noreply, assign(socket, :cob_ready, true)}
 
   def handle_event(
+        "ordinary-aboard",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: nil, material_role: :ft}} = socket
+      ) do
+    owner = socket.assigns.arrival_owner
+
+    with {:ok, folder} <- Grounding.open_personal(owner, :ft),
+         {:ok, cards} <-
+           Grounding.card_event(
+             owner,
+             :ft,
+             "ordinary_aboard",
+             %{"expected_holding" => folder["id"]},
+             socket.assigns.cards
+           ) do
+      {:noreply,
+       assign(socket,
+         civic_folder: folder,
+         cards: cards,
+         responsive: restore_responsive(cards, :ft),
+         card_objection: nil
+       )}
+    else
+      _ ->
+        {:noreply, assign(socket, :card_objection, "The introductory Holding is unavailable.")}
+    end
+  end
+
+  def handle_event("ordinary-aboard", _, socket), do: {:noreply, socket}
+
+  def handle_event(
         "diorama-develop",
         _,
         %{assigns: %{diorama_course: true, civic_folder: nil}} = socket
@@ -190,6 +221,29 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     socket = assign(socket, :here_open, !open)
     {:noreply, if(open, do: socket, else: push_event(socket, "shellhouse:groundward", %{}))}
   end
+
+  def handle_event(
+        "ordinary-station",
+        %{"station" => %{"count" => choice, "predicate" => predicate, "revision" => revision}},
+        %{assigns: %{diorama_reading: "understage", material_role: :ft, civic_folder: %{}}} =
+          socket
+      )
+      when is_binary(choice) do
+    count =
+      case Integer.parse(choice) do
+        {number, ""} -> number
+        _ -> nil
+      end
+
+    {:noreply,
+     apply_card(socket, "ordinary_station", %{
+       "count" => count,
+       "predicate" => predicate,
+       "revision" => revision
+     })}
+  end
+
+  def handle_event("ordinary-station", _, socket), do: {:noreply, socket}
 
   def handle_event(
         "ordinary-text",
@@ -500,6 +554,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       )
       when is_map(state) and is_map(folder) do
     {:noreply, apply_responsive(socket, state, method, data)}
+  end
+
+  def handle_event(
+        "responsive-control",
+        %{"operation" => "surface-address"} = data,
+        %{assigns: %{diorama_course: true, responsive: state, civic_folder: nil}} = socket
+      ) do
+    {:noreply,
+     assign(socket, :responsive, ResponsiveApproach.command(state, "surface-address", data))}
   end
 
   def handle_event(

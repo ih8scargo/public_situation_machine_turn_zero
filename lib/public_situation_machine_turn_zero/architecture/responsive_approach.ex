@@ -15,6 +15,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def source, do: @source
 
+  def control("regard-toward-xt", _), do: {"roundabout", %{"delta" => -24}}
+  def control("regard-toward-yt", _), do: {"roundabout", %{"delta" => 24}}
   def control("left", _), do: {"roundabout", %{"delta" => -24}}
   def control("right", _), do: {"roundabout", %{"delta" => 24}}
   def control("near", _), do: {"draw", %{"delta" => -0.18}}
@@ -30,6 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       table_tilt: 0,
       human_pivot: 0,
       bar_scan: 0,
+      curvature_lock: "from",
       surface_address: nil,
       seated_plane: "monitorPlane",
       locality: nil,
@@ -122,6 +125,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       _ -> state
     end
   end
+
+  def command(state, "curvature-lock", %{"reference" => reference})
+      when reference in ["from", "toward"],
+      do: %{state | curvature_lock: reference}
 
   def command(state, "surface-address", %{"address" => address}) when is_binary(address) do
     if address in InstrumentedSurfacing.addresses(),

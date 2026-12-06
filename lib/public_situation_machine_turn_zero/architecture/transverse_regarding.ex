@@ -21,6 +21,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
 
   def limit, do: length(CardThreshold.source()["seam"]["halfSections"])
 
+  def locked_curve(reference, state, proposal, face) do
+    path = Enum.map(proposal["wedgings"], & &1["center"])
+    [a, b] = reference.seam
+    axis = unit(sub(b, a))
+    endpoint = if state.curvature_lock == "toward", do: List.last(path), else: hd(path)
+    degrees = CardRelationings.continuing()["pivot"]["upper"]["step"] * state.bar_scan / limit()
+    signed = &CardRelationings.point(&1, face)
+
+    resolved =
+      Enum.map(path, fn point ->
+        add(endpoint, RoomRibbon.rotate(sub(point, endpoint), axis, degrees * :math.pi() / 180))
+      end)
+
+    %{
+      lock: state.curvature_lock,
+      source: "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      axis_source: "FurnishingSurface.geometry/1 · seam",
+      axis: sub(signed.(add(endpoint, axis)), signed.(endpoint)),
+      degrees: degrees,
+      held: signed.(endpoint),
+      approaching: Enum.map(resolved, signed),
+      returning: Enum.map(Enum.reverse(resolved), signed),
+      antecedent: proposal["from"],
+      revision: proposal["draftDigest"],
+      pinning: proposal["pinning"]
+    }
+  end
+
   def read(reference, state, proposal, face) do
     [left, right] = reference.seam
     bar = sub(right, left)

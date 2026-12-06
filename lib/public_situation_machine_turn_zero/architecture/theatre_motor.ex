@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     ClaspedPassage,
     ConjointDiorama,
     SeatEqualization,
+    FurnishingSurface,
     SheetAugmentation,
     TheatreStanding
   }
@@ -156,6 +157,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
       _ ->
         nil
     end
+  end
+
+  def appoint_station(cards, %{"count" => count, "predicate" => predicate, "revision" => revision})
+      when count in 1..3 and predicate in @conditions and is_binary(revision) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+
+    if cards["ordinary_aboard"] && proposal["draftDigest"] == revision do
+      rule = %{
+        "station" => "projectioning-cross",
+        "source" => "civic-registration.json#/cross",
+        "count" => count,
+        "if" => predicate,
+        "then" => "return",
+        "revision" => revision,
+        "antecedent" => proposal["from"]
+      }
+
+      reading = station_reading(cards, rule)
+
+      next =
+        Map.put(
+          cards,
+          "theatre_standing",
+          Map.put(cards["theatre_standing"] || %{}, "ordinary_rule", reading)
+        )
+
+      {:ok, next, "Ordinary Stationing · prospective IF–THEN", reading}
+    else
+      {:error, "Appoint the exact current String FROM the Projectioning Cross."}
+    end
+  end
+
+  def appoint_station(_, _),
+    do: {:error, "Elect ONE, TWO or THREE Lanterning Bugs and a predicate."}
+
+  def stationary_rule(cards) do
+    rule = get_in(cards, ["theatre_standing", "ordinary_rule"])
+
+    if rule do
+      proposal = FurnishingSurface.ordinary_proposal(cards)
+
+      if rule["revision"] == proposal["draftDigest"] && rule["antecedent"] == proposal["from"],
+        do: station_reading(cards, rule),
+        else: Map.merge(rule, %{"result" => nil, "status" => "preceding STAGING"})
+    end
+  end
+
+  defp station_reading(cards, rule) do
+    staged =
+      case ClaspedPassage.active(cards) do
+        nil -> %{"revision" => rule["revision"]}
+        passage -> passage
+      end
+
+    ready = condition(rule["if"], SeatEqualization.read(cards), staged)
+
+    Map.merge(rule, %{
+      "status" => if(ready, do: "satisfied", else: "unsatisfied"),
+      "result" => if(ready, do: rule["then"])
+    })
   end
 
   defp condition("seated", seat, material),

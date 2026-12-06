@@ -13,6 +13,7 @@ export const CivicGesture={
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
       if(event.button!==0||event.target.closest("button, a, input, textarea, select, summary, label, [data-diorama-controls]")||this.start) return
+      const grandOpening=this.el.dataset.grandOpening && event.target.closest("#civic-rest-cob")
       const card=event.target.closest("[data-card-thing]")?.dataset.cardThing
       const leaf=event.target.closest("[data-responsive-door]")
       const doorElection=event.target.closest("[data-responsive-elect]")?.dataset.responsiveElect
@@ -24,7 +25,7 @@ export const CivicGesture={
       const bounds=this.el.querySelector("#civic-glass").getBoundingClientRect()
       this.start={id:event.pointerId,x:event.clientX,y:event.clientY,
         reserved:!this.el.dataset.diorama&&event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
-        travel:0, card, cardRegarding, leaf:leaf?.dataset, doorElection, handle:!!handle, cob:!!cob, tab, glass, sentX:event.clientX, sentY:event.clientY}
+        travel:0, grandOpening, card, cardRegarding, leaf:leaf?.dataset, doorElection, handle:!!handle, cob:!!cob, tab, glass, sentX:event.clientX, sentY:event.clientY}
       this.el.setPointerCapture(event.pointerId)
       if(card) this.pushEvent("card-purchase",{thing:card})
     },options)
@@ -44,7 +45,8 @@ export const CivicGesture={
       const down=event.clientY-start.y
       const across=event.clientX-start.x
       const travel=Math.max(start.travel,Math.hypot(down,across))
-      if(start.tab) {
+      if(start.grandOpening&&travel<10) this.pushEvent("ordinary-aboard",{})
+      else if(start.tab) {
         if(down>=18) this.pushEvent("shellhouse-opening",{})
       } else if(start.card) {
         const rotation={waist:90,cross:45}[start.card]

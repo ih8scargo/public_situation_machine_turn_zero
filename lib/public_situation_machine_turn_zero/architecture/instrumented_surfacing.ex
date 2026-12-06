@@ -2,9 +2,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
   @moduledoc "Signed ordinary Diorama paths and the addresses available FOR Regarding."
 
   alias PublicSituationMachineTurnZero.Architecture.{
-    CardMotor,
     CardRelationings,
-    CardThreshold,
+    Computatorium,
     FurnishingSurface,
     HarborMouthing,
     HornTunneling,
@@ -25,15 +24,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
 
   @addresses ~w(computatorium-corner ninth-five transverse-center inner-aperture harbor-mouthing)
 
-  def addresses, do: @addresses
+  def addresses, do: @addresses ++ Computatorium.addresses()
 
   def read(reference, transverse, cards, state, face) do
-    world = CardMotor.source()["computatorium"]["paths"]
+    world = Computatorium.world_paths()
     [world_floor, _, world_corner | _] = hd(world)
     frame = FurnishingSurface.geometry(0)
     signed = &CardRelationings.point(&1, face)
     native = &CardRelationings.native_point(&1, face)
-    directions = CardThreshold.source()["direction"]
+    directions = Computatorium.axes()
     [left, right] = reference.seam
     center = scale(add(left, right), 0.5)
     inner = Enum.map(transverse["inner"], native)
@@ -66,13 +65,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
           origin_address: origin_address,
           origin: signed.(origin),
           point: signed.(point),
-          up: axis_reading(delta, directions["up"]["bearing"], face),
-          out: axis_reading(delta, directions["out"]["bearing"], face)
+          up: axis_reading(delta, directions.up, face),
+          out: axis_reading(delta, directions.out, face),
+          across: axis_reading(delta, directions.across, face),
+          displacement: sub(signed.(point), signed.(origin)),
+          office: "Regarding",
+          face: face
         }
       end)
 
+    stations =
+      for station <- Computatorium.stations(reference) do
+        delta = sub(station.point, station.origin)
+
+        reading =
+          Map.new(directions, fn {key, axis} -> {key, axis_reading(delta, axis, face)} end)
+
+        Map.merge(reading, %{
+          id: station.id,
+          label: station.label,
+          office: station.office,
+          face: face,
+          address: station.source,
+          origin_address: station.source,
+          origin: signed.(station.origin),
+          point: signed.(station.point),
+          displacement: sub(signed.(station.point), signed.(station.origin))
+        })
+      end
+
+    readings = readings ++ stations
+
     paths =
       Enum.map(world, &line("computatorium", &1, "#718d98")) ++
+        Enum.map(Computatorium.body_paths(), &line("intervening-region", &1, "#9b779e")) ++
         [
           line("ninth-perch", reference.perch ++ [hd(reference.perch)], "#a8c1d5"),
           line("bar", reference.bar, "#e1bf71"),
@@ -127,13 +153,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
         center,
         RoomRibbon.rotate(
           sub(frame.camera, center),
-          directions["up"]["bearing"],
+          directions.up,
           state.yaw * :math.pi() / 180
         )
       )
 
     %{
       readings: readings,
+      registration: Computatorium.registration(),
       active: chosen,
       address_elected: state.surface_address,
       face: face,

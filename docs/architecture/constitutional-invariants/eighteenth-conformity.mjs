@@ -184,7 +184,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                         if(horn){
                                           assert.equal(horn.comparison,"086dcd564799f214802fd50777284bb29215e184");
                                           run("git",["merge-base","--is-ancestor",horn.comparison,"HEAD"]);
-                                          assert.deepEqual(changed(horn.comparison),horn.sources,
+                                          const computatoriumPath=invariants+"/twenty-sixth-changed-sources.json";
+                                          const computatorium=changed(horn.comparison).includes("A\t"+computatoriumPath)
+                                            ? read(computatoriumPath) : null;
+                                          if(computatorium){
+                                            assert.equal(computatorium.comparison,"f7801b4a126842e98e002dd0a997bd239efbdea7");
+                                            run("git",["merge-base","--is-ancestor",computatorium.comparison,"HEAD"]);
+                                            assert.deepEqual(changed(computatorium.comparison),computatorium.sources,
+                                              "The Twenty-Sixth matches its exact source inventory.");
+                                          }
+                                          assert.deepEqual(changed(horn.comparison,computatorium?.comparison),horn.sources,
                                             "Horn TUNNELING matches its exact source inventory.");
                                         }
                                         assert.deepEqual(changed(seven.comparison,horn?.comparison),seven.sources,

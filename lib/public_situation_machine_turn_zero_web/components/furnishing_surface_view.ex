@@ -247,6 +247,7 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
       id="instrumented-surfacings"
       class="instrumented-surfacings"
       phx-mounted={JS.ignore_attributes("open")}
+      data-registration={Jason.encode!(@model.registration)}
     >
       <summary>Regard the Surfacings and Rail Line</summary>
       <figure
@@ -284,7 +285,19 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
           <button type="button" data-surface-view>Magnify / return</button>
         </div>
       </figure>
-      <div class="diorama-actions" aria-label="Registered places">
+      <dl class="theatre-readings" id="computatorium-at-rest">
+        <dt>Whole Computatorium</dt>
+        <dd>{Enum.join(@model.registration.world.extent, " × ")} extents</dd>
+        <dt>Invariant Camera</dt>
+        <dd>{vector(@model.registration.optics.invariant_camera)}</dd>
+        <dt>Structural Table</dt>
+        <dd>{vector(@model.registration.optics.structural_table)}</dd>
+        <dt>Finished Table</dt>
+        <dd>{vector(@model.registration.optics.finished_table)}</dd>
+        <dt>Intervening region</dt>
+        <dd>{Enum.join(@model.registration.intervening.extent, " × ")} extents · support open</dd>
+      </dl>
+      <div class="diorama-actions" aria-label="Registered Stationings">
         <button
           :for={surface <- @model.readings}
           id={"surface-address-" <> surface.id}
@@ -314,6 +327,14 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
         <dd>
           {number(@model.active.out.extent)} extents · {Jason.encode!(@model.active.out.direction)}
         </dd>
+        <dt>ACROSS BY · Traversaling</dt>
+        <dd>
+          {number(@model.active.across.extent)} extents · {Jason.encode!(
+            @model.active.across.direction
+          )}
+        </dd>
+        <dt>Office</dt>
+        <dd>{@model.active.office} · View {@model.active.face}</dd>
       </dl>
       <p>
         Inspectioning retains the directed SEAM boundaries and the finite Valve receiving attachment.

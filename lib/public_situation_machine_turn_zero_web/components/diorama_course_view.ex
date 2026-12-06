@@ -110,15 +110,15 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
             id="diorama-round-left"
             type="button"
             phx-click="responsive-control"
-            phx-value-operation="left"
-            aria-label="Roundabout left"
+            phx-value-operation="regard-toward-xt"
+            aria-label="Regard TOWARD XT"
           ><.icon name="hero-arrow-left" class="size-4" /></button>
           <button
             id="diorama-round-right"
             type="button"
             phx-click="responsive-control"
-            phx-value-operation="right"
-            aria-label="Roundabout right"
+            phx-value-operation="regard-toward-yt"
+            aria-label="Regard TOWARD YT"
           ><.icon name="hero-arrow-right" class="size-4" /></button>
           <button
             id="diorama-near"

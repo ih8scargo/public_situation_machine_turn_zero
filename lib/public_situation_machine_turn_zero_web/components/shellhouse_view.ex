@@ -6,12 +6,14 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     CivicInstrument,
     ClosingFraming,
     CollarRegistration,
+    Computatorium,
     FurnishingSurface,
     HarborMouthing,
     OrdinaryFraming,
     ResponsiveApproach,
     SeventhStaging,
     SheetAugmentation,
+    TheatreMotor,
     TheatreStanding,
     TransverseRegarding
   }
@@ -115,25 +117,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     """
   end
 
-  def reference do
-    approach = ResponsiveApproach.source()
-    frame = FurnishingSurface.geometry(0)
-
-    %{
-      seam: frame.seam,
-      bar: frame.bar,
-      upper: frame.upper,
-      lower: frame.lower,
-      camera: frame.camera,
-      here: approach["screens"]["here"],
-      perch: approach["screens"]["perch"],
-      apron: approach["screens"]["down"],
-      cylinder: approach["cylinder"],
-      ground: approach["origin"],
-      stand: TheatreStanding.referent("understage"),
-      reciprocal_computer: approach["screens"]["cabinetCenter"]
-    }
-  end
+  def reference, do: Computatorium.reference()
 
   attr :reference, :map, required: true
   attr :transverse, :map, default: nil
@@ -752,6 +736,45 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   end
 
   attr :proposal, :map, required: true
+  attr :state, :map, required: true
+  attr :face, :string, required: true
+
+  def reciprocal_ordinary(assigns) do
+    current = TheatreStanding.current_turn(assigns.state)
+    proposal = assigns.proposal
+
+    assigns =
+      assign(assigns,
+        material: assigns.state["piece"],
+        acquired: current,
+        reading:
+          Jason.encode!(%{
+            face: assigns.face,
+            turn: proposal["from"],
+            revision: proposal["draftDigest"],
+            bearing: proposal["bearing"],
+            pocket: proposal["pocket"],
+            prospect:
+              Enum.map(proposal["plane"]["corners"], &CardRelationings.point(&1, assigns.face)),
+            acquired: current && Map.take(current, ~w(index preceding plane horn))
+          })
+      )
+
+    ~H"""
+    <section id="ordinary-reciprocal" data-reading={@reading} aria-label="Reciprocal Table Regarding">
+      <p>View {@face} · acquired TURN {@proposal["from"]}</p>
+      <p :if={@proposal["draftDigest"]}>Prospective WEDGING FOR TURN {@proposal["from"] + 1}</p>
+      <p :if={@acquired && @material} id="flat-ninth-string" data-material={@material["id"]}>
+        {@material["text"]}
+      </p>
+    </section>
+    """
+  end
+
+  attr :proposal, :map, required: true
+  attr :curve, :map, required: true
+  attr :primary, :boolean, required: true
+  attr :state, :map, required: true
 
   def ordinary_understage(assigns) do
     paths =
@@ -759,7 +782,24 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         project(section["corners"] ++ [hd(section["corners"])])
       end)
 
-    assigns = assign(assigns, :paths, paths)
+    rule = TheatreMotor.stationary_rule(assigns.state)
+
+    form =
+      to_form(
+        %{
+          "count" => to_string((rule && rule["count"]) || 2),
+          "predicate" => (rule && rule["if"]) || "seated"
+        },
+        as: :station
+      )
+
+    assigns =
+      assign(assigns,
+        paths: paths,
+        curve_path: project(assigns.curve.approaching),
+        rule: rule,
+        station_form: form
+      )
 
     ~H"""
     <section
@@ -772,6 +812,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       data-pinning={Jason.encode!(@proposal["pinning"])}
       data-footing={Jason.encode!(@proposal["footing"])}
       data-tail={Jason.encode!(@proposal["tail"])}
+      data-curvature={Jason.encode!(@curve)}
     >
       <header>
         <h2>Understage Projectioning Composementing Resourcing Room</h2>
@@ -788,7 +829,70 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         role="img"
       >
         <polyline :for={path <- @paths} points={path} />
+        <polyline id="ordinary-locked-path" points={@curve_path} stroke="#e1bf71" fill="none" />
       </svg>
+      <fieldset>
+        <legend>Curvature reference</legend>
+        <button
+          :for={{key, label} <- [{"from", "FROM-LOCKED"}, {"toward", "TOWARD-LOCKED"}]}
+          id={"ordinary-curve-lock-" <> key}
+          type="button"
+          phx-click="responsive-control"
+          phx-value-operation="curvature-lock"
+          phx-value-reference={key}
+          aria-pressed={to_string(@curve.lock == key)}
+        >{label}</button>
+        <output id="ordinary-curve-held">
+          {Jason.encode!(@curve.held)} · {Float.round(@curve.degrees, 3)}°
+        </output>
+      </fieldset>
+      <div :if={@primary && @proposal["draftDigest"]} class="diorama-actions">
+        <a href="#ordinary-string">Refashion the String</a>
+        <button
+          id="ordinary-release-draft"
+          type="button"
+          phx-click="card-motor"
+          phx-value-operation="ordinary_release"
+          phx-value-digest={@proposal["draftDigest"]}
+          phx-value-turn={@proposal["from"]}
+        >Relinquish STAGING</button>
+      </div>
+      <div
+        :if={@state["ordinary_aboard"]}
+        id="ordinary-station-projectioning-cross"
+        data-station="projectioning-cross"
+      >
+        <.form
+          :if={@primary && @proposal["draftDigest"]}
+          for={@station_form}
+          id="ordinary-station-appointment"
+          phx-submit="ordinary-station"
+        >
+          <input type="hidden" name="station[revision]" value={@proposal["draftDigest"]} />
+          <.input
+            field={@station_form[:count]}
+            type="select"
+            label="Lanterning Bugs"
+            options={[{"ONE", "1"}, {"TWO", "2"}, {"THREE", "3"}]}
+          />
+          <.input
+            field={@station_form[:predicate]}
+            type="select"
+            label="IF"
+            options={[
+              {"Seat prepared and material present", "seated"},
+              {"Receiving purchase taken", "purchase"}
+            ]}
+          />
+          <button type="submit">Appoint at the Cross · THEN Return prospect</button>
+        </.form>
+        <output :if={@rule} id="ordinary-station-result" data-rule={Jason.encode!(@rule)}>
+          Projectioning Cross · {@rule["status"]} · {if(@rule["result"],
+            do: "Return afforded",
+            else: "Return held"
+          )}
+        </output>
+      </div>
       <p>
         Retained HERE · Pocketing {String.slice(@proposal["pocket"], -2, 2)} · {length(@paths)} WEDGING sections
       </p>
@@ -829,6 +933,28 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         autocomplete="off"
       />
     </.form>
+    <section
+      :if={@state["ordinary_aboard"]}
+      id="ordinary-mobile-furnishing"
+      phx-hook="OrdinaryFurnishing"
+      phx-update="ignore"
+      aria-label="Projectioning Cross and optional Camera"
+    >
+      <button
+        id="ordinary-swipe-cross"
+        type="button"
+        phx-click="card-motor"
+        phx-value-operation="ordinary_square"
+        phx-value-index="3"
+        data-station="projectioning-cross"
+        aria-describedby="ordinary-swipe-instruction"
+      >Projectioning Cross · FOUR</button>
+      <p id="ordinary-swipe-instruction">Elect FOUR, then swipe up here to RE-STEP.</p>
+      <label for="ordinary-book-camera">Regard a book through this device’s Camera</label>
+      <input id="ordinary-book-camera" type="file" accept="image/*" capture="environment" />
+      <img id="ordinary-book-preview" alt="Locally selected book" hidden />
+      <button type="button" id="ordinary-book-release" hidden>Relinquish Camera preview</button>
+    </section>
     <output
       :if={@registered}
       id="ordinary-registered"

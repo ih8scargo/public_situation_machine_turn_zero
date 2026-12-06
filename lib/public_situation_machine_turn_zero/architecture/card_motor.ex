@@ -11,11 +11,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     HarborMouthing,
     HornTunneling,
     OrdinaryFraming,
+    ResponsiveApproach,
     SeatEqualization,
     SeventhStaging,
     SheetAugmentation,
     CardThreshold,
     TheatreMotor,
+    TheatreStanding,
     TraversalingPurchase
   }
 
@@ -149,6 +151,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def command(state, :ft, "ordinary_text", data),
     do: FurnishingSurface.ordinary_draft(state, data)
 
+  def command(state, :ft, "ordinary_release", %{"turn" => turn, "digest" => digest}) do
+    proposal = FurnishingSurface.ordinary_proposal(state)
+
+    if FurnishingSurface.ordinary?(state) && is_binary(digest) &&
+         to_string(proposal["from"]) == turn && proposal["draftDigest"] == digest do
+      {:ok, state |> Map.delete("seventh_staging") |> FurnishingSurface.clear_text()}
+    else
+      {:error, "Recover the current prospective STAGING before relinquishing it."}
+    end
+  end
+
   def command(state, role, operation, data) do
     native = side(role)
     side = if TheatreMotor.regarding?(operation), do: regarding_face(native, data), else: native
@@ -156,6 +169,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation == "ordinary_aboard" and side == "A" and is_binary(data["holding"]) ->
+          ordinary_aboard(state)
+
+        operation == "ordinary_station" and side == "A" and is_binary(data["holding"]) ->
+          TheatreMotor.appoint_station(state, data)
+
         operation == "ordinary_square" and side == "A" ->
           FurnishingSurface.ordinary_square(state, data["index"])
 
@@ -221,7 +240,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
                !SeatEqualization.read(state)["taken"] do
             {:error, "Take the Seat to furnish PUFFING in this Diorama."}
           else
-            next = SeatEqualization.command(state, operation)
+            next =
+              if state["ordinary_aboard"] && operation == "take_seat",
+                do: prepare_seat(state),
+                else: SeatEqualization.command(state, operation)
+
             changed(next, "Traversaling Seat", SeatEqualization.read(next))
           end
 
@@ -339,6 +362,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
 
+  defp ordinary_aboard(state) do
+    if FurnishingSurface.ordinary?(state) && is_nil(TheatreStanding.current_turn(state)) do
+      before = ResponsiveApproach.restore(get_in(state, ["native", "A"]))
+      after_arrival = ResponsiveApproach.command(before, "arrive", %{"id" => "ROOMING/01"})
+
+      if after_arrival.locality == "ROOMING/01" do
+        next =
+          state
+          |> put_in(["native", "A"], after_arrival)
+          |> Map.put("ordinary_aboard", true)
+          |> prepare_seat()
+
+        changed(next, "Taking up the Seat · PUFFING", SeatEqualization.read(next))
+      else
+        {:error, "Return to the ROUNDABOUT Gallery before taking up the inaugural Seat."}
+      end
+    else
+      {:error, "Recover the signed Seat and Table for this continuing Holding."}
+    end
+  end
+
+  defp prepare_seat(state) do
+    state
+    |> SeatEqualization.command("take_seat")
+    |> SeatEqualization.command("puff_seat")
+  end
+
   defp open_ordinary_surface(state, holding, token, bearing, data) do
     proposal = FurnishingSurface.ordinary_proposal(state, bearing)
     inherited_holding = proposal["holdingCourse"]
@@ -385,6 +435,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         |> Map.delete("ordinary_framing")
         |> Map.delete("seventh_staging")
         |> update_in(["native", "A"], &Map.put(&1, "yaw", proposal["bearing"]))
+
+      next = if next["ordinary_aboard"], do: prepare_seat(next), else: next
 
       changed(
         FurnishingSurface.clear_text(next),

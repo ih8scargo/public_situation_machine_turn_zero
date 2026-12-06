@@ -83,7 +83,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     working = ordinary && assigns.responsive.locality == "ROOMING/01"
 
     surface =
-      if ordinary, do: FurnishingSurface.ordinary_proposal(assigns.cards, assigns.responsive.yaw)
+      if ordinary do
+        author = ResponsiveApproach.restore(get_in(assigns.cards, ["native", "A"]))
+        bearing = if assigns.card_side == "A", do: assigns.responsive.yaw, else: author.yaw
+        FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
+      end
 
     selected =
       if ordinary && assigns.folder && assigns.card_side == "A",
@@ -129,11 +133,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         seventh_acquired: if(ordinary, do: SeventhStaging.acquired(assigns.cards)),
         horn_tunneling: if(ordinary, do: HornTunneling.read(assigns.cards, face)),
         instrumented:
-          if(transverse,
+          if(assigns.diorama && assigns.responsive,
             do:
               InstrumentedSurfacing.read(
                 shellhouse,
-                transverse,
+                transverse || TransverseRegarding.read(shellhouse, assigns.responsive, nil, face),
                 assigns.cards,
                 assigns.responsive,
                 face
@@ -237,6 +241,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             id="civic-aperture"
             phx-hook="CivicGesture"
             data-diorama={@diorama && "true"}
+            data-grand-opening={@inaugural && @card_side == "A" && "true"}
             data-shellhouse-grab={@diorama && is_nil(@responsive.locality) && "true"}
             data-responsive={
               @responsive && @folder &&
@@ -254,6 +259,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             data-election={@regarding.election}
             data-inspection={to_string(@inspection)}
           >
+            <button
+              :if={@inaugural && @card_side == "A"}
+              id="computatorium-aboard"
+              class="computatorium-aboard"
+              type="button"
+              phx-click="ordinary-aboard"
+            >Come aboard · take the Seat</button>
             <svg
               id="civic-glass"
               viewBox="0 0 600 600"
@@ -461,6 +473,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               :if={@aperture_standing && SeatEqualization.read(@cards)["taken"]}
               standing={@aperture_standing}
             />
+            <ShellhouseView.reciprocal_ordinary
+              :if={@ordinary && @folder && @cards["ordinary_aboard"]}
+              proposal={@ordinary_surface}
+              state={@cards}
+              face={@face}
+            />
             <FurnishingSurfaceView.diorama :if={@instrumented} model={@instrumented} />
             <DioramaCourseView.controls :if={@course_ready} {@course} region={:perch} />
           </div>
@@ -482,8 +500,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             />
             <DioramaCourseView.controls {@course} region={:consoling} />
             <ShellhouseView.ordinary_understage
-              :if={@working && @reading == "understage"}
+              :if={@ordinary && @reading == "understage" && (@working || @card_side == "B")}
               proposal={@ordinary_surface}
+              curve={
+                TransverseRegarding.locked_curve(@shellhouse, @responsive, @ordinary_surface, @face)
+              }
+              primary={@ordinary_primary}
+              state={@cards}
             />
             <Responsive.extents
               :if={@reading == "surfaces"}
