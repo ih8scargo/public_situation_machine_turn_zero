@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Twenty-Sixth corrective composition](../../constitutional-invariants/twenty-sixth-corrective.md) carries the constitutional middle through the actual ordinary viewport and preserves the signed supplemental course.
+
 [Twenty-Sixth supplemental](../../constitutional-invariants/twenty-sixth-supplemental.md) recovers the derived vertical Rail, finite Camera, signed ordinary succession and the continuing Co-Stewarding Profile.
 
 [Twentieth C](../../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
