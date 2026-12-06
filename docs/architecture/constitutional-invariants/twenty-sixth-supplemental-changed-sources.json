@@ -13,6 +13,7 @@
     "D\tlib/public_situation_machine_turn_zero/grounding/steward_profile.ex",
     "D\tlib/public_situation_machine_turn_zero_web/controllers/steward_profile_controller.ex",
     "D\ttest/public_situation_machine_turn_zero/steward_profile_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
     "M\tassets/css/toy_box_opening.css",
     "M\tassets/js/workshop/ordinary-furnishing.js",
     "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
