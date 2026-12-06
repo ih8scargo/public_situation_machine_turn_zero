@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    CollarRegistration,
     ConjointDiorama,
     EmbodiedRegarding,
     ProjectioningManifold,
@@ -30,6 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
 
     reading =
       read_turn(turn, preceding, face)
+      |> Map.put("collar", CollarRegistration.acquired(turns, turn, face))
       |> Map.put("discreteFraming", %{
         "maximum" => framing.maximum,
         "ceiling" => framing.ceiling,
@@ -46,12 +48,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
         "receiving" => receiving_fittings(turn, face)
       })
 
+    reading = Map.put(reading, "airplane", CollarRegistration.traversaling(reading))
     piece = cards["piece"]
 
     if turn && get_in(piece, ["furnishing", "turn"]) == turn["index"] do
       Map.put(reading, "material", %{
         "id" => piece["id"],
-        "digest" => :crypto.hash(:sha256, piece["text"]) |> Base.encode16(case: :lower)
+        "digest" => :crypto.hash(:sha256, piece["text"]) |> Base.encode16(case: :lower),
+        "standingExtent" => CollarRegistration.standing_extent(piece, face)
       })
     else
       reading
@@ -198,6 +202,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
     change = [0, 0, slate[datum] - slate["monitorPlane"]]
     center = add(native["center"], change)
     seat = TraversalingPurchase.medium()["seat"]
+    body = EmbodiedRegarding.read(state.human_pivot, datum, alignment["nativePin"], face)
 
     %{
       "datum" => datum,
@@ -208,7 +213,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
       "plane" => ProjectioningManifold.square(center, native["basis"], native["extent"]),
       "apertureBearing" => state.yaw,
       "acquiredAperture" => alignment["hereFour"],
-      "embodied" => EmbodiedRegarding.read(state.human_pivot, datum, alignment["nativePin"], face)
+      "embodied" => body,
+      "regardingCollar" => CollarRegistration.regarding(alignment["collar"], body)
     }
   end
 

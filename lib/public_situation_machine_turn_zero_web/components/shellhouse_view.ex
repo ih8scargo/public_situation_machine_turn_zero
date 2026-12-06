@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CivicInstrument,
+    CollarRegistration,
     FurnishingSurface,
     ResponsiveApproach,
     SheetAugmentation,
@@ -54,6 +55,9 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       <span>Upright plane · {Float.round(@standing["seatedDistance"], 3)} extents FROM the Seat</span>
       <span :if={@body["cross"]} id="embodied-projectioning-cross">
         Projectioning Cross · Human PIVOTING {@body["degrees"]}°
+      </span>
+      <span :if={@standing["regardingCollar"]} id="prospective-collar-needle">
+        Collar FOR Regarding · acquired at TURN {@standing["regardingCollar"]["fromOpening"]}
       </span>
       <span id="aperture-current-bearing">Aperture Regarding · {@standing["apertureBearing"]}°</span>
     </div>
@@ -327,7 +331,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       assign(assigns,
         seat: seat,
         text: text,
-        ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal)
+        ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal),
+        prospective_collar:
+          CollarRegistration.prospective(
+            assigns.proposal,
+            assigns.alignment,
+            assigns.alignment["face"]
+          )
       )
 
     ~H"""
@@ -354,6 +364,27 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
           XT TOWARD YT FROM HERE · {@alignment["returnExtent"]} extents
           <span :if={@alignment["operation"] == "retained-tunnel"}> · acquired tunnel retained</span>
         </p>
+        <details
+          id="ordinary-collar-registration"
+          data-prospective={Jason.encode!(@prospective_collar)}
+          data-acquired={Jason.encode!(@alignment["collar"])}
+        >
+          <summary>JANUSITE Collar FOR Standing</summary>
+          <dl :if={@alignment["collar"]}>
+            <dt>Acquired at TURN {@alignment["collar"]["openedAt"]}</dt>
+            <dd>XT TOWARD YT FROM HERE · {Jason.encode!(@alignment["collar"]["xtTowardYt"])}</dd>
+            <dd>YT TOWARD YT FROM THERE · {Jason.encode!(@alignment["collar"]["ytTowardYt"])}</dd>
+          </dl>
+          <p>Prospective aperture · {@proposal["bearing"]}°</p>
+          <p :if={@alignment["airplane"]}>
+            COB RE-ZIPPERING · TURN {@alignment["airplane"]["turn"]} · {length(
+              @alignment["airplane"]["cages"]
+            )} letter cages
+          </p>
+          <p :if={get_in(@alignment, ["material", "standingExtent"])}>
+            Acquired Table level · {@alignment["material"]["standingExtent"]["nativeLevel"]}
+          </p>
+        </details>
         <div class="diorama-actions">
           <button
             id="ordinary-understage"

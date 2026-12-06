@@ -142,7 +142,17 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                         if(illustrious){
                           assert.equal(illustrious.comparison,"522502a00588f59563d309b5babcad48f09ed4c5");
                           run("git",["merge-base","--is-ancestor",illustrious.comparison,"HEAD"]);
-                          assert.deepEqual(changed(illustrious.comparison),illustrious.sources,
+                          const collarPath=invariants+"/twenty-fifth-collar-changed-sources.json";
+                          const collar=changed(illustrious.comparison).includes("A\t"+collarPath)?read(collarPath):null;
+                          if(collar){
+                            if(mode!=="preflight")
+                              run(process.execPath,[atlas+"/engineering-storybooking/follow-the-material/steering/verify-next.mjs"]);
+                            assert.equal(collar.comparison,"dbd09e8318b15bbd81f9c02b47007dc1fa90a9fa");
+                            run("git",["merge-base","--is-ancestor",collar.comparison,"HEAD"]);
+                            assert.deepEqual(changed(collar.comparison),collar.sources,
+                              "The Twenty-Fifth Collar registration matches its exact source inventory.");
+                          }
+                          assert.deepEqual(changed(illustrious.comparison,collar?.comparison),illustrious.sources,
                             "The Illustrious Twenty-Fifth matches its exact source inventory.");
                         }
                         assert.deepEqual(changed(alignment.comparison,illustrious?.comparison),alignment.sources,

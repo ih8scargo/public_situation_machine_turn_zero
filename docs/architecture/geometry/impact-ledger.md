@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Continuing Twenty-Fifth · JANUSITE Collar FOR Standing](../constitutional-invariants/twenty-fifth-collar.md) recovers the signed Cup-to-Collar chart, the two PINNINGs and the retained aperture through the ordinary Motor. It records the measured Valve section and the remaining curvature and attachment registrations.
+
 [The Illustrious Twenty-Fifth](../constitutional-invariants/twenty-fifth-illustrious.md) registers the prepared RE-CLASPING, the embodied Cross, independent Human PIVOTING and the native THREE–FOUR–FIVE correspondence. Its Lanterning Bug account differentiates the discrete Footing boundary and the remaining curvature and receiving attachment questions.
 
 [Continuing Twenty-Fifth · Constitutional aligningmenting](../constitutional-invariants/twenty-fifth-alignment.md) withdraws the mechanical half-twist and Station 24 transfer from current qualification, retains the trial measurements and verifies the signed SIX-extent return and discrete succession.

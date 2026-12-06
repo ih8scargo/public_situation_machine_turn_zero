@@ -1,0 +1,192 @@
+defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
+  @moduledoc "Readback of the ordinary Collar through the signed aperture and the inherited Cup chart."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
+    CardRelationings,
+    CardThreshold,
+    CivicInstrument,
+    ClaspedSections,
+    ConstitutionalAlignment,
+    ProjectioningManifold,
+    TheatreStanding,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @zero [0, 0, 0]
+  @basis [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+  @extent 6
+  @tolerance 1.0e-10
+
+  def acquired(turns, turn, face) do
+    with %{"succession" => %{"tunnel" => %{"openedAt" => opening}}} <- turn,
+         %{"plane" => plane} = opened <- Enum.find(turns, &(&1["index"] == opening)) do
+      register(plane, opened["succession"]["pin"], ConstitutionalAlignment.terminal(opened), face)
+      |> Map.put("openedAt", opening)
+    else
+      _ -> nil
+    end
+  end
+
+  def prospective(%{"apertureOffice" => "retained"}, alignment, _face), do: alignment["collar"]
+
+  def prospective(%{"plane" => plane}, alignment, face) do
+    pin =
+      case alignment["terminal"] do
+        nil -> alignment["nativePin"]
+        terminal -> CardRelationings.native_point(terminal, face)
+      end
+
+    register(plane, pin, plane["center"], face)
+  end
+
+  def traversaling(reading) do
+    if reading["collar"] do
+      %{
+        "turn" => reading["turn"],
+        "from" => reading["pin"],
+        "overAcross" => reading["xtTowardYt"],
+        "cageSource" => "/registration/inscription/letters",
+        "cages" =>
+          Enum.map(CivicInstrument.source()["registration"]["inscription"]["letters"], & &1["id"])
+      }
+    end
+  end
+
+  def standing_extent(%{"ordinaryTable" => %{"table" => table, "tablePath" => path}}, face) do
+    [_, level, _] = table
+    chart = &CardRelationings.point(&1, face)
+
+    %{
+      "origin" => chart.(table),
+      "outline" => Enum.map(path, chart),
+      "normal" => sub(chart.([0, 1, 0]), chart.(@zero)),
+      "nativeLevel" => level,
+      "levelResidual" => Enum.max(Enum.map(path, &abs(Enum.at(&1, 1) - level)))
+    }
+  end
+
+  def standing_extent(_, _), do: nil
+
+  def regarding(nil, _body), do: nil
+
+  def regarding(acquired, body) do
+    cup = acquired["cupToCollar"]
+    collar = cup["collar"]
+    rotate = &RoomRibbon.rotate(&1, body["axis"], radians(body["degrees"]))
+
+    %{
+      "fromOpening" => acquired["openedAt"],
+      "needle" => body["prospectiveNeedle"],
+      "retainedTerminal" => acquired["pinning"]["terminal"],
+      "approach" => rotate.(cup["approach"]),
+      "collarBasis" => Enum.map(cup["collarBasis"], rotate),
+      "purchasePoints" => Enum.map(cup["transported"], &add(collar, rotate.(sub(&1, collar))))
+    }
+  end
+
+  defp register(plane, pin, terminal, face) do
+    medium = TraversalingPurchase.medium()
+    fittings = medium["machinePiece"]["fittings"]
+    [[collar, collar_end]] = fittings["collar"]
+    [[a, b, c, d | _]] = fittings["sail"]
+    purchases = [a, b, c, d]
+    cup = medium["soundCup"]
+
+    native = plane["pocket"]
+    axis = ProjectioningManifold.bearing_axis()
+    approach = RoomRibbon.rotate(native["signedApproach"], axis, radians(plane["bearing"]))
+    forward = List.last(@basis)
+    turning_axis = cross(forward, approach)
+    rotation_axis = if norm(turning_axis) < @tolerance, do: axis, else: unit(turning_axis)
+    angle = :math.atan2(norm(turning_axis), dot(forward, approach))
+    rotate = &RoomRibbon.rotate(&1, rotation_axis, angle)
+    receiving = Enum.map(@basis, rotate)
+
+    to_collar = &CardThreshold.resolve(CardThreshold.chart(&1, cup, @basis), collar, receiving)
+    from_collar = &CardThreshold.resolve(CardThreshold.chart(&1, collar, receiving), cup, @basis)
+    project = &CardRelationings.point(&1, face)
+    direction = &sub(project.(&1), project.(@zero))
+
+    transported = Enum.map(purchases, to_collar)
+    recovered = Enum.map(transported, from_collar)
+    valve = ClaspedSections.valve().flap.outline
+    local_valve = Enum.map(valve, &CardThreshold.chart(&1, collar, receiving))
+
+    valve_normal =
+      unit(cross(sub(Enum.at(valve, 1), hd(valve)), sub(List.last(valve), hd(valve))))
+
+    [xt, yt, normal] = plane["basis"]
+    xt_line = [pin, add(pin, scale(xt, @extent))]
+    through_line = [pin, add(pin, scale(yt, @extent))]
+    from_there = [terminal, add(terminal, scale(yt, @extent))]
+    collar_through = Enum.map(through_line, &CardThreshold.chart(&1, collar, receiving))
+    collar_from_there = Enum.map(from_there, &CardThreshold.chart(&1, collar, receiving))
+    [through_from, through_toward] = collar_through
+    [there_from, there_toward] = collar_from_there
+    table = medium["tongue"]["cup"]["centers"]["tableSurface"]
+    crossing = TheatreStanding.referent("crossing")
+
+    %{
+      "pocket" => Map.take(native, ~w(source sourceTurn sourceAddress)),
+      "apertureBearing" => plane["bearing"],
+      "xtToXt" => Enum.map(xt_line, project),
+      "xtTowardYt" => Enum.map(through_line, project),
+      "ytTowardYt" => Enum.map(from_there, project),
+      "ytToXt" => Enum.map(Enum.reverse(through_line), project),
+      "pinning" => %{
+        "through" => Enum.map(through_line, &CardThreshold.chart(&1, pin, plane["basis"])),
+        "fromThere" => Enum.map(from_there, &CardThreshold.chart(&1, terminal, plane["basis"])),
+        "throughInCollar" => collar_through,
+        "fromThereInCollar" => collar_from_there,
+        "directionResidual" =>
+          norm(sub(sub(through_toward, through_from), sub(there_toward, there_from))),
+        "terminal" => project.(terminal),
+        "terminalInDeparture" => CardThreshold.chart(terminal, pin, plane["basis"])
+      },
+      "crossing" => %{
+        "pocket" => project.(native["crossing"]),
+        "initial" => project.(crossing),
+        "twoTowardThree" => Enum.map([medium["seat"], table], project),
+        "threeTowardTwo" => Enum.map([table, medium["seat"]], project)
+      },
+      "cupToCollar" => %{
+        "cupSource" => "/tongue/cup/center",
+        "collarSource" => "/piece/fittings/collar/0",
+        "sailclothSource" => "/piece/fittings/sail/0/0–3",
+        "cup" => project.(cup),
+        "collar" => project.(collar),
+        "nativeCollarAxis" => direction.(unit(sub(collar_end, collar))),
+        "cupBasis" => Enum.map(@basis, direction),
+        "collarBasis" => Enum.map(receiving, direction),
+        "approach" => direction.(approach),
+        "axis" => direction.(rotation_axis),
+        "signedDegrees" => Bearingings.signed_angle(forward, approach, axis),
+        "purchases" => Enum.map(purchases, project),
+        "transported" => Enum.map(transported, project),
+        "recovered" => Enum.map(recovered, project),
+        "inverseResidual" => residual(purchases, recovered),
+        "apertureNormalIncidence" => dot(approach, normal)
+      },
+      "valve" => %{
+        "source" => "/route/ribbon · Groundward Selectioning Valve flap outline",
+        "section" => Enum.map(valve, project),
+        "collarCoordinates" => local_valve,
+        "roundTripResidual" =>
+          residual(valve, Enum.map(local_valve, &CardThreshold.resolve(&1, collar, receiving))),
+        "approachIncidence" => dot(approach, valve_normal),
+        "matchedAttachment" => nil
+      }
+    }
+  end
+
+  defp residual(source, recovered),
+    do: Enum.max(Enum.zip_with(source, recovered, &norm(sub(&1, &2))))
+
+  defp radians(degrees), do: degrees * :math.pi() / 180
+end

@@ -1,0 +1,14 @@
+{
+  "comparison": "dbd09e8318b15bbd81f9c02b47007dc1fa90a9fa",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-collar-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-collar.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/constitutional_alignment.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex",
+    "M\ttest/browser/twenty_fifth_ordinary_operationing.mjs"
+  ]
+}
