@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
     ConstitutionalAlignment,
     FurnishingSurface,
     HarborMouthing,
+    HornTunneling,
     ResponsiveApproach,
     SeatEqualization,
     TransverseRegarding,
@@ -40,8 +41,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
   def stage(cards, %{"holding" => holding, "token" => elected, "regarding" => responsive})
       when is_binary(elected) do
     with %{"holding" => ^holding} = inherited <- inherited(cards),
-         ^elected <- token(cards, responsive) do
-      proposal = FurnishingSurface.ordinary_proposal(cards, responsive.yaw)
+         ^elected <- token(cards, responsive),
+         proposal = FurnishingSurface.ordinary_proposal(cards, responsive.yaw),
+         {:ok, horn} <- HornTunneling.prospect(cards, proposal, responsive) do
       reference = reference()
       a = TransverseRegarding.read(reference, responsive, proposal, "A")
       b = TransverseRegarding.read(reference, responsive, proposal, "B")
@@ -65,6 +67,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
         "station" => a["position"],
         "fraction" => fraction,
         "foldDegrees" => a["foldDegrees"],
+        "horn" => horn,
         "seven" => AnchoredProjectioning.variance(arc["developed"], arc["chord"], fraction),
         "readings" => %{
           "A" => witness(reference, path, a, a, ordered, collar, "A"),
@@ -75,6 +78,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
       {:ok, Map.put(cards, "seventh_staging", reading), "Transverse Bar TOWARD · STAGING",
        reading}
     else
+      {:error, _} = error ->
+        error
+
       _ ->
         {:error,
          "Recover this exact acquired TURN and the current signed Bar election while AT REST."}

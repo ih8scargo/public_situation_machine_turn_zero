@@ -368,6 +368,25 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
                 <dt>File Relationing</dt><dd>{offer.origin} → {offer.filing}</dd>
               </dl>
               <pre>{offer.text}</pre>
+              <button
+                :if={@side == "A" && offer.direction == "TOWARD HERE" && offer.gauge}
+                id={"regard-horn-" <> offer.file["reference"]}
+                type="button"
+                phx-click="card-motor"
+                phx-value-operation="elect_horn_tunneling"
+                phx-value-reference={offer.file["reference"]}
+              >Regard this incoming Horn FOR TUNNELING</button>
+              <details
+                :for={entry <- offer.traversaling}
+                id={"horn-traversaling-#{offer.file["reference"]}-#{entry["turn"]}"}
+                data-horn-return={Jason.encode!(entry["senderRegarding"])}
+              >
+                <summary>Receiving COB · YT TOWARD YT · TURN {entry["turn"]}</summary>
+                <p>
+                  Furnishing Tail FROM {Jason.encode!(hd(entry["senderRegarding"]["ytTowardYt"]))}
+                </p>
+                <p>Reciprocal COB path {Jason.encode!(entry["senderRegarding"]["alongYt"])}</p>
+              </details>
               <%= if offer.gauge do %>
                 <h3>
                   THIS ONE OSCILLATIONING AIRINESS GAUGE FROM THE MOUTHING OF THIS ONE OBSERVATIONING HARBOR FROM HERE
@@ -399,6 +418,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
             data-turn={file.entry["turn"]}
             data-status={file.status}
             data-received-at={file.entry["receivedAt"]}
+            data-horn-tail={Jason.encode!(get_in(file.material, ["tail", "hornAddress"]))}
           >
             <summary>{file.entry["material"]} · {file.status}</summary>
             <dl>

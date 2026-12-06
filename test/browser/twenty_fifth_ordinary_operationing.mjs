@@ -784,6 +784,101 @@ try {
         near(gaugeB.stationResidual,0);
         near(gaugeB.chartResidual,0);
         assert.equal(await other.locator(`[data-reference="${outsideReference}"]`).count(),0);
+
+        await click(other,"diorama-reading-close");
+        await click(page,"diorama-cabinet");
+        await offered.locator("summary").click();
+        await click(page,`regard-horn-${cabinetReference}`);
+        await id(page,"horn-tunneling-standing").waitFor();
+        await click(page,"diorama-reading-close");
+        assert.deepEqual(await alignedTurn(page,1),recipient);
+        const acquiredTails = [];
+
+        for (const [station, bearing, index] of [[1,-18,2],[-3,-36,3]]) {
+          const inherited = await alignedTurn(page,index-1);
+          await id(page,"responsive-handle").press("ArrowLeft");
+          await page.waitForFunction(angle =>
+            JSON.parse(document.getElementById("ordinary-collar-registration").dataset.prospective).apertureBearing === angle,bearing);
+          await click(page,"groundward-human-pivot-toward");
+          await page.locator("#groundward-human-pivot-toward:disabled").waitFor();
+          assert.deepEqual(await alignedTurn(page,index-1),inherited);
+          assert.deepEqual((await data(page,"horn-tunneling-standing","registration")).acquired,acquiredTails);
+          await barStation(page,station);
+          await click(page,"seventh-stage");
+          await page.waitForFunction(() => document.getElementById("seventh-objection")?.textContent.includes("independent Eye ray"));
+          assert.equal(await data(page,"seventh-standing","stage"),null);
+          await click(page,"groundward-human-pivot-from");
+          await page.locator("#groundward-human-pivot-from:disabled").waitFor();
+          await stageBar(page,station,!mobile && index === 2);
+          const stagedHorn = (await data(page,"horn-tunneling-standing","registration")).staged;
+          assert.equal(stagedHorn.source.file.reference,cabinetReference);
+          assert.equal(stagedHorn.source.file.material,first.material.id);
+          assert.equal(stagedHorn.source.file.digest,cabinetDigest);
+          assert.equal(stagedHorn.receiver.holding,"work");
+          assert.equal(stagedHorn.receiver.station,Math.abs(station));
+          assert.equal(stagedHorn.eye.forwardInsideSection,true);
+          assert.equal(stagedHorn.tail.incidence.forwardInsideSection,true);
+          assert.equal(stagedHorn.tail.departure.forwardInsideSection,true);
+          assert.ok(stagedHorn.tail.neighborDepths[0] < 0 && stagedHorn.tail.neighborDepths[1] > 0);
+          assert.notDeepEqual(stagedHorn.eye.intersection,stagedHorn.tail.pin);
+          nearPoint(stagedHorn.tail.incidence.intersection,stagedHorn.tail.pin);
+          near(stagedHorn.collar.signedDegrees,-18);
+          near(stagedHorn.collar.inverseResidual,0);
+          near(stagedHorn.collar.receivingResidual,0);
+          near(stagedHorn.senderRegarding.roundTripResidual,0);
+          assert.equal(stagedHorn.valveCollar.ordered,false);
+          assert.deepEqual((await data(page,"horn-tunneling-standing","registration")).acquired,acquiredTails);
+          assert.deepEqual(await alignedTurn(page,index-1),inherited);
+          if (acquiredTails.length) {
+            assert.deepEqual(stagedHorn.predecessor,acquiredTails[0].tail);
+            stagedHorn.collar.preceding.forEach((point,i)=>nearPoint(point,acquiredTails[0].collar.prospective[i]));
+          }
+
+          const filedDigest = await furnishNext(page,`Receiving Horn TURN ${index}.`);
+          const stepped = await alignedTurn(page,index);
+          assert.equal(stepped.material.digest,filedDigest);
+          assert.equal(stepped.collar.apertureBearing,bearing);
+          near(stepped.purchase.signedDegrees,-18);
+          const aRead = await data(page,"horn-tunneling-standing","registration");
+          assert.equal(aRead.staged,null);
+          assert.equal(aRead.acquired.length,index-1);
+          const acquired = aRead.acquired.at(-1);
+          assert.deepEqual(acquired,{...stagedHorn,turn:index});
+          acquiredTails.push(acquired);
+          assert.deepEqual(aRead.acquired,acquiredTails);
+          await alignedTurn(other,index);
+          const bRead = (await data(other,"horn-tunneling-standing","registration")).acquired.at(-1);
+          acquired.path.forEach((point,i)=>nearPoint(bRead.path[i],reciprocalPoint(point)));
+          nearPoint(bRead.eye.intersection,reciprocalPoint(acquired.eye.intersection));
+          nearPoint(bRead.tail.pin,reciprocalPoint(acquired.tail.pin));
+          assert.deepEqual(bRead.senderRegarding,acquired.senderRegarding);
+        }
+
+        await id(page,"responsive-handle").press("Home");
+        await page.locator('#responsive-stage[data-locality="gallery"]').waitFor();
+        await page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').press("Enter");
+        await page.reload();
+        await ready(page);
+        const tunnelReturn = await alignedTurn(page,3);
+        assert.deepEqual((await data(page,"horn-tunneling-standing","registration")).acquired,acquiredTails);
+        await click(page,"diorama-cabinet");
+        const ownFile = page.locator('#diorama-cabinet-register details[data-status="verified"][data-turn="3"]');
+        assert.match(await ownFile.locator("summary").textContent(),new RegExp(tunnelReturn.material.id));
+        assert.equal(await ownFile.locator("pre").textContent(),"Receiving Horn TURN 3.");
+        assert.deepEqual(JSON.parse(await ownFile.getAttribute("data-horn-tail")),acquiredTails[1].tail.address);
+        await click(page,"diorama-reciprocal-holding");
+        await page.locator('#diorama-cabinet-register[data-register="personal"]').waitFor();
+        for (const record of acquiredTails) {
+          const returned = id(page,`horn-traversaling-${cabinetReference}-${record.turn}`);
+          assert.deepEqual(await data(page,`horn-traversaling-${cabinetReference}-${record.turn}`,"horn-return"),record.senderRegarding);
+          assert.equal(await returned.count(),1);
+          record.senderRegarding.cobPath.forEach((point,i)=>nearPoint(point,gaugeA.horn.path[i]));
+        }
+        assert.equal(await offered.getAttribute("data-digest"),cabinetDigest);
+        assert.equal(await offered.locator("pre").textContent(),text);
+        await click(page,"diorama-reading-close");
+        assert.deepEqual(await alignedTurn(page,3),changed);
+
         const stranger = await browser.newContext({viewport:{width,height}});
         try {
           const outside = await stranger.newPage();
@@ -801,6 +896,7 @@ try {
           residuals:[gaugeA.stationResidual,gaugeA.developedResidual,gaugeA.seatResidual,gaugeB.chartResidual]
         }));
         if (!mobile) console.log("SEVEN staged witness " + JSON.stringify({one,two,acquired:acquiredSeven}));
+        if (!mobile) console.log("Horn TUNNELING witness " + JSON.stringify(acquiredTails));
       } finally {
         await other.close();
       }

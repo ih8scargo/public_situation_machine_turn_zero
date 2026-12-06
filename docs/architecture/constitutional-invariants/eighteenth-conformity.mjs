@@ -179,7 +179,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                       if(seven){
                                         assert.equal(seven.comparison,"4f683901b5c770b91cef03aa1161b1483d4aa4f9");
                                         run("git",["merge-base","--is-ancestor",seven.comparison,"HEAD"]);
-                                        assert.deepEqual(changed(seven.comparison),seven.sources,
+                                        const hornPath=invariants+"/twenty-fifth-horn-tail-changed-sources.json";
+                                        const horn=changed(seven.comparison).includes("A\t"+hornPath)?read(hornPath):null;
+                                        if(horn){
+                                          assert.equal(horn.comparison,"086dcd564799f214802fd50777284bb29215e184");
+                                          run("git",["merge-base","--is-ancestor",horn.comparison,"HEAD"]);
+                                          assert.deepEqual(changed(horn.comparison),horn.sources,
+                                            "Horn TUNNELING matches its exact source inventory.");
+                                        }
+                                        assert.deepEqual(changed(seven.comparison,horn?.comparison),seven.sources,
                                           "SEVEN THROUGH AT REST matches its exact source inventory.");
                                       }
                                       assert.deepEqual(changed(gauge.comparison,seven?.comparison),gauge.sources,

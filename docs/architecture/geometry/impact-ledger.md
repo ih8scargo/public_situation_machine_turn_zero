@@ -8,6 +8,8 @@
 
 [SEVEN THROUGH AT REST](../constitutional-invariants/twenty-fifth-seven-at-rest.md) binds the existing Bar's TOWARD pull to the signed ordinary staging and measures its finite SEAM and Valve–Collar consequences.
 
+[Horn TUNNELING and Tail succession](../constitutional-invariants/twenty-fifth-horn-tail.md) carry the source Horn stations into the elected receiver, read the Eye independently and register the relative Collar and both acquired Tail records.
+
 [The Surfacings Projectioning toward their own Standing](../constitutional-invariants/twenty-fifth-instrumented-surfacings.md) carries the curving Rail Line and addressed Surfacings through the signed ordinary Diorama, with UP BY and OUT BY readback through the existing Motor.
 
 [Closing Engineering · The Illustrious Twenty-Fifth](../constitutional-invariants/twenty-fifth-closing.md) furnishes the centered transverse Regarding, prospective signed SEVENTH and finite Valve comparison, and the connected whole-framing PRETEND readback.

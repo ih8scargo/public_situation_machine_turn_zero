@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     CardRelationings,
     ConstitutionalAlignment,
     FurnishingSurface,
+    HornTunneling,
     InstrumentedSurfacing,
     ResponsiveApproach,
     SeatEqualization,
@@ -126,6 +127,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           ),
         seventh_staging: if(ordinary, do: SeventhStaging.current(assigns.cards)),
         seventh_acquired: if(ordinary, do: SeventhStaging.acquired(assigns.cards)),
+        horn_tunneling: if(ordinary, do: HornTunneling.read(assigns.cards, face)),
         instrumented:
           if(transverse,
             do:
@@ -421,6 +423,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           acquired={@seventh_acquired}
           primary={@ordinary_primary}
           at_rest={@ordinary && FurnishingSurface.read(@cards)["text"] == ""}
+          horn={@horn_tunneling}
           face={@face}
           objection={@card_objection}
         />

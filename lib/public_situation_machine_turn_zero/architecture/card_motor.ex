@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ConjointDiorama,
     FurnishingSurface,
     HarborMouthing,
+    HornTunneling,
     OrdinaryFraming,
     SeatEqualization,
     SeventhStaging,
@@ -166,6 +167,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
         operation == "release_seventh" and side == "A" ->
           SeventhStaging.release(state, data)
+
+        operation == "elect_horn_tunneling" and side == "A" ->
+          HornTunneling.elect(state, data)
+
+        operation == "release_horn_tunneling" and side == "A" ->
+          HornTunneling.release(state)
 
         operation == "appoint_harbor_mouthing" and side == "A" ->
           HarborMouthing.appoint(state, data)
@@ -342,6 +349,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
          true <- FurnishingSurface.ordinary_ready?(state, proposal),
          ^token <- FurnishingSurface.token(state, proposal),
          {:ok, staged} <- SeventhStaging.admit(state, data["staging"], proposal),
+         :ok <- HornTunneling.qualify(state, staged, data["regarding"]),
          {:ok, framing_entry} <- OrdinaryFraming.admit(state, data["framing"]),
          {:ok, furnished} <- ordinary_rooming(state, table["door"]),
          {:ok, elected, _, _} <-

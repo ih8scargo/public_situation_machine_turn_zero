@@ -319,7 +319,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     values =
       cond do
         operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
-          Map.put(values, "bearing", socket.assigns.responsive.yaw)
+          Map.merge(values, %{
+            "bearing" => socket.assigns.responsive.yaw,
+            "regarding" => socket.assigns.responsive
+          })
 
         operation == "stage_seventh" ->
           Map.put(values, "regarding", socket.assigns.responsive)
@@ -596,6 +599,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "take_receiving_purchase",
              "puff_seat",
              "stage_seventh",
+             "elect_horn_tunneling",
+             "release_horn_tunneling",
              "release_seventh",
              "appoint_needle_from",
              "conjoint_voice",

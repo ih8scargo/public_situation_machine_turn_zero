@@ -280,7 +280,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
         bearing = data["bearing"]
         staged = data["staging"]
-        record = authored_successor(course, prior, state, pocket, address, bearing, staged)
+
+        record =
+          course
+          |> authored_successor(prior, state, pocket, address, bearing, staged)
+          |> PublicSituationMachineTurnZero.Architecture.HornTunneling.acquired(
+            staged && staged["horn"]
+          )
 
         record =
           if staged do
@@ -344,6 +350,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         prior
         |> Map.delete("wholeFraming")
         |> Map.delete("seventhStaging")
+        |> Map.delete("hornTunneling")
         |> update_in(["anchored", "seven"], fn seven ->
           if staged,
             do:
@@ -416,6 +423,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
   def material_course(state) do
     turn = current(course(state))
+    tail = ProjectioningManifold.prospective_tail(nil)
+
+    tail =
+      case turn && turn["hornTunneling"] do
+        %{"tail" => acquired, "predecessor" => previous, "source" => source} ->
+          Map.merge(tail, %{
+            "center" => acquired["pin"],
+            "hornAddress" => acquired["address"],
+            "precedingTail" => previous["address"],
+            "originatingFile" => source["file"],
+            "pinning" => "acquired ordinary PRETEND"
+          })
+
+        _ ->
+          tail
+      end
 
     %{
       "from" => "Groundward Fashioning Surface",
@@ -432,7 +455,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         ),
       "needleFrom" => state["needle_from"],
       "receivingFrom" => turn && turn["claspedPurchaseFrom"],
-      "tail" => ProjectioningManifold.prospective_tail(nil),
+      "tail" => tail,
       "standing" => "Prospective PRETEND",
       "actualPinning" => nil,
       "receipt" => nil

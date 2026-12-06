@@ -62,20 +62,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeamContacts do
   end
 
   def course([left, right], path, face) do
+    finite_course([left, right], path, face)["nearest"]
+  end
+
+  def finite_course([left, right], path, face) do
     axis = unit(sub(right, left))
     project = &CardRelationings.point(&1, face)
 
-    path
-    |> Enum.chunk_every(2, 1, :discard)
-    |> Enum.with_index()
-    |> Enum.map(fn {[a, b], index} ->
-      projected_contact(a, b, "/stations/#{index}→#{index + 1}", left, right, axis)
-    end)
-    |> Enum.min_by(& &1.residual, fn -> nil end)
-    |> case do
-      nil -> nil
-      witness -> chart(witness, project)
-    end
+    samples =
+      path
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.with_index()
+      |> Enum.map(fn {[a, b], index} ->
+        projected_contact(a, b, "/stations/#{index}→#{index + 1}", left, right, axis)
+      end)
+
+    contacts = Enum.filter(samples, &(&1.residual < @tolerance))
+
+    distinct =
+      Enum.reduce(contacts, [], fn reading, seen ->
+        if Enum.any?(seen, &(norm(sub(&1.point, reading.point)) < @tolerance)),
+          do: seen,
+          else: [reading | seen]
+      end)
+
+    %{
+      "nearest" => if(samples != [], do: chart(Enum.min_by(samples, & &1.residual), project)),
+      "distinctContacts" => length(distinct),
+      "contacts" => Enum.map(contacts, &chart(&1, project))
+    }
   end
 
   defp projected_contact(a, b, address, left, right, axis) do

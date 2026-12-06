@@ -142,6 +142,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :acquired, :map, default: nil
   attr :primary, :boolean, default: false
   attr :at_rest, :boolean, default: false
+  attr :horn, :map, default: nil
   attr :face, :string, default: "A"
   attr :objection, :any, default: nil
 
@@ -340,6 +341,45 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
           phx-value-staging={SeventhStaging.id(@staging)}
         >Relinquish STAGING</button>
         <p :if={@objection} id="seventh-objection" role="status">{@objection}</p>
+      </section>
+      <section
+        :if={@horn && (@horn["source"] || @horn["acquired"] != [])}
+        id="horn-tunneling-standing"
+        data-registration={Jason.encode!(@horn)}
+      >
+        <p :if={@horn["source"]}>
+          Incoming Horn · {@horn["source"]["file"]["holding"]} TOWARD {@horn["source"]["toward"]} · source TURN {@horn[
+            "source"
+          ]["file"]["turn"]}
+        </p>
+        <button
+          :if={@primary && @horn["source"] && !@staging}
+          id="horn-tunneling-release"
+          type="button"
+          phx-click="card-motor"
+          phx-value-operation="release_horn_tunneling"
+        >Relinquish the Horn election</button>
+        <p :if={@horn["staged"]} id="horn-tail-prospective">
+          STAGING · Collar {@horn["staged"]["collar"]["signedDegrees"]}° FROM the preceding Bearing ·
+          Eye through station {@horn["staged"]["receiver"]["station"]}
+        </p>
+        <details :for={reading <- @horn["acquired"]} id={"horn-tail-#{reading["turn"]}"}>
+          <summary>Horn TUNNELING · acquired Tail · TURN {reading["turn"]}</summary>
+          <dl>
+            <dt>PINNING ALONG THROUGH the aperture</dt><dd>
+              {Jason.encode!(reading["tail"]["pin"])}
+            </dd>
+            <dt>Independent Eye crossing</dt><dd>{Jason.encode!(reading["eye"]["intersection"])}</dd>
+            <dt>Preceding Tail</dt><dd>{Jason.encode!(reading["predecessor"]["address"])}</dd>
+            <dt>Valve–Collar continuation</dt>
+            <dd>
+              {if(reading["valveCollar"]["ordered"],
+                do: "ordered centerline witness",
+                else: "finite joint retained"
+              )}
+            </dd>
+          </dl>
+        </details>
       </section>
     </div>
     """

@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
     CardThreshold,
     FurnishingSurface,
     HarborMouthing,
+    HornTunneling,
     TraversalingPurchase
   }
 
@@ -91,6 +92,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
               Enum.map(path, &CardRelationings.native_point(&1, anchor_face)),
               "#53aa88"
             )
+          ]
+      else
+        paths
+      end
+
+    horn = get_in(cards, ["seventh_staging", "horn"]) || List.last(HornTunneling.history(cards))
+
+    paths =
+      if horn do
+        square = horn["aperture"]["corners"]
+
+        paths ++
+          [
+            line("horn-tunneling", horn["path"], "#86cab0"),
+            line("horn-aperture", square ++ [hd(square)], "#efcd8d"),
+            line("horn-eye", [horn["eye"]["origin"], horn["eye"]["intersection"]], "#76b5ea"),
+            line("preceding-tail", horn["predecessor"]["along"], "#a88e81")
           ]
       else
         paths

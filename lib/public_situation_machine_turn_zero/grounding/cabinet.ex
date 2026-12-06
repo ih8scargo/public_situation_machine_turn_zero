@@ -5,10 +5,13 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     CardMotor,
     CardRelationings,
     CardThreshold,
+    CollarRegistration,
     FurnishingSurface,
     HarborGauge,
     HarborMouthing,
-    ProjectioningManifold
+    HornTunneling,
+    ProjectioningManifold,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2]
@@ -72,12 +75,64 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
   def mouthing_source(_, _, _),
     do: {:error, "Point out a particular Groundward File for Correspondencing."}
 
+  def incoming_horn(owner, scope, lanes, reference) when is_binary(reference) do
+    receiver = lanes[scope]
+    partner = lanes[other(scope)]
+    toward = receiver["folder"]["id"]
+
+    with true <- receiver["cabinet_consent"] == toward && is_map(partner["folder"]),
+         [offer] <- offered(owner, partner, toward, "TOWARD HERE", reference),
+         %{"horn" => %{"path" => [_first, _second | _] = trace}} <- offer.gauge["A"],
+         course <- TraversalingPurchase.course(partner["cardMotor"]),
+         %{"plane" => plane, "precedingPlane" => departure} = turn <-
+           Enum.find(course["turns"], &(&1["index"] == offer.file["turn"])),
+         %{"ytTowardYt" => sender_tail} <- CollarRegistration.acquired(course["turns"], turn, "A") do
+      shaped = ProjectioningManifold.wedging(departure, plane["center"])
+      sections = List.replace_at(shaped, -1, plane)
+
+      {:ok,
+       %{
+         "file" => Map.take(offer.file, ~w(reference material holding digest turn)),
+         "course" => offer.appointment["courseAddress"],
+         "toward" => toward,
+         "filing" => %{"origin" => offer.origin, "file" => offer.filing},
+         "trace" => trace,
+         "sections" => Enum.map(sections, & &1["corners"]),
+         "basis" => plane["basis"],
+         "senderTail" => sender_tail,
+         "mouth" => offer.gauge["A"]["mouth"]
+       }}
+    else
+      _ -> {:error, "A verified, consented incoming Horn pathway is required for TUNNELING."}
+    end
+  end
+
+  def incoming_horn(_, _, _, _),
+    do: {:error, "Elect an exact incoming file appointed FOR Correspondencing."}
+
   defp mouthing_reading(owner, scope, lanes) do
     origin = lanes[scope]
     partner = lanes[other(scope)]
     receiver = origin["folder"]["id"]
 
     local = offered(owner, origin, other(scope), "FROM HERE")
+
+    local =
+      if partner["cabinet_consent"] == other(scope) do
+        history = HornTunneling.history(partner["cardMotor"] || %{})
+
+        Enum.map(local, fn offer ->
+          trace =
+            for record <- history,
+                record["source"]["file"] ==
+                  Map.take(offer.file, ~w(reference material holding digest turn)),
+                do: Map.take(record, ~w(turn senderRegarding))
+
+          %{offer | traversaling: trace}
+        end)
+      else
+        local
+      end
 
     incoming =
       if origin["cabinet_consent"] == receiver && is_map(partner["folder"]),
@@ -87,10 +142,11 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     local ++ incoming
   end
 
-  defp offered(owner, lane, toward, direction) do
+  defp offered(owner, lane, toward, direction, reference \\ nil) do
     cards = lane["cardMotor"] || %{}
 
     for entry <- local_entries(lane),
+        is_nil(reference) || entry["reference"] == reference,
         %{"towardHolding" => ^toward} = appointment <- [
           HarborMouthing.filed_appointment(cards, entry)
         ],
@@ -105,7 +161,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
         toward: toward,
         appointment: appointment,
         gauge: HarborGauge.read(cards, appointment),
-        orientation: mouthing_orientation(entry["origin"])
+        orientation: mouthing_orientation(entry["origin"]),
+        traversaling: []
       }
     end
   end

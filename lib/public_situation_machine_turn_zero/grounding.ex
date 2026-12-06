@@ -163,7 +163,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                scope when is_binary(scope) <- row.standing["scope"],
                %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
                true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding,
-               {:ok, evidence} <- card_evidence(id, lane, role, operation, data),
+               {:ok, evidence} <-
+                 card_evidence(id, scope, row.standing["lanes"], role, operation, data),
                {:ok, next} <-
                  CardMotor.command(
                    lane["cardMotor"] || inherited,
@@ -199,13 +200,34 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp card_evidence(id, lane, :ft, "appoint_harbor_mouthing", data) do
-    with {:ok, entry} <- Cabinet.mouthing_source(id, lane, data["material"]) do
+  defp card_evidence(id, scope, lanes, :ft, "appoint_harbor_mouthing", data) do
+    with {:ok, entry} <- Cabinet.mouthing_source(id, lanes[scope], data["material"]) do
       {:ok, Map.put(data, "cabinet_entry", entry)}
     end
   end
 
-  defp card_evidence(_, _, _, _, data), do: {:ok, data}
+  defp card_evidence(id, scope, lanes, :ft, "elect_horn_tunneling", data) do
+    with {:ok, source} <- Cabinet.incoming_horn(id, scope, lanes, data["reference"]) do
+      {:ok, Map.put(data, "horn", source)}
+    end
+  end
+
+  defp card_evidence(id, scope, lanes, :ft, operation, data)
+       when operation in ["stage_seventh", "surface_open"] do
+    case get_in(lanes, [scope, "cardMotor", "horn_source"]) do
+      nil ->
+        {:ok, data}
+
+      %{"file" => %{"reference" => reference}} = chosen ->
+        with {:ok, ^chosen} <- Cabinet.incoming_horn(id, scope, lanes, reference) do
+          {:ok, data}
+        else
+          _ -> {:error, "The elected Horn source or its Groundward permission no longer agrees."}
+        end
+    end
+  end
+
+  defp card_evidence(_, _, _, _, _, data), do: {:ok, data}
 
   defp preserve_ordinary(
          id,
