@@ -32,11 +32,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
                    @recognizable,
                    "094972e74e2df049204c957e3951067f200e563886249551ab86193bb1bb0e5a"
                  )
-  @sources Map.merge(@prior_sources, %{
+  @twenty_fifth_sources Map.merge(@prior_sources, %{
              @protected => "6ac2b0b46a3b1f69938b840d0d721d119f78242d19b3f19e01518c6d832ee223",
              @recognizable => "399c7063676eae7bb78280574d63fcdef1d03bb244510f85aa6385e2e66203c8"
            })
-  @source_sets [@sources, @prior_sources, @inaugural_sources]
+  @sources Map.merge(@twenty_fifth_sources, %{
+             @protected => "d86d228272d8bd94a04cb1bbb44b4ed6d1373009756d64fdf3a5a3451219cd0f",
+             @recognizable => "d75b31704da052db8d1f4a1d88e72b39c9207fffb7a30b3bcc31a445a6ff71c0"
+           })
+  @source_sets [@sources, @twenty_fifth_sources, @prior_sources, @inaugural_sources]
   @historical %{
     "This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing" =>
       "ceremonial",
