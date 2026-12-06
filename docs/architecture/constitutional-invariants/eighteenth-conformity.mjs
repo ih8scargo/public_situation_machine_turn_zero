@@ -174,7 +174,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                     if(gauge){
                                       assert.equal(gauge.comparison,"39f177296bf206d5375bf3638f2867f20c6f06dc");
                                       run("git",["merge-base","--is-ancestor",gauge.comparison,"HEAD"]);
-                                      assert.deepEqual(changed(gauge.comparison),gauge.sources,
+                                      const sevenPath=invariants+"/twenty-fifth-seven-at-rest-changed-sources.json";
+                                      const seven=changed(gauge.comparison).includes("A\t"+sevenPath)?read(sevenPath):null;
+                                      if(seven){
+                                        assert.equal(seven.comparison,"4f683901b5c770b91cef03aa1161b1483d4aa4f9");
+                                        run("git",["merge-base","--is-ancestor",seven.comparison,"HEAD"]);
+                                        assert.deepEqual(changed(seven.comparison),seven.sources,
+                                          "SEVEN THROUGH AT REST matches its exact source inventory.");
+                                      }
+                                      assert.deepEqual(changed(gauge.comparison,seven?.comparison),gauge.sources,
                                         "The Twenty-Fifth reciprocal Horn and Gauge match their exact source inventory.");
                                     }
                                     assert.deepEqual(changed(harbor.comparison,gauge?.comparison),harbor.sources,

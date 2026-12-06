@@ -722,6 +722,23 @@
 
 #transverse-grip { fill: #eed0a1; stroke: #213430; stroke-width: 1.5; }
 
+#shellhouse-seam-control[data-stage-token] #shellhouse-seam {
+  position: relative;
+  z-index: 4;
+  pointer-events: none;
+}
+
+#seventh-bar-draw {
+  fill: transparent;
+  pointer-events: all;
+  touch-action: none;
+  cursor: grab;
+}
+
+#seventh-bar-draw:active { cursor: grabbing; }
+#seventh-standing { text-align: center; margin: .5rem auto; }
+#seventh-standing button { margin-inline: .25rem; }
+
 #transverse-regarding {
   display: grid;
   justify-items: center;

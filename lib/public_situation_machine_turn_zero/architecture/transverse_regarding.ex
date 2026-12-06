@@ -104,6 +104,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     }
   end
 
+  def elected_incidence(reference, position, fold, path, face) do
+    [left, right] = reference.seam
+    bar = sub(right, left)
+    axis = unit(bar)
+    center = add(left, scale(bar, 0.5))
+    grip = add(center, scale(bar, position / (2 * limit())))
+    transform = &add(grip, RoomRibbon.rotate(sub(&1, center), axis, fold * :math.pi() / 180))
+
+    %{
+      "nativeFold" => SeamContacts.read(reference.seam, face, transform),
+      "prospectiveNearest" => SeamContacts.course(reference.seam, Enum.map(path, transform), face)
+    }
+  end
+
   defp valve_reading(medium, plane, fold, human_pivot, face) do
     valve = ClaspedSections.valve().flap
     [[collar, _]] = medium["machinePiece"]["fittings"]["collar"]
@@ -130,6 +144,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
       "needleSource" => "/tongue/needle/shaft",
       "needleAxisSource" => "/tongue/needle/axis",
       "outline" => Enum.map(valve.outline, chart),
+      "atRestPreview" =>
+        Enum.map(valve.outline, fn point ->
+          [x, _, z] = sub(point, valve.site)
+          [x, z]
+        end),
       "preview" =>
         Enum.map(valve.outline, fn point ->
           [x, _, z] =

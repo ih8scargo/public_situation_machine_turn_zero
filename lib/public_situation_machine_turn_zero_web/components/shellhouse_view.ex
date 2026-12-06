@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     HarborMouthing,
     OrdinaryFraming,
     ResponsiveApproach,
+    SeventhStaging,
     SheetAugmentation,
     TheatreStanding,
     TransverseRegarding
@@ -136,6 +137,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
 
   attr :reference, :map, required: true
   attr :transverse, :map, default: nil
+  attr :stage_token, :string, default: nil
+  attr :staging, :map, default: nil
+  attr :acquired, :map, default: nil
+  attr :primary, :boolean, default: false
+  attr :at_rest, :boolean, default: false
+  attr :face, :string, default: "A"
+  attr :objection, :any, default: nil
 
   def seam(assigns) do
     ref = assigns.reference
@@ -151,11 +159,16 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         seam: CivicInstrument.points(seam),
         bar: project(ref.bar),
         form: to_form(%{"station" => assigns.transverse && assigns.transverse["position"]}),
-        limit: TransverseRegarding.limit()
+        limit: TransverseRegarding.limit(),
+        evidence:
+          get_in(assigns.staging || get_in(assigns.acquired, ["staged"]), [
+            "readings",
+            assigns.face
+          ])
       )
 
     ~H"""
-    <div id="shellhouse-seam-control">
+    <div id="shellhouse-seam-control" phx-hook="SeventhBar" data-stage-token={@stage_token}>
       <svg
         id="shellhouse-seam"
         viewBox={"#{@from - 4} #{@vertical - 6} #{@to - @from + 8} 12"}
@@ -176,6 +189,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
           cx={(@from + @to) / 2 + (@to - @from) * @transverse["position"] / (2 * @limit)}
           cy={@vertical}
           r="5"
+        />
+        <circle
+          :if={@stage_token}
+          id="seventh-bar-draw"
+          cx={(@from + @to) / 2 + (@to - @from) * @transverse["position"] / (2 * @limit)}
+          cy={@vertical}
+          r="11"
         />
       </svg>
       <.form
@@ -243,17 +263,84 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
               9
             )}
           </p>
-          <p>Proposed receiving piece · signed Needle and Valve section comparison</p>
+          <p>Little Valve flap · comparison THROUGH the SEVENTH Bar</p>
           <svg
             id="transverse-receiving-piece"
             viewBox="-.16 -.09 .32 .18"
             role="img"
             aria-label="Outline of the existing Valve flap section"
           >
-            <polygon points={CivicInstrument.points(@transverse["valve"]["preview"])} />
+            <polygon points={
+              CivicInstrument.points(
+                get_in(@staging, ["readings", @face, "valve", "flapComparison"]) ||
+                  @transverse["valve"]["atRestPreview"]
+              )
+            } />
           </svg>
         </details>
       </.form>
+      <section
+        :if={@transverse}
+        id="seventh-standing"
+        data-stage={Jason.encode!(@staging && Map.drop(@staging, ["readings"]))}
+        data-reading={Jason.encode!(@staging && @staging["readings"][@face])}
+        data-acquired={Jason.encode!(@acquired && Map.drop(@acquired, ["staged"]))}
+        data-acquired-reading={Jason.encode!(get_in(@acquired, ["staged", "readings", @face]))}
+      >
+        <p :if={@staging || @at_rest}>
+          {if(@staging, do: "AT REST FOR STAGING", else: "AT REST FOR Regarding")}
+        </p>
+        <p :if={@staging}>
+          INTERPOLATIONING THROUGH SEVEN · station {@staging["station"]} ·
+          turned flap {@staging["foldDegrees"]}°
+        </p>
+        <p :if={@acquired}>SEVEN acquired by qualified RE-STEP · TURN {@acquired["turn"]}</p>
+        <details :if={@evidence} id="seventh-out-reading">
+          <summary>Signed SEAM and Valve–Collar OUT-Reading-Menting</summary>
+          <dl>
+            <dt>Elected grip and signed normal</dt>
+            <dd>
+              {Jason.encode!(@evidence["bar"]["grip"])} · {Float.round(
+                @evidence["bar"]["signedNormal"],
+                9
+              )}
+            </dd>
+            <dt>Distinct contacts with the held SEAM</dt>
+            <dd>{@evidence["seam"]["nativeFold"]["distinctContacts"]}</dd>
+            <dt>Valve and ordered Collar signed incidence</dt>
+            <dd>
+              {Float.round(@evidence["valve"]["eyeElected"]["signedIncidence"], 9)} · {Float.round(
+                @evidence["valve"]["orderedCollar"]["signedIncidence"],
+                9
+              )}
+            </dd>
+            <dt>Finite Valve–Collar correspondence</dt>
+            <dd>
+              {if(@evidence["valve"]["matched"],
+                do: "matched in order",
+                else: "receiving attachment open"
+              )}
+            </dd>
+          </dl>
+        </details>
+        <button
+          :if={@stage_token}
+          id="seventh-stage"
+          type="button"
+          phx-click="card-motor"
+          phx-value-operation="stage_seventh"
+          phx-value-token={@stage_token}
+        >Draw the Transverse Bar TOWARD me</button>
+        <button
+          :if={@primary && @staging}
+          id="seventh-release"
+          type="button"
+          phx-click="card-motor"
+          phx-value-operation="release_seventh"
+          phx-value-staging={SeventhStaging.id(@staging)}
+        >Relinquish STAGING</button>
+        <p :if={@objection} id="seventh-objection" role="status">{@objection}</p>
+      </section>
     </div>
     """
   end
@@ -603,6 +690,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             phx-click="card-motor"
             phx-value-operation="surface_open"
             phx-value-token={FurnishingSurface.token(@state, @proposal)}
+            phx-value-staging={SeventhStaging.id(SeventhStaging.current(@state))}
           >PRETEND RE-STEP from FOUR</button>
           <button
             :if={
@@ -615,6 +703,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             phx-value-operation="surface_open"
             phx-value-framing="whole"
             phx-value-token={FurnishingSurface.token(@state, @proposal)}
+            phx-value-staging={SeventhStaging.id(SeventhStaging.current(@state))}
           >PRETEND RE-STEP into the whole frame</button>
         </div>
       </div>

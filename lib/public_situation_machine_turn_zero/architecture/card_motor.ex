@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     HarborMouthing,
     OrdinaryFraming,
     SeatEqualization,
+    SeventhStaging,
     SheetAugmentation,
     CardThreshold,
     TheatreMotor,
@@ -159,6 +160,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
         operation == "inspect_whole_framing" and side == "A" ->
           OrdinaryFraming.inspect(state, data["holding"])
+
+        operation == "stage_seventh" and side == "A" ->
+          SeventhStaging.stage(state, data)
+
+        operation == "release_seventh" and side == "A" ->
+          SeventhStaging.release(state, data)
 
         operation == "appoint_harbor_mouthing" and side == "A" ->
           HarborMouthing.appoint(state, data)
@@ -319,13 +326,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     bearing = data["bearing"]
 
     if is_nil(bearing) || (is_number(bearing) && abs(bearing) <= 180),
-      do: open_ordinary_surface(state, holding, token, bearing, data["framing"]),
+      do: open_ordinary_surface(state, holding, token, bearing, data),
       else: {:error, "Recover the appointed signed Bearing."}
   end
 
   defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
 
-  defp open_ordinary_surface(state, holding, token, bearing, framing) do
+  defp open_ordinary_surface(state, holding, token, bearing, data) do
     proposal = FurnishingSurface.ordinary_proposal(state, bearing)
     inherited_holding = proposal["holdingCourse"]
     [u, v] = proposal["address"]
@@ -334,7 +341,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     with true <- is_binary(holding) && inherited_holding in [nil, holding],
          true <- FurnishingSurface.ordinary_ready?(state, proposal),
          ^token <- FurnishingSurface.token(state, proposal),
-         {:ok, framing_entry} <- OrdinaryFraming.admit(state, framing),
+         {:ok, staged} <- SeventhStaging.admit(state, data["staging"], proposal),
+         {:ok, framing_entry} <- OrdinaryFraming.admit(state, data["framing"]),
          {:ok, furnished} <- ordinary_rooming(state, table["door"]),
          {:ok, elected, _, _} <-
            CardThreshold.change(furnished, "A", "elect_pocket", %{"id" => proposal["pocket"]}),
@@ -347,7 +355,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
                "holding" => holding,
                "id" => proposal["pocket"],
                "preceding" => proposal["from"],
-               "bearing" => proposal["bearing"]
+               "bearing" => proposal["bearing"],
+               "staging" => staged
              },
              :ordinary
            ),
@@ -366,6 +375,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       next =
         %{authored | "piece" => exact, "versions" => [exact | earlier]}
         |> Map.delete("ordinary_framing")
+        |> Map.delete("seventh_staging")
         |> update_in(["native", "A"], &Map.put(&1, "yaw", proposal["bearing"]))
 
       changed(

@@ -6,6 +6,8 @@
 
 [Reciprocal Horn, Tongue and Gauge](../constitutional-invariants/twenty-fifth-harbor-gauge.md) reads one exact appointed course from the Mouthing through the existing private consent and Cabinet.
 
+[SEVEN THROUGH AT REST](twenty-fifth-seven-at-rest-commissioning.md) appoints the existing Transverse Bar's TOWARD pull for STAGING and the separate qualified RE-STEP. [Engineering return](../constitutional-invariants/twenty-fifth-seven-at-rest.md)
+
 [The Surfacings Projectioning toward their own Standing](../constitutional-invariants/twenty-fifth-instrumented-surfacings.md) carries the curving Rail Line and addressed Surfacings through the signed ordinary Diorama, with UP BY and OUT BY readback through the existing Motor.
 
 [Closing Engineering · The Illustrious Twenty-Fifth](../constitutional-invariants/twenty-fifth-closing.md) furnishes the centered transverse Regarding, prospective signed SEVENTH and finite Valve comparison, and the connected whole-framing PRETEND readback.

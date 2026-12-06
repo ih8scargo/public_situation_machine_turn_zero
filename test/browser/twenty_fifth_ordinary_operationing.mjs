@@ -81,6 +81,41 @@ async function barStation(page, station) {
   return data(page,"transverse-regarding","registration");
 }
 
+async function stageBar(page, station, pointer = false) {
+  await barStation(page, station);
+  if (pointer) {
+    const handle = id(page,"seventh-bar-draw");
+    await handle.scrollIntoViewIfNeeded();
+    const box = await handle.boundingBox();
+    const x = box.x + box.width / 2;
+    const y = box.y + box.height / 2;
+    await page.mouse.move(x,y);
+    await page.mouse.down();
+    await page.mouse.move(x,y+36,{steps:4});
+    await page.mouse.up();
+  } else {
+    await click(page,"seventh-stage");
+  }
+  await page.waitForFunction(value =>
+    JSON.parse(document.getElementById("seventh-standing").dataset.stage)?.station === value, station);
+  return {
+    stage: await data(page,"seventh-standing","stage"),
+    reading: await data(page,"seventh-standing","reading")
+  };
+}
+
+async function cardAttempt(page, params, objection) {
+  await page.evaluate(data => {
+    const button = document.createElement("button");
+    button.setAttribute("phx-click","card-motor");
+    for (const [field, value] of Object.entries(data)) button.setAttribute(`phx-value-${field}`,value);
+    document.getElementById("shellhouse-seam-control").append(button);
+    button.click();
+    button.remove();
+  },params);
+  await page.waitForFunction(message => document.getElementById("seventh-objection")?.textContent.includes(message),objection);
+}
+
 async function transverseCourse(page) {
   const center = await barStation(page,0);
   const left = await barStation(page,-2);
@@ -539,6 +574,53 @@ try {
         assert.deepEqual(await data(page,"ordinary-collar-registration","acquired"),retained.collar);
         nearPoint(prospect.xtTowardYt[0],retained.collar.pinning.terminal);
         assert.deepEqual(await alignedTurn(page,2),retained);
+        await id(page,"observationing-harbor").locator("summary").click();
+        await click(page,"harbor-appoint-material");
+        await page.waitForFunction(() =>
+          JSON.parse(document.getElementById("observationing-harbor").dataset.registration).appointment?.turn === 2);
+        const stagedMouthing = await data(page,"observationing-harbor","registration");
+        assert.equal(stagedMouthing.appointment.material,retained.material.id);
+        await id(page,"observationing-harbor").locator("summary").click();
+        const one = await stageBar(page,1,!mobile);
+        const firstStageToken = await id(page,"shellhouse-seam-control").getAttribute("data-stage-token");
+        assert.equal(one.stage.standing,"AT REST FOR STAGING");
+        assert.equal(one.stage.inherited.material,retained.material.id);
+        assert.equal(one.stage.inherited.digest,retained.material.digest);
+        assert.equal(one.stage.inherited.mouthingOccasion,stagedMouthing.occasion);
+        assert.deepEqual(one.stage.inherited.mouthingFile,stagedMouthing.appointment.file);
+        assert.deepEqual(one.stage.inherited.needle,{from:retained.nativePin,toward:retained.terminal,bearing:0});
+        near(one.stage.fraction,.2);
+        assert.deepEqual(await alignedTurn(page,2),retained);
+        assert.equal(await id(page,"ordinary-re-step").count(),0);
+        await cardAttempt(page,{operation:"surface_open",token:"insufficient"},"prepared Seat");
+        await barStation(page,-3);
+        await cardAttempt(page,{operation:"stage_seventh",token:firstStageToken},"current signed Bar election");
+        await cardAttempt(other,{operation:"release_seventh",staging:String(one.stage.occasion)},"no registered passage or authority");
+        assert.deepEqual(await data(page,"seventh-standing","stage"),one.stage);
+        await click(page,"seventh-release");
+        await page.locator('#seventh-standing[data-stage="null"]').waitFor();
+        assert.deepEqual(await alignedTurn(page,2),retained);
+
+        const two = await stageBar(page,-3);
+        near(two.stage.fraction,.6);
+        near(two.stage.seven.particular,3*one.stage.seven.particular);
+        assert.ok(two.stage.seven.particular > 0);
+        assert.ok(one.reading.bar.signedNormal * two.reading.bar.signedNormal < 0);
+        assert.deepEqual(two.reading.bar.lockings,{ACROSS:"free",OUT:"held",UP:"held"});
+        assert.equal(one.reading.seam.nativeFold.distinctContacts,1);
+        assert.equal(two.reading.seam.nativeFold.distinctContacts,1);
+        assert.notDeepEqual(one.reading.seam.nativeFold.contacts[0].point,two.reading.seam.nativeFold.contacts[0].point);
+        assert.ok(two.reading.seam.prospectiveNearest.residual > 0);
+        assert.equal(two.reading.valve.matched,false);
+        near(two.reading.valve.nativeThrough.valve.signedIncidence,1);
+        near(two.reading.valve.nativeThrough.collarPlane.signedIncidence,0);
+        const oppositeStage = await data(other,"seventh-standing","stage");
+        assert.deepEqual(oppositeStage,two.stage);
+        const oppositeSeven = await data(other,"seventh-standing","reading");
+        nearPoint(oppositeSeven.bar.grip,reciprocalPoint(two.reading.bar.grip));
+        assert.deepEqual(oppositeSeven.bar.order,two.reading.bar.order.toReversed());
+        assert.equal(oppositeSeven.valve.matched,two.reading.valve.matched);
+        assert.deepEqual(await alignedTurn(page,2),retained);
         const finalText = text + " With the changed Regarding.";
         const newDigest = await furnishNext(page, finalText, "ordinary-framing-re-step");
         const changed = await alignedTurn(page, 3);
@@ -548,6 +630,13 @@ try {
         assert.equal(changed.material.digest, newDigest);
         assert.ok(Math.abs(changed.purchase.signedDegrees) > 1e-10);
         const opposed = await alignedTurn(other, 3);
+        const acquiredSeven = await data(page,"seventh-standing","acquired");
+        assert.equal(acquiredSeven.turn,3);
+        assert.equal(acquiredSeven.bearing,18);
+        assert.equal(await data(page,"seventh-standing","stage"),null);
+        assert.deepEqual(await data(page,"seventh-standing","acquired-reading"),two.reading);
+        assert.deepEqual(await data(other,"seventh-standing","acquired-reading"),oppositeSeven);
+        near(changed.seven.humanFraction,.6);
         assert.equal(opposed.material.id,changed.material.id);
         assert.equal(opposed.material.digest,changed.material.digest);
         assert.equal(opposed.material.standingExtent.nativeLevel,changed.material.standingExtent.nativeLevel);
@@ -612,7 +701,9 @@ try {
         await page.reload();
         await ready(page);
         assert.deepEqual(await alignedTurn(page,3),changed);
-        assert.deepEqual(await data(page,"observationing-harbor","registration"),mouthing);
+        assert.deepEqual(await data(page,"seventh-standing","acquired"),acquiredSeven);
+        assert.deepEqual(await data(page,"seventh-standing","acquired-reading"),two.reading);
+        assert.deepEqual(await data(page,"observationing-harbor","registration"),stagedMouthing);
         await click(page,"diorama-cabinet");
         const finalFile = page.locator('#diorama-cabinet-register details[data-status="verified"][data-turn="3"]');
         await finalFile.waitFor();
@@ -709,6 +800,7 @@ try {
           ratio:gaugeA.chordRatio,seven:gaugeA.segmentation.available,
           residuals:[gaugeA.stationResidual,gaugeA.developedResidual,gaugeA.seatResidual,gaugeB.chartResidual]
         }));
+        if (!mobile) console.log("SEVEN staged witness " + JSON.stringify({one,two,acquired:acquiredSeven}));
       } finally {
         await other.close();
       }

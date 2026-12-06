@@ -27,6 +27,7 @@ import {FountainDisclosures} from "./workshop/fountain_disclosures"
 import {ApplianceFashion} from "./workshop/appliance_fashion"
 import {HumanMachine} from "./workshop/human_machine"
 import {CivicGesture} from "./workshop/civic-gesture"
+import {SeventhBar} from "./workshop/seventh-bar"
 import {ReciprocalRegarding} from "./workshop/reciprocal-regarding"
 import {DirectArrival} from "./workshop/direct-arrival"
 import {ToyBoxOpening} from "./workshop/toy-box-opening"
@@ -56,7 +57,7 @@ import {SheetAugmentation} from "./workshop/sheet-augmentation"
 const liveSocket = new LiveSocket("/live", Socket, {
   longPollFallbackMs: 2500,
   params: {_csrf_token: csrfToken},
-  hooks: {...colocatedHooks, GroundwardReturn, FurnishingSurface, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
+  hooks: {...colocatedHooks, GroundwardReturn, FurnishingSurface, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, SeventhBar, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
 })
 
 // Show progress bar on live navigation and form submits

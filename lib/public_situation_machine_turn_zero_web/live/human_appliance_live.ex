@@ -317,9 +317,16 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         else: Map.delete(values, "regard_face")
 
     values =
-      if operation == "surface_open" && FurnishingSurface.ordinary?(cards),
-        do: Map.put(values, "bearing", socket.assigns.responsive.yaw),
-        else: values
+      cond do
+        operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
+          Map.put(values, "bearing", socket.assigns.responsive.yaw)
+
+        operation == "stage_seventh" ->
+          Map.put(values, "regarding", socket.assigns.responsive)
+
+        true ->
+          values
+      end
 
     {:noreply, apply_card(socket, operation, values)}
   end
@@ -588,6 +595,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "stage_clasped",
              "take_receiving_purchase",
              "puff_seat",
+             "stage_seventh",
+             "release_seventh",
              "appoint_needle_from",
              "conjoint_voice",
              "conjoint_valve_open",

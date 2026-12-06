@@ -12,7 +12,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeamContacts do
 
   @tolerance 1.0e-10
 
-  def read([left, right] = bar, face) do
+  def read(bar, face, transform \\ &Function.identity/1)
+
+  def read([left, right] = bar, face, transform) do
     source = CardThreshold.source()
     guide = ProjectioningManifold.reliable()["guide"]["origin"]
     shift = sub(scale(add(left, right), 0.5), guide)
@@ -20,8 +22,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeamContacts do
     project = &CardRelationings.point(&1, face)
 
     segment = fn from, toward, address ->
-      a = add(from, shift)
-      b = add(toward, shift)
+      a = transform.(add(from, shift))
+      b = transform.(add(toward, shift))
       projected_contact(a, b, address, left, right, axis)
     end
 
@@ -59,26 +61,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeamContacts do
     }
   end
 
+  def course([left, right], path, face) do
+    axis = unit(sub(right, left))
+    project = &CardRelationings.point(&1, face)
+
+    path
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.with_index()
+    |> Enum.map(fn {[a, b], index} ->
+      projected_contact(a, b, "/stations/#{index}→#{index + 1}", left, right, axis)
+    end)
+    |> Enum.min_by(& &1.residual, fn -> nil end)
+    |> case do
+      nil -> nil
+      witness -> chart(witness, project)
+    end
+  end
+
   defp projected_contact(a, b, address, left, right, axis) do
     off_axis = &sub(&1, scale(axis, dot(&1, axis)))
     offset = off_axis.(sub(a, left))
-    tangent = off_axis.(sub(b, a))
+    segment = sub(b, a)
+    tangent = off_axis.(segment)
     square = dot(tangent, tangent)
+    segment_square = dot(segment, segment)
 
-    parameter = if square > 0, do: min(1, max(0, -dot(offset, tangent) / square)), else: 0
-    point = add(a, scale(sub(b, a), parameter))
-    along = dot(sub(point, left), axis)
-    closest = add(left, scale(axis, min(norm(sub(right, left)), max(0, along))))
+    parameters =
+      if segment_square > 0 do
+        infinite = if square > 0, do: -dot(offset, tangent) / square, else: 0
 
-    %{
-      address: address,
-      from: a,
-      toward: b,
-      point: point,
-      closest: closest,
-      residual: norm(sub(point, closest)),
-      parameter: parameter
-    }
+        [
+          infinite,
+          dot(sub(left, a), segment) / segment_square,
+          dot(sub(right, a), segment) / segment_square
+        ]
+      else
+        [0]
+      end
+
+    Enum.map(parameters, fn parameter ->
+      parameter = min(1, max(0, parameter))
+      point = add(a, scale(segment, parameter))
+      along = dot(sub(point, left), axis)
+      closest = add(left, scale(axis, min(norm(sub(right, left)), max(0, along))))
+
+      %{
+        address: address,
+        from: a,
+        toward: b,
+        point: point,
+        closest: closest,
+        residual: norm(sub(point, closest)),
+        parameter: parameter
+      }
+    end)
+    |> Enum.min_by(& &1.residual)
   end
 
   defp chart(witness, project) do

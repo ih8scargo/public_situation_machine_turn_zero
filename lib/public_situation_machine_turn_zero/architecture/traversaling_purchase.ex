@@ -279,7 +279,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       mode == :ordinary ->
         address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
         bearing = data["bearing"]
-        record = authored_successor(course, prior, state, pocket, address, bearing)
+        staged = data["staging"]
+        record = authored_successor(course, prior, state, pocket, address, bearing, staged)
+
+        record =
+          if staged do
+            Map.put(record, "seventhStaging", %{
+              "turn" => record["index"],
+              "bearing" => record["bearing"],
+              "staged" => staged
+            })
+          else
+            record
+          end
+
         {:ok, update_in(course["turns"], &(&1 ++ [record])), record}
 
       prior && prior["aperture"] == id ->
@@ -314,7 +327,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
   def open(_, _, _), do: {:error, "Opening requires the signed Holding and preceding TURN."}
 
-  defp authored_successor(course, prior, state, pocket, address, bearing) do
+  defp authored_successor(course, prior, state, pocket, address, bearing, staged) do
     next = index(course) + 1
 
     pin =
@@ -330,6 +343,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
         prior
         |> Map.delete("wholeFraming")
+        |> Map.delete("seventhStaging")
+        |> update_in(["anchored", "seven"], fn seven ->
+          if staged,
+            do:
+              AnchoredProjectioning.variance(
+                anchor["developed"],
+                anchor["six"],
+                staged["fraction"]
+              ),
+            else: seven
+        end)
         |> Map.put("index", next)
         |> Map.put("preceding", prior["index"])
         |> Map.put(
@@ -349,13 +373,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         })
 
       {:new, plane} ->
+        election =
+          Map.merge(state["views"]["A"], %{
+            "bearing_offset" => bearing,
+            "stagingFraction" => staged && staged["fraction"]
+          })
+
         record =
           turn(
             course,
             prior,
             pocket,
             address,
-            Map.put(state["views"]["A"], "bearing_offset", bearing)
+            election
           )
 
         Map.put(record, "succession", %{

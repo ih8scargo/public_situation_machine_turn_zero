@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     InstrumentedSurfacing,
     ResponsiveApproach,
     SeatEqualization,
+    SeventhStaging,
     TheatreStanding,
     TransverseRegarding
   }
@@ -119,6 +120,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
         shellhouse: shellhouse,
         transverse: transverse,
+        seventh_token:
+          if(working && seated && assigns.card_side == "A",
+            do: SeventhStaging.token(assigns.cards, assigns.responsive)
+          ),
+        seventh_staging: if(ordinary, do: SeventhStaging.current(assigns.cards)),
+        seventh_acquired: if(ordinary, do: SeventhStaging.acquired(assigns.cards)),
         instrumented:
           if(transverse,
             do:
@@ -405,7 +412,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.
           </p>
         </section>
-        <ShellhouseView.seam :if={@shellhouse} reference={@shellhouse} transverse={@transverse} />
+        <ShellhouseView.seam
+          :if={@shellhouse}
+          reference={@shellhouse}
+          transverse={@transverse}
+          stage_token={@seventh_token}
+          staging={@seventh_staging}
+          acquired={@seventh_acquired}
+          primary={@ordinary_primary}
+          at_rest={@ordinary && FurnishingSurface.read(@cards)["text"] == ""}
+          face={@face}
+          objection={@card_objection}
+        />
         <section
           :if={@shellhouse}
           id="shellhouse-waistband"

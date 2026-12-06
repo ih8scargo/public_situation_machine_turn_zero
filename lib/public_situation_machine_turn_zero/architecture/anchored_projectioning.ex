@@ -58,7 +58,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
       "calibrationing" => calibrationing(local),
       "six" => chord,
       "developed" => developed,
-      "seven" => variance(developed, chord, election["interpolation"])
+      "seven" =>
+        variance(developed, chord, election["stagingFraction"] || election["interpolation"])
     }
   end
 
