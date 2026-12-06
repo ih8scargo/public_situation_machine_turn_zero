@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
       data-face={@model.face}
       data-nav={@model.chapter}
       data-turn={@model.turn}
+      data-alignment={Jason.encode!(@model.alignment)}
       aria-label="The continuing Situationing Dollhouse Theatre"
     >
       <defs>

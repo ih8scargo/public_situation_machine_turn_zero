@@ -13,6 +13,28 @@ const browser = await chromium.launch({
 const id = (page, name) => page.locator("#" + name);
 const click = (page, name) => id(page, name).click();
 const ready = page => page.locator(".phx-connected #civic-instrument").waitFor();
+const data = async (page, tag, attr) => JSON.parse(await id(page, tag).getAttribute("data-" + attr));
+const length = ([a, b]) => Math.hypot(...b.map((coordinate, i) => coordinate - a[i]));
+
+async function alignedTurn(page, turn) {
+  await page.locator(`#ordinary-waist-reading[data-turn="${turn}"] #ordinary-return-registration`).waitFor();
+  const reading = await data(page, "ordinary-return-registration", "alignment");
+  assert.ok(Math.abs(length(reading.xtToXt) - 6) < 1e-10);
+  assert.ok(Math.abs(length(reading.xtTowardYt) - 6) < 1e-10);
+  assert.ok(Math.abs(length(reading.hereFour.slice(0,2)) - 4) < 1e-10);
+  assert.ok(Math.abs(length(reading.framingSix.slice(0,2)) - 6) < 1e-10);
+  return reading;
+}
+
+async function furnishNext(page, text) {
+  const digest = createHash("sha256").update(text).digest("hex");
+  await id(page, "ordinary-string").fill(text);
+  await page.locator(`#ordinary-waist-reading[data-draft-digest="${digest}"]`).waitFor();
+  await click(page, "sheet-globe-panel-3");
+  await click(page, "ordinary-puff");
+  await click(page, "ordinary-re-step");
+  return digest;
+}
 
 async function workingStanding(page) {
   const locality = await id(page, "responsive-stage").evaluate(({dataset}) =>
@@ -72,6 +94,19 @@ try {
       await glass.press("Enter");
       await id(page, "responsive-stage").waitFor();
       if (!mobile) await roundaboutFromGlass(page);
+      const seven = page.locator('#responsive-stage [data-responsive-door="ROOMING/07"]');
+      await seven.press("Space");
+      await id(page, "centered-door-regarding").waitFor();
+      const firstRegarding = await data(page, "centered-door-regarding", "registration");
+      await id(page, "responsive-handle").press("ArrowRight");
+      await page.waitForFunction(yaw => JSON.parse(document.getElementById("centered-door-regarding").dataset.registration).yaw !== yaw, firstRegarding.yaw);
+      const turnedRegarding = await data(page, "centered-door-regarding", "registration");
+      assert.equal(turnedRegarding.door, "ROOMING/07");
+      assert.deepEqual(turnedRegarding.field, firstRegarding.field);
+      assert.notDeepEqual(turnedRegarding.fieldImage, firstRegarding.fieldImage);
+      assert.notDeepEqual(turnedRegarding.squares, firstRegarding.squares);
+      assert.ok(Math.hypot(turnedRegarding.centered[0] - 300, turnedRegarding.centered[1] - 303) < 1e-10);
+      assert.equal(await id(page, "civic-instrument").getAttribute("data-material-turn"), "0");
       const door = page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]');
       if (mobile) await door.tap();
       else await door.click();
@@ -109,6 +144,13 @@ try {
       assert.equal(await id(page, "ordinary-string").inputValue(), text);
 
       await click(page, "ordinary-seat");
+      const originalPlane = await data(page, "ninth-aperture-standing", "registration");
+      await id(page, "groundward-aperture-plane").selectOption("nearPlane");
+      await page.waitForFunction(() => JSON.parse(document.getElementById("ninth-aperture-standing").dataset.registration).datum === "nearPlane");
+      const nearPlane = await data(page,"ninth-aperture-standing","registration");
+      assert.notEqual(nearPlane.seatedDistance, originalPlane.seatedDistance);
+      assert.equal(nearPlane.apertureBearing, originalPlane.apertureBearing);
+      assert.deepEqual(nearPlane.seat, originalPlane.seat);
       await click(page, "ordinary-puff");
       await click(page, "ordinary-re-step");
       const signed = page.locator(`#ordinary-registered[data-turn="1"][data-digest="${digest}"]`);
@@ -131,8 +173,52 @@ try {
       assert.equal(await file.getAttribute("data-reference") !== null, true);
       assert.equal(await file.locator("pre").textContent(), text);
       assert.equal(await id(page, "diorama-preserve-string").count(), 0);
+      await click(page, "diorama-reading-close");
+      const first = await alignedTurn(page, 1);
+      assert.equal(first.operation,"new-aperture");
+      assert.equal(first.material.digest,digest);
+
+      const other = await context.newPage();
+      try {
+        await other.goto(url + "/tf");
+        await ready(other);
+        await other.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').press("Enter");
+        const reciprocal = await alignedTurn(other, 1);
+        assert.equal(reciprocal.face, "B");
+        assert.deepEqual(reciprocal.material, first.material);
+        assert.deepEqual(reciprocal.nativePin, first.nativePin);
+        assert.deepEqual(reciprocal.tunnel, first.tunnel);
+
+        const retainedDigest = await furnishNext(page, text + " Through the acquired tunnel.");
+        const retained = await alignedTurn(page, 2);
+        assert.equal(retained.material.digest, retainedDigest);
+        assert.equal(retained.operation, "retained-tunnel");
+        assert.deepEqual(retained.tunnel, first.tunnel);
+        assert.deepEqual(retained.terminal, first.terminal);
+        assert.equal((await alignedTurn(other, 2)).material.id, retained.material.id);
+
+        await id(page,"responsive-handle").press("ArrowRight");
+        const newDigest = await furnishNext(page, text + " With the changed Regarding.");
+        const changed = await alignedTurn(page, 3);
+        assert.equal(changed.operation, "new-aperture");
+        assert.notDeepEqual(changed.tunnel, retained.tunnel);
+        assert.deepEqual(changed.pin, retained.terminal);
+        assert.equal(changed.material.digest, newDigest);
+        assert.ok(Math.abs(changed.purchase.signedDegrees) > 1e-10);
+        const opposed = await alignedTurn(other, 3);
+        assert.deepEqual(opposed.material, changed.material);
+        assert.deepEqual(opposed.nativePin, changed.nativePin);
+        assert.notDeepEqual(opposed.pin, changed.pin);
+        assert.ok(Math.abs(opposed.purchase.signedDegrees - changed.purchase.signedDegrees) < 1e-10);
+        assert.deepEqual(changed.groundwardValve, opposed.groundwardValve);
+        assert.equal(changed.groundwardValve.posture, "CLOSED");
+        assert.equal(changed.groundwardValve.upperRouteAvailable, true);
+        assert.deepEqual((await data(page,"ninth-aperture-standing","registration")).plane, nearPlane.plane);
+      } finally {
+        await other.close();
+      }
       assert.deepEqual(errors, []);
-      console.log(`Ordinary Operationing ${width}×${height} passed · exact Table, prospective Understage, qualified TURN 1 and preserved String.`);
+      console.log(`Ordinary alignment ${width}×${height} passed · centered Door SEVEN, six extents, retained tunnel, changed Bearing and reciprocal A/B TURNs.`);
     } finally {
       await context.close();
     }

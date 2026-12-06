@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
     CardRelationings,
+    ConstitutionalAlignment,
     FurnishingSurface,
     ResponsiveApproach,
     SeatEqualization,
@@ -75,7 +76,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     early_square = assigns.shellhouse_square
     ordinary = assigns.diorama && FurnishingSurface.ordinary?(assigns.cards)
     working = ordinary && assigns.responsive.locality == "ROOMING/01"
-    surface = if ordinary, do: FurnishingSurface.ordinary_proposal(assigns.cards)
+
+    surface =
+      if ordinary, do: FurnishingSurface.ordinary_proposal(assigns.cards, assigns.responsive.yaw)
 
     selected =
       if ordinary && assigns.folder && assigns.card_side == "A",
@@ -104,6 +107,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         ordinary: ordinary,
         working: working,
         ordinary_surface: surface,
+        alignment:
+          if(assigns.diorama && assigns.folder,
+            do: ConstitutionalAlignment.read(assigns.cards, face)
+          ),
+        aperture_standing:
+          if assigns.diorama && assigns.folder do
+            datum =
+              get_in(assigns.cards, ["native", "A", "seated_plane"]) ||
+                assigns.responsive.seated_plane
+
+            ConstitutionalAlignment.aperture_standing(%{assigns.responsive | seated_plane: datum})
+          end,
         ordinary_primary: working && assigns.card_side == "A" && is_map(assigns.folder),
         stand_from:
           if(theatre,
@@ -367,6 +382,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               working={@working}
               primary={@ordinary_primary}
               regarding={@reading == "understage"}
+              alignment={@alignment}
+            />
+            <ShellhouseView.aperture_reading
+              :if={@aperture_standing && SeatEqualization.read(@cards)["taken"]}
+              standing={@aperture_standing}
             />
             <DioramaCourseView.controls :if={@course_ready} {@course} region={:perch} />
           </div>
@@ -425,6 +445,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   :if={@ordinary_primary}
                   proposal={@ordinary_surface}
                   state={@cards}
+                />
+                <ShellhouseView.aperture_control
+                  :if={
+                    @aperture_standing && @card_side == "A" && SeatEqualization.read(@cards)["taken"]
+                  }
+                  standing={@aperture_standing}
                 />
                 <div
                   :if={!@folder && (@developable || @cob_ready || @card_objection)}

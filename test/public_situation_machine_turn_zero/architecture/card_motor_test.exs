@@ -123,5 +123,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotorTest do
     assert plane == prospect["plane"]
     assert %{"text" => ^text, "ordinaryTable" => ^table} = registered["piece"]
     assert {:error, _} = Motor.command(registered, :ft, "surface_open", step)
+
+    assert {:error, _} =
+             Motor.command(registered, :ft, "surface_open", Map.put(step, "bearing", "wrong"))
+
+    next_text = " Continued α "
+
+    assert {:ok, staged} =
+             Motor.command(registered, :ft, "ordinary_text", %{"text" => next_text, "turn" => "1"})
+
+    assert {:ok, fourth} = Motor.command(staged, :ft, "ordinary_square", %{"index" => 3})
+    continuation = FurnishingSurface.ordinary_proposal(fourth)
+    next_step = Map.put(data, "token", FurnishingSurface.token(fourth, continuation))
+    assert {:error, _} = Motor.command(fourth, :ft, "surface_open", next_step)
+    assert {:ok, prepared} = Motor.command(fourth, :ft, "puff_seat", data)
+    assert {:ok, onward} = Motor.command(prepared, :ft, "surface_open", next_step)
+
+    assert %{
+             "index" => 2,
+             "plane" => ^plane,
+             "succession" => %{"office" => "retained-tunnel", "road" => 2}
+           } =
+             TheatreStanding.current_turn(onward)
+
+    assert %{"text" => ^next_text} = onward["piece"]
+
+    assert hd(onward["traversaling_purchase"]["turns"]) ==
+             TheatreStanding.current_turn(registered)
   end
 end

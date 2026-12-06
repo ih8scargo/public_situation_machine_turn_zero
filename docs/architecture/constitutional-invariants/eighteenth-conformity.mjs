@@ -132,8 +132,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                     if(rest){
                       assert.equal(rest.comparison,"dbd115caa55e79dda019b604e2850923f3475666");
                       run("git",["merge-base","--is-ancestor",rest.comparison,"HEAD"]);
-                      assert.deepEqual(changed(rest.comparison),rest.sources,
-                        "The Twenty-Fifth AT REST witness matches its bounded source inventory.");
+                      const alignmentPath=invariants+"/twenty-fifth-alignment-changed-sources.json";
+                      const alignment=changed(rest.comparison).includes("A\t"+alignmentPath)?read(alignmentPath):null;
+                      if(alignment){
+                        assert.equal(alignment.comparison,"ca2a4206822bf51a0c72dfc3dbf5e303155ab3df");
+                        run("git",["merge-base","--is-ancestor",alignment.comparison,"HEAD"]);
+                        assert.deepEqual(changed(alignment.comparison),alignment.sources,
+                          "The Twenty-Fifth constitutional aligningmenting matches its source inventory.");
+                      }
+                      assert.deepEqual(changed(rest.comparison,alignment?.comparison),rest.sources,
+                        "The Twenty-Fifth AT REST witness keeps its bounded source inventory.");
                     }
                     assert.deepEqual(changed(course.comparison,rest?.comparison),course.sources,
                       "The continuing Twenty-Fifth ordinary Operationing keeps its bounded source inventory.");

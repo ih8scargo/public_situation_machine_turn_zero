@@ -140,39 +140,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     end)
   end
 
-  def ordinary_proposal(cards) do
+  def ordinary_proposal(cards, bearing \\ nil) do
     current = TheatreStanding.current_turn(cards)
     state = read(cards)
     table = state["workingTable"] || ordinary_table()
     pockets = CardThreshold.source()["pockets"]
 
     pocket =
-      Enum.find(
-        pockets,
-        &(&1["key"] == get_in(cards, ["pocket", "key"]) && &1["key"] != current["aperture"])
-      ) ||
-        Enum.find(pockets, &(&1["key"] != current["aperture"]))
+      Enum.find(pockets, &(&1["key"] == get_in(cards, ["pocket", "key"]))) || hd(pockets)
 
     address =
       if pocket["key"] == get_in(cards, ["pocket", "key"]),
         do: get_in(cards, ["pocket_reference", "address"]) || [0, 0],
         else: [0, 0]
 
+    bearing = bearing || get_in(cards, ["views", "A", "bearing_offset"]) || 0
+    {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
     correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
 
     %{
       "from" => (current && current["index"]) || 0,
       "pocket" => pocket["key"],
       "address" => address,
+      "bearing" => bearing,
+      "apertureOffice" => Atom.to_string(office),
       "workingTable" => table,
       "draftDigest" => digest(state["text"]),
       "holdingCourse" => get_in(cards, ["traversaling_purchase", "ship"]),
       "receiving" => correspondence["receiving"],
-      "plane" => correspondence["prospectivePlane"],
+      "plane" => plane,
       "wedgings" => correspondence["sections"],
       "tail" => correspondence["tail"],
       "pinning" => correspondence["pinning"],
-      "footing" => ProjectioningManifold.projected_footing(correspondence["prospectivePlane"]),
+      "footing" => ProjectioningManifold.projected_footing(plane),
       "control" => Map.take(cards["views"]["A"], ~w(cross waist bearing_offset interpolation))
     }
   end

@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Continuing Twenty-Fifth · Constitutional aligningmenting](../constitutional-invariants/twenty-fifth-alignment.md) reconciles the nine Lanterning Bugs and registers the A/B evidence for the existing Motor.
+
 [Continuing Twenty-Fifth · The Machine AT REST](../constitutional-invariants/twenty-fifth-at-rest.md) returns the inaugural READYINGMENTING and records the active Diorama, Engineering witness routes and custody boundaries.
 
 [Continuing Twenty-Fifth · Ordinary Operationing](../constitutional-invariants/twenty-fifth-ordinary-operationing.md) records the provisioned String, continuing Understage accounting and qualified opening through the same Motor.

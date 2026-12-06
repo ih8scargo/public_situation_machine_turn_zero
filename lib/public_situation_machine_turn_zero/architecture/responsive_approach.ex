@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       yaw: 0,
       distance: 1,
       table_tilt: 0,
+      seated_plane: "monitorPlane",
       locality: nil,
       selected: nil,
       phase: "regarding",
@@ -99,6 +100,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       when is_number(delta) and abs(delta) <= 90,
       do: %{state | table_tilt: clamp(state.table_tilt + delta, 0, 90)}
 
+  def command(state, "seated-plane", %{"datum" => datum})
+      when datum in ["nearPlane", "monitorPlane", "farPlane"],
+      do: %{state | seated_plane: datum}
+
   def command(state, "elect", %{"id" => id}) do
     if Enum.any?(doors(state), &(&1["id"] == id)) or
          (id == "lower-door" and state.locality == nil) do
@@ -144,8 +149,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def command(state, "apron", _), do: %{state | apron: !state.apron, consoles: true}
   def command(state, "consoles", _), do: %{state | consoles: !state.consoles}
-  def command(%{return_to: %{} = preceding}, "return", _), do: Map.merge(initial(), preceding)
-  def command(_state, "return", _), do: initial()
+
+  def command(%{return_to: %{} = preceding} = state, "return", _),
+    do: Map.merge(%{initial() | seated_plane: state.seated_plane}, preceding)
+
+  def command(state, "return", _), do: %{initial() | seated_plane: state.seated_plane}
   def command(state, _, _), do: state
 
   def sweep(state, delta) do

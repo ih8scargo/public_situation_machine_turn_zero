@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.Bearingings
+  alias PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment
   alias PublicSituationMachineTurnZero.Architecture.CardRelationings
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument, as: Civic
   alias PublicSituationMachineTurnZero.Architecture.ResponsiveApproach, as: Approach
@@ -47,6 +48,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         cross: Civic.source()["cross"],
         room: room,
         presented_table: presented_table,
+        door_regarding:
+          if(assigns.diorama, do: ConstitutionalAlignment.door_regarding(state, assigns.side)),
         guide: Bearingings.zeroeth(assigns.side),
         reciprocal_table:
           presented_table &&
@@ -129,12 +132,40 @@ defmodule PublicSituationMachineTurnZeroWeb.ResponsiveApproachView do
         />
         <% [[x, y] | _] = Approach.project([Enum.at(door.points, 2)], @state) %>
         <text x={x - 8} y={y + 15} class="responsive-door-number">{door_number(door.id)}</text>
+        <circle
+          :if={@diorama && is_nil(@state.locality)}
+          class="responsive-door-election"
+          data-responsive-elect={door.id}
+          cx={x}
+          cy={y}
+          r="8"
+        >
+          <title>Regard this Door · Space</title>
+        </circle>
         <polyline
           :if={Approach.receive_path(door, @state)}
           data-reciprocal-door={door.id}
           points={Civic.points(Approach.project(Approach.receive_path(door, @state), @state))}
           class="responsive-reciprocal"
         />
+      </g>
+      <g
+        :if={@door_regarding}
+        id="centered-door-regarding"
+        data-registration={Jason.encode!(@door_regarding)}
+        aria-label="Centered Regarding of the elected field-side Door"
+      >
+        <polyline
+          :for={square <- @door_regarding["squares"]}
+          points={Civic.points(square)}
+          class="centered-door-square"
+        />
+        <polyline
+          :for={wedging <- @door_regarding["wedgings"]}
+          points={Civic.points(wedging)}
+          class="centered-door-wedging"
+        />
+        <polygon points={Civic.points(@door_regarding["doorOutline"])} class="centered-door-outline" />
       </g>
       <g
         :if={@state.pointer && !@diorama}

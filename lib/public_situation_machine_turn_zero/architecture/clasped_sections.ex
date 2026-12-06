@@ -149,7 +149,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
     inherited = unit(sub(previous, scale(up, dot(previous, up))))
     onward = unit(sub(last["point"], first["point"]))
     origin = [hd(first["point"]), @route["table"]["top"], List.last(first["point"])]
-    angle = fn a, b, axis -> :math.atan2(dot(cross(a, b), axis), dot(a, b)) * 180 / :math.pi() end
 
     %{
       "preceding" => prior["index"],
@@ -172,8 +171,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
              "inherited" => from,
              "direction" => toward,
              "axis" => axis,
-             "signedDegrees" => angle.(from, toward, axis),
-             "bearingFromZeroeth" => angle.(guide["axis"], toward, axis),
+             "signedDegrees" => Bearingings.signed_angle(from, toward, axis),
+             "bearingFromZeroeth" => Bearingings.signed_angle(guide["axis"], toward, axis),
              "zeroeth" => guide
            }}
         end)

@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     ClaspedSections,
     FurnishingSurface,
     ConjointDiorama,
+    ConstitutionalAlignment,
     ProjectioningManifold,
     RailContinuity,
     ResponsiveApproach,
@@ -120,6 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
 
     %{
       turn: turn["index"],
+      alignment: ConstitutionalAlignment.read_turn(turn, previous, face),
       augmentation_panel: get_in(cards, ["augmentation", "panel"]) || 0,
       face: face,
       chapter: index,

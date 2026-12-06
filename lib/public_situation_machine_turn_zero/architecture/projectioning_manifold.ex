@@ -12,6 +12,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   @origin [0, 0, 0]
   @four 4
 
+  def bearing_axis, do: @up
+
   def reliable do
     source = CardThreshold.source()
     [middle | _] = hd(source["seam"]["halfSections"])["path"]

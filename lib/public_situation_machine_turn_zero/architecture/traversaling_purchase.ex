@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     CivicInstrument,
     ClaspedPassage,
     ConjointDiorama,
+    ConstitutionalAlignment,
     FurnishingSurface,
     ProjectioningManifold,
     TheatreMotor
@@ -242,7 +243,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
   def current(course), do: List.last(course["turns"])
   def index(course), do: length((course && course["turns"]) || [])
 
-  def open(state, %{"id" => id, "preceding" => preceding, "holding" => holding})
+  def ordinary_projection(state, pocket, address, bearing) do
+    prior = current(course(state))
+
+    if prior && prior["aperture"] == pocket["key"] &&
+         prior["address"] == address && prior["bearing"] == bearing do
+      {:retained, prior["plane"]}
+    else
+      {:new,
+       ConjointDiorama.receiving(
+         pocket,
+         address,
+         %{"bearing_offset" => bearing},
+         ProjectioningManifold.inherited_plane(prior)
+       )}
+    end
+  end
+
+  def open(state, data, mode \\ :opening)
+
+  def open(state, %{"id" => id, "preceding" => preceding, "holding" => holding} = data, mode)
       when is_binary(id) and is_integer(preceding) and is_binary(holding) do
     course = course(state) || %{"ship" => holding, "turns" => []}
     prior = current(course)
@@ -255,6 +275,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
       !is_map(pocket) or pocket["key"] != id or is_nil(state["rooming"]) ->
         {:error, "Elect the appointed Pocketing before opening its WEDGING."}
+
+      mode == :ordinary ->
+        address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
+        bearing = data["bearing"]
+        record = authored_successor(course, prior, state, pocket, address, bearing)
+        {:ok, update_in(course["turns"], &(&1 ++ [record])), record}
 
       prior && prior["aperture"] == id ->
         {:ok, course, prior}
@@ -286,7 +312,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     end
   end
 
-  def open(_, _), do: {:error, "Opening requires the signed Holding and preceding TURN."}
+  def open(_, _, _), do: {:error, "Opening requires the signed Holding and preceding TURN."}
+
+  defp authored_successor(course, prior, state, pocket, address, bearing) do
+    next = index(course) + 1
+
+    pin =
+      if prior,
+        do: ConstitutionalAlignment.terminal(prior),
+        else: ProjectioningManifold.reliable()["here"]["center"]
+
+    case ordinary_projection(state, pocket, address, bearing) do
+      {:retained, _} ->
+        previous = prior["succession"] || %{}
+        tunnel = previous["tunnel"] || tunnel_register(pocket, prior["index"])
+        anchor = prior["anchored"]
+
+        prior
+        |> Map.put("index", next)
+        |> Map.put("preceding", prior["index"])
+        |> Map.put(
+          "anchored",
+          Map.merge(anchor, %{
+            "index" => [next, pocket["key"], address],
+            "preceding" => anchor["index"],
+            "office" => "Accumulationing ALONG the acquired tunnel"
+          })
+        )
+        |> Map.put("succession", %{
+          "office" => "retained-tunnel",
+          "tunnel" => tunnel,
+          "road" => (previous["road"] || 1) + 1,
+          "pin" => pin,
+          "purchase" => previous["purchase"]
+        })
+
+      {:new, plane} ->
+        record =
+          turn(
+            course,
+            prior,
+            pocket,
+            address,
+            Map.put(state["views"]["A"], "bearing_offset", bearing)
+          )
+
+        Map.put(record, "succession", %{
+          "office" => "new-aperture",
+          "tunnel" => tunnel_register(pocket, next),
+          "road" => 1,
+          "pin" => pin,
+          "purchase" => if(prior, do: ConstitutionalAlignment.purchase(prior, plane))
+        })
+    end
+  end
+
+  defp tunnel_register(pocket, turn), do: %{"pocket" => pocket["key"], "openedAt" => turn}
 
   def comparison_courses do
     [first, second] = CardThreshold.source()["pockets"]

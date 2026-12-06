@@ -684,6 +684,14 @@
 }
 .shellhouse-postures { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: clamp(.55rem, 2.75cqw, .83rem); }
 .shellhouse-postures [data-standing="current"] { color: #f5d493; }
+.responsive-door-election { fill: #203d40; stroke: #f1c779; stroke-width: 2; cursor: pointer; }
+#centered-door-regarding { pointer-events: none; }
+.centered-door-square, .centered-door-wedging { fill: none; stroke: #90c6bf; stroke-width: 1.5; }
+.centered-door-wedging { stroke: #efcc90; stroke-dasharray: 5 4; }
+.centered-door-outline { fill: #112a32aa; stroke: #f2cc85; stroke-width: 2; }
+.ninth-aperture-standing { height: 4em; margin-inline: auto; }
+.ninth-aperture-standing polyline { fill: none; stroke: #90c6bf; stroke-width: 5; }
+#ninth-aperture-standing span + span { margin-inline-start: .55rem; }
 #shellhouse-opening-standing {
   margin-top: .32rem;
   color: #ead5a8;

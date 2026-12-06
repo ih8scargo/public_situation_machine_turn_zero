@@ -12,6 +12,52 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
 
   alias PublicSituationMachineTurnZeroWeb.SheetAugmentationView
 
+  attr :standing, :map, required: true
+
+  def aperture_reading(assigns) do
+    frame = assigns.standing["plane"]["corners"]
+    positions = project(frame ++ [hd(frame)])
+    assigns = assign(assigns, :positions, positions)
+
+    ~H"""
+    <div id="ninth-aperture-standing" data-registration={Jason.encode!(@standing)}>
+      <svg
+        viewBox="0 0 600 600"
+        role="img"
+        aria-label="The upright NINTH plane"
+        class="ninth-aperture-standing"
+      >
+        <polyline points={@positions} />
+      </svg>
+      <span>Upright plane · {Float.round(@standing["seatedDistance"], 3)} extents FROM the Seat</span>
+      <span id="aperture-current-bearing">Aperture Regarding · {@standing["apertureBearing"]}°</span>
+    </div>
+    """
+  end
+
+  attr :standing, :map, required: true
+
+  def aperture_control(assigns) do
+    assigns = assign(assigns, :form, to_form(%{"datum" => assigns.standing["datum"]}))
+
+    ~H"""
+    <.form for={@form} id="groundward-aperture-registration" phx-change="responsive-control">
+      <input type="hidden" name="operation" value="seated-plane" />
+      <.input
+        field={@form[:datum]}
+        id="groundward-aperture-plane"
+        type="select"
+        label="Seated distance to the upright plane"
+        options={[
+          {"Near reference", "nearPlane"},
+          {"Monitor reference", "monitorPlane"},
+          {"Far reference", "farPlane"}
+        ]}
+      />
+    </.form>
+    """
+  end
+
   def reference do
     approach = ResponsiveApproach.source()
     frame = FurnishingSurface.geometry(0)
@@ -214,6 +260,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :working, :boolean, required: true
   attr :primary, :boolean, required: true
   attr :regarding, :boolean, required: true
+  attr :alignment, :map, required: true
 
   def ordinary_waist(assigns) do
     seat = PublicSituationMachineTurnZero.Architecture.SeatEqualization.read(assigns.state)
@@ -241,6 +288,15 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         <strong>RE-Surfacing Table · {@proposal["workingTable"]["door"]}</strong>
         <span>Pocketing {String.slice(@proposal["pocket"], -2, 2)} · TURN {@proposal["from"]}</span>
         <p :if={@text != ""}>Prospective WEDGING · {length(@proposal["wedgings"])} sections</p>
+        <p
+          id="ordinary-return-registration"
+          data-alignment={Jason.encode!(@alignment)}
+          data-prospective-bearing={@proposal["bearing"]}
+          data-prospective-office={@proposal["apertureOffice"]}
+        >
+          XT TOWARD YT FROM HERE · {@alignment["returnExtent"]} extents
+          <span :if={@alignment["operation"] == "retained-tunnel"}> · acquired tunnel retained</span>
+        </p>
         <div class="diorama-actions">
           <button
             id="ordinary-understage"

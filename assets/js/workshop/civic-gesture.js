@@ -15,6 +15,7 @@ export const CivicGesture={
       if(event.button!==0||event.target.closest("button, a, input, textarea, select, summary, label, [data-diorama-controls]")||this.start) return
       const card=event.target.closest("[data-card-thing]")?.dataset.cardThing
       const leaf=event.target.closest("[data-responsive-door]")
+      const doorElection=event.target.closest("[data-responsive-elect]")?.dataset.responsiveElect
       const handle=event.target.closest("[data-cross-handle]")
       const cob=event.target.closest("#responsive-cob")
       const tab=event.target.closest("#shellhouse-here-tab")
@@ -23,7 +24,7 @@ export const CivicGesture={
       const bounds=this.el.querySelector("#civic-glass").getBoundingClientRect()
       this.start={id:event.pointerId,x:event.clientX,y:event.clientY,
         reserved:!this.el.dataset.diorama&&event.clientX-bounds.left<bounds.width*.22&&event.clientY-bounds.top<bounds.height*.22,
-        travel:0, card, cardRegarding, leaf:leaf?.dataset, handle:!!handle, cob:!!cob, tab, glass, sentX:event.clientX, sentY:event.clientY}
+        travel:0, card, cardRegarding, leaf:leaf?.dataset, doorElection, handle:!!handle, cob:!!cob, tab, glass, sentX:event.clientX, sentY:event.clientY}
       this.el.setPointerCapture(event.pointerId)
       if(card) this.pushEvent("card-purchase",{thing:card})
     },options)
@@ -60,7 +61,8 @@ export const CivicGesture={
         if(delta) this.pushEvent("card-motor",{operation:"regard",delta})
       }
       else if(this.el.dataset.responsive){
-        if(travel<10&&start.leaf) this.move(start.leaf.operation,{id:start.leaf.responsiveDoor})
+        if(travel<10&&start.doorElection) this.move("elect",{id:start.doorElection})
+        else if(travel<10&&start.leaf) this.move(start.leaf.operation,{id:start.leaf.responsiveDoor})
         else if(travel<10&&start.cob){
           if(this.el.dataset.diorama) this.attendCob()
           else this.move("consoles")
@@ -70,6 +72,12 @@ export const CivicGesture={
       } else if(travel<10||this.el.dataset.diorama) this.pushEvent("civic-puff",{action:travel<10?"touch":"sweep"})
     },options)
     this.el.addEventListener("keydown",event=>{
+      const door=event.target.closest('[data-responsive-door][data-operation="arrive"]')
+      if(event.key===" "&&door&&this.el.dataset.diorama){
+        event.preventDefault()
+        this.move("elect",{id:door.dataset.responsiveDoor})
+        return
+      }
       if(event.key==="Enter"&&event.target.closest("#responsive-cob[data-receiving]")) {
         event.preventDefault()
         this.attendCob()

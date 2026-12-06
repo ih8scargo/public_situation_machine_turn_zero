@@ -4,7 +4,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.Bearingings do
   alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, ProjectioningManifold}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, sub: 2, norm: 1, dot: 2]
+    only: [add: 2, sub: 2, norm: 1, dot: 2, cross: 2]
+
+  def signed_angle(from, toward, axis),
+    do: :math.atan2(dot(cross(from, toward), axis), dot(from, toward)) * 180 / :math.pi()
 
   def zeroeth(face) when face in ["A", "B"] do
     guide = ProjectioningManifold.reliable()["guide"]

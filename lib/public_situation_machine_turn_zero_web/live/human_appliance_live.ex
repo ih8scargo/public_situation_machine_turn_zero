@@ -316,6 +316,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         do: Map.put(values, "regard_face", socket.assigns.theatre_face),
         else: Map.delete(values, "regard_face")
 
+    values =
+      if operation == "surface_open" && FurnishingSurface.ordinary?(cards),
+        do: Map.put(values, "bearing", socket.assigns.responsive.yaw),
+        else: values
+
     {:noreply, apply_card(socket, operation, values)}
   end
 
@@ -597,8 +602,25 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   defp apply_responsive(%{assigns: %{diorama_reading: "theatre"}} = socket, _, operation, _)
-       when operation not in ["arrive", "return"],
+       when operation not in ["arrive", "return", "seated-plane"],
        do: socket
+
+  defp apply_responsive(
+         %{assigns: %{diorama_course: true, material_role: :ft}} = socket,
+         state,
+         "seated-plane",
+         values
+       ) do
+    if SeatEqualization.read(socket.assigns.cards)["taken"] do
+      next = ResponsiveApproach.command(state, "seated-plane", values)
+      result = record_regarding(socket, "Responsive Gallery · seated plane", state, next)
+      if result.assigns.card_objection, do: result, else: assign(result, :responsive, next)
+    else
+      socket
+    end
+  end
+
+  defp apply_responsive(socket, _, "seated-plane", _), do: socket
 
   defp apply_responsive(socket, state, "tip-table", values) do
     if socket.assigns.diorama_course &&

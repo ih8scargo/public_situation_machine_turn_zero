@@ -304,8 +304,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
-  defp open_surface(state, %{"holding" => holding, "token" => token}) do
-    proposal = FurnishingSurface.ordinary_proposal(state)
+  defp open_surface(state, %{"holding" => holding, "token" => token} = data) do
+    bearing = data["bearing"]
+
+    if is_nil(bearing) || (is_number(bearing) && abs(bearing) <= 180),
+      do: open_ordinary_surface(state, holding, token, bearing),
+      else: {:error, "Recover the appointed signed Bearing."}
+  end
+
+  defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
+
+  defp open_ordinary_surface(state, holding, token, bearing) do
+    proposal = FurnishingSurface.ordinary_proposal(state, bearing)
     inherited_holding = proposal["holdingCourse"]
     [u, v] = proposal["address"]
     table = proposal["workingTable"]
@@ -319,11 +329,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
          {:ok, addressed, _, _} <-
            CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}),
          {:ok, opened, _, turn} <-
-           open_aperture(addressed, %{
-             "holding" => holding,
-             "id" => proposal["pocket"],
-             "preceding" => proposal["from"]
-           }),
+           open_aperture(
+             addressed,
+             %{
+               "holding" => holding,
+               "id" => proposal["pocket"],
+               "preceding" => proposal["from"],
+               "bearing" => proposal["bearing"]
+             },
+             :ordinary
+           ),
          true <- turn["index"] == proposal["from"] + 1 && turn["plane"] == proposal["plane"],
          {:ok, authored, _, _} <-
            change(opened, :ft, "A", "fashion", %{
@@ -334,7 +349,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         Map.merge(authored["piece"], %{"ordinaryTable" => table, "ordinaryPlane" => turn["plane"]})
 
       [_ | earlier] = authored["versions"]
-      next = %{authored | "piece" => exact, "versions" => [exact | earlier]}
+
+      next =
+        %{authored | "piece" => exact, "versions" => [exact | earlier]}
+        |> update_in(["native", "A"], &Map.put(&1, "yaw", proposal["bearing"]))
 
       changed(
         FurnishingSurface.clear_text(next),
@@ -350,8 +368,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
          "Recover the current FOUR prospect, its prepared Seat and its exact signed references."}
     end
   end
-
-  defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
 
   defp ordinary_rooming(%{"rooming" => %{}} = state, _), do: {:ok, state}
 
@@ -390,14 +406,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
-  defp open_aperture(state, data) do
+  defp open_aperture(state, data, mode \\ :opening) do
     seat = SeatEqualization.read(state)
 
     with :ok <- ClaspedPassage.qualify(state, data),
          :ok <- ConjointDiorama.qualify(state, data["id"]),
          :ok <- TheatreMotor.qualify(state, data),
          true <- state["developed_pretend"] != true || seat["prepared"] != nil,
-         {:ok, course, turn} <- TraversalingPurchase.open(state, data) do
+         {:ok, course, turn} <- TraversalingPurchase.open(state, data, mode) do
       case {state["developed_pretend"], turn["index"] > seat["turn"]} do
         {true, true} ->
           next =

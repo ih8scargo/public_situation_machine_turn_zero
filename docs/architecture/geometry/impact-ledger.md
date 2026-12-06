@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Continuing Twenty-Fifth · Constitutional aligningmenting](../constitutional-invariants/twenty-fifth-alignment.md) withdraws the mechanical half-twist and Station 24 transfer from current qualification, retains the trial measurements and verifies the signed SIX-extent return and discrete succession.
+
 [Continuing Twenty-Fifth · The Machine AT REST](../constitutional-invariants/twenty-fifth-at-rest.md) preserves the registered aperture, paired HERE PIVOTING and WEDGING geometry while differentiating prospective election from actual posture and material operation.
 
 [Continuing Twenty-Fifth · Ordinary Operationing](../constitutional-invariants/twenty-fifth-ordinary-operationing.md) binds the live prospective WEDGING and qualified PRETEND TURN to the same registered Pocketing and working Table. The continuing finite handle, cylinder fold and physical clearance retain their separate disposition.
