@@ -371,6 +371,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
 
   attr :open, :boolean, required: true
 
+  attr :points, :list, default: nil
+
   def here_tab(assigns) do
     square = TheatreStanding.here_square()
     frame = FurnishingSurface.geometry(if(assigns.open, do: -1, else: 0))
@@ -379,7 +381,12 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
 
     assigns =
       assign(assigns,
-        paths: Enum.map(paths, &project(&1 ++ [hd(&1)])),
+        paths:
+          if assigns.points do
+            [CivicInstrument.points(Enum.take(assigns.points, 2))]
+          else
+            Enum.map(paths, &project(&1 ++ [hd(&1)]))
+          end,
         native: square["paths"],
         bar: origin.bar,
         ground: ResponsiveApproach.source()["origin"],
@@ -532,6 +539,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :primary, :boolean, required: true
   attr :regarding, :boolean, required: true
   attr :alignment, :map, required: true
+
+  attr :anchored, :boolean, default: false
 
   def ordinary_waist(assigns) do
     seat = PublicSituationMachineTurnZero.Architecture.SeatEqualization.read(assigns.state)
@@ -694,6 +703,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             phx-value-operation="inspect_whole_framing"
           >Inspect the whole PRETEND ceiling</button>
           <button
+            :if={!@anchored}
             id="ordinary-understage"
             type="button"
             phx-click="diorama-reading"
@@ -715,7 +725,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             phx-value-operation="puff_seat"
           >PUFF</button>
           <button
-            :if={@primary && @ready}
+            :if={!@anchored && @primary && @ready}
             id="ordinary-re-step"
             type="button"
             phx-click="card-motor"
@@ -960,12 +970,15 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :proposal, :map, required: true
   attr :state, :map, required: true
 
+  attr :anchored, :boolean, default: false
+
   def ordinary_input(assigns) do
     text = FurnishingSurface.read(assigns.state)["text"]
 
     assigns =
       assign(assigns,
         form: to_form(%{"text" => text}, as: :inscription),
+        ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal),
         registered:
           if(get_in(assigns.state, ["piece", "ordinaryTable"]), do: assigns.state["piece"])
       )
@@ -973,6 +986,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     ~H"""
     <.form
       id="ordinary-fashioning"
+      data-writing-reference={Jason.encode!(@proposal["writing"])}
       class="ordinary-fashioning"
       for={@form}
       phx-change="ordinary-text"
@@ -1018,6 +1032,23 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       id="ordinary-image-standing"
       data-image={Jason.encode!(@proposal["image"])}
     >Local Camera image appointed to this String.</output>
+    <div :if={@anchored} class="central-furnishing-actions">
+      <button
+        id="ordinary-understage"
+        type="button"
+        phx-click="diorama-reading"
+        phx-value-office="understage"
+      >UNDERSTAGE</button>
+      <button
+        :if={@ready}
+        id="ordinary-re-step"
+        type="button"
+        phx-click="card-motor"
+        phx-value-operation="surface_open"
+        phx-value-token={FurnishingSurface.token(@state, @proposal)}
+        phx-value-staging={SeventhStaging.id(SeventhStaging.current(@state))}
+      >PRETEND RE-STEP</button>
+    </div>
     <output
       :if={@registered}
       id="ordinary-registered"

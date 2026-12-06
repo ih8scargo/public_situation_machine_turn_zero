@@ -260,11 +260,11 @@ try {
       assert.equal(await opening.getAttribute("data-receiving"), "half-step");
       assert.equal(await opening.getAttribute("data-determination"), "whole TURN");
       assert.equal(await id(page,"groundward-human-pivot-toward").count(), 0);
-      const squares = await page.locator(".shellhouse-motor-squares button").evaluateAll(elements =>
+      const squares = await page.locator("#constitutional-middle [data-constitutional-control]").evaluateAll(elements =>
         elements.map(el => ({top:el.getBoundingClientRect().top, left:el.getBoundingClientRect().left})));
       assert.equal(squares.length, 4);
-      assert.ok(squares.every((square, index) =>
-        square.top === squares[0].top && (index === 0 || square.left > squares[index - 1].left)));
+      assert.ok(new Set(squares.map(square => square.top)).size > 1);
+      assert.equal(await page.locator(".shellhouse-motor-squares").count(), 0);
 
       if (!mobile) {
         const tab = id(page, "shellhouse-here-tab");

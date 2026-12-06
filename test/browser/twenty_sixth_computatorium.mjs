@@ -3,6 +3,7 @@ import {createHash} from "node:crypto";
 
 const url = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
+const visuals = process.env.PSM_CORRECTIVE_VISUALS;
 assert.ok(url && build, "Supply the private ordinary entrance and exact build.");
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
@@ -104,6 +105,13 @@ try {
       await get(page, "instrumented-surfacings").locator(":scope > summary").click();
       await turn(page, 0);
 
+      const standing = await read(page,"constitutional-middle","configuration");
+      assert.deepEqual(standing.grounding, [3,0,-3]);
+      assert.deepEqual(standing.seat, [3,1,-3]);
+      assert.deepEqual(standing.central, [3,1.0999999999999999,-1]);
+      assert.equal(await page.locator(".shellhouse-motor-squares").count(), 0);
+      assert.equal(await page.locator("#constitutional-middle [data-constitutional-control]").count(), 4);
+      if (visuals) await get(page, "situationing-staging").screenshot({path:`${visuals}/${width}x${height}-at-rest.png`, animations:"disabled"});
       const globe = get(page, "civic-rest-cob");
       await globe.scrollIntoViewIfNeeded();
       const hit = await globe.evaluate(group => {
@@ -122,6 +130,9 @@ try {
       const inaugural = await read(page, "ordinary-reciprocal", "reading");
       assert.equal(inaugural.bearing, 0);
       assert.match(inaugural.pocket, /01$/);
+      assert.equal(await get(page, "constitutional-flat").getAttribute("data-pocket"), inaugural.pocket);
+      assert.equal(await get(page, "approaching-rooming-one").isVisible(), true);
+      assert.equal(await get(page, "approaching-pocketing-one").isVisible(), true);
 
       const text = `Synthetic measured specimen ${width} × ${height}`;
       await get(page, "ordinary-string").fill(text);
@@ -129,6 +140,7 @@ try {
       const writing = await read(page, "ordinary-projection", "writing");
       writing.translation.forEach((value, axis) => near(value, [-2,0,0][axis]));
       assert.equal((await read(page,"computatorium-hip-sections","hip")).length, 3);
+      if (visuals) await get(page, "situationing-staging").screenshot({path:`${visuals}/${width}x${height}-fashioning.png`, animations:"disabled"});
       await click(page, "ordinary-swipe-cross");
       await get(page, "ordinary-re-step").waitFor();
       await click(page, "ordinary-understage");
@@ -202,11 +214,17 @@ try {
       let previous = acquiredA.acquired;
       const bearings = [acquiredA.bearing];
       for (let index = 2; index <= 3; index++) {
+        const doorBefore = await get(page, "approaching-rooming-one").getAttribute("points");
+        const before = await read(page, "constitutional-middle", "configuration");
         await get(page, "responsive-handle").press("ArrowLeft");
         await page.waitForFunction(previous => {
           const reading = document.getElementById("ordinary-reciprocal")?.dataset.reading;
           return reading && JSON.parse(reading).bearing !== previous;
         }, bearings.at(-1));
+        const modeled = await read(page, "constitutional-middle", "configuration");
+        assert.deepEqual(modeled.grounding, before.grounding);
+        assert.deepEqual(modeled.central, before.central);
+        assert.notEqual(await get(page, "approaching-rooming-one").getAttribute("points"), doorBefore);
         const nextString = text + " · continuing " + index;
         await get(page, "ordinary-string").fill(nextString);
         await heldDraft(page, digestOf(nextString));
@@ -240,6 +258,7 @@ try {
       }
 
       assert.equal(new Set(bearings).size, 3);
+      if (visuals) await get(other, "situationing-staging").screenshot({path:`${visuals}/${width}x${height}-reciprocal.png`, animations:"disabled"});
       await page.reload();
       await connected(page);
       await turn(page, 3);

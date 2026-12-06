@@ -898,3 +898,143 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+.central-course {
+  --opening-width: min(calc(100vw - 1.5rem), 69rem);
+  --center-stroke: #d5ae70;
+  padding-block: .9rem 2rem;
+  background: radial-gradient(ellipse at 46% 3%, #213945, #0b171e 72%);
+}
+
+.central-course > header {
+  margin: 0 auto .9rem;
+  max-width: 45rem;
+}
+
+.constitutional-instrument {
+  align-items: stretch;
+  background: #12222bb8;
+  border: 1px solid #49636d;
+  border-radius: .85rem;
+  display: grid;
+  align-content: center;
+  overflow: hidden;
+}
+
+.central-course #civic-aperture {
+  background:
+    linear-gradient(#6a8c9e0b 1px, transparent 1px),
+    linear-gradient(90deg, #6a8c9e0b 1px, transparent 1px),
+    radial-gradient(ellipse at 48% 62%, #2a4551, #10202b 73%);
+  background-size: 24px 24px, 24px 24px, auto;
+  border-radius: 0;
+  box-shadow: none;
+  min-width: 0;
+}
+
+.central-course #civic-glass {
+  aspect-ratio: 600 / 435;
+  max-height: 31rem;
+}
+
+.central-spine-shadow { fill: none; stroke: #080f16; stroke-width: 7px; }
+.central-spine { fill: none; stroke: #e4bd79; stroke-width: 2px; }
+.central-circle { fill: url(#central-glow); stroke: #7694a1; stroke-width: 1px; }
+.central-hip { fill: #b48bad4d; stroke: #cba2bd; stroke-width: 1.2px; }
+.central-course #sheet-waistband .central-panel { fill: #80a8bd11; stroke: #7799a9; stroke-width: 1.15px; }
+.central-course #sheet-waistband .panel-1 { fill: #a787c223; stroke: #ba92ca; }
+.central-course #sheet-waistband .panel-2 { fill: #659fca25; stroke: #79aed4; }
+.central-course #sheet-waistband .panel-3 { fill: #78bfaa24; stroke: #80caba; }
+.central-course #sheet-waistband .elected { fill: #dfa95130; stroke: #f3c985; stroke-width: 2px; stroke-opacity: 1; }
+.central-panel-join { fill: none; stroke: #96aab4; stroke-dasharray: 2 5; }
+.central-wedge { fill: url(#waistband-wash); stroke: #d4a460; stroke-width: 1.3px; }
+.central-here { fill: none; stroke: #d7bd8d; stroke-width: 1.25px; stroke-dasharray: 4 3; }
+.central-approach { fill: none; stroke: #a3dac9; stroke-width: 1.7px; stroke-dasharray: 4 5; }
+.central-acquired { fill: #5dbcaa1a; stroke: #8be0c4; stroke-width: 2px; }
+.central-door { fill: #83c7ad20; stroke: #9edecc; stroke-width: 1.65px; }
+.central-ground circle, .central-cross circle, .central-pocket circle, .central-writing circle {
+  fill: #22333a;
+  stroke: #efcb86;
+  stroke-width: 1.6px;
+}
+.central-pocket circle { stroke: #b0e6d3; }
+.central-cross path, .central-ground path, .central-table path { fill: none; stroke: #e5bd7c; stroke-width: 1.4px; }
+.central-rooming-sign text, .central-pocket text, .central-ground text, .central-cross text,
+.central-writing text, .central-table text {
+  fill: #f4e8cf;
+  font: 650 10px/1 system-ui, sans-serif;
+  letter-spacing: .045em;
+  paint-order: stroke;
+  stroke: #10202a;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.central-rooming-sign text:last-child, .central-pocket text:last-child { font-size: 8px; fill: #a8cec6; }
+.central-election { cursor: pointer; }
+.central-election circle { fill: #192b35; stroke: #97afbc; stroke-width: 1.3px; }
+.central-election text { pointer-events: none; fill: #f1e5c8; font: 700 10px system-ui,sans-serif; }
+.central-election:is(:focus-visible, :hover, [aria-pressed="true"]) circle { fill: #584c33; stroke: #f6cf90; stroke-width: 2px; }
+.central-regarding { cursor: grab; }
+.central-regarding:active { cursor: grabbing; }
+.central-regarding circle { fill: #544b37; stroke: #edc88a; }
+.central-regarding path { fill: none; stroke: #fff0cf; stroke-width: 1.4px; }
+.central-globe { cursor: pointer; fill: none; stroke: #e4bd79; stroke-width: 1.35px; }
+.central-globe circle { fill: #2c392d; }
+.central-globe polyline { stroke: #fbe5b8; stroke-width: 1.9px; }
+.central-inscription .card-inscription-caption { display: none; }
+.central-course .shellhouse-here-tab polyline { stroke-width: 3px; }
+.central-course .shellhouse-tab-inscription { display: none; }
+
+.constitutional-flat {
+  color: #d9e5e3;
+  padding: clamp(.95rem, 2.5vw, 1.55rem);
+  min-width: 0;
+  background: linear-gradient(145deg, #1f3741, #12252c 80%);
+  text-align: left;
+  border-block-start: 1px solid #4a6771;
+}
+.constitutional-flat h2 {
+  color: #f3e5c8;
+  font: 500 clamp(1.6rem, 3.5vw, 2.35rem)/1.15 Georgia, serif;
+  margin-block: .24rem .45rem;
+}
+.constitutional-flat header p, .constitutional-flat #central-bearing {
+  font: 650 .7rem/1.4 system-ui, sans-serif;
+  color: #9fbfc4;
+  letter-spacing: .075em;
+}
+.constitutional-flat .constitutional-kicker { color: #e4bb78; }
+.constitutional-flat .ordinary-fashioning { margin-block: .95rem .5rem; }
+.constitutional-flat textarea { background: #11232e; border-color: #70909d; color: #f2efe4; width: 100%; }
+.constitutional-flat #ordinary-mobile-furnishing { gap: .48rem; margin-block: .55rem; }
+.center-regarding-controls, .central-furnishing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-block: .7rem;
+}
+.center-regarding-controls button, .central-furnishing-actions button, .constitutional-flat #ordinary-swipe-cross {
+  border: 1px solid #75939b;
+  border-radius: .35rem;
+  min-height: 2.5rem;
+  padding: .42rem .65rem;
+  color: #e6eeeb;
+  background: #263f48;
+  font: 650 .68rem/1.3 system-ui,sans-serif;
+}
+.central-furnishing-actions #ordinary-re-step, .constitutional-flat #ordinary-swipe-cross {
+  border-color: #bf9b5b;
+  color: #f6e3bd;
+  background: #46382a;
+}
+.center-regarding-controls button:hover, .central-furnishing-actions button:hover { background: #395868; }
+.constitutional-flat #ordinary-reciprocal { color: #bacfc9; font-size: .79rem; }
+.constitutional-flat #flat-ninth-string { margin-block: .35rem; color: #f1e0ba; }
+
+@media (min-width: 800px) {
+  .central-fashioning .constitutional-instrument,
+  .constitutional-instrument:has(.constitutional-flat) {
+    grid-template-columns: minmax(0, 1.65fr) minmax(17rem, .9fr);
+  }
+  .constitutional-flat { border-block-start: 0; border-inline-start: 1px solid #4a6771; }
+}

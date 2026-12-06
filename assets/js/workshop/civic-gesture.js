@@ -12,7 +12,7 @@ export const CivicGesture={
     })
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
-      if(event.button!==0||event.target.closest("button, a, input, textarea, select, summary, label, [data-diorama-controls]")||this.start) return
+      if(event.button!==0||event.target.closest("button, a, input, textarea, select, summary, label, [data-diorama-controls], [data-constitutional-control]")||this.start) return
       const grandOpening=this.el.dataset.grandOpening && event.target.closest("#civic-rest-cob")
       const card=event.target.closest("[data-card-thing]")?.dataset.cardThing
       const leaf=event.target.closest("[data-responsive-door]")
@@ -107,7 +107,7 @@ export const CivicGesture={
   },
   point(event){
     const now=performance.now()
-    if(event.target.closest?.("[data-diorama-controls]")) return
+    if(this.el.dataset.central || event.target.closest?.("[data-diorama-controls]")) return
     if(this.pointed&&now-this.pointed<65) return
     this.pointed=now
     const box=this.el.querySelector("#civic-glass").getBoundingClientRect()

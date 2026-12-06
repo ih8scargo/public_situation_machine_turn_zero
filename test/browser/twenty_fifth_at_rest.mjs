@@ -81,14 +81,14 @@ try {
 
       const perch = page.locator("#shellhouse-perch");
       assert.match(await perch.getAttribute("data-readying-pocket"), /rooming:pretend/);
-      const squares = page.locator("#diorama-stage-apron .shellhouse-motor-squares button");
+      const squares = page.locator("#constitutional-middle [data-constitutional-control]");
       assert.equal(await squares.count(), 4);
       const wedges = await page.locator("#sheet-waistband [data-posture]").evaluateAll(elements =>
         [...new Set(elements.map(el => el.dataset.posture))]);
       assert.deepEqual(wedges, ["RE-CLASPING", "UN-CLASPING", "COMMON ONWARD"]);
-      for (const [index, name] of ["RE-CLASPING", "UN-CLASPING", "RE-STEP", "Reciprocal Bearing"].entries()) {
+      for (const [index, name] of ["ONE · HERE", "TWO · WEDGING", "THREE · RE-STEPPING", "FOUR · Reciprocal Bearing"].entries()) {
         const square = squares.nth(index);
-        assert.ok((await square.textContent()).includes(name));
+        assert.equal(await square.getAttribute("aria-label"), name);
         assert.ok(JSON.parse(await square.getAttribute("data-world")).length >= 4);
         await square.press("Enter");
         await page.locator(`#sheet-globe-panel-${index}[aria-pressed="true"]`).waitFor();
