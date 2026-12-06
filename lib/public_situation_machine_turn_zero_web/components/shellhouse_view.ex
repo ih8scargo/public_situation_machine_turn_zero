@@ -383,7 +383,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       assign(assigns,
         paths:
           if assigns.points do
-            [CivicInstrument.points(Enum.take(assigns.points, 2))]
+            [CivicInstrument.points(Enum.take(assigns.points, 3))]
           else
             Enum.map(paths, &project(&1 ++ [hd(&1)]))
           end,

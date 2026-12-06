@@ -458,7 +458,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 <ShellhouseView.here_tab
                   :if={@inaugural}
                   open={@here_open}
-                  points={if(@central, do: @middle.here)}
+                  points={
+                    if(@central, do: if(@here_open, do: @middle.opened_here, else: @middle.here))
+                  }
                 />
                 <ShellhouseView.connection
                   :if={@shellhouse && !@central}
@@ -484,6 +486,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               :if={@central && @folder}
               id="constitutional-flat"
               class="constitutional-flat"
+              data-face={@card_side}
               data-from={Jason.encode!(@middle.evidence.here)}
               data-central={Jason.encode!(@middle.evidence.central)}
               data-pocket={@middle.evidence.pocket}

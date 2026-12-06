@@ -1083,3 +1083,9 @@
 }
 .central-reciprocal-callouts .secondary-callout { font-size: 8px; fill: #a8cec6; }
 .central-post { fill: none; stroke: #91aeb3; stroke-width: 1px; stroke-dasharray: 2 5; }
+
+.constitutional-flat[data-face="B"] h2 {
+  font-size: clamp(1.15rem, 2.25vw, 1.6rem);
+  white-space: normal;
+}
+.constitutional-flat #flat-ninth-string { white-space: pre-line; }

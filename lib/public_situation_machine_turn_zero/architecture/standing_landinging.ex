@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     CivicInstrument,
     Computatorium,
     EmbodiedRegarding,
+    FurnishingSurface,
     ResponsiveApproach,
     SheetAugmentation,
     TheatreStanding
@@ -139,6 +140,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       floor: Enum.map(room["floor"], view),
       wedge: Enum.map(wedging, view),
       here: Enum.map(Computatorium.reference().here, view),
+      opened_here: Enum.map(FurnishingSurface.geometry(-1).pivot_upper, view),
       leading: Enum.map([cross | section_path] ++ [door["threshold"]], view),
       acquired: if(current, do: Enum.map(close(current["plane"]["corners"]), view)),
       holding: current && get_in(cards, ["piece", "id"]),
