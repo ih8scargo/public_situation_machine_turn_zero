@@ -623,7 +623,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   defp apply_responsive(socket, _, "seated-plane", _), do: socket
 
   defp apply_responsive(socket, state, operation, values)
-       when operation in ["tip-table", "pivot-human", "bar-regarding"] do
+       when operation in ["tip-table", "pivot-human", "bar-regarding", "surface-address"] do
     if socket.assigns.diorama_course &&
          SeatEqualization.read(socket.assigns.cards || %{})["taken"] do
       assign(socket, :responsive, ResponsiveApproach.command(state, operation, values))

@@ -218,6 +218,116 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
     """
   end
 
+  attr :model, :map, required: true
+
+  def diorama(assigns) do
+    model = assigns.model
+
+    screen =
+      Enum.flat_map(model.paths, & &1.points) |> Enum.map(&TheatreStanding.screen(&1, model.face))
+
+    {left, right} = screen |> Enum.map(&elem(&1, 0)) |> Enum.min_max()
+    {top, bottom} = screen |> Enum.map(&elem(&1, 1)) |> Enum.min_max()
+
+    assigns =
+      assign(assigns,
+        viewbox: "#{left - 12} #{top - 12} #{right - left + 24} #{bottom - top + 24}",
+        geometry:
+          Jason.encode!(%{
+            paths: model.paths,
+            marks: model.marks,
+            camera: model.camera,
+            addresses: Enum.map(model.readings, & &1.id),
+            selected: model.active.id
+          })
+      )
+
+    ~H"""
+    <details
+      id="instrumented-surfacings"
+      class="instrumented-surfacings"
+      phx-mounted={JS.ignore_attributes("open")}
+    >
+      <summary>Regard the Surfacings and Rail Line</summary>
+      <figure
+        class="surface-preview"
+        aria-label="Computatorium, NINTH Perch, Bar, aperture and curving Rail Line"
+      >
+        <svg
+          id="perch-surface-finite"
+          viewBox={@viewbox}
+          role="img"
+          aria-label="Signed Diorama outline"
+        >
+          <polyline
+            :for={path <- @model.paths}
+            points={points(path.points, @model.face)}
+            stroke={path.color}
+            data-office={path.office}
+          />
+          <g
+            :for={surface <- @model.readings}
+            transform={position(surface.point, @model.face)}
+            data-address={surface.id}
+          >
+            <circle r="4" /><title>{surface.label}</title>
+          </g>
+        </svg>
+        <div
+          id="perch-surface-three"
+          phx-hook="FurnishingSurface"
+          phx-update="ignore"
+          data-surface={@geometry}
+        >
+          <canvas aria-label="Regard and point to marked Surfacings"></canvas>
+          <span role="status" class="surface-renderer"></span>
+          <button type="button" data-surface-view>Magnify / return</button>
+        </div>
+      </figure>
+      <div class="diorama-actions" aria-label="Registered places">
+        <button
+          :for={surface <- @model.readings}
+          id={"surface-address-" <> surface.id}
+          type="button"
+          phx-click="responsive-control"
+          phx-value-operation="surface-address"
+          phx-value-address={surface.id}
+          aria-pressed={to_string(surface.id == @model.active.id)}
+        >{surface.label}</button>
+      </div>
+      <dl
+        id="instrumented-surface-reading"
+        data-address={@model.address_elected}
+        data-reading={Jason.encode!(@model.active)}
+        data-bearing={Jason.encode!(@model.bearing)}
+        data-rail-source={@model.rail_source}
+      >
+        <dt>FROM</dt>
+        <dd>{@model.active.origin_address} · {Jason.encode!(@model.active.origin)}</dd>
+        <dt>Regarded address</dt>
+        <dd>{@model.active.address} · {Jason.encode!(@model.active.point)}</dd>
+        <dt>UP BY · Standing</dt>
+        <dd>
+          {number(@model.active.up.extent)} extents · {Jason.encode!(@model.active.up.direction)}
+        </dd>
+        <dt>OUT BY · Projectioning</dt>
+        <dd>
+          {number(@model.active.out.extent)} extents · {Jason.encode!(@model.active.out.direction)}
+        </dd>
+      </dl>
+      <p>
+        Inspectioning retains the directed SEAM boundaries and the finite Valve receiving attachment.
+      </p>
+      <p class="surface-noticing">
+        <strong>Official Noticing-Menting FOR the Diorama.</strong>
+        This Diorama acknowledges the laboring of the Projectioning Systems Directorate,
+        the Instrumented Surface Authority, and all who furnish the Rail Line, the Surfacings,
+        and the means by which we may Regard them together FROM HERE.
+      </p>
+    </details>
+    """
+  end
+
   defp points(pts, face),
     do:
       Enum.map_join(pts, " ", fn p ->

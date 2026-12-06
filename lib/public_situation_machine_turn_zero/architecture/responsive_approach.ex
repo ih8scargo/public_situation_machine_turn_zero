@@ -3,7 +3,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   @file Path.expand("../../../priv/grounding/eighteenth/responsive-registration.json", __DIR__)
   @external_resource @file
   @source @file |> File.read!() |> Jason.decode!()
-  alias PublicSituationMachineTurnZero.Architecture.{Bearingings, TransverseRegarding}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
+    InstrumentedSurfacing,
+    TransverseRegarding
+  }
+
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   @pi :math.pi()
@@ -25,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       table_tilt: 0,
       human_pivot: 0,
       bar_scan: 0,
+      surface_address: nil,
       seated_plane: "monitorPlane",
       locality: nil,
       selected: nil,
@@ -115,6 +121,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       {index, ""} when abs(index) <= limit -> %{state | bar_scan: index}
       _ -> state
     end
+  end
+
+  def command(state, "surface-address", %{"address" => address}) when is_binary(address) do
+    if address in InstrumentedSurfacing.addresses(),
+      do: %{state | surface_address: address},
+      else: state
   end
 
   def command(state, "seated-plane", %{"datum" => datum})

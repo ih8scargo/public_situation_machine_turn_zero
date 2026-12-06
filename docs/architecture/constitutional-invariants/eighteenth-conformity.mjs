@@ -154,7 +154,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                             if(closing){
                               assert.equal(closing.comparison,"1e5259ecb560e34f855d3ec681cb9cdde383d1f8");
                               run("git",["merge-base","--is-ancestor",closing.comparison,"HEAD"]);
-                              assert.deepEqual(changed(closing.comparison),closing.sources,
+                              const surfacesPath=invariants+"/twenty-fifth-instrumented-surfacings-changed-sources.json";
+                              const surfaces=changed(closing.comparison).includes("A\t"+surfacesPath)?read(surfacesPath):null;
+                              if(surfaces){
+                                assert.equal(surfaces.comparison,"adc35a77e6263dfbfbbf17a951c48d54bb5218df");
+                                run("git",["merge-base","--is-ancestor",surfaces.comparison,"HEAD"]);
+                                assert.deepEqual(changed(surfaces.comparison),surfaces.sources,
+                                  "The Twenty-Fifth instrumented Surfacings match their exact source inventory.");
+                              }
+                              assert.deepEqual(changed(closing.comparison,surfaces?.comparison),closing.sources,
                                 "The closing Twenty-Fifth matches its exact source inventory.");
                               if(mode!=="preflight")
                                 run(process.execPath,[atlas+"/engineering-storybooking/follow-the-material/steering/verify-restep.mjs","--verify-closing-record"]);

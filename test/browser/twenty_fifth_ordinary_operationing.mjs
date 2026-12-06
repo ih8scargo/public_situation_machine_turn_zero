@@ -106,6 +106,42 @@ async function transverseCourse(page) {
   return {center,left,right};
 }
 
+async function surfacedAddress(page, address) {
+  await page.locator(`#instrumented-surface-reading[data-address="${address}"]`).waitFor();
+  return data(page,"instrumented-surface-reading","reading");
+}
+
+async function surfaceCourse(page) {
+  await id(page,"instrumented-surfacings").locator("summary").click();
+  const canvas = page.locator("#perch-surface-three canvas[data-registered-points]");
+  await canvas.waitFor();
+  const scene = await data(page,"perch-surface-three","surface");
+  const rail = scene.paths.find(path => path.office === "rail-line");
+  assert.ok(rail.points.length > 30);
+  for (const office of ["bar","receiving","computatorium","ninth-perch"]) {
+    assert.ok(scene.paths.some(path => path.office === office));
+  }
+  assert.equal(await id(page,"instrumented-surface-reading").getAttribute("data-rail-source"),
+    "operating-witness.json#/assembly/coil");
+  await click(page,"surface-address-ninth-five");
+  const perch = await surfacedAddress(page,"ninth-five");
+  assert.equal(perch.origin_address,"FurnishingSurface.geometry/1 · aperture");
+  const projected = JSON.parse(await canvas.getAttribute("data-registered-points"))
+    .find(point => point.id === "computatorium-corner");
+  await canvas.click({position:{x:projected.x,y:projected.y}});
+  const corner = await surfacedAddress(page,"computatorium-corner");
+  assert.equal(corner.address,"card-sources.json#/computatorium/paths/0/2");
+  nearPoint(corner.origin,[.5,0,-6.5]);
+  nearPoint(corner.point,[.5,8,1.5]);
+  near(corner.up.extent,8);
+  near(corner.out.extent,8*Math.SQRT2);
+  await click(page,"surface-address-ninth-five");
+  assert.deepEqual(await surfacedAddress(page,"ninth-five"),perch);
+  await click(page,"surface-address-computatorium-corner");
+  assert.deepEqual(await surfacedAddress(page,"computatorium-corner"),corner);
+  await id(page,"instrumented-surfacings").locator("summary").click();
+}
+
 async function alignedTurn(page, turn) {
   await page.locator(`#ordinary-waist-reading[data-turn="${turn}"] #ordinary-return-registration`).waitFor();
   const reading = await data(page, "ordinary-return-registration", "alignment");
@@ -266,6 +302,7 @@ try {
       assert.equal(framing.source.actualAcquired,false);
       near(framing.residual,0);
       near(length([framing.floor,framing.acquiredCeiling]),6);
+      await surfaceCourse(page);
       checkRays(originalPlane.embodied);
       nearPoint(originalPlane.embodied.cross,[3,1.63,-2.2882692307692307]);
       nearPoint(originalPlane.embodied.camera,[6,6,-2]);
@@ -310,11 +347,21 @@ try {
       assert.equal(first.operation,"new-aperture");
       assert.equal(first.material.digest,digest);
       assert.equal(first.material.id,cabinetMaterial);
+      await id(page,"instrumented-surfacings").locator("summary").click();
+      await click(page,"surface-address-inner-aperture");
+      const apertureCenter = await surfacedAddress(page,"inner-aperture");
       const heldScan = await barStation(page,2);
+      const apertureRight = await surfacedAddress(page,"inner-aperture");
+      assert.notDeepEqual(apertureRight.point,apertureCenter.point);
+      assert.notDeepEqual(apertureRight.out.extent,apertureCenter.out.extent);
       assert.deepEqual(await alignedTurn(page,1),first);
       await barStation(page,-2);
+      const apertureLeft = await surfacedAddress(page,"inner-aperture");
+      assert.notDeepEqual(apertureLeft.point,apertureRight.point);
       assert.deepEqual(await alignedTurn(page,1),first);
       await barStation(page,0);
+      assert.deepEqual(await surfacedAddress(page,"inner-aperture"),apertureCenter);
+      await id(page,"instrumented-surfacings").locator("summary").click();
       nearPoint(first.material.standingExtent.normal,[0,1,0]);
       const levelOutline = await id(page,"diorama-table").getAttribute("data-world");
       await id(page,"responsive-handle").press("ArrowDown");
@@ -368,6 +415,13 @@ try {
         gearing(reciprocal.gearing);
         collarRegistration(reciprocal.collar);
         reciprocalCollar(first.collar,reciprocal.collar);
+        await id(other,"instrumented-surfacings").locator("summary").click();
+        await click(other,"surface-address-computatorium-corner");
+        const reciprocalSurface = await surfacedAddress(other,"computatorium-corner");
+        near(reciprocalSurface.up.extent,8);
+        near(reciprocalSurface.out.extent,8*Math.SQRT2);
+        nearPoint(reciprocalSurface.up.direction,[0,0,-1]);
+        await id(other,"instrumented-surfacings").locator("summary").click();
         const reciprocalScan = await barStation(other,2);
         assert.deepEqual(reciprocalScan.order,heldScan.order.toReversed());
         near(reciprocalScan.signedNormal,heldScan.signedNormal);

@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     CardRelationings,
     ConstitutionalAlignment,
     FurnishingSurface,
+    InstrumentedSurfacing,
     ResponsiveApproach,
     SeatEqualization,
     TheatreStanding,
@@ -19,6 +20,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     ConjointDioramaView,
     DioramaCourseView,
     GroundwardReturnView,
+    FurnishingSurfaceView,
     ReciprocalRegistrationView,
     ShellhouseView,
     TheatreStandingView
@@ -117,6 +119,17 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
         shellhouse: shellhouse,
         transverse: transverse,
+        instrumented:
+          if(transverse,
+            do:
+              InstrumentedSurfacing.read(
+                shellhouse,
+                transverse,
+                assigns.cards,
+                assigns.responsive,
+                face
+              )
+          ),
         course: course,
         course_ready: assigns.diorama && assigns.folder && assigns.cards && assigns.responsive,
         turn: (turn && turn["index"]) || 0,
@@ -427,6 +440,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               :if={@aperture_standing && SeatEqualization.read(@cards)["taken"]}
               standing={@aperture_standing}
             />
+            <FurnishingSurfaceView.diorama :if={@instrumented} model={@instrumented} />
             <DioramaCourseView.controls :if={@course_ready} {@course} region={:perch} />
           </div>
           <section

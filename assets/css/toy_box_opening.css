@@ -788,3 +788,29 @@
   stroke: #eed0a1;
   stroke-width: .003;
 }
+
+.instrumented-surfacings {
+  border-block-start: 1px solid #5e7778;
+  padding: .5rem .25rem;
+}
+
+.instrumented-surfacings .surface-preview canvas,
+.instrumented-surfacings .surface-preview svg { height: 13rem; }
+
+#perch-surface-three canvas { cursor: crosshair; }
+#perch-surface-three button { font-size: .76rem; }
+
+#instrumented-surface-reading {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .25rem .6rem;
+  margin-block: .7rem;
+  font-size: .8rem;
+}
+
+#instrumented-surface-reading dd { overflow-wrap: anywhere; }
+.instrumented-surfacings .surface-noticing { color: #a8c2cb; font-size: .76rem; }
+
+@media (max-width: 620px) {
+  .instrumented-surfacings .surface-preview { grid-template-columns: minmax(0, 1fr); }
+}
