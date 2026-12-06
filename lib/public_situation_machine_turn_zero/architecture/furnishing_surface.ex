@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     AnchoredProjectioning,
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedPassage,
     ClaspedSections,
     ConjointDiorama,
@@ -111,15 +112,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   def ordinary_draft(_, _),
     do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
 
-  def ordinary_square(cards, index) when index in 0..3 do
+  def ordinary_image(cards, %{"revision" => digest, "image_digest" => image_digest})
+      when is_binary(digest) and is_binary(image_digest) do
+    state = read(cards)
+
+    if cards["ordinary_aboard"] && digest(state["text"]) == digest &&
+         Regex.match?(~r/\A[0-9a-f]{64}\z/, image_digest) do
+      appointed = %{
+        "digest" => image_digest,
+        "revision" => digest,
+        "office" => "Local Camera Appointmenting"
+      }
+
+      {:ok, store(cards, Map.put(state, "image", appointed))}
+    else
+      {:error, "Recover the exact authored String before appointing an image."}
+    end
+  end
+
+  def ordinary_image(_, _), do: {:error, "An image Appointmenting requires a current String."}
+
+  def writing_reference do
+    reliable = ProjectioningManifold.reliable()
+    center = CivicInstrument.source()["cross"]["point"]
+    xt = reliable["guide"]["axis"]
+    offset = scale(xt, -reliable["monitor"]["extent"] / 2)
+
+    %{
+      "source" =>
+        "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT",
+      "center" => center,
+      "from" => add(center, offset),
+      "translation" => offset,
+      "signedXT" => xt
+    }
+  end
+
+  def ordinary_square(cards, index, bearing \\ nil)
+
+  def ordinary_square(cards, index, bearing) when index in 0..3 do
     if ordinary?(cards) do
-      stored(cards, %{read(cards) | "square" => index}, "Square election FOR Regarding")
+      surface = %{read(cards) | "square" => index}
+
+      elected =
+        if index == 3 && cards["ordinary_aboard"] && is_number(bearing) && abs(bearing) <= 180 do
+          %{"bearing" => bearing, "revision" => digest(surface["text"])}
+        end
+
+      stored(cards, Map.put(surface, "fourElection", elected), "Square election FOR Regarding")
     else
       {:error, "Regard the Square through its signed Sheet."}
     end
   end
 
-  def ordinary_square(_, _), do: {:error, "Elect one of the FOUR Squares."}
+  def ordinary_square(_, _, _), do: {:error, "Elect one of the FOUR Squares."}
 
   def normal_order(depth) when depth < 0, do: ["FOUR", "THREE"]
   def normal_order(_), do: ["THREE", "FOUR"]
@@ -160,8 +206,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         do: get_in(cards, ["pocket_reference", "address"]) || [0, 0],
         else: [0, 0]
 
+    draft = digest(state["text"])
+
+    elected =
+      case state["fourElection"] do
+        %{"bearing" => degrees, "revision" => ^draft} -> degrees
+        _ -> nil
+      end
+
     bearing =
-      bearing || (current && current["bearing"]) ||
+      bearing || elected || (current && current["bearing"]) ||
         get_in(cards, ["views", "A", "bearing_offset"]) || 0
 
     {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
@@ -175,6 +229,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "apertureOffice" => Atom.to_string(office),
       "workingTable" => table,
       "draftDigest" => digest(state["text"]),
+      "writing" => writing_reference(),
+      "image" =>
+        if(get_in(state, ["image", "revision"]) == digest(state["text"]), do: state["image"]),
       "holdingCourse" => get_in(cards, ["traversaling_purchase", "ship"]),
       "receiving" => correspondence["receiving"],
       "plane" => plane,
@@ -280,7 +337,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   def free_axis(surface), do: Enum.find(@axes, &(&1 not in String.split(surface["pair"], "-")))
 
   def clear_text(cards),
-    do: store(cards, Map.merge(read(cards), %{"text" => "", "sourceMaterial" => nil}))
+    do:
+      store(
+        cards,
+        Map.merge(read(cards), %{
+          "text" => "",
+          "sourceMaterial" => nil,
+          "image" => nil,
+          "fourElection" => nil
+        })
+      )
 
   defp store(cards, surface), do: Map.put(cards, "furnishing_surface", surface)
 

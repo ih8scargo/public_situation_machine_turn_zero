@@ -1,7 +1,7 @@
-defmodule PublicSituationMachineTurnZero.StewardProfileTest do
+defmodule PublicSituationMachineTurnZero.CoStewardingProfileTest do
   use PublicSituationMachineTurnZeroWeb.ConnCase, async: true
 
-  alias PublicSituationMachineTurnZero.Grounding.{Standing, StewardProfile}
+  alias PublicSituationMachineTurnZero.Grounding.{Standing, CoStewardingProfile}
   alias PublicSituationMachineTurnZero.Repo
 
   test "authentication recovers custody, invalidates old entrances and never takes the Seat" do
@@ -24,25 +24,25 @@ defmodule PublicSituationMachineTurnZero.StewardProfileTest do
       revision: 1
     })
 
-    assert {:ok, first} = StewardProfile.claim(id, name, passphrase)
-    assert {:ok, ^id} = StewardProfile.owner(first)
-    assert {:error, :unauthorized} = StewardProfile.owner(id)
+    assert {:ok, first} = CoStewardingProfile.claim(id, name, passphrase)
+    assert {:ok, ^id} = CoStewardingProfile.owner(first)
+    assert {:error, :unauthorized} = CoStewardingProfile.owner(id)
 
     assert {:error, :invalid_credentials} =
-             StewardProfile.authenticate(name, "invalid passphrase")
+             CoStewardingProfile.authenticate(name, "invalid passphrase")
 
-    original = Repo.get!(StewardProfile, id)
+    original = Repo.get!(CoStewardingProfile, id)
 
     original
     |> Ecto.Changeset.change(expires_at: DateTime.add(DateTime.utc_now(), -1, :second))
     |> Repo.update!()
 
-    assert {:error, :unauthorized} = StewardProfile.owner(first)
-    assert {:ok, fresh} = StewardProfile.authenticate(name, passphrase)
+    assert {:error, :unauthorized} = CoStewardingProfile.owner(first)
+    assert {:ok, fresh} = CoStewardingProfile.authenticate(name, passphrase)
     assert first != fresh
-    assert {:ok, ^id} = StewardProfile.owner(fresh)
-    assert {:ok, _} = StewardProfile.relinquish(fresh)
-    assert {:error, :unauthorized} = StewardProfile.owner(fresh)
+    assert {:ok, ^id} = CoStewardingProfile.owner(fresh)
+    assert {:ok, _} = CoStewardingProfile.relinquish(fresh)
+    assert {:error, :unauthorized} = CoStewardingProfile.owner(fresh)
 
     standing = Repo.get!(Standing, id).standing["lanes"]["personal"]
     assert standing["folder"] == lane["folder"]

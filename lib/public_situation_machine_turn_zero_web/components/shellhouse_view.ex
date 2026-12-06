@@ -487,12 +487,16 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     text = FurnishingSurface.read(assigns.state)["text"]
     acquired = TheatreStanding.current_turn(assigns.state)
     plane = if text == "", do: acquired && acquired["plane"], else: assigns.proposal["plane"]
+    writing = assigns.proposal["writing"]
+    [writing_at] = ResponsiveApproach.project([writing["from"]], assigns.responsive)
 
     assigns =
       assign(assigns,
         text: text,
         acquired: acquired,
         actual: text == "" && is_map(plane),
+        writing: writing,
+        writing_at: writing_at,
         path:
           plane &&
             CivicInstrument.points(
@@ -512,9 +516,12 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       data-turn={@proposal["from"]}
       data-digest={FurnishingSurface.digest(@text)}
       data-table={Jason.encode!(@proposal["workingTable"]["table"])}
+      data-writing={Jason.encode!(@writing)}
     >
       <polyline points={@path} />
-      <text :if={@text != ""} x="300" y="530" text-anchor="middle">{String.slice(@text, 0, 45)}</text>
+      <text :if={@text != ""} x={hd(@writing_at)} y={List.last(@writing_at)}>
+        {String.slice(@text, 0, 45)}
+      </text>
     </g>
     """
   end
@@ -756,7 +763,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             pocket: proposal["pocket"],
             prospect:
               Enum.map(proposal["plane"]["corners"], &CardRelationings.point(&1, assigns.face)),
-            acquired: current && Map.take(current, ~w(index preceding plane horn))
+            acquired:
+              current && Map.take(current, ~w(index preceding plane horn reciprocalSuccession))
           })
       )
 
@@ -788,7 +796,9 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       to_form(
         %{
           "count" => to_string((rule && rule["count"]) || 2),
-          "predicate" => (rule && rule["if"]) || "seated"
+          "predicate" => (rule && rule["if"]) || "seated",
+          "branch" => (rule && rule["branch"]) || "single",
+          "effect" => (rule && rule["then"]) || "return"
         },
         as: :station
       )
@@ -798,7 +808,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         paths: paths,
         curve_path: project(assigns.curve.approaching),
         rule: rule,
-        station_form: form
+        station_form: form,
+        roll_form: to_form(%{"station" => to_string(assigns.curve.station)})
       )
 
     ~H"""
@@ -846,6 +857,26 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
           {Jason.encode!(@curve.held)} · {Float.round(@curve.degrees, 3)}°
         </output>
       </fieldset>
+      <.form
+        id="ordinary-road-re-rolling"
+        for={@roll_form}
+        phx-change="responsive-control"
+        data-road={Jason.encode!(@curve.road)}
+      >
+        <input type="hidden" name="operation" value="bar-regarding" />
+        <.input
+          field={@roll_form[:station]}
+          id="ordinary-road-station"
+          type="range"
+          min={-TransverseRegarding.limit()}
+          max={TransverseRegarding.limit()}
+          step="1"
+          label="Road RE-ROLLING along the Transverse Bar"
+        />
+        <output>
+          {Float.round(@curve.road.unscrolled, 3)} unscrolled · {Float.round(@curve.road.re_rolled, 3)} RE-ROLLED
+        </output>
+      </.form>
       <div :if={@primary && @proposal["draftDigest"]} class="diorama-actions">
         <a href="#ordinary-string">Refashion the String</a>
         <button
@@ -884,14 +915,38 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
               {"Receiving purchase taken", "purchase"}
             ]}
           />
-          <button type="submit">Appoint at the Cross · THEN Return prospect</button>
+          <.input
+            field={@station_form[:branch]}
+            type="select"
+            label="Relationing"
+            options={[
+              {"Single predicate", "single"},
+              {"Finite presence", "presence"},
+              {"Presence AND predicate", "and"},
+              {"Presence OR predicate", "or"},
+              {"Predicate THROUGHBY presence", "through"}
+            ]}
+          />
+          <.input
+            field={@station_form[:effect]}
+            type="select"
+            label="THEN"
+            options={[{"Return", "return"}, {"UN-BUTTONING of STAGING", "unbutton"}]}
+          />
+          <button type="submit">Appoint at the Cross</button>
         </.form>
         <output :if={@rule} id="ordinary-station-result" data-rule={Jason.encode!(@rule)}>
-          Projectioning Cross · {@rule["status"]} · {if(@rule["result"],
-            do: "Return afforded",
-            else: "Return held"
-          )}
+          Projectioning Cross · {@rule["status"]} · {@rule["result"] || @rule["throughby"]}
         </output>
+        <button
+          :if={@primary && @rule && @rule["result"] == "unbutton"}
+          id="ordinary-unbutton"
+          type="button"
+          phx-click="card-motor"
+          phx-value-operation="ordinary_unbutton"
+          phx-value-digest={@proposal["draftDigest"]}
+          phx-value-turn={@proposal["from"]}
+        >UN-BUTTON the appointed STAGING</button>
       </div>
       <p>
         Retained HERE · Pocketing {String.slice(@proposal["pocket"], -2, 2)} · {length(@paths)} WEDGING sections
@@ -953,8 +1008,14 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       <label for="ordinary-book-camera">Regard a book through this device’s Camera</label>
       <input id="ordinary-book-camera" type="file" accept="image/*" capture="environment" />
       <img id="ordinary-book-preview" alt="Locally selected book" hidden />
+      <button type="button" id="ordinary-book-appoint" hidden>Appoint this image alongside the String</button>
       <button type="button" id="ordinary-book-release" hidden>Relinquish Camera preview</button>
     </section>
+    <output
+      :if={@proposal["image"]}
+      id="ordinary-image-standing"
+      data-image={Jason.encode!(@proposal["image"])}
+    >Local Camera image appointed to this String.</output>
     <output
       :if={@registered}
       id="ordinary-registered"
@@ -963,6 +1024,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       data-turn={@registered["furnishing"]["turn"]}
       data-table={Jason.encode!(@registered["ordinaryTable"])}
       data-plane={Jason.encode!(@registered["ordinaryPlane"])}
+      data-image={Jason.encode!(@registered["appointedImage"])}
     >
       Exact String retained at TURN {@registered["furnishing"]["turn"]}.
     </output>

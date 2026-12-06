@@ -34,8 +34,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
         add(endpoint, RoomRibbon.rotate(sub(point, endpoint), axis, degrees * :math.pi() / 180))
       end)
 
+    road = Bearingings.arc(resolved, face)
+    fraction = abs(state.bar_scan) / limit()
+    issued = road["developed"] * fraction
+
     %{
       lock: state.curvature_lock,
+      station: state.bar_scan,
+      road: %{
+        source: "Bearingings.arc/2 · SEVENTH reference arc",
+        source_length: road["developed"],
+        unscrolled: issued,
+        re_rolled: road["developed"] - issued,
+        fraction: fraction
+      },
       source: "FurnishingSurface.ordinary_proposal/2 · wedgings",
       axis_source: "FurnishingSurface.geometry/1 · seam",
       axis: sub(signed.(add(endpoint, axis)), signed.(endpoint)),

@@ -61,7 +61,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
              @protected,
              "abf26bebc9cc27bf73745797e158ceb64b1102a582ec48dcd8637eba08186c82"
            )
+  @supplemental_sources Map.merge(@sources, %{
+                          @protected =>
+                            "cab3b60061d144de58bd3696ba8d67c425a654b2aa5ae046c0e589b6748a8a83",
+                          @recognizable =>
+                            "6a897f06b9d2ad08229a4d2ae6d143f80e6f750eb5d1bf95a9e769e1aec34fe8"
+                        })
   @source_sets [
+    @supplemental_sources,
     @sources,
     @regarding_sources,
     @standing_sources,

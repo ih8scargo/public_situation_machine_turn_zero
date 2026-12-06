@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Sixth supplemental](../constitutional-invariants/twenty-sixth-supplemental.md) registers the native Rail stations, NINTH joining, derived Hip Sections and the finite computational Camera under the Human's express authority.
+
 [Twenty-Sixth Computatorium](../constitutional-invariants/twenty-sixth-computatorium.md) carries the native World EIGHT and its signed Stationing comparisons into the ordinary Diorama AT REST. The fitted NINTH joining and optical passage remain open.
 
 [Three-joint Engineering return](../constitutional-invariants/twenty-fifth-three-joints.md) registers the native SEAM and Valve incidence and acquires a whole PRETEND framing on the qualified ordinary authored TURN.

@@ -31,3 +31,13 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 ## Inaugural witness
 
 **IA-03** requires local evidence for the incoming commissioned Correspondencing Mobs. It preserves IA-01 and its original Tenth witness. The new bounded gate checks the actually present public sources, distinguishes the separately inherited offices and exercises inferred, historical, ambiguous and conflicting specimens. An explicit IA-02 sample override records its exact work scope, source and original objection. It leaves the unfinished Inspectioning visibly incomplete. It grants no system access, external Observationing or consequent operation. [Witness and evidence](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)
+
+## Twenty-Sixth supplemental determinations
+
+| Recognized received forms | Appointed form | Office |
+| --- | --- | --- |
+| `re-relationing`, `RE relationing`, `rerelationing` | **RE-Relationing**, **RE-RELATIONING** | Re-establish the particular constitutional Relationing. |
+| `infrastructure`, `infrastructuring`, `infrastructureing`, `infra-structioning` | **infrastructioning**, **INFRASTRUCTIONING** | Conventional structural-resource vocabulary within this appointed constitutional office. Preserve independent ordinary uses and exact historical quotations. |
+| `Steward Profile`, `Co Stewarding Profile`, `Costewarding Profile` | **Co-Stewarding Profile** | The continuing signed identity and Return through the same profile. |
+
+The canonical wording of the material account is **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** [Twenty-Sixth supplemental appointment](../docs/architecture/constitutional-operationings/twenty-sixth-supplemental-commissioning.md)

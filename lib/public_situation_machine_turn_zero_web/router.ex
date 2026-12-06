@@ -68,7 +68,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
       get "/status", PrivateMachine, :status
       get "/gallery/specimen", HistoricalGallery, :show
 
-      post "/profile", StewardProfileController, :update
+      post "/profile", CoStewardingProfileController, :update
 
       live_session :private_machine do
         live "/", HumanApplianceLive, :ft
@@ -127,7 +127,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
            build when is_binary(build) <- settings[:build] do
         entrance = get_session(conn, :steward_entrance)
         prior = get_session(conn, :tenth_machine_owner)
-        profiles = PublicSituationMachineTurnZero.Grounding.StewardProfile
+        profiles = PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
         {owner, profile_name} =
           case profiles.active(entrance) do

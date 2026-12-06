@@ -15,6 +15,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
   @operations (@regarding -- ["conjoint_reference"]) ++ ~w(theatre_elect theatre_rule)
   @conditions ~w(seated purchase)
   @effects ~w(footing return)
+  @station_branches ~w(single presence and or through)
+  @station_effects ~w(return unbutton)
 
   def operations, do: @operations
   def regarding?(operation), do: operation in @regarding
@@ -159,17 +161,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     end
   end
 
-  def appoint_station(cards, %{"count" => count, "predicate" => predicate, "revision" => revision})
+  def appoint_station(
+        cards,
+        %{"count" => count, "predicate" => predicate, "revision" => revision} = data
+      )
       when count in 1..3 and predicate in @conditions and is_binary(revision) do
     proposal = FurnishingSurface.ordinary_proposal(cards)
+    branch = Map.get(data, "branch", "single")
+    effect = Map.get(data, "effect", "return")
 
-    if cards["ordinary_aboard"] && proposal["draftDigest"] == revision do
+    if cards["ordinary_aboard"] && proposal["draftDigest"] == revision &&
+         branch in @station_branches && effect in @station_effects do
       rule = %{
         "station" => "projectioning-cross",
         "source" => "civic-registration.json#/cross",
         "count" => count,
         "if" => predicate,
-        "then" => "return",
+        "branch" => branch,
+        "then" => effect,
         "revision" => revision,
         "antecedent" => proposal["from"]
       }
@@ -185,7 +194,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
 
       {:ok, next, "Ordinary Stationing · prospective IF–THEN", reading}
     else
-      {:error, "Appoint the exact current String FROM the Projectioning Cross."}
+      {:error,
+       "Appoint the exact current String and conditional office FROM the Projectioning Cross."}
     end
   end
 
@@ -205,19 +215,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
   end
 
   defp station_reading(cards, rule) do
-    staged =
-      case ClaspedPassage.active(cards) do
-        nil -> %{"revision" => rule["revision"]}
-        passage -> passage
+    staged = ClaspedPassage.active(cards) || %{"revision" => rule["revision"]}
+    seat = SeatEqualization.read(cards)
+    ground = condition(rule["if"], seat, staged)
+    tail = get_in(cards, ["seventh_staging", "horn", "tail"])
+
+    present =
+      case tail do
+        %{"incidence" => %{"forwardInsideSection" => true}, "neighborDepths" => [near, far]} ->
+          near < 0 && far > 0
+
+        _ ->
+          false
       end
 
-    ready = condition(rule["if"], SeatEqualization.read(cards), staged)
+    {ready, subsequent} = station_branch(rule["branch"], present, ground)
 
     Map.merge(rule, %{
       "status" => if(ready, do: "satisfied", else: "unsatisfied"),
-      "result" => if(ready, do: rule["then"])
+      "result" => if(ready, do: rule["then"]),
+      "presence" => present,
+      "ground" => ground,
+      "throughby" => subsequent,
+      "entry" => if(present, do: get_in(tail, ["incidence", "intersection"]))
     })
   end
+
+  defp station_branch("presence", present, _), do: {present, nil}
+  defp station_branch("and", present, ground), do: {present && ground, nil}
+  defp station_branch("or", present, ground), do: {present || ground, nil}
+  defp station_branch("through", false, _), do: {false, "withheld before presence"}
+  defp station_branch("through", true, ground), do: {ground, "evaluated THROUGHBY presence"}
+  defp station_branch(_, _, ground), do: {ground, nil}
 
   defp condition("seated", seat, material),
     do: seat["prepared"] != nil and not is_nil(material)

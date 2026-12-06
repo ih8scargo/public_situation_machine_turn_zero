@@ -5,18 +5,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
     CardMotor,
     CardThreshold,
     CivicInstrument,
+    CollarRegistration,
+    ConstitutionalAlignment,
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
     TheatreStanding
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, scale: 2, sub: 2, unit: 1]
 
   @stations ~w(landinging groundward here-square waistband gallery footing table human-consoling
                cob-consoling projectioning-cross stage flat-ninth understage toy-box post)
 
-  def addresses, do: @stations
+  @atlas Path.expand(
+           "../../../docs/architecture/inspectioning/machine-atlas/source-world.json",
+           __DIR__
+         )
+  @composition Path.expand(
+                 "../../../docs/architecture/inspectioning/one-working-machine/composition.json",
+                 __DIR__
+               )
+  @perch Path.expand(
+           "../../../docs/architecture/inspectioning/machine-atlas/third/perch-plates/measurements.json",
+           __DIR__
+         )
+  @external_resource @atlas
+  @external_resource @composition
+  @external_resource @perch
+  @world File.read!(@atlas) |> Jason.decode!()
+  @central File.read!(@composition) |> Jason.decode!() |> Map.fetch!("center")
+  @perch_trial File.read!(@perch) |> Jason.decode!() |> Map.fetch!("perchTrial")
+  @ordinals ~w(ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE)
+
+  def addresses, do: @stations ++ Enum.map(0..9, &rail_address/1)
+  def native_world, do: @world
 
   def reference do
     approach = ResponsiveApproach.source()
@@ -83,16 +107,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
         finished_table: cup["tableSurface"],
         displacement: sub(cup["camera"], cup["table"])
       },
-      intervening: %{
-        source: "responsive-registration.json#/screens/cabinet",
-        extent: List.duplicate(ResponsiveApproach.source()["screens"]["side"], 3),
-        supporting_attachment: nil
-      },
-      ninth_join: %{
-        reference: "responsive-registration.json#/screens/perch",
-        comparison: "FurnishingSurface.geometry/1 · ninth",
-        fitted_world_address: nil
-      }
+      intervening: intervening(),
+      ninth_join: ninth_join(),
+      vertical_rail: vertical_rail(),
+      joins: joining_lines(),
+      inscriptions: inscriptions()
     }
   end
 
@@ -102,13 +121,213 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
     ResponsiveApproach.source()["screens"]["cabinet"]
   end
 
+  def vertical_rail do
+    [ground = [x, _, z], roof = [_, roof_y, _]] = @world["fixed"]["post"]
+    [_, seat] = Enum.take(@world["fixed"]["zero_one"], -2)
+    eye = CivicInstrument.source()["registration"]["eye"]
+    [_, [_, upper_y, _]] = @world["eight"]
+
+    points = [
+      {ground, "Post foot", "source-world.json#/fixed/post/0"},
+      {seat, "Seated locality", "source-world.json#/fixed/zero_one/2"},
+      {eye, "Eye reference", "civic-registration.json#/registration/eye"},
+      {[x, structural_table_y(), z], "Structural Table level",
+       "twentieth-c-relationings.json#/tongue/cup/centers/table"},
+      {[x, Enum.at(@central, 1) + (upper_y - roof_y) / 2, z], "World mid-height",
+       "source-world.json#/eight"},
+      {[x, roof_y - 1, z], "ONE below the roof", "source-world.json#/fixed/post/1"},
+      {roof, "Snail House roof · SIX", "source-world.json#/six/1"},
+      {[x, roof_y + (upper_y - roof_y) / 3, z], "First division beyond the roof",
+       "source-world.json#/six/1 → /eight/1"},
+      {[x, roof_y + 2 * (upper_y - roof_y) / 3, z], "Second division beyond the roof",
+       "source-world.json#/six/1 → /eight/1"},
+      {[x, upper_y, z], "EIGHT roof contact · toward NINTH Perch", "source-world.json#/eight/1"}
+    ]
+
+    stations =
+      points
+      |> Enum.with_index()
+      |> Enum.map(fn {{point, office, source}, index} ->
+        %{
+          id: rail_address(index),
+          ordinal: Enum.at(@ordinals, index),
+          index: index,
+          office: office,
+          point: point,
+          source: source,
+          elevation: Enum.at(point, 1),
+          predecessor: if(index > 0, do: rail_address(index - 1))
+        }
+      end)
+
+    %{
+      zeroeth: hd(@world["fixed"]["zero_one"]),
+      pinning: ground,
+      roof: roof,
+      stations: stations,
+      direction: [0, 1, 0],
+      office: "RE-CLASPING",
+      fitted_mount: nil
+    }
+  end
+
+  def ninth_join do
+    [[x0, _, _], [x1, top, front]] = @world["eight"]
+    [_, depth, _] = @perch_trial["ray"]["delta"]
+    half = abs(depth)
+    opening = [(x0 + x1) / 2, top - half, front]
+    direction = @perch_trial["ray"]["delta"]
+    perch = sub(opening, direction)
+    [_, roof] = @world["fixed"]["post"]
+    [x, _, z] = roof
+
+    %{
+      reference: "perch-plates/measurements.json#/perchTrial",
+      world_source: "source-world.json#/eight",
+      perch: perch,
+      opening: opening,
+      joining: [[x, top, z], perch],
+      down_for_regarding: [perch, opening],
+      reciprocal: [opening, perch],
+      signed_direction: unit(direction),
+      elevation_degrees: @perch_trial["ray"]["elevation"],
+      translation_from_rail: sub(perch, [x, top, z]),
+      historical_slate_refusal: @perch_trial["forcedSlateBackAtY8"],
+      fitted_mount: nil
+    }
+  end
+
+  def intervening do
+    screens = ResponsiveApproach.source()["screens"]
+    [[x0, y0, z0] | _] = screens["cabinet"] |> List.first()
+    [_, _, upper | _] = Enum.at(screens["cabinet"], 1)
+    minimum = [x0, y0, z0]
+
+    %{
+      source: "responsive-registration.json#/screens/cabinet",
+      bounds: [minimum, upper],
+      center: screens["cabinetCenter"],
+      extent: sub(upper, minimum),
+      faces: screens["cabinet"],
+      fitted_mount: nil
+    }
+  end
+
+  def joining_lines do
+    [base, roof] = @world["fixed"]["post"]
+    cube = intervening()
+    [cx, cy, cz] = cube.center
+    [_, h, _] = cube.extent
+    bottom = [cx, cy - h / 2, cz]
+    top = [cx, cy + h / 2, cz]
+    table = table_datums()
+    monitor = CivicInstrument.source()["registration"]["monitor"]["origin"]
+    stand = TheatreStanding.referent("understage")
+    ninth = ninth_join()
+
+    [
+      join("post-roof", "RE-CLASPING", "source-world.json#/fixed/post", [base, roof]),
+      join("groundward-cubical", "GROUNDING EN-STANDING-MENTING", cube.source, [base, bottom]),
+      join("cubical-table", "UP BY", cube.source, [
+        bottom,
+        cube.center,
+        top,
+        table["tableSurface"]
+      ]),
+      join("central-diorama", "Projectioning toward the monitor", "composition.json#/center", [
+        top,
+        @central,
+        monitor
+      ]),
+      join("consoling", "FROM DOWN UNDER", "TheatreStanding.referent/1 · understage", [
+        base,
+        stand,
+        bottom
+      ]),
+      join("ninth-join", "UP UPON the NINTH Perch", ninth.reference, ninth.joining),
+      join(
+        "regarding-through-roof",
+        "DOWN THROUGH the EIGHT opening",
+        ninth.reference,
+        ninth.down_for_regarding
+      )
+    ]
+  end
+
+  defp inscriptions do
+    [zero, foot, seat] = @world["fixed"]["zero_one"]
+    [_, roof] = @world["fixed"]["post"]
+    table = table_datums()["table"]
+    [from, toward] = ProjectioningManifold.reliable()["seam"]
+    [xt, yt, _] = ProjectioningManifold.reliable()["here"]["basis"]
+    cards = CardMotor.initial()
+
+    collar =
+      CollarRegistration.prospective(
+        FurnishingSurface.ordinary_proposal(cards),
+        ConstitutionalAlignment.read(cards, "A"),
+        "A"
+      )
+
+    cross = CivicInstrument.source()["cross"]["point"]
+
+    [
+      join("xt-to-xt", "XT TO XT", "source-world.json#/fixed/zero_one/0–1", [zero, foot]),
+      join(
+        "xt-toward-yt",
+        "XT TOWARD YT",
+        "CollarRegistration.prospective/3 · xtTowardYt",
+        collar["xtTowardYt"]
+      ),
+      join(
+        "yt-toward-yt",
+        "YT TOWARD YT · COMMON ONWARD",
+        "CollarRegistration.prospective/3 · ytTowardYt",
+        collar["ytTowardYt"]
+      ),
+      join("yt-to-xt", "YT TO XT", "CollarRegistration.prospective/3 · ytToXt", collar["ytToXt"]),
+      join("up-one", "UP BY ONE", "source-world.json#/fixed/zero_one/1–2", [foot, seat]),
+      join(
+        "half-here",
+        "HALF FOR HERE",
+        "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        [seat, add(seat, scale(yt, 0.5))]
+      ),
+      join(
+        "half-across",
+        "HALF OVER ACROSS",
+        "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        [add(seat, scale(yt, 0.5)), add(add(seat, scale(yt, 0.5)), scale(xt, 0.5))]
+      ),
+      join("six", "SIX", "source-world.json#/fixed/post", [foot, roof]),
+      join("seven", "SEVEN · Transverse SEAM", "ProjectioningManifold.reliable/0 · seam", [
+        from,
+        toward
+      ]),
+      join("eight", "EIGHT", "card-sources.json#/computatorium/paths/0", hd(world_paths())),
+      join(
+        "lanterning",
+        "Projectioning Cross · Lanterning Bugs",
+        "civic-registration.json#/cross",
+        [table, cross]
+      )
+    ]
+  end
+
+  defp join(id, office, source, points),
+    do: %{id: id, office: office, source: source, points: points}
+
+  defp rail_address(index), do: "vertical-rail-#{index}"
+  defp table_datums, do: get_in(CardThreshold.source(), ["tongue", "cup", "centers"])
+  defp structural_table_y, do: Enum.at(table_datums()["table"], 1)
+
   def stations(reference) do
     approach = ResponsiveApproach.source()
     civic = CivicInstrument.source()
     [door | _] = approach["doors"]
     [gallery | _] = civic["wedgings"]
     [foot_from, foot_to] = get_in(CardThreshold.source(), ["tongue", "footing"])
-    table = registration().optics.finished_table
+    table = table_datums()["tableSurface"]
     [bar_from, bar_to] = reference.seam
     seat = civic["registration"]["seat"]
     ground = civic["registration"]["landinging"]
@@ -130,8 +349,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
       {"Little ROUNDING Footing", "RE-STEPPING", "twentieth-c-relationings.json#/tongue/footing",
        foot_from, foot_to},
       {"RE-Surfacing Table", "Fashioning",
-       "twentieth-c-relationings.json#/tongue/cup/centers/tableSurface",
-       registration().optics.structural_table, table},
+       "twentieth-c-relationings.json#/tongue/cup/centers/tableSurface", table_datums()["table"],
+       table},
       {"Human Consoling · FROM DOWN UNDER", "Reciprocal OUT-Reading-Menting",
        "TheatreStanding.referent/1 · understage", stand, seat},
       {"COB Consoling", "Regarding beside the Human", "civic-registration.json#/registration/cob",
@@ -141,9 +360,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
       {"Situationing Stage", "Regarding the projection",
        "responsive-registration.json#/screens/apron", hd(approach["screens"]["hinge"]),
        List.last(approach["screens"]["apron"])},
-      {"Flat Presentationing · NINTH Perch", "Regarding level material",
-       "responsive-registration.json#/screens/perch", hd(reference.perch),
-       Enum.at(reference.perch, 2)},
+      {"Flat Presentationing · NINTH Perch", "Regarding level material", ninth_join().reference,
+       hd(ninth_join().joining), ninth_join().perch},
       {"UNDERSTAGE", "Prospective WEDGING", "responsive-registration.json#/screens/down",
        hd(reference.apron), stand},
       {"Toy Box", "PRETENDING", "civic-registration.json#/registration/monitor", bar_from,

@@ -6,6 +6,7 @@ export const OrdinaryFurnishing = {
     const camera = this.el.querySelector("#ordinary-book-camera")
     const preview = this.el.querySelector("#ordinary-book-preview")
     const release = this.el.querySelector("#ordinary-book-release")
+    const appoint = this.el.querySelector("#ordinary-book-appoint")
 
     this.clearPreview = () => {
       if (this.previewURL) URL.revokeObjectURL(this.previewURL)
@@ -13,6 +14,7 @@ export const OrdinaryFurnishing = {
       preview.removeAttribute("src")
       preview.hidden = true
       release.hidden = true
+      appoint.hidden = true
     }
 
     camera.addEventListener("change", () => {
@@ -23,6 +25,18 @@ export const OrdinaryFurnishing = {
       preview.src = this.previewURL
       preview.hidden = false
       release.hidden = false
+      appoint.hidden = false
+    }, options)
+
+    appoint.addEventListener("click", async () => {
+      const image = camera.files[0]
+      const draft = this.el.closest("#civic-instrument")?.querySelector("#ordinary-waist-reading")
+      const revision = draft?.dataset.draftDigest
+      if (!image || !revision) return
+      const bytes = await crypto.subtle.digest("SHA-256", await image.arrayBuffer())
+      if (camera.files[0] !== image || draft.dataset.draftDigest !== revision) return
+      const image_digest = Array.from(new Uint8Array(bytes), value => value.toString(16).padStart(2, "0")).join("")
+      this.pushEvent("ordinary-image", {revision, image_digest})
     }, options)
 
     release.addEventListener("click", () => {

@@ -19,7 +19,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     SeventeenthReference,
     SixteenthApproach,
     Standing,
-    StewardProfile
+    CoStewardingProfile
   }
 
   def enabled?, do: NinthConjoint.enabled?()
@@ -435,7 +435,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp owner_id(owner) do
     if enabled?() do
-      StewardProfile.owner(owner)
+      CoStewardingProfile.owner(owner)
     else
       {:error, :unavailable}
     end

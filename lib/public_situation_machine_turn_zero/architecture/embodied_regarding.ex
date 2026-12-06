@@ -25,6 +25,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     swing = &add(pivot, rotate.(sub(&1, pivot)))
 
     fittings = medium["machinePiece"]["fittings"]
+    hips = hip_sections(medium, swing)
+    cup = get_in(CardThreshold.source(), ["tongue", "cup", "center"])
     [[eye, eye_tip] | _] = fittings["human-bearing"]
     [[light, light_tip]] = fittings["main-projection"]
 
@@ -68,6 +70,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
       "seat" => chart.(medium["seat"]),
       "sacral" => chart.(pivot),
       "hips" => Map.new(medium["hips"], fn {side, point} -> {side, chart.(swing.(point))} end),
+      "hipSections" =>
+        Enum.map(hips, &Map.update!(&1, "vertices", fn vertices -> Enum.map(vertices, chart) end)),
+      "hipRegistration" => %{
+        "source" =>
+          "civic-registration.json#/registration/hips · thirds on the retained transverse segment",
+        "axis" => direction.(axis),
+        "groundward" => chart.(pivot),
+        "seat" => chart.(medium["seat"]),
+        "cup" => chart.(swing.(cup)),
+        "reClasping" => [chart.(swing.(cup)), chart.(pivot), chart.(medium["seat"])]
+      },
       "eye" => ray_chart.(eye),
       "sacralRay" => ray_chart.(sacral),
       "light" => ray_chart.(light),
@@ -92,6 +105,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
       "flatMonitor" => chart.(slate["center"]),
       "camera" => chart.(frame.camera)
     }
+  end
+
+  defp hip_sections(medium, swing) do
+    pivot = medium["sacral"]
+    left = medium["hips"]["left"]
+    span = sub(medium["hips"]["right"], left)
+    bases = for station <- 0..3, do: add(left, scale(span, station / 3))
+
+    bases
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.with_index()
+    |> Enum.map(fn {[from, toward], index} ->
+      %{
+        "id" => "hip-section-#{index + 1}",
+        "materialAddress" => "/registration/hips · third/#{index}",
+        "vertices" => Enum.map([pivot, from, toward, pivot], swing)
+      }
+    end)
   end
 
   defp ray(origin, direction), do: %{origin: origin, direction: unit(direction)}

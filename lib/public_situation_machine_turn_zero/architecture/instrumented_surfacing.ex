@@ -4,6 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     Computatorium,
+    EmbodiedRegarding,
+    SituatedCamera,
     FurnishingSurface,
     HarborMouthing,
     HornTunneling,
@@ -28,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
 
   def read(reference, transverse, cards, state, face) do
     world = Computatorium.world_paths()
+    registration = Computatorium.registration()
     [world_floor, _, world_corner | _] = hd(world)
     frame = FurnishingSurface.geometry(0)
     signed = &CardRelationings.point(&1, face)
@@ -74,8 +77,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
         }
       end)
 
+    rail = registration.vertical_rail
+
+    rail_marks =
+      for station <- rail.stations do
+        %{
+          id: station.id,
+          label: station.ordinal <> " · " <> station.office,
+          office: rail.office,
+          source: station.source,
+          origin: rail.pinning,
+          point: station.point
+        }
+      end
+
     stations =
-      for station <- Computatorium.stations(reference) do
+      for station <- Computatorium.stations(reference) ++ rail_marks do
         delta = sub(station.point, station.origin)
 
         reading =
@@ -96,8 +113,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
 
     readings = readings ++ stations
 
+    body = EmbodiedRegarding.read(state.human_pivot, state.seated_plane, nil, "A")
+    hips = Enum.map(body["hipSections"], &line(&1["id"], &1["vertices"], "#b78cba"))
+    joins = Enum.map(registration.joins, &line(&1.id, &1.points, "#6d9fb3"))
+
     paths =
-      Enum.map(world, &line("computatorium", &1, "#718d98")) ++
+      hips ++
+        joins ++
+        [
+          line("vertical-rail", Enum.map(rail.stations, & &1.point), "#edc979"),
+          line("hip-re-clasping", body["hipRegistration"]["reClasping"], "#a989af")
+        ] ++
+        Enum.map(world, &line("computatorium", &1, "#718d98")) ++
         Enum.map(Computatorium.body_paths(), &line("intervening-region", &1, "#9b779e")) ++
         [
           line("ninth-perch", reference.perch ++ [hd(reference.perch)], "#a8c1d5"),
@@ -160,7 +187,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
 
     %{
       readings: readings,
-      registration: Computatorium.registration(),
+      registration: registration,
+      optics: SituatedCamera.read(reference, state, face),
+      embodied: EmbodiedRegarding.read(state.human_pivot, state.seated_plane, nil, face),
       active: chosen,
       address_elected: state.surface_address,
       face: face,

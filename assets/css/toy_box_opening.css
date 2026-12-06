@@ -881,3 +881,20 @@
   from { opacity: .65; }
   to { opacity: 1; }
 }
+
+#situated-camera-image {
+  display: block;
+  width: min(100%, 12rem);
+  margin-block: .6rem;
+}
+
+#computatorium-vertical-rail ol, #computatorium-joining-lines {
+  display: grid;
+  gap: .3rem;
+  padding-inline-start: 1.3rem;
+}
+
+#flat-ninth-string {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

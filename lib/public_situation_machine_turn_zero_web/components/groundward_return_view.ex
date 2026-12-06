@@ -71,7 +71,7 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
       </summary>
       <section id="groundward-return-surface" aria-labelledby="groundward-return-title">
         <div class="groundward-return-title">
-          <h2 id="groundward-return-title">Stewardly CO-OCCUPANCYING SHIP</h2>
+          <h2 id="groundward-return-title">Co-Stewarding Profile</h2>
           <button
             id="groundward-return-close"
             type="button"

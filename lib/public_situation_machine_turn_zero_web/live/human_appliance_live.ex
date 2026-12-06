@@ -224,7 +224,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   def handle_event(
         "ordinary-station",
-        %{"station" => %{"count" => choice, "predicate" => predicate, "revision" => revision}},
+        %{"station" => %{"count" => choice} = data},
         %{assigns: %{diorama_reading: "understage", material_role: :ft, civic_folder: %{}}} =
           socket
       )
@@ -235,15 +235,27 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         _ -> nil
       end
 
-    {:noreply,
-     apply_card(socket, "ordinary_station", %{
-       "count" => count,
-       "predicate" => predicate,
-       "revision" => revision
-     })}
+    {:noreply, apply_card(socket, "ordinary_station", Map.put(data, "count", count))}
   end
 
   def handle_event("ordinary-station", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "ordinary-image",
+        data,
+        %{
+          assigns: %{
+            diorama_course: true,
+            material_role: :ft,
+            civic_folder: %{},
+            responsive: %{locality: "ROOMING/01"}
+          }
+        } = socket
+      ) do
+    {:noreply, apply_card(socket, "ordinary_image", data)}
+  end
+
+  def handle_event("ordinary-image", _, socket), do: {:noreply, socket}
 
   def handle_event(
         "ordinary-text",
@@ -377,6 +389,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
             "bearing" => socket.assigns.responsive.yaw,
             "regarding" => socket.assigns.responsive
           })
+
+        operation == "ordinary_square" && FurnishingSurface.ordinary?(cards) ->
+          Map.put(values, "bearing", socket.assigns.responsive.yaw)
 
         operation == "stage_seventh" ->
           Map.put(values, "regarding", socket.assigns.responsive)
@@ -558,11 +573,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   def handle_event(
         "responsive-control",
-        %{"operation" => "surface-address"} = data,
+        %{"operation" => operation} = data,
         %{assigns: %{diorama_course: true, responsive: state, civic_folder: nil}} = socket
-      ) do
-    {:noreply,
-     assign(socket, :responsive, ResponsiveApproach.command(state, "surface-address", data))}
+      )
+      when operation in ["surface-address", "bar-regarding"] do
+    {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, operation, data))}
   end
 
   def handle_event(
@@ -628,7 +643,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp elect_shellhouse_square(%{assigns: %{material_role: :ft, cards: cards}} = socket, index) do
     if FurnishingSurface.ordinary?(cards),
-      do: apply_card(socket, "ordinary_square", %{"index" => index}),
+      do:
+        apply_card(socket, "ordinary_square", %{
+          "index" => index,
+          "bearing" => socket.assigns.responsive.yaw
+        }),
       else: assign(socket, :shellhouse_square, index)
   end
 

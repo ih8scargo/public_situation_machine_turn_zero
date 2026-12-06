@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     CardMotor,
     CardRelationings,
     ConstitutionalAlignment,
+    Computatorium,
     FurnishingSurface,
     HornTunneling,
     InstrumentedSurfacing,
@@ -30,6 +31,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
   alias PublicSituationMachineTurnZeroWeb.ResponsiveApproachView, as: Responsive
   alias PublicSituationMachineTurnZeroWeb.TraversalingPurchaseView
+
+  @copyright Path.expand("../../../priv/grounding/twenty-sixth/at-rest-copyright.txt", __DIR__)
+  @external_resource @copyright
+  @copyright_paragraphs @copyright |> File.read!() |> String.trim() |> String.split("\n\n")
 
   attr :cards, :map, default: nil
   attr :diorama, :boolean, default: false
@@ -84,8 +89,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
     surface =
       if ordinary do
-        author = ResponsiveApproach.restore(get_in(assigns.cards, ["native", "A"]))
-        bearing = if assigns.card_side == "A", do: assigns.responsive.yaw, else: author.yaw
+        bearing = if assigns.card_side == "A", do: assigns.responsive.yaw
         FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
       end
 
@@ -122,8 +126,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     assigns =
       assign(assigns,
         custody: custody,
+        copyright_inscription: @copyright_paragraphs,
         groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
         shellhouse: shellhouse,
+        consoling:
+          if(shellhouse, do: Enum.find(Computatorium.joining_lines(), &(&1.id == "consoling"))),
         transverse: transverse,
         seventh_token:
           if(working && seated && assigns.card_side == "A",
@@ -488,6 +495,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             aria-label="OUT-Reading-Menting from the appointed Upstanding Stand"
             data-sign={@reading}
             data-stand={Jason.encode!(@shellhouse.stand)}
+            data-station="human-consoling"
+            data-joining={Jason.encode!(@consoling)}
             data-retained-cob={if(@retained_regarding, do: Jason.encode!(@retained_regarding.cob))}
           >
             <TheatreStandingView.controls
@@ -688,6 +697,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           </div>
         </section>
       </div>
+      <details :if={@inaugural} id="at-rest-copyright" class="instrumented-surfacings">
+        <summary>AT REST copyright Inscriptioning</summary>
+        <p :for={paragraph <- @copyright_inscription}>{paragraph}</p>
+      </details>
       <footer :if={!@diorama}>THE PUBLIC SITUATION MACHINE</footer>
     </main>
     <p :if={!@registered} role="alert">

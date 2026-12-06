@@ -1,20 +1,23 @@
-defmodule PublicSituationMachineTurnZeroWeb.StewardProfileController do
+defmodule PublicSituationMachineTurnZeroWeb.CoStewardingProfileController do
   use PublicSituationMachineTurnZeroWeb, :controller
 
-  alias PublicSituationMachineTurnZero.Grounding.StewardProfile
+  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
   def update(conn, %{
         "profile" => %{"action" => "appoint", "name" => name, "password" => password}
       }) do
-    renew(conn, StewardProfile.claim(get_session(conn, :tenth_machine_owner), name, password))
+    renew(
+      conn,
+      CoStewardingProfile.claim(get_session(conn, :tenth_machine_owner), name, password)
+    )
   end
 
   def update(conn, %{"profile" => %{"action" => "return", "name" => name, "password" => password}}) do
-    renew(conn, StewardProfile.authenticate(name, password))
+    renew(conn, CoStewardingProfile.authenticate(name, password))
   end
 
   def update(conn, %{"profile" => %{"action" => "relinquish"}}) do
-    StewardProfile.relinquish(get_session(conn, :steward_entrance))
+    CoStewardingProfile.relinquish(get_session(conn, :steward_entrance))
 
     conn
     |> configure_session(renew: true)

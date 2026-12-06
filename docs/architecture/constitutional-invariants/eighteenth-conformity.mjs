@@ -190,7 +190,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                           if(computatorium){
                                             assert.equal(computatorium.comparison,"f7801b4a126842e98e002dd0a997bd239efbdea7");
                                             run("git",["merge-base","--is-ancestor",computatorium.comparison,"HEAD"]);
-                                            assert.deepEqual(changed(computatorium.comparison),computatorium.sources,
+                                            const supplementalPath=invariants+"/twenty-sixth-supplemental-changed-sources.json";
+                                            const supplemental=changed(computatorium.comparison).includes("A\t"+supplementalPath)
+                                              ? read(supplementalPath) : null;
+                                            if(supplemental){
+                                              assert.equal(supplemental.comparison,"83f3fdb7a1fa2192efa78f643cfa22f4887d13a4");
+                                              run("git",["merge-base","--is-ancestor",supplemental.comparison,"HEAD"]);
+                                              assert.deepEqual(changed(supplemental.comparison),supplemental.sources,
+                                                "The Twenty-Sixth supplement matches its exact source inventory.");
+                                            }
+                                            assert.deepEqual(changed(computatorium.comparison,supplemental?.comparison),computatorium.sources,
                                               "The Twenty-Sixth matches its exact source inventory.");
                                           }
                                           assert.deepEqual(changed(horn.comparison,computatorium?.comparison),horn.sources,

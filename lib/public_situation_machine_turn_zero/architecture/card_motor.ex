@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     CardRelationings,
     ClaspedPassage,
     ConjointDiorama,
+    ConstitutionalAlignment,
     FurnishingSurface,
     HarborMouthing,
     HornTunneling,
@@ -151,6 +152,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def command(state, :ft, "ordinary_text", data),
     do: FurnishingSurface.ordinary_draft(state, data)
 
+  def command(state, :ft, "ordinary_image", data),
+    do: FurnishingSurface.ordinary_image(state, data)
+
+  def command(state, :ft, "ordinary_unbutton", %{"turn" => turn, "digest" => digest} = data) do
+    case TheatreMotor.stationary_rule(state) do
+      %{"result" => "unbutton", "revision" => ^digest, "antecedent" => antecedent}
+      when is_binary(turn) ->
+        if to_string(antecedent) == turn do
+          command(state, :ft, "ordinary_release", data)
+        else
+          {:error, "Recover the appointed antecedent TURN before UN-BUTTONING."}
+        end
+
+      _ ->
+        {:error, "The Lanterning Bugs have not qualified this UN-BUTTONING."}
+    end
+  end
+
   def command(state, :ft, "ordinary_release", %{"turn" => turn, "digest" => digest}) do
     proposal = FurnishingSurface.ordinary_proposal(state)
 
@@ -176,7 +195,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           TheatreMotor.appoint_station(state, data)
 
         operation == "ordinary_square" and side == "A" ->
-          FurnishingSurface.ordinary_square(state, data["index"])
+          FurnishingSurface.ordinary_square(state, data["index"], data["bearing"])
 
         operation == "inspect_whole_framing" and side == "A" ->
           OrdinaryFraming.inspect(state, data["holding"])
@@ -426,7 +445,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
              "door" => table["door"]
            }) do
       exact =
-        Map.merge(authored["piece"], %{"ordinaryTable" => table, "ordinaryPlane" => turn["plane"]})
+        authored["piece"]
+        |> Map.merge(%{"ordinaryTable" => table, "ordinaryPlane" => turn["plane"]})
+        |> Map.put("writingReference", proposal["writing"])
+        |> Map.put("appointedImage", proposal["image"])
 
       [_ | earlier] = authored["versions"]
 
@@ -436,7 +458,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         |> Map.delete("seventh_staging")
         |> update_in(["native", "A"], &Map.put(&1, "yaw", proposal["bearing"]))
 
-      next = if next["ordinary_aboard"], do: prepare_seat(next), else: next
+      next =
+        if next["ordinary_aboard"] do
+          next |> prepare_seat() |> record_reciprocal_succession(state, turn, proposal, exact)
+        else
+          next
+        end
 
       changed(
         FurnishingSurface.clear_text(next),
@@ -451,6 +478,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         {:error,
          "Recover the current FOUR prospect, its prepared Seat and its exact signed references."}
     end
+  end
+
+  defp record_reciprocal_succession(next, previous, turn, proposal, piece) do
+    prior = TheatreStanding.current_turn(previous)
+    frame = turn["plane"]
+    a = frame["corners"]
+    b = Enum.map(a, &CardRelationings.point(&1, "B"))
+
+    witness = %{
+      "sequence" => ["A", "B", "A"],
+      "predecessor" => %{
+        "turn" => proposal["from"],
+        "material" => get_in(previous, ["piece", "id"]),
+        "tail" =>
+          get_in(prior, ["hornTunneling", "tail"]) ||
+            (prior && ConstitutionalAlignment.terminal(prior))
+      },
+      "turn" => turn["index"],
+      "bearing" => proposal["bearing"],
+      "material" => piece["id"],
+      "revision" => proposal["draftDigest"],
+      "groundward" => SeatEqualization.read(previous)["seat"],
+      "pinning" => get_in(turn, ["succession", "pin"]),
+      "aperture" => turn["aperture"],
+      "faceA" => a,
+      "faceB" => b,
+      "inverseToA" => Enum.map(b, &CardRelationings.native_point(&1, "B")),
+      "condition" => TheatreMotor.stationary_rule(previous)
+    }
+
+    update_in(next, ["traversaling_purchase", "turns"], fn turns ->
+      List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", witness))
+    end)
   end
 
   defp ordinary_rooming(%{"rooming" => %{}} = state, _), do: {:ok, state}

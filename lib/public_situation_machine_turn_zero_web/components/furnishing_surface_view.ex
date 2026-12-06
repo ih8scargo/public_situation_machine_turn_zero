@@ -250,6 +250,7 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
       data-registration={Jason.encode!(@model.registration)}
     >
       <summary>Regard the Surfacings and Rail Line</summary>
+      <p>Inspectioning Camera · registered geometry</p>
       <figure
         class="surface-preview"
         aria-label="Computatorium, NINTH Perch, Bar, aperture and curving Rail Line"
@@ -297,6 +298,87 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
         <dt>Intervening region</dt>
         <dd>{Enum.join(@model.registration.intervening.extent, " × ")} extents · support open</dd>
       </dl>
+      <details
+        id="computatorium-vertical-rail"
+        phx-mounted={JS.ignore_attributes("open")}
+        data-rail={Jason.encode!(@model.registration.vertical_rail)}
+      >
+        <summary>Vertical Rail Line · ZERO THROUGH NINE</summary>
+        <ol>
+          <li
+            :for={station <- @model.registration.vertical_rail.stations}
+            id={"rail-inscription-" <> station.id}
+            data-address={station.id}
+            data-source={station.source}
+            data-point={Jason.encode!(station.point)}
+          >
+            <strong>{station.ordinal}</strong> · {station.office} · {vector(station.point)}
+          </li>
+        </ol>
+        <p id="computatorium-ninth-join" data-join={Jason.encode!(@model.registration.ninth_join)}>
+          NINTH Perch {vector(@model.registration.ninth_join.perch)} · DOWN THROUGH {vector(
+            @model.registration.ninth_join.opening
+          )}
+        </p>
+        <ul id="computatorium-joining-lines">
+          <li
+            :for={join <- @model.registration.joins ++ @model.registration.inscriptions}
+            id={"computatorium-join-" <> join.id}
+            data-source={join.source}
+            data-line={Jason.encode!(join.points)}
+          >
+            {join.office} · {Enum.map_join(join.points, " → ", &vector/1)}
+          </li>
+        </ul>
+      </details>
+      <p
+        id="computatorium-hip-sections"
+        data-hip={Jason.encode!(@model.embodied["hipSections"])}
+        data-registration={Jason.encode!(@model.embodied["hipRegistration"])}
+      >
+        THREE derived Hip Sections · {@model.embodied["degrees"]}° about the sacral PINNING
+      </p>
+      <section
+        id="situated-camera"
+        data-optics={Jason.encode!(@model.optics)}
+        aria-label="Situated Camera FOR Regarding"
+      >
+        <h4>Situated Camera FOR Regarding</h4>
+        <p id="situated-camera-status" role="status">
+          {if(@model.optics.available,
+            do: "Registered material available through the aperture",
+            else: "Registered material unavailable through this Bearing"
+          )}
+        </p>
+        <svg
+          :if={@model.optics.image}
+          id="situated-camera-image"
+          viewBox="0 0 100 100"
+          role="img"
+          aria-label="Finite aperture image of the registered material"
+        >
+          <rect x="0" y="0" width="100" height="100" fill="#102025" stroke="#89a7b4" />
+          <circle
+            cx={100 * hd(@model.optics.image.uv)}
+            cy={100 * List.last(@model.optics.image.uv)}
+            r="2"
+            fill="#edc979"
+          />
+        </svg>
+        <div class="diorama-actions">
+          <button
+            :for={
+              {index, title} <- [{-5, "Toward HERE"}, {0, "Return to the SEAM"}, {5, "OVER ACROSS"}]
+            }
+            id={"situated-camera-bar-#{index}"}
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="bar-regarding"
+            phx-value-station={index}
+            aria-pressed={to_string(index == @model.optics.station)}
+          >{title}</button>
+        </div>
+      </section>
       <div class="diorama-actions" aria-label="Registered Stationings">
         <button
           :for={surface <- @model.readings}

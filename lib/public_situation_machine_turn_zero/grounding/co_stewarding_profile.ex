@@ -1,4 +1,4 @@
-defmodule PublicSituationMachineTurnZero.Grounding.StewardProfile do
+defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
   @moduledoc "Persistent private identity over one existing Groundward Standing."
 
   use Ecto.Schema

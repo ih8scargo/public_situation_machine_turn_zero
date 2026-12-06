@@ -275,7 +275,13 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
       })
 
     snapshot = if piece["sheet"], do: Map.put(snapshot, "sheet", piece["sheet"]), else: snapshot
-    snapshot = Map.merge(snapshot, Map.take(piece, ~w(ordinaryTable ordinaryPlane)))
+
+    snapshot =
+      Map.merge(
+        snapshot,
+        Map.take(piece, ~w(ordinaryTable ordinaryPlane writingReference appointedImage))
+      )
+
     contents = Jason.encode!(snapshot)
     digest = digest(contents)
     folder = digest(Enum.join([owner, scope, lane["folder"]["id"]], "/"))

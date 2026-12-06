@@ -42,14 +42,16 @@ async function swipe(page, context, touch) {
   }
 }
 
-async function appoint(page, count, condition) {
+async function appoint(page, count, condition, branch = "single", effect = "return") {
   await get(page, "station_count").selectOption(String(count));
   await get(page, "station_predicate").selectOption(condition);
+  await get(page, "station_branch").selectOption(branch);
+  await get(page, "station_effect").selectOption(effect);
   await get(page, "ordinary-station-appointment").getByRole("button").click();
-  await page.waitForFunction(([count, condition]) => {
+  await page.waitForFunction(([count, condition, branch, effect]) => {
     const rule = JSON.parse(document.getElementById("ordinary-station-result")?.dataset.rule || "null");
-    return rule?.count === count && rule?.if === condition;
-  }, [count, condition]);
+    return rule?.count === count && rule?.if === condition && rule?.branch === branch && rule?.then === effect;
+  }, [count, condition, branch, effect]);
   return read(page, "ordinary-station-result", "rule");
 }
 
@@ -77,7 +79,30 @@ try {
       near(corner.up.extent, 8);
       near(corner.out.extent, 8 * Math.sqrt(2));
       near(corner.across.extent, 0);
-      assert.equal(await page.locator("#instrumented-surfacings button[id^='surface-address-']").count(), 20);
+      assert.equal(await page.locator("#instrumented-surfacings button[id^='surface-address-']").count(), 30);
+      assert.deepEqual(assembly.vertical_rail.stations.map(station => station.index), [0,1,2,3,4,5,6,7,8,9]);
+      assert.deepEqual(assembly.vertical_rail.stations[2].point, [3,1.63,-3]);
+      assert.deepEqual(assembly.ninth_join.perch, [4.5,8,0]);
+      assert.deepEqual(assembly.ninth_join.opening, [4.5,6.5,1.5]);
+      assert.deepEqual(assembly.intervening.bounds, [[4.5,0,-3.5],[7.5,3,-0.5]]);
+      assert.equal(assembly.intervening.faces.length, 6);
+      assert.equal(await page.locator("#at-rest-copyright p").count(), 10);
+      await get(page, "instrumented-surfacings").locator("summary").click();
+      const hidden = await read(page, "situated-camera", "optics");
+      assert.equal(hidden.available, false);
+      assert.equal(hidden.image, null);
+      await click(page, "situated-camera-bar-5");
+      await get(page, "situated-camera-image").waitFor();
+      const available = await read(page, "situated-camera", "optics");
+      assert.deepEqual(available.camera, hidden.camera);
+      assert.equal(available.material, hidden.material);
+      assert.ok(0 < available.aperture_parameter && available.aperture_parameter < available.tamping_parameter);
+      assert.ok(available.tamping_parameter < 1);
+      await click(page, "situated-camera-bar-0");
+      await get(page, "situated-camera-image").waitFor({state:"detached"});
+      assert.deepEqual(await read(page, "situated-camera", "optics"), hidden);
+      await get(page, "instrumented-surfacings").locator("summary").click();
+      await turn(page, 0);
 
       const globe = get(page, "civic-rest-cob");
       await globe.scrollIntoViewIfNeeded();
@@ -101,6 +126,9 @@ try {
       const text = `Synthetic measured specimen ${width} × ${height}`;
       await get(page, "ordinary-string").fill(text);
       await heldDraft(page, digestOf(text));
+      const writing = await read(page, "ordinary-projection", "writing");
+      assert.deepEqual(writing.translation, [-2,0,0]);
+      assert.equal((await read(page,"computatorium-hip-sections","hip")).length, 3);
       await click(page, "ordinary-swipe-cross");
       await get(page, "ordinary-re-step").waitFor();
       await click(page, "ordinary-understage");
@@ -123,11 +151,17 @@ try {
       assert.equal(await get(page, "station_count").inputValue(), "2");
       assert.equal((await appoint(page, 1, "seated")).status, "satisfied");
       assert.equal((await appoint(page, 3, "purchase")).status, "unsatisfied");
-      await click(page, "ordinary-release-draft");
+      assert.equal((await appoint(page, 2, "seated", "and")).status, "unsatisfied");
+      assert.equal((await appoint(page, 2, "seated", "or")).status, "satisfied");
+      assert.equal((await appoint(page, 2, "seated", "through")).throughby, "withheld before presence");
+      await appoint(page, 2, "seated", "or", "unbutton");
+      await click(page, "ordinary-unbutton");
       await page.locator("#ordinary-understage-reading:not([data-draft-digest])").waitFor();
       await turn(page, 0);
       await click(page, "ordinary-understage-return");
 
+      await get(page, "ordinary-string").fill(text);
+      await heldDraft(page, digestOf(text));
       if (touch) {
         const png = Buffer.from(
           "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aPioAAAAASUVORK5CYII=",
@@ -137,12 +171,14 @@ try {
           name:"synthetic-book.png", mimeType:"image/png", buffer:png,
         });
         assert.match(await get(page, "ordinary-book-preview").getAttribute("src"), /^blob:/);
+        await click(page, "ordinary-book-appoint");
+        await get(page, "ordinary-image-standing").waitFor();
+        assert.equal((await read(page, "ordinary-image-standing", "image")).digest,
+          createHash("sha256").update(png).digest("hex"));
         await click(page, "ordinary-book-release");
         assert.equal(await get(page, "ordinary-book-preview").getAttribute("src"), null);
       }
 
-      await get(page, "ordinary-string").fill(text);
-      await heldDraft(page, digestOf(text));
       await click(page, "ordinary-swipe-cross");
       await get(page, "ordinary-re-step").waitFor();
       const other = await context.newPage();
@@ -163,27 +199,53 @@ try {
       const acquiredB = await read(other, "ordinary-reciprocal", "reading");
       assert.deepEqual(acquiredA.acquired, acquiredB.acquired);
       assert.equal(await get(other, "flat-ninth-string").textContent().then(text => text.trim()), text);
-      const second = text + " · continued";
-      await get(page, "ordinary-string").fill(second);
-      await heldDraft(page, digestOf(second));
-      await click(page, "ordinary-swipe-cross");
-      await get(page, "ordinary-re-step").waitFor();
-      await swipe(page, context, touch);
-      await turn(page, 2);
-      await turn(other, 2);
-      const continuedA = await read(page, "ordinary-reciprocal", "reading");
-      const continuedB = await read(other, "ordinary-reciprocal", "reading");
-      assert.equal(continuedA.acquired.preceding, acquiredA.acquired.index);
-      assert.deepEqual(continuedA.acquired, continuedB.acquired);
-      assert.equal(await get(page, "ordinary-registered").getAttribute("data-digest"), digestOf(second));
+      let previous = acquiredA.acquired;
+      const bearings = [acquiredA.bearing];
+      for (let index = 2; index <= 3; index++) {
+        await get(page, "responsive-handle").press("ArrowLeft");
+        await page.waitForFunction(previous => {
+          const reading = document.getElementById("ordinary-reciprocal")?.dataset.reading;
+          return reading && JSON.parse(reading).bearing !== previous;
+        }, bearings.at(-1));
+        const nextString = text + " · continuing " + index;
+        await get(page, "ordinary-string").fill(nextString);
+        await heldDraft(page, digestOf(nextString));
+        await click(page, "ordinary-swipe-cross");
+        await get(page, "ordinary-re-step").waitFor();
+        const prospective = await read(page, "ordinary-reciprocal", "reading");
+        await other.waitForFunction(({revision, bearing}) => {
+          const json = document.getElementById("ordinary-reciprocal")?.dataset.reading;
+          if (!json) return false;
+          const reading = JSON.parse(json);
+          return reading.revision === revision && reading.bearing === bearing;
+        }, prospective);
+        await swipe(page, context, touch);
+        await turn(page, index);
+        await turn(other, index);
 
+        const continuedA = await read(page, "ordinary-reciprocal", "reading");
+        const continuedB = await read(other, "ordinary-reciprocal", "reading");
+        assert.equal(continuedA.acquired.preceding, previous.index);
+        assert.deepEqual(continuedA.acquired, continuedB.acquired);
+        assert.equal(await get(page, "ordinary-registered").getAttribute("data-digest"), digestOf(nextString));
+        const receipt = continuedA.acquired.reciprocalSuccession;
+        assert.deepEqual(receipt.sequence, ["A", "B", "A"]);
+        assert.equal(receipt.bearing, prospective.bearing);
+        assert.equal(receipt.predecessor.turn, previous.index);
+        assert.equal(receipt.predecessor.material, previous.reciprocalSuccession.material);
+        receipt.faceA.forEach((vertex, j) => vertex.forEach((value, k) => near(value, receipt.inverseToA[j][k])));
+        previous = continuedA.acquired;
+        bearings.push(receipt.bearing);
+      }
+
+      assert.equal(new Set(bearings).size, 3);
       await page.reload();
       await connected(page);
-      await turn(page, 2);
-      assert.deepEqual((await read(page, "ordinary-reciprocal", "reading")).acquired, continuedA.acquired);
+      await turn(page, 3);
+      assert.deepEqual((await read(page, "ordinary-reciprocal", "reading")).acquired, previous);
 
       assert.deepEqual(failures, []);
-      console.log(`${width}×${height} · exact AT REST world, globe touch, signed scan, station outcomes, two reciprocal TURNs and Return`);
+      console.log(`${width}×${height} · exact AT REST world, globe touch, bounded Camera, signed station outcomes, reciprocal Bearings and Return`);
     } finally {
       await context.close();
     }

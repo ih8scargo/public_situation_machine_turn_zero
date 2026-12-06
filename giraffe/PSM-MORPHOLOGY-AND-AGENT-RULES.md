@@ -296,3 +296,9 @@ Keep **2.5D** in current readback of this Appointmenting. Distinguish the Human'
 ## Twenty-Fifth · Interpretationing Interpolationing Layering FROM HERE
 
 The Constitutioning Human appoints **Interpretationing Interpolationing Layering FROM HERE** as an office of **THIS ONE CONSTITUTIONING HUMAN FROM HERE**, standing THROUGH the Machine as **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING**. The Human furnishes the particular determination. The Motor evaluates its registered correspondence. PIVOTING affords Regarding in either direction. A qualified RE-STEP advances acquired Standing.
+
+## Twenty-Sixth supplemental Registrationing
+
+Protect **RE-Relationing**, **RE-RELATIONING**, **infrastructioning**, **INFRASTRUCTIONING**, **Co-Stewarding Profile**, **OUT-Reading-Menting**, **IN-Stringing-Menting**, **Tuple Ship** and **RE-STEP**. The Co-Stewarding Profile succeeds the former profile designation in current use through the same persistent signed identity. Preserve historical quotations, schema names and source identifiers in custody.
+
+The appointed material Inscriptioning is **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** [Supplemental Commissioning §§ TEN–TWELVE](../docs/architecture/constitutional-operationings/twenty-sixth-supplemental-commissioning.md) · [Inherited JANUSITE material account](../docs/architecture/geometry/janusite-material.md)
