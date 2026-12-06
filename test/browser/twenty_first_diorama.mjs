@@ -21,6 +21,9 @@ async function touchOrClick(page, locator, touch) {
   else await locator.click();
 }
 
+const dragExtent = 32;
+const completedDragBearing = dragExtent * .52;
+
 async function dragCross(page, context, touch) {
   const handle = page.locator("#responsive-handle");
   await handle.scrollIntoViewIfNeeded();
@@ -30,14 +33,14 @@ async function dragCross(page, context, touch) {
     const cdp = await context.newCDPSession(page);
     await cdp.send("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [from]});
     await cdp.send("Input.dispatchTouchEvent", {
-      type: "touchMove", touchPoints: [{x: from.x + 32, y: from.y}]
+      type: "touchMove", touchPoints: [{x: from.x + dragExtent, y: from.y}]
     });
     await cdp.send("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []});
     await cdp.detach();
   } else {
     await page.mouse.move(from.x, from.y);
     await page.mouse.down();
-    await page.mouse.move(from.x + 32, from.y, {steps: 4});
+    await page.mouse.move(from.x + dragExtent, from.y, {steps: 4});
     await page.mouse.up();
   }
 }
@@ -96,6 +99,9 @@ try {
       await a.locator("#diorama-reading-close").click();
       await dragCross(a, context, touch);
       await a.locator("#responsive-ray[data-origin]").waitFor();
+      await a.waitForFunction(expected =>
+        Math.abs(Number(document.getElementById("responsive-stage").dataset.yaw) - expected) < 1e-8,
+        completedDragBearing);
       const beforeYaw = await a.locator("#responsive-stage").getAttribute("data-yaw");
       assert.notEqual(beforeYaw, "0");
       const ray = a.locator("#responsive-ray");
