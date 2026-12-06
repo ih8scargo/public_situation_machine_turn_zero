@@ -161,7 +161,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     [[1, 0, 0], normal, tangent]
   end
 
-  defp variance(developed, chord, fraction) do
+  def variance(developed, chord, fraction) do
     available = developed - chord
     particular = if is_number(fraction), do: fraction * available
     remaining = available - (particular || 0)

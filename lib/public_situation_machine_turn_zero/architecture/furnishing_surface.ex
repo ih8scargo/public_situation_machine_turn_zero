@@ -121,6 +121,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_square(_, _), do: {:error, "Elect one of the FOUR Squares."}
 
+  def normal_order(depth) when depth < 0, do: ["FOUR", "THREE"]
+  def normal_order(_), do: ["THREE", "FOUR"]
+
   def standing_posture(cards) do
     current = TheatreStanding.current_turn(cards)
     text = read(cards)["text"]

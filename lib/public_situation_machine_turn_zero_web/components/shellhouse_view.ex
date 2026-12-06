@@ -4,11 +4,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CivicInstrument,
+    ClosingFraming,
     CollarRegistration,
     FurnishingSurface,
     ResponsiveApproach,
     SheetAugmentation,
-    TheatreStanding
+    TheatreStanding,
+    TransverseRegarding
   }
 
   alias PublicSituationMachineTurnZeroWeb.SheetAugmentationView
@@ -131,6 +133,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   end
 
   attr :reference, :map, required: true
+  attr :transverse, :map, default: nil
 
   def seam(assigns) do
     ref = assigns.reference
@@ -144,25 +147,89 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         to: right,
         vertical: vertical,
         seam: CivicInstrument.points(seam),
-        bar: project(ref.bar)
+        bar: project(ref.bar),
+        form: to_form(%{"station" => assigns.transverse && assigns.transverse["position"]}),
+        limit: TransverseRegarding.limit()
       )
 
     ~H"""
-    <svg
-      id="shellhouse-seam"
-      viewBox={"#{@from - 4} #{@vertical - 6} #{@to - @from + 8} 12"}
-      role="img"
-      aria-label="Transverse bar at the HERE Square and approaching Landinging SEAM"
-      data-world={Jason.encode!(@reference.seam)}
-      data-bar={Jason.encode!(@reference.bar)}
-      data-here={Jason.encode!(@reference.here)}
-      data-monitor={Jason.encode!(@reference.upper)}
-      data-lower={Jason.encode!(@reference.lower)}
-      data-camera={Jason.encode!(@reference.camera)}
-    >
-      <polyline class="shellhouse-seam-line" points={@seam} />
-      <polyline class="shellhouse-transverse-bar" points={@bar} />
-    </svg>
+    <div id="shellhouse-seam-control">
+      <svg
+        id="shellhouse-seam"
+        viewBox={"#{@from - 4} #{@vertical - 6} #{@to - @from + 8} 12"}
+        role="img"
+        aria-label="Transverse bar at the HERE Square and approaching Landinging SEAM"
+        data-world={Jason.encode!(@reference.seam)}
+        data-bar={Jason.encode!(@reference.bar)}
+        data-here={Jason.encode!(@reference.here)}
+        data-monitor={Jason.encode!(@reference.upper)}
+        data-lower={Jason.encode!(@reference.lower)}
+        data-camera={Jason.encode!(@reference.camera)}
+      >
+        <polyline class="shellhouse-seam-line" points={@seam} />
+        <polyline class="shellhouse-transverse-bar" points={@bar} />
+        <circle
+          :if={@transverse}
+          id="transverse-grip"
+          cx={(@from + @to) / 2 + (@to - @from) * @transverse["position"] / (2 * @limit)}
+          cy={@vertical}
+          r="5"
+        />
+      </svg>
+      <.form
+        :if={@transverse}
+        for={@form}
+        id="transverse-regarding"
+        phx-change="responsive-control"
+        data-registration={Jason.encode!(@transverse)}
+      >
+        <input type="hidden" name="operation" value="bar-regarding" />
+        <.input
+          field={@form[:station]}
+          id="transverse-regarding-station"
+          type="range"
+          label="Regard OVER ACROSS from the center"
+          min={-@limit}
+          max={@limit}
+          step="1"
+          class="transverse-regarding-input w-full"
+        />
+        <p id="transverse-lockings">OUT + UP held · ACROSS free</p>
+        <svg
+          id="transverse-projectioning"
+          viewBox="-4.5 -4.5 9 9"
+          role="img"
+          aria-label="The inner aperture projected through the held Monitor reference"
+        >
+          <polygon
+            :for={square <- @transverse["projectedSquares"]}
+            class="transverse-reference-square"
+            points={CivicInstrument.points(square)}
+          />
+          <polyline
+            class="transverse-wedging"
+            points={CivicInstrument.points(@transverse["projectedWedging"])}
+          />
+          <circle :for={[x, y] <- @transverse["projectedWedging"]} cx={x} cy={y} r=".045" />
+          <polygon points={CivicInstrument.points(@transverse["projection"])} />
+        </svg>
+        <details id="transverse-out-reading">
+          <summary>Regarding standing standing FROM HERE UP UPON the NINTH Perch</summary>
+          <p>standing standing TOWARD Regarding</p>
+          <p>Regarding Standing FROM this Standing FOR RE-REGARDING</p>
+          <p>FROM FIVE · {Enum.join(@transverse["order"], " TOWARD ")}</p>
+          <p>Proposed receiving piece · signed Needle and Valve section comparison</p>
+          <svg
+            id="transverse-receiving-piece"
+            viewBox="-.16 -.09 .32 .18"
+            role="img"
+            aria-label="Outline of the existing Valve flap section"
+          >
+            <polygon points={CivicInstrument.points(@transverse["valve"]["preview"])} />
+          </svg>
+        </details>
+      </.form>
+    </div>
     """
   end
 
@@ -331,6 +398,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
       assign(assigns,
         seat: seat,
         text: text,
+        framing_witness: ClosingFraming.read(assigns.alignment["face"]),
         ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal),
         prospective_collar:
           CollarRegistration.prospective(
@@ -384,6 +452,13 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
           <p :if={get_in(@alignment, ["material", "standingExtent"])}>
             Acquired Table level · {@alignment["material"]["standingExtent"]["nativeLevel"]}
           </p>
+        </details>
+        <details id="closing-framing" data-witness={Jason.encode!(@framing_witness)}>
+          <summary>Whole framing · qualified Storybook PRETEND</summary>
+          <dl>
+            <dt>Acquired ceiling</dt><dd>{Jason.encode!(@framing_witness["acquiredCeiling"])}</dd>
+            <dt>Approaching floor</dt><dd>{Jason.encode!(@framing_witness["approachingFloor"])}</dd>
+          </dl>
         </details>
         <div class="diorama-actions">
           <button

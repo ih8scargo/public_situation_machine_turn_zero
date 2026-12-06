@@ -73,6 +73,39 @@ function reciprocalCollar(a,b) {
   a.valve.section.forEach((point, i) => nearPoint(opposing(point), b.valve.section[i]));
 }
 
+async function barStation(page, station) {
+  await id(page,"transverse-regarding-station").fill(String(station));
+  await page.waitForFunction(value =>
+    JSON.parse(document.getElementById("transverse-regarding").dataset.registration).position === value,
+    station);
+  return data(page,"transverse-regarding","registration");
+}
+
+async function transverseCourse(page) {
+  const center = await barStation(page,0);
+  const left = await barStation(page,-2);
+  const right = await barStation(page,2);
+  assert.deepEqual(await barStation(page,-2),left);
+  assert.deepEqual(await barStation(page,2),right);
+  assert.deepEqual(await barStation(page,0),center);
+  assert.deepEqual(right.lockings,{ACROSS:"free",OUT:"held",UP:"held"});
+  assert.deepEqual(left.seam,center.seam);
+  assert.deepEqual(right.bar,center.bar);
+  assert.deepEqual(right.grip.slice(1),left.grip.slice(1));
+  assert.ok(right.grip[0] > center.grip[0] && center.grip[0] > left.grip[0]);
+  assert.ok(left.width < center.width && right.width < center.width);
+  near(left.foldDegrees,-right.foldDegrees);
+  near(left.signedNormal,-right.signedNormal);
+  assert.deepEqual(left.order,right.order.toReversed());
+  assert.deepEqual(right.weightedSeven,left.weightedSeven);
+  assert.equal(center.squares.length,4);
+  assert.equal(center.stations.length,6);
+  near(center.valve.nativeNeedle.signedIncidence,1);
+  assert.equal(center.valve.nativeNeedle.forwardInsideSection,false);
+  assert.equal(right.valve.prospective.forwardInsideSection,false);
+  return {center,left,right};
+}
+
 async function alignedTurn(page, turn) {
   await page.locator(`#ordinary-waist-reading[data-turn="${turn}"] #ordinary-return-registration`).waitFor();
   const reading = await data(page, "ordinary-return-registration", "alignment");
@@ -225,6 +258,14 @@ try {
       await click(page, "ordinary-seat");
       await page.locator("#civic-instrument[data-human-standing='RESTFULLYINGINGLYMENT'][data-material-turn='0']").waitFor();
       const originalPlane = await data(page, "ninth-aperture-standing", "registration");
+      const transverse = await transverseCourse(page);
+      const framing = await data(page,"closing-framing","witness");
+      assert.deepEqual(framing.acquiredCeiling,framing.approachingFloor);
+      assert.deepEqual(framing.source.footings.map(footing => footing.station),[12,24]);
+      assert.equal(framing.source.next,framing.source.toward);
+      assert.equal(framing.source.actualAcquired,false);
+      near(framing.residual,0);
+      near(length([framing.floor,framing.acquiredCeiling]),6);
       checkRays(originalPlane.embodied);
       nearPoint(originalPlane.embodied.cross,[3,1.63,-2.2882692307692307]);
       nearPoint(originalPlane.embodied.camera,[6,6,-2]);
@@ -248,6 +289,10 @@ try {
       await page.locator('#ordinary-projection[data-standing="registered-pretend"][data-turn="1"]').waitFor();
       assert.equal(await id(page, "ordinary-re-step").count(), 0);
 
+      await id(page,"responsive-handle").press("Home");
+      await page.locator('#responsive-stage[data-locality="gallery"]').waitFor();
+      await page.locator('#responsive-stage [data-responsive-door="ROOMING/01"]').press("Enter");
+      await signed.waitFor();
       await page.reload();
       await ready(page);
       await signed.waitFor();
@@ -265,6 +310,11 @@ try {
       assert.equal(first.operation,"new-aperture");
       assert.equal(first.material.digest,digest);
       assert.equal(first.material.id,cabinetMaterial);
+      const heldScan = await barStation(page,2);
+      assert.deepEqual(await alignedTurn(page,1),first);
+      await barStation(page,-2);
+      assert.deepEqual(await alignedTurn(page,1),first);
+      await barStation(page,0);
       nearPoint(first.material.standingExtent.normal,[0,1,0]);
       const levelOutline = await id(page,"diorama-table").getAttribute("data-world");
       await id(page,"responsive-handle").press("ArrowDown");
@@ -318,6 +368,14 @@ try {
         gearing(reciprocal.gearing);
         collarRegistration(reciprocal.collar);
         reciprocalCollar(first.collar,reciprocal.collar);
+        const reciprocalScan = await barStation(other,2);
+        assert.deepEqual(reciprocalScan.order,heldScan.order.toReversed());
+        near(reciprocalScan.signedNormal,heldScan.signedNormal);
+        near(reciprocalScan.width,heldScan.width);
+        const reciprocalFraming = await data(other,"closing-framing","witness");
+        assert.deepEqual(reciprocalFraming.acquiredCeiling,reciprocalFraming.approachingFloor);
+        near(reciprocalFraming.residual,0);
+        await barStation(other,0);
         assert.notDeepEqual(reciprocal.gearing.yt[0].point, first.gearing.yt[0].point);
         assert.deepEqual(reciprocal.gearing.yt.map(point => point.sourcePoint),
           first.gearing.yt.map(point => point.sourcePoint));
@@ -389,7 +447,9 @@ try {
           first:{chord:first.sampledChord, segments:first.sampledSegments, seven:first.seven},
           changed:{chord:changed.sampledChord, seven:changed.seven, motion:changed.apertureMotion},
           fittings:changed.groundwardValve, framing:changed.discreteFraming,
-          collar:{first:first.collar, changed:changed.collar}
+          collar:{first:first.collar, changed:changed.collar},
+          transverse:{center:transverse.center.width,left:transverse.left,right:transverse.right},
+          framing
         }));
         assert.equal(changed.groundwardValve.posture, "CLOSED");
         assert.equal(changed.groundwardValve.upperRouteAvailable, true);

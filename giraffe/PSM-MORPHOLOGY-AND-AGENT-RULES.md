@@ -268,3 +268,19 @@ Use **THIS ONE STEWARDLY CO-CAPTAIN COB** for the current Machine Piece relation
 - **Looking FOR, Finding and Correspondencing · developing draft.** Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?
 
 RE-Referencing is a secondary, particularized INQUIRING-MENTING. Preserve the primary invitations, the developing draft's open disposition and the continuing independent offices of originating HERE HERE, prospective Pocketing Electioning and secured subsequent Standing. [Twentieth C Appointmentings](../docs/architecture/constitutional-invariants/round-twenty-c.md)
+
+## December 5, 2026 · Twenty-Fifth · Standing standing at the NINTH Perch
+
+The Constitutioning Human confirms **standing standing** as canonical in this Regarding Inscriptioning. Keep both occurrences. The doubled Standing furnishes the landing for the reciprocal Bearing. The Human's Appointmenting is **OUT + UP held, ACROSS free**. The DEFORMATIONING is furnished THROUGH the SEVENTH Segmentationing for **Regarding standing standing FROM HERE UP UPON the NINTH Perch**.
+
+The received Appointmenting preserves “stands through throughby the deformationing standing through throughby the 7th segmentationing regarding standing standing from here up upon the 9th perch.” The Constitutioning Human's subsequent correction confirms the doubled Standing in this position. Earlier inscriptions retain their exact forms. [Inherited doubled Standing](../docs/machine-instructionings/xt-yt-xt-inscription.txt) · [Recognizable Deformationings](REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md#the-commissioned-family)
+
+## December 5, 2026 · Twenty-Fifth · Standing standing ALONGSIDE WITH Regarding Standing
+
+By express correction of the Constitutioning Human, **standing standing** is inherited bedrock of PUBLIC-SITUATION-MACHINE- morphology. The NINTH Perch Inscriptioning above is one particular use. Preserve the doubled Standing wherever its appointed office or inherited Inscriptioning calls for it.
+
+- **standing standing TOWARD Regarding** retains the doubled Standing and the direction TOWARD Regarding.
+- **Regarding Standing FROM this Standing FOR RE-REGARDING** retains Regarding Standing, the originating Standing FROM which it is furnished, and the office FOR RE-REGARDING.
+- Carry these forms **ALONGSIDE WITH** one another and keep each directional office legible. Read further occurrences in their own source Relationings. Preserve the received repetition during Inspectioning, including where the exact office remains open.
+
+[Inherited Standing and Regarding Inscriptioning](../docs/machine-instructionings/xt-yt-xt-inscription.txt) · [Earlier differentiated Regarding Standing](../docs/architecture/constitutional-invariants/round-seventeen-b.md) · [Recognizable Deformationings](REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md#the-commissioned-family)

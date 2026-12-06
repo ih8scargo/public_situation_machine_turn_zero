@@ -3,7 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   @file Path.expand("../../../priv/grounding/eighteenth/responsive-registration.json", __DIR__)
   @external_resource @file
   @source @file |> File.read!() |> Jason.decode!()
-  alias PublicSituationMachineTurnZero.Architecture.Bearingings
+  alias PublicSituationMachineTurnZero.Architecture.{Bearingings, TransverseRegarding}
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   @pi :math.pi()
@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       distance: 1,
       table_tilt: 0,
       human_pivot: 0,
+      bar_scan: 0,
       seated_plane: "monitorPlane",
       locality: nil,
       selected: nil,
@@ -106,6 +107,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   def command(state, "pivot-human", %{"delta" => delta})
       when is_number(delta) and abs(delta) <= 90,
       do: %{state | human_pivot: clamp(state.human_pivot + delta, 0, 90)}
+
+  def command(state, "bar-regarding", %{"station" => station}) when is_binary(station) do
+    limit = TransverseRegarding.limit()
+
+    case Integer.parse(station) do
+      {index, ""} when abs(index) <= limit -> %{state | bar_scan: index}
+      _ -> state
+    end
+  end
 
   def command(state, "seated-plane", %{"datum" => datum})
       when datum in ["nearPlane", "monitorPlane", "farPlane"],

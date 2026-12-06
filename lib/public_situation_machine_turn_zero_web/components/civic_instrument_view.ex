@@ -10,7 +10,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     FurnishingSurface,
     ResponsiveApproach,
     SeatEqualization,
-    TheatreStanding
+    TheatreStanding,
+    TransverseRegarding
   }
 
   alias PublicSituationMachineTurnZeroWeb.{
@@ -103,11 +104,19 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         true -> "BEFORE ENTRANCE"
       end
 
+    shellhouse = if assigns.diorama, do: ShellhouseView.reference()
+
+    transverse =
+      if ordinary && seated do
+        TransverseRegarding.read(shellhouse, assigns.responsive, surface, face)
+      end
+
     assigns =
       assign(assigns,
         custody: custody,
         groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
-        shellhouse: if(assigns.diorama, do: ShellhouseView.reference()),
+        shellhouse: shellhouse,
+        transverse: transverse,
         course: course,
         course_ready: assigns.diorama && assigns.folder && assigns.cards && assigns.responsive,
         turn: (turn && turn["index"]) || 0,
@@ -383,7 +392,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.
           </p>
         </section>
-        <ShellhouseView.seam :if={@shellhouse} reference={@shellhouse} />
+        <ShellhouseView.seam :if={@shellhouse} reference={@shellhouse} transverse={@transverse} />
         <section
           :if={@shellhouse}
           id="shellhouse-waistband"

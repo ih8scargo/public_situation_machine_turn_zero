@@ -491,7 +491,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         record
 
       surface ->
-        order = if surface["depth"] < 0, do: ["FOUR", "THREE"], else: ["THREE", "FOUR"]
+        order = FurnishingSurface.normal_order(surface["depth"])
 
         projected_remainder =
           Enum.map(

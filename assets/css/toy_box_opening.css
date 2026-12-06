@@ -713,3 +713,78 @@
 .ordinary-projection text { fill: #fce8af; stroke: #11282a; stroke-width: 3; paint-order: stroke; font: 16px system-ui, sans-serif; }
 #ordinary-understage-reading svg { display: block; max-height: 16rem; width: 100%; }
 #ordinary-understage-reading polyline { fill: none; stroke: #9bbcbb; stroke-width: 2; }
+
+#shellhouse-seam-control {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+#transverse-grip { fill: #eed0a1; stroke: #213430; stroke-width: 1.5; }
+
+#transverse-regarding {
+  display: grid;
+  justify-items: center;
+  width: min(68%, 26rem);
+  gap: .2rem;
+}
+
+#transverse-regarding > div:first-of-type {
+  position: absolute;
+  width: min(68%, 26rem);
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  z-index: 3;
+}
+
+#transverse-regarding label > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+
+#transverse-regarding .transverse-regarding-input {
+  height: 1.35rem;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+#shellhouse-seam-control:focus-within #shellhouse-seam {
+  outline: 1px solid #eed0a1;
+  outline-offset: 3px;
+}
+#transverse-lockings { color: #d7c7a8; font-size: .8rem; }
+
+#transverse-projectioning {
+  width: min(26%, 10rem);
+  position: absolute;
+  z-index: 2;
+  inset-block-end: 100%;
+  inset-inline-start: 37%;
+  pointer-events: none;
+  fill: #eed0a12b;
+  stroke: #eed0a1;
+  stroke-width: .04;
+}
+
+#transverse-projectioning .transverse-reference-square { fill: none; opacity: .42; }
+#transverse-projectioning .transverse-wedging { fill: none; stroke: #88bcb1; }
+#transverse-projectioning circle { fill: #88bcb1; stroke: none; }
+
+#transverse-out-reading {
+  font-size: .82rem;
+  text-align: center;
+}
+
+#transverse-receiving-piece {
+  display: block;
+  width: 7rem;
+  margin-inline: auto;
+  fill: #eed0a12b;
+  stroke: #eed0a1;
+  stroke-width: .003;
+}
