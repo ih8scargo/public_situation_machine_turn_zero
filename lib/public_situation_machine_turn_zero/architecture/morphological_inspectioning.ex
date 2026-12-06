@@ -27,11 +27,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     @chaining => "39b118e7cc8ab4c525ad965c0f0dff55ec0a51cbe4dfc7097ecf063cd16832bd",
     @authority => "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c"
   }
-  @sources Map.put(
-             @inaugural_sources,
-             @recognizable,
-             "094972e74e2df049204c957e3951067f200e563886249551ab86193bb1bb0e5a"
-           )
+  @prior_sources Map.put(
+                   @inaugural_sources,
+                   @recognizable,
+                   "094972e74e2df049204c957e3951067f200e563886249551ab86193bb1bb0e5a"
+                 )
+  @sources Map.merge(@prior_sources, %{
+             @protected => "6ac2b0b46a3b1f69938b840d0d721d119f78242d19b3f19e01518c6d832ee223",
+             @recognizable => "399c7063676eae7bb78280574d63fcdef1d03bb244510f85aa6385e2e66203c8"
+           })
+  @source_sets [@sources, @prior_sources, @inaugural_sources]
   @historical %{
     "This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing" =>
       "ceremonial",
@@ -51,6 +56,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
      [~w(handling stewardly), ~w(pointing grasp)]},
     {"THIS STEWARDLY CO-CAPTAIN COB", "contemporary stewardly COB", @protected,
      [~w(contemporary), ~w(cob stewardly)]},
+    {"RE-CLASPING", "prepared and elected FROM WITHIN", @protected,
+     [~w(prepared elected), ~w(within)]},
+    {"DE-FERING DE-FENCINGING", "yielded determination and reciprocal boundary", @protected,
+     [~w(determination), ~w(boundary), ~w(removal), ~w(placementing)]},
+    {"RESTFULLYINGINGLYMENT", "seated Standing", @protected, []},
     {"COMMON ONWARD", "THREE with its reciprocal FOUR", @recognizable,
      [~w(three), ~w(four reciprocal)]},
     {@gauge, "appointed Oscillationing and Airiness", @gauge_office, []},
@@ -139,7 +149,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
 
   def inspect_morphologies(root \\ @root) do
     sources =
-      Enum.map(Enum.sort(@sources), fn {path, expected} ->
+      Enum.map(Enum.sort(Map.keys(@sources)), fn path ->
         actual =
           case File.read(Path.join(root, path)) do
             {:ok, source} -> Base.encode16(:crypto.hash(:sha256, source), case: :lower)
@@ -149,7 +159,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
         %{
           "path" => path,
           "sha256" => actual,
-          "verified" => actual in [expected, @inaugural_sources[path]]
+          "verified" => Enum.any?(@source_sets, &(&1[path] == actual))
         }
       end)
 
@@ -174,7 +184,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     measured_specimens = Map.new(specimens, &{&1["id"], {&1["status"], &1["form"]}})
     required_specimens = Map.new(@probes, fn {id, _, _, status, form} -> {id, {status, form}} end)
 
-    length(sources) == map_size(@sources) and measured_sources in [@sources, @inaugural_sources] and
+    length(sources) == map_size(@sources) and measured_sources in @source_sets and
       length(specimens) == length(@probes) and measured_specimens == required_specimens
   end
 

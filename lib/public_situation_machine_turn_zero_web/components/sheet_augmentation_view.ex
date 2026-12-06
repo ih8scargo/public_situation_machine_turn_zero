@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
+    FurnishingSurface,
     SheetAugmentation,
     TheatreStanding
   }
@@ -209,11 +210,12 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
   attr :face, :string, required: true
   attr :selected, :integer, required: true
   attr :signed_selection, :boolean, default: false
+  attr :appointed, :boolean, default: false
 
   def waistband_elections(assigns) do
     assigns =
       assign(assigns,
-        colors: PublicSituationMachineTurnZero.Architecture.FurnishingSurface.squares(),
+        colors: FurnishingSurface.squares(),
         squares: SheetAugmentation.panels(assigns.face)
       )
 
@@ -232,13 +234,22 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
         phx-value-index={square["index"]}
       >
         <span>{square["index"] + 1}</span>
-        <span>{Enum.at(["CLASPING", "UN-CLASPING", "RE-STEP", "Reciprocal Bearing"], square["index"])}</span>
+        <span>{Enum.at(
+          [
+            if(@appointed, do: "RE-CLASPING", else: "CLASPING"),
+            "UN-CLASPING",
+            "RE-STEP",
+            "Reciprocal Bearing"
+          ],
+          square["index"]
+        )}</span>
       </button>
     </div>
     """
   end
 
   attr :face, :string, required: true
+  attr :appointed, :boolean, default: false
 
   def waistband(assigns) do
     %{squares: squares, wedges: wedges} = SheetAugmentation.waistband(assigns.face)
@@ -248,7 +259,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
         squares: squares,
         colors:
           Enum.map(
-            PublicSituationMachineTurnZero.Architecture.FurnishingSurface.squares(),
+            FurnishingSurface.squares(),
             &elem(&1, 2)
           ),
         wedges:
@@ -271,7 +282,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
       />
       <polyline
         :for={{office, [a, b]} <- @wedges}
-        data-posture={office}
+        data-posture={if(@appointed, do: FurnishingSurface.appointed_posture(office), else: office)}
         points={
           Enum.map_join([a, b], " ", fn point ->
             {x, y} = TheatreStanding.screen(point, @face)
@@ -280,7 +291,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SheetAugmentationView do
         }
         class="sheet-waistband-wedge"
       >
-        <title>{office}</title>
+        <title>{if(@appointed, do: FurnishingSurface.appointed_posture(office), else: office)}</title>
       </polyline>
     </g>
     """

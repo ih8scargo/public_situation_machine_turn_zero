@@ -15,21 +15,46 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :standing, :map, required: true
 
   def aperture_reading(assigns) do
+    body = assigns.standing["embodied"]
     frame = assigns.standing["plane"]["corners"]
     positions = project(frame ++ [hd(frame)])
-    assigns = assign(assigns, :positions, positions)
+
+    re_referenced =
+      if pane = body["reReferencedPlane"] do
+        corners = Enum.map(pane["corners"], &CardRelationings.native_point(&1, body["face"]))
+        project(corners ++ [hd(corners)])
+      end
+
+    rays =
+      if cross = body["cross"] do
+        for ray <- [body["eye"], body["sacralRay"]] do
+          [ray["origin"], cross]
+          |> Enum.map(&CardRelationings.native_point(&1, body["face"]))
+          |> project()
+        end
+      else
+        []
+      end
+
+    assigns =
+      assign(assigns, positions: positions, body: body, rays: rays, re_referenced: re_referenced)
 
     ~H"""
     <div id="ninth-aperture-standing" data-registration={Jason.encode!(@standing)}>
       <svg
         viewBox="0 0 600 600"
         role="img"
-        aria-label="The upright NINTH plane"
+        aria-label="Upright NINTH plane, embodied rays and RE-referenced plane"
         class="ninth-aperture-standing"
       >
-        <polyline points={@positions} />
+        <polyline points={@positions} stroke-dasharray="5 6" />
+        <polyline :if={@re_referenced} points={@re_referenced} />
+        <polyline :for={ray <- @rays} points={ray} stroke="currentColor" fill="none" />
       </svg>
       <span>Upright plane · {Float.round(@standing["seatedDistance"], 3)} extents FROM the Seat</span>
+      <span :if={@body["cross"]} id="embodied-projectioning-cross">
+        Projectioning Cross · Human PIVOTING {@body["degrees"]}°
+      </span>
       <span id="aperture-current-bearing">Aperture Regarding · {@standing["apertureBearing"]}°</span>
     </div>
     """
@@ -37,11 +62,18 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
 
   attr :standing, :map, required: true
 
+  attr :primary, :boolean, required: true
+
   def aperture_control(assigns) do
     assigns = assign(assigns, :form, to_form(%{"datum" => assigns.standing["datum"]}))
 
     ~H"""
-    <.form for={@form} id="groundward-aperture-registration" phx-change="responsive-control">
+    <.form
+      :if={@primary}
+      for={@form}
+      id="groundward-aperture-registration"
+      phx-change="responsive-control"
+    >
       <input type="hidden" name="operation" value="seated-plane" />
       <.input
         field={@form[:datum]}
@@ -55,6 +87,22 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         ]}
       />
     </.form>
+    <div class="diorama-actions">
+      <button
+        id="groundward-human-pivot-from"
+        type="button"
+        phx-click="responsive-control"
+        phx-value-operation="pivot-human-from"
+        disabled={@standing["embodied"]["degrees"] == 0}
+      >Return Human PIVOTING</button>
+      <button
+        id="groundward-human-pivot-toward"
+        type="button"
+        phx-click="responsive-control"
+        phx-value-operation="pivot-human-toward"
+        disabled={@standing["embodied"]["degrees"] == 90}
+      >Human PIVOTING · 90°</button>
+    </div>
     """
   end
 
@@ -159,6 +207,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   attr :signed_selection, :boolean, default: false
   attr :turn, :integer, required: true
   attr :posture, :string, required: true
+  attr :appointed, :boolean, required: true
   attr :inaugural, :boolean, default: false
 
   def waistband(assigns) do
@@ -189,6 +238,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         face={@face}
         selected={@selected}
         signed_selection={@signed_selection}
+        appointed={@appointed}
       />
       <svg
         id="shellhouse-waistband-geometry"
@@ -200,13 +250,20 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         data-material-turn={@turn}
         data-segmentation="NINTH"
       >
-        <SheetAugmentationView.waistband face={@face} />
+        <SheetAugmentationView.waistband face={@face} appointed={@appointed} />
       </svg>
       <div class="shellhouse-postures" aria-label="THREE WEDGING postures">
         <span
           :for={
             office <-
-              if(@inaugural, do: [@posture], else: ["CLASPING", "UN-CLASPING", "COMMON ONWARD"])
+              if(@inaugural,
+                do: [@posture],
+                else: [
+                  if(@appointed, do: "RE-CLASPING", else: "CLASPING"),
+                  "UN-CLASPING",
+                  "COMMON ONWARD"
+                ]
+              )
           }
           data-standing={if office == @posture, do: "current"}
         >{office}</span>

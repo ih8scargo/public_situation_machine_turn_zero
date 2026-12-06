@@ -45,7 +45,7 @@ async function resting(page) {
   assert.equal(await appliance.getAttribute("data-occasion"), "at-rest");
   assert.equal(await appliance.getAttribute("data-holding"), null);
   assert.equal(await appliance.getAttribute("data-material-turn"), "0");
-  assert.equal(await page.locator("#diorama-stage-apron").getAttribute("data-posture"), "CLASPING");
+  assert.equal(await page.locator("#diorama-stage-apron").getAttribute("data-posture"), "RE-CLASPING");
   assert.equal(await page.locator("#responsive-stage, #diorama-table, #ordinary-string, #ordinary-understage, #diorama-cards, #diorama-cabinet, #diorama-board-developed").count(), 0);
   assert.equal(await page.locator("#civic-aperture :is(form,button,input,textarea)").count(), 0);
 }
@@ -63,7 +63,7 @@ try {
       await page.locator(".phx-connected #civic-instrument").waitFor();
       assert.equal(await page.locator("#civic-instrument").getAttribute("data-build"), build);
       assert.equal(await page.locator("#civic-instrument").getAttribute("data-readying"), "READYINGMENTING");
-      assert.match(await page.locator("#shellhouse-opening-standing").textContent(), /AT REST · CLASPED/);
+      assert.match(await page.locator("#shellhouse-opening-standing").textContent(), /AT REST · RE-CLASPING/);
       await resting(page);
 
       const boundaries = await page.locator(".shellhouse").evaluate(root => {
@@ -85,8 +85,8 @@ try {
       assert.equal(await squares.count(), 4);
       const wedges = await page.locator("#sheet-waistband [data-posture]").evaluateAll(elements =>
         [...new Set(elements.map(el => el.dataset.posture))]);
-      assert.deepEqual(wedges, ["CLASPING", "UN-CLASPING", "COMMON ONWARD"]);
-      for (const [index, name] of ["CLASPING", "UN-CLASPING", "RE-STEP", "Reciprocal Bearing"].entries()) {
+      assert.deepEqual(wedges, ["RE-CLASPING", "UN-CLASPING", "COMMON ONWARD"]);
+      for (const [index, name] of ["RE-CLASPING", "UN-CLASPING", "RE-STEP", "Reciprocal Bearing"].entries()) {
         const square = squares.nth(index);
         assert.ok((await square.textContent()).includes(name));
         assert.ok(JSON.parse(await square.getAttribute("data-world")).length >= 4);
@@ -119,7 +119,7 @@ try {
       assert.equal((await context.request.get(url + "/engineering/eighteenth")).status(), 404);
       assert.equal((await context.request.get(url + "/engineering/history")).status(), 404);
       assert.deepEqual(errors, []);
-      console.log(`AT REST ${width}×${height} · CLASPED, zero TURN, no locality, native HERE pull and Groundward access.`);
+      console.log(`AT REST ${width}×${height} · RE-CLASPING, zero TURN, no locality, native HERE pull and Groundward access.`);
     } finally {
       await context.close();
     }

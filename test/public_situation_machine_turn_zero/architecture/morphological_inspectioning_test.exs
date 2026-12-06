@@ -55,6 +55,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
              Morphology.recognize("Gobs", "The Stringing Line gathers from the supply.")
   end
 
+  test "the reappointed words require their particular contemporary office" do
+    assert %{"status" => "recognized", "form" => "RE-CLASPING"} =
+             Morphology.recognize("reclasping", "The prepared Standing FROM WITHIN.")
+
+    assert %{"status" => "recognized", "form" => "DE-FERING DE-FENCINGING"} =
+             Morphology.recognize(
+               "deferring defencing",
+               "Determination and boundary removal and Placementing."
+             )
+
+    assert %{"status" => "unresolved"} =
+             Morphology.recognize("deferring defencing", "Boundary removal.")
+
+    assert %{"status" => "protected", "office" => "seated Standing"} =
+             Morphology.recognize("RESTFULLYINGINGLYMENT", "")
+  end
+
   @tag :tmp_dir
   test "omitted and substituted sources or specimen results keep morphology incomplete", %{
     tmp_dir: root

@@ -38,6 +38,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def squares, do: @squares
 
+  def appointed_posture(office) when office in ["CLASPING", "CLASPED"], do: "RE-CLASPING"
+  def appointed_posture(office), do: office
+
   def read(cards) do
     saved = cards["furnishing_surface"] || %{}
 

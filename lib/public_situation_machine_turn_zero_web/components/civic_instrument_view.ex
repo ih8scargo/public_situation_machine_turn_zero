@@ -85,7 +85,23 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         do: FurnishingSurface.read(assigns.cards)["square"],
         else: get_in(assigns.cards, ["augmentation", "panel"]) || early_square
 
+    appointed_posture = ordinary || (assigns.diorama && is_nil(assigns.folder))
     posture = if assigns.diorama, do: FurnishingSurface.standing_posture(assigns.cards)
+
+    posture =
+      if appointed_posture, do: FurnishingSurface.appointed_posture(posture), else: posture
+
+    alignment =
+      if assigns.diorama && assigns.folder, do: ConstitutionalAlignment.read(assigns.cards, face)
+
+    seated = assigns.cards && SeatEqualization.read(assigns.cards)["taken"]
+
+    human_standing =
+      cond do
+        seated -> "RESTFULLYINGINGLYMENT"
+        assigns.folder -> "FROM WITHIN"
+        true -> "BEFORE ENTRANCE"
+      end
 
     assigns =
       assign(assigns,
@@ -100,6 +116,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
              assigns.card_side == "A" && face == "A") || false,
         waistband_square: selected,
         waistband_posture: posture || "CLASPING",
+        appointed_posture: appointed_posture,
+        human_standing: human_standing,
         inaugural: assigns.diorama && is_nil(assigns.folder),
         developable:
           assigns.diorama && is_nil(assigns.folder) && assigns.card_side == "A" &&
@@ -107,17 +125,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         ordinary: ordinary,
         working: working,
         ordinary_surface: surface,
-        alignment:
-          if(assigns.diorama && assigns.folder,
-            do: ConstitutionalAlignment.read(assigns.cards, face)
-          ),
+        alignment: alignment,
         aperture_standing:
           if assigns.diorama && assigns.folder do
             datum =
               get_in(assigns.cards, ["native", "A", "seated_plane"]) ||
                 assigns.responsive.seated_plane
 
-            ConstitutionalAlignment.aperture_standing(%{assigns.responsive | seated_plane: datum})
+            ConstitutionalAlignment.aperture_standing(
+              %{assigns.responsive | seated_plane: datum},
+              alignment,
+              face
+            )
           end,
         ordinary_primary: working && assigns.card_side == "A" && is_map(assigns.folder),
         stand_from:
@@ -159,6 +178,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       data-readying={@diorama && "READYINGMENTING"}
       data-occasion={if @inaugural, do: "at-rest"}
       data-material-turn={if @diorama, do: @turn}
+      data-human-standing={@diorama && @human_standing}
       data-election={@visible_regarding.election}
     >
       <header>
@@ -169,7 +189,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             true -> "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE"
           end}
         </h1>
-        <p :if={@inaugural} id="shellhouse-opening-standing">AT REST · CLASPED</p>
+        <p
+          :if={@diorama}
+          id="shellhouse-opening-standing"
+          data-preparation="DE-FERING DE-FENCINGING"
+          data-first-turn="constitutional preparation"
+          data-receiving="half-step"
+          data-determination="whole TURN"
+        >
+          <span :if={@inaugural}>AT REST · RE-CLASPING · </span>{@human_standing}
+        </p>
       </header>
       <div class={["toy-box-apparatus", @diorama && "shellhouse"]}>
         <section id="situationing-staging" aria-label="Situationing Staging">
@@ -373,6 +402,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               signed_selection={@signed_waistband}
               turn={@turn}
               posture={@waistband_posture}
+              appointed={@appointed_posture}
               inaugural={@inaugural}
             />
             <ShellhouseView.ordinary_waist
@@ -447,10 +477,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   state={@cards}
                 />
                 <ShellhouseView.aperture_control
-                  :if={
-                    @aperture_standing && @card_side == "A" && SeatEqualization.read(@cards)["taken"]
-                  }
+                  :if={@aperture_standing && SeatEqualization.read(@cards)["taken"]}
                   standing={@aperture_standing}
+                  primary={@card_side == "A"}
                 />
                 <div
                   :if={!@folder && (@developable || @cob_ready || @card_objection)}

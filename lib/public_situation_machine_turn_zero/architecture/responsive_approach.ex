@@ -14,6 +14,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   def control("right", _), do: {"roundabout", %{"delta" => 24}}
   def control("near", _), do: {"draw", %{"delta" => -0.18}}
   def control("away", _), do: {"draw", %{"delta" => 0.18}}
+  def control("pivot-human-from", _), do: {"pivot-human", %{"delta" => -90}}
+  def control("pivot-human-toward", _), do: {"pivot-human", %{"delta" => 90}}
   def control(operation, values), do: {operation, values}
 
   def initial do
@@ -21,6 +23,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       yaw: 0,
       distance: 1,
       table_tilt: 0,
+      human_pivot: 0,
       seated_plane: "monitorPlane",
       locality: nil,
       selected: nil,
@@ -99,6 +102,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   def command(state, "tip-table", %{"delta" => delta})
       when is_number(delta) and abs(delta) <= 90,
       do: %{state | table_tilt: clamp(state.table_tilt + delta, 0, 90)}
+
+  def command(state, "pivot-human", %{"delta" => delta})
+      when is_number(delta) and abs(delta) <= 90,
+      do: %{state | human_pivot: clamp(state.human_pivot + delta, 0, 90)}
 
   def command(state, "seated-plane", %{"datum" => datum})
       when datum in ["nearPlane", "monitorPlane", "farPlane"],

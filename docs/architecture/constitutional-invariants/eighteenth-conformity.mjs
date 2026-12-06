@@ -137,7 +137,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                       if(alignment){
                         assert.equal(alignment.comparison,"ca2a4206822bf51a0c72dfc3dbf5e303155ab3df");
                         run("git",["merge-base","--is-ancestor",alignment.comparison,"HEAD"]);
-                        assert.deepEqual(changed(alignment.comparison),alignment.sources,
+                        const illustriousPath=invariants+"/twenty-fifth-illustrious-changed-sources.json";
+                        const illustrious=changed(alignment.comparison).includes("A\t"+illustriousPath)?read(illustriousPath):null;
+                        if(illustrious){
+                          assert.equal(illustrious.comparison,"522502a00588f59563d309b5babcad48f09ed4c5");
+                          run("git",["merge-base","--is-ancestor",illustrious.comparison,"HEAD"]);
+                          assert.deepEqual(changed(illustrious.comparison),illustrious.sources,
+                            "The Illustrious Twenty-Fifth matches its exact source inventory.");
+                        }
+                        assert.deepEqual(changed(alignment.comparison,illustrious?.comparison),alignment.sources,
                           "The Twenty-Fifth constitutional aligningmenting matches its source inventory.");
                       }
                       assert.deepEqual(changed(rest.comparison,alignment?.comparison),rest.sources,

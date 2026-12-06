@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
     CardThreshold,
     ClaspedSections,
     ConjointDiorama,
+    EmbodiedRegarding,
     ProjectioningManifold,
     ResponsiveApproach,
     TraversalingPurchase
@@ -15,20 +16,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, sub: 2, scale: 2, norm: 1, unit: 1, dot: 2]
 
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
   @extent 6
+  @xt_stations [0, 1, 4, 5]
 
   def read(cards, face) do
     turns = get_in(cards, ["traversaling_purchase", "turns"]) || []
     turn = List.last(turns)
     preceding = Enum.at(turns, -2)
     valve = ClaspedSections.valve()
+    framing = ConjointDiorama.framing(turns, face)
 
     reading =
       read_turn(turn, preceding, face)
+      |> Map.put("discreteFraming", %{
+        "maximum" => framing.maximum,
+        "ceiling" => framing.ceiling,
+        "acquiredBoundaries" => framing.completed,
+        "heightDifference" =>
+          Enum.at(CardRelationings.native_point(framing.ceiling, face), 1) -
+            Enum.at(CardRelationings.native_point(framing.maximum.point, face), 1)
+      })
       |> Map.put("groundwardValve", %{
         "posture" => ConjointDiorama.valve(cards),
         "native" => valve.references["Valve site"],
-        "upperRouteAvailable" => valve.gallery_open
+        "section" => Enum.map(valve.flap.outline, &CardRelationings.point(&1, face)),
+        "upperRouteAvailable" => valve.gallery_open,
+        "receiving" => receiving_fittings(turn, face)
       })
 
     piece = cards["piece"]
@@ -79,6 +94,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
       "zeroeth" => Bearingings.zeroeth(face),
       "sampledChord" => arc && arc["six"],
       "sampledSegments" => arc && sampled_segments(arc["curvature"]["path"]),
+      "gearing" => arc && gearing(arc["curvature"]["path"], arc["fromFace"], face),
+      "apertureMotion" => aperture_motion(turn, preceding, face),
       "seven" => arc && arc["seven"],
       "particularOrder" =>
         get_in(turn, ["deformation", if(face == "A", do: "ordered", else: "reciprocalOrdered")]),
@@ -141,11 +158,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
         received = ProjectioningManifold.square(target, here["basis"], here["extent"])
         sections = ProjectioningManifold.wedging(here, target) |> Enum.drop(-1)
         squares = sections ++ [received]
-        four = [hd(sections), Enum.at(sections, 1), List.last(sections), received]
+        four = Enum.map(@xt_stations, &Enum.at(squares, &1))
+
+        embodied =
+          EmbodiedRegarding.read(state.human_pivot, state.seated_plane, nil, face)
 
         %{
           "door" => id,
           "field" => CardRelationings.point(target, face),
+          "gearing" => gearing(Enum.map(squares, & &1["center"]), "A", face),
+          "fourTowardFive" => embodied["fourTowardFive"],
           "bearing" => door["bearing"],
           "yaw" => state.yaw,
           "fieldImage" => field,
@@ -153,8 +175,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
           "doorOutline" => centered.(door["points"]),
           "squares" => Enum.map(four, &centered.(&1["corners"] ++ [hd(&1["corners"])])),
           "wedgings" =>
-            Enum.map(Enum.zip(sections, Enum.drop(squares, 1)), fn {from, toward} ->
-              centered.([from["center"], toward["center"]])
+            Enum.zip(@xt_stations, tl(@xt_stations))
+            |> Enum.map(fn {from, toward} ->
+              squares
+              |> Enum.slice(from..toward)
+              |> Enum.map(& &1["center"])
+              |> centered.()
             end)
         }
 
@@ -165,7 +191,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
 
   def door_regarding(_, _), do: nil
 
-  def aperture_standing(state) do
+  def aperture_standing(state, alignment, face) do
     slate = CardThreshold.source()["slate"]
     datum = state.seated_plane
     native = ProjectioningManifold.reliable()["monitor"]
@@ -180,8 +206,111 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
       "seatedDistance" => abs(dot(sub(center, seat), List.last(native["basis"]))),
       "seat" => seat,
       "plane" => ProjectioningManifold.square(center, native["basis"], native["extent"]),
-      "apertureBearing" => state.yaw
+      "apertureBearing" => state.yaw,
+      "acquiredAperture" => alignment["hereFour"],
+      "embodied" => EmbodiedRegarding.read(state.human_pivot, datum, alignment["nativePin"], face)
     }
+  end
+
+  defp gearing([point], from, face) do
+    %{
+      "standing" => "coincident centers",
+      "center" => CardRelationings.point(CardRelationings.native_point(point, from), face)
+    }
+  end
+
+  defp gearing(path, from, face) when length(path) == 6 do
+    halves = CardThreshold.source()["seam"]["halfSections"]
+
+    points =
+      Enum.map(path, &CardRelationings.point(CardRelationings.native_point(&1, from), face))
+
+    %{
+      "standing" => "registered",
+      "xt" =>
+        for {station, index} <- Enum.with_index(@xt_stations, 1) do
+          %{"index" => index, "station" => station, "point" => Enum.at(points, station)}
+        end,
+      "shifts" =>
+        Enum.zip(@xt_stations, tl(@xt_stations))
+        |> Enum.map(fn {first, last} ->
+          %{"xtStations" => [first, last], "ytStations" => Enum.to_list((first + 1)..last)}
+        end),
+      "yt" =>
+        for {half, index} <- Enum.with_index(halves) do
+          %{
+            "index" => index + 1,
+            "source" => "/seam/halfSections/#{index}/path/#{length(half["path"]) - 1}",
+            "sourcePoint" => List.last(half["path"]),
+            "sourceExtent" => half["extent"],
+            "point" => Enum.at(points, index + 1)
+          }
+        end
+    }
+  end
+
+  defp gearing(_, _, _), do: nil
+
+  defp aperture_motion(turn, preceding, face) do
+    purchase = turn && get_in(turn, ["succession", "purchase", "charts", "A"])
+
+    if preceding && purchase && get_in(turn, ["succession", "office"]) == "new-aperture" do
+      old = ProjectioningManifold.inherited_plane(preceding)
+      received = ProjectioningManifold.inherited_plane(turn)
+      axis = purchase["axis"]
+      radians = purchase["signedDegrees"] * :math.pi() / 180
+      move = &RoomRibbon.rotate(&1, axis, radians)
+      translated = sub(received["center"], old["center"])
+
+      %{
+        "centerDisplacement" => vector(translated, face),
+        "centerDistance" => norm(translated),
+        "signedDegrees" =>
+          get_in(turn, ["succession", "purchase", "charts", face, "signedDegrees"]),
+        "cornerDisplacement" =>
+          Enum.zip_with(old["corners"], received["corners"], fn from, toward ->
+            %{
+              "vector" => vector(sub(toward, from), face),
+              "rotationResidual" =>
+                norm(sub(sub(toward, received["center"]), move.(sub(from, old["center"]))))
+            }
+          end)
+      }
+    end
+  end
+
+  defp receiving_fittings(turn, face) do
+    purchase = turn && get_in(turn, ["succession", "purchase", "charts", "A"])
+
+    if purchase do
+      medium = TraversalingPurchase.medium()
+      [[collar, collar_end]] = medium["machinePiece"]["fittings"]["collar"]
+      rail = medium["tongue"]["cup"]["rail"]
+      sail = rail["midpoint"]
+      native_direction = unit(sub(collar_end, collar))
+      aim = unit(sub(collar, sail))
+      radians = purchase["signedDegrees"] * :math.pi() / 180
+      rotate = &RoomRibbon.rotate(&1, purchase["axis"], radians)
+
+      %{
+        "materialTurn" => turn["index"],
+        "purchase" => get_in(turn, ["succession", "purchase", "charts", face]),
+        "collar" => %{
+          "source" => "/piece/fittings/collar/0",
+          "origin" => CardRelationings.point(collar, face),
+          "axis" => vector(native_direction, face)
+        },
+        "sailcloth" => %{
+          "source" => rail["id"],
+          "origin" => CardRelationings.point(sail, face),
+          "railDirection" => vector(rail["direction"], face),
+          "towardCollar" => vector(aim, face),
+          "rotatedAim" => vector(rotate.(aim), face),
+          "aimDifference" => norm(sub(rotate.(aim), aim))
+        },
+        "matchedAttachment" => nil
+      }
+    end
   end
 
   defp vector(direction, face),
