@@ -148,7 +148,7 @@ try {
       writing.translation.forEach((value, axis) => near(value, [-2,0,0][axis]));
       assert.equal((await read(page,"computatorium-hip-sections","hip")).length, 3);
       if (visuals) await get(page, "situationing-staging").screenshot({path:`${visuals}/${width}x${height}-fashioning.png`, animations:"disabled"});
-      await click(page, "constitutional-cross");
+      await get(page, "constitutional-cross").locator("circle").click();
       await get(page, "ordinary-re-step").waitFor();
       await click(page, "ordinary-understage");
       await get(page, "ordinary-understage-reading").waitFor();
