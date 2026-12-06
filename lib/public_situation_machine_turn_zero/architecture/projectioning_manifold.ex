@@ -58,6 +58,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     }
   end
 
+  @doc "Signed incidence in the finite chart of an ordered rectangular opening."
+  def incidence([a, b, _, d], origin, direction) do
+    u = sub(b, a)
+    v = sub(d, a)
+    normal = unit(cross(u, v))
+    signed = dot(normal, direction)
+    epsilon = 1.0e-9
+
+    if abs(signed) > epsilon do
+      parameter = dot(sub(a, origin), normal) / signed
+      point = add(origin, scale(direction, parameter))
+      local = sub(point, a)
+      uv = [dot(local, u) / dot(u, u), dot(local, v) / dot(v, v)]
+
+      %{
+        parameter: parameter,
+        point: point,
+        uv: uv,
+        signed: signed,
+        inside: Enum.all?(uv, &(&1 > epsilon && &1 < 1 - epsilon))
+      }
+    end
+  end
+
   def receiving(pocket, address, bearing, preceding) do
     native = CardThreshold.pocket_reference(pocket, address, "A")
     [pocket_u, pocket_v, pocket_normal] = pocket["basis"]

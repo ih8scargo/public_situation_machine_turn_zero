@@ -12,6 +12,12 @@ export const CivicGesture={
     })
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
+      const crossGrip=event.target.closest("#prospective-cross-grip")
+      if(event.button===0&&crossGrip&&!this.start) {
+        this.start={id:event.pointerId,x:event.clientX,y:event.clientY,crossGrip:{...crossGrip.dataset},travel:0}
+        this.el.setPointerCapture(event.pointerId)
+        return
+      }
       if(event.button!==0||event.target.closest("button, a, input, textarea, select, summary, label, [data-diorama-controls], [data-constitutional-control]")||this.start) return
       const grandOpening=this.el.dataset.grandOpening && event.target.closest("#civic-rest-cob")
       const card=event.target.closest("[data-card-thing]")?.dataset.cardThing
@@ -33,7 +39,7 @@ export const CivicGesture={
       const start=this.start
       if(start?.id===event.pointerId) {
         start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
-        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding&&!start.tab) this.respond(event,start)
+        if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding&&!start.tab&&!start.crossGrip) this.respond(event,start)
       } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
         this.point(event)
       }
@@ -45,7 +51,14 @@ export const CivicGesture={
       const down=event.clientY-start.y
       const across=event.clientX-start.x
       const travel=Math.max(start.travel,Math.hypot(down,across))
-      if(start.grandOpening&&travel<10) this.pushEvent("ordinary-aboard",{})
+      if(start.crossGrip) {
+        const [u,v]=JSON.parse(start.crossGrip.address)
+        const width=this.el.querySelector("#civic-glass").getBoundingClientRect().width
+        const along=Math.abs(across)>width/7 ? Math.sign(across) : 0
+        const address=along ? [u,v] : [u+across/width,v-down/width]
+        this.cross(start.crossGrip,{along,address})
+      }
+      else if(start.grandOpening&&travel<10) this.pushEvent("ordinary-aboard",{})
       else if(start.tab) {
         if(down>=18) this.pushEvent("shellhouse-opening",{})
       } else if(start.card) {
@@ -73,7 +86,21 @@ export const CivicGesture={
         else this.respond(event,start,true)
       } else if(travel<10||this.el.dataset.diorama) this.pushEvent("civic-puff",{action:travel<10?"touch":"sweep"})
     },options)
+    this.el.addEventListener("wheel",event=>{
+      if(!event.target.closest("[data-monitor-scroll]")||!event.deltaY) return
+      event.preventDefault()
+      this.move("monitor-scroll",{direction:Math.sign(event.deltaY)})
+    },{...options,passive:false})
     this.el.addEventListener("keydown",event=>{
+      const grip=event.target.closest("#prospective-cross-grip")
+      if(grip&&["Enter"," ","ArrowLeft","ArrowRight","ArrowDown","ArrowUp"].includes(event.key)){
+        event.preventDefault()
+        event.stopPropagation()
+        const along={ArrowLeft:-1,ArrowRight:1}[event.key]||0
+        const delta={ArrowUp:9,ArrowDown:-9}[event.key]||0
+        this.cross(grip.dataset,{along,pivot:Math.max(0,Math.min(90,Number(grip.dataset.pivot)+delta))})
+        return
+      }
       const door=event.target.closest('[data-responsive-door][data-operation="arrive"]')
       if(event.key===" "&&door&&this.el.dataset.diorama){
         event.preventDefault()
@@ -104,6 +131,9 @@ export const CivicGesture={
   },
   move(operation,values={}){
     this.pushEvent("responsive",{operation,...values})
+  },
+  cross(grip,values){
+    this.pushEvent("ordinary-regarding",{action:"point",occasion:grip.occasion,pivot:Number(grip.pivot),...values})
   },
   point(event){
     const now=performance.now()

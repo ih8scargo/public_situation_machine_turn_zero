@@ -47,6 +47,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :card_side, :string, default: "A"
   attr :theatre_face, :string, default: nil
   attr :shellhouse_square, :integer, default: 0
+  attr :common_onward, :boolean, default: false
   attr :here_open, :boolean, default: false
   attr :retained_regarding, :map, default: nil
   attr :card_objection, :any, default: nil
@@ -146,11 +147,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         assigns.responsive
       end
 
+    middle_face = if central && assigns.common_onward, do: "B", else: face
+
     assigns =
       assign(assigns,
         central: central,
+        middle_face: middle_face,
         middle:
-          if(central, do: StandingLandinging.read(assigns.cards, center_approach, surface, face)),
+          if(central,
+            do: StandingLandinging.read(assigns.cards, center_approach, surface, middle_face)
+          ),
         custody: custody,
         copyright_inscription: @copyright_paragraphs,
         groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
@@ -326,7 +332,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 <StandingLandingingView.geometry
                   :if={@central}
                   model={@middle}
-                  face={@face}
+                  face={@middle_face}
+                  common_onward={@common_onward}
+                  prospect={@ordinary_surface["opticalPurchase"]}
+                  occasion={FurnishingSurface.ordinary_occasion(@cards)}
                   at_rest={@inaugural}
                   selected={@waistband_square}
                   turn={@turn}
@@ -486,23 +495,28 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               :if={@central && @folder}
               id="constitutional-flat"
               class="constitutional-flat"
-              data-face={@card_side}
+              data-face={@middle_face}
               data-from={Jason.encode!(@middle.evidence.here)}
               data-central={Jason.encode!(@middle.evidence.central)}
               data-pocket={@middle.evidence.pocket}
               aria-label={
-                if(@card_side == "A", do: "Flat HERE Square", else: "Reciprocal OUT-Reading-Menting")
+                if(@middle_face == "A",
+                  do: "Flat HERE Square",
+                  else: "Reciprocal OUT-Reading-Menting"
+                )
               }
             >
               <header>
                 <p class="constitutional-kicker">
-                  {if @card_side == "A", do: "VIEW A · FROM HERE", else: "VIEW B · FROM THERE"}
+                  {if @middle_face == "A", do: "VIEW A · FROM HERE", else: "VIEW B · FROM THERE"}
                 </p>
-                <h2>{if @card_side == "A", do: "HERE Square", else: "OUT-Reading-Menting"}</h2>
-                <p>ROOMING ONE · POCKETING ONE</p>
+                <h2>{if @middle_face == "A", do: "HERE Square", else: "OUT-Reading-Menting"}</h2>
+                <p>
+                  ROOMING ONE · POCKETING {if @middle.pocket_ordinal == 1, do: "ONE", else: "TWO"}
+                </p>
               </header>
               <ShellhouseView.ordinary_input
-                :if={@ordinary_primary}
+                :if={@ordinary_primary && !@common_onward}
                 proposal={@ordinary_surface}
                 state={@cards}
                 anchored={true}
@@ -511,7 +525,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 :if={@cards["ordinary_aboard"]}
                 proposal={@ordinary_surface}
                 state={@cards}
-                face={@face}
+                face={@middle_face}
+              />
+              <StandingLandingingView.alignment
+                :if={@cards["ordinary_aboard"] && is_nil(@reading)}
+                model={@middle}
+                proposal={@ordinary_surface}
+                cards={@cards}
+                common_onward={@common_onward}
+                primary={@ordinary_primary && !@common_onward}
+                objection={@card_objection}
               />
               <nav class="center-regarding-controls" aria-label="Regard around the held center">
                 <button

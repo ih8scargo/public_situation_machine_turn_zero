@@ -281,6 +281,7 @@ jobs:
           node test/browser/twenty_fifth_groundward_return.mjs
           node test/browser/twenty_fifth_ordinary_operationing.mjs
           node test/browser/twenty_sixth_computatorium.mjs
+          node test/browser/twenty_sixth_aligning.mjs
 
   verification:
     name: Constitutional origin and actual consumer

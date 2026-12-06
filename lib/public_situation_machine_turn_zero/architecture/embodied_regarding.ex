@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
   @moduledoc "Prepared embodied references and prospective Human PIVOTING in the native chart."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
     CardRelationings,
     CardThreshold,
     FurnishingSurface,
@@ -15,6 +16,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @tolerance 1.0e-10
+
+  def receiving(pocket, address, degrees, face, datum \\ "monitorPlane") do
+    body = read(degrees, datum, nil, "A")
+    target = CardThreshold.pocket_reference(pocket, address, "A")["point"]
+    reliable = ProjectioningManifold.reliable()
+    slate = CardThreshold.source()["slate"]
+    shift = [0, 0, slate[datum] - slate["monitorPlane"]]
+    aperture = Enum.map(reliable["monitor"]["corners"], &add(&1, shift))
+    eye = aimed(body["eye"]["origin"], target, pocket["footprint"], aperture)
+    projection = aimed(body["light"]["origin"], target, pocket["footprint"], aperture)
+    up = ProjectioningManifold.bearing_axis()
+    eye_delta = sub(target, eye.origin)
+    eye_level = sub(eye_delta, scale(up, dot(eye_delta, up)))
+    guide = reliable["guide"]["axis"]
+    bearing = Bearingings.signed_angle(cross(guide, up), eye_level, up)
+
+    received =
+      match?(%{inside: true, signed: eye_sign} when eye_sign < 0, eye.receiving) &&
+        match?(
+          %{inside: true, signed: projection_sign} when projection_sign < 0,
+          projection.receiving
+        )
+
+    sign = &CardRelationings.point(&1, face)
+
+    %{
+      "face" => face,
+      "pivot" => degrees,
+      "source" =>
+        "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+      "address" => address,
+      "pocket" => pocket["key"],
+      "target" => sign.(target),
+      "eye" => signed_ray(eye, sign),
+      "projection" => signed_ray(projection, sign),
+      "sacral" => sign.(body["sacral"]),
+      "invariantCamera" => sign.(body["camera"]),
+      "bearing" => if(face == "A", do: bearing, else: -bearing),
+      "includedAngle" => angle(eye.direction, projection.direction),
+      "directedReceiving" => received,
+      "monitorDatum" => datum,
+      "monitorThrough" => between?(eye.aperture) && between?(projection.aperture)
+    }
+  end
+
+  defp aimed(origin, target, footprint, aperture) do
+    delta = sub(target, origin)
+
+    %{
+      origin: origin,
+      direction: unit(delta),
+      receiving: ProjectioningManifold.incidence(footprint, origin, delta),
+      aperture: ProjectioningManifold.incidence(aperture, origin, delta)
+    }
+  end
+
+  defp signed_ray(ray, sign) do
+    %{
+      "origin" => sign.(ray.origin),
+      "direction" => sub(sign.(ray.direction), sign.([0, 0, 0])),
+      "receiving" => signed_hit(ray.receiving, sign),
+      "aperture" => signed_hit(ray.aperture, sign)
+    }
+  end
+
+  defp signed_hit(nil, _), do: nil
+
+  defp signed_hit(hit, sign) do
+    for {key, value} <- %{hit | point: sign.(hit.point)}, into: %{} do
+      {Atom.to_string(key), value}
+    end
+  end
+
+  defp between?(%{inside: true, parameter: t}), do: t > @tolerance && t < 1 - @tolerance
+  defp between?(_), do: false
+
+  defp angle(from, toward) do
+    :math.atan2(norm(cross(from, toward)), dot(from, toward)) * 180 / :math.pi()
+  end
 
   def read(degrees, datum, pin, face) do
     medium = TraversalingPurchase.medium()

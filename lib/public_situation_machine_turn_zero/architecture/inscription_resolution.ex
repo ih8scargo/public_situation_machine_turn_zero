@@ -11,25 +11,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
   @radius 1.6
   @half_width 0.18
 
-  def model do
-    letters =
-      Enum.flat_map(@words, fn {word, offset} ->
-        word
-        |> String.graphemes()
-        |> Enum.with_index(1)
-        |> Enum.map(fn {letter, i} ->
-          index = offset + i
+  alias PublicSituationMachineTurnZero.Workshop.SnailBody
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, unit: 1]
+
+  def transport(path, developed, divisions) when divisions in [2, 4, 8] do
+    letters = identities()
+    count = length(letters)
+    path = Enum.dedup(path)
+
+    Enum.map(letters, fn letter ->
+      from = (letter["index"] - 1) / count
+      toward = letter["index"] / count
+
+      samples =
+        for step <- 0..divisions do
+          address = from + (toward - from) * step / divisions
 
           %{
-            "id" => "inscription-letter-#{index}",
-            "index" => index,
-            "letter" => letter,
-            "word" => word,
-            "relations" =>
-              memberships(word) ++ if(index == 18, do: ["situation-n-twist"], else: []),
-            "samples" => Enum.map(0..8, &sample(index - 1 + &1 / 8))
+            "address" => address,
+            "point" => address_point(path, developed * address)
           }
-        end)
+        end
+
+      [a, b | _] = samples
+
+      letter
+      |> Map.put("samples", samples)
+      |> Map.put("interval", [from, toward])
+      |> Map.put("tangent", if(developed > 0, do: unit(sub(b["point"], a["point"]))))
+    end)
+  end
+
+  defp address_point([point], _), do: point
+  defp address_point(path, length), do: List.last(SnailBody.prefix(path, length))
+
+  def model do
+    letters =
+      Enum.map(identities(), fn %{"index" => index} = letter ->
+        Map.put(letter, "samples", Enum.map(0..8, &sample(index - 1 + &1 / 8)))
       end)
 
     %{
@@ -63,6 +82,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
         "spatial_closure" => false
       }
     }
+  end
+
+  defp identities do
+    for {word, offset} <- @words,
+        {letter, position} <- Enum.with_index(String.graphemes(word), 1) do
+      index = offset + position
+
+      %{
+        "id" => "inscription-letter-#{index}",
+        "index" => index,
+        "letter" => letter,
+        "word" => word,
+        "relations" => memberships(word) ++ if(index == 18, do: ["situation-n-twist"], else: [])
+      }
+    end
   end
 
   defp relation(id, words, bearing, through),

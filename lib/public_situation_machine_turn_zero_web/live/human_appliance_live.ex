@@ -46,6 +46,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        diorama_reading: nil,
        theatre_face: nil,
        shellhouse_square: 0,
+       common_onward: false,
        here_open: false,
        retained_regarding: nil,
        diorama_turn_index: nil,
@@ -256,6 +257,63 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event("ordinary-image", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "ordinary-regarding",
+        %{"action" => _, "occasion" => _} = data,
+        %{
+          assigns: %{
+            material_role: :ft,
+            diorama_course: true,
+            diorama_reading: nil,
+            civic_folder: %{},
+            responsive: %{locality: "ROOMING/01"} = approach
+          }
+        } = socket
+      ) do
+    along =
+      case data["along"] do
+        step when step in [-1, "-1"] -> -1
+        step when step in [1, "1"] -> 1
+        _ -> 0
+      end
+
+    pivot = if is_number(data["pivot"]), do: data["pivot"], else: approach.human_pivot
+    index = if is_binary(data["index"]), do: Integer.parse(data["index"]), else: nil
+
+    index =
+      case index do
+        {n, ""} -> n
+        _ -> nil
+      end
+
+    view = %{
+      "bearing" => approach.yaw,
+      "scale" => approach.distance,
+      "monitor" => approach.seated_plane
+    }
+
+    {:noreply,
+     apply_card(
+       socket,
+       "ordinary_regarding",
+       Map.merge(data, %{"along" => along, "pivot" => pivot, "index" => index, "view" => view})
+     )}
+  end
+
+  def handle_event("ordinary-regarding", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "ordinary-common-onward",
+        _,
+        %{assigns: %{diorama_course: true, civic_folder: %{}, cards: cards}} = socket
+      ) do
+    if cards["ordinary_aboard"] do
+      {:noreply, assign(socket, :common_onward, !socket.assigns.common_onward)}
+    else
+      {:noreply, socket}
+    end
+  end
 
   def handle_event(
         "ordinary-text",
@@ -698,8 +756,16 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       end
 
     case result do
-      {:ok, next} -> assign(socket, cards: next, card_objection: nil)
-      {:error, message} -> assign(socket, :card_objection, message)
+      {:ok, %{"ordinary_aboard" => true} = next} when operation == "surface_open" ->
+        responsive = socket.assigns.responsive
+        bearing = restore_responsive(next, :ft).yaw
+        assign(socket, cards: next, card_objection: nil, responsive: %{responsive | yaw: bearing})
+
+      {:ok, next} ->
+        assign(socket, cards: next, card_objection: nil)
+
+      {:error, message} ->
+        assign(socket, :card_objection, message)
     end
   end
 

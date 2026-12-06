@@ -72,6 +72,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
     }
   end
 
+  def measures do
+    %{
+      cubical: 6,
+      contiguous_square: 4,
+      footing: 3,
+      footing_here: 1.5,
+      footing_there: 1.5,
+      cob_up: 1,
+      cob_ahead: 0.5,
+      re_step: 1,
+      re_step_here: 0.5,
+      re_step_over_across: 0.5,
+      footing_turn: 0.125,
+      opening: 0.25,
+      working_card: 0.1
+    }
+  end
+
   def registration do
     [lower, _, upper | _] = hd(world_paths())
     [_, _, across | _] = Enum.at(world_paths(), 1)
@@ -85,21 +103,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
         upper: upper,
         extent: [x, y, z]
       },
-      measures: %{
-        cubical: 6,
-        contiguous_square: 4,
-        footing: 3,
-        footing_here: 1.5,
-        footing_there: 1.5,
-        cob_up: 1,
-        cob_ahead: 0.5,
-        re_step: 1,
-        re_step_here: 0.5,
-        re_step_over_across: 0.5,
-        footing_turn: 0.125,
-        opening: 0.25,
-        working_card: 0.1
-      },
+      measures: measures(),
       optics: %{
         source: "twentieth-c-relationings.json#/tongue/cup/centers",
         invariant_camera: cup["camera"],

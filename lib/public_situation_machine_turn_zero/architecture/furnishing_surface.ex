@@ -3,12 +3,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
+    Bearingings,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
     ClaspedPassage,
     ClaspedSections,
     ConjointDiorama,
+    Computatorium,
+    EmbodiedRegarding,
     ProjectioningManifold,
     ResponsiveApproach,
     SeatEqualization,
@@ -36,6 +39,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     {"THREE", "RE-STEPPING", "#3989E8"},
     {"FOUR", "Reciprocal Bearing", "#36A77B"}
   ]
+  @occasions %{
+    "five" => "FROM FIVE TOWARD FOUR AT THREE",
+    "two" => "FROM TWO TOWARD THREE AT FOUR"
+  }
 
   def squares, do: @squares
 
@@ -167,6 +174,122 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_square(_, _, _), do: {:error, "Elect one of the FOUR Squares."}
 
+  def ordinary_occasion(cards) do
+    surface = read(cards)
+    turn = SeatEqualization.read(cards)["turn"]
+
+    value =
+      {turn, cards["sequence"], get_in(cards, ["piece", "id"]), digest(surface["text"]),
+       surface["prospect"], surface["regardings"], surface["clasp"]}
+
+    :crypto.hash(:sha256, :erlang.term_to_binary(value)) |> Base.url_encode64(padding: false)
+  end
+
+  def ordinary_regarding(cards, %{"occasion" => occasion, "action" => action} = data) do
+    surface = read(cards)
+    proposal = ordinary_proposal(cards)
+
+    if ordinary?(cards) && cards["ordinary_aboard"] &&
+         SeatEqualization.read(cards)["taken"] &&
+         at_working_table?(cards, proposal["workingTable"]["door"]) &&
+         ordinary_occasion(cards) == occasion do
+      regard(cards, surface, proposal, action, data)
+    else
+      {:error, "Recover the exact ordinary TURN and current signed Regarding occasion."}
+    end
+  end
+
+  def ordinary_regarding(_, _), do: {:error, "Select the current Regarding occasion."}
+
+  defp regard(cards, surface, proposal, "point", %{"along" => along, "pivot" => degrees} = data)
+       when along in [-1, 0, 1] and is_number(degrees) and degrees >= 0 and degrees <= 90 do
+    pocket = Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == proposal["pocket"]))
+    ordinal = pocket["ordinal"] + along
+
+    target = Enum.find(CardThreshold.source()["pockets"], &(&1["ordinal"] == ordinal))
+    address = data["address"] || proposal["address"]
+
+    with true <- is_map(target) && target["room"] == pocket["room"],
+         [u, v] when is_number(u) and is_number(v) <- address,
+         {:ok, _, _, _} <-
+           CardThreshold.change(%{"pocket" => target}, "A", "particularize", %{"u" => u, "v" => v}),
+         %{"directedReceiving" => true} = optical <-
+           EmbodiedRegarding.receiving(target, address, degrees, "A") do
+      saved = %{
+        "pocket" => target["key"],
+        "address" => address,
+        "pivot" => degrees,
+        "optical" => optical,
+        "turn" => proposal["from"],
+        "revision" => proposal["draftDigest"]
+      }
+
+      {:ok, store(cards, Map.merge(surface, %{"prospect" => saved, "clasp" => nil}))}
+    else
+      _ -> {:error, "The requested Bearing or WEDGING lies outside the finite Pocketing."}
+    end
+  end
+
+  defp regard(cards, surface, proposal, "freeze", %{"slot" => slot} = data)
+       when is_map_key(@occasions, slot) do
+    [from, toward, at] = if slot == "five", do: [5, 4, 3], else: [2, 3, 4]
+    rail = Computatorium.vertical_rail().stations
+    [origin, target, station] = Enum.map([from, toward, at], &Enum.at(rail, &1))
+
+    registration = %{
+      "office" => @occasions[slot],
+      "from" => string_keys(origin),
+      "toward" => string_keys(target),
+      "at" => string_keys(station),
+      "turn" => proposal["from"],
+      "revision" => proposal["draftDigest"],
+      "material" => get_in(cards, ["piece", "id"]),
+      "pocket" => proposal["pocket"],
+      "address" => proposal["address"],
+      "bearing" => proposal["bearing"],
+      "regarding" => data["view"],
+      "directedStationing" => unit(sub(target.point, origin.point)),
+      "plane" => proposal["plane"],
+      "optical" => proposal["opticalPurchase"]
+    }
+
+    saved = Map.put(surface["regardings"] || %{}, slot, registration)
+    {:ok, store(cards, Map.merge(surface, %{"regardings" => saved, "clasp" => nil}))}
+  end
+
+  defp regard(cards, surface, proposal, "clasp", _) do
+    with %{"five" => five, "two" => two} <- surface["regardings"],
+         true <-
+           Enum.all?([five, two], fn frozen ->
+             frozen["turn"] == proposal["from"] && frozen["revision"] == proposal["draftDigest"]
+           end) do
+      {:ok, store(cards, Map.put(surface, "clasp", [five, two]))}
+    else
+      _ -> {:error, "Freeze both Regardings on the same held TURN and authored revision."}
+    end
+  end
+
+  defp regard(cards, surface, proposal, "interpolate", %{"index" => index}) when index in 0..4 do
+    {:ok, next, _, _} = CardThreshold.change(cards, "A", "interpolate", %{"index" => index})
+    fraction = get_in(next, ["views", "A", "interpolation"])
+
+    witness = %{
+      "turn" => proposal["from"],
+      "revision" => proposal["draftDigest"],
+      "fraction" => fraction
+    }
+
+    {:ok, store(cards, Map.merge(surface, %{"interpolation" => witness, "clasp" => nil}))}
+  end
+
+  defp regard(cards, surface, _, "return", _) do
+    {:ok, store(cards, Map.drop(surface, ~w(prospect clasp interpolation)))}
+  end
+
+  defp regard(_, _, _, _, _), do: {:error, "Elect an appointed ordinary Regarding."}
+
+  defp string_keys(map), do: Map.new(map, fn {key, value} -> {Atom.to_string(key), value} end)
+
   def normal_order(depth) when depth < 0, do: ["FOUR", "THREE"]
   def normal_order(_), do: ["THREE", "FOUR"]
 
@@ -198,15 +321,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     table = state["workingTable"] || ordinary_table()
     pockets = CardThreshold.source()["pockets"]
 
-    pocket =
-      Enum.find(pockets, &(&1["key"] == get_in(cards, ["pocket", "key"]))) || hd(pockets)
+    from = (current && current["index"]) || 0
+    draft = digest(state["text"])
+    prospect = matching_prospect(state["prospect"], from, draft)
+    pocket_key = (prospect && prospect["pocket"]) || get_in(cards, ["pocket", "key"])
+    pocket = Enum.find(pockets, &(&1["key"] == pocket_key)) || hd(pockets)
 
     address =
-      if pocket["key"] == get_in(cards, ["pocket", "key"]),
-        do: get_in(cards, ["pocket_reference", "address"]) || [0, 0],
-        else: [0, 0]
+      cond do
+        prospect ->
+          prospect["address"]
 
-    draft = digest(state["text"])
+        pocket["key"] == get_in(cards, ["pocket", "key"]) ->
+          get_in(cards, ["pocket_reference", "address"]) || [0, 0]
+
+        true ->
+          [0, 0]
+      end
 
     elected =
       case state["fourElection"] do
@@ -214,21 +345,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         _ -> nil
       end
 
+    optical = prospect && prospect["optical"]
+
     bearing =
-      bearing || elected || (current && current["bearing"]) ||
+      (optical && optical["bearing"]) || bearing || elected || (current && current["bearing"]) ||
         get_in(cards, ["views", "A", "bearing_offset"]) || 0
 
     {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
     correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
+    interpolation = matching_prospect(state["interpolation"], from, draft)
+    control = Map.take(cards["views"]["A"], ~w(cross waist bearing_offset interpolation))
+
+    control =
+      if interpolation,
+        do: Map.put(control, "interpolation", interpolation["fraction"]),
+        else: control
 
     %{
-      "from" => (current && current["index"]) || 0,
+      "from" => from,
       "pocket" => pocket["key"],
       "address" => address,
       "bearing" => bearing,
       "apertureOffice" => Atom.to_string(office),
       "workingTable" => table,
       "draftDigest" => digest(state["text"]),
+      "opticalPurchase" => optical,
+      "regardingClasp" => matching_clasp(state["clasp"], from, draft),
+      "ordinaryInterpolation" => interpolation,
       "writing" => writing_reference(),
       "image" =>
         if(get_in(state, ["image", "revision"]) == digest(state["text"]), do: state["image"]),
@@ -239,7 +382,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "tail" => correspondence["tail"],
       "pinning" => correspondence["pinning"],
       "footing" => ProjectioningManifold.projected_footing(plane),
-      "control" => Map.take(cards["views"]["A"], ~w(cross waist bearing_offset interpolation))
+      "control" => control
+    }
+  end
+
+  defp matching_prospect(%{"turn" => from, "revision" => draft} = prospect, from, draft),
+    do: prospect
+
+  defp matching_prospect(_, _, _), do: nil
+
+  defp matching_clasp([%{"turn" => from, "revision" => draft} | _] = clasp, from, draft),
+    do: clasp
+
+  defp matching_clasp(_, _, _), do: nil
+
+  def road_interval(proposal) do
+    path = Enum.map(proposal["wedgings"], & &1["center"])
+    arc = Bearingings.arc(path, "A")
+    fraction = Computatorium.measures().footing_turn
+
+    %{
+      "road" => proposal["receiving"]["road"],
+      "turn" => proposal["from"],
+      "revision" => proposal["draftDigest"],
+      "fraction" => fraction,
+      "developed" => arc["developed"],
+      "interval" => [0, arc["developed"] * fraction],
+      "chord" => arc["chord"],
+      "path" => path
     }
   end
 
@@ -344,7 +514,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
           "text" => "",
           "sourceMaterial" => nil,
           "image" => nil,
-          "fourElection" => nil
+          "fourElection" => nil,
+          "prospect" => nil,
+          "clasp" => nil,
+          "interpolation" => nil
         })
       )
 

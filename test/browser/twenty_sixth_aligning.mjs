@@ -1,0 +1,167 @@
+import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--enable-unsafe-swiftshader"],
+});
+
+const entrance = process.env.PSM_BROWSER_MACHINE_URL;
+const visuals = process.env.PSM_ALIGNING_VISUALS;
+const near = (a, b) => assert.ok(Math.abs(a - b) < 1e-9);
+
+try {
+  for (const [width, height] of [[1180, 920], [390, 844]]) {
+    const touch = width < 600;
+    const context = await browser.newContext({viewport: {width, height}, isMobile: touch, hasTouch: touch});
+    try {
+      const page = await context.newPage();
+      const id = name => page.locator("#" + name);
+      const click = name => id(name).click();
+      const read = async (name, attribute) => JSON.parse(await id(name).getAttribute("data-" + attribute));
+      const turn = value => page.locator(`#civic-instrument[data-material-turn="${value}"]`).waitFor();
+      const open = async name => {
+        if (!await id(name).evaluate(element => element.open)) {
+          await id(name).locator(":scope > summary").click();
+        }
+      };
+      const shot = async phase => {
+        if (visuals) await id("situationing-staging").screenshot({
+          path: `${visuals}/${width}x${height}-${phase}.png`, animations: "disabled",
+        });
+      };
+
+      await page.goto(entrance);
+      await page.locator(".phx-connected #civic-instrument").waitFor();
+      assert.equal(await id("civic-instrument").getAttribute("data-build"), process.env.EIGHTEENTH_EXPECT_BUILD);
+      const registered = await read("constitutional-middle", "configuration");
+      const initialLetters = await page.locator("#civic-rest [data-letter-cage]").evaluateAll(items => items.map(node => node.id));
+      assert.equal(initialLetters.length, 25);
+      await turn(0);
+      await shot("at-rest");
+      const globe = id("civic-rest-cob");
+      await globe.scrollIntoViewIfNeeded();
+      const hit = await globe.evaluate(group => {
+        for (const path of group.querySelectorAll("polyline")) {
+          const point = path.getPointAtLength(path.getTotalLength() / 2).matrixTransform(path.getScreenCTM());
+          if (document.elementFromPoint(point.x, point.y)?.closest("#civic-rest-cob")) return [point.x, point.y];
+        }
+      });
+      assert.ok(hit);
+      if (touch) await page.touchscreen.tap(...hit);
+      else await page.mouse.click(...hit);
+
+      await id("ordinary-string").waitFor();
+      assert.deepEqual(await page.locator("#ordinary-janusite-inscription [data-letter-address]").evaluateAll(items => items.map(node => node.dataset.letterAddress)),
+        initialLetters);
+      const text = `Synthetic Road ${width} x ${height}`;
+      const digest = createHash("sha256").update(text).digest("hex");
+      await id("ordinary-string").fill(text);
+      await page.locator(`#ordinary-waist-reading[data-draft-digest="${digest}"]`).waitFor();
+      await click("ordinary-address-cross");
+      await id("ordinary-light-ray").waitFor();
+      const first = await read("ordinary-aligning", "optics");
+      const authored = await read("ordinary-aligning", "fashioning");
+      assert.equal(authored.access, "TWO TOWARD THREE");
+      near(authored.road.interval[1] / authored.road.developed, 0.125);
+      assert.equal(first.directedReceiving, true);
+      assert.equal(first.monitorThrough, false);
+      assert.notDeepEqual(first.eye.origin, first.projection.origin);
+
+      await open("ordinary-staging-regardings");
+      await click("ordinary-freeze-five");
+      await id("ordinary-frozen-five").waitFor();
+      const frozen = await read("ordinary-frozen-five", "registration");
+
+      const grip = id("prospective-cross-grip");
+      await grip.scrollIntoViewIfNeeded();
+      const glass = await id("civic-glass").boundingBox();
+      const handle = await grip.locator("circle").boundingBox();
+      const x = handle.x + handle.width / 2;
+      const y = handle.y + handle.height / 2;
+      const end = x + glass.width / 5;
+      if (touch) {
+        const cdp = await context.newCDPSession(page);
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [{x, y}]});
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchMove", touchPoints: [{x: end, y}]});
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []});
+        await cdp.detach();
+      } else {
+        await page.mouse.move(x, y);
+        await page.mouse.down();
+        await page.mouse.move(end, y, {steps: 4});
+        await page.mouse.up();
+      }
+      await page.locator('#constitutional-flat[data-pocket$="/02"]').waitFor();
+      const second = await read("ordinary-aligning", "optics");
+      assert.notDeepEqual(second.target, first.target);
+      assert.deepEqual(second.projection.origin, first.projection.origin);
+      assert.ok((await read("ordinary-aligning", "fashioning")).road.developed > authored.road.developed);
+      const aperture = await read("ordinary-aligning", "aperture");
+      await id("ordinary-finite-monitor").dispatchEvent("wheel", {deltaY: 20});
+      await page.waitForFunction(value => JSON.parse(document.querySelector("#ordinary-aligning").dataset.aperture).monitor_displacement[2] !== value,
+        aperture.monitor_displacement[2]);
+      const displaced = await read("ordinary-aligning", "aperture");
+      assert.equal(displaced.extent, aperture.extent);
+      assert.equal(displaced.regarding_scale, aperture.regarding_scale);
+
+      await open("ordinary-staging-regardings");
+      await click("ordinary-freeze-two");
+      await id("ordinary-frozen-two").waitFor();
+      assert.deepEqual(await read("ordinary-frozen-five", "registration"), frozen);
+      await click("ordinary-clasp-regardings");
+      await page.locator('#ordinary-aligning:not([data-clasp="null"])').waitFor();
+      await shot("staging");
+      await click("ordinary-common-onward");
+      await id("common-onward-tunnel").waitFor();
+      await turn(0);
+      await click("ordinary-common-onward");
+      await id("ordinary-string").waitFor();
+
+      await open("ordinary-inscription-resolution");
+      await click("ordinary-inscription-word");
+      await page.locator('#ordinary-janusite-inscription[data-scope="word"]').waitFor();
+      assert.equal(await page.locator("#ordinary-janusite-inscription [data-letter-address]").count(), 3);
+      await click("ordinary-inscription-interval");
+      await page.locator('#ordinary-janusite-inscription[data-scope="interval"]').waitFor();
+      const precise = await read("ordinary-letter-registration", "inscription");
+      assert.equal(precise.divisions, 8);
+      assert.equal(precise.selected.id, initialLetters[0]);
+      await click("ordinary-interpolate-2");
+      await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
+      await turn(0);
+      await open("ordinary-staging-regardings");
+      await click("ordinary-return-regarding");
+      await id("ordinary-light-ray").waitFor({state: "detached"});
+      await turn(0);
+      assert.deepEqual((await read("constitutional-middle", "configuration")).grounding, registered.grounding);
+
+      await click("ordinary-address-cross");
+      await id("ordinary-light-ray").waitFor();
+      const acquired = await read("ordinary-aligning", "optics");
+      await id("constitutional-cross").locator("circle").click();
+      await id("ordinary-re-step").click();
+      await turn(1);
+      const receipt = (await read("ordinary-reciprocal", "reading")).acquired.reciprocalSuccession;
+      near(receipt.bearing, acquired.bearing);
+      assert.equal(receipt.predecessor.turn, 0);
+      assert.ok(receipt.needles.entry);
+      assert.deepEqual(receipt.inverseToA, receipt.faceA);
+      await click("ordinary-common-onward");
+      await id("ordinary-material-from-there").waitFor();
+      const alongside = await read("ordinary-aligning", "from-there");
+      assert.deepEqual(alongside.offset, [-2, 0, 0]);
+      assert.equal(alongside.elevation, -45);
+      assert.equal(alongside.material, receipt.material);
+      assert.equal(alongside.transfer, null);
+      await turn(1);
+      await shot("alongside");
+      console.log(`${width}×${height} · ordinary Cross drag, finite optics, exact frozen Regardings, acquired Bearing and FROM THERE readback`);
+    } finally {
+      await context.close();
+    }
+  }
+} finally {
+  await browser.close();
+}

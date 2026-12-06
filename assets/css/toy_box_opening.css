@@ -1089,3 +1089,30 @@
   white-space: normal;
 }
 .constitutional-flat #flat-ninth-string { white-space: pre-line; }
+
+.central-prospective-grip { cursor: grab; touch-action: none; }
+.central-prospective-grip circle { fill: #29434e; stroke: #e6c18f; stroke-width: 1.6; }
+.central-prospective-grip path { fill: none; stroke: #fbdfad; pointer-events: none; }
+.central-prospective-grip:is(:hover, :focus-visible) circle { fill: #52615b; stroke: #fff1c7; }
+.central-prospective-grip:active { cursor: grabbing; }
+.central-finite-monitor { fill: none; stroke: #688d9b; stroke-width: 5; stroke-opacity: .4; cursor: ns-resize; }
+.central-eye-ray, .central-light-ray, .central-from-there, .common-onward-tunnel {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.central-eye-ray { stroke: #83ced5; stroke-width: 1.3; }
+.central-light-ray { stroke: #e4b774; stroke-dasharray: 4 3; stroke-width: 1.4; }
+.central-from-there { stroke: #d3bd8e; stroke-dasharray: 2 3; stroke-width: 1.5; }
+.common-onward-tunnel { stroke: #8bbebb; stroke-width: 1.7; }
+.central-seam-fashioning { fill: #f0d29d; stroke: #192d38; pointer-events: none; }
+.central-inscription-interval { fill: none; stroke: #b8d6ca; stroke-width: 2.4; }
+.central-inscription-interval:nth-child(even) { stroke: #e8c491; }
+#ordinary-janusite-inscription[data-scope="closed"] { opacity: .3; pointer-events: none; }
+.ordinary-aligning { display: grid; gap: .42rem; margin-block: .75rem; color: #c7dbdd; font-size: .8rem; }
+.ordinary-aligning p { margin: 0; }
+.ordinary-aligning summary { cursor: pointer; color: #e9d3af; }
+.ordinary-aligning details { border-top: 1px solid #38515a; padding-block-start: .4rem; }
+.ordinary-aligning details[open] { display: grid; gap: .4rem; }
+.ordinary-aligning button[aria-pressed="true"] { border-color: #d5b17d; }
+#ordinary-aligning-objection { color: #ffe0af; }

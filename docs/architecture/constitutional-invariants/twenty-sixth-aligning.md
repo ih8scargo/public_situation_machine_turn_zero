@@ -1,0 +1,33 @@
+# The continuing Twenty-Sixth · The Rail Line FROM HERE
+
+The Human appointed continued ordinary HEEx Aligning-Menting from `4eb215fcaf5164a08ca1ae49ebdd7c423e7afd79`. The returning candidate extends the [corrective composition](twenty-sixth-corrective.md) and [signed computational registration](twenty-sixth-supplemental.md). [Changed-source inventory](twenty-sixth-aligning-changed-sources.json)
+
+## Ordinary course
+
+Touch the COB, take the Seat and furnish a synthetic String in the Flat HERE Square. The Cross has a dedicated grip. A short drag particularizes the finite Pocketing address. A longer horizontal drag reaches the adjacent registered Pocketing in ROOMING ONE. At the grip, use Left and Right for the adjacent Pocketing or Up and Down for embodied PIVOTING. The familiar Cross center still elects FOUR. The ordinary prepared Seat, authored String and existing swipe then afford qualified PRETEND RE-STEP.
+
+The grip acts on the registered receiving footprint. The Eye starts at its embodied locality and the Projectioning-er starts at its own upright locality. The rays report signed incidence against both the receiver and the Monitor. The receiver can admit the particular two-ray appointment while Monitor THROUGH is held. At the Monitor outline, scrolling elects the inherited near, middle or far datum. Regarding scale, Monitor displacement and receiving extent have separate readbacks. The invariant Table Camera retains the independent finite aperture and TAMPING test. [ProjectioningManifold](../../../lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex) · [EmbodiedRegarding](../../../lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex)
+
+The reliable FOUR-by-FOUR HERE and TOWARD planes share the exact native edge. Fashioning identifies the bottom midpoint of the elected Pocketing, the TWO TOWARD THREE SEAM and one eighth of the prospective developed Road. UP BY and OUT BY are paired signed projections of the same displacement. The authored interval and exact Needle references travel in the qualified receipt. [FurnishingSurface](../../../lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex) · [CardMotor](../../../lib/public_situation_machine_turn_zero/architecture/card_motor.ex)
+
+Particular Regardings freeze TWO and FIVE under separate signed occasions. Clasping requires both registrations on the exact revision and TURN. Returning releases the prospective election and retains both frozen records and the acquired antecedent. COMMON ONWARD flips the circular aperture and shows eligible acquired material FROM THERE under the inherited reciprocal transform and negative-two XT offset. The ordinary source precedence and exact render-token check still govern acquisition. [Ordinary HEEx](../../../lib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex)
+
+The ordinary Road carries the same twenty-five material addresses at every visual resolution. Word, letter and interval Regarding resample the same ordered interval. SEVEN reports the inherited available difference and the elected fraction independently of Regarding scale. Trial physical twist, Ribbon calibration and full Stitching transport remain open. [InscriptionResolution](../../../lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex)
+
+## Retained YELLOW joints
+
+| Joint | Computational and ordinary evidence | Retained qualification |
+| --- | --- | --- |
+| I · Shellhouse closure | The inherited ten-station rail, the perpendicular shared-edge Squares and the signed −45° reciprocal NINTH readback. | Physical mount and load. |
+| II · Waistband | The ordinary circular Regarding preserves the FOUR Squares and centered election. The finite Monitor displacement has a separate readback from scale. | Moving hardware and calibrated optics. |
+| III · Occupied medium | The seated Groundward locality, independent Eye and generative Hip Sections retain their distinct addresses. | Mounted embodied fit. |
+| IV · Groundward supported path | The inherited Valve posture and upper ROUNDABOUT are compatible with the ordinary course. | Finite Station 24 transfer and physical support. |
+| V · Field-side Resolutioning | The signed purchase and frozen occasions reuse the inherited reciprocal chart. Qualified RE-STEP binds the resulting bearing. | Monitor THROUGH and optical calibration. |
+| VI · WEDGING | The Cross and footprint compute finite receiving, address changes, and authored Road interval. | Second directed SEAM contact and a THROUGH path for both optical rays remain open. |
+| VII · whole framing | The inherited qualified floor and ceiling course remains available. | Human Furnishing acceptance and occupied structural fit. |
+| VIII · Valve–Collar | The inherited receipt retains the distinct fittings and earlier computational refusals. | Fitted ordered Valve–Collar–Horn passage. |
+| IX · Interim interim Tail | Qualified RE-STEP retains the preceding and acquired Needle references. The ordinary view demonstrates a signed XT offset for acquired synthetic material in its own Tuple Ship. | Independent owner exchange and measured transport of the stitched face. |
+
+## Reproduction
+
+Run `scripts/codex-development verify` with separate development and test databases. Start the [private candidate entrance](twenty-sixth-computatorium.md#ordinary-entrance-and-returning-witness) with its exact build and an isolated synthetic Cabinet. Set `PSM_BROWSER_MACHINE_URL`, `EIGHTEENTH_EXPECT_BUILD` and `STEERING_PLAYWRIGHT` and run `node test/browser/twenty_sixth_aligning.mjs`. An existing directory in `PSM_ALIGNING_VISUALS` receives the desktop and mobile screenshots. The named GitHub Verification runs this browser course on its candidate SHA. Human Furnishing acceptance remains with the Constitutioning Human.

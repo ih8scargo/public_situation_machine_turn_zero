@@ -2,11 +2,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
   @moduledoc "The ordinary presentation resolved outward from the standing Landinging."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardRelationings,
+    CardThreshold,
     CivicInstrument,
     Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
+    InscriptionResolution,
+    ProjectioningManifold,
     ResponsiveApproach,
     SheetAugmentation,
     TheatreStanding
@@ -55,8 +59,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     wedging = [here_a, here_b, pocket, here_a]
     table = proposal["workingTable"]["table"]
     writing = proposal["writing"]["from"]
-    cross = CivicInstrument.source()["cross"]["point"]
+    registered_cross = CivicInstrument.source()["cross"]["point"]
+    cross = get_in(proposal, ["opticalPurchase", "target"]) || registered_cross
     current = TheatreStanding.current_turn(cards)
+    receiver = Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == proposal["pocket"]))
+    [a, b | _] = receiver["footprint"]
+    bottom = scale(add(a, b), 0.5)
+    road = FurnishingSurface.road_interval(proposal)
+    native_optics = ordinary_optics(receiver, proposal, approach)
+
+    optical =
+      if(face == "A",
+        do: native_optics,
+        else: ordinary_optics(receiver, proposal, approach, face)
+      )
+
+    reliable = ProjectioningManifold.reliable()
+    monitor = reliable["monitor"]
+    slate = CardThreshold.source()["slate"]
+    monitor_shift = [0, 0, slate[approach.seated_plane] - slate["monitorPlane"]]
+    monitor_outline = Enum.map(close(monitor["corners"]), &add(&1, monitor_shift))
 
     waistband =
       SheetAugmentation.waistband("A").squares
@@ -91,12 +113,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     signing = &CardRelationings.point(&1, face)
     view = projector(center, approach, face)
 
+    divisions =
+      case approach.inscription_scale do
+        "interval" -> 8
+        "letter" -> 4
+        _ -> 2
+      end
+
+    letters = InscriptionResolution.transport(section_path, road["developed"], divisions)
+    selected_letter = Enum.at(letters, approach.inscription_index)
+    inscription = inscription_scope(letters, selected_letter, approach.inscription_scale)
+    from_there = from_there(cards["piece"])
+    first = hd(section_path)
+    movement = sub(List.last(section_path), first)
+    axes = Computatorium.axes()
+
     evidence = %{
       grounding: signing.(rail.pinning),
       seat: signing.(body["seat"]),
       sacral: signing.(body["sacral"]),
       central: signing.(center),
       cross: signing.(cross),
+      rest_cross: signing.(registered_cross),
       here: Enum.map(Computatorium.reference().here, signing),
       wedge: Enum.map(wedging, signing),
       approach: Enum.map([center, pocket, door["threshold"]], signing),
@@ -104,6 +142,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       rooming: door["id"],
       bearing: approach.yaw,
       guide: 0,
+      aperture: %{
+        reference: "ProjectioningManifold.reliable/0 · monitor",
+        extent: monitor["extent"],
+        from: signing.(reliable["guide"]["origin"]),
+        monitor_displacement: sub(signing.(monitor_shift), signing.([0, 0, 0])),
+        boundary: Enum.map(monitor_outline, signing),
+        regarding_scale: approach.distance
+      },
+      squared_planes: %{
+        here: Enum.map(reliable["here"]["corners"], signing),
+        toward: Enum.map(monitor["corners"], signing),
+        common_edge: Enum.map(reliable["seam"], signing)
+      },
+      fashioning: %{
+        deposited_at: signing.(bottom),
+        access: "TWO TOWARD THREE",
+        seam: Enum.map(reliable["seam"], signing),
+        road: road
+      },
+      standing: %{
+        from: signing.(first),
+        up_by: dot(movement, axes.up),
+        out_by: dot(movement, axes.out),
+        bearing: optical["bearing"],
+        displacement: sub(signing.(add(first, movement)), signing.(first)),
+        developed: road["developed"],
+        motor_extent: Computatorium.measures().re_step
+      },
+      optics: optical,
+      inscription: %{
+        source:
+          "InscriptionResolution.transport/3 · typed JANUSITE addresses ALONG THROUGH the ordinary Road",
+        divisions: divisions,
+        scope: approach.inscription_scale,
+        development: road["developed"],
+        selected:
+          Map.update!(selected_letter, "samples", fn samples ->
+            Enum.map(samples, &Map.update!(&1, "point", signing))
+          end),
+        seven:
+          AnchoredProjectioning.variance(
+            road["developed"],
+            road["chord"],
+            proposal["control"]["interpolation"]
+          )
+      },
+      relation: %{
+        "FROM" => get_in(optical, ["eye", "origin"]),
+        "TOWARD" => optical["target"],
+        "THROUGHBY" => "finite signed Pocketing · directed junction J06",
+        "sourceFrame" => reliable["guide"]["axis"],
+        "receivingFrame" => Enum.map(receiver["basis"], &sub(signing.(&1), signing.([0, 0, 0]))),
+        "incoming" => get_in(optical, ["eye", "direction"]),
+        "companionBearing" => get_in(optical, ["projection", "direction"]),
+        "entry" => get_in(optical, ["eye", "receiving"]),
+        "exit" => get_in(optical, ["projection", "receiving"]),
+        "reciprocal" => CardRelationings.native_point(optical["target"], face),
+        "turn" => proposal["from"],
+        "revision" => proposal["draftDigest"],
+        "material" => get_in(cards, ["piece", "id"]),
+        "disposition" => if(optical["directedReceiving"], do: "prospective", else: "refused")
+      },
+      from_there: from_there,
       source:
         "source-world.json#/fixed/post → /registration/hips → FurnishingSurface.geometry/1 · SEAM"
     }
@@ -115,6 +216,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       cross: view.(cross),
       table: view.(table),
       pocket: view.(pocket),
+      pocket_ordinal: receiver["ordinal"],
+      pocket_count:
+        Enum.count(CardThreshold.source()["pockets"], &(&1["room"] == receiver["room"])),
+      bottom: view.(bottom),
+      eye_ray: Enum.map([get_in(native_optics, ["eye", "origin"]), pocket], view),
+      light_ray: Enum.map([get_in(native_optics, ["projection", "origin"]), pocket], view),
+      inscription:
+        Enum.map(inscription, fn letter ->
+          %{
+            id: letter["id"],
+            text: letter["letter"],
+            points: Enum.map(letter["samples"], &view.(&1["point"]))
+          }
+        end),
+      from_there: from_there && Enum.map(from_there["alongside"], view),
+      monitor: Enum.map(monitor_outline, view),
       rooming: view.(door["threshold"]),
       writing: view.(writing),
       writing_reference: proposal["writing"],
@@ -146,6 +263,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       holding: current && get_in(cards, ["piece", "id"]),
       acquired_text: current && get_in(cards, ["piece", "text"])
     }
+  end
+
+  defp inscription_scope(letters, _, "closed"), do: letters
+  defp inscription_scope(letters, _, "whole"), do: letters
+
+  defp inscription_scope(letters, selected, "word"),
+    do: Enum.filter(letters, &(&1["word"] == selected["word"]))
+
+  defp inscription_scope(_, selected, _), do: [selected]
+
+  defp from_there(%{"ordinaryTable" => %{"table" => origin, "tablePath" => path}} = material) do
+    join = Computatorium.ninth_join()
+    writing = FurnishingSurface.writing_reference()
+    translated = add(origin, writing["translation"])
+    chart_origin = CardRelationings.point(origin, "B")
+
+    %{
+      "office" => "YT TOWARD YT FROM THERE · ALONGSIDE WITH",
+      "source" => join.reference,
+      "bearing" => join.down_for_regarding,
+      "reciprocalBearing" => join.reciprocal,
+      "elevation" => join.elevation_degrees,
+      "material" => material["id"],
+      "turn" => get_in(material, ["furnishing", "turn"]),
+      "revision" => FurnishingSurface.digest(material["text"]),
+      "origin" => origin,
+      "offset" => writing["translation"],
+      "reciprocalCenter" => chart_origin,
+      "alongside" =>
+        Enum.map(path, fn point ->
+          add(translated, sub(CardRelationings.point(point, "B"), chart_origin))
+        end),
+      "authority" => "own Tuple Ship · reciprocal Presentationing",
+      "transfer" => nil
+    }
+  end
+
+  defp from_there(_), do: nil
+
+  defp ordinary_optics(receiver, proposal, approach, face \\ "A") do
+    pivot =
+      if optics = proposal["opticalPurchase"] do
+        # The signed purchase preserves the embodied pivot separately from the screen Bearing.
+        optics["pivot"]
+      end
+
+    EmbodiedRegarding.receiving(
+      receiver,
+      proposal["address"],
+      pivot || approach.human_pivot,
+      face,
+      approach.seated_plane
+    )
   end
 
   defp projector(center, approach, face) do

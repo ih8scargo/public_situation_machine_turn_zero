@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument
+  alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
   alias PublicSituationMachineTurnZeroWeb.CardMotorView
 
   attr :model, :map, required: true
@@ -11,6 +12,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :turn, :integer, required: true
   attr :text, :string, required: true
   attr :posture, :string, required: true
+  attr :common_onward, :boolean, required: true
+  attr :prospect, :map, default: nil
+  attr :occasion, :string, required: true
 
   def geometry(assigns) do
     ~H"""
@@ -36,6 +40,19 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <path class="central-spine-shadow" d={line(@model.spine)} />
       <polyline id="standing-landinging-spine" class="central-spine" points={points(@model.spine)} />
       <polygon id="anchored-circle" points={points(@model.circle)} class="central-circle" />
+      <polyline
+        :if={@common_onward}
+        id="common-onward-tunnel"
+        class="common-onward-tunnel"
+        points={points(@model.circle)}
+      />
+      <polyline
+        :if={@prospect || @common_onward}
+        id="ordinary-finite-monitor"
+        class="central-finite-monitor"
+        points={points(@model.monitor)}
+        data-monitor-scroll
+      />
       <polygon :for={hip <- @model.hips} points={points(hip)} class="central-hip" />
       <g
         id="shellhouse-waistband-geometry"
@@ -72,11 +89,45 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <g id="approaching-pocketing-one" transform={at(@model.pocket)} class="central-pocket">
         <circle r="8" />
         <circle r="2.5" />
-        <text :if={@face == "A"} x="19" y="-5">POCKETING ONE</text>
+        <text :if={@face == "A"} x="19" y="-5">
+          {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
+        </text>
         <text :if={@face == "A"} x="19" y="9">
           <tspan>THIS NEXT APPROACHING</tspan><tspan x="19" dy="11">LANDINGING</tspan>
         </text>
       </g>
+      <g :if={@prospect || @common_onward} id="ordinary-paired-rays">
+        <polyline id="ordinary-eye-ray" class="central-eye-ray" points={points(@model.eye_ray)} />
+        <polyline id="ordinary-light-ray" class="central-light-ray" points={points(@model.light_ray)} />
+      </g>
+      <polyline
+        :if={@common_onward && @model.from_there}
+        id="ordinary-material-from-there"
+        class="central-from-there"
+        points={points(@model.from_there)}
+      />
+      <g
+        :if={!@at_rest && @model.inscription != []}
+        id="ordinary-janusite-inscription"
+        data-scope={@model.evidence.inscription.scope}
+      >
+        <polyline
+          :for={letter <- @model.inscription}
+          data-letter-address={letter.id}
+          points={points(letter.points)}
+          class="central-inscription-interval"
+        />
+      </g>
+      <circle
+        :if={@prospect}
+        id="seam-fashioning-point"
+        class="central-seam-fashioning"
+        cx={hd(@model.bottom)}
+        cy={List.last(@model.bottom)}
+        r="4"
+      >
+        <title>Centered Fashioning THROUGH the TWO TOWARD THREE SEAM</title>
+      </circle>
       <g
         id="groundward-landinging"
         data-world={Jason.encode!(@model.evidence.grounding)}
@@ -86,6 +137,22 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <circle r="6" /><path d="M-16 4H16" />
         <text x="-12" y="28" text-anchor="end">Groundward Landinging</text>
         <text x="-12" y="41" text-anchor="end" class="constitutional-office">{@posture}</text>
+      </g>
+      <g
+        :if={@face == "A" && !@at_rest}
+        id="prospective-cross-grip"
+        class="central-prospective-grip"
+        transform={at(@model.cross)}
+        tabindex="0"
+        role="button"
+        aria-label="Take hold of the Projectioning Cross FOR prospective WEDGING"
+        data-occasion={@occasion}
+        data-address={Jason.encode!(@model.evidence.optics["address"])}
+        data-ordinal={@model.pocket_ordinal}
+        data-pivot={@model.evidence.optics["pivot"]}
+      >
+        <circle cx="-17" cy="15" r="7" />
+        <path d="M-21 15h8m-4-4v8" />
       </g>
       <g
         id="constitutional-cross"
@@ -147,7 +214,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <polyline points={points([@model.cross, [326, 160], [349, 160]])} />
         <text x="354" y="164">Projectioning Cross</text>
         <polyline points={points([@model.pocket, [347, 211], [371, 211]])} />
-        <text x="376" y="215">POCKETING ONE</text>
+        <text x="376" y="215">
+          {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
+        </text>
         <text x="376" y="227" class="secondary-callout">THIS NEXT APPROACHING LANDINGING</text>
         <polyline points={points([@model.rooming, [126, 185], [50, 185]])} />
         <text x="50" y="173">ROOMING ONE</text>
@@ -187,7 +256,178 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
     """
   end
 
+  attr :model, :map, required: true
+  attr :proposal, :map, required: true
+  attr :cards, :map, required: true
+  attr :primary, :boolean, required: true
+  attr :common_onward, :boolean, required: true
+  attr :objection, :any, default: nil
+
+  def alignment(assigns) do
+    surface = FurnishingSurface.read(assigns.cards)
+
+    assigns =
+      assign(assigns,
+        occasion: FurnishingSurface.ordinary_occasion(assigns.cards),
+        frozen: surface["regardings"] || %{},
+        clasp: assigns.proposal["regardingClasp"],
+        inscription: assigns.model.evidence.inscription,
+        letter_form:
+          to_form(%{
+            "letter" => to_string(assigns.model.evidence.inscription.selected["index"] - 1)
+          }),
+        letters: CivicInstrument.caged_inscription(),
+        optical: assigns.model.evidence.optics
+      )
+
+    ~H"""
+    <section
+      id="ordinary-aligning"
+      class="ordinary-aligning"
+      data-occasion={@occasion}
+      data-optics={Jason.encode!(@optical)}
+      data-fashioning={Jason.encode!(@model.evidence.fashioning)}
+      data-aperture={Jason.encode!(@model.evidence.aperture)}
+      data-clasp={Jason.encode!(@clasp)}
+      data-relation={Jason.encode!(@model.evidence.relation)}
+      data-standing={Jason.encode!(@model.evidence.standing)}
+      data-from-there={Jason.encode!(@model.evidence.from_there)}
+    >
+      <p :if={@objection} id="ordinary-aligning-objection" role="status">{@objection}</p>
+      <div class="center-regarding-controls">
+        <button
+          :if={@primary || @common_onward}
+          id="ordinary-common-onward"
+          type="button"
+          phx-click="ordinary-common-onward"
+          aria-pressed={to_string(@common_onward)}
+        >
+          {if @common_onward, do: "Return to Furnishing TOWARD", else: "Regard COMMON ONWARD"}
+        </button>
+        <button
+          :if={@primary}
+          id="ordinary-address-cross"
+          type="button"
+          phx-click="ordinary-regarding"
+          phx-value-action="point"
+          phx-value-occasion={@occasion}
+        >Point THROUGH the Pocketing</button>
+      </div>
+      <p :if={@proposal["opticalPurchase"] || @common_onward} id="ordinary-purchase-angle">
+        {rounded(@optical["bearing"])}° signed Bearing · {rounded(@optical["includedAngle"])}° between rays. {if @optical[
+                                                                                                                   "monitorThrough"
+                                                                                                                 ],
+                                                                                                                 do:
+                                                                                                                   "Forward THROUGH Monitor.",
+                                                                                                                 else:
+                                                                                                                   "Monitor THROUGH held."}
+      </p>
+      <p :if={@common_onward && @model.from_there}>
+        YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°
+      </p>
+      <details id="ordinary-staging-regardings">
+        <summary>Particular Regardings FOR STAGING</summary>
+        <div :if={@primary} class="center-regarding-controls">
+          <button
+            :for={
+              {slot, label} <- [
+                {"five", "FROM FIVE TOWARD FOUR AT THREE"},
+                {"two", "FROM TWO TOWARD THREE AT FOUR"}
+              ]
+            }
+            type="button"
+            id={"ordinary-freeze-" <> slot}
+            phx-click="ordinary-regarding"
+            phx-value-action="freeze"
+            phx-value-slot={slot}
+            phx-value-occasion={@occasion}
+          >Freeze {label}</button>
+          <button
+            :if={map_size(@frozen) == 2}
+            id="ordinary-clasp-regardings"
+            type="button"
+            phx-click="ordinary-regarding"
+            phx-value-action="clasp"
+            phx-value-occasion={@occasion}
+          >Clasp FOR STAGING</button>
+          <button
+            :if={@proposal["opticalPurchase"] || @clasp}
+            id="ordinary-return-regarding"
+            type="button"
+            phx-click="ordinary-regarding"
+            phx-value-action="return"
+            phx-value-occasion={@occasion}
+          >Return to the acquired Regarding</button>
+        </div>
+        <ul>
+          <li
+            :for={{slot, witness} <- Enum.sort(@frozen)}
+            id={"ordinary-frozen-" <> slot}
+            data-registration={Jason.encode!(witness)}
+          >
+            {witness["office"]} · TURN {witness["turn"]} · {rounded(witness["bearing"])}°
+          </li>
+        </ul>
+        <p :if={@clasp}>Clasped FOR STAGING.</p>
+      </details>
+      <details id="ordinary-inscription-resolution">
+        <summary>JANUSITE lettering ALONG THROUGH the Road</summary>
+        <div class="center-regarding-controls">
+          <button
+            :for={
+              {scope, label} <- [
+                {"whole", "Whole"},
+                {"word", "Word"},
+                {"letter", "Letter"},
+                {"interval", "Interval"}
+              ]
+            }
+            id={"ordinary-inscription-" <> scope}
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="inscription-resolution"
+            phx-value-scope={scope}
+            aria-pressed={to_string(@inscription.scope == scope)}
+          >{label}</button>
+        </div>
+        <.form
+          :if={@inscription.scope in ["word", "letter", "interval"]}
+          id="ordinary-inscription-address"
+          for={@letter_form}
+          phx-change="responsive-control"
+        >
+          <input type="hidden" name="operation" value="inscription-letter" />
+          <.input
+            field={@letter_form[:letter]}
+            type="select"
+            label="Address ALONG THROUGH the Road"
+            options={Enum.map(@letters, &{"#{&1.word} · #{&1.index} · #{&1.letter}", &1.index - 1})}
+          />
+        </.form>
+        <output id="ordinary-letter-registration" data-inscription={Jason.encode!(@inscription)}>
+          {@inscription.selected["word"]} · {@inscription.selected["letter"]} · {rounded(
+            @inscription.development
+          )} developed · {rounded(@inscription.seven["available"])} available THROUGH SEVEN
+        </output>
+        <div :if={@primary} class="center-regarding-controls">
+          <button
+            :for={index <- 0..4}
+            id={"ordinary-interpolate-#{index}"}
+            type="button"
+            phx-click="ordinary-regarding"
+            phx-value-action="interpolate"
+            phx-value-index={index}
+            phx-value-occasion={@occasion}
+            aria-pressed={to_string(@inscription.seven["humanFraction"] == index / 4)}
+          >{index * 25}%</button>
+        </div>
+      </details>
+    </section>
+    """
+  end
+
   defp points(list), do: CivicInstrument.points(list)
+  defp rounded(number), do: :erlang.float_to_binary(number / 1, decimals: 2)
   defp line(list), do: "M" <> Enum.map_join(list, "L", &Enum.join(&1, ","))
   defp at([x, y]), do: "translate(#{x} #{y})"
 end

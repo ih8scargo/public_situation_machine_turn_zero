@@ -197,6 +197,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         operation == "ordinary_square" and side == "A" ->
           FurnishingSurface.ordinary_square(state, data["index"], data["bearing"])
 
+        operation == "ordinary_regarding" and role == :ft and side == "A" ->
+          with {:ok, next} <- FurnishingSurface.ordinary_regarding(state, data) do
+            changed(next, "Ordinary Regarding · " <> data["action"])
+          end
+
         operation == "inspect_whole_framing" and side == "A" ->
           OrdinaryFraming.inspect(state, data["holding"])
 
@@ -425,6 +430,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
            CardThreshold.change(furnished, "A", "elect_pocket", %{"id" => proposal["pocket"]}),
          {:ok, addressed, _, _} <-
            CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}),
+         addressed <- acquire_ordinary_interpolation(addressed, proposal),
          {:ok, opened, _, turn} <-
            open_aperture(
              addressed,
@@ -516,10 +522,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "condition" => TheatreMotor.stationary_rule(previous)
     }
 
+    witness =
+      Map.merge(witness, %{
+        "opticalPurchase" => proposal["opticalPurchase"],
+        "regardingClasp" => proposal["regardingClasp"],
+        "interpolation" => proposal["ordinaryInterpolation"],
+        "needles" => %{
+          "entry" => get_in(turn, ["succession", "pin"]),
+          "preceding" => prior && prior["plane"]["needle"],
+          "acquired" => turn["plane"]["needle"]
+        },
+        "fashioningInterval" => FurnishingSurface.road_interval(proposal)
+      })
+
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
       List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", witness))
     end)
   end
+
+  defp acquire_ordinary_interpolation(cards, %{
+         "ordinaryInterpolation" => %{"fraction" => fraction}
+       }),
+       do: put_in(cards, ["views", "A", "interpolation"], fraction)
+
+  defp acquire_ordinary_interpolation(cards, _), do: cards
 
   defp ordinary_rooming(%{"rooming" => %{}} = state, _), do: {:ok, state}
 

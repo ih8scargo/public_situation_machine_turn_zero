@@ -33,6 +33,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       human_pivot: 0,
       bar_scan: 0,
       curvature_lock: "from",
+      inscription_scale: "closed",
+      inscription_index: 0,
       surface_address: nil,
       seated_plane: "monitorPlane",
       locality: nil,
@@ -139,6 +141,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   def command(state, "seated-plane", %{"datum" => datum})
       when datum in ["nearPlane", "monitorPlane", "farPlane"],
       do: %{state | seated_plane: datum}
+
+  def command(state, "monitor-scroll", %{"direction" => direction}) when direction in [-1, 1] do
+    planes = ~w(nearPlane monitorPlane farPlane)
+    index = Enum.find_index(planes, &(&1 == state.seated_plane))
+    %{state | seated_plane: Enum.at(planes, clamp(index + direction, 0, 2))}
+  end
+
+  def command(state, "inscription-resolution", %{"scope" => scope})
+      when scope in ["closed", "whole", "word", "letter", "interval"],
+      do: %{state | inscription_scale: scope}
+
+  def command(state, "inscription-letter", %{"letter" => value}) when is_binary(value) do
+    case Integer.parse(value) do
+      {index, ""} when index in 0..24 -> %{state | inscription_index: index}
+      _ -> state
+    end
+  end
 
   def command(state, "elect", %{"id" => id}) do
     if Enum.any?(doors(state), &(&1["id"] == id)) or

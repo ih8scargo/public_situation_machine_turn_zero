@@ -4,12 +4,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     Computatorium,
+    ProjectioningManifold,
     ReciprocalRegistration,
     TransverseRegarding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, cross: 2, dot: 2, scale: 2, sub: 2]
+    only: [sub: 2]
 
   @source Path.expand(
             "../../../docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
@@ -34,8 +35,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       |> get_in([:tamping, :boundary])
       |> Enum.take(4)
 
-    entrance = intersection(aperture, camera, ray)
-    exit = intersection(tamping, camera, ray)
+    entrance = ProjectioningManifold.incidence(aperture, camera, ray)
+    exit = ProjectioningManifold.incidence(tamping, camera, ray)
 
     blocker =
       Computatorium.native_world()["stock"]
@@ -77,27 +78,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     do: a > @epsilon && b > a && b < 1 - @epsilon
 
   defp valid_order?(_, _), do: false
-
-  defp intersection([a, b, _, d], camera, ray) do
-    u = sub(b, a)
-    v = sub(d, a)
-    normal = cross(u, v)
-    approach = dot(normal, ray)
-
-    if abs(approach) > @epsilon do
-      parameter = dot(sub(a, camera), normal) / approach
-      hit = add(camera, scale(ray, parameter))
-      local = sub(hit, a)
-      uv = [dot(local, u) / dot(u, u), dot(local, v) / dot(v, v)]
-
-      %{
-        parameter: parameter,
-        point: hit,
-        uv: uv,
-        inside: Enum.all?(uv, &(&1 > @epsilon && &1 < 1 - @epsilon))
-      }
-    end
-  end
 
   defp solid_between?([minimum, maximum], camera, ray) do
     [minimum, maximum, camera, ray]
