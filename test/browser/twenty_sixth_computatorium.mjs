@@ -104,9 +104,10 @@ try {
       await click(page, "ordinary-swipe-cross");
       await get(page, "ordinary-re-step").waitFor();
       await click(page, "ordinary-understage");
+      await get(page, "ordinary-understage-reading").waitFor();
       await get(page, "transverse-regarding-station").fill("2");
       await page.waitForFunction(() =>
-        JSON.parse(document.getElementById("ordinary-understage-reading").dataset.curvature).degrees > 0);
+        JSON.parse(document.getElementById("ordinary-understage-reading")?.dataset.curvature || "null")?.degrees > 0);
       const prospective = await read(page, "ordinary-understage-reading", "curvature");
       assert.equal(prospective.antecedent, 0);
       assert.equal(prospective.lock, "from");
