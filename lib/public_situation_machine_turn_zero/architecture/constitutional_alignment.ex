@@ -34,7 +34,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
       |> Map.put("collar", CollarRegistration.acquired(turns, turn, face))
       |> Map.put("discreteFraming", %{
         "maximum" => framing.maximum,
+        "floor" => framing.floor,
         "ceiling" => framing.ceiling,
+        "approachingFloor" => (List.last(framing.completed) || %{})[:point],
+        "acquired" => turn && turn["wholeFraming"],
         "acquiredBoundaries" => framing.completed,
         "heightDifference" =>
           Enum.at(CardRelationings.native_point(framing.ceiling, face), 1) -

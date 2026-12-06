@@ -115,7 +115,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
 
     transported = Enum.map(purchases, to_collar)
     recovered = Enum.map(transported, from_collar)
-    valve = ClaspedSections.valve().flap.outline
+    fitting = ClaspedSections.valve()
+    valve = fitting.flap.outline
+    route = fitting.route
     local_valve = Enum.map(valve, &CardThreshold.chart(&1, collar, receiving))
 
     valve_normal =
@@ -180,6 +182,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
         "roundTripResidual" =>
           residual(valve, Enum.map(local_valve, &CardThreshold.resolve(&1, collar, receiving))),
         "approachIncidence" => dot(approach, valve_normal),
+        "nativeThrough" => %{
+          "addresses" => route.addresses,
+          "valve" => ClaspedSections.incidence(valve, route.origin, route.direction, face),
+          "collarPlane" =>
+            ClaspedSections.incidence(transported, route.origin, route.direction, face)
+        },
         "matchedAttachment" => nil
       }
     }

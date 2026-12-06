@@ -44,12 +44,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
                    @recognizable =>
                      "d75b31704da052db8d1f4a1d88e72b39c9207fffb7a30b3bcc31a445a6ff71c0"
                  })
-  @sources Map.merge(@perch_sources, %{
-             @protected => "80815e41e5c49a1f76092491090fc7ae74d3680470108859fce57160052dfd22",
-             @recognizable => "dbbf4a0546b58e9da7a74f37ddd4bf3c8bb915f02c5bab12b79f198674694f1b"
-           })
+  @standing_sources Map.merge(@perch_sources, %{
+                      @protected =>
+                        "80815e41e5c49a1f76092491090fc7ae74d3680470108859fce57160052dfd22",
+                      @recognizable =>
+                        "dbbf4a0546b58e9da7a74f37ddd4bf3c8bb915f02c5bab12b79f198674694f1b"
+                    })
+  @regarding_sources Map.merge(@standing_sources, %{
+                       @protected =>
+                         "cf805a12b0272bb5691b16ac8902dac5850e230934a14fc2643fc43c937b2242",
+                       @recognizable =>
+                         "e002d81a4513df9a7b657a78088eabc54edc05a3e41eec3884e2beef25f71679"
+                     })
+  @sources Map.put(
+             @regarding_sources,
+             @protected,
+             "abf26bebc9cc27bf73745797e158ceb64b1102a582ec48dcd8637eba08186c82"
+           )
   @source_sets [
     @sources,
+    @regarding_sources,
+    @standing_sources,
     @perch_sources,
     @twenty_fifth_sources,
     @prior_sources,

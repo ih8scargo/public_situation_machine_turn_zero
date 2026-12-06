@@ -578,6 +578,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "originate_rooming",
              "open_pocket",
              "take_seat",
+             "inspect_whole_framing",
              "leave_seat",
              "stage_clasped",
              "take_receiving_purchase",

@@ -329,6 +329,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         anchor = prior["anchored"]
 
         prior
+        |> Map.delete("wholeFraming")
         |> Map.put("index", next)
         |> Map.put("preceding", prior["index"])
         |> Map.put(

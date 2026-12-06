@@ -37,10 +37,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
     [_, lower, _] = refs["Tongue return"]
     [_, upper, _] = refs["Pan axle underside"]
 
-    [onward, valve] =
+    [onward, valve, upstanding] =
       Enum.filter(
         @route["ribbon"],
-        &(&1["id"] in ["Mixing · ONWARD", "Groundward Selectioning Valve"])
+        &(&1["id"] in ["Mixing · ONWARD", "Groundward Selectioning Valve", "Mixing · UPSTANDING"])
       )
 
     %{
@@ -61,7 +61,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
         lower_edges: swept_section(onward, valve, lower),
         outline: swept_section(onward, valve, Enum.at(valve["point"], 1))
       },
+      route: %{
+        origin: onward["point"],
+        toward: upstanding["point"],
+        direction: unit(sub(upstanding["point"], onward["point"])),
+        addresses: Enum.map([onward, valve, upstanding], &ribbon_address(&1["id"]))
+      },
       installed_actuation: nil
+    }
+  end
+
+  defp ribbon_address(id) do
+    index = Enum.find_index(@route["ribbon"], &(&1["id"] == id))
+    "/route/ribbon/#{index}"
+  end
+
+  def incidence([a, b, _, d], from, toward, face) do
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    incidence = dot(toward, normal)
+    parameter = if abs(incidence) > 1.0e-10, do: dot(sub(a, from), normal) / incidence
+    hit = if parameter, do: add(from, scale(toward, parameter))
+    chart = &CardRelationings.point(&1, face)
+
+    within =
+      if hit do
+        Enum.all?([sub(b, a), sub(d, a)], fn edge ->
+          coordinate = dot(sub(hit, a), edge) / dot(edge, edge)
+          coordinate >= 0 and coordinate <= 1
+        end)
+      else
+        false
+      end
+
+    %{
+      "origin" => chart.(from),
+      "direction" => vector(toward, face),
+      "signedIncidence" => incidence,
+      "parameter" => parameter,
+      "intersection" => hit && chart.(hit),
+      "forwardInsideSection" => within && parameter >= 0
     }
   end
 

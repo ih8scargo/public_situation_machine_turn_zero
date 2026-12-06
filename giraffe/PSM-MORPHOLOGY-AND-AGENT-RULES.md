@@ -284,3 +284,15 @@ By express correction of the Constitutioning Human, **standing standing** is inh
 - Carry these forms **ALONGSIDE WITH** one another and keep each directional office legible. Read further occurrences in their own source Relationings. Preserve the received repetition during Inspectioning, including where the exact office remains open.
 
 [Inherited Standing and Regarding Inscriptioning](../docs/machine-instructionings/xt-yt-xt-inscription.txt) · [Earlier differentiated Regarding Standing](../docs/architecture/constitutional-invariants/round-seventeen-b.md) · [Recognizable Deformationings](REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md#the-commissioned-family)
+
+## December 5, 2026 · Twenty-Fifth · 2.5D Regarding
+
+The Constitutioning Human personally amended the Projectioning addendum from **3D** to **2.5D** for the conjoint Regarding of the Rail Line, Bar, aperture and Computatorium Surface FROM the NINTH Perch. The received clarification is “When I say 3D, I don't typically literally mean 3D.” In this rendering context **2.5D** names the Presentationing FOR Regarding with depth, while the registered geometry and the elected Bearing furnish its Projectioning and its OUT-Reading-Menting.
+
+Keep **2.5D** in current readback of this Appointmenting. Distinguish the Human's words about how a Rendering appears FROM HERE from exact references to 3D source geometry, Three.js, or a separately appointed 3D operation. Resolve future spoken **3D** from its particular office and context. Keep the received words and any open reading in custody. The registered UP BY and OUT BY, selected address and acquired Standing retain their appointed offices.
+
+[Recognizable Deformationings](REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md#the-commissioned-family)
+
+## Twenty-Fifth · Interpretationing Interpolationing Layering FROM HERE
+
+The Constitutioning Human appoints **Interpretationing Interpolationing Layering FROM HERE** as an office of **THIS ONE CONSTITUTIONING HUMAN FROM HERE**, standing THROUGH the Machine as **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING**. The Human furnishes the particular determination. The Motor evaluates its registered correspondence. PIVOTING affords Regarding in either direction. A qualified RE-STEP advances acquired Standing.

@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     ClosingFraming,
     CollarRegistration,
     FurnishingSurface,
+    OrdinaryFraming,
     ResponsiveApproach,
     SheetAugmentation,
     TheatreStanding,
@@ -215,9 +216,32 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         </svg>
         <details id="transverse-out-reading">
           <summary>Regarding standing standing FROM HERE UP UPON the NINTH Perch</summary>
+          <p>Interpretationing Interpolationing Layering FROM HERE</p>
           <p>standing standing TOWARD Regarding</p>
           <p>Regarding Standing FROM this Standing FOR RE-REGARDING</p>
           <p>FROM FIVE · {Enum.join(@transverse["order"], " TOWARD ")}</p>
+          <p id="seam-contact-reading">
+            Reliable SEAM · {@transverse["seamContacts"]["distinctContacts"]} distinct native contact
+            · signed normal {Float.round(@transverse["signedNormal"], 9)}
+          </p>
+          <dl>
+            <div :for={contact <- @transverse["seamContacts"]["contacts"]}>
+              <dt><code>{contact.address}</code></dt>
+              <dd>
+                FROM {Jason.encode!(contact.from)} TOWARD {Jason.encode!(contact.toward)} · contact {Jason.encode!(
+                  contact.point
+                )}
+              </dd>
+            </div>
+          </dl>
+          <p>
+            Second contact open · nearest later SEAM segment
+            <code>{@transverse["seamContacts"]["closestSubsequentQuarterSegment"].address}</code>
+            · separation {Float.round(
+              @transverse["seamContacts"]["closestSubsequentQuarterSegment"].residual,
+              9
+            )}
+          </p>
           <p>Proposed receiving piece · signed Needle and Valve section comparison</p>
           <svg
             id="transverse-receiving-piece"
@@ -399,6 +423,8 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         seat: seat,
         text: text,
         framing_witness: ClosingFraming.read(assigns.alignment["face"]),
+        framing_entry: OrdinaryFraming.read(assigns.state),
+        framing_available: OrdinaryFraming.available?(assigns.state),
         ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal),
         prospective_collar:
           CollarRegistration.prospective(
@@ -443,6 +469,21 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             <dd>XT TOWARD YT FROM HERE · {Jason.encode!(@alignment["collar"]["xtTowardYt"])}</dd>
             <dd>YT TOWARD YT FROM THERE · {Jason.encode!(@alignment["collar"]["ytTowardYt"])}</dd>
           </dl>
+          <dl :for={through <- List.wrap(get_in(@alignment, ["collar", "valve", "nativeThrough"]))}>
+            <dt>Finite Valve flap · <code>{Enum.at(through["addresses"], 1)}/vertices</code></dt>
+            <dd>
+              Direction {Jason.encode!(through["valve"]["direction"])} · entry {Jason.encode!(
+                through["valve"]["intersection"]
+              )} · signed incidence {through["valve"]["signedIncidence"]}
+            </dd>
+            <dt>
+              Ordered Collar section ·
+              <code>{@alignment["collar"]["cupToCollar"]["sailclothSource"]}</code>
+            </dt>
+            <dd>
+              Signed incidence {through["collarPlane"]["signedIncidence"]} · receiving attachment open
+            </dd>
+          </dl>
           <p>Prospective aperture · {@proposal["bearing"]}°</p>
           <p :if={@alignment["airplane"]}>
             COB RE-ZIPPERING · TURN {@alignment["airplane"]["turn"]} · {length(
@@ -460,7 +501,24 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             <dt>Approaching floor</dt><dd>{Jason.encode!(@framing_witness["approachingFloor"])}</dd>
           </dl>
         </details>
+        <p :if={@framing_entry} id="ordinary-framing-entry" data-stage={@framing_entry["stage"]}>
+          {@framing_entry["stage"]} · TURN {@framing_entry["revision"]["turn"]}
+        </p>
+        <p
+          :if={@alignment["discreteFraming"]["acquired"]}
+          id="ordinary-framing-acquired"
+          data-turn={@alignment["discreteFraming"]["acquired"]["turn"]}
+        >
+          Acquired PRETEND ceiling · {Jason.encode!(@alignment["discreteFraming"]["approachingFloor"])} · approaching floor
+        </p>
         <div class="diorama-actions">
+          <button
+            :if={@primary && @framing_available}
+            id="ordinary-inspect-framing"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="inspect_whole_framing"
+          >Inspect the whole PRETEND ceiling</button>
           <button
             id="ordinary-understage"
             type="button"
@@ -490,6 +548,18 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             phx-value-operation="surface_open"
             phx-value-token={FurnishingSurface.token(@state, @proposal)}
           >PRETEND RE-STEP from FOUR</button>
+          <button
+            :if={
+              @primary && @ready && @framing_entry && @framing_entry["stage"] == "entry eligible" &&
+                @proposal["apertureOffice"] == "new"
+            }
+            id="ordinary-framing-re-step"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="surface_open"
+            phx-value-framing="whole"
+            phx-value-token={FurnishingSurface.token(@state, @proposal)}
+          >PRETEND RE-STEP into the whole frame</button>
         </div>
       </div>
     </section>

@@ -159,7 +159,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                               if(surfaces){
                                 assert.equal(surfaces.comparison,"adc35a77e6263dfbfbbf17a951c48d54bb5218df");
                                 run("git",["merge-base","--is-ancestor",surfaces.comparison,"HEAD"]);
-                                assert.deepEqual(changed(surfaces.comparison),surfaces.sources,
+                                const jointsPath=invariants+"/twenty-fifth-three-joints-changed-sources.json";
+                                const joints=changed(surfaces.comparison).includes("A\t"+jointsPath)?read(jointsPath):null;
+                                if(joints){
+                                  assert.equal(joints.comparison,"73f7747a4427c58a756621a2211dbeda61961ccb");
+                                  run("git",["merge-base","--is-ancestor",joints.comparison,"HEAD"]);
+                                  assert.deepEqual(changed(joints.comparison),joints.sources,
+                                    "The Twenty-Fifth three-joint work matches its exact source inventory.");
+                                }
+                                assert.deepEqual(changed(surfaces.comparison,joints?.comparison),surfaces.sources,
                                   "The Twenty-Fifth instrumented Surfacings match their exact source inventory.");
                               }
                               assert.deepEqual(changed(closing.comparison,surfaces?.comparison),closing.sources,

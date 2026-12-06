@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     ClaspedSections,
     FurnishingSurface,
     ProjectioningManifold,
+    SeamContacts,
     TheatreStanding,
     TraversalingPurchase
   }
@@ -16,9 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, cross: 2, dot: 2, scale: 2, sub: 2, unit: 1]
-
-  @tolerance 1.0e-10
+    only: [add: 2, dot: 2, scale: 2, sub: 2, unit: 1]
 
   def limit, do: length(CardThreshold.source()["seam"]["halfSections"])
 
@@ -82,6 +81,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
       "monitor" => Enum.map(monitor["corners"], &chart.(add(&1, monitor_offset))),
       "foldDegrees" => fold,
       "nativeNormal" => normal,
+      "seamContacts" => SeamContacts.read(reference.seam, face),
       "signedNormal" => normal_depth,
       "order" => if(face == "A", do: order, else: Enum.reverse(order)),
       "weightedSeven" =>
@@ -106,8 +106,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
 
   defp valve_reading(medium, plane, fold, human_pivot, face) do
     valve = ClaspedSections.valve().flap
-    [a, b, _, d] = valve.outline
-    normal = unit(cross(sub(b, a), sub(d, a)))
     [[collar, _]] = medium["machinePiece"]["fittings"]["collar"]
     source_axis = medium["tongue"]["needle"]["axis"]
     source_ray = plane["pocket"]
@@ -139,35 +137,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
 
           [x, z]
         end),
-      "nativeNeedle" => incidence(needle, unit(sub(needle_tip, needle)), a, b, d, normal, chart),
-      "prospective" => incidence(collar, aim, a, b, d, normal, chart),
+      "nativeNeedle" =>
+        ClaspedSections.incidence(valve.outline, needle, unit(sub(needle_tip, needle)), face),
+      "prospective" => ClaspedSections.incidence(valve.outline, collar, aim, face),
       "humanPivotDegrees" => human_pivot,
-      "embodiedComparison" => incidence(collar, pivoted_approach, a, b, d, normal, chart)
-    }
-  end
-
-  defp incidence(from, toward, a, b, d, normal, chart) do
-    incidence = dot(toward, normal)
-    parameter = if abs(incidence) > @tolerance, do: dot(sub(a, from), normal) / incidence
-    hit = if parameter, do: add(from, scale(toward, parameter))
-
-    within =
-      if hit do
-        Enum.all?([sub(b, a), sub(d, a)], fn edge ->
-          coordinate = dot(sub(hit, a), edge) / dot(edge, edge)
-          coordinate >= 0 and coordinate <= 1
-        end)
-      else
-        false
-      end
-
-    %{
-      "origin" => chart.(from),
-      "direction" => sub(chart.(add(from, toward)), chart.(from)),
-      "signedIncidence" => incidence,
-      "parameter" => parameter,
-      "intersection" => hit && chart.(hit),
-      "forwardInsideSection" => within && parameter >= 0
+      "embodiedComparison" =>
+        ClaspedSections.incidence(valve.outline, collar, pivoted_approach, face)
     }
   end
 end
