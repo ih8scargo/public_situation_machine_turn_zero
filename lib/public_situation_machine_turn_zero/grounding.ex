@@ -163,12 +163,13 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                scope when is_binary(scope) <- row.standing["scope"],
                %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
                true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding,
+               {:ok, evidence} <- card_evidence(id, lane, role, operation, data),
                {:ok, next} <-
                  CardMotor.command(
                    lane["cardMotor"] || inherited,
                    role,
                    operation,
-                   Map.put(data, "holding", holding)
+                   evidence |> Map.put("holding", holding)
                  ),
                now = DateTime.utc_now(),
                recorded = Continuity.motor(lane, role, operation, next, now),
@@ -197,6 +198,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       result
     end
   end
+
+  defp card_evidence(id, lane, :ft, "appoint_harbor_mouthing", data) do
+    with {:ok, entry} <- Cabinet.mouthing_source(id, lane, data["material"]) do
+      {:ok, Map.put(data, "cabinet_entry", entry)}
+    end
+  end
+
+  defp card_evidence(_, _, _, _, data), do: {:ok, data}
 
   defp preserve_ordinary(
          id,

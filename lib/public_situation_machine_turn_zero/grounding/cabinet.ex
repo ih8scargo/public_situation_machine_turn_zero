@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     CardMotor,
     CardRelationings,
     CardThreshold,
+    FurnishingSurface,
     ProjectioningManifold
   }
 
@@ -47,6 +48,23 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
       ready: lanes[other(scope)]["cabinet_consent"] != nil
     }
   end
+
+  def mouthing_source(owner, lane, material) when is_binary(material) do
+    with %{} = entry <- Enum.find(local_entries(lane), &(&1["material"] == material)),
+         %{status: :verified, material: %{"id" => ^material, "text" => text}} <-
+           inspect_file(owner, entry),
+         true <- is_binary(text) do
+      {:ok,
+       entry
+       |> Map.take(~w(reference material holding digest turn))
+       |> Map.put("textDigest", FurnishingSurface.digest(text))}
+    else
+      _ -> {:error, "The appointed Groundward File could not be verified for Correspondencing."}
+    end
+  end
+
+  def mouthing_source(_, _, _),
+    do: {:error, "Point out a particular Groundward File for Correspondencing."}
 
   def change(owner, scope, lanes, "preserve", reference) do
     lane = lanes[scope]

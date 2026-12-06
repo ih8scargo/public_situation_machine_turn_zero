@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ClaspedPassage,
     ConjointDiorama,
     FurnishingSurface,
+    HarborMouthing,
     OrdinaryFraming,
     SeatEqualization,
     SheetAugmentation,
@@ -158,6 +159,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
         operation == "inspect_whole_framing" and side == "A" ->
           OrdinaryFraming.inspect(state, data["holding"])
+
+        operation == "appoint_harbor_mouthing" and side == "A" ->
+          HarborMouthing.appoint(state, data)
+
+        operation == "reappoint_harbor_tail" and side == "A" ->
+          HarborMouthing.reappoint_tail(state, data)
 
         operation == "conjoint_voice" and side == "A" ->
           voice(state, role, data)

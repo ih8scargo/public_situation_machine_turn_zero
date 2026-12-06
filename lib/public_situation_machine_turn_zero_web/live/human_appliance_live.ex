@@ -324,6 +324,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, apply_card(socket, operation, values)}
   end
 
+  def handle_event("harbor-tail", %{"tail" => data}, socket) when is_map(data),
+    do: {:noreply, apply_card(socket, "reappoint_harbor_tail", data)}
+
   def handle_event(
         "theatre-face",
         %{"face" => face},
@@ -579,6 +582,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
              "open_pocket",
              "take_seat",
              "inspect_whole_framing",
+             "appoint_harbor_mouthing",
+             "reappoint_harbor_tail",
              "leave_seat",
              "stage_clasped",
              "take_receiving_purchase",

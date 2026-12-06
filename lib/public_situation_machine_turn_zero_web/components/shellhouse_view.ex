@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
     ClosingFraming,
     CollarRegistration,
     FurnishingSurface,
+    HarborMouthing,
     OrdinaryFraming,
     ResponsiveApproach,
     SheetAugmentation,
@@ -417,6 +418,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
   def ordinary_waist(assigns) do
     seat = PublicSituationMachineTurnZero.Architecture.SeatEqualization.read(assigns.state)
     text = FurnishingSurface.read(assigns.state)["text"]
+    tail = assigns.primary && HarborMouthing.candidate(assigns.state, "reappoint_harbor_tail")
 
     assigns =
       assign(assigns,
@@ -425,6 +427,9 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
         framing_witness: ClosingFraming.read(assigns.alignment["face"]),
         framing_entry: OrdinaryFraming.read(assigns.state),
         framing_available: OrdinaryFraming.available?(assigns.state),
+        mouthing: HarborMouthing.read(assigns.state, assigns.alignment["face"]),
+        mouthing_candidate: assigns.primary && HarborMouthing.candidate(assigns.state),
+        tail_form: if(tail, do: to_form(Map.take(tail, ["material"]), as: :tail)),
         ready: FurnishingSurface.ordinary_ready?(assigns.state, assigns.proposal),
         prospective_collar:
           CollarRegistration.prospective(
@@ -500,6 +505,57 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             <dt>Acquired ceiling</dt><dd>{Jason.encode!(@framing_witness["acquiredCeiling"])}</dd>
             <dt>Approaching floor</dt><dd>{Jason.encode!(@framing_witness["approachingFloor"])}</dd>
           </dl>
+        </details>
+        <details
+          id="observationing-harbor"
+          data-registration={Jason.encode!(@mouthing)}
+          phx-mounted={JS.ignore_attributes(["open"])}
+        >
+          <summary>Observationing Harbor · Annex/Mouthing</summary>
+          <p>Outlet FOR THE MOUTHING OF THIS ONE OBSERVATIONING HARBOR FOR CORRESPONDENCING</p>
+          <button
+            :if={@mouthing_candidate}
+            id="harbor-appoint-material"
+            type="button"
+            phx-click="card-motor"
+            phx-value-operation="appoint_harbor_mouthing"
+            phx-value-material={@mouthing_candidate["material"]}
+          >
+            Point out this TURN {@mouthing_candidate["turn"]} material
+          </button>
+          <dl :if={@mouthing["appointment"]} id="mouthing-appointment">
+            <dt>Appointed FOR CORRESPONDENCING</dt>
+            <dd>TURN {@mouthing["appointment"]["turn"]} · {@mouthing["appointment"]["material"]}</dd>
+            <dt>Acquired Needle Purchase</dt>
+            <dd>
+              {@mouthing["appointment"]["purchaseDegrees"]}° ·
+              FROM {Jason.encode!(@mouthing["regardedNeedle"]["from"])} TOWARD {Jason.encode!(
+                @mouthing["regardedNeedle"]["toward"]
+              )}
+            </dd>
+          </dl>
+          <.form :if={@tail_form} for={@tail_form} id="harbor-tail-form" phx-submit="harbor-tail">
+            <.input type="hidden" field={@tail_form[:material]} />
+            <.input
+              type="number"
+              field={@tail_form[:degrees]}
+              label="Signed Tail twist (degrees)"
+              min="-180"
+              max="180"
+              step="any"
+              required
+            />
+            <button type="submit" id="harbor-tail-appoint">
+              RE-PIN the interim interim Tail FOR Regarding
+            </button>
+          </.form>
+          <p :if={@mouthing["tailPinning"]} id="harbor-tail-pinning">
+            YT TOWARD YT FROM THERE · {@mouthing["tailPinning"]["degrees"]}°
+            · {Jason.encode!(@mouthing["tailPinning"]["regardedDirection"])}
+          </p>
+          <p>
+            RE-STEP FOR OUTING AMONG WITH stands beyond EIGHT and requires a separate Human election.
+          </p>
         </details>
         <p :if={@framing_entry} id="ordinary-framing-entry" data-stage={@framing_entry["stage"]}>
           {@framing_entry["stage"]} · TURN {@framing_entry["revision"]["turn"]}

@@ -164,7 +164,15 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                 if(joints){
                                   assert.equal(joints.comparison,"73f7747a4427c58a756621a2211dbeda61961ccb");
                                   run("git",["merge-base","--is-ancestor",joints.comparison,"HEAD"]);
-                                  assert.deepEqual(changed(joints.comparison),joints.sources,
+                                  const harborPath=invariants+"/twenty-fifth-harbor-mouthing-changed-sources.json";
+                                  const harbor=changed(joints.comparison).includes("A\t"+harborPath)?read(harborPath):null;
+                                  if(harbor){
+                                    assert.equal(harbor.comparison,"040e259b9a2e7bdc5a96837ae33fe1a9f8c2219e");
+                                    run("git",["merge-base","--is-ancestor",harbor.comparison,"HEAD"]);
+                                    assert.deepEqual(changed(harbor.comparison),harbor.sources,
+                                      "The Twenty-Fifth Mouthing matches its exact source inventory.");
+                                  }
+                                  assert.deepEqual(changed(joints.comparison,harbor?.comparison),joints.sources,
                                     "The Twenty-Fifth three-joint work matches its exact source inventory.");
                                 }
                                 assert.deepEqual(changed(surfaces.comparison,joints?.comparison),surfaces.sources,

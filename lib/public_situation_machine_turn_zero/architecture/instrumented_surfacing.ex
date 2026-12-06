@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
     CardRelationings,
     CardThreshold,
     FurnishingSurface,
+    HarborMouthing,
     TraversalingPurchase
   }
 
@@ -21,7 +22,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
   @external_resource @operating
   @rail @operating |> File.read!() |> Jason.decode!() |> get_in(["assembly", "coil"])
 
-  @addresses ~w(computatorium-corner ninth-five transverse-center inner-aperture)
+  @addresses ~w(computatorium-corner ninth-five transverse-center inner-aperture harbor-mouthing)
 
   def addresses, do: @addresses
 
@@ -37,6 +38,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
     inner = Enum.map(transverse["inner"], native)
     mark = inner |> Enum.zip_with(fn values -> Enum.sum(values) / length(values) end)
     latest = TraversalingPurchase.current(TraversalingPurchase.course(cards))
+    {mouth_source, wheel, mouth} = HarborMouthing.inlet_mark()
 
     points = [
       {"computatorium-corner", "Computatorium · upper corner",
@@ -47,7 +49,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
       {"transverse-center", "Transverse Bar · elected grip", "transverse-regarding · grip",
        "TransverseRegarding · midpoint of the native SEAM", center, native.(transverse["grip"])},
       {"inner-aperture", "Inner aperture · center", "transverse-regarding · inner",
-       "TransverseRegarding · signed grip", native.(transverse["grip"]), mark}
+       "TransverseRegarding · signed grip", native.(transverse["grip"]), mark},
+      {"harbor-mouthing", "Harbor Mouthing · surveyed inlet", mouth_source <> "/point",
+       mouth_source <> "/course/0", wheel, mouth}
     ]
 
     readings =

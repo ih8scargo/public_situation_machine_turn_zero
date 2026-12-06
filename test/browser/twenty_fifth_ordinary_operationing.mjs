@@ -144,6 +144,13 @@ async function surfaceCourse(page) {
   assert.deepEqual(await surfacedAddress(page,"ninth-five"),perch);
   await click(page,"surface-address-computatorium-corner");
   assert.deepEqual(await surfacedAddress(page,"computatorium-corner"),corner);
+  await click(page,"surface-address-harbor-mouthing");
+  const harbor = await surfacedAddress(page,"harbor-mouthing");
+  assert.equal(harbor.address,"machine-atlas/third/measurements.json#/reinspection/localities/15/point");
+  nearPoint(harbor.origin,[3,1.50,-2.48]);
+  nearPoint(harbor.point,[3.42,1.55,-2.18]);
+  near(harbor.up.extent,.05);
+  near(harbor.out.extent,.35/Math.SQRT2);
   await id(page,"instrumented-surfacings").locator("summary").click();
 }
 
@@ -342,8 +349,10 @@ try {
       await click(page, "diorama-cabinet");
       const file = page.locator('#diorama-cabinet-register details[data-status="verified"][data-turn="1"]');
       await file.waitFor();
-      assert.ok(await file.getAttribute("data-reference"));
-      assert.match(await file.getAttribute("data-digest"), /^[0-9a-f]{64}$/);
+      const cabinetReference = await file.getAttribute("data-reference");
+      const cabinetDigest = await file.getAttribute("data-digest");
+      assert.ok(cabinetReference);
+      assert.match(cabinetDigest, /^[0-9a-f]{64}$/);
       assert.equal(await file.locator("pre").textContent(), text);
       const cabinetMaterial = (await file.locator("summary").textContent()).split(" · ")[0];
       assert.equal(await id(page, "diorama-preserve-string").count(), 0);
@@ -352,6 +361,40 @@ try {
       assert.equal(first.operation,"new-aperture");
       assert.equal(first.material.digest,digest);
       assert.equal(first.material.id,cabinetMaterial);
+      await id(page,"observationing-harbor").locator("summary").click();
+      const unappointed = await data(page,"observationing-harbor","registration");
+      assert.equal(unappointed.appointment,null);
+      nearPoint(unappointed.inlet,[3.42,1.55,-2.18]);
+      await click(page,"harbor-appoint-material");
+      await id(page,"mouthing-appointment").waitFor();
+      const appointedMouthing = await data(page,"observationing-harbor","registration");
+      await id(page,"tail_degrees").fill("30");
+      await click(page,"harbor-tail-appoint");
+      await page.waitForFunction(() =>
+        JSON.parse(document.getElementById("observationing-harbor").dataset.registration).tailPinning?.degrees === 30);
+      const plusTail = await data(page,"observationing-harbor","registration");
+      await id(page,"tail_degrees").fill("-30");
+      await click(page,"harbor-tail-appoint");
+      await page.waitForFunction(() =>
+        JSON.parse(document.getElementById("observationing-harbor").dataset.registration).tailPinning?.degrees === -30);
+      const mouthing = await data(page,"observationing-harbor","registration");
+      assert.deepEqual(mouthing.appointment,appointedMouthing.appointment);
+      assert.deepEqual(mouthing.regardedNeedle,appointedMouthing.regardedNeedle);
+      assert.deepEqual(mouthing.tailPinning.tail,first.collar.ytTowardYt);
+      assert.deepEqual(mouthing.tailPinning.tail,plusTail.tailPinning.tail);
+      assert.notDeepEqual(mouthing.tailPinning.appointedDirection,plusTail.tailPinning.appointedDirection);
+      assert.equal(mouthing.appointment.office,"FOR CORRESPONDENCING");
+      assert.equal(mouthing.appointment.outing,"requires a separate Human election");
+      assert.equal(mouthing.appointment.material,first.material.id);
+      assert.equal(mouthing.appointment.digest,first.material.digest);
+      assert.equal(mouthing.appointment.turn,1);
+      assert.equal(mouthing.appointment.receipt,null);
+      assert.deepEqual(mouthing.regardedNeedle,{from:first.nativePin,toward:first.terminal});
+      assert.deepEqual(mouthing.appointment.file,{reference:cabinetReference,digest:cabinetDigest});
+      assert.deepEqual(mouthing.appointment.standingExtent,first.material.standingExtent);
+      assert.equal(await id(page,"harbor-appoint-material").count(),0);
+      assert.deepEqual(await alignedTurn(page,1),first);
+      await id(page,"observationing-harbor").locator("summary").click();
       await id(page,"instrumented-surfacings").locator("summary").click();
       await click(page,"surface-address-inner-aperture");
       const apertureCenter = await surfacedAddress(page,"inner-aperture");
@@ -420,12 +463,28 @@ try {
         gearing(reciprocal.gearing);
         collarRegistration(reciprocal.collar);
         reciprocalCollar(first.collar,reciprocal.collar);
+        const oppositeMouthing = await data(other,"observationing-harbor","registration");
+        assert.deepEqual(oppositeMouthing.appointment,mouthing.appointment);
+        assert.equal(oppositeMouthing.occasion,mouthing.occasion);
+        nearPoint(oppositeMouthing.inlet,reciprocalPoint(mouthing.inlet));
+        for (const end of ["from","toward"]) {
+          nearPoint(oppositeMouthing.regardedNeedle[end],reciprocalPoint(mouthing.regardedNeedle[end]));
+        }
+        nearPoint(oppositeMouthing.tailPinning.regardedDirection,
+          subtract(reciprocalPoint(mouthing.tailPinning.appointedDirection),reciprocalPoint([0,0,0])));
+        assert.equal(await id(other,"harbor-tail-form").count(),0);
+        assert.equal(await id(other,"harbor-appoint-material").count(),0);
         await id(other,"instrumented-surfacings").locator("summary").click();
         await click(other,"surface-address-computatorium-corner");
         const reciprocalSurface = await surfacedAddress(other,"computatorium-corner");
         near(reciprocalSurface.up.extent,8);
         near(reciprocalSurface.out.extent,8*Math.SQRT2);
         nearPoint(reciprocalSurface.up.direction,[0,0,-1]);
+        await click(other,"surface-address-harbor-mouthing");
+        const reciprocalHarbor = await surfacedAddress(other,"harbor-mouthing");
+        nearPoint(reciprocalHarbor.point,oppositeMouthing.inlet);
+        near(reciprocalHarbor.up.extent,.05);
+        near(reciprocalHarbor.out.extent,.35/Math.SQRT2);
         await id(other,"instrumented-surfacings").locator("summary").click();
         const reciprocalScan = await barStation(other,2);
         assert.deepEqual(reciprocalScan.order,heldScan.order.toReversed());
@@ -553,6 +612,7 @@ try {
         await page.reload();
         await ready(page);
         assert.deepEqual(await alignedTurn(page,3),changed);
+        assert.deepEqual(await data(page,"observationing-harbor","registration"),mouthing);
         await click(page,"diorama-cabinet");
         const finalFile = page.locator('#diorama-cabinet-register details[data-status="verified"][data-turn="3"]');
         await finalFile.waitFor();
