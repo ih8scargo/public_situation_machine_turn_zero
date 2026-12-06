@@ -82,19 +82,31 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
       <polygon id="rooming-one-floor" class="central-room-floor" points={points(@model.floor)} />
       <polygon id="approaching-rooming-one" points={points(@model.door)} class="central-door" />
-      <g :if={@face == "A"} transform={at(@model.rooming)} class="central-rooming-sign">
+      <g :if={@face == "A" && !@prospect} transform={at(@model.rooming)} class="central-rooming-sign">
         <text x="12" y="23">ROOMING ONE</text>
         <text x="12" y="37">GALLERY DOOR ONE</text>
       </g>
       <g id="approaching-pocketing-one" transform={at(@model.pocket)} class="central-pocket">
         <circle r="8" />
         <circle r="2.5" />
-        <text :if={@face == "A"} x="19" y="-5">
+        <text :if={@face == "A" && !@prospect} x="19" y="-5">
           {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
         </text>
-        <text :if={@face == "A"} x="19" y="9">
+        <text :if={@face == "A" && !@prospect} x="19" y="9">
           <tspan>THIS NEXT APPROACHING</tspan><tspan x="19" dy="11">LANDINGING</tspan>
         </text>
+      </g>
+      <g :if={@face == "A" && @prospect} class="central-reciprocal-callouts">
+        <polyline points={points([@model.pocket, [421, 180], [452, 180]])} />
+        <text x="458" y="174">
+          {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
+        </text>
+        <text x="458" y="190" class="secondary-callout">Projectioning Cross</text>
+        <text x="458" y="204" class="secondary-callout">THIS NEXT APPROACHING</text>
+        <text x="458" y="216" class="secondary-callout">LANDINGING</text>
+        <polyline points={points([@model.rooming, [434, 350], [457, 350]])} />
+        <text x="463" y="349">ROOMING ONE</text>
+        <text x="463" y="363" class="secondary-callout">GALLERY DOOR ONE</text>
       </g>
       <g :if={@prospect || @common_onward} id="ordinary-paired-rays">
         <polyline id="ordinary-eye-ray" class="central-eye-ray" points={points(@model.eye_ray)} />
@@ -169,7 +181,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       >
         <circle r="11" />
         <path d="M-17 0H17M0 -17V17" />
-        <text :if={@face == "A"} x="17" y="-22">Projectioning Cross</text>
+        <text :if={@face == "A" && !@prospect} x="17" y="-22">Projectioning Cross</text>
       </g>
       <g
         id={if(@at_rest, do: "flat-writing-origin", else: "ordinary-projection")}

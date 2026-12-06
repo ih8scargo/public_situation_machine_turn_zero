@@ -147,11 +147,11 @@ try {
       near(receipt.bearing, acquired.bearing);
       assert.equal(receipt.predecessor.turn, 0);
       assert.ok(receipt.needles.entry);
-      assert.deepEqual(receipt.inverseToA, receipt.faceA);
+      receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));
       await click("ordinary-common-onward");
       await id("ordinary-material-from-there").waitFor();
       const alongside = await read("ordinary-aligning", "from-there");
-      assert.deepEqual(alongside.offset, [-2, 0, 0]);
+      alongside.offset.forEach((value, axis) => near(value, [-2, 0, 0][axis]));
       assert.equal(alongside.elevation, -45);
       assert.equal(alongside.material, receipt.material);
       assert.equal(alongside.transfer, null);

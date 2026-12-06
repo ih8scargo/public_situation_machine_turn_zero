@@ -259,6 +259,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   defp regard(cards, surface, proposal, "clasp", _) do
     with %{"five" => five, "two" => two} <- surface["regardings"],
+         true <- is_binary(proposal["draftDigest"]),
          true <-
            Enum.all?([five, two], fn frozen ->
              frozen["turn"] == proposal["from"] && frozen["revision"] == proposal["draftDigest"]

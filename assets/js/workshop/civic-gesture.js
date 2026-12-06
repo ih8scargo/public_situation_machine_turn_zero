@@ -37,11 +37,22 @@ export const CivicGesture={
     },options)
     this.el.addEventListener("pointermove",event=>{
       const start=this.start
+      if(this.el.dataset.grandOpening&&!start&&event.pointerType==="mouse"){
+        const glass=this.el.querySelector("#civic-glass").getBoundingClientRect()
+        const span=Math.max(0,Math.min(1,(event.clientX-glass.left)/glass.width))
+        this.el.style.setProperty("--cage-regarding",`${Math.round(span*100)}%`)
+      }
       if(start?.id===event.pointerId) {
         start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
         if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding&&!start.tab&&!start.crossGrip) this.respond(event,start)
       } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
         this.point(event)
+      }
+    },options)
+    window.addEventListener("deviceorientation",event=>{
+      if(this.el.dataset.grandOpening&&Number.isFinite(event.gamma)){
+        const span=Math.max(0,Math.min(1,(event.gamma+45)/90))
+        this.el.style.setProperty("--cage-regarding",`${Math.round(span*100)}%`)
       }
     },options)
     this.el.addEventListener("pointerup",event=>{

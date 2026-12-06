@@ -87,8 +87,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         index = panel["index"]
         points = if index == 3, do: close(proposal["plane"]["corners"]), else: panel["waistband"]
 
-        {point, _} =
-          if index in [0, 1], do: {hd(points), :from}, else: {Enum.at(points, 2), :toward}
+        point =
+          cond do
+            index in [0, 1] ->
+              hd(points)
+
+            index == 3 && proposal["opticalPurchase"] ->
+              scale(add(Enum.at(points, 2), Enum.at(points, 3)), 0.5)
+
+            true ->
+              Enum.at(points, 2)
+          end
 
         %{
           index: index,

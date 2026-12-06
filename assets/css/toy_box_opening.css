@@ -1053,6 +1053,9 @@
 .central-room-floor { fill: #5ebda815; stroke: #75b9a5; stroke-width: 1px; }
 .central-writing text { fill: #f0c783; }
 .central-inscription { pointer-events: none; }
+.central-inscription .arrival-letter {
+  stroke: color-mix(in srgb, #d9f1de var(--cage-regarding, 52%), #eab76c);
+}
 .constitutional-flat #ordinary-mobile-furnishing p, #ordinary-camera-controls {
   font: 500 .75rem/1.45 system-ui, sans-serif;
   color: #b4c9c7;
@@ -1116,3 +1119,10 @@
 .ordinary-aligning details[open] { display: grid; gap: .4rem; }
 .ordinary-aligning button[aria-pressed="true"] { border-color: #d5b17d; }
 #ordinary-aligning-objection { color: #ffe0af; }
+
+@media (min-width: 800px) {
+  .constitutional-instrument:has(#ordinary-aligning details[open]) { overflow: clip; }
+  .central-course #civic-aperture:has(+ .constitutional-flat #ordinary-aligning details[open]) {
+    align-items: start;
+  }
+}
