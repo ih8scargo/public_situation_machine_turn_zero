@@ -81,7 +81,7 @@ try {
 
       const perch = page.locator("#shellhouse-perch");
       assert.match(await perch.getAttribute("data-readying-pocket"), /rooming:pretend/);
-      const squares = page.locator("#constitutional-middle [data-constitutional-control]");
+      const squares = page.locator("#constitutional-middle .central-election");
       assert.equal(await squares.count(), 4);
       const wedges = await page.locator("#sheet-waistband [data-posture]").evaluateAll(elements =>
         [...new Set(elements.map(el => el.dataset.posture))]);

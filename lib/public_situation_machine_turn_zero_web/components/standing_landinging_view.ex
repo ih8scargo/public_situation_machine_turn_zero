@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :selected, :integer, required: true
   attr :turn, :integer, required: true
   attr :text, :string, required: true
+  attr :posture, :string, required: true
 
   def geometry(assigns) do
     ~H"""
@@ -46,6 +47,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             id={"waistband-surface-#{panel.index}"}
             data-waistband-square={panel.index + 1}
             points={points(panel.outline)}
+            data-constitutional-control
+            phx-click={if(@face == "A", do: "shellhouse-square")}
+            phx-value-index={panel.index}
             class={["central-panel", "panel-#{panel.index}", panel.index == @selected && "elected"]}
           />
           <g :for={joint <- @model.wedges} data-posture={joint.office}>
@@ -59,15 +63,15 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
       <polygon id="rooming-one-floor" class="central-room-floor" points={points(@model.floor)} />
       <polygon id="approaching-rooming-one" points={points(@model.door)} class="central-door" />
-      <g transform={at(@model.rooming)} class="central-rooming-sign">
+      <g :if={@face == "A"} transform={at(@model.rooming)} class="central-rooming-sign">
         <text x="12" y="23">ROOMING ONE</text>
         <text x="12" y="37">GALLERY DOOR ONE</text>
       </g>
       <g id="approaching-pocketing-one" transform={at(@model.pocket)} class="central-pocket">
         <circle r="8" />
         <circle r="2.5" />
-        <text x="19" y="-5">POCKETING ONE</text>
-        <text x="19" y="9">
+        <text :if={@face == "A"} x="19" y="-5">POCKETING ONE</text>
+        <text :if={@face == "A"} x="19" y="9">
           <tspan>THIS NEXT APPROACHING</tspan><tspan x="19" dy="11">LANDINGING</tspan>
         </text>
       </g>
@@ -79,11 +83,24 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       >
         <circle r="6" /><path d="M-16 4H16" />
         <text x="-12" y="28" text-anchor="end">Groundward Landinging</text>
+        <text x="-12" y="41" text-anchor="end" class="constitutional-office">{@posture}</text>
       </g>
-      <g id="constitutional-cross" transform={at(@model.cross)} class="central-cross">
+      <g
+        id="constitutional-cross"
+        transform={at(@model.cross)}
+        class="central-cross"
+        data-constitutional-control
+        role={if(@face == "A" && !@at_rest, do: "button")}
+        tabindex={if(@face == "A" && !@at_rest, do: "0")}
+        aria-label="Projectioning Cross · FOUR"
+        phx-click={if(@face == "A" && !@at_rest, do: "shellhouse-square")}
+        phx-keydown={if(@face == "A" && !@at_rest, do: "shellhouse-square")}
+        phx-key="Enter"
+        phx-value-index="3"
+      >
         <circle r="11" />
         <path d="M-17 0H17M0 -17V17" />
-        <text x="17" y="-22">Projectioning Cross</text>
+        <text :if={@face == "A"} x="17" y="-22">Projectioning Cross</text>
       </g>
       <g
         id={if(@at_rest, do: "flat-writing-origin", else: "ordinary-projection")}
@@ -94,7 +111,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       >
         <circle r="4" />
         <title>{@text}</title>
-        <text x="-9" y="12" text-anchor="end">FROM HERE</text>
+        <text :if={@face == "A"} x="-9" y="12" text-anchor="end">FROM HERE</text>
       </g>
       <g
         :if={@model.holding}
@@ -103,7 +120,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         class="central-table"
       >
         <path d="M-14 1H14" />
-        <text x="-12" y="-11" text-anchor="end">UP UPON the Table</text>
+        <text :if={@face == "A"} x="-12" y="-11" text-anchor="end">UP UPON the Table</text>
       </g>
       <g
         :for={panel <- @model.waistband}
@@ -123,6 +140,18 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         phx-value-index={panel.index}
       >
         <circle r="11" /><text y="3.5" text-anchor="middle">{panel.index + 1}</text>
+      </g>
+      <g :if={@face == "B"} class="central-reciprocal-callouts">
+        <polyline points={points([@model.cross, [326, 160], [349, 160]])} />
+        <text x="354" y="164">Projectioning Cross</text>
+        <polyline points={points([@model.pocket, [347, 211], [371, 211]])} />
+        <text x="376" y="215">POCKETING ONE</text>
+        <text x="376" y="227" class="secondary-callout">THIS NEXT APPROACHING LANDINGING</text>
+        <polyline points={points([@model.rooming, [126, 185], [50, 185]])} />
+        <text x="50" y="173">ROOMING ONE</text>
+        <text x="50" y="201" class="secondary-callout">GALLERY DOOR ONE</text>
+        <polyline :if={@model.holding} points={points([@model.table, [126, 345], [53, 345]])} />
+        <text :if={@model.holding} x="53" y="358">UP UPON the Table</text>
       </g>
       <g :if={@at_rest} id="civic-rest" class="central-arrival">
         <g transform={at(@model.globe)}>

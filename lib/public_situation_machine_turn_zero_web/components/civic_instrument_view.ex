@@ -331,6 +331,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   selected={@waistband_square}
                   turn={@turn}
                   text={FurnishingSurface.read(@cards)["text"]}
+                  posture={@waistband_posture}
                 />
                 <g
                   :if={!@central && !@folder && (@diorama || !(@cards && @cards["engaged"]))}

@@ -110,7 +110,7 @@ try {
       assert.deepEqual(standing.seat, [3,1,-3]);
       assert.deepEqual(standing.central, [3,1.0999999999999999,-1]);
       assert.equal(await page.locator(".shellhouse-motor-squares").count(), 0);
-      assert.equal(await page.locator("#constitutional-middle [data-constitutional-control]").count(), 4);
+      assert.equal(await page.locator("#constitutional-middle .central-election").count(), 4);
       if (visuals) await get(page, "situationing-staging").screenshot({path:`${visuals}/${width}x${height}-at-rest.png`, animations:"disabled"});
       const globe = get(page, "civic-rest-cob");
       await globe.scrollIntoViewIfNeeded();
@@ -148,7 +148,7 @@ try {
       writing.translation.forEach((value, axis) => near(value, [-2,0,0][axis]));
       assert.equal((await read(page,"computatorium-hip-sections","hip")).length, 3);
       if (visuals) await get(page, "situationing-staging").screenshot({path:`${visuals}/${width}x${height}-fashioning.png`, animations:"disabled"});
-      await click(page, "ordinary-swipe-cross");
+      await click(page, "constitutional-cross");
       await get(page, "ordinary-re-step").waitFor();
       await click(page, "ordinary-understage");
       await get(page, "ordinary-understage-reading").waitFor();

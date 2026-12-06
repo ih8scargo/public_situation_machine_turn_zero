@@ -260,7 +260,7 @@ try {
       assert.equal(await opening.getAttribute("data-receiving"), "half-step");
       assert.equal(await opening.getAttribute("data-determination"), "whole TURN");
       assert.equal(await id(page,"groundward-human-pivot-toward").count(), 0);
-      const squares = await page.locator("#constitutional-middle [data-constitutional-control]").evaluateAll(elements =>
+      const squares = await page.locator("#constitutional-middle .central-election").evaluateAll(elements =>
         elements.map(el => ({top:el.getBoundingClientRect().top, left:el.getBoundingClientRect().left})));
       assert.equal(squares.length, 4);
       assert.ok(new Set(squares.map(square => square.top)).size > 1);
