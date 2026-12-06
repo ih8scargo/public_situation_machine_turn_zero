@@ -103,7 +103,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.InstrumentedSurfacing do
       if horn do
         square = horn["aperture"]["corners"]
 
+        sections =
+          Enum.map(horn["sections"], fn outline ->
+            line("horn-section", outline ++ [hd(outline)], "#83a99b")
+          end)
+
         paths ++
+          sections ++
           [
             line("horn-tunneling", horn["path"], "#86cab0"),
             line("horn-aperture", square ++ [hd(square)], "#efcd8d"),

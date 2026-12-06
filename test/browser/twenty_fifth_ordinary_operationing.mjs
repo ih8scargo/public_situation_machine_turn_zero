@@ -822,6 +822,11 @@ try {
           assert.ok(stagedHorn.tail.neighborDepths[0] < 0 && stagedHorn.tail.neighborDepths[1] > 0);
           assert.notDeepEqual(stagedHorn.eye.intersection,stagedHorn.tail.pin);
           nearPoint(stagedHorn.tail.incidence.intersection,stagedHorn.tail.pin);
+          const hornScene = await data(page,"perch-surface-three","surface");
+          assert.equal(hornScene.paths.filter(path=>path.office === "horn-section").length,stagedHorn.sections.length);
+          for (const office of ["horn-aperture","horn-tunneling","horn-eye","preceding-tail"]) {
+            assert.ok(hornScene.paths.some(path=>path.office === office));
+          }
           near(stagedHorn.collar.signedDegrees,-18);
           near(stagedHorn.collar.inverseResidual,0);
           near(stagedHorn.collar.receivingResidual,0);
