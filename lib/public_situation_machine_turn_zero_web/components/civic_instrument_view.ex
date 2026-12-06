@@ -259,13 +259,6 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             data-election={@regarding.election}
             data-inspection={to_string(@inspection)}
           >
-            <button
-              :if={@inaugural && @card_side == "A"}
-              id="computatorium-aboard"
-              class="computatorium-aboard"
-              type="button"
-              phx-click="ordinary-aboard"
-            >Come aboard · take the Seat</button>
             <svg
               id="civic-glass"
               viewBox="0 0 600 600"
@@ -422,6 +415,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               <span aria-hidden="true">◈</span>
             </button>
           </div>
+          <button
+            :if={@inaugural && @card_side == "A"}
+            id="computatorium-aboard"
+            class="computatorium-aboard"
+            type="button"
+            phx-click="ordinary-aboard"
+          >Come aboard · take the Seat</button>
           <p :if={@inaugural && !@here_open} class="shellhouse-tab-inscription">
             PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.
           </p>
