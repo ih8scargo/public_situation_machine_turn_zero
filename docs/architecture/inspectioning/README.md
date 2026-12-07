@@ -126,3 +126,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Ninth Constitutional COMPOSEMENTING · conjoint Standing and indexed measured TERM](../constitutional-invariants/round-nine.md)
 
 - [Fourth Gobs correction · registered Ribbonating section](gobs-fourth-ribbonating-correction.md) · all eight ROOMINGS, signed first material handoff, five joint dispositions and scoped OUTING AMONG WITH Projectioning.
+
+- [Fifth Gobs correction · reciprocal taking-hold and Groundward Return](gobs-fifth-corrective-course.md) · held Table, signed SEVEN input, exact alternate Return and measured Crossing refusals.

@@ -351,3 +351,7 @@ The [third Gobs correction](../inspectioning/gobs-third-inaugural-correction.md)
 ## Twenty-Sixth · Fourth Gobs Ribbonating correction
 
 The [fourth corrective account](../inspectioning/gobs-fourth-ribbonating-correction.md) carries the source-addressed leading section, signed first material Bearing, per-Door surveyed Floor and independent receiver Projectioning into the ordinary aperture. Finite rim and Footing margins, the Station 24 refusal and the unregistered mounted NINTH and Valve–Collar joins retain their exact limits.
+
+## Twenty-Sixth · Fifth ordinary reciprocal course
+
+The [Fifth corrective account](../inspectioning/gobs-fifth-corrective-course.md) brings the prepared Stage and signed FOUR THERE, reciprocal PINNING, held Table, exact SEVEN extent, COB En-Vizionizing and signed Groundward Return into the same ordinary course. The connected record retains the measured Crossing misses, signed support limits and historical ±180° comparisons.
