@@ -353,6 +353,7 @@ try {
           await page.waitForFunction(yaw=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).viewerYaw!==yaw,
             reciprocal.viewerYaw);
           assert.deepEqual((await readUpstanding()).table,reciprocal.table);
+          await shot("upstanding");
           await id("upstanding-view-A").press("Enter");
           await page.locator('#ordinary-upstanding[data-face="A"]').waitFor({state:"attached"});
           const heldOrientation=await readUpstanding();
@@ -386,6 +387,7 @@ try {
           assert.notDeepEqual(gauged.gauge.cobPath,zeroGauge.cobPath);
           assert.ok(Math.abs(gauged.gauge.particular.particular-elected)<1e-9);
           await page.locator(`#civic-square-cob[data-cob="${cob}"][data-regarding="En-Vizionizing"]`).waitFor();
+          await shot("gauge");
           await furnish(range+1);
           await id("ordinary-upstanding-refusal").getByText(/bounds/).waitFor();
           assert.equal((await readUpstanding()).gauge.entered,elected);

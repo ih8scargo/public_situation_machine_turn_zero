@@ -48,6 +48,9 @@ try {
     assert.deepEqual(first.mark.points,next.mark.points);
     assert.notDeepEqual(first.mark.readback.map(p=>p.projection),next.mark.readback.map(p=>p.projection));
     assert.ok(first.mark.readback.concat(next.mark.readback).every(p=>p.inverseResidual<1e-9));
+    if (process.env.PSM_INAUGURAL_VISUALS) {
+      await reading.locator("svg").screenshot({path:join(process.env.PSM_INAUGURAL_VISUALS,"outgoing-cap-and-g.png")});
+    }
   }
   assert.ok(first.points.concat(next.points).every(p=>p.inverseResidual<1e-9));
   console.log("The ordinary receiver changed its own Bearing and projected the exact originating section with a signed inverse.");
