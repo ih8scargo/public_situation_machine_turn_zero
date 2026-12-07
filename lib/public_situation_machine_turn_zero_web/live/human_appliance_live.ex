@@ -47,8 +47,6 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        inaugural_mode:
          session["inaugural_course"] == true && session["diorama_course"] == true &&
            socket.assigns.live_action == :ft && FurnishingSurface.ordinary?(card_state),
-       inaugural_rooming: nil,
-       inaugural_door: InauguralComingAboard.prepared(),
        inaugural_progress: 0,
        inaugural_prospect: nil,
        inaugural_lock: nil,
@@ -412,6 +410,45 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   def handle_event(
         "diorama-cabinet",
+        %{"action" => "outing", "reference" => reference} = params,
+        %{
+          assigns: %{
+            diorama_reading: "cabinet",
+            civic_folder: %{"id" => folder},
+            cabinet: %{} = cabinet
+          }
+        } = socket
+      ) do
+    with true <-
+           Enum.any?(
+             cabinet.mouthing,
+             &(&1.direction == "TOWARD HERE" && &1.file["reference"] == reference)
+           ) do
+      {operation, values} = ResponsiveApproach.control(params["regarding"], %{})
+      approach = ResponsiveApproach.command(socket.assigns.responsive, operation, values)
+      face = socket.assigns.theatre_face || CardMotor.side(socket.assigns.material_role)
+
+      reading =
+        Grounding.outing_projection(
+          socket.assigns.arrival_owner,
+          folder,
+          reference,
+          face,
+          approach.yaw
+        )
+
+      {:noreply,
+       assign(socket,
+         responsive: approach,
+         cabinet: Map.put(cabinet, :outing, {reference, reading})
+       )}
+    else
+      _ -> {:noreply, socket}
+    end
+  end
+
+  def handle_event(
+        "diorama-cabinet",
         %{"action" => action} = params,
         %{assigns: %{diorama_reading: "cabinet", civic_folder: %{"id" => folder}}} = socket
       ) do
@@ -466,7 +503,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event("card-motor", %{"operation" => operation}, socket)
-      when operation in ~w(inaugural_seat inaugural_within inaugural_confirm),
+      when operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_confirm),
       do: {:noreply, socket}
 
   def handle_event(
@@ -768,6 +805,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
         %{
           phase: "confirmed",
+          rooming: nil,
           door: standing["evidence"]["door"],
           progress: 0,
           prospect: standing["evidence"],
@@ -776,19 +814,25 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         }
 
       phase ->
+        rooming = InauguralComingAboard.elected_rooming(assigns.cards)
+
         phase =
           cond do
             assigns.inaugural_lock -> "locked"
-            assigns.inaugural_rooming -> "rooming"
+            rooming -> "rooming"
             true -> phase
           end
 
         %{
           phase: phase,
-          door: assigns.inaugural_door,
+          door: (rooming && rooming["id"]) || InauguralComingAboard.prepared(),
+          rooming: rooming,
           authored: false,
           progress: if(phase == "seated", do: assigns.inaugural_progress, else: 0),
-          prospect: assigns.inaugural_prospect,
+          prospect:
+            if(rooming && get_in(assigns.inaugural_prospect, ["door"]) == rooming["id"],
+              do: assigns.inaugural_prospect
+            ),
           token: assigns.inaugural_lock && assigns.inaugural_lock.token
         }
     end
@@ -850,27 +894,21 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     approach = ResponsiveApproach.command(socket.assigns.responsive, "elect", %{"id" => id})
 
     if approach.selected == id do
-      socket =
-        assign(socket,
-          responsive: approach,
-          inaugural_door: id,
-          inaugural_rooming: nil,
-          inaugural_prospect: nil,
-          inaugural_lock: nil
-        )
+      result = apply_card(socket, "inaugural_rooming", %{"door" => id})
 
-      case InauguralComingAboard.pockets(id) do
-        [pocket | _] ->
-          socket
-          |> assign(:inaugural_rooming, id)
-          |> inaugural_prospect(id, pocket["key"], [0, 0])
+      if get_in(InauguralComingAboard.elected_rooming(result.assigns.cards), ["id"]) == id do
+        result =
+          assign(result, responsive: approach, inaugural_prospect: nil, inaugural_lock: nil)
 
-        [] ->
-          assign(
-            socket,
-            :card_objection,
-            "This Gallery Door has no inherited signed Pocketing address in this ROOMING."
-          )
+        case InauguralComingAboard.pockets(id) do
+          [pocket | _] ->
+            inaugural_prospect(result, id, pocket["key"], [0, 0])
+
+          [] ->
+            result
+        end
+      else
+        result
       end
     else
       socket

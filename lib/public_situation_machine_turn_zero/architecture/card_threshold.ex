@@ -1,7 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   @moduledoc "Signed Twentieth C Regarding and PRETEND references through the existing Cards."
 
-  alias PublicSituationMachineTurnZero.Architecture.CardRelationings
+  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, ResponsiveApproach}
   alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
 
   @file Path.expand("../../../priv/grounding/twentieth/twentieth-c-relationings.json", __DIR__)
@@ -94,10 +94,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
 
   def change(state, "A", "originate_rooming", %{"name" => name} = data) when is_binary(name) do
     name = String.trim(name)
+    door = data["door"] && ResponsiveApproach.rooming(data["door"])
 
     cond do
       state["rooming"] ->
         {:error, "Your originating ROOMING is retained. Elect a Pocketing FROM that Standing."}
+
+      data["door"] && is_nil(door) ->
+        {:error, "Elect a registered Gallery Door."}
 
       byte_size(name) > 480 || !Regex.match?(~r/[\p{L}\p{N}]/u, name) ->
         {:error, @source["questions"]["rooming"]}
@@ -110,7 +114,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
         }
 
         room =
-          if data["door"] == "ROOMING/01", do: Map.put(room, "door", data["door"]), else: room
+          case door do
+            nil -> room
+            %{"id" => "ROOMING/01"} -> Map.put(room, "door", door["id"])
+            %{} -> Map.merge(room, %{"door" => door["id"], "source" => door["thresholdSource"]})
+          end
 
         {:ok, Map.put(state, "rooming", room),
          "Originating ROOMING · THIS ONE STEWARDLY CO-CAPTAIN COB", room}

@@ -4,7 +4,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
-    CivicInstrument,
     ClaspedSections,
     Computatorium,
     InscriptionResolution,
@@ -64,18 +63,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
     medium = TraversalingPurchase.medium()
     rail = Computatorium.vertical_rail()
     perch = Computatorium.ninth_join()
-    [floor, floor_edge | _] = hd(CivicInstrument.source()["wedgings"])["floor"]
     table = proposal["workingTable"]
+    doorway = ResponsiveApproach.rooming(table["door"])
     up = Computatorium.axes().up
+    [floor, floor_edge | _] = doorway["floor"]
     floor_u = unit(sub(floor_edge, floor))
 
     floor_frame = %{
       "point" => floor,
       "basis" => [floor_u, cross(up, floor_u), up],
-      "address" => "civic-registration.json#/wedgings/0/floor/0"
+      "address" => doorway["floorSource"],
+      "vertices" => doorway["floor"]
     }
 
-    doorway = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == table["door"]))
     [door_a, door_b, door_c | _] = doorway["points"]
     door_u = unit(sub(door_b, door_a))
     door_v = unit(sub(door_c, door_b))
@@ -83,7 +83,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
     door_frame = %{
       "point" => doorway["threshold"],
       "basis" => [door_u, door_v, cross(door_u, door_v)],
-      "address" => "responsive-registration.json#/doors/0/threshold"
+      "address" => doorway["thresholdSource"]
     }
 
     receipt = get_in(TheatreStanding.current_turn(cards), ["reciprocalSuccession"])

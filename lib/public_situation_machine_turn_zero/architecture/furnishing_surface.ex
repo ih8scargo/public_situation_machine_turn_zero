@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     Computatorium,
     EmbodiedRegarding,
     InscriptionResolution,
+    InauguralComingAboard,
     ProjectioningManifold,
     ResponsiveApproach,
     SeatEqualization,
@@ -76,31 +77,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary?(cards), do: is_map(cards) && cards["developed_pretend"] != true
 
-  def ordinary_table do
-    door = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == "ROOMING/01"))
+  def ordinary_table(cards \\ %{}) do
+    door =
+      get_in(cards, ["rooming", "door"]) ||
+        get_in(InauguralComingAboard.elected_rooming(cards), ["id"]) || "ROOMING/01"
 
-    locality =
-      ResponsiveApproach.command(ResponsiveApproach.initial(), "arrive", %{"id" => door["id"]})
+    room = ResponsiveApproach.rooming(door)
 
-    room = ResponsiveApproach.rooming_section(locality)
-    table = ResponsiveApproach.table_section(locality, room)
-
-    %{
-      "door" => door["id"],
-      "source" => door["source"],
-      "threshold" => door["threshold"],
-      "bearing" => door["bearing"],
-      "table" => table.point,
-      "tablePath" => table.path,
-      "tableSource" => room.table_source,
+    room
+    |> Map.take(
+      ~w(source threshold thresholdSource floor floorSource bearing table tablePath tableSource)
+    )
+    |> Map.merge(%{
+      "door" => door,
       "sourceTable" => TheatreStanding.referent("table"),
-      "reciprocal" => CardRelationings.point(table.point, "B")
-    }
+      "reciprocal" => CardRelationings.point(room["table"], "B")
+    })
   end
 
   def ordinary_draft(cards, %{"text" => text, "turn" => turn})
       when is_binary(text) and byte_size(text) <= 4096 do
-    if ordinary?(cards) && at_working_table?(cards, ordinary_table()["door"]) &&
+    if ordinary?(cards) && at_working_table?(cards, ordinary_table(cards)["door"]) &&
          to_string(SeatEqualization.read(cards)["turn"]) == turn do
       state = read(cards)
       square = if state["text"] == "" && text != "", do: 1, else: state["square"]
@@ -109,14 +106,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         state
         |> Map.put("text", text)
         |> Map.put("square", square)
-        |> Map.put_new_lazy("workingTable", &ordinary_table/0)
+        |> Map.put_new_lazy("workingTable", fn -> ordinary_table(cards) end)
 
       furnished = store(cards, next)
 
       furnished =
         if get_in(cards, ["inaugural_coming_aboard", "phase"]) == "confirmed" &&
              String.trim(text) != "",
-           do: put_in(furnished, ["inaugural_coming_aboard", "authored"], true),
+           do:
+             update_in(furnished, ["inaugural_coming_aboard"], fn standing ->
+               standing
+               |> Map.put("authored", true)
+               |> Map.put_new("firstHead", %{
+                 "character" => String.first(text),
+                 "revision" => digest(text)
+               })
+             end),
            else: furnished
 
       {:ok, furnished}
@@ -329,7 +334,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   def ordinary_proposal(cards, bearing \\ nil) do
     current = TheatreStanding.current_turn(cards)
     state = read(cards)
-    table = state["workingTable"] || ordinary_table()
+    table = state["workingTable"] || ordinary_table(cards)
     pockets = CardThreshold.source()["pockets"]
 
     from = (current && current["index"]) || 0
@@ -369,9 +374,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         )
       end
 
-    bearing =
-      (optical && optical["bearing"]) || bearing || elected || (current && current["bearing"]) ||
-        get_in(cards, ["views", "A", "bearing_offset"]) || 0
+    confirmed = get_in(cards, ["inaugural_coming_aboard", "evidence"])
+
+    inherited =
+      if from == 0 && confirmed && confirmed["pocket"] == pocket["key"] &&
+           confirmed["address"] == address do
+        confirmed["bearing"]
+      end
+
+    {bearing_source, bearing} =
+      cond do
+        optical -> {"directed optical election", optical["bearing"]}
+        inherited -> {"signed inaugural Pocketing Confirmationing", inherited}
+        bearing != nil -> {"current Regarding", bearing}
+        elected != nil -> {"FOUR election", elected}
+        current -> {"preceding material TURN", current["bearing"]}
+        true -> {"native view", get_in(cards, ["views", "A", "bearing_offset"]) || 0}
+      end
 
     {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
     correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
@@ -388,6 +407,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "pocket" => pocket["key"],
       "address" => address,
       "bearing" => bearing,
+      "bearingSource" => bearing_source,
       "apertureOffice" => Atom.to_string(office),
       "workingTable" => table,
       "draftDigest" => digest(state["text"]),

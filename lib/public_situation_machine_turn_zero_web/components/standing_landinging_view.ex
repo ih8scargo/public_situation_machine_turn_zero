@@ -283,10 +283,33 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         </text>
         <text x="376" y="227" class="secondary-callout">THIS NEXT APPROACHING LANDINGING</text>
         <polyline points={points([@model.rooming, [126, 185], [50, 185]])} />
-        <text x="50" y="173">ROOMING ONE</text>
-        <text x="50" y="201" class="secondary-callout">GALLERY DOOR ONE</text>
+        <text x="50" y="173">{@model.rooming_id}</text>
+        <text x="50" y="201" class="secondary-callout">GALLERY DOOR</text>
         <polyline :if={@model.holding} points={points([@model.table, [126, 345], [53, 345]])} />
         <text :if={@model.holding} x="53" y="358">UP UPON the Table</text>
+      </g>
+      <g id="ordinary-ribbon-section" data-section={Jason.encode!(@model.ribbon_section)}>
+        <title>Registered leading section · held and receiving joints</title>
+        <polygon
+          id="ordinary-head-reservation"
+          data-standing={@model.ribbon_section["reservation"]["standing"]}
+          points={points(@model.ribbon_head)}
+          class="ribbon-head-reservation"
+        />
+        <polyline
+          :if={@coming_aboard && @coming_aboard.authored}
+          id="ordinary-ribbon-needle"
+          points={points(@model.ribbon_needle)}
+          class="ribbon-needle"
+        />
+      </g>
+      <g
+        :if={@coming_aboard && @coming_aboard.authored}
+        id="civic-square-cob"
+        data-cob={@model.cob_identity}
+        data-morphology="square"
+      >
+        <polygon points={points(@model.square_cob)} class="ribbon-square-cob" />
       </g>
       <g :if={@globular} id="civic-rest" class="central-arrival">
         <g transform={at(@model.globe)}>
@@ -296,6 +319,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
               "central-globe",
               @coming_aboard && @coming_aboard.phase == "rest" && "inaugural-bobbing"
             ]}
+            data-cob={@model.cob_identity}
             data-morphology="globular"
             data-bobbing={to_string(@coming_aboard != nil && @coming_aboard.phase == "rest")}
           >
@@ -353,6 +377,8 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
     <g
       id="inaugural-standing"
       data-phase={@course.phase}
+      data-rooming={if(@course.rooming, do: @course.rooming["id"])}
+      data-rooming-floor={if(@course.rooming, do: Jason.encode!(@course.rooming["floor"]))}
       data-prepared="ROOMING/01 · POCKETING/01"
       data-pocket={if(@course.prospect, do: @course.prospect["pocket"])}
       data-address={if(@course.prospect, do: Jason.encode!(@course.prospect["address"]))}
@@ -362,6 +388,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         points={points(@model.floor)}
         class="inaugural-floor"
       />
+      <polygon :if={@model.room} points={points(@model.room)} class="inaugural-room-floor" />
       <polyline
         :if={@course.phase == "within"}
         points={points(@model.cylinder)}
@@ -437,7 +464,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <circle transform={at(@model.selection.center)} r="10" />
       </g>
       <text x="24" y="522" class="inaugural-instruction" id="inaugural-instruction">
-        {inaugural_instruction(@course.phase)}
+        {if @course.phase == "rooming" && !@course.prospect,
+          do: @course.door <> " · Regard another Door or elect a Pocketing",
+          else: inaugural_instruction(@course.phase)}
         <tspan :if={@course.phase == "rest"} x="24" dy="18">
           ROOMING ONE · POCKETING ONE prepared
         </tspan>

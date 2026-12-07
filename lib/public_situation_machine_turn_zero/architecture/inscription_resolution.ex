@@ -25,19 +25,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
 
   def curved_cages do
     source = letters()
+    count = length(source)
+    Enum.map(source, &curved_cage(&1, count))
+  end
 
-    Enum.map(source, fn letter ->
-      samples =
-        Enum.map(
-          letter["samples"],
-          &Map.merge(&1, %{
-            "address" => &1["purchase"] / length(source),
-            "projected" => &1["point"]
-          })
-        )
+  def leading_cage do
+    source = letters()
+    curved_cage(hd(source), length(source))
+  end
 
-      cage(letter, samples, nil)
-    end)
+  defp curved_cage(letter, count) do
+    samples =
+      Enum.map(
+        letter["samples"],
+        &Map.merge(&1, %{"address" => &1["purchase"] / count, "projected" => &1["point"]})
+      )
+
+    cage(letter, samples, nil)
   end
 
   def cages(transported, basis) do

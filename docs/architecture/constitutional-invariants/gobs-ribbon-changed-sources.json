@@ -1,0 +1,27 @@
+{
+  "comparison": "52eb4e39453958f4866d2adf42a497f9cd50701d",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-ribbon-changed-sources.json",
+    "A\tlib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+    "A\tlib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+    "A\ttest/public_situation_machine_turn_zero/architecture/ribbon_section_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/road_relationings.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding/cabinet.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/gobs_inaugural.mjs"
+  ]
+}

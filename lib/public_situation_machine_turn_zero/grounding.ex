@@ -80,6 +80,20 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  def outing_projection(owner, expected_folder, reference, face, yaw) when is_binary(reference) do
+    with true <- Cabinet.enabled?(),
+         {:ok, id} <- owner_id(owner),
+         %Standing{standing: %{"scope" => scope, "lanes" => lanes}} <-
+           Repo.get(Standing, id, log: false),
+         %{"folder" => %{"id" => ^expected_folder}} <- lanes[scope] do
+      Cabinet.outing(id, scope, lanes, reference, face, yaw)
+    else
+      _ -> {:error, "The private receiving Holding is unavailable."}
+    end
+  end
+
+  def outing_projection(_, _, _, _, _), do: {:error, "Elect an exact scoped Cabinet reference."}
+
   def cabinet(owner, :ft, action, selected, expected_folder) do
     with true <- Cabinet.enabled?(), {:ok, id} <- owner_id(owner) do
       Repo.transaction(fn ->

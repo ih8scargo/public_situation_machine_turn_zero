@@ -10,7 +10,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     HarborGauge,
     HarborMouthing,
     HornTunneling,
+    OutingProjection,
     ProjectioningManifold,
+    TheatreStanding,
     TraversalingPurchase
   }
 
@@ -74,6 +76,34 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
 
   def mouthing_source(_, _, _),
     do: {:error, "Point out a particular Groundward File for Correspondencing."}
+
+  def outing(owner, scope, lanes, reference, face, yaw) do
+    receiver = lanes[scope]
+    origin = lanes[other(scope)]
+    toward = receiver["folder"]["id"]
+
+    with true <- is_binary(toward) && receiver["cabinet_consent"] == toward,
+         [offer] <- offered(owner, origin, toward, "TOWARD HERE", reference),
+         %{} = turn <- TheatreStanding.current_turn(origin["cardMotor"]),
+         %{} = receipt <- turn["reciprocalSuccession"] do
+      grant =
+        Map.merge(
+          %{
+            "audience" => toward,
+            "origin" => offer.file["holding"],
+            "reference" => reference,
+            "revision" => offer.appointment["digest"]
+          },
+          Map.take(get_in(receiver, ["outing_frames", offer.file["holding"]]) || %{}, [
+            "comparison"
+          ])
+        )
+
+      OutingProjection.read(offer.file, receipt, grant, toward, face, yaw)
+    else
+      _ -> {:error, "No current verified File is appointed FOR this receiving Holding."}
+    end
+  end
 
   def incoming_horn(owner, scope, lanes, reference) when is_binary(reference) do
     receiver = lanes[scope]

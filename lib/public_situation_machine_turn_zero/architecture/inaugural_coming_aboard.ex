@@ -54,6 +54,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     end
   end
 
+  def elected_rooming(cards), do: get_in(cards, ["inaugural_coming_aboard", "rooming"])
+
+  def elect_rooming(cards, %{"door" => id}) do
+    with "within" <- phase(cards),
+         %{} = room <- ResponsiveApproach.rooming(id) do
+      next = put_in(cards, ["inaugural_coming_aboard", "rooming"], room)
+      {:ok, next, "Inaugural PUFFING · TOWARD particular ROOMING", room}
+    else
+      _ -> {:error, "A surveyed ROOMING requires Standing FROM WITHIN the Theatre."}
+    end
+  end
+
+  def elect_rooming(_, _), do: {:error, "Elect a registered Gallery Door."}
+
   def prospect(door, id, [u, v], approach) when is_number(u) and is_number(v) do
     with %{} = pocket <- Enum.find(pockets(door), &(&1["key"] == id)),
          {:ok, _, _, reference} <-
@@ -101,6 +115,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
 
     with true <- phase(cards) == "within" && SeatEqualization.read(cards)["taken"],
          nil <- TheatreStanding.current_turn(cards),
+         true <- is_nil(elected_rooming(cards)) || elected_rooming(cards)["id"] == door,
          {:ok, ^lock} <- prospect(door, id, address, approach),
          {:ok, roomed, _, _} <-
            CardThreshold.change(cards, "A", "originate_rooming", %{"name" => door, "door" => door}),
@@ -177,7 +192,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     surveyed = ResponsiveApproach.source()
 
     doors =
-      for door <- surveyed["doors"], phase == "within" || door["id"] == course.door do
+      for door <- surveyed["doors"],
+          phase in ["within", "rooming"] || door["id"] == course.door do
         %{
           id: door["id"],
           world: door["threshold"],
@@ -198,6 +214,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
       doors: doors,
       options: options,
       floor: projection.(surveyed["floor"]),
+      room: course[:rooming] && projection.(course.rooming["floor"]),
       cylinder: projection.(surveyed["cylinder"]["points"]),
       ready_fold: projection.(FurnishingSurface.geometry(-course.progress).pivot_upper),
       selection: candidate && selection(candidate, projection, view)

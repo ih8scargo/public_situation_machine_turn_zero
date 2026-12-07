@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ProjectioningManifold,
     ResponsiveApproach,
     RoadRelationings,
+    RibbonSection,
     SeatEqualization,
     SeventhStaging,
     SheetAugmentation,
@@ -191,7 +192,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
-        operation in ~w(inaugural_seat inaugural_within inaugural_confirm) and side == "A" and
+        operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_confirm) and
+          side == "A" and
             is_binary(data["holding"]) ->
           inaugural(state, operation, data)
 
@@ -396,6 +398,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp inaugural(state, "inaugural_seat", _), do: InauguralComingAboard.seat(state)
   defp inaugural(state, "inaugural_within", _), do: InauguralComingAboard.within(state)
 
+  defp inaugural(state, "inaugural_rooming", data),
+    do: InauguralComingAboard.elect_rooming(state, data)
+
   defp inaugural(state, "inaugural_confirm", data),
     do: InauguralComingAboard.confirm(state, data["lock"])
 
@@ -518,6 +523,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       },
       "turn" => turn["index"],
       "bearing" => proposal["bearing"],
+      "bearingSource" => proposal["bearingSource"],
       "material" => piece["id"],
       "revision" => proposal["draftDigest"],
       "groundward" => SeatEqualization.read(previous)["seat"],
@@ -565,6 +571,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         "needles" => ordinary_needles(prior, turn),
         "fashioningInterval" => interval,
         "road" => road,
+        "ribbonSection" =>
+          RibbonSection.binding(
+            road,
+            turn["holding"] || proposal["holdingCourse"],
+            turn["index"],
+            piece["id"],
+            proposal["draftDigest"],
+            get_in(previous, ["inaugural_coming_aboard", "firstHead"])
+          ),
         "conJointing" => Map.take(con_jointing, ~w(weave continuity occupied))
       })
 

@@ -238,7 +238,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                           if(inaugural){
                                                             assert.equal(inaugural.comparison,"93dc8d7b0835844d3c61d29c2f04312f4631beb4");
                                                             run("git",["merge-base","--is-ancestor",inaugural.comparison,"HEAD"]);
-                                                            assert.deepEqual(changed(inaugural.comparison),inaugural.sources,
+                                                            const ribbonPath=invariants+"/gobs-ribbon-changed-sources.json";
+                                                            const ribbon=changed(inaugural.comparison).includes("A\t"+ribbonPath)
+                                                              ? read(ribbonPath) : null;
+                                                            if(ribbon){
+                                                              assert.equal(ribbon.comparison,"52eb4e39453958f4866d2adf42a497f9cd50701d");
+                                                              run("git",["merge-base","--is-ancestor",ribbon.comparison,"HEAD"]);
+                                                              assert.deepEqual(changed(ribbon.comparison),ribbon.sources,
+                                                                "The Ribbonating correction matches its exact source inventory.");
+                                                            }
+                                                            assert.deepEqual(changed(inaugural.comparison,ribbon?.comparison),inaugural.sources,
                                                               "The inaugural correction matches its exact source inventory.");
                                                           }
                                                           assert.deepEqual(changed(waistband.comparison,inaugural?.comparison),waistband.sources,

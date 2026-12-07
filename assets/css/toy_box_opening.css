@@ -1215,3 +1215,11 @@
 .inaugural-cross.locked circle { fill: #b38a53; stroke: #fff3d2; }
 #inaugural-refusal, #inaugural-quiet-alcove { margin: .7rem auto; max-width: 44rem; }
 #inaugural-refusal { color: #ffe1a6; }
+
+.inaugural-room-floor { fill: #b5945352; stroke: #f2d194; stroke-width: 2; pointer-events: none; }
+.ribbon-head-reservation { fill: #f1c78932; stroke: #f8d89c; stroke-dasharray: 4 3; pointer-events: none; }
+.ribbon-needle { fill: none; stroke: #d6c0ef; stroke-dasharray: 5 3; pointer-events: none; }
+.ribbon-square-cob { fill: #f1be7138; stroke: #f1c789; stroke-width: 2; pointer-events: none; }
+#ordinary-ribbon-joints { max-width: 44rem; margin: .7rem auto; }
+#ordinary-ribbon-joints dt { font-weight: 600; }
+#ordinary-ribbon-joints dd { margin: 0 0 .45rem; }

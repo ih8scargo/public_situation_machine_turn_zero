@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     ProjectioningManifold,
     ResponsiveApproach,
     RoadRelationings,
+    RibbonSection,
     SeatEqualization,
     SheetAugmentation,
     TheatreStanding,
@@ -58,7 +59,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         )
       end
 
-    door = hd(ResponsiveApproach.source()["doors"])
+    door =
+      Enum.find(
+        ResponsiveApproach.source()["doors"],
+        &(&1["id"] == proposal["workingTable"]["door"])
+      )
+
     room = hd(CivicInstrument.source()["wedgings"])
     pocket = proposal["receiving"]["point"]
     section_path = Enum.map(proposal["wedgings"], & &1["center"])
@@ -174,6 +180,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     aperture = ProjectioningManifold.road_aperture(center, approach.road_aperture)
     aperture_outline = Enum.map(aperture["corners"], view)
     relationings = RoadRelationings.read(cards, proposal, active_road, face)
+
+    ribbon_section =
+      RibbonSection.read(
+        cards,
+        proposal,
+        active_road,
+        hd(cages),
+        relationings,
+        approach,
+        center,
+        Map.take(optical, ~w(eye projection bearing))
+      )
+
     road_measures = Computatorium.ordinary_road_measures(active_road)
     from_there = from_there(cards["piece"])
     first = hd(section_path)
@@ -337,9 +356,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         end),
       monitor: Enum.map(monitor_outline, view),
       rooming: view.(door["threshold"]),
+      rooming_id: door["id"],
+      ribbon_section: ribbon_section,
+      ribbon_head: Enum.map(ribbon_section["reservation"]["leadingCap"], view),
+      ribbon_needle:
+        Enum.map(
+          [
+            ribbon_section["reservation"]["needle"]["point"],
+            ribbon_section["reservation"]["needle"]["toward"]
+          ],
+          view
+        ),
       writing: view.(writing),
       writing_reference: proposal["writing"],
       globe: view.(native["cob"]["point"]),
+      cob_identity: native["cob"]["registeredAddress"],
+      square_cob:
+        native["cob"]["point"]
+        |> ProjectioningManifold.square(
+          reliable["here"]["basis"],
+          Computatorium.measures().cob_up
+        )
+        |> Map.fetch!("corners")
+        |> Enum.map(view),
       circle: Enum.map(circle, view),
       post: Enum.map([rail.pinning, rail.roof], view),
       spine: Enum.map([rail.pinning, body["seat"], body["sacral"], center], view),

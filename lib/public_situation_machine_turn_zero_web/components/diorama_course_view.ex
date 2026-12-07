@@ -376,6 +376,52 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
                 phx-value-operation="elect_horn_tunneling"
                 phx-value-reference={offer.file["reference"]}
               >Regard this incoming Horn FOR TUNNELING</button>
+              <div :if={offer.direction == "TOWARD HERE"} class="diorama-actions">
+                <button
+                  type="button"
+                  phx-click="diorama-cabinet"
+                  phx-value-action="outing"
+                  phx-value-reference={offer.file["reference"]}
+                >Regard the registered section</button>
+                <%= case {offer.file["reference"], @cabinet[:outing]} do %>
+                  <% {reference, {reference, {:error, refusal}}} -> %>
+                    <p id="outing-projection-refusal" role="status">{refusal}</p>
+                  <% {reference, {reference, {:ok, projection}}} -> %>
+                    <div id="outing-projection-reading" data-reading={Jason.encode!(projection)}>
+                      <p>OUTING AMONG WITH Projectioning · Face {projection["face"]}</p>
+                      <button
+                        :for={
+                          {direction, label} <- [
+                            {"left", "Regard toward XT"},
+                            {"right", "Regard toward YT"}
+                          ]
+                        }
+                        type="button"
+                        phx-click="diorama-cabinet"
+                        phx-value-action="outing"
+                        phx-value-reference={reference}
+                        phx-value-regarding={direction}
+                      >{label}</button>
+                      <svg
+                        viewBox="-1 -1 2 2"
+                        class="w-full max-w-48"
+                        aria-label="Registered section from the receiver’s Bearing"
+                      >
+                        <circle
+                          :for={%{"projection" => [x, y]} <- projection["points"]}
+                          cx={x}
+                          cy={-y}
+                          r="0.025"
+                          fill="currentColor"
+                        />
+                      </svg>
+                      <p :if={Enum.all?(projection["points"], &(!&1["visible"]))}>
+                        The selected face is outside the visible receiver section.
+                      </p>
+                    </div>
+                  <% _ -> %>
+                <% end %>
+              </div>
               <details
                 :for={entry <- offer.traversaling}
                 id={"horn-traversaling-#{offer.file["reference"]}-#{entry["turn"]}"}

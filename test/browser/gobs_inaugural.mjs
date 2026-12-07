@@ -6,6 +6,7 @@ import {join} from "node:path";
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const entrance = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
+const ribbonating = process.env.GOBS_RIBBON_WITNESS === "true";
 const visuals = process.env.PSM_INAUGURAL_VISUALS;
 assert.ok(entrance && build);
 const browser = await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,args:["--no-sandbox"]});
@@ -28,6 +29,7 @@ try {
       const shot = async name => {
         if (visuals) await id("civic-aperture").screenshot({path:join(visuals,`${width}x${height}-${name}.png`)});
       };
+      const section = async () => JSON.parse(await id("ordinary-ribbon-section").getAttribute("data-section"));
       const address = async () => JSON.parse(await id("inaugural-standing").getAttribute("data-address"));
       const receiptOf = async () => JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
       const enter = async (button, account) => {
@@ -78,6 +80,17 @@ try {
       await zero();
       await id("inaugural-door-01").waitFor();
       assert.equal(await id("ordinary-string").count(),0);
+      const cob = await id("civic-rest-cob").getAttribute("data-cob");
+      if (ribbonating) {
+        const prepared = await section();
+        assert.equal(prepared.standing,"prepared");
+        assert.equal(prepared.sourceSpecimen.letter,"T");
+        assert.equal(prepared.reservation.authored,null);
+        assert.equal(prepared.identity.revision,null);
+        assert.deepEqual(prepared.identity.sourcePurchase,[0,1]);
+        assert.equal(prepared.section.carrierThickness,null);
+        assert.ok(prepared.reservation.sourceInverseResidual < 1e-9);
+      }
       const owner = await id("civic-aperture").elementHandle();
       await shot("rest");
       await id("anchored-circle").scrollIntoViewIfNeeded();
@@ -120,7 +133,32 @@ try {
       await zero();
       await shot("within");
 
-      if (touch) {
+      const roomings = [];
+      if (ribbonating) {
+        for (const ordinal of [2,3,4,5,6,7,8,1]) {
+          const number=String(ordinal).padStart(2,"0");
+          const door="ROOMING/"+number;
+          await touchOrClick(id("inaugural-door-"+number).locator("polygon"));
+          const elected=page.locator(`#inaugural-standing[data-rooming="${door}"]`);
+          await elected.waitFor();
+          const floor=JSON.parse(await elected.getAttribute("data-rooming-floor"));
+          assert.equal(floor.length,6);
+          assert.deepEqual(floor[0],floor.at(-1));
+          roomings.push({door,floor});
+          await zero();
+          if (ordinal!==1) {
+            await id("inaugural-refusal").getByText(/no inherited signed Pocketing/).waitFor();
+            assert.equal(await id("inaugural-lock-cross").count(),0);
+            assert.equal(await id("ordinary-string").count(),0);
+          }
+          if (ordinal===2) {
+            await page.reload();
+            await ready();
+            await phase("rooming");
+            await elected.waitFor();
+          }
+        }
+      } else if (touch) {
         await touchOrClick(id("inaugural-door-02").locator("polygon"));
         await id("inaugural-refusal").getByText(/no inherited signed Pocketing/).waitFor();
         await phase("within");
@@ -233,9 +271,47 @@ try {
       assert.equal(await id("civic-instrument").getAttribute("data-holding"),holder);
       assert.deepEqual(await receiptOf(),receipt);
       await zero();
-      await id("ordinary-string").fill("Synthetic inaugural String");
+      await id("ordinary-string").fill(ribbonating ? "Ω Synthetic inaugural String" : "Synthetic inaugural String");
       await id("civic-rest-cob").waitFor({state:"detached"});
       await zero();
+      let acquiredRibbon = null;
+      if (ribbonating) {
+        await page.locator(`#civic-square-cob[data-morphology="square"][data-cob="${cob}"]`).waitFor();
+        const held = await section();
+        assert.equal(held.reservation.authored.character,"Ω");
+        assert.equal(held.identity.authoredHead.character,"Ω");
+        const wedging = held.joints.find(joint=>joint.joint==="III");
+        assert.equal(wedging.bearing,receipt.bearing);
+        assert.equal(wedging.bearingSource,"signed inaugural Pocketing Confirmationing");
+        assert.deepEqual(held.joints[3].station24.point,[3.18,1.04,-3.02]);
+        assert.equal(held.joints[3].station24.margin,-0.15);
+        assert.equal(held.joints[4].road.continuity.sameFrame,true);
+        for (const joint of held.joints) {
+          assert.ok(joint.sectionReadings.every(r=>r.inverseResidual < 1e-9 && r.reciprocalInverseResidual < 1e-9));
+        }
+        if (await id("ordinary-seat").isVisible()) await touchOrClick(id("ordinary-seat"));
+        await touchOrClick(id("ordinary-swipe-cross"));
+        await touchOrClick(id("ordinary-re-step"));
+        await page.locator('#constitutional-middle[data-turn="1"]').waitFor();
+        const acquired = await section();
+        const committed = JSON.parse(await id("ordinary-reciprocal").getAttribute("data-reading")).acquired.reciprocalSuccession;
+        assert.equal(committed.bearing,receipt.bearing);
+        assert.deepEqual(acquired.identity,committed.ribbonSection);
+        assert.equal(acquired.identity.turn,1);
+        assert.equal(acquired.identity.holding,holder);
+        assert.equal(acquired.identity.authoredHead.character,"Ω");
+        assert.deepEqual(acquired.section.leadingToe,held.section.leadingToe);
+        assert.deepEqual(acquired.section.trailingToe,held.section.trailingToe);
+        await shot("ribbon-acquired");
+        await enter("Relinquish this session");
+        await enter("Authenticate and Return",account);
+        await page.locator('#constitutional-middle[data-turn="1"]').waitFor();
+        assert.deepEqual((await section()).identity,acquired.identity);
+        assert.deepEqual(await receiptOf(),receipt);
+        acquiredRibbon={holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
+          binding:acquired.identity, leadingToe:acquired.section.leadingToe,
+          trailingToe:acquired.section.trailingToe, joints:acquired.joints.map(({joint,qualification})=>({joint,qualification}))};
+      }
       assert.deepEqual(errors,[]);
       const bounds = await id("civic-aperture").evaluate(node=>{
         const rect=node.getBoundingClientRect();
@@ -245,7 +321,7 @@ try {
       witness.viewports.push({width,height,bounds,door:receipt.door,pocket:receipt.pocket,
         address:receipt.address,bearing:receipt.bearing,turn:0,globularUntilAuthored:true,
         roundaboutBearings:bearings, reloadSameReceipt:true, authenticatedReturnSameReceipt:true,
-        repeatSwipePreservedReceipt:true,staleTokenRejected:true,offFootprintRejected:touch});
+        repeatSwipePreservedReceipt:true,staleTokenRejected:true,offFootprintRejected:touch, ...(ribbonating ? {acquiredRibbon} : {})});
     } finally {
       await context.close();
     }

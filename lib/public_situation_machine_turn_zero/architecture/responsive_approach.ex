@@ -246,6 +246,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
     end
   end
 
+  def rooming(id) do
+    index = Enum.find_index(@source["doors"], &(&1["id"] == id))
+
+    if index != nil do
+      door = Enum.at(@source["doors"], index)
+      locality = command(initial(), "arrive", %{"id" => id})
+      room = rooming_section(locality)
+
+      Map.merge(door, %{
+        "thresholdSource" => "responsive-registration.json#/doors/#{index}/threshold",
+        "floorSource" => "responsive-registration.json#/floor/#{index}",
+        "floor" => room.floor,
+        "table" => room.table_point,
+        "tablePath" => room.table,
+        "tableSource" => room.table_source,
+        "qualification" => "Surveyed ROOMING and reversible PRETEND Table"
+      })
+    end
+  end
+
   def doors(%{locality: nil}), do: @source["doors"]
   def doors(%{locality: "lower-door"}), do: [@source["cylinder"]]
   def doors(%{locality: id}), do: Enum.filter(@source["doors"], &(&1["id"] == id))

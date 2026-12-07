@@ -91,7 +91,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     turn = if assigns.diorama && assigns.cards, do: TheatreStanding.current_turn(assigns.cards)
     early_square = assigns.shellhouse_square
     ordinary = assigns.diorama && FurnishingSurface.ordinary?(assigns.cards)
-    working = ordinary && assigns.responsive.locality == "ROOMING/01"
+
+    working =
+      ordinary &&
+        assigns.responsive.locality == FurnishingSurface.ordinary_table(assigns.cards)["door"]
 
     surface =
       if ordinary do
@@ -608,8 +611,25 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               </p>
             </section>
           </div>
-          <p :if={@introductory && @card_objection} id="inaugural-refusal" role="status">
-            {@card_objection}
+          <details :if={@middle} id="ordinary-ribbon-joints">
+            <summary>Registered Ribbonating section</summary>
+            <dl>
+              <div :for={joint <- @middle.ribbon_section["joints"]}>
+                <dt>Joint {joint["joint"]} · {joint["source"]}</dt>
+                <dd>{joint["qualification"]}</dd>
+              </div>
+            </dl>
+          </details>
+          <p
+            :if={
+              @introductory &&
+                (@card_objection || (@coming_aboard.rooming && !@coming_aboard.prospect))
+            }
+            id="inaugural-refusal"
+            role="status"
+          >
+            {@card_objection ||
+              "This Gallery Door has no inherited signed Pocketing receiver. The ROOMING is elected."}
           </p>
           <details :if={@introductory && @coming_aboard.phase == "within"} id="inaugural-quiet-alcove">
             <summary>THIS ONE SOME QUIET ALCOVE</summary>
