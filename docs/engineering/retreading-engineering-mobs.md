@@ -385,3 +385,7 @@ The [independent Seventh Inspectioning](bill-thirteen/sounding/inspectioning.md)
 ### Bill Green the Thirteenth · December 7 · Illuminationing Embroiderizing 27th Round
 
 The [independent whole-Diorama Inspectioning](bill-thirteen/illuminationing-embroiderizing/inspectioning.md) replays exact `c785cd4` and records the ordinary workload. The [directed operationing order](bill-thirteen/illuminationing-embroiderizing/order.md) and [27th Round Commissioning](bill-thirteen/illuminationing-embroiderizing/README.md) stand FROM GROUNDWARD UP UPON NINTH AND BACK AGAIN, FOR the Constitutioning Human’s issuance. [Governing Appointmenting](../architecture/constitutional-operationings/twenty-seventh-illuminationing-embroiderizing.md)
+
+### Bill Green the Thirteenth · December 7 · RE-STANDING of the Illuminationing Embroiderizing Twenty-Seventh
+
+The [independent Inspectioning](bill-thirteen/re-standing/inspectioning.md) reconciles exact `fb962df`, the divergent hosted runs, local compatibility and comparative workload. The [native geometry and finite dependencies](bill-thirteen/re-standing/geometry.md) recover the circular SIXTH, available signed purchase and exact Cage incidence limits. The [bounded RE-STANDING Commissioning](bill-thirteen/re-standing/README.md) stands FOR Human issuance within the Twenty-Seventh. [Constitutional source](../architecture/constitutional-operationings/twenty-seventh-re-standing.md)

@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+The [RE-STANDING Inspectioning](../../engineering/bill-thirteen/re-standing/inspectioning.md) retains the exact completed 27th and its verified native workload reduction. [Native geometry](../../engineering/bill-thirteen/re-standing/geometry.md) records the Cage landing and stitch gaps alongside the independent prepared references.
+
 [Twenty-Seventh whole-Diorama Inspectioning](../../engineering/bill-thirteen/illuminationing-embroiderizing/inspectioning.md) verifies completed Sounding, measures workload and retains source-specific mounted Table and occupied P1–P8 qualifications.
 
 [Sounding, Table, Lanterning and embroidery](../../engineering/bill-thirteen/sounding/inspectioning.md) compares the exact Seventh source with the proposed harmonic and planar readings. P1–P8 retain the Seventh measured dispositions.

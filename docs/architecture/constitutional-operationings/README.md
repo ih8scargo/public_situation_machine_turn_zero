@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[RE-STANDING of the Illuminationing Embroiderizing Twenty-Seventh](twenty-seventh-re-standing.md) registers the circular SIXTH, particularized Head, Tail and signed prospective and acquired succession.
+
 [Illuminationing Embroiderizing 27th Round Standing Toward the Public Situation Machine from here](twenty-seventh-illuminationing-embroiderizing.md) records the whole-Diorama order and the Human’s three ordinary staging layers.
 
 [Sounding alongside with Envisionizing-Menting](twenty-sixth-sounding-alongside.md) appoints quiet preliminary shimmer, source-addressed Lanterning and succession of acquired embroidery through the one ordinary aperture.
