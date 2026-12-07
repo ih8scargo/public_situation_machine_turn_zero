@@ -286,3 +286,5 @@ Preserve **YT TOWARD YT FROM THERE, STANDING FROM HERE**, **XT TOWARD XT FROM HE
 ## December 7, 2026 · Successive RE-REFERENCING through SEVEN
 
 Preserve **STEADY PLUS STEADY**, **SIX RETAINS THE RELIABLE REFERENCE**, and **SEVEN STANDS TOWARD THE VARIANCE AND STANDS FROM THE VARIANCE** in their appointed offices. Use **RE-PINNING**, **STANDING OVER ACROSS BY WAY OF STANDING OUT**, and **ZERO WITH BEARINGING**. Keep **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE** distinct and segment **EVERY ONE** as two words. [Maintained Appointmenting](../docs/architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md)
+
+Preserve **THE SEATED REFERENCE FURNISHES THE RELIABLE PLANE**, **THE TRANSVERSE BAR LIES ALONG XT TOWARD YT**, **THE YT TOWARD YT PINNING STANDS THROUGH THAT SAME TRANSVERSE BAR**, and **FASHIONING UP UPON THE TABLE** in the continuing Seventh course. [Supplemental authority](../docs/architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md#supplemental-addendum--seated-reference-conjoint-bar-and-table)

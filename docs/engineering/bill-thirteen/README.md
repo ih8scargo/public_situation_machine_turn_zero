@@ -1,5 +1,7 @@
 # Bill Green the Thirteenth · Outgoing Engineering Lanterning
 
+The [Seventh Supplemental Inspectioning](seventh-round/seated.md) integrates the reliable seated plane, conjoint Bar and Fashioning UP UPON the Table into the same two-TURN witness.
+
 The [Sixth Inspectioning](seventh-round/inspectioning.md), [P1–P8 qualification ledger](seventh-round/ledger.md) and [Seventh Commissioning](seventh-round/README.md) carry the inherited reference through successive RE-PINNING TURNS FOR Human issuance.
 
 [Independent Fifth Inspectioning](sixth-round/inspectioning.md), [finite closure ledger](sixth-round/ledger.md) and [Sixth Commissioning](sixth-round/README.md) carry the bounded passageway through to RE-CLASPING, FOR Human issuance. Intermediate Human Furnishing acceptance is suspended for that course.

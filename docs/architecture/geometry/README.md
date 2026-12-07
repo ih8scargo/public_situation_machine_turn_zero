@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+The [Seventh Supplemental Addendum](../constitutional-operationings/twenty-sixth-seven-re-referencing.md#supplemental-addendum--seated-reference-conjoint-bar-and-table) applies the reliable seated reference, existing Transverse Bar and developed Table antecedent to the same finite Ribbon course.
+
 [Successive RE-REFERENCING through SEVEN](../constitutional-operationings/twenty-sixth-seven-re-referencing.md) governs the native reference, prospective Tail, signed variance and occasion-specific [P1–P8 ledger](../../engineering/bill-thirteen/seventh-round/ledger.md).
 
 [December 7 finite Ribbon closure](../constitutional-operationings/twenty-sixth-finite-ribbon-closure.md) governs the directed passageway and its necessary occupied sections, supports, clearances and RE-CLASPING. See the [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md).

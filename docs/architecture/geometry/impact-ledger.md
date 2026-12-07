@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Seated, Bar and Table Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) recovers the existing signed Bar and Valve preview, distinct mounted and reliable reference points, and the developed Fashioning transform. Conjoint mounting and loaded passage remain Seventh acceptance conditions.
+
 The [Sixth independent Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) distinguishes the .12 Tail comparator and .36 ordinary carrier at the same Crossing, retains shared U and assigns actual mount, timing and loaded measurements in the [Seventh ledger](../../engineering/bill-thirteen/seventh-round/ledger.md).
 
 [Fifth independent Inspectioning](../../engineering/bill-thirteen/sixth-round/inspectioning.md) reproduces two measured acquired-terminal and optical misses, zero central centerline and edge entries, and exact reciprocal computational Return. The [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md) assigns the missing mounted and occupied dependencies.

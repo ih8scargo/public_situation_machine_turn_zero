@@ -11,3 +11,13 @@ The Human continues the express suspension of intermediate Human Furnishing acce
 - Upon **THIS ONE POINTING-ABLE THING** appoint **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE**. Keep EVERY and ONE separate with **7 + 7 + 3 + 8 = 25** and **7 + 7 + 4 + 8 = 26**. The first two SEVENS and EVERY ONE’s EIGHT retain their registrations. Preserve the 25-letter counterpart **THE PUBLIC SITUATION MACHINE**. **U IS ZERO WITH BEARINGING.** Its exact computational consequence for the SEVENTH Bar is an inherited Engineering inquiry.
 
 [Independent Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) · [Occasion-specific ledger](../../engineering/bill-thirteen/seventh-round/ledger.md) · [Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)
+
+## Supplemental Addendum · Seated reference, conjoint Bar and Table
+
+The December 7 Supplemental Addendum governs the existing Seventh Commissioning. **THE SEATED REFERENCE FURNISHES THE RELIABLE PLANE. IT IS THROUGHBY THIS RELIABLE REFERENCE THAT WE FURNISH UPSTANDING.** Expressioning stands OVER the Seat Pan. The Voice Box, under-Seat Windbag and CUBICAL Letter Cage retain their Expressioning, Airiness and Projectioning offices. Recover their conjoint UN-FOLDING and RE-FOLDING through the existing seated reference with mounting, material passage and reciprocal Presentationing independently readable.
+
+**THE TRANSVERSE BAR LIES ALONG XT TOWARD YT. THE YT TOWARD YT PINNING STANDS THROUGH THAT SAME TRANSVERSE BAR.** It reaches the appointed middle and returns TOWARD HERE. Inherit the signed SEVENTH fold, FROM/TOWARD locks, retained OUT and UP and native prospective Valve alignment. Resolve the reliable Tail/Crossing reference, actual mounted common-middle receiving purchase and the +.15 FOR Regarding over the Seat Pan in their applicable frames.
+
+**THE HUMAN FASHIONS UP UPON THE TABLE.** Recover the inherited Waistband-to-Table transform into the one ordinary aperture and existing two-TURN course. The acquired Holding remains alongside further prospective Holding. Re-STEP secures and re-references the Tail through the elected purchase. The three Groundward CSVs carry source, frame, forward and inverse, occasion, receipt and successor. Human Furnishing stays suspended as an intermediate gate.
+
+[Supplemental Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) · [Amended Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)

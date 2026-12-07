@@ -373,3 +373,5 @@ The [independent Fifth Inspectioning](bill-thirteen/sixth-round/inspectioning.md
 ### Bill Green the Thirteenth · December 7 · Sixth Inspectioning and Seventh Commissioning
 
 The [Sixth independent Inspectioning](bill-thirteen/seventh-round/inspectioning.md) verifies exact `c4d15c5` ordinary and restarted custody, the prepared Tail and shared U, and inherited ZERO and signed SEVEN controls. The [Seventh Commissioning](bill-thirteen/seventh-round/README.md) and [P1–P8 ledger](bill-thirteen/seventh-round/ledger.md) accord each measurement its occasion and require an ordinary two-TURN succession. [Continuing constitutional authority](../architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md)
+
+The December 7 [Supplemental Inspectioning](bill-thirteen/seventh-round/seated.md) recovers the reliable seated plane, one conjoint Transverse Bar, native Valve alignment and developed Table Fashioning, and incorporates them into the [same Seventh Commissioning](bill-thirteen/seventh-round/README.md).
