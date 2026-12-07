@@ -226,12 +226,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         ),
       inscription: %{
         source:
-          "InscriptionResolution.transport/3 · typed JANUSITE addresses ALONG THROUGH the ordinary Road",
+          "InscriptionResolution.cages/2 · JANUSITE addresses ALONG THROUGH the ordinary Road",
         divisions: divisions,
         scope: approach.inscription_scale,
         development: active_road["developed"],
         presented: lettering["presented"],
         cage: Enum.at(cages, approach.inscription_index),
+        acquired:
+          if(acquired_road, do: Map.take(current["reciprocalSuccession"], ~w(material revision))),
         selected:
           Map.update!(selected_letter, "samples", fn samples ->
             Enum.map(samples, fn sample ->
@@ -290,9 +292,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       road_aperture: aperture_outline,
       road_weave:
         Enum.map(relationings["weave"], fn line ->
+          path =
+            if line["id"] == "J06",
+              do: Enum.flat_map(cages, & &1["projection"]["centerline"]),
+              else: line["path"]
+
           %{
             id: line["id"],
-            points: Enum.map(line["path"], view),
+            points: Enum.map(path, view),
             disposition: line["chart"]["disposition"]
           }
         end),
@@ -414,6 +421,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     [tx, ty] = view.(add(point, along))
     [ax, ay] = view.(add(point, across))
     factor = norm(sub(projection["from"]["origin"], projection["toward"]["origin"])) / 2
+    [[left, right] | _] = projection["materialFace"]
+    face_width = norm(sub(right, left)) / 2
 
     %{
       id: cage["id"],
@@ -425,7 +434,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       faces: Enum.map(projection["faces"], &Enum.map(&1, view)),
       ribbons: Enum.map(projection["ribbon"], &Enum.map(&1, view)),
       centerline: Enum.map(projection["centerline"], view),
-      glyph: [factor * (tx - x), factor * (ty - y), factor * (x - ax), factor * (y - ay), x, y]
+      glyph: [
+        factor * (tx - x),
+        factor * (ty - y),
+        face_width * (x - ax),
+        face_width * (y - ay),
+        x,
+        y
+      ]
     }
   end
 end

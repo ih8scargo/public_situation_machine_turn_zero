@@ -488,9 +488,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           />
         </.form>
         <output id="ordinary-letter-registration" data-inscription={Jason.encode!(@inscription)}>
-          {@inscription.selected["word"]} · {@inscription.selected["letter"]} · {rounded(
-            @inscription.development
-          )} developed · {rounded(@inscription.presented)} presented · {rounded(
+          {@inscription.selected["word"]} · {@inscription.selected["letter"]} · Cage {@inscription.selected[
+            "index"
+          ]}. Road {rounded(@inscription.development)} developed · {rounded(@inscription.presented)} presented · {rounded(
             @inscription.seven["available"]
           )} available THROUGH SEVEN
         </output>
@@ -506,6 +506,20 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             aria-pressed={to_string(@inscription.seven["humanFraction"] == index / 4)}
           >{index * 25}%</button>
         </div>
+      </details>
+      <details id="ordinary-road-relations" phx-mounted={JS.ignore_attributes("open")}>
+        <summary>CON-Jointing-Menting</summary>
+        <ul>
+          <li :for={joint <- @model.evidence.road_relationings["weave"]}>
+            {joint["id"]} · {joint["chart"]["disposition"]}
+          </li>
+        </ul>
+        <p>
+          Gallery Floor THROUGHBY the Door and the below-Seat reference TOWARD {@model.evidence.road_relationings[
+            "continuity"
+          ]["sharedFrame"]["address"]}.
+          ALONG THROUGH the Road TOWARD {@model.evidence.road_registration["pocket"]}.
+        </p>
       </details>
     </section>
     """

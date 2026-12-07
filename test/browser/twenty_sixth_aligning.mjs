@@ -63,6 +63,7 @@ try {
         initialLetters);
       const reliableRoad = await read("ordinary-aligning", "road");
       assert.deepEqual(reliableRoad.addresses, initialLetters);
+      await shot("aboard");
       const text = `Synthetic Road ${width} x ${height}`;
       const digest = createHash("sha256").update(text).digest("hex");
       await id("ordinary-string").fill(text);
@@ -222,6 +223,9 @@ try {
       assert.equal(receipt.conJointing.continuity.sameFrame, true);
       assert.deepEqual(receipt.conJointing.weave[0].toward, receipt.conJointing.weave[1].from);
       assert.equal(receipt.conJointing.weave[1].chart.disposition, "qualified computational CON-Jointing-Menting");
+      const pointSource = await read("ordinary-aligning", "conjointing");
+      assert.equal(Object.keys(pointSource.prepositionings).length, 26);
+      assert.equal(pointSource.points.length, 8);
       receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));
       await click("ordinary-common-onward");
       await id("ordinary-material-from-there").waitFor();
