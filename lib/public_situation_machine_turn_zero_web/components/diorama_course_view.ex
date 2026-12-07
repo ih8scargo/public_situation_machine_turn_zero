@@ -353,6 +353,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
           <section id="mouthing-correspondencing" aria-label="Observationing Harbor Correspondencing">
             <details
               :for={offer <- @cabinet.mouthing}
+              open={outing_open?(@cabinet[:outing], offer.file["reference"])}
               id={"mouthing-file-" <> offer.file["reference"] <> "-" <> offer.toward}
               data-reference={offer.file["reference"]}
               data-holding={offer.file["holding"]}
@@ -517,4 +518,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
     </section>
     """
   end
+
+  defp outing_open?({reference, _}, reference), do: true
+  defp outing_open?(_, _), do: false
 end
