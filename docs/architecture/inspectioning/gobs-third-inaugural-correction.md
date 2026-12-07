@@ -2,7 +2,7 @@
 
 **December 6, 2026 · Coming Aboard and Pocketing Selectioning**
 
-The appointed lineage continues `93dc8d7b0835844d3c61d29c2f04312f4631beb4` on `codex/gobs-aperture-reintegration`, inheriting Bill Green the Twelfth’s computational antecedent `0adbe141d7bc53e76a6664316d156e38ccce4e80`. The designated ordinary entrance is `http://127.0.0.1:4360/machine`.
+The appointed lineage continues from `93dc8d7b0835844d3c61d29c2f04312f4631beb4` on `codex/gobs-aperture-reintegration`, inheriting Bill Green the Twelfth’s computational antecedent `0adbe141d7bc53e76a6664316d156e38ccce4e80`. The designated ordinary entrance is `http://127.0.0.1:4360/machine`.
 
 ## Recovered references and dispositions
 
@@ -30,6 +30,28 @@ The existing CivicGesture hook submits input samples or registered target identi
 
 The [changed-source inventory](../constitutional-invariants/gobs-inaugural-changed-sources.json) and [connected witness](../../../test/browser/gobs_inaugural.mjs) continue the named gate with both earlier corrections pinned. The older browser suites use their historical entrance settings on disposable fixtures. The newly appointed course has its own connected desktop and mobile verification on the same ordinary route.
 
+## Connected Verification
+
+The capture build was `86a11df627bc7bd46db0cbb8bae580fd758616ca`. The following evidence files were filed in its publication checkpoint. The numeric readback lists the eight registered Door bearings and the exact confirmed signed addresses. [Numeric readback](../../visual-witnesses/gobs-inaugural/verification.json) · [SHA-256 inventory](../../visual-witnesses/gobs-inaugural/SHA256SUMS)
+
+| Viewport | Ordinary aperture | Particular outcome |
+| --- | --- | --- |
+| Desktop pointer · 1180 × 920 | 1104 × 1104 CSS pixels | Confirmed ROOMING ONE, Pocketing ONE at `[0, 0]`, Bearing `50.71059313749963°`. |
+| Portrait touch · 390 × 844 | 374 × 374 CSS pixels | Door TWO refused for lack of a registered Pocketing. The off-footprint THERE drag was refused. The qualified THERE drag re-related Pocketing TWO in ROOMING ONE to `[0.219999, 0.179999]`, Bearing `49.53929934288916°`, and the downward swipe confirmed it. |
+
+| Occasion | Desktop | Portrait |
+| --- | --- | --- |
+| AT REST | [Prepared](../../visual-witnesses/gobs-inaugural/1180x920-rest.png) | [Prepared](../../visual-witnesses/gobs-inaugural/390x844-rest.png) |
+| First TOUCH | [Occupied Seat](../../visual-witnesses/gobs-inaugural/1180x920-seated.png) | [Occupied Seat](../../visual-witnesses/gobs-inaugural/390x844-seated.png) |
+| SWIRL and ROUNDABOUT | [FROM WITHIN](../../visual-witnesses/gobs-inaugural/1180x920-within.png) | [FROM WITHIN](../../visual-witnesses/gobs-inaugural/390x844-within.png) |
+| ROOMING and Pocketing | [Prepared election](../../visual-witnesses/gobs-inaugural/1180x920-rooming.png) | [Re-related election](../../visual-witnesses/gobs-inaugural/390x844-rooming.png) |
+| PRETENDING RE-STEPPING | [LOCK](../../visual-witnesses/gobs-inaugural/1180x920-locked.png) | [LOCK](../../visual-witnesses/gobs-inaugural/390x844-locked.png) |
+| Readiness for Fashioning | [Confirmed](../../visual-witnesses/gobs-inaugural/1180x920-confirmed.png) | [Confirmed](../../visual-witnesses/gobs-inaugural/390x844-confirmed.png) |
+
+Both input courses exercised an unqualified swipe, visible movement within the incomplete SWIRL, reversal and renewal of the LOCK, a stale confirmation token, a repeat swipe, and authenticated Return after relinquishing the session. Return recovered the same Holding and signed receipt in both cases. Both kept TURN at zero and the COB globular until actual text entered the String.
+
+The hosted [`Constitutional Constructioning gate`](../../../.github/workflows/constitutional-gate.yml) launches a disposable Phoenix fixture with `PSM_INAUGURAL_WITNESS=true` after the inherited witnesses. To reproduce the capture against that fixture, set `PSM_BROWSER_MACHINE_URL` and `EIGHTEENTH_EXPECT_BUILD` to its ordinary entrance and exact build, set `STEERING_PLAYWRIGHT` to the Playwright module and run `node test/browser/gobs_inaugural.mjs`. Set `PSM_INAUGURAL_VISUALS` to a scratch directory to capture the six occasions on each viewport. Run `mix precommit` in the checkout to verify the inherited local gate and the native test suite.
+
 ## Remaining qualifications
 
-The historical upward aperture opening and POOFING remain separately recovered offices. The third touch now supplies the appointed ROOMING election without inserting either as a compulsory intermediate action. Native source for a distinct occupied Tunnel or a new material Pocketing outside the registered finite footprint remains unavailable in this course. The prospective Netting ray is a projected reference. The subsequent qualified Ribbon passage, material RE-STEP, PENDING UN-BUTTONING, full clasping, Stage Apron, Lanterning and temporal Standing remain in their appointed dispositions.
+The historical upward aperture opening and POOFING remain separately recovered offices. The third touch now supplies the appointed ROOMING election without inserting either as a compulsory intermediate action. `ResponsiveApproach.source()["doors"]` is the eight-Door survey. `CardThreshold.source()["pockets"]` supplies the two signed `rooming:pretend/01` identities, and `CardThreshold.change/4` requires both signed ordinates inside its finite source footprint. `EmbodiedRegarding.receiving/5` supplies the directed optical qualification. The valid THERE address remains inside an inherited Pocketing identity. Other Doors and unregistered occupied Tunnel or material passage remain held at their native limits. The prospective Netting ray is a projected reference. The subsequent qualified Ribbon passage, material RE-STEP, PENDING UN-BUTTONING, full clasping, Stage Apron, Lanterning and temporal Standing remain in their appointed dispositions.
