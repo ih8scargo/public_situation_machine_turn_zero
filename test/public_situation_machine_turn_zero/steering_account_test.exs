@@ -70,6 +70,28 @@ defmodule PublicSituationMachineTurnZero.SteeringAccountTest do
     assert {:ok, _} = SteeringAccount.restore(Endpoint, identity, docs, "alternate")
   end
 
+  test "the signed Sounding Return verifies the current exact browser consumer revision" do
+    identity = %{
+      "audience" => "appointed",
+      "holding" => "personal",
+      "door" => "ROOMING/01",
+      "turn" => 0
+    }
+
+    reading = %{"sensory" => %{"table" => %{}, "jacket" => %{"acquired" => []}}}
+
+    assert {:ok, docs} = SteeringAccount.snapshot(Endpoint, identity, reading, "primary")
+
+    assert {:ok, %{"operation" => operation, "unavailableSensoryResources" => []}} =
+             SteeringAccount.restore(Endpoint, identity, docs, "primary")
+
+    consumer = operation["sensoryConsumers"]
+    assert consumer == "b0506d092e62b946159d22449be087922e24e9ec"
+    assert docs["furnishments"] =~ consumer
+    assert docs["furnishments"] =~ "seventh-sounding.js"
+    assert docs["furnishments"] =~ "exact optional resource"
+  end
+
   defp paths do
     "priv/grounding/twenty-sixth/steering-resources.csv"
     |> File.read!()

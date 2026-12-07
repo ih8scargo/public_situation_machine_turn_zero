@@ -22,6 +22,17 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
                  |> String.split(~r/\r?\n/, trim: true)
                  |> tl()
                  |> Enum.map(&String.split(&1, ",", parts: 3))
+  @re_standing_inventory Path.expand(
+                           "../../../priv/grounding/twenty-seventh/sounding-resources.csv",
+                           __DIR__
+                         )
+  @external_resource @re_standing_inventory
+  @re_standing_files @re_standing_inventory
+                     |> File.read!()
+                     |> String.split(~r/\r?\n/, trim: true)
+                     |> tl()
+                     |> Enum.map(&String.split(&1, ",", parts: 3))
+  @re_standing_consumers "b0506d092e62b946159d22449be087922e24e9ec"
   @schema "groundward-steering/1"
   @salt "ordinary groundward steering account"
   @limit 360_000
@@ -38,7 +49,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       signed_relations = seventh_relations(bundle, seventh)
       sensory = get_in(reading, ["sensory"])
       ordinary = get_in(reading, ["ordinaryContext"])
-      sensory_files = sensory && sensory_availability(location)
+      sensory_files = sensory && sensory_availability(location, @re_standing_files)
       afforded = sensory_resources(bundle, identity, sensory, sensory_files)
       stations = get_in(closure, ["rows"]) || []
       resource_rows = Enum.map(@resources, &resource_row(bundle, identity, &1))
@@ -115,7 +126,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       operation =
         if seventh, do: Map.put(operation, "seventh", seventh_account(seventh)), else: operation
 
-      operation = if sensory, do: Map.put(operation, "sensory", sensory), else: operation
+      operation =
+        if sensory do
+          operation
+          |> Map.put("sensory", sensory)
+          |> Map.put("sensoryConsumers", @re_standing_consumers)
+        else
+          operation
+        end
 
       operation =
         if ordinary do
@@ -148,12 +166,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
          :ok <- exact(documents["relationings"], state["relations"], "relationings.csv"),
          true <- documents["standing"] == standing_csv(state, anchor),
          :ok <- resources_available(location),
-         :ok <- ordinary_sources_available(state) do
+         :ok <- ordinary_sources_available(state),
+         {:ok, files} <- sensory_files_for(state["operation"]["sensoryConsumers"]) do
       returned = Map.take(state, ~w(bundle identity operation))
 
       if get_in(state, ["operation", "sensory"]) do
         unavailable =
-          sensory_availability(location) |> Enum.reject(fn {_, _, _, available} -> available end)
+          sensory_availability(location, files)
+          |> Enum.reject(fn {_, _, _, available} -> available end)
 
         {:ok,
          Map.put(returned, "unavailableSensoryResources", Enum.map(unavailable, &elem(&1, 0)))}
@@ -221,10 +241,16 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   defp resource_root("alternate"), do: System.get_env("PSM_STEERING_ALTERNATE_ROOT")
   defp resource_root(_), do: nil
 
-  defp sensory_availability(location) do
+  defp sensory_files_for(nil), do: {:ok, @sensory_files}
+  defp sensory_files_for(@re_standing_consumers), do: {:ok, @re_standing_files}
+
+  defp sensory_files_for(_),
+    do: {:error, "The signed Sounding consumer inventory is unavailable."}
+
+  defp sensory_availability(location, files) do
     root = resource_root(location)
 
-    Enum.map(@sensory_files, fn [relative, checksum, kind] ->
+    Enum.map(files, fn [relative, checksum, kind] ->
       available =
         with true <- is_binary(root),
              {:ok, path} <- Path.safe_relative_to(relative, root),
@@ -249,7 +275,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         kind,
         identity["door"],
         path,
-        sensory["sourceRevision"],
+        @re_standing_consumers,
         checksum,
         "seventh/reference",
         if(available, do: "exact optional resource", else: "optional resource unavailable"),

@@ -384,8 +384,8 @@ jobs:
           python3 - <<'PYTHON'
           import csv, os, shutil
           from pathlib import Path
-          for inventory in ("steering-resources.csv", "sounding-resources.csv"):
-              with open(Path("priv/grounding/twenty-sixth") / inventory) as readings:
+          for inventory in ("twenty-sixth/steering-resources.csv", "twenty-seventh/sounding-resources.csv"):
+              with open(Path("priv/grounding") / inventory) as readings:
                   for row in csv.DictReader(readings):
                       source = Path(row["repository_path"])
                       target = Path(os.environ["PSM_STEERING_ALTERNATE_ROOT"]) / source
@@ -436,8 +436,8 @@ jobs:
           python3 - <<'PYTHON'
           import csv, os, shutil
           from pathlib import Path
-          for inventory in ("steering-resources.csv", "sounding-resources.csv"):
-              with open(Path("priv/grounding/twenty-sixth") / inventory) as readings:
+          for inventory in ("twenty-sixth/steering-resources.csv", "twenty-seventh/sounding-resources.csv"):
+              with open(Path("priv/grounding") / inventory) as readings:
                   for row in csv.DictReader(readings):
                       source = Path(row["repository_path"])
                       target = Path(os.environ["PSM_STEERING_ALTERNATE_ROOT"]) / source
