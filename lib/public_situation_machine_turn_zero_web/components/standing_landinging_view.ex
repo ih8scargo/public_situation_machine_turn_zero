@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :transverse_operable, :boolean, default: false
   attr :face, :string, required: true
   attr :at_rest, :boolean, required: true
+  attr :coming_aboard, :map, default: nil
   attr :selected, :integer, required: true
   attr :turn, :integer, required: true
   attr :text, :string, required: true
@@ -18,7 +19,17 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :occasion, :string, required: true
 
   def geometry(assigns) do
-    assigns = assign(assigns, :operating, assigns.face == "A" && is_nil(assigns.frozen_regarding))
+    preparing = assigns.coming_aboard && assigns.coming_aboard.phase != "confirmed"
+
+    globular =
+      if assigns.coming_aboard, do: !assigns.coming_aboard.authored, else: assigns.at_rest
+
+    assigns =
+      assign(assigns,
+        operating: assigns.face == "A" && is_nil(assigns.frozen_regarding) && !preparing,
+        preparing: preparing,
+        globular: globular
+      )
 
     ~H"""
     <g
@@ -277,9 +288,17 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <polyline :if={@model.holding} points={points([@model.table, [126, 345], [53, 345]])} />
         <text :if={@model.holding} x="53" y="358">UP UPON the Table</text>
       </g>
-      <g :if={@at_rest} id="civic-rest" class="central-arrival">
+      <g :if={@globular} id="civic-rest" class="central-arrival">
         <g transform={at(@model.globe)}>
-          <g id="civic-rest-cob" class="central-globe">
+          <g
+            id="civic-rest-cob"
+            class={[
+              "central-globe",
+              @coming_aboard && @coming_aboard.phase == "rest" && "inaugural-bobbing"
+            ]}
+            data-morphology="globular"
+            data-bobbing={to_string(@coming_aboard != nil && @coming_aboard.phase == "rest")}
+          >
             <circle r="23" />
             <ellipse rx="12" ry="23" />
             <ellipse rx="23" ry="10" />
@@ -300,7 +319,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         </g>
       </g>
       <g
-        :if={!@at_rest}
+        :if={!@at_rest && !@preparing}
         id="responsive-handle"
         transform={at(@model.center)}
         data-cross-handle
@@ -312,6 +331,11 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <circle r="13" />
         <path d="M-6 0H6M-6 0L-3 -3M6 0L3 3" />
       </g>
+      <.inaugural_geometry
+        :if={@coming_aboard && !@coming_aboard.authored && @face == "A"}
+        course={@coming_aboard}
+        model={@model.inaugural}
+      />
       <.transverse_bar
         :if={@model.transverse}
         model={@model.transverse}
@@ -320,6 +344,110 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
     </g>
     """
   end
+
+  attr :course, :map, required: true
+  attr :model, :map, required: true
+
+  defp inaugural_geometry(assigns) do
+    ~H"""
+    <g id="inaugural-standing" data-phase={@course.phase} data-prepared="ROOMING/01 · POCKETING/01">
+      <polygon
+        :if={@course.phase in ["within", "rooming", "locked"]}
+        points={points(@model.floor)}
+        class="inaugural-floor"
+      />
+      <polyline
+        :if={@course.phase == "within"}
+        points={points(@model.cylinder)}
+        class="inaugural-fold"
+      />
+      <polyline
+        :if={@course.phase == "seated" || @course.phase == "within"}
+        id="inaugural-approaching-fold"
+        points={points(@model.ready_fold)}
+        class="inaugural-fold"
+      />
+      <g
+        :for={door <- @model.doors}
+        id={"inaugural-door-" <> String.slice(door.id, -2, 2)}
+        data-inaugural-target={if(@course.phase in ["within", "rooming", "locked"], do: "door")}
+        data-id={door.id}
+        data-bearing={Jason.encode!(door.bearing)}
+        data-world={Jason.encode!(door.world)}
+        class={["inaugural-door", door.id == @course.door && "elected"]}
+        role={if(@course.phase in ["within", "rooming", "locked"], do: "button")}
+        tabindex={if(@course.phase in ["within", "rooming", "locked"], do: "0")}
+        aria-label={"Gallery Door " <> String.slice(door.id, -2, 2)}
+      >
+        <polygon points={points(door.path)} />
+        <text transform={at(door.at)} y="-9">{String.slice(door.id, -2, 2)}</text>
+      </g>
+      <g :if={@model.selection} id="inaugural-there-square">
+        <polygon
+          id="inaugural-there-plane"
+          class="inaugural-there"
+          points={points(@model.selection.there)}
+          data-extent={@model.selection.there_extent}
+          data-inaugural-target={if(@course.phase == "rooming", do: "there")}
+        />
+        <polyline
+          id="inaugural-netting"
+          points={points(@model.selection.ray)}
+          class="inaugural-netting"
+        />
+        <polygon
+          id="inaugural-footing"
+          class="inaugural-footing"
+          points={points(@model.selection.footing)}
+          data-extent={@model.selection.footing_extent}
+        />
+      </g>
+      <g
+        :for={option <- @model.options}
+        id={"inaugural-pocket-" <> to_string(option.ordinal)}
+        data-inaugural-target="pocket"
+        data-id={option.id}
+        transform={at(option.at)}
+        role="button"
+        tabindex="0"
+        class="inaugural-pocket"
+        aria-label={"Pocketing " <> to_string(option.ordinal)}
+      >
+        <circle r="10" /><text y="4">{option.ordinal}</text>
+      </g>
+      <g
+        :if={@model.selection && @course.phase in ["rooming", "locked"]}
+        id="inaugural-lock-cross"
+        data-inaugural-target="cross"
+        data-extent={@model.selection.footing_extent}
+        class={["inaugural-cross", @course.phase == "locked" && "locked"]}
+        role="button"
+        tabindex="0"
+        aria-pressed={to_string(@course.phase == "locked")}
+        aria-label="LOCK or UN-LOCK the Projectioning Cross"
+      >
+        <polyline :for={arm <- @model.selection.cross} points={points(arm)} />
+        <circle transform={at(@model.selection.center)} r="10" />
+      </g>
+      <text x="24" y="522" class="inaugural-instruction" id="inaugural-instruction">
+        {inaugural_instruction(@course.phase)}
+        <tspan :if={@course.phase == "rest"} x="24" dy="18">
+          ROOMING ONE · POCKETING ONE prepared
+        </tspan>
+      </text>
+    </g>
+    """
+  end
+
+  defp inaugural_instruction("rest"), do: "AT REST · Touch to take the Seat"
+  defp inaugural_instruction("seated"), do: "PUFFING · Swirl to come FROM WITHIN"
+
+  defp inaugural_instruction("within"),
+    do: "FROM WITHIN · Regard ROUNDABOUT or touch a Gallery Door"
+
+  defp inaugural_instruction("rooming"), do: "Elect a Pocketing · Touch the Cross to LOCK"
+  defp inaugural_instruction("locked"), do: "PRETENDING RE-STEPPING · Swipe down from the Cross"
+  defp inaugural_instruction("confirmed"), do: "Pocketing confirmed · FOR IN-Stringing-Menting"
 
   attr :model, :map, required: true
 

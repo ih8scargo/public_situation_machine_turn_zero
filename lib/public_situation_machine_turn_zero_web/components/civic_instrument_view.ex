@@ -64,6 +64,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :card, :boolean
   attr :regarding, :map
 
+  attr :coming_aboard, :map, default: nil
+
   def appliance(assigns) do
     source = Civic.source()
     custody = :crypto.hash(:sha256, assigns.owner) |> Base.url_encode64(padding: false)
@@ -128,9 +130,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         TransverseRegarding.read(shellhouse, assigns.responsive, surface, face)
       end
 
+    introductory = assigns.coming_aboard && assigns.coming_aboard.phase != "confirmed"
+
     central =
       ordinary && assigns.reading not in ["cards", "purchase", "theatre", "track", "door"] &&
-        ((is_nil(assigns.folder) && !assigns.cob_ready) ||
+        (introductory || (is_nil(assigns.folder) && !assigns.cob_ready) ||
            (assigns.cards["ordinary_aboard"] &&
               (assigns.responsive.locality == "ROOMING/01" ||
                  (assigns.card_side == "B" && is_nil(assigns.responsive.locality)))))
@@ -149,11 +153,17 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         assigns.responsive
       end
 
+    center_approach =
+      if assigns.coming_aboard,
+        do: Map.put(center_approach, :inaugural_course, assigns.coming_aboard),
+        else: center_approach
+
     middle_face = if central && assigns.common_onward, do: "B", else: face
 
     assigns =
       assign(assigns,
         central: central,
+        introductory: introductory,
         middle_face: middle_face,
         middle:
           if(central,
@@ -192,7 +202,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               )
           ),
         course: course,
-        course_ready: assigns.diorama && assigns.folder && assigns.cards && assigns.responsive,
+        course_ready:
+          !introductory && assigns.diorama && assigns.folder && assigns.cards &&
+            assigns.responsive,
         turn: (turn && turn["index"]) || 0,
         signed_waistband:
           (turn && turn["index"] >= 9 && assigns.cards["developed_pretend"] == true &&
@@ -203,7 +215,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         human_standing: human_standing,
         inaugural: assigns.diorama && is_nil(assigns.folder),
         developable:
-          assigns.diorama && is_nil(assigns.folder) && assigns.card_side == "A" &&
+          !introductory && assigns.diorama && is_nil(assigns.folder) && assigns.card_side == "A" &&
             PublicSituationMachineTurnZero.Grounding.DevelopedCourse.enabled?(),
         ordinary: ordinary,
         working: working,
@@ -264,6 +276,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       data-standing={if @folder, do: "ready", else: "arrival"}
       data-readying={@diorama && "READYINGMENTING"}
       data-occasion={if @inaugural, do: "at-rest"}
+      data-inaugural-phase={@coming_aboard && @coming_aboard.phase}
+      data-inaugural-receipt={
+        if @coming_aboard && @coming_aboard.phase == "confirmed",
+          do: Jason.encode!(@coming_aboard.prospect)
+      }
       data-material-turn={if @diorama, do: @turn}
       data-human-standing={@diorama && @human_standing}
       data-election={@visible_regarding.election}
@@ -294,6 +311,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               id="civic-aperture"
               phx-hook="CivicGesture"
               data-diorama={@diorama && "true"}
+              data-inaugural-phase={@introductory && @coming_aboard.phase}
+              data-inaugural-token={@coming_aboard && @coming_aboard.token}
               data-central={@central && "true"}
               data-grand-opening={@inaugural && @card_side == "A" && "true"}
               data-shellhouse-grab={@diorama && is_nil(@responsive.locality) && "true"}
@@ -318,7 +337,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 viewBox="0 0 600 600"
                 tabindex="0"
                 role="button"
-                phx-keydown={if(!@theatre, do: "civic-puff")}
+                phx-keydown={if(!@theatre && !@introductory, do: "civic-puff")}
                 phx-key="Enter"
                 aria-label={
                   if(@diorama && !@cob_ready && !@folder,
@@ -347,6 +366,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   prospect={@ordinary_surface["opticalPurchase"]}
                   occasion={FurnishingSurface.ordinary_occasion(@cards)}
                   at_rest={@inaugural}
+                  coming_aboard={@coming_aboard}
                   selected={@waistband_square}
                   turn={@turn}
                   text={FurnishingSurface.read(@cards)["text"]}
@@ -502,7 +522,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               </button>
             </div>
             <section
-              :if={@central && @folder}
+              :if={@central && @folder && !@introductory}
               id="constitutional-flat"
               class="ordinary-here-station"
               data-face={@middle_face}
@@ -545,7 +565,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               />
             </section>
             <section
-              :if={@central && @folder}
+              :if={@central && @folder && !@introductory}
               id="constitutional-regarding-controls"
               class="ordinary-regarding-station"
               aria-label="Regarding around the held center"
@@ -588,22 +608,31 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               </p>
             </section>
           </div>
+          <p :if={@introductory && @card_objection} id="inaugural-refusal" role="status">
+            {@card_objection}
+          </p>
+          <details :if={@introductory && @coming_aboard.phase == "within"} id="inaugural-quiet-alcove">
+            <summary>THIS ONE SOME QUIET ALCOVE</summary>
+            <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6eb74a59378fd2825b587472545d052ab903669f/giraffe/video-one/GIRAFFE-VIDEO-ONE.md#L2330-L2375">
+              Regard the inherited Storybooking
+            </a>
+          </details>
           <button
-            :if={@inaugural && @card_side == "A"}
+            :if={@inaugural && @card_side == "A" && !@introductory}
             id="computatorium-aboard"
             class="computatorium-aboard"
             type="button"
             phx-click="ordinary-aboard"
           >Come aboard · take the Seat</button>
-          <p :if={@inaugural && !@here_open} class="shellhouse-tab-inscription">
+          <p :if={@inaugural && !@here_open && !@introductory} class="shellhouse-tab-inscription">
             PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.
           </p>
         </section>
         <ShellhouseView.seam
           :if={@shellhouse}
           reference={@shellhouse}
-          transverse={@transverse}
-          stage_token={@seventh_token}
+          transverse={if(!@introductory, do: @transverse)}
+          stage_token={if(!@introductory, do: @seventh_token)}
           staging={@seventh_staging}
           acquired={@seventh_acquired}
           primary={@ordinary_primary}
@@ -613,7 +642,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           objection={@card_objection}
         />
         <section
-          :if={@shellhouse}
+          :if={@shellhouse && !@introductory}
           id="shellhouse-waistband"
           aria-label="Waistband · PRETEND PRETEND TERRESTRIAL COMPUTER"
         >
@@ -721,7 +750,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   state={@cards}
                 />
                 <ShellhouseView.aperture_control
-                  :if={@aperture_standing && SeatEqualization.read(@cards)["taken"]}
+                  :if={!@introductory && @aperture_standing && SeatEqualization.read(@cards)["taken"]}
                   standing={@aperture_standing}
                   primary={@card_side == "A"}
                 />

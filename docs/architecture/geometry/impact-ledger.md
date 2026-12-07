@@ -342,3 +342,7 @@ The [F signed ledger](../inspectioning/one-working-machine/seventeenth-f-ledger.
 ## Twenty-Sixth · Operative Waistband foundation
 
 The [second Gobs correction](../inspectioning/gobs-second-waistband-correction.md) brings the existing seated SEAM, signed OUT and UP hold, SEVENTH sections and prospective projection into the ordinary square aperture. The VIEW B rendering inherits the same native resolution. Existing acquired Road, invariant measures and finite occupied qualification retain their separate custody.
+
+## Twenty-Sixth · Inaugural Coming Aboard and Pocketing
+
+The [third Gobs correction](../inspectioning/gobs-third-inaugural-correction.md) carries the inherited signed HERE fold, native Door bearings and finite ROOMING ONE Pocketing addresses into the permanent aperture. Locative Confirmationing and the authored material TURN retain distinct native records.

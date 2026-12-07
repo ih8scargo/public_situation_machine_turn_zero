@@ -1179,3 +1179,39 @@
 }
 
 .waistband-reading tspan { fill: #b7d2cf; font-size: 11px; }
+
+#civic-aperture[data-inaugural-phase] #civic-glass { touch-action: none; }
+.central-globe.inaugural-bobbing { animation: inaugural-bob 3.8s ease-in-out infinite; }
+@keyframes inaugural-bob {
+  50% { transform: translateY(-8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .central-globe.inaugural-bobbing { animation: none; }
+}
+.inaugural-instruction { fill: #f3e6c2; font: 600 13px system-ui, sans-serif; pointer-events: none; }
+.inaugural-instruction tspan { fill: #bed2cf; font-size: 11px; }
+.inaugural-floor { fill: #729fa312; stroke: #8db6b0; pointer-events: none; }
+.inaugural-fold { fill: none; stroke: #dcaa67; stroke-width: 2; pointer-events: none; }
+.inaugural-door { cursor: pointer; }
+.inaugural-door polygon { fill: #96b7a724; stroke: #a9bfc2; stroke-width: 2; }
+.inaugural-door.elected polygon { fill: #edc68d32; stroke: #f6d492; }
+.inaugural-door text, .inaugural-pocket text {
+  fill: #fbebc2;
+  font: 700 13px system-ui, sans-serif;
+  paint-order: stroke;
+  stroke: #15272d;
+  stroke-width: 3;
+  text-anchor: middle;
+}
+.inaugural-there { fill: #88b9c033; stroke: #98c4cb; stroke-width: 2; }
+.inaugural-there[data-inaugural-target] { cursor: crosshair; }
+.inaugural-footing, .inaugural-netting { fill: none; stroke: #a5d3bd; pointer-events: none; }
+.inaugural-netting { stroke-dasharray: 3 5; }
+.inaugural-pocket, .inaugural-cross { cursor: pointer; fill: #20353a; stroke: #f0d09a; stroke-width: 2; }
+.inaugural-pocket:focus-visible, .inaugural-cross:focus-visible, .inaugural-door:focus-visible {
+  outline: 2px solid #fff2ce;
+}
+.inaugural-cross polyline { fill: none; stroke-width: 3; }
+.inaugural-cross.locked circle { fill: #b38a53; stroke: #fff3d2; }
+#inaugural-refusal, #inaugural-quiet-alcove { margin: .7rem auto; max-width: 44rem; }
+#inaugural-refusal { color: #ffe1a6; }

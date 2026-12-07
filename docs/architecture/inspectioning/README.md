@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Third bounded inaugural correction](gobs-third-inaugural-correction.md) records Coming Aboard through the square aperture, native Pocketing Confirmationing and the held material distinctions.
+
 [Gobs · Second bounded Waistband correction](gobs-second-waistband-correction.md) records the operative SEVENTH Bar, HERE WEDGING, Projectioning Crossing and live prospective reciprocal Regarding.
 
 [Gobs · First bounded aperture correction](gobs-first-aperture-correction.md) records the continuing square aperture, the retained geometry and interim ordinary stations, and the connected desktop and portrait witness.

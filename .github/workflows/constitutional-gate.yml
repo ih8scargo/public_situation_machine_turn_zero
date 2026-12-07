@@ -165,7 +165,7 @@ jobs:
         run: |
           export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
           export PSM_MACHINE_DB="$PSM_DEV_DATABASE" PSM_APPLIANCE_BUILD="$EIGHTEENTH_EXPECT_BUILD"
-          export PSM_BUILD_PROFILE=responsive PSM_BUILD_STANDING=candidate
+          export PSM_BUILD_PROFILE=responsive PSM_BUILD_STANDING=candidate PSM_INAUGURAL_WITNESS=false
           export PSM_PREVIOUS_BUILD=3eb98bfa37b3431eed2a72486cda7059b9d9837d
           export PORT=4310 PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4310/machine
           mix run --no-start --no-halt scripts/standing-appliance.exs > "$RUNNER_TEMP/responsive.log" 2>&1 &
@@ -302,6 +302,10 @@ jobs:
           fi
           start_preview
           node test/browser/twenty_sixth_road_return.mjs recover
+          stop_preview
+          export PSM_INAUGURAL_WITNESS=true
+          start_preview
+          node test/browser/gobs_inaugural.mjs
 
   verification:
     name: Constitutional origin and actual consumer

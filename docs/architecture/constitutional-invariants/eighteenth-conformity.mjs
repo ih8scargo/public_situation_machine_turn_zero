@@ -232,7 +232,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                         if(waistband){
                                                           assert.equal(waistband.comparison,"7e106b327365ca8bdb0aa2cc971389ad6872f9ad");
                                                           run("git",["merge-base","--is-ancestor",waistband.comparison,"HEAD"]);
-                                                          assert.deepEqual(changed(waistband.comparison),waistband.sources,
+                                                          const inauguralPath=invariants+"/gobs-inaugural-changed-sources.json";
+                                                          const inaugural=changed(waistband.comparison).includes("A\t"+inauguralPath)
+                                                            ? read(inauguralPath) : null;
+                                                          if(inaugural){
+                                                            assert.equal(inaugural.comparison,"93dc8d7b0835844d3c61d29c2f04312f4631beb4");
+                                                            run("git",["merge-base","--is-ancestor",inaugural.comparison,"HEAD"]);
+                                                            assert.deepEqual(changed(inaugural.comparison),inaugural.sources,
+                                                              "The inaugural correction matches its exact source inventory.");
+                                                          }
+                                                          assert.deepEqual(changed(waistband.comparison,inaugural?.comparison),waistband.sources,
                                                             "The Gobs Waistband correction matches its exact source inventory.");
                                                         }
                                                         assert.deepEqual(changed(aperture.comparison,waistband?.comparison),aperture.sources,

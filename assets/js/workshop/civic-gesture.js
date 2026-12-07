@@ -12,6 +12,10 @@ export const CivicGesture={
     })
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
+      if(this.el.dataset.inauguralPhase&&!event.target.closest("#shellhouse-here-tab")){
+        this.beginInaugural(event)
+        return
+      }
       const bar=event.target.closest("[data-transverse-control]")
       if(event.isPrimary&&event.button===0&&bar&&!this.start){
         const glass=this.el.querySelector("#civic-glass")
@@ -55,6 +59,10 @@ export const CivicGesture={
     },options)
     this.el.addEventListener("pointermove",event=>{
       const start=this.start
+      if(start?.inaugural&&start.id===event.pointerId){
+        this.moveInaugural(event,start)
+        return
+      }
       if(this.el.dataset.grandOpening&&!start&&event.pointerType==="mouse"){
         const glass=this.el.querySelector("#civic-glass").getBoundingClientRect()
         const span=Math.max(0,Math.min(1,(event.clientX-glass.left)/glass.width))
@@ -79,6 +87,10 @@ export const CivicGesture={
       const start=this.start
       if(start?.id!==event.pointerId) return
       this.start=null
+      if(start.inaugural){
+        this.finishInaugural(event,start)
+        return
+      }
       if(start.bar){
         this.scanBar(event,start.bar)
         return
@@ -127,6 +139,10 @@ export const CivicGesture={
       this.move("monitor-scroll",{direction:Math.sign(event.deltaY)})
     },{...options,passive:false})
     this.el.addEventListener("keydown",event=>{
+      if(this.el.dataset.inauguralPhase&&!event.target.closest("#shellhouse-here-tab")){
+        this.keyInaugural(event)
+        return
+      }
       const bar=event.target.closest("[data-transverse-control]")
       if(bar&&["ArrowLeft","ArrowRight","ArrowDown","ArrowUp","Home","End"].includes(event.key)){
         event.preventDefault()
@@ -167,8 +183,88 @@ export const CivicGesture={
       if(event.key==="Home"){event.preventDefault();this.move("return")}
     },options)
     for(const event of ["pointercancel","lostpointercapture"]){
-      this.el.addEventListener(event,()=>{this.start=null},options)
+      this.el.addEventListener(event,()=>{
+        if(this.start?.inaugural&&this.start.phase==="seated") this.inaugural("swirl-finish",{samples:[]})
+        this.start=null
+      },options)
     }
+  },
+  inaugural(action,values={}){
+    this.pushEvent("inaugural",{action,...values})
+  },
+  beginInaugural(event){
+    if(!event.isPrimary||event.button!==0||this.start) return
+    const glass=this.el.querySelector("#civic-glass")
+    const inverse=glass.getScreenCTM().inverse()
+    const point=this.aperturePoint(event,inverse)
+    const target=event.target.closest("[data-inaugural-target]")?.dataset
+    this.start={
+      inaugural:true,id:event.pointerId,phase:this.el.dataset.inauguralPhase,
+      token:this.el.dataset.inauguralToken,inverse,start:point,last:point,
+      samples:[point],target:target?.inauguralTarget,targetId:target?.id,lastSent:0,
+    }
+    this.el.setPointerCapture(event.pointerId)
+  },
+  aperturePoint(event,inverse){
+    const {x,y}=new DOMPoint(event.clientX,event.clientY).matrixTransform(inverse)
+    return [x,y]
+  },
+  moveInaugural(event,gesture){
+    const point=this.aperturePoint(event,gesture.inverse)
+    if(gesture.phase==="seated"){
+      const [x,y]=gesture.samples.at(-1)
+      if(Math.hypot(point[0]-x,point[1]-y)<3||gesture.samples.length>=95) return
+      gesture.samples.push(point)
+      const now=performance.now()
+      if(now-gesture.lastSent>=65){
+        this.inaugural("swirl",{samples:gesture.samples})
+        gesture.lastSent=now
+      }
+    } else if(!gesture.target&&["within","rooming"].includes(gesture.phase)){
+      const delta=point[0]-gesture.last[0]
+      if(Math.abs(delta)>=3){
+        this.inaugural("roundabout",{delta:Math.max(-90,Math.min(90,delta*.52))})
+        gesture.last=point
+      }
+    }
+  },
+  finishInaugural(event,gesture){
+    const toward=this.aperturePoint(event,gesture.inverse)
+    const from=gesture.start
+    const travel=Math.hypot(toward[0]-from[0],toward[1]-from[1])
+    if(gesture.phase==="seated"){
+      this.inaugural("swirl-finish",{samples:[...gesture.samples,toward]})
+    } else if(gesture.phase==="rest"&&travel<14){
+      this.inaugural("touch")
+    } else if(gesture.phase==="locked"&&gesture.target==="cross"&&travel>=14){
+      this.inaugural("confirm",{token:gesture.token,from,toward})
+    } else if(gesture.target==="there"&&travel>=6){
+      this.inaugural("there",{point:toward})
+    } else if(gesture.target&&travel<14){
+      this.inaugural(gesture.target,{id:gesture.targetId,point:toward})
+    }
+  },
+  keyInaugural(event){
+    const phase=this.el.dataset.inauguralPhase
+    const target=event.target.closest("[data-inaugural-target]")?.dataset
+    const activation=["Enter"," "].includes(event.key)
+
+    if(activation&&target){
+      this.inaugural(target.inauguralTarget,{id:target.id})
+    } else if(activation&&phase==="rest"){
+      this.inaugural("touch")
+    } else if(activation&&phase==="seated"){
+      this.inaugural("swirl-keyboard")
+    } else if(event.key==="ArrowDown"&&phase==="locked"&&target?.inauguralTarget==="cross"){
+      this.inaugural("confirm-keyboard",{token:this.el.dataset.inauguralToken})
+    } else if(["ArrowLeft","ArrowRight"].includes(event.key)){
+      this.inaugural("roundabout",{delta:event.key==="ArrowLeft" ? -24 : 24})
+    } else {
+      return
+    }
+
+    event.preventDefault()
+    event.stopPropagation()
   },
   attendCob(){
     const response=this.el.closest("#civic-instrument")?.querySelector("#shellhouse-cylinder #diorama-cob-exchange input, #shellhouse-cylinder #diorama-cob-exchange textarea")

@@ -9,6 +9,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     CivicInstrument,
     EighteenthFiling,
     FurnishingSurface,
+    InauguralComingAboard,
+    StandingLandinging,
     ReciprocalRegistration,
     ResponsiveApproach,
     TheatreMotor
@@ -42,6 +44,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
          if(session["responsive"] == true, do: ReciprocalRegistration.initial()),
        civic_folder: standing.folder,
        diorama_course: session["diorama_course"] == true,
+       inaugural_mode:
+         session["inaugural_course"] == true && session["diorama_course"] == true &&
+           socket.assigns.live_action == :ft && FurnishingSurface.ordinary?(card_state),
+       inaugural_rooming: nil,
+       inaugural_door: InauguralComingAboard.prepared(),
+       inaugural_progress: 0,
+       inaugural_prospect: nil,
+       inaugural_lock: nil,
        cob_ready: false,
        diorama_reading: nil,
        theatre_face: nil,
@@ -71,6 +81,25 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   @impl true
+  def handle_event("civic-puff", _, %{assigns: %{inaugural_mode: true, cards: cards}} = socket) do
+    case InauguralComingAboard.phase(cards) do
+      "rest" ->
+        {:noreply, inaugural_seat(socket)}
+
+      phase when phase in ["return", "confirmed"] ->
+        {:noreply, apply_card(socket, "puff_seat", %{})}
+
+      _ ->
+        {:noreply, socket}
+    end
+  end
+
+  def handle_event("ordinary-aboard", _, %{assigns: %{inaugural_mode: true}} = socket),
+    do: {:noreply, socket}
+
+  def handle_event("inaugural", %{"action" => action} = data, socket),
+    do: {:noreply, inaugural_event(socket, action, data)}
+
   def handle_event(
         "civic-puff",
         %{"action" => "sweep"},
@@ -722,6 +751,195 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp restore_responsive(cards, role),
     do: ResponsiveApproach.restore(get_in(cards, ["native", CardMotor.side(role)]))
+
+  defp inaugural_presentation(%{inaugural_mode: false}), do: nil
+
+  defp inaugural_presentation(assigns) do
+    case InauguralComingAboard.phase(assigns.cards) do
+      "return" ->
+        nil
+
+      "confirmed" ->
+        standing = assigns.cards["inaugural_coming_aboard"]
+
+        %{
+          phase: "confirmed",
+          door: standing["evidence"]["door"],
+          progress: 0,
+          prospect: standing["evidence"],
+          token: nil,
+          authored: standing["authored"] == true
+        }
+
+      phase ->
+        phase =
+          cond do
+            assigns.inaugural_lock -> "locked"
+            assigns.inaugural_rooming -> "rooming"
+            true -> phase
+          end
+
+        %{
+          phase: phase,
+          door: assigns.inaugural_door,
+          authored: false,
+          progress: if(phase == "seated", do: assigns.inaugural_progress, else: 0),
+          prospect: assigns.inaugural_prospect,
+          token: assigns.inaugural_lock && assigns.inaugural_lock.token
+        }
+    end
+  end
+
+  defp inaugural_seat(socket) do
+    case Grounding.open_personal(socket.assigns.arrival_owner, :ft) do
+      {:ok, folder} ->
+        socket |> assign(:civic_folder, folder) |> apply_card("inaugural_seat", %{})
+
+      _ ->
+        assign(socket, :card_objection, "The introductory Holding is unavailable.")
+    end
+  end
+
+  defp inaugural_event(%{assigns: %{inaugural_mode: false}} = socket, _, _), do: socket
+
+  defp inaugural_event(socket, action, data) do
+    course = inaugural_presentation(socket.assigns)
+    if course, do: inaugural_action(socket, course, action, data), else: socket
+  end
+
+  defp inaugural_action(socket, %{phase: "rest"}, "touch", _), do: inaugural_seat(socket)
+
+  defp inaugural_action(socket, %{phase: "seated"}, action, %{"samples" => samples})
+       when action in ["swirl", "swirl-finish"] do
+    progress = InauguralComingAboard.swirl(samples, StandingLandinging.aperture_origin())
+
+    if action == "swirl-finish" && progress == 1 do
+      apply_card(socket, "inaugural_within", %{})
+    else
+      assign(socket, :inaugural_progress, if(action == "swirl", do: progress, else: 0))
+    end
+  end
+
+  defp inaugural_action(socket, %{phase: "seated"}, "swirl-keyboard", _),
+    do: apply_card(socket, "inaugural_within", %{})
+
+  defp inaugural_action(socket, %{phase: phase}, "roundabout", %{"delta" => delta})
+       when phase in ["within", "rooming"] do
+    approach =
+      ResponsiveApproach.command(socket.assigns.responsive, "roundabout", %{"delta" => delta})
+
+    assign(socket, :responsive, approach)
+  end
+
+  defp inaugural_action(socket, %{phase: phase}, "door", %{"id" => id})
+       when phase in ["within", "rooming", "locked"] do
+    approach = ResponsiveApproach.command(socket.assigns.responsive, "elect", %{"id" => id})
+
+    if approach.selected == id do
+      socket =
+        assign(socket,
+          responsive: approach,
+          inaugural_door: id,
+          inaugural_rooming: nil,
+          inaugural_prospect: nil,
+          inaugural_lock: nil
+        )
+
+      case InauguralComingAboard.pockets(id) do
+        [pocket | _] ->
+          socket
+          |> assign(:inaugural_rooming, id)
+          |> inaugural_prospect(id, pocket["key"], [0, 0])
+
+        [] ->
+          assign(
+            socket,
+            :card_objection,
+            "This Gallery Door has no inherited signed Pocketing address in this ROOMING."
+          )
+      end
+    else
+      socket
+    end
+  end
+
+  defp inaugural_action(socket, %{phase: "rooming", door: door}, "pocket", %{"id" => id}),
+    do: inaugural_prospect(socket, door, id, [0, 0])
+
+  defp inaugural_action(
+         socket,
+         %{phase: "rooming", door: door, prospect: %{"pocket" => id}} = course,
+         "there",
+         %{"point" => point}
+       ) do
+    %{responsive: approach, cards: cards} = socket.assigns
+    proposal = FurnishingSurface.ordinary_proposal(cards, approach.yaw)
+
+    model =
+      StandingLandinging.read(cards, Map.put(approach, :inaugural_course, course), proposal, "A")
+
+    case InauguralComingAboard.ordinate(model.inaugural.selection.chart, point) do
+      {:ok, address} ->
+        inaugural_prospect(socket, door, id, address)
+
+      :error ->
+        assign(
+          socket,
+          :card_objection,
+          "This projected address falls outside the inherited signed TWO footprint."
+        )
+    end
+  end
+
+  defp inaugural_action(socket, %{phase: "rooming", prospect: %{} = prospect}, "cross", _),
+    do:
+      assign(socket,
+        inaugural_lock: %{token: Ecto.UUID.generate(), prospect: prospect},
+        card_objection: nil
+      )
+
+  defp inaugural_action(socket, %{phase: "locked"}, "cross", _),
+    do: assign(socket, inaugural_lock: nil, card_objection: nil)
+
+  defp inaugural_action(socket, %{phase: "locked", token: token}, "confirm", %{
+         "token" => token,
+         "from" => from,
+         "toward" => toward
+       }) do
+    if InauguralComingAboard.downward?(from, toward) do
+      inaugural_confirmation(socket)
+    else
+      socket
+    end
+  end
+
+  defp inaugural_action(socket, %{phase: "locked", token: token}, "confirm-keyboard", %{
+         "token" => token
+       }),
+       do: inaugural_confirmation(socket)
+
+  defp inaugural_action(socket, _, _, _), do: socket
+
+  defp inaugural_confirmation(socket) do
+    result =
+      apply_card(socket, "inaugural_confirm", %{"lock" => socket.assigns.inaugural_lock.prospect})
+
+    if InauguralComingAboard.phase(result.assigns.cards) == "confirmed" do
+      assign(result,
+        responsive: restore_responsive(result.assigns.cards, :ft),
+        inaugural_lock: nil
+      )
+    else
+      result
+    end
+  end
+
+  defp inaugural_prospect(socket, door, id, address) do
+    case InauguralComingAboard.prospect(door, id, address, socket.assigns.responsive) do
+      {:ok, prospect} -> assign(socket, inaugural_prospect: prospect, card_objection: nil)
+      {:error, reason} -> assign(socket, card_objection: reason)
+    end
+  end
 
   defp elect_shellhouse_square(%{assigns: %{civic_folder: nil}} = socket, index),
     do: assign(socket, :shellhouse_square, index)

@@ -55,6 +55,7 @@ defmodule StandingAppliance do
           Keyword.merge(settings,
             presentation: "eighteenth",
             civic_instrument: true,
+            inaugural_course: System.get_env("PSM_INAUGURAL_WITNESS") != "false",
             responsive: true
           )
       end

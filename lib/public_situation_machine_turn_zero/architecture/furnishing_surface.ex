@@ -111,7 +111,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         |> Map.put("square", square)
         |> Map.put_new_lazy("workingTable", &ordinary_table/0)
 
-      {:ok, store(cards, next)}
+      furnished = store(cards, next)
+
+      furnished =
+        if get_in(cards, ["inaugural_coming_aboard", "phase"]) == "confirmed" &&
+             String.trim(text) != "",
+           do: put_in(furnished, ["inaugural_coming_aboard", "authored"], true),
+           else: furnished
+
+      {:ok, furnished}
     else
       {:error, "Return to the exact working Table and material TURN."}
     end

@@ -159,6 +159,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
             (settings[:standing_entrance] == true or settings[:diorama_course] == true)
         )
         |> put_session(:civic_instrument, settings[:civic_instrument] == true)
+        |> put_session(:inaugural_course, Keyword.get(settings, :inaugural_course, true))
         |> put_session(:direct_arrival, settings[:direct_arrival] == true)
         |> put_session(:toy_box_opening, settings[:toy_box_opening] == true)
       else

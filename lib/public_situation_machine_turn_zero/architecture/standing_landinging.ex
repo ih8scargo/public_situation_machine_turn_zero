@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     EmbodiedRegarding,
     FurnishingSurface,
     InscriptionResolution,
+    InauguralComingAboard,
     ProjectioningManifold,
     ResponsiveApproach,
     RoadRelationings,
@@ -31,6 +32,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     "THREE · RE-STEPPING",
     "FOUR · Reciprocal Bearing"
   ]
+
+  def aperture_origin, do: [275, 272]
 
   def read(cards, approach, proposal, face, frozen_slot \\ nil) do
     native = CivicInstrument.source()["registration"]
@@ -125,6 +128,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     signing = &CardRelationings.point(&1, face)
     view = projector(center, approach, face)
+    course = Map.get(approach, :inaugural_course)
 
     transverse =
       if SeatEqualization.read(cards)["taken"] && is_nil(frozen_slot) do
@@ -282,6 +286,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     %{
       evidence: evidence,
       transverse: transverse,
+      inaugural: if(course, do: InauguralComingAboard.geometry(course, view)),
       origin: view.(rail.pinning),
       center: view.(center),
       cross: view.(cross),
@@ -295,7 +300,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       light_ray: Enum.map([get_in(native_optics, ["projection", "origin"]), pocket], view),
       inscription: Enum.map(visible_cages, &project_cage(&1, view)),
       inaugural_inscription:
-        if(!cards["ordinary_aboard"],
+        if(!cards["ordinary_aboard"] || (course && !course.authored),
           do:
             Enum.map(
               InscriptionResolution.curved_cages(),
@@ -450,10 +455,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     approach_angle = approach.yaw * :math.pi() / 180
     handedness = if face == "B", do: -1, else: 1
     size = 48 / approach.distance
+    [origin_x, origin_y] = aperture_origin()
 
     fn world ->
       [x, y, z] = RoomRibbon.rotate(sub(world, center), [0, 1, 0], -approach_angle)
-      [275 + size * handedness * (x + 0.35 * z), 272 - size * (y - 0.31 * z)]
+      [origin_x + size * handedness * (x + 0.35 * z), origin_y - size * (y - 0.31 * z)]
     end
   end
 

@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     FurnishingSurface,
     HarborMouthing,
     HornTunneling,
+    InauguralComingAboard,
     OrdinaryFraming,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -190,6 +191,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
+        operation in ~w(inaugural_seat inaugural_within inaugural_confirm) and side == "A" and
+            is_binary(data["holding"]) ->
+          inaugural(state, operation, data)
+
         operation == "ordinary_aboard" and side == "A" and is_binary(data["holding"]) ->
           ordinary_aboard(state)
 
@@ -387,6 +392,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   end
 
   defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
+
+  defp inaugural(state, "inaugural_seat", _), do: InauguralComingAboard.seat(state)
+  defp inaugural(state, "inaugural_within", _), do: InauguralComingAboard.within(state)
+
+  defp inaugural(state, "inaugural_confirm", data),
+    do: InauguralComingAboard.confirm(state, data["lock"])
 
   defp ordinary_aboard(state) do
     if FurnishingSurface.ordinary?(state) && is_nil(TheatreStanding.current_turn(state)) do

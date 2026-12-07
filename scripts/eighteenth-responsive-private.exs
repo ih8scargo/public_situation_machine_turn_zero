@@ -23,6 +23,7 @@ Application.put_env(app, :private_machine,
   civic_instrument: true,
   cards: true,
   diorama_course: System.get_env("PSM_DIORAMA_FIXTURE") == "true",
+  inaugural_course: System.get_env("PSM_INAUGURAL_WITNESS") == "true",
   responsive: true
 )
 
