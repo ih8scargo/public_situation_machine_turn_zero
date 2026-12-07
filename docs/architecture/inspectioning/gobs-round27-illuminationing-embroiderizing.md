@@ -38,3 +38,30 @@ Human Furnishing in earnest, actual material disclosure or transfer, PENDING UN-
 Use the [private fixture and Sounding setup](gobs-sounding-alongside.md#reproduction) in an exact checkout. Set `PSM_ROUND27_WITNESS=true` and `PSM_DIORAMA_FIXTURE=true` for the server and browser, leaving the numbered witness flags unset. Keep a disposable database, private Cabinet root and alternate source inventory. Use `scripts/eighteenth-responsive-private.exs` on its private loopback route and verify the build at `/machine/status` before running the course. The workflow provisions both inventories and runs the main Playwright course, the reciprocal outing and `recover-sixth` after restart. [Hosted fixture recipe](../../../.github/workflows/constitutional-gate.yml)
 
 Use the Commissioning’s [workload observer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87064d73c3117bfad1cab4241f8b56ac51c7b52c/docs/engineering/bill-thirteen/illuminationing-embroiderizing/workload.mjs) as the Playwright import to record event category, reply size and elapsed time. Compare like event categories on the same loopback host using the existing desktop and portrait cases.
+
+## Measured Engineering replay
+
+The measured pair used the exact Sounding baseline and the 27th Round executable sources recorded in `c81cade632c1e8660d68def766f4f39f8564d52b`. The native counts cover the connected main and outing courses before restart. The reply comparisons cover the main course at 1180 × 920 and 390 × 844. The 27th Round added the scoped document selection and its CSV replay to that workload.
+
+| Native call | Sounding | 27th Round |
+| --- | ---: | ---: |
+| Ordinary proposal | 915 | 600 |
+| Standing Landinging | 267 | 176 |
+| UPSTANDING source | 289 | 174 |
+| SEVEN reference | 265 | 174 |
+| Finite closure | 265 | 174 |
+| Sensory Regarding | 259 | 194 |
+
+| Connected event | Sample size per checkpoint | Median reply bytes, Sounding → 27th Round | Median reply time in ms, Sounding → 27th Round |
+| --- | ---: | ---: | ---: |
+| Cage address election | 2 | 226,934 → 222,144 | 29.4 → 33.0 |
+| Draft update | 6 | 435,664 → 430,930 | 67.4 → 60.9 |
+| Sounding election | 20 | 364,812 → 360,059 | 48.2 → 44.7 |
+| Finite station check | 6 | 493,638 → 488,504 | 53.4 → 45.8 |
+| UPSTANDING control | 14 | 492,297 → 487,228 | 47.5 → 46.5 |
+| Groundward snapshot | 4 → 6 | 785,204 → 884,437 | 88.9 → 83.9 |
+| Groundward restore | 10 → 12 | 519,318 → 535,912 | 73.2 → 78.4 |
+
+The additional ordered rows and elected resource metadata increase the signed snapshot and Return sizes. Timings come from one loopback run per checkpoint. The elapsed samples include browser and server scheduling. Each viewport reproduced the signed A/B inverse residual of `9.485749680535094e-16`.
+
+The six native counts can be reproduced by setting BEAM `:call_count` trace patterns after the fixture starts and sampling before stopping Phoenix. The functions are `FurnishingSurface.ordinary_proposal/2`, `StandingLandinging.read/5`, `UpstandingRegarding.source/2`, `SeventhReference.read/6`, `FiniteRibbonClosure.read/5`, and `SensoryRegarding.read/6`. The trace and browser observer record counts, sizes and times only.
