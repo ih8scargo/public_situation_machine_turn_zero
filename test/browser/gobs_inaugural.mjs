@@ -6,7 +6,7 @@ import {join} from "node:path";
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const entrance = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
-const ribbonating = process.env.GOBS_RIBBON_WITNESS === "true";
+const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
 const visuals = process.env.PSM_INAUGURAL_VISUALS;
 assert.ok(entrance && build);
 const browser = await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,args:["--no-sandbox"]});
@@ -32,6 +32,16 @@ try {
       const section = async () => JSON.parse(await id("ordinary-ribbon-section").getAttribute("data-section"));
       const address = async () => JSON.parse(await id("inaugural-standing").getAttribute("data-address"));
       const receiptOf = async () => JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
+      const cabinetFile = async material => {
+        await id("diorama-cabinet").click();
+        const entry=page.locator('#diorama-cabinet-register details[data-status="verified"][data-turn="1"]')
+          .filter({hasText:material});
+        await entry.waitFor();
+        const result={reference:await entry.getAttribute("data-reference"),digest:await entry.getAttribute("data-digest")};
+        assert.match(result.digest,/^[a-f0-9]{64}$/);
+        await id("diorama-reading-close").click();
+        return result;
+      };
       const enter = async (button, account) => {
         await id("groundward-return").click();
         if (account) {
@@ -315,12 +325,14 @@ try {
         assert.deepEqual(acquired.section.leadingToe,held.section.leadingToe);
         assert.deepEqual(acquired.section.trailingToe,held.section.trailingToe);
         await shot("ribbon-acquired");
+        const filed=await cabinetFile(acquired.identity.material);
         await enter("Relinquish this session");
         await enter("Authenticate and Return",account);
         await page.locator('#constitutional-middle[data-turn="1"]').waitFor();
         assert.deepEqual((await section()).identity,acquired.identity);
         assert.deepEqual(await receiptOf(),receipt);
-        acquiredRibbon={holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
+        assert.deepEqual(await cabinetFile(acquired.identity.material),filed);
+        acquiredRibbon={cabinet:filed,holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
           binding:acquired.identity, leadingToe:acquired.section.leadingToe,
           trailingToe:acquired.section.trailingToe, joints:acquired.joints,
           preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail};
