@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+The [final AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) gives the 512-address EIGHT census, signed THREE/FOUR controls, and source obligations for face offices and the two Cage S-E-A-Ms.
+
 The [Seventh Supplemental Addendum](../constitutional-operationings/twenty-sixth-seven-re-referencing.md#supplemental-addendum--seated-reference-conjoint-bar-and-table) applies the reliable seated reference, existing Transverse Bar and developed Table antecedent to the same finite Ribbon course.
 
 [Successive RE-REFERENCING through SEVEN](../constitutional-operationings/twenty-sixth-seven-re-referencing.md) governs the native reference, prospective Tail, signed variance and occasion-specific [P1–P8 ledger](../../engineering/bill-thirteen/seventh-round/ledger.md).

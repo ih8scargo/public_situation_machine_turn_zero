@@ -21,3 +21,11 @@ The December 7 Supplemental Addendum governs the existing Seventh Commissioning.
 **THE HUMAN FASHIONS UP UPON THE TABLE.** Recover the inherited Waistband-to-Table transform into the one ordinary aperture and existing two-TURN course. The acquired Holding remains alongside further prospective Holding. Re-STEP secures and re-references the Tail through the elected purchase. The three Groundward CSVs carry source, frame, forward and inverse, occasion, receipt and successor. Human Furnishing stays suspended as an intermediate gate.
 
 [Supplemental Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) · [Amended Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)
+
+## Final pre-issuance Appointmenting · AT REST, THREE–FOUR and 512 cages
+
+**ALL 512 CUBICAL LETTER CAGES SHALL BE ACCOUNTED FOR AT REST.** Keep the inherited EIGHT × EIGHT × EIGHT Computatorium before the Human’s election. Each cage retains six local face offices, including three differentiated Projectioning offices and HOLDING THE LINE. Recover the exact remaining face offices, signed directions, common faces, reciprocal Relationings, applicable S-E-A-Ms and stitch registrations. Occupancy is the particular Human material record in this constituted geometry.
+
+**THREE STANDS FOR THE RELIABLE REFERENCE GEOMETRY. FOUR STANDS FOR THE NEW STANDING OF THE THERE SQUARE FROM HERE.** Preserve each Ribbon width’s ordered edge, middle and edge and the existing signed order. The SIXTH and SEVENTH S-E-A-Ms stand THROUGHBY the CUBICAL Letter Cage at their appointed common point and furnish the triangle for particular Deformationing. Keep the distinct mounted and reliable references. ZERO, the prepared custody of the full address census, and the Human’s unelected prospective Standing remain reliable through the ordinary aperture. The Motor takes the Human’s Expressioning without anticipating their semantical meaning as a geometry election. STEADY PLUS STEADY remains available during material-only operationing. The Human Furnishing suspension continues.
+
+[AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) · [Amended Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)

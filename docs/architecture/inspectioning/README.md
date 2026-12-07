@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Final pre-issuance AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) compares exact Sixth and installed Fifth readbacks with the 512-address native census.
+
 [Seventh Supplemental Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) verifies the ordinary Transverse Bar on the exact Sixth checkpoint and recovers seated, Valve and Table antecedents for the same Commissioning.
 
 [Independent Sixth Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) verifies the native reference and authenticated restart, with the [Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md) directed toward two successive qualified TURNS.
