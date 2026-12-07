@@ -40,6 +40,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
   attr :fifth_regarding, :map, default: nil
   attr :sixth_mode, :boolean, default: false
+  attr :sounding_mode, :boolean, default: false
+  attr :sensory_state, :map, default: nil
   attr :seventh_mode, :boolean, default: false
   attr :cage_summary, :map, default: nil
   attr :cage_addresses, :list, default: []
@@ -649,6 +651,20 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             addresses={@cage_addresses}
             cell={@cage_cell}
             operable={@ordinary_primary && SeatEqualization.read(@cards)["taken"]}
+          />
+          <PublicSituationMachineTurnZeroWeb.SoundingView.account
+            :if={@sounding_mode && @middle && @middle.seventh_reference}
+            reading={
+              PublicSituationMachineTurnZero.Architecture.SensoryRegarding.read(
+                @cards,
+                @middle.seventh_reference,
+                @middle.upstanding,
+                @cage_summary,
+                @cage_cell,
+                @sensory_state
+              )
+            }
+            operable={@ordinary_primary && !@common_onward && is_nil(@frozen_regarding)}
           />
           <PublicSituationMachineTurnZeroWeb.FiniteClosureView.account
             :if={@middle && @middle.finite_closure}

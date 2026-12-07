@@ -153,6 +153,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   def command(state, :ft, "surface_text", data), do: FurnishingSurface.draft(state, data)
 
+  def command(state, :ft, "sounding_profile", data) do
+    PublicSituationMachineTurnZero.Architecture.SensoryRegarding.appoint_profile(state, data)
+  end
+
+  def command(state, :ft, "sounding_attention", data) do
+    PublicSituationMachineTurnZero.Architecture.SensoryRegarding.attention(state, data)
+  end
+
   def command(state, :ft, "ordinary_text", data),
     do: FurnishingSurface.ordinary_draft(state, data)
 

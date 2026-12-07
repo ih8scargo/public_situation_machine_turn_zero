@@ -35,7 +35,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SeventhReferenceView do
       <div id="seventh-cage-cell" data-cell={Jason.encode!(@cell)} class="grid gap-1">
         <p>{@cell["id"]} · {Enum.join(@cell["center"], ", ")}</p>
         <ul class="grid grid-cols-1 gap-1 sm:grid-cols-2">
-          <li :for={face <- @cell["faces"]}>
+          <li :for={face <- @cell["faces"]} data-cage-face={face["id"]}>
             {String.replace_prefix(face["id"], @cell["id"] <> "/face/", "")} · {face["neighbor"] ||
               "World boundary"}
           </li>

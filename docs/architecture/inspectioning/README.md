@@ -132,3 +132,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 - [Sixth Gobs correction · finite Ribbon passageway and RE-CLASPING](gobs-sixth-finite-closure-correction.md) · eight source-addressed handoffs, directed native Crossing comparison, named open conditions and signed Return.
 
 - [Seventh Gobs correction · prepared EIGHT and the signed ordinary reference](gobs-seventh-constituted-reference.md) · directed local cage charts, THREE and FOUR, unchanged-Bearing material succession and open mounted qualification.
+
+- [Sounding alongside with Envisionizing-Menting](gobs-sounding-alongside.md) · signed native SEVEN, bounded Table-plane proposals, quiet Undulationing, Lanterning and exact Jacket Return.

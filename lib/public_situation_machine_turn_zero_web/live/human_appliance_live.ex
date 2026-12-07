@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     CageCensus,
     CardMotor,
     SeatEqualization,
+    SensoryRegarding,
     CivicInstrument,
     EighteenthFiling,
     FiniteRibbonClosure,
@@ -60,6 +61,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        sixth_mode: session["sixth_course"] == true && session["diorama_course"] == true,
        finite_probe: nil,
        seventh_mode: seventh,
+       sounding_mode: seventh && session["sounding_course"] == true,
+       sensory_state: SensoryRegarding.initial(),
        cage_summary: if(seventh, do: CageCensus.summary()),
        cage_addresses: if(seventh, do: CageCensus.address_ids(), else: []),
        cage_cell: if(seventh, do: CageCensus.resolve([0, 0, 0])),
@@ -120,7 +123,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       ) do
     source = UpstandingRegarding.source(cards, approach)
     next = UpstandingRegarding.apply(source, socket.assigns.fifth_regarding, action, data)
-    {:noreply, assign(socket, :fifth_regarding, next)}
+    socket = assign(socket, :fifth_regarding, next)
+
+    socket =
+      if socket.assigns.sounding_mode &&
+           (action == "return" || (action == "gauge" && next.value == 0)) do
+        update(socket, :sensory_state, &SensoryRegarding.elect(&1, nil, "release", %{}))
+      else
+        socket
+      end
+
+    {:noreply, socket}
   end
 
   def handle_event("upstanding-gauge", %{"gauge" => %{} = data}, socket),
@@ -140,6 +153,77 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   def handle_event("cage-address", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "sounding-attention",
+        %{"target" => target, "revision" => revision},
+        %{assigns: %{sounding_mode: true, civic_folder: %{}, material_role: :ft}} = socket
+      ),
+      do:
+        {:noreply,
+         apply_card(socket, "sounding_attention", %{"target" => target, "revision" => revision})}
+
+  def handle_event("sounding-attention", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "sounding-affordance",
+        %{"action" => action} = data,
+        %{
+          assigns:
+            %{sounding_mode: true, civic_folder: %{"id" => folder}, material_role: :ft} = assigns
+        } = socket
+      ) do
+    case Grounding.diorama_standing(assigns.arrival_owner) do
+      %{folder: %{"id" => ^folder}, cards: cards} ->
+        middle = finite_middle(cards, assigns)
+        reading = sensory_read(cards, assigns, middle)
+
+        fields = if is_map(data["sensory"]), do: Map.merge(data, data["sensory"]), else: data
+        state = SensoryRegarding.elect(assigns.sensory_state, reading, action, fields)
+
+        socket =
+          if action == "profile" && state.last["status"] == "appointed" do
+            profile =
+              Map.take(fields, ~w(hz level))
+              |> Map.put("turn", reading["context"]["from"])
+              |> Map.put("draft", reading["context"]["draftDigest"])
+
+            apply_card(socket, "sounding_profile", profile)
+          else
+            socket
+          end
+
+        state =
+          if action == "profile" && socket.assigns.card_objection do
+            %{
+              assigns.sensory_state
+              | last: %{
+                  "office" => "Sounding profile",
+                  "status" => "refused",
+                  "refusal" => socket.assigns.card_objection
+                }
+            }
+          else
+            state
+          end
+
+        {:noreply, assign(socket, :sensory_state, state)}
+
+      _ ->
+        {:noreply, assign(socket, :sensory_state, SensoryRegarding.initial())}
+    end
+  end
+
+  def handle_event(
+        "sounding-affordance",
+        %{"action" => "still"},
+        %{assigns: %{sounding_mode: true}} = socket
+      ) do
+    state = socket.assigns.sensory_state
+    {:noreply, assign(socket, :sensory_state, %{state | still: !state.still})}
+  end
+
+  def handle_event("sounding-affordance", _, socket), do: {:noreply, socket}
 
   def handle_event(
         "finite-closure",
@@ -179,14 +263,19 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
             middle = finite_middle(cards, assigns)
             reading = Map.put(reading || %{}, "closure", middle.finite_closure)
 
-            if assigns.seventh_mode do
-              Map.put(reading, "seventh", %{
-                "reference" => middle.seventh_reference,
-                "cages" => assigns.cage_summary
-              })
-            else
-              reading
-            end
+            reading =
+              if assigns.seventh_mode do
+                Map.put(reading, "seventh", %{
+                  "reference" => middle.seventh_reference,
+                  "cages" => assigns.cage_summary
+                })
+              else
+                reading
+              end
+
+            if assigns.sounding_mode,
+              do: Map.put(reading, "sensory", sensory_read(cards, assigns, middle)),
+              else: reading
           else
             reading
           end
@@ -922,6 +1011,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      )}
   end
 
+  defp sensory_read(cards, assigns, middle) do
+    SensoryRegarding.read(
+      cards,
+      middle.seventh_reference,
+      middle.upstanding,
+      assigns.cage_summary,
+      assigns.cage_cell,
+      assigns.sensory_state
+    )
+  end
+
   defp ordinary_bearing(%{seventh_mode: true}), do: nil
   defp ordinary_bearing(%{responsive: approach}), do: approach.yaw
 
@@ -1253,7 +1353,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        when operation in ["tip-table", "pivot-human", "bar-regarding", "surface-address"] do
     if socket.assigns.diorama_course &&
          SeatEqualization.read(socket.assigns.cards || %{})["taken"] do
-      assign(socket, :responsive, ResponsiveApproach.command(state, operation, values))
+      next = ResponsiveApproach.command(state, operation, values)
+      socket = assign(socket, :responsive, next)
+
+      if socket.assigns.sounding_mode && operation == "bar-regarding" && next.bar_scan == 0 do
+        update(socket, :sensory_state, &SensoryRegarding.elect(&1, nil, "release", %{}))
+      else
+        socket
+      end
     else
       socket
     end

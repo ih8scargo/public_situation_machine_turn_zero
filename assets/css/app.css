@@ -7834,3 +7834,63 @@ body:has(.elementary-opening), .elementary-opening { background: #edf0e9; }
 .steering-purchase button:disabled { opacity:.5; cursor:default; }
 #crossing-registration { display:block; }
 @media(max-width:800px) { .crossing-face { aspect-ratio:auto; } .steering-purchase { margin:4px; } }
+
+/* Sounding and the Table consumer share the ordinary aperture's dark register. */
+#sounding-alongside > details {
+  border: 1px solid rgb(179 202 208 / 22%);
+  border-radius: 0.75rem;
+  background: #14262e;
+  padding: 0.65rem 1rem 0.85rem;
+  text-align: left;
+}
+
+#sounding-alongside summary {
+  color: #f1dfb3;
+  cursor: pointer;
+  line-height: 1.6;
+}
+
+#sounding-alongside :is(form, dl, #jacket-stitches) {
+  margin-block: 0.8rem;
+}
+
+#sounding-alongside :is(input[type="number"], select) {
+  width: 100%;
+  color: #f8fafc;
+  background: #102029;
+  border: 1px solid #667d86;
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.65rem;
+}
+
+#sounding-alongside label {
+  color: #b8cbd1;
+}
+
+#sounding-alongside button {
+  color: #f1dfb3;
+  border: 1px solid rgb(241 223 179 / 36%);
+  border-radius: 0.4rem;
+  padding: 0.35rem 0.65rem;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+#sounding-alongside button:not(:disabled):hover {
+  background: #25424a;
+  border-color: #f1dfb3;
+}
+
+#sounding-alongside :focus-visible {
+  outline: 2px solid #9de0c2;
+  outline-offset: 2px;
+}
+
+#sounding-alongside output {
+  color: #b9ead8;
+}
+
+#table-regarding-canvas {
+  background: #102029;
+  border: 1px solid rgb(179 202 208 / 20%);
+  border-radius: 0.5rem;
+}

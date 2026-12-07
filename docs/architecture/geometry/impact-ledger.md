@@ -363,3 +363,7 @@ The [Sixth finite closure account](../inspectioning/gobs-sixth-finite-closure-co
 ## Twenty-Sixth · Seventh Gobs constituted ordinary reference
 
 The [Seventh Engineering return](../inspectioning/gobs-seventh-constituted-reference.md) resolves EIGHT cell interfaces in directed unit charts and furnishes THREE, FOUR and the seated Bar comparisons before material election. The signed office assignments, prepared Cage triangle and actual occupied fit retain their named source obligations.
+
+## Twenty-Sixth · Sounding alongside with Envisionizing-Menting
+
+The [Sounding Engineering return](../inspectioning/gobs-sounding-alongside.md) carries the signed native SEVEN readings, Paper Table chart, shared EIGHT phase and receipt-linked computational Jacket. Occupied mounts, support and physical S-E-A-M qualification retain their existing source obligations.

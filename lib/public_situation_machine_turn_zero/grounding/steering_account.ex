@@ -11,6 +11,16 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
              |> String.split(~r/\r?\n/, trim: true)
              |> tl()
              |> Enum.map(&String.split(&1, ",", parts: 4))
+  @sensory_inventory Path.expand(
+                       "../../../priv/grounding/twenty-sixth/sounding-resources.csv",
+                       __DIR__
+                     )
+  @external_resource @sensory_inventory
+  @sensory_files @sensory_inventory
+                 |> File.read!()
+                 |> String.split(~r/\r?\n/, trim: true)
+                 |> tl()
+                 |> Enum.map(&String.split(&1, ",", parts: 3))
   @schema "groundward-steering/1"
   @salt "ordinary groundward steering account"
   @limit 360_000
@@ -25,6 +35,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       seventh = get_in(reading, ["seventh"])
       appointed = seventh_resources(bundle, identity, seventh)
       signed_relations = seventh_relations(bundle, seventh)
+      sensory = get_in(reading, ["sensory"])
+      sensory_files = sensory && sensory_availability(location)
+      afforded = sensory_resources(bundle, identity, sensory, sensory_files)
       stations = get_in(closure, ["rows"]) || []
       resource_rows = Enum.map(@resources, &resource_row(bundle, identity, &1))
       station_resources = Enum.map(stations, &station_resource(bundle, identity, &1))
@@ -58,7 +71,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       ]
 
       resources =
-        csv(@furnishments, [runtime, entrance | resource_rows] ++ station_resources ++ appointed)
+        csv(
+          @furnishments,
+          [runtime, entrance | resource_rows] ++ station_resources ++ appointed ++ afforded
+        )
 
       relations =
         csv(
@@ -81,7 +97,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
               @source,
               "read-only"
             ]
-          end) ++ Enum.flat_map(stations, &station_relations(bundle, &1)) ++ signed_relations
+          end) ++
+            Enum.flat_map(stations, &station_relations(bundle, &1)) ++
+            signed_relations ++ sensory_relations(bundle, sensory)
         )
 
       operation = Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal))
@@ -89,6 +107,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
 
       operation =
         if seventh, do: Map.put(operation, "seventh", seventh_account(seventh)), else: operation
+
+      operation = if sensory, do: Map.put(operation, "sensory", sensory), else: operation
 
       state = %{
         "bundle" => bundle,
@@ -112,7 +132,17 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
          :ok <- exact(documents["relationings"], state["relations"], "relationings.csv"),
          true <- documents["standing"] == standing_csv(state, anchor),
          :ok <- resources_available(location) do
-      {:ok, Map.take(state, ~w(bundle identity operation))}
+      returned = Map.take(state, ~w(bundle identity operation))
+
+      if get_in(state, ["operation", "sensory"]) do
+        unavailable =
+          sensory_availability(location) |> Enum.reject(fn {_, _, _, available} -> available end)
+
+        {:ok,
+         Map.put(returned, "unavailableSensoryResources", Enum.map(unavailable, &elem(&1, 0)))}
+      else
+        {:ok, returned}
+      end
     else
       {:error, :invalid} -> {:error, "The Groundward Standing signature did not verify."}
       {:error, _} = error -> error
@@ -122,12 +152,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   end
 
   def resources_available(location) do
-    root =
-      case location do
-        "primary" -> System.get_env("PSM_STEERING_RESOURCE_ROOT", File.cwd!())
-        "alternate" -> System.get_env("PSM_STEERING_ALTERNATE_ROOT")
-        _ -> nil
-      end
+    root = resource_root(location)
 
     if is_binary(root) && Path.type(root) == :absolute do
       Enum.reduce_while(@resources, :ok, fn [relative, digest, _, _], :ok ->
@@ -147,6 +172,138 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     else
       {:error, "The selected resource locality has no appointed repository root."}
     end
+  end
+
+  defp resource_root("primary"), do: System.get_env("PSM_STEERING_RESOURCE_ROOT", File.cwd!())
+  defp resource_root("alternate"), do: System.get_env("PSM_STEERING_ALTERNATE_ROOT")
+  defp resource_root(_), do: nil
+
+  defp sensory_availability(location) do
+    root = resource_root(location)
+
+    Enum.map(@sensory_files, fn [relative, checksum, kind] ->
+      available =
+        with true <- is_binary(root),
+             {:ok, path} <- Path.safe_relative_to(relative, root),
+             {:ok, content} <- File.read(Path.join(root, path)) do
+          FurnishingSurface.digest(content) == checksum
+        else
+          _ -> false
+        end
+
+      {relative, checksum, kind, available}
+    end)
+  end
+
+  defp sensory_resources(_, _, nil, _), do: []
+
+  defp sensory_resources(bundle, identity, sensory, files) do
+    Enum.map(files, fn {path, checksum, kind, available} ->
+      [
+        @schema,
+        bundle,
+        "sounding/" <> FurnishingSurface.digest(path),
+        kind,
+        identity["door"],
+        path,
+        sensory["sourceRevision"],
+        checksum,
+        "seventh/reference",
+        if(available, do: "exact optional resource", else: "optional resource unavailable"),
+        sensory["appointment"]
+      ]
+    end)
+  end
+
+  defp sensory_relations(_, nil), do: []
+
+  defp sensory_relations(bundle, sensory) do
+    records =
+      [
+        {"sounding/SEVEN", "seventh/Bar", "sounding/profile",
+         "native length to dimensionless ratio", "native signed SEVEN", "tonal comparison",
+         sensory["sounding"]["mappings"], nil},
+        {"sounding/Table", "seventh/working-Table", sensory["table"]["id"],
+         "registered planar chart", sensory["table"]["origin"], sensory["table"]["basis"],
+         sensory["table"],
+         Map.take(
+           sensory["table"],
+           ~w(origin basis points depthRequiredForInverse inverseResidual)
+         )},
+        {"sounding/EIGHT", "seventh/EIGHT", sensory["shimmer"]["cage"], "shared interface phase",
+         "native cage", "renderer sample", sensory["shimmer"], nil}
+      ] ++
+        Enum.map(sensory["jacket"]["acquired"], fn stitch ->
+          {stitch["id"], stitch["predecessor"] || "seventh/reference", stitch["id"],
+           "signed section and Needle stitch", stitch["fromFrame"], stitch["towardFrame"],
+           stitch["path"], nil}
+        end)
+
+    Enum.map(records, fn {id, from, toward, office, a, b, forward, inverse} ->
+      [
+        @schema,
+        bundle,
+        id <> "/reading",
+        id,
+        from,
+        toward,
+        office,
+        sensory["appointment"],
+        Jason.encode!(a),
+        Jason.encode!(b),
+        reference(forward),
+        if(inverse, do: reference(inverse)),
+        "A",
+        sensory["referenceRevision"],
+        "bounded comparison"
+      ]
+    end)
+  end
+
+  defp sensory_standing(_state, nil), do: []
+
+  defp sensory_standing(state, sensory) do
+    identity = state["identity"]
+
+    records =
+      [
+        {"sounding/SEVEN", "seventh/reference", "Sounding",
+         Map.take(sensory, ~w(sounding profile browserObserved last)), "sensory reading", nil},
+        {"sounding/Table", "seventh/working-Table", "Table plane", sensory["vector"],
+         "comparison", get_in(sensory, ["vector", "refusal"])},
+        {"sounding/Lanterning", "ordinary-station-projectioning-cross", "Lanterning",
+         sensory["lanterning"], "read-only attention", nil},
+        {"sounding/EIGHT", "seventh/EIGHT", "Undulationing", sensory["shimmer"],
+         "display comparison", nil}
+      ] ++
+        Enum.map(
+          sensory["jacket"]["acquired"] ++ List.wrap(sensory["jacket"]["prospect"]),
+          fn stitch ->
+            {stitch["id"], stitch["predecessor"], "Jacket", stitch, stitch["disposition"], nil}
+          end
+        )
+
+    Enum.map(records, fn {id, predecessor, office, result, status, refusal} ->
+      own = if office == "Jacket", do: result, else: identity
+
+      [
+        @schema,
+        state["bundle"],
+        id,
+        predecessor,
+        office,
+        sensory["appointment"],
+        "seventh/reference",
+        own["material"],
+        own["turn"],
+        own["revision"],
+        own["receipt"],
+        reference(result),
+        status,
+        refusal,
+        nil
+      ]
+    end)
   end
 
   defp resource_row(bundle, identity, [path, digest, office, _]) do
@@ -374,7 +531,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       end)
 
     {history, [signed_return]} = Enum.split(rows, -1)
-    csv(@standing, history ++ station_rows ++ seventh_standing(state) ++ [signed_return])
+
+    csv(
+      @standing,
+      history ++
+        station_rows ++
+        seventh_standing(state) ++
+        sensory_standing(state, operation["sensory"]) ++ [signed_return]
+    )
   end
 
   defp seventh_standing(state) do

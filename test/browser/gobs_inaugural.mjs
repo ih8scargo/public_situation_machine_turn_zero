@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {createHash, randomBytes} from "node:crypto";
 import {mkdir, readFile, rename, writeFile} from "node:fs/promises";
 import {join} from "node:path";
+import {exerciseLanterning, exerciseSounding, quietSounding} from "./sounding_witness.mjs";
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
 const entrance = process.env.PSM_BROWSER_MACHINE_URL;
@@ -10,6 +11,8 @@ const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
 const fifth = process.env.PSM_FIFTH_WITNESS === "true";
 const sixth = process.env.PSM_SIXTH_WITNESS === "true";
 const seventh = process.env.PSM_SEVENTH_WITNESS === "true";
+const sounding = process.env.PSM_SOUNDING_WITNESS === "true";
+assert.ok(!sounding || seventh);
 assert.ok(!seventh || sixth);
 const head = sixth ? "G" : "Ω";
 const visuals = process.env.PSM_INAUGURAL_VISUALS;
@@ -33,7 +36,10 @@ try {
       const page = await context.newPage();
       const touchSession = touch ? await context.newCDPSession(page) : null;
       const errors = [];
-      page.on("pageerror", error => errors.push(error.message));
+      page.on("pageerror", error => {
+        errors.push(error.message);
+        if (sounding) console.error(error.stack);
+      });
       const id = name => page.locator("#"+name);
       const phase = value => page.locator(`#civic-instrument[data-inaugural-phase="${value}"]`).waitFor();
       const ready = () => page.locator(`.phx-connected #civic-instrument[data-build="${build}"]`).waitFor();
@@ -110,11 +116,22 @@ try {
         assert.deepEqual((await closure()).identity,expected.section);
         assert.equal((await closure()).closed,false);
         assert.deepEqual(await cabinetFile(expected.section.material, expected.section.turn),expected.cabinet);
+        if (sounding) {
+          await quietSounding(page);
+          const table=JSON.parse(await id("seventh-table-plane").getAttribute("data-reading"));
+          const audio=JSON.parse(await id("seventh-sounding").getAttribute("data-reading"));
+          assert.deepEqual(table.jacket.acquired,expected.sensory.jacket.acquired);
+          assert.deepEqual(audio.profile,expected.sensory.profile);
+          assert.deepEqual(audio.sounding.held,expected.sensory.sounding.held);
+          assert.deepEqual(table.table,expected.sensory.table);
+          assert.equal(table.shimmer.seed,expected.sensory.shimmer.seed);
+          await id("sounding-lantern-target").getByText(/TURN 2/).waitFor({state:"attached"});
+        }
         if (seventh) {
           assert.equal((await census()).sourceDigest,expected.censusDigest);
           assert.deepEqual((await reference()).acquired,expected.acquired);
           assert.deepEqual((await reference()).preceding,expected.preceding);
-          assert.deepEqual(await cabinetFile(expected.preceding.material),expected.priorCabinet);
+          assert.deepEqual(await cabinetFile(expected.preceding.material,expected.preceding.turn),expected.priorCabinet);
         }
         assert.deepEqual(errors,[]);
         witness.viewports.push({width,height,exactSection:expected.section,exactCabinet:expected.cabinet,
@@ -142,7 +159,9 @@ try {
         assert.equal(prepared.section.carrierThickness,null);
         assert.ok(prepared.reservation.sourceInverseResidual < 1e-9);
       }
+      let soundingReading = null;
       let seventhReading = null;
+      if (sounding) await quietSounding(page);
       if (seventh) {
         const startReference=await reference();
         const grid=await census();
@@ -180,8 +199,10 @@ try {
       await trace([start,finish]);
       await phase("rest");
 
-      if (touch) await page.touchscreen.tap(start.x,start.y);
-      else await page.mouse.click(start.x,start.y);
+      await id("anchored-circle").scrollIntoViewIfNeeded();
+      const [seatingPoint]=await screen([[275,260]]);
+      if (touch) await page.touchscreen.tap(seatingPoint.x,seatingPoint.y);
+      else await page.mouse.click(seatingPoint.x,seatingPoint.y);
       await phase("seated");
       await globe(false);
       await zero();
@@ -394,6 +415,8 @@ try {
         }
         seventhReading.bar=readings;
       }
+      if (sounding) soundingReading=await exerciseSounding(page,touch,visuals ? (name, element) =>
+        element.screenshot({path:join(visuals,`${width}x${height}-${name}.png`)}) : null);
       await id("ordinary-string").fill(ribbonating ? `${head} Synthetic inaugural String` : "Synthetic inaugural String");
       await id("civic-rest-cob").waitFor({state:"detached"});
       await zero();
@@ -552,12 +575,26 @@ try {
           assert.ok(Math.abs(gauged.gauge.particular.particular-elected)<1e-9);
           await page.locator(`#civic-square-cob[data-cob="${cob}"][data-regarding="En-Vizionizing"]`).waitFor();
           await shot("gauge");
+          if (sounding) {
+            const details=id("sounding-controls");
+            if (await details.getAttribute("open")===null) await details.locator(":scope > summary").click();
+            await id("sounding-elect-gauge").click();
+            await page.locator('#seventh-sounding[data-nodes="2"]').waitFor({state:"attached"});
+            const glyph=JSON.parse(await id("seventh-sounding").getAttribute("data-reading"));
+            const gauge=glyph.sounding.mappings.gauge;
+            assert.equal(gauge.road,committed.road.registration);
+            assert.equal(gauge.entered,elected);
+            const frequencies=JSON.parse(await id("seventh-sounding").getAttribute("data-frequencies"));
+            assert.ok(Math.abs(frequencies[1]-220*gauge.ratio)<1e-3);
+            soundingReading.acquiredGauge={gauge,frequencies};
+          }
           await furnish(range+1);
           await id("ordinary-upstanding-refusal").getByText(/bounds/).waitFor();
           assert.equal((await readUpstanding()).gauge.entered,elected);
           await touchOrClick(id("upstanding-return"));
           await id("upstanding-crossing").waitFor({state:"detached"});
           const returned=await readUpstanding();
+          if (sounding) await quietSounding(page);
           assert.deepEqual(returned.identity,baseline.identity);
           assert.deepEqual(returned.table,baseline.table);
           assert.equal(returned.gauge,null);
@@ -657,8 +694,10 @@ try {
             assert.equal(staged.prospect.bearing,first.bearing);
             assert.equal(staged.cageOccupancy.draftHead,"U");
             assert.equal(staged.cageOccupancy.acquiredHead,"G");
+            const firstSounding = sounding ? JSON.parse(await id("seventh-sounding").getAttribute("data-reading")) : null;
             if (await id("ordinary-seat").isVisible()) await touchOrClick(id("ordinary-seat"));
             await page.locator('#civic-aperture[data-seat-taken="true"]').waitFor();
+            if (sounding) soundingReading.lantern=await exerciseLanterning(page);
             await touchOrClick(id("ordinary-swipe-cross"));
             await touchOrClick(id("ordinary-re-step"));
             await page.locator('#constitutional-middle[data-turn="2"]').waitFor();
@@ -678,13 +717,34 @@ try {
             if (await steering.getAttribute("open")===null) await steering.locator(":scope > summary").click();
             await touchOrClick(id("steering-read"));
             await id("steering-account").waitFor();
+            const documents={};
             for (const file of ["furnishments","relationings","standing"]) {
               const data=await id("steering-download-"+file).getAttribute("href");
-              await id("steering_"+file).fill(Buffer.from(data.split(",")[1],"base64").toString("utf8"));
+              documents[file]=Buffer.from(data.split(",")[1],"base64").toString("utf8");
             }
-            await id("steering_location").selectOption("alternate");
-            await touchOrClick(id("steering-submit"));
-            await id("steering-return").waitFor();
+            const restore=async ()=>{
+              for (const [file,data] of Object.entries(documents)) await id("steering_"+file).fill(data);
+              await id("steering_location").selectOption("alternate");
+              await touchOrClick(id("steering-submit"));
+              await id("steering-return").waitFor();
+            };
+            if (sounding && process.env.PSM_STEERING_ALTERNATE_ROOT) {
+              const optional=join(process.env.PSM_STEERING_ALTERNATE_ROOT,"assets/js/workshop/table-plane-regarding.js");
+              await rename(optional,optional+".withheld");
+              try {
+                await restore();
+                await id("steering-optional-resources").getByText(/table-plane-regarding.js/).waitFor();
+                soundingReading.optionalWithheldReturned=true;
+                await writeFile(optional,"synthetic altered optional resource\n",{flag:"wx"});
+                await restore();
+                await id("steering-optional-resources").getByText(/table-plane-regarding.js/).waitFor();
+                soundingReading.optionalAlteredReturned=true;
+              } finally {
+                await rename(optional+".withheld",optional);
+              }
+            }
+            await restore();
+            if (sounding) await id("steering-optional-resources").waitFor({state:"detached"});
             const successive=JSON.parse(await id("steering-return").getAttribute("data-standing")).operation.seventh;
             assert.deepEqual(successive.reference.preceding,first);
             assert.deepEqual(successive.reference.acquired,standing.acquired);
@@ -692,13 +752,61 @@ try {
             await shot("seventh-second-turn");
             recovery.viewports[width]={account,inauguralReceipt:receipt,section:second.identity,cabinet:secondCabinet,
               preceding:first,acquired:standing.acquired,priorCabinet:filed,censusDigest:seventhReading.grid.sourceDigest};
+            if (sounding) {
+              await quietSounding(page);
+              const read=JSON.parse(await id("steering-return").getAttribute("data-standing"));
+              const sensory=read.operation.sensory;
+              assert.deepEqual(sensory.sounding.held,firstSounding.sounding.held);
+              assert.equal(sensory.jacket.acquired.length,2);
+              assert.equal(sensory.jacket.acquired[1].predecessor,sensory.jacket.acquired[0].id);
+              assert.equal(Object.keys(sensory.lanterning.attention.targets).length,2);
+              assert.equal(sensory.profile.hz,220);
+              soundingReading.returned=sensory;
+              await id("ordinary-string").fill("K · synthetic new native reference");
+              const targetDigest=createHash("sha256").update("K · synthetic new native reference").digest("hex");
+              await page.waitForFunction(digest=>
+                JSON.parse(document.querySelector("#seventh-reference").dataset.reference).prospect.draftDigest===digest,targetDigest);
+              await touchOrClick(id("ordinary-address-cross"));
+              await id("ordinary-light-ray").waitFor({state:"attached"});
+              await id("ordinary-inscription-resolution").locator("summary").click();
+              await touchOrClick(id("ordinary-interpolate-2"));
+              await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
+              assert.equal((await reference()).acquired.turn,2);
+              await touchOrClick(id("ordinary-swipe-cross"));
+              await touchOrClick(id("ordinary-re-step"));
+              await page.locator('#constitutional-middle[data-turn="3"]').waitFor();
+              const refreshed=await reference();
+              const third=await section();
+              assert.equal(refreshed.acquired.turn,3);
+              assert.equal(refreshed.acquired.bearingSource,"directed optical election");
+              assert.deepEqual(refreshed.preceding,standing.acquired);
+              assert.notEqual(refreshed.acquired.road,standing.acquired.road);
+              const audioread=JSON.parse(await id("seventh-sounding").getAttribute("data-reading"));
+              const tableread=JSON.parse(await id("seventh-table-plane").getAttribute("data-reading"));
+              assert.equal(tableread.token,audioread.token);
+              assert.notEqual(sensory.sounding.held.signature,audioread.sounding.held.signature);
+              assert.notEqual(sensory.shimmer.seed,tableread.shimmer.seed);
+              assert.equal(tableread.jacket.acquired.length,3);
+              assert.equal(tableread.jacket.acquired[2].predecessor,tableread.jacket.acquired[1].id);
+              await quietSounding(page);
+              const thirdCabinet=await cabinetFile(third.identity.material,3);
+              soundingReading.newReference={reference:refreshed.acquired,held:audioread.sounding.held,
+                table:tableread.table,shimmer:tableread.shimmer,jacket:tableread.jacket,cabinet:thirdCabinet};
+              recovery.viewports[width]={account,inauguralReceipt:receipt,section:third.identity,cabinet:thirdCabinet,
+                preceding:standing.acquired,acquired:refreshed.acquired,priorCabinet:secondCabinet,
+                censusDigest:seventhReading.grid.sourceDigest,
+                sensory:{jacket:tableread.jacket,profile:audioread.profile,sounding:audioread.sounding,
+                  table:tableread.table,shimmer:tableread.shimmer}};
+              if (visuals) await shot("sounding-jacket");
+            }
           } else recovery.viewports[width]={account,inauguralReceipt:receipt,section:acquired.identity,cabinet:filed};
         }
         acquiredRibbon={cabinet:filed,holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
           binding:acquired.identity, leadingToe:acquired.section.leadingToe,
           trailingToe:acquired.section.trailingToe, joints:acquired.joints,
           preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail, fifthReading,
-          ...(sixth ? {sixthReading} : {}), ...(seventh ? {seventhReading} : {})};
+          ...(sixth ? {sixthReading} : {}), ...(seventh ? {seventhReading} : {}),
+          ...(sounding ? {soundingReading} : {})};
       }
       assert.deepEqual(errors,[]);
       const bounds = await id("civic-aperture").evaluate(node=>{

@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Sounding alongside](../inspectioning/gobs-sounding-alongside.md) records the signed native readings and the bounded musical, Table-plane and Jacket comparisons.
+
 [Seventh constituted reference](../inspectioning/gobs-seventh-constituted-reference.md) records the prepared EIGHT cage charts, independent THREE and FOUR material widths, and the signed ordinary succession.
 
 [Sixth finite Ribbon closure](../inspectioning/gobs-sixth-finite-closure-correction.md) records the native Crossing comparison, authored section and eight affected handoffs through the ordinary aperture.

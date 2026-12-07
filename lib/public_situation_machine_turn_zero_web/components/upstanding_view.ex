@@ -145,6 +145,15 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
           <p id="steering-return" data-standing={Jason.encode!(standing)} role="status">
             Exact Steering Standing recovered · TURN {standing["identity"]["turn"]}
           </p>
+          <p
+            :if={Enum.any?(standing["unavailableSensoryResources"] || [])}
+            id="steering-optional-resources"
+          >
+            Optional sensory resources unavailable · {Enum.join(
+              standing["unavailableSensoryResources"],
+              " · "
+            )}
+          </p>
         <% {_, {:error, reason}} -> %>
           <p id="steering-refusal" role="status">{reason}</p>
         <% nil -> %>
