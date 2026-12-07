@@ -91,6 +91,7 @@ try {
         await id("ordinary-prepared-there").waitFor();
         const stage = JSON.parse(await id("ordinary-prepared-stage").getAttribute("data-reading"));
         assert.equal(stage.preparedThere.extent,4);
+        assert.ok(stage.stageSignedDepths.every(depth=>depth>=1-1e-9));
       }
       await globe(true);
       await zero();
@@ -346,6 +347,12 @@ try {
           assert.ok(reciprocal.inverseResidual<1e-9);
           assert.notDeepEqual(reciprocal.crossing.eye.origin,reciprocal.crossing.projection.origin);
           assert.ok(Number.isFinite(reciprocal.crossing.pinResidual));
+          const grip = id("ordinary-over-across-pinning");
+          const {x:px,y:py,width:pw,height:ph}=await grip.boundingBox();
+          await trace([{x:px+pw/2,y:py+ph/2},{x:px+pw/2+26,y:py+ph/2}]);
+          await page.waitForFunction(yaw=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).viewerYaw!==yaw,
+            reciprocal.viewerYaw);
+          assert.deepEqual((await readUpstanding()).table,reciprocal.table);
           await touchOrClick(id("upstanding-view-A"));
           await page.locator('#ordinary-upstanding[data-face="A"]').waitFor();
           await touchOrClick(id("upstanding-elect-wedging"));
@@ -378,6 +385,14 @@ try {
           assert.deepEqual(returned.identity,baseline.identity);
           assert.deepEqual(returned.table,baseline.table);
           assert.equal(returned.gauge,null);
+          const handle = id("responsive-handle");
+          await handle.press("ArrowDown");
+          await page.waitForFunction(degrees=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).table.handleDegrees!==degrees,
+            returned.table.handleDegrees);
+          await handle.press("ArrowUp");
+          await page.waitForFunction(degrees=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).table.handleDegrees===degrees,
+            returned.table.handleDegrees);
+          assert.deepEqual((await readUpstanding()).table,returned.table);
           await id("steering-groundward").locator("summary").click();
           await touchOrClick(id("steering-read"));
           await id("steering-account").waitFor();

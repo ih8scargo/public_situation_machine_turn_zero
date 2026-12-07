@@ -22,7 +22,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
   alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, SnailBody}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, cross: 2, dot: 2, norm: 1, sub: 2]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   @tolerance 1.0e-9
   @wedging "SEVEN"
@@ -291,16 +291,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
 
     stage = reliable["staging"]
     normal = List.last(stage["basis"])
-    depths = Enum.map(square["corners"], &dot(sub(&1, stage["center"]), normal))
+    signed_depth = &dot(sub(&1, stage["center"]), normal)
+    initial_depths = Enum.map(square["corners"], signed_depth)
+    up_one = Computatorium.measures().cob_up
+    lift = scale(normal, max(0, up_one - Enum.min(initial_depths)))
+
+    placed =
+      ProjectioningManifold.square(add(square["center"], lift), square["basis"], square["extent"])
+
+    depths = Enum.map(placed["corners"], signed_depth)
 
     %{
       "source" =>
-        "FurnishingSurface.geometry/1 · prepared Stage · CardThreshold source Pocketing ONE",
+        "ProjectioningManifold.reliable/0 · prepared Stage · CardThreshold source Pocketing ONE",
       "stage" => stage,
       "stageSignedDepths" => depths,
+      "sourceDepths" => initial_depths,
+      "upByOne" => up_one,
+      "translation" => lift,
+      "originatingThere" => square,
       "galleryFloor" => ResponsiveApproach.rooming("ROOMING/01")["floor"],
       "guide" => guide,
-      "preparedThere" => square,
+      "preparedThere" => placed,
       "ninth" => ninth,
       "qualification" =>
         "prepared signed THERE Square · shared Stage mounting requires qualification"

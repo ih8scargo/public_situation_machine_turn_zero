@@ -85,7 +85,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonOrientation do
     %{
       "endToes" => [hd(frames)["point"], List.last(frames)["point"]],
       "sections" =>
-        Enum.map(frames, &Map.take(&1, ~w(purchase roll tangent across normal point))),
+        Enum.map(frames, fn section ->
+          section
+          |> Map.take(~w(purchase roll tangent across normal point))
+          |> Map.put("rollDegrees", section["roll"] * 180 / :math.pi())
+        end),
       "marker" => points,
       "regardedMarker" => Enum.map(points, sign),
       "inverseMarker" => Enum.map(points, &CardRelationings.native_point(sign.(&1), face))
