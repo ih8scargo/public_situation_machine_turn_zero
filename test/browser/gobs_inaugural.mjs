@@ -91,7 +91,7 @@ try {
         assert.equal(prepared.section.carrierThickness,null);
         assert.ok(prepared.reservation.sourceInverseResidual < 1e-9);
       }
-      const owner = await id("civic-aperture").elementHandle();
+      let owner = await id("civic-aperture").elementHandle();
       await shot("rest");
       await id("anchored-circle").scrollIntoViewIfNeeded();
       const [start, finish] = await screen([[275,260],[275,330]]);
@@ -162,10 +162,12 @@ try {
             assert.equal(await id("ordinary-string").count(),0);
           }
           if (ordinal===2) {
+            assert.equal(await owner.evaluate(node=>node===document.querySelector("#civic-aperture")),true);
             await page.reload();
             await ready();
             await phase("rooming");
             await elected.waitFor();
+            owner = await id("civic-aperture").elementHandle();
           }
         }
       } else if (touch) {
