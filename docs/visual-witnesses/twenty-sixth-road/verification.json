@@ -1,0 +1,57 @@
+{
+  "scope": "Synthetic connected ordinary browser. Presentation captures precede this evidence-only commit.",
+  "sourceRevisions": {
+    "desktopAndPortrait": "f1cd0eb756b03276788c6a8633fde1146012801e",
+    "authenticatedRestart": "f1cd0eb756b03276788c6a8633fde1146012801e"
+  },
+  "captures": {
+    "1180x920-aboard.png": "e14d5042aa4b9692965ae315cfd587201cda457c95686f3b2bf7b91724ac0455",
+    "1180x920-at-rest.png": "2943843343ba39e29c227f9c8d37ebc1e97ab8997327b6fbba4ee6e258b49842",
+    "1180x920-footing.png": "43a6b13651f49555cc73977f824d1ee7249e2664ad2622af094ca55e3c9dba0b",
+    "390x844-alongside.png": "2feb84c2bafc62ac94eb816b01ecabac0124a62ba2fe661e4c72aa3931834377",
+    "390x844-return-whole.png": "a8ed98d4014b7c33c1d614efb9946f85d6e9bd98ad60692a358e2b9eaa6594c9",
+    "390x844-seven.png": "f073009c50849a1b5b04671426998d501c49d99727776a8cef8541bce2ec33aa"
+  },
+  "authenticatedReturn": {
+    "precedingTurn": 0,
+    "acquiredTurn": 1,
+    "road": "ribbon-source-25",
+    "roadRegistration": "95b2b6d85ccbea126ca44a47da7e3e977afa4880ec4d5cd333fa0a8f84bab958",
+    "cages": 25,
+    "developed": 1.825054052722123,
+    "chord": 1.6860901518009055,
+    "standingInterval": [
+      0,
+      0.22813175659026538
+    ],
+    "presented": 1.7555721022615622,
+    "sevenFraction": 0.5,
+    "needleBearingDegrees": 50.71059313749963,
+    "needleAddress": [
+      "rooming:pretend/01/pocketing/01",
+      [
+        0,
+        0
+      ]
+    ],
+    "receivingResidual": 0,
+    "tubeResidual": 0,
+    "roadApertureExtents": [
+      4,
+      3
+    ],
+    "conJointing": [
+      "J05",
+      "J06"
+    ],
+    "chartResiduals": [
+      0,
+      0
+    ],
+    "sharedFrame": true,
+    "belowSeatSignedHeight": -0.08000000000000007,
+    "occupied": "retained finite qualifications",
+    "galleryFloor": "civic-registration.json#/wedgings/0/floor/0",
+    "galleryDoor": "responsive-registration.json#/doors/0/threshold"
+  }
+}

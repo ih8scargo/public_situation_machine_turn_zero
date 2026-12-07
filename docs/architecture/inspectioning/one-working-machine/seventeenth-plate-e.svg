@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 774" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">Plate E · The pinned RE-STEP Wall</title>
+<desc id="desc">Originating signed FOUR chart and the retained Diagonal B. XT TOWARD YT TOWARD YT TOWARD YT retains its particular TURN and Tail-of-String. FOUR, FIVE and SIX retain their distinct R62 offices. The historical profile awaits a common mount. The two successive YT extents, Gimbalizing PITON and finite Valve throat remain YELLOW.</desc>
+<style>
+  .paper { fill:#101e30; } .field { fill:#152b40; stroke:#406077; }
+  text { fill:#e3eff5; font:14px system-ui,sans-serif; }
+  .title { font-size:29px; font-weight:700; } .panel { font-size:18px; font-weight:600; }
+  .native,.derived,.trial,.refusal { stroke-width:2.3; stroke-linejoin:round; stroke-linecap:round; fill:none; }
+  .native { stroke:#92e0d5; } .derived { stroke:#a5c9ff; } .trial { stroke:#fbd78d; stroke-dasharray:6 5; }
+  .refusal { stroke:#ffad9d; stroke-dasharray:3 4; }
+  .ref { fill:#a5c9ff; text-decoration:underline; font-size:12px; }
+</style>
+<rect width="908" height="774" class="paper"/>
+<text class="title" x="42" y="59">Plate E · The pinned RE-STEP Wall</text>
+<text x="42" y="90">Originating signed FOUR chart and the retained Diagonal B.</text>
+<g aria-label="Geometry legend">
+<line class="native" x1="43" x2="69" y1="123" y2="123"/><text x="76" y="128">Native</text>
+<line class="derived" x1="159" x2="185" y1="123" y2="123"/><text x="192" y="128">Derived</text>
+<line class="trial" x1="287" x2="312" y1="123" y2="123"/><text x="319" y="128">Comparison</text>
+<line class="refusal" x1="486" x2="511" y1="123" y2="123"/><text x="518" y="128">Refusal or unresolved joint</text>
+</g>
+<g role="group" aria-label="Signed plan of the appointed line"><rect x="42" y="161" width="403" height="398" rx="12" class="field"/><text class="panel" x="62" y="193">Signed plan of the appointed line</text><polyline class="native" data-constituent="FOUR framed Crossing" points="87.00,507.33 400.00,507.33 400.00,238.67 87.00,238.67 87.00,507.33"><title>FOUR framed Crossing · 1.0000, 0.7239, −3.8042 · 5.0000, 0.7239, −3.8042 · 5.0000, 2.7761, −0.3708 · 1.0000, 2.7761, −0.3708 · 1.0000, 0.7239, −3.8042</title></polyline>
+<polyline class="derived" data-constituent="Diagonally pinned current TURN" points="87.00,238.67 243.50,373.00 400.00,507.33"><title>Diagonally pinned current TURN · 1.0000, 2.7761, −0.3708 · 3.0000, 1.7500, −2.0875 · 5.0000, 0.7239, −3.8042</title></polyline>
+<circle class="derived" data-constituent="Originating central PINNING" cx="243.50" cy="373.00" r="4"><title>Originating central PINNING · 3.0000, 1.7500, −2.0875</title></circle>
+<circle class="refusal" data-constituent="Unfitted Valve reference and its pedal travel" cx="257.59" cy="445.97" r="4"><title>Unfitted Valve reference and its pedal travel · 3.1800, 1.1900, −3.0200</title></circle>
+<polyline class="refusal" data-constituent="Unfitted Valve reference and its pedal travel" points="257.19,454.17 257.19,444.40"><title>Unfitted Valve reference and its pedal travel · 3.1750, 1.2349, −3.1249 · 3.1750, 1.1100, −3.0000</title></polyline></g>
+<g role="group" aria-label="Pedal, plane and Valve comparison"><rect x="462" y="161" width="403" height="398" rx="12" class="field"/><text class="panel" x="482" y="193">Pedal, plane and Valve comparison</text><polyline class="derived" data-constituent="Originating diagonal" points="820.00,279.46 507.00,466.54"><title>Originating diagonal · 1.0000, 2.7761, −0.3708 · 5.0000, 0.7239, −3.8042</title></polyline>
+<polyline class="trial" data-constituent="Pedal travel" points="568.93,419.96 580.31,431.34"><title>Pedal travel · 3.1750, 1.2349, −3.1249 · 3.1750, 1.1100, −3.0000</title></polyline>
+<circle class="trial" data-constituent="Signed plane incidence" cx="574.92" cy="425.95" r="4"><title>Signed plane incidence · 3.1750, 1.1692, −3.0592</title></circle>
+<circle class="refusal" data-constituent="Valve reference" cx="578.49" cy="424.05" r="4"><title>Valve reference · 3.1800, 1.1900, −3.0200</title></circle></g>
+<text x="42" y="592">XT TOWARD YT TOWARD YT TOWARD YT retains its particular TURN and Tail-of-String.</text>
+<text x="42" y="615">FOUR, FIVE and SIX retain their distinct R62 offices. The historical profile awaits a common mount.</text>
+<text x="42" y="638">The two successive YT extents, Gimbalizing PITON and finite Valve throat remain YELLOW.</text>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md" ><text x="42" y="701" class="ref">docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md</text></a>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/constitutional-invariants/ninth-geometry-witness.json" ><text x="42" y="720" class="ref">docs/architecture/constitutional-invariants/ninth-geometry-witness.json</text></a>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/geometry/diagrams/tuple-excursion-inheritance-v1.json" ><text x="42" y="739" class="ref">docs/architecture/geometry/diagrams/tuple-excursion-inheritance-v1.json</text></a>
+</svg>

@@ -1,0 +1,29 @@
+<Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <CivicInstrumentView.appliance
+    build={@build}
+    filing={@filing}
+    folder={@civic_folder}
+    profile_name={@profile_name}
+    profile_error={Phoenix.Flash.get(@flash, :groundward_profile)}
+    inspection={@civic_inspection}
+    card={@civic_card}
+    regarding={@civic_regarding}
+    cards={@cards}
+    diorama={@diorama_course}
+    cob_ready={@cob_ready}
+    reading={@diorama_reading}
+    cabinet={@cabinet}
+    turn_index={@diorama_turn_index}
+    card_side={if @material_role == :tf, do: "B", else: "A"}
+    theatre_face={@theatre_face}
+    shellhouse_square={@shellhouse_square}
+    common_onward={@common_onward}
+    frozen_regarding={@frozen_regarding}
+    here_open={@here_open}
+    retained_regarding={@retained_regarding}
+    card_objection={@card_objection}
+    responsive={@responsive}
+    reciprocal_registration={@reciprocal_registration}
+    owner={@arrival_owner}
+  />
+</Layouts.app>

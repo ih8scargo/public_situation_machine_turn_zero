@@ -2,7 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ComingAboardPanel do
   use PublicSituationMachineTurnZeroWeb, :html
   import PublicSituationMachineTurnZeroWeb.ComingAboardMachinePanel, only: [machine: 1]
   alias PublicSituationMachineTurnZero.Architecture
-  alias PublicSituationMachineTurnZero.Workshop.ComingAboardAppliance
+  alias PublicSituationMachineTurnZero.Workshop.{ComingAboardAppliance, Lanterning}
 
   attr :appliance, :map, required: true
   attr :ready, :boolean, required: true
@@ -692,7 +692,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ComingAboardPanel do
             field={@config_form[:bugs]}
             type="select"
             label="Lanterning Bugs · both offices"
-            options={[1, 2, 3]}
+            options={Lanterning.choices()}
           />
           <.input
             field={@config_form[:restep]}
@@ -701,6 +701,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ComingAboardPanel do
             options={[3, 6, 12]}
           />
         </.form>
+        <output id="ca-footholding">{Lanterning.inscription(@appliance.bugs)}</output>
         <p id="ca-config-status">
           Bugs {@appliance.bugs} · RE-STEP {@appliance.restep} · illuminations {@appliance.illuminations}. Appointmenting does not cap footing accretion.
         </p>

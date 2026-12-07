@@ -1,0 +1,88 @@
+{
+  "schema": "psm.fifteenth.contraption/1",
+  "revision": "fifteenth:contraption/1",
+  "source": "6eb74a59378fd2825b587472545d052ab903669f",
+  "authorities": {
+    "human": "December 3 Fifteenth Appointmenting, §§IV–XXI and XXXII",
+    "native": "composition.json#/things/id=table,table-camera,pan,pp-computer",
+    "cross": "../../constitutional-invariants/ninth-geometry-witness.json#/measures",
+    "profile": "operating-witness.json#/route/profile",
+    "nativeRefusal": "operating-witness.json#/nativePoses/24",
+    "shoe": "fountain-geometry-sources.json#/body/landmarks; fourteenth-geometry-authority.json#/controls/shoeWidth",
+    "footing": "vamp-sources.json#/coil/footings/0; vamp-sources.json#/tableFooting",
+    "optics": "vamp-sources.json#/optical; Section X and inherited AR-03",
+    "slicing": "../../constitutional-operationings/round-five-appointmenting.txt#L553-L565"
+  },
+  "table": {
+    "id": "AI:table",
+    "datum": [6, 3, -2],
+    "surface": [6, 3.02, -2],
+    "underside": 2.98,
+    "radius": 1.5,
+    "bore": 0.32,
+    "basis": [[1, 0, 0], [0, 0, -1], [0, 1, 0]],
+    "purchase": "AI:table-receiver",
+    "purchasePoint": [6.75, 3.02, -2]
+  },
+  "cross": {
+    "id": "fifteenth:TWO-projectioning-cross",
+    "side": 2,
+    "inheritedCross": "eighth:TWO-projectioning-cross",
+    "here": "constitutional:HERE"
+  },
+  "crossing": {
+    "id": "fifteenth:operated-crossing",
+    "legacyFour": "constitutional:HERE",
+    "scope": "The same TWO material passes the registered Table plane in a bounded PRETEND sweep."
+  },
+  "bearing": {
+    "down": [0, -1, 1],
+    "up": [0, 1, 1],
+    "transverse": [1, 0, 0],
+    "rotationDegrees": -90
+  },
+  "profile": {
+    "width": 0.12,
+    "thickness": 0.02,
+    "representativeLength": 0.1,
+    "scope": "Native R58 width and thickness. Bounded representative length is the inherited Medium Shoe width."
+  },
+  "pan": {
+    "id": "cb:seat",
+    "low": [2.65, 1.04, -3.35],
+    "high": [3.35, 1.1, -2.65],
+    "face": "seat-pan:UP",
+    "normal": [0, 1, 0]
+  },
+  "pedal": {
+    "id": "fifteenth:restep-pedal",
+    "bearing": [0, -1, 1],
+    "target": "cb:seat",
+    "halfWidth": 0.05,
+    "halfThickness": 0.01,
+    "shoeAnkle": [3.175, 0.245, -2.57],
+    "shoeToe": [3.175, 0.21, -2.435],
+    "scope": "Signed local shoe and finite contact comparison; loaded linkage and mounting independently unqualified."
+  },
+  "camera": {
+    "id": "AI:table-camera",
+    "origin": [6, 6, -2],
+    "toward": [6, 3.02, -2],
+    "direction": [0, -1, 0]
+  },
+  "valve": {
+    "id": "groundward:selectioning-valve",
+    "source": "Groundward Selectioning Valve",
+    "noAutomaticReopening": true
+  },
+  "nativeRefusal": {
+    "id": "native-ribbon:station-24",
+    "station": 24,
+    "solid": "cb:seat",
+    "margin": -0.15,
+    "hit": [3.18, 1.04, -3.02],
+    "from": [3.18, 0.92, -3.02],
+    "toward": [3.18, 1.19, -3.02],
+    "receipt": null
+  }
+}

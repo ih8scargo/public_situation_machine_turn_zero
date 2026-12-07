@@ -1,0 +1,20 @@
+{
+  "comparison": "7c47d7fd220c70b8cf719f6f73df53a7ae67416f",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/continuing-twenty-first-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/continuing-twenty-one.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/traversaling_purchase_view.ex",
+    "A\ttest/js/continuing_twenty_first_test.mjs",
+    "A\ttest/public_situation_machine_turn_zero/architecture/traversaling_purchase_test.exs",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/twenty_first_diorama.mjs"
+  ]
+}

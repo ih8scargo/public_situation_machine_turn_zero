@@ -23,7 +23,17 @@ import "phoenix_html"
 import {Socket} from "phoenix"
 import {LiveSocket} from "phoenix_live_view"
 import {hooks as colocatedHooks} from "phoenix-colocated/public_situation_machine_turn_zero"
-import {MachineComposition} from "./workshop/machine_composition"
+import {FountainDisclosures} from "./workshop/fountain_disclosures"
+import {ApplianceFashion} from "./workshop/appliance_fashion"
+import {HumanMachine} from "./workshop/human_machine"
+import {CivicGesture} from "./workshop/civic-gesture"
+import {SeventhBar} from "./workshop/seventh-bar"
+import {ReciprocalRegarding} from "./workshop/reciprocal-regarding"
+import {DirectArrival} from "./workshop/direct-arrival"
+import {ToyBoxOpening} from "./workshop/toy-box-opening"
+import {EighteenthTheatre} from "./workshop/eighteenth-theatre"
+import {FourteenthMachine} from "./workshop/fourteenth_machine"
+import {MachineComposition, NinthConjoint} from "./workshop/machine_composition"
 import {DioramaAtRest} from "./workshop/floatationing/diorama"
 import {LayeringZero} from "./workshop/layering_zero"
 import {CommonMaterial} from "./workshop/common_material"
@@ -40,10 +50,15 @@ import {CrossingRehearsal} from "./crossing_rehearsal"
 import {ElementaryOpening} from "./elementary_opening"
 
 const csrfToken = document.querySelector("meta[name='csrf-token']").getAttribute("content")
+import {GroundwardReturn} from "./workshop/groundward-return"
+import {OrdinaryFurnishing} from "./workshop/ordinary-furnishing"
+import {FurnishingSurface} from "./workshop/furnishing-surface"
+import {SheetAugmentation} from "./workshop/sheet-augmentation"
+
 const liveSocket = new LiveSocket("/live", Socket, {
   longPollFallbackMs: 2500,
   params: {_csrf_token: csrfToken},
-  hooks: {...colocatedHooks, MachineComposition, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
+  hooks: {...colocatedHooks, GroundwardReturn, FurnishingSurface, OrdinaryFurnishing, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, SeventhBar, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
 })
 
 // Show progress bar on live navigation and form submits

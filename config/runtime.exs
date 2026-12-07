@@ -39,6 +39,26 @@ if config_env() == :dev do
         ~r"lib/public_situation_machine_turn_zero_web/(controllers|live|components)/.*\.(ex|heex)$"
       ]
     ]
+
+  if machine_database = System.get_env("PSM_MACHINE_DB") do
+    address = "http://127.0.0.1:4310"
+
+    config :logger, level: :info
+
+    config :public_situation_machine_turn_zero,
+      private_machine: [
+        database: machine_database,
+        build: System.fetch_env!("PSM_APPLIANCE_BUILD")
+      ]
+
+    config :public_situation_machine_turn_zero, PublicSituationMachineTurnZeroWeb.Endpoint,
+      secret_key_base: System.fetch_env!("PSM_APPLIANCE_SECRET"),
+      url: [host: "127.0.0.1", port: 4310],
+      http: [ip: {127, 0, 0, 1}, port: 4310],
+      check_origin: [address],
+      debug_errors: false,
+      watchers: []
+  end
 end
 
 if config_env() == :prod do

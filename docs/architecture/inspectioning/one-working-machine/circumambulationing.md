@@ -1,5 +1,25 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Twenty-Sixth Road-to-HEEx](../../constitutional-invariants/twenty-sixth-road.md) carries the complete CUBICAL frames, signed Road acquisition and continuing CON-Jointing-Menting through ordinary Regardings and Return.
+
+[Twenty-Sixth Reaffirming-Menting](../../constitutional-invariants/twenty-sixth-fitmenting.md) retains the appointed obstruction, signed Needle and Tube Head succession, and differentiated nine-joint account.
+
+[Twenty-Sixth Aligning-Menting](../../constitutional-invariants/twenty-sixth-aligning.md) carries the two rays, finite Pocketing, authored Road interval and frozen Regardings through the ordinary private aperture.
+
+[Twenty-Sixth corrective composition](../../constitutional-invariants/twenty-sixth-corrective.md) carries the constitutional middle through the actual ordinary viewport and preserves the signed supplemental course.
+
+[Twenty-Sixth supplemental](../../constitutional-invariants/twenty-sixth-supplemental.md) recovers the derived vertical Rail, finite Camera, signed ordinary succession and the continuing Co-Stewarding Profile.
+
+[Twentieth C](../../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
+[Continuing Twentieth B](../../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
+[Twentieth Cards and Build Eleven Human Furnishing](../../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
+
+[Nineteenth Registrationing and continuing Appliance acceptance](../../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
+The [Eighteenth opening and closing Circumambulationing](../../constitutional-invariants/round-eighteen.md) starts at exact Seventeenth F, preserves the separate earlier addresses and accounts for contemporary changes, measured comparisons, YELLOW and HELD.
+
 **PUBLIC-SITUATION-MACHINE- · Standing Engineering register · 30 November 2026**
 
 Begin each applicable round and end each return here. The current Atlas is the shared build plan. The identified older files remain evidence in their own charts. [Build plan](README.md) · [Current composition](renewal.md) · [Verification register](verification.md) · [Machine-readable inventory](inheritance.json) · [Toy Box register](toy-box.json)
@@ -116,3 +136,59 @@ The ordinary Bug-Eyed Regarding Ball carries source-backed Theatre, directional 
 ## Constitutional Invariant Reconciliationing
 
 The Constitutioning Human accepted the [Constitutional Invariant Register](../../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
+
+[Fourth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-four.md)
+
+[Fifth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-five.md)
+
+[Sixth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-six.md)
+
+[Seventh pre- and post-Round Circumambulationing](../../constitutional-invariants/round-seven.md)
+
+[Eighth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-eight.md)
+
+[Ninth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-nine.md)
+
+## December 2 · Tenth one private Phoenix Machine
+
+The [Tenth return](../../constitutional-invariants/round-ten.md) begins from the exact Ninth and carries all 145 constitutional identities and 57 directed records. The ordinary Human address is fixed to the private [Machine entrance](http://127.0.0.1:4310/machine). The native authored TERM, AT REST, reciprocal Return, and discovered Gallery now share one Human entrance. Preserve the older actual read-only, separately served and measurement evidence in its own custody. Start with the [current source and applicable verification](../../constitutional-invariants/round-ten-verification.md).
+
+## December 2 · Eleventh continuing STAGING
+
+Begin with the [exact Eleventh and Addendum ONE audit](../../constitutional-invariants/round-eleven.md#pre-round-circumambulationing). Retain the Tenth independent registered apparatus and predecessor. Preserve the actual upper aperture, NINTH, signed SEAM, transverse bar, directed COB and one authoritative Phoenix encounter across the Gallery and material Storybooking. Register applicable APL-09–19 and the [exact measured and bounded return](../../constitutional-invariants/round-eleven-verification.md).
+
+## December 2 · Twelfth LET THE COB VAMP
+
+Begin with the exact Eleventh `25650d7375841c7dc54010e89cdffdff72828cb6`. At the same private entrance, retain the quiet dominant aperture, NINTH and signed inherited sources. Account for A-to-B native material, the signed geometry and undo-free motion as separate offices. [Twelfth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-twelve.md) · [Actual continuing witness](../../constitutional-invariants/round-twelve-verification.md)
+
+## December 3 · Thirteenth GIVE THE COB A FOUNTAIN
+
+Begin with the exact Twelfth `787be856957804af74a3c8da7da05d545326a966`. Carry Personal and workplace fixture purchase as separate scoped standings through the same upper square. Register exact programmed inputs, held and released LOCKINGS, Harbor receipt, optional Gauge, prospective Table Back Plane, fixed Seat and the unresolved native handoff support. [Thirteenth pre- and post-Round Circumambulationing](../../constitutional-invariants/round-thirteen.md)
+
+## December 3 · Sixteenth standing toward consequences
+
+Begin from `5d84af1f19711082018fcbd3a933f8d075259af1` and the separately held Fifteenth candidate. Preserve its Table, Stationings and Pan/Valve witnesses. The [Sixteenth pre- and post-round record](../../constitutional-invariants/round-sixteen.md) binds the conjoint origin, continuing READying-Menting, signed walking comparison, existing Floor and Door, exterior cards and ordinary Observationing. Retain every measured floor and Needle obstruction through further constructioning.
+
+## December 3 · Seventeenth particular WEDGING and Holding
+
+Begin from exact `c59efae0b1d03854ef98fb531097f2e4571cab32` in the separate Sixteenth draft. Keep the authoritative signed origin, its protected approach, native Needle and Pan refusals, and actual ordinary acceptance paths. The [before-and-after record](../../constitutional-invariants/round-seventeen.md) carries the evolved reference, pinned Wall, retained material and continuing exterior comparison. The [YELLOW joint register](seventeenth-joints.md) separates appointed offices from remaining material fits and missing qualified support.
+
+## December 3 · Seventeenth C quarter-turn and material THROUGHING
+
+Begin from exact Seventeenth B `5d34439084a15e2b5db13210a8967f3d01388377`, Draft #15, with its complete 20 additional protections and the inherited Seventeenth 64. The Human's source appoints the retained ONE offset, two differentiated STAGING footprints, exact particular Placementing and corrected Gallery gestures. The two earlier private entrances continue in their own custody. The [Engineering return](../../constitutional-invariants/round-seventeen-c.md) holds the seven signed plates, ordinary browser witness, exact startup and retained objections. [Revised joint dispositions](seventeenth-c-discoveries.md)
+
+## December 3 · Seventeenth B conjoint AT REST and reciprocal Regarding
+
+Begin from exact `d97abd638e9f83c5d45fe5e491b0fd50e2e7fcba`, the separate Seventeenth Draft #14 and its 64 protected gates. Retain the reliable geometry, native refuses and authorized custody. The [before-and-after return](../../constitutional-invariants/round-seventeen-b.md) records the corrected HIP proxy, native and projected planes, two independently registered Standings and their ordinary connected inspection. Preserve the [measured limits and newly discovered correspondences](seventeenth-b-discoveries.md) through further Engineering.
+
+## December 3 · Seventeenth D frozen poses and HERE lip
+
+Exact Seventeenth C e8d121315138be09cc35c2a4fa30f787cc5b95fc, Draft #16, governs the bounded turn reconstruction. The Human appoints the lip as the folded HERE Square and the Stage Apron as PASSAGING WAY. The earlier live entrances and the atomic material authority remain in their own custody. The [before-and-after report](../../constitutional-invariants/round-seventeen-d.md) retains the eight sheets and companion evidence, signed frozen ledger, measured refusals and scope of the optional paired readback.
+
+## December 3 · Seventeenth E RAIL LINE
+
+Begin from D at 2916b5d2aeb5fe956376867b9f5e847ea8648a12, with the exact separate C, B and Seventeenth Published antecedents. The E commissioning and Particular Addendum One appoint the private finite ribbon workshop and pre-commissioning morphology protection. The [E return](../../constitutional-invariants/round-seventeen-e.md) retains signed plates, actual private Regarding readiness, revised YELLOW joints and the independent continuing verification. Earlier accepted witnesses and separate authorities remain in their source custody.
+
+## December 3 · Seventeenth F Registrationing and Regarding
+
+F begins with exact E `803e91d461aaf0455c64cd14881d4269dac548d8`. The December 3 commissioning and its Particular Addendum One authorize the particular finite geometries and the inherited Regarding within the existing ribbon Atlas. Restore approach, magnification, ROUNDABOUT, labels and adjacent controls through the retained instrument. The [F return](../../constitutional-invariants/round-seventeen-f.md) carries the governing signed source, distinct approvals, physical limits, actual inspection route and Engineering verification. Standing installation remains HELD.

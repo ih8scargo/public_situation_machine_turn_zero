@@ -1,0 +1,27 @@
+{
+  "comparison": "44199fd55f2fe1d340c7efa11c9a9f2e02bf7b0c",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-sixth-corrective-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-sixth-corrective.md",
+    "A\tdocs/architecture/constitutional-operationings/twenty-sixth-corrective-clarification.md",
+    "A\tdocs/visual-witnesses/twenty-sixth-corrective/1180x920-at-rest.png",
+    "A\tdocs/visual-witnesses/twenty-sixth-corrective/1180x920-fashioning.png",
+    "A\tdocs/visual-witnesses/twenty-sixth-corrective/1180x920-reciprocal.png",
+    "A\tdocs/visual-witnesses/twenty-sixth-corrective/390x844-at-rest.png",
+    "A\tdocs/visual-witnesses/twenty-sixth-corrective/390x844-fashioning.png",
+    "A\tdocs/visual-witnesses/twenty-sixth-corrective/390x844-reciprocal.png",
+    "A\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex",
+    "M\ttest/browser/twenty_fifth_at_rest.mjs",
+    "M\ttest/browser/twenty_fifth_groundward_return.mjs",
+    "M\ttest/browser/twenty_fifth_ordinary_operationing.mjs",
+    "M\ttest/browser/twenty_first_diorama.mjs",
+    "M\ttest/browser/twenty_sixth_computatorium.mjs"
+  ]
+}

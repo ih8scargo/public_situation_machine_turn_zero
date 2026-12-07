@@ -1,0 +1,576 @@
+defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
+  use PublicSituationMachineTurnZeroWeb, :html
+
+  alias PublicSituationMachineTurnZero.Architecture.CivicInstrument
+  alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
+
+  attr :model, :map, required: true
+  attr :face, :string, required: true
+  attr :at_rest, :boolean, required: true
+  attr :selected, :integer, required: true
+  attr :turn, :integer, required: true
+  attr :text, :string, required: true
+  attr :posture, :string, required: true
+  attr :common_onward, :boolean, required: true
+  attr :frozen_regarding, :string, default: nil
+  attr :prospect, :map, default: nil
+  attr :occasion, :string, required: true
+
+  def geometry(assigns) do
+    assigns = assign(assigns, :operating, assigns.face == "A" && is_nil(assigns.frozen_regarding))
+
+    ~H"""
+    <g
+      id="constitutional-middle"
+      data-configuration={Jason.encode!(@model.evidence)}
+      data-face={@face}
+      data-turn={@turn}
+    >
+      <title>THIS ONE STANDINGING LANDINGING FROM HERE</title>
+      <defs>
+        <radialGradient id="central-glow">
+          <stop stop-color="#547c87" stop-opacity=".15" />
+          <stop offset="1" stop-color="#162a35" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="waistband-wash" x2="1" y2="1">
+          <stop stop-color="#d4a460" stop-opacity=".27" />
+          <stop offset="1" stop-color="#d4a460" stop-opacity=".025" />
+        </linearGradient>
+        <clipPath id="ordinary-road-window">
+          <polygon points={points(@model.road_aperture)} />
+        </clipPath>
+      </defs>
+      <polyline id="landinging-post" points={points(@model.post)} class="central-post" />
+      <polyline :if={@at_rest} points={points(@model.globe_support)} class="central-spine" />
+      <path class="central-spine-shadow" d={line(@model.spine)} />
+      <polyline id="standing-landinging-spine" class="central-spine" points={points(@model.spine)} />
+      <polygon id="anchored-circle" points={points(@model.circle)} class="central-circle" />
+      <polyline
+        :if={@common_onward}
+        id="common-onward-tunnel"
+        class="common-onward-tunnel"
+        points={points(@model.circle)}
+      />
+      <polyline
+        :if={@prospect || @common_onward}
+        id="ordinary-finite-monitor"
+        class="central-finite-monitor"
+        points={points(@model.monitor)}
+        data-monitor-scroll
+      />
+      <polygon :for={hip <- @model.hips} points={points(hip)} class="central-hip" />
+      <g
+        id="shellhouse-waistband-geometry"
+        data-material-turn={@turn}
+        data-segmentation="NINTH"
+        aria-label="Waistband WEDGING · FOUR Squares"
+      >
+        <g id="sheet-waistband">
+          <polygon
+            :for={panel <- @model.waistband}
+            id={"waistband-surface-#{panel.index}"}
+            data-waistband-square={panel.index + 1}
+            points={points(panel.outline)}
+            data-constitutional-control
+            phx-click={if(@operating, do: "shellhouse-square")}
+            phx-value-index={panel.index}
+            class={["central-panel", "panel-#{panel.index}", panel.index == @selected && "elected"]}
+          />
+          <g :for={joint <- @model.wedges} data-posture={joint.office}>
+            <polyline :for={edge <- joint.edges} points={points(edge)} class="central-panel-join" />
+          </g>
+        </g>
+      </g>
+      <polygon id="landinging-here-wedge" class="central-wedge" points={points(@model.wedge)} />
+      <polyline id="landinging-here-square" class="central-here" points={points(@model.here)} />
+      <polyline id="centered-approach" class="central-approach" points={points(@model.leading)} />
+      <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
+      <polyline
+        :for={outline <- @model.frozen_outlines}
+        id={"ordinary-frozen-outline-" <> outline.id}
+        class="central-frozen-outline"
+        points={points(outline.outline)}
+        data-selected={to_string(not is_nil(@frozen_regarding))}
+      >
+        <title>{outline.office}</title>
+      </polyline>
+      <polygon id="rooming-one-floor" class="central-room-floor" points={points(@model.floor)} />
+      <polygon id="approaching-rooming-one" points={points(@model.door)} class="central-door" />
+      <g :if={@face == "A" && !@prospect} transform={at(@model.rooming)} class="central-rooming-sign">
+        <text x="12" y="23">ROOMING ONE</text>
+        <text x="12" y="37">GALLERY DOOR ONE</text>
+      </g>
+      <g id="approaching-pocketing-one" transform={at(@model.pocket)} class="central-pocket">
+        <circle r="8" />
+        <circle r="2.5" />
+        <text :if={@face == "A" && !@prospect} x="19" y="-5">
+          {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
+        </text>
+        <text :if={@face == "A" && !@prospect} x="19" y="9">
+          <tspan>THIS NEXT APPROACHING</tspan><tspan x="19" dy="11">LANDINGING</tspan>
+        </text>
+      </g>
+      <g :if={@face == "A" && @prospect} class="central-reciprocal-callouts">
+        <polyline points={points([@model.pocket, [421, 180], [452, 180]])} />
+        <text x="458" y="174">
+          {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
+        </text>
+        <text x="458" y="190" class="secondary-callout">Projectioning Cross</text>
+        <text x="458" y="204" class="secondary-callout">THIS NEXT APPROACHING</text>
+        <text x="458" y="216" class="secondary-callout">LANDINGING</text>
+        <polyline points={points([@model.rooming, [434, 350], [457, 350]])} />
+        <text x="463" y="349">ROOMING ONE</text>
+        <text x="463" y="363" class="secondary-callout">GALLERY DOOR ONE</text>
+      </g>
+      <g :if={@prospect || @common_onward} id="ordinary-paired-rays">
+        <polyline id="ordinary-eye-ray" class="central-eye-ray" points={points(@model.eye_ray)} />
+        <polyline id="ordinary-light-ray" class="central-light-ray" points={points(@model.light_ray)} />
+      </g>
+      <polyline
+        :if={@common_onward && @model.from_there}
+        id="ordinary-material-from-there"
+        class="central-from-there"
+        points={points(@model.from_there)}
+      />
+      <polyline
+        :for={joint <- @model.road_weave}
+        :if={@prospect || @model.evidence.inscription.scope != "closed"}
+        id={"road-con-jointing-" <> joint.id}
+        class="road-con-jointing"
+        points={points(joint.points)}
+        data-disposition={joint.disposition}
+      />
+      <g
+        :if={!@at_rest && @model.evidence.inscription.scope in ["letter", "interval"]}
+        id="ordinary-road-measures"
+        data-measures={Jason.encode!(@model.evidence.road_measures)}
+        class="road-measure-lines"
+      >
+        <polyline :for={{office, line} <- @model.road_measure_lines} points={points(line)}>
+          <title>{road_measure_title(office)}</title>
+        </polyline>
+      </g>
+      <g
+        :if={!@at_rest && @model.inscription != []}
+        id="ordinary-janusite-inscription"
+        data-scope={@model.evidence.inscription.scope}
+        clip-path="url(#ordinary-road-window)"
+      >
+        <.road_cage
+          :for={cage <- @model.inscription}
+          cage={cage}
+          inaugural={false}
+          detailed={@model.evidence.inscription.scope in ["letter", "interval"]}
+        />
+      </g>
+      <polygon
+        :if={!@at_rest && @model.evidence.road_aperture["election"] == "footing"}
+        id="ordinary-road-aperture-outline"
+        class="road-aperture-outline"
+        points={points(@model.road_aperture)}
+      />
+      <circle
+        :if={@prospect}
+        id="seam-fashioning-point"
+        class="central-seam-fashioning"
+        cx={hd(@model.bottom)}
+        cy={List.last(@model.bottom)}
+        r="4"
+      >
+        <title>Centered Fashioning THROUGH the TWO TOWARD THREE SEAM</title>
+      </circle>
+      <g
+        id="groundward-landinging"
+        data-world={Jason.encode!(@model.evidence.grounding)}
+        transform={at(@model.origin)}
+        class="central-ground"
+      >
+        <circle r="6" /><path d="M-16 4H16" />
+        <text x="-12" y="28" text-anchor="end">Groundward Landinging</text>
+        <text x="-12" y="41" text-anchor="end" class="constitutional-office">{@posture}</text>
+      </g>
+      <g
+        :if={@operating && !@at_rest}
+        id="prospective-cross-grip"
+        class="central-prospective-grip"
+        transform={at(@model.cross)}
+        tabindex="0"
+        role="button"
+        aria-label="Take hold of the Projectioning Cross FOR prospective WEDGING"
+        data-occasion={@occasion}
+        data-address={Jason.encode!(@model.evidence.optics["address"])}
+        data-ordinal={@model.pocket_ordinal}
+        data-pivot={@model.evidence.optics["pivot"]}
+      >
+        <circle cx="-17" cy="15" r="7" />
+        <path d="M-21 15h8m-4-4v8" />
+      </g>
+      <g
+        id="constitutional-cross"
+        transform={at(@model.cross)}
+        class="central-cross"
+        data-constitutional-control
+        role={if(@operating && !@at_rest, do: "button")}
+        tabindex={if(@operating && !@at_rest, do: "0")}
+        aria-label="Projectioning Cross · FOUR"
+        phx-click={if(@operating && !@at_rest, do: "shellhouse-square")}
+        phx-keydown={if(@operating && !@at_rest, do: "shellhouse-square")}
+        phx-key="Enter"
+        phx-value-index="3"
+      >
+        <circle r="11" />
+        <path d="M-17 0H17M0 -17V17" />
+        <text :if={@face == "A" && !@prospect} x="17" y="-22">Projectioning Cross</text>
+      </g>
+      <g
+        id={if(@at_rest, do: "flat-writing-origin", else: "ordinary-projection")}
+        data-writing={Jason.encode!(@model.writing_reference)}
+        data-standing={if(@text != "", do: "prospective", else: "registered-pretend")}
+        transform={at(@model.writing)}
+        class="central-writing"
+      >
+        <circle r="4" />
+        <title>{@text}</title>
+        <text :if={@face == "A"} x="-9" y="12" text-anchor="end">FROM HERE</text>
+      </g>
+      <g
+        :if={@model.holding}
+        id="over-across-standing"
+        transform={at(@model.table)}
+        class="central-table"
+      >
+        <path d="M-14 1H14" />
+        <text :if={@face == "A"} x="-12" y="-11" text-anchor="end">UP UPON the Table</text>
+      </g>
+      <g
+        :for={panel <- @model.waistband}
+        id={"sheet-globe-panel-#{panel.index}"}
+        class={["central-election", "panel-#{panel.index}"]}
+        transform={at(panel.mark)}
+        tabindex={if(@operating, do: "0")}
+        role={if(@operating, do: "button")}
+        aria-label={panel.name}
+        aria-pressed={if(@face == "A", do: to_string(panel.index == @selected))}
+        data-constitutional-control
+        data-world={Jason.encode!(panel.signed)}
+        data-joining-source={panel.source}
+        phx-click={if(@operating, do: "shellhouse-square")}
+        phx-keydown={if(@operating, do: "shellhouse-square")}
+        phx-key="Enter"
+        phx-value-index={panel.index}
+      >
+        <circle r="11" /><text y="3.5" text-anchor="middle">{panel.index + 1}</text>
+      </g>
+      <g :if={@face == "B"} class="central-reciprocal-callouts">
+        <polyline points={points([@model.cross, [326, 160], [349, 160]])} />
+        <text x="354" y="164">Projectioning Cross</text>
+        <polyline points={points([@model.pocket, [347, 211], [371, 211]])} />
+        <text x="376" y="215">
+          {if @model.pocket_ordinal == 1, do: "POCKETING ONE", else: "POCKETING TWO"}
+        </text>
+        <text x="376" y="227" class="secondary-callout">THIS NEXT APPROACHING LANDINGING</text>
+        <polyline points={points([@model.rooming, [126, 185], [50, 185]])} />
+        <text x="50" y="173">ROOMING ONE</text>
+        <text x="50" y="201" class="secondary-callout">GALLERY DOOR ONE</text>
+        <polyline :if={@model.holding} points={points([@model.table, [126, 345], [53, 345]])} />
+        <text :if={@model.holding} x="53" y="358">UP UPON the Table</text>
+      </g>
+      <g :if={@at_rest} id="civic-rest" class="central-arrival">
+        <g transform={at(@model.globe)}>
+          <g id="civic-rest-cob" class="central-globe">
+            <circle r="23" />
+            <ellipse rx="12" ry="23" />
+            <ellipse rx="23" ry="10" />
+            <polyline points="-21,9 -10,9 0,-6 9,-6 21,-12" />
+          </g>
+        </g>
+        <g transform={at(@model.globe)} class="central-inscription">
+          <g transform="translate(-19 -11) rotate(-58) scale(.51) translate(-303 -96)">
+            <g id="card-letter-curvature" aria-label="THE PUBLIC SITUATION MACHINE">
+              <.road_cage
+                :for={cage <- @model.inaugural_inscription}
+                cage={cage}
+                inaugural={true}
+                detailed={false}
+              />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+        :if={!@at_rest}
+        id="responsive-handle"
+        transform={at(@model.center)}
+        data-cross-handle
+        role="button"
+        tabindex="0"
+        aria-label="Regard around the held center"
+        class="central-regarding"
+      >
+        <circle r="13" />
+        <path d="M-6 0H6M-6 0L-3 -3M6 0L3 3" />
+      </g>
+    </g>
+    """
+  end
+
+  attr :model, :map, required: true
+  attr :proposal, :map, required: true
+  attr :cards, :map, required: true
+  attr :primary, :boolean, required: true
+  attr :common_onward, :boolean, required: true
+  attr :objection, :any, default: nil
+  attr :frozen_regarding, :string, default: nil
+
+  def alignment(assigns) do
+    surface = FurnishingSurface.read(assigns.cards)
+
+    assigns =
+      assign(assigns,
+        occasion: FurnishingSurface.ordinary_occasion(assigns.cards),
+        frozen: surface["regardings"] || %{},
+        clasp: assigns.proposal["regardingClasp"],
+        inscription: assigns.model.evidence.inscription,
+        letter_form:
+          to_form(%{
+            "letter" => to_string(assigns.model.evidence.inscription.selected["index"] - 1)
+          }),
+        letters: CivicInstrument.caged_inscription(),
+        optical: assigns.model.evidence.optics
+      )
+
+    ~H"""
+    <section
+      id="ordinary-aligning"
+      class="ordinary-aligning"
+      data-occasion={@occasion}
+      data-optics={Jason.encode!(@optical)}
+      data-fashioning={Jason.encode!(@model.evidence.fashioning)}
+      data-aperture={Jason.encode!(@model.evidence.aperture)}
+      data-clasp={Jason.encode!(@clasp)}
+      data-relation={Jason.encode!(@model.evidence.relation)}
+      data-fitment={Jason.encode!(@proposal["receivingFitment"])}
+      data-represented-receiver={Jason.encode!(@model.evidence.represented_receiver)}
+      data-standing={Jason.encode!(@model.evidence.standing)}
+      data-road={Jason.encode!(@model.evidence.road_registration)}
+      data-acquired-road={Jason.encode!(@model.evidence.acquired_road)}
+      data-road-aperture={Jason.encode!(@model.evidence.road_aperture)}
+      data-conjointing={Jason.encode!(@model.evidence.road_relationings)}
+      data-from-there={Jason.encode!(@model.evidence.from_there)}
+      data-selected-regarding={Jason.encode!(@model.evidence.selected_regarding)}
+    >
+      <p :if={@objection} id="ordinary-aligning-objection" role="status">{@objection}</p>
+      <div class="center-regarding-controls">
+        <button
+          :if={@primary || @common_onward}
+          id="ordinary-common-onward"
+          type="button"
+          phx-click="ordinary-common-onward"
+          aria-pressed={to_string(@common_onward)}
+        >
+          {if @common_onward, do: "Return to Furnishing TOWARD", else: "Regard COMMON ONWARD"}
+        </button>
+        <button
+          :if={@primary}
+          id="ordinary-address-cross"
+          type="button"
+          phx-click="ordinary-regarding"
+          phx-value-action="point"
+          phx-value-occasion={@occasion}
+        >Point THROUGH the Pocketing</button>
+      </div>
+      <p :if={@proposal["opticalPurchase"] || @common_onward} id="ordinary-purchase-angle">
+        {rounded(@optical["bearing"])}° signed Bearing · {rounded(@optical["includedAngle"])}° between rays. {if @optical[
+                                                                                                                   "monitorObstruction"
+                                                                                                                 ][
+                                                                                                                   "verified"
+                                                                                                                 ],
+                                                                                                                 do:
+                                                                                                                   "Monitor · appointed obstruction.",
+                                                                                                                 else:
+                                                                                                                   "Monitor · obstruction verification unresolved."}
+      </p>
+      <p :if={@common_onward && @model.from_there}>
+        YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°
+      </p>
+      <details id="ordinary-staging-regardings" phx-mounted={JS.ignore_attributes("open")}>
+        <summary>Particular Regardings FOR STAGING</summary>
+        <div :if={@primary} class="center-regarding-controls">
+          <button
+            :for={
+              {slot, label} <- [
+                {"five", "FROM FIVE TOWARD FOUR AT THREE"},
+                {"two", "FROM TWO TOWARD THREE AT FOUR"}
+              ]
+            }
+            type="button"
+            id={"ordinary-freeze-" <> slot}
+            phx-click="ordinary-regarding"
+            phx-value-action="freeze"
+            phx-value-slot={slot}
+            phx-value-occasion={@occasion}
+          >Freeze {label}</button>
+          <button
+            :if={map_size(@frozen) == 2}
+            id="ordinary-clasp-regardings"
+            type="button"
+            phx-click="ordinary-regarding"
+            phx-value-action="clasp"
+            phx-value-occasion={@occasion}
+          >Clasp FOR STAGING</button>
+          <button
+            :if={@proposal["opticalPurchase"] || @clasp}
+            id="ordinary-return-regarding"
+            type="button"
+            phx-click="ordinary-regarding"
+            phx-value-action="return"
+            phx-value-occasion={@occasion}
+          >Return to the acquired Regarding</button>
+        </div>
+        <ul>
+          <li
+            :for={{slot, witness} <- Enum.sort(@frozen)}
+            id={"ordinary-frozen-" <> slot}
+            data-registration={Jason.encode!(witness)}
+          >
+            {witness["office"]} · TURN {witness["turn"]} · {rounded(witness["bearing"])}°
+            <button
+              type="button"
+              id={"ordinary-regard-frozen-" <> slot}
+              phx-click="ordinary-frozen-regarding"
+              phx-value-slot={slot}
+              aria-pressed={to_string(@frozen_regarding == slot)}
+            >Regard</button>
+          </li>
+        </ul>
+        <button
+          :if={@frozen_regarding}
+          id="ordinary-regard-current"
+          type="button"
+          phx-click="ordinary-frozen-regarding"
+          phx-value-slot="current"
+        >Regard the present occasion</button>
+        <p :if={@clasp}>Clasped FOR STAGING.</p>
+      </details>
+      <details id="ordinary-inscription-resolution" phx-mounted={JS.ignore_attributes("open")}>
+        <summary>JANUSITE lettering ALONG THROUGH the Road</summary>
+        <div class="center-regarding-controls" role="group" aria-label="Road aperture">
+          <button
+            :for={{extent, label} <- [{"whole", "FOUR aperture"}, {"footing", "THREE aperture"}]}
+            id={"ordinary-road-aperture-" <> extent}
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="road-aperture"
+            phx-value-extent={extent}
+            aria-pressed={to_string(@model.evidence.road_aperture["election"] == extent)}
+          >{label}</button>
+        </div>
+        <div class="center-regarding-controls">
+          <button
+            :for={
+              {scope, label} <- [
+                {"whole", "Whole"},
+                {"word", "Word"},
+                {"letter", "Letter"},
+                {"interval", "Interval"}
+              ]
+            }
+            id={"ordinary-inscription-" <> scope}
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="inscription-resolution"
+            phx-value-scope={scope}
+            aria-pressed={to_string(@inscription.scope == scope)}
+          >{label}</button>
+        </div>
+        <.form
+          :if={@inscription.scope in ["word", "letter", "interval"]}
+          id="ordinary-inscription-address"
+          for={@letter_form}
+          phx-change="responsive-control"
+        >
+          <input type="hidden" name="operation" value="inscription-letter" />
+          <.input
+            field={@letter_form[:letter]}
+            type="select"
+            label="Address ALONG THROUGH the Road"
+            options={Enum.map(@letters, &{"#{&1.word} · #{&1.index} · #{&1.letter}", &1.index - 1})}
+          />
+        </.form>
+        <output id="ordinary-letter-registration" data-inscription={Jason.encode!(@inscription)}>
+          {@inscription.selected["word"]} · {@inscription.selected["letter"]} · Cage {@inscription.selected[
+            "index"
+          ]}. Road {rounded(@inscription.development)} developed · {rounded(@inscription.presented)} presented · {rounded(
+            @inscription.seven["available"]
+          )} available THROUGH SEVEN
+        </output>
+        <div :if={@primary} class="center-regarding-controls">
+          <button
+            :for={index <- 0..4}
+            id={"ordinary-interpolate-#{index}"}
+            type="button"
+            phx-click="ordinary-regarding"
+            phx-value-action="interpolate"
+            phx-value-index={index}
+            phx-value-occasion={@occasion}
+            aria-pressed={to_string(@inscription.seven["humanFraction"] == index / 4)}
+          >{index * 25}%</button>
+        </div>
+      </details>
+      <details id="ordinary-road-relations" phx-mounted={JS.ignore_attributes("open")}>
+        <summary>CON-Jointing-Menting</summary>
+        <ul>
+          <li :for={joint <- @model.evidence.road_relationings["weave"]}>
+            {joint["id"]} · {joint["chart"]["disposition"]}
+          </li>
+        </ul>
+        <p>
+          Gallery Floor THROUGHBY the Door and the below-Seat reference TOWARD {@model.evidence.road_relationings[
+            "continuity"
+          ]["sharedFrame"]["address"]}.
+          ALONG THROUGH the Road TOWARD {@model.evidence.road_registration["pocket"]}.
+        </p>
+      </details>
+    </section>
+    """
+  end
+
+  attr :cage, :map, required: true
+  attr :inaugural, :boolean, required: true
+  attr :detailed, :boolean, required: true
+
+  defp road_cage(assigns) do
+    ~H"""
+    <g
+      id={if(@inaugural, do: @cage.id, else: "ordinary-" <> @cage.id)}
+      class={["road-cell", @inaugural && "arrival-letter", @detailed && "road-cell-detailed"]}
+      data-letter-cage={if(@inaugural, do: @cage.index)}
+      data-letter-address={unless(@inaugural, do: @cage.id)}
+      data-material-interval={Jason.encode!(@cage.interval)}
+    >
+      <title>{@cage.word} · {@cage.index} · {@cage.letter}</title>
+      <polygon :for={face <- @cage.faces} points={points(face)} class="road-cell-face" />
+      <polyline :for={edge <- @cage.ribbons} points={points(edge)} class="road-cell-ribbon" />
+      <polyline points={points(@cage.centerline)} class="road-cell-axis" />
+      <circle
+        :for={[x, y] <- @cage.toes}
+        class="road-cell-toe"
+        cx={x}
+        cy={y}
+        r={if(@detailed, do: 1.45, else: 0.85)}
+      />
+      <text transform={"matrix(" <> Enum.join(@cage.glyph, " ") <> ")"} class="road-cell-letter">
+        {@cage.letter}
+      </text>
+    </g>
+    """
+  end
+
+  defp points(list), do: CivicInstrument.points(list)
+  defp road_measure_title(:rise), do: "COB UP BY ONE FROM the Table"
+  defp road_measure_title(:prospective), do: "Prospective COB HALF TOWARD the receiver"
+  defp road_measure_title(:partition), do: "RE-STEP extent · HALF FOR HERE and HALF OVER ACROSS"
+  defp rounded(number), do: :erlang.float_to_binary(number / 1, decimals: 2)
+  defp line(list), do: "M" <> Enum.map_join(list, "L", &Enum.join(&1, ","))
+  defp at([x, y]), do: "translate(#{x} #{y})"
+end
