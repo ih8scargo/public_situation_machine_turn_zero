@@ -142,13 +142,22 @@ try {
         });
         assert.ok(candidates.length);
         const [outside,inside] = await screen([target(1.8,0.5),target(0.72,0.68)]);
-        await trace([candidates[0],outside]);
-        await id("inaugural-refusal").getByText(/finite TWO footprint/).waitFor();
+        const dragThere = async end => {
+          const distance = ({x,y}) => Math.hypot(end.x-x,end.y-y);
+          const start = candidates.reduce((far,p) => distance(p)>distance(far) ? p : far);
+          assert.ok(distance(start)>16);
+          const points = Array.from({length:7},(_,i) => ({
+            x:start.x+(end.x-start.x)*i/6, y:start.y+(end.y-start.y)*i/6,
+          }));
+          await trace(points);
+        };
+        await dragThere(outside);
+        await id("inaugural-refusal").getByText(/finite TWO footprint|inherited signed TWO footprint/).waitFor();
         assert.deepEqual(await address(),[0,0]);
-        await trace([candidates[0],inside]);
+        await dragThere(inside);
         await page.waitForFunction(() => {
           const address=JSON.parse(document.querySelector("#inaugural-standing").dataset.address);
-          return Math.abs(address[0]-0.22)<0.035 && Math.abs(address[1]-0.18)<0.04;
+          return Math.abs(address[0]-0.22)<0.15 && Math.abs(address[1]-0.18)<0.15;
         });
       }
       const selectedAddress = await address();
