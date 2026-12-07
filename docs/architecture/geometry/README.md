@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Successive RE-REFERENCING through SEVEN](../constitutional-operationings/twenty-sixth-seven-re-referencing.md) governs the native reference, prospective Tail, signed variance and occasion-specific [P1–P8 ledger](../../engineering/bill-thirteen/seventh-round/ledger.md).
+
 [December 7 finite Ribbon closure](../constitutional-operationings/twenty-sixth-finite-ribbon-closure.md) governs the directed passageway and its necessary occupied sections, supports, clearances and RE-CLASPING. See the [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md).
 
 [December 7 bodily origin, reciprocal UPSTANDING Regarding, orientation and Groundward custody](../constitutional-operationings/twenty-sixth-groundward-re-readable.md) govern the new cross-references for the Fifth corrective round.

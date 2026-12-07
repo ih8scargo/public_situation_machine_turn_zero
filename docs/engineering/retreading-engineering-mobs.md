@@ -369,3 +369,7 @@ The [complete Fifth Commissioning](bill-thirteen/fifth-round/README.md) carries 
 ### Bill Green the Thirteenth · December 7 · Fifth Inspectioning and finite closure Commissioning
 
 The [independent Fifth Inspectioning](bill-thirteen/sixth-round/inspectioning.md) replays the exact `38bd0b4` private course and derives the central Crossing objections from native measurements. The [finite directed passageway and closure ledger](bill-thirteen/sixth-round/ledger.md) and [proposed Sixth Commissioning](bill-thirteen/sixth-round/README.md) carry the smallest sufficient RE-CLASPING witness FOR Human issuance. [Continuing authority and Human Furnishing suspension](../architecture/constitutional-operationings/twenty-sixth-finite-ribbon-closure.md)
+
+### Bill Green the Thirteenth · December 7 · Sixth Inspectioning and Seventh Commissioning
+
+The [Sixth independent Inspectioning](bill-thirteen/seventh-round/inspectioning.md) verifies exact `c4d15c5` ordinary and restarted custody, the prepared Tail and shared U, and inherited ZERO and signed SEVEN controls. The [Seventh Commissioning](bill-thirteen/seventh-round/README.md) and [P1–P8 ledger](bill-thirteen/seventh-round/ledger.md) accord each measurement its occasion and require an ordinary two-TURN succession. [Continuing constitutional authority](../architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md)

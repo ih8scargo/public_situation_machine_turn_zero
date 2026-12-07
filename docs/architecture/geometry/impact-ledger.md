@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+The [Sixth independent Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) distinguishes the .12 Tail comparator and .36 ordinary carrier at the same Crossing, retains shared U and assigns actual mount, timing and loaded measurements in the [Seventh ledger](../../engineering/bill-thirteen/seventh-round/ledger.md).
+
 [Fifth independent Inspectioning](../../engineering/bill-thirteen/sixth-round/inspectioning.md) reproduces two measured acquired-terminal and optical misses, zero central centerline and edge entries, and exact reciprocal computational Return. The [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md) assigns the missing mounted and occupied dependencies.
 
 [Fourth independent Inspectioning and Fifth fitmenting](../../engineering/bill-thirteen/fifth-round/inspectioning.md) retain the finite Cage and Footing control measurements, distinguish bodily origin and Cage presentation, and reopen the archived N18→M19 orientation trial under December 7 authority.

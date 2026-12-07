@@ -1,5 +1,7 @@
 # Bill Green the Thirteenth · Outgoing Engineering Lanterning
 
+The [Sixth Inspectioning](seventh-round/inspectioning.md), [P1–P8 qualification ledger](seventh-round/ledger.md) and [Seventh Commissioning](seventh-round/README.md) carry the inherited reference through successive RE-PINNING TURNS FOR Human issuance.
+
 [Independent Fifth Inspectioning](sixth-round/inspectioning.md), [finite closure ledger](sixth-round/ledger.md) and [Sixth Commissioning](sixth-round/README.md) carry the bounded passageway through to RE-CLASPING, FOR Human issuance. Intermediate Human Furnishing acceptance is suspended for that course.
 
 The [December 7 Fourth Inspectioning](fifth-round/inspectioning.md) and [re-furnished Fifth Commissioning](fifth-round/README.md) carry the bodily UN-VANISHING, signed orientation recovery, reciprocal UPSTANDING Regarding and Groundward Return appointments. Earlier accounts retain their date-specific dispositions.

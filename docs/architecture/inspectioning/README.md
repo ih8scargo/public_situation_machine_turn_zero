@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Independent Sixth Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) verifies the native reference and authenticated restart, with the [Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md) directed toward two successive qualified TURNS.
+
 [Independent Fifth Inspectioning](../../engineering/bill-thirteen/sixth-round/inspectioning.md) reconciles the actual Crossing objections and the held Table, SEVEN Gauge, Groundward Steering and scoped OUTING controls. The [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md) and [Sixth Commissioning](../../engineering/bill-thirteen/sixth-round/README.md) carry the finite route FOR Human issuance.
 
 [Independent Fourth Inspectioning](../../engineering/bill-thirteen/fifth-round/inspectioning.md) and the [re-furnished Fifth bounded corrective round](../../engineering/bill-thirteen/fifth-round/README.md) carry signed orientation, fitmenting, reciprocal UPSTANDING Regarding and Groundward Relationing evidence.

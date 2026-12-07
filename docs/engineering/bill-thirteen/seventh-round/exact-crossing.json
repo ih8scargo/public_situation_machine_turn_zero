@@ -1,0 +1,153 @@
+{
+  "build": "c4d15c5e528ae13aa258f1a447caeb2fb0679df6",
+  "courses": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "quarter": {
+        "parameter": 1.0,
+        "point": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "eye": {
+        "parameter": 3.15837120078931,
+        "uv": [
+          1.7222222222222214,
+          0.11499999999999999
+        ]
+      },
+      "tail": {
+        "parameter": 2.105580800526206,
+        "uv": [
+          1.7222222222222214,
+          -0.3106486082025893
+        ]
+      },
+      "trace_hits": [
+        0,
+        0,
+        0
+      ],
+      "prepared_comparator": {
+        "actualPinning": null,
+        "center": [
+          3,
+          2.4,
+          -1
+        ],
+        "edge": [
+          [
+            2.94,
+            2.4,
+            -1
+          ],
+          [
+            3.06,
+            2.4,
+            -1
+          ]
+        ],
+        "material": null,
+        "source": "room-ribbon:1",
+        "width": 0.12
+      },
+      "registered_carrier_width": 0.3600000000000002,
+      "centered_carrier_reference_edges": [
+        [
+          2.82,
+          2.4,
+          -1.0
+        ],
+        [
+          3.18,
+          2.4,
+          -1.0
+        ]
+      ],
+      "actual_mount": null
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "quarter": {
+        "parameter": 1.0,
+        "point": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "eye": {
+        "parameter": 3.0822048464310727,
+        "uv": [
+          1.6724766316996567,
+          0.13218216979971098
+        ]
+      },
+      "tail": {
+        "parameter": 0.9545649888728347,
+        "uv": [
+          1.6724766316996567,
+          0.14967464908366968
+        ]
+      },
+      "trace_hits": [
+        0,
+        0,
+        0
+      ],
+      "prepared_comparator": {
+        "actualPinning": null,
+        "center": [
+          3,
+          2.4,
+          -1
+        ],
+        "edge": [
+          [
+            2.94,
+            2.4,
+            -1
+          ],
+          [
+            3.06,
+            2.4,
+            -1
+          ]
+        ],
+        "material": null,
+        "source": "room-ribbon:1",
+        "width": 0.12
+      },
+      "registered_carrier_width": 0.36000000000000004,
+      "centered_carrier_reference_edges": [
+        [
+          2.82,
+          2.4,
+          -1.0
+        ],
+        [
+          3.18,
+          2.4,
+          -1.0
+        ]
+      ],
+      "actual_mount": null
+    }
+  ]
+}
