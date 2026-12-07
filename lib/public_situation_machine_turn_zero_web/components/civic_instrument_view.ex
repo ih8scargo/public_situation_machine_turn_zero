@@ -111,11 +111,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         assigns.responsive.locality == FurnishingSurface.ordinary_table(assigns.cards)["door"]
 
     surface =
-      if assigns.ordinary_context do
-        assigns.ordinary_context.proposal
-      else
-        bearing = if assigns.card_side == "A" && !assigns.seventh_mode, do: assigns.responsive.yaw
-        if ordinary, do: FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
+      cond do
+        assigns.ordinary_context ->
+          assigns.ordinary_context.proposal
+
+        ordinary ->
+          bearing =
+            if assigns.card_side == "A" && !assigns.seventh_mode, do: assigns.responsive.yaw
+
+          FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
+
+        true ->
+          nil
       end
 
     selected =
