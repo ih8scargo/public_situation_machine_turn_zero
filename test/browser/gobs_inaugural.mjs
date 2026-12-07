@@ -132,6 +132,7 @@ try {
       assert.equal(await id("inaugural-lock-cross").getAttribute("data-extent"),"2");
       if (touch) {
         await touchOrClick(id("inaugural-pocket-2").locator("circle"));
+        await page.locator('#inaugural-standing[data-pocket$="/02"]').waitFor();
         const there = id("inaugural-there-plane");
         const [a,b,,d] = JSON.parse(await there.getAttribute("data-native-chart"));
         const target = (u,v) => a.map((axis,i) => axis + u*(b[i]-a[i]) + v*(d[i]-a[i]));

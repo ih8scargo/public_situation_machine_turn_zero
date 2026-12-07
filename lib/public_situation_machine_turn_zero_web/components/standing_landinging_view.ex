@@ -354,6 +354,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       id="inaugural-standing"
       data-phase={@course.phase}
       data-prepared="ROOMING/01 · POCKETING/01"
+      data-pocket={if(@course.prospect, do: @course.prospect["pocket"])}
       data-address={if(@course.prospect, do: Jason.encode!(@course.prospect["address"]))}
     >
       <polygon
