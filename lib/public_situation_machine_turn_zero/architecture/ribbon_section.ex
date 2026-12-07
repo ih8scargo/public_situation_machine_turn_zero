@@ -24,7 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
 
   def section(road) do
     [leading | _] =
-      InscriptionResolution.transport(road["path"], road["developed"], 2)
+      InscriptionResolution.transport(road["path"], road["developed"], 2, road["projection"])
 
     [cage] = InscriptionResolution.cages([leading], road["fromFrame"]["basis"])
     cage

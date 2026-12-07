@@ -235,11 +235,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           table: Enum.map(upstanding["table"]["presented"], camera),
           crossing: Enum.map(upstanding["crossing"]["presented"], camera),
           material:
-            Enum.map(Enum.take(upstanding["material"]["faces"], 2), fn cap ->
+            Enum.map(Enum.take(upstanding["projectedMaterial"]["faces"], 2), fn cap ->
               Enum.map(cap, &camera.(signed.(&1)))
             end),
           toes:
-            Enum.map(~w(leadingToe trailingToe), &camera.(signed.(upstanding["material"][&1]))),
+            Enum.map(
+              ~w(leadingToe trailingToe),
+              &camera.(signed.(upstanding["projectedMaterial"][&1]))
+            ),
           path: Enum.map(get_in(upstanding, ["gauge", "enVizionizing"]) || [], camera)
         }
       end

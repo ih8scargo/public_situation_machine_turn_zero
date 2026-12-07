@@ -353,8 +353,18 @@ try {
           await page.waitForFunction(yaw=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).viewerYaw!==yaw,
             reciprocal.viewerYaw);
           assert.deepEqual((await readUpstanding()).table,reciprocal.table);
-          await touchOrClick(id("upstanding-view-A"));
-          await page.locator('#ordinary-upstanding[data-face="A"]').waitFor();
+          await id("upstanding-view-A").press("Enter");
+          await page.locator('#ordinary-upstanding[data-face="A"]').waitFor({state:"attached"});
+          const heldOrientation=await readUpstanding();
+          await touchOrClick(id("upstanding-interpolate"));
+          await page.locator('#upstanding-interpolate[aria-pressed="true"]').waitFor();
+          const interpolation=await readUpstanding();
+          assert.deepEqual(interpolation.material,heldOrientation.material);
+          assert.notDeepEqual(interpolation.projectedMaterial,heldOrientation.projectedMaterial);
+          assert.equal(interpolation.identity.turn,1);
+          await touchOrClick(id("upstanding-interpolate"));
+          await page.locator('#upstanding-interpolate[aria-pressed="false"]').waitFor();
+          assert.deepEqual((await readUpstanding()).projectedMaterial,heldOrientation.projectedMaterial);
           await touchOrClick(id("upstanding-elect-wedging"));
           await id("ordinary-out-by").waitFor();
           assert.equal((await readUpstanding()).gauge.entered,null);

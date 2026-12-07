@@ -40,6 +40,16 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
             Return from PINNING
           </button>
           <button
+            id="upstanding-interpolate"
+            type="button"
+            phx-click="upstanding"
+            phx-value-action="interpolate"
+            phx-value-sample={if(@reading["interpolation"], do: "native", else: "midpoint")}
+            aria-pressed={to_string(@reading["interpolation"] != nil)}
+          >{if @reading["interpolation"],
+            do: "Return to acquired view",
+            else: "Regard SEVENTH midpoint"}</button>
+          <button
             id="upstanding-elect-wedging"
             type="button"
             phx-click="upstanding"

@@ -108,7 +108,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
   end
 
   def initial,
-    do: %{active: nil, face: "A", sweep: 0, elected: false, value: nil, refusal: nil, events: []}
+    do: %{
+      active: nil,
+      face: "A",
+      sweep: 0,
+      elected: false,
+      value: nil,
+      refusal: nil,
+      interpolation: nil,
+      events: []
+    }
 
   def apply(source, state, "grip", %{"token" => token} = request) do
     case source do
@@ -141,6 +150,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
       active: nil,
       face: "A",
       sweep: 0,
+      interpolation: nil,
       elected: false,
       value: nil,
       refusal: nil
@@ -150,6 +160,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
   def apply(%{"token" => token}, %{active: token} = state, "face", %{"face" => face})
       when face in ["A", "B"],
       do: transition(state, "reciprocal Regarding", %{face: face, refusal: nil})
+
+  def apply(%{"token" => token}, %{active: token} = state, "interpolate", %{"sample" => "native"}),
+    do: transition(state, "Return from Interpolationing", %{interpolation: nil, refusal: nil})
+
+  def apply(%{"token" => token}, %{active: token} = state, "interpolate", %{
+        "sample" => "midpoint"
+      }) do
+    sample = Enum.at(CardThreshold.source()["material"], 2)
+
+    transition(state, "SEVENTH Interpolationing", %{
+      interpolation: sample["fraction"],
+      refusal: nil
+    })
+  end
 
   def apply(%{"token" => token}, %{active: token} = state, "elect", %{"wedging" => @wedging}),
     do: transition(state, "elect WEDGING", %{elected: true, value: nil, refusal: nil})
@@ -212,7 +236,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         body.seated_plane
       )
 
-    section = RibbonSection.section(source["road"])
+    acquired_road = source["road"]
+
+    selected =
+      if active && is_number(state.interpolation) do
+        Map.put(
+          acquired_road,
+          "projection",
+          AnchoredProjectioning.lettering_chart(acquired_road["path"], state.interpolation)
+        )
+      else
+        acquired_road
+      end
+
+    section = RibbonSection.section(selected)
     cage = section["native"]
     through = material_contact(cage["centerline"], corners)
 
@@ -266,6 +303,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         "chart" => CardRelationings.source()["chart"]
       },
       "material" => Map.take(cage, ~w(from toward leadingToe trailingToe glyph faces)),
+      "projectedMaterial" =>
+        Map.take(section["projection"], ~w(from toward leadingToe trailingToe glyph faces)),
+      "interpolation" => if(active, do: state.interpolation),
       "nextLandinging" => source["nextLandinging"],
       "ribbonOrientation" =>
         if(active, do: RibbonOrientation.read(section, face, source["clasp"])),
@@ -384,6 +424,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
       "face" => next.face,
       "value" => next.value,
       "viewerSweep" => next.sweep,
+      "interpolation" => next.interpolation,
       "refusal" => next.refusal
     }
 
