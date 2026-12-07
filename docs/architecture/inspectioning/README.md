@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Proposed Fourth bounded corrective building round](../../engineering/bill-thirteen/fourth-round/README.md) furnishes the registered material witness, all eight Door elections and the appointed OUTING AMONG WITH Projectioning.
+
 [Independent Inspectioning of Gobs’ third corrective checkpoint](../../engineering/bill-thirteen/gobs-third-checkpoint.md) compares the rebuilt inaugural course with the frozen poses and their remaining qualifications.
 
 [Bill Green the Thirteenth · Computational Anatomy](../../engineering/bill-thirteen/README.md) records the four independently verified Engineering Inspectionings and their outstanding qualifications.

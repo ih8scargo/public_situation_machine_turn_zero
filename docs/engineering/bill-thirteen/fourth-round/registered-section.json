@@ -1,0 +1,418 @@
+{
+  "reciprocal": {
+    "origin_b": [
+      3.0,
+      5.02,
+      0.3999999999999999
+    ],
+    "basis_b": [
+      [
+        0.9999405050001497,
+        0.010908091494180816,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        -0.010908091494180372,
+        0.9999405050001497,
+        0.0
+      ]
+    ],
+    "orientation_determinant": 0.9999999999999999,
+    "max_corner_and_toe_inverse_residual": 4.1691508337608287e-16,
+    "trial_receiver_readings": [
+      {
+        "edge": [
+          0.0,
+          -0.18000000000000016,
+          0.0
+        ],
+        "toe": [
+          5.204170427930421e-18,
+          0.0,
+          0.5000000000000004
+        ]
+      },
+      {
+        "edge": [
+          -0.18000000000000016,
+          0.0,
+          0.0
+        ],
+        "toe": [
+          0.0,
+          -5.204170427930421e-18,
+          0.5000000000000004
+        ]
+      }
+    ]
+  },
+  "source_specimen": {
+    "native": {
+      "from": {
+        "address": 0.0,
+        "basis": [
+          [
+            0.9999405050001497,
+            0.0,
+            0.010908091494180535
+          ],
+          [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ],
+          [
+            -0.010908091494180535,
+            0.0,
+            0.9999405050001499
+          ]
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leadingToe": [
+        -0.0054540457470902675,
+        0.0,
+        0.49997025250007493
+      ],
+      "toward": {
+        "address": 0.04,
+        "basis": [
+          [
+            0.9866433320848792,
+            0.0,
+            0.1628954733945885
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.1628954733945885,
+            0.0,
+            0.9866433320848792
+          ]
+        ],
+        "origin": [
+          0.27783708426708853,
+          0,
+          0.02430759518046717
+        ]
+      },
+      "trailingToe": [
+        0.19638934756979426,
+        0.0,
+        0.5176292612229068
+      ]
+    },
+    "cage": {
+      "allocation": [
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "id": "inscription-letter-1",
+      "index": 1,
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "letter": "T",
+      "source": "civic-registration.json#/registration/inscription/letters"
+    },
+    "road_identity": "ribbon-source-25",
+    "raw_source_purchase": [
+      0,
+      1
+    ],
+    "leading_cap": [
+      [
+        0.0054540457470902675,
+        -0.49999999999999994,
+        -0.49997025250007493
+      ],
+      [
+        0.0054540457470902675,
+        0.49999999999999994,
+        -0.49997025250007493
+      ],
+      [
+        -0.0054540457470902675,
+        0.49999999999999994,
+        0.49997025250007493
+      ],
+      [
+        -0.0054540457470902675,
+        -0.49999999999999994,
+        0.49997025250007493
+      ]
+    ],
+    "ribbon_width": 0.35999999999999993,
+    "carrier_thickness_registration": null
+  },
+  "prepared_ordinary_road": {
+    "from": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    "receiving": {
+      "basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    },
+    "developed": 1.825054052722123,
+    "specimen_interval": [
+      0,
+      0.07300216210888492
+    ],
+    "signed_here": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "native_station_24": {
+    "margin": -0.1499999999999999,
+    "occupiedPassageAvailable": false,
+    "point": [
+      3.18,
+      1.04,
+      -3.02
+    ],
+    "source": "operating-witness.json#/route/native/refusals/0"
+  },
+  "gallery_doors": [
+    {
+      "id": "ROOMING/01",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      "bearing": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ]
+    },
+    {
+      "id": "ROOMING/02",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        3.948683298050514,
+        1.63,
+        -0.15395010584845892
+      ],
+      "bearing": [
+        0.31622776601683794,
+        0,
+        0.9486832980505138
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    },
+    {
+      "id": "ROOMING/03",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        1.543071206464104,
+        1.63,
+        -0.37752817163538666
+      ],
+      "bearing": [
+        -0.48564293117863205,
+        0,
+        0.8741572761215377
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    },
+    {
+      "id": "ROOMING/04",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        0.05825797292723944,
+        1.63,
+        -2.411651594585448
+      ],
+      "bearing": [
+        -0.9805806756909202,
+        0,
+        0.19611613513818404
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    },
+    {
+      "id": "ROOMING/05",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        1.2562854188427106,
+        1.63,
+        -5.441200413620205
+      ],
+      "bearing": [
+        -0.5812381937190965,
+        0,
+        -0.813733471206735
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    },
+    {
+      "id": "ROOMING/06",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        4.181757895737503,
+        1.63,
+        -5.757435090054173
+      ],
+      "bearing": [
+        0.39391929857916763,
+        0,
+        -0.9191450300180578
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    },
+    {
+      "id": "ROOMING/07",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        5.530984463196322,
+        1.63,
+        -4.610626476579478
+      ],
+      "bearing": [
+        0.8436614877321074,
+        0,
+        -0.5368754921931592
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    },
+    {
+      "id": "ROOMING/08",
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        5.987679619403112,
+        1.63,
+        -2.7283927618724446
+      ],
+      "bearing": [
+        0.9958932064677039,
+        0,
+        0.09053574604251853
+      ],
+      "rooming_floor_start": [
+        3,
+        0,
+        -3
+      ],
+      "native_pockets": []
+    }
+  ]
+}

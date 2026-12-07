@@ -6,12 +6,14 @@ The Constitutioning Human’s inaugural particular Commissioning places the comp
 
 [Subsequent independent Inspectioning of Gobs’ third corrective checkpoint](gobs-third-checkpoint.md) compares the recovered inaugural sequence and the earlier YELLOW joints.
 
+[Proposed Fourth bounded corrective building round and its numerical witness](fourth-round/README.md) carry the [Human’s Addendum One](../../architecture/constitutional-operationings/twenty-sixth-outing-among-with.md) into the continuing Engineering record.
+
 ## Four Inspectionings
 
 | Account | Outgoing Standing |
 | --- | --- |
 | [A · The Frozen Pose Recovery Register](a-frozen-poses.md) | **GREEN** for 28 ordinary selector poses, 7 separately addressed TURN records, and their exact source crosswalk. The historical Motor has 45 native station addresses and 47 relieved readbacks. **YELLOW** for a separately witnessed SWIRL locative transition and the ordinary pre-Fashioning SWIPE DOWN Pocketing confirmation. |
-| [B · The Deterministic Ribbonating Succession](b-ribbonating.md) | **GREEN** for 25 finite JANUSITE addresses, signed prospective geometry, qualified material TURNs and durable Road receipt, with separate previous/new Tail and Needle custody. **YELLOW** for occupied Ribbon continuity over the Bar and NINTH, second native SEAM contact, finite Valve–Collar–Horn transfer and mounted Tail. Physical N→M twist remains **HELD**. |
+| [B · The Deterministic Ribbonating Succession](b-ribbonating.md) | **GREEN** for 25 finite JANUSITE addresses, signed prospective geometry, qualified material TURNs and durable Road receipt, with separate previous/new Tail and Needle custody. **YELLOW** for occupied Ribbon continuity over the Bar and NINTH, second native SEAM contact, finite Valve–Collar–Horn transfer and mounted Tail. Physical half-twist is **DEPRECATED**. Transverse OUTING AMONG WITH Projectioning is **APPOINTED**; ordinary integration has its own verification. |
 | [C · The PENDING UN-BUTTONING Source Recovery](c-pending-un-buttoning.md) | **GREEN** for source differentiation, repeatable synthetic disposition and retained TURN. Earlier entry, tunnel/Footing readiness and reciprocal Return retain their own offices. Contemporary UN-BUTTONING and its exact reciprocal transform remain **HELD** for Discussioning. |
 | [D · The NINTH-to-ZEROETH Regarding Anatomy](d-regarding-anatomy.md) | **GREEN** for ten native Post addresses, named native datums, the bounded Perch ray, independent Eye/Projectioning receivers and fixed Camera availability sequence. **YELLOW** for the through-Cross-to-Floor fitted optical course and signed NINTH join to the superimposed Presentationing. |
 

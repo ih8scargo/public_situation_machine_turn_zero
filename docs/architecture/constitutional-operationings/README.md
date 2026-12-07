@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twenty-Sixth Addendum One](twenty-sixth-outing-among-with.md) records the express OUTING AMONG WITH Projectioning Appointmenting and the deprecation of the physical half-twist.
+
 [Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
 
 [Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.

@@ -4,6 +4,8 @@
 
 The WHAT-FOR is to recover the Groundward anatomy available to the Human FROM NINTH, preserving Camera, Eye, Projectioning, occupancy and acquired material as distinct offices. The table uses native View A unless it names a comparison.
 
+Addendum One appoints OUTING AMONG WITH Projectioning FOR the Regarding of another Tuple Ship through its own Bearing. The receiver’s chart and the originating material’s signed geometry retain their distinct offices. [Signed computational recovery](fourth-round/README.md#3--furnish-outing-among-with-projectioning)
+
 ## Groundward Inscriptionings, World and ten Post stations
 
 The authoritative originating Inscriptioning recovered for the **circular Groundward Landinging** is **THIS ONE STANDINGING LANDINGING FROM HERE**, Human source §02 and the maintained Inscriptioning register. The executable referent retains the shorter native record name **THIS ONE STANDINGING LANDINGING**, address `eighteenth:configuration/here/9`, center `[3,0,−3]`, local +Z Bearing and registered circular outline. The earlier composed AT REST report gives radius 1.50 and eight signed sectors. The Groundward Return HEEx inscription is **Groundward Landinging** before recovery and **Groundward Holding** after recognition. The later account calls the conjoint representation “Groundward Disc and Cylinder”. A separate, longer originating Disc inscription was unrecovered in the consulted sources. Its fitted radius, occupied mount and relation to the torso remain separate evidence.

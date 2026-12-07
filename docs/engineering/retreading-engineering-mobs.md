@@ -353,3 +353,7 @@ The published ancestry, service identity and Verification are recoverable for su
 ### Bill Green the Thirteenth · Appointed Inspectioning of Gobs’ third checkpoint
 
 The [independent comparison](bill-thirteen/gobs-third-checkpoint.md) records exact installed and isolated evidence at `52eb4e3`. The inaugural SWIRL, LOCK and locative confirmation are witnessed in the continuing aperture. The confirmed Bearing’s handoff to material and positive Square COB continuity retain particular YELLOW dispositions.
+
+### Bill Green the Thirteenth · Addendum One and proposed Fourth bounded corrective building round
+
+The [Human’s express Addendum](../architecture/constitutional-operationings/twenty-sixth-outing-among-with.md) deprecates the physical half-twist and appoints OUTING AMONG WITH Projectioning. Earlier dispositions above retain the record of their occasion. The [proposed Fourth commissioning](bill-thirteen/fourth-round/README.md) and [native witness](bill-thirteen/fourth-round/registered-section.json) are furnished FOR the Constitutioning Human’s Regarding and onward issuance.

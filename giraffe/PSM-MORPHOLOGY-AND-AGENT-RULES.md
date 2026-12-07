@@ -266,3 +266,7 @@ Use **THIS ONE STEWARDLY CO-CAPTAIN COB** for the current Machine Piece relation
 - **Looking FOR, Finding and Correspondencing · developing draft.** Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?
 
 RE-Referencing is a secondary, particularized INQUIRING-MENTING. Preserve the primary invitations, the developing draft's open disposition and the continuing independent offices of originating HERE HERE, prospective Pocketing Electioning and secured subsequent Standing. [Twentieth C Appointmentings](../docs/architecture/constitutional-invariants/round-twenty-c.md)
+
+## December 6, 2026 · Twenty-Sixth Addendum One
+
+**THE OUTING AMONG WITH PROJECTIONING TOWARD ITS STANDING, STANDING OUTWARD FROM HERE IN ITS TRANSVERSE BEARING FOR REGARDING FOR THIS ONE CONSTITUTIONING HUMAN.** retains its full appointed Inscriptioning. **Tuple Ship**, **RE-STEP**, **PENDING UN-BUTTONING**, **UN-VANISHING POINT**, **THIS ONE VOICING BOXING THING**, **THIS ONE QUILLING STITCHING NEEDLE**, and **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** retain their differentiated offices. The Human’s physical half-twist deprecation stands. Historic trials and N-to-M addresses retain their source identifications. The acquired Deformationing and transverse Presentationing have independent records. [Maintained authority](../docs/architecture/constitutional-operationings/twenty-sixth-outing-among-with.md)
