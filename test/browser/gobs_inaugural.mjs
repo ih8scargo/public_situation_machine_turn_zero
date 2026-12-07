@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {randomBytes} from "node:crypto";
+import {createHash, randomBytes} from "node:crypto";
 import {mkdir, readFile, rename, writeFile} from "node:fs/promises";
 import {join} from "node:path";
 
@@ -9,6 +9,8 @@ const build = process.env.EIGHTEENTH_EXPECT_BUILD;
 const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
 const fifth = process.env.PSM_FIFTH_WITNESS === "true";
 const sixth = process.env.PSM_SIXTH_WITNESS === "true";
+const seventh = process.env.PSM_SEVENTH_WITNESS === "true";
+assert.ok(!seventh || sixth);
 const head = sixth ? "G" : "Ω";
 const visuals = process.env.PSM_INAUGURAL_VISUALS;
 const restartFile = process.env.PSM_SIXTH_RESTART_FILE;
@@ -38,13 +40,15 @@ try {
       const shot = async name => {
         if (visuals) await id("civic-aperture").screenshot({path:join(visuals,`${width}x${height}-${name}.png`)});
       };
+      const reference = async () => JSON.parse(await id("seventh-reference").getAttribute("data-reference"));
+      const census = async () => JSON.parse(await id("seventh-reference").getAttribute("data-census"));
       const closure = async () => JSON.parse(await id("finite-ribbon-closure").getAttribute("data-closure"));
       const section = async () => JSON.parse(await id("ordinary-ribbon-section").getAttribute("data-section"));
       const address = async () => JSON.parse(await id("inaugural-standing").getAttribute("data-address"));
       const receiptOf = async () => JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
-      const cabinetFile = async material => {
+      const cabinetFile = async (material, turn = 1) => {
         await id("diorama-cabinet").click();
-        const entry=page.locator('#diorama-cabinet-register details[data-status="verified"][data-turn="1"]')
+        const entry=page.locator(`#diorama-cabinet-register details[data-status="verified"][data-turn="${turn}"]`)
           .filter({hasText:material});
         await entry.waitFor();
         const result={reference:await entry.getAttribute("data-reference"),digest:await entry.getAttribute("data-digest")};
@@ -100,14 +104,21 @@ try {
         const expected = recovery.viewports[width];
         await enter("Authenticate and Return",expected.account);
         await phase("confirmed");
-        await page.locator('#constitutional-middle[data-turn="1"]').waitFor();
+        await page.locator(`#constitutional-middle[data-turn="${expected.section.turn}"]`).waitFor();
         assert.deepEqual(await receiptOf(),expected.inauguralReceipt);
         assert.deepEqual((await section()).identity,expected.section);
         assert.deepEqual((await closure()).identity,expected.section);
         assert.equal((await closure()).closed,false);
-        assert.deepEqual(await cabinetFile(expected.section.material),expected.cabinet);
+        assert.deepEqual(await cabinetFile(expected.section.material, expected.section.turn),expected.cabinet);
+        if (seventh) {
+          assert.equal((await census()).sourceDigest,expected.censusDigest);
+          assert.deepEqual((await reference()).acquired,expected.acquired);
+          assert.deepEqual((await reference()).preceding,expected.preceding);
+          assert.deepEqual(await cabinetFile(expected.preceding.material),expected.priorCabinet);
+        }
         assert.deepEqual(errors,[]);
-        witness.viewports.push({width,height,exactSection:expected.section,exactCabinet:expected.cabinet});
+        witness.viewports.push({width,height,exactSection:expected.section,exactCabinet:expected.cabinet,
+          ...(seventh ? {preceding:expected.preceding,censusDigest:expected.censusDigest} : {})});
         continue;
       }
       if (fifth) {
@@ -130,6 +141,37 @@ try {
         assert.deepEqual(prepared.identity.sourcePurchase,[0,1]);
         assert.equal(prepared.section.carrierThickness,null);
         assert.ok(prepared.reservation.sourceInverseResidual < 1e-9);
+      }
+      let seventhReading = null;
+      if (seventh) {
+        const startReference=await reference();
+        const grid=await census();
+        assert.equal(startReference.acquired,null);
+        assert.equal(startReference.cageOccupancy.acquiredMaterial,null);
+        assert.equal(startReference.cageOccupancy.draftHead,null);
+        assert.equal(startReference.three.carrier.width,0.12);
+        assert.ok(Math.abs(startReference.four.carrier.width-0.36)<1e-9);
+        assert.equal(startReference.four.plane.extent,4);
+        assert.equal(startReference.seams.commonPoint,null);
+        assert.deepEqual(startReference.inscriptions.map(item=>item.wordCounts),[[4,3,7,3,5,3],[4,3,7,4,5,3]]);
+        assert.deepEqual([grid.addresses,grid.localFaces,grid.interiorInterfaces,grid.boundaryFaces,grid.curvedInscriptionPositions],
+          [512,3072,1344,384,25]);
+        await id("seventh-reference").locator(":scope > summary").click();
+        const options=await id("cage_address").locator("option").evaluateAll(items=>items.map(item=>item.value).filter(Boolean));
+        assert.equal(new Set(options).size,512);
+        assert.deepEqual([options[0],options.at(-1)],["EIGHT/0/0/0","EIGHT/7/7/7"]);
+        await id("cage_address").selectOption("EIGHT/7/7/7");
+        await page.waitForFunction(()=>JSON.parse(document.querySelector("#seventh-cage-cell").dataset.cell).id==="EIGHT/7/7/7");
+        const cell=JSON.parse(await id("seventh-cage-cell").getAttribute("data-cell"));
+        assert.deepEqual(cell.center,[8,7.5,1]);
+        assert.equal(cell.faces.length,6);
+        assert.equal(cell.faces.filter(face=>face.opposite).length,3);
+        assert.ok(cell.faces.every(face=>face.office===null && face.stitch===null));
+        seventhReading={grid,prepared:startReference,boundaryCell:cell};
+        if (visuals) await id("seventh-reference").screenshot({path:join(visuals,`${width}x${height}-cage-census.png`)});
+        await zero();
+        if (await id("seventh-reference").getAttribute("open")!==null)
+          await id("seventh-reference").locator(":scope > summary").click();
       }
       let owner = await id("civic-aperture").elementHandle();
       await shot("rest");
@@ -328,7 +370,29 @@ try {
         assert.equal(preparedClosure.standing,"prepared");
         assert.equal(preparedClosure.section.authoredHead,null);
         assert.equal(preparedClosure.section.thickness,null);
-        assert.equal(preparedClosure.firstUnclosed,"P1");
+        assert.equal(preparedClosure.firstUnclosed,seventh ? null : "P1");
+      }
+      if (seventh) {
+        if (await id("ordinary-seat").isVisible()) await touchOrClick(id("ordinary-seat"));
+        await page.locator('#civic-aperture[data-seat-taken="true"]').waitFor();
+        const bar=id("seventh-bar-coordinate");
+        const readings=[];
+        for (const station of [-5,0,5,0]) {
+          if (await id("seventh-reference").getAttribute("open")===null)
+            await id("seventh-reference").locator(":scope > summary").click();
+          await bar.fill(String(station));
+          await page.waitForFunction(station=>
+            JSON.parse(document.querySelector("#seventh-reference").dataset.reference).bar.coordinate===station,station);
+          const read=await reference();
+          assert.equal(read.bar.degrees,station*9);
+          assert.equal(read.acquired,null);
+          assert.equal(read.bar.valve.prospective.forwardInsideSection,false);
+          assert.ok(read.table.panelComparison.maximumInverseResidual<1e-9);
+          assert.ok(Object.values(read.bar.seatedToFold.constituents).every(entry=>entry.maximumInverseResidual<1e-9));
+          readings.push(read.bar);
+          await zero();
+        }
+        seventhReading.bar=readings;
       }
       await id("ordinary-string").fill(ribbonating ? `${head} Synthetic inaugural String` : "Synthetic inaugural String");
       await id("civic-rest-cob").waitFor({state:"detached"});
@@ -399,7 +463,12 @@ try {
             assert.ok(Math.abs(report.section.width-0.36)<1e-9);
             assert.equal(report.section.thickness,null);
             assert.deepEqual(report.rows.map(row=>row.id),["P1","P2","P3","P4","P5","P6","P7","P8"]);
-            assert.ok(report.rows.every(row=>row.disposition==="open" && row.required.length));
+            assert.ok(report.rows.every(row=>row.required.length && (seventh ? row.qualification : row.disposition==="open")));
+            if (seventh) {
+              assert.equal(report.firstUnmet.field,"bodilyOrigin.exactOrigin");
+              assert.equal(report.rows[2].qualification.consequential,"refused");
+              assert.equal(report.rows[7].qualification.consequential,"blocked");
+            }
             const [p1,p2,p3,p4,p5,p6,p7,p8]=report.rows.map(row=>row.measurements);
             assert.equal(p1.body.exactOrigin,null);
             assert.equal(p2.nativeContact.distinctContacts,1);
@@ -435,7 +504,7 @@ try {
               await check.scrollIntoViewIfNeeded();
               await check.press("Enter");
               const result=id("finite-probe-result");
-              await result.getByText(new RegExp(station+" · open")).waitFor();
+              await result.getByText(new RegExp(station+" · ")).waitFor();
               probes[station]=JSON.parse(await result.getAttribute("data-probe"));
             }
             await id("finite-check-P4").evaluate((button,token)=>button.setAttribute("phx-value-token",token),heldClosure.token);
@@ -514,6 +583,11 @@ try {
             assert.ok(csv.relationings.includes('"closure/P2/P3"') && csv.relationings.includes('"closure/P6/P8"'));
             assert.ok(csv.standing.includes('"mountedTongueHeightRegister"') || csv.standing.includes(" · mountedTongueHeightRegister · "));
             assert.ok(csv.standing.includes("measuredLoadedAxialTransport"));
+            if (seventh) {
+              assert.ok(csv.furnishments.includes('"seventh/EIGHT"'));
+              assert.ok(csv.relationings.includes('"seventh/seated-fold/relation"'));
+              assert.ok(csv.standing.includes('"seventh/reference"'));
+            }
           }
           await id("steering_furnishments").fill(csv.furnishments);
           await id("steering_relationings").fill(csv.relationings);
@@ -549,6 +623,12 @@ try {
             assert.equal(restored.rows.length,8);
             assert.ok(restored.rows.every(row=>/^[0-9a-f]{64}$/.test(row.measurementRef)));
             sixthReading.groundward=restored;
+            if (seventh) {
+              const exact=groundward.operation.seventh;
+              assert.equal(exact.cages.sourceDigest,seventhReading.grid.sourceDigest);
+              assert.equal(exact.reference.acquired.turn,1);
+              seventhReading.groundward=exact;
+            }
           }
           fifthReading={range,elected,crossing:reciprocal.crossing,table:returned.table,gauge:gauged.gauge,
             roundTrip:reciprocal.inverseResidual, groundwardReturned:true};
@@ -565,13 +645,60 @@ try {
           assert.deepEqual((await closure()).identity,sixthReading.report.identity);
           assert.equal((await closure()).closed,false);
           sixthReading.authenticatedReturnSameSection=true;
-          recovery.viewports[width]={account,inauguralReceipt:receipt,section:acquired.identity,cabinet:filed};
+          if (seventh) {
+            const first=(await reference()).acquired;
+            const text="U · go DOWN 37 degrees, as text";
+            const digest=createHash("sha256").update(text).digest("hex");
+            await id("ordinary-string").fill(text);
+            await page.waitForFunction(digest=>
+              JSON.parse(document.querySelector("#seventh-reference").dataset.reference).prospect.draftDigest===digest,digest);
+            const staged=await reference();
+            assert.deepEqual(staged.acquired,first);
+            assert.equal(staged.prospect.bearing,first.bearing);
+            assert.equal(staged.cageOccupancy.draftHead,"U");
+            assert.equal(staged.cageOccupancy.acquiredHead,"G");
+            if (await id("ordinary-seat").isVisible()) await touchOrClick(id("ordinary-seat"));
+            await page.locator('#civic-aperture[data-seat-taken="true"]').waitFor();
+            await touchOrClick(id("ordinary-swipe-cross"));
+            await touchOrClick(id("ordinary-re-step"));
+            await page.locator('#constitutional-middle[data-turn="2"]').waitFor();
+            const standing=await reference();
+            const second=await section();
+            assert.equal(standing.acquired.turn,2);
+            assert.deepEqual(standing.preceding,first);
+            assert.equal(standing.bearingDelta,0);
+            assert.equal(standing.acquired.bearingSource,"preceding material TURN");
+            assert.equal(standing.cageOccupancy.acquiredHead,"U");
+            assert.equal(standing.cageOccupancy.latticeAddress,null);
+            assert.equal(standing.cageOccupancy.materialRevision,digest);
+            assert.equal((await closure()).closed,false);
+            assert.equal((await census()).sourceDigest,seventhReading.grid.sourceDigest);
+            const secondCabinet=await cabinetFile(second.identity.material,2);
+            const steering=id("steering-groundward");
+            if (await steering.getAttribute("open")===null) await steering.locator(":scope > summary").click();
+            await touchOrClick(id("steering-read"));
+            await id("steering-account").waitFor();
+            for (const file of ["furnishments","relationings","standing"]) {
+              const data=await id("steering-download-"+file).getAttribute("href");
+              await id("steering_"+file).fill(Buffer.from(data.split(",")[1],"base64").toString("utf8"));
+            }
+            await id("steering_location").selectOption("alternate");
+            await touchOrClick(id("steering-submit"));
+            await id("steering-return").waitFor();
+            const successive=JSON.parse(await id("steering-return").getAttribute("data-standing")).operation.seventh;
+            assert.deepEqual(successive.reference.preceding,first);
+            assert.deepEqual(successive.reference.acquired,standing.acquired);
+            seventhReading.successive={first,staged:staged.prospect,second:standing.acquired,secondCabinet,groundward:successive};
+            await shot("seventh-second-turn");
+            recovery.viewports[width]={account,inauguralReceipt:receipt,section:second.identity,cabinet:secondCabinet,
+              preceding:first,acquired:standing.acquired,priorCabinet:filed,censusDigest:seventhReading.grid.sourceDigest};
+          } else recovery.viewports[width]={account,inauguralReceipt:receipt,section:acquired.identity,cabinet:filed};
         }
         acquiredRibbon={cabinet:filed,holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
           binding:acquired.identity, leadingToe:acquired.section.leadingToe,
           trailingToe:acquired.section.trailingToe, joints:acquired.joints,
           preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail, fifthReading,
-          ...(sixth ? {sixthReading} : {})};
+          ...(sixth ? {sixthReading} : {}), ...(seventh ? {seventhReading} : {})};
       }
       assert.deepEqual(errors,[]);
       const bounds = await id("civic-aperture").evaluate(node=>{

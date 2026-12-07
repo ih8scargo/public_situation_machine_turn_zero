@@ -162,6 +162,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
         |> put_session(:inaugural_course, Keyword.get(settings, :inaugural_course, true))
         |> put_session(:fifth_course, Keyword.get(settings, :fifth_course, true))
         |> put_session(:sixth_course, settings[:sixth_course] == true)
+        |> put_session(:seventh_course, settings[:seventh_course] == true)
         |> put_session(:direct_arrival, settings[:direct_arrival] == true)
         |> put_session(:toy_box_opening, settings[:toy_box_opening] == true)
       else

@@ -256,7 +256,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                 if(sixth){
                                                                   assert.equal(sixth.comparison,"38bd0b490124a7bf8c1ddbbd245690b9004c46b5");
                                                                   run("git",["merge-base","--is-ancestor",sixth.comparison,"HEAD"]);
-                                                                  assert.deepEqual(changed(sixth.comparison),sixth.sources,
+                                                                  const seventhPath=invariants+"/gobs-seventh-changed-sources.json";
+                                                                  const seventh=changed(sixth.comparison).includes("A\t"+seventhPath)
+                                                                    ? read(seventhPath) : null;
+                                                                  if(seventh){
+                                                                    assert.equal(seventh.comparison,"c4d15c5e528ae13aa258f1a447caeb2fb0679df6");
+                                                                    run("git",["merge-base","--is-ancestor",seventh.comparison,"HEAD"]);
+                                                                    assert.deepEqual(changed(seventh.comparison),seventh.sources,
+                                                                      "The Seventh constituted course matches its exact source inventory.");
+                                                                  }
+                                                                  assert.deepEqual(changed(sixth.comparison,seventh?.comparison),sixth.sources,
                                                                     "The Sixth finite Ribbon course matches its exact source inventory.");
                                                                 }
                                                                 assert.deepEqual(changed(fifth.comparison,sixth?.comparison),fifth.sources,

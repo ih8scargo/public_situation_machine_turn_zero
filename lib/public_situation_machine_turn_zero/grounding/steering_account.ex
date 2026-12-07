@@ -22,6 +22,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     with :ok <- resources_available(location) do
       bundle = Ecto.UUID.generate()
       closure = closure_account(get_in(reading, ["closure"]))
+      seventh = get_in(reading, ["seventh"])
+      appointed = seventh_resources(bundle, identity, seventh)
+      signed_relations = seventh_relations(bundle, seventh)
       stations = get_in(closure, ["rows"]) || []
       resource_rows = Enum.map(@resources, &resource_row(bundle, identity, &1))
       station_resources = Enum.map(stations, &station_resource(bundle, identity, &1))
@@ -54,7 +57,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         "loopback runtime independent"
       ]
 
-      resources = csv(@furnishments, [runtime, entrance | resource_rows] ++ station_resources)
+      resources =
+        csv(@furnishments, [runtime, entrance | resource_rows] ++ station_resources ++ appointed)
 
       relations =
         csv(
@@ -77,11 +81,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
               @source,
               "read-only"
             ]
-          end) ++ Enum.flat_map(stations, &station_relations(bundle, &1))
+          end) ++ Enum.flat_map(stations, &station_relations(bundle, &1)) ++ signed_relations
         )
 
       operation = Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal))
       operation = if closure, do: Map.put(operation, "closure", closure), else: operation
+
+      operation =
+        if seventh, do: Map.put(operation, "seventh", seventh_account(seventh)), else: operation
 
       state = %{
         "bundle" => bundle,
@@ -218,6 +225,104 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   defp station_id(nil), do: nil
   defp station_id(id), do: "closure/" <> id
 
+  defp seventh_account(%{"reference" => appointed, "cages" => cages}) do
+    %{
+      "cages" => cages,
+      "reference" =>
+        Map.take(
+          appointed,
+          ~w(appointment sourceRevision inherited three four seams prospect preceding acquired bearingDelta cageOccupancy inscriptions)
+        ),
+      "bar" => Map.take(appointed["bar"], ~w(coordinate lock degrees signedNormal order road)),
+      "frameRelation" => appointed["bar"]["seatedToFold"],
+      "table" => appointed["table"]
+    }
+  end
+
+  defp seventh_resources(_bundle, _identity, nil), do: []
+
+  defp seventh_resources(bundle, identity, %{"reference" => appointed, "cages" => cages}) do
+    [
+      [
+        @schema,
+        bundle,
+        "seventh/EIGHT",
+        "prepared cage census",
+        identity["door"],
+        cages["geometrySource"],
+        appointed["sourceRevision"],
+        cages["sourceDigest"],
+        nil,
+        "prepared geometric charts",
+        Enum.join(cages["missing"], " · ")
+      ]
+      | Enum.map(seventh_records(appointed), fn {id, _from, _toward, source, _a, _b, forward,
+                                                 _inverse, status} ->
+          [
+            @schema,
+            bundle,
+            id,
+            "constituted relation",
+            identity["door"],
+            source,
+            appointed["sourceRevision"],
+            reference(forward),
+            nil,
+            status,
+            appointed["appointment"]
+          ]
+        end)
+    ]
+  end
+
+  defp seventh_relations(_bundle, nil), do: []
+
+  defp seventh_relations(bundle, %{"reference" => appointed}) do
+    Enum.map(seventh_records(appointed), fn {id, from, toward, source, a, b, forward, inverse,
+                                             status} ->
+      [
+        @schema,
+        bundle,
+        id <> "/relation",
+        "seventh/reference",
+        from,
+        toward,
+        id,
+        source,
+        Jason.encode!(a),
+        Jason.encode!(b),
+        reference(forward),
+        if(inverse, do: reference(inverse)),
+        "A",
+        appointed["sourceRevision"],
+        status
+      ]
+    end)
+  end
+
+  defp seventh_records(appointed) do
+    seated = appointed["bar"]["seatedToFold"]
+    three = appointed["three"]
+    four = appointed["four"]
+    seams = appointed["seams"]
+    table = appointed["table"]["panelComparison"]
+
+    [
+      {"seventh/seated-fold", "seventh/seated", "seventh/Bar",
+       "TransverseRegarding · seated fold", seated["origin"], seated["toward"], seated["forward"],
+       seated["inverse"], "signed comparison"},
+      {"seventh/three-four", "seventh/THREE", "seventh/FOUR",
+       three["source"] <> " · " <> four["source"], three["plane"]["basis"],
+       four["plane"]["basis"], [three["carrier"], four["carrier"]], nil, "prepared comparison"},
+      {"seventh/cage-seam", "seventh/reliable-SEAM", "seventh/Cage",
+       "twentieth-c-relationings.json#/paths/c-cage/0", seams["nativeQuarterStart"],
+       seams["cageChart"], seams["cageMouth"], nil, "mounted triangle open"},
+      {"seventh/working-Table", "seventh/FOUR", "seventh/Table",
+       Jason.encode!(appointed["table"]["tableSource"]), table["panelBasis"], table["tableBasis"],
+       table["forward"], table["inverse"], "ordinary Waistband-to-Table comparison"}
+    ]
+  end
+
   defp standing_csv(state, anchor) do
     id = state["identity"]
     operation = state["operation"]
@@ -269,7 +374,44 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       end)
 
     {history, [signed_return]} = Enum.split(rows, -1)
-    csv(@standing, history ++ station_rows ++ [signed_return])
+    csv(@standing, history ++ station_rows ++ seventh_standing(state) ++ [signed_return])
+  end
+
+  defp seventh_standing(state) do
+    case get_in(state, ["operation", "seventh"]) do
+      nil ->
+        []
+
+      %{"reference" => appointed, "cages" => cages} ->
+        identity = state["identity"]
+        prospect = appointed["prospect"]
+
+        [
+          [
+            @schema,
+            state["bundle"],
+            "seventh/reference",
+            get_in(appointed, ["preceding", "turn"]),
+            "STEADY PLUS STEADY",
+            appointed["appointment"],
+            "seventh/EIGHT · seventh/seated-fold · seventh/cage-seam",
+            identity["material"],
+            identity["turn"],
+            identity["revision"],
+            identity["receipt"],
+            Jason.encode!(%{
+              "census" => cages["sourceDigest"],
+              "preceding" => appointed["preceding"],
+              "acquired" => appointed["acquired"],
+              "prospect" => prospect,
+              "bearingDelta" => appointed["bearingDelta"]
+            }),
+            if(appointed["acquired"], do: "signed computational reference", else: "prepared"),
+            Enum.join(cages["missing"], " · "),
+            nil
+          ]
+        ]
+    end
   end
 
   defp anchor(csv) when is_binary(csv) and byte_size(csv) <= @limit do

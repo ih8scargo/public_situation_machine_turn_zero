@@ -40,6 +40,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
   attr :fifth_regarding, :map, default: nil
   attr :sixth_mode, :boolean, default: false
+  attr :seventh_mode, :boolean, default: false
+  attr :cage_summary, :map, default: nil
+  attr :cage_addresses, :list, default: []
+  attr :cage_cell, :map, default: nil
   attr :finite_probe, :any, default: nil
   attr :steering_account, :any, default: nil
   attr :cards, :map, default: nil
@@ -102,7 +106,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
     surface =
       if ordinary do
-        bearing = if assigns.card_side == "A", do: assigns.responsive.yaw
+        bearing = if assigns.card_side == "A" && !assigns.seventh_mode, do: assigns.responsive.yaw
         FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
       end
 
@@ -173,6 +177,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     center_approach =
       if central && assigns.sixth_mode,
         do: Map.put(center_approach, :finite_closure, true),
+        else: center_approach
+
+    center_approach =
+      if central && assigns.seventh_mode,
+        do: Map.put(center_approach, :seventh_reference, true),
         else: center_approach
 
     middle_face = if central && assigns.common_onward, do: "B", else: face
@@ -632,6 +641,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <PublicSituationMachineTurnZeroWeb.UpstandingView.steering
             :if={@fifth_regarding && @folder && @middle}
             account={@steering_account}
+          />
+          <PublicSituationMachineTurnZeroWeb.SeventhReferenceView.account
+            :if={@middle && @middle.seventh_reference}
+            reading={@middle.seventh_reference}
+            census={@cage_summary}
+            addresses={@cage_addresses}
+            cell={@cage_cell}
+            operable={@ordinary_primary && SeatEqualization.read(@cards)["taken"]}
           />
           <PublicSituationMachineTurnZeroWeb.FiniteClosureView.account
             :if={@middle && @middle.finite_closure}

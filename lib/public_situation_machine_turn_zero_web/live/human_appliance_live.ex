@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   alias PublicSituationMachineTurnZero.Grounding.SteeringAccount
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    CageCensus,
     CardMotor,
     SeatEqualization,
     CivicInstrument,
@@ -36,6 +37,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     card_state = if cards, do: standing.cards
     if cards and connected?(socket), do: Grounding.subscribe_cards(owner)
 
+    seventh =
+      session["seventh_course"] == true && session["sixth_course"] == true &&
+        session["diorama_course"] == true && FurnishingSurface.ordinary?(card_state)
+
     {:ok,
      assign(socket,
        civic: civic,
@@ -54,6 +59,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        fifth_regarding: UpstandingRegarding.initial(),
        sixth_mode: session["sixth_course"] == true && session["diorama_course"] == true,
        finite_probe: nil,
+       seventh_mode: seventh,
+       cage_summary: if(seventh, do: CageCensus.summary()),
+       cage_addresses: if(seventh, do: CageCensus.address_ids(), else: []),
+       cage_cell: if(seventh, do: CageCensus.resolve([0, 0, 0])),
        steering_account: nil,
        inaugural_progress: 0,
        inaugural_prospect: nil,
@@ -120,6 +129,19 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   def handle_event("upstanding", _, socket), do: {:noreply, socket}
 
   def handle_event(
+        "cage-address",
+        %{"cage" => %{"address" => address}},
+        %{assigns: %{seventh_mode: true}} = socket
+      ) do
+    case CageCensus.resolve(address) do
+      nil -> {:noreply, socket}
+      cell -> {:noreply, assign(socket, :cage_cell, cell)}
+    end
+  end
+
+  def handle_event("cage-address", _, socket), do: {:noreply, socket}
+
+  def handle_event(
         "finite-closure",
         %{"token" => token, "station" => station},
         %{assigns: %{sixth_mode: true, civic_folder: %{"id" => folder}} = assigns} = socket
@@ -153,9 +175,21 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
           |> UpstandingRegarding.read(assigns.fifth_regarding)
 
         reading =
-          if assigns.sixth_mode,
-            do: Map.put(reading || %{}, "closure", finite_closure(cards, assigns)),
-            else: reading
+          if assigns.sixth_mode do
+            middle = finite_middle(cards, assigns)
+            reading = Map.put(reading || %{}, "closure", middle.finite_closure)
+
+            if assigns.seventh_mode do
+              Map.put(reading, "seventh", %{
+                "reference" => middle.seventh_reference,
+                "cages" => assigns.cage_summary
+              })
+            else
+              reading
+            end
+          else
+            reading
+          end
 
         SteeringAccount.snapshot(socket, identity, reading, "primary")
       end
@@ -639,12 +673,12 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       cond do
         operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
           Map.merge(values, %{
-            "bearing" => socket.assigns.responsive.yaw,
+            "bearing" => ordinary_bearing(socket.assigns),
             "regarding" => socket.assigns.responsive
           })
 
         operation == "ordinary_square" && FurnishingSurface.ordinary?(cards) ->
-          Map.put(values, "bearing", socket.assigns.responsive.yaw)
+          Map.put(values, "bearing", ordinary_bearing(socket.assigns))
 
         operation == "stage_seventh" ->
           Map.put(values, "regarding", socket.assigns.responsive)
@@ -888,13 +922,19 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      )}
   end
 
-  defp finite_closure(cards, assigns) do
+  defp ordinary_bearing(%{seventh_mode: true}), do: nil
+  defp ordinary_bearing(%{responsive: approach}), do: approach.yaw
+
+  defp finite_closure(cards, assigns), do: finite_middle(cards, assigns).finite_closure
+
+  defp finite_middle(cards, assigns) do
     approach =
       assigns.responsive
       |> Map.put(:fifth_regarding, assigns.fifth_regarding)
       |> Map.put(:finite_closure, true)
+      |> Map.put(:seventh_reference, assigns.seventh_mode)
 
-    StandingLandinging.read(cards, approach, FurnishingSurface.ordinary_proposal(cards), "A").finite_closure
+    StandingLandinging.read(cards, approach, FurnishingSurface.ordinary_proposal(cards), "A")
   end
 
   defp restore_responsive(cards, role),
@@ -1108,7 +1148,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
       do:
         apply_card(socket, "ordinary_square", %{
           "index" => index,
-          "bearing" => socket.assigns.responsive.yaw
+          "bearing" => ordinary_bearing(socket.assigns)
         }),
       else: assign(socket, :shellhouse_square, index)
   end

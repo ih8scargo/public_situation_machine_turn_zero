@@ -16,10 +16,18 @@ defmodule PublicSituationMachineTurnZeroWeb.FiniteClosureView do
       data-closure={Jason.encode!(@reading)}
     >
       <summary>Finite Ribbon passageway</summary>
-      <p>First unclosed handoff {@reading["firstUnclosed"]} · {@reading["standing"]}</p>
+      <p>
+        {if(@reading["firstUnclosed"],
+          do: "First unclosed handoff " <> @reading["firstUnclosed"],
+          else: "Prepared reference"
+        )} · {@reading["standing"]}
+      </p>
       <ol class="grid gap-3">
         <li :for={row <- @reading["rows"]} id={"finite-handoff-" <> row["id"]}>
           <strong>{row["id"]} · {row["office"]}</strong>
+          <p :if={row["qualification"]}>
+            {row["disposition"]} · occupied {row["qualification"]["consequential"]}
+          </p>
           <p>{row["refusal"]}</p>
           <details>
             <summary>Source, measurement and required registrations</summary>
@@ -27,6 +35,9 @@ defmodule PublicSituationMachineTurnZeroWeb.FiniteClosureView do
             <p>{measurement(row["id"], row["result"])}</p>
             <ul class="list-disc ps-5">
               <li :for={field <- row["required"]} class="break-words">{field}</li>
+              <li :for={check <- get_in(row, ["qualification", "checks"]) || []} class="break-words">
+                {check["field"]} · {check["state"]}
+              </li>
             </ul>
           </details>
           <button

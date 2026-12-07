@@ -130,3 +130,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 - [Fifth Gobs correction · reciprocal taking-hold and Groundward Return](gobs-fifth-corrective-course.md) · held Table, signed SEVEN input, exact alternate Return and measured Crossing refusals.
 
 - [Sixth Gobs correction · finite Ribbon passageway and RE-CLASPING](gobs-sixth-finite-closure-correction.md) · eight source-addressed handoffs, directed native Crossing comparison, named open conditions and signed Return.
+
+- [Seventh Gobs correction · prepared EIGHT and the signed ordinary reference](gobs-seventh-constituted-reference.md) · directed local cage charts, THREE and FOUR, unchanged-Bearing material succession and open mounted qualification.

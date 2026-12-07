@@ -1,0 +1,276 @@
+defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
+  @moduledoc "The ordinary prepared reference and signed Bar comparisons through SEVEN."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
+    Bearingings,
+    CardRelationings,
+    CardThreshold,
+    Computatorium,
+    EmbodiedRegarding,
+    FurnishingSurface,
+    ProjectioningManifold,
+    SheetAugmentation,
+    TheatreStanding,
+    TransverseRegarding,
+    TraversalingPurchase,
+    UpstandingRegarding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  @source "d5b92a090f9445bc3e6ed4582a6ef26dc2ef038f"
+  @appointment "twenty-sixth-seven-re-referencing.md"
+
+  @composition Path.expand(
+                 "../../../docs/architecture/inspectioning/one-working-machine/composition.json",
+                 __DIR__
+               )
+  @external_resource @composition
+  @things @composition
+          |> File.read!()
+          |> Jason.decode!()
+          |> Map.fetch!("things")
+          |> Map.new(&{&1["id"], &1})
+
+  def read(cards, approach, proposal, face, ribbon, upstanding) do
+    reliable = ProjectioningManifold.reliable()
+    prepared = UpstandingRegarding.prepared()
+    reference = Computatorium.reference()
+    curve = TransverseRegarding.locked_curve(reference, approach, proposal, face)
+    fold = TransverseRegarding.read(reference, approach, proposal, face)
+    arm = TransverseRegarding.waistband(reference, approach, proposal)
+    medium = TraversalingPurchase.medium()
+    body = EmbodiedRegarding.read(approach.human_pivot, approach.seated_plane, nil, "A")
+    current = TheatreStanding.current_turn(cards)
+    receipt = current && current["reciprocalSuccession"]
+    turns = TraversalingPurchase.course(cards)["turns"] || []
+    predecessor = get_in(Enum.at(turns, -2), ["reciprocalSuccession"])
+    draft = FurnishingSurface.read(cards)["text"]
+    native_path = Enum.map(curve.approaching, &CardRelationings.native_point(&1, face))
+    arc = Bearingings.arc(native_path, "A")
+    base_path = Enum.map(proposal["wedgings"], & &1["center"])
+    bar_fold = seated_fold(arm, body)
+    road = FurnishingSurface.road_interval(proposal)
+    gauge = get_in(upstanding, ["gauge"])
+    guide = reliable["guide"]
+    half_sections = CardThreshold.source()["seam"]["halfSections"]
+    [middle | _] = hd(half_sections)["path"]
+
+    %{
+      "appointment" => @appointment,
+      "sourceRevision" => @source,
+      "inherited" => Map.take(medium, ~w(standing seat sacral zero groundward)),
+      "seat" => Map.take(body, ~w(seat sacral hipRegistration axis sacralRay cross)),
+      "receivingPan" => %{
+        "appointedExtent" => 0.15,
+        "source" => @appointment,
+        "mountedDatum" => nil,
+        "signedDirection" => nil
+      },
+      "acquired" => receipt && acquired_reference(receipt),
+      "preceding" => predecessor && acquired_reference(predecessor),
+      "bearingDelta" =>
+        if(receipt && predecessor, do: receipt["bearing"] - predecessor["bearing"]),
+      "prospect" => Map.take(proposal, ~w(from draftDigest pocket address bearing bearingSource)),
+      "cageOccupancy" => %{
+        "curvedPosition" => ribbon["sourceSpecimen"]["id"],
+        "firstHead" => ribbon["reservation"]["authored"],
+        "draftHead" => if(proposal["draftDigest"], do: String.first(draft)),
+        "acquiredHead" => if(receipt, do: String.first(cards["piece"]["text"])),
+        "acquiredMaterial" => receipt && receipt["material"],
+        "materialRevision" => receipt && receipt["revision"],
+        "latticeAddress" => nil,
+        "required" =>
+          "Exact correspondence from the signed inscription position to a mounted EIGHT cell"
+      },
+      "three" => %{
+        "office" => "THREE · reliable reference",
+        "source" => "ProjectioningManifold.reliable/0",
+        "plane" => reliable["here"],
+        "carrier" => carrier(guide, RoomRibbon.width())
+      },
+      "four" => %{
+        "office" => "FOUR · THERE Square FROM HERE",
+        "source" => prepared["source"],
+        "plane" => prepared["preparedThere"],
+        "depths" => prepared["stageSignedDepths"],
+        "carrier" => carrier(guide, ribbon["ribbonWidth"]),
+        "stitch" => nil
+      },
+      "seams" => %{
+        "reliable" => reliable["seam"],
+        "mountedBar" => arm.bar,
+        "nativeQuarterStart" => middle,
+        "cageMouth" => ribbon["reservation"]["opening"],
+        "cageChart" => ribbon["reservation"]["frame"],
+        "sixth" => nil,
+        "seventh" => nil,
+        "commonPoint" => nil,
+        "triangleRequired" => ["directedSixthLeg", "directedSeventhLeg", "mountedCageCommonPoint"]
+      },
+      "bar" => %{
+        "coordinate" => curve.station,
+        "lock" => curve.lock,
+        "degrees" => curve.degrees,
+        "held" => curve.held,
+        "axis" => curve.axis,
+        "approaching" => curve.approaching,
+        "returning" => curve.returning,
+        "source" => curve.source,
+        "axisSource" => curve.axis_source,
+        "zeroReproducesReference" => curve.station == 0 && native_path == base_path,
+        "grip" => arm.grip,
+        "order" => fold["order"],
+        "signedNormal" => fold["signedNormal"],
+        "seatedToFold" => bar_fold,
+        "valve" => fold["valve"],
+        "road" => %{
+          "source" => curve.road.source,
+          "developed" => arc["developed"],
+          "chord" => arc["chord"],
+          "unscrolled" => curve.road.unscrolled,
+          "seven" => AnchoredProjectioning.variance(arc["developed"], arc["chord"], nil),
+          "enteredGaugeExtent" => gauge && gauge["entered"],
+          "gaugeRoad" => gauge && gauge["source"],
+          "prospectiveRoad" => road["registration"],
+          "barAndRoadShareOrderedSource" => base_path == road["path"],
+          "sharedVarianceLaw" =>
+            "AnchoredProjectioning.variance/3 · developed length minus chord length"
+        }
+      },
+      "table" => table_comparison(cards, proposal),
+      "inscriptions" =>
+        Enum.map(
+          ["THIS ONE MACHINE FOR EVERY ONE", "THIS ONE MACHINE FOUR EVERY ONE"],
+          &inscription/1
+        ),
+      "inscriptionAncestry" => inscription("THE PUBLIC SITUATION MACHINE"),
+      "additionalU" => %{"office" => "U · ZERO WITH BEARINGING", "signedBarCorrespondence" => nil}
+    }
+  end
+
+  defp acquired_reference(receipt) do
+    receipt
+    |> Map.take(
+      ~w(turn material revision bearing bearingSource predecessor pinning needles ribbonSection)
+    )
+    |> Map.put("road", get_in(receipt, ["road", "registration"]))
+  end
+
+  defp carrier(guide, width) do
+    center = guide["origin"]
+    axis = guide["axis"]
+
+    %{
+      "width" => width,
+      "guide" => guide,
+      "edgeMiddleEdge" => Enum.map([-width / 2, 0, width / 2], &add(center, scale(axis, &1)))
+    }
+  end
+
+  defp seated_fold(arm, body) do
+    [a, b] = arm.seam
+    axis = unit(sub(b, a))
+    center = scale(add(a, b), 0.5)
+    radians = arm.fold * :math.pi() / 180
+
+    forward = &add(arm.grip, RoomRibbon.rotate(sub(&1, center), axis, radians))
+    inverse = &add(center, RoomRibbon.rotate(sub(&1, arm.grip), axis, -radians))
+    points = [body["sacral"], body["seat"]]
+
+    %{
+      "axis" => axis,
+      "origin" => center,
+      "toward" => arm.grip,
+      "signedDegrees" => arm.fold,
+      "inverseDegrees" => -arm.fold,
+      "seatAndSacral" => points,
+      "forward" => Enum.map(points, forward),
+      "inverse" => Enum.map(points, &inverse.(forward.(&1))),
+      "constituents" =>
+        Map.new(["voice", "wind-bag", "cage"], fn id ->
+          thing = @things[id]
+          source_points = thing["paths"] |> Enum.flat_map(& &1) |> Enum.uniq()
+          resolved = Enum.map(source_points, forward)
+          anchor = thing["anchor"]
+
+          residual =
+            Enum.zip_with(source_points, resolved, &norm(sub(&1, inverse.(&2))))
+            |> Enum.max(fn -> 0 end)
+
+          {id,
+           %{
+             "source" => "composition.json#/things/" <> id,
+             "office" => thing["office"],
+             "sourceFrame" => thing["frame"],
+             "anchor" => anchor,
+             "comparedAnchor" => forward.(anchor),
+             "inverseAnchor" => inverse.(forward.(anchor)),
+             "points" => resolved,
+             "maximumInverseResidual" => residual,
+             "actualMount" => nil
+           }}
+        end),
+      "mountedVoiceToCage" => nil,
+      "mountedWindbagDock" => nil
+    }
+  end
+
+  defp table_comparison(cards, proposal) do
+    table = proposal["workingTable"]
+    panel = Enum.at(SheetAugmentation.panels("A"), FurnishingSurface.read(cards)["square"] || 0)
+    [a, b, _, d | _] = panel["native"]
+    [p, q, _, s | _] = table["tablePath"]
+    panel_basis = basis(a, b, d)
+    table_basis = basis(p, q, s)
+    origin = table["table"]
+    center = panel["center"]
+    native = panel["waistband"]
+
+    local = Enum.map(native, &CardThreshold.chart(&1, center, panel_basis))
+    placed = Enum.map(local, &CardThreshold.resolve(&1, origin, table_basis))
+
+    inverse =
+      Enum.map(placed, fn point ->
+        point
+        |> CardThreshold.chart(origin, table_basis)
+        |> CardThreshold.resolve(center, panel_basis)
+      end)
+
+    table
+    |> Map.take(~w(door table tablePath tableSource))
+    |> Map.put("panelComparison", %{
+      "source" => "SheetAugmentation.panels/1 · signed native panel and ordinary working Table",
+      "panelIndex" => panel["index"],
+      "panelBasis" => panel_basis,
+      "tableBasis" => table_basis,
+      "local" => local,
+      "forward" => placed,
+      "inverse" => inverse,
+      "maximumInverseResidual" =>
+        Enum.zip_with(native, inverse, &norm(sub(&1, &2))) |> Enum.max(),
+      "appointedMaterialPlacement" => nil
+    })
+  end
+
+  defp basis(origin, along, across) do
+    u = unit(sub(along, origin))
+    n = unit(cross(u, sub(across, origin)))
+    [u, cross(n, u), n]
+  end
+
+  defp inscription(text) do
+    counts = text |> String.split() |> Enum.map(&String.length/1)
+
+    %{
+      "text" => text,
+      "wordCounts" => counts,
+      "letters" => Enum.sum(counts),
+      "source" => @appointment
+    }
+  end
+end

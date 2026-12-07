@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     RoadRelationings,
     RibbonSection,
     SeatEqualization,
+    SeventhReference,
     SheetAugmentation,
     TheatreStanding,
     TransverseRegarding,
@@ -208,9 +209,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         cards |> UpstandingRegarding.source(approach) |> UpstandingRegarding.read(fifth)
       end
 
+    seventh_reference =
+      if Map.get(approach, :seventh_reference) do
+        SeventhReference.read(cards, approach, proposal, face, ribbon_section, upstanding)
+      end
+
     finite_closure =
       if Map.get(approach, :finite_closure) do
-        FiniteRibbonClosure.read(cards, ribbon_section, upstanding, approach)
+        FiniteRibbonClosure.read(cards, ribbon_section, upstanding, approach, seventh_reference)
       end
 
     finite_approach =
@@ -415,6 +421,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           }
         end),
       monitor: Enum.map(monitor_outline, view),
+      seventh_reference: seventh_reference,
       finite_closure: finite_closure,
       finite_approach: finite_approach,
       upstanding: upstanding,
