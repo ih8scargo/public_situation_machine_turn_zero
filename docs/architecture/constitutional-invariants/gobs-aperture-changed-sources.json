@@ -13,6 +13,7 @@
     "M\tassets/css/toy_box_opening.css",
     "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
     "M\tdocs/architecture/inspectioning/README.md",
-    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex"
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\ttest/browser/twenty_first_diorama.mjs"
   ]
 }

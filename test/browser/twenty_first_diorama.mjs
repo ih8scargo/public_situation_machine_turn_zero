@@ -61,8 +61,8 @@ try {
 
       const aperture = a.locator("#civic-glass");
       const first = await aperture.boundingBox();
-      assert.equal(await aperture.getAttribute("viewBox"), "0 0 600 435");
-      assert.ok(first.width > first.height);
+      assert.equal(await aperture.getAttribute("viewBox"), "0 0 600 600");
+      assert.ok(Math.abs(first.width - first.height) < 1);
       await aperture.locator("#constitutional-middle").waitFor();
       assert.equal(await a.locator("#civic-instrument h1").innerText(),
         "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.");
@@ -80,8 +80,9 @@ try {
       else await aperture.press("Enter");
 
       await a.locator("#responsive-stage[data-locality=gallery]").waitFor();
-      const legacy = await aperture.boundingBox();
-      assert.ok(Math.abs(legacy.width - legacy.height) < 1);
+      const gallery = await aperture.boundingBox();
+      assert.ok(Math.abs(gallery.width - gallery.height) < 1);
+      assert.ok(Math.abs(gallery.width - first.width) < 1);
       const holding = await a.locator("#civic-instrument").getAttribute("data-holding");
       const owner = await a.locator("#civic-aperture").getAttribute("data-custody");
       assert.ok(holding && owner);
