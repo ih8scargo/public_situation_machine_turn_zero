@@ -14,8 +14,7 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
 
 async function connected(page, route = "") {
   assert.equal((await page.goto(base + route)).status(), 200);
-  await page.waitForFunction(() => window.liveSocket?.isConnected());
-  assert.equal(await page.locator("#civic-instrument").getAttribute("data-build"), build);
+  await page.locator(`.phx-connected #civic-instrument[data-build="${build}"]`).waitFor();
 }
 
 async function openCabinet(page) {
