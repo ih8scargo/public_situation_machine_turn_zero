@@ -81,7 +81,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     receiver = Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == proposal["pocket"]))
     [a, b | _] = receiver["footprint"]
     bottom = scale(add(a, b), 0.5)
-    road = FurnishingSurface.road_interval(proposal)
+    prepared_native = Map.get(approach, :ordinary_native)
+
+    proposed_road =
+      if prepared_native,
+        do: prepared_native.road,
+        else: FurnishingSurface.road_registration(proposal)
+
+    road =
+      proposed_road
+      |> Map.take(~w(road fraction developed interval chord path))
+      |> Map.put("turn", proposal["from"])
+      |> Map.put("revision", proposal["draftDigest"])
+
     native_optics = ordinary_optics(receiver, proposal, approach)
 
     optical =
@@ -157,7 +169,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       end
 
     acquired_road = FurnishingSurface.acquired_road(current)
-    proposed_road = FurnishingSurface.road_registration(proposal)
 
     active_road =
       if acquired_road && is_nil(proposal["opticalPurchase"]) &&
@@ -303,7 +314,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         out_by: dot(movement, axes.out),
         bearing: optical["bearing"],
         displacement: sub(signing.(add(first, movement)), signing.(first)),
-        developed: road["developed"],
+        developed: proposed_road["developed"],
         motor_extent: Computatorium.measures().re_step
       },
       optics: optical,
@@ -419,6 +430,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           }
         end),
       monitor: Enum.map(monitor_outline, view),
+      head_tail: prepared_native && prepared_native.registration,
+      tail_staging:
+        if prepared_native && proposal["draftDigest"] do
+          tail = prepared_native.registration["tail"]
+          Enum.map([tail["from"], tail["point"]], view)
+        end,
+      acquired_head_tail: get_in(current, ["reciprocalSuccession", "headTail"]),
       seventh_reference: seventh_reference,
       finite_closure: finite_closure,
       finite_approach: finite_approach,

@@ -361,6 +361,7 @@ jobs:
 
       - name: Exercise Sounding and authenticated Jacket Return
         env:
+          PSM_SOUNDING_PROFILE_LATENCY: "900"
           PSM_DIORAMA_FIXTURE: "true"
           PSM_DEVELOPED_PRETEND_COURSE: "false"
           PSM_INAUGURAL_WITNESS: "true"

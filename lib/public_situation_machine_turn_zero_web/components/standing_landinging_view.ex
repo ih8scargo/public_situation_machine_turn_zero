@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
 
   attr :model, :map, required: true
+  attr :compact, :boolean, default: false
   attr :transverse_operable, :boolean, default: false
   attr :face, :string, required: true
   attr :at_rest, :boolean, required: true
@@ -34,7 +35,13 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
     ~H"""
     <g
       id="constitutional-middle"
-      data-configuration={Jason.encode!(@model.evidence)}
+      data-configuration={
+        Jason.encode!(
+          if @compact,
+            do: Map.take(@model.evidence, [:grounding, :central, :bearing, :acquired_road]),
+            else: @model.evidence
+        )
+      }
       data-face={@face}
       data-turn={@turn}
     >
@@ -304,6 +311,18 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         points={points(@model.finite_approach)}
         class="pointer-events-none fill-none stroke-cyan-300 stroke-[2] [stroke-dasharray:3_2]"
       />
+      <polyline
+        :if={@model.tail_staging}
+        id="ordinary-tail-pointing"
+        points={points(@model.tail_staging)}
+        fill="none"
+        stroke="#e8bd79"
+        stroke-width="2"
+        stroke-dasharray="5 3"
+        pointer-events="none"
+      >
+        <title>Prospective Tail POINTING along the registered Road</title>
+      </polyline>
       <g id="ordinary-ribbon-section" data-section={Jason.encode!(@model.ribbon_section)}>
         <title>Registered leading section · held and receiving joints</title>
         <polygon

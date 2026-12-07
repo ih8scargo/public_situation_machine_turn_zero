@@ -4,10 +4,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
     FurnishingSurface,
+    HeadTailRegistration,
     OrdinarySurfacing,
     ResponsiveApproach,
     SensoryRegarding,
     StandingLandinging,
+    TheatreStanding,
     UpstandingRegarding
   }
 
@@ -15,7 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
     face = CardMotor.side(assigns.material_role)
     cards = assigns.cards
     ordinary = FurnishingSurface.ordinary?(cards)
-    proposal = proposal(previous, cards)
+    native = native(previous, cards)
+    proposal = native.proposal
     introductory = arrival && arrival.phase != "confirmed"
 
     central =
@@ -42,7 +45,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
       end
 
     key = {cards, approach(view_approach, assigns), view_face, assigns.frozen_regarding, arrival}
-    view = if central, do: prepare_view(previous, key, proposal)
+    view = if central, do: prepare_view(previous, key, native)
 
     reading_key = {cards, view && view.key, assigns.cage_cell, assigns.sensory_state}
 
@@ -76,6 +79,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
       surfacing: surfacing,
       surfacing_key: surfacing_key,
       cards: cards,
+      native: native,
       proposal: proposal,
       arrival: arrival,
       view: view,
@@ -105,7 +109,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
         {middle, context.sensory}
 
       _ ->
-        middle = StandingLandinging.read(cards, approach, proposal(context, cards), "A")
+        native = native(context, cards)
+
+        middle =
+          StandingLandinging.read(
+            cards,
+            Map.put(approach, :ordinary_native, native),
+            native.proposal,
+            "A"
+          )
+
         {middle, sensory(cards, assigns, middle)}
     end
   end
@@ -124,12 +137,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
         surfacing
 
       _ ->
-        OrdinarySurfacing.read(cards, proposal(context, cards), arrival, middle, resource, "A")
+        OrdinarySurfacing.read(
+          cards,
+          native(context, cards).proposal,
+          arrival,
+          middle,
+          resource,
+          "A"
+        )
     end
   end
 
-  defp proposal(%{cards: cards, proposal: proposal}, cards), do: proposal
-  defp proposal(_, cards), do: FurnishingSurface.ordinary_proposal(cards)
+  def selected_registration(middle, cell) do
+    %{
+      "prospective" => middle.head_tail,
+      "acquired" => middle.acquired_head_tail,
+      "cell" => HeadTailRegistration.selected_cell(cell)
+    }
+  end
+
+  defp native(%{cards: cards, native: native}, cards), do: native
+
+  defp native(previous, cards) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    preceding = TheatreStanding.current_turn(cards)
+
+    road_key = Map.take(proposal, ~w(wedgings plane receiving control bearing pocket address))
+
+    road =
+      case previous do
+        %{native: %{road_key: ^road_key, road: road}} -> road
+        _ -> FurnishingSurface.road_registration(proposal)
+      end
+
+    registration_key =
+      {road["registration"], proposal["draftDigest"], proposal["from"], preceding}
+
+    registration =
+      case previous do
+        %{native: %{registration_key: ^registration_key, registration: registration}} ->
+          registration
+
+        _ ->
+          HeadTailRegistration.read(proposal, road, preceding)
+      end
+
+    %{
+      proposal: proposal,
+      road: road,
+      road_key: road_key,
+      registration: registration,
+      registration_key: registration_key
+    }
+  end
 
   defp approach(approach, assigns) do
     approach
@@ -140,9 +200,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
 
   defp prepare_view(%{view: %{key: key} = view}, key, _proposal), do: view
 
-  defp prepare_view(_, {cards, approach, face, frozen, arrival} = key, proposal) do
+  defp prepare_view(_, {cards, approach, face, frozen, arrival} = key, native) do
     approach = if arrival, do: Map.put(approach, :inaugural_course, arrival), else: approach
-    %{key: key, middle: StandingLandinging.read(cards, approach, proposal, face, frozen)}
+    approach = Map.put(approach, :ordinary_native, native)
+    %{key: key, middle: StandingLandinging.read(cards, approach, native.proposal, face, frozen)}
   end
 
   defp sensory(cards, assigns, middle) do

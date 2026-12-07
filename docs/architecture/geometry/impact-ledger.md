@@ -372,3 +372,8 @@ The [Sounding Engineering return](../inspectioning/gobs-sounding-alongside.md) c
 ## Twenty-Seventh · Illuminationing Embroiderizing
 
 The [27th Round Engineering return](../inspectioning/gobs-round27-illuminationing-embroiderizing.md) reads the prepared Door angle from native OUT about UP and uses the inherited A/B chart with its inverse for the registered surfacings. The signed Gauge, independent Table handle, seated PIVOTING, material succession and finite refusals keep their source frames. The mounted Ring, Consoling release, billboard normal depth and occupied P1–P8 handoffs require their exact source registrations.
+
+
+## Twenty-Seventh · RE-STANDING
+
+The [RE-STANDING Engineering return](../inspectioning/gobs-twenty-seventh-re-standing.md) records the native Road's final directed segment, the prepared Head, separate receiving and predecessor charts, the rejected Cage-mouth incidence, and the precise occupied mounting gaps.

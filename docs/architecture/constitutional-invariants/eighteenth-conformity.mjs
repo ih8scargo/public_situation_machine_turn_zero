@@ -274,7 +274,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                       if(round27){
                                                                         assert.equal(round27.comparison,"c785cd4f95f10d829dca9dc2e544bdff63ffaa86");
                                                                         run("git",["merge-base","--is-ancestor",round27.comparison,"HEAD"]);
-                                                                        assert.deepEqual(changed(round27.comparison),round27.sources,
+                                                                        const reStandingPath=invariants+"/gobs-re-standing-changed-sources.json";
+                                                                        const reStanding=changed(round27.comparison).includes("A\t"+reStandingPath)
+                                                                          ? read(reStandingPath) : null;
+                                                                        if(reStanding){
+                                                                          assert.equal(reStanding.comparison,"fb962df8822b5d4834be3fea166047ef3c51cdb7");
+                                                                          run("git",["merge-base","--is-ancestor",reStanding.comparison,"HEAD"]);
+                                                                          assert.deepEqual(changed(reStanding.comparison),reStanding.sources,
+                                                                            "The Twenty-Seventh RE-STANDING matches its exact source inventory.");
+                                                                        }
+                                                                        assert.deepEqual(changed(round27.comparison,reStanding?.comparison),round27.sources,
                                                                           "The 27th Round matches its exact source inventory.");
                                                                       }
                                                                       assert.deepEqual(changed(sounding.comparison,round27?.comparison),sounding.sources,

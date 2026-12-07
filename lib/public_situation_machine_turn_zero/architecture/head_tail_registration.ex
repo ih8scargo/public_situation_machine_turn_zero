@@ -1,0 +1,200 @@
+defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
+  @moduledoc "Native prospective Head, directed Road Tail and the finite receiving comparisons."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
+    CardRelationings,
+    CardThreshold,
+    CivicInstrument,
+    Computatorium,
+    ConstitutionalAlignment,
+    EmbodiedRegarding,
+    ProjectioningManifold,
+    RibbonSection
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @authority "843f480925670427f964d678850570d2274b9bf2"
+  @epsilon 1.0e-9
+
+  def read(proposal, road, preceding) do
+    receiver = proposal["plane"]
+    head = RibbonSection.head(receiver["center"], nil)
+    section = RibbonSection.section(road)
+    native = section["native"]
+    path = Enum.dedup(road["path"])
+    [tail, before | _] = Enum.reverse(path)
+    direction = unit(sub(tail, before))
+    [received | _] = receiver["basis"]
+    axis = ProjectioningManifold.bearing_axis()
+    purchase = signed_purchase(direction, received, axis)
+    receipt = preceding && preceding["reciprocalSuccession"]
+
+    %{
+      "authority" => @authority,
+      "circle" => circle(),
+      "road" =>
+        Map.take(road, ~w(identity registration developed chord fraction receivingAddress)),
+      "head" => %{
+        "source" => head["cageSource"],
+        "originating" => head["civicSource"],
+        "projected" => head["needle"],
+        "frame" => head["frame"],
+        "draftRevision" => proposal["draftDigest"],
+        "authoredPredecessor" => get_in(receipt, ["ribbonSection", "authoredHead"])
+      },
+      "carrier" => %{
+        "identity" => RibbonSection.identity(road),
+        "nativeToes" => [native["leadingToe"], native["trailingToe"]],
+        "chartInverseResidual" =>
+          inverse_residual([native["leadingToe"], native["trailingToe"], before, tail]),
+        "projectedToes" => [
+          section["projection"]["leadingToe"],
+          section["projection"]["trailingToe"]
+        ],
+        "widthRegistrations" => [0.12, 0.36],
+        "thickness" => nil
+      },
+      "tail" => %{
+        "from" => before,
+        "point" => tail,
+        "direction" => direction,
+        "precedingBendDegrees" => bend(path, direction),
+        "charts" => signed_charts(before, tail, direction, axis)
+      },
+      "receiving" => %{
+        "pocket" => proposal["pocket"],
+        "address" => proposal["address"],
+        "frame" => Map.take(receiver, ~w(center basis)),
+        "signedTailPurchase" => purchase,
+        "finite" => finite(receiver["corners"], before, sub(tail, before)),
+        "precedingPlanePurchase" =>
+          if(preceding, do: ConstitutionalAlignment.purchase(preceding, receiver))
+      },
+      "seam" => seam_comparison(head),
+      "predecessor" => if(receipt, do: Map.take(receipt, ~w(turn material revision))),
+      "nextTurn" => proposal["from"] + 1,
+      "acquisition" => "prospective",
+      "inverse" =>
+        "A/B/A retains the native section; planar Projectioning requires the original normal coordinate."
+    }
+  end
+
+  def selected_cell(nil), do: nil
+
+  def selected_cell(cell) do
+    %{
+      "address" => cell["id"],
+      "faces" =>
+        Enum.map(
+          cell["faces"],
+          &Map.take(&1, ~w(id interface origin basis originB basisB opposite neighbor))
+        ),
+      "latticeToCarrier" => nil,
+      "refusal" =>
+        "Exact directed lattice face and curved carrier correspondence is unregistered."
+    }
+  end
+
+  defp circle do
+    [left, right] = Computatorium.reference().seam
+    midpoint = scale(add(left, right), 0.5)
+    monitor = CivicInstrument.source()["registration"]["monitor"]
+    root = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")["sacral"]
+    normal = monitor["normal"]
+    horizontal = unit(sub(right, left))
+    up = Computatorium.axes().up
+
+    %{
+      "root" => root,
+      "center" => add(root, scale(normal, dot(sub(midpoint, root), normal))),
+      "basis" => [horizontal, up, cross(horizontal, up)],
+      "radius" => norm(sub(right, left)) / 2,
+      "source" => "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+    }
+  end
+
+  @doc "Compares two directed rays in each signed chart about the supplied native axis."
+  def signed_purchase(direction, received, axis) do
+    from = sub(direction, scale(axis, dot(direction, axis)))
+    toward = sub(received, scale(axis, dot(received, axis)))
+
+    if norm(from) > @epsilon and norm(toward) > @epsilon do
+      Map.new(["A", "B"], fn face ->
+        {face,
+         Bearingings.signed_angle(
+           vector(unit(from), face),
+           vector(unit(toward), face),
+           vector(axis, face)
+         )}
+      end)
+    end
+  end
+
+  defp signed_charts(before, tail, direction, axis) do
+    Map.new(["A", "B"], fn face ->
+      {face,
+       %{
+         "from" => CardRelationings.point(before, face),
+         "point" => CardRelationings.point(tail, face),
+         "direction" => vector(direction, face),
+         "axis" => vector(axis, face)
+       }}
+    end)
+  end
+
+  defp vector(value, face) do
+    sub(CardRelationings.point(value, face), CardRelationings.point([0, 0, 0], face))
+  end
+
+  defp inverse_residual(points) do
+    points
+    |> Enum.map(fn point ->
+      returned = point |> CardRelationings.point("B") |> CardRelationings.native_point("B")
+      norm(sub(point, returned))
+    end)
+    |> Enum.max()
+  end
+
+  defp bend(path, direction) do
+    case Enum.take(path, -3) do
+      [a, b, _] ->
+        previous = unit(sub(b, a))
+        :math.atan2(norm(cross(previous, direction)), dot(previous, direction)) * 180 / :math.pi()
+
+      _ ->
+        nil
+    end
+  end
+
+  defp seam_comparison(head) do
+    [from, toward] =
+      CardThreshold.source()["paths"]["c-seam-quarter"] |> hd() |> Enum.take(2) |> Enum.reverse()
+
+    direction = sub(toward, from)
+    [crossing | _] = CivicInstrument.source()["cross"]["paths"]
+
+    %{
+      "crossing" => finite(Enum.take(crossing, 4), from, direction),
+      "cage" => finite(Enum.take(head["opening"], 4), from, direction),
+      "sixthLeg" => nil,
+      "seventhLeg" => nil,
+      "commonPoint" => nil,
+      "refusal" =>
+        "The directed mounted SIXTH and SEVENTH legs and their shared Cage point are unregistered."
+    }
+  end
+
+  defp finite(corners, from, direction) do
+    case ProjectioningManifold.incidence(corners, from, direction) do
+      %{parameter: t, inside: inside} = incidence
+      when inside and t >= -@epsilon and t <= 1 + @epsilon ->
+        %{"standing" => "finite comparative contact", "contact" => incidence}
+
+      incidence ->
+        %{"standing" => "refused finite contact", "contact" => incidence}
+    end
+  end
+end

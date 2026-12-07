@@ -157,6 +157,7 @@ try {
           assert.equal(signed.identity.turn,3);
           if (round27) {
             assert.deepEqual(signed.operation.ordinaryContext,expected.ordinaryContext);
+            assert.deepEqual(signed.operation.headTail,expected.headTail);
             assert.equal(signed.operation.ordinaryContext.find(row=>row.id==="tunnel").forward.resource.id,"garden-notes");
           }
 
@@ -196,6 +197,8 @@ try {
         assert.equal(approach.door,"ROOMING/01");
         assert.ok(Number.isFinite(approach.angleDegrees));
         assert.equal((await ordinaryLayer("fresh")).activeTurn,null);
+        assert.equal(typeof (await ordinaryLayer("situation")).tailPurchase,"number");
+        await id("ordinary-tail-purchase").waitFor({state:"attached"});
         for (const local of ["groundward","rr-computer","here-square","ring","consoling","gallery","ninth","paper","stage","understage","return"])
           await id("ordinary-surface-"+local).waitFor({state:"attached"});
         assert.equal(await id("ordinary-resource-folder").count(),0);
@@ -824,8 +827,19 @@ try {
               const targetDigest=createHash("sha256").update("K · synthetic new native reference").digest("hex");
               await page.waitForFunction(digest=>
                 JSON.parse(document.querySelector("#seventh-reference").dataset.reference).prospect.draftDigest===digest,targetDigest);
+              if (round27) await id("ordinary-tail-pointing").waitFor({state:"attached"});
               await touchOrClick(id("ordinary-address-cross"));
-              await id("ordinary-light-ray").waitFor({state:"attached"});
+              try {
+                await id("ordinary-light-ray").or(id("ordinary-aligning-objection")).first().waitFor({state:"attached"});
+                assert.equal(await id("ordinary-aligning-objection").count(),0,
+                  await id("ordinary-aligning-objection").allTextContents());
+                await id("ordinary-light-ray").waitFor({state:"attached"});
+              } catch (error) {
+                const state=await reference();
+                throw new Error(JSON.stringify({face:await id("constitutional-middle").getAttribute("data-face"),
+                  turn:state.acquired?.turn,bearingSource:state.prospect.bearingSource,
+                  refusal:await id("ordinary-aligning-objection").allTextContents()}),{cause:error});
+              }
               await id("ordinary-inscription-resolution").locator("summary").click();
               await touchOrClick(id("ordinary-interpolate-2"));
               await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
@@ -848,7 +862,7 @@ try {
               assert.equal(tableread.jacket.acquired[2].predecessor,tableread.jacket.acquired[1].id);
               await quietSounding(page);
               const thirdCabinet=await cabinetFile(third.identity.material,3);
-              let ordinaryDocuments, ordinaryContext;
+              let ordinaryDocuments, ordinaryContext, headTail;
               if (round27) {
                 const resource=selectedResource;
                 await touchOrClick(id("steering-read"));
@@ -864,7 +878,17 @@ try {
                 await id("steering_location").selectOption("alternate");
                 await touchOrClick(id("steering-submit"));
                 await id("steering-return").waitFor();
-                ordinaryContext=JSON.parse(await id("steering-return").getAttribute("data-standing")).operation.ordinaryContext;
+                const account=JSON.parse(await id("steering-return").getAttribute("data-standing")).operation;
+                ordinaryContext=account.ordinaryContext;
+                headTail=account.headTail;
+                assert.equal(headTail.prospective.nextTurn,4);
+                assert.equal(headTail.prospective.acquisition,"prospective");
+                assert.equal(headTail.prospective.predecessor.turn,3);
+                assert.equal(headTail.acquired.result.turn,3);
+                assert.equal(headTail.acquired.predecessor.turn,2);
+                assert.equal(headTail.acquired.acquisition,"qualified computational");
+                assert.equal(headTail.acquired.seam.commonPoint,null);
+                assert.equal(headTail.cell.latticeToCarrier,null);
                 assert.deepEqual(ordinaryContext.slice(0,3).map(row=>row.id),["approaching","situation","fresh"]);
                 assert.deepEqual(ordinaryContext.find(row=>row.id==="groundward").inverse.points[0],[3,0,-3]);
                 assert.equal(ordinaryContext.find(row=>row.id==="ring").inverse,null);
@@ -876,7 +900,7 @@ try {
               recovery.viewports[width]={account,inauguralReceipt:receipt,section:third.identity,cabinet:thirdCabinet,
                 preceding:standing.acquired,acquired:refreshed.acquired,priorCabinet:secondCabinet,
                 censusDigest:seventhReading.grid.sourceDigest,
-                ...(round27 ? {ordinaryDocuments,ordinaryContext} : {}),
+                ...(round27 ? {ordinaryDocuments,ordinaryContext,headTail} : {}),
                 sensory:{jacket:tableread.jacket,profile:audioread.profile,sounding:audioread.sounding,
                   table:tableread.table,shimmer:tableread.shimmer}};
               if (visuals) await shot("sounding-jacket");

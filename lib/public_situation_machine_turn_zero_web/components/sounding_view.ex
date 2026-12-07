@@ -25,7 +25,14 @@ defmodule PublicSituationMachineTurnZeroWeb.SoundingView do
           class="mt-3 flex flex-wrap items-center gap-2"
           phx-hook="SeventhSounding"
           phx-update="ignore"
-          phx-mounted={JS.ignore_attributes(["data-audio", "data-nodes", "data-frequencies"])}
+          phx-mounted={
+            JS.ignore_attributes([
+              "data-audio",
+              "data-nodes",
+              "data-frequencies",
+              "data-rendered-profile"
+            ])
+          }
           data-operable={to_string(@operable)}
           data-reading={Jason.encode!(Map.take(@reading, ~w(token profile sounding)))}
         >
@@ -212,7 +219,13 @@ defmodule PublicSituationMachineTurnZeroWeb.SoundingView do
           Lanterning · TURN {@reading["lanterning"]["attention"]["selected"]["target"]["turn"]}
         </p>
       </details>
-      <p :if={@reading["last"]} id="sounding-disposition" role="status">
+      <p
+        :if={@reading["last"]}
+        id="sounding-disposition"
+        role="status"
+        data-office={@reading["last"]["office"]}
+        data-status={@reading["last"]["status"]}
+      >
         {@reading["last"]["office"]} · {@reading["last"]["status"]} {@reading["last"]["refusal"]}
       </p>
       <p :if={@reading["vector"]} id="table-prospective-standing">

@@ -403,6 +403,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 <StandingLandingingView.geometry
                   :if={@central}
                   model={@middle}
+                  compact={@ordinary_context != nil && !@ordinary_reference_full}
                   transverse_operable={@ordinary_primary}
                   face={@middle_face}
                   common_onward={@common_onward}
@@ -1000,6 +1001,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       <PublicSituationMachineTurnZeroWeb.OrdinarySurfacingView.account
         :if={@ordinary_context && @ordinary_context.surfacing}
         rows={@ordinary_context.surfacing}
+        registration={@ordinary_context.view.middle.head_tail}
+        cell={@cage_cell}
         folder={if @ordinary_primary, do: @resource_folder || @folder}
         resource_open={@resource_folder != nil}
         refusal={@resource_objection}

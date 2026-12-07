@@ -118,7 +118,13 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       operation = if sensory, do: Map.put(operation, "sensory", sensory), else: operation
 
       operation =
-        if ordinary, do: Map.put(operation, "ordinaryContext", ordinary), else: operation
+        if ordinary do
+          operation
+          |> Map.put("ordinaryContext", ordinary)
+          |> Map.put("headTail", reading["headTail"])
+        else
+          operation
+        end
 
       state = %{
         "bundle" => bundle,

@@ -58,6 +58,7 @@ export const SeventhSounding = {
     this.button.textContent = this.enabled ? "Browser audio enabled" : "Enable browser audio";
     const measure = reading.sounding.mappings[reading.sounding.election];
     const profile = reading.profile;
+    this.el.dataset.renderedProfile = profile ? JSON.stringify([profile.hz, profile.level]) : "";
     const frequencies = measure && profile ? [profile.hz, profile.hz * measure.ratio] : [];
     const ready = !this.button.disabled && this.enabled && !this.muted && measure?.eligible &&
       frequencies.every(hz => Number.isFinite(hz) && hz >= 20 && hz <= 880);

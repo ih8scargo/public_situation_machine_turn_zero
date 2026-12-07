@@ -2,6 +2,8 @@ defmodule PublicSituationMachineTurnZeroWeb.OrdinarySurfacingView do
   use PublicSituationMachineTurnZeroWeb, :html
 
   attr :rows, :list, required: true
+  attr :registration, :map, default: nil
+  attr :cell, :map, default: nil
   attr :resource_open, :boolean, default: false
   attr :folder, :map, default: nil
   attr :refusal, :string, default: nil
@@ -30,6 +32,18 @@ defmodule PublicSituationMachineTurnZeroWeb.OrdinarySurfacingView do
           </p>
           <p :if={row["forward"]["bearing"] != nil}>
             Bearing {row["forward"]["bearing"]}° · {row["forward"]["aperture"]}
+          </p>
+          <p :if={row["id"] == "situation" && @registration} id="ordinary-tail-purchase">
+            Tail POINTING · {row["forward"]["tailContact"]}
+            <span :if={row["forward"]["tailPurchase"] != nil}>
+              · {Float.round(row["forward"]["tailPurchase"], 2)}°
+            </span>
+          </p>
+          <p :if={row["id"] == "situation" && @cell}>
+            {@cell["id"]} · directed lattice-to-carrier correspondence awaiting source
+          </p>
+          <p :if={row["id"] == "situation" && row["forward"]["seamRefusal"]}>
+            {row["forward"]["seamRefusal"]}
           </p>
           <p :if={row["id"] == "fresh"}>
             {if row["forward"]["ready"],

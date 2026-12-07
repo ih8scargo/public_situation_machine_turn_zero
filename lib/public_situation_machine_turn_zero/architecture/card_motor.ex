@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ConjointDiorama,
     ConstitutionalAlignment,
     FurnishingSurface,
+    HeadTailRegistration,
     HarborMouthing,
     HornTunneling,
     InauguralComingAboard,
@@ -573,6 +574,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     road = FurnishingSurface.road_registration(proposal)
     con_jointing = RoadRelationings.read(previous, proposal, road, "A")
 
+    head_tail =
+      proposal
+      |> HeadTailRegistration.read(road, prior)
+      |> Map.put("acquisition", "qualified computational")
+      |> Map.put("result", %{
+        "turn" => turn["index"],
+        "material" => piece["id"],
+        "revision" => proposal["draftDigest"]
+      })
+
     witness =
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
@@ -592,6 +603,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             proposal["draftDigest"],
             get_in(previous, ["inaugural_coming_aboard", "firstHead"])
           ),
+        "headTail" => head_tail,
         "conJointing" => Map.take(con_jointing, ~w(weave continuity occupied))
       })
 

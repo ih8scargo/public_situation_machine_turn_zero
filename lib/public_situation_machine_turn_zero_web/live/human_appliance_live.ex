@@ -206,8 +206,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         fields = if is_map(data["sensory"]), do: Map.merge(data, data["sensory"]), else: data
         state = SensoryRegarding.elect(assigns.sensory_state, reading, action, fields)
 
+        appointing_profile = action == "profile" && state.last["status"] == "appointed"
+
         socket =
-          if action == "profile" && state.last["status"] == "appointed" do
+          if appointing_profile do
             profile =
               Map.take(fields, ~w(hz level))
               |> Map.put("turn", reading["context"]["from"])
@@ -219,7 +221,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
           end
 
         state =
-          if action == "profile" && socket.assigns.card_objection do
+          if appointing_profile && socket.assigns.card_objection do
             %{
               assigns.sensory_state
               | last: %{
@@ -343,6 +345,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
               "cages" => assigns.cage_summary
             })
             |> Map.put("sensory", sensory)
+            |> Map.put(
+              "headTail",
+              OrdinaryContext.selected_registration(middle, assigns.cage_cell)
+            )
             |> Map.put(
               "ordinaryContext",
               OrdinaryContext.account(

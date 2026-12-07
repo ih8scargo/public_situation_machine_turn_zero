@@ -31,13 +31,68 @@ export async function exerciseSounding(page, touch, capture) {
   const samples=await id("seventh-table-plane").getAttribute("data-shimmer-sample");
   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
   assert.equal(await id("seventh-table-plane").getAttribute("data-shimmer-sample"),samples);
-  await id("cage-still").click();
+  const delay = Number(process.env.PSM_SOUNDING_PROFILE_LATENCY || 0);
+  if (delay) await page.evaluate(ms=>window.liveSocket.enableLatencySim(ms),delay);
+  try {
+    await id("cage-still").click();
+    await page.waitForFunction(()=>
+      JSON.parse(document.querySelector("#seventh-table-plane").dataset.reading).shimmer.still===false);
 
-  await show();
-  await id("sounding-hertz").fill("220");
-  await id("sounding-level").fill("0");
-  await id("sounding-profile").getByRole("button",{name:"Appoint tone"}).click();
-  await page.waitForFunction(()=>JSON.parse(document.querySelector("#seventh-sounding").dataset.reading).profile?.hz===220);
+    await show();
+    const form = id("sounding-profile");
+    const submit = form.getByRole("button",{name:"Appoint tone"});
+    const snapshot = () => form.evaluate(node => {
+      const data = new FormData(node);
+      const token = data.get("token");
+      const current = JSON.parse(document.querySelector("#seventh-sounding").dataset.reading).token;
+      return {
+        valid:node.checkValidity(), connected:window.liveSocket.isConnected(),
+        currentToken:token===current, hz:data.get("sensory[hz]"), level:data.get("sensory[level]")
+      };
+    });
+    const enterTone = async () => {
+      await id("sounding-hertz").fill("220");
+      await id("sounding-level").fill("0");
+    };
+    await form.evaluate(node => {
+      node.addEventListener("submit", () => {
+        const data = new FormData(node);
+        const current = JSON.parse(document.querySelector("#seventh-sounding").dataset.reading).token;
+        window.soundingSubmit = {action:data.get("action"), currentToken:data.get("token")===current};
+      }, true);
+    });
+    await enterTone();
+    assert.deepEqual(await snapshot(),{valid:true, connected:true, currentToken:true, hz:"220", level:"0"});
+
+    await form.locator('[name="token"]').evaluate(node=>node.value="older-source");
+    await submit.click();
+    assert.deepEqual(await page.evaluate(()=>window.soundingSubmit),{action:"profile",currentToken:false});
+    await page.locator('#sounding-disposition[data-office="Native source"][data-status="refused"]')
+      .getByText(/exact current source revision/).waitFor();
+    assert.equal((await audio()).profile,null);
+
+    const current = (await audio()).token;
+    await form.locator('[name="token"]').evaluate((node,token)=>node.value=token,current);
+    await enterTone();
+    assert.deepEqual(await snapshot(),{valid:true, connected:true, currentToken:true, hz:"220", level:"0"});
+    await submit.click();
+    assert.deepEqual(await page.evaluate(()=>window.soundingSubmit),{action:"profile",currentToken:true});
+    try {
+      await page.locator('#sounding-disposition[data-office="Sounding profile"][data-status="appointed"]')
+        .waitFor({state:"attached"});
+      await page.locator('#seventh-sounding[data-rendered-profile="[220,0]"]').waitFor({state:"attached"});
+    } catch (error) {
+      const reading=await audio();
+      const disposition=await id("sounding-disposition").textContent().catch(()=>null);
+      const rendered=(await id("seventh-sounding").getAttribute("data-rendered-profile")) || null;
+      throw new Error(JSON.stringify({submitted:await page.evaluate(()=>window.soundingSubmit),
+        connected:await page.evaluate(()=>window.liveSocket.isConnected()),
+        disposition, profile:reading.profile, hookRendered:rendered}),{cause:error});
+    }
+    assert.deepEqual((await audio()).profile,{hz:220,level:0,source:"explicit Human tone and output level"});
+  } finally {
+    if (delay) await page.evaluate(()=>window.liveSocket.disableLatencySim());
+  }
   await show();
   const audioGlobals=await page.evaluateHandle(()=>[window.AudioContext,window.webkitAudioContext]);
   await page.evaluate(()=>{window.AudioContext=undefined; window.webkitAudioContext=undefined;});
