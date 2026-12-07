@@ -19,3 +19,16 @@ J05 resolves the registered Gallery Floor, Door and below-Seat comparison TOWARD
 Run `scripts/codex-development verify` and the named GitHub Verification. For a private connected reproduction run `test/browser/twenty_sixth_aligning.mjs` at the exact ordinary candidate with Chromium and Playwright. The independent two-phase `test/browser/twenty_sixth_road_return.mjs` uses a synthetic Co-Stewarding Profile and private Cabinet. Stop its Phoenix process between `prepare` and `recover`. Keep its same signing secret, database and Cabinet for the two phases. The portrait browser creates a fresh authenticated session and can elect both constitutional apertures while the signed Road, Needle Purchase, material and TURN retain exact equality.
 
 Human Furnishing remains reserved. Joint VI retains one distinct native SEAM contact and the unresolved second directed contact. Joint VIII retains the occupied Valve–Collar–Horn refusal and separately qualified signed receiving. The N→M physical twist, mounted Gallery continuity and any independent-owner exchange retain their own appointments.
+
+## Connected visual and numerical witness
+
+The desktop and portrait Chromium courses each acquired two qualified ordinary TURNs at different Bearings. The independent fresh-profile course exercised a real Phoenix stop and subsequent authenticated recovery of the signed TURN, Needle Purchase, authored String and Cabinet. The SEVEN midpoint calculation retained 1.825054053 developed, with 1.686090152 chord and 1.755572102 presented. Its Needle stood at +50.710593137°. The new authenticated viewport began at FOUR. Electing THREE changed the boundary and held the same registration. The recorded Seat remained available on authentication. [Signed measurements and capture checksums](../../visual-witnesses/twenty-sixth-road/verification.json)
+
+| Regarding | Ordinary witness |
+| --- | --- |
+| Curved AT REST | [Desktop CUBICAL cages](../../visual-witnesses/twenty-sixth-road/1180x920-at-rest.png) |
+| Flatter Aboard | [Desktop Road and constitutional middle](../../visual-witnesses/twenty-sixth-road/1180x920-aboard.png) |
+| SEVEN | [Portrait selected cage and interpolationing](../../visual-witnesses/twenty-sixth-road/390x844-seven.png) |
+| FROM THERE | [Portrait COMMON ONWARD](../../visual-witnesses/twenty-sixth-road/390x844-alongside.png) |
+| Changed aperture | [Desktop THREE](../../visual-witnesses/twenty-sixth-road/1180x920-footing.png) |
+| Durable Return | [Fresh portrait session at FOUR](../../visual-witnesses/twenty-sixth-road/390x844-return-whole.png) |
