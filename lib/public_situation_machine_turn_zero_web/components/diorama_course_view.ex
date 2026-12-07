@@ -406,7 +406,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
                       <svg
                         viewBox="-1 -1 2 2"
                         class="w-full max-w-48"
-                        aria-label="Registered section from the receiver’s Bearing"
+                        aria-label="THE OUTING AMONG WITH PROJECTIONING TOWARD ITS STANDING, STANDING OUTWARD FROM HERE IN ITS TRANSVERSE BEARING FOR REGARDING FOR THIS ONE CONSTITUTIONING HUMAN."
                       >
                         <circle
                           :for={%{"projection" => [x, y]} <- projection["points"]}

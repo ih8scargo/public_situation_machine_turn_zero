@@ -207,12 +207,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     road_frame = frame(j06["from"]["point"], j06["from"]["basis"])
     receiver_frame = frame(j06["toward"]["point"], j06["toward"]["basis"])
 
+    inner_rim =
+      Enum.map(cap ++ opposite, fn point ->
+        [u, v, depth] = CardThreshold.chart(point, inner["origin"], inner["basis"])
+        %{"depth" => depth, "radialClearance" => inner["radius"] - :math.sqrt(u * u + v * v)}
+      end)
+
+    ninth_along = perch.signed_direction
+    ninth_across = Computatorium.axes().across
+    ninth_basis = [ninth_along, ninth_across, cross(ninth_along, ninth_across)]
+
     joins = [
       %{
         "joint" => "I",
         "source" =>
           "StandingLandinging inner aperture · TransverseRegarding.waistband · shared SEAM",
-        "frames" => [frame(inner, frame_basis), frame(bar_point, frame_basis)],
+        "frames" => [Map.take(inner, ~w(origin basis)), frame(bar_point, frame_basis)],
+        "innerRim" => inner_rim,
         "nativeAnchor" => native["from"]["origin"],
         "held" => wall.held,
         "bar" => wall.bar,
@@ -227,7 +238,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
       %{
         "joint" => "II",
         "source" => perch.reference,
-        "frames" => [frame(bar_point, frame_basis), frame(perch.perch, frame_basis)],
+        "frames" => [frame(bar_point, frame_basis), frame(perch.perch, ninth_basis)],
         "mount" => perch.fitted_mount,
         "downForRegarding" => perch.down_for_regarding,
         "monitorObstruction" =>
@@ -264,6 +275,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
         "seat" => SeatEqualization.read(cards),
         "workingTable" => proposal["workingTable"],
         "nativeValveSections" => [valve.lead_intersection, valve.station_section],
+        "collar" =>
+          get_in(proposal, ["receivingFitment", "collar"]) ||
+            get_in(receipt, ["receivingFitment", "collar"]),
         "horn" => receipt && turn["hornTunneling"],
         "historicalFiniteEntries" => %{"valve" => 0, "collar" => 0},
         "qualification" =>

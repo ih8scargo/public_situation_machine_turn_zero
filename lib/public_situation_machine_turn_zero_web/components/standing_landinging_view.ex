@@ -296,6 +296,13 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           points={points(@model.ribbon_head)}
           class="ribbon-head-reservation"
         />
+        <polygon
+          :for={{cap, index} <- Enum.with_index(@model.ribbon_caps)}
+          :if={@coming_aboard && @coming_aboard.authored}
+          id={"ordinary-ribbon-cap-#{index + 1}"}
+          points={points(cap)}
+          class="ribbon-material-cap"
+        />
         <polyline
           :if={@coming_aboard && @coming_aboard.authored}
           id="ordinary-ribbon-needle"

@@ -189,7 +189,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         hd(cages),
         relationings,
         approach,
-        center,
+        %{"origin" => center, "basis" => [axis, up, cross(axis, up)], "radius" => radius},
         Map.take(optical, ~w(eye projection bearing))
       )
 
@@ -359,6 +359,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       rooming_id: door["id"],
       ribbon_section: ribbon_section,
       ribbon_head: Enum.map(ribbon_section["reservation"]["leadingCap"], view),
+      ribbon_caps:
+        cages
+        |> hd()
+        |> get_in(["projection", "faces"])
+        |> Enum.take(2)
+        |> Enum.map(&Enum.map(&1, view)),
       ribbon_needle:
         Enum.map(
           [
