@@ -1,0 +1,34 @@
+{
+  "phases": [
+    "rest",
+    "seated",
+    "within",
+    "confirmed"
+  ],
+  "within_rooming": null,
+  "within_material_turn": null,
+  "confirmed_material_turn": null,
+  "confirmed_address": [
+    0.22,
+    0.18
+  ],
+  "confirmed_bearing": 49.53929402028548,
+  "first_draft": {
+    "address": [
+      0.22,
+      0.18
+    ],
+    "bearing": 0,
+    "pocket": "rooming:pretend/01/pocketing/02"
+  },
+  "first_material": {
+    "address": [
+      0.22,
+      0.18
+    ],
+    "aperture": "rooming:pretend/01/pocketing/02",
+    "bearing": 0,
+    "index": 1
+  },
+  "retained_confirmed_record": true
+}

@@ -1,0 +1,37 @@
+{
+  "build": "52eb4e39453958f4866d2adf42a497f9cd50701d",
+  "viewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "confirmedBearing": 50.71059313749963,
+      "draftBearing": 0,
+      "acquiredBearing": 0,
+      "address": [
+        0,
+        0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "morphologyMarkers": [],
+      "retainedConfirmation": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "confirmedBearing": 49.53929934288916,
+      "draftBearing": 0,
+      "acquiredBearing": 0,
+      "address": [
+        0.219999,
+        0.179999
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "morphologyMarkers": [],
+      "retainedConfirmation": true
+    }
+  ]
+}

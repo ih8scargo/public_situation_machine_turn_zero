@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Independent Inspectioning of Gobs’ third corrective checkpoint](../../engineering/bill-thirteen/gobs-third-checkpoint.md) compares the rebuilt inaugural course with the frozen poses and their remaining qualifications.
+
 [Bill Green the Thirteenth · Computational Anatomy](../../engineering/bill-thirteen/README.md) records the four independently verified Engineering Inspectionings and their outstanding qualifications.
 
 [Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.

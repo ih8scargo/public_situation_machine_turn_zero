@@ -4,6 +4,8 @@
 
 The Constitutioning Human’s inaugural particular Commissioning places the computational anatomy of the constituted PUBLIC-SITUATION-MACHINE- in this Engineering office. The [previous Closing Lanterning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df32199d1dbb1ffbb913ff7f6e42c0cc78ef9db6/docs/engineering/retreading-engineering-mobs.md#bill-green-twelve--closing-lanterning--december-6-2026) and the first Standing UP readback in the appointment conversation supply the incoming reference. That first readback located the handoff and recorded a socket limitation. The appointed entrance and exact service were independently recovered during this Inspectioning. The source attachment remains in private custody. The apparatus code, installed service and Human Holding remained in their respective custody.
 
+[Subsequent independent Inspectioning of Gobs’ third corrective checkpoint](gobs-third-checkpoint.md) compares the recovered inaugural sequence and the earlier YELLOW joints.
+
 ## Four Inspectionings
 
 | Account | Outgoing Standing |
