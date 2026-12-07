@@ -64,11 +64,19 @@ try {
     await id("computatorium-aboard").click();
     await id("ordinary-string").fill(text);
     await page.locator(`#ordinary-waist-reading[data-draft-digest="${digest}"]`).waitFor();
-    await id("ordinary-swipe-cross").click();
+    await id("ordinary-address-cross").click();
+    await id("ordinary-light-ray").waitFor();
+    await id("ordinary-inscription-resolution").locator("summary").click();
+    await id("ordinary-interpolate-2").click();
+    await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
+    await id("constitutional-cross").locator("circle").click();
     await id("ordinary-re-step").click();
     await turn(1);
     const candidate = await read();
     assert.equal(candidate.acquired.reciprocalSuccession.road.addresses.length, 25);
+    assert.equal(candidate.acquired.reciprocalSuccession.road.projection.seven.humanFraction, 0.5);
+    assert.equal(candidate.acquired.reciprocalSuccession.conJointing.weave[1].chart.disposition,
+      "qualified computational CON-Jointing-Menting");
     assert.equal((await aperture()).extent, 4);
     await electAperture("footing");
     assert.equal((await aperture()).extent, 3);
