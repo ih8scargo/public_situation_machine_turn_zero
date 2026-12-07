@@ -2,6 +2,8 @@
 
 [Fourth independent Inspectioning and Fifth fitmenting](../../engineering/bill-thirteen/fifth-round/inspectioning.md) retain the finite Cage and Footing control measurements, distinguish bodily origin and Cage presentation, and reopen the archived N18→M19 orientation trial under December 7 authority.
 
+[Reciprocal taking-hold and the UPSTANDING Table](../../engineering/bill-thirteen/fifth-round/conjoint.md) add the 38-point A/B inverse comparison, fixed Table geometry, candidate Crossing incidence and Gauge numeric fixture. The signed grip, fitted material region and COB Traversaling remain ordinary integration gates.
+
 [Twenty-Sixth Addendum One](../constitutional-operationings/twenty-sixth-outing-among-with.md) supersedes outstanding physical half-twist dispositions. The Fourth-round integration compares the same finite section through the inherited frames and the recipient’s own Bearing FOR Regarding.
 
 [Eighteenth impact and signed comparison](../constitutional-invariants/round-eighteen.md#what-the-appliance-furnishes) retains the native source points and separately accounts for the bounded apron fold, finite WEDGING and physical exclusions.

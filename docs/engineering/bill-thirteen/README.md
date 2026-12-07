@@ -1,6 +1,6 @@
 # Bill Green the Thirteenth · Outgoing Engineering Lanterning
 
-[December 7 Fourth Inspectioning and proposed Fifth commissioning](fifth-round/README.md) carry the bodily UN-VANISHING, historical half-turn recovery and Groundward Return appointments. Earlier accounts retain their date-specific dispositions.
+The [December 7 Fourth Inspectioning](fifth-round/inspectioning.md) and [re-furnished Fifth Commissioning](fifth-round/README.md) carry the bodily UN-VANISHING, signed orientation recovery, reciprocal UPSTANDING Regarding and Groundward Return appointments. Earlier accounts retain their date-specific dispositions.
 
 **December 6, 2026 · Independent Engineering Inspectioning**
 

@@ -9,3 +9,26 @@ The Constitutioning Human and Correspondencing Mobs furnished the December 7 acc
 - **Continuing custody.** Keep the one ordinary Machine, signed Holding, exact material Return and Human Furnishing reservation. Contemporary PENDING UN-BUTTONING remains HELD FOR Discussioning.
 
 [Previous express Appointmenting](twenty-sixth-outing-among-with.md) · [Independent Fourth Inspectioning](../../engineering/bill-thirteen/fifth-round/inspectioning.md) · [Proposed Fifth commissioning](../../engineering/bill-thirteen/fifth-round/README.md)
+
+## December 7 · Correspondencing re-furnishing of the Fifth commissioning
+
+The later Correspondencing account was furnished directly FOR the Constitutioning Human’s Regarding and Engineering preparation. The exact private supplied source has SHA-256 `3cf3c01de34ede6c2b70cdf79c61e7d0544a5db0bf0fd2babf2504e22f7668b8`. Retain the preceding Appointmentings and protections.
+
+- THE TAIL POINTS. THE TABLE STANDS UP UPON THE TAIL. The Tail's direction particularizes FOR Projectioning while the originating point retains its Standing. The Head furnishes approaching PINNING. On the elected qualified RE-STEP, the center comes ROUNDABOUT that PINNING, **STANDING DOWN THE LANDINGING** through the intervening WEDGING.
+- Tail POINTING, OVER ACROSS PINNING and the Human’s Bearing FOR Regarding meet through the central Projectioning Crossing. Conjoint CLASPING stands through the middle. The S-E-A-M Resolutioning at the RE-STEPPING Wall retains its distinct office alongside the aperture through the center. Human, Machine and outward comparisons retain their respective orientation, acquired ancestry and actual Bearing.
+- The account proposed independent Table tilt toward the PRETEND PRETEND TERRESTRIAL COMPUTER for UPSTANDING diorama Regarding. The Supplemental Addendum below supersedes that requirement and particularizes the Gauge. Authored IN-Stringing-Mentings stand through the appointed receiving relation and Pocketing, with staged and acquired material distinguished.
+- **OUT · UP · UP ONE · UP BY ONE · THROUGHBY OUT BY ONE** governs the applicable signed frame. The Table’s separately appointed angle and 1.50 HERE/THERE measures retain their scope. Furnish prospectively FROM GROUNDWARD, through Stage and THERE OVER the Stage, for **THERE–HERE ENGAGINGMENTING**. The Machine prepares and defers. The Human retains their whole TURN.
+- Inherit the three Groundward CSV offices through the ordinary operationing’s own outcome, source and ancestry. Furnish meaningful Regarding, held, refused, acquired and Return dispositions through the existing readback. Preserve the bounded Steering specimen.
+
+[Re-furnished Fifth commissioning and Engineering evidence](../../engineering/bill-thirteen/fifth-round/README.md)
+
+## Supplemental Addendum · Reciprocal taking-hold and the UPSTANDING Table
+
+Correspondencing Mobs furnished the December 7 Supplemental Addendum FOR the Regarding and furnishing of Richard Hines. The exact private supplied source has SHA-256 `2ede3b64f3d0d6a80f8d333ce6a287d3123a955dc3a74b94cdde90414d780538`. This supersedes the independent Table tilt requirement in Sections ELEVEN, TWENTY-TWO and TWENTY-FOUR of the preceding account. Its other recoveries and protections stand.
+
+- **DO NOT TURN THE TABLE MERELY TO TURN THE REGARDING.** The material already stands UP UPON the Table. Retain its inherited 45°, ONE AND A HALF HERE and ONE AND A HALF THERE, and the established handle and orientation offices in their independent scope.
+- The Human takes hold of PINNING OVER ACROSS and particularizes the approaching alignment. Head and Tail furnish differentiated offices of the same Thing, whose material ancestry and ordered Toes continue. What stood OVER ACROSS can furnish the Human’s particular HERE FOR Regarding through **YT TOWARD YT FROM THERE**. The thing CLASPS through the middle. View A/B, the reciprocal Bearing, the center aperture and PRETEND PRETEND TERRESTRIAL COMPUTER afford the UPSTANDING Presentationing. Wall S-E-A-M Resolutioning retains its office.
+- **OUT BY THIS MUCH. FURNISH THIS MUCH.** Recover THIS ONE OSCILLATIONING AIRINESS GAUGE FOR particularizing the relation, extent or value of an addressed WEDGING. The COB En-Vizionizes through its Traversaling of the constituted geometry. A Bowl, graph, bar chart or succession of WEDGINGS can furnish an appointed Presentationing in that geometry. Prospective extent, entered value, appointed relation, En-Vizionizing, reversible Regarding and acquired result retain their separate acts and evidence. Qualified material RE-STEP retains its own gate.
+- Groundward and Correspondencing readback carry the exact elected taking-hold, source Head and Tail, reciprocal Bearing, Crossing, WEDGING, value, COB path, result, retained or acquired Standing, and transformation and Return. View A/B share source ancestry.
+
+[Fifth Commissioning](../../engineering/bill-thirteen/fifth-round/README.md) · [Reciprocal Engineering evidence](../../engineering/bill-thirteen/fifth-round/conjoint.md)

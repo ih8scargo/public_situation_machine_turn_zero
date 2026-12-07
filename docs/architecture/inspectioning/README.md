@@ -1,6 +1,6 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
-[Independent Fourth Inspectioning](../../engineering/bill-thirteen/fifth-round/inspectioning.md) and the [proposed Fifth bounded corrective round](../../engineering/bill-thirteen/fifth-round/README.md) carry the signed orientation, fitmenting and Groundward Relationing evidence.
+[Independent Fourth Inspectioning](../../engineering/bill-thirteen/fifth-round/inspectioning.md) and the [re-furnished Fifth bounded corrective round](../../engineering/bill-thirteen/fifth-round/README.md) carry signed orientation, fitmenting, reciprocal UPSTANDING Regarding and Groundward Relationing evidence.
 
 [Proposed Fourth bounded corrective building round](../../engineering/bill-thirteen/fourth-round/README.md) furnishes the registered material witness, all eight Door elections and the appointed OUTING AMONG WITH Projectioning.
 

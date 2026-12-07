@@ -1,0 +1,382 @@
+{
+  "cross_to_reliable_seam_line": 0.0,
+  "eye_and_projection": {
+    "eye": {
+      "aperture": {
+        "inside": false,
+        "parameter": 2.10307870976183,
+        "point": [
+          5.471737594704207,
+          1.63,
+          -1.0
+        ],
+        "signed": -0.952011225781745,
+        "uv": [
+          1.1179343986760517,
+          0.1925
+        ]
+      },
+      "direction": [
+        0.7804323908212624,
+        0.0,
+        0.6252401805362547
+      ],
+      "origin": [
+        2.9726239686179596,
+        1.63,
+        -3.0021545403958507
+      ],
+      "receiving": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "signed": -1.522552215710638,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      }
+    },
+    "monitorObstruction": {
+      "datum": "monitorPlane",
+      "eyeBetween": false,
+      "eyeSignedDepth": 2.0021545403958507,
+      "geometricThrough": false,
+      "office": "Appointed obstruction",
+      "projectionBetween": false,
+      "projectionSignedDepth": 0.0,
+      "separatedOrigins": true,
+      "source": "ProjectioningManifold.reliable/0 \u00b7 monitor \u00b7 CardThreshold.source/0 \u00b7 slate",
+      "throughAvailable": false,
+      "verified": true
+    },
+    "projection": {
+      "aperture": {
+        "inside": false,
+        "parameter": 0.0,
+        "point": [
+          3.0,
+          3.63,
+          -1.0
+        ],
+        "signed": 1.0501433146141057,
+        "uv": [
+          0.5,
+          -0.3075
+        ]
+      },
+      "direction": [
+        0.4570977710858086,
+        -0.787464237895856,
+        -0.41347515246201244
+      ],
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "receiving": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "signed": -0.23352441948547564,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      }
+    },
+    "target": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ]
+  },
+  "gauge_numeric_fixture": {
+    "chord": 2.0,
+    "developed": 2.4,
+    "readings": {
+      "positive": {
+        "available": 0.3999999999999999,
+        "four": {
+          "developed": 2.4,
+          "return": 2.2
+        },
+        "humanFraction": 0.5,
+        "particular": 0.19999999999999996,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.19999999999999996,
+        "three": {
+          "projected": 2.2,
+          "reliable": 2.0
+        }
+      },
+      "prospective": {
+        "available": 0.3999999999999999,
+        "four": {
+          "developed": 2.4,
+          "return": 2.0
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.3999999999999999,
+        "three": {
+          "projected": 2.0,
+          "reliable": 2.0
+        }
+      },
+      "zero": {
+        "available": 0.3999999999999999,
+        "four": {
+          "developed": 2.4,
+          "return": 2.0
+        },
+        "humanFraction": 0.0,
+        "particular": 0.0,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.3999999999999999,
+        "three": {
+          "projected": 2.0,
+          "reliable": 2.0
+        }
+      }
+    },
+    "source": "AnchoredProjectioning.gauge/4 \u00b7 constructed scalar input"
+  },
+  "mounted_seam_comparison": [
+    [
+      1.0,
+      1.0999999999999999,
+      -1.0
+    ],
+    [
+      5.0,
+      1.0999999999999999,
+      -1.0
+    ]
+  ],
+  "prepared_road": {
+    "cross_to_endpoint_chord": 1.6524384995508543,
+    "departure": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "receiver": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ]
+  },
+  "prepared_tail_comparator": {
+    "actualPinning": null,
+    "center": [
+      3,
+      2.4,
+      -1
+    ],
+    "edge": [
+      [
+        2.94,
+        2.4,
+        -1.0
+      ],
+      [
+        3.06,
+        2.4,
+        -1.0
+      ]
+    ],
+    "material": null,
+    "source": "room-ribbon:1",
+    "width": 0.12
+  },
+  "reciprocal_comparison": {
+    "exercised_native_points": 38,
+    "facing_a_bearing": 51.30018176211208,
+    "facing_b": {
+      "bearing": -51.30018176211208,
+      "directedReceiving": true,
+      "eye": {
+        "aperture": {
+          "inside": false,
+          "parameter": 2.10307870976183,
+          "point": [
+            8.471737594704207,
+            4.02,
+            -1.23
+          ],
+          "signed": -0.952011225781745,
+          "uv": [
+            1.1179343986760517,
+            0.1925
+          ]
+        },
+        "direction": [
+          0.7804323908212623,
+          0.6252401805362542,
+          0.0
+        ],
+        "origin": [
+          5.97262396861796,
+          2.017845459604149,
+          -1.23
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "signed": -1.522552215710638,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "face": "B",
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "projection": {
+        "aperture": {
+          "inside": false,
+          "parameter": 0.0,
+          "point": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "signed": 1.0501433146141057,
+          "uv": [
+            0.5,
+            -0.3075
+          ]
+        },
+        "direction": [
+          0.4570977710858086,
+          -0.41347515246201283,
+          0.7874642378958558
+        ],
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "signed": -0.23352441948547564,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "target": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ]
+    },
+    "native_round_trip_maximum_residual": 9.485749680535094e-16,
+    "source": "twentieth-c-relationings.json#/pockets \u00b7 civic-registration.json#/registration",
+    "table_pose_held": true
+  },
+  "registered_crossing": [
+    3,
+    2.4,
+    -1
+  ],
+  "reliable_seam": [
+    [
+      1.0,
+      2.4,
+      -1.0
+    ],
+    [
+      5.0,
+      2.4,
+      -1.0
+    ]
+  ],
+  "table_tilt": {
+    "axis": [
+      1,
+      0.0,
+      0
+    ],
+    "exact_return": true,
+    "maximum_radius_residual": 2.220446049250313e-16,
+    "off_axis_vertex_at_45": [
+      3.7507660503249376,
+      -0.03566017177982128,
+      1.0429553187325185
+    ],
+    "off_axis_vertex_at_rest": [
+      3.7507660503249376,
+      1.025,
+      1.482295146952697
+    ],
+    "pivot": [
+      3.7507660503249376,
+      1.025,
+      -0.017704853047303033
+    ]
+  },
+  "up_out": {
+    "angle_degrees": 45,
+    "diagonal": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "dot_up_registered_out": 0.7071067811865469,
+    "length": 1.4142135623730951,
+    "measures": {
+      "cob_ahead": 0.5,
+      "cob_up": 1,
+      "contiguous_square": 4,
+      "cubical": 6,
+      "footing": 3,
+      "footing_here": 1.5,
+      "footing_there": 1.5,
+      "footing_turn": 0.125,
+      "opening": 0.25,
+      "re_step": 1,
+      "re_step_here": 0.5,
+      "re_step_over_across": 0.5,
+      "working_card": 0.1
+    },
+    "orthogonal_out_component": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "registered_out_bearing": [
+      0,
+      0.7071067811865469,
+      0.707106781186548
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
+  }
+}
