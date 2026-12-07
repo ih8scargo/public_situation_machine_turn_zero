@@ -60,7 +60,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
 
   defp refusal(file, receipt, grant, receiver) do
     cond do
-      !is_map(grant) || grant["audience"] != receiver || grant["origin"] == receiver ->
+      !is_map(grant) || grant["audience"] != receiver || grant["origin"] != file["holding"] ||
+          grant["origin"] == receiver ->
         {:error, "The receiver has no scoped appointment for this Presentationing."}
 
       grant["reference"] != file["reference"] || grant["revision"] != receipt["revision"] ||

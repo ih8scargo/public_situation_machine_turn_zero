@@ -138,7 +138,17 @@ try {
         for (const ordinal of [2,3,4,5,6,7,8,1]) {
           const number=String(ordinal).padStart(2,"0");
           const door="ROOMING/"+number;
-          await touchOrClick(id("inaugural-door-"+number).locator("polygon"));
+          const leaf = id("inaugural-door-"+number).locator("polygon");
+          await leaf.scrollIntoViewIfNeeded();
+          const point = await leaf.evaluate(node => {
+            const {x,y,width,height}=node.getBoundingClientRect();
+            const offsets=[0.5,0.35,0.65,0.2,0.8,0.1,0.9];
+            return offsets.flatMap(u=>offsets.map(v=>({x:x+u*width,y:y+v*height})))
+              .find(p=>document.elementFromPoint(p.x,p.y)===node);
+          });
+          assert.ok(point,`Visible surveyed Door ${door}`);
+          if (touch) await page.touchscreen.tap(point.x,point.y);
+          else await page.mouse.click(point.x,point.y);
           const elected=page.locator(`#inaugural-standing[data-rooming="${door}"]`);
           await elected.waitFor();
           const floor=JSON.parse(await elected.getAttribute("data-rooming-floor"));

@@ -8,6 +8,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     Computatorium,
     InscriptionResolution,
     ProjectioningManifold,
+    ResponsiveApproach,
+    SeatEqualization,
     TheatreStanding,
     TransverseRegarding
   }
@@ -141,6 +143,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     bar_point = add(hd(wall.seam), scale(signed_bar, 0.5))
     incoming = head(plane["center"], eye)
 
+    inherited_contact =
+      TransverseRegarding.elected_incidence(
+        Computatorium.reference(),
+        wall.station,
+        wall.fold,
+        native["centerline"],
+        "A"
+      )
+
+    receiver = Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == road["pocket"]))
+    footprint = receiver && Map.take(receiver, ~w(key basis center footprint halfSpans signedRay))
+
+    footing_probe =
+      if footprint do
+        [local_u, local_v, depth] =
+          CardThreshold.chart(footing["receiving"], footprint["center"], footprint["basis"])
+
+        [half_u, half_v] = footprint["halfSpans"]
+
+        %{
+          "receiver" => footprint,
+          "local" => [local_u, local_v, depth],
+          "clearances" => [half_u - abs(local_u), half_v - abs(local_v)],
+          "verifiedLoad" => nil
+        }
+      end
+
     [j05, j06] = relationings["weave"]
     floor_frame = frame(j05["from"]["point"], j05["from"]["basis"])
     road_frame = frame(j06["from"]["point"], j06["from"]["basis"])
@@ -156,7 +185,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
         "held" => wall.held,
         "bar" => wall.bar,
         "seam" => wall.seam,
-        "knownContact" => hd(here["seam"]),
+        "nativeContact" => inherited_contact["nativeFold"],
+        "electedSectionNearest" => inherited_contact["prospectiveNearest"],
         "secondContact" => nil,
         "historicalHornSeamMisses" => [0.217811440835, 0.631647616028],
         "qualification" =>
@@ -198,6 +228,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
         ],
         "station24" => station["nativeStation24"],
         "aboveClosure" => station,
+        "cylinder" => ResponsiveApproach.source()["cylinder"],
+        "seat" => SeatEqualization.read(cards),
+        "workingTable" => proposal["workingTable"],
         "nativeValveSections" => [valve.lead_intersection, valve.station_section],
         "horn" => receipt && turn["hornTunneling"],
         "historicalFiniteEntries" => %{"valve" => 0, "collar" => 0},
@@ -210,6 +243,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
         "frames" => [floor_frame, road_frame, receiver_frame],
         "road" => Map.take(relationings, ~w(weave continuity)),
         "footing" => footing,
+        "finiteFootingProbe" => footing_probe,
         "qualification" =>
           "signed computational Road · mounted Footing load and clearance unqualified"
       }
