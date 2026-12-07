@@ -143,12 +143,14 @@ try {
       assert.deepEqual(end.native.reference,neutral.native.reference);
       assert.ok((await id("ordinary-transverse-crossing").boundingBox()).width > 0);
       await shot("a-sweep");
+      const aProjection = await points("ordinary-transverse-projection");
 
       await id("ordinary-common-onward").click();
       await page.locator('#constitutional-middle[data-face="B"]').waitFor();
       const b = await resolution();
       assert.deepEqual(b.native,end.native);
       assert.equal(b.signed_fold,-end.signed_fold);
+      assert.notEqual(await points("ordinary-transverse-projection"),aProjection);
       b.signed_outline.forEach((point,i) => point.forEach((value,j) =>
         near(value,reciprocal(end.native.outline[i])[j])));
       assert.match(await id("ordinary-transverse-reading").innerText(), /YT TOWARD YT FROM THERE/);
@@ -156,6 +158,14 @@ try {
       await id("ordinary-common-onward").click();
       await page.locator('#constitutional-middle[data-face="A"]').waitFor();
       await drag(page,touchSession,"pull",-limit);
+      await station(0);
+      await drag(page,touchSession,"across",-limit);
+      await station(-limit);
+      const opposite = await resolution();
+      assert.equal(opposite.native.fraction,1);
+      assert.equal(opposite.signed_fold,-end.signed_fold);
+      assert.deepEqual(opposite.native.held,neutral.native.held);
+      await drag(page,touchSession,"across",limit);
       await station(0);
 
       await turn(1);
@@ -173,7 +183,7 @@ try {
       assert.deepEqual(errors,[]);
       numerical.viewports.push({
         width,height,bounds,source:end.native.sources,stationLimit:limit,
-        foldA:end.signed_fold,foldB:b.signed_fold,held:end.native.held,
+        foldA:end.signed_fold,oppositeFoldA:opposite.signed_fold,foldB:b.signed_fold,held:end.native.held,
         developed:end.native.developed,wide:wide.width,narrow:narrow.width,turn:1,
         priorRoadPreserved:true,referenceRecovered:true,
       });
