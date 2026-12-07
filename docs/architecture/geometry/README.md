@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[December 7 finite Ribbon closure](../constitutional-operationings/twenty-sixth-finite-ribbon-closure.md) governs the directed passageway and its necessary occupied sections, supports, clearances and RE-CLASPING. See the [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md).
+
 [December 7 bodily origin, reciprocal UPSTANDING Regarding, orientation and Groundward custody](../constitutional-operationings/twenty-sixth-groundward-re-readable.md) govern the new cross-references for the Fifth corrective round.
 
 [Twenty-Sixth Addendum One](../constitutional-operationings/twenty-sixth-outing-among-with.md) appoints the transverse Presentationing FOR another Tuple Ship and keeps the physical half-twist in historical custody.

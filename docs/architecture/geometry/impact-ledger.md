@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Fifth independent Inspectioning](../../engineering/bill-thirteen/sixth-round/inspectioning.md) reproduces two measured acquired-terminal and optical misses, zero central centerline and edge entries, and exact reciprocal computational Return. The [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md) assigns the missing mounted and occupied dependencies.
+
 [Fourth independent Inspectioning and Fifth fitmenting](../../engineering/bill-thirteen/fifth-round/inspectioning.md) retain the finite Cage and Footing control measurements, distinguish bodily origin and Cage presentation, and reopen the archived N18→M19 orientation trial under December 7 authority.
 
 [Reciprocal taking-hold and the UPSTANDING Table](../../engineering/bill-thirteen/fifth-round/conjoint.md) add the 38-point A/B inverse comparison, fixed Table geometry, candidate Crossing incidence and Gauge numeric fixture. The signed grip, fitted material region and COB Traversaling remain ordinary integration gates.

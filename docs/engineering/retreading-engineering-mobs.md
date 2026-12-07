@@ -365,3 +365,7 @@ The [Fourth reconciliation](bill-thirteen/fifth-round/inspectioning.md) stands a
 ### Bill Green the Thirteenth · December 7 · Re-furnished Fifth Commissioning
 
 The [complete Fifth Commissioning](bill-thirteen/fifth-round/README.md) carries the later Correspondencing and Supplemental Addendum FOR the Constitutioning Human’s furnishing. Recover reciprocal taking-hold and regard the UPSTANDING material through the same Crossing with Table geometry held. Retain the independently appointed Table handle. Give the Gauge its value particularization and COB Traversaling office in the common Groundward readback. [Engineering and native witnesses](bill-thirteen/fifth-round/conjoint.md) · [Maintained constitutional succession](../architecture/constitutional-operationings/twenty-sixth-groundward-re-readable.md#supplemental-addendum--reciprocal-taking-hold-and-the-upstanding-table)
+
+### Bill Green the Thirteenth · December 7 · Fifth Inspectioning and finite closure Commissioning
+
+The [independent Fifth Inspectioning](bill-thirteen/sixth-round/inspectioning.md) replays the exact `38bd0b4` private course and derives the central Crossing objections from native measurements. The [finite directed passageway and closure ledger](bill-thirteen/sixth-round/ledger.md) and [proposed Sixth Commissioning](bill-thirteen/sixth-round/README.md) carry the smallest sufficient RE-CLASPING witness FOR Human issuance. [Continuing authority and Human Furnishing suspension](../architecture/constitutional-operationings/twenty-sixth-finite-ribbon-closure.md)

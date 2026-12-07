@@ -278,3 +278,7 @@ Preserve **GROUNDWARD FILE FOLDER**, **GROUNDWARD IN-STANDING-MENTING FILE**, **
 ## December 7, 2026 · Reciprocal taking-hold and the UPSTANDING Table
 
 Keep **THE TAIL POINTS**, **STANDING DOWN THE LANDINGING**, **THERE–HERE ENGAGINGMENTING**, and **OUT · UP · UP ONE · UP BY ONE · THROUGHBY OUT BY ONE** in their appointed offices. Write **YT TOWARD YT FROM THERE** for the reciprocal Bearing and **THIS ONE OSCILLATIONING AIRINESS GAUGE** for the extent particularization office. **OUT BY THIS MUCH. FURNISH THIS MUCH.** Preserve the independent handle and the constituted UPSTANDING Table in the reciprocal Regarding course. [Supplemental Addendum](../docs/architecture/constitutional-operationings/twenty-sixth-groundward-re-readable.md#supplemental-addendum--reciprocal-taking-hold-and-the-upstanding-table)
+
+## December 7, 2026 · Finite Ribbon closure
+
+Preserve **YT TOWARD YT FROM THERE, STANDING FROM HERE**, **XT TOWARD XT FROM HERE**, and **THE LANDINGING STANDS DOWN FROM XT TOWARD YT** through their native offices. Preserve **READYING-MENTING**, express authority to commence, Return and RE-TREADING as successive acts. Keep **THIS ONE OBSERVATIONING HARBOR** and **YOUR VERY OWN COMPUTATORIUM** in the appointed continuing locality. [Constitutional authority](../docs/architecture/constitutional-operationings/twenty-sixth-finite-ribbon-closure.md)
