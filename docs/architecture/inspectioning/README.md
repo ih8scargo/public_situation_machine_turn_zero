@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Independent Inspectioning of the conjoint Human Furnishing appliance](gobs-heex-aperture.md) traces the ordinary HEEx hierarchy, the square Bug-Eyed aperture, three gesture courses and the gaps in the Twenty-Sixth Verification at its exact checkpoint.
+
 [Twenty-Sixth ordinary Computatorium](../constitutional-invariants/twenty-sixth-computatorium.md) records the source-addressed World EIGHT, the one-touch inaugural synthetic course and the remaining joints.
 
 [Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
