@@ -22,8 +22,46 @@ The finite ledger is regardable through the ordinary aperture. It distinguishes 
 
 The first open dependency is P1. Every affected downstream handoff remains open at its named station. An A/B inverse reconciles two presentation charts; occupied material transport requires its own signed evidence. The witness uses a numerical chart tolerance of `1e-9`. No physical clearance tolerance or added material rotation has been appointed by this result.
 
+## Connected evidence
+
+At capture checkpoint `d86a882f80d4d1d8e3839de5642112ccd4b17711`, the desktop exercised ROOMING/01 Pocketing/01 and the portrait exercised ROOMING/01 Pocketing/02. Each authenticated synthetic Holding entered G, took the existing ordinary purchase through TURN 1, and checked the affected occupied P4 and P8 purchases. The Gauge returned the same COB along its signed path and the independent Table handle returned to its prior reading. These are two fixture runs, each with its own continuous signed ancestry. The signed Groundward CSVs refused a withheld source at the alternate locality and returned exactly when the source was restored. After a Phoenix restart at the same checkpoint, fresh sessions recovered each exact TURN, section identity and Cabinet digest. The separate scoped OUTING fixture recovered the asymmetric G projection and verified both custody records. [Connected readback](../../visual-witnesses/gobs-sixth/verification.json) · [Restart readback](../../visual-witnesses/gobs-sixth/restart-verification.json) · [Scoped OUTING](../../visual-witnesses/gobs-sixth/outgoing-cap-and-g.png) · [Checksums](../../visual-witnesses/gobs-sixth/SHA256SUMS)
+
+| Signed comparison | Desktop | Portrait |
+| --- | ---: | ---: |
+| P1 proposed Mouth-to-opening separation | 1.666191934 | 1.666191934 |
+| P1 worst developmental cap/rim margin | −0.481769411 | −0.816279898 |
+| P3 acquired-terminal point distance | 1.744555318 | 2.565646444 |
+| P3 Eye line distance from Cross center | 1.728854998 | 1.698920488 |
+| P3 Eye forward plane hit local U | 1.722222222 | 1.672476632 |
+| P3 Projectioning plane parameter and local V | 0 · 1.115 | 0 · 1.115 |
+| P3 held Tail POINTING plane parameter and local U | 2.105580801 · 1.722222222 | 0.954564989 · 1.672476632 |
+| P3 finite material hits, centerline and both edges | 0 · 0 · 0 | 0 · 0 · 0 |
+| P3 maximum sampled A → B → A residual | 2.22 × 10⁻¹⁶ | 2.22 × 10⁻¹⁶ |
+| P7 point Footing margins | −0.660753394 · −1.860 | −0.614839786 · −1.824 |
+
+The native quarter signed dot product against the Cross normal is `0.02356000236175837` for the source segment vector used in the incidence calculation. Its strictly interior finite hit is independent of the optical and occupied-course controls above. The sampled cap/rim and point Footing margins preserve their negative controls. [Desktop UPSTANDING](../../visual-witnesses/gobs-sixth/1180x920-upstanding.png) · [Portrait UPSTANDING](../../visual-witnesses/gobs-sixth/390x844-upstanding.png) · [Desktop P8](../../visual-witnesses/gobs-sixth/1180x920-reclasp-refusal.png) · [Portrait P8](../../visual-witnesses/gobs-sixth/390x844-reclasp-refusal.png)
+
 ## Reproduce in the private fixture
 
-Use this checkpoint on a clean checkout with the project dependencies, built Phoenix assets, Playwright Chromium, a dedicated `psm_eighteenth_candidate_` database and a private temporary Cabinet. Configure the alternate Steering root with the exact repository paths in `priv/grounding/twenty-sixth/steering-resources.csv`. Run the standard private Eighteenth fixture with `PSM_DIORAMA_FIXTURE=true`, `PSM_INAUGURAL_WITNESS=true`, `PSM_FIFTH_WITNESS=true` and `PSM_SIXTH_WITNESS=true`. Set `EIGHTEENTH_EXPECT_BUILD` to that checkout's exact SHA, point `PSM_BROWSER_MACHINE_URL` at the disposable appliance, and run `node test/browser/gobs_inaugural.mjs`. The browser creates its own synthetic Holding and re-authenticates to it within the run. The workflow also exercises scoped OUTING and verifies acquisition and Cabinet custody. [Private fixture setup](../../../scripts/eighteenth-responsive-private.exs) · [Hosted gate](../../../.github/workflows/constitutional-gate.yml)
+From a clean checkout of the published checkpoint, install the project dependencies and Playwright Chromium. Use a separate PostgreSQL database and a private temporary Cabinet. Configure the alternate Steering root with the exact repository paths in `priv/grounding/twenty-sixth/steering-resources.csv`, using the copy step in the hosted gate. Start the private fixture on loopback.
+
+```sh
+umask 077
+witness_root="$(mktemp -d)"
+mkdir "$witness_root/cabinet"
+export MIX_ENV=dev PSM_DEV_DATABASE=psm_eighteenth_candidate_sixth
+export PSM_COMPOSITION_FIXTURE_DB="$PSM_DEV_DATABASE"
+export PSM_GROUNDWARD_CABINET_ROOT="$witness_root/cabinet"
+export PSM_SIXTH_RESTART_FILE="$witness_root/holding.json"
+export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+export EIGHTEENTH_EXPECT_BUILD="$(git rev-parse HEAD)"
+export PSM_DIORAMA_FIXTURE=true PSM_INAUGURAL_WITNESS=true
+export PSM_FIFTH_WITNESS=true PSM_SIXTH_WITNESS=true
+export PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4340/machine
+mix ecto.create && mix ecto.migrate && mix assets.build
+mix run --no-start --no-halt scripts/eighteenth-responsive-private.exs
+```
+
+Run `node test/browser/gobs_inaugural.mjs` with the same environment, including `PSM_STEERING_ALTERNATE_ROOT` and, if needed, `STEERING_PLAYWRIGHT` pointing to the Playwright module. Stop and restart the fixture with those same values, then run `node test/browser/gobs_inaugural.mjs recover-sixth`. The browser stores temporary synthetic authentication material in the private restart file. Remove the file after the check. The hosted gate also exercises scoped OUTING and verifies acquisition and Cabinet custody. [Private fixture setup](../../../scripts/eighteenth-responsive-private.exs) · [Hosted gate](../../../.github/workflows/constitutional-gate.yml)
 
 The separate Fifth private appliance holds its existing checkpoint. Any subsequent Human Furnishing, deployment, disclosure, transfer and PENDING UN-BUTTONING retain their prescribed authority. This return files the measured comparisons and exact open receiving conditions for Human determination.

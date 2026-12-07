@@ -1,0 +1,71 @@
+{
+  "build": "d86a882f80d4d1d8e3839de5642112ccd4b17711",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 920,
+      "exactSection": {
+        "authoredHead": {
+          "character": "G",
+          "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242"
+        },
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.07300216210888492
+        ],
+        "holding": "personal",
+        "material": "card-pretend/15",
+        "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242",
+        "road": "ribbon-source-25",
+        "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ],
+        "turn": 1
+      },
+      "exactCabinet": {
+        "reference": "f2a6bf0b-8f9e-4de9-9948-9ce8c13b8ab2",
+        "digest": "b3e4f5156d86372c7ef474034b48ab735be70d34b6d22f294e0501305178392a"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "exactSection": {
+        "authoredHead": {
+          "character": "G",
+          "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242"
+        },
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.1433593512123784
+        ],
+        "holding": "personal",
+        "material": "card-pretend/15",
+        "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242",
+        "road": "ribbon-source-25",
+        "roadRegistration": "9d8af0dd04f51e407e71a8e2ab659994ee2efdb1667f50be7b02243d2e2e71b8",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ],
+        "turn": 1
+      },
+      "exactCabinet": {
+        "reference": "19d08185-fca3-4f19-9c6b-928701fa8409",
+        "digest": "ee178409444e17f02fe4cebfd457e442a9dcca6abbf80f8ca84dd1a06424f152"
+      }
+    }
+  ]
+}
