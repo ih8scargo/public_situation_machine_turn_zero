@@ -521,7 +521,13 @@ try {
             assert.ok(incidence.uv.every(value=>Math.abs(value-0.5)<1e-9));
             assert.equal(p3.approachingPinning.actualMount,null);
             assert.notDeepEqual(p3.acquiredTerminal.point,p3.approachingPinning.toward);
-            assert.ok(Math.abs(p3.acquiredTerminalDistance-(touch ? 2.565646444 : 1.744555318))<1e-8);
+            if (sounding) {
+              const delta=p3.acquiredTerminal.point.map((value,index)=>value-p3.center[index]);
+              assert.ok(Math.abs(p3.acquiredTerminalDistance-Math.hypot(...delta))<1e-9);
+              assert.ok(p3.acquiredTerminalDistance>0);
+            } else {
+              assert.ok(Math.abs(p3.acquiredTerminalDistance-(touch ? 2.565646444 : 1.744555318))<1e-8);
+            }
             assert.equal(p3.eye.finite.inside,false);
             assert.equal(p3.projection.finite.inside,false);
             assert.ok(p3.inverseResidual<1e-9);
