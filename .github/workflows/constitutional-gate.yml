@@ -359,29 +359,62 @@ jobs:
           start_preview
           node test/browser/gobs_inaugural.mjs recover-sixth
 
-          stop_preview
-          rm -f "$PSM_SIXTH_RESTART_FILE"
-          export PSM_SOUNDING_WITNESS=true
-          export PSM_SIXTH_RESTART_FILE="$(mktemp -d "$RUNNER_TEMP/gobs-sounding-return.XXXXXX")/holding.json"
+      - name: Exercise Sounding and authenticated Jacket Return
+        env:
+          PSM_DIORAMA_FIXTURE: "true"
+          PSM_DEVELOPED_PRETEND_COURSE: "false"
+          PSM_INAUGURAL_WITNESS: "true"
+          PSM_FIFTH_WITNESS: "true"
+          PSM_SIXTH_WITNESS: "true"
+          PSM_SEVENTH_WITNESS: "true"
+          PSM_SOUNDING_WITNESS: "true"
+          PSM_BROWSER_MACHINE_URL: http://127.0.0.1:4340/machine
+        run: |
+          set -euo pipefail
+          umask 077
+          course="$(mktemp -d "$RUNNER_TEMP/gobs-sounding.XXXXXX")"
+          export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+          export PSM_GROUNDWARD_CABINET_ROOT="$course/cabinet"
+          export PSM_STEERING_ALTERNATE_ROOT="$course/alternate"
+          export PSM_OUTING_WITNESS_DIR="$course/outing"
+          export PSM_SIXTH_RESTART_FILE="$course/holding.json"
+          export STEERING_PLAYWRIGHT="$RUNNER_TEMP/constitutional-ui/node_modules/playwright/index.mjs"
+          mkdir "$PSM_GROUNDWARD_CABINET_ROOT" "$PSM_STEERING_ALTERNATE_ROOT" "$PSM_OUTING_WITNESS_DIR"
           python3 - <<'PYTHON'
           import csv, os, shutil
           from pathlib import Path
-          with open("priv/grounding/twenty-sixth/sounding-resources.csv") as inventory:
-              for row in csv.DictReader(inventory):
-                  source = Path(row["repository_path"])
-                  target = Path(os.environ["PSM_STEERING_ALTERNATE_ROOT"]) / source
-                  target.parent.mkdir(parents=True, exist_ok=True)
-                  shutil.copyfile(source, target)
+          for inventory in ("steering-resources.csv", "sounding-resources.csv"):
+              with open(Path("priv/grounding/twenty-sixth") / inventory) as readings:
+                  for row in csv.DictReader(readings):
+                      source = Path(row["repository_path"])
+                      target = Path(os.environ["PSM_STEERING_ALTERNATE_ROOT"]) / source
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      shutil.copyfile(source, target)
           PYTHON
+          preview=
+          stop_preview() {
+            if test -n "$preview"; then
+              kill "$preview" 2>/dev/null || true
+              wait "$preview" 2>/dev/null || true
+              preview=
+            fi
+          }
+          start_preview() {
+            mix run --no-start --no-halt scripts/eighteenth-responsive-private.exs > "$course/phoenix.log" 2>&1 &
+            preview=$!
+            checkpoint="$(curl --fail --silent --retry 30 --retry-delay 1 --retry-connrefused "$PSM_BROWSER_MACHINE_URL/status")"
+            test "$checkpoint" = "PSM private appliance $EIGHTEENTH_EXPECT_BUILD"
+          }
+          trap 'stop_preview; rm -f "$PSM_SIXTH_RESTART_FILE"' EXIT
           start_preview
           node test/browser/gobs_inaugural.mjs
-          export PSM_OUTING_WITNESS_DIR="$(mktemp -d "$RUNNER_TEMP/gobs-sounding-outing.XXXXXX")"
           mix run scripts/gobs-ribbon-outing-fixture.exs prepare
           node test/browser/gobs_outing.mjs
           mix run scripts/gobs-ribbon-outing-fixture.exs verify
           stop_preview
           start_preview
           node test/browser/gobs_inaugural.mjs recover-sixth
+
 
   verification:
     name: Constitutional origin and actual consumer
