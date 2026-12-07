@@ -91,12 +91,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest do
     assert prospect["acquired"]["turn"] == 1
     assert prospect["prospect"]["bearing"] == first_turn["bearing"]
 
+    staged_token = FurnishingSurface.token(staged, FurnishingSurface.ordinary_proposal(staged))
     second_state = acquire(staged)
     second_turn = TheatreStanding.current_turn(second_state)
     assert second_turn["index"] == 2
     assert second_state["piece"]["text"] == "U · go down 37 degrees"
     assert second_turn["bearing"] == first_turn["bearing"]
     assert second_turn["reciprocalSuccession"]["predecessor"]["turn"] == 1
+
+    assert {:error, _} =
+             CardMotor.command(second_state, :ft, "surface_open", %{
+               "holding" => "test",
+               "token" => staged_token
+             })
 
     second = read(second_state)
     assert second.seventh_reference["bearingDelta"] == 0.0

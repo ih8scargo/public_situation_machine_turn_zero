@@ -29,6 +29,23 @@ The same P1–P8 account now reads prepared evidence, prospective qualification,
 | P7 | P4 occupied purchase, finite Footing support and continuously bounded swept clearance. |
 | P8 | Supported Return in the same ordered material ancestry, measured loaded axial transport and RE-CLASPING. |
 
+## Connected measurement
+
+Capture checkpoint `edb93c498167fbec4789e0738474380e339badeb` exercised ROOMING/01 Pocketing/01 on desktop and ROOMING/01 Pocketing/02 on portrait. Both enumerated all 512 selectable addresses before authoring, selected the extreme Cage, read its six signed face charts, and retained the census digest from empty preparation through two material receipts and authenticated restart. Native ExUnit independently reads every reciprocal pair, asserts shared vertices, and maps each corner through its opposite chart and back to its source coordinate. [Desktop census](../../visual-witnesses/gobs-seventh/1180x920-cage-census.png) · [Portrait census](../../visual-witnesses/gobs-seventh/390x844-cage-census.png)
+
+| Connected comparison | Desktop | Portrait |
+| --- | ---: | ---: |
+| TURN 1 Bearing | 50.7105931375° | 49.5392886977° |
+| TURN 2 Bearing | 50.7105931375° | 49.5392886977° |
+| Bar −5, ZERO, +5 | −45°, 0°, +45° | −45°, 0°, +45° |
+| Bar negative, zero and positive order in A | FOUR–THREE, THREE–FOUR, THREE–FOUR | FOUR–THREE, THREE–FOUR, THREE–FOUR |
+| Prospective Valve directed opening incidence at those three stations | Refused at all three | Refused at all three |
+| Developed minus chord at ZERO | 0.138963901 | 0.272892940 |
+
+Across the connected Bar trial, grip X was 1, 3 and 5 with Y = 1.1 and Z = −1 held. Voice, Windbag, Cage and Table transform residuals are filed beside their native and derived frames. The narrow circuit preserves the opposite order in B through its inherited control. The exact Seventh Bar ray remains a prospective Valve comparison. The occupied route still requires the P1 mount and stock before actual entry, support and RE-CLASPING can qualify.
+
+In each Holding, the second String had a new UTF-8 digest and a new Head while the prior acquired reference held its signed Bearing. The alternate Steering resource was withheld and restored in the inherited check. The authenticated restart recovered both exact material references and Cabinet evidence with TURN 2 current. The scoped OUTING fixture retained both custody records. [Desktop and portrait readback](../../visual-witnesses/gobs-seventh/verification.json) · [Restart readback](../../visual-witnesses/gobs-seventh/restart-verification.json) · [Scoped OUTING](../../visual-witnesses/gobs-seventh/outgoing-cap-and-g.png) · [Checksums](../../visual-witnesses/gobs-seventh/SHA256SUMS)
+
 ## Reproduction
 
 Follow the [Sixth private fixture setup](gobs-sixth-finite-closure-correction.md#reproduce-in-the-private-fixture) from the exact checkpoint with the separate database and current native Steering inventory. Also set `PSM_SEVENTH_WITNESS=true`. The witness uses `node test/browser/gobs_inaugural.mjs`, then `node test/browser/gobs_inaugural.mjs recover-sixth` after restarting the same disposable fixture with the same build and temporary synthetic credentials. Use the [constitutional workflow](../../../.github/workflows/constitutional-gate.yml) for the inherited browser and Cabinet controls, named GitHub jobs and source inventory guard.
