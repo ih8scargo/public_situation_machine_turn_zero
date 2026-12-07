@@ -41,3 +41,9 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 | `Steward Profile`, `Co Stewarding Profile`, `Costewarding Profile` | **Co-Stewarding Profile** | The continuing signed identity and Return through the same profile. |
 
 The canonical wording of the material account is **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** [Twenty-Sixth supplemental appointment](../docs/architecture/constitutional-operationings/twenty-sixth-supplemental-commissioning.md)
+
+## CON-Jointing-Menting
+
+Read historical “junction” inscriptions J01–J08 at their original source addresses. In current appointment read these as **POINTS STANDING TOWARD CON-Jointing-Menting**. Inherited qualifiers and held clearances travel with each address. A point title by itself grants no material passage.
+
+[Road-to-HEEx Commissioning §§ FOURTEEN–SEVENTEEN](../docs/architecture/constitutional-operationings/twenty-sixth-road-commissioning.md#fourteen--standing-toward-con-jointing-menting)

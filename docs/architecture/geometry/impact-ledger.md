@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Sixth Road-to-HEEx](../constitutional-invariants/twenty-sixth-road.md) resolves the same twenty-five material addresses through curved and flatter Regarding, signed finite apertures and the two registered CON-Jointing-Menting stages.
+
 [Twenty-Sixth Reaffirming-Menting](../constitutional-invariants/twenty-sixth-fitmenting.md) carries the Medium-case fitment and appointed Monitor obstruction through the ordinary acquisition. The projected Tube Head and the conditional Seat Pan have separate readbacks. The nine joint accounts preserve the inherited physical measurements.
 
 [Twenty-Sixth supplemental](../constitutional-invariants/twenty-sixth-supplemental.md) registers the native Rail stations, NINTH joining, derived Hip Sections and the finite computational Camera under the Human's express authority.

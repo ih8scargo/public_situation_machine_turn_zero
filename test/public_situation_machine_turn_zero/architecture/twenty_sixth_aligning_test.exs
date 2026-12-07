@@ -13,11 +13,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     InscriptionResolution,
     ProjectioningManifold,
     ResponsiveApproach,
+    RoadRelationings,
     SeamContacts,
     SituatedCamera,
     TheatreStanding,
     TraversalingPurchase
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [cross: 2, dot: 2, norm: 1, sub: 2]
 
   test "the two rays meet a finite directed receiver in its independent chart" do
     reliable = ProjectioningManifold.reliable()
@@ -156,6 +160,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     assert fitment["acquiredAt"]["material"] == acquired["piece"]["id"]
     assert receipt["regardingClasp"] == [five, two]
     assert receipt["fashioningInterval"]["fraction"] == 0.125
+    assert receipt["road"] == FurnishingSurface.road_registration(final)
+    assert receipt["road"]["identity"] == InscriptionResolution.road_identity()
+    assert receipt["conJointing"]["continuity"]["sameFrame"]
+    assert receipt["conJointing"]["continuity"]["belowSeatSignedHeight"] < 0
+    assert receipt["conJointing"]["occupied"] == "retained finite qualifications"
+
+    assert [j05, j06] = receipt["conJointing"]["weave"]
+    assert j05["toward"] == j06["from"]
+    assert j06["toward"]["address"] == fitment["needle"]["address"]
+    assert j06["chart"]["disposition"] == "qualified computational CON-Jointing-Menting"
     assert receipt["needles"]["from"]["address"] == [0, "constitutional:HERE", [0, 0]]
 
     assert receipt["needles"]["toward"]["axis"] ==
@@ -201,6 +215,79 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
 
       assert hd(hd(projected)["samples"])["projected"] == hd(path)
       assert List.last(List.last(projected)["samples"])["projected"] == List.last(path)
+    end
+  end
+
+  test "source cages are finite and addressed under both curved and flattened Regarding" do
+    curved = InscriptionResolution.curved_cages()
+    assert length(curved) == 25
+    path = [[0, 0, 0], [1, 0, 0], [1, 2, 0]]
+    basis = ProjectioningManifold.reliable()["here"]["basis"]
+
+    for fraction <- [0, 0.25, 0.5, 0.75, 1] do
+      chart = AnchoredProjectioning.lettering_chart(path, fraction)
+
+      cages =
+        path |> InscriptionResolution.transport(3, 8, chart) |> InscriptionResolution.cages(basis)
+
+      assert Enum.map(cages, &Map.take(&1, ~w(id interval allocation))) ==
+               Enum.map(curved, &Map.take(&1, ~w(id interval allocation)))
+
+      for cage <- curved ++ cages, side <- [cage["native"], cage["projection"]] do
+        for end_frame <- [side["from"], side["toward"]] do
+          [u, v, w] = end_frame["basis"]
+          assert_in_delta norm(sub(cross(u, v), w)), 0, 1.0e-9
+          assert_in_delta dot(v, w), 0, 1.0e-9
+        end
+
+        assert length(side["faces"]) >= 6
+        assert Enum.all?(side["faces"], &(length(&1) == 4))
+        assert length(side["ribbon"]) == 2
+        refute side["leadingToe"] == side["trailingToe"]
+      end
+    end
+  end
+
+  test "constitutional aperture extents, drafted material and reciprocal charts have distinct offices" do
+    {:ok, cards} =
+      CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => "synthetic"})
+
+    {:ok, drafted} =
+      FurnishingSurface.ordinary_draft(cards, %{"text" => "New String", "turn" => "0"})
+
+    proposal = FurnishingSurface.ordinary_proposal(drafted)
+    road = FurnishingSurface.road_registration(proposal)
+    assert road == FurnishingSurface.road_registration(FurnishingSurface.ordinary_proposal(cards))
+
+    a = RoadRelationings.read(drafted, proposal, road, "A")
+    b = RoadRelationings.read(drafted, proposal, road, "B")
+    assert map_size(a["prepositionings"]) == 26
+    assert length(a["points"]) == 8
+    assert a["continuity"] == b["continuity"]
+    assert List.last(a["weave"])["chart"]["disposition"] == "standing TOWARD"
+
+    for {left, right} <- Enum.zip(a["points"], b["points"]) do
+      assert left["from"] == right["from"]
+      assert left["toward"] == right["toward"]
+      assert right["chart"]["recovered"] == left["chart"]["reciprocal"]
+      assert right["chart"]["chartResidual"] < 1.0e-9
+    end
+
+    point = hd(a["points"])["from"]
+    reflected = update_in(point["basis"], &Enum.reverse/1)
+
+    assert RoadRelationings.correspondence(reflected, point, "B", true)["disposition"] ==
+             "refused · incompatible frame"
+
+    for {election, measure} <- [{"whole", :contiguous_square}, {"footing", :footing}] do
+      aperture = ProjectioningManifold.road_aperture(hd(road["path"]), election)
+      [origin, across, _, up] = aperture["corners"]
+
+      assert_in_delta norm(sub(across, origin)),
+                      Map.fetch!(Computatorium.measures(), measure),
+                      1.0e-9
+
+      assert_in_delta dot(sub(across, origin), sub(up, origin)), 0, 1.0e-9
     end
   end
 

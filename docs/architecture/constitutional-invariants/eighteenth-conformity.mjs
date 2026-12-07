@@ -214,7 +214,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                   if(fitment){
                                                     assert.equal(fitment.comparison,"e26b7ce2a8c25c2fced658d93a686b77adb5dc9e");
                                                     run("git",["merge-base","--is-ancestor",fitment.comparison,"HEAD"]);
-                                                    assert.deepEqual(changed(fitment.comparison),fitment.sources,
+                                                    const roadPath=invariants+"/twenty-sixth-road-changed-sources.json";
+                                                    const road=changed(fitment.comparison).includes("A\t"+roadPath)
+                                                      ? read(roadPath) : null;
+                                                    if(road){
+                                                      assert.equal(road.comparison,"b8372b5e6008ad7385203bea16fdde6be0791152");
+                                                      run("git",["merge-base","--is-ancestor",road.comparison,"HEAD"]);
+                                                      assert.deepEqual(changed(road.comparison),road.sources,
+                                                        "The Road-to-HEEx candidate matches the exact source inventory.");
+                                                    }
+                                                    assert.deepEqual(changed(fitment.comparison,road?.comparison),fitment.sources,
                                                       "The constitutional Fitmentings match the exact source inventory.");
                                                   }
                                                   assert.deepEqual(changed(aligning.comparison,fitment?.comparison),aligning.sources,

@@ -1111,8 +1111,31 @@
 .central-seam-fashioning { fill: #f0d29d; stroke: #192d38; pointer-events: none; }
 .central-frozen-outline { fill: none; stroke: #c8afd5; stroke-width: 1.4; stroke-dasharray: 5 4; pointer-events: none; }
 .central-frozen-outline[data-selected="true"] { stroke: #e8c6ee; stroke-width: 2.4; }
-.central-inscription-interval { fill: none; stroke: #b8d6ca; stroke-width: 2.4; }
-.central-inscription-interval:nth-child(even) { stroke: #e8c491; }
+.road-cell { --road-cell-ink: #b8d6ca; }
+.road-cell:nth-child(even) { --road-cell-ink: #e8c491; }
+.road-cell-face {
+  fill: color-mix(in srgb, var(--road-cell-ink) 5%, transparent);
+  stroke: color-mix(in srgb, var(--road-cell-ink) 42%, transparent);
+  stroke-width: .6;
+}
+.road-cell-ribbon, .road-cell-axis {
+  fill: none;
+  stroke: var(--road-cell-ink);
+  stroke-width: .75;
+}
+.road-cell-axis { stroke-dasharray: 1 2; opacity: .6; }
+.road-cell-toe, .road-cell-letter { fill: var(--road-cell-ink); }
+.road-cell-letter {
+  stroke: none;
+  font-size: 2.15px;
+  font-weight: 700;
+  dominant-baseline: central;
+  text-anchor: middle;
+}
+.road-cell-detailed .road-cell-face { stroke: var(--road-cell-ink); }
+.road-aperture-outline, .road-con-jointing { fill: none; pointer-events: none; }
+.road-aperture-outline { stroke: #b8d6ca; stroke-width: 1; stroke-dasharray: 3 6; }
+.road-con-jointing { stroke: #d6aa70; stroke-width: 1.1; stroke-dasharray: 6 4; }
 #ordinary-janusite-inscription[data-scope="closed"] { opacity: .3; pointer-events: none; }
 .ordinary-aligning { display: grid; gap: .42rem; margin-block: .75rem; color: #c7dbdd; font-size: .8rem; }
 .ordinary-aligning p { margin: 0; }

@@ -2,7 +2,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
   @moduledoc "The ordinary presentation resolved outward from the standing Landinging."
 
   alias PublicSituationMachineTurnZero.Architecture.{
-    AnchoredProjectioning,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
@@ -12,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     InscriptionResolution,
     ProjectioningManifold,
     ResponsiveApproach,
+    RoadRelationings,
     SheetAugmentation,
     TheatreStanding,
     TraversalingPurchase
@@ -133,14 +133,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         _ -> 2
       end
 
-    lettering =
-      AnchoredProjectioning.lettering_chart(section_path, proposal["control"]["interpolation"])
+    acquired_road = FurnishingSurface.acquired_road(current)
+    proposed_road = FurnishingSurface.road_registration(proposal)
+
+    active_road =
+      if acquired_road && is_nil(proposal["opticalPurchase"]) &&
+           is_nil(proposal["ordinaryInterpolation"]),
+         do: acquired_road,
+         else: proposed_road
+
+    lettering = active_road["projection"]
 
     letters =
-      InscriptionResolution.transport(section_path, road["developed"], divisions, lettering)
+      InscriptionResolution.transport(
+        active_road["path"],
+        active_road["developed"],
+        divisions,
+        lettering
+      )
 
     selected_letter = Enum.at(letters, approach.inscription_index)
     inscription = inscription_scope(letters, selected_letter, approach.inscription_scale)
+    cages = InscriptionResolution.cages(letters, active_road["fromFrame"]["basis"])
+    visible_ids = MapSet.new(inscription, & &1["id"])
+    visible_cages = Enum.filter(cages, &MapSet.member?(visible_ids, &1["id"]))
+    aperture = ProjectioningManifold.road_aperture(center, approach.road_aperture)
+    aperture_outline = Enum.map(aperture["corners"], view)
+    relationings = RoadRelationings.read(cards, proposal, active_road, face)
     from_there = from_there(cards["piece"])
     first = hd(section_path)
     movement = sub(List.last(section_path), first)
@@ -190,6 +209,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         motor_extent: Computatorium.measures().re_step
       },
       optics: optical,
+      road_registration: active_road,
+      acquired_road: acquired_road,
+      road_aperture: Map.put(aperture, "election", approach.road_aperture),
+      road_relationings: relationings,
+      footing_reference: proposal["footing"]["reliable"],
       represented_receiver:
         if(fitment = proposal["receivingFitment"],
           do: %{
@@ -205,8 +229,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           "InscriptionResolution.transport/3 · typed JANUSITE addresses ALONG THROUGH the ordinary Road",
         divisions: divisions,
         scope: approach.inscription_scale,
-        development: road["developed"],
+        development: active_road["developed"],
         presented: lettering["presented"],
+        cage: Enum.at(cages, approach.inscription_index),
         selected:
           Map.update!(selected_letter, "samples", fn samples ->
             Enum.map(samples, fn sample ->
@@ -218,7 +243,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       relation: %{
         "FROM" => get_in(optical, ["eye", "origin"]),
         "TOWARD" => optical["target"],
-        "THROUGHBY" => "finite signed Pocketing · directed junction J06",
+        "THROUGHBY" => "finite signed Pocketing · CON-Jointing-Menting J06",
         "sourceFrame" =>
           Enum.map(reliable["here"]["basis"], &sub(signing.(&1), signing.([0, 0, 0]))),
         "receivingFrame" => Enum.map(receiver["basis"], &sub(signing.(&1), signing.([0, 0, 0]))),
@@ -253,12 +278,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       bottom: view.(bottom),
       eye_ray: Enum.map([get_in(native_optics, ["eye", "origin"]), pocket], view),
       light_ray: Enum.map([get_in(native_optics, ["projection", "origin"]), pocket], view),
-      inscription:
-        Enum.map(inscription, fn letter ->
+      inscription: Enum.map(visible_cages, &project_cage(&1, view)),
+      inaugural_inscription:
+        if(!cards["ordinary_aboard"],
+          do:
+            Enum.map(
+              InscriptionResolution.curved_cages(),
+              &project_cage(&1, fn point -> CivicInstrument.inscription_point(point) end)
+            )
+        ),
+      road_aperture: aperture_outline,
+      road_weave:
+        Enum.map(relationings["weave"], fn line ->
           %{
-            id: letter["id"],
-            text: letter["letter"],
-            points: Enum.map(letter["samples"], &view.(&1["projected"]))
+            id: line["id"],
+            points: Enum.map(line["path"], view),
+            disposition: line["chart"]["disposition"]
           }
         end),
       from_there: from_there && Enum.map(from_there["alongside"], view),
@@ -369,4 +404,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
   end
 
   defp close(points), do: points ++ [hd(points)]
+
+  defp project_cage(cage, view) do
+    projection = cage["projection"]
+    glyph = projection["glyph"]
+    [along, across, _] = glyph["basis"]
+    point = glyph["point"]
+    [x, y] = view.(point)
+    [tx, ty] = view.(add(point, along))
+    [ax, ay] = view.(add(point, across))
+    factor = norm(sub(projection["from"]["origin"], projection["toward"]["origin"])) / 2
+
+    %{
+      id: cage["id"],
+      index: cage["index"],
+      word: cage["word"],
+      letter: cage["letter"],
+      interval: cage["interval"],
+      toes: Enum.map([projection["leadingToe"], projection["trailingToe"]], view),
+      faces: Enum.map(projection["faces"], &Enum.map(&1, view)),
+      ribbons: Enum.map(projection["ribbon"], &Enum.map(&1, view)),
+      centerline: Enum.map(projection["centerline"], view),
+      glyph: [factor * (tx - x), factor * (ty - y), factor * (x - ax), factor * (y - ay), x, y]
+    }
+  end
 end

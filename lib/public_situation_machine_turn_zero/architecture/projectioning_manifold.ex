@@ -1,7 +1,12 @@
 defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   @moduledoc "Reliable medium registration and particular, non-consequential Projectionings."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, CardThreshold}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    CardThreshold,
+    Computatorium
+  }
+
   alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, MaterialRibbon}
 
   import MaterialRibbon, only: [add: 2, sub: 2, scale: 2, cross: 2, dot: 2, norm: 1, unit: 1]
@@ -10,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   @up [0, 1, 0]
   @toward_here [0, 0, -1]
   @origin [0, 0, 0]
-  @four 4
+  defp four, do: Computatorium.measures().contiguous_square
 
   def bearing_axis, do: @up
 
@@ -21,7 +26,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     monitor = from_seam(middle, scale(@up, -1))
     staging = from_seam(middle, source["direction"]["out"]["bearing"])
     historical = source["here"]
-    half_excess = (@four - norm(sub(middle, historical["sacral"]))) / 2
+    half_excess = (four() - norm(sub(middle, historical["sacral"]))) / 2
 
     %{
       "guide" => %{"origin" => middle, "axis" => @guide, "degrees" => 0, "width" => 0},
@@ -39,8 +44,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
 
   defp from_seam(middle, inward) do
     basis = [@guide, inward, cross(@guide, inward)]
-    center = add(middle, scale(inward, @four / 2))
-    square(center, basis, @four)
+    center = add(middle, scale(inward, four() / 2))
+    square(center, basis, four())
   end
 
   def square(center, basis, extent) do
@@ -96,7 +101,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     relative = Enum.map(elected, &CardThreshold.chart(&1, @origin, preceding["basis"]))
     basis = Enum.map(relative, &CardThreshold.resolve(&1, @origin, preceding["basis"]))
 
-    square(native["point"], basis, @four)
+    square(native["point"], basis, four())
     |> Map.merge(%{
       "bearing" => bearing,
       "guide" => reliable()["guide"],
@@ -110,11 +115,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   def inherited_plane(nil), do: reliable()["here"]
 
   def inherited_plane(turn),
-    do: turn["plane"] || square(turn["origin"], turn["basis"], @four)
+    do: turn["plane"] || square(turn["origin"], turn["basis"], four())
+
+  def road_aperture(center, size) when size in ["whole", "footing"] do
+    measures = Computatorium.measures()
+    extent = if size == "footing", do: measures.footing, else: measures.contiguous_square
+    square(center, reliable()["monitor"]["basis"], extent)
+  end
 
   def projected_footing(plane) do
     source = CardRelationings.source()
     foot = source["foot"]["coil"]
+    measures = Computatorium.measures()
 
     [u, v, depth] =
       CardThreshold.chart(
@@ -123,7 +135,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
         reliable()["here"]["basis"]
       )
 
-    receiving = CardThreshold.resolve([u, v, 0], plane["center"], plane["basis"])
+    resolve = &CardThreshold.resolve(&1, plane["center"], plane["basis"])
+    receiving = resolve.([u, v, 0])
 
     %{
       "index" => foot["index"],
@@ -131,7 +144,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       "native" => foot["contact"],
       "localNative" => [u, v, depth],
       "localReceiving" => [u, v, 0],
-      "receiving" => receiving
+      "receiving" => receiving,
+      "reliable" => %{
+        "from" => resolve.([u - measures.footing_here, v, 0]),
+        "toward" => resolve.([u + measures.footing_there, v, 0]),
+        "purchase" => receiving,
+        "basis" => plane["basis"],
+        "extent" => measures.footing,
+        "turnExtent" => measures.footing_turn
+      }
     }
   end
 
@@ -139,7 +160,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     source = CardThreshold.source()
     [first, last] = projected = source["tongue"]["footing"]
     groundward_origin = [3, 0.94, -3]
-    groundward = [groundward_origin, add(groundward_origin, [0, 0.10, 0])]
+
+    groundward = [
+      groundward_origin,
+      add(groundward_origin, [0, Computatorium.measures().working_card, 0])
+    ]
+
     rotation = -:math.pi() / 4
 
     %{

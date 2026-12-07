@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     ConjointDiorama,
     Computatorium,
     EmbodiedRegarding,
+    InscriptionResolution,
     ProjectioningManifold,
     ResponsiveApproach,
     SeatEqualization,
@@ -437,6 +438,72 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "path" => path
     }
   end
+
+  def road_registration(proposal) do
+    interval = road_interval(proposal)
+    departure = hd(proposal["wedgings"])
+    receiver = proposal["plane"]
+
+    projection =
+      AnchoredProjectioning.lettering_chart(
+        interval["path"],
+        proposal["control"]["interpolation"]
+      )
+
+    record =
+      interval
+      |> Map.drop(~w(turn revision))
+      |> Map.merge(%{
+        "identity" => InscriptionResolution.road_identity(),
+        "source" => "InscriptionResolution · twenty-five inherited JANUSITE addresses",
+        "addresses" => Enum.map(InscriptionResolution.letters(), & &1["id"]),
+        "fromFrame" => Map.take(departure, ~w(center basis)),
+        "receivingFrame" => Map.take(receiver, ~w(center basis)),
+        "bearing" => proposal["bearing"],
+        "projection" => projection,
+        "pocket" => proposal["pocket"],
+        "address" => proposal["address"],
+        "receivingAddress" => [receiver["pocket"]["source"], receiver["pocket"]["sourceAddress"]]
+      })
+
+    Map.put(record, "registration", digest(:erlang.term_to_binary(record)))
+  end
+
+  def acquired_road(nil), do: nil
+
+  def acquired_road(%{"reciprocalSuccession" => %{"road" => road}}), do: road
+
+  def acquired_road(
+        %{"reciprocalSuccession" => %{"fashioningInterval" => interval} = receipt} = turn
+      ) do
+    frame = turn["plane"]
+    departure = turn["precedingPlane"] || ProjectioningManifold.inherited_plane(nil)
+    path = interval["path"]
+
+    projection =
+      receipt["lettering"] ||
+        AnchoredProjectioning.lettering_chart(path, turn["deformation"]["fraction"])
+
+    record =
+      interval
+      |> Map.drop(~w(turn revision))
+      |> Map.merge(%{
+        "identity" => InscriptionResolution.road_identity(),
+        "source" => "inherited reciprocalSuccession.fashioningInterval",
+        "addresses" => Enum.map(InscriptionResolution.letters(), & &1["id"]),
+        "fromFrame" => Map.take(departure, ~w(center basis)),
+        "receivingFrame" => Map.take(frame, ~w(center basis)),
+        "bearing" => turn["bearing"],
+        "projection" => projection,
+        "pocket" => turn["aperture"],
+        "address" => turn["address"],
+        "receivingAddress" => [frame["pocket"]["source"], frame["pocket"]["sourceAddress"]]
+      })
+
+    Map.put(record, "registration", digest(:erlang.term_to_binary(record)))
+  end
+
+  def acquired_road(_), do: nil
 
   def ordinary_ready?(cards, proposal) do
     state = read(cards)

@@ -35,6 +35,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       curvature_lock: "from",
       inscription_scale: "closed",
       inscription_index: 0,
+      road_aperture: "whole",
       surface_address: nil,
       seated_plane: "monitorPlane",
       locality: nil,
@@ -76,6 +77,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
       original
     end
   end
+
+  def command(state, "road-aperture", %{"extent" => extent}) when extent in ["whole", "footing"],
+    do: %{state | road_aperture: extent}
 
   def command(state, "point", %{"x" => x, "y" => y})
       when is_number(x) and is_number(y) and x >= 0 and x <= 600 and y >= 0 and y <= 600 do

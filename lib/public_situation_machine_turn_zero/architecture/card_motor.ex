@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     OrdinaryFraming,
     ProjectioningManifold,
     ResponsiveApproach,
+    RoadRelationings,
     SeatEqualization,
     SeventhStaging,
     SheetAugmentation,
@@ -540,6 +541,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         })
       end
 
+    road = FurnishingSurface.road_registration(proposal)
+    con_jointing = RoadRelationings.read(previous, proposal, road, "A")
+
     witness =
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
@@ -548,7 +552,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         "interpolation" => proposal["ordinaryInterpolation"],
         "lettering" => lettering,
         "needles" => ordinary_needles(prior, turn),
-        "fashioningInterval" => interval
+        "fashioningInterval" => interval,
+        "road" => road,
+        "conJointing" => Map.take(con_jointing, ~w(weave continuity occupied))
       })
 
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->

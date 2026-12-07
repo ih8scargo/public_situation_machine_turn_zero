@@ -67,7 +67,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
                           @recognizable =>
                             "6a897f06b9d2ad08229a4d2ae6d143f80e6f750eb5d1bf95a9e769e1aec34fe8"
                         })
+  @road_sources Map.merge(@supplemental_sources, %{
+                  @protected =>
+                    "2c88047dccb6f9e2eb8841769cb3d842042528248b3c45dcd84f6ca0d1a2020b",
+                  @recognizable =>
+                    "1687a1e2a3762b00303a153c7d19f443a96f1dbc3fc29deabcaa584dd9932344"
+                })
   @source_sets [
+    @road_sources,
     @supplemental_sources,
     @sources,
     @regarding_sources,
@@ -146,6 +153,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
 
   def recognize(received, _context) when received in [@up_out, @rooming, @pocketing],
     do: reading(received, "protected", received, "Twentieth C Appointmenting", @protected)
+
+  def recognize(received, _context)
+      when received in [
+             "CON-Jointing-Menting",
+             "POINT STANDING TOWARD CON-Jointing-Menting",
+             "POINTS STANDING TOWARD CON-Jointing-Menting"
+           ],
+      do: reading(received, "protected", received, "Twenty-Sixth Road Appointmenting", @protected)
 
   def recognize(@looking, _context),
     do: reading(@looking, "developing", @looking, "Developing INQUIRING-MENTING", @protected)

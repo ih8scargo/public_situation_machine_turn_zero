@@ -302,3 +302,9 @@ The Constitutioning Human appoints **Interpretationing Interpolationing Layering
 Protect **RE-Relationing**, **RE-RELATIONING**, **infrastructioning**, **INFRASTRUCTIONING**, **Co-Stewarding Profile**, **OUT-Reading-Menting**, **IN-Stringing-Menting**, **Tuple Ship** and **RE-STEP**. The Co-Stewarding Profile succeeds the former profile designation in current use through the same persistent signed identity. Preserve historical quotations, schema names and source identifiers in custody.
 
 The appointed material Inscriptioning is **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** [Supplemental Commissioning §§ TEN–TWELVE](../docs/architecture/constitutional-operationings/twenty-sixth-supplemental-commissioning.md) · [Inherited JANUSITE material account](../docs/architecture/geometry/janusite-material.md)
+
+## Road-to-HEEx Appointmenting
+
+Protect **CON-Jointing-Menting** and **POINTS STANDING TOWARD CON-Jointing-Menting**. The eight appointed points retain IDs J01–J08 and their inherited source Inscriptionings. The title names the signed computational office and its qualifications. Each particular material transport retains its own finite clearance and authority.
+
+[Road-to-HEEx Commissioning §§ FOURTEEN–SEVENTEEN](../docs/architecture/constitutional-operationings/twenty-sixth-road-commissioning.md#fourteen--standing-toward-con-jointing-menting)

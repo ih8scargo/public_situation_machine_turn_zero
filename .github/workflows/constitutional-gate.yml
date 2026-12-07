@@ -282,6 +282,16 @@ jobs:
           node test/browser/twenty_fifth_ordinary_operationing.mjs
           node test/browser/twenty_sixth_computatorium.mjs
           node test/browser/twenty_sixth_aligning.mjs
+          stop_preview
+          export PSM_DEVELOPED_PRETEND_COURSE=false
+          start_preview
+          node test/browser/twenty_sixth_road_return.mjs prepare
+          stop_preview
+          if curl --fail --silent "$PSM_BROWSER_MACHINE_URL/status" > /dev/null; then
+            exit 1
+          fi
+          start_preview
+          node test/browser/twenty_sixth_road_return.mjs recover
 
   verification:
     name: Constitutional origin and actual consumer

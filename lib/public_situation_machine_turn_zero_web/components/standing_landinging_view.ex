@@ -3,7 +3,6 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
 
   alias PublicSituationMachineTurnZero.Architecture.CivicInstrument
   alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
-  alias PublicSituationMachineTurnZeroWeb.CardMotorView
 
   attr :model, :map, required: true
   attr :face, :string, required: true
@@ -37,6 +36,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           <stop stop-color="#d4a460" stop-opacity=".27" />
           <stop offset="1" stop-color="#d4a460" stop-opacity=".025" />
         </linearGradient>
+        <clipPath id="ordinary-road-window">
+          <polygon points={points(@model.road_aperture)} />
+        </clipPath>
       </defs>
       <polyline id="landinging-post" points={points(@model.post)} class="central-post" />
       <polyline :if={@at_rest} points={points(@model.globe_support)} class="central-spine" />
@@ -130,18 +132,33 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         class="central-from-there"
         points={points(@model.from_there)}
       />
+      <polyline
+        :for={joint <- @model.road_weave}
+        :if={@prospect || @model.evidence.inscription.scope != "closed"}
+        id={"road-con-jointing-" <> joint.id}
+        class="road-con-jointing"
+        points={points(joint.points)}
+        data-disposition={joint.disposition}
+      />
       <g
         :if={!@at_rest && @model.inscription != []}
         id="ordinary-janusite-inscription"
         data-scope={@model.evidence.inscription.scope}
+        clip-path="url(#ordinary-road-window)"
       >
-        <polyline
-          :for={letter <- @model.inscription}
-          data-letter-address={letter.id}
-          points={points(letter.points)}
-          class="central-inscription-interval"
+        <.road_cage
+          :for={cage <- @model.inscription}
+          cage={cage}
+          inaugural={false}
+          detailed={@model.evidence.inscription.scope in ["letter", "interval"]}
         />
       </g>
+      <polygon
+        :if={!@at_rest && @model.evidence.road_aperture["election"] == "footing"}
+        id="ordinary-road-aperture-outline"
+        class="road-aperture-outline"
+        points={points(@model.road_aperture)}
+      />
       <circle
         :if={@prospect}
         id="seam-fashioning-point"
@@ -259,7 +276,14 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         </g>
         <g transform={at(@model.globe)} class="central-inscription">
           <g transform="translate(-19 -11) rotate(-58) scale(.51) translate(-303 -96)">
-            <CardMotorView.inscription caption="THE PUBLIC SITUATION MACHINE" />
+            <g id="card-letter-curvature" aria-label="THE PUBLIC SITUATION MACHINE">
+              <.road_cage
+                :for={cage <- @model.inaugural_inscription}
+                cage={cage}
+                inaugural={true}
+                detailed={false}
+              />
+            </g>
           </g>
         </g>
       </g>
@@ -318,6 +342,10 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       data-fitment={Jason.encode!(@proposal["receivingFitment"])}
       data-represented-receiver={Jason.encode!(@model.evidence.represented_receiver)}
       data-standing={Jason.encode!(@model.evidence.standing)}
+      data-road={Jason.encode!(@model.evidence.road_registration)}
+      data-acquired-road={Jason.encode!(@model.evidence.acquired_road)}
+      data-road-aperture={Jason.encode!(@model.evidence.road_aperture)}
+      data-conjointing={Jason.encode!(@model.evidence.road_relationings)}
       data-from-there={Jason.encode!(@model.evidence.from_there)}
       data-selected-regarding={Jason.encode!(@model.evidence.selected_regarding)}
     >
@@ -416,6 +444,17 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       </details>
       <details id="ordinary-inscription-resolution" phx-mounted={JS.ignore_attributes("open")}>
         <summary>JANUSITE lettering ALONG THROUGH the Road</summary>
+        <div class="center-regarding-controls" role="group" aria-label="Road aperture">
+          <button
+            :for={{extent, label} <- [{"whole", "FOUR aperture"}, {"footing", "THREE aperture"}]}
+            id={"ordinary-road-aperture-" <> extent}
+            type="button"
+            phx-click="responsive-control"
+            phx-value-operation="road-aperture"
+            phx-value-extent={extent}
+            aria-pressed={to_string(@model.evidence.road_aperture["election"] == extent)}
+          >{label}</button>
+        </div>
         <div class="center-regarding-controls">
           <button
             :for={
@@ -469,6 +508,37 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         </div>
       </details>
     </section>
+    """
+  end
+
+  attr :cage, :map, required: true
+  attr :inaugural, :boolean, required: true
+  attr :detailed, :boolean, required: true
+
+  defp road_cage(assigns) do
+    ~H"""
+    <g
+      id={if(@inaugural, do: @cage.id, else: "ordinary-" <> @cage.id)}
+      class={["road-cell", @inaugural && "arrival-letter", @detailed && "road-cell-detailed"]}
+      data-letter-cage={if(@inaugural, do: @cage.index)}
+      data-letter-address={unless(@inaugural, do: @cage.id)}
+      data-material-interval={Jason.encode!(@cage.interval)}
+    >
+      <title>{@cage.word} · {@cage.index} · {@cage.letter}</title>
+      <polygon :for={face <- @cage.faces} points={points(face)} class="road-cell-face" />
+      <polyline :for={edge <- @cage.ribbons} points={points(edge)} class="road-cell-ribbon" />
+      <polyline points={points(@cage.centerline)} class="road-cell-axis" />
+      <circle
+        :for={[x, y] <- @cage.toes}
+        class="road-cell-toe"
+        cx={x}
+        cy={y}
+        r={if(@detailed, do: 1.45, else: 0.85)}
+      />
+      <text transform={"matrix(" <> Enum.join(@cage.glyph, " ") <> ")"} class="road-cell-letter">
+        {@cage.letter}
+      </text>
+    </g>
     """
   end
 

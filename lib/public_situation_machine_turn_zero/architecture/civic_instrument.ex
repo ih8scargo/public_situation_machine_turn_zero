@@ -95,7 +95,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CivicInstrument do
     end)
   end
 
-  defp inscription_point([x, y, z]),
+  def inscription_point([x, y, z]),
     do: [300 + 38 * (x - 0.65 * z), 160 + 38 * (-y - 0.32 * z)]
 
   def points(points),

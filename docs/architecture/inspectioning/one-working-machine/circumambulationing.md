@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Twenty-Sixth Road-to-HEEx](../../constitutional-invariants/twenty-sixth-road.md) carries the complete CUBICAL frames, signed Road acquisition and continuing CON-Jointing-Menting through ordinary Regardings and Return.
+
 [Twenty-Sixth Reaffirming-Menting](../../constitutional-invariants/twenty-sixth-fitmenting.md) retains the appointed obstruction, signed Needle and Tube Head succession, and differentiated nine-joint account.
 
 [Twenty-Sixth Aligning-Menting](../../constitutional-invariants/twenty-sixth-aligning.md) carries the two rays, finite Pocketing, authored Road interval and frozen Regardings through the ordinary private aperture.

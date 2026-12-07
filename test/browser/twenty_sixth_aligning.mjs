@@ -41,6 +41,9 @@ try {
       assert.equal(await id("groundward-landinging").getByText("RE-CLASPING", {exact: true}).count(), 1);
       const initialLetters = await page.locator("#civic-rest [data-letter-cage]").evaluateAll(items => items.map(node => node.id));
       assert.equal(initialLetters.length, 25);
+      assert.ok(await page.locator("#civic-rest .road-cell").evaluateAll(items =>
+        items.every(node => node.querySelectorAll(".road-cell-face").length >= 6 &&
+          node.querySelectorAll(".road-cell-ribbon").length === 2 && node.querySelector("text[transform]"))));
       await turn(0);
       await shot("at-rest");
       const globe = id("civic-rest-cob");
@@ -58,10 +61,13 @@ try {
       await id("ordinary-string").waitFor();
       assert.deepEqual(await page.locator("#ordinary-janusite-inscription [data-letter-address]").evaluateAll(items => items.map(node => node.dataset.letterAddress)),
         initialLetters);
+      const reliableRoad = await read("ordinary-aligning", "road");
+      assert.deepEqual(reliableRoad.addresses, initialLetters);
       const text = `Synthetic Road ${width} x ${height}`;
       const digest = createHash("sha256").update(text).digest("hex");
       await id("ordinary-string").fill(text);
       await page.locator(`#ordinary-waist-reading[data-draft-digest="${digest}"]`).waitFor();
+      assert.deepEqual(await read("ordinary-aligning", "road"), reliableRoad);
       await click("ordinary-address-cross");
       await id("ordinary-light-ray").waitFor();
       const first = await read("ordinary-aligning", "optics");
@@ -153,6 +159,14 @@ try {
       await id("ordinary-string").waitFor();
 
       await open("ordinary-inscription-resolution");
+      const apertureBoundary = await id("ordinary-road-window").locator("polygon").getAttribute("points");
+      await click("ordinary-road-aperture-footing");
+      await page.locator('#ordinary-road-aperture-footing[aria-pressed="true"]').waitFor();
+      assert.equal((await read("ordinary-aligning", "road-aperture")).extent, 3);
+      assert.notEqual(await id("ordinary-road-window").locator("polygon").getAttribute("points"), apertureBoundary);
+      await click("ordinary-road-aperture-whole");
+      await page.locator('#ordinary-road-aperture-whole[aria-pressed="true"]').waitFor();
+      assert.equal(await id("ordinary-road-window").locator("polygon").getAttribute("points"), apertureBoundary);
       await click("ordinary-inscription-word");
       await page.locator('#ordinary-janusite-inscription[data-scope="word"]').waitFor();
       assert.equal(await page.locator("#ordinary-janusite-inscription [data-letter-address]").count(), 3);
@@ -161,6 +175,10 @@ try {
       const precise = await read("ordinary-letter-registration", "inscription");
       assert.equal(precise.divisions, 8);
       assert.equal(precise.selected.id, initialLetters[0]);
+      const cage = id("ordinary-" + initialLetters[0]);
+      assert.equal(await cage.locator(".road-cell-toe").count(), 2);
+      assert.equal(await cage.locator(".road-cell-ribbon").count(), 2);
+      assert.ok(await cage.locator(".road-cell-face").count() > 6);
       await click("ordinary-interpolate-2");
       await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
       const interpolated = await read("ordinary-letter-registration", "inscription");
@@ -199,6 +217,11 @@ try {
       assert.deepEqual(receipt.receivingFitment.needle.point, acquired.target);
       assert.equal(receipt.receivingFitment.acquiredAt.material, receipt.material);
       assert.equal(receipt.receivingFitment.monitorObstruction.datum, acquired.monitorDatum);
+      assert.deepEqual(receipt.road.addresses, initialLetters);
+      assert.deepEqual(await read("ordinary-aligning", "acquired-road"), receipt.road);
+      assert.equal(receipt.conJointing.continuity.sameFrame, true);
+      assert.deepEqual(receipt.conJointing.weave[0].toward, receipt.conJointing.weave[1].from);
+      assert.equal(receipt.conJointing.weave[1].chart.disposition, "qualified computational CON-Jointing-Menting");
       receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));
       await click("ordinary-common-onward");
       await id("ordinary-material-from-there").waitFor();

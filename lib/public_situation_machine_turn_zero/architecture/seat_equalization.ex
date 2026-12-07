@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatEqualization do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
+    Computatorium,
     ConjointDiorama,
     TraversalingPurchase
   }
@@ -35,7 +36,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatEqualization do
       },
       "monitor" => CardThreshold.source()["slate"]["monitorPlane"],
       "turn" => index,
-      "prepared" => if(equalized, do: %{"towardTurn" => index + 1, "wheelExtent" => 1}),
+      "prepared" =>
+        if(equalized,
+          do: %{"towardTurn" => index + 1, "wheelExtent" => Computatorium.measures().re_step}
+        ),
       "qualified" => operation["qualified"],
       "physicalTransmission" => nil,
       "panRefusal" => CardThreshold.source()["tongue"]["pan"]
