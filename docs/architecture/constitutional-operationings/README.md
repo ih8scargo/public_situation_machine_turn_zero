@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[December 7 continuing Appointmentings](twenty-sixth-groundward-re-readable.md) recover the bodily UN-VANISHING POINT, reopen historical orientation testing and appoint the Groundward CSV out-reading and exact Return.
+
 [Twenty-Sixth Addendum One](twenty-sixth-outing-among-with.md) records the express OUTING AMONG WITH Projectioning Appointmenting and the deprecation of the physical half-twist.
 
 [Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.

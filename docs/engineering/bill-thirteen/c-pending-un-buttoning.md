@@ -1,5 +1,7 @@
 # C · The PENDING UN-BUTTONING Source Recovery
 
+[December 7 orientation and Groundward authority](../../architecture/constitutional-operationings/twenty-sixth-groundward-re-readable.md) reopens historical half-turn recovery/testing. Contemporary PENDING UN-BUTTONING retains its separately HELD office.
+
 [Outgoing Lanterning](README.md) · [B · Boundary offices](b-ribbonating.md)
 
 The WHAT-FOR is to recover what becomes available, what remains held and whether any native effect corresponds to the historical Inscriptioning. The present Human Commissioning retains contemporary PENDING UN-BUTTONING FOR Discussioning.

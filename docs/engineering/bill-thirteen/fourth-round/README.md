@@ -1,5 +1,7 @@
 # Gobs · Fourth bounded corrective building round
 
+[December 7 follow-through](../fifth-round/README.md) records the Fourth outcome and its successor authority. This Fourth proposal retains the December 6 scope.
+
 **HEEx ALIGNING-MENTING AND RESTORATIONING**
 
 **FOLLOWING ONE REGISTERED RIBBONATING MATERIAL SECTION**

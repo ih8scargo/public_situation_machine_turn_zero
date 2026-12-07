@@ -357,3 +357,7 @@ The [independent comparison](bill-thirteen/gobs-third-checkpoint.md) records exa
 ### Bill Green the Thirteenth · Addendum One and proposed Fourth bounded corrective building round
 
 The [Human’s express Addendum](../architecture/constitutional-operationings/twenty-sixth-outing-among-with.md) deprecates the physical half-twist and appoints OUTING AMONG WITH Projectioning. Earlier dispositions above retain the record of their occasion. The [proposed Fourth commissioning](bill-thirteen/fourth-round/README.md) and [native witness](bill-thirteen/fourth-round/registered-section.json) are furnished FOR the Constitutioning Human’s Regarding and onward issuance.
+
+### Bill Green the Thirteenth · December 7 · Fourth independent Inspectioning and Fifth commissioning
+
+The [Fourth reconciliation](bill-thirteen/fifth-round/inspectioning.md) stands at the exact installed and independently exercised checkpoint `9214964`. The [December 7 authority](../architecture/constitutional-operationings/twenty-sixth-groundward-re-readable.md) keeps the express Projectioning Appointmenting, reopens historical orientation testing and appoints the Groundward CSV out-reading and exact Return. The [proposed Fifth bounded corrective building round](bill-thirteen/fifth-round/README.md) is ready FOR the Constitutioning Human’s furnishing and includes the [Groundward architecture and elected Steering specimen](bill-thirteen/fifth-round/groundward.md).

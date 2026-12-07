@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Fourth independent Inspectioning and Fifth fitmenting](../../engineering/bill-thirteen/fifth-round/inspectioning.md) retain the finite Cage and Footing control measurements, distinguish bodily origin and Cage presentation, and reopen the archived N18→M19 orientation trial under December 7 authority.
+
 [Twenty-Sixth Addendum One](../constitutional-operationings/twenty-sixth-outing-among-with.md) supersedes outstanding physical half-twist dispositions. The Fourth-round integration compares the same finite section through the inherited frames and the recipient’s own Bearing FOR Regarding.
 
 [Eighteenth impact and signed comparison](../constitutional-invariants/round-eighteen.md#what-the-appliance-furnishes) retains the native source points and separately accounts for the bounded apron fold, finite WEDGING and physical exclusions.
