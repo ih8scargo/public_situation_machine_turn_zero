@@ -210,7 +210,7 @@ try {
       await trace([origin,{x:origin.x,y:origin.y+displacement}]);
       await phase("confirmed");
       assert.deepEqual(await receiptOf(),receipt);
-      const account = {name:"Synthetic Inaugural " + randomBytes(4).toString("hex"),
+      const account = {name:"Synthetic-Inaugural-" + randomBytes(4).toString("hex"),
         passphrase:randomBytes(24).toString("hex")};
       await enter("Appoint profile for this Holding",account);
       await page.locator("#groundward-recovered").waitFor();
