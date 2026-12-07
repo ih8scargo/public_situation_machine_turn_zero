@@ -346,3 +346,8 @@ The [second Gobs correction](../inspectioning/gobs-second-waistband-correction.m
 ## Twenty-Sixth · Inaugural Coming Aboard and Pocketing
 
 The [third Gobs correction](../inspectioning/gobs-third-inaugural-correction.md) carries the inherited signed HERE fold, native Door bearings and finite ROOMING ONE Pocketing addresses into the permanent aperture. Locative Confirmationing and the authored material TURN retain distinct native records.
+
+
+## Twenty-Sixth · Fourth Gobs Ribbonating correction
+
+The [fourth corrective account](../inspectioning/gobs-fourth-ribbonating-correction.md) carries the source-addressed leading section, signed first material Bearing, per-Door surveyed Floor and independent receiver Projectioning into the ordinary aperture. Finite rim and Footing margins, the Station 24 refusal and the unregistered mounted NINTH and Valve–Collar joins retain their exact limits.

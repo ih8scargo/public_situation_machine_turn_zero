@@ -124,3 +124,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 [Eighth constitutional Observationary Netting and continuing Fieldside Standing](../constitutional-invariants/round-eight.md)
 
 [Ninth Constitutional COMPOSEMENTING · conjoint Standing and indexed measured TERM](../constitutional-invariants/round-nine.md)
+
+- [Fourth Gobs correction · registered Ribbonating section](gobs-fourth-ribbonating-correction.md) · all eight ROOMINGS, signed first material handoff, five joint dispositions and scoped OUTING AMONG WITH Projectioning.
