@@ -320,7 +320,10 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         />
       </g>
       <g
-        :if={@coming_aboard && @coming_aboard.authored}
+        :if={
+          @coming_aboard && @coming_aboard.authored &&
+            !(@model.upstanding_view && @model.upstanding_view.cob)
+        }
         id="civic-square-cob"
         data-cob={@model.cob_identity}
         data-morphology="square"

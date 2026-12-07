@@ -41,6 +41,14 @@ try {
   assert.deepEqual(first.identity,next.identity);
   assert.deepEqual(first.points.map(p=>p.origin),next.points.map(p=>p.origin));
   assert.notDeepEqual(first.points.map(p=>p.projection),next.points.map(p=>p.projection));
+  if(process.env.PSM_FIFTH_WITNESS === "true") {
+    await id("outing-visible-cap").waitFor();
+    await id("outing-oriented-mark").waitFor();
+    assert.equal(first.mark.letter,"G");
+    assert.deepEqual(first.mark.points,next.mark.points);
+    assert.notDeepEqual(first.mark.readback.map(p=>p.projection),next.mark.readback.map(p=>p.projection));
+    assert.ok(first.mark.readback.concat(next.mark.readback).every(p=>p.inverseResidual<1e-9));
+  }
   assert.ok(first.points.concat(next.points).every(p=>p.inverseResidual<1e-9));
   console.log("The ordinary receiver changed its own Bearing and projected the exact originating section with a signed inverse.");
 } finally {

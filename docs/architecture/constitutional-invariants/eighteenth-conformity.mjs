@@ -244,7 +244,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                             if(ribbon){
                                                               assert.equal(ribbon.comparison,"52eb4e39453958f4866d2adf42a497f9cd50701d");
                                                               run("git",["merge-base","--is-ancestor",ribbon.comparison,"HEAD"]);
-                                                              assert.deepEqual(changed(ribbon.comparison),ribbon.sources,
+                                                              const fifthPath=invariants+"/gobs-fifth-changed-sources.json";
+                                                              const fifth=changed(ribbon.comparison).includes("A\t"+fifthPath)
+                                                                ? read(fifthPath) : null;
+                                                              if(fifth){
+                                                                assert.equal(fifth.comparison,"921496425d6c570571f5559290456a8c2b869aec");
+                                                                run("git",["merge-base","--is-ancestor",fifth.comparison,"HEAD"]);
+                                                                assert.deepEqual(changed(fifth.comparison),fifth.sources,
+                                                                  "The Fifth ordinary course matches its exact source inventory.");
+                                                              }
+                                                              assert.deepEqual(changed(ribbon.comparison,fifth?.comparison),ribbon.sources,
                                                                 "The Ribbonating correction matches its exact source inventory.");
                                                             }
                                                             assert.deepEqual(changed(inaugural.comparison,ribbon?.comparison),inaugural.sources,

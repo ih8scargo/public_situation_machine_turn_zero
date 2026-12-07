@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {randomBytes} from "node:crypto";
-import {mkdir, writeFile} from "node:fs/promises";
+import {mkdir, rename, writeFile} from "node:fs/promises";
 import {join} from "node:path";
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
@@ -368,6 +368,7 @@ try {
           const gauged=await readUpstanding();
           assert.notDeepEqual(gauged.gauge.cobPath,zeroGauge.cobPath);
           assert.ok(Math.abs(gauged.gauge.particular.particular-elected)<1e-9);
+          await page.locator(`#civic-square-cob[data-cob="${cob}"][data-regarding="En-Vizionizing"]`).waitFor();
           await furnish(range+1);
           await id("ordinary-upstanding-refusal").getByText(/bounds/).waitFor();
           assert.equal((await readUpstanding()).gauge.entered,elected);
@@ -390,14 +391,28 @@ try {
           await id("steering_relationings").fill(csv.relationings);
           await id("steering_standing").fill(csv.standing);
           await id("steering_location").selectOption("alternate");
+          if (process.env.PSM_STEERING_ALTERNATE_ROOT) {
+            const resource=join(process.env.PSM_STEERING_ALTERNATE_ROOT,
+              "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/registration.json");
+            await rename(resource,resource+".temporarily-withheld");
+            try {
+              await touchOrClick(id("steering-submit"));
+              await id("steering-refusal").getByText("steering/registration.json",{exact:false}).waitFor();
+            } finally {
+              await rename(resource+".temporarily-withheld",resource);
+            }
+            await id("steering_furnishments").fill(csv.furnishments);
+            await id("steering_relationings").fill(csv.relationings);
+            await id("steering_standing").fill(csv.standing);
+            await id("steering_location").selectOption("alternate");
+          }
           await touchOrClick(id("steering-submit"));
-          await page.locator("#steering-return, #steering-refusal").waitFor();
-          assert.equal(await id("steering-refusal").count(),0,
-            (await id("steering-refusal").allTextContents()).join(" "));
+          await page.locator("#steering-return").waitFor();
           const groundward=JSON.parse(await id("steering-return").getAttribute("data-standing"));
           assert.equal(groundward.identity.turn,1);
           assert.equal(groundward.identity.material,baseline.identity.material);
           assert.ok(groundward.operation.events.some(event=>event.office==="exact Return"));
+          assert.ok(groundward.operation.events.some(event=>event.result?.entered===elected));
           assert.deepEqual(await receiptOf(),receipt);
           fifthReading={range,elected,crossing:reciprocal.crossing,table:returned.table,gauge:gauged.gauge,
             roundTrip:reciprocal.inverseResidual, groundwardReturned:true};

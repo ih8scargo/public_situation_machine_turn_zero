@@ -80,6 +80,14 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
           points={points(face)}
         />
         <circle :for={[x, y] <- @model.toes} cx={x} cy={y} r="2.5" />
+        <polygon
+          :if={@model.cob}
+          id="civic-square-cob"
+          data-cob={@model.cob_identity}
+          data-morphology="square"
+          data-regarding="En-Vizionizing"
+          points={points(@model.cob)}
+        />
         <polyline :if={@model.path != []} id="ordinary-cob-traversaling" points={points(@model.path)} />
       </g>
       <circle

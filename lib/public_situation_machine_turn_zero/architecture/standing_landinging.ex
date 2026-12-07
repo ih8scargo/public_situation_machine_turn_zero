@@ -214,8 +214,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         read_face = upstanding["face"]
         signed = &CardRelationings.point(&1, read_face)
         camera = projector(signed.(center), %{approach | yaw: upstanding["viewerYaw"]}, read_face)
+        path = get_in(upstanding, ["gauge", "cobPath"])
+
+        cob =
+          if path do
+            List.last(path)
+            |> ProjectioningManifold.square(
+              upstanding["frames"]["receiver"],
+              Computatorium.measures().cob_up
+            )
+            |> Map.fetch!("corners")
+            |> Enum.map(&camera.(signed.(&1)))
+          end
 
         %{
+          cob: cob,
+          cob_identity: native["cob"]["registeredAddress"],
           pin: view.(upstanding["pin"]["point"]),
           extent: get_in(upstanding, ["gauge", "enVizionizing"]),
           table: Enum.map(upstanding["table"]["presented"], camera),
