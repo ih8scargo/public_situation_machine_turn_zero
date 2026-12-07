@@ -1,0 +1,447 @@
+{
+  "build": "14dfa6c9a4584e6290c0adf0cc872d66c830608d",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 920,
+      "exactSection": {
+        "authoredHead": {
+          "character": "G",
+          "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242"
+        },
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.07300216210888492
+        ],
+        "holding": "personal",
+        "material": "card-pretend/23",
+        "revision": "2b51dc25d630790090e53b3bc5ab99fcb41de75ce5b3140f3f68090a024fd872",
+        "road": "ribbon-source-25",
+        "roadRegistration": "e2d8624fc343e1e2f38d58ecc2a6d4f1e49976ddc49e6f50b21a7f4e568bd6d9",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ],
+        "turn": 3
+      },
+      "exactCabinet": {
+        "reference": "92aa9b5a-8b73-422d-b378-64bd272fce8b",
+        "digest": "3bf33c8f70f23390f8679cdd6c6affada8bfcdcb2eaaf763dc459658902f7ffa"
+      },
+      "preceding": {
+        "bearing": 50.71059313749963,
+        "bearingSource": "preceding material TURN",
+        "material": "card-pretend/19",
+        "needles": {
+          "acquired": null,
+          "aperture": {
+            "basis": [
+              [
+                -0.19801980198019764,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019764
+              ]
+            ],
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "corners": [
+              [
+                4.556975552765377,
+                -0.3700000000000001,
+                -0.08974727501014534
+              ],
+              [
+                3.764896344844586,
+                -0.3700000000000001,
+                -4.010539354218066
+              ],
+              [
+                3.764896344844586,
+                3.63,
+                -4.010539354218066
+              ],
+              [
+                4.556975552765377,
+                3.63,
+                -0.08974727501014534
+              ]
+            ],
+            "extent": 4
+          },
+          "entry": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "from": {
+            "address": [
+              1,
+              "rooming:pretend/01/pocketing/01",
+              [
+                0,
+                0
+              ]
+            ],
+            "axis": [
+              0.9801980198019802,
+              0,
+              -0.19801980198019764
+            ],
+            "basis": [
+              [
+                -0.19801980198019764,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019764
+              ]
+            ],
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "reciprocal": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          },
+          "preceding": null,
+          "toward": {
+            "address": [
+              2,
+              "rooming:pretend/01/pocketing/01",
+              [
+                0,
+                0
+              ]
+            ],
+            "axis": [
+              0.9801980198019802,
+              0,
+              -0.19801980198019764
+            ],
+            "basis": [
+              [
+                -0.19801980198019764,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019764
+              ]
+            ],
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "reciprocal": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          }
+        },
+        "pinning": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "predecessor": {
+          "material": "card-pretend/15",
+          "tail": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "turn": 1
+        },
+        "revision": "38ebbe2183a4a0e95a4524d4eeb95170a8e65c12d0a965af0e4b4226e3eb19af",
+        "ribbonSection": {
+          "authoredHead": {
+            "character": "G",
+            "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242"
+          },
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "holding": "personal",
+          "material": "card-pretend/19",
+          "revision": "38ebbe2183a4a0e95a4524d4eeb95170a8e65c12d0a965af0e4b4226e3eb19af",
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ],
+          "turn": 2
+        },
+        "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+        "turn": 2
+      },
+      "censusDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "exactSection": {
+        "authoredHead": {
+          "character": "G",
+          "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242"
+        },
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.1433593512123784
+        ],
+        "holding": "personal",
+        "material": "card-pretend/23",
+        "revision": "2b51dc25d630790090e53b3bc5ab99fcb41de75ce5b3140f3f68090a024fd872",
+        "road": "ribbon-source-25",
+        "roadRegistration": "339aa9a064e0477cbb3980fe9a67d309a14325f3c9dc4481de5eecb70362f7c2",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ],
+        "turn": 3
+      },
+      "exactCabinet": {
+        "reference": "0374684d-7e81-4d73-ba7c-c7880da407dc",
+        "digest": "f99c4f8d95b19d8fddbcbc51d23acf14a8bfb4c55a067ea1ca313a4ece20f197"
+      },
+      "preceding": {
+        "bearing": 49.53928869768182,
+        "bearingSource": "preceding material TURN",
+        "material": "card-pretend/19",
+        "needles": {
+          "acquired": null,
+          "aperture": {
+            "basis": [
+              [
+                -0.17794151602222857,
+                0,
+                -0.9840410646287638
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9840410646287638,
+                0,
+                -0.17794151602222857
+              ]
+            ],
+            "center": [
+              5.4565674320071915,
+              1.666,
+              -0.9048047819545204
+            ],
+            "corners": [
+              [
+                5.812450464051649,
+                -0.3340000000000001,
+                1.0632773473030073
+              ],
+              [
+                5.100684399962734,
+                -0.3340000000000001,
+                -2.8728869112120483
+              ],
+              [
+                5.100684399962734,
+                3.666,
+                -2.8728869112120483
+              ],
+              [
+                5.812450464051649,
+                3.666,
+                1.0632773473030073
+              ]
+            ],
+            "extent": 4
+          },
+          "entry": [
+            5.4565674320071915,
+            1.666,
+            -0.9048047819545204
+          ],
+          "from": {
+            "address": [
+              1,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.220001,
+                0.18
+              ]
+            ],
+            "axis": [
+              0.9840410646287638,
+              0,
+              -0.17794151602222857
+            ],
+            "basis": [
+              [
+                -0.17794151602222857,
+                0,
+                -0.9840410646287638
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9840410646287638,
+                0,
+                -0.17794151602222857
+              ]
+            ],
+            "point": [
+              5.4565674320071915,
+              1.666,
+              -0.9048047819545204
+            ],
+            "reciprocal": [
+              8.45656743200719,
+              4.115195218045479,
+              -1.266
+            ]
+          },
+          "preceding": null,
+          "toward": {
+            "address": [
+              2,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.220001,
+                0.18
+              ]
+            ],
+            "axis": [
+              0.9840410646287638,
+              0,
+              -0.17794151602222857
+            ],
+            "basis": [
+              [
+                -0.17794151602222857,
+                0,
+                -0.9840410646287638
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9840410646287638,
+                0,
+                -0.17794151602222857
+              ]
+            ],
+            "point": [
+              5.4565674320071915,
+              1.666,
+              -0.9048047819545204
+            ],
+            "reciprocal": [
+              8.45656743200719,
+              4.115195218045479,
+              -1.266
+            ]
+          }
+        },
+        "pinning": [
+          5.4565674320071915,
+          1.666,
+          -0.9048047819545204
+        ],
+        "predecessor": {
+          "material": "card-pretend/15",
+          "tail": [
+            5.4565674320071915,
+            1.666,
+            -0.9048047819545204
+          ],
+          "turn": 1
+        },
+        "revision": "38ebbe2183a4a0e95a4524d4eeb95170a8e65c12d0a965af0e4b4226e3eb19af",
+        "ribbonSection": {
+          "authoredHead": {
+            "character": "G",
+            "revision": "1fb3e39738c63b4a9d0c2ec7b2369ed882a75d6e65f1d9f905375d3713ea7242"
+          },
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.1433593512123784
+          ],
+          "holding": "personal",
+          "material": "card-pretend/19",
+          "revision": "38ebbe2183a4a0e95a4524d4eeb95170a8e65c12d0a965af0e4b4226e3eb19af",
+          "road": "ribbon-source-25",
+          "roadRegistration": "9d8af0dd04f51e407e71a8e2ab659994ee2efdb1667f50be7b02243d2e2e71b8",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ],
+          "turn": 2
+        },
+        "road": "9d8af0dd04f51e407e71a8e2ab659994ee2efdb1667f50be7b02243d2e2e71b8",
+        "turn": 2
+      },
+      "censusDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+    }
+  ]
+}

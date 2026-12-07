@@ -126,6 +126,24 @@ try {
           assert.deepEqual(table.table,expected.sensory.table);
           assert.equal(table.shimmer.seed,expected.sensory.shimmer.seed);
           await id("sounding-lantern-target").getByText(/TURN 2/).waitFor({state:"attached"});
+          await id("steering-groundward").locator(":scope > summary").click();
+          await touchOrClick(id("steering-read"));
+          await id("steering-account").waitFor();
+          for (const office of ["furnishments","relationings","standing"]) {
+            const data=await id("steering-download-"+office).getAttribute("href");
+            await id("steering_"+office).fill(Buffer.from(data.split(",")[1],"base64").toString("utf8"));
+          }
+          await id("steering_location").selectOption("alternate");
+          await touchOrClick(id("steering-submit"));
+          await id("steering-return").waitFor();
+          const signed=JSON.parse(await id("steering-return").getAttribute("data-standing"));
+          assert.equal(signed.identity.turn,3);
+          assert.deepEqual(signed.operation.sensory.jacket.acquired,expected.sensory.jacket.acquired);
+          assert.deepEqual(signed.operation.sensory.profile,expected.sensory.profile);
+          assert.deepEqual(signed.operation.sensory.table,expected.sensory.table);
+          assert.equal(signed.operation.sensory.lanterning.attention.selected.target.turn,2);
+          assert.equal(Object.keys(signed.operation.sensory.lanterning.attention.targets).length,2);
+          await quietSounding(page);
         }
         if (seventh) {
           assert.equal((await census()).sourceDigest,expected.censusDigest);
