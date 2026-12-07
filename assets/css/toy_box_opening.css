@@ -1171,3 +1171,11 @@
   stroke: #fff6dc;
   stroke-width: 4px;
 }
+
+#constitutional-middle:has(#ordinary-transverse-bar) .central-regarding circle {
+  pointer-events: stroke;
+}
+
+#constitutional-middle:has(#ordinary-transverse-bar) .central-regarding path {
+  pointer-events: none;
+}

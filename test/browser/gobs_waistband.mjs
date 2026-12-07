@@ -38,10 +38,11 @@ async function drag(page, session, mode, step) {
     return {
       x:center.x, y:center.y, displacement:direction.map(value => value*span/(2*Number(control.dataset.limit))),
       hit:document.elementFromPoint(center.x,center.y)?.closest("[data-transverse-control]")?.id,
+      obstruction:document.elementFromPoint(center.x,center.y)?.outerHTML.slice(0,250),
     };
   }, mode);
-  const {x,y,displacement,hit} = gesture;
-  assert.equal(hit,"ordinary-transverse-bar");
+  const {x,y,displacement,hit,obstruction} = gesture;
+  assert.equal(hit,"ordinary-transverse-bar", obstruction);
   const toward = {x:x+step*displacement[0],y:y+step*displacement[1]};
   if (session) {
     await session.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[{x,y}]});
