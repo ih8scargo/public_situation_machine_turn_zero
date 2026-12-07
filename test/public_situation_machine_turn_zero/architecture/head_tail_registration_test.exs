@@ -55,6 +55,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistrationTest d
     assert HeadTailRegistration.signed_purchase(axis, start, axis) == nil
   end
 
+  test "a collapsed Road retains its terminal landmark and refuses its directed purchase" do
+    proposal = FurnishingSurface.ordinary_proposal(CardMotor.initial())
+    point = hd(proposal["wedgings"])["center"]
+
+    proposal =
+      Map.update!(proposal, "wedgings", &Enum.map(&1, fn row -> %{row | "center" => point} end))
+
+    reading =
+      HeadTailRegistration.read(proposal, FurnishingSurface.road_registration(proposal), nil)
+
+    assert reading["road"]["developed"] == 0
+    assert reading["tail"]["point"] == point
+    assert reading["tail"]["direction"] == nil
+    assert reading["receiving"]["signedTailPurchase"] == nil
+    assert reading["receiving"]["finite"]["contact"] == nil
+    assert reading["receiving"]["finite"]["refusal"] =~ "no distinct terminal segment"
+  end
+
   test "an ordinary guarded material TURN retains the exact earlier Head and Tail comparison" do
     prepared =
       CardMotor.initial()

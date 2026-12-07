@@ -170,6 +170,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     acquired_road = FurnishingSurface.acquired_road(current)
 
+    tail = prepared_native && prepared_native.registration["tail"]
+
     active_road =
       if acquired_road && is_nil(proposal["opticalPurchase"]) &&
            is_nil(proposal["ordinaryInterpolation"]),
@@ -432,10 +434,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       monitor: Enum.map(monitor_outline, view),
       head_tail: prepared_native && prepared_native.registration,
       tail_staging:
-        if prepared_native && proposal["draftDigest"] do
-          tail = prepared_native.registration["tail"]
-          Enum.map([tail["from"], tail["point"]], view)
-        end,
+        if(tail && tail["direction"] && proposal["draftDigest"],
+          do: Enum.map([tail["from"], tail["point"]], view)
+        ),
       acquired_head_tail: get_in(current, ["reciprocalSuccession", "headTail"]),
       seventh_reference: seventh_reference,
       finite_closure: finite_closure,

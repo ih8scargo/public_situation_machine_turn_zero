@@ -34,7 +34,7 @@ defmodule PublicSituationMachineTurnZeroWeb.OrdinarySurfacingView do
             Bearing {row["forward"]["bearing"]}° · {row["forward"]["aperture"]}
           </p>
           <p :if={row["id"] == "situation" && @registration} id="ordinary-tail-purchase">
-            Tail POINTING · {row["forward"]["tailContact"]}
+            Tail POINTING · {row["forward"]["tailContact"]} {row["forward"]["tailRefusal"]}
             <span :if={row["forward"]["tailPurchase"] != nil}>
               · {Float.round(row["forward"]["tailPurchase"], 2)}°
             </span>

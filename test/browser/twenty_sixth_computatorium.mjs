@@ -263,6 +263,11 @@ try {
         assert.deepEqual(continuedA.acquired, continuedB.acquired);
         assert.equal(await get(page, "ordinary-registered").getAttribute("data-digest"), digestOf(nextString));
         const receipt = continuedA.acquired.reciprocalSuccession;
+        if (receipt.road.developed <= 1e-9) {
+          assert.equal(receipt.headTail.tail.direction,null);
+          assert.equal(receipt.headTail.receiving.signedTailPurchase,null);
+          assert.match(receipt.headTail.receiving.finite.refusal,/no distinct terminal segment/);
+        }
         assert.deepEqual(receipt.sequence, ["A", "B", "A"]);
         assert.equal(receipt.bearing, prospective.bearing);
         assert.equal(receipt.predecessor.turn, previous.index);

@@ -69,6 +69,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinarySurfacing do
           "cage" => get_in(census, ["prospect", "placement"]),
           "tailPurchase" => get_in(middle.head_tail, ["receiving", "signedTailPurchase", face]),
           "tailContact" => get_in(middle.head_tail, ["receiving", "finite", "standing"]),
+          "tailRefusal" => get_in(middle.head_tail, ["receiving", "finite", "refusal"]),
           "seamRefusal" => get_in(middle.head_tail, ["seam", "refusal"]),
           "resource" => resource
         },

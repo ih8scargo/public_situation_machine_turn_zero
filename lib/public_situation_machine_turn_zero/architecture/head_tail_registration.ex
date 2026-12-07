@@ -24,12 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     head = RibbonSection.head(receiver["center"], nil)
     section = RibbonSection.section(road)
     native = section["native"]
-    path = Enum.dedup(road["path"])
-    [tail, before | _] = Enum.reverse(path)
-    direction = unit(sub(tail, before))
-    [received | _] = receiver["basis"]
-    axis = ProjectioningManifold.bearing_axis()
-    purchase = signed_purchase(direction, received, axis)
+    {tail, purchase, entry} = tail(road["path"], receiver)
     receipt = preceding && preceding["reciprocalSuccession"]
 
     %{
@@ -49,7 +44,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
         "identity" => RibbonSection.identity(road),
         "nativeToes" => [native["leadingToe"], native["trailingToe"]],
         "chartInverseResidual" =>
-          inverse_residual([native["leadingToe"], native["trailingToe"], before, tail]),
+          inverse_residual([
+            native["leadingToe"],
+            native["trailingToe"],
+            tail["from"],
+            tail["point"]
+          ]),
         "projectedToes" => [
           section["projection"]["leadingToe"],
           section["projection"]["trailingToe"]
@@ -57,19 +57,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
         "widthRegistrations" => [0.12, 0.36],
         "thickness" => nil
       },
-      "tail" => %{
-        "from" => before,
-        "point" => tail,
-        "direction" => direction,
-        "precedingBendDegrees" => bend(path, direction),
-        "charts" => signed_charts(before, tail, direction, axis)
-      },
+      "tail" => tail,
       "receiving" => %{
         "pocket" => proposal["pocket"],
         "address" => proposal["address"],
         "frame" => Map.take(receiver, ~w(center basis)),
         "signedTailPurchase" => purchase,
-        "finite" => finite(receiver["corners"], before, sub(tail, before)),
+        "finite" => entry,
         "precedingPlanePurchase" =>
           if(preceding, do: ConstitutionalAlignment.purchase(preceding, receiver))
       },
@@ -133,6 +127,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     end
   end
 
+  defp tail(path, receiver) do
+    ordered = Enum.dedup(path)
+    [point | previous] = Enum.reverse(ordered)
+    before = Enum.find(previous, &(norm(sub(point, &1)) > @epsilon))
+
+    if before do
+      direction = unit(sub(point, before))
+      axis = ProjectioningManifold.bearing_axis()
+      [received | _] = receiver["basis"]
+
+      {%{
+         "from" => before,
+         "point" => point,
+         "direction" => direction,
+         "precedingBendDegrees" => bend(ordered, direction),
+         "charts" => signed_charts(before, point, direction, axis)
+       }, signed_purchase(direction, received, axis),
+       finite(receiver["corners"], before, sub(point, before))}
+    else
+      refusal = "The ordered Road has no distinct terminal segment to direct a Tail purchase."
+
+      {%{"point" => point, "from" => nil, "direction" => nil, "refusal" => refusal}, nil,
+       %{"standing" => "refused finite contact", "contact" => nil, "refusal" => refusal}}
+    end
+  end
+
   defp signed_charts(before, tail, direction, axis) do
     Map.new(["A", "B"], fn face ->
       {face,
@@ -151,6 +171,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
 
   defp inverse_residual(points) do
     points
+    |> Enum.reject(&is_nil/1)
     |> Enum.map(fn point ->
       returned = point |> CardRelationings.point("B") |> CardRelationings.native_point("B")
       norm(sub(point, returned))
