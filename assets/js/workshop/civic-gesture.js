@@ -16,6 +16,12 @@ export const CivicGesture={
         this.beginInaugural(event)
         return
       }
+      const pinning=event.target.closest("[data-upstanding-grip]")
+      if(event.isPrimary&&event.button===0&&pinning&&!this.start){
+        this.start={id:event.pointerId,pinning:pinning.dataset.upstandingGrip}
+        this.el.setPointerCapture(event.pointerId)
+        return
+      }
       const bar=event.target.closest("[data-transverse-control]")
       if(event.isPrimary&&event.button===0&&bar&&!this.start){
         const glass=this.el.querySelector("#civic-glass")
@@ -68,6 +74,7 @@ export const CivicGesture={
         const span=Math.max(0,Math.min(1,(event.clientX-glass.left)/glass.width))
         this.el.style.setProperty("--cage-regarding",`${Math.round(span*100)}%`)
       }
+      if(start?.id===event.pointerId&&start.pinning) return
       if(start?.id===event.pointerId&&start.bar){
         this.scanBar(event,start.bar)
       } else if(start?.id===event.pointerId) {
@@ -87,6 +94,10 @@ export const CivicGesture={
       const start=this.start
       if(start?.id!==event.pointerId) return
       this.start=null
+      if(start.pinning){
+        this.pushEvent("upstanding",{action:"grip",token:start.pinning})
+        return
+      }
       if(start.inaugural){
         this.finishInaugural(event,start)
         return
@@ -152,6 +163,12 @@ export const CivicGesture={
         const delta={ArrowLeft:-1,ArrowRight:1,ArrowDown:-1,ArrowUp:1}[event.key]
         const station=event.key==="Home" ? 0 : event.key==="End" ? limit : current+delta
         this.move("bar-regarding",{station:String(Math.max(-limit,Math.min(limit,station)))})
+        return
+      }
+      const pinning=event.target.closest("[data-upstanding-grip]")
+      if(pinning&&["Enter"," "].includes(event.key)){
+        event.preventDefault()
+        this.pushEvent("upstanding",{action:"grip",token:pinning.dataset.upstandingGrip})
         return
       }
       const grip=event.target.closest("#prospective-cross-grip")

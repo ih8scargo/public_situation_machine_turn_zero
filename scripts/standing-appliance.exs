@@ -56,6 +56,7 @@ defmodule StandingAppliance do
             presentation: "eighteenth",
             civic_instrument: true,
             inaugural_course: System.get_env("PSM_INAUGURAL_WITNESS") != "false",
+            fifth_course: false,
             responsive: true
           )
       end

@@ -96,6 +96,15 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polygon id="landinging-here-wedge" class="central-wedge" points={points(@model.wedge)} />
       <polyline id="landinging-here-square" class="central-here" points={points(@model.here)} />
       <polyline id="centered-approach" class="central-approach" points={points(@model.leading)} />
+      <g
+        :if={@model.prepared_stage}
+        id="ordinary-prepared-stage"
+        data-reading={Jason.encode!(@model.prepared_stage.reading)}
+        class="fifth-prepared-stage"
+      >
+        <polygon points={points(@model.prepared_stage.stage)} />
+        <polygon id="ordinary-prepared-there" points={points(@model.prepared_stage.there)} />
+      </g>
       <.transverse :if={@model.transverse} model={@model.transverse} />
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
       <polyline
@@ -362,6 +371,11 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <circle r="13" />
         <path d="M-6 0H6M-6 0L-3 -3M6 0L3 3" />
       </g>
+      <PublicSituationMachineTurnZeroWeb.UpstandingView.geometry
+        :if={@model.upstanding}
+        reading={@model.upstanding}
+        model={@model.upstanding_view}
+      />
       <.inaugural_geometry
         :if={@coming_aboard && !@coming_aboard.authored && @face == "A"}
         course={@coming_aboard}

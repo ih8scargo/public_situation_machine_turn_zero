@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     SheetAugmentation,
     TheatreStanding,
     TransverseRegarding,
+    UpstandingRegarding,
     TraversalingPurchase
   }
 
@@ -199,6 +200,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     movement = sub(List.last(section_path), first)
     axes = Computatorium.axes()
 
+    fifth = Map.get(approach, :fifth_regarding)
+
+    upstanding =
+      if fifth do
+        cards |> UpstandingRegarding.source(approach) |> UpstandingRegarding.read(fifth)
+      end
+
+    prepared_stage = if(fifth && is_nil(current), do: UpstandingRegarding.prepared())
+
+    upstanding_view =
+      if upstanding do
+        read_face = upstanding["face"]
+        signed = &CardRelationings.point(&1, read_face)
+        camera = projector(signed.(center), approach, read_face)
+
+        %{
+          pin: view.(upstanding["pin"]["point"]),
+          extent: get_in(upstanding, ["gauge", "enVizionizing"]),
+          table: Enum.map(upstanding["table"]["presented"], camera),
+          crossing: Enum.map(upstanding["crossing"]["presented"], camera),
+          material:
+            Enum.map(Enum.take(upstanding["material"]["faces"], 2), fn cap ->
+              Enum.map(cap, &camera.(signed.(&1)))
+            end),
+          toes:
+            Enum.map(~w(leadingToe trailingToe), &camera.(signed.(upstanding["material"][&1]))),
+          path: Enum.map(get_in(upstanding, ["gauge", "enVizionizing"]) || [], camera)
+        }
+      end
+
     evidence = %{
       grounding: signing.(rail.pinning),
       seat: signing.(body["seat"]),
@@ -355,6 +386,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           }
         end),
       monitor: Enum.map(monitor_outline, view),
+      upstanding: upstanding,
+      upstanding_view: upstanding_view,
+      prepared_stage:
+        if(prepared_stage,
+          do: %{
+            reading: prepared_stage,
+            stage: Enum.map(prepared_stage["stage"]["corners"], view),
+            there: Enum.map(prepared_stage["preparedThere"]["corners"], view)
+          }
+        ),
       rooming: view.(door["threshold"]),
       rooming_id: door["id"],
       ribbon_section: ribbon_section,

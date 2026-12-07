@@ -38,6 +38,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   @external_resource @copyright
   @copyright_paragraphs @copyright |> File.read!() |> String.trim() |> String.split("\n\n")
 
+  attr :fifth_regarding, :map, default: nil
+  attr :steering_account, :any, default: nil
   attr :cards, :map, default: nil
   attr :diorama, :boolean, default: false
   attr :cob_ready, :boolean, default: false
@@ -159,6 +161,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     center_approach =
       if assigns.coming_aboard,
         do: Map.put(center_approach, :inaugural_course, assigns.coming_aboard),
+        else: center_approach
+
+    center_approach =
+      if central && assigns.fifth_regarding,
+        do: Map.put(center_approach, :fifth_regarding, assigns.fifth_regarding),
         else: center_approach
 
     middle_face = if central && assigns.common_onward, do: "B", else: face
@@ -611,6 +618,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               </p>
             </section>
           </div>
+          <PublicSituationMachineTurnZeroWeb.UpstandingView.controls
+            :if={@middle && @middle.upstanding}
+            reading={@middle.upstanding}
+          />
+          <PublicSituationMachineTurnZeroWeb.UpstandingView.steering
+            :if={@fifth_regarding && @folder && @middle}
+            account={@steering_account}
+          />
           <details :if={@middle} id="ordinary-ribbon-joints">
             <summary>Registered Ribbonating section</summary>
             <dl>

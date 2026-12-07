@@ -80,6 +80,57 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  def steering_identity(owner, folder) do
+    with {:ok, id} <- owner_id(owner),
+         %Standing{standing: %{"scope" => scope, "lanes" => lanes}} <-
+           Repo.get(Standing, id, log: false),
+         %{"folder" => %{"id" => ^folder}, "cardMotor" => %{} = cards} = lane <- lanes[scope] do
+      alias PublicSituationMachineTurnZero.Architecture.{
+        FurnishingSurface,
+        InauguralComingAboard,
+        TheatreStanding
+      }
+
+      active = TheatreStanding.current_turn(cards)
+      piece = cards["piece"]
+      elected = InauguralComingAboard.elected_rooming(cards)
+
+      door =
+        get_in(piece, ["ordinaryTable", "door"]) || get_in(cards, ["rooming", "door"]) ||
+          get_in(elected, ["id"])
+
+      if door do
+        receipt = active && active["reciprocalSuccession"]
+        material = piece && piece["id"]
+
+        file =
+          (lane["cabinet_files"] || %{})
+          |> Map.values()
+          |> Enum.find(&(&1["material"] == material && &1["turn"] == (active && active["index"])))
+
+        {:ok,
+         %{
+           "audience" => FurnishingSurface.digest(id <> ":" <> scope),
+           "holding" => folder,
+           "door" => door,
+           "pocket" => get_in(cards, ["pocket", "key"]),
+           "address" => get_in(cards, ["pocket_reference", "address"]),
+           "material" => material,
+           "turn" => if(active, do: active["index"], else: 0),
+           "revision" => receipt && receipt["revision"],
+           "receipt" =>
+             receipt &&
+               FurnishingSurface.digest(:erlang.term_to_binary(receipt, [:deterministic])),
+           "cabinet" => file && Map.take(file, ~w(reference digest))
+         }}
+      else
+        {:error, "Elect a surveyed ROOMING toward the Steering specimen."}
+      end
+    else
+      _ -> {:error, "The exact private Holding is unavailable for Groundward furnishing."}
+    end
+  end
+
   def outing_projection(owner, expected_folder, reference, face, yaw) when is_binary(reference) do
     with true <- Cabinet.enabled?(),
          {:ok, id} <- owner_id(owner),

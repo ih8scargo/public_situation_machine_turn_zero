@@ -7,6 +7,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
 const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
+const fifth = process.env.PSM_FIFTH_WITNESS === "true";
 const visuals = process.env.PSM_INAUGURAL_VISUALS;
 assert.ok(entrance && build);
 const browser = await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,args:["--no-sandbox"]});
@@ -86,6 +87,11 @@ try {
       await page.goto(entrance);
       await ready();
       await phase("rest");
+      if (fifth) {
+        await id("ordinary-prepared-there").waitFor();
+        const stage = JSON.parse(await id("ordinary-prepared-stage").getAttribute("data-reading"));
+        assert.equal(stage.preparedThere.extent,4);
+      }
       await globe(true);
       await zero();
       await id("inaugural-door-01").waitFor();
@@ -324,6 +330,76 @@ try {
         assert.equal(acquired.identity.authoredHead.character,"Ω");
         assert.deepEqual(acquired.section.leadingToe,held.section.leadingToe);
         assert.deepEqual(acquired.section.trailingToe,held.section.trailingToe);
+        let fifthReading = null;
+        if (fifth) {
+          const readUpstanding = async () => JSON.parse(await id("ordinary-upstanding").getAttribute("data-reading"));
+          const baseline = await readUpstanding();
+          assert.equal(baseline.active,false);
+          await touchOrClick(id("ordinary-over-across-pinning"));
+          await id("upstanding-crossing").waitFor();
+          const reciprocal = await readUpstanding();
+          assert.equal(reciprocal.face,"B");
+          assert.equal(reciprocal.bearing,-baseline.bearing);
+          assert.deepEqual(reciprocal.table.path,baseline.table.path);
+          assert.deepEqual(reciprocal.table.handlePath,baseline.table.handlePath);
+          assert.deepEqual(reciprocal.identity,baseline.identity);
+          assert.ok(reciprocal.inverseResidual<1e-9);
+          assert.notDeepEqual(reciprocal.crossing.eye.origin,reciprocal.crossing.projection.origin);
+          assert.ok(Number.isFinite(reciprocal.crossing.pinResidual));
+          await touchOrClick(id("upstanding-view-A"));
+          await page.locator('#ordinary-upstanding[data-face="A"]').waitFor();
+          await touchOrClick(id("upstanding-elect-wedging"));
+          await id("ordinary-out-by").waitFor();
+          assert.equal((await readUpstanding()).gauge.entered,null);
+          const range=(await readUpstanding()).gauge.available;
+          assert.ok(range>0);
+          const input=id("gauge_extent");
+          const furnish=async value => {
+            await input.fill(String(value));
+            await touchOrClick(id("ordinary-gauge-apply"));
+          };
+          await furnish(0);
+          await id("ordinary-cob-traversaling").waitFor();
+          const zeroGauge=(await readUpstanding()).gauge;
+          assert.equal(zeroGauge.entered,0);
+          const elected=range/2;
+          await furnish(elected);
+          await page.waitForFunction(value=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).gauge.entered===value,elected);
+          const gauged=await readUpstanding();
+          assert.notDeepEqual(gauged.gauge.cobPath,zeroGauge.cobPath);
+          assert.ok(Math.abs(gauged.gauge.particular.particular-elected)<1e-9);
+          await furnish(range+1);
+          await id("ordinary-upstanding-refusal").getByText(/bounds/).waitFor();
+          assert.equal((await readUpstanding()).gauge.entered,elected);
+          await touchOrClick(id("upstanding-return"));
+          await id("upstanding-crossing").waitFor({state:"detached"});
+          const returned=await readUpstanding();
+          assert.deepEqual(returned.identity,baseline.identity);
+          assert.deepEqual(returned.table,baseline.table);
+          assert.equal(returned.gauge,null);
+          await id("steering-groundward").locator("summary").click();
+          await touchOrClick(id("steering-read"));
+          await id("steering-account").waitFor();
+          const csv = {};
+          for (const file of ["furnishments","relationings","standing"]) {
+            const data = await id("steering-download-"+file).getAttribute("href");
+            csv[file] = Buffer.from(data.split(",")[1],"base64").toString("utf8");
+            assert.ok(csv[file].startsWith('"schema","bundle_id"'));
+          }
+          await id("steering_furnishments").fill(csv.furnishments);
+          await id("steering_relationings").fill(csv.relationings);
+          await id("steering_standing").fill(csv.standing);
+          await id("steering_location").selectOption("alternate");
+          await touchOrClick(id("steering-submit"));
+          await id("steering-return").waitFor();
+          const groundward=JSON.parse(await id("steering-return").getAttribute("data-standing"));
+          assert.equal(groundward.identity.turn,1);
+          assert.equal(groundward.identity.material,baseline.identity.material);
+          assert.ok(groundward.operation.events.some(event=>event.office==="exact Return"));
+          assert.deepEqual(await receiptOf(),receipt);
+          fifthReading={range,elected,crossing:reciprocal.crossing,table:returned.table,gauge:gauged.gauge,
+            roundTrip:reciprocal.inverseResidual, groundwardReturned:true};
+        }
         await shot("ribbon-acquired");
         const filed=await cabinetFile(acquired.identity.material);
         await enter("Relinquish this session");
@@ -335,7 +411,7 @@ try {
         acquiredRibbon={cabinet:filed,holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
           binding:acquired.identity, leadingToe:acquired.section.leadingToe,
           trailingToe:acquired.section.trailingToe, joints:acquired.joints,
-          preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail};
+          preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail, fifthReading};
       }
       assert.deepEqual(errors,[]);
       const bounds = await id("civic-aperture").evaluate(node=>{

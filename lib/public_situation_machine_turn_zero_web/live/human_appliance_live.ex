@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   use Phoenix.LiveView, log: false
 
   alias PublicSituationMachineTurnZero.Grounding
+  alias PublicSituationMachineTurnZero.Grounding.SteeringAccount
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
@@ -13,7 +14,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     StandingLandinging,
     ReciprocalRegistration,
     ResponsiveApproach,
-    TheatreMotor
+    TheatreMotor,
+    UpstandingRegarding
   }
 
   alias PublicSituationMachineTurnZeroWeb.{CivicInstrumentView, Layouts}
@@ -47,6 +49,9 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        inaugural_mode:
          session["inaugural_course"] == true && session["diorama_course"] == true &&
            socket.assigns.live_action == :ft && FurnishingSurface.ordinary?(card_state),
+       fifth_mode: session["fifth_course"] == true && session["diorama_course"] == true,
+       fifth_regarding: UpstandingRegarding.initial(),
+       steering_account: nil,
        inaugural_progress: 0,
        inaugural_prospect: nil,
        inaugural_lock: nil,
@@ -94,6 +99,66 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   def handle_event("ordinary-aboard", _, %{assigns: %{inaugural_mode: true}} = socket),
     do: {:noreply, socket}
+
+  def handle_event(
+        "upstanding",
+        %{"action" => action} = data,
+        %{assigns: %{fifth_mode: true, civic_folder: %{}, cards: cards, responsive: approach}} =
+          socket
+      ) do
+    source = UpstandingRegarding.source(cards, approach)
+    next = UpstandingRegarding.apply(source, socket.assigns.fifth_regarding, action, data)
+    {:noreply, assign(socket, :fifth_regarding, next)}
+  end
+
+  def handle_event("upstanding-gauge", %{"gauge" => %{} = data}, socket),
+    do: handle_event("upstanding", Map.put(data, "action", "gauge"), socket)
+
+  def handle_event("upstanding", _, socket), do: {:noreply, socket}
+
+  def handle_event(
+        "steering-snapshot",
+        _,
+        %{assigns: %{fifth_mode: true, civic_folder: %{"id" => folder}}} = socket
+      ) do
+    assigns = socket.assigns
+
+    outcome =
+      with {:ok, identity} <- Grounding.steering_identity(assigns.arrival_owner, folder) do
+        reading =
+          assigns.cards
+          |> UpstandingRegarding.source(assigns.responsive)
+          |> UpstandingRegarding.read(assigns.fifth_regarding)
+
+        SteeringAccount.snapshot(socket, identity, reading, "primary")
+      end
+
+    {:noreply, assign(socket, :steering_account, {:snapshot, outcome})}
+  end
+
+  def handle_event(
+        "steering-restore",
+        %{"steering" => documents},
+        %{assigns: %{fifth_mode: true, profile_name: name, civic_folder: %{"id" => folder}}} =
+          socket
+      )
+      when is_binary(name) do
+    outcome =
+      with {:ok, identity} <- Grounding.steering_identity(socket.assigns.arrival_owner, folder) do
+        SteeringAccount.restore(socket, identity, documents, documents["location"])
+      end
+
+    {:noreply, assign(socket, :steering_account, {:return, outcome})}
+  end
+
+  def handle_event("steering-restore", _, socket),
+    do:
+      {:noreply,
+       assign(
+         socket,
+         :steering_account,
+         {:return, {:error, "Authenticate to the appointed Holding before Groundward Return."}}
+       )}
 
   def handle_event("inaugural", %{"action" => action} = data, socket),
     do: {:noreply, inaugural_event(socket, action, data)}
@@ -1086,6 +1151,21 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   defp apply_responsive(socket, _, "seated-plane", _), do: socket
+
+  defp apply_responsive(
+         %{assigns: %{fifth_regarding: %{active: token}}} = socket,
+         _,
+         "tip-table",
+         _
+       )
+       when is_binary(token) do
+    state = %{
+      socket.assigns.fifth_regarding
+      | refusal: "Return from the PINNING before using the independent Table handle."
+    }
+
+    assign(socket, :fifth_regarding, state)
+  end
 
   defp apply_responsive(socket, state, operation, values)
        when operation in ["tip-table", "pivot-human", "bar-regarding", "surface-address"] do

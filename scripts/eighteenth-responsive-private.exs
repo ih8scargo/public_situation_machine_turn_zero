@@ -24,6 +24,7 @@ Application.put_env(app, :private_machine,
   cards: true,
   diorama_course: System.get_env("PSM_DIORAMA_FIXTURE") == "true",
   inaugural_course: System.get_env("PSM_INAUGURAL_WITNESS") == "true",
+  fifth_course: System.get_env("PSM_FIFTH_WITNESS") == "true",
   responsive: true
 )
 

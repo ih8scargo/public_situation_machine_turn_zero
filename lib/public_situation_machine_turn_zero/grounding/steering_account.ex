@@ -1,0 +1,216 @@
+defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
+  @moduledoc "Bounded canonical Groundward account of the exact Steering resource and ordinary Standing."
+
+  alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
+
+  @source "921496425d6c570571f5559290456a8c2b869aec"
+  @inventory Path.expand("../../../priv/grounding/twenty-sixth/steering-resources.csv", __DIR__)
+  @external_resource @inventory
+  @resources @inventory
+             |> File.read!()
+             |> String.split(~r/\r?\n/, trim: true)
+             |> tl()
+             |> Enum.map(&String.split(&1, ",", parts: 4))
+  @schema "groundward-steering/1"
+  @salt "ordinary groundward steering account"
+  @limit 360_000
+  @furnishments ~w(schema bundle_id resource_id kind constitutional_locality source_ref source_revision sha256 requires_id availability verification_ref)
+  @relationings ~w(schema bundle_id relation_id operation_id from_id toward_id office appointment_ref frame_from frame_toward forward_ref inverse_ref view source_revision disposition)
+  @standing ~w(schema bundle_id operation_id predecessor_id occasion_kind appointment_ref requirements_ref material_ref turn revision receipt_ref result_ref disposition refusal_ref return_ref)
+
+  def snapshot(context, identity, reading, location) do
+    with :ok <- resources_available(location) do
+      bundle = Ecto.UUID.generate()
+      resource_rows = Enum.map(@resources, &resource_row(bundle, identity, &1))
+
+      runtime = [
+        @schema,
+        bundle,
+        "steering-runtime",
+        "runtime",
+        identity["door"],
+        "Python 3 standard library; loopback; source serve.py",
+        @source,
+        nil,
+        nil,
+        "registered requirement",
+        "steering/serve.py"
+      ]
+
+      entrance = [
+        @schema,
+        bundle,
+        "steering-entrance",
+        "entrance",
+        identity["door"],
+        "steering/index.html?at-rest",
+        @source,
+        nil,
+        "steering-runtime",
+        "regardable source",
+        "loopback runtime independent"
+      ]
+
+      resources = csv(@furnishments, [runtime, entrance | resource_rows])
+
+      relations =
+        csv(
+          @relationings,
+          Enum.map(["A", "B"], fn face ->
+            [
+              @schema,
+              bundle,
+              "regarding/" <> face,
+              "standing",
+              identity["door"],
+              identity["pocket"],
+              "FROM HERE · YT TOWARD YT FROM THERE",
+              "Steering AT REST",
+              "native",
+              face,
+              reference(Map.take(reading || %{}, ~w(pin crossing gauge frames))),
+              reference(Map.take(reading || %{}, ~w(inverseResidual frames))),
+              face,
+              @source,
+              "read-only"
+            ]
+          end)
+        )
+
+      state = %{
+        "bundle" => bundle,
+        "identity" => identity,
+        "operation" =>
+          Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal)),
+        "resources" => FurnishingSurface.digest(resources),
+        "relations" => FurnishingSurface.digest(relations)
+      }
+
+      anchor = Phoenix.Token.sign(context, @salt, state)
+      standing = standing_csv(state, anchor)
+      {:ok, %{"furnishments" => resources, "relationings" => relations, "standing" => standing}}
+    end
+  end
+
+  def restore(context, identity, documents, location) do
+    with {:ok, anchor} <- anchor(documents["standing"]),
+         {:ok, %{"identity" => ^identity} = state} <-
+           Phoenix.Token.verify(context, @salt, anchor, max_age: :infinity),
+         :ok <- exact(documents["furnishments"], state["resources"], "furnishments.csv"),
+         :ok <- exact(documents["relationings"], state["relations"], "relationings.csv"),
+         true <- documents["standing"] == standing_csv(state, anchor),
+         :ok <- resources_available(location) do
+      {:ok, Map.take(state, ~w(bundle identity operation))}
+    else
+      {:error, :invalid} -> {:error, "The Groundward Standing signature did not verify."}
+      {:error, _} = error -> error
+      false -> {:error, "standing.csv has an incompatible schema, result or reference."}
+      _ -> {:error, "The signed Standing is stale or belongs to another Holding or audience."}
+    end
+  end
+
+  def resources_available(location) do
+    root =
+      case location do
+        "primary" -> System.get_env("PSM_STEERING_RESOURCE_ROOT", File.cwd!())
+        "alternate" -> System.get_env("PSM_STEERING_ALTERNATE_ROOT")
+        _ -> nil
+      end
+
+    if is_binary(root) && Path.type(root) == :absolute do
+      Enum.reduce_while(@resources, :ok, fn [relative, digest, _, _], :ok ->
+        result =
+          with {:ok, path} <- Path.safe_relative_to(relative, root),
+               {:ok, content} <- File.read(Path.join(root, path)) do
+            exact(content, digest, relative, :resource)
+          else
+            _ -> {:error, "The registered Steering resource is unavailable · #{relative}."}
+          end
+
+        case result do
+          :ok -> {:cont, :ok}
+          error -> {:halt, error}
+        end
+      end)
+    else
+      {:error, "The selected resource locality has no appointed repository root."}
+    end
+  end
+
+  defp resource_row(bundle, identity, [path, digest, office, _]) do
+    [
+      @schema,
+      bundle,
+      "file/" <> FurnishingSurface.digest(path),
+      office,
+      identity["door"],
+      path,
+      @source,
+      digest,
+      "steering-runtime",
+      "exact bytes",
+      "sha256"
+    ]
+  end
+
+  defp standing_csv(state, anchor) do
+    id = state["identity"]
+    operation = state["operation"]
+
+    events =
+      Enum.reverse(operation["events"] || []) ++
+        [%{"office" => "Standing", "refusal" => operation["refusal"]}]
+
+    rows =
+      Enum.with_index(events, fn event, index ->
+        [
+          @schema,
+          state["bundle"],
+          "operation/#{index}",
+          if(index > 0, do: "operation/#{index - 1}"),
+          event["office"],
+          id["pocket"],
+          "furnishments.csv",
+          id["material"],
+          id["turn"],
+          id["revision"],
+          id["receipt"],
+          reference(event),
+          if(event["refusal"], do: "refused", else: "retained"),
+          event["refusal"],
+          if(index == length(events) - 1, do: anchor)
+        ]
+      end)
+
+    csv(@standing, rows)
+  end
+
+  defp anchor(csv) when is_binary(csv) and byte_size(csv) <= @limit do
+    case Regex.run(~r/,"([A-Za-z0-9_.-]+)"\n\z/, csv) do
+      [_, token] -> {:ok, token}
+      _ -> {:error, "standing.csv has no exact signed Return reference."}
+    end
+  end
+
+  defp anchor(_), do: {:error, "Furnish the exact bounded standing.csv."}
+
+  defp exact(value, digest, name, kind \\ :csv) do
+    bounded = is_binary(value) && (kind == :resource || byte_size(value) <= @limit)
+
+    if bounded && FurnishingSurface.digest(value) == digest,
+      do: :ok,
+      else: {:error, "Changed or incompatible bytes · #{name}."}
+  end
+
+  defp reference(value),
+    do: value |> :erlang.term_to_binary([:deterministic]) |> FurnishingSurface.digest()
+
+  defp csv(header, rows), do: Enum.map_join([header | rows], "", &row/1)
+
+  defp row(fields) do
+    Enum.map_join(fields, ",", fn value ->
+      escaped = value |> to_string() |> String.replace("\"", "\"\"")
+      "\"" <> escaped <> "\""
+    end) <> "\n"
+  end
+end
