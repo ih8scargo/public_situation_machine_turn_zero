@@ -14,7 +14,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, RoomToyBox}
 
   @stations ~w(landinging groundward here-square waistband gallery footing table human-consoling
                cob-consoling projectioning-cross stage flat-ninth understage toy-box post)
@@ -87,6 +89,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
       footing_turn: 0.125,
       opening: 0.25,
       working_card: 0.1
+    }
+  end
+
+  def opening_degrees, do: round(360 * measures().opening)
+
+  def ordinary_road_measures(road) do
+    measures = measures()
+    axes = axes()
+    table = table_datums()["table"]
+    cob = add(table, scale(axes.up, measures.cob_up))
+    difference = sub(road["receivingFrame"]["center"], table)
+    level = sub(difference, scale(axes.up, dot(difference, axes.up)))
+    ahead = if norm(level) > 1.0e-9, do: add(cob, scale(unit(level), measures.cob_ahead))
+    origin = road["fromFrame"]["center"]
+    [opening_axis, direction, _] = road["fromFrame"]["basis"]
+    here = add(origin, scale(direction, -measures.re_step_here))
+    across = add(origin, scale(direction, measures.re_step_over_across))
+    room = RoomToyBox.origin()
+
+    %{
+      cubical: %{
+        source: "RoomToyBox.origin/0 · SIX native World comparison",
+        bounds: [room, add(room, List.duplicate(measures.cubical, 3))]
+      },
+      cob: %{
+        source: "twentieth-c-relationings.json#/tongue/cup/centers/table",
+        rise: [table, cob],
+        prospective: ahead && [cob, ahead]
+      },
+      re_step: %{
+        source: "Atlas II L13 detached comparison · signed originating frame",
+        points: [here, origin, across],
+        extent: norm(sub(across, here))
+      },
+      opening: %{
+        origin: origin,
+        from: direction,
+        toward: RoomRibbon.rotate(direction, opening_axis, 2 * :math.pi() * measures.opening),
+        axis: opening_axis,
+        degrees: opening_degrees()
+      }
     }
   end
 

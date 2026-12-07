@@ -1136,6 +1136,7 @@
 .road-aperture-outline, .road-con-jointing { fill: none; pointer-events: none; }
 .road-aperture-outline { stroke: #b8d6ca; stroke-width: 1; stroke-dasharray: 3 6; }
 .road-con-jointing { stroke: #d6aa70; stroke-width: 1.1; stroke-dasharray: 6 4; }
+.road-measure-lines { fill: none; stroke: #add7d6; stroke-width: 1; stroke-dasharray: 2 4; }
 #ordinary-janusite-inscription[data-scope="closed"] { opacity: .3; pointer-events: none; }
 .ordinary-aligning { display: grid; gap: .42rem; margin-block: .75rem; color: #c7dbdd; font-size: .8rem; }
 .ordinary-aligning p { margin: 0; }

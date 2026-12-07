@@ -180,6 +180,11 @@ try {
       assert.equal(await cage.locator(".road-cell-toe").count(), 2);
       assert.equal(await cage.locator(".road-cell-ribbon").count(), 2);
       assert.ok(await cage.locator(".road-cell-face").count() > 6);
+      const measured = await read("ordinary-road-measures", "measures");
+      assert.deepEqual(measured.cubical.bounds, [[1.5, 0, -5.5], [7.5, 6, 0.5]]);
+      assert.deepEqual(measured.cob.rise, [[6, 3, -2], [6, 4, -2]]);
+      near(measured.re_step.extent, 1);
+      assert.equal(measured.opening.degrees, 90);
       await click("ordinary-interpolate-2");
       await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
       const interpolated = await read("ordinary-letter-registration", "inscription");

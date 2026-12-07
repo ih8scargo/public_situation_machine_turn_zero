@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   @source @file |> File.read!() |> Jason.decode!()
   alias PublicSituationMachineTurnZero.Architecture.{
     Bearingings,
+    Computatorium,
     InstrumentedSurfacing,
     TransverseRegarding
   }
@@ -21,8 +22,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
   def control("right", _), do: {"roundabout", %{"delta" => 24}}
   def control("near", _), do: {"draw", %{"delta" => -0.18}}
   def control("away", _), do: {"draw", %{"delta" => 0.18}}
-  def control("pivot-human-from", _), do: {"pivot-human", %{"delta" => -90}}
-  def control("pivot-human-toward", _), do: {"pivot-human", %{"delta" => 90}}
+
+  def control("pivot-human-from", _),
+    do: {"pivot-human", %{"delta" => -Computatorium.opening_degrees()}}
+
+  def control("pivot-human-toward", _),
+    do: {"pivot-human", %{"delta" => Computatorium.opening_degrees()}}
+
   def control(operation, values), do: {operation, values}
 
   def initial do

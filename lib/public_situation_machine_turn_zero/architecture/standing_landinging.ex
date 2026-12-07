@@ -160,6 +160,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     aperture = ProjectioningManifold.road_aperture(center, approach.road_aperture)
     aperture_outline = Enum.map(aperture["corners"], view)
     relationings = RoadRelationings.read(cards, proposal, active_road, face)
+    road_measures = Computatorium.ordinary_road_measures(active_road)
     from_there = from_there(cards["piece"])
     first = hd(section_path)
     movement = sub(List.last(section_path), first)
@@ -213,6 +214,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       acquired_road: acquired_road,
       road_aperture: Map.put(aperture, "election", approach.road_aperture),
       road_relationings: relationings,
+      road_measures: road_measures,
       footing_reference: proposal["footing"]["reliable"],
       represented_receiver:
         if(fitment = proposal["receivingFitment"],
@@ -290,6 +292,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
             )
         ),
       road_aperture: aperture_outline,
+      road_measure_lines: %{
+        rise: Enum.map(road_measures.cob.rise, view),
+        prospective: Enum.map(road_measures.cob.prospective || [], view),
+        partition: Enum.map(road_measures.re_step.points, view)
+      },
       road_weave:
         Enum.map(relationings["weave"], fn line ->
           path =

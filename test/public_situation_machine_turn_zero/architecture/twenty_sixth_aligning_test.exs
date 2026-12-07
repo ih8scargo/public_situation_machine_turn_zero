@@ -266,6 +266,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     assert a["continuity"] == b["continuity"]
     assert List.last(a["weave"])["chart"]["disposition"] == "standing TOWARD"
 
+    measured = Computatorium.ordinary_road_measures(road)
+    assert measured.cubical.bounds == [[1.5, 0, -5.5], [7.5, 6, 0.5]]
+    assert measured.cob.rise == [[6, 3, -2], [6, 4, -2]]
+    [cob, ahead] = measured.cob.prospective
+    assert_in_delta norm(sub(ahead, cob)), 0.5, 1.0e-9
+    assert_in_delta dot(sub(ahead, cob), Computatorium.axes().up), 0, 1.0e-9
+    [here, anchor, across] = measured.re_step.points
+    assert_in_delta measured.re_step.extent, 1, 1.0e-9
+    assert_in_delta norm(sub(anchor, here)), 0.5, 1.0e-9
+    assert_in_delta norm(sub(across, anchor)), 0.5, 1.0e-9
+    assert_in_delta dot(measured.opening.from, measured.opening.toward), 0, 1.0e-9
+
     for {left, right} <- Enum.zip(a["points"], b["points"]) do
       assert left["from"] == right["from"]
       assert left["toward"] == right["toward"]

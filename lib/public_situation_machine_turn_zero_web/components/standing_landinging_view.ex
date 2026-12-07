@@ -141,6 +141,16 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         data-disposition={joint.disposition}
       />
       <g
+        :if={!@at_rest && @model.evidence.inscription.scope in ["letter", "interval"]}
+        id="ordinary-road-measures"
+        data-measures={Jason.encode!(@model.evidence.road_measures)}
+        class="road-measure-lines"
+      >
+        <polyline :for={{office, line} <- @model.road_measure_lines} points={points(line)}>
+          <title>{road_measure_title(office)}</title>
+        </polyline>
+      </g>
+      <g
         :if={!@at_rest && @model.inscription != []}
         id="ordinary-janusite-inscription"
         data-scope={@model.evidence.inscription.scope}
@@ -557,6 +567,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   end
 
   defp points(list), do: CivicInstrument.points(list)
+  defp road_measure_title(:rise), do: "COB UP BY ONE FROM the Table"
+  defp road_measure_title(:prospective), do: "Prospective COB HALF TOWARD the receiver"
+  defp road_measure_title(:partition), do: "RE-STEP extent · HALF FOR HERE and HALF OVER ACROSS"
   defp rounded(number), do: :erlang.float_to_binary(number / 1, decimals: 2)
   defp line(list), do: "M" <> Enum.map_join(list, "L", &Enum.join(&1, ","))
   defp at([x, y]), do: "translate(#{x} #{y})"

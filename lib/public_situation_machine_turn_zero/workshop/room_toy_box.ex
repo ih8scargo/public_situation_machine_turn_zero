@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
   def contract, do: "geometry-table-2026-11-16.v11"
   def views, do: @views
   def movements, do: @movements
+  def origin, do: @minimum
 
   def new,
     do: %{

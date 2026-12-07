@@ -22,6 +22,7 @@
     "M\tgiraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md",
     "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/civic_instrument.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/computatorium.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
@@ -30,6 +31,7 @@
     "M\tlib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
     "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
     "M\tlib/public_situation_machine_turn_zero/workshop/one_cubical_doorway.ex",
+    "M\tlib/public_situation_machine_turn_zero/workshop/room_toy_box.ex",
     "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
     "M\ttest/browser/twenty_sixth_aligning.mjs",
     "M\ttest/public_situation_machine_turn_zero/architecture/twenty_sixth_aligning_test.exs"

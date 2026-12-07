@@ -9,12 +9,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
     Computatorium,
     InscriptionResolution,
     ProjectioningManifold,
+    ResponsiveApproach,
     TheatreStanding,
     TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, sub: 2]
+    only: [cross: 2, dot: 2, norm: 1, sub: 2, unit: 1]
 
   alias PublicSituationMachineTurnZero.Workshop.OneCubicalDoorway
 
@@ -63,8 +64,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
     medium = TraversalingPurchase.medium()
     rail = Computatorium.vertical_rail()
     perch = Computatorium.ninth_join()
-    [floor | _] = hd(CivicInstrument.source()["wedgings"])["floor"]
+    [floor, floor_edge | _] = hd(CivicInstrument.source()["wedgings"])["floor"]
     table = proposal["workingTable"]
+    up = Computatorium.axes().up
+    floor_u = unit(sub(floor_edge, floor))
+
+    floor_frame = %{
+      "point" => floor,
+      "basis" => [floor_u, cross(up, floor_u), up],
+      "address" => "civic-registration.json#/wedgings/0/floor/0"
+    }
+
+    doorway = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == table["door"]))
+    [door_a, door_b, door_c | _] = doorway["points"]
+    door_u = unit(sub(door_b, door_a))
+    door_v = unit(sub(door_c, door_b))
+
+    door_frame = %{
+      "point" => doorway["threshold"],
+      "basis" => [door_u, door_v, cross(door_u, door_v)],
+      "address" => "responsive-registration.json#/doors/0/threshold"
+    }
+
     receipt = get_in(TheatreStanding.current_turn(cards), ["reciprocalSuccession"])
 
     fitment =
@@ -101,8 +122,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
       {"J04", frame.(perch.perch, "NINTH Perch"), frame.(perch.opening, "EIGHT opening"),
        ~w(P04 P05 P15 P20), %{"elevation" => perch.elevation_degrees},
        "Reciprocal Bearing and established material custody", true},
-      {"J05", frame.(floor, "civic-registration.json#/wedgings/0/floor/0"), start,
-       ~w(P02 P06 P11 P16 P17),
+      {"J05", floor_frame, start, ~w(P02 P06 P11 P16 P17),
        %{
          "cubical" => measures.cubical,
          "carrierAllocation" => 2 * OneCubicalDoorway.unit_half_extent()
@@ -150,7 +170,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
       end
 
     below_seat = ClaspedSections.valve().route.origin
-    j05 = line(points, "J05", [floor, table["threshold"], below_seat, start["point"]])
+    j05 = line(points, "J05", [floor, door_frame["point"], below_seat, start["point"]])
     j06 = line(points, "J06", road["path"])
 
     %{
@@ -164,7 +184,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoadRelationings do
         "orderedAddresses" => [head, tail],
         "belowSeat" => frame.(below_seat, "ClaspedSections.valve/0 · route.origin"),
         "belowSeatSignedHeight" => Enum.at(below_seat, 1) - Enum.at(medium["seat"], 1),
-        "door" => frame.(table["threshold"], table["source"]),
+        "door" => door_frame,
         "receiver" => stop,
         "sourceBearings" => InscriptionResolution.model()["relations"]
       },
