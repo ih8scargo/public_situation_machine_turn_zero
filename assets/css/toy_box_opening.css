@@ -899,8 +899,21 @@
   overflow-wrap: anywhere;
 }
 
+.ordinary-aperture-course {
+  --opening-width: min(100%, 69rem);
+}
+
+.ordinary-aperture-course #civic-aperture {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.ordinary-aperture-course #civic-glass {
+  width: 100%;
+  height: 100%;
+}
+
 .central-course {
-  --opening-width: min(calc(100vw - 1.5rem), 69rem);
   --center-stroke: #d5ae70;
   padding-block: .9rem 2rem;
   background: radial-gradient(ellipse at 46% 3%, #213945, #0b171e 72%);
@@ -911,30 +924,14 @@
   max-width: 45rem;
 }
 
-.constitutional-instrument {
-  align-items: stretch;
-  background: #12222bb8;
-  border: 1px solid #49636d;
-  border-radius: .85rem;
-  display: grid;
-  align-content: center;
-  overflow: hidden;
-}
-
 .central-course #civic-aperture {
   background:
     linear-gradient(#6a8c9e0b 1px, transparent 1px),
     linear-gradient(90deg, #6a8c9e0b 1px, transparent 1px),
     radial-gradient(ellipse at 48% 62%, #2a4551, #10202b 73%);
   background-size: 24px 24px, 24px 24px, auto;
-  border-radius: 0;
-  box-shadow: none;
-  min-width: 0;
-}
-
-.central-course #civic-glass {
-  aspect-ratio: 600 / 435;
-  max-height: 31rem;
+  border-radius: .65rem;
+  box-shadow: 0 .85rem 3rem #06101075;
 }
 
 .central-spine-shadow { fill: none; stroke: #080f16; stroke-width: 7px; }
@@ -985,35 +982,46 @@
 .central-course .shellhouse-here-tab polyline { stroke-width: 3px; }
 .central-course .shellhouse-tab-inscription { display: none; }
 
-.constitutional-flat {
+.ordinary-here-station,
+.ordinary-regarding-station {
+  width: min(100%, 44rem);
+  margin-inline: auto;
+  padding: 1rem clamp(.25rem, 2vw, 1rem);
   color: #d9e5e3;
-  padding: clamp(.95rem, 2.5vw, 1.55rem);
-  min-width: 0;
-  background: linear-gradient(145deg, #1f3741, #12252c 80%);
   text-align: left;
-  border-block-start: 1px solid #4a6771;
 }
-.constitutional-flat h2 {
+
+.ordinary-regarding-station {
+  border-block-start: 1px solid #38515a;
+}
+
+.ordinary-here-station > header {
+  width: auto;
+  margin-inline: 0;
+}
+
+.ordinary-here-station h2 {
+  overflow-wrap: anywhere;
   color: #f3e5c8;
   font: 500 clamp(1.6rem, 3.5vw, 2.35rem)/1.15 Georgia, serif;
   margin-block: .24rem .45rem;
 }
-.constitutional-flat header p, .constitutional-flat #central-bearing {
+.ordinary-here-station header p, .ordinary-regarding-station #central-bearing {
   font: 650 .7rem/1.4 system-ui, sans-serif;
   color: #9fbfc4;
   letter-spacing: .075em;
 }
-.constitutional-flat .constitutional-kicker { color: #e4bb78; }
-.constitutional-flat .ordinary-fashioning { margin-block: .95rem .5rem; }
-.constitutional-flat textarea { background: #11232e; border-color: #70909d; color: #f2efe4; width: 100%; }
-.constitutional-flat #ordinary-mobile-furnishing { gap: .48rem; margin-block: .55rem; }
+.ordinary-here-station .constitutional-kicker { color: #e4bb78; }
+.ordinary-here-station .ordinary-fashioning { margin-block: .95rem .5rem; }
+.ordinary-here-station textarea { background: #11232e; border-color: #70909d; color: #f2efe4; width: 100%; }
+.ordinary-here-station #ordinary-mobile-furnishing { gap: .48rem; margin-block: .55rem; }
 .center-regarding-controls, .central-furnishing-actions {
   display: flex;
   flex-wrap: wrap;
   gap: .35rem;
   margin-block: .7rem;
 }
-.center-regarding-controls button, .central-furnishing-actions button, .constitutional-flat #ordinary-swipe-cross {
+.center-regarding-controls button, .central-furnishing-actions button, .ordinary-here-station #ordinary-swipe-cross {
   border: 1px solid #75939b;
   border-radius: .35rem;
   min-height: 2.5rem;
@@ -1022,28 +1030,15 @@
   background: #263f48;
   font: 650 .68rem/1.3 system-ui,sans-serif;
 }
-.central-furnishing-actions #ordinary-re-step, .constitutional-flat #ordinary-swipe-cross {
+.central-furnishing-actions #ordinary-re-step, .ordinary-here-station #ordinary-swipe-cross {
   border-color: #bf9b5b;
   color: #f6e3bd;
   background: #46382a;
 }
 .center-regarding-controls button:hover, .central-furnishing-actions button:hover { background: #395868; }
-.constitutional-flat #ordinary-reciprocal { color: #bacfc9; font-size: .79rem; }
-.constitutional-flat #flat-ninth-string { margin-block: .35rem; color: #f1e0ba; }
+.ordinary-here-station #ordinary-reciprocal { color: #bacfc9; font-size: .79rem; }
+.ordinary-here-station #flat-ninth-string { margin-block: .35rem; color: #f1e0ba; }
 
-@media (min-width: 800px) {
-  .central-fashioning .constitutional-instrument,
-  .constitutional-instrument:has(.constitutional-flat) {
-    grid-template-columns: minmax(0, 1.65fr) minmax(17rem, .9fr);
-  }
-  .constitutional-flat { border-block-start: 0; border-inline-start: 1px solid #4a6771; }
-}
-
-.central-course:not(:has(.constitutional-flat)) .constitutional-instrument {
-  width: min(100%, 48rem);
-  margin-inline: auto;
-}
-.central-course #civic-aperture { display: grid; align-items: center; }
 .central-course #transverse-projectioning { display: none; }
 .central-course:has(#ordinary-understage-reading) #transverse-projectioning {
   display: block;
@@ -1056,7 +1051,7 @@
 .central-inscription .arrival-letter {
   stroke: color-mix(in srgb, #d9f1de var(--cage-regarding, 52%), #eab76c);
 }
-.constitutional-flat #ordinary-mobile-furnishing p, #ordinary-camera-controls {
+.ordinary-here-station #ordinary-mobile-furnishing p, #ordinary-camera-controls {
   font: 500 .75rem/1.45 system-ui, sans-serif;
   color: #b4c9c7;
   margin: 0;
@@ -1070,7 +1065,6 @@
   .central-rooming-sign text:last-child, .central-pocket text:last-child { font-size: 10px; }
 }
 
-.constitutional-flat h2 { overflow-wrap: anywhere; }
 .central-course #sheet-waistband .central-panel[data-constitutional-control] { pointer-events: visiblePainted; cursor: pointer; }
 .central-cross[role="button"] { cursor: pointer; }
 .central-cross[role="button"]:is(:hover, :focus-visible) circle { fill: #625035; stroke: #ffe1a2; }
@@ -1087,11 +1081,11 @@
 .central-reciprocal-callouts .secondary-callout { font-size: 8px; fill: #a8cec6; }
 .central-post { fill: none; stroke: #91aeb3; stroke-width: 1px; stroke-dasharray: 2 5; }
 
-.constitutional-flat[data-face="B"] h2 {
+.ordinary-here-station[data-face="B"] h2 {
   font-size: clamp(1.15rem, 2.25vw, 1.6rem);
   white-space: normal;
 }
-.constitutional-flat #flat-ninth-string { white-space: pre-line; }
+.ordinary-here-station #flat-ninth-string { white-space: pre-line; }
 
 .central-prospective-grip { cursor: grab; touch-action: none; }
 .central-prospective-grip circle { fill: #29434e; stroke: #e6c18f; stroke-width: 1.6; }
@@ -1150,10 +1144,3 @@
   color: #e4eceb;
 }
 #ordinary-aligning-objection { color: #ffe0af; }
-
-@media (min-width: 800px) {
-  .constitutional-instrument:has(#ordinary-aligning details[open]) { overflow: clip; }
-  .central-course #civic-aperture:has(+ .constitutional-flat #ordinary-aligning details[open]) {
-    align-items: start;
-  }
-}

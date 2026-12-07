@@ -220,7 +220,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                     if(road){
                                                       assert.equal(road.comparison,"b8372b5e6008ad7385203bea16fdde6be0791152");
                                                       run("git",["merge-base","--is-ancestor",road.comparison,"HEAD"]);
-                                                      assert.deepEqual(changed(road.comparison),road.sources,
+                                                      const aperturePath=invariants+"/gobs-aperture-changed-sources.json";
+                                                      const aperture=changed(road.comparison).includes("A	"+aperturePath)
+                                                        ? read(aperturePath) : null;
+                                                      if(aperture){
+                                                        assert.equal(aperture.comparison,"0adbe141d7bc53e76a6664316d156e38ccce4e80");
+                                                        run("git",["merge-base","--is-ancestor",aperture.comparison,"HEAD"]);
+                                                        assert.deepEqual(changed(aperture.comparison),aperture.sources,
+                                                          "The first Gobs aperture correction matches its exact source inventory.");
+                                                      }
+                                                      assert.deepEqual(changed(road.comparison,aperture?.comparison),road.sources,
                                                         "The Road-to-HEEx candidate matches the exact source inventory.");
                                                     }
                                                     assert.deepEqual(changed(fitment.comparison,road?.comparison),fitment.sources,

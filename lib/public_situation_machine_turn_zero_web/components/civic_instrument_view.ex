@@ -252,9 +252,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       id="civic-instrument"
       class={[
         "toy-box-opening civic-instrument",
-        @diorama && "diorama-course",
-        @central && "central-course",
-        @central && @ordinary_primary && "central-fashioning"
+        @diorama && "diorama-course ordinary-aperture-course",
+        @central && "central-course"
       ]}
       data-course={@diorama && "diorama"}
       data-cob-ready={@diorama && to_string(@cob_ready)}
@@ -289,7 +288,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
       </header>
       <div class={["toy-box-apparatus", @diorama && "shellhouse"]}>
         <section id="situationing-staging" aria-label="Situationing Staging">
-          <div class={@central && "constitutional-instrument"}>
+          <div id="civic-presentation">
             <div
               id="civic-aperture"
               phx-hook="CivicGesture"
@@ -315,7 +314,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             >
               <svg
                 id="civic-glass"
-                viewBox={if(@central, do: "0 0 600 435", else: "0 0 600 600")}
+                viewBox="0 0 600 600"
                 tabindex="0"
                 role="button"
                 phx-keydown={if(!@theatre, do: "civic-puff")}
@@ -503,7 +502,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             <section
               :if={@central && @folder}
               id="constitutional-flat"
-              class="constitutional-flat"
+              class="ordinary-here-station"
               data-face={@middle_face}
               data-from={Jason.encode!(@middle.evidence.here)}
               data-central={Jason.encode!(@middle.evidence.central)}
@@ -542,6 +541,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 state={@cards}
                 face={@middle_face}
               />
+            </section>
+            <section
+              :if={@central && @folder}
+              id="constitutional-regarding-controls"
+              class="ordinary-regarding-station"
+              aria-label="Regarding around the held center"
+            >
               <StandingLandingingView.alignment
                 :if={@cards["ordinary_aboard"] && is_nil(@reading)}
                 model={@middle}
@@ -552,7 +558,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 primary={@ordinary_primary && !@common_onward && is_nil(@frozen_regarding)}
                 objection={@card_objection}
               />
-              <nav class="center-regarding-controls" aria-label="Regard around the held center">
+              <nav class="center-regarding-controls" aria-label="Change Regarding">
                 <button
                   :for={
                     {name, label} <- [

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · First bounded aperture correction](gobs-first-aperture-correction.md) records the continuing square aperture, the retained geometry and interim ordinary stations, and the connected desktop and portrait witness.
+
 [Twenty-Sixth ordinary Computatorium](../constitutional-invariants/twenty-sixth-computatorium.md) records the source-addressed World EIGHT, the one-touch inaugural synthetic course and the remaining joints.
 
 [Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.

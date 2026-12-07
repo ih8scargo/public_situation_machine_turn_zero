@@ -1,0 +1,13 @@
+{
+  "comparison": "0adbe141d7bc53e76a6664316d156e38ccce4e80",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-aperture-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/gobs-first-aperture-correction.md",
+    "A\ttest/browser/gobs_square_aperture.mjs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex"
+  ]
+}
