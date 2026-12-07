@@ -85,11 +85,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polygon id="landinging-here-wedge" class="central-wedge" points={points(@model.wedge)} />
       <polyline id="landinging-here-square" class="central-here" points={points(@model.here)} />
       <polyline id="centered-approach" class="central-approach" points={points(@model.leading)} />
-      <.transverse
-        :if={@model.transverse}
-        model={@model.transverse}
-        operable={@transverse_operable}
-      />
+      <.transverse :if={@model.transverse} model={@model.transverse} />
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
       <polyline
         :for={outline <- @model.frozen_outlines}
@@ -316,12 +312,16 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <circle r="13" />
         <path d="M-6 0H6M-6 0L-3 -3M6 0L3 3" />
       </g>
+      <.transverse_bar
+        :if={@model.transverse}
+        model={@model.transverse}
+        operable={@transverse_operable}
+      />
     </g>
     """
   end
 
   attr :model, :map, required: true
-  attr :operable, :boolean, required: true
 
   defp transverse(assigns) do
     ~H"""
@@ -361,26 +361,34 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           />
         </g>
       </g>
-      <g
-        id="ordinary-transverse-bar"
-        data-transverse-control={@operable}
-        data-seam={Jason.encode!(@model.seam)}
-        data-here={Jason.encode!(@model.here_direction)}
-        data-station={@model.station}
-        data-limit={@model.limit}
-        role={if(@operable, do: "slider")}
-        tabindex={if(@operable, do: "0")}
-        aria-label="Transverse Bar · prospective SEVENTH"
-        aria-valuemin={if(@operable, do: -@model.limit)}
-        aria-valuemax={if(@operable, do: @model.limit)}
-        aria-valuenow={if(@operable, do: @model.station)}
-        aria-valuetext={if(@operable, do: "#{@model.station} · OUT and UP held")}
-      >
-        <polyline class="waistband-bar" points={points(@model.bar)} />
-        <polyline :if={@operable} class="waistband-bar-hit" points={points(@model.bar)} />
-        <circle transform={at(@model.grip)} class="waistband-bar-grip" r="7" />
-        <circle :if={@operable} transform={at(@model.grip)} class="waistband-bar-hit" r="7" />
-      </g>
+    </g>
+    """
+  end
+
+  attr :model, :map, required: true
+  attr :operable, :boolean, required: true
+
+  defp transverse_bar(assigns) do
+    ~H"""
+    <g
+      id="ordinary-transverse-bar"
+      data-transverse-control={@operable}
+      data-seam={Jason.encode!(@model.seam)}
+      data-here={Jason.encode!(@model.here_direction)}
+      data-station={@model.station}
+      data-limit={@model.limit}
+      role={if(@operable, do: "slider")}
+      tabindex={if(@operable, do: "0")}
+      aria-label="Transverse Bar · prospective SEVENTH"
+      aria-valuemin={if(@operable, do: -@model.limit)}
+      aria-valuemax={if(@operable, do: @model.limit)}
+      aria-valuenow={if(@operable, do: @model.station)}
+      aria-valuetext={if(@operable, do: "#{@model.station} · OUT and UP held")}
+    >
+      <polyline class="waistband-bar" points={points(@model.bar)} />
+      <polyline :if={@operable} class="waistband-bar-hit" points={points(@model.bar)} />
+      <circle transform={at(@model.grip)} class="waistband-bar-grip" r="7" />
+      <circle :if={@operable} transform={at(@model.grip)} class="waistband-bar-hit" r="7" />
     </g>
     """
   end

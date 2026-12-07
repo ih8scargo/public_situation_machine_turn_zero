@@ -1172,18 +1172,6 @@
   stroke-width: 4px;
 }
 
-#constitutional-middle:has(#ordinary-transverse-bar) .central-regarding circle {
-  pointer-events: stroke;
-}
-
-#constitutional-middle:has(#ordinary-transverse-bar) .central-regarding path {
-  pointer-events: none;
-}
-
-#constitutional-middle:has(#ordinary-transverse-bar) .central-acquired {
-  pointer-events: none;
-}
-
 .waistband-reading {
   fill: #e9dfbf;
   font: 650 13px system-ui, sans-serif;
