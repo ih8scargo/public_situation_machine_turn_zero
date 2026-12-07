@@ -208,13 +208,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
     target = Enum.find(CardThreshold.source()["pockets"], &(&1["ordinal"] == ordinal))
     address = data["address"] || proposal["address"]
+    datum = monitor_datum(data["view"])
 
     with true <- is_map(target) && target["room"] == pocket["room"],
          [u, v] when is_number(u) and is_number(v) <- address,
          {:ok, _, _, _} <-
            CardThreshold.change(%{"pocket" => target}, "A", "particularize", %{"u" => u, "v" => v}),
          %{"directedReceiving" => true} = optical <-
-           EmbodiedRegarding.receiving(target, address, degrees, "A") do
+           EmbodiedRegarding.receiving(target, address, degrees, "A", datum) do
       saved = %{
         "pocket" => target["key"],
         "address" => address,
@@ -346,7 +347,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         _ -> nil
       end
 
-    optical = prospect && EmbodiedRegarding.receiving(pocket, address, prospect["pivot"], "A")
+    optical =
+      if prospect do
+        datum = get_in(prospect, ["optical", "monitorDatum"])
+
+        EmbodiedRegarding.receiving(
+          pocket,
+          address,
+          prospect["pivot"],
+          "A",
+          datum || "monitorPlane"
+        )
+      end
 
     bearing =
       (optical && optical["bearing"]) || bearing || elected || (current && current["bearing"]) ||
@@ -398,6 +410,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     do: prospect
 
   defp matching_prospect(_, _, _), do: nil
+
+  defp monitor_datum(%{"monitor" => datum}) when datum in ~w(nearPlane monitorPlane farPlane),
+    do: datum
+
+  defp monitor_datum(_), do: "monitorPlane"
 
   defp matching_clasp([%{"turn" => from, "revision" => draft} | _] = clasp, from, draft),
     do: clasp

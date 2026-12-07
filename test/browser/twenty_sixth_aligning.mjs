@@ -198,6 +198,7 @@ try {
       assert.equal(receipt.needles.aperture.extent, 4);
       assert.deepEqual(receipt.receivingFitment.needle.point, acquired.target);
       assert.equal(receipt.receivingFitment.acquiredAt.material, receipt.material);
+      assert.equal(receipt.receivingFitment.monitorObstruction.datum, acquired.monitorDatum);
       receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));
       await click("ordinary-common-onward");
       await id("ordinary-material-from-there").waitFor();
