@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-labelledby="title desc">
+  <title id="title">NINTH and Groundward side section</title>
+  <desc id="desc">Native Y and Z projected to a side section. The Post and each station retain their native X coordinates. The NINTH comparison ray ends at the opening.</desc>
+  <rect width="760" height="510" fill="#f8fafc"/>
+  <g font-family="sans-serif" fill="#1f2937">
+    <text x="40" y="39" font-size="23" font-weight="bold">NINTH and Groundward side section</text>
+    <text x="40" y="66" font-size="14">World Y up · Z toward the right · X given in labels · 40 px per extent</text>
+    <path d="M50 420V100H370V420Z" stroke="#a1aab6" fill="#edf2f7"/>
+    <path d="M50 420H370" stroke="#546275" stroke-width="2"/>
+    <text x="50" y="443" font-size="13">−6.5</text>
+    <text x="357" y="443" font-size="13">+1.5 Z</text>
+    <path d="M190 420V180" stroke="#285c61" stroke-width="4"/>
+    <path d="M190 180V100" stroke="#285c61" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M190 100H310" stroke="#63778f" stroke-dasharray="4 4"/>
+    <path d="M310 100L370 160" stroke="#a04326" stroke-width="3"/>
+    <circle cx="310" cy="100" r="5" fill="#a04326"/><circle cx="370" cy="160" r="5" fill="#a04326"/>
+    <g fill="#285c61">
+      <circle cx="190" cy="420" r="4"/><circle cx="190" cy="380" r="4"/>
+      <circle cx="190" cy="354.8" r="4"/><circle cx="190" cy="300" r="4"/>
+      <circle cx="190" cy="260" r="4"/><circle cx="190" cy="220" r="4"/>
+      <circle cx="190" cy="180" r="4"/><circle cx="190" cy="153.33" r="4"/>
+      <circle cx="190" cy="126.67" r="4"/><circle cx="190" cy="100" r="4"/>
+    </g>
+    <g font-size="12" text-anchor="end">
+      <text x="178" y="424">ZERO</text><text x="178" y="384">ONE</text><text x="178" y="359">TWO</text>
+      <text x="178" y="304">THREE</text><text x="178" y="264">FOUR</text><text x="178" y="224">FIVE</text>
+      <text x="178" y="184">SIX</text><text x="178" y="157">SEVEN</text><text x="178" y="131">EIGHT</text>
+      <text x="178" y="104">NINE</text>
+    </g>
+    <circle cx="230" cy="420" r="4" fill="#285c61"/>
+    <text x="232" y="407" font-size="12">ZEROETH</text>
+    <circle cx="230" cy="300" r="4" fill="#655192"/><circle cx="230" cy="180" r="4" fill="#655192"/>
+    <text x="240" y="303" font-size="12">Table (X=6)</text>
+    <text x="240" y="184" font-size="12">Camera (X=6)</text>
+    <g font-size="14">
+      <text x="410" y="109" font-weight="bold">Perch [4.5, 8, 0]</text>
+      <text x="410" y="136">DOWN ray: [0, −1.5, +1.5]</text>
+      <text x="410" y="163">Opening [4.5, 6.5, 1.5]</text>
+      <text x="410" y="213">Post X=3, Z=−3</text>
+      <text x="410" y="239">Solid: native Post to SIX</text>
+      <text x="410" y="265">Dashed: addressed continuation and join</text>
+      <text x="410" y="318">Table [6, 3, −2]</text>
+      <text x="410" y="344">Situated Camera [6, 6, −2]</text>
+      <text x="410" y="397">Groundward PINNING [3, 0, −3]</text>
+      <text x="410" y="424">ZEROETH [3, 0, −2]</text>
+    </g>
+    <text x="40" y="481" font-size="13">Source: Computatorium.vertical_rail/0 and ninth_join/0 at 93dc8d7. Fitted optical visibility remains open.</text>
+  </g>
+</svg>

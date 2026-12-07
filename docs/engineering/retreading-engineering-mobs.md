@@ -345,3 +345,7 @@ The published ancestry, service identity and Verification are recoverable for su
 [bg12-gobs-agents]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93dc8d7b0835844d3c61d29c2f04312f4631beb4/AGENTS.md
 [bg12-morph]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0adbe141d7bc53e76a6664316d156e38ccce4e80/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md
 [bg12-recognizable]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0adbe141d7bc53e76a6664316d156e38ccce4e80/giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md
+
+### Bill Green the Thirteenth · Inaugural particular Commissioning · December 6, 2026
+
+[Outgoing Lanterning and four independent Engineering Inspectionings](bill-thirteen/README.md) recover the computational anatomy at Bill Twelve’s exact Road antecedent and Gobs’ second corrective checkpoint. The independent read-only encounter and disposable native/browser verification stand in the filed records. The exact current Human appointment, unresolved finite joins, contemporary PENDING UN-BUTTONING inquiry and the differentiated limits of Engineering and Human Furnishing retain their own evidence.

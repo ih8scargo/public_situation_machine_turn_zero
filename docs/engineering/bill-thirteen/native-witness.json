@@ -1,0 +1,1215 @@
+{
+  "monitor": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "center": [
+      3.0,
+      0.3999999999999999,
+      -1.0
+    ],
+    "corners": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        -1.6,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.6,
+        -1.0
+      ]
+    ],
+    "extent": 4
+  },
+  "floor": [
+    3.7600000000000002,
+    -0.32000000000000006,
+    -2.5100000000000002
+  ],
+  "rail": {
+    "direction": [
+      0,
+      1,
+      0
+    ],
+    "stations": [
+      {
+        "id": "vertical-rail-0",
+        "index": 0,
+        "source": "source-world.json#/fixed/post/0",
+        "predecessor": null,
+        "point": [
+          3,
+          0,
+          -3
+        ],
+        "office": "Post foot",
+        "elevation": 0,
+        "ordinal": "ZERO"
+      },
+      {
+        "id": "vertical-rail-1",
+        "index": 1,
+        "source": "source-world.json#/fixed/zero_one/2",
+        "predecessor": "vertical-rail-0",
+        "point": [
+          3,
+          1,
+          -3
+        ],
+        "office": "Seated locality",
+        "elevation": 1,
+        "ordinal": "ONE"
+      },
+      {
+        "id": "vertical-rail-2",
+        "index": 2,
+        "source": "civic-registration.json#/registration/eye",
+        "predecessor": "vertical-rail-1",
+        "point": [
+          3,
+          1.63,
+          -3
+        ],
+        "office": "Eye reference",
+        "elevation": 1.63,
+        "ordinal": "TWO"
+      },
+      {
+        "id": "vertical-rail-3",
+        "index": 3,
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+        "predecessor": "vertical-rail-2",
+        "point": [
+          3,
+          3,
+          -3
+        ],
+        "office": "Structural Table level",
+        "elevation": 3,
+        "ordinal": "THREE"
+      },
+      {
+        "id": "vertical-rail-4",
+        "index": 4,
+        "source": "source-world.json#/eight",
+        "predecessor": "vertical-rail-3",
+        "point": [
+          3,
+          4.0,
+          -3
+        ],
+        "office": "World mid-height",
+        "elevation": 4.0,
+        "ordinal": "FOUR"
+      },
+      {
+        "id": "vertical-rail-5",
+        "index": 5,
+        "source": "source-world.json#/fixed/post/1",
+        "predecessor": "vertical-rail-4",
+        "point": [
+          3,
+          5,
+          -3
+        ],
+        "office": "ONE below the roof",
+        "elevation": 5,
+        "ordinal": "FIVE"
+      },
+      {
+        "id": "vertical-rail-6",
+        "index": 6,
+        "source": "source-world.json#/six/1",
+        "predecessor": "vertical-rail-5",
+        "point": [
+          3,
+          6,
+          -3
+        ],
+        "office": "Snail House roof · SIX",
+        "elevation": 6,
+        "ordinal": "SIX"
+      },
+      {
+        "id": "vertical-rail-7",
+        "index": 7,
+        "source": "source-world.json#/six/1 → /eight/1",
+        "predecessor": "vertical-rail-6",
+        "point": [
+          3,
+          6.666666666666667,
+          -3
+        ],
+        "office": "First division beyond the roof",
+        "elevation": 6.666666666666667,
+        "ordinal": "SEVEN"
+      },
+      {
+        "id": "vertical-rail-8",
+        "index": 8,
+        "source": "source-world.json#/six/1 → /eight/1",
+        "predecessor": "vertical-rail-7",
+        "point": [
+          3,
+          7.333333333333333,
+          -3
+        ],
+        "office": "Second division beyond the roof",
+        "elevation": 7.333333333333333,
+        "ordinal": "EIGHT"
+      },
+      {
+        "id": "vertical-rail-9",
+        "index": 9,
+        "source": "source-world.json#/eight/1",
+        "predecessor": "vertical-rail-8",
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "office": "EIGHT roof contact · toward NINTH Perch",
+        "elevation": 8,
+        "ordinal": "NINE"
+      }
+    ],
+    "fitted_mount": null,
+    "office": "RE-CLASPING",
+    "pinning": [
+      3,
+      0,
+      -3
+    ],
+    "roof": [
+      3,
+      6,
+      -3
+    ],
+    "zeroeth": [
+      3,
+      0,
+      -2
+    ]
+  },
+  "ninth": {
+    "reference": "perch-plates/measurements.json#/perchTrial",
+    "down_for_regarding": [
+      [
+        4.5,
+        8.0,
+        0.0
+      ],
+      [
+        4.5,
+        6.5,
+        1.5
+      ]
+    ],
+    "reciprocal": [
+      [
+        4.5,
+        6.5,
+        1.5
+      ],
+      [
+        4.5,
+        8.0,
+        0.0
+      ]
+    ],
+    "fitted_mount": null,
+    "joining": [
+      [
+        3,
+        8,
+        -3
+      ],
+      [
+        4.5,
+        8.0,
+        0.0
+      ]
+    ],
+    "elevation_degrees": -45.0,
+    "historical_slate_refusal": [
+      3,
+      8,
+      -6.635
+    ],
+    "opening": [
+      4.5,
+      6.5,
+      1.5
+    ],
+    "perch": [
+      4.5,
+      8.0,
+      0.0
+    ],
+    "signed_direction": [
+      0.0,
+      -0.7071067811865476,
+      0.7071067811865476
+    ],
+    "translation_from_rail": [
+      1.5,
+      0.0,
+      3.0
+    ],
+    "world_source": "source-world.json#/eight"
+  },
+  "camera": [
+    {
+      "available": false,
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "material": "joints-witness.json#/seam/string/4",
+      "aperture_parameter": 1.0465116279069768,
+      "tamping_parameter": 0.996203549544693
+    },
+    {
+      "available": true,
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "material": "joints-witness.json#/seam/string/4",
+      "aperture_parameter": 0.9608393130796666,
+      "tamping_parameter": 0.996203549544693
+    },
+    {
+      "available": false,
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "material": "joints-witness.json#/seam/string/4",
+      "aperture_parameter": 1.0465116279069768,
+      "tamping_parameter": 0.996203549544693
+    }
+  ],
+  "optics": {
+    "eye": {
+      "aperture": {
+        "inside": false,
+        "parameter": 2.10307870976183,
+        "point": [
+          5.471737594704207,
+          1.63,
+          -1.0
+        ],
+        "signed": -0.952011225781745,
+        "uv": [
+          1.1179343986760517,
+          0.1925
+        ]
+      },
+      "direction": [
+        0.7804323908212624,
+        0.0,
+        0.6252401805362547
+      ],
+      "origin": [
+        2.9726239686179596,
+        1.63,
+        -3.0021545403958507
+      ],
+      "receiving": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "signed": -1.522552215710638,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      }
+    },
+    "invariantCamera": [
+      6,
+      6,
+      -2
+    ],
+    "monitorObstruction": {
+      "datum": "monitorPlane",
+      "eyeBetween": false,
+      "eyeSignedDepth": 2.0021545403958507,
+      "geometricThrough": false,
+      "office": "Appointed obstruction",
+      "projectionBetween": false,
+      "projectionSignedDepth": 0.0,
+      "separatedOrigins": true,
+      "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+      "throughAvailable": false,
+      "verified": true
+    },
+    "projection": {
+      "aperture": {
+        "inside": false,
+        "parameter": 0.0,
+        "point": [
+          3.0,
+          3.63,
+          -1.0
+        ],
+        "signed": 1.0501433146141057,
+        "uv": [
+          0.5,
+          -0.3075
+        ]
+      },
+      "direction": [
+        0.4570977710858086,
+        -0.787464237895856,
+        -0.41347515246201244
+      ],
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "receiving": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "signed": -0.23352441948547564,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      }
+    },
+    "target": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ]
+  },
+  "pan": {
+    "margin": -0.1499999999999999,
+    "occupiedPassageAvailable": false,
+    "point": [
+      3.18,
+      1.04,
+      -3.02
+    ],
+    "source": "operating-witness.json#/route/native/refusals/0"
+  },
+  "seam": [
+    [
+      1.0,
+      1.0999999999999999,
+      -1.0
+    ],
+    [
+      5.0,
+      1.0999999999999999,
+      -1.0
+    ]
+  ],
+  "receipt": {
+    "bearing": 49.04278946673565,
+    "material": "card-pretend/4",
+    "needles": {
+      "acquired": null,
+      "aperture": {
+        "basis": [
+          [
+            -0.16940768839972375,
+            0.0,
+            -0.985546059355453
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.985546059355453,
+            0.0,
+            -0.16940768839972375
+          ]
+        ],
+        "center": [
+          4.122941681389546,
+          1.65,
+          -2.0037058766619062
+        ],
+        "corners": [
+          [
+            4.461757058188994,
+            -0.3500000000000001,
+            -0.03261375795100019
+          ],
+          [
+            3.784126304590098,
+            -0.3500000000000001,
+            -3.9747979953728123
+          ],
+          [
+            3.784126304590098,
+            3.65,
+            -3.9747979953728123
+          ],
+          [
+            4.461757058188994,
+            3.65,
+            -0.03261375795100019
+          ]
+        ],
+        "extent": 4
+      },
+      "entry": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "from": {
+        "address": [
+          0,
+          "constitutional:HERE",
+          [
+            0,
+            0
+          ]
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "point": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "reciprocal": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ]
+      },
+      "preceding": null,
+      "toward": {
+        "address": [
+          1,
+          "rooming:pretend/01/pocketing/01",
+          [
+            0.2,
+            0.1
+          ]
+        ],
+        "axis": [
+          0.985546059355453,
+          0.0,
+          -0.16940768839972375
+        ],
+        "basis": [
+          [
+            -0.16940768839972375,
+            0.0,
+            -0.985546059355453
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.985546059355453,
+            0.0,
+            -0.16940768839972375
+          ]
+        ],
+        "point": [
+          4.122941681389546,
+          1.65,
+          -2.0037058766619062
+        ],
+        "reciprocal": [
+          7.122941681389546,
+          3.0162941233380933,
+          -1.25
+        ]
+      }
+    },
+    "pinning": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "predecessor": {
+      "material": null,
+      "tail": null,
+      "turn": 0
+    },
+    "revision": "6d959ead922c29b3fedd0808ade16cc88f0993e913cb09118f8ee69d9c94fe4d",
+    "turn": 1,
+    "writing": {
+      "A": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "B": [
+        4.0,
+        4.02,
+        -2.0
+      ],
+      "inverseToA": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+    }
+  },
+  "road": {
+    "addresses": [
+      "inscription-letter-1",
+      "inscription-letter-2",
+      "inscription-letter-3",
+      "inscription-letter-4",
+      "inscription-letter-5",
+      "inscription-letter-6",
+      "inscription-letter-7",
+      "inscription-letter-8",
+      "inscription-letter-9",
+      "inscription-letter-10",
+      "inscription-letter-11",
+      "inscription-letter-12",
+      "inscription-letter-13",
+      "inscription-letter-14",
+      "inscription-letter-15",
+      "inscription-letter-16",
+      "inscription-letter-17",
+      "inscription-letter-18",
+      "inscription-letter-19",
+      "inscription-letter-20",
+      "inscription-letter-21",
+      "inscription-letter-22",
+      "inscription-letter-23",
+      "inscription-letter-24",
+      "inscription-letter-25"
+    ],
+    "bearing": 49.04278946673565,
+    "chord": 1.6781239525136398,
+    "developed": 1.8164312965317215,
+    "fromFrame": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    "identity": "ribbon-source-25",
+    "interval": [
+      0,
+      0.2270539120664652
+    ],
+    "path": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.2063133551558947,
+        2.41575447050008,
+        -2.7013650925980306
+      ],
+      [
+        3.43997953113403,
+        2.3396672406495904,
+        -2.4338473155286837
+      ],
+      [
+        3.683084026641538,
+        2.177575876651866,
+        -2.217953325657812
+      ],
+      [
+        3.916762271839366,
+        1.9414289253410701,
+        -2.070910089455074
+      ],
+      [
+        4.122941681389546,
+        1.65,
+        -2.0037058766619062
+      ]
+    ],
+    "receivingFrame": {
+      "basis": [
+        [
+          -0.16940768839972375,
+          0.0,
+          -0.985546059355453
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.985546059355453,
+          0.0,
+          -0.16940768839972375
+        ]
+      ],
+      "center": [
+        4.122941681389546,
+        1.65,
+        -2.0037058766619062
+      ]
+    },
+    "registration": "ff28a4733b66c971e21c4c88fdb5da5c408aab15b7a8ea4dedd9453d6c8c8fb1"
+  },
+  "groundward": {
+    "affordments": [
+      "point",
+      "approach",
+      "return"
+    ],
+    "bearing": [
+      0,
+      0,
+      1
+    ],
+    "chart": "World",
+    "filing": {
+      "entry": "landinging",
+      "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "id": "landinging",
+    "name": "THIS ONE STANDINGING LANDINGING",
+    "office": "Independent circular constituent. Retains its native location and diameter.",
+    "paths": [
+      [
+        [
+          4.5,
+          0,
+          -3
+        ],
+        [
+          4.471177920604846,
+          0,
+          -2.7073645169758076
+        ],
+        [
+          4.38581929876693,
+          0,
+          -2.4259748514523656
+        ],
+        [
+          4.247204418453817,
+          0,
+          -2.1666446504705967
+        ],
+        [
+          4.060660171779821,
+          0,
+          -1.9393398282201788
+        ]
+      ],
+      [
+        [
+          4.060660171779821,
+          0,
+          -1.9393398282201788
+        ],
+        [
+          3.8333553495294037,
+          0,
+          -1.7527955815461822
+        ],
+        [
+          3.574025148547635,
+          0,
+          -1.61418070123307
+        ],
+        [
+          3.2926354830241924,
+          0,
+          -1.5288220793951544
+        ],
+        [
+          3,
+          0,
+          -1.5
+        ]
+      ],
+      [
+        [
+          3,
+          0,
+          -1.5
+        ],
+        [
+          2.7073645169758076,
+          0,
+          -1.5288220793951544
+        ],
+        [
+          2.4259748514523656,
+          0,
+          -1.61418070123307
+        ],
+        [
+          2.166644650470597,
+          0,
+          -1.7527955815461818
+        ],
+        [
+          1.9393398282201788,
+          0,
+          -1.9393398282201786
+        ]
+      ],
+      [
+        [
+          1.9393398282201788,
+          0,
+          -1.9393398282201786
+        ],
+        [
+          1.752795581546182,
+          0,
+          -2.1666446504705967
+        ],
+        [
+          1.61418070123307,
+          0,
+          -2.425974851452365
+        ],
+        [
+          1.5288220793951544,
+          0,
+          -2.707364516975807
+        ],
+        [
+          1.5,
+          0,
+          -3
+        ]
+      ],
+      [
+        [
+          1.5,
+          0,
+          -3
+        ],
+        [
+          1.5288220793951544,
+          0,
+          -3.2926354830241924
+        ],
+        [
+          1.6141807012330698,
+          0,
+          -3.5740251485476344
+        ],
+        [
+          1.7527955815461818,
+          0,
+          -3.833355349529403
+        ],
+        [
+          1.9393398282201786,
+          0,
+          -4.060660171779821
+        ]
+      ],
+      [
+        [
+          1.9393398282201786,
+          0,
+          -4.060660171779821
+        ],
+        [
+          2.1666446504705967,
+          0,
+          -4.247204418453817
+        ],
+        [
+          2.4259748514523647,
+          0,
+          -4.38581929876693
+        ],
+        [
+          2.707364516975807,
+          0,
+          -4.471177920604846
+        ],
+        [
+          2.9999999999999996,
+          0,
+          -4.5
+        ]
+      ],
+      [
+        [
+          2.9999999999999996,
+          0,
+          -4.5
+        ],
+        [
+          3.2926354830241924,
+          0,
+          -4.471177920604846
+        ],
+        [
+          3.574025148547635,
+          0,
+          -4.38581929876693
+        ],
+        [
+          3.833355349529403,
+          0,
+          -4.247204418453818
+        ],
+        [
+          4.060660171779821,
+          0,
+          -4.060660171779821
+        ]
+      ],
+      [
+        [
+          4.060660171779821,
+          0,
+          -4.060660171779821
+        ],
+        [
+          4.247204418453817,
+          0,
+          -3.8333553495294033
+        ],
+        [
+          4.38581929876693,
+          0,
+          -3.5740251485476353
+        ],
+        [
+          4.471177920604846,
+          0,
+          -3.292635483024193
+        ],
+        [
+          4.5,
+          0,
+          -3
+        ]
+      ]
+    ],
+    "point": [
+      3,
+      0,
+      -3
+    ],
+    "registeredAddress": "eighteenth:configuration/here/9",
+    "related": [
+      "ninth",
+      "seat"
+    ],
+    "standing": "Appointed circular office · native signed reference · YELLOW physical survey",
+    "tone": "ground",
+    "variant": "constitutional-reference",
+    "visible": true
+  },
+  "cylinder": {
+    "height": 0.2919999999999999,
+    "id": "lower-door",
+    "threshold": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ]
+  },
+  "cross": {
+    "affordments": [
+      "point",
+      "approach",
+      "return",
+      "regard-five"
+    ],
+    "bearing": [
+      0,
+      0,
+      1
+    ],
+    "chart": "World",
+    "filing": {
+      "entry": "cage-projection",
+      "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "id": "cross",
+    "name": "TWO Projectioning Cross",
+    "office": "View A; the particular SEVENTH resolves a related aperture.",
+    "paths": [
+      [
+        [
+          2,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          3.4,
+          -1
+        ],
+        [
+          2,
+          3.4,
+          -1
+        ],
+        [
+          2,
+          1.4,
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          2.4,
+          -1
+        ],
+        [
+          5,
+          2.4,
+          -1
+        ]
+      ],
+      [
+        [
+          3,
+          0.4,
+          -1
+        ],
+        [
+          3,
+          4.4,
+          -1
+        ]
+      ]
+    ],
+    "point": [
+      3,
+      2.4,
+      -1
+    ],
+    "registeredAddress": "eighteenth:configuration/here/2",
+    "related": [
+      "five",
+      "seven",
+      "ninth"
+    ],
+    "standing": "YELLOW · Proposed registration",
+    "tone": "card",
+    "variant": "constitutional-reference",
+    "visible": true
+  },
+  "prospective_tail": {
+    "actualPinning": null,
+    "center": [
+      3,
+      2.4,
+      -1
+    ],
+    "edge": [
+      [
+        2.94,
+        2.4,
+        -1.0
+      ],
+      [
+        3.06,
+        2.4,
+        -1.0
+      ]
+    ],
+    "material": null,
+    "source": "room-ribbon:1",
+    "width": 0.12
+  },
+  "j05_j06": [
+    {
+      "chart": {
+        "chartResidual": 0.0,
+        "disposition": "qualified computational CON-Jointing-Menting",
+        "inboundBasis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "local": [
+          -0.47823277771923794,
+          -0.4173658178171887,
+          2.4
+        ],
+        "reciprocal": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "recovered": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "signedDisplacement": [
+          -0.5990167855111022,
+          2.4,
+          -0.20995167597143638
+        ]
+      },
+      "id": "J05"
+    },
+    {
+      "chart": {
+        "chartResidual": 0.0,
+        "disposition": "qualified computational CON-Jointing-Menting",
+        "inboundBasis": [
+          [
+            -0.16940768839972375,
+            0.0,
+            -0.985546059355453
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.985546059355453,
+            0.0,
+            -0.16940768839972375
+          ]
+        ],
+        "local": [
+          1.1229416813895456,
+          -0.9962941233380938,
+          -0.75
+        ],
+        "reciprocal": [
+          4.122941681389546,
+          1.65,
+          -2.0037058766619062
+        ],
+        "recovered": [
+          4.122941681389546,
+          1.65,
+          -2.0037058766619062
+        ],
+        "signedDisplacement": [
+          1.1229416813895456,
+          -0.75,
+          0.9962941233380938
+        ]
+      },
+      "id": "J06"
+    }
+  ],
+  "inverse_max_component_residual": 4.440892098500626e-16,
+  "prospective_return": {
+    "material_turn": null,
+    "authored_draft_retained": true
+  },
+  "refusals": {
+    "other_role": true,
+    "stale_election": true
+  }
+}
