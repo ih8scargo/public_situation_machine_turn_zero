@@ -296,7 +296,7 @@ try {
         assert.equal(wedging.bearing,receipt.bearing);
         assert.equal(wedging.bearingSource,"signed inaugural Pocketing Confirmationing");
         assert.deepEqual(held.joints[3].station24.point,[3.18,1.04,-3.02]);
-        assert.equal(held.joints[3].station24.margin,-0.15);
+        assert.ok(Math.abs(held.joints[3].station24.margin+0.15)<1e-9);
         assert.equal(held.joints[4].road.continuity.sameFrame,true);
         for (const joint of held.joints) {
           assert.ok(joint.sectionReadings.every(r=>r.inverseResidual < 1e-9 && r.reciprocalInverseResidual < 1e-9));

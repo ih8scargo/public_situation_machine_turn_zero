@@ -401,8 +401,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   defp inaugural(state, "inaugural_rooming", data),
     do: InauguralComingAboard.elect_rooming(state, data)
 
-  defp inaugural(state, "inaugural_confirm", data),
-    do: InauguralComingAboard.confirm(state, data["lock"])
+  defp inaugural(state, "inaugural_confirm", data) do
+    with {:ok, next, office, reading} <- InauguralComingAboard.confirm(state, data["lock"]) do
+      next = put_in(next, ["inaugural_coming_aboard", "holding"], data["holding"])
+      {:ok, next, office, reading}
+    end
+  end
 
   defp ordinary_aboard(state) do
     if FurnishingSurface.ordinary?(state) && is_nil(TheatreStanding.current_turn(state)) do

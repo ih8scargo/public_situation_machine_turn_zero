@@ -424,7 +424,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "writing" => writing_reference(),
       "image" =>
         if(get_in(state, ["image", "revision"]) == digest(state["text"]), do: state["image"]),
-      "holdingCourse" => get_in(cards, ["traversaling_purchase", "ship"]),
+      "holdingCourse" =>
+        get_in(cards, ["traversaling_purchase", "ship"]) ||
+          get_in(cards, ["inaugural_coming_aboard", "holding"]),
       "receiving" => correspondence["receiving"],
       "plane" => plane,
       "wedgings" => correspondence["sections"],
