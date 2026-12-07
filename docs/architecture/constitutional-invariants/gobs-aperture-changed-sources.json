@@ -3,6 +3,11 @@
   "sources": [
     "A\tdocs/architecture/constitutional-invariants/gobs-aperture-changed-sources.json",
     "A\tdocs/architecture/inspectioning/gobs-first-aperture-correction.md",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/1180x920-at-rest.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/1180x920-seated.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/390x844-at-rest.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/390x844-seated.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/verification.json",
     "A\ttest/browser/gobs_square_aperture.mjs",
     "M\t.github/workflows/constitutional-gate.yml",
     "M\tassets/css/toy_box_opening.css",

@@ -1,0 +1,181 @@
+{
+  "build": "6ddf25a1213602add3b3d01cacf590aabe7a93f8",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 920,
+      "atRest": {
+        "appliance": {
+          "x": 38,
+          "y": 102.65625,
+          "width": 1104,
+          "height": 1387.140625
+        },
+        "host": {
+          "x": 38,
+          "y": 102.65625,
+          "width": 1104,
+          "height": 1104
+        },
+        "glass": {
+          "x": 38,
+          "y": 102.65625,
+          "width": 1104,
+          "height": 1104
+        },
+        "viewBox": "0 0 600 600",
+        "middle": {
+          "x": 193.00225830078125,
+          "y": 103.83406066894531,
+          "width": 752.8267211914062,
+          "height": 678.6970825195312
+        },
+        "stations": []
+      },
+      "seated": {
+        "appliance": {
+          "x": 38,
+          "y": -540.34375,
+          "width": 1104,
+          "height": 2807.203125
+        },
+        "host": {
+          "x": 38,
+          "y": -540.34375,
+          "width": 1104,
+          "height": 1104
+        },
+        "glass": {
+          "x": 38,
+          "y": -540.34375,
+          "width": 1104,
+          "height": 1104
+        },
+        "viewBox": "0 0 600 600",
+        "middle": {
+          "x": 193.00225830078125,
+          "y": -527.39013671875,
+          "width": 752.8267211914062,
+          "height": 666.9212646484375
+        },
+        "stations": [
+          {
+            "x": 238,
+            "y": 563.65625,
+            "width": 704,
+            "height": 423.015625
+          },
+          {
+            "x": 238,
+            "y": 986.671875,
+            "width": 704,
+            "height": 286.125
+          }
+        ]
+      },
+      "cages": 25,
+      "grounding": [
+        3,
+        0,
+        -3
+      ],
+      "monitorExtent": 4,
+      "roadExtent": 4,
+      "stableHost": true,
+      "stableGlass": true,
+      "recoveredNativeDraft": true,
+      "turn": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "atRest": {
+        "appliance": {
+          "x": 8,
+          "y": 80.5,
+          "width": 374,
+          "height": 644.703125
+        },
+        "host": {
+          "x": 8,
+          "y": 80.5,
+          "width": 374,
+          "height": 374
+        },
+        "glass": {
+          "x": 8,
+          "y": 80.5,
+          "width": 374,
+          "height": 374
+        },
+        "viewBox": "0 0 600 600",
+        "middle": {
+          "x": 37.977027893066406,
+          "y": 80.78011322021484,
+          "width": 292.4648742675781,
+          "height": 230.03982543945312
+        },
+        "stations": []
+      },
+      "seated": {
+        "appliance": {
+          "x": 8,
+          "y": 80.5,
+          "width": 374,
+          "height": 2422.515625
+        },
+        "host": {
+          "x": 8,
+          "y": 80.5,
+          "width": 374,
+          "height": 374
+        },
+        "glass": {
+          "x": 8,
+          "y": 80.5,
+          "width": 374,
+          "height": 374
+        },
+        "viewBox": "0 0 600 600",
+        "middle": {
+          "x": 37.977027893066406,
+          "y": 84.88826751708984,
+          "width": 292.4648742675781,
+          "height": 225.93167114257812
+        },
+        "stations": [
+          {
+            "x": 8,
+            "y": 454.5,
+            "width": 374,
+            "height": 409.21875
+          },
+          {
+            "x": 8,
+            "y": 863.71875,
+            "width": 374,
+            "height": 377.3125
+          }
+        ]
+      },
+      "cages": 25,
+      "grounding": [
+        3,
+        0,
+        -3
+      ],
+      "monitorExtent": 4,
+      "roadExtent": 4,
+      "stableHost": true,
+      "stableGlass": true,
+      "recoveredNativeDraft": true,
+      "turn": 0
+    }
+  ],
+  "captureSha256": {
+    "1180x920-at-rest.png": "2f2a1f4b6773aab7139a3f331e88475f529e4817abee05efedb630435a6f3665",
+    "1180x920-seated.png": "9aa22aee9eddc0a0f02cf340a45790452b48f0f55d5d92e323f0793890539833",
+    "390x844-at-rest.png": "1b5ca1f1db279f15fcc8d1ff41d97801f003e17798aeae1f3da5f55d7379d78d",
+    "390x844-seated.png": "20ffe47b931528476b55c09eaf686e806fdcea752738cbc69b226eb7410e8b93"
+  }
+}
