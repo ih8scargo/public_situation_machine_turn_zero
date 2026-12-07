@@ -1,0 +1,356 @@
+{
+  "build": "c785cd4f95f10d829dca9dc2e544bdff63ffaa86",
+  "scope": "Exact local ordinary witness and restart, plus separate scoped OUTING",
+  "liveview_event_aggregates": {
+    "cage-address": {
+      "samples": 2,
+      "reply_bytes": {
+        "minimum": 226934,
+        "median": 226934.0,
+        "maximum": 226934
+      },
+      "request_bytes": {
+        "minimum": 177,
+        "median": 177.0,
+        "maximum": 177
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 31.1,
+        "median": 31.5,
+        "maximum": 31.9
+      }
+    },
+    "card-motor": {
+      "samples": 16,
+      "reply_bytes": {
+        "minimum": 368119,
+        "median": 465663.5,
+        "maximum": 521443
+      },
+      "request_bytes": {
+        "minimum": 127,
+        "median": 145.0,
+        "maximum": 184
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 45.1,
+        "median": 64.85,
+        "maximum": 125
+      }
+    },
+    "civic-restore": {
+      "samples": 4,
+      "reply_bytes": {
+        "minimum": 146,
+        "median": 146.0,
+        "maximum": 146
+      },
+      "request_bytes": {
+        "minimum": 136,
+        "median": 136.0,
+        "maximum": 136
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 0,
+        "median": 0.0,
+        "maximum": 0.1
+      }
+    },
+    "diorama-cabinet": {
+      "samples": 4,
+      "reply_bytes": {
+        "minimum": 303262,
+        "median": 334479.5,
+        "maximum": 365697
+      },
+      "request_bytes": {
+        "minimum": 177,
+        "median": 187.0,
+        "maximum": 197
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 41.2,
+        "median": 50.25,
+        "maximum": 59.5
+      }
+    },
+    "diorama-reading": {
+      "samples": 28,
+      "reply_bytes": {
+        "minimum": 295467,
+        "median": 417249.0,
+        "maximum": 487778
+      },
+      "request_bytes": {
+        "minimum": 125,
+        "median": 127.0,
+        "maximum": 130
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 41.8,
+        "median": 47.55,
+        "maximum": 60.5
+      }
+    },
+    "finite-closure": {
+      "samples": 6,
+      "reply_bytes": {
+        "minimum": 490436,
+        "median": 493637.5,
+        "maximum": 495591
+      },
+      "request_bytes": {
+        "minimum": 197,
+        "median": 197.0,
+        "maximum": 197
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 52.9,
+        "median": 55.8,
+        "maximum": 57.8
+      }
+    },
+    "inaugural": {
+      "samples": 59,
+      "reply_bytes": {
+        "minimum": 78,
+        "median": 230534,
+        "maximum": 478313
+      },
+      "request_bytes": {
+        "minimum": 107,
+        "median": 172,
+        "maximum": 1374
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 0,
+        "median": 33.3,
+        "maximum": 102.1
+      }
+    },
+    "ordinary-regarding": {
+      "samples": 4,
+      "reply_bytes": {
+        "minimum": 480442,
+        "median": 508563.5,
+        "maximum": 536535
+      },
+      "request_bytes": {
+        "minimum": 185,
+        "median": 194.0,
+        "maximum": 203
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 59,
+        "median": 63.9,
+        "maximum": 65
+      }
+    },
+    "ordinary-station": {
+      "samples": 2,
+      "reply_bytes": {
+        "minimum": 397726,
+        "median": 398442.5,
+        "maximum": 399159
+      },
+      "request_bytes": {
+        "minimum": 299,
+        "median": 299.0,
+        "maximum": 299
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 53.3,
+        "median": 56.55,
+        "maximum": 59.8
+      }
+    },
+    "ordinary-text": {
+      "samples": 6,
+      "reply_bytes": {
+        "minimum": 369501,
+        "median": 435663.5,
+        "maximum": 467037
+      },
+      "request_bytes": {
+        "minimum": 204,
+        "median": 214.0,
+        "maximum": 215
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 53.3,
+        "median": 55.75,
+        "maximum": 68.3
+      }
+    },
+    "responsive": {
+      "samples": 4,
+      "reply_bytes": {
+        "minimum": 455773,
+        "median": 462585.0,
+        "maximum": 469595
+      },
+      "request_bytes": {
+        "minimum": 126,
+        "median": 126.5,
+        "maximum": 127
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 45.2,
+        "median": 48.75,
+        "maximum": 51.5
+      }
+    },
+    "responsive-control": {
+      "samples": 18,
+      "reply_bytes": {
+        "minimum": 78,
+        "median": 369641.0,
+        "maximum": 372869
+      },
+      "request_bytes": {
+        "minimum": 159,
+        "median": 175.0,
+        "maximum": 176
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 13.7,
+        "median": 56.4,
+        "maximum": 64.7
+      }
+    },
+    "shellhouse-opening": {
+      "samples": 1,
+      "reply_bytes": {
+        "minimum": 222306,
+        "median": 222306,
+        "maximum": 222306
+      },
+      "request_bytes": {
+        "minimum": 100,
+        "median": 100,
+        "maximum": 100
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 34.3,
+        "median": 34.3,
+        "maximum": 34.3
+      }
+    },
+    "sounding-affordance": {
+      "samples": 20,
+      "reply_bytes": {
+        "minimum": 363450,
+        "median": 364812.0,
+        "maximum": 498388
+      },
+      "request_bytes": {
+        "minimum": 129,
+        "median": 215.5,
+        "maximum": 262
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 42,
+        "median": 49.05,
+        "maximum": 56.4
+      }
+    },
+    "sounding-attention": {
+      "samples": 4,
+      "reply_bytes": {
+        "minimum": 451699,
+        "median": 452634.0,
+        "maximum": 453569
+      },
+      "request_bytes": {
+        "minimum": 272,
+        "median": 276.5,
+        "maximum": 281
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 53.5,
+        "median": 55.2,
+        "maximum": 66.7
+      }
+    },
+    "steering-restore": {
+      "samples": 12,
+      "reply_bytes": {
+        "minimum": 78,
+        "median": 525437.0,
+        "maximum": 533086
+      },
+      "request_bytes": {
+        "minimum": 142473,
+        "median": 148781.0,
+        "maximum": 154144
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 27.8,
+        "median": 75.0,
+        "maximum": 87.9
+      }
+    },
+    "steering-snapshot": {
+      "samples": 6,
+      "reply_bytes": {
+        "minimum": 773670,
+        "median": 795954.5,
+        "maximum": 806091
+      },
+      "request_bytes": {
+        "minimum": 110,
+        "median": 110.0,
+        "maximum": 110
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 82.4,
+        "median": 88.55000000000001,
+        "maximum": 95.6
+      }
+    },
+    "unsolicited-diff": {
+      "samples": 9,
+      "reply_bytes": {
+        "minimum": 364086,
+        "median": 463227,
+        "maximum": 480448
+      }
+    },
+    "upstanding": {
+      "samples": 14,
+      "reply_bytes": {
+        "minimum": 455927,
+        "median": 492297.0,
+        "maximum": 495125
+      },
+      "request_bytes": {
+        "minimum": 121,
+        "median": 144.0,
+        "maximum": 208
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 42.6,
+        "median": 48.65,
+        "maximum": 53.1
+      }
+    },
+    "upstanding-gauge": {
+      "samples": 6,
+      "reply_bytes": {
+        "minimum": 495177,
+        "median": 497059.5,
+        "maximum": 498945
+      },
+      "request_bytes": {
+        "minimum": 127,
+        "median": 143.5,
+        "maximum": 145
+      },
+      "roundtrip_milliseconds": {
+        "minimum": 46,
+        "median": 47.45,
+        "maximum": 59.1
+      }
+    }
+  }
+}

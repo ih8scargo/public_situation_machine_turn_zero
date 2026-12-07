@@ -1,5 +1,7 @@
 # Source and verification keys
 
+[Twenty-Seventh source custody and workload baseline](../../engineering/bill-thirteen/illuminationing-embroiderizing/inspectioning.md) retains the exact Sounding antecedent and named hosted gate. The [directed operationing order](../../engineering/bill-thirteen/illuminationing-embroiderizing/order.md) supplies source addresses for the prepared, prospective, acquired and refused witness obligations.
+
 Links cite the exact inspected revision. Current Correspondencing is cited by section, line and digest.
 
 <a id="root"></a>

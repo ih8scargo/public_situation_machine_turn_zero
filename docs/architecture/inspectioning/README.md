@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Illuminationing Embroiderizing 27th Round](../../engineering/bill-thirteen/illuminationing-embroiderizing/README.md) furnishes the inspected Sounding antecedent, native directed order and whole-Diorama commissioning FOR Human issuance.
+
 [Independent Seventh Inspectioning for Sounding and Fashioning](../../engineering/bill-thirteen/sounding/inspectioning.md) verifies two computational TURNS and exact Return, with a bounded source-addressed Tone.js and Paper.js Commissioning.
 
 [Final pre-issuance AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) compares exact Sixth and installed Fifth readbacks with the 512-address native census.

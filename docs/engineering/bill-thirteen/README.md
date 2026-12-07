@@ -1,5 +1,7 @@
 # Bill Green the Thirteenth · Outgoing Engineering Lanterning
 
+[Illuminationing Embroiderizing 27th Round Standing Toward the Public Situation Machine from here](illuminationing-embroiderizing/README.md) carries the whole-Diorama Inspectioning, constitutional operationing order and bounded Commissioning FOR the Human’s issuance.
+
 [Sounding alongside with Envisionizing-Menting](sounding/README.md) follows the completed Seventh checkpoint with a bounded Human Furnishing proposal and supplemental Lanterning and embroidery recovery.
 
 The [final AT REST Inspectioning](seventh-round/at-rest.md) and [amended Seventh Commissioning](seventh-round/README.md) carry the 512 CUBICAL cages and prepared Cage S-E-A-Ms into the same two-TURN witness.

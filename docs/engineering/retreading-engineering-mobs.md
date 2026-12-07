@@ -381,3 +381,7 @@ The [final pre-issuance AT REST Inspectioning](bill-thirteen/seventh-round/at-re
 ### Bill Green the Thirteenth · December 7 · Sounding alongside with Envisionizing-Menting
 
 The [independent Seventh Inspectioning](bill-thirteen/sounding/inspectioning.md) replays exact `c9224e1` and files the proposed Tone.js and Paper.js dependency, measured tonal and plane comparisons, Groundward placements and supplemental Lanterning and embroidery source recovery. The [bounded Commissioning](bill-thirteen/sounding/README.md) stands FOR Human issuance. [Governing Appointmenting and Addendum](../architecture/constitutional-operationings/twenty-sixth-sounding-alongside.md)
+
+### Bill Green the Thirteenth · December 7 · Illuminationing Embroiderizing 27th Round
+
+The [independent whole-Diorama Inspectioning](bill-thirteen/illuminationing-embroiderizing/inspectioning.md) replays exact `c785cd4` and records the ordinary workload. The [directed operationing order](bill-thirteen/illuminationing-embroiderizing/order.md) and [27th Round Commissioning](bill-thirteen/illuminationing-embroiderizing/README.md) stand FROM GROUNDWARD UP UPON NINTH AND BACK AGAIN, FOR the Constitutioning Human’s issuance. [Governing Appointmenting](../architecture/constitutional-operationings/twenty-seventh-illuminationing-embroiderizing.md)

@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Illuminationing Embroiderizing 27th Round Standing Toward the Public Situation Machine from here](twenty-seventh-illuminationing-embroiderizing.md) records the whole-Diorama order and the Human’s three ordinary staging layers.
+
 [Sounding alongside with Envisionizing-Menting](twenty-sixth-sounding-alongside.md) appoints quiet preliminary shimmer, source-addressed Lanterning and succession of acquired embroidery through the one ordinary aperture.
 
 [December 7 continuing Appointmentings](twenty-sixth-groundward-re-readable.md) recover the bodily UN-VANISHING POINT, reopen historical orientation testing and appoint the Groundward CSV out-reading and exact Return.

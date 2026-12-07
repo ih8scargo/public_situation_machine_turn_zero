@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Seventh whole-Diorama Inspectioning](../../engineering/bill-thirteen/illuminationing-embroiderizing/inspectioning.md) verifies completed Sounding, measures workload and retains source-specific mounted Table and occupied P1–P8 qualifications.
+
 [Sounding, Table, Lanterning and embroidery](../../engineering/bill-thirteen/sounding/inspectioning.md) compares the exact Seventh source with the proposed harmonic and planar readings. P1–P8 retain the Seventh measured dispositions.
 
 The [AT REST cage readback](../../engineering/bill-thirteen/seventh-round/at-rest.md) distinguishes the 512 native addresses from the ordinary 25 curved inscription cages. Shared face, local office, SEAM and stitch readback enter the same Seventh connected witness.
