@@ -326,11 +326,13 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   defp transverse(assigns) do
     ~H"""
     <g id="ordinary-transverse" data-resolution={Jason.encode!(@model.evidence)}>
-      <title>
-        {if @model.evidence.face == "A",
-          do: "Prospective Waistband FROM HERE",
-          else: "YT TOWARD YT FROM THERE"}
-      </title>
+      <title>Prospective Waistband</title>
+      <text x="24" y="542" class="waistband-reading">
+        {if @model.evidence.face == "A", do: "FROM HERE", else: "YT TOWARD YT FROM THERE"}
+        <tspan x="24" dy="17">
+          SEVENTH · {rounded(@model.evidence.signed_fold)}° fold · OUT + UP held
+        </tspan>
+      </text>
       <g class="waistband-prospective-geometry">
         <polyline id="ordinary-transverse-seam" class="waistband-seam" points={points(@model.seam)} />
         <polygon
@@ -459,7 +461,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
                                                                                                                  else:
                                                                                                                    "Monitor · obstruction verification unresolved."}
       </p>
-      <p :if={@model.transverse} id="ordinary-transverse-reading">
+      <p :if={@model.transverse} id="ordinary-transverse-reading" class="sr-only">
         {if @model.transverse.evidence.face == "B", do: "YT TOWARD YT FROM THERE · "} Prospective SEVENTH · {rounded(
           @model.transverse.evidence.signed_fold
         )}° fold
