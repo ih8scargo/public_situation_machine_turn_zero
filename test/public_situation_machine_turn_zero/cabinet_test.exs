@@ -106,10 +106,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.CabinetTest do
              Grounding.cabinet(owner, :tf)
   end
 
-  test "OUTING AMONG WITH reads a received scope without creating a receipt or changing custody",
-       %{
-         conn: conn
-       } do
+  test "OUTING AMONG WITH reads a received scope without creating a receipt or changing custody" do
     owner = Ecto.UUID.generate()
     assert {:ok, _} = ground(owner, "personal", 0)
 
