@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Independent Seventh Inspectioning for Sounding and Fashioning](../../engineering/bill-thirteen/sounding/inspectioning.md) verifies two computational TURNS and exact Return, with a bounded source-addressed Tone.js and Paper.js Commissioning.
+
 [Final pre-issuance AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) compares exact Sixth and installed Fifth readbacks with the 512-address native census.
 
 [Seventh Supplemental Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) verifies the ordinary Transverse Bar on the exact Sixth checkpoint and recovers seated, Valve and Table antecedents for the same Commissioning.

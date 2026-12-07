@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Sounding alongside with Envisionizing-Menting](twenty-sixth-sounding-alongside.md) appoints quiet preliminary shimmer, source-addressed Lanterning and succession of acquired embroidery through the one ordinary aperture.
+
 [December 7 continuing Appointmentings](twenty-sixth-groundward-re-readable.md) recover the bodily UN-VANISHING POINT, reopen historical orientation testing and appoint the Groundward CSV out-reading and exact Return.
 
 [Twenty-Sixth Addendum One](twenty-sixth-outing-among-with.md) records the express OUTING AMONG WITH Projectioning Appointmenting and the deprecation of the physical half-twist.

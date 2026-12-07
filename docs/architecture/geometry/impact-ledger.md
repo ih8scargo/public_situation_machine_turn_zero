@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Sounding, Table, Lanterning and embroidery](../../engineering/bill-thirteen/sounding/inspectioning.md) compares the exact Seventh source with the proposed harmonic and planar readings. P1–P8 retain the Seventh measured dispositions.
+
 The [AT REST cage readback](../../engineering/bill-thirteen/seventh-round/at-rest.md) distinguishes the 512 native addresses from the ordinary 25 curved inscription cages. Shared face, local office, SEAM and stitch readback enter the same Seventh connected witness.
 
 [Seated, Bar and Table Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) recovers the existing signed Bar and Valve preview, distinct mounted and reliable reference points, and the developed Fashioning transform. Conjoint mounting and loaded passage remain Seventh acceptance conditions.

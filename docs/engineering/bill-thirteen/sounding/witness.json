@@ -1,0 +1,185 @@
+{
+  "build": "c9224e1b9ce5f36bb2e1a6165951c86906621964",
+  "viewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "cages": 512,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "available": 0.13896390092121758,
+      "separate_zero_bar_road_id": null,
+      "gauge_extent": 0.06948195046060879,
+      "proposed_inverse_length_ratios": {
+        "zero": 1,
+        "gauge": 0.96042204682388,
+        "full": 0.923857651934227
+      },
+      "bar": [
+        {
+          "coordinate": -5,
+          "degrees": -45,
+          "lock": "from"
+        },
+        {
+          "coordinate": 0,
+          "degrees": 0,
+          "lock": "from"
+        },
+        {
+          "coordinate": 5,
+          "degrees": 45,
+          "lock": "from"
+        },
+        {
+          "coordinate": 0,
+          "degrees": 0,
+          "lock": "from"
+        }
+      ],
+      "unchanged_bearing_and_road_through_turns": [
+        1,
+        2
+      ],
+      "table_origin": [
+        3.7507660503249376,
+        1.025,
+        -0.017704853047303033
+      ],
+      "table_basis": [
+        [
+          -0.09801714032956069,
+          0,
+          0.9951847266721968
+        ],
+        [
+          -0.9951847266721968,
+          0,
+          -0.09801714032956069
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "panel_uv": [
+        [
+          -2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          -2
+        ]
+      ],
+      "comparison_lift_residual": 0.0,
+      "native_panel_inverse_residual": 4.440892098500626e-16,
+      "mounted_material_placement": null
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "cages": 512,
+      "chord": 3.3110908398470515,
+      "developed": 3.5839837803094596,
+      "available": 0.2728929404624081,
+      "separate_zero_bar_road_id": null,
+      "gauge_extent": 0.13644647023120404,
+      "proposed_inverse_length_ratios": {
+        "zero": 1,
+        "gauge": 0.96042204682388,
+        "full": 0.9238576519342269
+      },
+      "bar": [
+        {
+          "coordinate": -5,
+          "degrees": -45,
+          "lock": "from"
+        },
+        {
+          "coordinate": 0,
+          "degrees": 0,
+          "lock": "from"
+        },
+        {
+          "coordinate": 5,
+          "degrees": 45,
+          "lock": "from"
+        },
+        {
+          "coordinate": 0,
+          "degrees": 0,
+          "lock": "from"
+        }
+      ],
+      "unchanged_bearing_and_road_through_turns": [
+        1,
+        2
+      ],
+      "table_origin": [
+        3.7507660503249376,
+        1.025,
+        -0.017704853047303033
+      ],
+      "table_basis": [
+        [
+          -0.09801714032956069,
+          0,
+          0.9951847266721968
+        ],
+        [
+          -0.9951847266721968,
+          0,
+          -0.09801714032956069
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "panel_uv": [
+        [
+          -2,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -2,
+          -2
+        ]
+      ],
+      "comparison_lift_residual": 0.0,
+      "native_panel_inverse_residual": 4.440892098500626e-16,
+      "mounted_material_placement": null
+    }
+  ]
+}
