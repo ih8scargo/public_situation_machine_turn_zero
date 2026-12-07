@@ -465,6 +465,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      })}
   end
 
+  def handle_event("card-motor", %{"operation" => operation}, socket)
+      when operation in ~w(inaugural_seat inaugural_within inaugural_confirm),
+      do: {:noreply, socket}
+
   def handle_event(
         "card-motor",
         %{"operation" => operation},
@@ -823,12 +827,22 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   defp inaugural_action(socket, %{phase: "seated"}, "swirl-keyboard", _),
     do: apply_card(socket, "inaugural_within", %{})
 
-  defp inaugural_action(socket, %{phase: phase}, "roundabout", %{"delta" => delta})
+  defp inaugural_action(socket, %{phase: phase, prospect: prospect}, "roundabout", %{
+         "delta" => delta
+       })
        when phase in ["within", "rooming"] do
     approach =
       ResponsiveApproach.command(socket.assigns.responsive, "roundabout", %{"delta" => delta})
 
-    assign(socket, :responsive, approach)
+    socket = assign(socket, :responsive, approach)
+
+    case prospect do
+      %{"door" => door, "pocket" => id, "address" => address} ->
+        inaugural_prospect(socket, door, id, address)
+
+      nil ->
+        socket
+    end
   end
 
   defp inaugural_action(socket, %{phase: phase}, "door", %{"id" => id})

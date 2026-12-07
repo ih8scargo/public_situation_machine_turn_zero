@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
 
   @prepared "ROOMING/01"
   @working_room "rooming:pretend/01"
+  @footing_extent 2
 
   def prepared, do: @prepared
 
@@ -207,9 +208,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     reference = candidate["reference"]
     point = reference["point"]
     basis = reference["pocketBasis"]
-    half = CardThreshold.source()["address"]["addressHalf"]
+    half = @footing_extent / 2
     there = ProjectioningManifold.square(point, basis, Computatorium.measures().contiguous_square)
-    footing = ProjectioningManifold.square(point, basis, 2 * half)
+    footing = ProjectioningManifold.square(point, basis, @footing_extent)
 
     %{
       there: projection.(there["corners"]),
