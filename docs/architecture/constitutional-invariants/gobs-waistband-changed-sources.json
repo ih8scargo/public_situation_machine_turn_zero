@@ -3,6 +3,13 @@
   "sources": [
     "A\tdocs/architecture/constitutional-invariants/gobs-waistband-changed-sources.json",
     "A\tdocs/architecture/inspectioning/gobs-second-waistband-correction.md",
+    "A\tdocs/visual-witnesses/gobs-waistband/1180x920-a-sweep.png",
+    "A\tdocs/visual-witnesses/gobs-waistband/1180x920-a-wedging.png",
+    "A\tdocs/visual-witnesses/gobs-waistband/1180x920-b-sweep.png",
+    "A\tdocs/visual-witnesses/gobs-waistband/390x844-a-sweep.png",
+    "A\tdocs/visual-witnesses/gobs-waistband/390x844-a-wedging.png",
+    "A\tdocs/visual-witnesses/gobs-waistband/390x844-b-sweep.png",
+    "A\tdocs/visual-witnesses/gobs-waistband/verification.json",
     "A\ttest/browser/gobs_waistband.mjs",
     "M\t.github/workflows/constitutional-gate.yml",
     "M\tassets/css/toy_box_opening.css",
