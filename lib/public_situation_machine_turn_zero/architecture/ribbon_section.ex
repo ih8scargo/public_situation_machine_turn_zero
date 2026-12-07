@@ -55,12 +55,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     [opening] = paths["c-cage"]
     [a, b | _] = corners = Enum.take(opening, 4)
     [mouth, _slate] = hd(paths["c-mouth-to-slate"])
-    voice_from = paths["c-voice"] |> hd() |> hd()
+    [voice_from, voice_neck | _] = voice = hd(paths["c-voice"])
     opening_center = corners |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)
     direction = unit(sub(target, opening_center))
     edge = unit(sub(b, a))
     across = unit(sub(edge, scale(direction, dot(edge, direction))))
     basis = [direction, across, cross(direction, across)]
+    voice_axis = unit(sub(voice_from, voice_neck))
+    voice_edge = unit(sub(edge, scale(voice_axis, dot(edge, voice_axis))))
+    voice_basis = [voice_axis, voice_edge, cross(voice_axis, voice_edge)]
+
+    incoming =
+      Enum.map(voice, fn point ->
+        point
+        |> CardThreshold.chart(voice_from, voice_basis)
+        |> CardThreshold.resolve(opening_center, basis)
+      end)
 
     civic = InscriptionResolution.leading_cage()
     source_section = civic["native"]
@@ -73,7 +83,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     place = &CardThreshold.resolve(local.(&1), origin, basis)
     leading = source_section["faces"] |> hd() |> Enum.map(place)
     placed_toe = place.(source_section["leadingToe"])
-    opening_normal = unit(cross(sub(b, a), sub(List.last(corners), a)))
+    opening_vertical = unit(sub(List.last(corners), a))
+    opening_normal = unit(cross(edge, opening_vertical))
+    span = [norm(sub(b, a)), norm(sub(List.last(corners), a))]
+    opening_basis = [edge, opening_vertical, opening_normal]
+
+    margins =
+      Enum.map(leading, fn point ->
+        [u, v, _] = CardThreshold.chart(point, a, opening_basis)
+        Enum.zip_with([u, v], span, &min(&1, &2 - &1))
+      end)
 
     %{
       "standing" => "reserved Head at the addressed UN-VANISHING opening",
@@ -87,6 +106,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
       "voiceTerminus" => voice_from,
       "voiceToOpening" => sub(opening_center, voice_from),
       "voiceToOpeningResidual" => norm(sub(opening_center, voice_from)),
+      "proposedVoiceTransform" => %{
+        "source" => frame(voice_from, voice_basis),
+        "receiver" => frame(opening_center, basis),
+        "incoming" => incoming,
+        "signedDepths" => depths(incoming, opening_center, opening_normal),
+        "inverseResidual" =>
+          Enum.zip_with(voice, incoming, fn initial, placed ->
+            ordinates = CardThreshold.chart(placed, opening_center, basis)
+            norm(sub(CardThreshold.resolve(ordinates, voice_from, voice_basis), initial))
+          end)
+          |> Enum.max()
+      },
+      "capRimMargins" => margins,
       "frame" => %{"origin" => origin, "basis" => basis},
       "toe" => placed_toe,
       "toeNormalDepth" => dot(sub(placed_toe, opening_center), opening_normal),

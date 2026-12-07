@@ -306,6 +306,10 @@ jobs:
           export PSM_INAUGURAL_WITNESS=true
           start_preview
           GOBS_RIBBON_WITNESS=true node test/browser/gobs_inaugural.mjs
+          export PSM_OUTING_WITNESS_DIR="$(mktemp -d "$RUNNER_TEMP/gobs-outing.XXXXXX")"
+          mix run scripts/gobs-ribbon-outing-fixture.exs prepare
+          node test/browser/gobs_outing.mjs
+          mix run scripts/gobs-ribbon-outing-fixture.exs verify
 
   verification:
     name: Constitutional origin and actual consumer

@@ -322,7 +322,8 @@ try {
         assert.deepEqual(await receiptOf(),receipt);
         acquiredRibbon={holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
           binding:acquired.identity, leadingToe:acquired.section.leadingToe,
-          trailingToe:acquired.section.trailingToe, joints:acquired.joints.map(({joint,qualification})=>({joint,qualification}))};
+          trailingToe:acquired.section.trailingToe, joints:acquired.joints,
+          preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail};
       }
       assert.deepEqual(errors,[]);
       const bounds = await id("civic-aperture").evaluate(node=>{

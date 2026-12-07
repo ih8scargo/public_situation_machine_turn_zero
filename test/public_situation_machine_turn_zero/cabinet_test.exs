@@ -2,12 +2,24 @@ defmodule PublicSituationMachineTurnZero.Grounding.CabinetTest do
   use PublicSituationMachineTurnZeroWeb.ConnCase, async: false
 
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardThreshold}
 
-  @tag :tmp_dir
-  test "owned physical file, consented reciprocal G, access and integrity refusal", %{
-    tmp_dir: root
-  } do
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    CardRelationings,
+    CardThreshold,
+    FurnishingSurface,
+    RibbonSection,
+    TheatreStanding
+  }
+
+  alias PublicSituationMachineTurnZero.Grounding.Standing
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, scale: 2, sub: 2, unit: 1]
+
+  @moduletag :tmp_dir
+
+  setup %{tmp_dir: root} do
     File.chmod!(root, 0o700)
 
     keys = ["PSM_GROUNDWARD_CABINET_ROOT", "PSM_COMPOSITION_FIXTURE_DB"]
@@ -32,6 +44,12 @@ defmodule PublicSituationMachineTurnZero.Grounding.CabinetTest do
     System.put_env("PSM_COMPOSITION_FIXTURE_DB", Repo.config()[:database])
     Application.put_env(:public_situation_machine_turn_zero, :dev_routes, true)
 
+    :ok
+  end
+
+  test "owned physical file, consented reciprocal G, access and integrity refusal", %{
+    tmp_dir: root
+  } do
     owner = Ecto.UUID.generate()
     assert {:ok, _} = ground(owner, "personal", 0)
     [pocket | _] = CardThreshold.source()["pockets"]
@@ -86,6 +104,98 @@ defmodule PublicSituationMachineTurnZero.Grounding.CabinetTest do
 
     assert {:ok, %{files: [%{status: :unavailable, material: nil}]}} =
              Grounding.cabinet(owner, :tf)
+  end
+
+  test "OUTING AMONG WITH reads a received scope without creating a receipt or changing custody",
+       %{
+         conn: conn
+       } do
+    owner = Ecto.UUID.generate()
+    assert {:ok, _} = ground(owner, "personal", 0)
+
+    for {operation, params} <- [
+          {"ordinary_aboard", %{}},
+          {"ordinary_text", %{"text" => "Synthetic Ribbon section", "turn" => "0"}},
+          {"ordinary_square", %{"index" => 3}}
+        ] do
+      assert {:ok, _} = Grounding.card_event(owner, :ft, operation, params, CardMotor.initial())
+    end
+
+    cards = Grounding.diorama_standing(owner).cards
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    token = FurnishingSurface.token(cards, proposal)
+
+    assert {:ok, acquired} =
+             Grounding.card_event(owner, :ft, "surface_open", %{"token" => token}, cards)
+
+    material = acquired["piece"]["id"]
+
+    assert {:ok, _} =
+             Grounding.card_event(
+               owner,
+               :ft,
+               "appoint_harbor_mouthing",
+               %{"material" => material},
+               acquired
+             )
+
+    assert {:ok, %{files: [%{entry: file}]}} = Grounding.cabinet(owner, :ft)
+
+    reference = file["reference"]
+    assert {:error, _} = Grounding.outing_projection(owner, "personal", reference, "A", 0)
+    assert {:ok, _} = ground(owner, "work", 1)
+    assert {:error, _} = Grounding.outing_projection(owner, "work", reference, "A", 0)
+    assert {:ok, _} = Grounding.cabinet(owner, :ft, "consent", nil, "work")
+    assert {:error, message} = Grounding.outing_projection(owner, "work", reference, "A", 0)
+    assert message =~ "lack a registered common receiver"
+
+    receipt = TheatreStanding.current_turn(acquired)["reciprocalSuccession"]
+    section = RibbonSection.section(receipt["road"])["native"]
+    cap = section["faces"] |> hd() |> Enum.map(&CardRelationings.point(&1, "B"))
+    [a, b, c | _] = cap
+    front = unit(cross(sub(b, a), sub(c, b)))
+    side = unit(sub(b, a))
+    forward = scale(front, -1)
+    up = unit(cross(forward, side))
+    center = cap |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)
+    eye = add(center, scale(front, 2))
+
+    # Supply an expressly synthetic comparison to the receiving Standing. The
+    # ordinary read path has no operation for issuing or transferring this grant.
+    standing = Repo.get!(Standing, owner)
+
+    comparison = %{
+      "source" => "fixture/common/1",
+      "eye" => eye,
+      "basis" => [side, up, forward],
+      "occluders" => []
+    }
+
+    scoped =
+      put_in(standing.standing, ["lanes", "work", "outing_frames"], %{
+        "personal" => %{"comparison" => comparison}
+      })
+
+    Repo.update!(Ecto.Changeset.change(standing, standing: scoped))
+    start = Repo.get!(Standing, owner)
+
+    assert {:ok, first} = Grounding.outing_projection(owner, "work", reference, "A", 0)
+    assert {:ok, second} = Grounding.outing_projection(owner, "work", reference, "A", 24)
+    first_read = Enum.map(first["points"], & &1["projection"])
+    second_read = Enum.map(second["points"], & &1["projection"])
+    assert Enum.any?(first_read, &is_list/1)
+    assert Enum.any?(second_read, &is_list/1)
+    assert first_read != second_read
+    assert first["revision"] == receipt["revision"]
+    assert first["receipt"] == nil && second["receipt"] == nil
+    assert Enum.all?(first["points"] ++ second["points"], &(&1["inverseResidual"] < 1.0e-9))
+    assert {:error, _} = Grounding.outing_projection(owner, "work", "stale", "A", 0)
+
+    assert {:error, _} =
+             Grounding.outing_projection(Ecto.UUID.generate(), "work", reference, "A", 0)
+
+    assert Repo.get!(Standing, owner) == start
+    assert {:ok, %{files: []}} = Grounding.cabinet(owner, :tf)
   end
 
   defp ground(owner, scope, revision),

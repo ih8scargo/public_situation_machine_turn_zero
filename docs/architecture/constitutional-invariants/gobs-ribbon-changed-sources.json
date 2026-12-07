@@ -4,6 +4,8 @@
     "A\tdocs/architecture/constitutional-invariants/gobs-ribbon-changed-sources.json",
     "A\tlib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
     "A\tlib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+    "A\tscripts/gobs-ribbon-outing-fixture.exs",
+    "A\ttest/browser/gobs_outing.mjs",
     "A\ttest/public_situation_machine_turn_zero/architecture/ribbon_section_test.exs",
     "M\t.github/workflows/constitutional-gate.yml",
     "M\tassets/css/toy_box_opening.css",
@@ -22,6 +24,7 @@
     "M\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
     "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
     "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
-    "M\ttest/browser/gobs_inaugural.mjs"
+    "M\ttest/browser/gobs_inaugural.mjs",
+    "M\ttest/public_situation_machine_turn_zero/cabinet_test.exs"
   ]
 }
