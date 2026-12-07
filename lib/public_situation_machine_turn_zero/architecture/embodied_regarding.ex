@@ -32,12 +32,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     guide = reliable["guide"]["axis"]
     bearing = Bearingings.signed_angle(cross(guide, up), eye_level, up)
 
-    received =
-      match?(%{inside: true, signed: eye_sign} when eye_sign < 0, eye.receiving) &&
-        match?(
-          %{inside: true, signed: projection_sign} when projection_sign < 0,
-          projection.receiving
-        )
+    received = directed?(eye.receiving) && directed?(projection.receiving)
+    monitor = monitor_obstruction(eye, projection, aperture, reliable, datum)
 
     sign = &CardRelationings.point(&1, face)
 
@@ -57,7 +53,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
       "includedAngle" => angle(eye.direction, projection.direction),
       "directedReceiving" => received,
       "monitorDatum" => datum,
-      "monitorThrough" => between?(eye.aperture) && between?(projection.aperture)
+      "monitorThrough" => monitor["geometricThrough"],
+      "monitorObstruction" => monitor
     }
   end
 
@@ -87,6 +84,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     for {key, value} <- %{hit | point: sign.(hit.point)}, into: %{} do
       {Atom.to_string(key), value}
     end
+  end
+
+  defp directed?(%{inside: true, signed: signed, parameter: parameter}),
+    do: signed < 0 && abs(parameter - 1) < @tolerance
+
+  defp directed?(_), do: false
+
+  defp monitor_obstruction(eye, projection, [corner | _], reliable, datum) do
+    normal = List.last(reliable["monitor"]["basis"])
+    eye_side = dot(sub(eye.origin, corner), normal)
+    light_side = dot(sub(projection.origin, corner), normal)
+    separated = eye_side > @tolerance && light_side <= @tolerance
+    eye_through = between?(eye.aperture)
+    light_through = between?(projection.aperture)
+    joint_through = eye_through && light_through
+
+    %{
+      "office" => "Appointed obstruction",
+      "source" => "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+      "datum" => datum,
+      "eyeSignedDepth" => eye_side,
+      "projectionSignedDepth" => light_side,
+      "separatedOrigins" => separated,
+      "eyeBetween" => eye_through,
+      "projectionBetween" => light_through,
+      "geometricThrough" => joint_through,
+      "throughAvailable" => false,
+      "verified" => separated && !joint_through
+    }
   end
 
   defp between?(%{inside: true, parameter: t}), do: t > @tolerance && t < 1 - @tolerance

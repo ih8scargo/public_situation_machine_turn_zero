@@ -36,6 +36,9 @@ try {
       await page.locator(".phx-connected #civic-instrument").waitFor();
       assert.equal(await id("civic-instrument").getAttribute("data-build"), process.env.EIGHTEENTH_EXPECT_BUILD);
       const registered = await read("constitutional-middle", "configuration");
+      assert.deepEqual(registered.medium_fitment.standing, ["MEDIUM CASE", "MEDIUM SHOE", "STEADY PLUS STEADY"]);
+      near(registered.medium_fitment.sacralToMonitorChord, 2.533895223);
+      assert.equal(await id("groundward-landinging").getByText("RE-CLASPING", {exact: true}).count(), 1);
       const initialLetters = await page.locator("#civic-rest [data-letter-cage]").evaluateAll(items => items.map(node => node.id));
       assert.equal(initialLetters.length, 25);
       await turn(0);
@@ -67,7 +70,19 @@ try {
       near(authored.road.interval[1] / authored.road.developed, 0.125);
       assert.equal(first.directedReceiving, true);
       assert.equal(first.monitorThrough, false);
+      assert.equal(first.monitorObstruction.verified, true);
+      assert.equal(first.monitorObstruction.throughAvailable, false);
       assert.notDeepEqual(first.eye.origin, first.projection.origin);
+      const prospective = await read("ordinary-aligning", "fitment");
+      const represented = await read("ordinary-aligning", "represented-receiver");
+      assert.deepEqual(prospective.needle.point, first.target);
+      near(prospective.tube.nativeSeparation, 2.259756624);
+      near(prospective.tube.residual, 0);
+      represented.screen.forEach((value, axis) => near(value, represented.pocket[axis]));
+      near(prospective.pan.closureExtent, 0.04);
+      near(prospective.pan.nativeStation24.margin, -0.15);
+      assert.equal(prospective.pan.nativeStation24.occupiedPassageAvailable, false);
+      assert.equal(prospective.projectedContinuationAvailable, true);
       await id("prospective-cross-grip").press("ArrowUp");
       await page.waitForFunction(() => JSON.parse(document.querySelector("#ordinary-aligning").dataset.optics).pivot === 9);
       const pivoted = await read("ordinary-aligning", "optics");
@@ -111,6 +126,9 @@ try {
       const displaced = await read("ordinary-aligning", "aperture");
       assert.equal(displaced.extent, aperture.extent);
       assert.equal(displaced.regarding_scale, aperture.regarding_scale);
+      const displacedOptics = await read("ordinary-aligning", "optics");
+      assert.notEqual(displacedOptics.monitorObstruction.datum, second.monitorObstruction.datum);
+      assert.equal(displacedOptics.monitorObstruction.verified, true);
 
       await open("ordinary-staging-regardings");
       await click("ordinary-freeze-two");
@@ -178,6 +196,8 @@ try {
       assert.equal(receipt.needles.toward.address[0], 1);
       assert.deepEqual(receipt.needles.toward.axis, receipt.needles.aperture.basis.at(-1));
       assert.equal(receipt.needles.aperture.extent, 4);
+      assert.deepEqual(receipt.receivingFitment.needle.point, acquired.target);
+      assert.equal(receipt.receivingFitment.acquiredAt.material, receipt.material);
       receipt.inverseToA.forEach((point, i) => point.forEach((value, axis) => near(value, receipt.faceA[i][axis])));
       await click("ordinary-common-onward");
       await id("ordinary-material-from-there").waitFor();
@@ -188,7 +208,50 @@ try {
       assert.equal(alongside.transfer, null);
       await turn(1);
       await shot("alongside");
-      console.log(`${width}×${height} · ordinary Cross drag, finite optics, exact frozen Regardings, acquired Bearing and FROM THERE readback`);
+
+      await click("ordinary-common-onward");
+      await id("ordinary-string").waitFor();
+      const succeedingText = `Synthetic succeeding Road ${width} x ${height}`;
+      const succeedingDigest = createHash("sha256").update(succeedingText).digest("hex");
+      await id("ordinary-string").fill(succeedingText);
+      await page.locator(`#ordinary-waist-reading[data-draft-digest="${succeedingDigest}"]`).waitFor();
+      const prepareNewBearing = async () => {
+        await click("ordinary-address-cross");
+        await id("ordinary-light-ray").waitFor();
+        await id("prospective-cross-grip").press("ArrowRight");
+        await page.locator('#constitutional-flat[data-pocket$="/02"]').waitFor();
+        await id("prospective-cross-grip").press("ArrowUp");
+        await page.waitForFunction(() => JSON.parse(document.querySelector("#ordinary-aligning").dataset.optics).pivot === 9);
+      };
+      await prepareNewBearing();
+      const nextFitment = await read("ordinary-aligning", "fitment");
+      assert.equal(nextFitment.from.turn, 1);
+      assert.equal(nextFitment.from.material, receipt.material);
+      assert.equal(nextFitment.from.revision, receipt.revision);
+      assert.deepEqual(nextFitment.from.point, receipt.receivingFitment.needle.point);
+      assert.ok(Math.abs(nextFitment.needle.bearing - receipt.bearing) > 0.01);
+      near(nextFitment.collar.inverseResidual, 0);
+      near(nextFitment.collar.nativeTransportResidual, 0);
+      assert.equal(nextFitment.collar.toward.points.length, 4);
+
+      await open("ordinary-staging-regardings");
+      await click("ordinary-return-regarding");
+      await id("ordinary-light-ray").waitFor({state: "detached"});
+      await turn(1);
+      assert.deepEqual((await read("ordinary-reciprocal", "reading")).acquired.reciprocalSuccession, receipt);
+
+      await prepareNewBearing();
+      await id("constitutional-cross").locator("circle").click();
+      await click("ordinary-re-step");
+      await turn(2);
+      const successor = (await read("ordinary-reciprocal", "reading")).acquired.reciprocalSuccession;
+      assert.equal(successor.predecessor.material, receipt.material);
+      near(successor.bearing, nextFitment.needle.bearing);
+      assert.deepEqual(successor.receivingFitment.needle, nextFitment.needle);
+      assert.deepEqual(successor.receivingFitment.collar, nextFitment.collar);
+      assert.equal(successor.receivingFitment.acquiredAt.revision, succeedingDigest);
+      assert.ok(successor.receivingFitment.acquiredAt.occasion > receipt.receivingFitment.acquiredAt.occasion);
+      console.log(`${width}×${height} · Medium fitment, appointed Monitor obstruction, projected Tube Head and two qualified Needle/Collar TURNs`);
     } finally {
       await context.close();
     }

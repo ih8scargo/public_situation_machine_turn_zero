@@ -71,6 +71,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
     }
   end
 
+  @doc "Read the appointed lower closure in the native PAN chart and retain the measured occupied refusal."
+  def seat_pan([_, y, _] = point, face) do
+    valve = valve()
+    height = y - valve.lower
+    beyond = y - valve.upper
+
+    disposition =
+      cond do
+        beyond > 1.0e-10 -> "opening above the lower closure"
+        beyond < -1.0e-10 -> "appointed lower closure"
+        true -> "on the closure boundary"
+      end
+
+    %{
+      "point" => CardRelationings.point(point, face),
+      "source" => "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+      "lowerReference" => CardRelationings.point(valve.references["Tongue return"], face),
+      "upperReference" => CardRelationings.point(valve.references["Pan axle underside"], face),
+      "heightFromTongue" => height,
+      "closureExtent" => valve.interval,
+      "marginAboveClosure" => beyond,
+      "standing" => disposition,
+      "projectedContinuationAvailable" => beyond > 1.0e-10 && valve.gallery_open,
+      "nativeStation24" => %{
+        "point" => CardRelationings.point(valve.references["Station 24"], face),
+        "margin" => valve.native_margin,
+        "occupiedPassageAvailable" => false,
+        "source" => "operating-witness.json#/route/native/refusals/0"
+      },
+      "independentRelief" => %{"margin" => valve.relieved_margin, "extent" => valve.relief}
+    }
+  end
+
   defp ribbon_address(id) do
     index = Enum.find_index(@route["ribbon"], &(&1["id"] == id))
     "/route/ribbon/#{index}"

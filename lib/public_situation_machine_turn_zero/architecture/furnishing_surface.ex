@@ -346,7 +346,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         _ -> nil
       end
 
-    optical = prospect && prospect["optical"]
+    optical = prospect && EmbodiedRegarding.receiving(pocket, address, prospect["pivot"], "A")
 
     bearing =
       (optical && optical["bearing"]) || bearing || elected || (current && current["bearing"]) ||
@@ -371,6 +371,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "workingTable" => table,
       "draftDigest" => digest(state["text"]),
       "opticalPurchase" => optical,
+      "receivingFitment" =>
+        TraversalingPurchase.receiving_fitment(
+          cards,
+          plane,
+          optical,
+          correspondence["particular"]
+        ),
       "regardingClasp" => matching_clasp(state["clasp"], from, draft),
       "ordinaryInterpolation" => interpolation,
       "writing" => writing_reference(),
@@ -419,7 +426,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
     ordinary?(cards) && state["square"] == 3 && String.trim(state["text"]) != "" &&
       at_working_table?(cards, proposal["workingTable"]["door"]) &&
-      SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"])
+      SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"]) &&
+      fitment_ready?(proposal["receivingFitment"])
+  end
+
+  defp fitment_ready?(nil), do: true
+
+  defp fitment_ready?(fitment) do
+    fitment["projectedContinuationAvailable"] && fitment["monitorObstruction"]["verified"] &&
+      fitment["receivingResidual"] < 1.0e-9 && fitment["tube"]["residual"] < 1.0e-9 &&
+      fitment["collar"]["inverseResidual"] < 1.0e-9 &&
+      fitment["collar"]["nativeTransportResidual"] < 1.0e-9
   end
 
   defp at_working_table?(cards, door) do

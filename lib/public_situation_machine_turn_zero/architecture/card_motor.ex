@@ -530,9 +530,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         AnchoredProjectioning.lettering_chart(interval["path"], elected["fraction"])
       end
 
+    fitment =
+      if prospective = proposal["receivingFitment"] do
+        Map.put(prospective, "acquiredAt", %{
+          "turn" => turn["index"],
+          "occasion" => previous["sequence"] + 1,
+          "material" => piece["id"],
+          "revision" => proposal["draftDigest"]
+        })
+      end
+
     witness =
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
+        "receivingFitment" => fitment,
         "regardingClasp" => proposal["regardingClasp"],
         "interpolation" => proposal["ordinaryInterpolation"],
         "lettering" => lettering,

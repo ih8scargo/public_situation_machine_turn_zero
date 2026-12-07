@@ -7,6 +7,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     CardThreshold,
     CivicInstrument,
     ClaspedPassage,
+    ClaspedSections,
+    CollarRegistration,
     ConjointDiorama,
     ConstitutionalAlignment,
     FurnishingSurface,
@@ -22,6 +24,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
                )
   @external_resource @optics_file
   @optics @optics_file |> File.read!() |> Jason.decode!()
+  @inspection Path.expand("../../../docs/architecture/inspectioning/one-working-machine", __DIR__)
+  @composition Path.join(@inspection, "composition.json")
+  @motor Path.join(@inspection, "motor-witness.json")
+  @external_resource @composition
+  @external_resource @motor
+  @bridge @composition
+          |> File.read!()
+          |> Jason.decode!()
+          |> Map.fetch!("things")
+          |> Enum.find(&(&1["id"] == "bridge"))
+          |> get_in(["paths", Access.at(0)])
+  @tube @motor |> File.read!() |> Jason.decode!() |> get_in(["composition", "tube", "receiver"])
   @zero @optics["frameAuthority"]["HEREFloor"]
   @fields ~w(waist cross)
 
@@ -52,6 +66,91 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
       "bearing" => continuing["bearing"],
       "gimbalizing" => continuing["pivot"]["lower"],
       "seventh" => c["material"]
+    }
+  end
+
+  def medium_fitment do
+    datum = medium()
+    monitor = datum["here"]["wedging"]
+
+    %{
+      "standing" => datum["standing"],
+      "groundward" => datum["groundward"],
+      "seat" => datum["seat"],
+      "sacral" => datum["sacral"],
+      "soundCup" => datum["soundCup"],
+      "monitorReference" => monitor,
+      "sacralToMonitorChord" => norm(sub(monitor, datum["sacral"])),
+      "needleShaft" => datum["needle"],
+      "axis" => datum["gimbalizing"]["axis"]
+    }
+  end
+
+  def receiving_fitment(_cards, _plane, nil, _particular), do: nil
+
+  def receiving_fitment(cards, plane, optical, particular) do
+    turns = (course(cards) || %{})["turns"] || []
+    previous = List.last(turns)
+    preceding_frame = ProjectioningManifold.inherited_plane(previous)
+
+    origin =
+      if previous, do: ConstitutionalAlignment.terminal(previous), else: preceding_frame["center"]
+
+    basis = preceding_frame["basis"]
+    target = optical["target"]
+    bridge = List.last(@bridge)
+    bridge_local = CardThreshold.chart(bridge, origin, basis)
+    local = CardThreshold.chart(target, origin, basis)
+    bridge_to_receiver = sub(local, bridge_local)
+    recovered = CardThreshold.resolve(add(bridge_local, bridge_to_receiver), origin, basis)
+    receiver = plane["pocket"]
+    pan = ClaspedSections.seat_pan(target, "A")
+
+    %{
+      "from" => %{
+        "turn" => (previous && previous["index"]) || 0,
+        "material" => get_in(cards, ["piece", "id"]),
+        "revision" => FurnishingSurface.digest(get_in(cards, ["piece", "text"]) || ""),
+        "address" => previous && [previous["aperture"], previous["address"]],
+        "point" => origin,
+        "basis" => basis
+      },
+      "needle" => %{
+        "office" => "prospective receiving Needle",
+        "address" => [receiver["source"], receiver["sourceAddress"]],
+        "point" => target,
+        "needleFollows" => particular["needleFollows"],
+        "basis" => plane["basis"],
+        "axis" => List.last(plane["basis"]),
+        "bearing" => optical["bearing"],
+        "retainedFrom" => particular["retainedFrom"]
+      },
+      "tube" => %{
+        "office" => "THROUGHBY Projectioning",
+        "point" => recovered,
+        "address" => [receiver["source"], receiver["sourceAddress"]],
+        "basis" => plane["basis"],
+        "localFrom" => local,
+        "bridgeLocal" => bridge_local,
+        "bridgeToReceiver" => bridge_to_receiver,
+        "reciprocal" => CardRelationings.point(recovered, "B"),
+        "residual" => norm(sub(target, recovered)),
+        "nativeBridge" => @bridge,
+        "nativeTube" => @tube["origin"],
+        "nativeTubeBasis" => @tube["axes"],
+        "nativeSeparation" => norm(sub(@tube["origin"], bridge)),
+        "source" =>
+          "composition.json#/things/bridge · motor-witness.json#/composition/tube/receiver",
+        "physicalAdapterRequired" => false
+      },
+      "collar" => CollarRegistration.succession(turns, previous, plane, origin),
+      "pan" => pan,
+      "directedReceiving" => optical["directedReceiving"],
+      "monitorObstruction" => optical["monitorObstruction"],
+      "receivingResidual" =>
+        max(norm(sub(target, plane["center"])), norm(sub(target, particular["needleFollows"]))),
+      "projectedContinuationAvailable" =>
+        optical["directedReceiving"] && pan["projectedContinuationAvailable"]
     }
   end
 

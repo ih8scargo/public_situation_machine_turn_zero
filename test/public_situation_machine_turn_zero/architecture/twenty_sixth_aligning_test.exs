@@ -6,11 +6,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     CardMotor,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
+    Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
     InscriptionResolution,
     ProjectioningManifold,
-    TheatreStanding
+    ResponsiveApproach,
+    SeamContacts,
+    SituatedCamera,
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   test "the two rays meet a finite directed receiver in its independent chart" do
@@ -36,6 +42,56 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
         assert ray["receiving"]["signed"] < 0
       end
     end
+  end
+
+  test "the appointed Monitor obstruction and the independently qualified Camera survive the Medium fitment" do
+    fitment = TraversalingPurchase.medium_fitment()
+    assert fitment["standing"] == ["MEDIUM CASE", "MEDIUM SHOE", "STEADY PLUS STEADY"]
+    assert_in_delta fitment["sacralToMonitorChord"], 2.533895223, 1.0e-9
+
+    for pocket <- CardThreshold.source()["pockets"],
+        datum <- ~w(nearPlane monitorPlane farPlane),
+        pivot <- 0..90//9,
+        u <- [-0.35, 0, 0.35],
+        v <- [-0.25, 0.25] do
+      optics = EmbodiedRegarding.receiving(pocket, [u, v], pivot, "A", datum)
+      assert optics["directedReceiving"]
+      refute optics["monitorThrough"]
+      obstruction = optics["monitorObstruction"]
+      assert obstruction["verified"]
+      assert obstruction["eyeSignedDepth"] > 0
+      assert obstruction["projectionSignedDepth"] <= 0
+      refute obstruction["throughAvailable"]
+    end
+
+    state = ResponsiveApproach.initial()
+    reference = Computatorium.reference()
+    not_seen = SituatedCamera.read(reference, state, "A")
+    seen = SituatedCamera.read(reference, %{state | bar_scan: 5}, "A")
+    refute not_seen.available
+    assert seen.available
+    assert seen.camera == not_seen.camera
+    assert 0 < seen.aperture_parameter && seen.aperture_parameter < seen.tamping_parameter
+    assert seen.tamping_parameter < 1
+  end
+
+  test "the lower closure preserves the native Station 24 refusal and the independent SEAM contact" do
+    valve = ClaspedSections.valve()
+    below = ClaspedSections.seat_pan(valve.route.origin, "A")
+    at = ClaspedSections.seat_pan(valve.references["Station 24"], "A")
+    above = ClaspedSections.seat_pan(valve.route.toward, "A")
+
+    assert_in_delta below["closureExtent"], 0.04, 1.0e-9
+    assert below["standing"] == "appointed lower closure"
+    assert at["standing"] == "on the closure boundary"
+    refute below["projectedContinuationAvailable"]
+    refute at["projectedContinuationAvailable"]
+    assert above["projectedContinuationAvailable"]
+    assert_in_delta above["nativeStation24"]["margin"], -0.15, 1.0e-9
+    refute above["nativeStation24"]["occupiedPassageAvailable"]
+    assert above["independentRelief"]["margin"] > 0
+    assert SeamContacts.read(Computatorium.reference().seam, "A")["distinctContacts"] == 1
+    assert SeamContacts.read(Computatorium.reference().seam, "B")["distinctContacts"] == 1
   end
 
   test "dated Regardings survive separately and only the exact qualified election acquires" do
@@ -90,6 +146,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
 
     assert bearing == final["opticalPurchase"]["bearing"]
     assert receipt["opticalPurchase"] == final["opticalPurchase"]
+    fitment = receipt["receivingFitment"]
+    assert fitment["needle"]["point"] == final["opticalPurchase"]["target"]
+    assert fitment["needle"]["needleFollows"] == fitment["needle"]["point"]
+    assert_in_delta fitment["tube"]["nativeSeparation"], 2.259756624, 1.0e-9
+    assert fitment["tube"]["residual"] < 1.0e-9
+    assert fitment["collar"]["inverseResidual"] < 1.0e-9
+    assert fitment["acquiredAt"]["occasion"] == hd(acquired["events"])["occasion"]
+    assert fitment["acquiredAt"]["material"] == acquired["piece"]["id"]
     assert receipt["regardingClasp"] == [five, two]
     assert receipt["fashioningInterval"]["fraction"] == 0.125
     assert receipt["needles"]["from"]["address"] == [0, "constitutional:HERE", [0, 0]]

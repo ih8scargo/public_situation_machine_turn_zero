@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Twenty-Sixth Reaffirming-Menting](../../constitutional-invariants/twenty-sixth-fitmenting.md) retains the appointed obstruction, signed Needle and Tube Head succession, and differentiated nine-joint account.
+
 [Twenty-Sixth Aligning-Menting](../../constitutional-invariants/twenty-sixth-aligning.md) carries the two rays, finite Pocketing, authored Road interval and frozen Regardings through the ordinary private aperture.
 
 [Twenty-Sixth corrective composition](../../constitutional-invariants/twenty-sixth-corrective.md) carries the constitutional middle through the actual ordinary viewport and preserves the signed supplemental course.

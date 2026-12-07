@@ -315,6 +315,8 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       data-aperture={Jason.encode!(@model.evidence.aperture)}
       data-clasp={Jason.encode!(@clasp)}
       data-relation={Jason.encode!(@model.evidence.relation)}
+      data-fitment={Jason.encode!(@proposal["receivingFitment"])}
+      data-represented-receiver={Jason.encode!(@model.evidence.represented_receiver)}
       data-standing={Jason.encode!(@model.evidence.standing)}
       data-from-there={Jason.encode!(@model.evidence.from_there)}
       data-selected-regarding={Jason.encode!(@model.evidence.selected_regarding)}
@@ -341,12 +343,14 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       </div>
       <p :if={@proposal["opticalPurchase"] || @common_onward} id="ordinary-purchase-angle">
         {rounded(@optical["bearing"])}° signed Bearing · {rounded(@optical["includedAngle"])}° between rays. {if @optical[
-                                                                                                                   "monitorThrough"
+                                                                                                                   "monitorObstruction"
+                                                                                                                 ][
+                                                                                                                   "verified"
                                                                                                                  ],
                                                                                                                  do:
-                                                                                                                   "Forward THROUGH Monitor.",
+                                                                                                                   "Monitor · appointed obstruction.",
                                                                                                                  else:
-                                                                                                                   "Monitor THROUGH held."}
+                                                                                                                   "Monitor · obstruction verification unresolved."}
       </p>
       <p :if={@common_onward && @model.from_there}>
         YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°

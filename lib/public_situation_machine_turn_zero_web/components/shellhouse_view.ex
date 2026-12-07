@@ -617,6 +617,11 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
             </dd>
           </dl>
           <p>Prospective aperture · {@proposal["bearing"]}°</p>
+          <p :if={fitment = @proposal["receivingFitment"]} id="ordinary-tube-fitment">
+            Tube Head THROUGHBY Projectioning · Needle at {Jason.encode!(fitment["needle"]["point"])} · {fitment[
+              "pan"
+            ]["standing"]}
+          </p>
           <p :if={@alignment["airplane"]}>
             COB RE-ZIPPERING · TURN {@alignment["airplane"]["turn"]} · {length(
               @alignment["airplane"]["cages"]

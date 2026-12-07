@@ -208,7 +208,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                 if(aligning){
                                                   assert.equal(aligning.comparison,"4eb215fcaf5164a08ca1ae49ebdd7c423e7afd79");
                                                   run("git",["merge-base","--is-ancestor",aligning.comparison,"HEAD"]);
-                                                  assert.deepEqual(changed(aligning.comparison),aligning.sources,
+                                                  const fitmentPath=invariants+"/twenty-sixth-fitmenting-changed-sources.json";
+                                                  const fitment=changed(aligning.comparison).includes("A\t"+fitmentPath)
+                                                    ? read(fitmentPath) : null;
+                                                  if(fitment){
+                                                    assert.equal(fitment.comparison,"e26b7ce2a8c25c2fced658d93a686b77adb5dc9e");
+                                                    run("git",["merge-base","--is-ancestor",fitment.comparison,"HEAD"]);
+                                                    assert.deepEqual(changed(fitment.comparison),fitment.sources,
+                                                      "The constitutional Fitmentings match the exact source inventory.");
+                                                  }
+                                                  assert.deepEqual(changed(aligning.comparison,fitment?.comparison),aligning.sources,
                                                     "The ordinary Aligning-Menting matches its exact source inventory.");
                                                 }
                                                 assert.deepEqual(changed(corrective.comparison,aligning?.comparison),corrective.sources,

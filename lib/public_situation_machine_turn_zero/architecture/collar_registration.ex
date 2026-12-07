@@ -45,6 +45,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
     register(plane, pin, plane["center"], face)
   end
 
+  def succession(turns, preceding, plane, pin) do
+    receiving = register(plane, pin, plane["center"], "A")["cupToCollar"]
+    acquired = acquired(turns, preceding, "A")
+
+    {from, basis, purchases, approach} =
+      case acquired do
+        %{"cupToCollar" => inherited} ->
+          {inherited["collar"], inherited["collarBasis"], inherited["transported"],
+           inherited["approach"]}
+
+        nil ->
+          {receiving["cup"], receiving["cupBasis"], receiving["purchases"], List.last(@basis)}
+      end
+
+    toward = receiving["collar"]
+    receiving_basis = receiving["collarBasis"]
+    local = Enum.map(purchases, &CardThreshold.chart(&1, from, basis))
+    transported = Enum.map(local, &CardThreshold.resolve(&1, toward, receiving_basis))
+
+    recovered =
+      Enum.map(transported, fn point ->
+        point
+        |> CardThreshold.chart(toward, receiving_basis)
+        |> CardThreshold.resolve(from, basis)
+      end)
+
+    %{
+      "source" => receiving["sailclothSource"],
+      "openedFrom" => acquired && acquired["openedAt"],
+      "from" => %{"origin" => from, "basis" => basis, "points" => purchases},
+      "toward" => %{"origin" => toward, "basis" => receiving_basis, "points" => transported},
+      "relativeBearing" =>
+        Bearingings.signed_angle(
+          approach,
+          receiving["approach"],
+          ProjectioningManifold.bearing_axis()
+        ),
+      "reciprocal" => Enum.map(transported, &CardRelationings.point(&1, "B")),
+      "recovered" => recovered,
+      "inverseResidual" => residual(purchases, recovered),
+      "nativeTransportResidual" => residual(receiving["transported"], transported)
+    }
+  end
+
   def traversaling(reading) do
     if reading["collar"] do
       %{

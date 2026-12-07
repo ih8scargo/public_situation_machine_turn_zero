@@ -13,7 +13,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     ProjectioningManifold,
     ResponsiveApproach,
     SheetAugmentation,
-    TheatreStanding
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
@@ -149,6 +150,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       grounding: signing.(rail.pinning),
       seat: signing.(body["seat"]),
       sacral: signing.(body["sacral"]),
+      medium_fitment: TraversalingPurchase.medium_fitment(),
       central: signing.(center),
       cross: signing.(cross),
       rest_cross: signing.(registered_cross),
@@ -188,6 +190,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         motor_extent: Computatorium.measures().re_step
       },
       optics: optical,
+      represented_receiver:
+        if(fitment = proposal["receivingFitment"],
+          do: %{
+            screen: view.(fitment["tube"]["point"]),
+            pocket: view.(pocket),
+            point: signing.(fitment["tube"]["point"]),
+            needle: signing.(fitment["needle"]["point"]),
+            bearing: optical["bearing"]
+          }
+        ),
       inscription: %{
         source:
           "InscriptionResolution.transport/3 · typed JANUSITE addresses ALONG THROUGH the ordinary Road",
