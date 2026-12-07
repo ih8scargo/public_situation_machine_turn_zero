@@ -11,7 +11,13 @@
     cards={@cards}
     diorama={@diorama_course}
     cob_ready={@cob_ready}
-    coming_aboard={inaugural_presentation(assigns)}
+    coming_aboard={
+      if @ordinary_context, do: @ordinary_context.arrival, else: inaugural_presentation(assigns)
+    }
+    ordinary_context={@ordinary_context}
+    ordinary_reference_full={@ordinary_reference_full}
+    resource_folder={@resource_folder}
+    resource_objection={@resource_objection}
     reading={@diorama_reading}
     cabinet={@cabinet}
     turn_index={@diorama_turn_index}

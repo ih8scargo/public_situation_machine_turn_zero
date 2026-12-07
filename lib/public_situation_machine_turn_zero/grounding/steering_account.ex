@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   @moduledoc "Bounded canonical Groundward account of the exact Steering resource and ordinary Standing."
 
   alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
+  alias PublicSituationMachineTurnZero.Grounding.Resources
 
   @source "921496425d6c570571f5559290456a8c2b869aec"
   @inventory Path.expand("../../../priv/grounding/twenty-sixth/steering-resources.csv", __DIR__)
@@ -36,6 +37,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       appointed = seventh_resources(bundle, identity, seventh)
       signed_relations = seventh_relations(bundle, seventh)
       sensory = get_in(reading, ["sensory"])
+      ordinary = get_in(reading, ["ordinaryContext"])
       sensory_files = sensory && sensory_availability(location)
       afforded = sensory_resources(bundle, identity, sensory, sensory_files)
       stations = get_in(closure, ["rows"]) || []
@@ -73,7 +75,11 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       resources =
         csv(
           @furnishments,
-          [runtime, entrance | resource_rows] ++ station_resources ++ appointed ++ afforded
+          [runtime, entrance | resource_rows] ++
+            station_resources ++
+            appointed ++
+            afforded ++
+            ordinary_resources(bundle, ordinary)
         )
 
       relations =
@@ -99,7 +105,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
             ]
           end) ++
             Enum.flat_map(stations, &station_relations(bundle, &1)) ++
-            signed_relations ++ sensory_relations(bundle, sensory)
+            signed_relations ++
+            sensory_relations(bundle, sensory) ++ ordinary_relations(bundle, ordinary)
         )
 
       operation = Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal))
@@ -109,6 +116,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         if seventh, do: Map.put(operation, "seventh", seventh_account(seventh)), else: operation
 
       operation = if sensory, do: Map.put(operation, "sensory", sensory), else: operation
+
+      operation =
+        if ordinary, do: Map.put(operation, "ordinaryContext", ordinary), else: operation
 
       state = %{
         "bundle" => bundle,
@@ -131,7 +141,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
          :ok <- exact(documents["furnishments"], state["resources"], "furnishments.csv"),
          :ok <- exact(documents["relationings"], state["relations"], "relationings.csv"),
          true <- documents["standing"] == standing_csv(state, anchor),
-         :ok <- resources_available(location) do
+         :ok <- resources_available(location),
+         :ok <- ordinary_sources_available(state) do
       returned = Map.take(state, ~w(bundle identity operation))
 
       if get_in(state, ["operation", "sensory"]) do
@@ -149,6 +160,32 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       false -> {:error, "standing.csv has an incompatible schema, result or reference."}
       _ -> {:error, "The signed Standing is stale or belongs to another Holding or audience."}
     end
+  end
+
+  defp ordinary_sources_available(state) do
+    rows = get_in(state, ["operation", "ordinaryContext"]) || []
+    tunnel = Enum.find(rows, &(&1["id"] == "tunnel"))
+
+    sources =
+      Enum.uniq([
+        get_in(tunnel, ["forward", "resource"]),
+        get_in(tunnel, ["forward", "filedResource"])
+      ])
+
+    Enum.reduce_while(Enum.reject(sources, &is_nil/1), :ok, fn source, :ok ->
+      descriptor = Map.delete(source, "folder")
+
+      with {:ok, ^descriptor} <-
+             Resources.select(source["scope"], source["folder"], source["id"]),
+           {:ok, _} <- Resources.read(descriptor, get_in(state, ["identity", "turn"])) do
+        {:cont, :ok}
+      else
+        _ ->
+          {:halt,
+           {:error,
+            "The signed ordinary resource revision is unavailable in its originating scope."}}
+      end
+    end)
   end
 
   def resources_available(location) do
@@ -480,6 +517,116 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     ]
   end
 
+  defp ordinary_resources(bundle, ordinary) do
+    Enum.map(ordinary || [], fn row ->
+      [
+        @schema,
+        bundle,
+        "ordinary/" <> row["id"],
+        "ordinary surfacing",
+        row["office"],
+        row["source"],
+        row["sourceRevision"],
+        reference(row["forward"]),
+        nil,
+        row["disposition"],
+        row["authority"]
+      ]
+    end) ++
+      case get_in(Enum.find(ordinary || [], &(&1["id"] == "situation")), ["forward", "resource"]) do
+        nil ->
+          []
+
+        resource ->
+          [
+            [
+              @schema,
+              bundle,
+              resource["id"],
+              resource["kind"],
+              resource["folder"],
+              resource["source"],
+              resource["revision"],
+              resource["revision"],
+              resource["folder"],
+              "originating scope · read-only",
+              resource["authority"]
+            ]
+          ]
+      end
+  end
+
+  defp ordinary_relations(bundle, ordinary) do
+    Enum.map(ordinary_edges(ordinary), fn {from, row} ->
+      [
+        @schema,
+        bundle,
+        "ordinary/" <> row["id"],
+        "ordinary/" <> row["id"],
+        from,
+        row["toward"],
+        row["for"],
+        row["authority"],
+        row["fromFrame"],
+        row["towardFrame"],
+        reference(row["forward"]),
+        if(row["inverse"], do: reference(row["inverse"])),
+        row["towardFrame"],
+        row["sourceRevision"],
+        row["disposition"]
+      ]
+    end)
+  end
+
+  defp ordinary_standing(state, ordinary) do
+    identity = state["identity"]
+
+    Enum.map(ordinary_edges(ordinary), fn {from, row} ->
+      [
+        @schema,
+        state["bundle"],
+        "ordinary/" <> row["id"],
+        from,
+        row["office"],
+        row["authority"],
+        row["source"],
+        identity["material"],
+        identity["turn"],
+        identity["revision"],
+        identity["receipt"],
+        reference(row["forward"]),
+        row["disposition"],
+        row["refusal"],
+        nil
+      ]
+    end)
+  end
+
+  @ordinary_predecessors %{
+    "situation" => "approaching",
+    "fresh" => "situation",
+    "rr-computer" => "groundward",
+    "here-square" => "approaching",
+    "ring" => "here-square",
+    "tunnel" => "fresh",
+    "consoling" => "here-square",
+    "gallery" => "consoling",
+    "waistband" => "here-square",
+    "projectioning-cross" => "waistband",
+    "ninth" => "gallery",
+    "paper" => "projectioning-cross",
+    "stage" => "situation",
+    "understage" => "stage",
+    "return" => "ninth"
+  }
+
+  defp ordinary_edges(ordinary) do
+    Enum.map(ordinary || [], fn row ->
+      predecessor = @ordinary_predecessors[row["id"]]
+      {if(predecessor, do: "ordinary/" <> predecessor), row}
+    end)
+  end
+
   defp standing_csv(state, anchor) do
     id = state["identity"]
     operation = state["operation"]
@@ -532,12 +679,18 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
 
     {history, [signed_return]} = Enum.split(rows, -1)
 
+    signed_return =
+      if operation["ordinaryContext"],
+        do: List.replace_at(signed_return, 3, "ordinary/return"),
+        else: signed_return
+
     csv(
       @standing,
       history ++
         station_rows ++
         seventh_standing(state) ++
-        sensory_standing(state, operation["sensory"]) ++ [signed_return]
+        sensory_standing(state, operation["sensory"]) ++
+        ordinary_standing(state, operation["ordinaryContext"]) ++ [signed_return]
     )
   end
 

@@ -9,13 +9,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   import Ecto.Query
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint}
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint, TheatreStanding}
 
   alias __MODULE__.{
     Cabinet,
     Continuity,
     DevelopedCourse,
     Operation,
+    Resources,
     SeventeenthReference,
     SixteenthApproach,
     Standing,
@@ -77,6 +78,37 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       {:ok, Cabinet.reading(id, scope, lanes)}
     else
       _ -> {:error, :cabinet_unavailable}
+    end
+  end
+
+  def ordinary_resources(owner, root, path, selected, turn) do
+    with {:ok, %{"folder" => %{"id" => ^root}, "scope" => scope}} <- read(owner),
+         {:ok, folder} <- resource_path(scope, root, path),
+         {:ok, descriptor} <- resource_selection(scope, folder, selected, turn) do
+      {:ok, folder, descriptor}
+    else
+      _ -> {:error, :resource}
+    end
+  end
+
+  defp resource_path(scope, root, path) do
+    Enum.reduce_while(path, {:ok, Resources.folder(scope, root)}, fn id, {:ok, current} ->
+      case Resources.navigate(scope, current["id"], id) do
+        {:ok, %{} = folder} -> {:cont, {:ok, folder}}
+        _ -> {:halt, {:error, :resource}}
+      end
+    end)
+  end
+
+  defp resource_selection(_, _, nil, _), do: {:ok, nil}
+
+  defp resource_selection(scope, folder, selected, turn) do
+    with {:ok, descriptor} <- Resources.select(scope, folder["id"], selected),
+         false <- descriptor["kind"] in ["callable", "folder"],
+         {:ok, _} <- Resources.read(descriptor, turn) do
+      {:ok, Map.put(descriptor, "folder", folder["id"])}
+    else
+      _ -> {:error, :resource}
     end
   end
 
@@ -241,6 +273,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                    operation,
                    evidence |> Map.put("holding", holding)
                  ),
+               next =
+                 bind_ordinary_resource(next, lane["cardMotor"], evidence["ordinary_source"]),
                now = DateTime.utc_now(),
                recorded = Continuity.motor(lane, role, operation, next, now),
                {:ok, lanes} <-
@@ -283,20 +317,66 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp card_evidence(id, scope, lanes, :ft, operation, data)
        when operation in ["stage_seventh", "surface_open"] do
-    case get_in(lanes, [scope, "cardMotor", "horn_source"]) do
-      nil ->
-        {:ok, data}
-
-      %{"file" => %{"reference" => reference}} = chosen ->
-        with {:ok, ^chosen} <- Cabinet.incoming_horn(id, scope, lanes, reference) do
+    with {:ok, data} <- ordinary_resource_evidence(scope, lanes[scope], operation, data) do
+      case get_in(lanes, [scope, "cardMotor", "horn_source"]) do
+        nil ->
           {:ok, data}
-        else
-          _ -> {:error, "The elected Horn source or its Groundward permission no longer agrees."}
-        end
+
+        %{"file" => %{"reference" => reference}} = chosen ->
+          with {:ok, ^chosen} <- Cabinet.incoming_horn(id, scope, lanes, reference) do
+            {:ok, data}
+          else
+            _ ->
+              {:error, "The elected Horn source or its Groundward permission no longer agrees."}
+          end
+      end
     end
   end
 
-  defp card_evidence(_, _, _, _, _, data), do: {:ok, data}
+  defp card_evidence(_, _, _, _, _, data), do: {:ok, Map.delete(data, "ordinary_source")}
+
+  defp ordinary_resource_evidence(
+         scope,
+         lane,
+         "surface_open",
+         %{
+           "ordinary_source" => %{"descriptor" => %{"id" => id} = selected, "path" => path}
+         } = data
+       )
+       when is_list(path) and length(path) <= 4 do
+    turn = get_in(TheatreStanding.current_turn(lane["cardMotor"]), ["index"]) || 0
+
+    with {:ok, folder} <- resource_path(scope, lane["folder"]["id"], path),
+         {:ok, ^selected} <- resource_selection(scope, folder, id, turn) do
+      {:ok, Map.put(data, "ordinary_source", selected)}
+    else
+      _ ->
+        {:error, "The selected ordinary resource or its originating revision no longer agrees."}
+    end
+  end
+
+  defp ordinary_resource_evidence(_, _, _, data),
+    do: {:ok, Map.delete(data, "ordinary_source")}
+
+  defp bind_ordinary_resource(next, previous, %{} = source) do
+    case TheatreStanding.current_turn(next) do
+      %{"index" => turn, "reciprocalSuccession" => %{}} ->
+        if turn == get_in(TheatreStanding.current_turn(previous), ["index"]) do
+          next
+        else
+          update_in(next, ["traversaling_purchase", "turns"], fn turns ->
+            List.update_at(turns, -1, fn current ->
+              put_in(current, ["reciprocalSuccession", "ordinaryResource"], source)
+            end)
+          end)
+        end
+
+      _ ->
+        next
+    end
+  end
+
+  defp bind_ordinary_resource(next, _, _), do: next
 
   defp preserve_ordinary(
          id,

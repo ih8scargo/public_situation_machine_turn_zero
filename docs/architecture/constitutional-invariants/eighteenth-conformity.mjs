@@ -268,7 +268,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                     if(sounding){
                                                                       assert.equal(sounding.comparison,"c9224e1b9ce5f36bb2e1a6165951c86906621964");
                                                                       run("git",["merge-base","--is-ancestor",sounding.comparison,"HEAD"]);
-                                                                      assert.deepEqual(changed(sounding.comparison),sounding.sources,
+                                                                      const round27Path=invariants+"/gobs-round27-changed-sources.json";
+                                                                      const round27=changed(sounding.comparison).includes("A\t"+round27Path)
+                                                                        ? read(round27Path) : null;
+                                                                      if(round27){
+                                                                        assert.equal(round27.comparison,"c785cd4f95f10d829dca9dc2e544bdff63ffaa86");
+                                                                        run("git",["merge-base","--is-ancestor",round27.comparison,"HEAD"]);
+                                                                        assert.deepEqual(changed(round27.comparison),round27.sources,
+                                                                          "The 27th Round matches its exact source inventory.");
+                                                                      }
+                                                                      assert.deepEqual(changed(sounding.comparison,round27?.comparison),sounding.sources,
                                                                         "The Sounding course matches its exact source inventory.");
                                                                     }
                                                                     assert.deepEqual(changed(seventh.comparison,sounding?.comparison),seventh.sources,

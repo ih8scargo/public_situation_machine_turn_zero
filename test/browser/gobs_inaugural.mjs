@@ -8,10 +8,11 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
 const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
-const fifth = process.env.PSM_FIFTH_WITNESS === "true";
-const sixth = process.env.PSM_SIXTH_WITNESS === "true";
-const seventh = process.env.PSM_SEVENTH_WITNESS === "true";
-const sounding = process.env.PSM_SOUNDING_WITNESS === "true";
+const round27 = process.env.PSM_ROUND27_WITNESS === "true";
+const fifth = round27 || process.env.PSM_FIFTH_WITNESS === "true";
+const sixth = round27 || process.env.PSM_SIXTH_WITNESS === "true";
+const seventh = round27 || process.env.PSM_SEVENTH_WITNESS === "true";
+const sounding = round27 || process.env.PSM_SOUNDING_WITNESS === "true";
 assert.ok(!sounding || seventh);
 assert.ok(!seventh || sixth);
 const head = sixth ? "G" : "Ω";
@@ -52,6 +53,21 @@ try {
       const section = async () => JSON.parse(await id("ordinary-ribbon-section").getAttribute("data-section"));
       const address = async () => JSON.parse(await id("inaugural-standing").getAttribute("data-address"));
       const receiptOf = async () => JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
+      const ordinaryLayer = async office =>
+        JSON.parse(await id("ordinary-layer-"+office).getAttribute("data-reading"));
+      const chooseOrdinaryResource = async () => {
+        const standing=id("ordinary-directed-standing");
+        if (await standing.getAttribute("open")===null) await standing.locator(":scope > summary").click();
+        await id("ordinary-resource-garden").click();
+        await id("ordinary-resource-garden-notes").click();
+        await id("ordinary-resource-reading").getByText(/sha256:/).waitFor();
+        const data=(await ordinaryLayer("situation")).resource;
+        assert.equal(data.id,"garden-notes");
+        assert.equal(data.folder,"garden");
+        assert.match(data.revision,/^sha256:[0-9a-f]{64}$/);
+        await standing.locator(":scope > summary").click();
+        return data;
+      };
       const cabinetFile = async (material, turn = 1) => {
         await id("diorama-cabinet").click();
         const entry=page.locator(`#diorama-cabinet-register details[data-status="verified"][data-turn="${turn}"]`)
@@ -131,13 +147,19 @@ try {
           await id("steering-account").waitFor();
           for (const office of ["furnishments","relationings","standing"]) {
             const data=await id("steering-download-"+office).getAttribute("href");
-            await id("steering_"+office).fill(Buffer.from(data.split(",")[1],"base64").toString("utf8"));
+            const exact = round27 ? expected.ordinaryDocuments[office] : Buffer.from(data.split(",")[1],"base64").toString("utf8");
+            await id("steering_"+office).fill(exact);
           }
           await id("steering_location").selectOption("alternate");
           await touchOrClick(id("steering-submit"));
           await id("steering-return").waitFor();
           const signed=JSON.parse(await id("steering-return").getAttribute("data-standing"));
           assert.equal(signed.identity.turn,3);
+          if (round27) {
+            assert.deepEqual(signed.operation.ordinaryContext,expected.ordinaryContext);
+            assert.equal(signed.operation.ordinaryContext.find(row=>row.id==="tunnel").forward.resource.id,"garden-notes");
+          }
+
           assert.deepEqual(signed.operation.sensory.jacket.acquired,expected.sensory.jacket.acquired);
           assert.deepEqual(signed.operation.sensory.profile,expected.sensory.profile);
           assert.deepEqual(signed.operation.sensory.table,expected.sensory.table);
@@ -167,6 +189,17 @@ try {
       await id("inaugural-door-01").waitFor();
       assert.equal(await id("ordinary-string").count(),0);
       const cob = await id("civic-rest-cob").getAttribute("data-cob");
+      if (round27) {
+        assert.deepEqual(await id("ordinary-staging-layers").locator(":scope > li").evaluateAll(rows=>rows.map(row=>row.id)),
+          ["ordinary-layer-approaching","ordinary-layer-situation","ordinary-layer-fresh"]);
+        const approach=await ordinaryLayer("approaching");
+        assert.equal(approach.door,"ROOMING/01");
+        assert.ok(Number.isFinite(approach.angleDegrees));
+        assert.equal((await ordinaryLayer("fresh")).activeTurn,null);
+        for (const local of ["groundward","rr-computer","here-square","ring","consoling","gallery","ninth","paper","stage","understage","return"])
+          await id("ordinary-surface-"+local).waitFor({state:"attached"});
+        assert.equal(await id("ordinary-resource-folder").count(),0);
+      }
       if (ribbonating) {
         const prepared = await section();
         assert.equal(prepared.standing,"prepared");
@@ -786,6 +819,7 @@ try {
               assert.equal(Object.keys(sensory.lanterning.attention.targets).length,2);
               assert.equal(sensory.profile.hz,220);
               soundingReading.returned=sensory;
+              const selectedResource=round27 ? await chooseOrdinaryResource() : null;
               await id("ordinary-string").fill("K · synthetic new native reference");
               const targetDigest=createHash("sha256").update("K · synthetic new native reference").digest("hex");
               await page.waitForFunction(digest=>
@@ -814,11 +848,35 @@ try {
               assert.equal(tableread.jacket.acquired[2].predecessor,tableread.jacket.acquired[1].id);
               await quietSounding(page);
               const thirdCabinet=await cabinetFile(third.identity.material,3);
+              let ordinaryDocuments, ordinaryContext;
+              if (round27) {
+                const resource=selectedResource;
+                await touchOrClick(id("steering-read"));
+                await id("steering-account").waitFor();
+                ordinaryDocuments={};
+                for (const office of ["furnishments","relationings","standing"]) {
+                  const data=await id("steering-download-"+office).getAttribute("href");
+                  ordinaryDocuments[office]=Buffer.from(data.split(",")[1],"base64").toString("utf8");
+                  assert.ok(ordinaryDocuments[office].includes("ordinary/approaching"));
+                  await id("steering_"+office).fill(ordinaryDocuments[office]);
+                }
+                assert.ok(ordinaryDocuments.furnishments.includes(resource.revision));
+                await id("steering_location").selectOption("alternate");
+                await touchOrClick(id("steering-submit"));
+                await id("steering-return").waitFor();
+                ordinaryContext=JSON.parse(await id("steering-return").getAttribute("data-standing")).operation.ordinaryContext;
+                assert.deepEqual(ordinaryContext.slice(0,3).map(row=>row.id),["approaching","situation","fresh"]);
+                assert.deepEqual(ordinaryContext.find(row=>row.id==="groundward").inverse.points[0],[3,0,-3]);
+                assert.equal(ordinaryContext.find(row=>row.id==="ring").inverse,null);
+                assert.deepEqual(ordinaryContext.find(row=>row.id==="tunnel").forward.filedResource,resource);
+              }
+
               soundingReading.newReference={reference:refreshed.acquired,held:audioread.sounding.held,
                 table:tableread.table,shimmer:tableread.shimmer,jacket:tableread.jacket,cabinet:thirdCabinet};
               recovery.viewports[width]={account,inauguralReceipt:receipt,section:third.identity,cabinet:thirdCabinet,
                 preceding:standing.acquired,acquired:refreshed.acquired,priorCabinet:secondCabinet,
                 censusDigest:seventhReading.grid.sourceDigest,
+                ...(round27 ? {ordinaryDocuments,ordinaryContext} : {}),
                 sensory:{jacket:tableread.jacket,profile:audioread.profile,sounding:audioread.sounding,
                   table:tableread.table,shimmer:tableread.shimmer}};
               if (visuals) await shot("sounding-jacket");

@@ -204,10 +204,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     fifth = Map.get(approach, :fifth_regarding)
 
-    upstanding =
-      if fifth do
-        cards |> UpstandingRegarding.source(approach) |> UpstandingRegarding.read(fifth)
-      end
+    upstanding_source = if fifth, do: UpstandingRegarding.source(cards, approach)
+    upstanding = if fifth, do: UpstandingRegarding.read(upstanding_source, fifth)
 
     seventh_reference =
       if Map.get(approach, :seventh_reference) do
@@ -425,6 +423,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       finite_closure: finite_closure,
       finite_approach: finite_approach,
       upstanding: upstanding,
+      upstanding_source: upstanding_source,
       upstanding_view: upstanding_view,
       prepared_stage:
         if(prepared_stage,

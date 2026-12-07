@@ -5,11 +5,14 @@ defmodule PublicSituationMachineTurnZeroWeb.SeventhReferenceView do
   attr :census, :map, required: true
   attr :addresses, :list, required: true
   attr :cell, :map, required: true
+  attr :expandable, :boolean, default: false
+  attr :compact, :boolean, default: false
   attr :operable, :boolean, default: false
 
   def account(assigns) do
     assigns =
       assign(assigns,
+        wire: if(assigns.compact, do: compact_reference(assigns.reading), else: assigns.reading),
         form: to_form(%{"address" => assigns.cell["id"]}, as: :cage),
         bar: to_form(%{"station" => assigns.reading["bar"]["coordinate"]}),
         limit: PublicSituationMachineTurnZero.Architecture.TransverseRegarding.limit()
@@ -19,10 +22,19 @@ defmodule PublicSituationMachineTurnZeroWeb.SeventhReferenceView do
     <details
       id="seventh-reference"
       class="ordinary-upstanding-controls"
-      data-reference={Jason.encode!(@reading)}
+      data-reference={Jason.encode!(@wire)}
       data-census={Jason.encode!(@census)}
     >
       <summary>AT REST · CUBICAL cages and SEVEN reference</summary>
+      <button
+        :if={@expandable}
+        type="button"
+        id="seventh-exact-reading"
+        phx-click="ordinary-reference-full"
+        aria-expanded={to_string(!@compact)}
+      >
+        {if @compact, do: "Full signed reference", else: "Standard reference"}
+      </button>
       <p>
         {@census["addresses"]} addresses · {@census["localFaces"]} local face charts · {@census[
           "interiorInterfaces"
@@ -79,5 +91,20 @@ defmodule PublicSituationMachineTurnZeroWeb.SeventhReferenceView do
       </p>
     </details>
     """
+  end
+
+  defp compact_reference(reading) do
+    reading
+    |> Map.drop(~w(inherited seat receivingPan inscriptionAncestry))
+    |> update_in(["bar"], &Map.drop(&1, ~w(approaching returning)))
+    |> update_in(["bar", "seatedToFold", "constituents"], fn constituents ->
+      Map.new(constituents, fn {id, item} ->
+        {id, Map.take(item, ~w(source maximumInverseResidual))}
+      end)
+    end)
+    |> update_in(
+      ["table", "panelComparison"],
+      &Map.take(&1, ~w(source panelIndex maximumInverseResidual))
+    )
   end
 end

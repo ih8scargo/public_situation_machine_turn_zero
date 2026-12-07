@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     FiniteRibbonClosure,
     FurnishingSurface,
     InauguralComingAboard,
+    OrdinaryContext,
     StandingLandinging,
     ReciprocalRegistration,
     ResponsiveApproach,
@@ -38,13 +39,25 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     card_state = if cards, do: standing.cards
     if cards and connected?(socket), do: Grounding.subscribe_cards(owner)
 
+    integration =
+      session["integration_course"] == true && session["diorama_course"] == true &&
+        session["responsive"] == true && FurnishingSurface.ordinary?(card_state)
+
     seventh =
-      session["seventh_course"] == true && session["sixth_course"] == true &&
-        session["diorama_course"] == true && FurnishingSurface.ordinary?(card_state)
+      integration ||
+        (session["seventh_course"] == true && session["sixth_course"] == true &&
+           session["diorama_course"] == true && FurnishingSurface.ordinary?(card_state))
 
     {:ok,
      assign(socket,
        civic: civic,
+       integration: integration,
+       ordinary_context: nil,
+       ordinary_resource: nil,
+       resource_folder: nil,
+       resource_path: [],
+       resource_objection: nil,
+       ordinary_reference_full: false,
        responsive:
          if(session["responsive"] == true,
            do: restore_responsive(card_state, socket.assigns.live_action)
@@ -54,14 +67,16 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        civic_folder: standing.folder,
        diorama_course: session["diorama_course"] == true,
        inaugural_mode:
-         session["inaugural_course"] == true && session["diorama_course"] == true &&
+         (integration || session["inaugural_course"] == true) && session["diorama_course"] == true &&
            socket.assigns.live_action == :ft && FurnishingSurface.ordinary?(card_state),
-       fifth_mode: session["fifth_course"] == true && session["diorama_course"] == true,
+       fifth_mode:
+         integration || (session["fifth_course"] == true && session["diorama_course"] == true),
        fifth_regarding: UpstandingRegarding.initial(),
-       sixth_mode: session["sixth_course"] == true && session["diorama_course"] == true,
+       sixth_mode:
+         integration || (session["sixth_course"] == true && session["diorama_course"] == true),
        finite_probe: nil,
        seventh_mode: seventh,
-       sounding_mode: seventh && session["sounding_course"] == true,
+       sounding_mode: seventh && (integration || session["sounding_course"] == true),
        sensory_state: SensoryRegarding.initial(),
        cage_summary: if(seventh, do: CageCensus.summary()),
        cage_addresses: if(seventh, do: CageCensus.address_ids(), else: []),
@@ -95,11 +110,23 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
          ),
        build: session["appliance_build"],
        material_role: socket.assigns.live_action
-     )}
+     )
+     |> prepare_ordinary()}
   end
 
   @impl true
-  def handle_event("civic-puff", _, %{assigns: %{inaugural_mode: true, cards: cards}} = socket) do
+  def handle_event(event, data, socket) do
+    case operation_event(event, data, socket) do
+      {:noreply, socket} -> {:noreply, prepare_ordinary(socket)}
+      {:reply, reply, socket} -> {:reply, reply, prepare_ordinary(socket)}
+    end
+  end
+
+  defp operation_event(
+         "civic-puff",
+         _,
+         %{assigns: %{inaugural_mode: true, cards: cards}} = socket
+       ) do
     case InauguralComingAboard.phase(cards) do
       "rest" ->
         {:noreply, inaugural_seat(socket)}
@@ -112,16 +139,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event("ordinary-aboard", _, %{assigns: %{inaugural_mode: true}} = socket),
+  defp operation_event("ordinary-aboard", _, %{assigns: %{inaugural_mode: true}} = socket),
     do: {:noreply, socket}
 
-  def handle_event(
-        "upstanding",
-        %{"action" => action} = data,
-        %{assigns: %{fifth_mode: true, civic_folder: %{}, cards: cards, responsive: approach}} =
-          socket
-      ) do
-    source = UpstandingRegarding.source(cards, approach)
+  defp operation_event(
+         "upstanding",
+         %{"action" => action} = data,
+         %{assigns: %{fifth_mode: true, civic_folder: %{}} = assigns} = socket
+       ) do
+    source = OrdinaryContext.upstanding_source(assigns)
     next = UpstandingRegarding.apply(source, socket.assigns.fifth_regarding, action, data)
     socket = assign(socket, :fifth_regarding, next)
 
@@ -136,47 +162,46 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, socket}
   end
 
-  def handle_event("upstanding-gauge", %{"gauge" => %{} = data}, socket),
-    do: handle_event("upstanding", Map.put(data, "action", "gauge"), socket)
+  defp operation_event("upstanding-gauge", %{"gauge" => %{} = data}, socket),
+    do: operation_event("upstanding", Map.put(data, "action", "gauge"), socket)
 
-  def handle_event("upstanding", _, socket), do: {:noreply, socket}
+  defp operation_event("upstanding", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "cage-address",
-        %{"cage" => %{"address" => address}},
-        %{assigns: %{seventh_mode: true}} = socket
-      ) do
+  defp operation_event(
+         "cage-address",
+         %{"cage" => %{"address" => address}},
+         %{assigns: %{seventh_mode: true}} = socket
+       ) do
     case CageCensus.resolve(address) do
       nil -> {:noreply, socket}
       cell -> {:noreply, assign(socket, :cage_cell, cell)}
     end
   end
 
-  def handle_event("cage-address", _, socket), do: {:noreply, socket}
+  defp operation_event("cage-address", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "sounding-attention",
-        %{"target" => target, "revision" => revision},
-        %{assigns: %{sounding_mode: true, civic_folder: %{}, material_role: :ft}} = socket
-      ),
-      do:
-        {:noreply,
-         apply_card(socket, "sounding_attention", %{"target" => target, "revision" => revision})}
+  defp operation_event(
+         "sounding-attention",
+         %{"target" => target, "revision" => revision},
+         %{assigns: %{sounding_mode: true, civic_folder: %{}, material_role: :ft}} = socket
+       ),
+       do:
+         {:noreply,
+          apply_card(socket, "sounding_attention", %{"target" => target, "revision" => revision})}
 
-  def handle_event("sounding-attention", _, socket), do: {:noreply, socket}
+  defp operation_event("sounding-attention", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "sounding-affordance",
-        %{"action" => action} = data,
-        %{
-          assigns:
-            %{sounding_mode: true, civic_folder: %{"id" => folder}, material_role: :ft} = assigns
-        } = socket
-      ) do
+  defp operation_event(
+         "sounding-affordance",
+         %{"action" => action} = data,
+         %{
+           assigns:
+             %{sounding_mode: true, civic_folder: %{"id" => folder}, material_role: :ft} = assigns
+         } = socket
+       ) do
     case Grounding.diorama_standing(assigns.arrival_owner) do
       %{folder: %{"id" => ^folder}, cards: cards} ->
-        middle = finite_middle(cards, assigns)
-        reading = sensory_read(cards, assigns, middle)
+        {_, reading} = operation_read(cards, assigns)
 
         fields = if is_map(data["sensory"]), do: Map.merge(data, data["sensory"]), else: data
         state = SensoryRegarding.elect(assigns.sensory_state, reading, action, fields)
@@ -214,26 +239,26 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "sounding-affordance",
-        %{"action" => "still"},
-        %{assigns: %{sounding_mode: true}} = socket
-      ) do
+  defp operation_event(
+         "sounding-affordance",
+         %{"action" => "still"},
+         %{assigns: %{sounding_mode: true}} = socket
+       ) do
     state = socket.assigns.sensory_state
     {:noreply, assign(socket, :sensory_state, %{state | still: !state.still})}
   end
 
-  def handle_event("sounding-affordance", _, socket), do: {:noreply, socket}
+  defp operation_event("sounding-affordance", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "finite-closure",
-        %{"token" => token, "station" => station},
-        %{assigns: %{sixth_mode: true, civic_folder: %{"id" => folder}} = assigns} = socket
-      ) do
+  defp operation_event(
+         "finite-closure",
+         %{"token" => token, "station" => station},
+         %{assigns: %{sixth_mode: true, civic_folder: %{"id" => folder}} = assigns} = socket
+       ) do
     outcome =
       case Grounding.diorama_standing(assigns.arrival_owner) do
         %{folder: %{"id" => ^folder}, cards: cards} ->
-          cards |> finite_closure(assigns) |> FiniteRibbonClosure.probe(token, station)
+          FiniteRibbonClosure.probe(finite_closure(cards, assigns), token, station)
 
         _ ->
           {:error, "Recover the appointed Holding before checking the finite purchase."}
@@ -242,42 +267,94 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, assign(socket, :finite_probe, {token, outcome})}
   end
 
-  def handle_event("finite-closure", _, socket), do: {:noreply, socket}
+  defp operation_event("finite-closure", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "steering-snapshot",
-        _,
-        %{assigns: %{fifth_mode: true, civic_folder: %{"id" => folder}}} = socket
-      ) do
+  defp operation_event("ordinary-reference-full", _, %{assigns: %{integration: true}} = socket),
+    do: {:noreply, update(socket, :ordinary_reference_full, &(!&1))}
+
+  defp operation_event(
+         "ordinary-resource",
+         %{"action" => action, "id" => id},
+         %{
+           assigns:
+             %{integration: true, material_role: :ft, civic_folder: %{"id" => root}} = assigns
+         } = socket
+       )
+       when action in ["folder", "read"] and is_binary(id) do
+    path = assigns.resource_path
+
+    {path, selected} =
+      case action do
+        "read" ->
+          {path, id}
+
+        "folder" ->
+          if id in path or id == root do
+            {if(id == root, do: [], else: Enum.take_while(path, &(&1 != id)) ++ [id]), nil}
+          else
+            {path ++ [id], nil}
+          end
+      end
+
+    result =
+      if length(path) <= 4 do
+        Grounding.ordinary_resources(assigns.arrival_owner, root, path, selected, 0)
+      else
+        {:error, :resource}
+      end
+
+    case result do
+      {:ok, folder, resource} ->
+        {:noreply,
+         assign(socket,
+           resource_folder: folder,
+           resource_path: path,
+           ordinary_resource: resource,
+           resource_objection: nil
+         )}
+
+      {:error, :resource} ->
+        {:noreply,
+         assign(
+           socket,
+           :resource_objection,
+           "This resource requires its exact authorized originating folder and a readable document."
+         )}
+    end
+  end
+
+  defp operation_event(
+         "steering-snapshot",
+         _,
+         %{assigns: %{fifth_mode: true, civic_folder: %{"id" => folder}}} = socket
+       ) do
     assigns = socket.assigns
 
     outcome =
       with {:ok, identity, cards} <- Grounding.steering_snapshot(assigns.arrival_owner, folder) do
         reading =
-          cards
-          |> UpstandingRegarding.source(assigns.responsive)
-          |> UpstandingRegarding.read(assigns.fifth_regarding)
+          if assigns.ordinary_context do
+            {middle, sensory} = OrdinaryContext.operation(cards, assigns)
 
-        reading =
-          if assigns.sixth_mode do
-            middle = finite_middle(cards, assigns)
-            reading = Map.put(reading || %{}, "closure", middle.finite_closure)
-
-            reading =
-              if assigns.seventh_mode do
-                Map.put(reading, "seventh", %{
-                  "reference" => middle.seventh_reference,
-                  "cages" => assigns.cage_summary
-                })
-              else
-                reading
-              end
-
-            if assigns.sounding_mode,
-              do: Map.put(reading, "sensory", sensory_read(cards, assigns, middle)),
-              else: reading
+            (middle.upstanding || %{})
+            |> Map.put("closure", middle.finite_closure)
+            |> Map.put("seventh", %{
+              "reference" => middle.seventh_reference,
+              "cages" => assigns.cage_summary
+            })
+            |> Map.put("sensory", sensory)
+            |> Map.put(
+              "ordinaryContext",
+              OrdinaryContext.account(
+                cards,
+                assigns,
+                middle,
+                snapshot_resource(assigns, folder, identity["turn"]),
+                inaugural_presentation(%{assigns | cards: cards})
+              )
+            )
           else
-            reading
+            legacy_snapshot(cards, assigns)
           end
 
         SteeringAccount.snapshot(socket, identity, reading, "primary")
@@ -286,13 +363,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, assign(socket, :steering_account, {:snapshot, outcome})}
   end
 
-  def handle_event(
-        "steering-restore",
-        %{"steering" => documents},
-        %{assigns: %{fifth_mode: true, profile_name: name, civic_folder: %{"id" => folder}}} =
-          socket
-      )
-      when is_binary(name) do
+  defp operation_event(
+         "steering-restore",
+         %{"steering" => documents},
+         %{assigns: %{fifth_mode: true, profile_name: name, civic_folder: %{"id" => folder}}} =
+           socket
+       )
+       when is_binary(name) do
     canonical =
       Map.new(documents, fn
         {key, value} when is_binary(value) -> {key, String.replace(value, "\r\n", "\n")}
@@ -307,7 +384,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, assign(socket, :steering_account, {:return, outcome})}
   end
 
-  def handle_event("steering-restore", _, socket),
+  defp operation_event("steering-restore", _, socket),
     do:
       {:noreply,
        assign(
@@ -316,28 +393,28 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
          {:return, {:error, "Authenticate to the appointed Holding before Groundward Return."}}
        )}
 
-  def handle_event("inaugural", %{"action" => action} = data, socket),
+  defp operation_event("inaugural", %{"action" => action} = data, socket),
     do: {:noreply, inaugural_event(socket, action, data)}
 
-  def handle_event(
-        "civic-puff",
-        %{"action" => "sweep"},
-        %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
-      ),
-      do: {:noreply, socket}
+  defp operation_event(
+         "civic-puff",
+         %{"action" => "sweep"},
+         %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
+       ),
+       do: {:noreply, socket}
 
-  def handle_event(
-        "civic-puff",
-        _,
-        %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
-      ),
-      do: {:noreply, assign(socket, :cob_ready, true)}
+  defp operation_event(
+         "civic-puff",
+         _,
+         %{assigns: %{diorama_course: true, civic_folder: nil, cob_ready: false}} = socket
+       ),
+       do: {:noreply, assign(socket, :cob_ready, true)}
 
-  def handle_event(
-        "ordinary-aboard",
-        _,
-        %{assigns: %{diorama_course: true, civic_folder: nil, material_role: :ft}} = socket
-      ) do
+  defp operation_event(
+         "ordinary-aboard",
+         _,
+         %{assigns: %{diorama_course: true, civic_folder: nil, material_role: :ft}} = socket
+       ) do
     owner = socket.assigns.arrival_owner
 
     with {:ok, folder} <- Grounding.open_personal(owner, :ft),
@@ -362,13 +439,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event("ordinary-aboard", _, socket), do: {:noreply, socket}
+  defp operation_event("ordinary-aboard", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "diorama-develop",
-        _,
-        %{assigns: %{diorama_course: true, civic_folder: nil}} = socket
-      ) do
+  defp operation_event(
+         "diorama-develop",
+         _,
+         %{assigns: %{diorama_course: true, civic_folder: nil}} = socket
+       ) do
     case Grounding.developed(socket.assigns.arrival_owner, socket.assigns.material_role) do
       {:ok, %{"folder" => folder, "cardMotor" => cards}} ->
         {:noreply,
@@ -384,13 +461,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event("diorama-develop", _, socket), do: {:noreply, socket}
+  defp operation_event("diorama-develop", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "diorama-rail-turn",
-        %{"index" => raw},
-        %{assigns: %{diorama_course: true}} = socket
-      ) do
+  defp operation_event(
+         "diorama-rail-turn",
+         %{"index" => raw},
+         %{assigns: %{diorama_course: true}} = socket
+       ) do
     selection =
       case is_binary(raw) && Integer.parse(raw) do
         {number, ""} when number in 1..100_000 -> number
@@ -400,19 +477,19 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, assign(socket, :diorama_turn_index, selection)}
   end
 
-  def handle_event("diorama-reading", %{"office" => office}, socket)
-      when office in [
-             "cards",
-             "track",
-             "door",
-             "surfaces",
-             "purchase",
-             "cabinet",
-             "clasped",
-             "theatre",
-             "understage",
-             "close"
-           ] do
+  defp operation_event("diorama-reading", %{"office" => office}, socket)
+       when office in [
+              "cards",
+              "track",
+              "door",
+              "surfaces",
+              "purchase",
+              "cabinet",
+              "clasped",
+              "theatre",
+              "understage",
+              "close"
+            ] do
     if socket.assigns[:diorama_course] && socket.assigns.civic_folder do
       reading =
         if office == "close" or socket.assigns.diorama_reading == office, do: nil, else: office
@@ -449,12 +526,12 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "shellhouse-square",
-        %{"index" => index},
-        %{assigns: %{diorama_course: true, frozen_regarding: nil}} = socket
-      )
-      when is_binary(index) do
+  defp operation_event(
+         "shellhouse-square",
+         %{"index" => index},
+         %{assigns: %{diorama_course: true, frozen_regarding: nil}} = socket
+       )
+       when is_binary(index) do
     case Integer.parse(index) do
       {n, ""} when n in 0..3 ->
         {:noreply, elect_shellhouse_square(socket, n)}
@@ -464,22 +541,22 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "shellhouse-opening",
-        _,
-        %{assigns: %{diorama_course: true, civic_folder: nil, here_open: open}} = socket
-      ) do
+  defp operation_event(
+         "shellhouse-opening",
+         _,
+         %{assigns: %{diorama_course: true, civic_folder: nil, here_open: open}} = socket
+       ) do
     socket = assign(socket, :here_open, !open)
     {:noreply, if(open, do: socket, else: push_event(socket, "shellhouse:groundward", %{}))}
   end
 
-  def handle_event(
-        "ordinary-station",
-        %{"station" => %{"count" => choice} = data},
-        %{assigns: %{diorama_reading: "understage", material_role: :ft, civic_folder: %{}}} =
-          socket
-      )
-      when is_binary(choice) do
+  defp operation_event(
+         "ordinary-station",
+         %{"station" => %{"count" => choice} = data},
+         %{assigns: %{diorama_reading: "understage", material_role: :ft, civic_folder: %{}}} =
+           socket
+       )
+       when is_binary(choice) do
     count =
       case Integer.parse(choice) do
         {number, ""} -> number
@@ -489,39 +566,39 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, apply_card(socket, "ordinary_station", Map.put(data, "count", count))}
   end
 
-  def handle_event("ordinary-station", _, socket), do: {:noreply, socket}
+  defp operation_event("ordinary-station", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "ordinary-image",
-        data,
-        %{
-          assigns: %{
-            diorama_course: true,
-            material_role: :ft,
-            civic_folder: %{},
-            responsive: %{locality: "ROOMING/01"}
-          }
-        } = socket
-      ) do
+  defp operation_event(
+         "ordinary-image",
+         data,
+         %{
+           assigns: %{
+             diorama_course: true,
+             material_role: :ft,
+             civic_folder: %{},
+             responsive: %{locality: "ROOMING/01"}
+           }
+         } = socket
+       ) do
     {:noreply, apply_card(socket, "ordinary_image", data)}
   end
 
-  def handle_event("ordinary-image", _, socket), do: {:noreply, socket}
+  defp operation_event("ordinary-image", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "ordinary-regarding",
-        %{"action" => _, "occasion" => _} = data,
-        %{
-          assigns: %{
-            material_role: :ft,
-            diorama_course: true,
-            diorama_reading: nil,
-            frozen_regarding: nil,
-            civic_folder: %{},
-            responsive: %{locality: "ROOMING/01"} = approach
-          }
-        } = socket
-      ) do
+  defp operation_event(
+         "ordinary-regarding",
+         %{"action" => _, "occasion" => _} = data,
+         %{
+           assigns: %{
+             material_role: :ft,
+             diorama_course: true,
+             diorama_reading: nil,
+             frozen_regarding: nil,
+             civic_folder: %{},
+             responsive: %{locality: "ROOMING/01"} = approach
+           }
+         } = socket
+       ) do
     along =
       case data["along"] do
         step when step in [-1, "-1"] -> -1
@@ -552,13 +629,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      )}
   end
 
-  def handle_event("ordinary-regarding", _, socket), do: {:noreply, socket}
+  defp operation_event("ordinary-regarding", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "ordinary-common-onward",
-        _,
-        %{assigns: %{diorama_course: true, civic_folder: %{}, cards: cards}} = socket
-      ) do
+  defp operation_event(
+         "ordinary-common-onward",
+         _,
+         %{assigns: %{diorama_course: true, civic_folder: %{}, cards: cards}} = socket
+       ) do
     if cards["ordinary_aboard"] do
       {:noreply, assign(socket, :common_onward, !socket.assigns.common_onward)}
     else
@@ -566,12 +643,12 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "ordinary-frozen-regarding",
-        %{"slot" => slot},
-        %{assigns: %{diorama_course: true, civic_folder: %{}, cards: cards}} = socket
-      )
-      when slot in ["five", "two", "current"] do
+  defp operation_event(
+         "ordinary-frozen-regarding",
+         %{"slot" => slot},
+         %{assigns: %{diorama_course: true, civic_folder: %{}, cards: cards}} = socket
+       )
+       when slot in ["five", "two", "current"] do
     frozen = FurnishingSurface.read(cards)["regardings"] || %{}
 
     if cards["ordinary_aboard"] && (slot == "current" || Map.has_key?(frozen, slot)) do
@@ -581,27 +658,27 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "ordinary-text",
-        %{"inscription" => %{"text" => text}, "turn" => turn},
-        %{
-          assigns: %{
-            diorama_course: true,
-            material_role: :ft,
-            frozen_regarding: nil,
-            civic_folder: %{},
-            responsive: %{locality: "ROOMING/01"}
-          }
-        } = socket
-      ) do
+  defp operation_event(
+         "ordinary-text",
+         %{"inscription" => %{"text" => text}, "turn" => turn},
+         %{
+           assigns: %{
+             diorama_course: true,
+             material_role: :ft,
+             frozen_regarding: nil,
+             civic_folder: %{},
+             responsive: %{locality: "ROOMING/01"}
+           }
+         } = socket
+       ) do
     {:noreply, apply_card(socket, "ordinary_text", %{"text" => text, "turn" => turn})}
   end
 
-  def handle_event(
-        "diorama-cabinet",
-        %{"action" => "ground", "scope" => scope},
-        %{assigns: %{material_role: :ft, diorama_reading: "cabinet"}} = socket
-      ) do
+  defp operation_event(
+         "diorama-cabinet",
+         %{"action" => "ground", "scope" => scope},
+         %{assigns: %{material_role: :ft, diorama_reading: "cabinet"}} = socket
+       ) do
     owner = socket.assigns.arrival_owner
 
     with true <- Grounding.Cabinet.enabled?(),
@@ -629,17 +706,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "diorama-cabinet",
-        %{"action" => "outing", "reference" => reference} = params,
-        %{
-          assigns: %{
-            diorama_reading: "cabinet",
-            civic_folder: %{"id" => folder},
-            cabinet: %{} = cabinet
-          }
-        } = socket
-      ) do
+  defp operation_event(
+         "diorama-cabinet",
+         %{"action" => "outing", "reference" => reference} = params,
+         %{
+           assigns: %{
+             diorama_reading: "cabinet",
+             civic_folder: %{"id" => folder},
+             cabinet: %{} = cabinet
+           }
+         } = socket
+       ) do
     with true <-
            Enum.any?(
              cabinet.mouthing,
@@ -668,11 +745,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "diorama-cabinet",
-        %{"action" => action} = params,
-        %{assigns: %{diorama_reading: "cabinet", civic_folder: %{"id" => folder}}} = socket
-      ) do
+  defp operation_event(
+         "diorama-cabinet",
+         %{"action" => action} = params,
+         %{assigns: %{diorama_reading: "cabinet", civic_folder: %{"id" => folder}}} = socket
+       ) do
     case Grounding.cabinet(
            socket.assigns.arrival_owner,
            socket.assigns.material_role,
@@ -691,17 +768,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event("diorama-cabinet", _, socket), do: {:noreply, socket}
+  defp operation_event("diorama-cabinet", _, socket), do: {:noreply, socket}
 
-  def handle_event(
-        "civic-puff",
-        _,
-        %{assigns: %{diorama_course: true, civic_folder: folder, material_role: :ft}} = socket
-      )
-      when is_map(folder),
-      do: {:noreply, apply_card(socket, "puff_seat", %{})}
+  defp operation_event(
+         "civic-puff",
+         _,
+         %{assigns: %{diorama_course: true, civic_folder: folder, material_role: :ft}} = socket
+       )
+       when is_map(folder),
+       do: {:noreply, apply_card(socket, "puff_seat", %{})}
 
-  def handle_event("civic-puff", _, %{assigns: %{civic: true}} = socket) do
+  defp operation_event("civic-puff", _, %{assigns: %{civic: true}} = socket) do
     case Grounding.open_personal(socket.assigns.arrival_owner, socket.assigns.material_role) do
       {:ok, folder} ->
         socket = assign(socket, :civic_folder, folder)
@@ -714,8 +791,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event("card-purchase", %{"thing" => thing}, %{assigns: %{cards: cards}} = socket)
-      when is_map(cards) and thing in ["cross", "waist", "eye", "apron", "tunnel"] do
+  defp operation_event("card-purchase", %{"thing" => thing}, %{assigns: %{cards: cards}} = socket)
+       when is_map(cards) and thing in ["cross", "waist", "eye", "apron", "tunnel"] do
     {:noreply,
      apply_card(socket, "observe", %{
        "thing" => "Direct purchase · " <> thing,
@@ -723,24 +800,24 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      })}
   end
 
-  def handle_event("card-motor", %{"operation" => operation}, socket)
-      when operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_confirm),
-      do: {:noreply, socket}
+  defp operation_event("card-motor", %{"operation" => operation}, socket)
+       when operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_confirm),
+       do: {:noreply, socket}
 
-  def handle_event(
-        "card-motor",
-        %{"operation" => operation},
-        %{assigns: %{frozen_regarding: frozen}} = socket
-      )
-      when is_binary(frozen) and operation in ["surface_open", "ordinary_square"],
-      do: {:noreply, socket}
+  defp operation_event(
+         "card-motor",
+         %{"operation" => operation},
+         %{assigns: %{frozen_regarding: frozen}} = socket
+       )
+       when is_binary(frozen) and operation in ["surface_open", "ordinary_square"],
+       do: {:noreply, socket}
 
-  def handle_event(
-        "card-motor",
-        %{"operation" => operation} = data,
-        %{assigns: %{cards: cards}} = socket
-      )
-      when is_map(cards) and operation != "observe" do
+  defp operation_event(
+         "card-motor",
+         %{"operation" => operation} = data,
+         %{assigns: %{cards: cards}} = socket
+       )
+       when is_map(cards) and operation != "observe" do
     values =
       Map.new(data, fn {key, value} ->
         if key in ~w(ordinal index delta preceding) and is_binary(value) do
@@ -763,7 +840,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
           Map.merge(values, %{
             "bearing" => ordinary_bearing(socket.assigns),
-            "regarding" => socket.assigns.responsive
+            "regarding" => socket.assigns.responsive,
+            "ordinary_source" =>
+              if(socket.assigns.ordinary_resource,
+                do: %{
+                  "descriptor" => socket.assigns.ordinary_resource,
+                  "path" => socket.assigns.resource_path
+                }
+              )
           })
 
         operation == "ordinary_square" && FurnishingSurface.ordinary?(cards) ->
@@ -779,31 +863,31 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     {:noreply, apply_card(socket, operation, values)}
   end
 
-  def handle_event("harbor-tail", %{"tail" => data}, socket) when is_map(data),
+  defp operation_event("harbor-tail", %{"tail" => data}, socket) when is_map(data),
     do: {:noreply, apply_card(socket, "reappoint_harbor_tail", data)}
 
-  def handle_event(
-        "theatre-face",
-        %{"face" => face},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      )
-      when face in ["A", "B"],
-      do: {:noreply, assign(socket, :theatre_face, face)}
+  defp operation_event(
+         "theatre-face",
+         %{"face" => face},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       )
+       when face in ["A", "B"],
+       do: {:noreply, assign(socket, :theatre_face, face)}
 
-  def handle_event(
-        "diorama-rooming",
-        %{"rooming" => %{"name" => name}},
-        %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}}} = socket
-      ) do
+  defp operation_event(
+         "diorama-rooming",
+         %{"rooming" => %{"name" => name}},
+         %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}}} = socket
+       ) do
     {:noreply, apply_card(socket, "originate_rooming", %{"name" => name, "door" => "ROOMING/01"})}
   end
 
-  def handle_event(
-        "diorama-fashion",
-        %{"inscription" => %{"text" => text}},
-        %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}, cards: cards}} =
-          socket
-      ) do
+  defp operation_event(
+         "diorama-fashion",
+         %{"inscription" => %{"text" => text}},
+         %{assigns: %{diorama_course: true, responsive: %{locality: "ROOMING/01"}, cards: cards}} =
+           socket
+       ) do
     if is_map(cards["rooming"]) and socket.assigns.material_role == :ft do
       {:noreply, apply_card(socket, "fashion", %{"text" => text, "door" => "ROOMING/01"})}
     else
@@ -811,19 +895,19 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "surface-text",
-        %{"voice" => %{"text" => text, "turn" => turn}},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      ),
-      do: {:noreply, apply_card(socket, "surface_text", %{"text" => text, "turn" => turn})}
+  defp operation_event(
+         "surface-text",
+         %{"voice" => %{"text" => text, "turn" => turn}},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       ),
+       do: {:noreply, apply_card(socket, "surface_text", %{"text" => text, "turn" => turn})}
 
-  def handle_event(
-        "surface-extent",
-        %{"extent" => %{"value" => value, "axis" => axis, "pair" => pair}},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      )
-      when is_binary(value) do
+  defp operation_event(
+         "surface-extent",
+         %{"extent" => %{"value" => value, "axis" => axis, "pair" => pair}},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       )
+       when is_binary(value) do
     case Float.parse(value) do
       {number, ""} ->
         {:noreply,
@@ -834,18 +918,18 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "conjoint-voice",
-        %{"voice" => %{"text" => text}},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      ),
-      do: {:noreply, apply_card(socket, "conjoint_voice", %{"text" => text})}
+  defp operation_event(
+         "conjoint-voice",
+         %{"voice" => %{"text" => text}},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       ),
+       do: {:noreply, apply_card(socket, "conjoint_voice", %{"text" => text})}
 
-  def handle_event(
-        "theatre-wall",
-        %{"wall" => %{"index" => index} = values},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      ) do
+  defp operation_event(
+         "theatre-wall",
+         %{"wall" => %{"index" => index} = values},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       ) do
     case Integer.parse(index) do
       {step, ""} ->
         {:noreply, apply_card(socket, "theatre_elect", Map.put(values, "index", step))}
@@ -855,52 +939,60 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  def handle_event(
-        "theatre-logic",
-        %{"logic" => logic},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      ),
-      do: {:noreply, apply_card(socket, "theatre_rule", logic)}
+  defp operation_event(
+         "theatre-logic",
+         %{"logic" => logic},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       ),
+       do: {:noreply, apply_card(socket, "theatre_rule", logic)}
 
-  def handle_event(
-        "fashion-sheet",
-        %{"sheet" => values},
-        %{assigns: %{diorama_reading: "theatre"}} = socket
-      ),
-      do: {:noreply, apply_card(socket, "sheet_fashion", values)}
+  defp operation_event(
+         "fashion-sheet",
+         %{"sheet" => values},
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       ),
+       do: {:noreply, apply_card(socket, "sheet_fashion", values)}
 
-  def handle_event("return-sheet", values, %{assigns: %{diorama_reading: "theatre"}} = socket),
-    do: {:noreply, apply_card(socket, "sheet_return", values)}
+  defp operation_event(
+         "return-sheet",
+         values,
+         %{assigns: %{diorama_reading: "theatre"}} = socket
+       ),
+       do: {:noreply, apply_card(socket, "sheet_return", values)}
 
-  def handle_event("card-rooming", %{"rooming" => rooming}, %{assigns: %{cards: cards}} = socket)
-      when is_map(cards) and not socket.assigns.diorama_course do
+  defp operation_event(
+         "card-rooming",
+         %{"rooming" => rooming},
+         %{assigns: %{cards: cards}} = socket
+       )
+       when is_map(cards) and not socket.assigns.diorama_course do
     {:noreply, apply_card(socket, "originate_rooming", rooming)}
   end
 
-  def handle_event(
-        "card-particularize",
-        %{"purchase" => purchase},
-        %{assigns: %{cards: cards}} = socket
-      )
-      when is_map(cards) do
+  defp operation_event(
+         "card-particularize",
+         %{"purchase" => purchase},
+         %{assigns: %{cards: cards}} = socket
+       )
+       when is_map(cards) do
     {:noreply, apply_card(socket, "particularize", purchase)}
   end
 
-  def handle_event(
-        "card-fashion",
-        %{"inscription" => %{"text" => text}},
-        %{assigns: %{cards: cards}} = socket
-      )
-      when is_map(cards) and not socket.assigns.diorama_course do
+  defp operation_event(
+         "card-fashion",
+         %{"inscription" => %{"text" => text}},
+         %{assigns: %{cards: cards}} = socket
+       )
+       when is_map(cards) and not socket.assigns.diorama_course do
     {:noreply, apply_card(socket, "fashion", %{"text" => text})}
   end
 
-  def handle_event(
-        "civic-inspection",
-        _,
-        %{assigns: %{diorama_course: false, civic: true, civic_folder: folder}} = socket
-      )
-      when is_map(folder) do
+  defp operation_event(
+         "civic-inspection",
+         _,
+         %{assigns: %{diorama_course: false, civic: true, civic_folder: folder}} = socket
+       )
+       when is_map(folder) do
     prior = socket.assigns.civic_inspection
 
     {:noreply,
@@ -909,12 +1001,12 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      |> record_regarding("Monitor Inspectioning", prior, !prior)}
   end
 
-  def handle_event(
-        "civic-distance",
-        %{"election" => election},
-        %{assigns: %{diorama_course: false, civic: true, civic_inspection: true}} = socket
-      )
-      when election in ["reference", "approach", "withdraw"] do
+  defp operation_event(
+         "civic-distance",
+         %{"election" => election},
+         %{assigns: %{diorama_course: false, civic: true, civic_inspection: true}} = socket
+       )
+       when election in ["reference", "approach", "withdraw"] do
     prior = socket.assigns.civic_regarding
     next = CivicInstrument.regard(election)
 
@@ -924,13 +1016,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      |> record_regarding("Human Eye", prior.election, next.election)}
   end
 
-  def handle_event(
-        "civic-restore",
-        %{"election" => election, "inspection" => inspection},
-        %{assigns: %{diorama_course: false, civic: true, civic_folder: folder}} = socket
-      )
-      when election in ["reference", "approach", "withdraw"] and is_boolean(inspection) and
-             is_map(folder) do
+  defp operation_event(
+         "civic-restore",
+         %{"election" => election, "inspection" => inspection},
+         %{assigns: %{diorama_course: false, civic: true, civic_folder: folder}} = socket
+       )
+       when election in ["reference", "approach", "withdraw"] and is_boolean(inspection) and
+              is_map(folder) do
     {:noreply,
      assign(socket,
        civic_inspection: inspection,
@@ -938,41 +1030,43 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      )}
   end
 
-  def handle_event(
-        "responsive",
-        %{"operation" => method} = data,
-        %{assigns: %{responsive: state, civic_folder: folder}} = socket
-      )
-      when is_map(state) and is_map(folder) do
+  defp operation_event(
+         "responsive",
+         %{"operation" => method} = data,
+         %{assigns: %{responsive: state, civic_folder: folder}} = socket
+       )
+       when is_map(state) and is_map(folder) do
     {:noreply, apply_responsive(socket, state, method, data)}
   end
 
-  def handle_event(
-        "responsive-control",
-        %{"operation" => operation} = data,
-        %{assigns: %{diorama_course: true, responsive: state, civic_folder: nil}} = socket
-      )
-      when operation in ["surface-address", "bar-regarding"] do
+  defp operation_event(
+         "responsive-control",
+         %{"operation" => operation} = data,
+         %{assigns: %{diorama_course: true, responsive: state, civic_folder: nil}} = socket
+       )
+       when operation in ["surface-address", "bar-regarding"] do
     {:noreply, assign(socket, :responsive, ResponsiveApproach.command(state, operation, data))}
   end
 
-  def handle_event(
-        "responsive-control",
-        %{"operation" => method} = data,
-        %{assigns: %{responsive: state, civic_folder: folder}} = socket
-      )
-      when is_map(state) and is_map(folder) do
+  defp operation_event(
+         "responsive-control",
+         %{"operation" => method} = data,
+         %{assigns: %{responsive: state, civic_folder: folder}} = socket
+       )
+       when is_map(state) and is_map(folder) do
     {operation, values} = ResponsiveApproach.control(method, data)
     {:noreply, apply_responsive(socket, state, operation, values)}
   end
 
-  def handle_event(
-        "reciprocal-registration",
-        %{"operation" => operation} = data,
-        %{assigns: %{diorama_course: false, reciprocal_registration: state, civic_folder: folder}} =
-          socket
-      )
-      when is_map(state) and is_map(folder) do
+  defp operation_event(
+         "reciprocal-registration",
+         %{"operation" => operation} = data,
+         %{
+           assigns: %{diorama_course: false, reciprocal_registration: state, civic_folder: folder}
+         } =
+           socket
+       )
+       when is_map(state) and is_map(folder) do
     {command, values} = ReciprocalRegistration.control(operation, data)
     next = ReciprocalRegistration.command(state, command, values)
 
@@ -982,7 +1076,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      |> record_regarding("Reciprocal Diorama · " <> command, state, next)}
   end
 
-  def handle_event("civic-card", _, %{assigns: %{diorama_course: false, civic: true}} = socket) do
+  defp operation_event(
+         "civic-card",
+         _,
+         %{assigns: %{diorama_course: false, civic: true}} = socket
+       ) do
     prior = socket.assigns.civic_card
 
     {:noreply,
@@ -991,10 +1089,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      |> record_regarding("RAIL LINE Reservationing", prior, !prior)}
   end
 
-  def handle_event(_, _, %{assigns: %{diorama_course: true}} = socket),
+  defp operation_event(_, _, %{assigns: %{diorama_course: true}} = socket),
     do: {:reply, %{error: "This Standing affords no such Operationing."}, socket}
 
-  def handle_event(_, _, %{assigns: %{civic: true}} = socket),
+  defp operation_event(_, _, %{assigns: %{civic: true}} = socket),
     do:
       {:reply, %{error: "Civic Inspectioning carries no material acquisition or RE-STEP."},
        socket}
@@ -1006,9 +1104,78 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
     {:noreply,
      if(current["sequence"] >= cards["sequence"],
-       do: assign(socket, :cards, current),
+       do: socket |> assign(:cards, current) |> prepare_ordinary(),
        else: socket
      )}
+  end
+
+  defp prepare_ordinary(%{assigns: %{integration: true} = assigns} = socket) do
+    context =
+      if FurnishingSurface.ordinary?(assigns.cards),
+        do:
+          OrdinaryContext.prepare(
+            assigns.ordinary_context,
+            assigns,
+            inaugural_presentation(assigns)
+          )
+
+    assign(socket, :ordinary_context, context)
+  end
+
+  defp prepare_ordinary(socket), do: socket
+
+  defp operation_read(cards, %{ordinary_context: %{}} = assigns),
+    do: OrdinaryContext.operation(cards, assigns)
+
+  defp operation_read(cards, assigns) do
+    middle = finite_middle(cards, assigns)
+    {middle, sensory_read(cards, assigns, middle)}
+  end
+
+  defp snapshot_resource(%{ordinary_resource: %{"id" => id}} = assigns, folder, turn) do
+    case Grounding.ordinary_resources(
+           assigns.arrival_owner,
+           folder,
+           assigns.resource_path,
+           id,
+           turn
+         ) do
+      {:ok, _, resource} -> resource
+      _ -> nil
+    end
+  end
+
+  defp snapshot_resource(_, _, _), do: nil
+
+  defp legacy_snapshot(cards, assigns) do
+    reading =
+      cards
+      |> UpstandingRegarding.source(assigns.responsive)
+      |> UpstandingRegarding.read(assigns.fifth_regarding)
+
+    reading =
+      if assigns.sixth_mode do
+        middle = finite_middle(cards, assigns)
+        reading = Map.put(reading || %{}, "closure", middle.finite_closure)
+
+        reading =
+          if assigns.seventh_mode do
+            Map.put(reading, "seventh", %{
+              "reference" => middle.seventh_reference,
+              "cages" => assigns.cage_summary
+            })
+          else
+            reading
+          end
+
+        if assigns.sounding_mode,
+          do: Map.put(reading, "sensory", sensory_read(cards, assigns, middle)),
+          else: reading
+      else
+        reading
+      end
+
+    reading
   end
 
   defp sensory_read(cards, assigns, middle) do
@@ -1024,6 +1191,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp ordinary_bearing(%{seventh_mode: true}), do: nil
   defp ordinary_bearing(%{responsive: approach}), do: approach.yaw
+
+  defp finite_closure(cards, %{ordinary_context: %{}} = assigns) do
+    {middle, _sensory} = OrdinaryContext.operation(cards, assigns)
+    middle.finite_closure
+  end
 
   defp finite_closure(cards, assigns), do: finite_middle(cards, assigns).finite_closure
 

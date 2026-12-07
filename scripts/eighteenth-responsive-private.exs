@@ -27,6 +27,7 @@ Application.put_env(app, :private_machine,
   fifth_course: System.get_env("PSM_FIFTH_WITNESS") == "true",
   sixth_course: System.get_env("PSM_SIXTH_WITNESS") == "true",
   seventh_course: System.get_env("PSM_SEVENTH_WITNESS") == "true",
+  integration_course: System.get_env("PSM_ROUND27_WITNESS") == "true",
   sounding_course: System.get_env("PSM_SOUNDING_WITNESS") == "true",
   responsive: true
 )

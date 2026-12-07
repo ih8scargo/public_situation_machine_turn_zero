@@ -74,6 +74,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :card, :boolean
   attr :regarding, :map
 
+  attr :ordinary_context, :map, default: nil
+  attr :ordinary_reference_full, :boolean, default: false
+  attr :resource_folder, :map, default: nil
+  attr :resource_objection, :string, default: nil
   attr :coming_aboard, :map, default: nil
 
   def appliance(assigns) do
@@ -107,9 +111,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         assigns.responsive.locality == FurnishingSurface.ordinary_table(assigns.cards)["door"]
 
     surface =
-      if ordinary do
+      if assigns.ordinary_context do
+        assigns.ordinary_context.proposal
+      else
         bearing = if assigns.card_side == "A" && !assigns.seventh_mode, do: assigns.responsive.yaw
-        FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
+        if ordinary, do: FurnishingSurface.ordinary_proposal(assigns.cards, bearing)
       end
 
     selected =
@@ -194,8 +200,10 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         introductory: introductory,
         middle_face: middle_face,
         middle:
-          if(central,
-            do:
+          if central do
+            if assigns.ordinary_context do
+              assigns.ordinary_context.view.middle
+            else
               StandingLandinging.read(
                 assigns.cards,
                 center_approach,
@@ -203,7 +211,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 middle_face,
                 assigns.frozen_regarding
               )
-          ),
+            end
+          end,
         custody: custody,
         copyright_inscription: @copyright_paragraphs,
         groundward_return: if(assigns.diorama, do: GroundwardReturnView.reference()),
@@ -647,6 +656,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <PublicSituationMachineTurnZeroWeb.SeventhReferenceView.account
             :if={@middle && @middle.seventh_reference}
             reading={@middle.seventh_reference}
+            compact={@ordinary_context != nil && !@ordinary_reference_full}
+            expandable={@ordinary_context != nil}
             census={@cage_summary}
             addresses={@cage_addresses}
             cell={@cage_cell}
@@ -655,14 +666,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <PublicSituationMachineTurnZeroWeb.SoundingView.account
             :if={@sounding_mode && @middle && @middle.seventh_reference}
             reading={
-              PublicSituationMachineTurnZero.Architecture.SensoryRegarding.read(
-                @cards,
-                @middle.seventh_reference,
-                @middle.upstanding,
-                @cage_summary,
-                @cage_cell,
-                @sensory_state
-              )
+              if @ordinary_context do
+                @ordinary_context.sensory
+              else
+                PublicSituationMachineTurnZero.Architecture.SensoryRegarding.read(
+                  @cards,
+                  @middle.seventh_reference,
+                  @middle.upstanding,
+                  @cage_summary,
+                  @cage_cell,
+                  @sensory_state
+                )
+              end
             }
             operable={@ordinary_primary && !@common_onward && is_nil(@frozen_regarding)}
           />
@@ -975,6 +990,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           </div>
         </section>
       </div>
+      <PublicSituationMachineTurnZeroWeb.OrdinarySurfacingView.account
+        :if={@ordinary_context && @ordinary_context.surfacing}
+        rows={@ordinary_context.surfacing}
+        folder={if @ordinary_primary, do: @resource_folder || @folder}
+        resource_open={@resource_folder != nil}
+        refusal={@resource_objection}
+      />
       <details :if={@inaugural} id="at-rest-copyright" class="instrumented-surfacings">
         <summary>AT REST copyright Inscriptioning</summary>
         <p :for={paragraph <- @copyright_inscription}>{paragraph}</p>

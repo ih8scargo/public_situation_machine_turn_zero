@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Illuminationing Embroiderizing 27th Round](gobs-round27-illuminationing-embroiderizing.md) records the prepared ordinary context, the three STAGING layers, the scoped resource receipt and the directed Groundward Return.
+
 [Gobs · Third bounded inaugural correction](gobs-third-inaugural-correction.md) records Coming Aboard through the square aperture, native Pocketing Confirmationing and the held material distinctions.
 
 [Gobs · Second bounded Waistband correction](gobs-second-waistband-correction.md) records the operative SEVENTH Bar, HERE WEDGING, Projectioning Crossing and live prospective reciprocal Regarding.
