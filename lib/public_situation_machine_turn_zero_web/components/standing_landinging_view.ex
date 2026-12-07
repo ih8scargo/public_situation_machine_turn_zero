@@ -350,7 +350,12 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
 
   defp inaugural_geometry(assigns) do
     ~H"""
-    <g id="inaugural-standing" data-phase={@course.phase} data-prepared="ROOMING/01 · POCKETING/01">
+    <g
+      id="inaugural-standing"
+      data-phase={@course.phase}
+      data-prepared="ROOMING/01 · POCKETING/01"
+      data-address={if(@course.prospect, do: Jason.encode!(@course.prospect["address"]))}
+    >
       <polygon
         :if={@course.phase in ["within", "rooming", "locked"]}
         points={points(@model.floor)}
@@ -388,6 +393,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           class="inaugural-there"
           points={points(@model.selection.there)}
           data-extent={@model.selection.there_extent}
+          data-native-chart={Jason.encode!(@model.selection.chart)}
           data-inaugural-target={if(@course.phase == "rooming", do: "there")}
         />
         <polyline
@@ -445,7 +451,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   defp inaugural_instruction("within"),
     do: "FROM WITHIN · Regard ROUNDABOUT or touch a Gallery Door"
 
-  defp inaugural_instruction("rooming"), do: "Elect a Pocketing · Touch the Cross to LOCK"
+  defp inaugural_instruction("rooming"),
+    do: "Elect a Pocketing or drag THERE · Touch the Cross to LOCK"
+
   defp inaugural_instruction("locked"), do: "PRETENDING RE-STEPPING · Swipe down from the Cross"
   defp inaugural_instruction("confirmed"), do: "Pocketing confirmed · FOR IN-Stringing-Menting"
 

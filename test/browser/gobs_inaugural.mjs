@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import {randomBytes} from "node:crypto";
 import {mkdir, writeFile} from "node:fs/promises";
 import {join} from "node:path";
 
@@ -26,6 +27,17 @@ try {
       const ready = () => page.locator(`.phx-connected #civic-instrument[data-build="${build}"]`).waitFor();
       const shot = async name => {
         if (visuals) await id("civic-aperture").screenshot({path:join(visuals,`${width}x${height}-${name}.png`)});
+      };
+      const address = async () => JSON.parse(await id("inaugural-standing").getAttribute("data-address"));
+      const receiptOf = async () => JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
+      const enter = async (button, account) => {
+        await id("groundward-return").click();
+        if (account) {
+          await id("profile_name").fill(account.name);
+          await id("profile_password").fill(account.passphrase);
+        }
+        await Promise.all([page.waitForNavigation(),page.getByRole("button",{name:button,exact:true}).click()]);
+        await ready();
       };
       const touchOrClick = locator => touch ? locator.tap() : locator.click();
       const screen = async points => id("civic-glass").evaluate((svg,points) => {
@@ -80,6 +92,7 @@ try {
       await zero();
       assert.equal(await id("civic-aperture").getAttribute("data-seat-taken"),"true");
       assert.equal(await id("ordinary-string").count(),0);
+      await shot("seated");
       const folded = await id("inaugural-approaching-fold").getAttribute("points");
       const ring = await screen(Array.from({length:31},(_,i) => [
         275+65*Math.cos(i*Math.PI/15),272+65*Math.sin(i*Math.PI/15),
@@ -95,6 +108,8 @@ try {
       await globe(false);
       await zero();
       assert.equal(await page.locator("[data-inaugural-target=door]").count(),8);
+      const bearings = await page.locator("[data-inaugural-target=door]").evaluateAll(doors =>
+        Object.fromEntries(doors.map(door => [door.dataset.id,JSON.parse(door.dataset.bearing)])));
       const before = await id("inaugural-door-01").locator("polygon").getAttribute("points");
       const bearing = await id("inaugural-door-01").getAttribute("data-bearing");
       const sweep = await screen([[254,430],[298,431],[328,435]]);
@@ -115,7 +130,29 @@ try {
       assert.equal(await id("inaugural-there-plane").getAttribute("data-extent"),"4");
       assert.equal(await id("inaugural-footing").getAttribute("data-extent"),"2");
       assert.equal(await id("inaugural-lock-cross").getAttribute("data-extent"),"2");
-      if (touch) await touchOrClick(id("inaugural-pocket-2").locator("circle"));
+      if (touch) {
+        await touchOrClick(id("inaugural-pocket-2").locator("circle"));
+        const there = id("inaugural-there-plane");
+        const [a,b,,d] = JSON.parse(await there.getAttribute("data-native-chart"));
+        const target = (u,v) => a.map((axis,i) => axis + u*(b[i]-a[i]) + v*(d[i]-a[i]));
+        const candidates = await there.evaluate(plane => {
+          const {x,y,width,height}=plane.getBoundingClientRect();
+          return [0.25,0.5,0.75].flatMap(u => [0.25,0.5,0.75].map(v => ({x:x+u*width,y:y+v*height})))
+            .filter(({x,y}) => document.elementFromPoint(x,y)===plane);
+        });
+        assert.ok(candidates.length);
+        const [outside,inside] = await screen([target(1.8,0.5),target(0.72,0.68)]);
+        await trace([candidates[0],outside]);
+        await id("inaugural-refusal").getByText(/finite TWO footprint/).waitFor();
+        assert.deepEqual(await address(),[0,0]);
+        await trace([candidates[0],inside]);
+        await page.waitForFunction(() => {
+          const address=JSON.parse(document.querySelector("#inaugural-standing").dataset.address);
+          return Math.abs(address[0]-0.22)<0.035 && Math.abs(address[1]-0.18)<0.04;
+        });
+      }
+      const selectedAddress = await address();
+      await shot("rooming");
       await zero();
       assert.equal(await id("ordinary-string").count(),0);
 
@@ -154,7 +191,8 @@ try {
       await phase("confirmed");
       await globe(false);
       await zero();
-      const receipt = JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
+      const receipt = await receiptOf();
+      assert.deepEqual(receipt.address,selectedAddress);
       assert.ok(receipt.pocket.endsWith(touch ? "/02" : "/01"));
       assert.equal(receipt.door,"ROOMING/01");
       assert.equal(await owner.evaluate(node=>node===document.querySelector("#civic-aperture")),true);
@@ -168,7 +206,22 @@ try {
       await ready();
       await phase("confirmed");
       assert.equal(await id("civic-instrument").getAttribute("data-holding"),holder);
-      assert.deepEqual(JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt")),receipt);
+      assert.deepEqual(await receiptOf(),receipt);
+      await trace([origin,{x:origin.x,y:origin.y+displacement}]);
+      await phase("confirmed");
+      assert.deepEqual(await receiptOf(),receipt);
+      const account = {name:"Synthetic Inaugural " + randomBytes(4).toString("hex"),
+        passphrase:randomBytes(24).toString("hex")};
+      await enter("Appoint profile for this Holding",account);
+      await page.locator("#groundward-recovered").waitFor();
+      await enter("Relinquish this session");
+      await phase("rest");
+      assert.equal(await id("civic-instrument").getAttribute("data-holding"),null);
+      await enter("Authenticate and Return",account);
+      await phase("confirmed");
+      await page.locator("#groundward-recovered").waitFor();
+      assert.equal(await id("civic-instrument").getAttribute("data-holding"),holder);
+      assert.deepEqual(await receiptOf(),receipt);
       await zero();
       await id("ordinary-string").fill("Synthetic inaugural String");
       await id("civic-rest-cob").waitFor({state:"detached"});
@@ -181,7 +234,8 @@ try {
       assert.deepEqual(bounds,[bounds[0],bounds[0],bounds[0]]);
       witness.viewports.push({width,height,bounds,door:receipt.door,pocket:receipt.pocket,
         address:receipt.address,bearing:receipt.bearing,turn:0,globularUntilAuthored:true,
-        reloadSameReceipt:true,staleTokenRejected:true});
+        roundaboutBearings:bearings, reloadSameReceipt:true, authenticatedReturnSameReceipt:true,
+        repeatSwipePreservedReceipt:true,staleTokenRejected:true,offFootprintRejected:touch});
     } finally {
       await context.close();
     }
