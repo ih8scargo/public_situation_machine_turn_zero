@@ -391,7 +391,9 @@ try {
           await id("steering_standing").fill(csv.standing);
           await id("steering_location").selectOption("alternate");
           await touchOrClick(id("steering-submit"));
-          await id("steering-return").waitFor();
+          await page.locator("#steering-return, #steering-refusal").waitFor();
+          assert.equal(await id("steering-refusal").count(),0,
+            (await id("steering-refusal").allTextContents()).join(" "));
           const groundward=JSON.parse(await id("steering-return").getAttribute("data-standing"));
           assert.equal(groundward.identity.turn,1);
           assert.equal(groundward.identity.material,baseline.identity.material);

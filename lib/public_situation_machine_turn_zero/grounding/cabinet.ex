@@ -99,7 +99,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
           ])
         )
 
-      OutingProjection.read(offer.file, receipt, grant, toward, face, yaw)
+      OutingProjection.read(
+        Map.put(offer.file, "head", String.first(offer.text)),
+        receipt,
+        grant,
+        toward,
+        face,
+        yaw
+      )
     else
       _ -> {:error, "No current verified File is appointed FOR this receiving Holding."}
     end

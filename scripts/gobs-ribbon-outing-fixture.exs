@@ -39,7 +39,7 @@ case System.argv() do
 
     for {operation, params} <- [
           {"ordinary_aboard", %{}},
-          {"ordinary_text", %{"text" => "Synthetic outgoing Ribbon section", "turn" => "0"}},
+          {"ordinary_text", %{"text" => if(System.get_env("PSM_FIFTH_WITNESS") == "true", do: "G", else: "Synthetic outgoing Ribbon section"), "turn" => "0"}},
           {"ordinary_square", %{"index" => 3}}
         ] do
       {:ok, _} = Grounding.card_event(owner, :ft, operation, params, CardMotor.initial())

@@ -408,13 +408,29 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
                         class="w-full max-w-48"
                         aria-label="THE OUTING AMONG WITH PROJECTIONING TOWARD ITS STANDING, STANDING OUTWARD FROM HERE IN ITS TRANSVERSE BEARING FOR REGARDING FOR THIS ONE CONSTITUTIONING HUMAN."
                       >
-                        <circle
-                          :for={%{"projection" => [x, y]} <- projection["points"]}
-                          cx={x}
-                          cy={-y}
-                          r="0.025"
-                          fill="currentColor"
+                        <polygon
+                          :if={projection["cap"]["visible"]}
+                          id="outing-visible-cap"
+                          points={projected_points(projection["cap"]["vertices"])}
+                          class="outing-cap"
                         />
+                        <polyline
+                          :if={
+                            projection["mark"] &&
+                              Enum.all?(projection["mark"]["readback"], & &1["visible"])
+                          }
+                          id="outing-oriented-mark"
+                          data-letter={projection["mark"]["letter"]}
+                          points={projected_points(projection["mark"]["readback"])}
+                          class="outing-mark"
+                        />
+                        <g
+                          :for={{office, %{"projection" => [x, y]}} <- projection["toes"]}
+                          aria-label={office <> " Toe"}
+                        >
+                          <circle cx={x} cy={-y} r="0.025" fill="currentColor" />
+                          <text x={x} y={-y - 0.05} font-size="0.085">{office} Toe</text>
+                        </g>
                       </svg>
                       <p :if={Enum.all?(projection["points"], &(!&1["visible"]))}>
                         The selected face is outside the visible receiver section.
@@ -521,4 +537,8 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaCourseView do
 
   defp outing_open?({reference, _}, reference), do: true
   defp outing_open?(_, _), do: false
+
+  defp projected_points(readings) do
+    Enum.map_join(readings, " ", fn %{"projection" => [x, y]} -> "#{x},#{-y}" end)
+  end
 end

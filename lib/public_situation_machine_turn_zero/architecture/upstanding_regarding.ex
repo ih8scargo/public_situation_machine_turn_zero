@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
+    RibbonOrientation,
     RibbonSection,
     TheatreStanding
   }
@@ -92,6 +93,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         "body" => pose,
         "bearing" => bearing,
         "road" => road,
+        "clasp" => current["reciprocalSuccession"]["regardingClasp"],
         "ninth" => Computatorium.ninth_join()
       }
     else
@@ -187,7 +189,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         body.seated_plane
       )
 
-    cage = RibbonSection.section(source["road"])["native"]
+    section = RibbonSection.section(source["road"])
+    cage = section["native"]
     through = material_contact(cage["centerline"], corners)
 
     table = source["table"]
@@ -238,6 +241,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         "chart" => CardRelationings.source()["chart"]
       },
       "material" => Map.take(cage, ~w(from toward leadingToe trailingToe glyph faces)),
+      "ribbonOrientation" =>
+        if(active, do: RibbonOrientation.read(section, face, source["clasp"])),
       "inverseResidual" => max_inverse,
       "gauge" => if(active && state.elected, do: gauge(source, state.value, face)),
       "refusal" => state.refusal,

@@ -143,9 +143,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
           socket
       )
       when is_binary(name) do
+    canonical =
+      Map.new(documents, fn
+        {key, value} when is_binary(value) -> {key, String.replace(value, "\r\n", "\n")}
+        pair -> pair
+      end)
+
     outcome =
       with {:ok, identity} <- Grounding.steering_identity(socket.assigns.arrival_owner, folder) do
-        SteeringAccount.restore(socket, identity, documents, documents["location"])
+        SteeringAccount.restore(socket, identity, canonical, canonical["location"])
       end
 
     {:noreply, assign(socket, :steering_account, {:return, outcome})}

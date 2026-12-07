@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
     CardRelationings,
     CardThreshold,
     ProjectioningManifold,
+    RibbonOrientation,
     RibbonSection
   }
 
@@ -39,6 +40,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
         (cap ++ [section["leadingToe"], section["trailingToe"]])
         |> Enum.map(&point_record(&1, eye, regarding, facing, occluders))
 
+      cap_readback = Enum.take(points, 4)
+      [leading, trailing] = Enum.drop(points, 4)
+      mark = RibbonOrientation.marking(section, file["head"])
+
+      mark =
+        if mark do
+          visual = Enum.map(mark["points"], &point_record(&1, eye, regarding, facing, occluders))
+          Map.put(mark, "readback", visual)
+        end
+
       {:ok,
        %{
          "file" => Map.take(file, ~w(reference holding turn material digest)),
@@ -49,6 +60,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
          "common" => CardRelationings.source()["chart"],
          "receiverFrame" => %{"source" => frame_source, "eye" => eye, "basis" => regarding},
          "points" => points,
+         "cap" => %{
+           "normal" => normal,
+           "visible" => Enum.all?(cap_readback, & &1["visible"]),
+           "vertices" => cap_readback
+         },
+         "toes" => %{"leading" => leading, "trailing" => trailing},
+         "mark" => mark,
          "receipt" => nil
        }}
     else
