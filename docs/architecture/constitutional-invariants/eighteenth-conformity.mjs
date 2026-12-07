@@ -250,7 +250,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                               if(fifth){
                                                                 assert.equal(fifth.comparison,"921496425d6c570571f5559290456a8c2b869aec");
                                                                 run("git",["merge-base","--is-ancestor",fifth.comparison,"HEAD"]);
-                                                                assert.deepEqual(changed(fifth.comparison),fifth.sources,
+                                                                const sixthPath=invariants+"/gobs-sixth-changed-sources.json";
+                                                                const sixth=changed(fifth.comparison).includes("A\t"+sixthPath)
+                                                                  ? read(sixthPath) : null;
+                                                                if(sixth){
+                                                                  assert.equal(sixth.comparison,"38bd0b490124a7bf8c1ddbbd245690b9004c46b5");
+                                                                  run("git",["merge-base","--is-ancestor",sixth.comparison,"HEAD"]);
+                                                                  assert.deepEqual(changed(sixth.comparison),sixth.sources,
+                                                                    "The Sixth finite Ribbon course matches its exact source inventory.");
+                                                                }
+                                                                assert.deepEqual(changed(fifth.comparison,sixth?.comparison),fifth.sources,
                                                                   "The Fifth ordinary course matches its exact source inventory.");
                                                               }
                                                               assert.deepEqual(changed(ribbon.comparison,fifth?.comparison),ribbon.sources,

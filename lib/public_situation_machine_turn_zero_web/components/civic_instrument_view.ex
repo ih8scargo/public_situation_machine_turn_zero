@@ -39,6 +39,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   @copyright_paragraphs @copyright |> File.read!() |> String.trim() |> String.split("\n\n")
 
   attr :fifth_regarding, :map, default: nil
+  attr :sixth_mode, :boolean, default: false
+  attr :finite_probe, :any, default: nil
   attr :steering_account, :any, default: nil
   attr :cards, :map, default: nil
   attr :diorama, :boolean, default: false
@@ -166,6 +168,11 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     center_approach =
       if central && assigns.fifth_regarding,
         do: Map.put(center_approach, :fifth_regarding, assigns.fifth_regarding),
+        else: center_approach
+
+    center_approach =
+      if central && assigns.sixth_mode,
+        do: Map.put(center_approach, :finite_closure, true),
         else: center_approach
 
     middle_face = if central && assigns.common_onward, do: "B", else: face
@@ -625,6 +632,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <PublicSituationMachineTurnZeroWeb.UpstandingView.steering
             :if={@fifth_regarding && @folder && @middle}
             account={@steering_account}
+          />
+          <PublicSituationMachineTurnZeroWeb.FiniteClosureView.account
+            :if={@middle && @middle.finite_closure}
+            reading={@middle.finite_closure}
+            probe={@finite_probe}
+            operable={@folder != nil}
           />
           <details :if={@middle} id="ordinary-ribbon-joints">
             <summary>Registered Ribbonating section</summary>

@@ -81,6 +81,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   def steering_identity(owner, folder) do
+    with {:ok, identity, _cards} <- steering_snapshot(owner, folder), do: {:ok, identity}
+  end
+
+  def steering_snapshot(owner, folder) do
     with {:ok, id} <- owner_id(owner),
          %Standing{standing: %{"scope" => scope, "lanes" => lanes}} <-
            Repo.get(Standing, id, log: false),
@@ -122,7 +126,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              receipt &&
                FurnishingSurface.digest(:erlang.term_to_binary(receipt, [:deterministic])),
            "cabinet" => file && Map.take(file, ~w(reference digest))
-         }}
+         }, cards}
       else
         {:error, "Elect a surveyed ROOMING toward the Steering specimen."}
       end

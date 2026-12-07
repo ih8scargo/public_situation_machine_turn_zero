@@ -297,6 +297,13 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         <polyline :if={@model.holding} points={points([@model.table, [126, 345], [53, 345]])} />
         <text :if={@model.holding} x="53" y="358">UP UPON the Table</text>
       </g>
+      <polyline
+        :if={@model.finite_approach}
+        id="finite-crossing-comparison"
+        aria-label="Native quarter approaching the Crossing"
+        points={points(@model.finite_approach)}
+        class="pointer-events-none fill-none stroke-cyan-300 stroke-[2] [stroke-dasharray:3_2]"
+      />
       <g id="ordinary-ribbon-section" data-section={Jason.encode!(@model.ribbon_section)}>
         <title>Registered leading section · held and receiving joints</title>
         <polygon

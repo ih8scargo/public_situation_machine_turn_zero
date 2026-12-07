@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     CivicInstrument,
     Computatorium,
     EmbodiedRegarding,
+    FiniteRibbonClosure,
     FurnishingSurface,
     InscriptionResolution,
     InauguralComingAboard,
@@ -207,6 +208,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         cards |> UpstandingRegarding.source(approach) |> UpstandingRegarding.read(fifth)
       end
 
+    finite_closure =
+      if Map.get(approach, :finite_closure) do
+        FiniteRibbonClosure.read(cards, ribbon_section, upstanding, approach)
+      end
+
+    finite_approach =
+      if finite_closure do
+        pinning = Enum.at(finite_closure["rows"], 2)["measurements"]["approachingPinning"]
+        Enum.map([pinning["origin"], pinning["toward"]], view)
+      end
+
     prepared_stage = if(fifth && is_nil(current), do: UpstandingRegarding.prepared())
 
     upstanding_view =
@@ -403,6 +415,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
           }
         end),
       monitor: Enum.map(monitor_outline, view),
+      finite_closure: finite_closure,
+      finite_approach: finite_approach,
       upstanding: upstanding,
       upstanding_view: upstanding_view,
       prepared_stage:

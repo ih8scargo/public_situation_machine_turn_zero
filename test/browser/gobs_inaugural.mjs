@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {randomBytes} from "node:crypto";
-import {mkdir, rename, writeFile} from "node:fs/promises";
+import {mkdir, readFile, rename, writeFile} from "node:fs/promises";
 import {join} from "node:path";
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
@@ -8,8 +8,16 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
 const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
 const fifth = process.env.PSM_FIFTH_WITNESS === "true";
+const sixth = process.env.PSM_SIXTH_WITNESS === "true";
+const head = sixth ? "G" : "Ω";
 const visuals = process.env.PSM_INAUGURAL_VISUALS;
+const restartFile = process.env.PSM_SIXTH_RESTART_FILE;
+const recover = process.argv[2] === "recover-sixth";
+assert.ok(!recover || (sixth && restartFile));
+const recovery = recover ? JSON.parse(await readFile(restartFile, "utf8")) : {build, viewports:{}};
+assert.equal(recovery.build,build);
 assert.ok(entrance && build);
+assert.ok(!sixth || (fifth && ribbonating));
 const browser = await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,args:["--no-sandbox"]});
 const witness = {build, viewports:[]};
 
@@ -30,6 +38,7 @@ try {
       const shot = async name => {
         if (visuals) await id("civic-aperture").screenshot({path:join(visuals,`${width}x${height}-${name}.png`)});
       };
+      const closure = async () => JSON.parse(await id("finite-ribbon-closure").getAttribute("data-closure"));
       const section = async () => JSON.parse(await id("ordinary-ribbon-section").getAttribute("data-section"));
       const address = async () => JSON.parse(await id("inaugural-standing").getAttribute("data-address"));
       const receiptOf = async () => JSON.parse(await id("civic-instrument").getAttribute("data-inaugural-receipt"));
@@ -87,6 +96,20 @@ try {
       await page.goto(entrance);
       await ready();
       await phase("rest");
+      if (recover) {
+        const expected = recovery.viewports[width];
+        await enter("Authenticate and Return",expected.account);
+        await phase("confirmed");
+        await page.locator('#constitutional-middle[data-turn="1"]').waitFor();
+        assert.deepEqual(await receiptOf(),expected.inauguralReceipt);
+        assert.deepEqual((await section()).identity,expected.section);
+        assert.deepEqual((await closure()).identity,expected.section);
+        assert.equal((await closure()).closed,false);
+        assert.deepEqual(await cabinetFile(expected.section.material),expected.cabinet);
+        assert.deepEqual(errors,[]);
+        witness.viewports.push({width,height,exactSection:expected.section,exactCabinet:expected.cabinet});
+        continue;
+      }
       if (fifth) {
         await id("ordinary-prepared-there").waitFor();
         const stage = JSON.parse(await id("ordinary-prepared-stage").getAttribute("data-reading"));
@@ -300,15 +323,22 @@ try {
       assert.equal(await id("civic-instrument").getAttribute("data-holding"),holder);
       assert.deepEqual(await receiptOf(),receipt);
       await zero();
-      await id("ordinary-string").fill(ribbonating ? "Ω Synthetic inaugural String" : "Synthetic inaugural String");
+      const preparedClosure = sixth ? await closure() : null;
+      if (sixth) {
+        assert.equal(preparedClosure.standing,"prepared");
+        assert.equal(preparedClosure.section.authoredHead,null);
+        assert.equal(preparedClosure.section.thickness,null);
+        assert.equal(preparedClosure.firstUnclosed,"P1");
+      }
+      await id("ordinary-string").fill(ribbonating ? `${head} Synthetic inaugural String` : "Synthetic inaugural String");
       await id("civic-rest-cob").waitFor({state:"detached"});
       await zero();
       let acquiredRibbon = null;
       if (ribbonating) {
         await page.locator(`#civic-square-cob[data-morphology="square"][data-cob="${cob}"]`).waitFor();
         const held = await section();
-        assert.equal(held.reservation.authored.character,"Ω");
-        assert.equal(held.identity.authoredHead.character,"Ω");
+        assert.equal(held.reservation.authored.character,head);
+        assert.equal(held.identity.authoredHead.character,head);
         const wedging = held.joints.find(joint=>joint.joint==="III");
         assert.equal(wedging.bearing,receipt.bearing);
         assert.equal(wedging.bearingSource,"signed inaugural Pocketing Confirmationing");
@@ -317,6 +347,13 @@ try {
         assert.equal(held.joints[4].road.continuity.sameFrame,true);
         for (const joint of held.joints) {
           assert.ok(joint.sectionReadings.every(r=>r.inverseResidual < 1e-9 && r.reciprocalInverseResidual < 1e-9));
+        }
+        const heldClosure = sixth ? await closure() : null;
+        if (sixth) {
+          assert.deepEqual(heldClosure.identity,held.identity);
+          assert.equal(heldClosure.section.authoredHead.character,head);
+          assert.equal(heldClosure.standing,"held for material Fashioning");
+          assert.notEqual(heldClosure.token,preparedClosure.token);
         }
         if (await id("ordinary-seat").isVisible()) await touchOrClick(id("ordinary-seat"));
         await touchOrClick(id("ordinary-swipe-cross"));
@@ -328,9 +365,10 @@ try {
         assert.deepEqual(acquired.identity,committed.ribbonSection);
         assert.equal(acquired.identity.turn,1);
         assert.equal(acquired.identity.holding,holder);
-        assert.equal(acquired.identity.authoredHead.character,"Ω");
+        assert.equal(acquired.identity.authoredHead.character,head);
         assert.deepEqual(acquired.section.leadingToe,held.section.leadingToe);
         assert.deepEqual(acquired.section.trailingToe,held.section.trailingToe);
+        let sixthReading = null;
         let fifthReading = null;
         if (fifth) {
           const readUpstanding = async () => JSON.parse(await id("ordinary-upstanding").getAttribute("data-reading"));
@@ -354,6 +392,63 @@ try {
             reciprocal.viewerYaw);
           assert.deepEqual((await readUpstanding()).table,reciprocal.table);
           await shot("upstanding");
+          if (sixth) {
+            const report = await closure();
+            assert.deepEqual(report.identity,acquired.identity);
+            assert.equal(report.closed,false);
+            assert.ok(Math.abs(report.section.width-0.36)<1e-9);
+            assert.equal(report.section.thickness,null);
+            assert.deepEqual(report.rows.map(row=>row.id),["P1","P2","P3","P4","P5","P6","P7","P8"]);
+            assert.ok(report.rows.every(row=>row.disposition==="open" && row.required.length));
+            const [p1,p2,p3,p4,p5,p6,p7,p8]=report.rows.map(row=>row.measurements);
+            assert.equal(p1.body.exactOrigin,null);
+            assert.equal(p2.nativeContact.distinctContacts,1);
+            assert.equal(p2.secondContact,null);
+            assert.deepEqual(p3.approachingPinning.toward,[3,2.4,-1]);
+            const incidence=p3.approachingPinning.incidence;
+            assert.equal(incidence.inside,true);
+            assert.ok(Math.abs(incidence.parameter-1)<1e-9);
+            assert.ok(incidence.uv.every(value=>Math.abs(value-0.5)<1e-9));
+            assert.equal(p3.approachingPinning.actualMount,null);
+            assert.notDeepEqual(p3.acquiredTerminal.point,p3.approachingPinning.toward);
+            assert.ok(Math.abs(p3.acquiredTerminalDistance-(touch ? 2.565646444 : 1.744555318))<1e-8);
+            assert.equal(p3.eye.finite.inside,false);
+            assert.equal(p3.projection.finite.inside,false);
+            assert.ok(p3.inverseResidual<1e-9);
+            assert.ok(![p3.traceIncidences.centerline,...p3.traceIncidences.ribbonEdges].flat()
+              .some(segment=>segment.withinInterval));
+            assert.equal(p4.tongue.halfExtentReference,0.5);
+            assert.equal(p4.tongue.mountedHeight,null);
+            assert.equal(p4.qualifiedSecondPurchase,null);
+            assert.deepEqual(p5.historicalFiniteEntries,{valve:0,collar:0});
+            assert.ok(Math.abs(p5.station24.margin+0.15)<1e-9);
+            assert.deepEqual(p6.displacement,[0,-1.5,1.5]);
+            assert.equal(p6.mount,null);
+            assert.ok(p7.finiteFootingProbe.clearances.some(margin=>margin<0));
+            assert.equal(p8.receipt.turn,1);
+            assert.equal(p8.addedRotation,null);
+            assert.equal(p8.mountedReceivingSection,null);
+            await id("finite-ribbon-closure").locator(":scope > summary").click();
+            const probes={};
+            for (const station of ["P4","P8"]) {
+              const check=id("finite-check-"+station);
+              await check.scrollIntoViewIfNeeded();
+              await check.press("Enter");
+              const result=id("finite-probe-result");
+              await result.getByText(new RegExp(station+" · open")).waitFor();
+              probes[station]=JSON.parse(await result.getAttribute("data-probe"));
+            }
+            await id("finite-check-P4").evaluate((button,token)=>button.setAttribute("phx-value-token",token),heldClosure.token);
+            await id("finite-check-P4").press("Enter");
+            await id("finite-probe-refusal").getByText(/stale/).waitFor();
+            assert.deepEqual((await section()).identity,acquired.identity);
+            assert.deepEqual(await receiptOf(),receipt);
+            if (visuals) await id("finite-handoff-P8").screenshot({path:join(visuals,`${width}x${height}-reclasp-refusal.png`)});
+            await id("finite-ribbon-closure").locator(":scope > summary").click();
+            sixthReading={prepared:{standing:preparedClosure.standing,identity:preparedClosure.identity,
+              body:preparedClosure.rows[0].measurements.body},held:{standing:heldClosure.standing,identity:heldClosure.identity},
+              report,probes,stalePurchaseRefused:true};
+          }
           await id("upstanding-view-A").press("Enter");
           await page.locator('#ordinary-upstanding[data-face="A"]').waitFor({state:"attached"});
           const heldOrientation=await readUpstanding();
@@ -414,6 +509,12 @@ try {
             csv[file] = Buffer.from(data.split(",")[1],"base64").toString("utf8");
             assert.ok(csv[file].startsWith('"schema","bundle_id"'));
           }
+          if (sixth) {
+            assert.ok(csv.furnishments.includes('"closure/P1"') && csv.furnishments.includes('"closure/P8"'));
+            assert.ok(csv.relationings.includes('"closure/P2/P3"') && csv.relationings.includes('"closure/P6/P8"'));
+            assert.ok(csv.standing.includes('"mountedTongueHeightRegister"') || csv.standing.includes(" · mountedTongueHeightRegister · "));
+            assert.ok(csv.standing.includes("measuredLoadedAxialTransport"));
+          }
           await id("steering_furnishments").fill(csv.furnishments);
           await id("steering_relationings").fill(csv.relationings);
           await id("steering_standing").fill(csv.standing);
@@ -441,6 +542,14 @@ try {
           assert.ok(groundward.operation.events.some(event=>event.office==="exact Return"));
           assert.ok(groundward.operation.events.some(event=>event.result?.entered===elected));
           assert.deepEqual(await receiptOf(),receipt);
+          if (sixth) {
+            const restored = groundward.operation.closure;
+            assert.equal(restored.closed,false);
+            assert.deepEqual(restored.identity,sixthReading.report.identity);
+            assert.equal(restored.rows.length,8);
+            assert.ok(restored.rows.every(row=>/^[0-9a-f]{64}$/.test(row.measurementRef)));
+            sixthReading.groundward=restored;
+          }
           fifthReading={range,elected,crossing:reciprocal.crossing,table:returned.table,gauge:gauged.gauge,
             roundTrip:reciprocal.inverseResidual, groundwardReturned:true};
         }
@@ -452,10 +561,17 @@ try {
         assert.deepEqual((await section()).identity,acquired.identity);
         assert.deepEqual(await receiptOf(),receipt);
         assert.deepEqual(await cabinetFile(acquired.identity.material),filed);
+        if (sixth) {
+          assert.deepEqual((await closure()).identity,sixthReading.report.identity);
+          assert.equal((await closure()).closed,false);
+          sixthReading.authenticatedReturnSameSection=true;
+          recovery.viewports[width]={account,inauguralReceipt:receipt,section:acquired.identity,cabinet:filed};
+        }
         acquiredRibbon={cabinet:filed,holding:holder,roomings,source:acquired.sourceSpecimen,bearing:committed.bearing,
           binding:acquired.identity, leadingToe:acquired.section.leadingToe,
           trailingToe:acquired.section.trailingToe, joints:acquired.joints,
-          preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail, fifthReading};
+          preparation:held.reservation, extent:acquired.ribbonWidth, tail:acquired.tail, fifthReading,
+          ...(sixth ? {sixthReading} : {})};
       }
       assert.deepEqual(errors,[]);
       const bounds = await id("civic-aperture").evaluate(node=>{
@@ -471,7 +587,10 @@ try {
       await context.close();
     }
   }
-  if (visuals) await writeFile(join(visuals,"verification.json"),JSON.stringify(witness,null,2)+"\n");
+  if (sixth && restartFile && !recover) {
+    await writeFile(restartFile,JSON.stringify(recovery)+"\n",{flag:"wx",mode:0o600});
+  }
+  if (visuals) await writeFile(join(visuals,recover ? "restart-verification.json" : "verification.json"),JSON.stringify(witness,null,2)+"\n");
   console.log(JSON.stringify(witness,null,2));
 } finally {
   await browser.close();

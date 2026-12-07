@@ -355,3 +355,7 @@ The [fourth corrective account](../inspectioning/gobs-fourth-ribbonating-correct
 ## Twenty-Sixth · Fifth ordinary reciprocal course
 
 The [Fifth corrective account](../inspectioning/gobs-fifth-corrective-course.md) brings the prepared Stage and signed FOUR THERE, reciprocal PINNING, held Table, exact SEVEN extent, COB En-Vizionizing and signed Groundward Return into the same ordinary course. The connected record retains the measured Crossing misses, signed support limits and historical ±180° comparisons.
+
+## Twenty-Sixth · Sixth Gobs finite Ribbon course
+
+The [Sixth finite closure account](../inspectioning/gobs-sixth-finite-closure-correction.md) measures the approaching native quarter in the held Cross chart, independently of the acquired PINNING point and the two optical rays. The mounted origin, occupied section, successive receiving purchases, fitted support and loaded axial transport remain open at their respective stations.

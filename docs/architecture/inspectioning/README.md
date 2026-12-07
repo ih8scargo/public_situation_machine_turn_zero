@@ -128,3 +128,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 - [Fourth Gobs correction · registered Ribbonating section](gobs-fourth-ribbonating-correction.md) · all eight ROOMINGS, signed first material handoff, five joint dispositions and scoped OUTING AMONG WITH Projectioning.
 
 - [Fifth Gobs correction · reciprocal taking-hold and Groundward Return](gobs-fifth-corrective-course.md) · held Table, signed SEVEN input, exact alternate Return and measured Crossing refusals.
+
+- [Sixth Gobs correction · finite Ribbon passageway and RE-CLASPING](gobs-sixth-finite-closure-correction.md) · eight source-addressed handoffs, directed native Crossing comparison, named open conditions and signed Return.

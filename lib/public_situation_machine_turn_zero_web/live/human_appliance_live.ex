@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     SeatEqualization,
     CivicInstrument,
     EighteenthFiling,
+    FiniteRibbonClosure,
     FurnishingSurface,
     InauguralComingAboard,
     StandingLandinging,
@@ -51,6 +52,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
            socket.assigns.live_action == :ft && FurnishingSurface.ordinary?(card_state),
        fifth_mode: session["fifth_course"] == true && session["diorama_course"] == true,
        fifth_regarding: UpstandingRegarding.initial(),
+       sixth_mode: session["sixth_course"] == true && session["diorama_course"] == true,
+       finite_probe: nil,
        steering_account: nil,
        inaugural_progress: 0,
        inaugural_prospect: nil,
@@ -117,6 +120,25 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   def handle_event("upstanding", _, socket), do: {:noreply, socket}
 
   def handle_event(
+        "finite-closure",
+        %{"token" => token, "station" => station},
+        %{assigns: %{sixth_mode: true, civic_folder: %{"id" => folder}} = assigns} = socket
+      ) do
+    outcome =
+      case Grounding.diorama_standing(assigns.arrival_owner) do
+        %{folder: %{"id" => ^folder}, cards: cards} ->
+          cards |> finite_closure(assigns) |> FiniteRibbonClosure.probe(token, station)
+
+        _ ->
+          {:error, "Recover the appointed Holding before checking the finite purchase."}
+      end
+
+    {:noreply, assign(socket, :finite_probe, {token, outcome})}
+  end
+
+  def handle_event("finite-closure", _, socket), do: {:noreply, socket}
+
+  def handle_event(
         "steering-snapshot",
         _,
         %{assigns: %{fifth_mode: true, civic_folder: %{"id" => folder}}} = socket
@@ -124,11 +146,16 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     assigns = socket.assigns
 
     outcome =
-      with {:ok, identity} <- Grounding.steering_identity(assigns.arrival_owner, folder) do
+      with {:ok, identity, cards} <- Grounding.steering_snapshot(assigns.arrival_owner, folder) do
         reading =
-          assigns.cards
+          cards
           |> UpstandingRegarding.source(assigns.responsive)
           |> UpstandingRegarding.read(assigns.fifth_regarding)
+
+        reading =
+          if assigns.sixth_mode,
+            do: Map.put(reading || %{}, "closure", finite_closure(cards, assigns)),
+            else: reading
 
         SteeringAccount.snapshot(socket, identity, reading, "primary")
       end
@@ -859,6 +886,15 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        do: assign(socket, :cards, current),
        else: socket
      )}
+  end
+
+  defp finite_closure(cards, assigns) do
+    approach =
+      assigns.responsive
+      |> Map.put(:fifth_regarding, assigns.fifth_regarding)
+      |> Map.put(:finite_closure, true)
+
+    StandingLandinging.read(cards, approach, FurnishingSurface.ordinary_proposal(cards), "A").finite_closure
   end
 
   defp restore_responsive(cards, role),

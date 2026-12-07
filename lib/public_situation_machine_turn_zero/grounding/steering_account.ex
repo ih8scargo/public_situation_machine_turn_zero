@@ -21,7 +21,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   def snapshot(context, identity, reading, location) do
     with :ok <- resources_available(location) do
       bundle = Ecto.UUID.generate()
+      closure = closure_account(get_in(reading, ["closure"]))
+      stations = get_in(closure, ["rows"]) || []
       resource_rows = Enum.map(@resources, &resource_row(bundle, identity, &1))
+      station_resources = Enum.map(stations, &station_resource(bundle, identity, &1))
 
       runtime = [
         @schema,
@@ -51,7 +54,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         "loopback runtime independent"
       ]
 
-      resources = csv(@furnishments, [runtime, entrance | resource_rows])
+      resources = csv(@furnishments, [runtime, entrance | resource_rows] ++ station_resources)
 
       relations =
         csv(
@@ -74,14 +77,16 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
               @source,
               "read-only"
             ]
-          end)
+          end) ++ Enum.flat_map(stations, &station_relations(bundle, &1))
         )
+
+      operation = Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal))
+      operation = if closure, do: Map.put(operation, "closure", closure), else: operation
 
       state = %{
         "bundle" => bundle,
         "identity" => identity,
-        "operation" =>
-          Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal)),
+        "operation" => operation,
         "resources" => FurnishingSurface.digest(resources),
         "relations" => FurnishingSurface.digest(relations)
       }
@@ -153,6 +158,66 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     ]
   end
 
+  defp closure_account(nil), do: nil
+
+  defp closure_account(closure) do
+    rows =
+      Enum.map(closure["rows"], fn station ->
+        station
+        |> Map.drop(["measurements"])
+        |> Map.put("measurementRef", reference(station["measurements"]))
+      end)
+
+    closure
+    |> Map.take(~w(sourceRevision identity standing firstUnclosed closed token))
+    |> Map.put("rows", rows)
+  end
+
+  defp station_resource(bundle, identity, station) do
+    [
+      @schema,
+      bundle,
+      station_id(station["id"]),
+      "registered finite office",
+      identity["door"],
+      station["source"],
+      station["sourceRevision"],
+      nil,
+      station_id(station["predecessor"]),
+      station["disposition"],
+      station["measurementRef"]
+    ]
+  end
+
+  defp station_relations(bundle, station) do
+    from = station_id(station["id"])
+
+    Enum.map(station["successors"], fn successor ->
+      toward = station_id(successor)
+
+      [
+        @schema,
+        bundle,
+        from <> "/" <> successor,
+        from,
+        from,
+        toward,
+        station["office"],
+        station["source"],
+        "native A",
+        nil,
+        station["measurementRef"],
+        nil,
+        nil,
+        station["sourceRevision"],
+        station["disposition"]
+      ]
+    end)
+  end
+
+  defp station_id(nil), do: nil
+  defp station_id(id), do: "closure/" <> id
+
   defp standing_csv(state, anchor) do
     id = state["identity"]
     operation = state["operation"]
@@ -182,7 +247,29 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         ]
       end)
 
-    csv(@standing, rows)
+    station_rows =
+      Enum.map(get_in(operation, ["closure", "rows"]) || [], fn station ->
+        [
+          @schema,
+          state["bundle"],
+          station_id(station["id"]),
+          station_id(station["predecessor"]),
+          station["office"],
+          station["source"],
+          Enum.join(station["required"], " · "),
+          id["material"],
+          id["turn"],
+          id["revision"],
+          id["receipt"],
+          station["measurementRef"] <> " · " <> Jason.encode!(station["result"]),
+          station["disposition"],
+          station["refusal"],
+          nil
+        ]
+      end)
+
+    {history, [signed_return]} = Enum.split(rows, -1)
+    csv(@standing, history ++ station_rows ++ [signed_return])
   end
 
   defp anchor(csv) when is_binary(csv) and byte_size(csv) <= @limit do
