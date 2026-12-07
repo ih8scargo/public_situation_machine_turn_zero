@@ -18,7 +18,7 @@ export const CivicGesture={
       }
       const pinning=event.target.closest("[data-upstanding-grip]")
       if(event.isPrimary&&event.button===0&&pinning&&!this.start){
-        this.start={id:event.pointerId,pinning:pinning.dataset.upstandingGrip}
+        this.start={id:event.pointerId,pinning:pinning.dataset.upstandingGrip,x:event.clientX}
         this.el.setPointerCapture(event.pointerId)
         return
       }
@@ -95,7 +95,8 @@ export const CivicGesture={
       if(start?.id!==event.pointerId) return
       this.start=null
       if(start.pinning){
-        this.pushEvent("upstanding",{action:"grip",token:start.pinning})
+        const delta=Math.max(-90,Math.min(90,180*(event.clientX-start.x)/this.el.clientWidth))
+        this.pushEvent("upstanding",{action:"grip",token:start.pinning,delta})
         return
       }
       if(start.inaugural){

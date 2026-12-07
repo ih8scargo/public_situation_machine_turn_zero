@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedSections,
     Computatorium,
     InscriptionResolution,
@@ -11,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     ResponsiveApproach,
     SeatEqualization,
     TheatreStanding,
+    TraversalingPurchase,
     TransverseRegarding
   }
 
@@ -55,7 +57,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
     [opening] = paths["c-cage"]
     [a, b | _] = corners = Enum.take(opening, 4)
     [mouth, _slate] = hd(paths["c-mouth-to-slate"])
-    [voice_from, voice_neck | _] = voice = hd(paths["c-voice"])
+    [voice_from, voice_neck, voice_cup] = voice = hd(paths["c-voice"])
+    medium = TraversalingPurchase.medium()
+    monitor = ProjectioningManifold.reliable()["monitor"]
     opening_center = corners |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)
     direction = unit(sub(target, opening_center))
     edge = unit(sub(b, a))
@@ -104,6 +108,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
       "opening" => opening,
       "openingCenter" => opening_center,
       "voiceTerminus" => voice_from,
+      "bodilyOrigin" => %{
+        "exactOrigin" => nil,
+        "authority" => "FROM WITHIN THIS ONE CONSTITUTIONING HUMAN MACHINE PIECE",
+        "source" => "TraversalingPurchase.medium/0 · Twentieth C c-voice",
+        "seat" => medium["seat"],
+        "sacral" => medium["sacral"],
+        "hips" => medium["hips"],
+        "mouth" => voice_from,
+        "neck" => voice_neck,
+        "rearCup" => voice_cup,
+        "slate" => source["slate"]["center"],
+        "monitor" => monitor,
+        "cross" => CivicInstrument.source()["cross"]["point"],
+        "receiver" => target,
+        "qualification" => "Common source-bound bodily UN-VANISHING datum unregistered."
+      },
       "voiceToOpening" => sub(opening_center, voice_from),
       "voiceToOpeningResidual" => norm(sub(opening_center, voice_from)),
       "proposedVoiceTransform" => %{

@@ -213,7 +213,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       if upstanding do
         read_face = upstanding["face"]
         signed = &CardRelationings.point(&1, read_face)
-        camera = projector(signed.(center), approach, read_face)
+        camera = projector(signed.(center), %{approach | yaw: upstanding["viewerYaw"]}, read_face)
 
         %{
           pin: view.(upstanding["pin"]["point"]),

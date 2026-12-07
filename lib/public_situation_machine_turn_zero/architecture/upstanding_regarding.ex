@@ -15,13 +15,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
     ResponsiveApproach,
     RibbonOrientation,
     RibbonSection,
-    TheatreStanding
+    TheatreStanding,
+    TraversalingPurchase
   }
 
-  alias PublicSituationMachineTurnZero.Workshop.SnailBody
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, SnailBody}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, sub: 2]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, sub: 2]
 
   @tolerance 1.0e-9
   @wedging "SEVEN"
@@ -71,12 +72,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
           "point" => terminal,
           "address" => [index, current["aperture"], current["address"]],
           "reference" => get_in(current, ["reciprocalSuccession", "needles", "toward"]),
+          "actualMount" => get_in(current, ["plane", "needle", "actualPinning"]),
           "source" => "ConstitutionalAlignment.terminal/1 · current signed material TURN"
         },
         "tail" => %{
           "origin" => get_in(current, ["reciprocalSuccession", "predecessor", "tail"]),
           "terminal" => terminal,
           "direction" => sub(terminal, hd(road["path"])),
+          "needleAxis" => get_in(current, ["reciprocalSuccession", "needles", "toward", "axis"]),
+          "tableDepth" => Enum.at(sub(terminal, table["table"]), 1),
+          "fittedSupport" => nil,
           "incidence" => finite_hit(corners, hd(road["path"]), terminal)
         },
         "table" => %{
@@ -93,6 +98,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         "body" => pose,
         "bearing" => bearing,
         "road" => road,
+        "nextLandinging" => onward(cards, current, road),
         "clasp" => current["reciprocalSuccession"]["regardingClasp"],
         "ninth" => Computatorium.ninth_join()
       }
@@ -101,16 +107,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
     end
   end
 
-  def initial, do: %{active: nil, face: "A", elected: false, value: nil, refusal: nil, events: []}
+  def initial,
+    do: %{active: nil, face: "A", sweep: 0, elected: false, value: nil, refusal: nil, events: []}
 
-  def apply(source, state, "grip", %{"token" => token}) do
+  def apply(source, state, "grip", %{"token" => token} = request) do
     case source do
       %{"token" => ^token} ->
-        restore = Map.put(initial(), :events, state.events)
+        restore =
+          if(state.active == token, do: state, else: Map.put(initial(), :events, state.events))
+
+        delta = request["delta"]
+
+        sweep =
+          if(is_number(delta) && abs(delta) <= 90,
+            do: max(-90, min(90, restore.sweep + delta)),
+            else: restore.sweep
+          )
 
         transition(restore, "reciprocal taking-hold", %{
           active: token,
           face: "B",
+          sweep: sweep,
           refusal: nil
         })
 
@@ -123,6 +140,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
     transition(state, "exact Return", %{
       active: nil,
       face: "A",
+      sweep: 0,
       elected: false,
       value: nil,
       refusal: nil
@@ -144,9 +162,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
 
     with {requested, ""} <- Float.parse(String.trim(extent)),
          true <- requested >= 0 && requested <= range do
-      transition(state, "OUT BY THIS MUCH", %{value: requested, refusal: nil})
+      state
+      |> transition("OUT BY THIS MUCH", %{value: requested, refusal: nil})
+      |> event_evidence("result", gauge(source, requested, state.face))
     else
-      _ -> refuse(state, "Enter an extent within the signed SEVEN WEDGING bounds.")
+      _ ->
+        state
+        |> refuse("Enter an extent within the signed SEVEN WEDGING bounds.")
+        |> event_evidence("attempt", extent)
     end
   end
 
@@ -203,6 +226,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
 
     %{
       "identity" => source["identity"],
+      "viewerYaw" => source["body"].yaw + if(active, do: state.sweep, else: 0),
       "token" => source["token"],
       "active" => active,
       "face" => face,
@@ -219,6 +243,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         source["crossing"]
         |> Map.put("presented", Enum.map(corners, sign))
         |> Map.put("materialHits", through)
+        |> Map.put("materialEdgeHits", Enum.map(cage["ribbon"], &material_contact(&1, corners)))
         |> Map.put("eye", ray_read(native_optics["eye"], point, corners))
         |> Map.put("projection", ray_read(native_optics["projection"], point, corners))
         |> Map.put("pinResidual", norm(sub(point, source["pin"]["point"])))
@@ -241,6 +266,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
         "chart" => CardRelationings.source()["chart"]
       },
       "material" => Map.take(cage, ~w(from toward leadingToe trailingToe glyph faces)),
+      "nextLandinging" => source["nextLandinging"],
       "ribbonOrientation" =>
         if(active, do: RibbonOrientation.read(section, face, source["clasp"])),
       "inverseResidual" => max_inverse,
@@ -281,6 +307,63 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
     }
   end
 
+  defp onward(cards, current, road) do
+    course = TraversalingPurchase.course(cards)
+    previous = Enum.at(course["turns"], -2)
+    prior = ProjectioningManifold.inherited_plane(previous)
+    received = ProjectioningManifold.inherited_plane(current)
+    pinning = current["succession"]["pin"]
+    purchase = get_in(current, ["succession", "purchase", "charts", "A"])
+    degrees = purchase && purchase["signedDegrees"]
+    axis = (purchase && purchase["axis"]) || ProjectioningManifold.bearing_axis()
+
+    pivot_trial =
+      if is_list(pinning) && is_number(degrees) do
+        for index <- 0..8 do
+          angle = index * degrees * :math.pi() / (8 * 180)
+
+          forward = fn point ->
+            add(pinning, RoomRibbon.rotate(sub(point, pinning), axis, angle))
+          end
+
+          backward = fn point ->
+            add(pinning, RoomRibbon.rotate(sub(point, pinning), axis, -angle))
+          end
+
+          %{
+            "station" => index,
+            "center" => forward.(prior["center"]),
+            "corners" => Enum.map(prior["corners"], forward),
+            "inverseCenter" => backward.(forward.(prior["center"]))
+          }
+        end
+      end
+
+    %{
+      "source" => "ConstitutionalAlignment.read_turn/3 · signed successor in the existing Motor",
+      "from" => previous && previous["index"],
+      "toward" => current["index"],
+      "pinning" => pinning,
+      "axis" => axis,
+      "degrees" => degrees,
+      "sourcePlane" => prior,
+      "successorPlane" => received,
+      "measuredMotion" =>
+        ConstitutionalAlignment.read_turn(current, previous, "A")["apertureMotion"],
+      "pivotComparison" => pivot_trial,
+      "centerResidual" =>
+        pivot_trial && norm(sub(List.last(pivot_trial)["center"], received["center"])),
+      "signedWedging" => road["path"],
+      "tail" => ConstitutionalAlignment.terminal(current),
+      "nextThere" => %{
+        "pocket" => current["aperture"],
+        "receipt" => road["registration"],
+        "standing" => "available FOR Regarding"
+      },
+      "support" => nil
+    }
+  end
+
   defp transition(state, event, values) do
     next = Map.merge(state, values)
 
@@ -288,11 +371,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.UpstandingRegarding do
       "office" => event,
       "face" => next.face,
       "value" => next.value,
+      "viewerSweep" => next.sweep,
       "refusal" => next.refusal
     }
 
     %{next | events: Enum.take([item | state.events], 15)}
   end
+
+  defp event_evidence(%{events: [event | rest]} = state, key, evidence),
+    do: %{state | events: [Map.put(event, key, evidence) | rest]}
 
   defp refuse(state, reason), do: transition(state, "refused", %{refusal: reason})
 
