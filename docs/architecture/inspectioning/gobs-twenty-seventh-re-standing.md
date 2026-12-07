@@ -23,3 +23,30 @@ The historical Sounding witness waits for the second Still Regarding patch befor
 ## Reproduction
 
 Use the [ordinary private Phoenix fixture](gobs-round27-illuminationing-embroiderizing.md#reproduction). Run the integrated course with `PSM_ROUND27_WITNESS=true`, then independently run the inherited Sounding course with the historical flags and `PSM_SOUNDING_PROFILE_LATENCY=900`. Use the two browser viewports, synthetic scoped OUTING and authenticated restart. Run the signed native controls in `test/public_situation_machine_turn_zero/architecture/head_tail_registration_test.exs`, the existing finite handoff tests, `mix precommit` and the [three hosted jobs](../../../.github/workflows/constitutional-gate.yml).
+
+## Measured connected workload
+
+The independent [exact 27th baseline](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/843f480925670427f964d678850570d2274b9bf2/docs/engineering/bill-thirteen/re-standing/workload.json) is compared with the integrated RE-STANDING executable at `b0506d092e62b946159d22449be087922e24e9ec`. Both samples use desktop and touch portrait. Native call counts cover the main and OUTING replay before restart. Reply sizes and elapsed samples cover the main browser replay.
+
+| Native call | 27th baseline | RE-STANDING |
+| --- | ---: | ---: |
+| Ordinary proposal | 600 | 602 |
+| UPSTANDING source | 174 | 174 |
+| Standing Landinging | 176 | 176 |
+| SEVEN reference | 174 | 174 |
+| Finite closure | 174 | 174 |
+| Sensory Regarding | 194 | 196 |
+
+The replay includes two added stale-profile submissions alongside the extra proposal and sensory reads. The existing counted geometry reads remained level with the additional prepared and signed Head–Tail evidence. The table uses the median UTF-8 Phoenix reply envelope and local elapsed reply time. Values from different loopback schedules are indicative. The independent baseline sampled two additional Groundward snapshots and two additional restores.
+
+| Ordinary event | Samples, baseline → RE-STANDING | Median reply bytes | Median reply ms |
+| --- | ---: | ---: | ---: |
+| Cage election | 2 → 2 | 222,144 → 162,316 | 31.0 → 27.35 |
+| Draft update | 6 → 6 | 430,930 → 373,009 | 74.15 → 82.15 |
+| Sounding and vector | 20 → 22 | 360,059 → 299,620 | 55.45 → 57.3 |
+| Finite station | 6 → 6 | 488,504 → 430,573 | 65.35 → 53.55 |
+| UPSTANDING | 14 → 14 | 487,228 → 429,053 | 62.65 → 55.30 |
+| Full Groundward snapshot | 8 → 6 | 889,879 → 862,678 | 101.4 → 96.35 |
+| Full Groundward restore | 14 → 12 | 541,329 → 492,530 | 87.85 → 85.95 |
+
+The largest compacted ordinary field is the native configuration attribute. It keeps Groundward center, signed Bearing, represented circle center and acquired Road, with the exact configuration retained in the diagnostic view. The full export carries additional Head–Tail records, so the Groundward response figures include both smaller ordinary patches and larger signed records. The observer measures server reply completion. Browser paint time and frame workload remain unmeasured. The browser verified a single Paper project, no oscillator at rest or on remount, and explicit Sounding ownership before the two oscillator nodes appeared. Asset locks verify Three.js `0.184.0`, Tone.js `15.5.57`, and Paper.js `0.12.19`.
