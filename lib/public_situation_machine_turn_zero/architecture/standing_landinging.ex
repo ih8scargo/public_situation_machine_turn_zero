@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
   @moduledoc "The ordinary presentation resolved outward from the standing Landinging."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
@@ -12,8 +13,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     ProjectioningManifold,
     ResponsiveApproach,
     RoadRelationings,
+    SeatEqualization,
     SheetAugmentation,
     TheatreStanding,
+    TransverseRegarding,
     TraversalingPurchase
   }
 
@@ -122,6 +125,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     signing = &CardRelationings.point(&1, face)
     view = projector(center, approach, face)
+
+    transverse =
+      if SeatEqualization.read(cards)["taken"] && is_nil(frozen_slot) do
+        transverse = TransverseRegarding.waistband(Computatorium.reference(), approach, proposal)
+        project_transverse(transverse, view, signing, face, get_in(body, ["light", "origin"]))
+      end
+
     frozen = FurnishingSurface.read(cards)["regardings"] || %{}
     selected_frozen = frozen[frozen_slot]
     overlays = if(selected_frozen, do: [selected_frozen], else: proposal["regardingClasp"] || [])
@@ -271,6 +281,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     %{
       evidence: evidence,
+      transverse: transverse,
       origin: view.(rail.pinning),
       center: view.(center),
       cross: view.(cross),
@@ -350,6 +361,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       acquired: if(current, do: Enum.map(close(current["plane"]["corners"]), view)),
       holding: current && get_in(cards, ["piece", "id"]),
       acquired_text: current && get_in(cards, ["piece", "text"])
+    }
+  end
+
+  defp project_transverse(native, view, sign, face, light) do
+    line = &Enum.map(&1, view)
+
+    %{
+      station: native.station,
+      limit: native.limit,
+      seam: line.(native.seam),
+      bar: line.(native.bar),
+      here_direction: line.(native.here_direction),
+      grip: view.(native.grip),
+      outline: line.(native.outline),
+      squares: Enum.map(native.squares, line),
+      crossing: Enum.map(native.crossing, line),
+      projection: line.([light, native.target]),
+      available: line.(native.available),
+      issued: line.(native.issued),
+      evidence: %{
+        native: native,
+        face: face,
+        signed_outline: Enum.map(native.outline, sign),
+        signed_grip: sign.(native.grip),
+        signed_target: sign.(native.target),
+        signed_seam: Enum.map(native.seam, sign),
+        signed_fold: if(face == "A", do: native.fold, else: -native.fold),
+        direction: Bearingings.word_standing(hd(native.issued), List.last(native.issued), face)
+      }
     }
   end
 

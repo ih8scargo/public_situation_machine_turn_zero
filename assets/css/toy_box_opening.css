@@ -1144,3 +1144,30 @@
   color: #e4eceb;
 }
 #ordinary-aligning-objection { color: #ffe0af; }
+
+.waistband-prospective-geometry {
+  pointer-events: none;
+  stroke-linejoin: round;
+}
+.waistband-seam { fill: none; stroke: #d7aa75; stroke-width: 1.6px; }
+.waistband-reference-square { fill: none; stroke: #9eb8b5; stroke-width: .8px; opacity: .48; }
+.waistband-here-wedging { fill: #daaf7642; stroke: #f1c484; stroke-width: 1.5px; }
+.waistband-arc { fill: none; stroke: #8ad0c4; stroke-width: 2px; stroke-dasharray: 4 4; }
+.waistband-issued { fill: none; stroke: #bce8cd; stroke-width: 3px; }
+.waistband-crossing { fill: none; stroke: #e6d9ac; stroke-width: 1.35px; }
+.waistband-projection { stroke: #b5e8dd; stroke-dasharray: 3 4; }
+.waistband-bar { fill: none; stroke: #fff0bd; stroke-width: 3px; }
+.waistband-bar-grip { fill: #f6cf8f; stroke: #17272b; stroke-width: 2px; }
+#ordinary-transverse-bar[data-transverse-control] { cursor: grab; touch-action: none; }
+#ordinary-transverse-bar[data-transverse-control]:active { cursor: grabbing; }
+.waistband-bar-hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 30px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: stroke;
+}
+#ordinary-transverse-bar:focus-visible .waistband-bar-grip {
+  stroke: #fff6dc;
+  stroke-width: 4px;
+}

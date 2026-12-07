@@ -1,0 +1,18 @@
+{
+  "comparison": "7e106b327365ca8bdb0aa2cc971389ad6872f9ad",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-waistband-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/gobs-second-waistband-correction.md",
+    "A\ttest/browser/gobs_waistband.mjs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex"
+  ]
+}

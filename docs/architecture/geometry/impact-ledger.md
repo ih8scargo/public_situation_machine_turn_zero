@@ -338,3 +338,7 @@ The [E common ledger](../inspectioning/one-working-machine/seventeenth-e-ledger.
 ## Seventeenth F signed candidate Registrationings
 
 The [F signed ledger](../inspectioning/one-working-machine/seventeenth-f-ledger.json) carries the separate native and transported Cup distance controls, finite Door/Bridge, HERE hinge and receiving tangent, and reciprocal registered section. The inherited D controls and E figures remain exact. The [four-office constitutional record](../constitutional-operationings/seventeenth-f-registrationings.json) names each remaining fitting and the scope available for Human approval.
+
+## Twenty-Sixth · Operative Waistband foundation
+
+The [second Gobs correction](../inspectioning/gobs-second-waistband-correction.md) brings the existing seated SEAM, signed OUT and UP hold, SEVENTH sections and prospective projection into the ordinary square aperture. The VIEW B rendering inherits the same native resolution. Existing acquired Road, invariant measures and finite occupied qualification retain their separate custody.

@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
 
   attr :model, :map, required: true
+  attr :transverse_operable, :boolean, default: false
   attr :face, :string, required: true
   attr :at_rest, :boolean, required: true
   attr :selected, :integer, required: true
@@ -84,6 +85,11 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
       <polygon id="landinging-here-wedge" class="central-wedge" points={points(@model.wedge)} />
       <polyline id="landinging-here-square" class="central-here" points={points(@model.here)} />
       <polyline id="centered-approach" class="central-approach" points={points(@model.leading)} />
+      <.transverse
+        :if={@model.transverse}
+        model={@model.transverse}
+        operable={@transverse_operable}
+      />
       <polyline :if={@model.acquired} points={points(@model.acquired)} class="central-acquired" />
       <polyline
         :for={outline <- @model.frozen_outlines}
@@ -315,6 +321,69 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   end
 
   attr :model, :map, required: true
+  attr :operable, :boolean, required: true
+
+  defp transverse(assigns) do
+    ~H"""
+    <g id="ordinary-transverse" data-resolution={Jason.encode!(@model.evidence)}>
+      <title>
+        {if @model.evidence.face == "A",
+          do: "Prospective Waistband FROM HERE",
+          else: "YT TOWARD YT FROM THERE"}
+      </title>
+      <g class="waistband-prospective-geometry">
+        <polyline id="ordinary-transverse-seam" class="waistband-seam" points={points(@model.seam)} />
+        <polygon
+          :for={{square, index} <- Enum.with_index(@model.squares)}
+          id={"ordinary-transverse-square-#{index + 1}"}
+          class="waistband-reference-square"
+          points={points(square)}
+        />
+        <polygon
+          id="ordinary-here-wedging"
+          class="waistband-here-wedging"
+          points={points(@model.outline)}
+        />
+        <polyline
+          id="ordinary-prospective-arc"
+          class="waistband-arc"
+          points={points(@model.available)}
+        />
+        <polyline id="ordinary-issued-arc" class="waistband-issued" points={points(@model.issued)} />
+        <g id="ordinary-transverse-crossing" class="waistband-crossing">
+          <polyline :for={line <- @model.crossing} points={points(line)} />
+          <polyline
+            id="ordinary-transverse-projection"
+            class="waistband-projection"
+            points={points(@model.projection)}
+          />
+        </g>
+      </g>
+      <g
+        id="ordinary-transverse-bar"
+        data-transverse-control={@operable}
+        data-seam={Jason.encode!(@model.seam)}
+        data-here={Jason.encode!(@model.here_direction)}
+        data-station={@model.station}
+        data-limit={@model.limit}
+        role={if(@operable, do: "slider")}
+        tabindex={if(@operable, do: "0")}
+        aria-label="Transverse Bar · prospective SEVENTH"
+        aria-valuemin={if(@operable, do: -@model.limit)}
+        aria-valuemax={if(@operable, do: @model.limit)}
+        aria-valuenow={if(@operable, do: @model.station)}
+        aria-valuetext={if(@operable, do: "#{@model.station} · OUT and UP held")}
+      >
+        <polyline class="waistband-bar" points={points(@model.bar)} />
+        <polyline :if={@operable} class="waistband-bar-hit" points={points(@model.bar)} />
+        <circle transform={at(@model.grip)} class="waistband-bar-grip" r="7" />
+        <circle :if={@operable} transform={at(@model.grip)} class="waistband-bar-hit" r="7" />
+      </g>
+    </g>
+    """
+  end
+
+  attr :model, :map, required: true
   attr :proposal, :map, required: true
   attr :cards, :map, required: true
   attr :primary, :boolean, required: true
@@ -389,6 +458,11 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
                                                                                                                    "Monitor · appointed obstruction.",
                                                                                                                  else:
                                                                                                                    "Monitor · obstruction verification unresolved."}
+      </p>
+      <p :if={@model.transverse} id="ordinary-transverse-reading">
+        {if @model.transverse.evidence.face == "B", do: "YT TOWARD YT FROM THERE · "} Prospective SEVENTH · {rounded(
+          @model.transverse.evidence.signed_fold
+        )}° fold
       </p>
       <p :if={@common_onward && @model.from_there}>
         YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°

@@ -12,6 +12,24 @@ export const CivicGesture={
     })
     const options={signal:this.input.signal}
     this.el.addEventListener("pointerdown",event=>{
+      const bar=event.target.closest("[data-transverse-control]")
+      if(event.isPrimary&&event.button===0&&bar&&!this.start){
+        const glass=this.el.querySelector("#civic-glass")
+        const inverse=glass.getScreenCTM().inverse()
+        const [from,toward]=JSON.parse(bar.dataset.seam)
+        const [here,inside]=JSON.parse(bar.dataset.here)
+        const dx=toward[0]-from[0], dy=toward[1]-from[1]
+        const span=Math.hypot(dx,dy)
+        if(!span) return
+        const across=[dx/span,dy/span]
+        const normal=[-across[1],across[0]]
+        const inward=Math.sign((inside[0]-here[0])*normal[0]+(inside[1]-here[1])*normal[1])
+        const start=new DOMPoint(event.clientX,event.clientY).matrixTransform(inverse)
+        this.start={id:event.pointerId,bar:{inverse,start,across,normal,inward,span,
+          station:Number(bar.dataset.station),limit:Number(bar.dataset.limit)}}
+        this.el.setPointerCapture(event.pointerId)
+        return
+      }
       const crossGrip=event.target.closest("#prospective-cross-grip")
       if(event.button===0&&crossGrip&&!this.start) {
         this.start={id:event.pointerId,x:event.clientX,y:event.clientY,crossGrip:{...crossGrip.dataset},travel:0}
@@ -42,7 +60,9 @@ export const CivicGesture={
         const span=Math.max(0,Math.min(1,(event.clientX-glass.left)/glass.width))
         this.el.style.setProperty("--cage-regarding",`${Math.round(span*100)}%`)
       }
-      if(start?.id===event.pointerId) {
+      if(start?.id===event.pointerId&&start.bar){
+        this.scanBar(event,start.bar)
+      } else if(start?.id===event.pointerId) {
         start.travel=Math.max(start.travel,Math.hypot(event.clientX-start.x,event.clientY-start.y))
         if(this.el.dataset.responsive&&start.travel>10&&!start.reserved&&!start.card&&!start.cardRegarding&&!start.tab&&!start.crossGrip) this.respond(event,start)
       } else if(this.el.dataset.responsive&&event.pointerType==="mouse"&&!this.start&&!event.target.closest("#responsive-cob,[data-cross-handle]")) {
@@ -59,6 +79,10 @@ export const CivicGesture={
       const start=this.start
       if(start?.id!==event.pointerId) return
       this.start=null
+      if(start.bar){
+        this.scanBar(event,start.bar)
+        return
+      }
       const down=event.clientY-start.y
       const across=event.clientX-start.x
       const travel=Math.max(start.travel,Math.hypot(down,across))
@@ -103,6 +127,17 @@ export const CivicGesture={
       this.move("monitor-scroll",{direction:Math.sign(event.deltaY)})
     },{...options,passive:false})
     this.el.addEventListener("keydown",event=>{
+      const bar=event.target.closest("[data-transverse-control]")
+      if(bar&&["ArrowLeft","ArrowRight","ArrowDown","ArrowUp","Home","End"].includes(event.key)){
+        event.preventDefault()
+        event.stopPropagation()
+        const limit=Number(bar.dataset.limit)
+        const current=Number(bar.dataset.station)
+        const delta={ArrowLeft:-1,ArrowRight:1,ArrowDown:-1,ArrowUp:1}[event.key]
+        const station=event.key==="Home" ? 0 : event.key==="End" ? limit : current+delta
+        this.move("bar-regarding",{station:String(Math.max(-limit,Math.min(limit,station)))})
+        return
+      }
       const grip=event.target.closest("#prospective-cross-grip")
       if(grip&&["Enter"," ","ArrowLeft","ArrowRight","ArrowDown","ArrowUp"].includes(event.key)){
         event.preventDefault()
@@ -142,6 +177,20 @@ export const CivicGesture={
   },
   move(operation,values={}){
     this.pushEvent("responsive",{operation,...values})
+  },
+  scanBar(event,gesture){
+    const point=new DOMPoint(event.clientX,event.clientY).matrixTransform(gesture.inverse)
+    const dx=point.x-gesture.start.x, dy=point.y-gesture.start.y
+    const across=dx*gesture.across[0]+dy*gesture.across[1]
+    const pull=(dx*gesture.normal[0]+dy*gesture.normal[1])*gesture.inward
+    if(gesture.direction===undefined&&Math.hypot(dx,dy)<3) return
+    gesture.direction ??= Math.abs(pull)>Math.abs(across) ? "pull" : "across"
+    const travel=gesture.direction==="pull" ? pull : across
+    const offset=Math.round(2*gesture.limit*travel/gesture.span)
+    const station=Math.max(-gesture.limit,Math.min(gesture.limit,gesture.station+offset))
+    if(station===(gesture.sent ?? gesture.station)) return
+    gesture.sent=station
+    this.move("bar-regarding",{station:String(station)})
   },
   cross(grip,values){
     this.pushEvent("ordinary-regarding",{action:"point",occasion:grip.occasion,pivot:Number(grip.pivot),...values})

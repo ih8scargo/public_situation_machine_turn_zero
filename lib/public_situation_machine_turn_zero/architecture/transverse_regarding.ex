@@ -68,27 +68,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
   end
 
   def read(reference, state, proposal, face) do
-    [left, right] = reference.seam
-    bar = sub(right, left)
-    axis = unit(bar)
-    center = add(left, scale(bar, 0.5))
-    position = state.bar_scan
-    offset = scale(bar, position / (2 * limit()))
-    grip = add(center, offset)
-
+    resolved = resolve(reference, state, proposal)
+    %{seam: seam, grip: grip, fold: fold, fold_at: fold_at, offset: offset} = resolved
+    %{receiving: receiving, outline: outline, squares: squares, path: path} = resolved
     reliable = ProjectioningManifold.reliable()
-    receiving = (proposal && proposal["plane"]) || reliable["here"]
-    sections = (proposal && proposal["wedgings"]) || [receiving]
-    section = Enum.at(sections, abs(position)) || receiving
     monitor = reliable["monitor"]
     slate = CardThreshold.source()["slate"]
     monitor_offset = [0, 0, slate[state.seated_plane] - slate["monitorPlane"]]
     monitor_center = add(monitor["center"], monitor_offset)
     medium = TraversalingPurchase.medium()
-    upper = CardRelationings.continuing()["pivot"]["upper"]
-    fold = upper["step"] * position / limit()
-    rotate = &RoomRibbon.rotate(&1, axis, fold * :math.pi() / 180)
-    fold_at = &add(grip, rotate.(sub(&1, center)))
     chart = &CardRelationings.point(&1, face)
     [_, _, normal] = receiving["basis"]
     normal_depth = dot(offset, normal)
@@ -96,29 +84,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     [five, here] = TheatreStanding.five_reference()
     from_five = CardThreshold.chart(sub(five, here), [0, 0, 0], reliable["here"]["basis"])
     from_five = CardThreshold.resolve(from_five, receiving["center"], receiving["basis"])
-    path = Enum.map(sections, & &1["center"])
     arc = Bearingings.arc(path, face)
-    outline = Enum.map(section["corners"], fold_at)
 
     plot = fn point ->
       [x, y, _] = CardThreshold.chart(point, monitor_center, monitor["basis"])
       [x, -y]
     end
 
-    squares =
-      if length(sections) == limit() + 1 do
-        [Enum.at(sections, 0), Enum.at(sections, 1), Enum.at(sections, 4), receiving]
-      else
-        [receiving]
-      end
-
     screen = Enum.map(outline, plot)
 
     {left_projection, right_projection} = Enum.min_max_by(screen, &hd/1)
 
     %{
-      "position" => position,
-      "seam" => Enum.map(reference.seam, chart),
+      "position" => state.bar_scan,
+      "seam" => Enum.map(seam, chart),
       "bar" => Enum.map(reference.bar, chart),
       "grip" => chart.(grip),
       "lockings" => %{"OUT" => "held", "UP" => "held", "ACROSS" => "free"},
@@ -147,6 +126,79 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
       "projection" => screen,
       "width" => hd(right_projection) - hd(left_projection),
       "valve" => valve_reading(medium, receiving, fold, state.human_pivot, face)
+    }
+  end
+
+  @doc "The native prospective Waistband carried into the ordinary aperture."
+  def waistband(reference, state, proposal) do
+    resolved = resolve(reference, state, proposal)
+    %{center: center, grip: grip, fold_at: fold_at, section: section} = resolved
+    curve = locked_curve(reference, %{state | curvature_lock: "from"}, proposal, "A")
+    reliable = ProjectioningManifold.reliable()
+    [a, b, c, d] = Enum.map(resolved.receiving["corners"], fold_at)
+    arc = Bearingings.arc(curve.approaching, "A")
+
+    %{
+      station: state.bar_scan,
+      limit: limit(),
+      fold: resolved.fold,
+      held: %{out: Enum.at(center, 2), up: Enum.at(center, 1)},
+      seam: reference.seam,
+      bar: reference.bar,
+      grip: grip,
+      here_direction: [center, add(center, Enum.at(reliable["here"]["basis"], 1))],
+      outline: resolved.outline,
+      squares: Enum.map(resolved.squares, &Enum.map(&1["corners"], fold_at)),
+      crossing: [[a, c], [b, d]],
+      target: fold_at.(section["center"]),
+      available: curve.approaching,
+      issued: curve.road.path,
+      fraction: curve.road.fraction,
+      remaining: curve.road.re_rolled,
+      developed: curve.road.source_length,
+      bearing_from_guide: arc["bearingFromGuide"],
+      reference: Map.take(proposal, ~w(from pocket address pinning draftDigest)),
+      sources: %{
+        seam: "twentieth-c-relationings.json#/seam/halfSections",
+        sections: "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        fold: "continuing-relationings.json#/pivot/upper/step"
+      }
+    }
+  end
+
+  defp resolve(reference, state, proposal) do
+    [left, right] = reference.seam
+    bar = sub(right, left)
+    axis = unit(bar)
+    center = add(left, scale(bar, 0.5))
+    offset = scale(bar, state.bar_scan / (2 * limit()))
+    grip = add(center, offset)
+    fold = CardRelationings.continuing()["pivot"]["upper"]["step"] * state.bar_scan / limit()
+    rotate = &RoomRibbon.rotate(&1, axis, fold * :math.pi() / 180)
+    fold_at = &add(grip, rotate.(sub(&1, center)))
+    receiving = (proposal && proposal["plane"]) || ProjectioningManifold.reliable()["here"]
+    sections = (proposal && proposal["wedgings"]) || [receiving]
+    section = Enum.at(sections, abs(state.bar_scan)) || receiving
+
+    squares =
+      if length(sections) == limit() + 1 do
+        [Enum.at(sections, 0), Enum.at(sections, 1), Enum.at(sections, 4), receiving]
+      else
+        [receiving]
+      end
+
+    %{
+      seam: reference.seam,
+      center: center,
+      grip: grip,
+      offset: offset,
+      fold: fold,
+      fold_at: fold_at,
+      receiving: receiving,
+      section: section,
+      squares: squares,
+      outline: Enum.map(section["corners"], fold_at),
+      path: Enum.map(sections, & &1["center"])
     }
   end
 

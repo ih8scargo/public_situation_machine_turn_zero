@@ -294,6 +294,7 @@ jobs:
           export PSM_DEVELOPED_PRETEND_COURSE=false
           start_preview
           node test/browser/gobs_square_aperture.mjs
+          node test/browser/gobs_waistband.mjs
           node test/browser/twenty_sixth_road_return.mjs prepare
           stop_preview
           if curl --fail --silent "$PSM_BROWSER_MACHINE_URL/status" > /dev/null; then

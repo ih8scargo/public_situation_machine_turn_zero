@@ -142,7 +142,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         %{
           native
           | yaw: surface["bearing"] + assigns.responsive.yaw,
-            distance: assigns.responsive.distance
+            distance: assigns.responsive.distance,
+            bar_scan: assigns.responsive.bar_scan
         }
       else
         assigns.responsive
@@ -339,6 +340,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 <StandingLandingingView.geometry
                   :if={@central}
                   model={@middle}
+                  transverse_operable={@ordinary_primary}
                   face={@middle_face}
                   common_onward={@common_onward}
                   frozen_regarding={@frozen_regarding}
