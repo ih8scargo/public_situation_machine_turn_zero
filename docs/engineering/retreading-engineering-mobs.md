@@ -457,3 +457,7 @@ The [consolidated return](bill-thirteen/twenty-eighth/harbor-traversaling/README
 ### December 8, 2026 · Independent first bounded regional checkpoint
 
 The [independent Inspectioning](bill-thirteen/twenty-eighth/regional-checkpoint/README.md) confirms Gobs’s exact `a3065f7c4ce4640dd750e935dab9e86794948e9b` regional zero and nonzero exchange. Its native witness shows that ordinary FOUR and RE-STEP can still acquire ONE’s unchanged String at TWO with the local authoring frame absent. The regional acquisition gate remains open. Verified hosted jobs, precise readback and independently held sweep and mounted qualifications are filed with the checkpoint.
+
+### December 8, 2026 · Geometrical Closure FROM WITHIN the Twenty-Eighth
+
+The [independent return](bill-thirteen/twenty-eighth/geometrical-closure/README.md) qualifies exact native `b7626d36a3605f56e293aa49ecbb50a5939eebc4`, checks the regional custody repair and all 1,344 reciprocal cage interfaces, and files the inherited enclosure, Wheel and coil comparisons. The [closure register](bill-thirteen/twenty-eighth/geometrical-closure/register.md) and [bounded proposed Commissioning](bill-thirteen/twenty-eighth/geometrical-closure/commissioning.md) retain enclosing geometry before finite passage and actual conditional Traversaling. Fresh `mix precommit` passed with 516 tests, zero failures and one skip, and both exact hosted runs passed all three named Verification jobs. Issuance remains with the Human. EARLINE remains HELD.

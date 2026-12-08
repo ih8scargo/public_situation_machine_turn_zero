@@ -1,5 +1,7 @@
 # -THE-PUBLIC-SITUATION-MACHINE-
 
+[Successive Geometrical Closure Commissioning](geometrical-closure/README.md) receives the newer full Human directive, independently qualifies the corrected native regional checkpoint and records the now-appointed six-office and responsive enclosing scope.
+
 ## Continuing Twenty-Eighth · Bill’s confirmation for conjoint review
 
 **December 8, 2026 · FOR Richard Hines ALONGSIDE WITH Correspondencing Mobs**

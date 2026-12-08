@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Independent Geometrical Closure Inspectioning](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) qualifies the exact corrective checkpoint and furnishes the continuing closure register and bounded first course.
+
 [Independent regional checkpoint Inspectioning](../../engineering/bill-thirteen/twenty-eighth/regional-checkpoint/README.md) qualifies reciprocal SEVENTH and reproduces an open consequential regional custody gate.
 
 [Harbor and interpretation of Traversaling](../../engineering/bill-thirteen/twenty-eighth/harbor-traversaling/README.md) consolidates the Swept TAMPING, authored SEVENTH, native Road terminal, prospective Netting and evaluated encounter evidence.

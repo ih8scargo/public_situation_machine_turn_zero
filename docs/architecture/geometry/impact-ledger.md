@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Continuing geometrical closure register](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/register.md) records actual source, consumer, disposition and remaining prerequisite for each bounded joint.
+
 [First regional checkpoint](../../engineering/bill-thirteen/twenty-eighth/regional-checkpoint/README.md) records the verified reciprocal projection, native material gate discrepancy and independent mounted qualifications.
 
 [Harbor to Traversaling · bounded Constructioning](../../engineering/bill-thirteen/twenty-eighth/harbor-traversaling/README.md#consolidated-proposed-constructioning-toward-gobs) preserves the exact remaining sweep, ceiling, mounted Wall, Tail and occupied encounter qualifications.

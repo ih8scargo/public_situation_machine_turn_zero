@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Geometrical Closure · governing continuing return](geometrical-closure/README.md) qualifies b7626d3, supplies the signed closure register and proposes the first enclosing Constructioning.
+
 [Conjoint Commissioning checkpoint for Mobs](commissioning-checkpoint.md) confirms the consolidated Harbor return, integrates the independent regional finding and identifies the separate supplemental return still to be reconciled.
 
 [Independent first bounded checkpoint](regional-checkpoint/README.md) records the exact regional projection qualification, executable custody witness and remaining native evidence.
