@@ -42,17 +42,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     end
   end
 
-  def within(cards) do
+  def within(cards, direction \\ nil) when direction in [nil, -1, 1] do
     if phase(cards) == "seated" && SeatEqualization.read(cards)["taken"] do
-      record(cards, "within", "Inaugural RE-STEP · FROM WITHIN the Theatre", %{
+      evidence = %{
         "seam" => Computatorium.reference().seam,
         "prepared" => @prepared,
         "qualification" => "Inaugural Regarding locality · material TURN unchanged"
-      })
+      }
+
+      evidence = if direction, do: Map.put(evidence, "swirlDirection", direction), else: evidence
+      record(cards, "within", "Inaugural RE-STEP · FROM WITHIN the Theatre", evidence)
     else
       {:error, "Inaugural RE-STEP requires the appointed PUFFING and occupied Seat."}
     end
   end
+
+  def swirl_direction(cards),
+    do: get_in(cards, ["inaugural_coming_aboard", "evidence", "swirlDirection"]) || 1
 
   def elected_rooming(cards), do: get_in(cards, ["inaugural_coming_aboard", "rooming"])
 

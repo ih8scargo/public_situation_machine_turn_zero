@@ -252,6 +252,7 @@ export const CivicGesture={
     const target=event.target.closest("[data-inaugural-target]")?.dataset
     const upperRooming=this.el.querySelector("#inaugural-upper-rooming")
     const originating=!!this.el.dataset.originatingCourse
+    const swirlOrigin=originating ? JSON.parse(this.el.dataset.swirlOrigin) : null
     let phase=this.el.dataset.inauguralPhase
     if(originating&&phase==="rest"){
       this.inaugural("touch")
@@ -262,7 +263,8 @@ export const CivicGesture={
       started:performance.now(),travel:0,doorToken:this.el.dataset.doorElection,
       electedDoor:this.el.dataset.electedDoor,roomingToken:this.el.dataset.roomingRevision,
       token:this.el.dataset.inauguralToken,inverse,start:point,last:point,
-      samples:[point],
+      swirlOrigin,
+      samples:swirlOrigin&&Math.hypot(point[0]-swirlOrigin[0],point[1]-swirlOrigin[1])<24 ? [] : [point],
       target:target?.inauguralTarget || (upperRooming && point[1] <= Number(upperRooming.getAttribute("height")) ? "upper-rooming" : undefined),
       targetId:target?.id,lastSent:0,
     }
@@ -276,8 +278,9 @@ export const CivicGesture={
     const point=this.aperturePoint(event,gesture.inverse)
     gesture.travel=Math.max(gesture.travel,Math.hypot(point[0]-gesture.start[0],point[1]-gesture.start[1]))
     if(gesture.phase==="seated"){
-      const [x,y]=gesture.samples.at(-1)
-      if(Math.hypot(point[0]-x,point[1]-y)<3||gesture.samples.length>=95) return
+      const last=gesture.samples.at(-1)
+      if(!last&&gesture.swirlOrigin&&Math.hypot(point[0]-gesture.swirlOrigin[0],point[1]-gesture.swirlOrigin[1])<24) return
+      if(last&&Math.hypot(point[0]-last[0],point[1]-last[1])<3||gesture.samples.length>=95) return
       gesture.samples.push(point)
       const now=performance.now()
       if(now-gesture.lastSent>=65){

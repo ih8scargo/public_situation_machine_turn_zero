@@ -58,7 +58,6 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        originating_reading: nil,
        inaugural_door_election: nil,
        inaugural_rooming_token: Ecto.UUID.generate(),
-       inaugural_swirl_direction: 1,
        ordinary_context: nil,
        ordinary_resource: nil,
        resource_folder: nil,
@@ -1341,7 +1340,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
           election: assigns.inaugural_door_election,
           rooming_token:
             if(assigns.originating_mode && rooming, do: assigns.inaugural_rooming_token),
-          door_direction: assigns.inaugural_swirl_direction,
+          door_direction: InauguralComingAboard.swirl_direction(assigns.cards),
           rooming: rooming,
           authored: false,
           progress: if(phase == "seated", do: assigns.inaugural_progress, else: 0),
@@ -1385,9 +1384,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         assign(socket, :inaugural_progress, abs(signed))
 
       abs(signed) == 1 ->
-        socket
-        |> assign(:inaugural_swirl_direction, if(signed < 0, do: -1, else: 1))
-        |> apply_card("inaugural_within", %{})
+        apply_card(socket, "inaugural_within", %{"direction" => if(signed < 0, do: -1, else: 1)})
 
       true ->
         assign(socket, :inaugural_progress, 0)

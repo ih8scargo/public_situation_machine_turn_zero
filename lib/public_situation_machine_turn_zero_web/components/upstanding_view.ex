@@ -120,6 +120,7 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
   end
 
   attr :account, :any, default: nil
+  attr :contemporary, :boolean, default: false
 
   def steering(assigns) do
     registry = Map.fetch!(SteeringAccount.registries(), SteeringAccount.contemporary_schema())
@@ -137,6 +138,7 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
         Read this locality
       </button>
       <button
+        :if={@contemporary}
         type="button"
         id="steering-read-contemporary"
         phx-click="steering-snapshot"
@@ -189,7 +191,7 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
         />
         <button id="steering-submit" type="submit">Furnish for exact Return</button>
       </.form>
-      <details id="steering-contemporary-return">
+      <details :if={@contemporary} id="steering-contemporary-return">
         <summary>Return through the contemporary Groundward offices</summary>
         <.form for={@form} id="steering-furnish-contemporary" phx-submit="steering-restore">
           <.input

@@ -372,6 +372,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               data-inaugural-phase={@introductory && @coming_aboard.phase}
               data-inaugural-token={@coming_aboard && @coming_aboard.token}
               data-originating-course={@originating_mode && "true"}
+              data-swirl-origin={
+                @originating_mode && Jason.encode!(StandingLandinging.aperture_origin())
+              }
               data-door-election={@coming_aboard && get_in(@coming_aboard, [:election, :token])}
               data-elected-door={@coming_aboard && get_in(@coming_aboard, [:election, :door])}
               data-rooming-revision={@coming_aboard && @coming_aboard[:rooming_token]}
@@ -690,6 +693,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <PublicSituationMachineTurnZeroWeb.UpstandingView.steering
             :if={@fifth_regarding && @folder && @middle}
             account={@steering_account}
+            contemporary={@originating_mode}
           />
           <PublicSituationMachineTurnZeroWeb.SeventhReferenceView.account
             :if={@middle && @middle.seventh_reference}

@@ -752,7 +752,7 @@ try {
           await page.waitForFunction(degrees=>JSON.parse(document.querySelector("#ordinary-upstanding").dataset.reading).table.handleDegrees===degrees,
             returned.table.handleDegrees);
           assert.deepEqual((await readUpstanding()).table,returned.table);
-          await id("steering-groundward").locator("summary").click();
+          await id("steering-groundward").locator(":scope > summary").click();
           await touchOrClick(id("steering-read"));
           await id("steering-account").waitFor();
           const csv = {};
