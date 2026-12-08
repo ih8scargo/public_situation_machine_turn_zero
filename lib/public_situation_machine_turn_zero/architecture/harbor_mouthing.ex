@@ -144,6 +144,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
     {@source, hd(@inlet["course"]), @inlet["point"]}
   end
 
+  def inlet_direction do
+    [approach, inlet] = Enum.take(@inlet["course"], -2)
+    unit(sub(inlet, approach))
+  end
+
   def filed_appointment(cards, entry) do
     Enum.find_value(cards["events"] || [], fn
       %{"operation" => @operation, "reading" => %{"file" => file} = reading} ->

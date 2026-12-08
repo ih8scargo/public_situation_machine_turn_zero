@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Supplemental SIX within SIX and Crossing midpoint](../constitutional-operationings/twenty-eighth-supplemental-volumes.md) records the appointed cylindrical extent and qualified sectional references.
+
 [Twenty-Eighth originating frame and Square comparisons](../inspectioning/gobs-twenty-eighth-originating-standing.md) · signed comparison and outstanding physical registrations.
 
 [Sounding alongside](../inspectioning/gobs-sounding-alongside.md) records the signed native readings and the bounded musical, Table-plane and Jacket comparisons.

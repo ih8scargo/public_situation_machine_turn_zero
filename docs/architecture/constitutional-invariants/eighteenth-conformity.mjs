@@ -292,7 +292,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                             if(originating){
                                                                               assert.equal(originating.comparison,"eb79639e61619a95a1b619cf81fec75508832ec7");
                                                                               run("git",["merge-base","--is-ancestor",originating.comparison,"HEAD"]);
-                                                                              assert.deepEqual(changed(originating.comparison),originating.sources,
+                                                                              const volumesPath=invariants+"/gobs-twenty-eighth-supplemental-sources.json";
+                                                                              const volumes=changed(originating.comparison).includes("A\t"+volumesPath)
+                                                                                ? read(volumesPath) : null;
+                                                                              if(volumes){
+                                                                                assert.equal(volumes.comparison,"d4c065464fc494e1a7265e148e2301e5892a4ec0");
+                                                                                run("git",["merge-base","--is-ancestor",volumes.comparison,"HEAD"]);
+                                                                                assert.deepEqual(changed(volumes.comparison),volumes.sources,
+                                                                                  "The supplemental Twenty-Eighth matches its exact source inventory.");
+                                                                              }
+                                                                              assert.deepEqual(changed(originating.comparison,volumes?.comparison),originating.sources,
                                                                                 "The originating Twenty-Eighth matches its exact source inventory.");
                                                                             }
                                                                             assert.deepEqual(changed(arrows.comparison,originating?.comparison),arrows.sources,

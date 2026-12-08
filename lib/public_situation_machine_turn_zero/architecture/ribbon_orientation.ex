@@ -54,12 +54,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonOrientation do
         "installedAxialTurn" => nil,
         "orderedToes" => [native["leadingToe"], native["trailingToe"]]
       },
-      "historicalG" => historical(face),
+      "historicalG" => directed_history(face),
       "comparisonMark" => historical_mark
     }
   end
 
-  defp historical(face) do
+  def directed_history(face) when face in ["A", "B"] do
     [positive, negative] = @archive["candidates"]
     plain = Enum.map(positive["frames"], &Map.put(&1, "across", &1["base"]))
 

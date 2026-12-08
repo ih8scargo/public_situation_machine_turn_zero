@@ -17,7 +17,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     SeventhStaging,
     StandingLandinging,
     TheatreStanding,
-    TransverseRegarding
+    TransverseRegarding,
+    VolumetricStanding
   }
 
   alias PublicSituationMachineTurnZeroWeb.{
@@ -864,6 +865,13 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               <summary>Signed geometry in A and B</summary>
               <pre class="overflow-x-auto">{Jason.encode!(@originating_reading, pretty: true)}</pre>
             </details>
+            <.volumetric_regarding reading={
+              VolumetricStanding.read(
+                @cards,
+                @ordinary_surface,
+                get_in(@ordinary_context, [:view, :middle])
+              )
+            } />
             <details id="originating-table-order">
               <summary>Table Confirmationing and Pocketing order</summary>
               <pre class="overflow-x-auto">{Jason.encode!(
@@ -1182,4 +1190,85 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   defp card_source(source),
     do:
       "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/#{source["revision"]}/#{source["path"]}##{source["fragment"]}"
+
+  attr :reading, :map, required: true
+
+  defp volumetric_regarding(assigns) do
+    landinging = assigns.reading["landinging"]
+    crossing = assigns.reading["crossing"]
+    [center_x, center_z] = crossing["encompassingXZ"]
+    plan = fn [x, _, z] -> [160 + 36 * (x - center_x), 142 + 36 * (z - center_z)] end
+    [low, high] = landinging["bounds"]
+    [x0, y0] = plan.(low)
+    [x1, y1] = plan.(high)
+    [axle, _] = assigns.reading["axial"]["stock"]
+    [table_x, table_y] = plan.(assigns.reading["axial"]["table"])
+    [axle_x, axle_y] = plan.(axle)
+
+    assigns =
+      assign(assigns,
+        landinging: landinging,
+        doors: Enum.map(landinging["doors"], &{&1["id"], plan.(&1["threshold"])}),
+        enclosure: [x0, y0, x1 - x0, y1 - y0],
+        axle: [axle_x, axle_y],
+        table: [table_x, table_y]
+      )
+
+    ~H"""
+    <details id="ordinary-volumetric-standing">
+      <summary>SIX within SIX and reciprocal SEVENTH</summary>
+      <svg
+        viewBox="0 0 320 285"
+        class="block w-full max-w-md"
+        role="img"
+        aria-labelledby="volumetric-plan-title"
+      >
+        <title id="volumetric-plan-title">
+          Horizontal section of Landinging inside the SIX CUBICAL
+        </title>
+        <rect
+          x={Enum.at(@enclosure, 0)}
+          y={Enum.at(@enclosure, 1)}
+          width={Enum.at(@enclosure, 2)}
+          height={Enum.at(@enclosure, 3)}
+          fill="none"
+          stroke="currentColor"
+          opacity=".55"
+        />
+        <circle
+          cx="160"
+          cy="142"
+          r={18 * @landinging["diameter"]}
+          fill="none"
+          stroke="#728dff"
+          stroke-width="2"
+        />
+        <polyline points={Civic.points([@axle, [160, 142], @table])} fill="none" stroke="#e5a24d" />
+        <circle :for={{door, [x, y]} <- @doors} cx={x} cy={y} r="3.5" fill="currentColor">
+          <title>{door} surveyed threshold</title>
+        </circle>
+        <circle cx="160" cy="142" r="4" fill="#e5a24d" />
+        <text x={hd(@axle) - 8} y={List.last(@axle) + 18} fill="currentColor">Axle</text>
+        <text x={hd(@table) + 5} y={List.last(@table) + 18} fill="currentColor">Table</text>
+        <text x="169" y="133" fill="currentColor">Crossing XZ</text>
+      </svg>
+      <dl>
+        <dt>STANDINGING LANDINGING</dt>
+        <dd>SIX up and SIX in diameter. Eight surveyed Door references.</dd>
+        <dt>Encompassing Crossing XZ</dt>
+        <dd>
+          {inspect(@reading["crossing"]["encompassingXZ"])}. The local Crossing and its optical meeting keep their references.
+        </dd>
+        <dt>Cylindrical SEVENTH</dt>
+        <dd>{@reading["seventh"]["remaining"]}</dd>
+        <dt>Axle OUT-Reading</dt>
+        <dd>Signed axial reference through the bore. {@reading["axial"]["supportedTransfer"]}.</dd>
+      </dl>
+      <details id="ordinary-volumetric-signed">
+        <summary>Signed sections, Reservationing, and current Standing</summary>
+        <pre class="overflow-x-auto">{Jason.encode!(@reading, pretty: true)}</pre>
+      </details>
+    </details>
+    """
+  end
 end

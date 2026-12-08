@@ -387,3 +387,8 @@ The [Two Arrows Engineering return](../inspectioning/gobs-two-arrows.md) records
 ## Twenty-Eighth originating Standing
 
 `OriginatingStanding` poses the inherited Human landmarks in a same-height approach comparison, using the signed inward bearing of surveyed Door EIGHT. It relates the reliable HERE Square, an exact rigid comparison of folded THERE, and the Stage strip from the reliable S-E-A-M to the Bar hinge. The P1 ray comparisons miss the finite Cage opening. The physical support station, bodily issuing transform, closing geometry, mounted Door and mounted Table remain open. [Source, verification and outstanding registrations](../inspectioning/gobs-twenty-eighth-originating-standing.md)
+
+
+## Twenty-Eighth supplemental volumes
+
+`VolumetricStanding` carries the inscribed SIX cylinder and Human-appointed encompassing Crossing midpoint, with the independent local Cross and exact opposed Table section. The ordinary aperture reads signed Bar, Collar, Tail, and OUT-Reading comparisons from the native sources. The actual SEVENTH cylindrical parameters, fitted axial passage, occupied Harbor/Net and outgoing qualification remain open. [Engineering return](../inspectioning/gobs-twenty-eighth-supplemental.md)

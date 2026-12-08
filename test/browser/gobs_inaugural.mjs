@@ -193,7 +193,7 @@ try {
           assert.equal(signed.operation.sensory.lanterning.attention.selected.target.turn,2);
           assert.equal(Object.keys(signed.operation.sensory.lanterning.attention.targets).length,2);
           if (originating)
-            assert.deepEqual(await returnContemporary(expected.contemporaryFiles),expected.originatingStanding);
+            assert.deepEqual(JSON.parse(JSON.stringify(await returnContemporary(expected.contemporaryFiles))),expected.originatingStanding);
           await quietSounding(page);
         }
         if (seventh) {
@@ -314,6 +314,23 @@ try {
         assert.ok(Math.abs(frames.human.eyeHeightResidual)<1e-9);
         assert.ok(frames.charts.B.inverseResidual<1e-9);
         assert.equal(frames.p1.originatingToCage.inside,false);
+        await id("ordinary-volumetric-standing").locator(":scope > summary").click();
+        await id("volumetric-plan-title").waitFor({state:"attached"});
+        await id("ordinary-volumetric-signed").locator(":scope > summary").click();
+        const volumes = JSON.parse(await id("ordinary-volumetric-signed").locator("pre").textContent());
+        assert.deepEqual(volumes.crossing.encompassingXZ,[4.5,-2.5]);
+        assert.deepEqual(volumes.crossing.localA,[3,2.4,-1]);
+        assert.equal(volumes.landinging.diameter,6);
+        assert.equal(volumes.landinging.doors.length,8);
+        assert.equal(volumes.landinging.mountedGroundwardBinding,null);
+        assert.equal(volumes.crossing.localToEncompassing,null);
+        assert.equal(volumes.axial.referenceRayThroughBore,true);
+        assert.equal(volumes.axial.commonMount,null);
+        assert.equal(volumes.seventh.nativeCylinder,null);
+        assert.equal(volumes.reservationing.zero.id,"c-cage/0/0");
+        assert.equal(volumes.netting.sections[0].windowControls.exterior.inside,false);
+        assert.equal(volumes.outward.productionPhase,null);
+        await zero();
         await id("originating-table-order").locator("summary").click();
         const table = JSON.parse(await id("originating-table-order").locator("pre").textContent());
         assert.equal(table.prospective.head.display,"0");
@@ -1019,6 +1036,10 @@ try {
                 assert.deepEqual(originatingStanding.table.acquired.map(turn=>turn.turn),[1,2,3]);
                 assert.equal(new Set(originatingStanding.table.acquired.map(turn=>turn.pocket)).size,2);
                 assert.equal(originatingStanding.table.mount,null);
+                assert.equal(originatingStanding.volumes.reservationing.preceding.turn,3);
+                assert.equal(originatingStanding.volumes.reservationing.stock.newDebit,null);
+                assert.equal(originatingStanding.volumes.outward.turn,3);
+                for(const bytes of Object.values(contemporaryFiles)) assert.ok(bytes.includes("ordinary/volumetric-crossing"));
                 assert.ok(originatingStanding.frames.charts.B.inverseResidual<1e-9);
               }
 

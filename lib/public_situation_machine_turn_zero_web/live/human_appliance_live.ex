@@ -21,7 +21,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     ResponsiveApproach,
     SeventhStaging,
     TheatreMotor,
-    UpstandingRegarding
+    UpstandingRegarding,
+    VolumetricStanding
   }
 
   alias PublicSituationMachineTurnZeroWeb.{CivicInstrumentView, Layouts}
@@ -462,11 +463,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
               identity,
               if(assigns.originating_mode,
                 do:
-                  Map.put(reading || %{}, "originatingStanding", %{
-                    "frames" => OriginatingStanding.read(),
-                    "table" =>
-                      OriginatingStanding.table(cards, FurnishingSurface.ordinary_proposal(cards))
-                  }),
+                  with proposal <- FurnishingSurface.ordinary_proposal(cards) do
+                    Map.put(reading || %{}, "originatingStanding", %{
+                      "frames" => OriginatingStanding.read(),
+                      "table" => OriginatingStanding.table(cards, proposal),
+                      "volumes" =>
+                        VolumetricStanding.read(cards, proposal, %{
+                          upstanding: reading,
+                          two_arrows: get_in(reading, ["twoArrows", "prospective"])
+                        })
+                    })
+                  end,
                 else: reading
               ),
               "primary",

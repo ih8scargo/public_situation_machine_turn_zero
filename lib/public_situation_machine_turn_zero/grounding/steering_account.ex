@@ -645,28 +645,71 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
 
   defp arrow_rows(_), do: []
 
-  defp originating_rows(%{"frames" => frames, "table" => table}) do
+  defp originating_rows(%{"frames" => frames, "table" => table} = originating) do
+    rows =
+      [
+        {"originating-human", "Originating Human", "OriginatingStanding.read/0", frames["human"],
+         frames["charts"]["B"]["inverseResidual"], frames["human"]["remaining"]},
+        {"originating-squares", "HERE · folded THERE · Stage S-E-A-M",
+         "OriginatingStanding.read/0", frames["charts"], frames["squares"]["foldInverseResidual"],
+         frames["squares"]["remaining"]},
+        {"originating-table", "Table Confirmationing and Pocketing order",
+         "OriginatingStanding.table/2", table, nil, table["remaining"]}
+      ]
+      |> Enum.map(fn {id, office, source, forward, inverse, refusal} ->
+        %{
+          "id" => id,
+          "office" => office,
+          "source" => source,
+          "sourceRevision" => frames["sourceRevision"],
+          "authority" => frames["authority"],
+          "for" => office,
+          "toward" => "Groundward",
+          "fromFrame" => "native A",
+          "towardFrame" => "B",
+          "forward" => forward,
+          "inverse" => inverse,
+          "disposition" => "signed comparison",
+          "refusal" => refusal
+        }
+      end)
+
+    rows ++ volumetric_rows(originating["volumes"])
+  end
+
+  defp originating_rows(_), do: []
+
+  defp volumetric_rows(%{"authority" => authority, "sourceRevision" => revision} = reading) do
     [
-      {"originating-human", "Originating Human", "OriginatingStanding.read/0", frames["human"],
-       frames["charts"]["B"]["inverseResidual"], frames["human"]["remaining"]},
-      {"originating-squares", "HERE · folded THERE · Stage S-E-A-M", "OriginatingStanding.read/0",
-       frames["charts"], frames["squares"]["foldInverseResidual"],
-       frames["squares"]["remaining"]},
-      {"originating-table", "Table Confirmationing and Pocketing order",
-       "OriginatingStanding.table/2", table, nil, table["remaining"]}
+      {"volumetric-landinging", "SIX within SIX", "landinging",
+       get_in(reading, ["landinging", "inverseResidual"]), "Groundward mount held"},
+      {"volumetric-crossing", "Encompassing Crossing", "crossing", nil,
+       "Local-to-encompassing transform and vertical datum held"},
+      {"volumetric-seventh", "Reciprocal Bearing", "seventh", nil,
+       get_in(reading, ["seventh", "remaining"])},
+      {"volumetric-reservationing", "ZERO Reservationing", "reservationing", nil,
+       "Operative Tail and same-Chair halfway held"},
+      {"volumetric-out-reading", "Axle OUT-Reading", "axial",
+       get_in(reading, ["axial", "inverseResidual"]), "Supported transfer held"},
+      {"volumetric-netting", "Collar and Observationary Netting", "netting", nil,
+       "Fitted section and occupied encounter held"},
+      {"volumetric-gauge", "Oscillationing Airiness Gauge", "oag", nil,
+       "Geometric extent carries no material debit"},
+      {"volumetric-outing", "Directed RE-SOUNDING", "outward", nil,
+       "Production phase and independent recipient appointment held"}
     ]
-    |> Enum.map(fn {id, office, source, forward, inverse, refusal} ->
+    |> Enum.map(fn {id, office, key, inverse, refusal} ->
       %{
         "id" => id,
         "office" => office,
-        "source" => source,
-        "sourceRevision" => frames["sourceRevision"],
-        "authority" => frames["authority"],
+        "source" => "VolumetricStanding.read/3",
+        "sourceRevision" => revision,
+        "authority" => authority,
         "for" => office,
         "toward" => "Groundward",
         "fromFrame" => "native A",
         "towardFrame" => "B",
-        "forward" => forward,
+        "forward" => Map.fetch!(reading, key),
         "inverse" => inverse,
         "disposition" => "signed comparison",
         "refusal" => refusal
@@ -674,7 +717,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     end)
   end
 
-  defp originating_rows(_), do: []
+  defp volumetric_rows(_), do: []
 
   defp ordinary_resources(bundle, ordinary) do
     Enum.map(ordinary || [], fn row ->
@@ -782,7 +825,15 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     "rezippering" => "held-tail",
     "originating-human" => "groundward",
     "originating-squares" => "originating-human",
-    "originating-table" => "originating-squares"
+    "originating-table" => "originating-squares",
+    "volumetric-landinging" => "originating-squares",
+    "volumetric-crossing" => "volumetric-landinging",
+    "volumetric-seventh" => "volumetric-crossing",
+    "volumetric-reservationing" => "volumetric-seventh",
+    "volumetric-out-reading" => "volumetric-crossing",
+    "volumetric-netting" => "volumetric-out-reading",
+    "volumetric-gauge" => "volumetric-netting",
+    "volumetric-outing" => "volumetric-gauge"
   }
 
   defp ordinary_edges(ordinary) do
