@@ -458,24 +458,27 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
         case params["format"] do
           "contemporary" ->
+            reading =
+              if assigns.originating_mode do
+                proposal = FurnishingSurface.ordinary_proposal(cards)
+
+                Map.put(reading || %{}, "originatingStanding", %{
+                  "frames" => OriginatingStanding.read(),
+                  "table" => OriginatingStanding.table(cards, proposal),
+                  "volumes" =>
+                    VolumetricStanding.read(cards, proposal, %{
+                      upstanding: reading,
+                      two_arrows: get_in(reading, ["twoArrows", "prospective"])
+                    })
+                })
+              else
+                reading
+              end
+
             SteeringAccount.snapshot(
               socket,
               identity,
-              if(assigns.originating_mode,
-                do:
-                  with proposal <- FurnishingSurface.ordinary_proposal(cards) do
-                    Map.put(reading || %{}, "originatingStanding", %{
-                      "frames" => OriginatingStanding.read(),
-                      "table" => OriginatingStanding.table(cards, proposal),
-                      "volumes" =>
-                        VolumetricStanding.read(cards, proposal, %{
-                          upstanding: reading,
-                          two_arrows: get_in(reading, ["twoArrows", "prospective"])
-                        })
-                    })
-                  end,
-                else: reading
-              ),
+              reading,
               "primary",
               SteeringAccount.contemporary_schema()
             )

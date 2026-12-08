@@ -31,6 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStandingTest do
     assert axial["referenceRayThroughBore"]
     refute axial["exteriorControl"]
     assert axial["reverseParameter"] < 0
+    refute axial["reverseControl"]
     assert_in_delta axial["referenceSpan"], 1, 1.0e-9
     assert_in_delta axial["conditionalCornerMargin"], 0.235147186, 1.0e-9
     assert axial["inverseResidual"] < 1.0e-9

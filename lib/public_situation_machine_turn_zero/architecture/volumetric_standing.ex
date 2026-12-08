@@ -148,8 +148,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
   defp axial(axle_base, axle_top, crossing, table, stock_low, stock_high) do
     crossing_b = CardRelationings.point(crossing, "B")
     normal = sign_direction([0, 0, -1])
-    reach = dot(sub(table, crossing_b), @up) / dot(normal, @up)
-    hit = add(crossing_b, scale(normal, reach))
+    {reach, hit} = axial_intersection(crossing_b, normal, table)
+
+    {edge_distance, edge_hit} =
+      axial_intersection(add(crossing_b, [@bore_radius + 0.01, 0, 0]), normal, table)
+
+    {reverse_distance, reverse_hit} = axial_intersection(crossing_b, scale(normal, -1), table)
     returned = hit |> sub(scale(normal, reach)) |> CardRelationings.native_point("B")
     [side, _, _] = sub(stock_high, stock_low)
     [x, y, z] = sub(table, axle_top)
@@ -165,17 +169,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
       "crossingNormalB" => normal,
       "boreRadius" => @bore_radius,
       "conditionalCornerMargin" => @bore_radius - side / :math.sqrt(2),
-      "exteriorControl" => norm([@bore_radius + 0.01, 0, 0]) < @bore_radius,
-      "reverseParameter" => -reach,
+      "exteriorControl" => bore_passage?(edge_distance, edge_hit, table),
+      "reverseParameter" => reverse_distance,
+      "reverseControl" => bore_passage?(reverse_distance, reverse_hit, table),
       "referenceSpan" => reach,
       "ray" => [crossing_b, hit],
-      "referenceRayThroughBore" => reach > 0 && norm(sub(hit, table)) < @bore_radius,
+      "referenceRayThroughBore" => bore_passage?(reach, hit, table),
       "inverse" => returned,
       "inverseResidual" => norm(sub(returned, crossing)),
       "commonMount" => nil,
       "supportedTransfer" => "held · the reference ray enters the bore"
     }
   end
+
+  defp axial_intersection(origin, direction, receiver) do
+    distance = dot(sub(receiver, origin), @up) / dot(direction, @up)
+    {distance, add(origin, scale(direction, distance))}
+  end
+
+  defp bore_passage?(distance, hit, receiver),
+    do: distance > 0 && norm(sub(hit, receiver)) < @bore_radius
 
   defp seventh(proposal, prior) do
     reference = Computatorium.reference()
@@ -250,6 +263,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
         "angularTurnFraction" => Computatorium.measures().footing_turn,
         "newDebit" => nil
       },
+      "tailLineControl" =>
+        Map.take(
+          get_in(arrows, ["tail", "closure"]) || %{},
+          ~w(line comparison comparativeEnd standing refusal)
+        ),
       "sameChairHalfway" => nil
     }
   end
