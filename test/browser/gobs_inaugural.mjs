@@ -547,18 +547,9 @@ try {
         }
         seventhReading.bar=readings;
       }
-      if (originating) {
-        await id("ordinary-string").fill("0 · synthetic authored String");
-        await page.waitForFunction(()=>JSON.parse(document.querySelector("#ordinary-ribbon-section").dataset.section)
-          .reservation.authored?.character==="0");
-        await zero();
-      }
       if (sounding) soundingReading=await exerciseSounding(page,touch,visuals ? (name, element) =>
         element.screenshot({path:join(visuals,`${width}x${height}-${name}.png`)}) : null);
       await id("ordinary-string").fill(ribbonating ? `${head} Synthetic inaugural String` : "Synthetic inaugural String");
-      if (originating)
-        await page.waitForFunction(head=>JSON.parse(document.querySelector("#ordinary-ribbon-section").dataset.section)
-          .reservation.authored?.character===head,head);
       await id("civic-rest-cob").waitFor({state:"detached"});
       await zero();
       let acquiredRibbon = null;
@@ -919,8 +910,9 @@ try {
               soundingReading.returned=sensory;
               const selectedResource=round27 ? await chooseOrdinaryResource() : null;
               const heldTail=round27 ? (await ordinaryLayer("situation")).heldTail : null;
-              await id("ordinary-string").fill("K · synthetic new native reference");
-              const targetDigest=createHash("sha256").update("K · synthetic new native reference").digest("hex");
+              const newString = originating ? "0 · synthetic new native reference" : "K · synthetic new native reference";
+              await id("ordinary-string").fill(newString);
+              const targetDigest=createHash("sha256").update(newString).digest("hex");
               await page.waitForFunction(digest=>
                 JSON.parse(document.querySelector("#seventh-reference").dataset.reference).prospect.draftDigest===digest,targetDigest);
               if (round27) await id("ordinary-tail-pointing").waitFor({state:"attached"});
@@ -952,6 +944,7 @@ try {
               const refreshed=await reference();
               const third=await section();
               assert.equal(refreshed.acquired.turn,3);
+              if (originating) assert.equal(refreshed.cageOccupancy.acquiredHead,"0");
               assert.equal(refreshed.acquired.bearingSource,"directed optical election");
               assert.deepEqual(refreshed.preceding,standing.acquired);
               assert.notEqual(refreshed.acquired.road,standing.acquired.road);
