@@ -26,6 +26,11 @@ try {
           await id(name).locator(":scope > summary").click();
         }
       };
+      const furnish = async text => {
+        const digest = createHash("sha256").update(text).digest("hex");
+        await id("ordinary-string").fill(text);
+        await page.locator(`#ordinary-waist-reading[data-draft-digest="${digest}"]`).waitFor();
+      };
       const shot = async phase => {
         if (visuals) await id("situationing-staging").screenshot({
           path: `${visuals}/${width}x${height}-${phase}.png`, animations: "disabled",
@@ -65,9 +70,7 @@ try {
       assert.deepEqual(reliableRoad.addresses, initialLetters);
       await shot("aboard");
       const text = `Synthetic Road ${width} x ${height}`;
-      const digest = createHash("sha256").update(text).digest("hex");
-      await id("ordinary-string").fill(text);
-      await page.locator(`#ordinary-waist-reading[data-draft-digest="${digest}"]`).waitFor();
+      await furnish(text);
       assert.deepEqual(await read("ordinary-aligning", "road"), reliableRoad);
       await click("ordinary-address-cross");
       await id("ordinary-light-ray").waitFor();
@@ -185,6 +188,8 @@ try {
       assert.deepEqual(measured.cob.rise, [[6, 3, -2], [6, 4, -2]]);
       near(measured.re_step.extent, 1);
       assert.equal(measured.opening.degrees, 90);
+      assert.equal(await id("ordinary-interpolate-2").isDisabled(), true);
+      await furnish(text + " in the next Pocketing");
       await click("ordinary-interpolate-2");
       await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
       const interpolated = await read("ordinary-letter-registration", "inscription");
@@ -206,6 +211,7 @@ try {
       await id("ordinary-light-ray").waitFor();
       const acquired = await read("ordinary-aligning", "optics");
       await open("ordinary-inscription-resolution");
+      await furnish(text + " after reciprocal Return");
       await click("ordinary-interpolate-2");
       await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
       await id("constitutional-cross").locator("circle").click();

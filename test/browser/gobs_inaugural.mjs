@@ -982,6 +982,8 @@ try {
                 const prepared=(await reference()).regionalResolution;
                 assert.equal(prepared.variance.coincident,true);
                 assert.equal(prepared.differentiatedAxle,null);
+              }
+              if (!(await reference()).regionalResolution.authoringFrame) {
                 const freshString=newString+" in the elected Pocketing";
                 await id("ordinary-string").fill(freshString);
                 const freshDigest=createHash("sha256").update(freshString).digest("hex");
