@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[ZEROETH Bearing and the prospective YT Axle](../../engineering/bill-thirteen/twenty-eighth/zeroeth-bearing/README.md) tests two elected Pocketings, a first-revision signed Road change and the local +.15 span. Five Engineering plates accompany the proposed native integration.
+
 [Operative SEVENTH · continuing Twenty-Eighth](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md) furnishes the exact first-character witness, seated Two Arrows reference and five plates for conjoint review.
 
 [Concluding Twenty-Eighth Engineering reconciliation](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) furnishes the single source-pinned handoff, independent dispositions and [five cylindrical review plates](../../engineering/bill-thirteen/twenty-eighth/concluding/plates.html).

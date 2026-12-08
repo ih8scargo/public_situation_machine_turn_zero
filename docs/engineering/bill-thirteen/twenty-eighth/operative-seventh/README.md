@@ -1,5 +1,7 @@
 # -THE-PUBLIC-SITUATION-MACHINE-
 
+[Successive ZEROETH Bearing Appointmentings and Engineering witness](../zeroeth-bearing/README.md) govern the AT REST axial identity and positive receiving span through prospective framing.
+
 ## The operative Resolutioning of the SEVENTH SEGMENTATIONING
 
 **Continuing Twenty-Eighth Engineering Inspectioning · December 8, 2026**

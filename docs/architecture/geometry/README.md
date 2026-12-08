@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Identical AT REST and THERE FROM HERE](../../engineering/bill-thirteen/twenty-eighth/zeroeth-bearing/README.md) records the common cylindrical reference, seated PINNING, two signed receiving frames and the finite mounting still to qualify.
+
 [Operative SEVENTH](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md#2-screen-correspondence-and-two-down-tests) records the equal AT REST measures, signed seated chart, separate globe center, two DOWN tests and finite mounting questions.
 
 [SIX within SIX · cylindrical STANDINGING LANDINGING and SEVENTH](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) records the signed geometry, Axle/bore and curved Collar/Netting scopes.
