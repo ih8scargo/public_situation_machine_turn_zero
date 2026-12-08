@@ -262,5 +262,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
     do: points |> Enum.map(&norm(sub(&1, inverse.(forward.(&1))))) |> Enum.max()
 
   defp edge_length([a, b | _]), do: norm(sub(b, a))
-  defp normal([a, b, _, d]), do: unit(cross(sub(b, a), sub(d, a)))
+
+  defp normal([a, b, _, d]) do
+    unit(cross(sub(b, a), sub(d, a)))
+    |> Enum.map(fn value -> if value == 0, do: 0.0, else: value end)
+  end
 end

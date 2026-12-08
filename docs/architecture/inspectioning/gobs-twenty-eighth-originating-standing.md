@@ -16,6 +16,23 @@ The private witness adds an inaugural FIRST arrest on capture, signed swirl orde
 
 The `groundward-steering/2` writer uses EN-Furnishingmentings, RE-Relationings and RE-Standings. Each CSV row carries its version. The Return signature binds the schema and other two exact CSV hashes to the Holding and audience. The original writer remains available. Its names, signed bytes and resource inventories can still be read using version 1. Both writers use the same ordinary authenticated Return and source checks.
 
+## Measured browser workload
+
+These local measurements use desktop 1180×920 and touch portrait 390×844. The matched comparison is exact Two Arrows `eb79639e61619a95a1b619cf81fec75508832ec7` and the distinct-Pocketing replay at `1fb9304`. The counters cover the same six inherited native reads used in the previous inspection. Reply sizes measure WebSocket responses, with signed export counted separately.
+
+| Event | Observed inherited native reads per event | Median response bytes, Two Arrows → Twenty-Eighth |
+| --- | --- | ---: |
+| Cage election | One on both | 162,319 → 162,375 |
+| Draft update | Six, eight or nine, depending on the occasion | 378,514 → 377,289 |
+| UPSTANDING | Held geometry or a new signed view, according to the operation | 434,356 → 433,659 |
+| New held Regarding | Zero of the six inherited reads | 189,232 for the desktop LONG PRESS |
+| Authored Cross sweep | Nine, including the ordinary material guard | 464,933 |
+| Signed export and Return | Legacy uses the prepared account in both. Contemporary export adds one native proposal read. | See the signed filing measurements in the next paragraph. |
+
+The contemporary export has a dedicated opt-in button. The measured account binds the new frame and Table graph along with the original resource inventory.
+
+The candidate changes six added and seventeen modified source paths relative to Two Arrows. The exact path inventory is versioned alongside the constitutional gate. [Changed sources](../constitutional-invariants/gobs-twenty-eighth-changed-sources.json)
+
 ## Outstanding appointments
 
 The ordinary HEEx passes the two signed charts to the Three.js and Paper.js Regarding views on demand. The bodily approach mount, actual EIGHTH FOUR-over-FOUR Door, full OVER ACROSS and TENTH course, dashboard ray, mounted Billboard and capacity and placement of ordered Pocketings require further constructioning and evidence. Finite P1–P8, loaded transport and actual RE-ZIPPERING remain held. Physical installation, material transfer, disclosure and Human Furnishing certification remain with their separately appointed offices.
