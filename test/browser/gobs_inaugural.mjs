@@ -292,7 +292,7 @@ try {
       if (originating && touch) {
         await id("anchored-circle").evaluate(node=>node.scrollIntoView({block:"center",inline:"center"}));
       }
-      const [seatingPoint]=await screen([[275,260]]);
+      const [seatingPoint]=await screen([[275,originating && touch ? 285 : 260]]);
       if (originating) {
         assert.equal(await page.evaluate(({x,y})=>!!document.elementFromPoint(x,y)?.closest("#civic-aperture"),seatingPoint),true);
         if (touch) {
