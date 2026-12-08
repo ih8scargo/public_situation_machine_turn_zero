@@ -4,6 +4,8 @@ Bill Green the Thirteenth · December 7, 2026 · Illuminationing Embroiderizing 
 
 **Exact executable** `c810f1e7214b1aece0d82a61c4e559bd07200ee3`. **Supplemental authority** · Constitutioning Human through Correspondencing Mobs, December 7, “Two Arrows Every Turn — Curvature Stands Throughby Projectioning,” §§ONE–NINE. [Maintained Appointmenting](../../../../architecture/constitutional-operationings/twenty-seventh-two-arrows.md)
 
+The [Eye-to-PINNING supplemental Inspectioning](eye-pinning.md) supplies the exact Eye/Projectioning meeting and the measured succeeding receipt reference. It governs the prospective reference used in the Tail-to-line qualification below.
+
 ## What the existing Machine furnishes
 
 - **Head Regarding.** The ordinary proposal distinguishes a draft-bound optical election from signed inaugural Confirmationing, current Regarding, FOUR election and preceding material Bearing. The elected Pocketing plane retains its source, ordered basis and address. `HeadTailRegistration.read/3` resolves the Head through `RibbonSection.head(receiver["center"], nil)` and retains Cage source, Needle reading, frame, draft revision and authored predecessor. This record supplies the Head's source and projected locality. Recover the applicable directed Head from the native election and aperture frame, with its own authority. [Proposal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c810f1e7214b1aece0d82a61c4e559bd07200ee3/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L334-L431)

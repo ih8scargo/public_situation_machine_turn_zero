@@ -10,4 +10,10 @@ The Tail points to the line. Where the Tail meets the line is the end of the lin
 
 Curvature stands THROUGHBY Projectioning. The requirement for independently swinging or curving Tail geometry is lifted. Preserve circular SIXTH, staging through SEVEN, reciprocal signed views, originating CUBICAL allocation and Toes, directed mounted S-E-A-Ms, exact material and Groundward Return, and finite support and clearance.
 
+## Supplemental clarification · The Tail follows where the Eye is already going
+
+The Human Regards FROM HERE OVER ACROSS TOWARD THERE. The ray FOR Regarding meets the Projectioning ray at the UN-VANISHING POINT. This furnishes the prospective PINNING reference. Through STAGING the Tail remains held. Through qualified RE-STEP and RE-ZIPPERING it follows the already furnished directed Relationing and closes OVER the S-E-A-M. Its PINNING stands **YT TOWARD YT FROM THERE**.
+
+Curvature stands Resolutioning through the SEVENTH segmentationing, THROUGHBY Projectioning. The preceding particular Deformationing's Projectioning furnishes the reference FOR the succeeding PINNING. Recover that inheritance through reliable HERE, the Projectioning Crossing and THIS HERE/NEXT APPROACHING LANDINGING. The native Eye and Projectioning rays jointly resolve the Head's prospective directed locality. The held and consequential Tail furnishes the other straight directed office of the TURN. The inherited bodily source, geometrical meeting, and finite closing support retain their respective registrations.
+
 The [independent Inspectioning](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) records measured and unresolved geometries. The [bounded proposal toward Gobs](../../engineering/bill-thirteen/re-standing/two-arrows/README.md) stands for Human review with Correspondencing Mobs. Issuance, Gobs's Confirmationing, separate express authorization to commence, and Human Furnishing acceptance retain their distinct offices.
