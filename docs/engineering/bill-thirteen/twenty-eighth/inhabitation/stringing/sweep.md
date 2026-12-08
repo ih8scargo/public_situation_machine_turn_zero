@@ -1,5 +1,7 @@
 # Source-addressed invariant and scaffolding sweep
 
+[Continuing Center-to-Corner RE-REFERENCING entries](../center-to-corner/register.md) retain the source and consumer crosswalk below and add the native angular, corner, Gauge and directed twist comparisons.
+
 Exact contemporary baseline **d4c065464fc494e1a7265e148e2301e5892a4ec0**. Outcomes describe the current Human Furnishing path and the smallest witnesses needed before changing it. **Gobs remains HELD.**
 
 | Priority and disposition | Producer and originating office | Actual consumer and present effect | Proposed disposition and smallest independent witness |

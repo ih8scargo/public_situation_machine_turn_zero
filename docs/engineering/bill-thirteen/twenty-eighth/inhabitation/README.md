@@ -1,5 +1,7 @@
 # Human Inhabitationing FROM HERE · proposed bounded Constructioning
 
+[Center-to-Corner PINNING · five review plates](center-to-corner/plates.html) continues the [independent Inspectioning and proposed Constructioning](center-to-corner/README.md).
+
 [STRINGING, CHAINING and RE-SOUNDING · eight review plates](stringing/plates.html) continues the [independent Inspectioning](stringing/README.md) through the proposed OAG FROM the Crossing.
 
 [Taking Hold of the Seat · seven review plates](conjoint/plates.html) continues the [Chair Inspectioning](conjoint/README.md) through FOUR–FOUR, the Mixing Region and reciprocal RE-PINNING.
