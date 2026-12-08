@@ -855,14 +855,6 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :inaugural, :boolean, required: true
   attr :detailed, :boolean, required: true
 
-  defp incidence_status(%{"illuminated" => true}), do: "forward interior incidence"
-
-  defp incidence_status(%{"parameter" => parameter}) when parameter <= 0,
-    do: "behind or at origin"
-
-  defp incidence_status(%{}), do: "outside the finite face"
-  defp incidence_status(nil), do: "parallel"
-
   defp road_cage(assigns) do
     ~H"""
     <g
@@ -889,6 +881,14 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
     </g>
     """
   end
+
+  defp incidence_status(%{"illuminated" => true}), do: "forward interior incidence"
+
+  defp incidence_status(%{"parameter" => parameter}) when parameter <= 0,
+    do: "behind or at origin"
+
+  defp incidence_status(%{}), do: "outside the finite face"
+  defp incidence_status(nil), do: "parallel"
 
   defp points(list), do: CivicInstrument.points(list)
   defp road_measure_title(:rise), do: "COB UP BY ONE FROM the Table"
