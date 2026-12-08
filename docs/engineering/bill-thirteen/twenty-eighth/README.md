@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Independent first bounded checkpoint](regional-checkpoint/README.md) records the exact regional projection qualification, executable custody witness and remaining native evidence.
+
 [Current consolidated Harbor and Traversaling return](harbor-traversaling/README.md) continues the Ray FOR Regarding, regional SEVENTH and signed material succession with plates A–H.
 
 [Current Regarding sweep and reciprocal SEVENTH](regarding-sweep/README.md) continues the ZEROETH Bearing inspection with measured optical incidence, regional custody, six plates and the consolidated proposal.

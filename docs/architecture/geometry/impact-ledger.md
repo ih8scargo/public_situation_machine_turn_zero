@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[First regional checkpoint](../../engineering/bill-thirteen/twenty-eighth/regional-checkpoint/README.md) records the verified reciprocal projection, native material gate discrepancy and independent mounted qualifications.
+
 [Harbor to Traversaling · bounded Constructioning](../../engineering/bill-thirteen/twenty-eighth/harbor-traversaling/README.md#consolidated-proposed-constructioning-toward-gobs) preserves the exact remaining sweep, ceiling, mounted Wall, Tail and occupied encounter qualifications.
 
 [Regarding sweep and remaining native qualifications](../../engineering/bill-thirteen/twenty-eighth/regarding-sweep/README.md#consolidated-bounded-proposal-toward-gobs) distinguishes appointed bounds, native receiver samples, regional variance and the actual mounted consequence.
