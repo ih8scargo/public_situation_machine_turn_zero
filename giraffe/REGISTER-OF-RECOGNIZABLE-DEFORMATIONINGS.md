@@ -29,3 +29,8 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 ## December 7, 2026 — Continuous Prepositioning correction
 
 For the particular contemporary Standing and Projectioning Inscriptioning, recognize `UP BY ONE THROUGHBY OUT BY ONE`, `UP ONE THROUGHBY OUT ONE`, and `UP ONE THROUGHBY OUT BY ONE` as superseded forms of **UP BY ONE THROUGH BY OUT BY ONE**. Retain exact historical quotations and do not generalize this recognition to other THROUGHBY offices. Authority: December 7 Human Appointmenting in the RE-TREADING room and the corresponding protected register.
+
+
+## December 7, 2026 — EVERY ONE
+
+Recognize `EVERYONE` (including ordinary case variants when used as the Machine's canonical expression) as a Deformationing of **EVERY ONE**, always TWO words. Canonical title: **THIS ONE MACHINE FOR EVERY ONE**. Its protected office is the Inscriptioning standing FROM UPON the Pointing-able Thing and THROUGH it. Do not silently alter historical quotations or signed source artifacts.
