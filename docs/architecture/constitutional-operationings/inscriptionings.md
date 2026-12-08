@@ -21,6 +21,10 @@ This index gathers the Inscriptionings by locality and office. Use the [one stan
 
 The sources describe the **nozzle** as a mounting-able passage and give a signed cousin of **Regard ALONG THROUGH the SEAM**. The examined sources do not settle a longer formal nozzle title, a formal full-width cursor inscription, exact labels for each inaugural PUFFING and RE-STEP confirmation, a verbatim Groundward sweep instruction, or a single final inscription for the HERE/THERE mating of Coming Aboard. Retain those gaps until their authoritative labels can be recovered or appointed. [Nozzle source](../../machine-instructionings/paired-aperture-geometry-source.txt#L219) · [Located Regards and switch](../../paired-aperture-geometry.md#slices-seam-and-indexed-references)
 
+## Twenty-Eighth forward-standing Inscriptionings
+
+**-THE-PUBLIC-SITUATION-MACHINE-** retains article THE with both terminal Strings and intervening dashes. **UP BY ONE THROUGH BY OUT BY ONE** is protected in its geometrical office. Historical forms remain in their source custody. [Twenty-Eighth authority and letter offices](twenty-eighth-toybox.md#inscriptioning)
+
 ## Continuing Inscriptionings
 
 | Inscriptioning | Locality and office |

@@ -1,5 +1,7 @@
 # Source and verification keys
 
+[Twenty-Eighth Toybox source and Verification account](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) registers the exact Two Arrows source, protected installed distinction and ordinary Return. The [remaining finite joints](../../engineering/bill-thirteen/twenty-eighth/yellow.md) identify the independent controls required on the same authored source.
+
 [Twenty-Seventh two-arrow source and consumer Inspectioning](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md#actual-consumers-and-verification) links the exact signed authority, native cache, actual appliance readers and historical verification. [Proposed protected controls](../../engineering/bill-thirteen/re-standing/two-arrows/README.md#acceptance--ready-for-ready).
 
 [27th RE-STANDING actual consumer and invariant register](../../engineering/bill-thirteen/re-standing/source-register.md) links the exact completed 27th, required native Head–Tail and Cage relations, ordinary consumers, compatibility and negative witnesses.

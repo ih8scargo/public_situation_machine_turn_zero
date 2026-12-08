@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Independent Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) verifies completed Two Arrows, recovers the inherited affordmentings and bounds the proposed constructioning.
+
 [Supplemental Twenty-Seventh Inspectioning · Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) verifies the completed RE-STANDING source and measures its ZERO-extent and explicit Tail comparator.
 
 [Independent 27th RE-STANDING Inspectioning](../../engineering/bill-thirteen/re-standing/inspectioning.md) reconciles exact hosted and local verification, source geometry and computational workload FOR the bounded succeeding course.

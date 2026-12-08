@@ -1,0 +1,197 @@
+{
+  "circle": {
+    "basis": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "center": [
+      3.0,
+      1.0999999999999999,
+      -1.0
+    ],
+    "radius": 2.0,
+    "root": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+  },
+  "orderedWords": [
+    {
+      "count": 3,
+      "name": "THE"
+    },
+    {
+      "count": 6,
+      "name": "PUBLIC"
+    },
+    {
+      "count": 9,
+      "name": "SITUATION"
+    },
+    {
+      "count": 7,
+      "name": "MACHINE"
+    }
+  ],
+  "pointing": {
+    "extent": 0.5,
+    "origin": [
+      3.284267139011155,
+      1.025,
+      1.754070032587796
+    ],
+    "terminal": [
+      3.442381022019574,
+      1.025,
+      2.228411681613053
+    ]
+  },
+  "preparedCages": {
+    "addresses": 512,
+    "boundaryFaces": 384,
+    "bounds": [
+      [
+        0.5,
+        0,
+        -6.5
+      ],
+      [
+        8.5,
+        8,
+        1.5
+      ]
+    ],
+    "curvedInscriptionPositions": 25,
+    "geometrySource": "source-world.json#/eight · Floatationing.Diorama.address/1",
+    "interiorInterfaces": 1344,
+    "localFaces": 3072,
+    "missing": [
+      "signedFaceOfficeAssignment",
+      "remainingFaceOfficeAppointments",
+      "interfaceSeamAndStitchRegistration"
+    ],
+    "officeAppointments": [
+      {
+        "office": "First Projectioning · FROM HERE",
+        "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+      },
+      {
+        "office": "Second Projectioning · THROUGH Regarding",
+        "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+      },
+      {
+        "office": "Third Projectioning · THROUGH Appointmenting TOWARD the LONGHOUSE Gallery Road",
+        "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+      },
+      {
+        "office": "HOLDING THE LINE",
+        "source": "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+      },
+      {
+        "office": null,
+        "source": null
+      },
+      {
+        "office": null,
+        "source": null
+      }
+    ],
+    "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+  },
+  "registeredSEAMContacts": 1,
+  "seatPan": {
+    "closureExtent": 0.040000000000000036,
+    "heightFromTongue": 0.040000000000000036,
+    "independentRelief": {
+      "extent": [
+        0.3,
+        0.3
+      ],
+      "margin": 0.0423678656958586
+    },
+    "lowerReference": [
+      3.0,
+      1.0,
+      -3.0
+    ],
+    "marginAboveClosure": 0.0,
+    "nativeStation24": {
+      "margin": -0.1499999999999999,
+      "occupiedPassageAvailable": false,
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "source": "operating-witness.json#/route/native/refusals/0"
+    },
+    "point": [
+      3.18,
+      1.04,
+      -3.02
+    ],
+    "projectedContinuationAvailable": false,
+    "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+    "standing": "on the closure boundary",
+    "upperReference": [
+      3,
+      1.04,
+      -3
+    ]
+  },
+  "sourceQuarter": {
+    "cage": {
+      "contact": {
+        "signed": 0.06197714797496235,
+        "parameter": -4.504820191508556,
+        "inside": false,
+        "point": [
+          3.0,
+          1.9335870650649132,
+          -1.1296935767129967
+        ],
+        "uv": [
+          -1.5048977400511394,
+          9.086094539149308
+        ]
+      },
+      "standing": "refused finite contact"
+    },
+    "commonPoint": null,
+    "crossing": {
+      "contact": {
+        "signed": 0.02356000236175837,
+        "parameter": 1.0,
+        "inside": true,
+        "point": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "standing": "finite comparative contact"
+    },
+    "refusal": "The directed mounted SIXTH and SEVENTH legs and their shared Cage point are unregistered.",
+    "seventhLeg": null,
+    "sixthLeg": null
+  }
+}

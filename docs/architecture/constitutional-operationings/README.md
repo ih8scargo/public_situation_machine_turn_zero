@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twenty-Eighth · RE-REGARDING THE TOYBOX OF AFFORDMENTINGS](twenty-eighth-toybox.md) records the new originating Appointmenting, the COB at the cursor terminal and the forward-standing Inscriptionings.
+
 [Two Arrows Every TURN](twenty-seventh-two-arrows.md) records the supplemental Twenty-Seventh Appointmenting for the held Tail, its line incidence, ZERO with Bearinging and curvature through Projectioning.
 
 [RE-STANDING of the Illuminationing Embroiderizing Twenty-Seventh](twenty-seventh-re-standing.md) registers the circular SIXTH, particularized Head, Tail and signed prospective and acquired succession.

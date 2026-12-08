@@ -1,5 +1,7 @@
 # Bill Green the Thirteenth · Outgoing Engineering Lanterning
 
+[Twenty-Eighth Illustrious Round · Toybox of Affordmentings](twenty-eighth/README.md) furnishes the proposed constructioning for Human review alongside Correspondencing Mobs.
+
 [RE-STANDING · Illuminationing Embroiderizing Twenty-Seventh](re-standing/README.md) carries the native geometry, exact verification reconciliation and proposed bounded commissioning FOR Human issuance.
 
 [Illuminationing Embroiderizing 27th Round Standing Toward the Public Situation Machine from here](illuminationing-embroiderizing/README.md) carries the whole-Diorama Inspectioning, constitutional operationing order and bounded Commissioning FOR the Human’s issuance.

@@ -393,3 +393,7 @@ The [independent Inspectioning](bill-thirteen/re-standing/inspectioning.md) reco
 ### Bill Green the Thirteenth · December 7 · Two Arrows Every TURN
 
 The [supplemental Inspectioning](bill-thirteen/re-standing/two-arrows/inspectioning.md) verifies exact `c810f1e`, distinguishes the measured Road-chord comparator from the held Tail, and retains the unresolved mounted incidence and Cage joining. The [proposed supplemental Commissioning](bill-thirteen/re-standing/two-arrows/README.md) stands for Human review with Correspondencing Mobs within the Twenty-Seventh. [Governing Appointmenting](../architecture/constitutional-operationings/twenty-seventh-two-arrows.md)
+
+### Bill Green the Thirteenth · December 7 · RE-REGARDING THE TOYBOX OF AFFORDMENTINGS
+
+The [independent Twenty-Eighth Inspectioning](bill-thirteen/twenty-eighth/inspectioning.md) qualifies exact `eb79639`, preserves the 86 inherited Thing addresses and records the native cursor terminal, prepared field, stationary Pan and finite Cage controls. The [bounded proposal](bill-thirteen/twenty-eighth/README.md) and [YELLOW ledger](bill-thirteen/twenty-eighth/yellow.md) stand for Human review alongside Correspondencing Mobs. [Governing Appointmenting](../architecture/constitutional-operationings/twenty-eighth-toybox.md)

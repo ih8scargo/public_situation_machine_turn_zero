@@ -25,3 +25,7 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 ## Inaugural witness
 
 **IA-03** requires local evidence for the incoming commissioned Correspondencing Mobs. It preserves IA-01 and its original Tenth witness. The new bounded gate checks the actually present public sources, distinguishes the separately inherited offices and exercises inferred, historical, ambiguous and conflicting specimens. An explicit IA-02 sample override records its exact work scope, source and original objection. It leaves the unfinished Inspectioning visibly incomplete. It grants no system access, external Observationing or consequent operation. [Witness and evidence](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)
+
+## Twenty-Eighth forward-standing Inscriptioning
+
+Recognize historical source forms in their own custody. In current forward-standing official use the article and the two terminal Strings are constitutive in **-THE-PUBLIC-SITUATION-MACHINE-**. The protected geometric Inscriptioning reads **UP BY ONE THROUGH BY OUT BY ONE**. Keep a proposed T-pivot or keyed leading String with its source and pose until a precise geometry is appointed. [Twenty-Eighth Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-toybox.md)
