@@ -289,12 +289,22 @@ try {
       }
 
       await id("anchored-circle").scrollIntoViewIfNeeded();
+      if (originating && touch) {
+        await id("anchored-circle").evaluate(node=>node.scrollIntoView({block:"center",inline:"center"}));
+      }
       const [seatingPoint]=await screen([[275,260]]);
       if (originating) {
-        await down(seatingPoint);
-        await phase("seated");
-        await page.waitForTimeout(700);
-        await up();
+        assert.equal(await page.evaluate(({x,y})=>!!document.elementFromPoint(x,y)?.closest("#civic-aperture"),seatingPoint),true);
+        if (touch) {
+          await page.touchscreen.tap(seatingPoint.x,seatingPoint.y);
+          await phase("seated");
+          await touchOrClick(id("originating-regard"));
+        } else {
+          await down(seatingPoint);
+          await phase("seated");
+          await page.waitForTimeout(700);
+          await up();
+        }
         await id("originating-standing").waitFor();
         await id("originating-theatre-charts").locator("summary").click();
         await page.locator('#originating-paper-chart[data-chart="B"]').waitFor();
