@@ -250,6 +250,7 @@ export const CivicGesture={
     const inverse=glass.getScreenCTM().inverse()
     const point=this.aperturePoint(event,inverse)
     const target=event.target.closest("[data-inaugural-target]")?.dataset
+    const upperRooming=this.el.querySelector("#inaugural-upper-rooming")
     const originating=!!this.el.dataset.originatingCourse
     let phase=this.el.dataset.inauguralPhase
     if(originating&&phase==="rest"){
@@ -261,7 +262,9 @@ export const CivicGesture={
       started:performance.now(),travel:0,doorToken:this.el.dataset.doorElection,
       electedDoor:this.el.dataset.electedDoor,roomingToken:this.el.dataset.roomingRevision,
       token:this.el.dataset.inauguralToken,inverse,start:point,last:point,
-      samples:[point],target:target?.inauguralTarget,targetId:target?.id,lastSent:0,
+      samples:[point],
+      target:target?.inauguralTarget || (upperRooming && point[1] <= Number(upperRooming.getAttribute("height")) ? "upper-rooming" : undefined),
+      targetId:target?.id,lastSent:0,
     }
     this.el.setPointerCapture(event.pointerId)
   },

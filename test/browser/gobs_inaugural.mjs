@@ -395,8 +395,10 @@ try {
             await elected.waitFor();
             owner = await id("civic-aperture").elementHandle();
             if (originating) {
-              await id("civic-glass").scrollIntoViewIfNeeded();
-              await trace(await screen([[295,70],[296,122],[296,140]]));
+              await id("inaugural-upper-rooming").scrollIntoViewIfNeeded();
+              const closing = await screen([[295,54],[296,109],[296,124]]);
+              assert.equal(await page.evaluate(({x,y})=>!!document.elementFromPoint(x,y)?.closest("#civic-aperture"),closing[0]),true);
+              await trace(closing);
               await phase("within");
               await zero();
             }
