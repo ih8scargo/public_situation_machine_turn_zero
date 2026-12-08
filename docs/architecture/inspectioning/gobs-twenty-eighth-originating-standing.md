@@ -12,7 +12,7 @@ The two source mouth rays meet the Cage's infinite plane behind their origins an
 
 ## Ordinary aperture and Groundward
 
-The private witness adds an inaugural FIRST arrest on capture, signed swirl ordering, election followed by entry through the elected Door, and an upper-boundary ROOMING close. Inaugural Confirmationing and the authored Cross sweep use separate current tokens and geometric origins. The seated LONG PRESS and its button open a read-only account. The Table report exposes computational TURN order and exact source ancestry, including the two separately identified inaugural `0` references and the prospective draft identity.
+The private witness adds an inaugural FIRST arrest on capture, signed swirl ordering, election followed by entry through the elected Door, and an upper-boundary ROOMING close. Closing an acquired ROOMING calls the existing responsive Return and retains the signed material receipt. Inaugural Confirmationing and the authored Cross sweep use separate current tokens and geometric origins. The seated LONG PRESS and its button open a read-only account. The Table report exposes computational TURN order and exact source ancestry, including the two separately identified inaugural `0` references and the prospective draft identity.
 
 The `groundward-steering/2` writer uses EN-Furnishingmentings, RE-Relationings and RE-Standings. Each CSV row carries its version. The Return signature binds the schema and other two exact CSV hashes to the Holding and audience. The original writer remains available. Its names, signed bytes and resource inventories can still be read using version 1. Both writers use the same ordinary authenticated Return and source checks.
 
@@ -35,7 +35,7 @@ The candidate changes six added and seventeen modified source paths relative to 
 
 ## Exact private replay
 
-Executable checkpoint `892652f93161797bd717c6944b9b09e9ff4be72b` completed the desktop and portrait replays. Each ran three guarded computational material TURNs, exercised distinct native Pocketing addresses and returned the exact signed files for both schemas after a server restart. The replay used synthetic Strings and a disposable Holding. The installed appliance reported `38bd0b490124a7bf8c1ddbbd245690b9004c46b5` through its separate loopback status route.
+Executable checkpoint `a9974a2fbd4dacdc264e2478088cf8f40aa8dd01` completed the desktop and portrait replays. Each ran three guarded computational material TURNs, exercised distinct native Pocketing addresses, closed ROOMING after acquisition and returned both signed schemas after a server restart. A separate portrait witness completed FIRST and signed swirl on one captured contact without advancing TURN. The replay used synthetic Strings and a disposable Holding. The installed appliance reported `38bd0b490124a7bf8c1ddbbd245690b9004c46b5` through its separate loopback status route.
 
 ## Outstanding appointments
 
@@ -43,6 +43,6 @@ The ordinary HEEx passes the two signed charts to the Three.js and Paper.js Rega
 
 ## Reproduction
 
-Use a disposable database whose name starts with `psm_eighteenth_candidate_`. Point `PSM_DEV_DATABASE` and `PSM_COMPOSITION_FIXTURE_DB` at that database, migrate it and set `EIGHTEENTH_EXPECT_BUILD` to the exact clean checkout. Enable `PSM_DIORAMA_FIXTURE`, `PSM_ROUND27_WITNESS` and `PSM_TWENTY_EIGHTH_WITNESS`. The private appliance listens on `http://127.0.0.1:4340/machine` after starting `mix run --no-start --no-halt scripts/eighteenth-responsive-private.exs`. The constitutional workflow provisions the alternate source root, browser and disposable Cabinet for the main and restart witnesses.
+Use a disposable database whose name starts with `psm_eighteenth_candidate_`. Point `PSM_DEV_DATABASE` and `PSM_COMPOSITION_FIXTURE_DB` at that database, migrate it and set `EIGHTEENTH_EXPECT_BUILD` to the exact clean checkout. Enable `PSM_DIORAMA_FIXTURE`, `PSM_ROUND27_WITNESS` and `PSM_TWENTY_EIGHTH_WITNESS`. Set `PSM_APPLIANCE_SECRET` to a fresh private secret and retain it across the two preview processes when testing restart. Use a disposable private Cabinet root for the synthetic browser witness. The private appliance listens on `http://127.0.0.1:4340/machine` after starting `mix run --no-start --no-halt scripts/eighteenth-responsive-private.exs`. The constitutional workflow provisions the alternate source root, browser and disposable Cabinet for the main and restart witnesses.
 
 Regenerate the native measurements with `MIX_ENV=test mix run --no-start -e 'IO.puts(Jason.encode!(PublicSituationMachineTurnZero.Architecture.OriginatingStanding.read(), pretty: true))'`.

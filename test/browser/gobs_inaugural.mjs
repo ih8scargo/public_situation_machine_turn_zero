@@ -1040,16 +1040,7 @@ try {
                 await page.reload();
                 await ready();
                 await upper.waitFor({state:"detached"});
-                await page.evaluate(()=>{
-                  const root=document.querySelector("#civic-instrument");
-                  const button=document.createElement("button");
-                  button.setAttribute("phx-click","responsive");
-                  button.setAttribute("phx-value-operation","arrive");
-                  button.setAttribute("phx-value-id","ROOMING/01");
-                  root.append(button);
-                  button.click();
-                  button.remove();
-                });
+                await page.locator('#civic-aperture [data-responsive-door="ROOMING/01"][data-operation="arrive"]').press("Enter");
                 await page.locator('#constitutional-middle[data-turn="3"]').waitFor();
                 assert.deepEqual((await section()).identity,before);
                 assert.deepEqual(await receiptOf(),receipt);
