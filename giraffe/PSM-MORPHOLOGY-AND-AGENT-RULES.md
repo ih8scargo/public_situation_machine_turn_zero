@@ -244,3 +244,8 @@ The Constitutioning Human appoints this title in Eleventh Constitutional COMPOSE
 ### December 3, 2026 · Fourteenth Corrective Addendum One
 
 The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thirteenth Correspondencing form “Oscillationaryness Gauge” remains historically retrievable and carries no appointed authority. Use the canonical form in current Rail Line, constituent, specification and OUT-Reading-Menting records. FOUR retains return-inspection through particular signed variation relative to its fixed THREE/SIX reference and WHERE WITHIN. The existing `gauge` identity and computation key carry their exact prior custody. A comparison or Sectioning gives no pressure, comfort, Airiness or Lanterning threshold. [Originating witnesses, current operationings and plate](../docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md)
+
+
+## December 7, 2026 — Human reappointment of the continuous Prepositioning
+
+**UP BY ONE THROUGH BY OUT BY ONE** is the exact contemporary Inscriptioning, without commas. UP BY is FOR Standing; OUT BY is FOR Projectioning. THROUGH BY stands as two words in this particular Inscriptioning. Earlier variants retain historical custody; this does not replace independently appointed THROUGHBY elsewhere. Authority: the December 7 Human correction in the maintained RE-TREADING room and the incoming Human's express instruction to update the register.
