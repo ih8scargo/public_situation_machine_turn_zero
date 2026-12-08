@@ -382,3 +382,8 @@ The [RE-STANDING Engineering return](../inspectioning/gobs-twenty-seventh-re-sta
 ## Twenty-Seventh · Two Arrows Every TURN
 
 The [Two Arrows Engineering return](../inspectioning/gobs-two-arrows.md) records the prospective forward ray meeting and keeps the computational Tail and the mounted Landinging-DOWN closure distinct. The directed Cage legs, exact Tail mount and occupied P1–P8 support remain source obligations.
+
+
+## Twenty-Eighth originating Standing
+
+`OriginatingStanding` poses the inherited Human landmarks in a same-height approach comparison, using the signed inward bearing of surveyed Door EIGHT. It relates the reliable HERE Square, an exact rigid comparison of folded THERE, and the Stage strip from the reliable S-E-A-M to the Bar hinge. The P1 ray comparisons miss the finite Cage opening. The physical support station, bodily issuing transform, closing geometry, mounted Door and mounted Table remain open. [Source, verification and outstanding registrations](../inspectioning/gobs-twenty-eighth-originating-standing.md)

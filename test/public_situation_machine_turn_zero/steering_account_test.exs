@@ -92,6 +92,45 @@ defmodule PublicSituationMachineTurnZero.SteeringAccountTest do
     assert docs["furnishments"] =~ "exact optional resource"
   end
 
+  test "contemporary offices bind the exact version, audience, and all three files" do
+    identity = %{"audience" => "appointed", "holding" => "personal", "turn" => 0}
+    schema = SteeringAccount.contemporary_schema()
+    assert {:ok, old} = SteeringAccount.snapshot(Endpoint, identity, nil, "primary")
+    assert {:ok, files} = SteeringAccount.snapshot(Endpoint, identity, nil, "primary", schema)
+
+    assert Enum.sort(Map.keys(files)) == ~w(EN-Furnishingmentings RE-Relationings RE-Standings)
+    assert Enum.all?(Map.values(files), &String.contains?(&1, schema))
+    assert files["RE-Standings"] =~ "EN-Furnishingmentings.csv"
+
+    assert {:ok, %{"identity" => ^identity, "schema" => ^schema}} =
+             SteeringAccount.restore(Endpoint, identity, files, "primary")
+
+    assert {:ok, returned} = SteeringAccount.restore(Endpoint, identity, old, "primary")
+    refute Map.has_key?(returned, "schema")
+
+    renamed = %{
+      "EN-Furnishingmentings" => old["furnishments"],
+      "RE-Relationings" => old["relationings"],
+      "RE-Standings" => old["standing"]
+    }
+
+    assert {:error, reason} = SteeringAccount.restore(Endpoint, identity, renamed, "primary")
+    assert reason =~ "signed schema"
+
+    for {office, bytes} <- files do
+      changed = Map.put(files, office, String.replace(bytes, schema, "unregistered"))
+      assert {:error, _} = SteeringAccount.restore(Endpoint, identity, changed, "primary")
+    end
+
+    assert {:error, _} =
+             SteeringAccount.restore(
+               Endpoint,
+               %{identity | "audience" => "other"},
+               files,
+               "primary"
+             )
+  end
+
   defp paths do
     "priv/grounding/twenty-sixth/steering-resources.csv"
     |> File.read!()

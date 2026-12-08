@@ -1,6 +1,8 @@
 defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
   use PublicSituationMachineTurnZeroWeb, :html
 
+  alias PublicSituationMachineTurnZero.Grounding.SteeringAccount
+
   attr :reading, :map, required: true
 
   def controls(assigns) do
@@ -120,13 +122,27 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
   attr :account, :any, default: nil
 
   def steering(assigns) do
-    assigns = assign(assigns, :form, to_form(%{"location" => "primary"}, as: :steering))
+    registry = Map.fetch!(SteeringAccount.registries(), SteeringAccount.contemporary_schema())
+
+    assigns =
+      assign(assigns,
+        form: to_form(%{"location" => "primary"}, as: :steering),
+        contemporary_offices: [registry.resources, registry.relations, registry.standing]
+      )
 
     ~H"""
     <details id="steering-groundward" class="ordinary-upstanding-controls" open={@account != nil}>
       <summary>Groundward · Steering AT REST</summary>
       <button type="button" id="steering-read" phx-click="steering-snapshot">
         Read this locality
+      </button>
+      <button
+        type="button"
+        id="steering-read-contemporary"
+        phx-click="steering-snapshot"
+        phx-value-format="contemporary"
+      >
+        Read the contemporary Groundward offices
       </button>
       <%= case @account do %>
         <% {:snapshot, {:ok, files}} -> %>
@@ -173,6 +189,25 @@ defmodule PublicSituationMachineTurnZeroWeb.UpstandingView do
         />
         <button id="steering-submit" type="submit">Furnish for exact Return</button>
       </.form>
+      <details id="steering-contemporary-return">
+        <summary>Return through the contemporary Groundward offices</summary>
+        <.form for={@form} id="steering-furnish-contemporary" phx-submit="steering-restore">
+          <.input
+            id="steering_contemporary_location"
+            field={@form[:location]}
+            type="select"
+            label="Resource locality"
+            options={[{"Primary", "primary"}, {"Alternate", "alternate"}]}
+          />
+          <.input
+            :for={office <- @contemporary_offices}
+            field={@form[office]}
+            type="textarea"
+            label={office <> ".csv"}
+          />
+          <button id="steering-submit-contemporary" type="submit">Furnish for exact Return</button>
+        </.form>
+      </details>
     </details>
     """
   end

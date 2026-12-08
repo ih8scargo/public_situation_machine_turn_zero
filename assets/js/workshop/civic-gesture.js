@@ -16,6 +16,18 @@ export const CivicGesture={
         this.beginInaugural(event)
         return
       }
+      if(this.el.dataset.originatingCourse&&event.isPrimary&&event.button===0&&!this.start){
+        const stage=event.target.closest("#constitutional-cross")&&this.el.dataset.originatingStage
+        const held=event.target.closest("#responsive-cob,#autonomous-central-cob,#groundward-landinging")
+        if(stage||held){
+          const inverse=this.el.querySelector("#civic-glass").getScreenCTM().inverse()
+          const from=this.aperturePoint(event,inverse)
+          this.start={id:event.pointerId,originating:true,stage,from,inverse,
+            started:performance.now(),travel:0,held:!!held,token:this.el.dataset.originatingStageToken}
+          this.el.setPointerCapture(event.pointerId)
+          return
+        }
+      }
       const pinning=event.target.closest("[data-upstanding-grip]")
       if(event.isPrimary&&event.button===0&&pinning&&!this.start){
         this.start={id:event.pointerId,pinning:pinning.dataset.upstandingGrip,x:event.clientX}
@@ -65,6 +77,11 @@ export const CivicGesture={
     },options)
     this.el.addEventListener("pointermove",event=>{
       const start=this.start
+      if(start?.originating&&start.id===event.pointerId){
+        const point=this.aperturePoint(event,start.inverse)
+        start.travel=Math.max(start.travel,Math.hypot(point[0]-start.from[0],point[1]-start.from[1]))
+        return
+      }
       if(start?.inaugural&&start.id===event.pointerId){
         this.moveInaugural(event,start)
         return
@@ -94,6 +111,18 @@ export const CivicGesture={
       const start=this.start
       if(start?.id!==event.pointerId) return
       this.start=null
+      if(start.originating){
+        const toward=this.aperturePoint(event,start.inverse)
+        const travel=Math.max(start.travel,Math.hypot(toward[0]-start.from[0],toward[1]-start.from[1]))
+        if(start.stage&&toward[1]-start.from[1]>=32){
+          this.pushEvent("originating-stage-sweep",{token:start.token,staging:start.stage,from:start.from,toward})
+        }else if(travel<8&&performance.now()-start.started>=650){
+          this.pushEvent("originating-hold",{})
+        }else if(!start.stage&&travel<10&&start.held){
+          this.attendCob()
+        }
+        return
+      }
       if(start.pinning){
         const delta=Math.max(-90,Math.min(90,180*(event.clientX-start.x)/this.el.clientWidth))
         this.pushEvent("upstanding",{action:"grip",token:start.pinning,delta})
@@ -216,8 +245,16 @@ export const CivicGesture={
     const inverse=glass.getScreenCTM().inverse()
     const point=this.aperturePoint(event,inverse)
     const target=event.target.closest("[data-inaugural-target]")?.dataset
+    const originating=!!this.el.dataset.originatingCourse
+    let phase=this.el.dataset.inauguralPhase
+    if(originating&&phase==="rest"){
+      this.inaugural("touch")
+      phase="seated"
+    }
     this.start={
-      inaugural:true,id:event.pointerId,phase:this.el.dataset.inauguralPhase,
+      inaugural:true,id:event.pointerId,phase,originatingCourse:originating,
+      started:performance.now(),travel:0,doorToken:this.el.dataset.doorElection,
+      electedDoor:this.el.dataset.electedDoor,roomingToken:this.el.dataset.roomingRevision,
       token:this.el.dataset.inauguralToken,inverse,start:point,last:point,
       samples:[point],target:target?.inauguralTarget,targetId:target?.id,lastSent:0,
     }
@@ -229,6 +266,7 @@ export const CivicGesture={
   },
   moveInaugural(event,gesture){
     const point=this.aperturePoint(event,gesture.inverse)
+    gesture.travel=Math.max(gesture.travel,Math.hypot(point[0]-gesture.start[0],point[1]-gesture.start[1]))
     if(gesture.phase==="seated"){
       const [x,y]=gesture.samples.at(-1)
       if(Math.hypot(point[0]-x,point[1]-y)<3||gesture.samples.length>=95) return
@@ -250,15 +288,22 @@ export const CivicGesture={
     const toward=this.aperturePoint(event,gesture.inverse)
     const from=gesture.start
     const travel=Math.hypot(toward[0]-from[0],toward[1]-from[1])
-    if(gesture.phase==="seated"){
+    if(gesture.originatingCourse&&travel<8&&gesture.travel<8&&performance.now()-gesture.started>=650){
+      this.pushEvent("originating-hold",{})
+    } else if(gesture.phase==="seated"){
       this.inaugural("swirl-finish",{samples:[...gesture.samples,toward]})
+    } else if(gesture.target==="upper-rooming"&&gesture.originatingCourse&&travel>=14){
+      this.inaugural("close-rooming",{token:gesture.roomingToken,from,toward})
+    } else if(gesture.target==="door"&&gesture.originatingCourse&&travel>=14){
+      if(gesture.targetId===gesture.electedDoor)
+        this.inaugural("open-door",{id:gesture.targetId,token:gesture.doorToken,from,toward})
     } else if(gesture.phase==="rest"&&travel<14){
       this.inaugural("touch")
     } else if(gesture.phase==="locked"&&gesture.target==="cross"&&travel>=14){
       this.inaugural("confirm",{token:gesture.token,from,toward})
     } else if(gesture.target==="there"&&travel>=6){
       this.inaugural("there",{point:toward})
-    } else if(gesture.target&&travel<14){
+    } else if(gesture.target&&gesture.target!=="upper-rooming"&&travel<14){
       this.inaugural(gesture.target,{id:gesture.targetId,point:toward})
     }
   },
@@ -273,6 +318,10 @@ export const CivicGesture={
       this.inaugural("touch")
     } else if(activation&&phase==="seated"){
       this.inaugural("swirl-keyboard")
+    } else if(event.key==="ArrowUp"&&target?.id===this.el.dataset.electedDoor&&this.el.dataset.doorElection){
+      this.inaugural("open-door-keyboard",{id:target.id,token:this.el.dataset.doorElection})
+    } else if(event.key==="Escape"&&this.el.dataset.roomingRevision){
+      this.inaugural("close-rooming-keyboard",{token:this.el.dataset.roomingRevision})
     } else if(event.key==="ArrowDown"&&phase==="locked"&&target?.inauguralTarget==="cross"){
       this.inaugural("confirm-keyboard",{token:this.el.dataset.inauguralToken})
     } else if(["ArrowLeft","ArrowRight"].includes(event.key)){

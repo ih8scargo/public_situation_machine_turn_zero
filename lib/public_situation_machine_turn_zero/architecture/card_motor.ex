@@ -202,7 +202,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     result =
       cond do
-        operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_confirm) and
+        operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_rooming_close inaugural_confirm) and
           side == "A" and
             is_binary(data["holding"]) ->
           inaugural(state, operation, data)
@@ -410,6 +410,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   defp inaugural(state, "inaugural_rooming", data),
     do: InauguralComingAboard.elect_rooming(state, data)
+
+  defp inaugural(state, "inaugural_rooming_close", _),
+    do: InauguralComingAboard.close_rooming(state)
 
   defp inaugural(state, "inaugural_confirm", data) do
     with {:ok, next, office, reading} <- InauguralComingAboard.confirm(state, data["lock"]) do

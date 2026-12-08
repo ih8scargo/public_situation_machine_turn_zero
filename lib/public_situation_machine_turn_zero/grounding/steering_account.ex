@@ -34,14 +34,31 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
                      |> Enum.map(&String.split(&1, ",", parts: 3))
   @re_standing_consumers "b0506d092e62b946159d22449be087922e24e9ec"
   @schema "groundward-steering/1"
+  @current_schema "groundward-steering/2"
+  @registries %{
+    @schema => %{
+      resources: "furnishments",
+      relations: "relationings",
+      standing: "standing"
+    },
+    @current_schema => %{
+      resources: "EN-Furnishingmentings",
+      relations: "RE-Relationings",
+      standing: "RE-Standings"
+    }
+  }
   @salt "ordinary groundward steering account"
   @limit 360_000
   @furnishments ~w(schema bundle_id resource_id kind constitutional_locality source_ref source_revision sha256 requires_id availability verification_ref)
   @relationings ~w(schema bundle_id relation_id operation_id from_id toward_id office appointment_ref frame_from frame_toward forward_ref inverse_ref view source_revision disposition)
   @standing ~w(schema bundle_id operation_id predecessor_id occasion_kind appointment_ref requirements_ref material_ref turn revision receipt_ref result_ref disposition refusal_ref return_ref)
 
-  def snapshot(context, identity, reading, location) do
-    with :ok <- resources_available(location) do
+  def registries, do: @registries
+  def contemporary_schema, do: @current_schema
+
+  def snapshot(context, identity, reading, location, schema \\ @schema) do
+    with {:ok, registry} <- registry(schema),
+         :ok <- resources_available(location) do
       bundle = Ecto.UUID.generate()
       closure = closure_account(get_in(reading, ["closure"]))
       seventh = get_in(reading, ["seventh"])
@@ -92,7 +109,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
             station_resources ++
             appointed ++
             afforded ++
-            ordinary_resources(bundle, ordinary_ledger)
+            ordinary_resources(bundle, ordinary_ledger),
+          schema
         )
 
       relations =
@@ -119,7 +137,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
           end) ++
             Enum.flat_map(stations, &station_relations(bundle, &1)) ++
             signed_relations ++
-            sensory_relations(bundle, sensory) ++ ordinary_relations(bundle, ordinary_ledger)
+            sensory_relations(bundle, sensory) ++ ordinary_relations(bundle, ordinary_ledger),
+          schema
         )
 
       operation = Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal))
@@ -147,6 +166,11 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
           operation
         end
 
+      operation =
+        if schema == @current_schema && is_map(reading["originatingStanding"]),
+          do: Map.put(operation, "originatingStanding", reading["originatingStanding"]),
+          else: operation
+
       state = %{
         "bundle" => bundle,
         "identity" => identity,
@@ -155,23 +179,35 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         "relations" => FurnishingSurface.digest(relations)
       }
 
+      state = if schema == @schema, do: state, else: Map.put(state, "schema", schema)
       anchor = Phoenix.Token.sign(context, @salt, state)
-      standing = standing_csv(state, anchor)
-      {:ok, %{"furnishments" => resources, "relationings" => relations, "standing" => standing}}
+      standing = standing_csv(state, anchor, schema, registry)
+
+      {:ok,
+       %{
+         registry.resources => resources,
+         registry.relations => relations,
+         registry.standing => standing
+       }}
     end
   end
 
   def restore(context, identity, documents, location) do
-    with {:ok, anchor} <- anchor(documents["standing"]),
+    with {:ok, schema, registry} <- filing_registry(documents),
+         standing <- documents[registry.standing],
+         {:ok, anchor} <- anchor(standing),
          {:ok, %{"identity" => ^identity} = state} <-
            Phoenix.Token.verify(context, @salt, anchor, max_age: :infinity),
-         :ok <- exact(documents["furnishments"], state["resources"], "furnishments.csv"),
-         :ok <- exact(documents["relationings"], state["relations"], "relationings.csv"),
-         true <- documents["standing"] == standing_csv(state, anchor),
+         :ok <- signed_schema(state, schema),
+         :ok <-
+           exact(documents[registry.resources], state["resources"], registry.resources <> ".csv"),
+         :ok <-
+           exact(documents[registry.relations], state["relations"], registry.relations <> ".csv"),
+         true <- standing == standing_csv(state, anchor, schema, registry),
          :ok <- resources_available(location),
          :ok <- ordinary_sources_available(state),
          {:ok, files} <- sensory_files_for(state["operation"]["sensoryConsumers"]) do
-      returned = Map.take(state, ~w(bundle identity operation))
+      returned = Map.take(state, ~w(bundle identity operation schema))
 
       if get_in(state, ["operation", "sensory"]) do
         unavailable =
@@ -186,9 +222,31 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     else
       {:error, :invalid} -> {:error, "The Groundward Standing signature did not verify."}
       {:error, _} = error -> error
-      false -> {:error, "standing.csv has an incompatible schema, result or reference."}
+      false -> {:error, "The Standing CSV has an incompatible schema, result or reference."}
       _ -> {:error, "The signed Standing is stale or belongs to another Holding or audience."}
     end
+  end
+
+  defp registry(schema) do
+    case Map.fetch(@registries, schema) do
+      {:ok, registry} -> {:ok, registry}
+      :error -> {:error, "Unknown Groundward filing schema."}
+    end
+  end
+
+  defp filing_registry(documents) do
+    case Enum.filter(@registries, fn {_, registry} ->
+           Map.has_key?(documents, registry.standing)
+         end) do
+      [{schema, registry}] -> {:ok, schema, registry}
+      _ -> {:error, "Furnish one Groundward filing with its registered office names."}
+    end
+  end
+
+  defp signed_schema(state, schema) do
+    if Map.get(state, "schema", @schema) == schema,
+      do: :ok,
+      else: {:error, "The signed schema does not belong to these Groundward offices."}
   end
 
   defp ordinary_sources_available(state) do
@@ -699,7 +757,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     end)
   end
 
-  defp standing_csv(state, anchor) do
+  defp standing_csv(state, anchor, schema, registry) do
     id = state["identity"]
     operation = state["operation"]
 
@@ -716,7 +774,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
           if(index > 0, do: "operation/#{index - 1}"),
           event["office"],
           id["pocket"],
-          "furnishments.csv",
+          registry.resources <> ".csv",
           id["material"],
           id["turn"],
           id["revision"],
@@ -765,7 +823,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         ordinary_standing(
           state,
           (operation["ordinaryContext"] || []) ++ arrow_rows(operation["twoArrows"])
-        ) ++ [signed_return]
+        ) ++ [signed_return],
+      schema
     )
   end
 
@@ -826,7 +885,12 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   defp reference(value),
     do: value |> :erlang.term_to_binary([:deterministic]) |> FurnishingSurface.digest()
 
-  defp csv(header, rows), do: Enum.map_join([header | rows], "", &row/1)
+  defp csv(header, rows, @schema), do: Enum.map_join([header | rows], "", &row/1)
+
+  defp csv(header, rows, @current_schema) do
+    row(header) <>
+      Enum.map_join(rows, "", fn [@schema | fields] -> row([@current_schema | fields]) end)
+  end
 
   defp row(fields) do
     Enum.map_join(fields, ",", fn value ->

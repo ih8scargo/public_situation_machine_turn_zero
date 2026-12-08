@@ -15,9 +15,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     FurnishingSurface,
     InauguralComingAboard,
     OrdinaryContext,
+    OriginatingStanding,
     StandingLandinging,
     ReciprocalRegistration,
     ResponsiveApproach,
+    SeventhStaging,
     TheatreMotor,
     UpstandingRegarding
   }
@@ -52,6 +54,11 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
      assign(socket,
        civic: civic,
        integration: integration,
+       originating_mode: integration && session["originating_course"] == true,
+       originating_reading: nil,
+       inaugural_door_election: nil,
+       inaugural_rooming_token: Ecto.UUID.generate(),
+       inaugural_swirl_direction: 1,
        ordinary_context: nil,
        ordinary_resource: nil,
        resource_folder: nil,
@@ -271,6 +278,60 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp operation_event("finite-closure", _, socket), do: {:noreply, socket}
 
+  defp operation_event(
+         "originating-regard",
+         _,
+         %{assigns: %{originating_mode: true, civic_folder: %{}, cards: cards}} = socket
+       ) do
+    if SeatEqualization.read(cards)["taken"] do
+      if socket.assigns.originating_reading do
+        {:noreply, assign(socket, :originating_reading, nil)}
+      else
+        reading = OriginatingStanding.read()
+        {:noreply, assign(socket, :originating_reading, reading)}
+      end
+    else
+      {:noreply, socket}
+    end
+  end
+
+  defp operation_event(
+         "originating-hold",
+         _,
+         %{assigns: %{originating_mode: true, originating_reading: nil}} = socket
+       ),
+       do: operation_event("originating-regard", %{}, socket)
+
+  defp operation_event("originating-hold", _, socket), do: {:noreply, socket}
+
+  defp operation_event(
+         "originating-stage-sweep",
+         %{"token" => token, "staging" => staging} = data,
+         %{
+           assigns: %{
+             originating_mode: true,
+             material_role: :ft,
+             ordinary_context: %{view: %{middle: %{cross: center}}}
+           }
+         } =
+           socket
+       )
+       when is_binary(token) and is_binary(staging) do
+    if InauguralComingAboard.cross_origin?(data["from"], center) &&
+         InauguralComingAboard.downward?(data["from"], data["toward"]) &&
+         SeventhStaging.id(SeventhStaging.current(socket.assigns.cards)) == staging do
+      operation_event(
+        "card-motor",
+        %{"operation" => "surface_open", "token" => token, "staging" => staging},
+        socket
+      )
+    else
+      {:noreply, socket}
+    end
+  end
+
+  defp operation_event("originating-stage-sweep", _, socket), do: {:noreply, socket}
+
   defp operation_event("ordinary-reference-full", _, %{assigns: %{integration: true}} = socket),
     do: {:noreply, update(socket, :ordinary_reference_full, &(!&1))}
 
@@ -327,7 +388,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp operation_event(
          "steering-snapshot",
-         _,
+         params,
          %{assigns: %{fifth_mode: true, civic_folder: %{"id" => folder}}} = socket
        ) do
     assigns = socket.assigns
@@ -367,7 +428,27 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
             legacy_snapshot(cards, assigns)
           end
 
-        SteeringAccount.snapshot(socket, identity, reading, "primary")
+        case params["format"] do
+          "contemporary" ->
+            SteeringAccount.snapshot(
+              socket,
+              identity,
+              if(assigns.originating_mode,
+                do:
+                  Map.put(reading || %{}, "originatingStanding", %{
+                    "frames" => OriginatingStanding.read(),
+                    "table" =>
+                      OriginatingStanding.table(cards, FurnishingSurface.ordinary_proposal(cards))
+                  }),
+                else: reading
+              ),
+              "primary",
+              SteeringAccount.contemporary_schema()
+            )
+
+          _ ->
+            SteeringAccount.snapshot(socket, identity, reading, "primary")
+        end
       end
 
     {:noreply, assign(socket, :steering_account, {:snapshot, outcome})}
@@ -811,7 +892,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   end
 
   defp operation_event("card-motor", %{"operation" => operation}, socket)
-       when operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_confirm),
+       when operation in ~w(inaugural_seat inaugural_within inaugural_rooming inaugural_rooming_close inaugural_confirm),
        do: {:noreply, socket}
 
   defp operation_event(
@@ -1254,7 +1335,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
         %{
           phase: phase,
-          door: (rooming && rooming["id"]) || InauguralComingAboard.prepared(),
+          door:
+            (assigns.inaugural_door_election && assigns.inaugural_door_election.door) ||
+              (rooming && rooming["id"]) || InauguralComingAboard.prepared(),
+          election: assigns.inaugural_door_election,
+          rooming_token:
+            if(assigns.originating_mode && rooming, do: assigns.inaugural_rooming_token),
+          door_direction: assigns.inaugural_swirl_direction,
           rooming: rooming,
           authored: false,
           progress: if(phase == "seated", do: assigns.inaugural_progress, else: 0),
@@ -1282,6 +1369,29 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
   defp inaugural_event(socket, action, data) do
     course = inaugural_presentation(socket.assigns)
     if course, do: inaugural_action(socket, course, action, data), else: socket
+  end
+
+  defp inaugural_action(
+         %{assigns: %{originating_mode: true}} = socket,
+         %{phase: "seated"},
+         action,
+         %{"samples" => samples}
+       )
+       when action in ["swirl", "swirl-finish"] do
+    signed = InauguralComingAboard.signed_swirl(samples, StandingLandinging.aperture_origin())
+
+    cond do
+      action == "swirl" ->
+        assign(socket, :inaugural_progress, abs(signed))
+
+      abs(signed) == 1 ->
+        socket
+        |> assign(:inaugural_swirl_direction, if(signed < 0, do: -1, else: 1))
+        |> apply_card("inaugural_within", %{})
+
+      true ->
+        assign(socket, :inaugural_progress, 0)
+    end
   end
 
   defp inaugural_action(socket, %{phase: "rest"}, "touch", _), do: inaugural_seat(socket)
@@ -1318,30 +1428,77 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  defp inaugural_action(socket, %{phase: phase}, "door", %{"id" => id})
-       when phase in ["within", "rooming", "locked"] do
-    approach = ResponsiveApproach.command(socket.assigns.responsive, "elect", %{"id" => id})
-
-    if approach.selected == id do
-      result = apply_card(socket, "inaugural_rooming", %{"door" => id})
-
-      if get_in(InauguralComingAboard.elected_rooming(result.assigns.cards), ["id"]) == id do
-        result =
-          assign(result, responsive: approach, inaugural_prospect: nil, inaugural_lock: nil)
-
-        case InauguralComingAboard.pockets(id) do
-          [pocket | _] ->
-            inaugural_prospect(result, id, pocket["key"], [0, 0])
-
-          [] ->
-            result
-        end
-      else
-        result
-      end
+  defp inaugural_action(
+         %{assigns: %{originating_mode: true}} = socket,
+         %{phase: phase},
+         "door",
+         %{"id" => id}
+       )
+       when phase in ["within", "rooming"] do
+    if ResponsiveApproach.rooming(id) do
+      assign(socket, inaugural_door_election: %{door: id, token: Ecto.UUID.generate()})
     else
       socket
     end
+  end
+
+  defp inaugural_action(
+         %{assigns: %{originating_mode: true}} = socket,
+         %{phase: phase, election: %{door: id, token: token}},
+         "open-door",
+         %{"id" => id, "token" => token, "from" => from, "toward" => toward}
+       )
+       when phase in ["within", "rooming"] do
+    doors = socket.assigns.ordinary_context.view.middle.inaugural.doors
+
+    with %{path: path} <- Enum.find(doors, &(&1.id == id)),
+         true <- InauguralComingAboard.door_origin?(path, from),
+         true <- InauguralComingAboard.upward?(from, toward) do
+      inaugural_open_rooming(socket, id)
+    else
+      _ -> socket
+    end
+  end
+
+  defp inaugural_action(
+         %{assigns: %{originating_mode: true}} = socket,
+         %{phase: phase, election: %{door: id, token: token}},
+         "open-door-keyboard",
+         %{"id" => id, "token" => token}
+       )
+       when phase in ["within", "rooming"],
+       do: inaugural_open_rooming(socket, id)
+
+  defp inaugural_action(
+         %{assigns: %{originating_mode: true}} = socket,
+         %{phase: phase, rooming_token: token},
+         "close-rooming",
+         %{"token" => token, "from" => from, "toward" => toward}
+       )
+       when phase in ["rooming", "locked"] and is_binary(token) do
+    if InauguralComingAboard.upper_rooming_origin?(from) &&
+         InauguralComingAboard.downward?(from, toward),
+       do: inaugural_close_rooming(socket),
+       else: socket
+  end
+
+  defp inaugural_action(
+         %{assigns: %{originating_mode: true}} = socket,
+         %{phase: phase, rooming_token: token},
+         "close-rooming-keyboard",
+         %{"token" => token}
+       )
+       when phase in ["rooming", "locked"] and is_binary(token),
+       do: inaugural_close_rooming(socket)
+
+  defp inaugural_action(
+         %{assigns: %{originating_mode: false}} = socket,
+         %{phase: phase},
+         "door",
+         %{"id" => id}
+       )
+       when phase in ["within", "rooming", "locked"] do
+    inaugural_open_rooming(socket, id)
   end
 
   defp inaugural_action(socket, %{phase: "rooming", door: door}, "pocket", %{"id" => id}),
@@ -1372,12 +1529,17 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     end
   end
 
-  defp inaugural_action(socket, %{phase: "rooming", prospect: %{} = prospect}, "cross", _),
-    do:
-      assign(socket,
-        inaugural_lock: %{token: Ecto.UUID.generate(), prospect: prospect},
-        card_objection: nil
-      )
+  defp inaugural_action(
+         socket,
+         %{phase: "rooming", prospect: %{} = prospect, election: nil},
+         "cross",
+         _
+       ),
+       do:
+         assign(socket,
+           inaugural_lock: %{token: Ecto.UUID.generate(), prospect: prospect},
+           card_objection: nil
+         )
 
   defp inaugural_action(socket, %{phase: "locked"}, "cross", _),
     do: assign(socket, inaugural_lock: nil, card_objection: nil)
@@ -1387,7 +1549,14 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
          "from" => from,
          "toward" => toward
        }) do
-    if InauguralComingAboard.downward?(from, toward) do
+    origin_aligned =
+      !socket.assigns.originating_mode ||
+        InauguralComingAboard.cross_origin?(
+          from,
+          socket.assigns.ordinary_context.view.middle.inaugural.selection.center
+        )
+
+    if origin_aligned && InauguralComingAboard.downward?(from, toward) do
       inaugural_confirmation(socket)
     else
       socket
@@ -1400,6 +1569,55 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
        do: inaugural_confirmation(socket)
 
   defp inaugural_action(socket, _, _, _), do: socket
+
+  defp inaugural_open_rooming(socket, id) do
+    approach = ResponsiveApproach.command(socket.assigns.responsive, "elect", %{"id" => id})
+
+    if approach.selected == id do
+      result = apply_card(socket, "inaugural_rooming", %{"door" => id})
+
+      if get_in(InauguralComingAboard.elected_rooming(result.assigns.cards), ["id"]) == id do
+        result =
+          assign(result,
+            responsive: approach,
+            inaugural_prospect: nil,
+            inaugural_lock: nil,
+            inaugural_door_election: nil,
+            inaugural_rooming_token: Ecto.UUID.generate()
+          )
+
+        case InauguralComingAboard.pockets(id) do
+          [pocket | _] ->
+            inaugural_prospect(result, id, pocket["key"], [0, 0])
+
+          [] ->
+            result
+        end
+      else
+        result
+      end
+    else
+      socket
+    end
+  end
+
+  defp inaugural_close_rooming(socket) do
+    result = apply_card(socket, "inaugural_rooming_close", %{})
+
+    if is_nil(InauguralComingAboard.elected_rooming(result.assigns.cards)) do
+      approach = %{result.assigns.responsive | selected: nil}
+
+      assign(result,
+        responsive: approach,
+        inaugural_prospect: nil,
+        inaugural_lock: nil,
+        inaugural_door_election: nil,
+        inaugural_rooming_token: Ecto.UUID.generate()
+      )
+    else
+      result
+    end
+  end
 
   defp inaugural_confirmation(socket) do
     result =

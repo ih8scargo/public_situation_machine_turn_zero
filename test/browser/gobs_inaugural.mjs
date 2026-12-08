@@ -9,6 +9,7 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL;
 const build = process.env.EIGHTEENTH_EXPECT_BUILD;
 const ribbonating = process.env.GOBS_RIBBON_WITNESS !== "false";
 const round27 = process.env.PSM_ROUND27_WITNESS === "true";
+const originating = process.env.PSM_TWENTY_EIGHTH_WITNESS === "true";
 const fifth = round27 || process.env.PSM_FIFTH_WITNESS === "true";
 const sixth = round27 || process.env.PSM_SIXTH_WITNESS === "true";
 const seventh = round27 || process.env.PSM_SEVENTH_WITNESS === "true";
@@ -108,6 +109,30 @@ try {
         for (const point of points.slice(1)) await move("touchMove",point);
         await up();
       };
+      const readContemporary = async () => {
+        await touchOrClick(id("steering-read-contemporary"));
+        const files = {};
+        for (const office of ["EN-Furnishingmentings","RE-Relationings","RE-Standings"]) {
+          const link = id("steering-download-"+office);
+          await link.waitFor({state:"attached"});
+          const data = await link.getAttribute("href");
+          files[office] = Buffer.from(data.split(",")[1],"base64").toString("utf8");
+          assert.ok(files[office].includes('"groundward-steering/2"'));
+        }
+        return files;
+      };
+      const returnContemporary = async files => {
+        const form = id("steering-contemporary-return");
+        if (await form.getAttribute("open")===null) await form.locator(":scope > summary").click();
+        for (const [office,bytes] of Object.entries(files)) await id("steering_"+office).fill(bytes);
+        await id("steering_contemporary_location").selectOption("alternate");
+        await touchOrClick(id("steering-submit-contemporary"));
+        await page.waitForFunction(()=> {
+          const reading = document.querySelector("#steering-return")?.dataset.standing;
+          return reading && JSON.parse(reading).schema==="groundward-steering/2";
+        });
+        return JSON.parse(await id("steering-return").getAttribute("data-standing")).operation.originatingStanding;
+      };
       const zero = async () => {
         assert.equal(await id("constitutional-middle").getAttribute("data-turn"),"0");
         const configuration = JSON.parse(await id("constitutional-middle").getAttribute("data-configuration"));
@@ -167,6 +192,8 @@ try {
           assert.deepEqual(signed.operation.sensory.table,expected.sensory.table);
           assert.equal(signed.operation.sensory.lanterning.attention.selected.target.turn,2);
           assert.equal(Object.keys(signed.operation.sensory.lanterning.attention.targets).length,2);
+          if (originating)
+            assert.deepEqual(await returnContemporary(expected.contemporaryFiles),expected.originatingStanding);
           await quietSounding(page);
         }
         if (seventh) {
@@ -256,12 +283,32 @@ try {
       await shot("rest");
       await id("anchored-circle").scrollIntoViewIfNeeded();
       const [start, finish] = await screen([[275,260],[275,330]]);
-      await trace([start,finish]);
-      await phase("rest");
+      if (!originating) {
+        await trace([start,finish]);
+        await phase("rest");
+      }
 
       await id("anchored-circle").scrollIntoViewIfNeeded();
       const [seatingPoint]=await screen([[275,260]]);
-      if (touch) await page.touchscreen.tap(seatingPoint.x,seatingPoint.y);
+      if (originating) {
+        await down(seatingPoint);
+        await phase("seated");
+        await page.waitForTimeout(700);
+        await up();
+        await id("originating-standing").waitFor();
+        await id("originating-signed-frames").locator("summary").click();
+        const frames = JSON.parse(await id("originating-signed-frames").locator("pre").textContent());
+        assert.ok(Math.abs(frames.human.eyeHeightResidual)<1e-9);
+        assert.ok(frames.charts.B.inverseResidual<1e-9);
+        assert.equal(frames.p1.originatingToCage.inside,false);
+        await id("originating-table-order").locator("summary").click();
+        const table = JSON.parse(await id("originating-table-order").locator("pre").textContent());
+        assert.equal(table.prospective.head.display,"0");
+        assert.equal(table.prospective.tail.display,"0");
+        await touchOrClick(id("originating-regard"));
+        await id("originating-standing").waitFor({state:"detached"});
+        await id("anchored-circle").scrollIntoViewIfNeeded();
+      } else if (touch) await page.touchscreen.tap(seatingPoint.x,seatingPoint.y);
       else await page.mouse.click(seatingPoint.x,seatingPoint.y);
       await phase("seated");
       await globe(false);
@@ -271,7 +318,7 @@ try {
       await shot("seated");
       const folded = await id("inaugural-approaching-fold").getAttribute("points");
       const ring = await screen(Array.from({length:31},(_,i) => [
-        275+65*Math.cos(i*Math.PI/15),272+65*Math.sin(i*Math.PI/15),
+        275+65*Math.cos(i*Math.PI/15),272+65*Math.sin((originating && touch ? -1 : 1)*i*Math.PI/15),
       ]));
       await down(ring[0]);
       for (const point of ring.slice(1,16)) await move("touchMove",point);
@@ -285,6 +332,10 @@ try {
       await globe(false);
       await zero();
       assert.equal(await page.locator("[data-inaugural-target=door]").count(),8);
+      if (originating) {
+        const order=await page.locator("[data-inaugural-target=door]").evaluateAll(doors=>doors.map(door=>door.dataset.id));
+        assert.deepEqual(order.slice(0,3),touch ? ["ROOMING/01","ROOMING/08","ROOMING/07"] : ["ROOMING/01","ROOMING/02","ROOMING/03"]);
+      }
       const bearings = await page.locator("[data-inaugural-target=door]").evaluateAll(doors =>
         Object.fromEntries(doors.map(door => [door.dataset.id,JSON.parse(door.dataset.bearing)])));
       const before = await id("inaugural-door-01").locator("polygon").getAttribute("points");
@@ -313,6 +364,14 @@ try {
           assert.ok(point,`Visible surveyed Door ${door}`);
           if (touch) await page.touchscreen.tap(point.x,point.y);
           else await page.mouse.click(point.x,point.y);
+          if (originating) {
+            await page.locator(`#civic-aperture[data-elected-door="${door}"]`).waitFor();
+            await zero();
+            if (touch && ordinal===2) {
+              const travelY=(await screen([[0,0],[0,54]])).reduce((delta,p,index)=>index ? p.y-delta : p.y,0);
+              await trace([point,{x:point.x,y:point.y-travelY}]);
+            } else await touchOrClick(id("inaugural-open-rooming"));
+          }
           const elected=page.locator(`#inaugural-standing[data-rooming="${door}"]`);
           await elected.waitFor();
           const floor=JSON.parse(await elected.getAttribute("data-rooming-floor"));
@@ -332,6 +391,12 @@ try {
             await phase("rooming");
             await elected.waitFor();
             owner = await id("civic-aperture").elementHandle();
+            if (originating) {
+              await id("civic-glass").scrollIntoViewIfNeeded();
+              await trace(await screen([[295,70],[296,122],[296,140]]));
+              await phase("within");
+              await zero();
+            }
           }
         }
       } else if (touch) {
@@ -339,7 +404,7 @@ try {
         await id("inaugural-refusal").getByText(/no inherited signed Pocketing/).waitFor();
         await phase("within");
       }
-      await touchOrClick(id("inaugural-door-01").locator("polygon"));
+      if (!originating) await touchOrClick(id("inaugural-door-01").locator("polygon"));
       await phase("rooming");
       assert.equal(await id("inaugural-there-plane").getAttribute("data-extent"),"4");
       assert.equal(await id("inaugural-footing").getAttribute("data-extent"),"2");
@@ -877,7 +942,7 @@ try {
               assert.equal(tableread.jacket.acquired[2].predecessor,tableread.jacket.acquired[1].id);
               await quietSounding(page);
               const thirdCabinet=await cabinetFile(third.identity.material,3);
-              let ordinaryDocuments, ordinaryContext, headTail, twoArrows;
+              let ordinaryDocuments, ordinaryContext, headTail, twoArrows, contemporaryFiles, originatingStanding;
               if (round27) {
                 const resource=selectedResource;
                 await touchOrClick(id("steering-read"));
@@ -917,12 +982,21 @@ try {
                 assert.deepEqual(ordinaryContext.find(row=>row.id==="tunnel").forward.filedResource,resource);
               }
 
+              if (originating) {
+                contemporaryFiles=await readContemporary();
+                originatingStanding=await returnContemporary(contemporaryFiles);
+                assert.deepEqual(originatingStanding.table.acquired.map(turn=>turn.turn),[1,2,3]);
+                assert.equal(originatingStanding.table.mount,null);
+                assert.ok(originatingStanding.frames.charts.B.inverseResidual<1e-9);
+              }
+
               soundingReading.newReference={reference:refreshed.acquired,held:audioread.sounding.held,
                 table:tableread.table,shimmer:tableread.shimmer,jacket:tableread.jacket,cabinet:thirdCabinet};
               recovery.viewports[width]={account,inauguralReceipt:receipt,section:third.identity,cabinet:thirdCabinet,
                 preceding:standing.acquired,acquired:refreshed.acquired,priorCabinet:secondCabinet,
                 censusDigest:seventhReading.grid.sourceDigest,
                 ...(round27 ? {ordinaryDocuments,ordinaryContext,headTail,twoArrows} : {}),
+                ...(originating ? {contemporaryFiles,originatingStanding} : {}),
                 sensory:{jacket:tableread.jacket,profile:audioread.profile,sounding:audioread.sounding,
                   table:tableread.table,shimmer:tableread.shimmer}};
               if (visuals) await shot("sounding-jacket");

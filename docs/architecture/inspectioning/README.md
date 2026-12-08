@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Twenty-Eighth Originating Standing](gobs-twenty-eighth-originating-standing.md) records the signed Human and Square comparisons, ordinary ROOMING controls, protected Table order and exact Groundward formats.
+
 [Gobs · Two Arrows Every TURN](gobs-two-arrows.md) records the signed Eye and Projectioning meeting, held Tail and computational consequence, and the mounted closure refusals.
 
 [Gobs · Twenty-Seventh RE-STANDING](gobs-twenty-seventh-re-standing.md) records the signed native Head–Tail comparison, exact computational succession and the historical Sounding acknowledgement.

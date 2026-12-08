@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
     FurnishingSurface,
     HornTunneling,
     InstrumentedSurfacing,
+    OriginatingStanding,
     ResponsiveApproach,
     SeatEqualization,
     SeventhStaging,
@@ -74,6 +75,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
   attr :card, :boolean
   attr :regarding, :map
 
+  attr :originating_mode, :boolean, default: false
+  attr :originating_reading, :map, default: nil
   attr :ordinary_context, :map, default: nil
   attr :ordinary_reference_full, :boolean, default: false
   attr :resource_folder, :map, default: nil
@@ -164,6 +167,18 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
            (assigns.cards["ordinary_aboard"] &&
               (assigns.responsive.locality == "ROOMING/01" ||
                  (assigns.card_side == "B" && is_nil(assigns.responsive.locality)))))
+
+    originating_stage =
+      if assigns.originating_mode && central && !introductory && assigns.card_side == "A" &&
+           SeventhStaging.current(assigns.cards) &&
+           FurnishingSurface.ordinary_ready?(assigns.cards, surface) do
+        %{
+          token: FurnishingSurface.token(assigns.cards, surface),
+          staging: SeventhStaging.id(SeventhStaging.current(assigns.cards))
+        }
+      end
+
+    assigns = assign(assigns, :originating_stage, originating_stage)
 
     center_approach =
       if central && assigns.card_side == "B" && assigns.folder do
@@ -357,6 +372,12 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               data-diorama={@diorama && "true"}
               data-inaugural-phase={@introductory && @coming_aboard.phase}
               data-inaugural-token={@coming_aboard && @coming_aboard.token}
+              data-originating-course={@originating_mode && "true"}
+              data-door-election={@coming_aboard && get_in(@coming_aboard, [:election, :token])}
+              data-elected-door={@coming_aboard && get_in(@coming_aboard, [:election, :door])}
+              data-rooming-revision={@coming_aboard && @coming_aboard[:rooming_token]}
+              data-originating-stage={@originating_stage && @originating_stage.staging}
+              data-originating-stage-token={@originating_stage && @originating_stage.token}
               data-central={@central && "true"}
               data-grand-opening={@inaugural && @card_side == "A" && "true"}
               data-shellhouse-grab={@diorama && is_nil(@responsive.locality) && "true"}
@@ -390,6 +411,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   )
                 }
               >
+                <rect
+                  :if={@originating_mode && @coming_aboard && @coming_aboard[:rooming_token]}
+                  id="inaugural-upper-rooming"
+                  x="0"
+                  y="0"
+                  width="600"
+                  height="108"
+                  fill="transparent"
+                  data-inaugural-target="upper-rooming"
+                />
                 <rect
                   :if={!@central}
                   class="toy-box-frame"
@@ -715,6 +746,67 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
             {@card_objection ||
               "This Gallery Door has no inherited signed Pocketing receiver. The ROOMING is elected."}
           </p>
+          <nav
+            :if={
+              @originating_mode && @introductory &&
+                (@coming_aboard[:election] || @coming_aboard[:rooming_token])
+            }
+            class="diorama-actions"
+            aria-label="Elected ROOMING"
+          >
+            <button
+              :if={@coming_aboard[:election]}
+              id="inaugural-open-rooming"
+              type="button"
+              phx-click="inaugural"
+              phx-value-action="open-door-keyboard"
+              phx-value-id={@coming_aboard.election.door}
+              phx-value-token={@coming_aboard.election.token}
+            >Open elected Door</button>
+            <button
+              :if={@coming_aboard[:rooming_token]}
+              id="inaugural-close-rooming"
+              type="button"
+              phx-click="inaugural"
+              phx-value-action="close-rooming-keyboard"
+              phx-value-token={@coming_aboard.rooming_token}
+            >Close ROOMING</button>
+          </nav>
+          <button
+            :if={@originating_mode && @folder && SeatEqualization.read(@cards)["taken"]}
+            id="originating-regard"
+            type="button"
+            phx-click="originating-regard"
+            aria-expanded={to_string(@originating_reading != nil)}
+            aria-controls="originating-standing"
+          >Regard the originating Standing</button>
+          <section
+            :if={@originating_reading}
+            id="originating-standing"
+            aria-label="Originating Human and Table"
+          >
+            <dl>
+              <dt>Shared Eye level</dt>
+              <dd>{@originating_reading["human"]["sharedEyeWorldHeight"]} native extents</dd>
+              <dt>Approach FROM EIGHT</dt>
+              <dd>{@originating_reading["human"]["remaining"]}</dd>
+              <dt>HERE, folded THERE, and Stage</dt>
+              <dd>{@originating_reading["squares"]["remaining"]}</dd>
+              <dt>P1 bodily issue</dt>
+              <dd>{@originating_reading["p1"]["remaining"]}</dd>
+            </dl>
+            <details id="originating-signed-frames">
+              <summary>Signed geometry in A and B</summary>
+              <pre class="overflow-x-auto">{Jason.encode!(@originating_reading, pretty: true)}</pre>
+            </details>
+            <details id="originating-table-order">
+              <summary>Table Confirmationing and Pocketing order</summary>
+              <pre class="overflow-x-auto">{Jason.encode!(
+                OriginatingStanding.table(@cards, FurnishingSurface.ordinary_proposal(@cards)),
+                pretty: true
+              )}</pre>
+            </details>
+          </section>
           <details :if={@introductory && @coming_aboard.phase == "within"} id="inaugural-quiet-alcove">
             <summary>THIS ONE SOME QUIET ALCOVE</summary>
             <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6eb74a59378fd2825b587472545d052ab903669f/giraffe/video-one/GIRAFFE-VIDEO-ONE.md#L2330-L2375">

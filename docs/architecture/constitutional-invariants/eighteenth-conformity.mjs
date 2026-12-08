@@ -286,7 +286,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                           if(arrows){
                                                                             assert.equal(arrows.comparison,"c810f1e7214b1aece0d82a61c4e559bd07200ee3");
                                                                             run("git",["merge-base","--is-ancestor",arrows.comparison,"HEAD"]);
-                                                                            assert.deepEqual(changed(arrows.comparison),arrows.sources,
+                                                                            const originatingPath=invariants+"/gobs-twenty-eighth-changed-sources.json";
+                                                                            const originating=changed(arrows.comparison).includes("A\t"+originatingPath)
+                                                                              ? read(originatingPath) : null;
+                                                                            if(originating){
+                                                                              assert.equal(originating.comparison,"eb79639e61619a95a1b619cf81fec75508832ec7");
+                                                                              run("git",["merge-base","--is-ancestor",originating.comparison,"HEAD"]);
+                                                                              assert.deepEqual(changed(originating.comparison),originating.sources,
+                                                                                "The originating Twenty-Eighth matches its exact source inventory.");
+                                                                            }
+                                                                            assert.deepEqual(changed(arrows.comparison,originating?.comparison),arrows.sources,
                                                                               "Two Arrows matches its exact source inventory.");
                                                                           }
                                                                           assert.deepEqual(changed(reStanding.comparison,arrows?.comparison),reStanding.sources,

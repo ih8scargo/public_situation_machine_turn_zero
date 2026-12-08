@@ -165,6 +165,7 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
         |> put_session(:seventh_course, settings[:seventh_course] == true)
         |> put_session(:sounding_course, settings[:sounding_course] == true)
         |> put_session(:integration_course, settings[:integration_course] == true)
+        |> put_session(:originating_course, settings[:originating_course] == true)
         |> put_session(:direct_arrival, settings[:direct_arrival] == true)
         |> put_session(:toy_box_opening, settings[:toy_box_opening] == true)
       else

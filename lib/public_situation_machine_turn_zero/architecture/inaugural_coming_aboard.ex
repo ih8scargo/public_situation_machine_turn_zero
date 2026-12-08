@@ -68,6 +68,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
 
   def elect_rooming(_, _), do: {:error, "Elect a registered Gallery Door."}
 
+  def close_rooming(cards) do
+    case elected_rooming(cards) do
+      %{"id" => door} ->
+        next = update_in(cards["inaugural_coming_aboard"], &Map.delete(&1, "rooming"))
+        {:ok, next, "Close ROOMING · Return to the central Cylinder", %{"door" => door}}
+
+      nil ->
+        {:error, "There is no elected ROOMING to close."}
+    end
+  end
+
   def prospect(door, id, [u, v], approach) when is_number(u) and is_number(v) do
     with %{} = pocket <- Enum.find(pockets(door), &(&1["key"] == id)),
          {:ok, _, _, reference} <-
@@ -140,7 +151,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
      office, evidence}
   end
 
-  def swirl(samples, [x, y]) when is_list(samples) and length(samples) in 2..96 do
+  def swirl(samples, origin), do: abs(signed_swirl(samples, origin))
+
+  def signed_swirl(samples, [x, y]) when is_list(samples) and length(samples) in 2..96 do
     if Enum.all?(samples, &sample?/1) do
       vectors = Enum.map(samples, fn [u, v] -> [u - x, v - y] end)
 
@@ -150,7 +163,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
           |> Enum.chunk_every(2, 1, :discard)
           |> Enum.sum_by(fn [[a, b], [c, d]] -> :math.atan2(a * d - b * c, a * c + b * d) end)
 
-        min(1, abs(radians) / (1.5 * :math.pi()))
+        max(-1, min(1, radians / (1.5 * :math.pi())))
       else
         0
       end
@@ -159,7 +172,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     end
   end
 
-  def swirl(_, _), do: 0
+  def signed_swirl(_, _), do: 0
+
+  def door_order([first | rest], -1), do: [first | Enum.reverse(rest)]
+  def door_order(doors, _), do: doors
+
+  def door_origin?(polygon, from) do
+    case ordinate(polygon, from) do
+      {:ok, address} -> sample?(from) && Enum.all?(address, &(abs(&1) <= @footing_extent / 2))
+      :error -> false
+    end
+  end
+
+  def upward?(from, toward), do: downward?(toward, from)
+
+  def upper_rooming_origin?([_, y] = from), do: sample?(from) && y <= 108
+  def upper_rooming_origin?(_), do: false
+
+  def cross_origin?([x, y] = from, [center_x, center_y]) do
+    sample?(from) && :math.sqrt(:math.pow(x - center_x, 2) + :math.pow(y - center_y, 2)) <= 22
+  end
+
+  def cross_origin?(_, _), do: false
 
   def downward?([x, y] = from, [u, v] = toward),
     do: sample?(from) && sample?(toward) && v - y >= 32 && v - y > abs(u - x)
@@ -191,8 +225,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     phase = course.phase
     surveyed = ResponsiveApproach.source()
 
+    ordered = door_order(surveyed["doors"], course[:door_direction])
+
     doors =
-      for door <- surveyed["doors"],
+      for door <- ordered,
           phase in ["within", "rooming"] || door["id"] == course.door do
         %{
           id: door["id"],

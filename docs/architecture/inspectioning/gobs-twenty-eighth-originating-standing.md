@@ -1,0 +1,27 @@
+# Gobs · Twenty-Eighth Originating Standing
+
+**December 7, 2026**
+
+Constructioning begins from the Two Arrows checkpoint `eb79639e61619a95a1b619cf81fec75508832ec7`. Richard Hines issued the expanded Commissioning at `947418f96630b8e388c4a277d22c48d755a7fdff`. [Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/engineering/bill-thirteen/twenty-eighth/originating-standing/README.md)
+
+## Native comparison
+
+The approach comparison retains the seated support's horizontal station and uses the inward bearing of surveyed Door EIGHT. Rotation through −95.1944289° poses the same native sacral, hip, Eye and mouth landmarks. The seated and approach ordinate origins are separate, and the Eye level is 1.63 native extents in both. The near Square comparison has local coordinates [0, 0, 0]. The S-E-A-M and Bar hinge define a four-sided Stage strip. The Cross center meets its upper edge midpoint with zero measured residual. The +90° rigid folded THERE comparison is under reliable HERE with opposing normals. The signed A/B return residual is at most 4.45×10⁻¹⁶. [Numerical witness](gobs-twenty-eighth-originating-standing.json)
+
+The two source mouth rays meet the Cage's infinite plane behind their origins and outside the finite opening. Their signed parameters are −1.86869 seated and −2.33778 in the approach comparison. The horizontal position along the approach, independently established Body yaw, bodily source-to-Cage mount and carrier thickness remain open. The surveyed eighth Door, legacy Cylinder opening, SIX-across appointment and legacy diameter-four circle retain separate source offices.
+
+## Ordinary aperture and Groundward
+
+The private witness adds an inaugural FIRST arrest on capture, signed swirl ordering, election followed by entry through the elected Door, and an upper-boundary ROOMING close. Inaugural Confirmationing and the authored Cross sweep use separate current tokens and geometric origins. The seated LONG PRESS and its button open a read-only account. The Table report exposes computational TURN order and exact source ancestry, including the two separately identified inaugural `0` references and the prospective draft identity.
+
+The `groundward-steering/2` writer uses EN-Furnishingmentings, RE-Relationings and RE-Standings. Each CSV row carries its version. The Return signature binds the schema and other two exact CSV hashes to the Holding and audience. The original writer remains available. Its names, signed bytes and resource inventories can still be read using version 1. Both writers use the same ordinary authenticated Return and source checks.
+
+## Outstanding appointments
+
+The ordinary HEEx can show these bounded registrations on demand. The commissioned common Three.js and Paper.js presentation, bodily approach mount, actual EIGHTH FOUR-over-FOUR Door, full OVER ACROSS and TENTH course, dashboard ray, mounted Billboard and capacity and placement of ordered Pocketings require further constructioning and evidence. Finite P1–P8, loaded transport and actual RE-ZIPPERING remain held. Physical installation, material transfer, disclosure and Human Furnishing certification remain with their separately appointed offices.
+
+## Reproduction
+
+Use a disposable database whose name starts with `psm_eighteenth_candidate_`. Point `PSM_DEV_DATABASE` and `PSM_COMPOSITION_FIXTURE_DB` at that database, migrate it and set `EIGHTEENTH_EXPECT_BUILD` to the exact clean checkout. Enable `PSM_DIORAMA_FIXTURE`, `PSM_ROUND27_WITNESS` and `PSM_TWENTY_EIGHTH_WITNESS`. The private appliance listens on `http://127.0.0.1:4340/machine` after starting `mix run --no-start --no-halt scripts/eighteenth-responsive-private.exs`. The constitutional workflow provisions the alternate source root, browser and disposable Cabinet for the main and restart witnesses.
+
+Regenerate the native measurements with `MIX_ENV=test mix run --no-start -e 'IO.puts(Jason.encode!(PublicSituationMachineTurnZero.Architecture.OriginatingStanding.read(), pretty: true))'`.

@@ -1,0 +1,523 @@
+{
+  "appointments": {
+    "approachBodyUpperOrdinate": 3,
+    "approachSections": [
+      4,
+      4
+    ],
+    "approachSupportOrdinate": 1,
+    "bodyHeight": 2,
+    "landingingAcross": 6,
+    "legacyCircularDiameter": 4,
+    "seatOrdinate": 2,
+    "seatedBodyUpperOrdinate": 4,
+    "worldEight": [
+      [
+        0.5,
+        0,
+        -6.5
+      ],
+      [
+        8.5,
+        8,
+        1.5
+      ]
+    ]
+  },
+  "authority": "947418f96630b8e388c4a277d22c48d755a7fdff",
+  "charts": {
+    "A": {
+      "foldedTHERE": [
+        [
+          1.0,
+          1.0999999999999996,
+          -5.0
+        ],
+        [
+          5.0,
+          1.0999999999999996,
+          -5.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "inverseResidual": 0.0,
+      "landmarks": {
+        "approachEye": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "approachLeftHip": [
+          3.1042406888531744,
+          1.18,
+          -2.8026505662095738
+        ],
+        "approachMouth": [
+          2.957176592121889,
+          1.568,
+          -3.0038930370798282
+        ],
+        "approachRightHip": [
+          3.074919531313873,
+          1.18,
+          -3.1514202175850268
+        ],
+        "approachSacral": [
+          3.174281311131848,
+          1.0999999999999999,
+          -2.984156244442559
+        ],
+        "approachSupport": [
+          3.0,
+          1.0,
+          -3.0
+        ],
+        "cageOpeningCenter": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "crossing": [
+          3,
+          2.4,
+          -1
+        ],
+        "cylinderThreshold": [
+          3,
+          0.5215,
+          -2.6087876341103406
+        ],
+        "eighthThreshold": [
+          5.987679619403112,
+          1.63,
+          -2.7283927618724446
+        ],
+        "nearSupport": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "seatedEye": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "seatedLeftHip": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "seatedMouth": [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        "seatedRightHip": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ],
+        "seatedSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seatedSupport": [
+          3,
+          1,
+          -3
+        ]
+      },
+      "nearHERE": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "stageSEAM": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ]
+    },
+    "B": {
+      "foldedTHERE": [
+        [
+          4.0,
+          0.019999999999999574,
+          -0.6999999999999997
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          -0.6999999999999997
+        ],
+        [
+          8.0,
+          4.02,
+          -0.7
+        ],
+        [
+          4.0,
+          4.02,
+          -0.7
+        ]
+      ],
+      "inverseResidual": 4.440892098500626e-16,
+      "landmarks": {
+        "approachEye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "approachLeftHip": [
+          6.104240688853174,
+          2.217349433790426,
+          -0.78
+        ],
+        "approachMouth": [
+          5.957176592121889,
+          2.0161069629201713,
+          -1.1680000000000001
+        ],
+        "approachRightHip": [
+          6.074919531313872,
+          1.8685797824149728,
+          -0.78
+        ],
+        "approachSacral": [
+          6.174281311131848,
+          2.0358437555574405,
+          -0.7
+        ],
+        "approachSupport": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "cageOpeningCenter": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "crossing": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "cylinderThreshold": [
+          6.0,
+          2.411212365889659,
+          -0.12150000000000016
+        ],
+        "eighthThreshold": [
+          8.987679619403112,
+          2.291607238127555,
+          -1.23
+        ],
+        "nearSupport": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "seatedEye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "seatedLeftHip": [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.78
+        ],
+        "seatedMouth": [
+          6.0,
+          2.0629999999999993,
+          -1.1680000000000001
+        ],
+        "seatedRightHip": [
+          5.842418738324553,
+          1.95909709009775,
+          -0.78
+        ],
+        "seatedSacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seatedSupport": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "nearHERE": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        [
+          4.0,
+          0.019999999999999574,
+          -2.0
+        ]
+      ],
+      "stageSEAM": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -0.7
+        ],
+        [
+          4.0,
+          4.02,
+          -0.7
+        ]
+      ]
+    }
+  },
+  "eighthDoor": {
+    "cylinder": {
+      "height": 0.2919999999999999,
+      "id": "lower-door",
+      "points": [
+        [
+          3.08338395993844,
+          0.37549999999999994,
+          -2.6087876341103406
+        ],
+        [
+          2.91661604006156,
+          0.37549999999999994,
+          -2.6087876341103406
+        ],
+        [
+          2.91661604006156,
+          0.6674999999999999,
+          -2.6087876341103406
+        ],
+        [
+          3.08338395993844,
+          0.6674999999999999,
+          -2.6087876341103406
+        ]
+      ],
+      "source": {
+        "entry": "lower-door",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+        "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+      },
+      "threshold": [
+        3,
+        0.5215,
+        -2.6087876341103406
+      ],
+      "width": 0.16676791987687967
+    },
+    "mount": null,
+    "survey": {
+      "bearing": [
+        0.9958932064677039,
+        0,
+        0.09053574604251853
+      ],
+      "id": "ROOMING/08",
+      "points": [
+        [
+          7.543083736413579,
+          0,
+          -2.1652604214879787
+        ],
+        [
+          7.6191337630892955,
+          0,
+          -3.0018107149208504
+        ],
+        [
+          7.6191337630892955,
+          2.05,
+          -3.0018107149208504
+        ],
+        [
+          7.543083736413579,
+          2.05,
+          -2.1652604214879787
+        ]
+      ],
+      "source": "measurements.json#/reinspection/roomings",
+      "threshold": [
+        5.987679619403112,
+        1.63,
+        -2.7283927618724446
+      ]
+    },
+    "surveySpan": [
+      0.8400000000000005,
+      2.05
+    ]
+  },
+  "human": {
+    "approachDatumWorld": [
+      3.0,
+      0.0,
+      -3.0
+    ],
+    "approachDegrees": -95.19442890773482,
+    "approachLocalInNearSquare": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "approachWithinNearSquare": true,
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "bodyInverseResidual": 0.0,
+    "eyeHeightResidual": 0.0,
+    "pivot": [
+      3,
+      1,
+      -3
+    ],
+    "remaining": "The survey furnishes an inward bearing. The physical support station along the approach, independent Body yaw at that station and installed support remain open.",
+    "seatedDatumWorld": [
+      3,
+      -1,
+      -3
+    ],
+    "sharedEyeWorldHeight": 1.63,
+    "surveyDirection": [
+      -0.9958932064677039,
+      0.0,
+      -0.09053574604251853
+    ]
+  },
+  "p1": {
+    "approachMouthDistance": 1.7001096492955157,
+    "originatingToCage": {
+      "signed": 0.14537009403801773,
+      "parameter": -2.3377822238027424,
+      "point": [
+        4.869982785308543,
+        0.23527349048537727,
+        -2.8300015649719508
+      ],
+      "uv": [
+        -1.0561328172950617,
+        -1.0540494297267096
+      ],
+      "inside": false
+    },
+    "remaining": "Exact bodily issue, mounted Voice-to-Cage transform and carrier thickness remain held.",
+    "seatedMouthDistance": 1.6661919337716586,
+    "seatedToCage": {
+      "signed": 0.18291308204030726,
+      "parameter": -1.8686937537385986,
+      "point": [
+        3.0,
+        0.5026921717452666,
+        -4.492296576014171
+      ],
+      "uv": [
+        7.178029176753805,
+        0.5426309292662472
+      ],
+      "inside": false
+    }
+  },
+  "sourceRevision": "eb79639e61619a95a1b619cf81fec75508832ec7",
+  "squares": {
+    "crossingToStageEdge": 0.0,
+    "foldAxle": [
+      [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "foldDegrees": 90,
+    "foldEdgeLengthResidual": 0.0,
+    "foldInverseResidual": 0.0,
+    "foldedNormal": [
+      0.0,
+      -1.0,
+      5.551115123125783e-17
+    ],
+    "nearNormal": [
+      -0.0,
+      1.0,
+      0.0
+    ],
+    "remaining": "The folded THERE and intervening Stage are rigid comparisons on the inherited Bar and S-E-A-M. Their mounted closing and finite OVER ACROSS passage remain open."
+  }
+}
