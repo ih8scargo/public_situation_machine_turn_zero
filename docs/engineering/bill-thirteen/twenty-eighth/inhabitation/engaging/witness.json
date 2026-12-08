@@ -1,0 +1,145 @@
+{
+  "handle": {
+    "origin": [
+      3,
+      2.4,
+      -1
+    ],
+    "toward": [
+      3.0,
+      2.7535533905932734,
+      -0.6464466094067259
+    ],
+    "reciprocal": [
+      3.0,
+      2.0464466094067264,
+      -1.353553390593274
+    ],
+    "forward_cage": {
+      "signed": 0.16850663100508897,
+      "parameter": -2.0246862307417617,
+      "inside": false,
+      "point": [
+        3.0,
+        1.684165318233735,
+        -1.7158346817662657
+      ],
+      "uv": [
+        0.008638166260287352,
+        7.596868721436078
+      ]
+    },
+    "backward_cage": {
+      "signed": -0.168506631005089,
+      "parameter": 2.0246862307417612,
+      "inside": false,
+      "point": [
+        3.0,
+        1.6841653182337353,
+        -1.7158346817662655
+      ],
+      "uv": [
+        0.008638166260286734,
+        7.596868721436079
+      ]
+    }
+  },
+  "tamping": [
+    {
+      "reading": [
+        0.0,
+        0,
+        1.0
+      ],
+      "yaw": 0,
+      "transverse": [
+        1.0,
+        0,
+        -0.0
+      ]
+    },
+    {
+      "reading": [
+        0.49999999999999994,
+        0,
+        0.8660254037844387
+      ],
+      "yaw": 30,
+      "transverse": [
+        0.8660254037844387,
+        0,
+        -0.49999999999999994
+      ]
+    },
+    {
+      "reading": [
+        1.0,
+        0,
+        6.123233995736766e-17
+      ],
+      "yaw": 90,
+      "transverse": [
+        6.123233995736766e-17,
+        0,
+        -1.0
+      ]
+    }
+  ],
+  "diagonal": {
+    "scope": "geometry_preview",
+    "actual_length": 8.48528137423857,
+    "points": [
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ]
+    ],
+    "center": [
+      3.0,
+      3.0,
+      0.0
+    ],
+    "frame": "exploration-six-v1"
+  },
+  "crossing": {
+    "corners": [
+      [
+        2,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        3.4,
+        -1
+      ],
+      [
+        2,
+        3.4,
+        -1
+      ]
+    ],
+    "inverse_residual": 0.0
+  },
+  "button_fixture": {
+    "index": 0,
+    "from": "ZERO",
+    "ready_and_encountered": true
+  },
+  "ordinary_material_control": {
+    "scope": "Synthetic ordinary guard in default Rooming. No Chair photograph read or transferred.",
+    "turn": 1,
+    "image_metadata": "Local Camera Appointmenting"
+  }
+}

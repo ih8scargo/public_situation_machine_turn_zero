@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twenty-Eighth · THERE–HERE ENGAGING-MENTING](twenty-eighth-engaging-menting.md) records the FOUR Square offices, Chair specimen and independent Buttoning inquiry.
+
 [Twenty-Eighth · Human Inhabitationing FROM HERE](twenty-eighth-inhabitation.md) records the centered ordinary aperture, signed continuation and plate approval.
 
 [Twenty-Eighth · Originating Human and conjoint Computatorium](twenty-eighth-originating-standing.md) records the expanded Appointmenting and the root Groundward offices.

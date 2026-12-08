@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[THERE–HERE ENGAGING-MENTING](../../engineering/bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) carries the held HERE, native diagonal, Cage/Handle refusals and distinct Tamping references into the Twenty-Eighth.
+
 [Twenty-Eighth EN-VOLUMING source account](../../engineering/bill-thirteen/twenty-eighth/en-voluming/README.md) records the held HERE line, distinct NINTH and Consoling antecedents, UP and OUT measures and proposed mounted qualification.
 
 [Twenty-Eighth corrected Waistband and Gallery read](../../engineering/bill-thirteen/twenty-eighth/inhabitation/material-flow.md) distinguishes NINE developed and EIGHT ACROSS DOWN UNDER and measures the remaining native correspondence.

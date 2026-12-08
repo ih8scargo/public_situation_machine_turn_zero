@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[THERE–HERE, Chair and embodied RE-PINNING](../../engineering/bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) pins the ordinary image, native guards and historical condition contract separately.
+
 [Human Inhabitationing · appliance crosswalk](../../engineering/bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) compares exact Gobs and the centered ordinary course with current desktop and portrait evidence.
 
 [Independent Originating Human and Theatre Inspectioning](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) reads exact Gobs and tests the amended Twenty-Eighth Appointmentings.

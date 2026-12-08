@@ -1,5 +1,7 @@
 # Human Inhabitationing FROM HERE · proposed bounded Constructioning
 
+[Continuing THERE–HERE ENGAGING-MENTING](engaging/README.md) adds the Chair plates and bounded connection toward the Handle, Tamping and separately appointed Buttoning course.
+
 [EN-VOLUMING refinement](../en-voluming/README.md) compares the embodied PIVOT, Waistband offices, Groundward Doors and the proposed movable COB Consoling Surface through this same course.
 
 **-THE-PUBLIC-SITUATION-MACHINE- · Twenty-Eighth · December 7, 2026**

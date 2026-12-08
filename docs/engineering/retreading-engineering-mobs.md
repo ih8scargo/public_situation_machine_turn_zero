@@ -413,3 +413,7 @@ The [corrected plates](bill-thirteen/twenty-eighth/inhabitation/plates.html#pass
 ### Bill Green the Thirteenth · December 7 · EN-VOLUMING refinements
 
 The [supplemental Inspectioning and proposal](bill-thirteen/twenty-eighth/en-voluming/README.md) carries exact `d4c0654` into the four retained material Standings, continuous PIVOTING, the Gallery Groundward Doors and alternative Consoling Surface placements. It retains measured UP/OUT and supported mount boundaries. Human approval precedes issuance.
+
+### Bill Green the Thirteenth · December 8 · THERE–HERE ENGAGING-MENTING
+
+The [Chair Inspectioning](bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) measures the native Cross and both finite Handle/Cage comparisons at `d4c0654`, rehearses distinct material and Button-readiness guards, and furnishes [the three review plates](bill-thirteen/twenty-eighth/inhabitation/engaging/plates.html) and bounded proposal for conjoint Discussioning. Actual host files, mount, issuance and consequence remain under their appropriate authority.
