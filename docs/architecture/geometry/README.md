@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[ZERO Reservationing, signed Table section and Observationing Harbor](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) retains the directed Cage/Crossing separation, surveyed inlet, exact Table inverse and mounted refusals.
+
 [Continuing Center-to-Corner and directed Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/README.md) recovers the ordered mouth, Gauge, exact signed scopes and independent material interval comparisons.
 
 [Successive YT, RE-SOUNDING and the Crossing OAG](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/README.md) carries the current Stringing allowance, native connector geometry, measured Mixing stations and scoped orientation through the continuing Twenty-Eighth.

@@ -1,5 +1,7 @@
 # Continuing RE-REFERENCING register · December 8, 2026
 
+[Continuing Reservationing and Harbor entries](../reservationing-harbor/register.md) carry these comparisons forward into ZERO Reservationing, candidate ONE on Confirmationing and the Harbor/Table readback.
+
 [Latest Inspectioning](README.md) · [Retained STRINGING, CHAINING and RE-SOUNDING sweep](../stringing/sweep.md) · [Native executable and readback](witness.exs) · [Witness JSON](witness.json)
 
 Exact executable ancestry `d4c065464fc494e1a7265e148e2301e5892a4ec0`. Record source, present office and contrary control alongside each proposed bounded disposition. Gobs remains HELD.

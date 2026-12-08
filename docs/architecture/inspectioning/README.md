@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Reservationing, the Observationing Harbor and Fashioning OVER ACROSS](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) recovers Confirmationing, surveyed Harbor and historical Net, reciprocal Table relations and the native Mouth/Gauge offices. [Six review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/plates.html).
+
 [Center-to-Corner PINNING · Directed Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/README.md) records the reciprocal corner comparison, distinct next Pocketing and return, angular material address inquiry and directed Horn controls with [five review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/plates.html).
 
 [Stringing, Chaining, RE-SOUNDING and THREE THROUGH THREE](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/README.md) traces material and source geometry through current consumers and furnishes [Plates A–H](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/plates.html).

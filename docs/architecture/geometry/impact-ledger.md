@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Reservationing and the Harbor · continuing dispositions](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/register.md) records the provisional ONE successor, independently confirmed Pocketing, opposed sections, surveyed inlet and separately conditioned results.
+
 [Center-to-Corner PINNING and angular-to-developed register](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/register.md) adds source-specific corner, halfway, actual Gauge and directed Horn qualifications.
 
 [Twenty-Eighth · Stringing and scaffold dispositions](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/sweep.md) identifies each governing reference and contemporary consumer, with typed supply, signed Horn target and Crossing OAG qualifications.
