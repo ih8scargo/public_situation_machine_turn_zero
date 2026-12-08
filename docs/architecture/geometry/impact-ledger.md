@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Eighth expanded joint ledger](../../engineering/bill-thirteen/twenty-eighth/originating-standing/joints.md) preserves all P1–P8 controls while accounting for the new Human, Three Squares, dashboard, Table and Tunnel requirements.
+
 [Twenty-Eighth Toybox YELLOW ledger](../../engineering/bill-thirteen/twenty-eighth/yellow.md) carries the mounted P1–P8 and directed Cage qualification forward from completed Two Arrows, with prepared and occupied evidence in their own offices.
 
 [Twenty-Seventh two-arrow supplement](../constitutional-operationings/twenty-seventh-two-arrows.md) supersedes the independently swinging Tail interpretation. The [impact Inspectioning](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) preserves the finite Cage miss and separates source bearing, directed line contact and occupied closure.

@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Twenty-Eighth originating Standing](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) compares the Human/Seat and the FOUR-square/EIGHT-door references and binds the distinct TENTH and NINTH inquiries.
+
 [Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) traces the mounted claims through the current native geometry, cursor terminal and Gallery/Cage source offices.
 
 [Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) measures the existing Tail-chord and aperture line, and traces the held Tail and directed Cage joining through the native Projectioning.

@@ -397,3 +397,7 @@ The [supplemental Inspectioning](bill-thirteen/re-standing/two-arrows/inspection
 ### Bill Green the Thirteenth · December 7 · RE-REGARDING THE TOYBOX OF AFFORDMENTINGS
 
 The [independent Twenty-Eighth Inspectioning](bill-thirteen/twenty-eighth/inspectioning.md) qualifies exact `eb79639`, preserves the 86 inherited Thing addresses and records the native cursor terminal, prepared field, stationary Pan and finite Cage controls. The [bounded proposal](bill-thirteen/twenty-eighth/README.md) and [YELLOW ledger](bill-thirteen/twenty-eighth/yellow.md) stand for Human review alongside Correspondencing Mobs. [Governing Appointmenting](../architecture/constitutional-operationings/twenty-eighth-toybox.md)
+
+### Bill Green the Thirteenth · December 7 · Originating Standing and conjoint Computatorium
+
+The [expanded Twenty-Eighth Inspectioning](bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) independently measures exact Gobs `eb79639`, the Eye and Seat, coplanar references and actual Door chart, and the inaugural guard. The [proposed Commissioning](bill-thirteen/twenty-eighth/originating-standing/README.md) covers the Human registration, ordinary Theatre, staged material, Table and root Groundward migration, for conjoint review before issuance. [Eleven joint dispositions](bill-thirteen/twenty-eighth/originating-standing/joints.md)

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Independent Originating Human and Theatre Inspectioning](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) reads exact Gobs and tests the amended Twenty-Eighth Appointmentings.
+
 [Independent Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) verifies completed Two Arrows, recovers the inherited affordmentings and bounds the proposed constructioning.
 
 [Supplemental Twenty-Seventh Inspectioning · Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) verifies the completed RE-STANDING source and measures its ZERO-extent and explicit Tail comparator.

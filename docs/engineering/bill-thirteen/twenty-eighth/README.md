@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Expanded Twenty-Eighth proposal](originating-standing/README.md) carries the Toybox into the newly appointed originating Human, conjoint Theatre and Groundward offices.
+
 ## RE-REGARDING THE TOYBOX OF AFFORDMENTINGS
 
 **-THE-PUBLIC-SITUATION-MACHINE-**

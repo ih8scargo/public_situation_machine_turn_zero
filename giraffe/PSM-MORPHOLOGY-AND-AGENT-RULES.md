@@ -306,3 +306,13 @@ Keep **THIS ONE PARTICULARIZED HEAD OF STRING FROM HERE**, **THE TAIL POINTS TOW
 ## December 7, 2026 · Twenty-Eighth · Forward-standing official form
 
 Protect **-THE-PUBLIC-SITUATION-MACHINE-** with the leading String, mandatory article THE, intervening dashes and trailing String. T is THERE at its Waistband WEDGING Door. H is HERE through its corresponding Door. E is ENGAGING-MENTING through the Projectioning Crossing. THE together with PUBLIC furnishes THREE together with SIX. Protect **UP BY ONE THROUGH BY OUT BY ONE**. The grounded PIVOTING of T and leading String as keyed insertioning remain developing letter-form inquiries. Preserve historical source forms in their existing custody. [Twenty-Eighth Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-toybox.md)
+
+## December 7, 2026 · Twenty-Eighth · Groundward root offices and Authorship
+
+The contemporary accounting names are **EN-Furnishingmentings**, **RE-Relationings**, and **RE-Standings**. The three are plural with exact capitals and hyphens. This updates their root constitutional offices. Existing signed CSV names and bytes remain in exact historical custody. Preserve these two further exact technical Specificationings in the Human's appointed order.
+
+**THIS ONE CONSTITUTIONING HUMAN FROM HERE stands furnishing, menting, traversaling.**
+
+**The COB stands traversaling, furnishing.**
+
+Retain the Human's Authorship and the Doll's differentiated corresponding labor. [Correspondencing morphology registration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcada6458b102b609110eda77940801ffa6dbaaf/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [Expanded Twenty-Eighth Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-originating-standing.md)
