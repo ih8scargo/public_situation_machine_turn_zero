@@ -251,9 +251,7 @@ try {
       await click("ordinary-common-onward");
       await id("ordinary-string").waitFor();
       const succeedingText = `Synthetic succeeding Road ${width} x ${height}`;
-      const succeedingDigest = createHash("sha256").update(succeedingText).digest("hex");
-      await id("ordinary-string").fill(succeedingText);
-      await page.locator(`#ordinary-waist-reading[data-draft-digest="${succeedingDigest}"]`).waitFor();
+      await furnish(succeedingText);
       const prepareNewBearing = async () => {
         await click("ordinary-address-cross");
         await id("ordinary-light-ray").waitFor();
@@ -280,6 +278,9 @@ try {
       assert.deepEqual((await read("ordinary-reciprocal", "reading")).acquired.reciprocalSuccession, receipt);
 
       await prepareNewBearing();
+      const localText = succeedingText + " in the elected Pocketing";
+      const succeedingDigest = createHash("sha256").update(localText).digest("hex");
+      await furnish(localText);
       await id("constitutional-cross").locator("circle").click();
       await click("ordinary-re-step");
       await turn(2);
