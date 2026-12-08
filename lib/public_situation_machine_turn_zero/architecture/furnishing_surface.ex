@@ -911,6 +911,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     }
   end
 
+  def chest_reference, do: @body["chest"]
+
   def geometry(pivot) do
     atlas = TraversalingPurchase.medium()
     reliable = ProjectioningManifold.reliable()
@@ -950,7 +952,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       bar: Enum.map(TheatreStanding.bar_reference(), &add(&1, difference)),
       native_bar: TheatreStanding.bar_reference(),
       seam: Enum.map(reliable["seam"], &add(&1, difference)),
-      chest: @body["chest"],
+      chest: chest_reference(),
       seam_center: seam,
       pivot: turn,
       ground_arc: ground_arc,

@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Never-Ending Stringing and the embodied UN-VANISHING office](../inspectioning/gobs-twenty-eighth-stringing.md) locates the signed bodily and axial comparisons carried by the ordinary aperture.
+
 [Supplemental SIX within SIX and Crossing midpoint](../constitutional-operationings/twenty-eighth-supplemental-volumes.md) records the appointed cylindrical extent and qualified sectional references.
 
 [Twenty-Eighth originating frame and Square comparisons](../inspectioning/gobs-twenty-eighth-originating-standing.md) · signed comparison and outstanding physical registrations.

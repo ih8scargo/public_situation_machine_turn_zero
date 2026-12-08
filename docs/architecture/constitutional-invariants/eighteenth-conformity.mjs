@@ -298,7 +298,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                               if(volumes){
                                                                                 assert.equal(volumes.comparison,"d4c065464fc494e1a7265e148e2301e5892a4ec0");
                                                                                 run("git",["merge-base","--is-ancestor",volumes.comparison,"HEAD"]);
-                                                                                assert.deepEqual(changed(volumes.comparison),volumes.sources,
+                                                                                const stringingPath=invariants+"/gobs-twenty-eighth-stringing-sources.json";
+                                                                                const stringing=changed(volumes.comparison).includes("A\t"+stringingPath)
+                                                                                  ? read(stringingPath) : null;
+                                                                                if(stringing){
+                                                                                  assert.equal(stringing.comparison,"6e1b052d4fb1b1e853d7f77745620b302f76395b");
+                                                                                  run("git",["merge-base","--is-ancestor",stringing.comparison,"HEAD"]);
+                                                                                  assert.deepEqual(changed(stringing.comparison),stringing.sources,
+                                                                                    "The Stringing addendum matches its exact source inventory.");
+                                                                                }
+                                                                                assert.deepEqual(changed(volumes.comparison,stringing?.comparison),volumes.sources,
                                                                                   "The supplemental Twenty-Eighth matches its exact source inventory.");
                                                                               }
                                                                               assert.deepEqual(changed(originating.comparison,volumes?.comparison),originating.sources,

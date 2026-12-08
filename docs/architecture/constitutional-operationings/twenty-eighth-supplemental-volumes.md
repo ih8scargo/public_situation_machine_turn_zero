@@ -11,3 +11,11 @@ The encompassing horizontal Projectioning Crossing center is expressly appointed
 SIXTH supplies the reliable volumetric reference. SEVENTH EN-VOLUMES particularized variance through reciprocal Bearing. Local planar FOUR HERE, FOUR OVER ACROSS, the S-E-A-M, Bar and Handle retain their signed offices. The inherited Bar fold and older quarter arc furnish their own observations. The operative SEVENTH radius, axis, and finite section correspondences still require independent source evidence.
 
 The Square Axle affords current-Standing OUT-Reading. Its survey, the Table bore and the signed vertical ONE furnish an axial comparison. Actual common mounting and supported transfer require distinct evidence. The Observationary Netting retains its separate role in evaluating a qualified encounter. [Engineering return and dependent joints](../inspectioning/gobs-twenty-eighth-supplemental.md)
+
+## Addendum · Never-Ending Stringing and the UN-VANISHING POINT
+
+The Human's subsequent addendum **THIS ONE NEVER-ENDING STRINGING THING and the UN-VANISHING POINT**, §§ONE–SEVEN, governs the axial locality in Bill's Presentationing C. The [Ninth Appointmenting](round-nine-appointmenting.txt#L545-L561) identifies the whole Thing as the existing COB. Bobbining is its continuing Line supply and take-up relation.
+
+The UN-VANISHING POINT originates FROM WITHIN the Constitutioning Human through the lungs and chest. The COB furnishes the locality where that Standing becomes Regardable. Preserve the originating embodied IN-VOLUMING, the reliable SIXTH, and the particularized SEVENTH EN-VOLUMING through reciprocal Bearing as individually addressed offices.
+
+The bore in the Table's annular stock furnishes the axial office. The surrounding THREE-diameter surface and opposed 1.50 extents remain available for their qualified Fashioning OVER ACROSS. Preserve the native Square Axle, older Bobbining/Restinging assembly, distinct Collar and Gimbalizingingable Pivoting references, exact encompassing XZ midpoint, local Cross, and signed View B ONE. The installed correspondence, exact embodied coordinate, mounted load path and supported material transfer remain separate qualifications. [Source recovery and signed ordinary readback](../inspectioning/gobs-twenty-eighth-stringing.md)

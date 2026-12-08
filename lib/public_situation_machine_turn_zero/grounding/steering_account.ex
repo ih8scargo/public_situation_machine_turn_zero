@@ -680,7 +680,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
   defp originating_rows(_), do: []
 
   defp volumetric_rows(%{"authority" => authority, "sourceRevision" => revision} = reading) do
-    [
+    rows = [
       {"volumetric-landinging", "SIX within SIX", "landinging",
        get_in(reading, ["landinging", "inverseResidual"]), "Groundward mount held"},
       {"volumetric-crossing", "Encompassing Crossing", "crossing", nil,
@@ -698,13 +698,34 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       {"volumetric-outing", "Directed RE-SOUNDING", "outward", nil,
        "Production phase and independent recipient appointment held"}
     ]
+
+    rows =
+      case reading["stringing"] do
+        %{"authority" => _} ->
+          rows ++
+            [
+              {"volumetric-stringing", "Never-Ending Stringing Thing and UN-VANISHING",
+               "stringing",
+               get_in(reading, ["stringing", "axialPresentation", "tableInverseResidual"]),
+               "Common mount, embodied-to-axial correspondence and supported material transfer held"}
+            ]
+
+        nil ->
+          rows
+      end
+
+    rows
     |> Enum.map(fn {id, office, key, inverse, refusal} ->
       %{
         "id" => id,
         "office" => office,
-        "source" => "VolumetricStanding.read/3",
+        "source" =>
+          if(key == "stringing",
+            do: "StringingStanding.read/3",
+            else: "VolumetricStanding.read/3"
+          ),
         "sourceRevision" => revision,
-        "authority" => authority,
+        "authority" => if(key == "stringing", do: reading[key]["authority"], else: authority),
         "for" => office,
         "toward" => "Groundward",
         "fromFrame" => "native A",
@@ -833,7 +854,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     "volumetric-out-reading" => "volumetric-crossing",
     "volumetric-netting" => "volumetric-out-reading",
     "volumetric-gauge" => "volumetric-netting",
-    "volumetric-outing" => "volumetric-gauge"
+    "volumetric-outing" => "volumetric-gauge",
+    "volumetric-stringing" => "volumetric-out-reading"
   }
 
   defp ordinary_edges(ordinary) do

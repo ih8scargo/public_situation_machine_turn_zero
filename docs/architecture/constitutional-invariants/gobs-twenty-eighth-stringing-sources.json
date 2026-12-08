@@ -1,0 +1,20 @@
+{
+  "comparison": "6e1b052d4fb1b1e853d7f77745620b302f76395b",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-twenty-eighth-stringing-sources.json",
+    "A\tdocs/architecture/inspectioning/gobs-twenty-eighth-stringing.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/stringing_standing.ex",
+    "A\ttest/public_situation_machine_turn_zero/architecture/stringing_standing_test.exs",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/twenty-eighth-supplemental-volumes.md",
+    "M\tdocs/architecture/geometry/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding/steering_account.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\ttest/browser/gobs_inaugural.mjs"
+  ]
+}

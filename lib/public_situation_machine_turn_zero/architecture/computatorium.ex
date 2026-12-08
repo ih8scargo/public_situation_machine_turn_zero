@@ -37,12 +37,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
   @external_resource @composition
   @external_resource @perch
   @world File.read!(@atlas) |> Jason.decode!()
-  @central File.read!(@composition) |> Jason.decode!() |> Map.fetch!("center")
+  @composition_record File.read!(@composition) |> Jason.decode!()
+  @central Map.fetch!(@composition_record, "center")
+  @stringing_sections @composition_record
+                      |> Map.fetch!("things")
+                      |> Enum.filter(&(&1["id"] in ["table-bore", "cob-table-through"]))
+                      |> Map.new(&{&1["id"], &1["paths"]})
   @perch_trial File.read!(@perch) |> Jason.decode!() |> Map.fetch!("perchTrial")
   @ordinals ~w(ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE)
 
   def addresses, do: @stations ++ Enum.map(0..9, &rail_address/1)
   def native_world, do: @world
+  def stringing_sections, do: @stringing_sections
 
   def reference do
     approach = ResponsiveApproach.source()

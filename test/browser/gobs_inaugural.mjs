@@ -330,6 +330,14 @@ try {
         assert.equal(volumes.reservationing.zero.id,"c-cage/0/0");
         assert.equal(volumes.netting.sections[0].windowControls.exterior.inside,false);
         assert.equal(volumes.outward.productionPhase,null);
+        await id("ordinary-stringing-title").getByText(/NEVER-ENDING BOBBINING/).waitFor();
+        assert.equal(volumes.stringing.thing.address,cob);
+        assert.equal(volumes.stringing.unVanishing.regardableThrough,cob);
+        assert.equal(volumes.stringing.unVanishing.originCoordinate,null);
+        assert.deepEqual(volumes.stringing.unVanishing.chestLandmark.a,[3,1.43,-2.96]);
+        assert.equal(volumes.stringing.axialPresentation.fittedAssembly,null);
+        assert.equal(volumes.stringing.axialPresentation.supportedTransfer,volumes.axial.supportedTransfer);
+        assert.equal(volumes.stringing.materialStanding,null);
         await zero();
         await id("originating-table-order").locator("summary").click();
         const table = JSON.parse(await id("originating-table-order").locator("pre").textContent());
@@ -1040,6 +1048,10 @@ try {
                 assert.equal(originatingStanding.volumes.reservationing.stock.newDebit,null);
                 assert.equal(originatingStanding.volumes.outward.turn,3);
                 for(const bytes of Object.values(contemporaryFiles)) assert.ok(bytes.includes("ordinary/volumetric-crossing"));
+                assert.equal(originatingStanding.volumes.stringing.thing.address,cob);
+                assert.equal(originatingStanding.volumes.stringing.materialStanding.turn,3);
+                assert.deepEqual(originatingStanding.volumes.stringing.materialStanding.binding,third.identity);
+                for(const bytes of Object.values(contemporaryFiles)) assert.ok(bytes.includes("ordinary/volumetric-stringing"));
                 assert.ok(originatingStanding.frames.charts.B.inverseResidual<1e-9);
               }
 

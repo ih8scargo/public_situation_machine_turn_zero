@@ -1211,7 +1211,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         doors: Enum.map(landinging["doors"], &{&1["id"], plan.(&1["threshold"])}),
         enclosure: [x0, y0, x1 - x0, y1 - y0],
         axle: [axle_x, axle_y],
-        table: [table_x, table_y]
+        table: [table_x, table_y],
+        stringing: assigns.reading["stringing"]
       )
 
     ~H"""
@@ -1248,6 +1249,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
           <title>{door} surveyed threshold</title>
         </circle>
         <circle cx="160" cy="142" r="4" fill="#e5a24d" />
+        <circle
+          cx={hd(@table)}
+          cy={List.last(@table)}
+          r={36 * @reading["axial"]["boreRadius"]}
+          stroke="#54baa7"
+          stroke-width="2"
+          fill="none"
+        >
+          <title>Separate axial opening of the Table</title>
+        </circle>
         <text x={hd(@axle) - 8} y={List.last(@axle) + 18} fill="currentColor">Axle</text>
         <text x={hd(@table) + 5} y={List.last(@table) + 18} fill="currentColor">Table</text>
         <text x="169" y="133" fill="currentColor">Crossing XZ</text>
@@ -1264,6 +1275,23 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         <dt>Axle OUT-Reading</dt>
         <dd>Signed axial reference through the bore. {@reading["axial"]["supportedTransfer"]}.</dd>
       </dl>
+      <section id="ordinary-stringing-standing" aria-labelledby="ordinary-stringing-title">
+        <h3 id="ordinary-stringing-title" class="font-semibold">
+          {@stringing["thing"]["name"]}
+        </h3>
+        <dl>
+          <dt>UN-VANISHING POINT</dt>
+          <dd>{@stringing["unVanishing"]["origin"]}.</dd>
+          <dt>Regardable axial locality</dt>
+          <dd>
+            The same COB furnishes the Stringing Line. The Table's central opening affords axial OUT-Reading. Its surrounding surface affords Fashioning OVER ACROSS.
+          </dd>
+          <dt>Signed reciprocal section</dt>
+          <dd>
+            {rounded(@stringing["axialPresentation"]["tableReferenceSpan"])} extent from the View B Crossing to the bore. The embodied correspondence and fitted assembly remain held.
+          </dd>
+        </dl>
+      </section>
       <details id="ordinary-volumetric-signed">
         <summary>Signed sections, Reservationing, and current Standing</summary>
         <pre class="overflow-x-auto">{Jason.encode!(@reading, pretty: true)}</pre>

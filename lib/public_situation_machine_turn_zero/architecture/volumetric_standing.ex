@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
     ProjectioningManifold,
     ResponsiveApproach,
     RibbonOrientation,
+    StringingStanding,
     TheatreStanding,
     TransverseRegarding,
     TwoArrows
@@ -108,6 +109,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
     read
     |> put_in(["crossing", "opticalMeeting"], get_in(arrows, ["head", "prospectivePinning"]))
     |> put_in(["axial", "currentStanding"], current_standing(prior))
+    |> Map.put("stringing", StringingStanding.read(read["axial"], read["crossing"], prior))
     |> Map.merge(%{
       "sixth" => %{
         "office" => "reliable volumetric reference",

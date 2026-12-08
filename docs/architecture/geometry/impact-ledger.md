@@ -392,3 +392,8 @@ The [Two Arrows Engineering return](../inspectioning/gobs-two-arrows.md) records
 ## Twenty-Eighth supplemental volumes
 
 `VolumetricStanding` carries the inscribed SIX cylinder and Human-appointed encompassing Crossing midpoint, with the independent local Cross and exact opposed Table section. The ordinary aperture reads signed Bar, Collar, Tail, and OUT-Reading comparisons from the native sources. The actual SEVENTH cylindrical parameters, fitted axial passage, occupied Harbor/Net and outgoing qualification remain open. [Engineering return](../inspectioning/gobs-twenty-eighth-supplemental.md)
+
+
+## Twenty-Eighth Stringing and UN-VANISHING Addendum
+
+`StringingStanding` relates the existing COB identity, bodily chest reference, separate native Square Axle and Table's finite bore rims to the signed axial OUT-Reading. The exact embodied issue, common mount and supported material transfer remain held. [Engineering return](../inspectioning/gobs-twenty-eighth-stringing.md)
