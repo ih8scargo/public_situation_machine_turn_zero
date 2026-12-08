@@ -177,7 +177,15 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
         }
       end
 
-    assigns = assign(assigns, :originating_stage, originating_stage)
+    originating_rooming =
+      if assigns.originating_mode && central && !introductory && assigns.card_side == "A",
+        do: OriginatingStanding.rooming_token(assigns.cards, assigns.responsive)
+
+    assigns =
+      assign(assigns,
+        originating_stage: originating_stage,
+        originating_rooming: originating_rooming
+      )
 
     center_approach =
       if central && assigns.card_side == "B" && assigns.folder do
@@ -380,6 +388,7 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               data-rooming-revision={@coming_aboard && @coming_aboard[:rooming_token]}
               data-originating-stage={@originating_stage && @originating_stage.staging}
               data-originating-stage-token={@originating_stage && @originating_stage.token}
+              data-originating-rooming={@originating_rooming}
               data-central={@central && "true"}
               data-grand-opening={@inaugural && @card_side == "A" && "true"}
               data-shellhouse-grab={@diorama && is_nil(@responsive.locality) && "true"}
@@ -586,6 +595,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   fill="transparent"
                   data-inaugural-target="upper-rooming"
                 />
+                <rect
+                  :if={@originating_rooming}
+                  id="originating-upper-rooming"
+                  x="0"
+                  y="0"
+                  width="600"
+                  height="108"
+                  fill="transparent"
+                  data-originating-rooming-close
+                />
               </svg>
               <button
                 :if={!@diorama}
@@ -775,6 +794,14 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               phx-value-token={@coming_aboard.rooming_token}
             >Close ROOMING</button>
           </nav>
+          <button
+            :if={@originating_rooming}
+            id="originating-close-rooming"
+            type="button"
+            phx-click="originating-rooming-close"
+            phx-value-token={@originating_rooming}
+            phx-value-input="control"
+          >Close ROOMING</button>
           <button
             :if={@originating_mode && @folder && SeatEqualization.read(@cards)["taken"]}
             id="originating-regard"

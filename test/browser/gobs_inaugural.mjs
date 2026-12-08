@@ -1031,6 +1031,29 @@ try {
                 ...(originating ? {contemporaryFiles,originatingStanding} : {}),
                 sensory:{jacket:tableread.jacket,profile:audioread.profile,sounding:audioread.sounding,
                   table:tableread.table,shimmer:tableread.shimmer}};
+              if (originating) {
+                const before = (await section()).identity;
+                const upper = id("originating-upper-rooming");
+                await upper.scrollIntoViewIfNeeded();
+                await trace(await screen([[295,54],[296,109],[296,124]]));
+                await upper.waitFor({state:"detached"});
+                await page.reload();
+                await ready();
+                await upper.waitFor({state:"detached"});
+                await page.evaluate(()=>{
+                  const root=document.querySelector("#civic-instrument");
+                  const button=document.createElement("button");
+                  button.setAttribute("phx-click","responsive");
+                  button.setAttribute("phx-value-operation","arrive");
+                  button.setAttribute("phx-value-id","ROOMING/01");
+                  root.append(button);
+                  button.click();
+                  button.remove();
+                });
+                await page.locator('#constitutional-middle[data-turn="3"]').waitFor();
+                assert.deepEqual((await section()).identity,before);
+                assert.deepEqual(await receiptOf(),receipt);
+              }
               if (visuals) await shot("sounding-jacket");
             }
           } else recovery.viewports[width]={account,inauguralReceipt:receipt,section:acquired.identity,cabinet:filed};

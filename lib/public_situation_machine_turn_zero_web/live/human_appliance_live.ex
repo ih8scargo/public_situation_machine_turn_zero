@@ -331,6 +331,34 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp operation_event("originating-stage-sweep", _, socket), do: {:noreply, socket}
 
+  defp operation_event(
+         "originating-rooming-close",
+         %{"token" => token} = data,
+         %{
+           assigns: %{
+             originating_mode: true,
+             material_role: :ft,
+             civic_folder: %{},
+             cards: cards,
+             responsive: responsive
+           }
+         } = socket
+       )
+       when is_binary(token) do
+    qualified =
+      data["input"] == "control" ||
+        (InauguralComingAboard.upper_rooming_origin?(data["from"]) &&
+           InauguralComingAboard.downward?(data["from"], data["toward"]))
+
+    if qualified && OriginatingStanding.rooming_token(cards, responsive) == token do
+      operation_event("responsive", %{"operation" => "return"}, socket)
+    else
+      {:noreply, socket}
+    end
+  end
+
+  defp operation_event("originating-rooming-close", _, socket), do: {:noreply, socket}
+
   defp operation_event("ordinary-reference-full", _, %{assigns: %{integration: true}} = socket),
     do: {:noreply, update(socket, :ordinary_reference_full, &(!&1))}
 

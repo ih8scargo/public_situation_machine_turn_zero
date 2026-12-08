@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
+    TheatreStanding,
     TraversalingPurchase
   }
 
@@ -181,6 +182,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
         "The prior finite extent has a Cross-centered comparison. The TENTH S-E-A-M, dashboard mount and supported under-Table sweep remain open."
     }
   end
+
+  def rooming_token(cards, %{locality: "ROOMING/01"}) do
+    if TheatreStanding.current_turn(cards), do: FurnishingSurface.ordinary_occasion(cards)
+  end
+
+  def rooming_token(_, _), do: nil
 
   def table(cards, proposal) do
     acquired =
