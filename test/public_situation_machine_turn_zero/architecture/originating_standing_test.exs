@@ -24,6 +24,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStandingTest do
     assert_in_delta Enum.at(reading["squares"]["foldedNormal"], 1), -1, 1.0e-9
     assert reading["charts"]["B"]["inverseResidual"] < 1.0e-9
     assert reading["eighthDoor"]["survey"]["id"] == "ROOMING/08"
+    pointing = reading["pointing"]
+    assert pointing["origin"] == reading["charts"]["A"]["landmarks"]["crossing"]
+    assert pointing["extent"] == 0.5
+    assert List.last(pointing["outComparison"]) == pointing["cobAtTerminalComparison"]
+    assert is_nil(pointing["tenthSeamMount"])
     assert is_nil(reading["eighthDoor"]["mount"])
     refute reading["p1"]["originatingToCage"].inside
     assert reading["p1"]["originatingToCage"].parameter < 0

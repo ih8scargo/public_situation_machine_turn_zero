@@ -926,6 +926,12 @@ try {
               await page.waitForFunction(digest=>
                 JSON.parse(document.querySelector("#seventh-reference").dataset.reference).prospect.draftDigest===digest,targetDigest);
               if (round27) await id("ordinary-tail-pointing").waitFor({state:"attached"});
+              if (originating) {
+                const before=(await reference()).prospect.pocket;
+                await id("prospective-cross-grip").press(before.endsWith("/01") ? "ArrowRight" : "ArrowLeft");
+                await page.waitForFunction(before=>JSON.parse(document.querySelector("#seventh-reference").dataset.reference)
+                  .prospect.pocket!==before,before);
+              }
               await touchOrClick(id("ordinary-address-cross"));
               try {
                 await id("ordinary-light-ray").or(id("ordinary-aligning-objection")).first().waitFor({state:"attached"});
@@ -1011,6 +1017,7 @@ try {
                 contemporaryFiles=await readContemporary();
                 originatingStanding=await returnContemporary(contemporaryFiles);
                 assert.deepEqual(originatingStanding.table.acquired.map(turn=>turn.turn),[1,2,3]);
+                assert.equal(new Set(originatingStanding.table.acquired.map(turn=>turn.pocket)).size,2);
                 assert.equal(originatingStanding.table.mount,null);
                 assert.ok(originatingStanding.frames.charts.B.inverseResidual<1e-9);
               }

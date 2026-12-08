@@ -132,6 +132,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
         "remaining" =>
           "The folded THERE and intervening Stage are rigid comparisons on the inherited Bar and S-E-A-M. Their mounted closing and finite OVER ACROSS passage remain open."
       },
+      "pointing" => pointing(crossing, eye, up, survey["pointer"]),
       "eighthDoor" => %{
         "survey" => Map.take(eighth, ~w(id source points threshold bearing)),
         "surveySpan" => [norm(sub(door_b, door_a)), norm(sub(door_d, door_a))],
@@ -154,6 +155,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
     }
   end
 
+  defp pointing(crossing, eye, up, inherited) do
+    direction = unit(Computatorium.axes().out)
+    extent = inherited["extent"]
+    toward = add(crossing, scale(direction, extent))
+    from = add(crossing, scale(direction, -extent))
+    seated = unit(sub(crossing, eye))
+    angle = :math.atan2(norm(cross(seated, direction)), dot(seated, direction))
+    elevated = :math.asin(dot(direction, up))
+
+    %{
+      "source" =>
+        "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+      "origin" => crossing,
+      "extent" => extent,
+      "outComparison" => [crossing, toward],
+      "reciprocalComparison" => [crossing, from],
+      "cobAtTerminalComparison" => toward,
+      "outAngleFromSeatedEyeDegrees" => angle * 180 / :math.pi(),
+      "outElevationDegrees" => elevated * 180 / :math.pi(),
+      "inheritedPointing" => inherited,
+      "ninth" => Computatorium.ninth_join(),
+      "tenthSeamMount" => nil,
+      "remaining" =>
+        "The prior finite extent has a Cross-centered comparison. The TENTH S-E-A-M, dashboard mount and supported under-Table sweep remain open."
+    }
+  end
+
   def table(cards, proposal) do
     acquired =
       (get_in(TraversalingPurchase.course(cards), ["turns"]) || [])
@@ -167,6 +195,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
               "address" => turn["address"],
               "binding" => binding,
               "receivingFrame" => get_in(receipt, ["road", "receivingFrame"]),
+              "collarTransport" =>
+                Map.take(
+                  get_in(receipt, ["receivingFitment", "collar"]) || %{},
+                  ~w(source openedFrom from toward relativeBearing recovered inverseResidual nativeTransportResidual)
+                ),
               "fashioningInterval" =>
                 Map.take(
                   receipt["fashioningInterval"] || %{},

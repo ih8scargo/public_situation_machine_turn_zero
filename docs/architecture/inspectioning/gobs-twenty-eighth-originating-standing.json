@@ -467,11 +467,11 @@
         0.23527349048537727,
         -2.8300015649719508
       ],
+      "inside": false,
       "uv": [
         -1.0561328172950617,
         -1.0540494297267096
-      ],
-      "inside": false
+      ]
     },
     "remaining": "Exact bodily issue, mounted Voice-to-Cage transform and carrier thickness remain held.",
     "seatedMouthDistance": 1.6661919337716586,
@@ -483,12 +483,136 @@
         0.5026921717452666,
         -4.492296576014171
       ],
+      "inside": false,
       "uv": [
         7.178029176753805,
         0.5426309292662472
-      ],
-      "inside": false
+      ]
     }
+  },
+  "pointing": {
+    "cobAtTerminalComparison": [
+      3.0,
+      2.7535533905932734,
+      -0.6464466094067259
+    ],
+    "extent": 0.5,
+    "inheritedPointing": {
+      "extent": 0.5,
+      "from": [
+        3,
+        1.63,
+        -3
+      ],
+      "id": "embodied:near",
+      "point": [
+        3,
+        1.63,
+        -2.5
+      ],
+      "source": "AR-08"
+    },
+    "ninth": {
+      "reference": "perch-plates/measurements.json#/perchTrial",
+      "opening": [
+        4.5,
+        6.5,
+        1.5
+      ],
+      "reciprocal": [
+        [
+          4.5,
+          6.5,
+          1.5
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "perch": [
+        4.5,
+        8.0,
+        0.0
+      ],
+      "fitted_mount": null,
+      "world_source": "source-world.json#/eight",
+      "joining": [
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "down_for_regarding": [
+        [
+          4.5,
+          8.0,
+          0.0
+        ],
+        [
+          4.5,
+          6.5,
+          1.5
+        ]
+      ],
+      "signed_direction": [
+        0.0,
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "elevation_degrees": -45.0,
+      "translation_from_rail": [
+        1.5,
+        0.0,
+        3.0
+      ],
+      "historical_slate_refusal": [
+        3,
+        8,
+        -6.635
+      ]
+    },
+    "origin": [
+      3,
+      2.4,
+      -1
+    ],
+    "outAngleFromSeatedEyeDegrees": 23.94329440929518,
+    "outComparison": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.7535533905932734,
+        -0.6464466094067259
+      ]
+    ],
+    "outElevationDegrees": 44.999999999999964,
+    "reciprocalComparison": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.0464466094067264,
+        -1.353553390593274
+      ]
+    ],
+    "remaining": "The prior finite extent has a Cross-centered comparison. The TENTH S-E-A-M, dashboard mount and supported under-Table sweep remain open.",
+    "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+    "tenthSeamMount": null
   },
   "sourceRevision": "eb79639e61619a95a1b619cf81fec75508832ec7",
   "squares": {

@@ -795,6 +795,8 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               <dd>{@originating_reading["human"]["remaining"]}</dd>
               <dt>HERE, folded THERE, and Stage</dt>
               <dd>{@originating_reading["squares"]["remaining"]}</dd>
+              <dt>Pointing-able Thing from the Cross</dt>
+              <dd>{@originating_reading["pointing"]["remaining"]}</dd>
               <dt>P1 bodily issue</dt>
               <dd>{@originating_reading["p1"]["remaining"]}</dd>
             </dl>
