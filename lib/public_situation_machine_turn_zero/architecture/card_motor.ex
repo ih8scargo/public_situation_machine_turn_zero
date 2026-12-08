@@ -467,7 +467,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
            CardThreshold.change(furnished, "A", "elect_pocket", %{"id" => proposal["pocket"]}),
          {:ok, addressed, _, _} <-
            CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}),
-         addressed <- acquire_ordinary_interpolation(addressed, proposal),
          {:ok, opened, _, turn} <-
            open_aperture(
              addressed,
@@ -476,6 +475,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
                "id" => proposal["pocket"],
                "preceding" => proposal["from"],
                "bearing" => proposal["bearing"],
+               "interpolation" => get_in(proposal, ["ordinaryInterpolation", "fraction"]),
                "staging" => staged
              },
              :ordinary
@@ -652,13 +652,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       "acquired" => current["needle"]
     }
   end
-
-  defp acquire_ordinary_interpolation(cards, %{
-         "ordinaryInterpolation" => %{"fraction" => fraction}
-       }),
-       do: put_in(cards, ["views", "A", "interpolation"], fraction)
-
-  defp acquire_ordinary_interpolation(cards, _), do: cards
 
   defp ordinary_rooming(%{"rooming" => %{}} = state, _), do: {:ok, state}
 

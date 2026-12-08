@@ -304,7 +304,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                                 if(stringing){
                                                                                   assert.equal(stringing.comparison,"6e1b052d4fb1b1e853d7f77745620b302f76395b");
                                                                                   run("git",["merge-base","--is-ancestor",stringing.comparison,"HEAD"]);
-                                                                                  assert.deepEqual(changed(stringing.comparison),stringing.sources,
+                                                                                  const regionalPath=invariants+"/gobs-twenty-eighth-regional-sources.json";
+                                                                                  const regional=changed(stringing.comparison).includes("A\t"+regionalPath)
+                                                                                    ? read(regionalPath) : null;
+                                                                                  if(regional){
+                                                                                    assert.equal(regional.comparison,"ffc7b8de71f55165f14a887bb7c3415dbc220e52");
+                                                                                    run("git",["merge-base","--is-ancestor",regional.comparison,"HEAD"]);
+                                                                                    assert.deepEqual(changed(regional.comparison),regional.sources,
+                                                                                      "The regional SEVENTH matches its exact source inventory.");
+                                                                                  }
+                                                                                  assert.deepEqual(changed(stringing.comparison,regional?.comparison),stringing.sources,
                                                                                     "The Stringing addendum matches its exact source inventory.");
                                                                                 }
                                                                                 assert.deepEqual(changed(volumes.comparison,stringing?.comparison),volumes.sources,

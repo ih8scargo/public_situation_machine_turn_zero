@@ -379,10 +379,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
         address = get_in(state, ["pocket_reference", "address"]) || [0, 0]
         bearing = data["bearing"]
         staged = data["staging"]
+        optics = Map.put(optics, "interpolation", data["interpolation"])
 
         record =
           course
-          |> authored_successor(prior, state, pocket, address, bearing, staged)
+          |> authored_successor(prior, state, pocket, address, bearing, staged, optics)
           |> PublicSituationMachineTurnZero.Architecture.HornTunneling.acquired(
             staged && staged["horn"]
           )
@@ -432,7 +433,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
   def open(_, _, _), do: {:error, "Opening requires the signed Holding and preceding TURN."}
 
-  defp authored_successor(course, prior, state, pocket, address, bearing, staged) do
+  defp authored_successor(course, prior, state, pocket, address, bearing, staged, optics) do
     next = index(course) + 1
 
     pin =
@@ -480,7 +481,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
 
       {:new, plane} ->
         election =
-          Map.merge(state["views"]["A"], %{
+          Map.merge(optics, %{
             "bearing_offset" => bearing,
             "stagingFraction" => staged && staged["fraction"]
           })

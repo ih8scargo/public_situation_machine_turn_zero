@@ -626,6 +626,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         frozen: surface["regardings"] || %{},
         clasp: assigns.proposal["regardingClasp"],
         inscription: assigns.model.evidence.inscription,
+        resolution: assigns.model.regional_resolution,
         letter_form:
           to_form(%{
             "letter" => to_string(assigns.model.evidence.inscription.selected["index"] - 1)
@@ -804,6 +805,9 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             @inscription.seven["available"]
           )} available THROUGH SEVEN
         </output>
+        <p :if={@primary && !@resolution["authoringFrame"]} id="ordinary-region-prepared">
+          Furnish a String in this Pocketing to particularize its SEVENTH.
+        </p>
         <div :if={@primary} class="center-regarding-controls">
           <button
             :for={index <- 0..4}
@@ -813,7 +817,8 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
             phx-value-action="interpolate"
             phx-value-index={index}
             phx-value-occasion={@occasion}
-            aria-pressed={to_string(@inscription.seven["humanFraction"] == index / 4)}
+            disabled={is_nil(@resolution["authoringFrame"])}
+            aria-pressed={to_string(@resolution["fraction"] == index / 4)}
           >{index * 25}%</button>
         </div>
       </details>

@@ -222,9 +222,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     upstanding_source = if fifth, do: UpstandingRegarding.source(cards, approach)
     upstanding = if fifth, do: UpstandingRegarding.read(upstanding_source, fifth)
 
+    regional_resolution = FurnishingSurface.ordinary_resolution(proposal, proposed_road)
+
     seventh_reference =
       if Map.get(approach, :seventh_reference) do
-        SeventhReference.read(cards, approach, proposal, face, ribbon_section, upstanding)
+        cards
+        |> SeventhReference.read(approach, proposal, face, ribbon_section, upstanding)
+        |> Map.put("regionalResolution", regional_resolution)
       end
 
     finite_closure =
@@ -443,6 +447,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         ),
       acquired_head_tail: get_in(current, ["reciprocalSuccession", "headTail"]),
       seventh_reference: seventh_reference,
+      regional_resolution: regional_resolution,
       finite_closure: finite_closure,
       finite_approach: finite_approach,
       upstanding: upstanding,

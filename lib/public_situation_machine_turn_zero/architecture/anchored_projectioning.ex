@@ -210,6 +210,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     })
   end
 
+  def lettering_variance(path, developed, chart) do
+    {magnitude, address, prepared, current} =
+      path
+      |> along(developed)
+      |> Enum.map(fn {point, address} ->
+        projected = lettering_point(point, address, chart)
+        {norm(sub(projected, point)), address, point, projected}
+      end)
+      |> Enum.max_by(&elem(&1, 0))
+
+    current = if magnitude <= 1.0e-10, do: prepared, else: current
+    sign = &CardRelationings.point(&1, "B")
+    prepared_b = sign.(prepared)
+    current_b = sign.(current)
+
+    %{
+      "coincident" => current == prepared,
+      "roadAddress" => address,
+      "preparedA" => prepared,
+      "currentA" => current,
+      "deltaA" => sub(current, prepared),
+      "preparedB" => prepared_b,
+      "currentB" => current_b,
+      "deltaB" => sub(current_b, prepared_b),
+      "returnedA" => CardRelationings.native_point(current_b, "B")
+    }
+  end
+
   def lettering_point(point, address, %{"weight" => weight} = chart),
     do: lettering_point(point, address, chart, weight)
 

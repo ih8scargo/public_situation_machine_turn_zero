@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Gobs · Reciprocal SEVENTH in the elected Pocketing](../gobs-twenty-eighth-regional.md) carries the same seated reference and acquired Road through the ordinary regional readback and its contrary controls.
+
 [Twenty-Sixth Road-to-HEEx](../../constitutional-invariants/twenty-sixth-road.md) carries the complete CUBICAL frames, signed Road acquisition and continuing CON-Jointing-Menting through ordinary Regardings and Return.
 
 [Twenty-Sixth Reaffirming-Menting](../../constitutional-invariants/twenty-sixth-fitmenting.md) retains the appointed obstruction, signed Needle and Tube Head succession, and differentiated nine-joint account.

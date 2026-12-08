@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
     CivicInstrument,
     Computatorium,
     ConstitutionalAlignment,
+    FurnishingSurface,
     HarborMouthing,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -106,6 +107,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
     upstanding = get_in(middle, [:upstanding])
     arrows = get_in(middle, [:two_arrows])
 
+    resolution =
+      get_in(middle, [:regional_resolution]) ||
+        FurnishingSurface.ordinary_resolution(
+          proposal,
+          FurnishingSurface.road_registration(proposal)
+        )
+
     read
     |> put_in(["crossing", "opticalMeeting"], get_in(arrows, ["head", "prospectivePinning"]))
     |> put_in(["axial", "currentStanding"], current_standing(prior))
@@ -117,7 +125,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
         "localSignedSeam" => Computatorium.reference().seam,
         "encompassingCrossing" => read["crossing"]["encompassingXZ"]
       },
-      "seventh" => seventh(proposal, prior),
+      "seventh" => Map.put(seventh(proposal, prior), "regionalResolution", resolution),
       "reservationing" => reservationing(cards, proposal, prior, crossing, arrows),
       "netting" => netting(crossing),
       "oag" => %{

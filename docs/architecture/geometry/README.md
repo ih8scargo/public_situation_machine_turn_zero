@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Gobs · Reciprocal SEVENTH in the elected Pocketing](../inspectioning/gobs-twenty-eighth-regional.md) registers the seated prospective frame, signed Road comparison and local +.15 at each qualified native election.
+
 [Never-Ending Stringing and the embodied UN-VANISHING office](../inspectioning/gobs-twenty-eighth-stringing.md) locates the signed bodily and axial comparisons carried by the ordinary aperture.
 
 [Supplemental SIX within SIX and Crossing midpoint](../constitutional-operationings/twenty-eighth-supplemental-volumes.md) records the appointed cylindrical extent and qualified sectional references.

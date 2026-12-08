@@ -25,7 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @body_path Path.expand(
                "../../../docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
@@ -107,12 +107,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         |> Map.put("text", text)
         |> Map.put("square", square)
         |> Map.put_new_lazy("workingTable", fn -> ordinary_table(cards) end)
+        |> bind_ordinary_draft(cards, state["text"])
 
       furnished = store(cards, next)
 
       furnished =
         if get_in(cards, ["inaugural_coming_aboard", "phase"]) == "confirmed" &&
-             String.trim(text) != "",
+             semantical?(text),
            do:
              update_in(furnished, ["inaugural_coming_aboard"], fn standing ->
                standing
@@ -132,6 +133,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_draft(_, _),
     do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
+
+  defp bind_ordinary_draft(%{"text" => text} = state, _, text), do: state
+
+  defp bind_ordinary_draft(state, cards, previous_text) do
+    turn = TheatreStanding.current_turn(cards)
+    from = (turn && turn["index"]) || 0
+    revision = digest(state["text"])
+    prospect = matching_prospect(state["prospect"], from, digest(previous_text))
+    held_pocket = get_in(cards, ["pocket", "key"]) || hd(CardThreshold.source()["pockets"])["key"]
+    pocket = (prospect && prospect["pocket"]) || held_pocket
+    region = ordinary_region(cards, from, pocket)
+    previous_region = draft_region(state, region, held_pocket)
+
+    authored_here =
+      semantical?(state["text"]) &&
+        ((semantical?(previous_text) && previous_region == region) ||
+           String.trim(state["text"]) != String.trim(previous_text))
+
+    state
+    |> Map.put("prospect", prospect && Map.put(prospect, "revision", revision))
+    |> Map.put("draftRegion", if(authored_here, do: region))
+    |> Map.delete("interpolation")
+  end
+
+  defp semantical?(text), do: String.trim(text) != ""
 
   def ordinary_image(cards, %{"revision" => digest, "image_digest" => image_digest})
       when is_binary(digest) and is_binary(image_digest) do
@@ -194,7 +220,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
     value =
       {turn, cards["sequence"], get_in(cards, ["piece", "id"]), digest(surface["text"]),
-       surface["prospect"], surface["regardings"], surface["clasp"]}
+       surface["prospect"], surface["regardings"], surface["clasp"], surface["draftRegion"],
+       surface["interpolation"]}
 
     :crypto.hash(:sha256, :erlang.term_to_binary(value)) |> Base.url_encode64(padding: false)
   end
@@ -285,18 +312,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     end
   end
 
-  defp regard(cards, surface, proposal, "interpolate", %{"index" => index}) when index in 0..4 do
-    {:ok, next, _, _} = CardThreshold.change(cards, "A", "interpolate", %{"index" => index})
-    fraction = get_in(next, ["views", "A", "interpolation"])
+  defp regard(cards, surface, %{"authoringFrame" => frame}, "interpolate", %{"index" => index})
+       when is_map(frame) and index in 0..4 do
+    {:ok, _, _, projection} = CardThreshold.change(cards, "A", "interpolate", %{"index" => index})
 
     witness = %{
-      "turn" => proposal["from"],
-      "revision" => proposal["draftDigest"],
-      "fraction" => fraction
+      "turn" => frame["region"]["turn"],
+      "revision" => frame["revision"],
+      "fraction" => projection["fraction"],
+      "frame" => frame
     }
 
     {:ok, store(cards, Map.merge(surface, %{"interpolation" => witness, "clasp" => nil}))}
   end
+
+  defp regard(_, _, _, "interpolate", _),
+    do: {:error, "Furnish a fresh String in this Pocketing before particularizing its SEVENTH."}
 
   defp regard(cards, surface, _, "return", _) do
     {:ok, store(cards, Map.drop(surface, ~w(prospect clasp interpolation)))}
@@ -340,7 +371,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     from = (current && current["index"]) || 0
     draft = digest(state["text"])
     prospect = matching_prospect(state["prospect"], from, draft)
-    pocket_key = (prospect && prospect["pocket"]) || get_in(cards, ["pocket", "key"])
+    held_pocket = get_in(cards, ["pocket", "key"]) || hd(pockets)["key"]
+    pocket_key = (prospect && prospect["pocket"]) || held_pocket
     pocket = Enum.find(pockets, &(&1["key"] == pocket_key)) || hd(pockets)
 
     address =
@@ -394,12 +426,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
     {office, plane} = TraversalingPurchase.ordinary_projection(cards, pocket, address, bearing)
     correspondence = TraversalingPurchase.correspondence(pocket, address, cards)
-    interpolation = matching_prospect(state["interpolation"], from, draft)
+
+    region = ordinary_region(cards, from, pocket["key"])
+
+    authoring_frame =
+      if semantical?(state["text"]) && draft_region(state, region, held_pocket) == region do
+        %{
+          "region" => region,
+          "revision" => draft,
+          "address" => address,
+          "bearing" => bearing,
+          "plane" => Map.take(plane, ~w(center basis)),
+          "optical" => optical && Map.take(optical, ~w(pivot monitorDatum))
+        }
+      end
+
+    interpolation =
+      case state["interpolation"] do
+        %{"frame" => ^authoring_frame} = witness when is_map(authoring_frame) -> witness
+        _ -> nil
+      end
+
     control = Map.take(cards["views"]["A"], ~w(cross waist bearing_offset interpolation))
 
     control =
-      if interpolation,
-        do: Map.put(control, "interpolation", interpolation["fraction"]),
+      if ordinary?(cards),
+        do: Map.put(control, "interpolation", interpolation && interpolation["fraction"]),
         else: control
 
     %{
@@ -424,9 +476,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "writing" => writing_reference(),
       "image" =>
         if(get_in(state, ["image", "revision"]) == digest(state["text"]), do: state["image"]),
-      "holdingCourse" =>
-        get_in(cards, ["traversaling_purchase", "ship"]) ||
-          get_in(cards, ["inaugural_coming_aboard", "holding"]),
+      "holdingCourse" => region["holding"],
+      "region" => region,
+      "authoringFrame" => authoring_frame,
       "receiving" => correspondence["receiving"],
       "plane" => plane,
       "wedgings" => correspondence["sections"],
@@ -436,6 +488,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "control" => control
     }
   end
+
+  defp ordinary_region(cards, turn, pocket) do
+    %{
+      "holding" =>
+        get_in(cards, ["traversaling_purchase", "ship"]) ||
+          get_in(cards, ["inaugural_coming_aboard", "holding"]),
+      "turn" => turn,
+      "predecessor" => get_in(cards, ["piece", "id"]),
+      "pocket" => pocket
+    }
+  end
+
+  # Only the inherited native Pocketing can own a draft written before regional binding.
+  defp draft_region(state, region, held_pocket),
+    do: Map.get(state, "draftRegion", %{region | "pocket" => held_pocket})
 
   defp matching_prospect(%{"turn" => from, "revision" => draft} = prospect, from, draft),
     do: prospect
@@ -499,6 +566,75 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     Map.put(record, "registration", digest(:erlang.term_to_binary(record)))
   end
 
+  def ordinary_resolution(proposal, road) do
+    interpolation = proposal["ordinaryInterpolation"]
+
+    variance =
+      AnchoredProjectioning.lettering_variance(
+        road["path"],
+        road["developed"],
+        road["projection"]
+      )
+
+    framing = prospective_frame(proposal["plane"], proposal["opticalPurchase"])
+    yt = List.last(road["receivingFrame"]["basis"])
+    variance = Map.put(variance, "signedYTAtAddress", dot(variance["deltaA"], yt))
+
+    %{
+      "region" => proposal["region"],
+      "authoringFrame" => proposal["authoringFrame"],
+      "fraction" => interpolation && interpolation["fraction"],
+      "road" => road["registration"],
+      "variance" => variance,
+      "prospectiveFrame" => framing,
+      "differentiatedAxle" =>
+        if(interpolation && !variance["coincident"] && framing,
+          do:
+            Map.merge(framing["seatedLine"], %{
+              "standing" => "prospective",
+              "roadAddress" => variance["roadAddress"],
+              "mounted" => nil
+            })
+        )
+    }
+  end
+
+  defp prospective_frame(
+         %{"center" => there, "basis" => basis},
+         %{"directedReceiving" => true} = optical
+       ) do
+    seat = TraversalingPurchase.medium()["seat"]
+    pin = CardThreshold.chart(seat, there, basis)
+    local = [0.18, 0.02, 0.10]
+    span = [0, 0, 0.15]
+    from = CardThreshold.resolve(local, there, basis)
+    toward = CardThreshold.resolve(add(local, span), there, basis)
+    sign = &CardRelationings.point(&1, "B")
+    from_b = sign.(from)
+    toward_b = sign.(toward)
+
+    %{
+      "source" => Map.take(optical, ~w(source pocket address pivot monitorDatum)),
+      "seatedLine" => %{"A" => [seat, there], "B" => Enum.map([seat, there], sign)},
+      "seatLocal" => pin,
+      "basisA" => basis,
+      "bearing" => %{"A" => optical["bearing"], "B" => -optical["bearing"]},
+      "span" => %{
+        "localFrom" => local,
+        "localDelta" => span,
+        "A" => [from, toward],
+        "B" => [from_b, toward_b],
+        "returnedLocal" =>
+          Enum.map([from_b, toward_b], fn point ->
+            CardThreshold.chart(CardRelationings.native_point(point, "B"), there, basis)
+          end),
+        "mountedFace" => nil
+      }
+    }
+  end
+
+  defp prospective_frame(_, _), do: nil
+
   def acquired_road(nil), do: nil
 
   def acquired_road(%{"reciprocalSuccession" => %{"road" => road}}), do: road
@@ -538,7 +674,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   def ordinary_ready?(cards, proposal) do
     state = read(cards)
 
-    ordinary?(cards) && state["square"] == 3 && String.trim(state["text"]) != "" &&
+    ordinary?(cards) && state["square"] == 3 && semantical?(state["text"]) &&
       at_working_table?(cards, proposal["workingTable"]["door"]) &&
       SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"]) &&
       fitment_ready?(proposal["receivingFitment"])
@@ -647,6 +783,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
           "sourceMaterial" => nil,
           "image" => nil,
           "fourElection" => nil,
+          "draftRegion" => nil,
           "prospect" => nil,
           "clasp" => nil,
           "interpolation" => nil

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Reciprocal SEVENTH in the elected Pocketing](gobs-twenty-eighth-regional.md) records the first commissioned regional checkpoint, signed variance and continuing finite qualifications.
+
 [Gobs · Never-Ending Stringing and UN-VANISHING](gobs-twenty-eighth-stringing.md) records the inherited COB identity, Human chest and signed axial OUT-Reading.
 
 [Gobs · Twenty-Eighth supplemental Constructioning](gobs-twenty-eighth-supplemental.md) records SIX within SIX, the appointed Crossing midpoint, signed local comparisons and the continuing joint dispositions.

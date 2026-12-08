@@ -248,6 +248,100 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     end
   end
 
+  test "SEVENTH interpolation stays with the authored Pocketing, framed revision and predecessor" do
+    {:ok, seated} =
+      CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => "synthetic"})
+
+    assert {:error, _} = regard(seated, %{"action" => "interpolate", "index" => 2})
+
+    target = %{"action" => "point", "along" => 0, "pivot" => 25, "address" => [0, 0]}
+    {:ok, one} = regard(seated, target)
+
+    {:ok, authored} =
+      CardMotor.command(one, :ft, "ordinary_text", %{"text" => "G", "turn" => "0"})
+
+    {:ok, bent} = regard(authored, %{"action" => "interpolate", "index" => 2})
+
+    prepared = FurnishingSurface.ordinary_proposal(authored)
+    deformed = FurnishingSurface.ordinary_proposal(bent)
+
+    assert prepared["opticalPurchase"] ==
+             one |> FurnishingSurface.ordinary_proposal() |> Map.fetch!("opticalPurchase")
+
+    assert deformed["ordinaryInterpolation"]["fraction"] == 0.5
+
+    road = FurnishingSurface.road_registration(deformed)
+    signed = FurnishingSurface.ordinary_resolution(deformed, road)
+    refute signed["variance"]["coincident"]
+    assert_in_delta norm(signed["variance"]["deltaA"]), norm(signed["variance"]["deltaB"]), 1.0e-9
+    assert norm(sub(signed["variance"]["currentA"], signed["variance"]["returnedA"])) < 1.0e-9
+    assert signed["differentiatedAxle"]["A"] |> hd() == TraversalingPurchase.medium()["seat"]
+    [from, toward] = signed["prospectiveFrame"]["span"]["A"]
+    assert_in_delta norm(sub(toward, from)), 0.15, 1.0e-9
+    refute signed["prospectiveFrame"]["span"]["mountedFace"]
+
+    {:ok, returned} = regard(bent, %{"action" => "interpolate", "index" => 4})
+    zero = FurnishingSurface.ordinary_proposal(returned)
+
+    resolution =
+      FurnishingSurface.ordinary_resolution(zero, FurnishingSurface.road_registration(zero))
+
+    assert resolution["variance"]["coincident"]
+    assert resolution["variance"]["deltaA"] == [0, 0, 0]
+    refute resolution["differentiatedAxle"]
+    assert zero["draftDigest"] == deformed["draftDigest"]
+
+    {:ok, moved} = regard(bent, %{target | "pivot" => 30})
+    refute FurnishingSurface.ordinary_proposal(moved)["ordinaryInterpolation"]
+
+    {:ok, two} = regard(bent, %{target | "along" => 1, "pivot" => 35, "address" => [0.15, 0]})
+    proposal_two = FurnishingSurface.ordinary_proposal(two)
+    refute proposal_two["authoringFrame"]
+    refute proposal_two["ordinaryInterpolation"]
+    assert {:error, _} = regard(two, %{"action" => "interpolate", "index" => 2})
+    assert proposal_two["control"]["interpolation"] == nil
+    assert TheatreStanding.current_turn(two) == TheatreStanding.current_turn(seated)
+
+    {:ok, unchanged} =
+      CardMotor.command(two, :ft, "ordinary_text", %{"text" => "G", "turn" => "0"})
+
+    refute FurnishingSurface.ordinary_proposal(unchanged)["authoringFrame"]
+
+    {:ok, whitespace} =
+      CardMotor.command(two, :ft, "ordinary_text", %{"text" => "G ", "turn" => "0"})
+
+    refute FurnishingSurface.ordinary_proposal(whitespace)["authoringFrame"]
+
+    {:ok, fresh} =
+      CardMotor.command(whitespace, :ft, "ordinary_text", %{"text" => "GS", "turn" => "0"})
+
+    {:ok, varied} = regard(fresh, %{"action" => "interpolate", "index" => 2})
+    second = FurnishingSurface.ordinary_proposal(varied)
+    assert second["pocket"] == proposal_two["pocket"]
+    assert second["ordinaryInterpolation"]["frame"]["region"]["pocket"] == second["pocket"]
+    refute second["ordinaryInterpolation"]["frame"] == deformed["ordinaryInterpolation"]["frame"]
+
+    {:ok, four} = CardMotor.command(varied, :ft, "ordinary_square", %{"index" => 3})
+    token = FurnishingSurface.token(four, FurnishingSurface.ordinary_proposal(four))
+
+    {:ok, acquired} =
+      CardMotor.command(four, :ft, "surface_open", %{"holding" => "synthetic", "token" => token})
+
+    predecessor = TheatreStanding.current_turn(acquired)
+    refute FurnishingSurface.ordinary_proposal(acquired)["control"]["interpolation"]
+
+    {:ok, after_turn} =
+      CardMotor.command(acquired, :ft, "ordinary_text", %{"text" => "NEXT", "turn" => "1"})
+
+    {:ok, after_bend} = regard(after_turn, %{"action" => "interpolate", "index" => 2})
+    after_proposal = FurnishingSurface.ordinary_proposal(after_bend)
+
+    assert after_proposal["ordinaryInterpolation"]["frame"]["region"]["predecessor"] ==
+             acquired["piece"]["id"]
+
+    assert TheatreStanding.current_turn(after_bend) == predecessor
+  end
+
   test "constitutional aperture extents, drafted material and reciprocal charts have distinct offices" do
     {:ok, cards} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => "synthetic"})

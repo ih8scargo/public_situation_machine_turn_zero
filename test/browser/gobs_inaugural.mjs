@@ -976,9 +976,36 @@ try {
                   refusal:await id("ordinary-aligning-objection").allTextContents()}),{cause:error});
               }
               await id("ordinary-inscription-resolution").locator("summary").click();
+              if (originating) {
+                await id("ordinary-region-prepared").waitFor();
+                assert.equal(await id("ordinary-interpolate-2").isDisabled(),true);
+                const prepared=(await reference()).regionalResolution;
+                assert.equal(prepared.variance.coincident,true);
+                assert.equal(prepared.differentiatedAxle,null);
+                const freshString=newString+" in the elected Pocketing";
+                await id("ordinary-string").fill(freshString);
+                const freshDigest=createHash("sha256").update(freshString).digest("hex");
+                await page.waitForFunction(digest=>{
+                  const read=JSON.parse(document.querySelector("#seventh-reference").dataset.reference);
+                  return read.regionalResolution.authoringFrame?.revision===digest;
+                },freshDigest);
+              }
               await touchOrClick(id("ordinary-interpolate-2"));
               await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
               assert.equal((await reference()).acquired.turn,2);
+              if (originating) {
+                const varied=await reference();
+                assert.equal(varied.regionalResolution.variance.coincident,false);
+                assert.equal(varied.regionalResolution.differentiatedAxle.standing,"prospective");
+                await touchOrClick(id("ordinary-interpolate-4"));
+                await page.locator('#ordinary-interpolate-4[aria-pressed="true"]').waitFor();
+                const returned=await reference();
+                assert.equal(returned.regionalResolution.variance.coincident,true);
+                assert.equal(returned.regionalResolution.differentiatedAxle,null);
+                assert.deepEqual(returned.acquired,varied.acquired);
+                await touchOrClick(id("ordinary-interpolate-2"));
+                await page.locator('#ordinary-interpolate-2[aria-pressed="true"]').waitFor();
+              }
               await touchOrClick(id("ordinary-swipe-cross"));
               await touchOrClick(id("ordinary-re-step"));
               await page.locator('#constitutional-middle[data-turn="3"]').waitFor();
