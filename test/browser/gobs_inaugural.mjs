@@ -982,6 +982,13 @@ try {
                 const prepared=(await reference()).regionalResolution;
                 assert.equal(prepared.variance.coincident,true);
                 assert.equal(prepared.differentiatedAxle,null);
+                const incidence=(await reference()).prospectiveIncidence;
+                assert.equal(incidence.planes.length,4);
+                assert.ok(incidence.planes.every(plane=>Object.keys(plane.rays).length===2));
+                assert.equal(incidence.netting.mountedReceiver,null);
+                await touchOrClick(id("ordinary-swipe-cross"));
+                assert.equal(await id("ordinary-re-step").count(),0);
+                assert.equal((await reference()).acquired.turn,2);
               }
               if (!(await reference()).regionalResolution.authoringFrame) {
                 const freshString=newString+" in the elected Pocketing";

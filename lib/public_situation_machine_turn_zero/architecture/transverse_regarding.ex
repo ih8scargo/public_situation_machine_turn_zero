@@ -6,9 +6,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     Bearingings,
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedSections,
     FurnishingSurface,
+    HarborMouthing,
     ProjectioningManifold,
+    ResponsiveApproach,
     SeamContacts,
     TheatreStanding,
     TraversalingPurchase
@@ -164,6 +167,102 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
         fold: "continuing-relationings.json#/pivot/upper/step"
       }
     }
+  end
+
+  def prospective_incidence(waistband, approach, proposal, body, face) do
+    optical = proposal["opticalPurchase"]
+    sign = &CardRelationings.point(&1, face)
+
+    rays = %{
+      "eye" => (optical && optical["eye"]) || body["eye"],
+      "projection" => (optical && optical["projection"]) || body["light"]
+    }
+
+    planes =
+      waistband.squares
+      |> Enum.with_index(1)
+      |> Enum.map(fn {corners, station} ->
+        %{
+          "station" => station,
+          "corners" => Enum.map(corners, sign),
+          "rays" => plane_rays(corners, rays, sign)
+        }
+      end)
+
+    %{
+      "face" => face,
+      "foldDegrees" => if(face == "A", do: waistband.fold, else: -waistband.fold),
+      "planes" => planes,
+      "tamping" => prospective_tamping(approach, proposal["plane"], sign),
+      "netting" => prospective_net(optical, proposal["plane"], rays, sign),
+      "seatedCeiling" => nil
+    }
+  end
+
+  defp prospective_tamping(approach, %{"center" => center, "basis" => basis}, sign) do
+    reference = ResponsiveApproach.tamping(approach)
+    origin = sign.(center)
+
+    %{
+      "source" => "ResponsiveApproach.tamping/1 · elected receiving basis",
+      "reading" => sub(sign.(CardThreshold.resolve(reference.reading, center, basis)), origin),
+      "transverse" =>
+        sub(sign.(CardThreshold.resolve(reference.transverse, center, basis)), origin),
+      "degrees" => reference.degrees
+    }
+  end
+
+  defp prospective_net(
+         %{"directedReceiving" => true},
+         %{"center" => center, "basis" => basis},
+         rays,
+         sign
+       ) do
+    corners =
+      Enum.map(
+        [[-0.15, -0.10, 0], [0.15, -0.10, 0], [0.15, 0.10, 0], [-0.15, 0.10, 0]],
+        &CardThreshold.resolve(&1, center, basis)
+      )
+
+    {source, _, inlet} = HarborMouthing.inlet_mark()
+    [opening | _] = CivicInstrument.source()["cross"]["paths"]
+    crossing = Enum.take(opening, 4)
+    seat = TraversalingPurchase.medium()["seat"]
+    closing = %{"origin" => center, "direction" => sub(seat, center)}
+
+    %{
+      "office" => "Prospective Observationary Netting",
+      "corners" => Enum.map(corners, sign),
+      "rays" => plane_rays(corners, rays, sign),
+      "towardHERE" => Enum.map([center, seat], sign),
+      "crossing" => %{
+        "source" => "civic-registration.json#/cross/paths/0",
+        "corners" => Enum.map(crossing, sign),
+        "readings" => plane_rays(crossing, Map.put(rays, "towardHERE", closing), sign)
+      },
+      "survey" => %{"source" => source, "inlet" => sign.(inlet)},
+      "mountedReceiver" => nil,
+      "evaluatedTerm" => nil
+    }
+  end
+
+  defp prospective_net(_, _, _, _), do: nil
+
+  defp plane_rays(corners, rays, sign) do
+    Map.new(rays, fn {name, %{"origin" => origin, "direction" => direction}} ->
+      hit = ProjectioningManifold.incidence(corners, origin, direction)
+
+      {name,
+       if(hit,
+         do: %{
+           "parameter" => hit.parameter,
+           "point" => sign.(hit.point),
+           "facing" => hit.signed,
+           "interior" => hit.inside,
+           "illuminated" => hit.inside && hit.parameter > 1.0e-9
+         }
+       )}
+    end)
   end
 
   defp resolve(reference, state, proposal) do

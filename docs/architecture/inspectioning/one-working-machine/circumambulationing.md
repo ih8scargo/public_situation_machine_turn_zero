@@ -1,5 +1,7 @@
 # Standing Circumambulationing and Atlas inheritance
 
+[Regional custody and responsive IN-VOLUMING](../gobs-twenty-eighth-re-standing.md) records the corrective RE-STEP witness, signed planar incidences and remaining registrations.
+
 [Gobs · Reciprocal SEVENTH in the elected Pocketing](../gobs-twenty-eighth-regional.md) carries the same seated reference and acquired Road through the ordinary regional readback and its contrary controls.
 
 [Twenty-Sixth Road-to-HEEx](../../constitutional-invariants/twenty-sixth-road.md) carries the complete CUBICAL frames, signed Road acquisition and continuing CON-Jointing-Menting through ordinary Regardings and Return.

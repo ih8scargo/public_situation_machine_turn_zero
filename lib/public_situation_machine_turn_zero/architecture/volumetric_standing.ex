@@ -127,7 +127,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
       },
       "seventh" => Map.put(seventh(proposal, prior), "regionalResolution", resolution),
       "reservationing" => reservationing(cards, proposal, prior, crossing, arrows),
-      "netting" => netting(crossing),
+      "netting" =>
+        Map.put(
+          netting(crossing),
+          "prospective",
+          get_in(middle, [:transverse, :incidence, "netting"])
+        ),
       "oag" => %{
         "source" => "UpstandingRegarding.read/2",
         "gauge" => upstanding && upstanding["gauge"],

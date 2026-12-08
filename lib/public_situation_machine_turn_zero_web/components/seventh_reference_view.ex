@@ -61,7 +61,7 @@ defmodule PublicSituationMachineTurnZeroWeb.SeventhReferenceView do
           </li>
         </ul>
         <p>
-          Two further offices, signed local placement and Cage S-E-A-M stitching require source registrations.
+          Signed local placement and Cage S-E-A-M stitching require source registrations.
         </p>
       </details>
       <dl class="grid gap-2">

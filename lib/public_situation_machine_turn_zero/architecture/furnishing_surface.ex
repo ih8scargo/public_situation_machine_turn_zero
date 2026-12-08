@@ -674,7 +674,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   def ordinary_ready?(cards, proposal) do
     state = read(cards)
 
-    ordinary?(cards) && state["square"] == 3 && semantical?(state["text"]) &&
+    ordinary?(cards) && state["square"] == 3 && is_map(proposal["authoringFrame"]) &&
       at_working_table?(cards, proposal["workingTable"]["door"]) &&
       SeatEqualization.read(cards)["equalized"] && is_map(proposal["plane"]) &&
       fitment_ready?(proposal["receivingFitment"])

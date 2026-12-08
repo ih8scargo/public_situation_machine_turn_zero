@@ -154,7 +154,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     transverse =
       if SeatEqualization.read(cards)["taken"] && is_nil(frozen_slot) do
         transverse = TransverseRegarding.waistband(Computatorium.reference(), approach, proposal)
-        project_transverse(transverse, view, signing, face, get_in(body, ["light", "origin"]))
+
+        incidence =
+          TransverseRegarding.prospective_incidence(transverse, approach, proposal, body, face)
+
+        transverse
+        |> project_transverse(view, signing, face, get_in(body, ["light", "origin"]))
+        |> Map.put(:incidence, incidence)
       end
 
     frozen = FurnishingSurface.read(cards)["regardings"] || %{}
@@ -229,6 +235,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         cards
         |> SeventhReference.read(approach, proposal, face, ribbon_section, upstanding)
         |> Map.put("regionalResolution", regional_resolution)
+        |> Map.put("prospectiveIncidence", transverse && transverse.incidence)
       end
 
     finite_closure =

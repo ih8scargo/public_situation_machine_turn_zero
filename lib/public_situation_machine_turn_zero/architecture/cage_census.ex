@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CageCensus do
   @geometry "source-world.json#/eight · Floatationing.Diorama.address/1"
   @projection_source "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
   @appointment "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+  @six_offices "twenty-eighth-re-standing.md#six-cubical-offices"
   @axes [
     {0, "X", [1, 0, 0], [0, 1, 0]},
     {1, "Y", [0, 1, 0], [0, 0, 1]},
@@ -55,12 +56,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CageCensus do
           "source" => @projection_source
         },
         %{"office" => "HOLDING THE LINE", "source" => @appointment},
-        %{"office" => nil, "source" => nil},
-        %{"office" => nil, "source" => nil}
+        %{"office" => "PURCHASING SURFACE · Reciprocal Bearing", "source" => @six_offices},
+        %{
+          "office" => "RESONANCING THROUGH THE RETURN · STANDINGING LANDINGING",
+          "source" => @six_offices
+        }
       ],
       "missing" => [
         "signedFaceOfficeAssignment",
-        "remainingFaceOfficeAppointments",
         "interfaceSeamAndStitchRegistration"
       ]
     }

@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Regional custody and responsive IN-VOLUMING](../inspectioning/gobs-twenty-eighth-re-standing.md) records the corrective RE-STEP witness, signed planar incidences and remaining registrations.
+
 [Gobs · Reciprocal SEVENTH in the elected Pocketing](../inspectioning/gobs-twenty-eighth-regional.md) binds authored interpolation to the exact framed revision and records the mounted and swept limits.
 
 [Twenty-Sixth Road-to-HEEx](../constitutional-invariants/twenty-sixth-road.md) resolves the same twenty-five material addresses through curved and flatter Regarding, signed finite apertures and the two registered CON-Jointing-Menting stages.

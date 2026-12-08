@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     SeamContacts,
     SituatedCamera,
     TheatreStanding,
+    TransverseRegarding,
     TraversalingPurchase
   }
 
@@ -121,9 +122,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     assert {:error, _} = CardMotor.command(cards, :tf, "ordinary_regarding", old)
     assert TheatreStanding.current_turn(appointed) == nil
 
-    assert {:ok, first} = regard(appointed, %{"action" => "freeze", "slot" => "five"})
-    assert {:ok, moved} = regard(first, %{move | "along" => 1})
-    assert {:ok, second} = regard(moved, %{"action" => "freeze", "slot" => "two"})
+    assert {:ok, moved} = regard(appointed, %{move | "along" => 1})
+
+    assert {:ok, local} =
+             FurnishingSurface.ordinary_draft(moved, %{
+               "text" => "Synthetic Road II",
+               "turn" => "0"
+             })
+
+    assert {:ok, first_region} = regard(local, %{move | "along" => -1})
+    assert {:ok, first} = regard(first_region, %{"action" => "freeze", "slot" => "five"})
+    assert {:ok, second_region} = regard(first, %{move | "along" => 1})
+    assert {:ok, second} = regard(second_region, %{"action" => "freeze", "slot" => "two"})
     assert {:ok, together} = regard(second, %{"action" => "clasp"})
     proposal = FurnishingSurface.ordinary_proposal(together)
     assert [five, two] = proposal["regardingClasp"]
@@ -312,6 +322,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
 
     refute FurnishingSurface.ordinary_proposal(whitespace)["authoringFrame"]
 
+    for carried <- [two, unchanged, whitespace] do
+      assert_region_refusal(carried)
+    end
+
     {:ok, fresh} =
       CardMotor.command(whitespace, :ft, "ordinary_text", %{"text" => "GS", "turn" => "0"})
 
@@ -340,6 +354,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
              acquired["piece"]["id"]
 
     assert TheatreStanding.current_turn(after_bend) == predecessor
+
+    {:ok, other} = regard(after_bend, %{target | "along" => -1})
+    assert_region_refusal(other)
+    assert TheatreStanding.current_turn(other) == predecessor
+    assert other["piece"] == acquired["piece"]
+    assert other["versions"] == acquired["versions"]
+    assert other["traversaling_purchase"] == acquired["traversaling_purchase"]
+  end
+
+  defp assert_region_refusal(cards) do
+    {:ok, four} = CardMotor.command(cards, :ft, "ordinary_square", %{"index" => 3})
+    proposal = FurnishingSurface.ordinary_proposal(four)
+    refute FurnishingSurface.ordinary_ready?(four, proposal)
+    token = FurnishingSurface.token(four, proposal)
+
+    assert {:error, _} =
+             CardMotor.command(four, :ft, "surface_open", %{
+               "holding" => "synthetic",
+               "token" => token
+             })
+  end
+
+  test "Handle folds native WEDGINGS with two independently signed optical incidences" do
+    {:ok, seated} =
+      CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => "synthetic"})
+
+    {:ok, elected} =
+      regard(seated, %{"action" => "point", "along" => 0, "pivot" => 25, "address" => [0, 0]})
+
+    proposal = FurnishingSurface.ordinary_proposal(elected)
+    body = EmbodiedRegarding.read(25, "monitorPlane", nil, "A")
+    reference = Computatorium.reference()
+    approach = ResponsiveApproach.initial()
+
+    rest = TransverseRegarding.waistband(reference, approach, proposal)
+    folded = %{approach | bar_scan: TransverseRegarding.limit()}
+    swing = TransverseRegarding.waistband(reference, folded, proposal)
+    a = TransverseRegarding.prospective_incidence(swing, folded, proposal, body, "A")
+    b = TransverseRegarding.prospective_incidence(swing, folded, proposal, body, "B")
+
+    assert rest.fold == 0
+    assert a["foldDegrees"] == 45
+    assert b["foldDegrees"] == -45
+    assert length(a["planes"]) == 4
+    refute rest.squares == swing.squares
+    assert_in_delta norm(a["tamping"]["reading"]), 1, 1.0e-9
+    assert_in_delta dot(a["tamping"]["reading"], a["tamping"]["transverse"]), 0, 1.0e-9
+
+    for {native, reciprocal} <- Enum.zip(a["planes"], b["planes"]) do
+      assert Enum.map(native["corners"], &CardRelationings.point(&1, "B")) ==
+               reciprocal["corners"]
+
+      assert Map.keys(native["rays"]) == ["eye", "projection"]
+    end
+
+    net = a["netting"]
+    assert net["rays"]["eye"]["illuminated"]
+    assert net["rays"]["projection"]["illuminated"]
+    assert List.last(net["towardHERE"]) == TraversalingPurchase.medium()["seat"]
+    refute net["mountedReceiver"]
+    refute net["evaluatedTerm"]
+    refute a["seatedCeiling"]
+    refute TheatreStanding.current_turn(elected)
   end
 
   test "constitutional aperture extents, drafted material and reciprocal charts have distinct offices" do

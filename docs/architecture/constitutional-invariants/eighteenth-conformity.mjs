@@ -310,7 +310,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                                   if(regional){
                                                                                     assert.equal(regional.comparison,"ffc7b8de71f55165f14a887bb7c3415dbc220e52");
                                                                                     run("git",["merge-base","--is-ancestor",regional.comparison,"HEAD"]);
-                                                                                    assert.deepEqual(changed(regional.comparison),regional.sources,
+                                                                                    const custodyPath=invariants+"/gobs-twenty-eighth-re-standing-sources.json";
+                                                                                    const custody=changed(regional.comparison).includes("A\t"+custodyPath)
+                                                                                      ? read(custodyPath) : null;
+                                                                                    if(custody){
+                                                                                      assert.equal(custody.comparison,"a3065f7c4ce4640dd750e935dab9e86794948e9b");
+                                                                                      run("git",["merge-base","--is-ancestor",custody.comparison,"HEAD"]);
+                                                                                      assert.deepEqual(changed(custody.comparison),custody.sources,
+                                                                                        "The regional custody and responsive IN-VOLUMING match their exact source inventory.");
+                                                                                    }
+                                                                                    assert.deepEqual(changed(regional.comparison,custody?.comparison),regional.sources,
                                                                                       "The regional SEVENTH matches its exact source inventory.");
                                                                                   }
                                                                                   assert.deepEqual(changed(stringing.comparison,regional?.comparison),stringing.sources,

@@ -691,6 +691,17 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           @model.transverse.evidence.signed_fold
         )}° fold
       </p>
+      <details :if={@model.transverse} id="ordinary-prospective-incidence">
+        <summary>IN-VOLUMING · signed ray incidences</summary>
+        <dl :for={plane <- @model.transverse.incidence["planes"]}>
+          <dt>WEDGING {plane["station"]}</dt>
+          <dd>Ray FOR Regarding · {incidence_status(plane["rays"]["eye"])}</dd>
+          <dd>Projectioning Ray · {incidence_status(plane["rays"]["projection"])}</dd>
+        </dl>
+        <p :if={@model.transverse.incidence["netting"]}>
+          Prospective Observationary Netting · mounted receiving face HELD.
+        </p>
+      </details>
       <p :if={@common_onward && @model.from_there}>
         YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°
       </p>
@@ -806,7 +817,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           )} available THROUGH SEVEN
         </output>
         <p :if={@primary && !@resolution["authoringFrame"]} id="ordinary-region-prepared">
-          Furnish a String in this Pocketing to particularize its SEVENTH.
+          Furnish a fresh String here through IN-STRINGING-MENTING to particularize this Pocketing.
         </p>
         <div :if={@primary} class="center-regarding-controls">
           <button
@@ -843,6 +854,14 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   attr :cage, :map, required: true
   attr :inaugural, :boolean, required: true
   attr :detailed, :boolean, required: true
+
+  defp incidence_status(%{"illuminated" => true}), do: "forward interior incidence"
+
+  defp incidence_status(%{"parameter" => parameter}) when parameter <= 0,
+    do: "behind or at origin"
+
+  defp incidence_status(%{}), do: "outside the finite face"
+  defp incidence_status(nil), do: "parallel"
 
   defp road_cage(assigns) do
     ~H"""
