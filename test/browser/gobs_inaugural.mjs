@@ -556,6 +556,9 @@ try {
       if (sounding) soundingReading=await exerciseSounding(page,touch,visuals ? (name, element) =>
         element.screenshot({path:join(visuals,`${width}x${height}-${name}.png`)}) : null);
       await id("ordinary-string").fill(ribbonating ? `${head} Synthetic inaugural String` : "Synthetic inaugural String");
+      if (originating)
+        await page.waitForFunction(head=>JSON.parse(document.querySelector("#ordinary-ribbon-section").dataset.section)
+          .reservation.authored?.character===head,head);
       await id("civic-rest-cob").waitFor({state:"detached"});
       await zero();
       let acquiredRibbon = null;
