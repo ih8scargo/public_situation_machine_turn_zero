@@ -421,3 +421,7 @@ The [Chair Inspectioning](bill-thirteen/twenty-eighth/inhabitation/engaging/READ
 ### December 8, 2026 · Taking Hold of the Seat
 
 The [continuing Twenty-Eighth return](bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) inherits `6e45439` and probes `d4c0654`. It retains stable Seat geometry, the FOUR–FOUR/FIFTH reciprocal read, the Cage refusal, native Mixing and Pan bounds, the independent halfway comparator, and the historical TURN ZERO encounter. The [seven plates](bill-thirteen/twenty-eighth/inhabitation/conjoint/plates.html) show the Chair's two differentiated courses and the scoped reciprocal inquiry. The bounded constructioning proposal stands for the Human and Mobs. Gobs remains HELD.
+
+### December 8, 2026 · STRINGING, CHAINING, RE-SOUNDING and THREE THROUGH THREE
+
+The [continuing Inspectioning](bill-thirteen/twenty-eighth/inhabitation/stringing/README.md) inherits `1812974` and probes `d4c0654`. The [source-addressed sweep](bill-thirteen/twenty-eighth/inhabitation/stringing/sweep.md) separates the appointed Pocketing allowance, stable connectors, developed amounts, scoped Cabinet Horn and proposed residual orientation. [Plates A–H](bill-thirteen/twenty-eighth/inhabitation/stringing/plates.html) include the revised reciprocal presentation and the Crossing-based Gauge with its measured .27/.28 Mixing references. Exact baseline `mix precommit` finished with 511 tests, zero failures, one skip. Gobs remains HELD.

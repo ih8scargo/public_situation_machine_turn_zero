@@ -1,0 +1,636 @@
+{
+  "at_rest": {
+    "connectors": [
+      {
+        "from": 0,
+        "historical_office": "CLASPING",
+        "lengths": [
+          3.8557616608406082,
+          3.8557616608406082,
+          3.8557616608406087,
+          3.8557616608406087,
+          3.8557616608406082
+        ],
+        "representative": 3.8557616608406082,
+        "toward": 1
+      },
+      {
+        "from": 1,
+        "historical_office": "UN-CLASPING",
+        "lengths": [
+          1.9737393904096832,
+          1.9737393904096832,
+          1.973739390409684,
+          1.973739390409684,
+          1.9737393904096832
+        ],
+        "representative": 1.9737393904096832,
+        "toward": 2
+      },
+      {
+        "from": 2,
+        "historical_office": "COMMON ONWARD",
+        "lengths": [
+          1.9737393904096832,
+          1.9737393904096832,
+          1.9737393904096836,
+          1.9737393904096836,
+          1.9737393904096832
+        ],
+        "representative": 1.9737393904096832,
+        "toward": 3
+      }
+    ],
+    "difference_to_detached_nine": 1.196759558340025,
+    "sum": 7.803240441659975
+  },
+  "calibration_comparators": [
+    {
+      "additional": [
+        0.49999999999999994,
+        0.49999999999999983
+      ],
+      "available": 1.0,
+      "credited": 0,
+      "inheritedLocal": [
+        0,
+        0,
+        0
+      ],
+      "inheritedTowardYT": 0,
+      "medium": 0.5,
+      "overrun": 0,
+      "projectioningReference": [
+        3,
+        1.2540596878826673,
+        -1.8992776993539597
+      ],
+      "references": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ]
+      ],
+      "sampledMedium": 0.5,
+      "source": "Twentieth C SEAM quarter trace · bounded correspondence",
+      "success": true,
+      "target": 1.5
+    },
+    {
+      "additional": [
+        0.49999999999999994,
+        0.49999999999999983
+      ],
+      "available": 0.75,
+      "credited": 0.25,
+      "inheritedLocal": [
+        0,
+        -0.25,
+        0
+      ],
+      "inheritedTowardYT": 0.25,
+      "medium": 0.5,
+      "overrun": 0,
+      "projectioningReference": [
+        3,
+        1.2540596878826673,
+        -1.8992776993539597
+      ],
+      "references": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ]
+      ],
+      "sampledMedium": 0.5,
+      "source": "Twentieth C SEAM quarter trace · bounded correspondence",
+      "success": true,
+      "target": 1.5
+    },
+    {
+      "additional": [
+        0.49999999999999994,
+        0.49999999999999983
+      ],
+      "available": 1.0,
+      "credited": 0,
+      "inheritedLocal": [
+        0,
+        0.25,
+        0
+      ],
+      "inheritedTowardYT": -0.25,
+      "medium": 0.5,
+      "overrun": 0,
+      "projectioningReference": [
+        3,
+        1.2540596878826673,
+        -1.8992776993539597
+      ],
+      "references": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ]
+      ],
+      "sampledMedium": 0.5,
+      "source": "Twentieth C SEAM quarter trace · bounded correspondence",
+      "success": true,
+      "target": 1.5
+    }
+  ],
+  "orientation": {
+    "controlled_target_cases": [
+      {
+        "inverse_residual": 0.0,
+        "normal": [
+          -1.734723475976807e-18,
+          0.9995844842369758,
+          -0.028824622680956404
+        ],
+        "residual_degrees": 0.0,
+        "target_degrees": 0
+      },
+      {
+        "inverse_residual": 4.0035674044735114e-16,
+        "normal": [
+          -0.8115328777664989,
+          0.016842421850484453,
+          0.5840639700668377
+        ],
+        "residual_degrees": 90.0,
+        "target_degrees": 90
+      },
+      {
+        "inverse_residual": 4.00311639145267e-16,
+        "normal": [
+          0.8115328777664989,
+          -0.01684242185048433,
+          -0.5840639700668377
+        ],
+        "residual_degrees": -90.0,
+        "target_degrees": -90
+      },
+      {
+        "inverse_residual": 0.0,
+        "normal": [
+          -9.71445146547012e-17,
+          -0.9995844842369758,
+          0.02882462268095647
+        ],
+        "residual_degrees": 180.0,
+        "target_degrees": 180
+      }
+    ],
+    "interpolated_across_residual_degrees": 0.0,
+    "native_basis": [
+      [
+        0.584306758735534,
+        0.02339212899481003,
+        0.8111956730635741
+      ],
+      [
+        0.8115328777664984,
+        -0.01684242185048439,
+        -0.5840639700668377
+      ],
+      [
+        -1.734723475976807e-18,
+        0.9995844842369758,
+        -0.028824622680956404
+      ]
+    ],
+    "native_toes": [
+      [
+        3.0,
+        2.8997922421184876,
+        -3.0144123113404784
+      ],
+      [
+        3.0426556567225282,
+        2.9014999181114387,
+        -2.955193273313465
+      ]
+    ],
+    "presented_toes": [
+      [
+        3.0,
+        2.8997922421184876,
+        -3.0144123113404784
+      ],
+      [
+        3.0426556567225282,
+        2.9014999181114387,
+        -2.955193273313465
+      ]
+    ],
+    "projected_basis": [
+      [
+        0.584306758735534,
+        0.02339212899481003,
+        0.8111956730635741
+      ],
+      [
+        0.8115328777664984,
+        -0.01684242185048439,
+        -0.5840639700668377
+      ],
+      [
+        -1.734723475976807e-18,
+        0.9995844842369758,
+        -0.028824622680956404
+      ]
+    ]
+  },
+  "registered_road": {
+    "chord": 1.6860901518009055,
+    "developed": 1.825054052722123,
+    "fraction": 0.125,
+    "identity": "ribbon-source-25",
+    "interval": [
+      0,
+      0.22813175659026538
+    ],
+    "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+  },
+  "return": {
+    "held_tail": {
+      "chart": "native A",
+      "direction": [
+        -0.6885372929584999,
+        0.45667783491740727,
+        -0.5633486942387728
+      ],
+      "mountedSource": null,
+      "origin": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "predecessor": {
+        "aperture": "rooming:pretend/01/pocketing/01",
+        "material": "card-pretend/3",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+        "turn": 1
+      },
+      "reference": [
+        1,
+        "rooming:pretend/01/pocketing/01",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "refusal": "The acquired YT chart requires exact Tail-to-line mounting and closure-side registration.",
+      "source": "AnchoredProjectioning.append/1 · acquired YT line from THERE toward HERE"
+    },
+    "pinning": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "subsequent_closure": {
+      "comparativeEnd": null,
+      "comparison": {
+        "A": {
+          "parameters": null,
+          "point": null,
+          "refusal": "Coincident directions have no uniquely appointed boundary.",
+          "residual": null
+        },
+        "B": {
+          "parameters": null,
+          "point": null,
+          "refusal": "Coincident directions have no uniquely appointed boundary.",
+          "residual": null
+        }
+      },
+      "end": null,
+      "line": {
+        "chart": "native A",
+        "domain": [
+          0,
+          1
+        ],
+        "from": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+        "toward": [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      },
+      "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+      "refusal": "The acquired YT chart requires exact Tail-to-line mounting and closure-side registration.",
+      "signedComparativePurchase": {
+        "A": -90.0,
+        "B": -90.0
+      },
+      "standing": "held"
+    },
+    "turn": 1
+  },
+  "source": "d4c065464fc494e1a7265e148e2301e5892a4ec0",
+  "successive": {
+    "appointed_pocketing_allowance": 1.5,
+    "fixture_held": 0.1,
+    "readings": [
+      {
+        "available": 0.9999999999999999,
+        "developed_issued": 0.4,
+        "from_a": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "from_b": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "held": 0.1,
+        "native_chord": 0.39877101164155626,
+        "preceding_yt": 0.0,
+        "resolved_yt": 0.2873347090593401,
+        "source_interval": [
+          0.0,
+          0.4
+        ],
+        "total_issued": 0.4,
+        "toward_a": [
+          3.2418219629753144,
+          2.349990871846459,
+          -2.71266529094066
+        ],
+        "toward_b": [
+          6.241821962975314,
+          2.3073347090593397,
+          -1.9499908718464591
+        ],
+        "yt_increment": 0.2873347090593401
+      },
+      {
+        "available": 0.6499999999999999,
+        "developed_issued": 0.35,
+        "from_a": [
+          3.2418219629753144,
+          2.349990871846459,
+          -2.71266529094066
+        ],
+        "from_b": [
+          6.241821962975314,
+          2.3073347090593397,
+          -1.9499908718464591
+        ],
+        "held": 0.1,
+        "native_chord": 0.3492746315296133,
+        "preceding_yt": 0.2873347090593401,
+        "resolved_yt": 0.5151175195411879,
+        "source_interval": [
+          0.4,
+          0.75
+        ],
+        "total_issued": 0.75,
+        "toward_a": [
+          3.471154645426708,
+          2.2474086618010585,
+          -2.484882480458812
+        ],
+        "toward_b": [
+          6.471154645426708,
+          2.5351175195411875,
+          -1.8474086618010586
+        ],
+        "yt_increment": 0.22778281048184779
+      },
+      {
+        "available": 0.3999999999999999,
+        "developed_issued": 0.25,
+        "from_a": [
+          3.471154645426708,
+          2.2474086618010585,
+          -2.484882480458812
+        ],
+        "from_b": [
+          6.471154645426708,
+          2.5351175195411875,
+          -1.8474086618010586
+        ],
+        "held": 0.1,
+        "native_chord": 0.2500000000000003,
+        "preceding_yt": 0.5151175195411879,
+        "resolved_yt": 0.6528515304189377,
+        "source_interval": [
+          0.75,
+          1.0
+        ],
+        "total_issued": 1.0,
+        "toward_a": [
+          3.639368269147562,
+          2.135968772306116,
+          -2.3471484695810623
+        ],
+        "toward_b": [
+          6.639368269147562,
+          2.6728515304189373,
+          -1.7359687723061161
+        ],
+        "yt_increment": 0.13773401087774984
+      }
+    ],
+    "signed_projection": {
+      "from": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "presented": 1.7555721022615622,
+      "seven": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.7555721022615143
+        },
+        "humanFraction": 0.5,
+        "particular": 0.06948195046060879,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.06948195046060879,
+        "three": {
+          "projected": 1.7555721022615143,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "toward": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "weight": 0.7008673604491378
+    },
+    "source_yt_axis": [
+      0,
+      0,
+      1
+    ]
+  },
+  "three_through_three": {
+    "crossing": [
+      3,
+      2.4,
+      -1
+    ],
+    "native_cob_datums": {
+      "prospective": [
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          5.50018575063699,
+          4.0,
+          -2.013627770679405
+        ]
+      ],
+      "rise": [
+        [
+          6,
+          3,
+          -2
+        ],
+        [
+          6,
+          4,
+          -2
+        ]
+      ],
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+    },
+    "pan_interval": 0.040000000000000036,
+    "proposed_out_comparison": {
+      "extent": 3,
+      "from_a": [
+        6,
+        4,
+        -2
+      ],
+      "from_b": [
+        9.0,
+        3.0199999999999996,
+        -3.6
+      ],
+      "toward_a": [
+        6,
+        6.12132034355964,
+        0.12132034355964416
+      ],
+      "toward_b": [
+        9.0,
+        5.141320343559643,
+        -5.72132034355964
+      ]
+    },
+    "signed_deltas_a": [
+      [
+        0.0,
+        0.27,
+        0.0
+      ],
+      [
+        0.0,
+        0.28,
+        0.0
+      ]
+    ],
+    "signed_deltas_b": [
+      [
+        0.0,
+        0.0,
+        -0.27
+      ],
+      [
+        0.0,
+        0.0,
+        -0.28
+      ]
+    ],
+    "source": [
+      "/route/ribbon/15",
+      "/route/ribbon/16",
+      "/route/ribbon/17"
+    ],
+    "station_24_margin": -0.1499999999999999,
+    "station_fraction": 0.4909090909090909,
+    "stations_a": [
+      [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      [
+        3.18,
+        1.19,
+        -3.02
+      ],
+      [
+        3.18,
+        1.47,
+        -3.02
+      ]
+    ],
+    "stations_b": [
+      [
+        6.18,
+        1.9999999999999996,
+        -0.52
+      ],
+      [
+        6.18,
+        1.9999999999999996,
+        -0.79
+      ],
+      [
+        6.18,
+        1.9999999999999996,
+        -1.07
+      ]
+    ]
+  }
+}

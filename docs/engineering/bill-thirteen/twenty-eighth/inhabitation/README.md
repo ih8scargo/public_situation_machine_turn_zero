@@ -1,5 +1,7 @@
 # Human Inhabitationing FROM HERE · proposed bounded Constructioning
 
+[STRINGING, CHAINING and RE-SOUNDING · eight review plates](stringing/plates.html) continues the [independent Inspectioning](stringing/README.md) through the proposed OAG FROM the Crossing.
+
 [Taking Hold of the Seat · seven review plates](conjoint/plates.html) continues the [Chair Inspectioning](conjoint/README.md) through FOUR–FOUR, the Mixing Region and reciprocal RE-PINNING.
 
 [Continuing THERE–HERE ENGAGING-MENTING](engaging/README.md) adds the Chair plates and bounded connection toward the Handle, Tamping and separately appointed Buttoning course.

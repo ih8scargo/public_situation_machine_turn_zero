@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Eighth · Stringing and scaffold dispositions](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/sweep.md) identifies each governing reference and contemporary consumer, with typed supply, signed Horn target and Crossing OAG qualifications.
+
 [Taking Hold of the Seat](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md#joint-dispositions-and-the-proposed-bound) records stable geometry, signed PRETENDING, the unresolved Mixing mount, the synthetic halfway/held-Tail incidence and the retained NINE-to-EIGHT difference.
 
 [THERE–HERE ENGAGING-MENTING](../../engineering/bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) carries the held HERE, native diagonal, Cage/Handle refusals and distinct Tamping references into the Twenty-Eighth.

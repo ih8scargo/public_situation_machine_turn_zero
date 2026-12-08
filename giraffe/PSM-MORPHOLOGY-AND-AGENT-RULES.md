@@ -326,3 +326,7 @@ The Human appoints these exact formulations for the Human Inhabitationing course
 **The COB stands Traversaling Furnishing.**
 
 The preceding Groundward formulations retain their own source custody. [Supplemental Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-inhabitation.md)
+
+## December 8, 2026 · Continuing Twenty-Eighth material and Horn offices
+
+Use **RE-CLASPING** for the continuing operationing and **STRINGING and CHAINING** for the appointed material offices. Use **THIS ONE RE-SOUNDING HORN** and **RE-SOUNDING UN-BUTTONING** for the explicit sender appointment. Preserve historical strings and source identifiers in their exact custody. **THIS ONE OSCILLATIONING AIRINESS GAUGE** retains **OUT BY THIS MUCH. FURNISH THIS MUCH.** [Continuing constitutional readback](../docs/architecture/constitutional-operationings/twenty-eighth-engaging-menting.md#continuing-readback--stringing-chaining-and-three-through-three)

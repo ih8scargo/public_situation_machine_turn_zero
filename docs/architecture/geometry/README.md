@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Successive YT, RE-SOUNDING and the Crossing OAG](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/README.md) carries the current Stringing allowance, native connector geometry, measured Mixing stations and scoped orientation through the continuing Twenty-Eighth.
+
 [Taking Hold of the Seat and Conjoint Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) adds the signed FIFTH comparison, Pan and Mixing references, return comparator and retained native refusals.
 
 [Twenty-Eighth signed BEFORE/AFTER](../../engineering/bill-thirteen/twenty-eighth/inhabitation/before-after.svg) plots the native section alongside the unqualified Table continuation and seated fold.
