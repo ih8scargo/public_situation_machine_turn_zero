@@ -29,13 +29,17 @@ These local measurements use desktop 1180×920 and touch portrait 390×844. The 
 | Authored Cross sweep | Nine, including the ordinary material guard | 464,933 |
 | Signed export and Return | Legacy uses the prepared account in both. Contemporary export adds one native proposal read. | See the signed filing measurements in the next paragraph. |
 
-The contemporary export has a dedicated opt-in button. The measured account binds the new frame and Table graph along with the original resource inventory.
+The median legacy snapshot response was 911,632 bytes at Two Arrows and 910,549 bytes at the candidate. Legacy Return was 511,705 and 511,059 bytes respectively. The two contemporary samples measured 1,027,577 bytes for snapshot and 584,824 bytes for Return. The contemporary account binds the frame and Table graph along with the original resource inventory.
 
 The candidate changes six added and seventeen modified source paths relative to Two Arrows. The exact path inventory is versioned alongside the constitutional gate. [Changed sources](../constitutional-invariants/gobs-twenty-eighth-changed-sources.json)
 
+## Exact private replay
+
+Executable checkpoint `892652f93161797bd717c6944b9b09e9ff4be72b` completed the desktop and portrait replays. Each ran three guarded computational material TURNs, exercised distinct native Pocketing addresses and returned the exact signed files for both schemas after a server restart. The replay used synthetic Strings and a disposable Holding. The installed appliance reported `38bd0b490124a7bf8c1ddbbd245690b9004c46b5` through its separate loopback status route.
+
 ## Outstanding appointments
 
-The ordinary HEEx passes the two signed charts to the Three.js and Paper.js Regarding views on demand. The bodily approach mount, actual EIGHTH FOUR-over-FOUR Door, full OVER ACROSS and TENTH course, dashboard ray, mounted Billboard and capacity and placement of ordered Pocketings require further constructioning and evidence. Finite P1–P8, loaded transport and actual RE-ZIPPERING remain held. Physical installation, material transfer, disclosure and Human Furnishing certification remain with their separately appointed offices.
+The ordinary HEEx passes the two signed charts to the Three.js and Paper.js Regarding views on demand. The bodily approach mount, actual EIGHTH FOUR-over-FOUR Door, full OVER ACROSS and TENTH course, mounted dashboard, mounted Billboard and capacity and placement of ordered Pocketings require further constructioning and evidence. Finite P1–P8, loaded transport and actual RE-ZIPPERING remain held. Physical installation, material transfer, disclosure and Human Furnishing certification remain with their separately appointed offices.
 
 ## Reproduction
 
