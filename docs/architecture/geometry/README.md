@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) measures the existing Tail-chord and aperture line, and traces the held Tail and directed Cage joining through the native Projectioning.
+
 [Twenty-Seventh RE-STANDING geometry](../../engineering/bill-thirteen/re-standing/geometry.md) recovers the native circle, signed purchase and the Cross-quarter/Cage contrast, with precise occupied and source prerequisites.
 
 [Twenty-Seventh whole-Diorama order and Stationings](../../engineering/bill-thirteen/illuminationing-embroiderizing/order.md) binds the inherited circular, seated and Groundward sources to the ordinary Three Layers and NINTH Return.

@@ -1,5 +1,7 @@
 # Source and verification keys
 
+[Twenty-Seventh two-arrow source and consumer Inspectioning](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md#actual-consumers-and-verification) links the exact signed authority, native cache, actual appliance readers and historical verification. [Proposed protected controls](../../engineering/bill-thirteen/re-standing/two-arrows/README.md#acceptance--ready-for-ready).
+
 [27th RE-STANDING actual consumer and invariant register](../../engineering/bill-thirteen/re-standing/source-register.md) links the exact completed 27th, required native Head–Tail and Cage relations, ordinary consumers, compatibility and negative witnesses.
 
 [Twenty-Seventh source custody and workload baseline](../../engineering/bill-thirteen/illuminationing-embroiderizing/inspectioning.md) retains the exact Sounding antecedent and named hosted gate. The [directed operationing order](../../engineering/bill-thirteen/illuminationing-embroiderizing/order.md) supplies source addresses for the prepared, prospective, acquired and refused witness obligations.

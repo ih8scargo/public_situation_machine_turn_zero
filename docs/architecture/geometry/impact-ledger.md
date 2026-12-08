@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Seventh two-arrow supplement](../constitutional-operationings/twenty-seventh-two-arrows.md) supersedes the independently swinging Tail interpretation. The [impact Inspectioning](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) preserves the finite Cage miss and separates source bearing, directed line contact and occupied closure.
+
 The [RE-STANDING Inspectioning](../../engineering/bill-thirteen/re-standing/inspectioning.md) retains the exact completed 27th and its verified native workload reduction. [Native geometry](../../engineering/bill-thirteen/re-standing/geometry.md) records the Cage landing and stitch gaps alongside the independent prepared references.
 
 [Twenty-Seventh whole-Diorama Inspectioning](../../engineering/bill-thirteen/illuminationing-embroiderizing/inspectioning.md) verifies completed Sounding, measures workload and retains source-specific mounted Table and occupied P1–P8 qualifications.

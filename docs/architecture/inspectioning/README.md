@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Supplemental Twenty-Seventh Inspectioning · Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) verifies the completed RE-STANDING source and measures its ZERO-extent and explicit Tail comparator.
+
 [Independent 27th RE-STANDING Inspectioning](../../engineering/bill-thirteen/re-standing/inspectioning.md) reconciles exact hosted and local verification, source geometry and computational workload FOR the bounded succeeding course.
 
 [Illuminationing Embroiderizing 27th Round](../../engineering/bill-thirteen/illuminationing-embroiderizing/README.md) furnishes the inspected Sounding antecedent, native directed order and whole-Diorama commissioning FOR Human issuance.

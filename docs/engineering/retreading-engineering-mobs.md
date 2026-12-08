@@ -389,3 +389,7 @@ The [independent whole-Diorama Inspectioning](bill-thirteen/illuminationing-embr
 ### Bill Green the Thirteenth · December 7 · RE-STANDING of the Illuminationing Embroiderizing Twenty-Seventh
 
 The [independent Inspectioning](bill-thirteen/re-standing/inspectioning.md) reconciles exact `fb962df`, the divergent hosted runs, local compatibility and comparative workload. The [native geometry and finite dependencies](bill-thirteen/re-standing/geometry.md) recover the circular SIXTH, available signed purchase and exact Cage incidence limits. The [bounded RE-STANDING Commissioning](bill-thirteen/re-standing/README.md) stands FOR Human issuance within the Twenty-Seventh. [Constitutional source](../architecture/constitutional-operationings/twenty-seventh-re-standing.md)
+
+### Bill Green the Thirteenth · December 7 · Two Arrows Every TURN
+
+The [supplemental Inspectioning](bill-thirteen/re-standing/two-arrows/inspectioning.md) verifies exact `c810f1e`, distinguishes the measured Road-chord comparator from the held Tail, and retains the unresolved mounted incidence and Cage joining. The [proposed supplemental Commissioning](bill-thirteen/re-standing/two-arrows/README.md) stands for Human review with Correspondencing Mobs within the Twenty-Seventh. [Governing Appointmenting](../architecture/constitutional-operationings/twenty-seventh-two-arrows.md)
