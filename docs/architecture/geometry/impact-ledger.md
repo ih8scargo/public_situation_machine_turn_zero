@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Taking Hold of the Seat](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md#joint-dispositions-and-the-proposed-bound) records stable geometry, signed PRETENDING, the unresolved Mixing mount, the synthetic halfway/held-Tail incidence and the retained NINE-to-EIGHT difference.
+
 [THERE–HERE ENGAGING-MENTING](../../engineering/bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) carries the held HERE, native diagonal, Cage/Handle refusals and distinct Tamping references into the Twenty-Eighth.
 
 [Twenty-Eighth EN-VOLUMING source account](../../engineering/bill-thirteen/twenty-eighth/en-voluming/README.md) records the held HERE line, distinct NINTH and Consoling antecedents, UP and OUT measures and proposed mounted qualification.

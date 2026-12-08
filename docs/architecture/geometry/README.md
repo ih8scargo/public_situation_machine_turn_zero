@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Taking Hold of the Seat and Conjoint Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) adds the signed FIFTH comparison, Pan and Mixing references, return comparator and retained native refusals.
+
 [Twenty-Eighth signed BEFORE/AFTER](../../engineering/bill-thirteen/twenty-eighth/inhabitation/before-after.svg) plots the native section alongside the unqualified Table continuation and seated fold.
 
 [Twenty-Eighth originating Standing](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) compares the Human/Seat and the FOUR-square/EIGHT-door references and binds the distinct TENTH and NINTH inquiries.

@@ -417,3 +417,7 @@ The [supplemental Inspectioning and proposal](bill-thirteen/twenty-eighth/en-vol
 ### Bill Green the Thirteenth · December 8 · THERE–HERE ENGAGING-MENTING
 
 The [Chair Inspectioning](bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) measures the native Cross and both finite Handle/Cage comparisons at `d4c0654`, rehearses distinct material and Button-readiness guards, and furnishes [the three review plates](bill-thirteen/twenty-eighth/inhabitation/engaging/plates.html) and bounded proposal for conjoint Discussioning. Actual host files, mount, issuance and consequence remain under their appropriate authority.
+
+### December 8, 2026 · Taking Hold of the Seat
+
+The [continuing Twenty-Eighth return](bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) inherits `6e45439` and probes `d4c0654`. It retains stable Seat geometry, the FOUR–FOUR/FIFTH reciprocal read, the Cage refusal, native Mixing and Pan bounds, the independent halfway comparator, and the historical TURN ZERO encounter. The [seven plates](bill-thirteen/twenty-eighth/inhabitation/conjoint/plates.html) show the Chair's two differentiated courses and the scoped reciprocal inquiry. The bounded constructioning proposal stands for the Human and Mobs. Gobs remains HELD.

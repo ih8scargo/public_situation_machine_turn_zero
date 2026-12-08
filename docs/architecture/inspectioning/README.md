@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Taking Hold of the Seat · Conjoint Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) reads native FIFTH, finite Handle refusal, Mixing and two Prepositionings through the continuing Twenty-Eighth, with [seven review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/plates.html).
+
 [THERE–HERE, Chair and embodied RE-PINNING](../../engineering/bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) pins the ordinary image, native guards and historical condition contract separately.
 
 [Human Inhabitationing · appliance crosswalk](../../engineering/bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) compares exact Gobs and the centered ordinary course with current desktop and portrait evidence.
