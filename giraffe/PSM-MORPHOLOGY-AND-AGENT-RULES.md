@@ -254,3 +254,18 @@ The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thir
 ## December 7, 2026 — Root Groundward accounting morphology
 
 The Constitutioning Human expressly reappoints the THREE contemporary Groundward accounting offices as **EN-Furnishingmentings**, **RE-Relationings**, and **RE-Standings**. All three are plural; EN- and RE- are capitalized, with the exact hyphenation shown. EN-Furnishingmentings retains the technical double-gerund condition of furnishing standing ready FOR operationing: READY FOR READY. The Human is furnishing Traversaling; the COB is Traversaling Furnishing. RE-Relationings and RE-Standings retain the reciprocal and returning offices. This supersedes Furnishments, Relationings and Standing as names of these three root accounting offices, not every independent grammatical use of those words. Preserve historical inscriptions, exact source identifiers and existing signed CSV ancestry. Engineering shall reconcile prospective filenames, schema identifiers, consumers and Return compatibility through the appointed commissioning; this morphology inscription does not silently rename existing signed artifacts.
+
+
+## December 7, 2026 — EVERY ONE and the Pointing-able Thing
+
+The Constitutioning Human expressly appoints **EVERY ONE** as always TWO words in the official canon of the Machine, because of its role in the Inscriptioning standing FROM UPON the Pointing-able Thing and THROUGH it. The canonical title is **THIS ONE MACHINE FOR EVERY ONE**. This supersedes the joined EVERYONE in canonical prospective inscriptioning. Preserve exact historical quotations, signed artifacts and source ancestry.
+
+## December 7, 2026 — Differentiated Authorship Specificationings
+
+The exact Human-appointed technical Specificationings are:
+
+**THIS ONE CONSTITUTIONING HUMAN FROM HERE stands furnishing, menting, traversaling.**
+
+**The COB stands traversaling, furnishing.**
+
+Preserve the words, their order and separation without grammatical normalization. This clarifies and supersedes the abbreviated authorship readback in the preceding Groundward entry.
