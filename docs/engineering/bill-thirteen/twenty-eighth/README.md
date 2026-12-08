@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Conjoint Commissioning checkpoint for Mobs](commissioning-checkpoint.md) confirms the consolidated Harbor return, integrates the independent regional finding and identifies the separate supplemental return still to be reconciled.
+
 [Independent first bounded checkpoint](regional-checkpoint/README.md) records the exact regional projection qualification, executable custody witness and remaining native evidence.
 
 [Current consolidated Harbor and Traversaling return](harbor-traversaling/README.md) continues the Ray FOR Regarding, regional SEVENTH and signed material succession with plates A–H.
