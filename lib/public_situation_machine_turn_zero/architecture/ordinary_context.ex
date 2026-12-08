@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
     SensoryRegarding,
     StandingLandinging,
     TheatreStanding,
+    TwoArrows,
     UpstandingRegarding
   }
 
@@ -182,8 +183,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
           HeadTailRegistration.read(proposal, road, preceding)
       end
 
+    held =
+      case previous do
+        %{native: %{preceding: ^preceding, held: held}} -> held
+        _ -> TwoArrows.held(preceding)
+      end
+
+    head_key = {proposal["opticalPurchase"], preceding}
+
+    head =
+      case previous do
+        %{native: %{head_key: ^head_key, head: head}} -> head
+        _ -> TwoArrows.head(proposal, preceding)
+      end
+
+    two_arrows =
+      TwoArrows.prepare(proposal, road, preceding, %{held: held, head: head})
+
     %{
       proposal: proposal,
+      preceding: preceding,
+      held: held,
+      head_key: head_key,
+      head: head,
+      two_arrows: two_arrows,
       road: road,
       road_key: road_key,
       registration: registration,

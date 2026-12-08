@@ -170,7 +170,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
 
     acquired_road = FurnishingSurface.acquired_road(current)
 
-    tail = prepared_native && prepared_native.registration["tail"]
+    arrows = prepared_native && prepared_native.two_arrows
+    tail = get_in(arrows, ["tail", "held"])
+    pinning = get_in(arrows, ["head", "prospectivePinning", "point"]) || pocket
 
     active_road =
       if acquired_road && is_nil(proposal["opticalPurchase"]) &&
@@ -392,8 +394,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       pocket_count:
         Enum.count(CardThreshold.source()["pockets"], &(&1["room"] == receiver["room"])),
       bottom: view.(bottom),
-      eye_ray: Enum.map([get_in(native_optics, ["eye", "origin"]), pocket], view),
-      light_ray: Enum.map([get_in(native_optics, ["projection", "origin"]), pocket], view),
+      eye_ray: Enum.map([get_in(native_optics, ["eye", "origin"]), pinning], view),
+      light_ray: Enum.map([get_in(native_optics, ["projection", "origin"]), pinning], view),
       inscription: Enum.map(visible_cages, &project_cage(&1, view)),
       inaugural_inscription:
         if(!cards["ordinary_aboard"] || (course && !course.authored),
@@ -433,9 +435,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
         end),
       monitor: Enum.map(monitor_outline, view),
       head_tail: prepared_native && prepared_native.registration,
+      two_arrows: arrows,
+      acquired_two_arrows: get_in(current, ["reciprocalSuccession", "twoArrows"]),
       tail_staging:
-        if(tail && tail["direction"] && proposal["draftDigest"],
-          do: Enum.map([tail["from"], tail["point"]], view)
+        if(tail && tail["direction"],
+          do: Enum.map([tail["origin"], add(tail["origin"], tail["direction"])], view)
         ),
       acquired_head_tail: get_in(current, ["reciprocalSuccession", "headTail"]),
       seventh_reference: seventh_reference,

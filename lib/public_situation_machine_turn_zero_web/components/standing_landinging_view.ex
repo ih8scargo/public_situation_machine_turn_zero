@@ -321,7 +321,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
         stroke-dasharray="5 3"
         pointer-events="none"
       >
-        <title>Prospective Tail POINTING along the registered Road</title>
+        <title>Held computational Tail POINTING along the acquired signed YT reference</title>
       </polyline>
       <g id="ordinary-ribbon-section" data-section={Jason.encode!(@model.ribbon_section)}>
         <title>Registered leading section · held and receiving joints</title>

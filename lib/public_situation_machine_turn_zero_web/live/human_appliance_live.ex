@@ -345,6 +345,10 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
               "cages" => assigns.cage_summary
             })
             |> Map.put("sensory", sensory)
+            |> Map.put("twoArrows", %{
+              "prospective" => middle.two_arrows,
+              "acquired" => middle.acquired_two_arrows
+            })
             |> Map.put(
               "headTail",
               OrdinaryContext.selected_registration(middle, assigns.cage_cell)

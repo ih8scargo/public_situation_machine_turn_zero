@@ -49,6 +49,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       signed_relations = seventh_relations(bundle, seventh)
       sensory = get_in(reading, ["sensory"])
       ordinary = get_in(reading, ["ordinaryContext"])
+      arrows = get_in(reading, ["twoArrows"])
+      ordinary_ledger = (ordinary || []) ++ arrow_rows(arrows)
       sensory_files = sensory && sensory_availability(location, @re_standing_files)
       afforded = sensory_resources(bundle, identity, sensory, sensory_files)
       stations = get_in(closure, ["rows"]) || []
@@ -90,7 +92,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
             station_resources ++
             appointed ++
             afforded ++
-            ordinary_resources(bundle, ordinary)
+            ordinary_resources(bundle, ordinary_ledger)
         )
 
       relations =
@@ -117,7 +119,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
           end) ++
             Enum.flat_map(stations, &station_relations(bundle, &1)) ++
             signed_relations ++
-            sensory_relations(bundle, sensory) ++ ordinary_relations(bundle, ordinary)
+            sensory_relations(bundle, sensory) ++ ordinary_relations(bundle, ordinary_ledger)
         )
 
       operation = Map.take(reading || %{}, ~w(face active table pin tail gauge events refusal))
@@ -140,6 +142,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
           operation
           |> Map.put("ordinaryContext", ordinary)
           |> Map.put("headTail", reading["headTail"])
+          |> Map.put("twoArrows", reading["twoArrows"])
         else
           operation
         end
@@ -549,6 +552,40 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     ]
   end
 
+  defp arrow_rows(%{"prospective" => %{} = prepared, "acquired" => acquired}) do
+    head = prepared["head"]
+    tail = prepared["tail"]
+    secured = get_in(acquired, ["tail", "reZippering"])
+
+    [
+      {"head-regarding", head["office"], "EmbodiedRegarding.receiving/5", head,
+       head["prospectivePinning"]["standing"], head["prospectivePinning"]["refusal"]},
+      {"held-tail", tail["office"], tail["held"]["source"], tail, "held",
+       tail["closure"]["refusal"]},
+      {"rezippering", "RE-ZIPPERING OVER the S-E-A-M", "TwoArrows.receipt/4", secured, "held",
+       get_in(secured, ["refusal"])}
+    ]
+    |> Enum.map(fn {id, office, source, forward, disposition, refusal} ->
+      %{
+        "id" => id,
+        "office" => office,
+        "source" => source,
+        "sourceRevision" => prepared["authority"],
+        "authority" => prepared["authority"],
+        "for" => office,
+        "toward" => "Landing DOWN",
+        "fromFrame" => "native A",
+        "towardFrame" => "A/B",
+        "forward" => forward,
+        "inverse" => nil,
+        "disposition" => disposition,
+        "refusal" => refusal
+      }
+    end)
+  end
+
+  defp arrow_rows(_), do: []
+
   defp ordinary_resources(bundle, ordinary) do
     Enum.map(ordinary || [], fn row ->
       [
@@ -649,7 +686,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     "paper" => "projectioning-cross",
     "stage" => "situation",
     "understage" => "stage",
-    "return" => "ninth"
+    "return" => "ninth",
+    "head-regarding" => "situation",
+    "held-tail" => "situation",
+    "rezippering" => "held-tail"
   }
 
   defp ordinary_edges(ordinary) do
@@ -722,7 +762,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         station_rows ++
         seventh_standing(state) ++
         sensory_standing(state, operation["sensory"]) ++
-        ordinary_standing(state, operation["ordinaryContext"]) ++ [signed_return]
+        ordinary_standing(
+          state,
+          (operation["ordinaryContext"] || []) ++ arrow_rows(operation["twoArrows"])
+        ) ++ [signed_return]
     )
   end
 

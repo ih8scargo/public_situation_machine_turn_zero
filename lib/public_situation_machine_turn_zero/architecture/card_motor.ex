@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     CardThreshold,
     TheatreMotor,
     TheatreStanding,
+    TwoArrows,
     TraversalingPurchase
   }
 
@@ -604,6 +605,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             get_in(previous, ["inaugural_coming_aboard", "firstHead"])
           ),
         "headTail" => head_tail,
+        "twoArrows" =>
+          proposal
+          |> TwoArrows.prepare(road, prior)
+          |> TwoArrows.receipt(turn, piece["id"], proposal["draftDigest"]),
         "conJointing" => Map.take(con_jointing, ~w(weave continuity occupied))
       })
 

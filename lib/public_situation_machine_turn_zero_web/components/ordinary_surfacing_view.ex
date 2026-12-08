@@ -34,7 +34,23 @@ defmodule PublicSituationMachineTurnZeroWeb.OrdinarySurfacingView do
             Bearing {row["forward"]["bearing"]}° · {row["forward"]["aperture"]}
           </p>
           <p :if={row["id"] == "situation" && @registration} id="ordinary-tail-purchase">
-            Tail POINTING · {row["forward"]["tailContact"]} {row["forward"]["tailRefusal"]}
+            {row["forward"]["tailOffice"]} held · {row["forward"]["closureStanding"]}
+            {row["forward"]["closureRefusal"]}
+          </p>
+          <p :if={row["forward"]["prospectivePinning"]} id="ordinary-prospective-pinning">
+            {@registration && row["forward"]["headOffice"]} · prospective PINNING {Enum.map_join(
+              row["forward"]["prospectivePinning"],
+              ", ",
+              &to_string/1
+            )}
+          </p>
+          <p :if={row["forward"]["reZippering"]} id="ordinary-re-zippering">
+            {row["forward"]["reZippering"]["office"]} · {row["forward"]["reZippering"]["standing"]}
+          </p>
+          <p :if={row["id"] == "situation" && @registration}>
+            Historical Road comparison · {row["forward"]["tailContact"]} {row["forward"][
+              "tailRefusal"
+            ]}
             <span :if={row["forward"]["tailPurchase"] != nil}>
               · {Float.round(row["forward"]["tailPurchase"], 2)}°
             </span>

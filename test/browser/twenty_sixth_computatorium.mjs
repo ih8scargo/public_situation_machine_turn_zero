@@ -267,6 +267,10 @@ try {
           assert.equal(receipt.headTail.tail.direction,null);
           assert.equal(receipt.headTail.receiving.signedTailPurchase,null);
           assert.match(receipt.headTail.receiving.finite.refusal,/no distinct terminal segment/);
+          assert.equal(receipt.twoArrows.projectioning.developed,0);
+          assert.equal(receipt.twoArrows.tail.held.direction.length,3);
+          assert.equal(receipt.twoArrows.tail.closure.standing,"held");
+          assert.equal(receipt.twoArrows.tail.reZippering.standing,"held");
         }
         assert.deepEqual(receipt.sequence, ["A", "B", "A"]);
         assert.equal(receipt.bearing, prospective.bearing);

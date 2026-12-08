@@ -377,3 +377,8 @@ The [27th Round Engineering return](../inspectioning/gobs-round27-illuminationin
 ## Twenty-Seventh · RE-STANDING
 
 The [RE-STANDING Engineering return](../inspectioning/gobs-twenty-seventh-re-standing.md) records the native Road's final directed segment, the prepared Head, separate receiving and predecessor charts, the rejected Cage-mouth incidence, and the precise occupied mounting gaps.
+
+
+## Twenty-Seventh · Two Arrows Every TURN
+
+The [Two Arrows Engineering return](../inspectioning/gobs-two-arrows.md) records the prospective forward ray meeting and keeps the computational Tail and the mounted Landinging-DOWN closure distinct. The directed Cage legs, exact Tail mount and occupied P1–P8 support remain source obligations.

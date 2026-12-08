@@ -280,7 +280,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                         if(reStanding){
                                                                           assert.equal(reStanding.comparison,"fb962df8822b5d4834be3fea166047ef3c51cdb7");
                                                                           run("git",["merge-base","--is-ancestor",reStanding.comparison,"HEAD"]);
-                                                                          assert.deepEqual(changed(reStanding.comparison),reStanding.sources,
+                                                                          const arrowsPath=invariants+"/gobs-two-arrows-changed-sources.json";
+                                                                          const arrows=changed(reStanding.comparison).includes("A\t"+arrowsPath)
+                                                                            ? read(arrowsPath) : null;
+                                                                          if(arrows){
+                                                                            assert.equal(arrows.comparison,"c810f1e7214b1aece0d82a61c4e559bd07200ee3");
+                                                                            run("git",["merge-base","--is-ancestor",arrows.comparison,"HEAD"]);
+                                                                            assert.deepEqual(changed(arrows.comparison),arrows.sources,
+                                                                              "Two Arrows matches its exact source inventory.");
+                                                                          }
+                                                                          assert.deepEqual(changed(reStanding.comparison,arrows?.comparison),reStanding.sources,
                                                                             "The Twenty-Seventh RE-STANDING matches its exact source inventory.");
                                                                         }
                                                                         assert.deepEqual(changed(round27.comparison,reStanding?.comparison),round27.sources,

@@ -27,6 +27,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinarySurfacing do
     direction = registered && registered["bearing"]
     census = middle.seventh_reference
     paper = census["table"]
+    pinning = get_in(middle.two_arrows, ["head", "prospectivePinning", "point"])
     reference = Computatorium.reference()
     ninth = Computatorium.ninth_join()
     cylinder = ResponsiveApproach.source()["cylinder"]
@@ -67,6 +68,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinarySurfacing do
           "aperture" => proposal["apertureOffice"],
           "address" => proposal["address"],
           "cage" => get_in(census, ["prospect", "placement"]),
+          "headOffice" => get_in(middle.two_arrows, ["head", "office"]),
+          "tailOffice" => get_in(middle.two_arrows, ["tail", "office"]),
+          "headStanding" => get_in(middle.two_arrows, ["head", "prospectivePinning", "standing"]),
+          "prospectivePinning" => if(pinning, do: CardRelationings.point(pinning, face)),
+          "heldTail" => get_in(middle.two_arrows, ["tail", "held"]),
+          "closureStanding" => get_in(middle.two_arrows, ["tail", "closure", "standing"]),
+          "closureRefusal" => get_in(middle.two_arrows, ["tail", "closure", "refusal"]),
+          "reZippering" => get_in(middle.acquired_two_arrows, ["tail", "reZippering"]),
           "tailPurchase" => get_in(middle.head_tail, ["receiving", "signedTailPurchase", face]),
           "tailContact" => get_in(middle.head_tail, ["receiving", "finite", "standing"]),
           "tailRefusal" => get_in(middle.head_tail, ["receiving", "finite", "refusal"]),

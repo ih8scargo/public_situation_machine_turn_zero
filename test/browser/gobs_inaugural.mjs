@@ -158,6 +158,7 @@ try {
           if (round27) {
             assert.deepEqual(signed.operation.ordinaryContext,expected.ordinaryContext);
             assert.deepEqual(signed.operation.headTail,expected.headTail);
+            assert.deepEqual(signed.operation.twoArrows,expected.twoArrows);
             assert.equal(signed.operation.ordinaryContext.find(row=>row.id==="tunnel").forward.resource.id,"garden-notes");
           }
 
@@ -197,7 +198,10 @@ try {
         assert.equal(approach.door,"ROOMING/01");
         assert.ok(Number.isFinite(approach.angleDegrees));
         assert.equal((await ordinaryLayer("fresh")).activeTurn,null);
-        assert.equal(typeof (await ordinaryLayer("situation")).tailPurchase,"number");
+        const atRest=await ordinaryLayer("situation");
+        assert.deepEqual([atRest.headOffice,atRest.tailOffice],["Head Regarding","Tail POINTING"]);
+        assert.equal(atRest.heldTail.direction,null);
+        assert.equal(atRest.prospectivePinning,null);
         await id("ordinary-tail-purchase").waitFor({state:"attached"});
         for (const local of ["groundward","rr-computer","here-square","ring","consoling","gallery","ninth","paper","stage","understage","return"])
           await id("ordinary-surface-"+local).waitFor({state:"attached"});
@@ -823,6 +827,7 @@ try {
               assert.equal(sensory.profile.hz,220);
               soundingReading.returned=sensory;
               const selectedResource=round27 ? await chooseOrdinaryResource() : null;
+              const heldTail=round27 ? (await ordinaryLayer("situation")).heldTail : null;
               await id("ordinary-string").fill("K · synthetic new native reference");
               const targetDigest=createHash("sha256").update("K · synthetic new native reference").digest("hex");
               await page.waitForFunction(digest=>
@@ -834,6 +839,12 @@ try {
                 assert.equal(await id("ordinary-aligning-objection").count(),0,
                   await id("ordinary-aligning-objection").allTextContents());
                 await id("ordinary-light-ray").waitFor({state:"attached"});
+                if (round27) {
+                  const situation=await ordinaryLayer("situation");
+                  assert.deepEqual(situation.heldTail,heldTail);
+                  assert.equal(situation.prospectivePinning.length,3);
+                  assert.equal(situation.closureStanding,"held");
+                }
               } catch (error) {
                 const state=await reference();
                 throw new Error(JSON.stringify({face:await id("constitutional-middle").getAttribute("data-face"),
@@ -862,7 +873,7 @@ try {
               assert.equal(tableread.jacket.acquired[2].predecessor,tableread.jacket.acquired[1].id);
               await quietSounding(page);
               const thirdCabinet=await cabinetFile(third.identity.material,3);
-              let ordinaryDocuments, ordinaryContext, headTail;
+              let ordinaryDocuments, ordinaryContext, headTail, twoArrows;
               if (round27) {
                 const resource=selectedResource;
                 await touchOrClick(id("steering-read"));
@@ -881,6 +892,13 @@ try {
                 const account=JSON.parse(await id("steering-return").getAttribute("data-standing")).operation;
                 ordinaryContext=account.ordinaryContext;
                 headTail=account.headTail;
+                twoArrows=account.twoArrows;
+                assert.equal(twoArrows.prospective.head.precedingPinning.predecessor.turn,3);
+                assert.equal(twoArrows.acquired.head.prospectivePinning.standing,"prospective PINNING");
+                assert.equal(twoArrows.acquired.tail.consequence.office,"YT TOWARD YT FROM THERE");
+                assert.equal(twoArrows.acquired.tail.reZippering.standing,"held");
+                assert.deepEqual(twoArrows.acquired.tail.held,heldTail);
+                for (const csv of Object.values(ordinaryDocuments)) assert.ok(csv.includes("ordinary/held-tail"));
                 assert.equal(headTail.prospective.nextTurn,4);
                 assert.equal(headTail.prospective.acquisition,"prospective");
                 assert.equal(headTail.prospective.predecessor.turn,3);
@@ -900,7 +918,7 @@ try {
               recovery.viewports[width]={account,inauguralReceipt:receipt,section:third.identity,cabinet:thirdCabinet,
                 preceding:standing.acquired,acquired:refreshed.acquired,priorCabinet:secondCabinet,
                 censusDigest:seventhReading.grid.sourceDigest,
-                ...(round27 ? {ordinaryDocuments,ordinaryContext,headTail} : {}),
+                ...(round27 ? {ordinaryDocuments,ordinaryContext,headTail,twoArrows} : {}),
                 sensory:{jacket:tableread.jacket,profile:audioread.profile,sounding:audioread.sounding,
                   table:tableread.table,shimmer:tableread.shimmer}};
               if (visuals) await shot("sounding-jacket");

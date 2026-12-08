@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Two Arrows Every TURN](gobs-two-arrows.md) records the signed Eye and Projectioning meeting, held Tail and computational consequence, and the mounted closure refusals.
+
 [Gobs · Twenty-Seventh RE-STANDING](gobs-twenty-seventh-re-standing.md) records the signed native Head–Tail comparison, exact computational succession and the historical Sounding acknowledgement.
 
 [Gobs · Illuminationing Embroiderizing 27th Round](gobs-round27-illuminationing-embroiderizing.md) records the prepared ordinary context, the three STAGING layers, the scoped resource receipt and the directed Groundward Return.
