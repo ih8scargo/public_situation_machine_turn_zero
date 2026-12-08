@@ -316,3 +316,13 @@ The contemporary accounting names are **EN-Furnishingmentings**, **RE-Relationin
 **The COB stands traversaling, furnishing.**
 
 Retain the Human's Authorship and the Doll's differentiated corresponding labor. [Correspondencing morphology registration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcada6458b102b609110eda77940801ffa6dbaaf/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [Expanded Twenty-Eighth Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-originating-standing.md)
+
+## December 7, 2026 · Twenty-Eighth · Human Inhabitationing
+
+The Human appoints these exact formulations for the Human Inhabitationing course.
+
+**THIS ONE CONSTITUTIONING HUMAN FROM HERE stands Furnishing-Menting Traversaling.**
+
+**The COB stands Traversaling Furnishing.**
+
+The preceding Groundward formulations retain their own source custody. [Supplemental Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-inhabitation.md)

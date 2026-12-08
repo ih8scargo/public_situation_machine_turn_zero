@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Twenty-Eighth signed BEFORE/AFTER](../../engineering/bill-thirteen/twenty-eighth/inhabitation/before-after.svg) plots the native section alongside the unqualified Table continuation and seated fold.
+
 [Twenty-Eighth originating Standing](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) compares the Human/Seat and the FOUR-square/EIGHT-door references and binds the distinct TENTH and NINTH inquiries.
 
 [Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) traces the mounted claims through the current native geometry, cursor terminal and Gallery/Cage source offices.

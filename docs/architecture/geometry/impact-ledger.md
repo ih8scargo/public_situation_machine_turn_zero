@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Inhabitationing joint update](../../engineering/bill-thirteen/twenty-eighth/inhabitation/joints.md) preserves eleven held/mounted boundaries and bounds the Gallery roof–HERE S-E-A-M inquiry.
+
 [Twenty-Eighth expanded joint ledger](../../engineering/bill-thirteen/twenty-eighth/originating-standing/joints.md) preserves all P1–P8 controls while accounting for the new Human, Three Squares, dashboard, Table and Tunnel requirements.
 
 [Twenty-Eighth Toybox YELLOW ledger](../../engineering/bill-thirteen/twenty-eighth/yellow.md) carries the mounted P1–P8 and directed Cage qualification forward from completed Two Arrows, with prepared and occupied evidence in their own offices.

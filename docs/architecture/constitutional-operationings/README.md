@@ -1,5 +1,7 @@
 # Constitutional Operationings · FROM HERE
 
+[Twenty-Eighth · Human Inhabitationing FROM HERE](twenty-eighth-inhabitation.md) records the centered ordinary aperture, signed continuation and plate approval.
+
 [Twenty-Eighth · Originating Human and conjoint Computatorium](twenty-eighth-originating-standing.md) records the expanded Appointmenting and the root Groundward offices.
 
 [Twenty-Eighth · RE-REGARDING THE TOYBOX OF AFFORDMENTINGS](twenty-eighth-toybox.md) records the new originating Appointmenting, the COB at the cursor terminal and the forward-standing Inscriptionings.

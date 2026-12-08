@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Human Inhabitationing supplemental course](inhabitation/README.md) supplies four paired Human Furnishing plates and a first bounded ordinary-aperture proposal for approval.
+
 [Expanded Twenty-Eighth proposal](originating-standing/README.md) carries the Toybox into the newly appointed originating Human, conjoint Theatre and Groundward offices.
 
 ## RE-REGARDING THE TOYBOX OF AFFORDMENTINGS

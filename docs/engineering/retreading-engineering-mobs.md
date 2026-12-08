@@ -401,3 +401,7 @@ The [independent Twenty-Eighth Inspectioning](bill-thirteen/twenty-eighth/inspec
 ### Bill Green the Thirteenth · December 7 · Originating Standing and conjoint Computatorium
 
 The [expanded Twenty-Eighth Inspectioning](bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) independently measures exact Gobs `eb79639`, the Eye and Seat, coplanar references and actual Door chart, and the inaugural guard. The [proposed Commissioning](bill-thirteen/twenty-eighth/originating-standing/README.md) covers the Human registration, ordinary Theatre, staged material, Table and root Groundward migration, for conjoint review before issuance. [Eleven joint dispositions](bill-thirteen/twenty-eighth/originating-standing/joints.md)
+
+### Bill Green the Thirteenth · December 7 · Human Inhabitationing FROM HERE
+
+The [current appliance Inspectioning](bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) verifies exact `d4c0654`, signed file Return and the centered flat-aperture limits. The [four plates](bill-thirteen/twenty-eighth/inhabitation/plates.html), [signed section](bill-thirteen/twenty-eighth/inhabitation/before-after.svg) and [first bounded proposal](bill-thirteen/twenty-eighth/inhabitation/README.md) stand for conjoint Human and Mobs review. Plate approval precedes issuance. IA-03 seal reconciliation remains open under IA-02.

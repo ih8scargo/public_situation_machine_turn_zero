@@ -1,5 +1,7 @@
 # Source and verification keys
 
+[Inhabitationing actual appliance and native evidence](../../engineering/bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) pins the current ordinary controls, paired charts and verified two-format Return to exact Gobs.
+
 [Twenty-Eighth geometry and root accounting controls](../../engineering/bill-thirteen/twenty-eighth/originating-standing/joints.md) retain the source-bound geometry, current receipts and exact versioned Return obligations.
 
 [Twenty-Eighth Toybox source and Verification account](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) registers the exact Two Arrows source, protected installed distinction and ordinary Return. The [remaining finite joints](../../engineering/bill-thirteen/twenty-eighth/yellow.md) identify the independent controls required on the same authored source.

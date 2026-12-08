@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Human Inhabitationing · appliance crosswalk](../../engineering/bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) compares exact Gobs and the centered ordinary course with current desktop and portrait evidence.
+
 [Independent Originating Human and Theatre Inspectioning](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) reads exact Gobs and tests the amended Twenty-Eighth Appointmentings.
 
 [Independent Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) verifies completed Two Arrows, recovers the inherited affordmentings and bounds the proposed constructioning.
