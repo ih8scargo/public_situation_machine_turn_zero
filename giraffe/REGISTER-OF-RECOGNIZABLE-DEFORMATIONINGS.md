@@ -24,3 +24,8 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 ## Inaugural witness
 
 **IA-03** requires local evidence for the incoming commissioned Correspondencing Mobs. It preserves IA-01 and its original Tenth witness. The new bounded gate checks the actually present public sources, distinguishes the separately inherited offices and exercises inferred, historical, ambiguous and conflicting specimens. An explicit IA-02 sample override records its exact work scope, source and original objection. It leaves the unfinished Inspectioning visibly incomplete. It grants no system access, external Observationing or consequent operation. [Witness and evidence](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)
+
+
+## December 7, 2026 — Continuous Prepositioning correction
+
+For the particular contemporary Standing and Projectioning Inscriptioning, recognize `UP BY ONE THROUGHBY OUT BY ONE`, `UP ONE THROUGHBY OUT ONE`, and `UP ONE THROUGHBY OUT BY ONE` as superseded forms of **UP BY ONE THROUGH BY OUT BY ONE**. Retain exact historical quotations and do not generalize this recognition to other THROUGHBY offices. Authority: December 7 Human Appointmenting in the RE-TREADING room and the corresponding protected register.
