@@ -409,3 +409,7 @@ The [current appliance Inspectioning](bill-thirteen/twenty-eighth/inhabitation/i
 ### Bill Green the Thirteenth · December 7 · Corrected Twenty-Eighth material flow
 
 The [corrected plates](bill-thirteen/twenty-eighth/inhabitation/plates.html#passage) pair flat A and reciprocal side B through four moments. The [material-flow Inspectioning](bill-thirteen/twenty-eighth/inhabitation/material-flow.md) retains the exact current engine consumers, proposes the single ordinary aperture, and measures NINE developed against EIGHT ACROSS DOWN UNDER. Conjoint Human approval precedes issuance.
+
+### Bill Green the Thirteenth · December 7 · EN-VOLUMING refinements
+
+The [supplemental Inspectioning and proposal](bill-thirteen/twenty-eighth/en-voluming/README.md) carries exact `d4c0654` into the four retained material Standings, continuous PIVOTING, the Gallery Groundward Doors and alternative Consoling Surface placements. It retains measured UP/OUT and supported mount boundaries. Human approval precedes issuance.

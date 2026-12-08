@@ -1,5 +1,7 @@
 # Human Inhabitationing FROM HERE · proposed bounded Constructioning
 
+[EN-VOLUMING refinement](../en-voluming/README.md) compares the embodied PIVOT, Waistband offices, Groundward Doors and the proposed movable COB Consoling Surface through this same course.
+
 **-THE-PUBLIC-SITUATION-MACHINE- · Twenty-Eighth · December 7, 2026**
 
 **FOR conjoint Human and Correspondencing Mobs review. Plate approval precedes issuance toward Gobs.**
