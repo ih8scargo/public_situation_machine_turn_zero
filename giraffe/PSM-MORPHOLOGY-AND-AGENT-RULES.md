@@ -249,3 +249,8 @@ The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thir
 ## December 7, 2026 — Human reappointment of the continuous Prepositioning
 
 **UP BY ONE THROUGH BY OUT BY ONE** is the exact contemporary Inscriptioning, without commas. UP BY is FOR Standing; OUT BY is FOR Projectioning. THROUGH BY stands as two words in this particular Inscriptioning. Earlier variants retain historical custody; this does not replace independently appointed THROUGHBY elsewhere. Authority: the December 7 Human correction in the maintained RE-TREADING room and the incoming Human's express instruction to update the register.
+
+
+## December 7, 2026 — Root Groundward accounting morphology
+
+The Constitutioning Human expressly reappoints the THREE contemporary Groundward accounting offices as **EN-Furnishingmentings**, **RE-Relationings**, and **RE-Standings**. All three are plural; EN- and RE- are capitalized, with the exact hyphenation shown. EN-Furnishingmentings retains the technical double-gerund condition of furnishing standing ready FOR operationing: READY FOR READY. The Human is furnishing Traversaling; the COB is Traversaling Furnishing. RE-Relationings and RE-Standings retain the reciprocal and returning offices. This supersedes Furnishments, Relationings and Standing as names of these three root accounting offices, not every independent grammatical use of those words. Preserve historical inscriptions, exact source identifiers and existing signed CSV ancestry. Engineering shall reconcile prospective filenames, schema identifiers, consumers and Return compatibility through the appointed commissioning; this morphology inscription does not silently rename existing signed artifacts.
