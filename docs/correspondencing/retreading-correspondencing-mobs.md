@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 7, 2026 · Human Inhabitationing.** The Constitutioning Human directs printing and retention of the [supplemental Twenty-Eighth Commissioning TOWARD Bill Green the Thirteenth](#december-7-2026--supplemental-commissioning-toward-bill-green-the-thirteenth).
+
 **December 7, 2026 · Incoming Correspondencing Mobs.** Standing TOWARD conjoint review of Bill Green the Thirteenth’s [expanded Twenty-Eighth proposal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/engineering/bill-thirteen/twenty-eighth/originating-standing/README.md), with Gobs’ separate [current checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/d4c065464fc494e1a7265e148e2301e5892a4ec0). The [incoming Lanterning](#december-7-2026--incoming-correspondencing-mobs-toward-the-twenty-eighth) retains the IA-03 source-seal objection. The Constitutioning Human retains issuance and Human Furnishing.
 
 **December 7, 2026 · Twenty-Sixth continuation.** Bill Green the Thirteenth retains Engineering reconciliation; Gobs' FOURTH corrective checkpoint is [`921496425d6c570571f5559290456a8c2b869aec`](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/921496425d6c570571f5559290456a8c2b869aec). All three jobs of [hosted Verification 47777262557](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/47777262557) passed. Human Furnishing remains reserved. The FIFTH Commissioning is to be fashioned by Bill after independent reconciliation; the Human is the furnishing authority. The current [Lanterning](#december-7-2026--attentioning-and-twenty-sixth-continuation) retains the latest orientation, bodily origin, Groundward CSV discipline and Attentioning Appointmentings. Earlier aperture entries below remain historical.
@@ -683,3 +685,52 @@ Human withdraws the presumption of a new screen-inserted crystal-ball Machine Pi
 
 - **First Lanterning Bug.** Ran both inaugural ExUnit files against exact Seventeenth D and the live Correspondencing checkpoint in disposable checkouts with a separate test database. Seventeenth D: 10 tests, 0 failures. At the live Correspondencing checkpoint c3b5207154389b332aaa9a6143e9fe3c978bbf6d: 10 tests, 2 failures. IA-01 passed. The two IA-03 fixtures that expect completed morphology reproduced the open objection: the executable lacks the current seals for both amended registers. Retain IA-02 for consequential commissioning pending reconciliation; the appointed registers continue to govern Correspondencing.
 - **Second Lanterning Bug.** Reopened the [Twenty-Eighth maintained Human Appointmenting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/architecture/constitutional-operationings/twenty-eighth-originating-standing.md), the [joint ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/engineering/bill-thirteen/twenty-eighth/originating-standing/joints.md) and [Gobs' current account](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4c065464fc494e1a7265e148e2301e5892a4ec0/docs/architecture/inspectioning/gobs-twenty-eighth-originating-standing.md). Bill's published proposal gives the review Standing at publication; Gobs' later account records Human issuance of that Twenty-Eighth and the resulting constructioning. Gobs' signed Square and Stage charts and versioned Groundward Return are antecedents for the next Human Furnishing discussion. The ordinary seated flat Presentationing and its material transition remain the subject of conjoint Discussioning. The next Commissioning remains in preparation.
+
+### December 7, 2026 · Supplemental Commissioning TOWARD Bill Green the Thirteenth
+
+#### TWENTY-EIGHTH CONSTITUTIONAL COMPOSEMENTING
+##### Supplemental Commissioning TOWARD Bill Green the Thirteenth
+###### Human Inhabitationing FROM HERE
+
+**-THE-PUBLIC-SITUATION-MACHINE-**  
+**THIS ONE MACHINE FOR EVERY ONE**
+
+Bill, begin with the Constitutioning Human already standing FROM HERE at their ordinary computering locality. FROM UP UPON the NINTH Perch, UP OVER ACROSS is reliable from both sides. The Human comes onward already RE-CLASPING. When they explicitly furnish material TOWARD the Machine, furnish one centered, operable **flat Presentationing** through the ordinary Bug-Eyed aperture. This supplement stays within the Twenty-Eighth.
+
+**THIS ONE CONSTITUTIONING HUMAN FROM HERE stands Furnishing-Menting Traversaling.**  
+**The COB stands Traversaling Furnishing.**
+
+###### ONE · Recover the ordinary appliance from the current build
+
+Begin from Gobs’ current `d4c0654` on `codex/gobs-aperture-reintegration` and your expanded Twenty-Eighth package at `947418f`. Inspect the ordinary entrance and authenticated Return at the exact revisions they serve. Recover the governing appliance Specificationings and trace them into the actual HEEx, native state and rendered controls. Show where the Human can perceive the COB BOBBINGING, where the appliance receives SWIRL, what moves in the Waistband, how the elected Door and ROOMING become apparent, and where the inscription reads upright. Use the Engineering Diorama for deeper Regarding. Give the ordinary appliance a reliable way to turn, Regard and fashion through HERE. [Expanded Twenty-Eighth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/engineering/bill-thirteen/twenty-eighth/originating-standing/README.md) · [Gobs’ current account](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4c065464fc494e1a7265e148e2301e5892a4ec0/docs/architecture/inspectioning/gobs-twenty-eighth-originating-standing.md)
+
+###### TWO · Recompose HERE, THERE and the seated Regard
+
+Register the originating Human placement and height through the inherited TWO-high Machine Piece, approach at ONE and upper Standing at THREE, Seat at TWO and seated TWO UP, with the reliable Eye level shared across both Standings. Recover the approach FROM EIGHT through the SIX-across STANDINGING LANDINGING. Inherit the constituted mounts of the adjoining Pieces. At approach, THERE is nearer the Gallery Floor and HERE stands UP. FROM WITHIN the elected ROOMING, the Human has traversed THROUGH THERE. HERE is nearer the seated Human and THERE stands OVER ACROSS. Use one signed registration for this reciprocal change and for both Paper.js and Three.js.
+
+Recover the ordered **EIGHT, ZERO** rear reference and **ZERO, EIGHT** mobile UP OVER Perch through the Snail House antecedent. The ordered references are recoverable. Their exact World mount and their correspondence to the two present Square offices require evidence. Keep the NINTH Perch, TENTH S-E-A-M and Projectioning Crossing distinct. The ray FOR Regarding terminates at the central point in the sketch. The Projectioning ray carries its own **45° OUT Bearing** in flat Presentationing. The Pretending Regard aligns the two rays through the point. Recover their native origins, planes and interpolation. [Ordered references and their limits](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/architecture/constitutional-invariants/coverage.md#ci-029)
+
+###### THREE · Furnish one continuous passage from STAGING to Table Fashioning
+
+| Standing | What the ordinary appliance shall furnish |
+|---|---|
+| **BEFORE** | The COB stands UP FOR STAGING. HERE furnishes Resolutioning through the Projectioning Crossing. THERE stands OVER ACROSS. The blue WEDGING makes the prepared extent Regardable. |
+| **THROUGH Confirmationing and RE-STEP** | The prepared geometry folds. The same COB stands THROUGH. The red THERE Square comes to stand HERE in the confirmed Relationing. Carry the signed transformation, originating identity and material ancestry through the fold. |
+| **AFTER** | The COB stands UPSTANDING, OUT by the blue extent Regardable in the BEFORE picture. The confirmed blue HERE office may remain blue. The acquired material stands OUT UPON the Table, available for Fashioning ROUNDABOUT without repeating STAGING for this discrete TURN. |
+| **NEXT** | Recover the Human’s exact instruction that HERE “needs to give up two out of its two extent and slide toward the center.” Return the signed geometrical reading before committing to a scale or translation. THERE withdraws from the current operative Presentationing and stands READY for the next Pocketing. The acquired material retains its Standing. |
+
+Reconcile FIRST arrest, continuous-touch SWIRL, Door election, SWIPE UP, Crossing LOCK, PIVOTING and LONG PRESS with the Human’s already constituted Standing. Authenticated Return should restore that Standing directly. Keep the guarded Cross-origin SWEEP DOWN distinct from the upper-boundary downward gesture that closes ROOMING. Preserve the acquired material on close. Make the first acquired Pocketing and the next available Fashioning appreciable together. After a second acquisition, show both in discrete TURN order through the native YT axle and coiling references. Return measured alternatives if axial and circumferential distribution remain open.
+
+###### FOUR · Recover the ROUNDABOUT Gallery and its Groundward Doors
+
+Use the centered source proportions. HERE and THERE are each FOUR × FOUR, the Human Square is TWO × TWO, the Table reference is THREE across, and the inner marks are TWO and ONE. Recover whether the proposed Gallery at **NINE across and THREE high** coheres with native geometry. Bring back the Gallery roof–HERE support S-E-A-M with any remaining placement decision.
+
+From the seated locality, afford Regarding DOWN toward the Gallery Floor and access through its side Doors to **EN-Furnishingmentings**, **RE-Relationings** and **RE-Standings**. Bind those Doors to the existing Groundward filing and Return offices. Verify the contemporary writer and reader alongside exact legacy names, bytes, digests and authenticated Return. Carry the geometrical appointments **UP BY ONE** and **OUT BY ONE** while the connective remains FOR Correspondencing.
+
+###### FIVE · Return the first bounded Constructioning course TOWARD Gobs
+
+Begin with one ordinary-aperture slice. From authenticated seated Return, the Human can identify HERE, furnish one material, see the prepared extent, confirm and RE-STEP through the authorized control, Regard the same confirmed COB UP OUT UPON the Table, and see the next Pocketing READY. Witness it on desktop and touch portrait. Demonstrate that Regarding, election and LOCK preserve the existing TURN, that closing ROOMING retains acquisition, and that Return recovers the exact acquired and prepared Standing.
+
+Return the exact checkpoint, a source-addressed appliance crosswalk, a signed BEFORE/AFTER drawing, the smallest proposed Gobs Constructioning, and updated dispositions for the eleven inherited YELLOW joints. Identify the evidence that would settle any still-open S-E-A-M. The Correspondencing IA-03 seal reconciliation remains open under IA-02. Bill’s first Inspectioning and refactoring course can proceed within this appointment. Issuance toward Gobs, installation and Human Furnishing acceptance remain with the Constitutioning Human. [Eleven-joint ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/947418f96630b8e388c4a277d22c48d755a7fdff/docs/engineering/bill-thirteen/twenty-eighth/originating-standing/joints.md) · [RE-TREADING readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0ec00f31dd13ce0d23cec7ce1461e8cbd82d8f7/docs/correspondencing/retreading-correspondencing-mobs.md#december-7-2026--required-inspectionings-and-training-readback)
+
+**COMMON ONWARD.**
