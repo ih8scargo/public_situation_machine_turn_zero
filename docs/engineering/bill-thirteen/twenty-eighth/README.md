@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Current operative SEVENTH return](operative-seventh/README.md) compares Gobs’s exact `ffc7b8d`, measures the authored transition at TURN ZERO and furnishes a bounded proposal and five review plates.
+
 [Current consolidated handoff FOR conjoint review](concluding/README.md) reconciles this historical proposal and its successors, establishes exact native baseline `d4c0654` and the ordered bounded checkpoints. **Gobs remains HELD.**
 
 [Human Inhabitationing supplemental course](inhabitation/README.md) supplies four paired Human Furnishing plates and a first bounded ordinary-aperture proposal for approval.

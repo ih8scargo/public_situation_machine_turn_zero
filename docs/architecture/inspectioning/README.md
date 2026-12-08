@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Operative SEVENTH · continuing Twenty-Eighth](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md) furnishes the exact first-character witness, seated Two Arrows reference and five plates for conjoint review.
+
 [Concluding Twenty-Eighth Engineering reconciliation](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) furnishes the single source-pinned handoff, independent dispositions and [five cylindrical review plates](../../engineering/bill-thirteen/twenty-eighth/concluding/plates.html).
 
 [Reservationing, the Observationing Harbor and Fashioning OVER ACROSS](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) recovers Confirmationing, surveyed Harbor and historical Net, reciprocal Table relations and the native Mouth/Gauge offices. [Six review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/plates.html).

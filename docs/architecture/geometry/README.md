@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Operative SEVENTH](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md#2-screen-correspondence-and-two-down-tests) records the equal AT REST measures, signed seated chart, separate globe center, two DOWN tests and finite mounting questions.
+
 [SIX within SIX · cylindrical STANDINGING LANDINGING and SEVENTH](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) records the signed geometry, Axle/bore and curved Collar/Netting scopes.
 
 [ZERO Reservationing, signed Table section and Observationing Harbor](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) retains the directed Cage/Crossing separation, surveyed inlet, exact Table inverse and mounted refusals.
