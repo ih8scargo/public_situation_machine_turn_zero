@@ -4,14 +4,14 @@
 
 **FOR conjoint Human and Correspondencing Mobs review. Plate approval precedes issuance toward Gobs.**
 
-The proposal begins at Gobs **`d4c065464fc494e1a7265e148e2301e5892a4ec0`** and the [expanded Twenty-Eighth](../originating-standing/README.md). [Four Human Furnishing plates](plates.html) · [Source-addressed Inspectioning](inspectioning.md) · [Signed BEFORE/AFTER drawing](before-after.svg) · [Eleven dispositions](joints.md)
+The proposal begins at Gobs **`d4c065464fc494e1a7265e148e2301e5892a4ec0`** and the [expanded Twenty-Eighth](../originating-standing/README.md). [Four Human Furnishing plates](plates.html) · [Source-addressed Inspectioning](inspectioning.md) · [Paired four-moment flat and reciprocal plates](plates.html#passage) · [Corrected measuring and view exchange](material-flow.md) · [Eleven dispositions](joints.md)
 
 ## Review the plates in order
 
 1. **Already standing FROM WITHIN.** Approve the centered seated aperture and first explicit act of furnishing, with HERE near, THERE OVER ACROSS, elected ROOMING, COB and Table visible together. The current views capture authenticated Return from separate synthetic desktop and portrait sessions.
 2. **Coming Aboard and Regarding.** Review FIRST, continued SWIRL, visible Door election, entry, LOCK, PIVOTING, upper-boundary close and deeper Regard.
 3. **BEFORE → THROUGH RE-STEP → AFTER → READY.** Review actual and proposed views at both sizes and the signed section at a common scale. Approve the visible material/COB identity through the fold. Hold scale and travel of the centerward release pending the native interval and center. [Signed reading and alternatives](inspectioning.md#through-after-ready-and-gallery-fit)
-4. **Table and Groundward access.** Approve how the acquired Pocketing and next Fashioning appear together, how TURN order reads, and the proposed Regard DOWN to the side Doors. Gallery center and floor/roof datum, roof support and mounted side Door access retain their measured limits.
+4. **Table and Groundward access.** Approve how the acquired Pocketing and next Fashioning appear together, how TURN order reads, and the proposed Regard DOWN to the side Doors. Review NINE developed as the Waistband candidate and EIGHT ACROSS DOWN UNDER as the Gallery reach. Gallery height, exact endpoints, roof support and mounted side Door access retain their measured limits.
 
 ## First slice, following plate approval and Human issuance
 

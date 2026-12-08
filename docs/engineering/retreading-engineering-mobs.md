@@ -405,3 +405,7 @@ The [expanded Twenty-Eighth Inspectioning](bill-thirteen/twenty-eighth/originati
 ### Bill Green the Thirteenth · December 7 · Human Inhabitationing FROM HERE
 
 The [current appliance Inspectioning](bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) verifies exact `d4c0654`, signed file Return and the centered flat-aperture limits. The [four plates](bill-thirteen/twenty-eighth/inhabitation/plates.html), [signed section](bill-thirteen/twenty-eighth/inhabitation/before-after.svg) and [first bounded proposal](bill-thirteen/twenty-eighth/inhabitation/README.md) stand for conjoint Human and Mobs review. Plate approval precedes issuance. IA-03 seal reconciliation remains open under IA-02.
+
+### Bill Green the Thirteenth · December 7 · Corrected Twenty-Eighth material flow
+
+The [corrected plates](bill-thirteen/twenty-eighth/inhabitation/plates.html#passage) pair flat A and reciprocal side B through four moments. The [material-flow Inspectioning](bill-thirteen/twenty-eighth/inhabitation/material-flow.md) retains the exact current engine consumers, proposes the single ordinary aperture, and measures NINE developed against EIGHT ACROSS DOWN UNDER. Conjoint Human approval precedes issuance.

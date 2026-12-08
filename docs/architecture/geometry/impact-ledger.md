@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Twenty-Eighth corrected Waistband and Gallery read](../../engineering/bill-thirteen/twenty-eighth/inhabitation/material-flow.md) distinguishes NINE developed and EIGHT ACROSS DOWN UNDER and measures the remaining native correspondence.
+
 [Inhabitationing joint update](../../engineering/bill-thirteen/twenty-eighth/inhabitation/joints.md) preserves eleven held/mounted boundaries and bounds the Gallery roof–HERE S-E-A-M inquiry.
 
 [Twenty-Eighth expanded joint ledger](../../engineering/bill-thirteen/twenty-eighth/originating-standing/joints.md) preserves all P1–P8 controls while accounting for the new Human, Three Squares, dashboard, Table and Tunnel requirements.

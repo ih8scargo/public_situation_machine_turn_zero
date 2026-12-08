@@ -10,7 +10,7 @@ The Constitutioning Human is already standing FROM HERE and comes onward RE-CLAS
 
 Explicit furnishing calls for one centered flat ordinary aperture. The same COB stands UP FOR STAGING, through the signed red THERE-to-confirmed-HERE fold, then UPSTANDING OUT by the prepared blue extent, with acquired material UPON the Table and next THERE READY. Retain HERE's “give up two out of its two extent and slide toward the center” with its signed reading pending. Preserve native Two Arrows and exact material history.
 
-Recover the proposed nine-across, three-high Gallery through the centered FOUR, TWO, THREE and TWO/ONE proportions, including the roof–HERE support S-E-A-M and the native side Door access to the three root Groundward offices. Preserve both filing schemas. UP BY ONE and OUT BY ONE retain their geometrical appointments with the connective FOR Correspondencing.
+The [corrected material flow](../../engineering/bill-thirteen/twenty-eighth/inhabitation/material-flow.md) appoints NINE as the developed Waistband candidate and EIGHT ACROSS DOWN UNDER as the Gallery span. Retain the centered FOUR, TWO, THREE and TWO/ONE proportions, the same ordered endpoints and THREE boundaries, and their signed inverse. Gallery height, roof–HERE support S-E-A-M and mounted side Door access to the three root Groundward offices remain to be qualified. Preserve both filing schemas. UP BY ONE and OUT BY ONE retain their geometrical appointments with the connective FOR Correspondencing.
 
 **THIS ONE CONSTITUTIONING HUMAN FROM HERE stands Furnishing-Menting Traversaling.**
 
