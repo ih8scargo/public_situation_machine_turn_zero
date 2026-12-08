@@ -21,14 +21,14 @@ Use the [RE-STANDING exact private fixture](gobs-twenty-seventh-re-standing.md#r
 
 ## Measured Engineering replay
 
-The matching desktop and touch-portrait workload compares exact RE-STANDING `c810f1e` with Two Arrows executable `35d13ea7e943822b0c1e5ce0bd3133e1d821f8f0`. The six inherited native call counters remain at **1,496** calls across the main and OUTING course in both samples, with 176 Standing Landinging reads. The held predecessor, Head election and finite closing comparison have separate source dependencies. The observers capture event category, reply size and elapsed reply time.
+The matching desktop and touch-portrait workload compares exact RE-STANDING `c810f1e` with Two Arrows executable `384b30ff219068733c74db1a63bbc05622acdc22`. The six inherited native call counters returned **1,484** calls across the main and OUTING course in both samples, with 174 Standing Landinging reads. The held predecessor, Head election and finite closing comparison have separate source dependencies. The observers capture event category, reply size and elapsed reply time.
 
 | Event | Samples per build | Median reply bytes, RE-STANDING → Two Arrows | Median reply ms, RE-STANDING → Two Arrows |
 | --- | ---: | ---: | ---: |
-| Cage election | 2 | 162,316 → 162,319 | 26.30 → 26.20 |
-| Draft update | 6 | 373,009 → 377,217 | 65.15 → 67.10 |
-| UPSTANDING | 14 | 429,053 → 433,603 | 48.30 → 58.95 |
-| Full Groundward snapshot | 6 | 862,922 → 909,644 | 88.45 → 92.85 |
-| Full Groundward restore | 12 | 492,641 → 510,154 | 76.85 → 87.05 |
+| Cage election | 2 | 162,316 → 162,319 | 23.30 → 24.85 |
+| Draft update | 6 | 373,009 → 377,217 | 61.70 → 66.35 |
+| UPSTANDING | 14 | 429,053 → 433,603 | 46.75 → 49.80 |
+| Full Groundward snapshot | 6 | 862,922 → 909,644 | 83.50 → 87.05 |
+| Full Groundward restore | 12 | 492,641 → 510,154 | 71.40 → 81.35 |
 
 The retained geometry counters cover the inherited model calls. The additional signed ray charts, exact predecessor and closure dispositions account for extra export data. The elapsed samples are local observations from individual replays. A synthetic bundle signed by the pre-correction Groundward writer also returned through the new reader with its original Head–Tail receipt and exact three files.
