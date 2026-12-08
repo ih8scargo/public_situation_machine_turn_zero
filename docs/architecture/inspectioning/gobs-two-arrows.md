@@ -17,3 +17,18 @@ The native controls exercise a forward finite contact and reject reversed, exter
 The versioned Two Arrows reading sits alongside the prior Road comparison in new receipts. It appears in the ordinary Situationing account and in the same three signed Groundward CSVs. Authenticated Return recovers the exact stages and custody. Earlier signed records retain their original bytes and sensory inventory. The ordinary context caches the independently held predecessor and prospective optical reading while reusing the existing Road cache. Browser patches carry the compact office fields, while signed export carries the full angles, frames, parameters and refusals.
 
 Use the [RE-STANDING exact private fixture](gobs-twenty-seventh-re-standing.md#reproduction), the two desktop and touch-portrait browser modes and authenticated restart. The historical Sounding case keeps its latent stale-token and exact resource verification. Native checks in `test/public_situation_machine_turn_zero/architecture/two_arrows_test.exs` exercise the two signed elections. The retained Computatorium browser course checks an acquired ZERO with separate Tail disposition. Human Furnishing and installed appliance issuance remain separate.
+
+
+## Measured Engineering replay
+
+The matching desktop and touch-portrait workload compares exact RE-STANDING `c810f1e` with Two Arrows executable `35d13ea7e943822b0c1e5ce0bd3133e1d821f8f0`. The six inherited native call counters remain at **1,496** calls across the main and OUTING course in both samples, with 176 Standing Landinging reads. The held predecessor, Head election and finite closing comparison have separate source dependencies. The observers capture event category, reply size and elapsed reply time.
+
+| Event | Samples per build | Median reply bytes, RE-STANDING → Two Arrows | Median reply ms, RE-STANDING → Two Arrows |
+| --- | ---: | ---: | ---: |
+| Cage election | 2 | 162,316 → 162,319 | 26.30 → 26.20 |
+| Draft update | 6 | 373,009 → 377,217 | 65.15 → 67.10 |
+| UPSTANDING | 14 | 429,053 → 433,603 | 48.30 → 58.95 |
+| Full Groundward snapshot | 6 | 862,922 → 909,644 | 88.45 → 92.85 |
+| Full Groundward restore | 12 | 492,641 → 510,154 | 76.85 → 87.05 |
+
+The retained geometry counters cover the inherited model calls. The additional signed ray charts, exact predecessor and closure dispositions account for extra export data. The elapsed samples are local observations from individual replays. A synthetic bundle signed by the pre-correction Groundward writer also returned through the new reader with its original Head–Tail receipt and exact three files.

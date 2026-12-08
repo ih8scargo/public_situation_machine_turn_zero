@@ -78,6 +78,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoArrowsTest do
              ) < 1.0e-9
 
       proposal = FurnishingSurface.ordinary_proposal(ready)
+
+      if prior do
+        road = FurnishingSurface.road_registration(proposal)
+
+        zero =
+          TwoArrows.prepare(
+            proposal,
+            %{road | "developed" => 0, "projection" => %{"weight" => 0}},
+            prior
+          )
+
+        assert zero["projectioning"]["developed"] == 0
+        assert zero["tail"]["held"] == before["tail"]["held"]
+        assert zero["tail"]["held"]["direction"] != nil
+        assert zero["head"]["prospectivePinning"] == meeting
+        assert zero["tail"]["closure"]["end"] == nil
+      end
+
       reversed = update_in(proposal["opticalPurchase"], ["eye", "direction"], &scale(&1, -1))
       assert TwoArrows.optical_meeting(reversed)["refusal"] =~ "behind"
       token = FurnishingSurface.token(ready, proposal)

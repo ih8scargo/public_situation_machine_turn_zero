@@ -197,8 +197,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
         _ -> TwoArrows.head(proposal, preceding)
       end
 
+    closure_key = {held, Map.take(proposal["plane"], ~w(materialTowardHERE basis))}
+
+    closure =
+      case previous do
+        %{native: %{closure_key: ^closure_key, closure: closure}} -> closure
+        _ -> TwoArrows.closing_read(proposal, held)
+      end
+
     two_arrows =
-      TwoArrows.prepare(proposal, road, preceding, %{held: held, head: head})
+      TwoArrows.prepare(proposal, road, preceding, %{held: held, head: head, closure: closure})
 
     %{
       proposal: proposal,
@@ -206,6 +214,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryContext do
       held: held,
       head_key: head_key,
       head: head,
+      closure_key: closure_key,
+      closure: closure,
       two_arrows: two_arrows,
       road: road,
       road_key: road_key,

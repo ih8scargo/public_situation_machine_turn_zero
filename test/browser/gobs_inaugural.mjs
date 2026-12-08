@@ -191,6 +191,7 @@ try {
       await id("inaugural-door-01").waitFor();
       assert.equal(await id("ordinary-string").count(),0);
       const cob = await id("civic-rest-cob").getAttribute("data-cob");
+      let inauguralHeldTail;
       if (round27) {
         assert.deepEqual(await id("ordinary-staging-layers").locator(":scope > li").evaluateAll(rows=>rows.map(row=>row.id)),
           ["ordinary-layer-approaching","ordinary-layer-situation","ordinary-layer-fresh"]);
@@ -200,6 +201,7 @@ try {
         assert.equal((await ordinaryLayer("fresh")).activeTurn,null);
         const atRest=await ordinaryLayer("situation");
         assert.deepEqual([atRest.headOffice,atRest.tailOffice],["Head Regarding","Tail POINTING"]);
+        inauguralHeldTail=atRest.heldTail;
         assert.equal(atRest.heldTail.direction,null);
         assert.equal(atRest.prospectivePinning,null);
         await id("ordinary-tail-purchase").waitFor({state:"attached"});
@@ -279,6 +281,7 @@ try {
       for (const point of ring.slice(16)) await move("touchMove",point);
       await up();
       await phase("within");
+      if (round27) assert.deepEqual((await ordinaryLayer("situation")).heldTail,inauguralHeldTail);
       await globe(false);
       await zero();
       assert.equal(await page.locator("[data-inaugural-target=door]").count(),8);
@@ -410,6 +413,7 @@ try {
         .reduce((delta,p,index) => index ? p.y-delta : p.y,0);
       await trace([origin,{x:origin.x,y:origin.y+displacement}]);
       await phase("confirmed");
+      if (round27) assert.deepEqual((await ordinaryLayer("situation")).heldTail,inauguralHeldTail);
       await globe(false);
       await zero();
       const receipt = await receiptOf();

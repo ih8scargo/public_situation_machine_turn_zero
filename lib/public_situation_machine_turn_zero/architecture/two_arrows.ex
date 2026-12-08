@@ -20,7 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoArrows do
     held = Map.get_lazy(dependencies, :held, fn -> held(prior) end)
     head = Map.get_lazy(dependencies, :head, fn -> head(proposal, prior) end)
     receiver = proposal["plane"]
-    line = closing_line(receiver)
+    closure = Map.get_lazy(dependencies, :closure, fn -> closing_read(proposal, held) end)
 
     %{
       "version" => "ordinary-two-arrows/1",
@@ -32,7 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoArrows do
       "tail" => %{
         "office" => "Tail POINTING",
         "held" => held,
-        "closure" => closure(held, line, receiver["basis"])
+        "closure" => closure
       },
       "landingDown" => %{
         "pocket" => proposal["pocket"],
@@ -197,6 +197,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoArrows do
         end),
       "obstruction" => optical["monitorObstruction"]
     }
+  end
+
+  def closing_read(proposal, held) do
+    receiver = proposal["plane"]
+    closure(held, closing_line(receiver), receiver["basis"])
   end
 
   defp closing_line(%{"materialTowardHERE" => [from, toward]}) do
