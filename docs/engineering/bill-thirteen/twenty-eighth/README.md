@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Current Regarding sweep and reciprocal SEVENTH](regarding-sweep/README.md) continues the ZEROETH Bearing inspection with measured optical incidence, regional custody, six plates and the consolidated proposal.
+
 [Current ZEROETH Bearing return](zeroeth-bearing/README.md) continues the operative SEVENTH with the common AT REST cylinder, seated prospective line and first authored projection comparison.
 
 [Current operative SEVENTH return](operative-seventh/README.md) compares Gobs’s exact `ffc7b8d`, measures the authored transition at TURN ZERO and furnishes a bounded proposal and five review plates.

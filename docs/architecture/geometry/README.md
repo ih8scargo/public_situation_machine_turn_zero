@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Ray FOR Regarding and reciprocal SEVENTH](../../engineering/bill-thirteen/twenty-eighth/regarding-sweep/README.md) records the seated projection, two separate native receivers and invariant local +.15 comparison.
+
 [Identical AT REST and THERE FROM HERE](../../engineering/bill-thirteen/twenty-eighth/zeroeth-bearing/README.md) records the common cylindrical reference, seated PINNING, two signed receiving frames and the finite mounting still to qualify.
 
 [Operative SEVENTH](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md#2-screen-correspondence-and-two-down-tests) records the equal AT REST measures, signed seated chart, separate globe center, two DOWN tests and finite mounting questions.

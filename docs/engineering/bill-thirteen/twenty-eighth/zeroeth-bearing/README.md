@@ -1,5 +1,7 @@
 # -THE-PUBLIC-SITUATION-MACHINE-
 
+[Successive Regarding sweep and reciprocal SEVENTH](../regarding-sweep/README.md) carries the seated reference and positive .15 into the regional operation and reconciles the signed local ordinate.
+
 ## ZEROETH Bearing, the prospective YT Axle and the operative SEVENTH
 
 **Continuing Twenty-Eighth · Engineering return FOR Richard Hines ALONGSIDE WITH Correspondencing Mobs**
@@ -35,7 +37,7 @@ The same Seat round-trips for both elections and for the continuing revision `GO
 
 ### D · Two DOWNWARD legs and the positive .15
 
-The appointed positive span retains `.15` in its framing. In the source comparison, the Seat to Pan-top offset is `[.18,−.02,.10]` in the reliable HERE basis and the +Y `.15` segment is `[0,0,.15]` in that basis. This is the exact local read of the untransformed Y `1.25` alternative. Carry this pair into the actual prospective ordinary basis as a signed comparison. For each address, applying the inverse recovers the same source-chart offset and extent. Here the receiver's third axis is horizontal. The transported span therefore changes its World address and preserves its local length.
+The appointed positive span retains `.15` in its framing. In the source comparison, the Seat to Pan-top offset is `[.18,+.02,.10]` in the reliable HERE basis and the +Y `.15` segment is `[0,0,.15]` in that basis. This is the exact local read of the untransformed Y `1.25` alternative. Carry this pair into the actual prospective ordinary basis as a signed comparison. For each address, applying the inverse recovers the same source-chart offset and extent. Here the receiver's third axis is horizontal. The transported span therefore changes its World address and preserves its local length.
 
 | Framing | Transformed Pan-top comparison → endpoint, A | Span A | Span B |
 | --- | --- | --- | --- |

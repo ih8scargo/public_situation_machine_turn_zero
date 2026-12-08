@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Regarding sweep and remaining native qualifications](../../engineering/bill-thirteen/twenty-eighth/regarding-sweep/README.md#consolidated-bounded-proposal-toward-gobs) distinguishes appointed bounds, native receiver samples, regional variance and the actual mounted consequence.
+
 [ZEROETH Bearing · operative SEVENTH](../../engineering/bill-thirteen/twenty-eighth/zeroeth-bearing/README.md#bounded-proposed-constructioning-toward-gobs) supersedes the open AT REST axial comparison, measures the native 1.40 Seat-to-closing-center difference and retains the actual signed leg and receiving qualifications.
 
 [Operative SEVENTH · joint dispositions](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md#4-positive-15-and-joint-dispositions) narrows the pending registrations to the signed axial mount, screen incidence, the two actual legs and finite receiving purchase.
