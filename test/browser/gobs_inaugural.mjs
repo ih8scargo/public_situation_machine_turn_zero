@@ -296,6 +296,9 @@ try {
         await page.waitForTimeout(700);
         await up();
         await id("originating-standing").waitFor();
+        await id("originating-theatre-charts").locator("summary").click();
+        await page.locator('#originating-paper-chart[data-chart="B"]').waitFor();
+        await page.locator('#originating-three-chart[data-chart="A"]').waitFor();
         await id("originating-signed-frames").locator("summary").click();
         const frames = JSON.parse(await id("originating-signed-frames").locator("pre").textContent());
         assert.ok(Math.abs(frames.human.eyeHeightResidual)<1e-9);
@@ -542,6 +545,12 @@ try {
         }
         seventhReading.bar=readings;
       }
+      if (originating) {
+        await id("ordinary-string").fill("0 · synthetic authored String");
+        await page.waitForFunction(()=>JSON.parse(document.querySelector("#ordinary-ribbon-section").dataset.section)
+          .reservation.authored?.character==="0");
+        await zero();
+      }
       if (sounding) soundingReading=await exerciseSounding(page,touch,visuals ? (name, element) =>
         element.screenshot({path:join(visuals,`${width}x${height}-${name}.png`)}) : null);
       await id("ordinary-string").fill(ribbonating ? `${head} Synthetic inaugural String` : "Synthetic inaugural String");
@@ -571,7 +580,15 @@ try {
         }
         if (await id("ordinary-seat").isVisible()) await touchOrClick(id("ordinary-seat"));
         await touchOrClick(id("ordinary-swipe-cross"));
-        await touchOrClick(id("ordinary-re-step"));
+        if (originating) {
+          const cross = id("constitutional-cross").locator("circle");
+          await cross.scrollIntoViewIfNeeded();
+          await page.locator("#civic-aperture[data-originating-stage-token]").waitFor();
+          const {x,y,width,height}=await cross.boundingBox();
+          const from = {x:x+width/2,y:y+height/2};
+          const step=(await screen([[0,0],[0,57]])).reduce((delta,p,index)=>index ? p.y-delta : p.y,0);
+          await trace([from,{x:from.x,y:from.y+step}]);
+        } else await touchOrClick(id("ordinary-re-step"));
         await page.locator('#constitutional-middle[data-turn="1"]').waitFor();
         const acquired = await section();
         const committed = JSON.parse(await id("ordinary-reciprocal").getAttribute("data-reading")).acquired.reciprocalSuccession;

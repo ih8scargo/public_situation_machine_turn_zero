@@ -1,3 +1,5 @@
+import {drawOriginatingCharts} from "./originating-theatre"
+
 export const CivicGesture={
   mounted(){
     this.input=new AbortController()
@@ -11,19 +13,22 @@ export const CivicGesture={
       landing?.focus()
     })
     const options={signal:this.input.signal}
+    this.el.closest("#civic-instrument").addEventListener("toggle",event=>{
+      if(event.target.matches("[data-originating-charts][open]")) drawOriginatingCharts(event.target)
+    },{...options,capture:true})
     this.el.addEventListener("pointerdown",event=>{
       if(this.el.dataset.inauguralPhase&&!event.target.closest("#shellhouse-here-tab")){
         this.beginInaugural(event)
         return
       }
       if(this.el.dataset.originatingCourse&&event.isPrimary&&event.button===0&&!this.start){
-        const stage=event.target.closest("#constitutional-cross")&&this.el.dataset.originatingStage
+        const stage=event.target.closest("#constitutional-cross")&&this.el.dataset.originatingStageToken
         const held=event.target.closest("#responsive-cob,#autonomous-central-cob,#groundward-landinging")
         if(stage||held){
           const inverse=this.el.querySelector("#civic-glass").getScreenCTM().inverse()
           const from=this.aperturePoint(event,inverse)
           this.start={id:event.pointerId,originating:true,stage,from,inverse,
-            started:performance.now(),travel:0,held:!!held,token:this.el.dataset.originatingStageToken}
+            started:performance.now(),travel:0,held:!!held,staging:this.el.dataset.originatingStage}
           this.el.setPointerCapture(event.pointerId)
           return
         }
@@ -115,7 +120,7 @@ export const CivicGesture={
         const toward=this.aperturePoint(event,start.inverse)
         const travel=Math.max(start.travel,Math.hypot(toward[0]-start.from[0],toward[1]-start.from[1]))
         if(start.stage&&toward[1]-start.from[1]>=32){
-          this.pushEvent("originating-stage-sweep",{token:start.token,staging:start.stage,from:start.from,toward})
+          this.pushEvent("originating-stage-sweep",{token:start.stage,staging:start.staging,from:start.from,toward})
         }else if(travel<8&&performance.now()-start.started>=650){
           this.pushEvent("originating-hold",{})
         }else if(!start.stage&&travel<10&&start.held){

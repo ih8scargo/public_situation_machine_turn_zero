@@ -168,7 +168,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
               "binding" => binding,
               "receivingFrame" => get_in(receipt, ["road", "receivingFrame"]),
               "fashioningInterval" =>
-                Map.take(receipt["fashioningInterval"] || %{}, ~w(developed start end)),
+                Map.take(
+                  receipt["fashioningInterval"] || %{},
+                  ~w(road turn revision fraction developed interval chord)
+                ),
               "standing" => "acquired computationally"
             }
           ]
@@ -192,7 +195,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.OriginatingStanding do
     %{
       "acquired" => acquired,
       "prospective" => prepared,
-      "table" => Map.take(proposal["workingTable"] || %{}, ~w(door source center basis)),
+      "table" =>
+        Map.take(
+          proposal["workingTable"] || %{},
+          ~w(door source table tablePath tableSource sourceTable reciprocal)
+        ),
       "mount" => nil,
       "remaining" =>
         "The TURN order and source intervals are available. Physical capacity, mounted Paper Billboard and axial or circumferential placement remain held."

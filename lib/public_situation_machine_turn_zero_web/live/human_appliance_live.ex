@@ -306,7 +306,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
   defp operation_event(
          "originating-stage-sweep",
-         %{"token" => token, "staging" => staging} = data,
+         %{"token" => token} = data,
          %{
            assigns: %{
              originating_mode: true,
@@ -316,13 +316,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
          } =
            socket
        )
-       when is_binary(token) and is_binary(staging) do
+       when is_binary(token) do
     if InauguralComingAboard.cross_origin?(data["from"], center) &&
          InauguralComingAboard.downward?(data["from"], data["toward"]) &&
-         SeventhStaging.id(SeventhStaging.current(socket.assigns.cards)) == staging do
+         SeventhStaging.id(SeventhStaging.current(socket.assigns.cards)) == data["staging"] do
       operation_event(
         "card-motor",
-        %{"operation" => "surface_open", "token" => token, "staging" => staging},
+        %{"operation" => "surface_open", "token" => token, "staging" => data["staging"]},
         socket
       )
     else

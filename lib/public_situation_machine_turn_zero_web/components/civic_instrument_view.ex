@@ -170,7 +170,6 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
 
     originating_stage =
       if assigns.originating_mode && central && !introductory && assigns.card_side == "A" &&
-           SeventhStaging.current(assigns.cards) &&
            FurnishingSurface.ordinary_ready?(assigns.cards, surface) do
         %{
           token: FurnishingSurface.token(assigns.cards, surface),
@@ -412,16 +411,6 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                 }
               >
                 <rect
-                  :if={@originating_mode && @coming_aboard && @coming_aboard[:rooming_token]}
-                  id="inaugural-upper-rooming"
-                  x="0"
-                  y="0"
-                  width="600"
-                  height="108"
-                  fill="transparent"
-                  data-inaugural-target="upper-rooming"
-                />
-                <rect
                   :if={!@central}
                   class="toy-box-frame"
                   x="1"
@@ -583,6 +572,16 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
                   face={@face}
                   from={@stand_from}
                   office={@reading}
+                />
+                <rect
+                  :if={@originating_mode && @coming_aboard && @coming_aboard[:rooming_token]}
+                  id="inaugural-upper-rooming"
+                  x="0"
+                  y="0"
+                  width="600"
+                  height="108"
+                  fill="transparent"
+                  data-inaugural-target="upper-rooming"
                 />
               </svg>
               <button
@@ -795,6 +794,39 @@ defmodule PublicSituationMachineTurnZeroWeb.CivicInstrumentView do
               <dt>P1 bodily issue</dt>
               <dd>{@originating_reading["p1"]["remaining"]}</dd>
             </dl>
+            <details
+              id="originating-theatre-charts"
+              data-originating-charts={Jason.encode!(@originating_reading["charts"])}
+            >
+              <summary>Regard HERE, folded THERE and the Stage together</summary>
+              <div
+                id="originating-chart-canvases"
+                phx-update="ignore"
+                class="grid gap-3 md:grid-cols-2"
+              >
+                <canvas
+                  id="originating-three-chart"
+                  width="380"
+                  height="280"
+                  class="block h-auto w-full"
+                  role="img"
+                  aria-label="Three.js view of the signed A chart"
+                >
+                  The signed A frame coordinates are available below.
+                </canvas>
+                <canvas
+                  id="originating-paper-chart"
+                  width="380"
+                  height="280"
+                  class="block h-auto w-full"
+                  role="img"
+                  aria-label="Paper.js view of the signed B chart"
+                >
+                  The signed B frame coordinates are available below.
+                </canvas>
+              </div>
+              <p>HERE in blue, folded THERE in teal, and the Stage in amber.</p>
+            </details>
             <details id="originating-signed-frames">
               <summary>Signed geometry in A and B</summary>
               <pre class="overflow-x-auto">{Jason.encode!(@originating_reading, pretty: true)}</pre>

@@ -67,7 +67,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
       sensory = get_in(reading, ["sensory"])
       ordinary = get_in(reading, ["ordinaryContext"])
       arrows = get_in(reading, ["twoArrows"])
-      ordinary_ledger = (ordinary || []) ++ arrow_rows(arrows)
+      originating = if schema == @current_schema, do: get_in(reading, ["originatingStanding"])
+      ordinary_ledger = (ordinary || []) ++ arrow_rows(arrows) ++ originating_rows(originating)
       sensory_files = sensory && sensory_availability(location, @re_standing_files)
       afforded = sensory_resources(bundle, identity, sensory, sensory_files)
       stations = get_in(closure, ["rows"]) || []
@@ -167,8 +168,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         end
 
       operation =
-        if schema == @current_schema && is_map(reading["originatingStanding"]),
-          do: Map.put(operation, "originatingStanding", reading["originatingStanding"]),
+        if is_map(originating),
+          do: Map.put(operation, "originatingStanding", originating),
           else: operation
 
       state = %{
@@ -644,6 +645,37 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
 
   defp arrow_rows(_), do: []
 
+  defp originating_rows(%{"frames" => frames, "table" => table}) do
+    [
+      {"originating-human", "Originating Human", "OriginatingStanding.read/0", frames["human"],
+       frames["charts"]["B"]["inverseResidual"], frames["human"]["remaining"]},
+      {"originating-squares", "HERE · folded THERE · Stage S-E-A-M", "OriginatingStanding.read/0",
+       frames["charts"], frames["squares"]["foldInverseResidual"],
+       frames["squares"]["remaining"]},
+      {"originating-table", "Table Confirmationing and Pocketing order",
+       "OriginatingStanding.table/2", table, nil, table["remaining"]}
+    ]
+    |> Enum.map(fn {id, office, source, forward, inverse, refusal} ->
+      %{
+        "id" => id,
+        "office" => office,
+        "source" => source,
+        "sourceRevision" => frames["sourceRevision"],
+        "authority" => frames["authority"],
+        "for" => office,
+        "toward" => "Groundward",
+        "fromFrame" => "native A",
+        "towardFrame" => "B",
+        "forward" => forward,
+        "inverse" => inverse,
+        "disposition" => "signed comparison",
+        "refusal" => refusal
+      }
+    end)
+  end
+
+  defp originating_rows(_), do: []
+
   defp ordinary_resources(bundle, ordinary) do
     Enum.map(ordinary || [], fn row ->
       [
@@ -747,7 +779,10 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     "return" => "ninth",
     "head-regarding" => "situation",
     "held-tail" => "situation",
-    "rezippering" => "held-tail"
+    "rezippering" => "held-tail",
+    "originating-human" => "groundward",
+    "originating-squares" => "originating-human",
+    "originating-table" => "originating-squares"
   }
 
   defp ordinary_edges(ordinary) do
@@ -822,7 +857,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
         sensory_standing(state, operation["sensory"]) ++
         ordinary_standing(
           state,
-          (operation["ordinaryContext"] || []) ++ arrow_rows(operation["twoArrows"])
+          (operation["ordinaryContext"] || []) ++
+            arrow_rows(operation["twoArrows"]) ++
+            originating_rows(operation["originatingStanding"])
         ) ++ [signed_return],
       schema
     )
