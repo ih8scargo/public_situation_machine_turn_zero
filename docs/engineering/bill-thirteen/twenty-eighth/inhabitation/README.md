@@ -1,5 +1,7 @@
 # Human Inhabitationing FROM HERE · proposed bounded Constructioning
 
+[Concluding cylindrical reconciliation and handoff](../concluding/README.md) carries the Human Inhabitationing results forward through the latest Appointmentings and independent remaining joints.
+
 [Reservationing and the Observationing Harbor · six review plates](reservationing-harbor/plates.html) stand with the [continuing Inspectioning and proposed Constructioning](reservationing-harbor/README.md).
 
 [Center-to-Corner PINNING · five review plates](center-to-corner/plates.html) continues the [independent Inspectioning and proposed Constructioning](center-to-corner/README.md).

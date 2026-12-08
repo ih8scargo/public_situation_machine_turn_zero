@@ -1,5 +1,7 @@
 # Continuing RE-REFERENCING register · Reservationing and the Harbor
 
+[Concluding cylindrical and directed RE-REFERENCING register](../../concluding/register.md) carries the current source, qualification and consumer entries forward.
+
 **December 8, 2026 · exact native basis d4c065464fc494e1a7265e148e2301e5892a4ec0 · Gobs HELD**
 
 [Current Inspectioning](README.md) · [Plates A–F](plates.html) · [Previous Center-to-Corner register](../center-to-corner/register.md) · [Inherited scaffolding sweep](../stringing/sweep.md)

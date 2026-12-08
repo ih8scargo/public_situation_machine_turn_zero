@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[SIX within SIX · cylindrical STANDINGING LANDINGING and SEVENTH](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) records the signed geometry, Axle/bore and curved Collar/Netting scopes.
+
 [ZERO Reservationing, signed Table section and Observationing Harbor](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) retains the directed Cage/Crossing separation, surveyed inlet, exact Table inverse and mounted refusals.
 
 [Continuing Center-to-Corner and directed Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/README.md) recovers the ordered mouth, Gauge, exact signed scopes and independent material interval comparisons.

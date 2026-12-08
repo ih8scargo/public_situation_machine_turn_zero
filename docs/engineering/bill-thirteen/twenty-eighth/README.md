@@ -1,5 +1,7 @@
 # Proposed Twenty-Eighth constructioning Commissioning toward Gobs
 
+[Current consolidated handoff FOR conjoint review](concluding/README.md) reconciles this historical proposal and its successors, establishes exact native baseline `d4c0654` and the ordered bounded checkpoints. **Gobs remains HELD.**
+
 [Human Inhabitationing supplemental course](inhabitation/README.md) supplies four paired Human Furnishing plates and a first bounded ordinary-aperture proposal for approval.
 
 [Expanded Twenty-Eighth proposal](originating-standing/README.md) carries the Toybox into the newly appointed originating Human, conjoint Theatre and Groundward offices.
