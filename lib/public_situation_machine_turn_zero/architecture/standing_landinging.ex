@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     RoadRelationings,
     RibbonSection,
     SeatEqualization,
+    SeatedSection,
     SeventhReference,
     SheetAugmentation,
     TheatreStanding,
@@ -229,6 +230,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
     upstanding = if fifth, do: UpstandingRegarding.read(upstanding_source, fifth)
 
     regional_resolution = FurnishingSurface.ordinary_resolution(proposal, proposed_road)
+
+    seated_section =
+      if transverse,
+        do:
+          SeatedSection.read(
+            cards,
+            proposal,
+            regional_resolution,
+            body,
+            transverse.evidence.native
+          )
 
     seventh_reference =
       if Map.get(approach, :seventh_reference) do
@@ -455,6 +467,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.StandingLandinging do
       acquired_head_tail: get_in(current, ["reciprocalSuccession", "headTail"]),
       seventh_reference: seventh_reference,
       regional_resolution: regional_resolution,
+      seated_section: seated_section,
       finite_closure: finite_closure,
       finite_approach: finite_approach,
       upstanding: upstanding,

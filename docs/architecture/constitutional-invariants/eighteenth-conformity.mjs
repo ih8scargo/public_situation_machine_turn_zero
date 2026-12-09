@@ -316,7 +316,16 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
                                                                                     if(custody){
                                                                                       assert.equal(custody.comparison,"a3065f7c4ce4640dd750e935dab9e86794948e9b");
                                                                                       run("git",["merge-base","--is-ancestor",custody.comparison,"HEAD"]);
-                                                                                      assert.deepEqual(changed(custody.comparison),custody.sources,
+                                                                                      const seatedPath=invariants+"/gobs-bill-fourteen-seat-sources.json";
+                                                                                      const seated=changed(custody.comparison).includes("A\t"+seatedPath)
+                                                                                        ? read(seatedPath) : null;
+                                                                                      if(seated){
+                                                                                        assert.equal(seated.comparison,"b7626d36a3605f56e293aa49ecbb50a5939eebc4");
+                                                                                        run("git",["merge-base","--is-ancestor",seated.comparison,"HEAD"]);
+                                                                                        assert.deepEqual(changed(seated.comparison),seated.sources,
+                                                                                          "Bill Fourteenth’s seated section matches its exact source inventory.");
+                                                                                      }
+                                                                                      assert.deepEqual(changed(custody.comparison,seated?.comparison),custody.sources,
                                                                                         "The regional custody and responsive IN-VOLUMING match their exact source inventory.");
                                                                                     }
                                                                                     assert.deepEqual(changed(regional.comparison,custody?.comparison),regional.sources,

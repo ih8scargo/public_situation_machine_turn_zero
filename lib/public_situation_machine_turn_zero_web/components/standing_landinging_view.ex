@@ -702,6 +702,27 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           Prospective Observationary Netting · mounted receiving face HELD.
         </p>
       </details>
+      <details
+        :if={@model.seated_section}
+        id="ordinary-seated-section"
+        data-section={Jason.encode!(@model.seated_section)}
+      >
+        <summary>XT and YT Seat WEDGINGS</summary>
+        <dl>
+          <div :for={wedging <- @model.seated_section["wedgings"]}>
+            <dt>{wedging["office"]} signed normal change</dt>
+            <dd>
+              {if(is_number(wedging["signedNormalChange"]),
+                do: rounded(wedging["signedNormalChange"]),
+                else: "A antecedent unresolved"
+              )}
+            </dd>
+          </div>
+          <dt>Axle-to-Pan datum separation</dt>
+          <dd>{rounded(@model.seated_section["nativeStock"]["axleToPanGap"])}</dd>
+        </dl>
+        <p>{@model.seated_section["refusal"]}</p>
+      </details>
       <p :if={@common_onward && @model.from_there}>
         YT TOWARD YT FROM THERE · ALONGSIDE WITH · −45°
       </p>

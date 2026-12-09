@@ -153,6 +153,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
       outline: resolved.outline,
       squares: Enum.map(resolved.squares, &Enum.map(&1["corners"], fold_at)),
       crossing: [[a, c], [b, d]],
+      comparison: %{from: hd(resolved.receiving["corners"]), toward: a},
       target: fold_at.(section["center"]),
       available: curve.approaching,
       issued: curve.road.path,

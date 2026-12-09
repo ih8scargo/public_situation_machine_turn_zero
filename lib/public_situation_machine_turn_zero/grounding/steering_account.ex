@@ -714,18 +714,32 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
           rows
       end
 
+    rows =
+      case reading["seatedSection"] do
+        %{"refusal" => refusal} = section ->
+          rows ++
+            [
+              {"seated-section", "XT and YT Seat WEDGINGS", "seatedSection",
+               get_in(section, ["projection", "inverseResidual"]), refusal}
+            ]
+
+        nil ->
+          rows
+      end
+
     rows
     |> Enum.map(fn {id, office, key, inverse, refusal} ->
       %{
         "id" => id,
         "office" => office,
         "source" =>
-          if(key == "stringing",
-            do: "StringingStanding.read/3",
-            else: "VolumetricStanding.read/3"
-          ),
-        "sourceRevision" => revision,
-        "authority" => if(key == "stringing", do: reading[key]["authority"], else: authority),
+          case key do
+            "stringing" -> "StringingStanding.read/3"
+            "seatedSection" -> "SeatedSection.read/5"
+            _ -> "VolumetricStanding.read/3"
+          end,
+        "sourceRevision" => reading[key]["sourceRevision"] || revision,
+        "authority" => reading[key]["authority"] || authority,
         "for" => office,
         "toward" => "Groundward",
         "fromFrame" => "native A",
@@ -855,7 +869,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     "volumetric-netting" => "volumetric-out-reading",
     "volumetric-gauge" => "volumetric-netting",
     "volumetric-outing" => "volumetric-gauge",
-    "volumetric-stringing" => "volumetric-out-reading"
+    "volumetric-stringing" => "volumetric-out-reading",
+    "seated-section" => "volumetric-seventh"
   }
 
   defp ordinary_edges(ordinary) do

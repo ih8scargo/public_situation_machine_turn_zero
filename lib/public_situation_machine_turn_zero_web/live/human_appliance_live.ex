@@ -423,37 +423,40 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
 
     outcome =
       with {:ok, identity, cards} <- Grounding.steering_snapshot(assigns.arrival_owner, folder) do
-        reading =
+        {reading, seated_section} =
           if assigns.ordinary_context do
             {middle, sensory} = OrdinaryContext.operation(cards, assigns)
 
-            (middle.upstanding || %{})
-            |> Map.put("closure", middle.finite_closure)
-            |> Map.put("seventh", %{
-              "reference" => middle.seventh_reference,
-              "cages" => assigns.cage_summary
-            })
-            |> Map.put("sensory", sensory)
-            |> Map.put("twoArrows", %{
-              "prospective" => middle.two_arrows,
-              "acquired" => middle.acquired_two_arrows
-            })
-            |> Map.put(
-              "headTail",
-              OrdinaryContext.selected_registration(middle, assigns.cage_cell)
-            )
-            |> Map.put(
-              "ordinaryContext",
-              OrdinaryContext.account(
-                cards,
-                assigns,
-                middle,
-                snapshot_resource(assigns, folder, identity["turn"]),
-                inaugural_presentation(%{assigns | cards: cards})
+            reading =
+              (middle.upstanding || %{})
+              |> Map.put("closure", middle.finite_closure)
+              |> Map.put("seventh", %{
+                "reference" => middle.seventh_reference,
+                "cages" => assigns.cage_summary
+              })
+              |> Map.put("sensory", sensory)
+              |> Map.put("twoArrows", %{
+                "prospective" => middle.two_arrows,
+                "acquired" => middle.acquired_two_arrows
+              })
+              |> Map.put(
+                "headTail",
+                OrdinaryContext.selected_registration(middle, assigns.cage_cell)
               )
-            )
+              |> Map.put(
+                "ordinaryContext",
+                OrdinaryContext.account(
+                  cards,
+                  assigns,
+                  middle,
+                  snapshot_resource(assigns, folder, identity["turn"]),
+                  inaugural_presentation(%{assigns | cards: cards})
+                )
+              )
+
+            {reading, middle.seated_section}
           else
-            legacy_snapshot(cards, assigns)
+            {legacy_snapshot(cards, assigns), nil}
           end
 
         case params["format"] do
@@ -468,6 +471,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
                   "volumes" =>
                     VolumetricStanding.read(cards, proposal, %{
                       upstanding: reading,
+                      seated_section: seated_section,
                       two_arrows: get_in(reading, ["twoArrows", "prospective"])
                     })
                 })

@@ -126,6 +126,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VolumetricStanding do
         "encompassingCrossing" => read["crossing"]["encompassingXZ"]
       },
       "seventh" => Map.put(seventh(proposal, prior), "regionalResolution", resolution),
+      "seatedSection" => get_in(middle, [:seated_section]),
       "reservationing" => reservationing(cards, proposal, prior, crossing, arrows),
       "netting" =>
         Map.put(

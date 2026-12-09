@@ -986,6 +986,11 @@ try {
                 assert.equal(incidence.planes.length,4);
                 assert.ok(incidence.planes.every(plane=>Object.keys(plane.rays).length===2));
                 assert.equal(incidence.netting.mountedReceiver,null);
+                const seatSection=JSON.parse(await id("ordinary-seated-section").getAttribute("data-section"));
+                assert.equal(seatSection.occupiedComputationally,true);
+                assert.equal(seatSection.mountedSupport,null);
+                assert.equal(seatSection.nativeStock.oneBearing.axleFaceArea,0);
+                assert.deepEqual(seatSection.wedgings.map(side=>side.signedNormalChange),[0,0]);
                 await touchOrClick(id("ordinary-swipe-cross"));
                 assert.equal(await id("ordinary-re-step").count(),0);
                 assert.equal((await reference()).acquired.turn,2);
@@ -1006,6 +1011,8 @@ try {
                 const varied=await reference();
                 assert.equal(varied.regionalResolution.variance.coincident,false);
                 assert.equal(varied.regionalResolution.differentiatedAxle.standing,"prospective");
+                const shifted=JSON.parse(await id("ordinary-seated-section").getAttribute("data-section"));
+                assert.notEqual(shifted.wedgings[0].signedNormalChange,shifted.wedgings[1].signedNormalChange);
                 await touchOrClick(id("ordinary-interpolate-4"));
                 await page.locator('#ordinary-interpolate-4[aria-pressed="true"]').waitFor();
                 const returned=await reference();
@@ -1082,6 +1089,9 @@ try {
                 assert.equal(originatingStanding.table.mount,null);
                 assert.equal(originatingStanding.volumes.reservationing.preceding.turn,3);
                 assert.equal(originatingStanding.volumes.reservationing.stock.newDebit,null);
+                assert.equal(originatingStanding.volumes.seatedSection.turn,3);
+                assert.equal(originatingStanding.volumes.seatedSection.mountedSupport,null);
+                for (const bytes of Object.values(contemporaryFiles)) assert.ok(bytes.includes("ordinary/seated-section"));
                 assert.equal(originatingStanding.volumes.outward.turn,3);
                 for(const bytes of Object.values(contemporaryFiles)) assert.ok(bytes.includes("ordinary/volumetric-crossing"));
                 assert.equal(originatingStanding.volumes.stringing.thing.address,cob);
