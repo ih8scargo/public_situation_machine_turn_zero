@@ -242,4 +242,28 @@ assert.equal(long.framework.history[0].footings[0], short.framework.history[0].f
 assert.equal(long.framework.history[0].footings[1], short.framework.history[0].footings[1])
 authority(long.framework.history[0])
 assert.equal(long.towardStanding[rootPocket.key].terms[0].receipt, null)
+const framingFile = new URL("priv/grounding/twenty-fifth/closing-framing.json", root)
+if (process.argv.some(value => ["--closing-record", "--verify-closing-record"].includes(value))) {
+  const acquired = short.framework.history[0]
+  const closure = acquired.entry.closure
+  const record = {
+    source: "follow-the-material/steering/verify-restep.mjs",
+    from: acquired.from,
+    toward: acquired.toward,
+    next: short.framework.registers.current.id,
+    closure: {source: closure.source, floor: closure.from, ceiling: closure.toward, extent: closure.measured},
+    footings: acquired.footings.map(footing => ({id: footing.id, station: footing.localFolding.inheritedStation})),
+    exit: acquired.passage.scope,
+    entry: acquired.entry.id,
+    actualAcquired: acquired.actualAcquired,
+    receipt: acquired.receipt,
+  }
+  if (process.argv.includes("--closing-record")) {
+    console.log(JSON.stringify(record, null, 2))
+  } else {
+    assert.deepEqual(JSON.parse(await readFile(framingFile, "utf8")), record)
+    console.log("Closing framing PRETEND · minimum TWO, inspected ceiling, qualified entry and exact successor.")
+  }
+} else {
 console.log("RE-STEPPING passed: AT REST, signed levels and 120 picks, exact held extent, distinct A/B transitions, conserved sampled source lengths, finite sixth-stock refusal and nil receipts.")
+ }

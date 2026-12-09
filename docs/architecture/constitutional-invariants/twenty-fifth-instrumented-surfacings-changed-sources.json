@@ -1,0 +1,19 @@
+{
+  "comparison": "adc35a77e6263dfbfbbf17a951c48d54bb5218df",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-instrumented-surfacings-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-instrumented-surfacings.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/instrumented_surfacing.ex",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/workshop/furnishing-surface.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/furnishing_surface_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/twenty_fifth_ordinary_operationing.mjs",
+    "M\ttest/browser/twenty_first_diorama.mjs"
+  ]
+}

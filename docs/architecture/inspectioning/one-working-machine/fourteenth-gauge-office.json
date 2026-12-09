@@ -1,0 +1,64 @@
+{
+  "thing": "gauge",
+  "canonicalInscriptioning": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+  "sourceOffice": "R35 / A04 · FOUR return-inspection",
+  "referenceOffice": "THREE · invariant Table; SIX · Reliable Reference Arc",
+  "rail": {
+    "station": "gauge",
+    "cubicalOffice": "FOUR",
+    "noticingMenting": "Regard back along the Road already fashioned through the Little ROUNDING Footings.",
+    "regardFrom": "seated TWO",
+    "succeeding": "THREE · Reliable Reference Arc",
+    "reciprocal": "FROM THERE TOWARD TWO · retained Seat-back face inspection",
+    "groundward": "Regard the supported Traversaling Seat and its existing Groundward purchase."
+  },
+  "returnSection": {
+    "fromThere": [3.22, 1.73, -3.49],
+    "towardTwo": [3, 1.63, -3],
+    "seatBack": {
+      "id": "cb:seat-back",
+      "bounds": [[2.65, 1.1, -3.4], [3.35, 1.75, -3.34]],
+      "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+    }
+  },
+  "identifiers": {
+    "toyBox": "gauge",
+    "groundingLane": "gauge",
+    "groundingAction": "gauge",
+    "angularSampleIds": ["gauge-4-x", "gauge-6-x", "gauge-8-x"]
+  },
+  "conformity": {
+    "appointmenting": "Human-issued FOURTH return inspection and Corrective Addenda One and Two",
+    "mathematicalStanding": "25 matched A04 angular addresses; signed radii relative to independent fixed SIX",
+    "implementationConformity": "Local angular selection, reversible pivot and projected comparison; Harbor values and Bellows sections remain distinct readbacks",
+    "occupiedPassageAndSupport": "Retained Seat-back finite face intercepts; installed fit, coupled response and sensing remain unproved",
+    "consequentialAuthority": "Regarding only; no RE-STEP, acquisition, Bug, Lanterning, PUFFING or physical sensing effect"
+  },
+  "sources": [
+    {
+      "revision": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "file": "docs/architecture/geometry/cubical-commission-2026-11-15.txt",
+      "fragment": "L282-L324"
+    },
+    {
+      "revision": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "file": "docs/architecture/geometry/toybox-commission-2026-11-16.txt",
+      "fragment": "L376-L410"
+    },
+    {
+      "revision": "3eb98bfa37b3431eed2a72486cda7059b9d9837d",
+      "file": "docs/architecture/constitutional-operationings/round-nine-appointmenting.txt",
+      "fragment": "L255-L282"
+    },
+    {
+      "revision": "3eb98bfa37b3431eed2a72486cda7059b9d9837d",
+      "file": "docs/architecture/inspectioning/mixing-chamber-witness.json",
+      "fragment": "gauge"
+    },
+    {
+      "revision": "3eb98bfa37b3431eed2a72486cda7059b9d9837d",
+      "file": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+      "fragment": "stock/cb:seat-back"
+    }
+  ]
+}

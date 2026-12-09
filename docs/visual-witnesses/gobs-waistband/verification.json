@@ -1,0 +1,69 @@
+{
+  "build": "d617badc565d4f41434b1d29101d760c57df7aec",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 920,
+      "bounds": {
+        "width": 1104,
+        "height": 1104,
+        "available": 1104
+      },
+      "source": {
+        "fold": "continuing-relationings.json#/pivot/upper/step",
+        "seam": "twentieth-c-relationings.json#/seam/halfSections",
+        "sections": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings"
+      },
+      "stationLimit": 5,
+      "foldA": 45,
+      "oppositeFoldA": -45,
+      "foldB": -45,
+      "held": {
+        "out": -1,
+        "up": 1.0999999999999999
+      },
+      "developed": 1.8250540527221228,
+      "wide": 517.2936096191406,
+      "narrow": 287.66693115234375,
+      "turn": 1,
+      "priorRoadPreserved": true,
+      "referenceRecovered": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "bounds": {
+        "width": 374,
+        "height": 374,
+        "available": 374
+      },
+      "source": {
+        "fold": "continuing-relationings.json#/pivot/upper/step",
+        "seam": "twentieth-c-relationings.json#/seam/halfSections",
+        "sections": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings"
+      },
+      "stationLimit": 5,
+      "foldA": 45,
+      "oppositeFoldA": -45,
+      "foldB": -45,
+      "held": {
+        "out": -1,
+        "up": 1.0999999999999999
+      },
+      "developed": 1.8250540527221228,
+      "wide": 175.24259185791016,
+      "narrow": 97.45236206054688,
+      "turn": 1,
+      "priorRoadPreserved": true,
+      "referenceRecovered": true
+    }
+  ],
+  "captureSha256": {
+    "1180x920-a-sweep.png": "0cf332be58f9410374ab272fafa20885c26667f067dfaea09e9d1b14f6740130",
+    "1180x920-a-wedging.png": "12d0b9198a79c57853443ce9fec5a66ae234054e9d98da44f0c02f5afe57c8cb",
+    "1180x920-b-sweep.png": "26213c41b57acd29d6ca03dcab91c2fc224797360a62ebb42a1c436802a2040a",
+    "390x844-a-sweep.png": "772266f9375ba95b4b338371982de7824f4693bf78fec64c88688a929287d04f",
+    "390x844-a-wedging.png": "7bea99dd0154fbcadf95f53bf8c89ab7bbf7ba30d3fb4ea752b556e9f599fcfb",
+    "390x844-b-sweep.png": "1ec697b8b7e3c8911ea7ce8c4ae04da41450c9cf4715b38c12a39bb906ad7c4f"
+  }
+}

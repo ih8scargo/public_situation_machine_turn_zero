@@ -1,0 +1,20 @@
+{
+  "comparison": "0adbe141d7bc53e76a6664316d156e38ccce4e80",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-aperture-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/gobs-first-aperture-correction.md",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/1180x920-at-rest.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/1180x920-seated.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/390x844-at-rest.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/390x844-seated.png",
+    "A\tdocs/visual-witnesses/gobs-square-aperture/verification.json",
+    "A\ttest/browser/gobs_square_aperture.mjs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\ttest/browser/twenty_first_diorama.mjs",
+    "M\ttest/browser/twenty_second_cabinet.mjs"
+  ]
+}

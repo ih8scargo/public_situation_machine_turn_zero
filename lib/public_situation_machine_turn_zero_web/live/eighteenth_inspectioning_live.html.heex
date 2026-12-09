@@ -1,0 +1,28 @@
+<Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <EighteenthTheatre.arrival
+    :if={@direct_arrival && !@toy_box_opening}
+    filing={@filing}
+    build={@build}
+    owner={@arrival_owner}
+  />
+  <EighteenthTheatre.opening
+    :if={@toy_box_opening}
+    filing={@filing}
+    build={@build}
+    card_events={@cards}
+    return_to={if @direct_arrival || @civic, do: "/machine"}
+    circular_to={if @civic, do: "http://127.0.0.1:4338/machine"}
+    inscription={
+      if @civic,
+        do: "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE HERE.",
+        else: "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE."
+    }
+  />
+  <EighteenthTheatre.appliance
+    :if={!@toy_box_opening && !@direct_arrival}
+    filing={@filing}
+    state={@eighteenth_state}
+    build={@build}
+    role={@material_role}
+  />
+</Layouts.app>

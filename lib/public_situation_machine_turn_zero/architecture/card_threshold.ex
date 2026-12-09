@@ -1,0 +1,372 @@
+defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
+  @moduledoc "Signed Twentieth C Regarding and PRETEND references through the existing Cards."
+
+  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, ResponsiveApproach}
+  alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
+
+  @file Path.expand("../../../priv/grounding/twentieth/twentieth-c-relationings.json", __DIR__)
+  @external_resource @file
+  @source @file |> File.read!() |> Jason.decode!()
+  @common ~w(interpolate regard_pocket seam_half ready_threshold tongue_sample preview_aperture)
+  @personal ~w(originate_rooming elect_pocket particularize)
+
+  def source, do: @source
+  def questions, do: @source["questions"]
+  def operations("A"), do: @common ++ @personal
+  def operations(_), do: @common
+
+  def here_chart(side),
+    do: %{
+      "originatingHere" => @source["here"]["center"],
+      "hereChart" => CardRelationings.point(@source["here"]["center"], side),
+      "hereBasis" => @source["here"]["basis"],
+      "groundwardToHere" => @source["here"]["fromGround"]
+    }
+
+  def chart(point, origin, basis) do
+    displacement = difference(point, origin)
+    Enum.map(basis, &dot(&1, displacement))
+  end
+
+  def resolve(ordinates, origin, basis) do
+    Enum.zip(ordinates, basis)
+    |> Enum.reduce(origin, fn {amount, axis}, point ->
+      Enum.zip_with(point, axis, &(&1 + amount * &2))
+    end)
+  end
+
+  def pocket_reference(pocket, [u, v] = address, side) do
+    here = @source["here"]
+    [u_span, v_span] = pocket["halfSpans"]
+    span = @source["address"]["addressHalf"]
+    native = [u * u_span / span, v * v_span / span, 0]
+    point = resolve(native, pocket["center"], pocket["basis"])
+    local = chart(point, here["center"], here["basis"])
+    table_chart = @source["tongue"]["cup"]["local"]
+    cross = resolve([u, v, 0], @source["seam"]["throat"], [[1, 0, 0], [0, 1, 0], [0, 0, 1]])
+    cross_four = resolve([u, v, 0], here["center"], here["basis"])
+
+    here_to_pocket =
+      Enum.map(here["basis"], &Enum.map(pocket["basis"], fn axis -> dot(axis, &1) end))
+
+    %{
+      "source" => pocket["key"],
+      "road" => pocket["road"],
+      "sourceTurn" => pocket["turn"],
+      "sourceAddress" => address,
+      "pocketCenter" => pocket["center"],
+      "nativeOrdinates" => native,
+      "pocketBasis" => pocket["basis"],
+      "signedApproach" => pocket["signedRay"],
+      "point" => point,
+      "inHereBasis" => local,
+      "hereToPocketOrigin" => chart(here["center"], pocket["center"], pocket["basis"]),
+      "hereToPocketAxes" => here_to_pocket,
+      "recoveredPoint" => resolve(local, here["center"], here["basis"]),
+      "reciprocal" => CardRelationings.point(point, "B"),
+      "reciprocalReturn" =>
+        point |> CardRelationings.point("B") |> CardRelationings.native_point("B"),
+      "localView" => CardRelationings.point(point, side),
+      "cross" => cross,
+      "crossing" => cross_four,
+      "cupBearing" => table_chart["reciprocal"]
+    }
+  end
+
+  def read(state, optics, side) do
+    pocket = state["pocket"]
+    reference = state["pocket_reference"]
+    fraction = optics["interpolation"]
+
+    %{
+      rooming: state["rooming"],
+      tongue: Enum.at(@source["tongue"]["chartSamples"], optics["tongue_sample"] || 0),
+      bellows:
+        if(optics["preview_aperture"], do: Enum.at(@source["bellows"], state["slice"] || 0)),
+      pocket: pocket,
+      reference: if(reference, do: pocket_reference(pocket, reference["address"], side)),
+      interpolation:
+        if(fraction != nil, do: Enum.find(@source["material"], &(&1["fraction"] == fraction))),
+      seam_half: optics["seam_half"] || 0,
+      ready: optics["ready_threshold"] != nil && optics["ready_threshold"] == reference
+    }
+  end
+
+  def change(state, "A", "originate_rooming", %{"name" => name} = data) when is_binary(name) do
+    name = String.trim(name)
+    door = data["door"] && ResponsiveApproach.rooming(data["door"])
+
+    cond do
+      state["rooming"] ->
+        {:error, "Your originating ROOMING is retained. Elect a Pocketing FROM that Standing."}
+
+      data["door"] && is_nil(door) ->
+        {:error, "Elect a registered Gallery Door."}
+
+      byte_size(name) > 480 || !Regex.match?(~r/[\p{L}\p{N}]/u, name) ->
+        {:error, @source["questions"]["rooming"]}
+
+      true ->
+        room = %{
+          "name" => name,
+          "here" => @source["here"]["center"],
+          "source" => hd(@source["pockets"])["room"]
+        }
+
+        room =
+          case door do
+            nil -> room
+            %{"id" => "ROOMING/01"} -> Map.put(room, "door", door["id"])
+            %{} -> Map.merge(room, %{"door" => door["id"], "source" => door["thresholdSource"]})
+          end
+
+        {:ok, Map.put(state, "rooming", room),
+         "Originating ROOMING · THIS ONE STEWARDLY CO-CAPTAIN COB", room}
+    end
+  end
+
+  def change(%{"pocket" => %{"key" => id}} = state, "A", "elect_pocket", %{"id" => id}),
+    do: {:ok, state, "Regard the already elected prospective Pocketing", %{"source" => id}}
+
+  def change(%{"rooming" => room} = state, "A", "elect_pocket", %{"id" => id})
+      when is_map(room) do
+    case Enum.find(@source["pockets"], &(&1["key"] == id && &1["room"] == room["source"])) do
+      nil ->
+        {:error,
+         "This Pocketing has no inherited signed address in the elected comparative ROOMING."}
+
+      pocket ->
+        next = state |> Map.put("pocket", pocket) |> Map.put("pocket_reference", nil)
+        {:ok, next, "Prospective Pocketing", pocket_reference(pocket, [0, 0], "A")}
+    end
+  end
+
+  def change(_state, _side, "elect_pocket", _data), do: {:error, @source["questions"]["rooming"]}
+
+  def change(%{"pocket" => pocket} = state, "A", "particularize", %{"u" => u, "v" => v})
+      when is_map(pocket) do
+    with {:ok, u} <- ordinate(u),
+         {:ok, v} <- ordinate(v),
+         true <- SeventeenthReference.bounded_address?([u, v]) do
+      reference = %{"address" => [u, v], "pocket" => pocket["key"]}
+      reading = pocket_reference(pocket, [u, v], "A")
+
+      {:ok, Map.put(state, "pocket_reference", reference),
+       "Secondary INQUIRING-MENTING · particular HERE HERE", reading}
+    else
+      _ ->
+        {:error,
+         "Use a signed u and v inside the inherited TWO footprint, including its finite stock."}
+    end
+  end
+
+  def change(_state, _side, "particularize", _data),
+    do: {:error, @source["questions"]["pocketing"]}
+
+  def change(%{"pocket" => pocket} = state, side, "regard_pocket", _data) when is_map(pocket) do
+    reference = state["pocket_reference"]
+    reading = pocket_reference(pocket, (reference && reference["address"]) || [0, 0], side)
+    {:ok, focus(state, side, reading["localView"]), "Regard the elected Pocketing", reading}
+  end
+
+  def change(_state, _side, "regard_pocket", _data),
+    do: {:error, @source["questions"]["pocketing"]}
+
+  def change(state, side, "interpolate", %{"index" => index}) when index in 0..4 do
+    member = Enum.at(@source["material"], index)
+
+    reading =
+      Map.merge(member, %{
+        "office" => "PRETEND embodied Interpolationing and prospective Deformationing",
+        "sacral" => @source["here"]["sacral"],
+        "reciprocalCorners" => Enum.map(member["corners"], &CardRelationings.point(&1, "B"))
+      })
+
+    {:ok, put_optic(state, side, "interpolation", member["fraction"]),
+     "AT REST material comparison", reading}
+  end
+
+  def change(state, side, "seam_half", %{"delta" => delta}) when delta in [-1, 1] do
+    previous = get_in(state, ["views", side, "seam_half"]) || 0
+    next = previous + delta
+
+    if next in 0..length(@source["seam"]["halfSections"]) do
+      reading = %{
+        "from" => previous * 0.5,
+        "toward" => next * 0.5,
+        "extent" => 0.5,
+        "far" => @source["seam"]["far"],
+        "office" => "PRETEND · first or succeeding half extent along the inherited quarter trace"
+      }
+
+      {:ok, put_optic(state, side, "seam_half", next), "THREE SEAM · half extent", reading}
+    else
+      {:error,
+       "The inherited quarter trace has reached its last complete half extent in this comparison."}
+    end
+  end
+
+  def change(state, side, "tongue_sample", %{"index" => index}) when index in 0..2 do
+    sample = Enum.at(@source["tongue"]["chartSamples"], index)
+
+    {:ok, put_optic(state, side, "tongue_sample", index),
+     "Tongue at the Threshold · signed interval correspondence", sample}
+  end
+
+  def change(state, side, "preview_aperture", _) do
+    open = get_in(state, ["views", side, "preview_aperture"]) != true
+    selected = Enum.at(@source["bellows"], state["slice"] || 0)
+
+    reading = %{
+      "open" => open,
+      "slate" => @source["slate"]["center"],
+      "section" => selected["index"],
+      "angle" => selected["angle"],
+      "qualified" => false
+    }
+
+    {:ok, put_optic(state, side, "preview_aperture", open),
+     "Bellows Camera · bounded PRETEND aperture", reading}
+  end
+
+  def change(%{"pocket_reference" => reference} = state, side, "ready_threshold", _data)
+      when is_map(reference) do
+    reading = %{
+      "office" => "READYING-MENTING · qualified engagement and Needle flip HELD",
+      "pocket" => reference["pocket"],
+      "address" => reference["address"],
+      "needle" => @source["tongue"]["needle"],
+      "footing" => @source["tongue"]["footing"],
+      "axle" => @source["tongue"]["axle"],
+      "pan" => @source["tongue"]["pan"]
+    }
+
+    {:ok, put_optic(state, side, "ready_threshold", reference), "Tongue at the Threshold",
+     reading}
+  end
+
+  def change(_state, _side, "ready_threshold", _data),
+    do:
+      {:error,
+       "Elect a prospective Pocketing and particularize its HERE HERE before READYING-MENTING."}
+
+  def change(_state, _side, _operation, _data),
+    do: {:error, "This PRETEND Affordmenting has no such registered operation."}
+
+  def focus(state, side, point) do
+    update_in(state, ["views", side], fn optics ->
+      saved =
+        optics["reference_return"] ||
+          Map.new(~w(focus bearing_offset eye distance joint), &{&1, optics[&1]})
+
+      saved = Map.update!(saved, "bearing_offset", &(&1 || 0))
+
+      optics
+      |> Map.put("reference_return", saved)
+      |> Map.put("focus", point)
+      |> Map.put("joint", nil)
+    end)
+  end
+
+  def geometry(read, side) do
+    active = read.threshold_c
+    joint = @source["jointDetails"][read.optics["joint"]]
+
+    office_paths =
+      case read.card["ordinal"] do
+        0 -> ~w(c-voice c-cup c-cup-rail)
+        1 -> ~w(c-cup c-cup-rail c-up-by)
+        2 -> ~w(c-slate c-slate-square c-pane-near c-pane-far c-monitor c-two c-four)
+        3 -> ~w(c-slate c-pane-far c-seam c-seam-quarter c-up-by c-out-by)
+        5 -> ~w(c-voice c-mouth-to-slate c-cage c-cup c-needle-origin c-cup-rail c-seam-quarter)
+        6 -> ~w(c-axle-interval c-footing-interval c-out-by c-landing-frames)
+        7 -> ~w(c-slate c-two c-four c-bow c-landing-frames)
+        8 -> ~w(c-slate c-slate-square c-pane-near c-pane-far c-cage c-two c-four)
+        9 -> ~w(c-pane-far c-seam-quarter c-landinging c-axle-interval c-footing-interval)
+        _ -> []
+      end
+
+    paths =
+      Map.to_list(
+        Map.take(
+          @source["paths"],
+          Enum.uniq(office_paths ++ List.wrap(joint && joint["geometry"]))
+        )
+      )
+
+    optical =
+      if active.bellows do
+        section = active.bellows
+
+        [
+          {"c-open-slate", [section["opening"], section["section"]]},
+          {"c-bellows-native", [section["sight"]]},
+          {"c-bellows-material", [section["comparator"]]}
+        ]
+      else
+        []
+      end
+
+    paths = paths ++ pocket_paths(active, side) ++ material_paths(active, side) ++ optical
+    halves = Enum.take(@source["seam"]["halfSections"], active.seam_half)
+    paths ++ if(halves == [], do: [], else: [{"c-half-course", Enum.map(halves, & &1["path"])}])
+  end
+
+  defp pocket_paths(%{pocket: nil}, _side), do: []
+
+  defp pocket_paths(state, side) do
+    p = state.pocket
+    ref = state.reference
+    pocket = [{"c-pocket", [close(p["footprint"]), [@source["here"]["center"], p["center"]]]}]
+
+    if ref do
+      directed = [List.last(@source["tongue"]["needle"]["shaft"]), ref["point"]]
+
+      there =
+        if side == "B",
+          do: [{"c-pocket-b", [Enum.map(directed, &CardRelationings.point(&1, "B"))]}],
+          else: []
+
+      ready = if state.ready, do: [{"c-threshold-ready", [directed]}], else: []
+
+      pocket ++
+        [{"c-particular", [[p["center"], ref["point"]], [ref["cross"], ref["crossing"]]]}] ++
+        there ++ ready
+    else
+      pocket
+    end
+  end
+
+  defp material_paths(%{interpolation: nil}, _side), do: []
+
+  defp material_paths(%{interpolation: step}, side) do
+    contours = [close(step["corners"]), step["excursion"]]
+
+    there =
+      if side == "B",
+        do: [
+          {"c-interpolation-b",
+           Enum.map(contours, fn path -> Enum.map(path, &CardRelationings.point(&1, "B")) end)}
+        ],
+        else: []
+
+    [{"c-interpolation", contours}, {"c-rigid-control", [close(step["rigid"])]}] ++ there
+  end
+
+  defp close(points), do: points ++ [hd(points)]
+  defp put_optic(state, side, key, value), do: put_in(state, ["views", side, key], value)
+  defp difference(a, b), do: Enum.zip_with(a, b, &Kernel.-/2)
+  defp dot(a, b), do: Enum.zip_with(a, b, &Kernel.*/2) |> Enum.sum()
+
+  def ordinate(value) when is_number(value) and value >= -1 and value <= 1,
+    do: {:ok, Float.round(value * 1.0, 6)}
+
+  def ordinate(value) when is_binary(value) and byte_size(value) <= 12 do
+    case Float.parse(value) do
+      {number, ""} -> ordinate(number)
+      _ -> :error
+    end
+  end
+
+  def ordinate(_), do: :error
+end

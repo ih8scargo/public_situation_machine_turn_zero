@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 905" role="img" aria-labelledby="title description">
+<title id="title">The Fifteenth operating Contraption</title><desc id="description">Three signed local sections show the Table Camera above the same Table while the material starts on the Projectioning Cross, intersects the Table plane, and stands down under. The lower detail shows the bounded finite pedal reaching the Seat Pan upper face, its Valve closure and the retained unauthorized Ribbon interference.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#1a292b}.t{font-weight:650}.micro{font-family:monospace;font-size:12px}.label{font-size:14px}.small{font-size:13px}.muted{fill:#465d61}.inverse{fill:#fff9e9}.outline{stroke:#c1c8bb;stroke-width:1}.held{fill:#784924}.refusal{fill:#842a1c}</style>
+<defs><marker id="arr" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="8" markerHeight="6" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#35746b"/></marker></defs>
+<rect x="0" y="0" width="1200" height="905" fill="#f7f4e9" />
+<rect x="0" y="0" width="1200" height="142" fill="#142f32" />
+<text x="36" y="33" class="micro inverse" >PUBLIC-SITUATION-MACHINE-  /  FIFTEENTH  /  SIGNED SECTION</text>
+<text x="36" y="86" class="t inverse" font-size="28">THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION</text>
+<text x="36" y="118" class="inverse label" >The Camera stays THREE UP. The signed section, pedal and received contact change with the same continuing Machine.</text>
+<rect x="36" y="170" width="354" height="355" fill="#fcfaf2" rx="11" class="outline"/>
+<text x="54" y="199" class="micro muted" >01 / AT REST</text>
+<text x="54" y="234" class="t" font-size="20">Upon the TWO CROSS</text>
+<text x="54" y="257" class="small muted" >The Table’s own world plane Y +3.02</text>
+<rect x="73.0" y="386.0" width="60.00000000000006" height="10" fill="#acb5a9" />
+<rect x="293.0" y="386.0" width="60.0" height="10" fill="#acb5a9" />
+<path d="M73.0 386H353.0" fill="none" stroke="#556b6a" stroke-dasharray="4 4"/>
+<path d="M213.0 300V410" fill="none" stroke="#35746b" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<circle cx="213.0" cy="294" r="5" fill="#35746b"/>
+<text x="56" y="293" class="small muted" >Camera origin [6,6,−2]</text>
+<text x="56" y="312" class="small muted" >Local camera ray shown from above</text>
+<text x="57" y="378" class="micro" >Y +3.02</text>
+<polygon points="193.55,381.00 211.23,381.00 214.77,381.00 232.45,381.00 232.45,386.00 214.77,386.00 211.23,386.00 193.55,386.00" fill="#d79152" stroke="#794624" stroke-width="1.5"/>
+<path d="M204.16116523516817 383.50000000000006L221.83883476483183 383.50000000000006" fill="none" stroke="#532f24" stroke-width="1.7"/>
+<text x="56" y="456" class="micro" >Line center Y 3.030000 · Z -2.000000</text>
+<text x="56" y="482" class="small t" >UPSTANDING 0.020000 extent</text>
+<text x="56" y="505" class="small muted" >Gap radius .32 · local Y/Z section</text>
+<rect x="423" y="170" width="354" height="355" fill="#fcfaf2" rx="11" class="outline"/>
+<text x="441" y="199" class="micro muted" >02 / PIVOT → RE-STEP</text>
+<text x="441" y="234" class="t" font-size="20">Through the CROSSING</text>
+<text x="441" y="257" class="small muted" >Finite occupied section at the Table plane</text>
+<rect x="460.0" y="386.0" width="60.0" height="10" fill="#acb5a9" />
+<rect x="680.0" y="386.0" width="60.0" height="10" fill="#acb5a9" />
+<path d="M460.0 386H740.0" fill="none" stroke="#556b6a" stroke-dasharray="4 4"/>
+<path d="M600.0 300V410" fill="none" stroke="#35746b" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<circle cx="600.0" cy="294" r="5" fill="#35746b"/>
+<text x="443" y="293" class="small muted" >Camera origin [6,6,−2]</text>
+<text x="443" y="312" class="small muted" >Local camera ray shown from above</text>
+<text x="444" y="378" class="micro" >Y +3.02</text>
+<polygon points="600.00,378.93 603.54,375.39 621.21,393.07 617.68,396.61" fill="#d79152" stroke="#794624" stroke-width="1.5"/>
+<path d="M601.7677669529663 377.1611652351682L619.44543648263 394.8388347648318" fill="none" stroke="#532f24" stroke-width="1.7"/>
+<text x="443" y="456" class="micro" >Line center Y 3.020000 · Z -1.957574</text>
+<text x="443" y="482" class="small t" >UPSTANDING 0.042426 extent</text>
+<text x="443" y="505" class="small muted" >Gap radius .32 · local Y/Z section</text>
+<rect x="810" y="170" width="354" height="355" fill="#fcfaf2" rx="11" class="outline"/>
+<text x="828" y="199" class="micro muted" >03 / FROM DOWN UNDER</text>
+<text x="828" y="234" class="t" font-size="20">For Projectioning</text>
+<text x="828" y="257" class="small muted" >Same retained reference; under the slab</text>
+<rect x="847.0" y="386.0" width="60.0" height="10" fill="#acb5a9" />
+<rect x="1067.0" y="386.0" width="60.0" height="10" fill="#acb5a9" />
+<path d="M847.0 386H1127.0" fill="none" stroke="#556b6a" stroke-dasharray="4 4"/>
+<path d="M987.0 300V410" fill="none" stroke="#35746b" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<circle cx="987.0" cy="294" r="5" fill="#35746b"/>
+<text x="830" y="293" class="small muted" >Camera origin [6,6,−2]</text>
+<text x="830" y="312" class="small muted" >Local camera ray shown from above</text>
+<text x="831" y="378" class="micro" >Y +3.02</text>
+<polygon points="1007.61,399.54 1011.14,396.00 1028.82,413.68 1025.28,417.21" fill="#d79152" stroke="#794624" stroke-width="1.5"/>
+<path d="M1009.3743686707646 397.7677669529663L1027.0520382004283 415.44543648263" fill="none" stroke="#532f24" stroke-width="1.7"/>
+<text x="830" y="456" class="micro" >Line center Y 2.937574 · Z -1.875147</text>
+<text x="830" y="482" class="small t" >UPSTANDING 0.000000 extent</text>
+<text x="830" y="505" class="small muted" >Gap radius .32 · local Y/Z section</text>
+<rect x="36" y="552" width="1128" height="283" fill="#fcfaf2" rx="11" class="outline"/>
+<text x="56" y="581" class="micro muted" >04 / ELECTED REGARDING AT THE UPPER PAN FACE</text>
+<text x="56" y="614" class="t" font-size="21">The lawful pedal and the refused Ribbon</text>
+<text x="56" y="646" class="t label" >Measured signed local travel</text>
+<text x="56" y="672" class="label" >Rest gap .124853 · stroke .176569 extent</text>
+<text x="56" y="695" class="label" >Direction (0, −1, +1) / √2</text>
+<text x="56" y="718" class="label" >Upper contact [3.175, 1.10, −3]</text>
+<text x="56" y="741" class="label" >Authorized contact furnishes Valve closure.</text>
+<text x="56" y="773" class="small held" >Loaded linkage, Footing mount and receipt stay held.</text>
+<path d="M460 708H790" fill="none" stroke="#607573" stroke-width="10"/>
+<text x="465" y="690" class="small muted" >Upper face Y +1.10</text>
+<rect x="650" y="687" width="66" height="16" fill="#d79152" rx="3"/>
+<path d="M590 640L674 691" fill="none" stroke="#35746b" stroke-width="2" marker-end="url(#arr)"/>
+<circle cx="678" cy="704" r="4" fill="#8a4e32"/>
+<text x="704" y="660" class="small t" >RE-STEP pedal</text>
+<text x="465" y="738" class="small muted" >The rest and terminal pad share the selected Medium Shoe.</text>
+<text x="465" y="762" class="small muted" >Bounding sweep margin at the Table bore: +.116407.</text>
+<rect x="831" y="639" width="306" height="154" fill="#f8eadd" rx="8"/>
+<text x="850" y="666" class="micro refusal" >NATIVE RIBBON · REFUSED</text>
+<text x="850" y="697" class="t label refusal" >Station 24 · signed margin −0.15</text>
+<text x="850" y="724" class="label" >Underside [3.18, 1.04, −3.02]</text>
+<text x="850" y="751" class="small" >Its original stock and Bearing remain.</text>
+<text x="36" y="868" class="micro muted" >SIGNED WORLD Y/Z  ·  Camera illustrated on the same downward ray above the local crop  ·  Finite PRETEND engineering witness</text>
+<text x="36" y="891" class="micro muted" >Sources: 6eb74a59378fd2825b587472545d052ab903669f  ·  §XI, §XVI, §XVIII  ·  native Table, Pan, camera, R58 and first Footing</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "comparison": "39f177296bf206d5375bf3638f2867f20c6f06dc",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-harbor-gauge-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-harbor-gauge.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/harbor_gauge.ex",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding/cabinet.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
+    "M\ttest/browser/twenty_fifth_ordinary_operationing.mjs"
+  ]
+}

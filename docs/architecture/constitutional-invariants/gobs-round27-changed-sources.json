@@ -1,0 +1,24 @@
+{
+  "comparison": "c785cd4f95f10d829dca9dc2e544bdff63ffaa86",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-round27-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/gobs-round27-illuminationing-embroiderizing.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/ordinary_context.ex",
+    "A\tlib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/ordinary_surfacing_view.ex",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding/steering_account.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/seventh_reference_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "M\tlib/public_situation_machine_turn_zero_web/router.ex",
+    "M\tscripts/eighteenth-responsive-private.exs",
+    "M\ttest/browser/gobs_inaugural.mjs"
+  ]
+}

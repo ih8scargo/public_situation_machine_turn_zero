@@ -1,0 +1,19 @@
+{
+  "comparison": "9914ca01bba8cb88befb4fda3c0f2eb3198c7060",
+  "sources": [
+    "A\tassets/js/workshop/groundward-return.js",
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-groundward-return-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-groundward-return.md",
+    "A\tlib/public_situation_machine_turn_zero_web/components/groundward_return_view.ex",
+    "A\ttest/browser/twenty_fifth_groundward_return.mjs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/app.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/controllers/steward_profile_controller.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex"
+  ]
+}

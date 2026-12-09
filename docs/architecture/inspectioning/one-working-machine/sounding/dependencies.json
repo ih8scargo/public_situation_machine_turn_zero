@@ -1,0 +1,4 @@
+{
+  "tone":{"version":"15.5.57","license":"MIT","integrity":"sha512-sRdRh8MGzYjnPkWoR+Y0dUSI8nkpZQ+rtPGyyD5BzEYvCcmyPJIgC3Fw+XnrDiqb8BgRqwicr/4TV0gL1DzelQ==","browser":"Web Audio; browser enable and native election"},
+  "paper":{"version":"0.12.19","license":"MIT","integrity":"sha512-e+5y8BnwN9Pcw40ksA8o/MM13FykEvY7lYlNQCsH9/9s7QiuFj/BO7WWXGFCH0qEIJXsL7fWAvcjg8b+fSUmXg==","browser":"Canvas; one PaperScope through paper/dist/paper-core"}
+}

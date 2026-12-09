@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 878" role="img" aria-labelledby="title description">
+  <title id="title">Plate 07 — The third Segmentationing</title>
+  <desc id="description">Signed YZ section, x equal to 3. The exact cubic trial meets at the THREE point with downward and upward tangents perpendicular. Its three equal-level depths form two positive 1.50 intervals. The TWO-to-THREE architectural transition, PRETEND THREE joint and transverse FOUR office keep separate identities. A proper X rotation maps directions only; mounting and finite support remain YELLOW.</desc>
+  <defs>
+    <marker id="teal" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 0 8 Z" fill="#086b65"/></marker>
+    <marker id="amber" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 0 8 Z" fill="#89500d"/></marker>
+    <marker id="blue" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 0 8 Z" fill="#315b8e"/></marker>
+  </defs>
+<rect x="0.000" y="0.000" width="1120.000" height="878.000" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="0.000" y="0.000" width="1120.000" height="120.000" rx="0" fill="#102027" stroke="none" stroke-width="1"/>
+<text x="34" y="31" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#ffffff">PLATE 07  ·  SECOND CONSTITUTIONAL APPLIANCE ALIGNING-MENTING</text>
+<text x="34" y="72" font-family="system-ui, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#ffffff">The third Segmentationing</text>
+<text x="34" y="101" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#ffffff">Two Interpolationing Strings, one common material point and three independent SEAM offices</text>
+<rect x="26.000" y="141.000" width="1068.000" height="457.000" rx="7" fill="#ffffff" stroke="#bbced3" stroke-width="1"/>
+<rect x="27.000" y="142.000" width="1066.000" height="36.000" rx="0" fill="#edf5f5" stroke="none" stroke-width="1"/>
+<text x="40" y="166" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#142e38">A  ·  Signed YZ section at x = 3, default TWO appointment</text>
+<line x1="206.600" y1="228.000" x2="206.600" y2="522.000" stroke="#bbced3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="206.60000000000005" y="211" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142e38">FOR HERE</text>
+<text x="206.60000000000005" y="523" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#46616c">z = −2.50</text>
+<line x1="601.100" y1="228.000" x2="601.100" y2="522.000" stroke="#bbced3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="601.1" y="211" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142e38">PRETEND THREE</text>
+<text x="601.1" y="523" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#46616c">z = −1.00</text>
+<line x1="995.600" y1="228.000" x2="995.600" y2="522.000" stroke="#bbced3" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="995.6" y="211" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#142e38">OVER ACROSS</text>
+<text x="995.6" y="523" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#46616c">z = +.50</text>
+<line x1="161.600" y1="409.000" x2="1036.600" y2="409.000" stroke="#bbced3" stroke-width="2"/>
+<text x="75" y="401" font-family="system-ui, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#46616c">y=2.4</text>
+<path d="M206.600,409.000 C299.585,500.217 508.115,317.783 601.100,409.000" fill="none" stroke="#315b8e" stroke-width="4"/>
+<path d="M601.100,409.000 C694.085,317.783 902.615,500.217 995.600,409.000" fill="none" stroke="#086b65" stroke-width="4"/>
+<circle cx="206.600" cy="409.000" r="6" fill="#315b8e"/>
+<circle cx="601.100" cy="409.000" r="6" fill="#315b8e"/>
+<circle cx="995.600" cy="409.000" r="6" fill="#315b8e"/>
+<line x1="206.600" y1="409.000" x2="299.585" y2="500.217" stroke="#315b8e" stroke-width="1.25" stroke-dasharray="4 5"/>
+<line x1="508.115" y1="317.783" x2="601.100" y2="409.000" stroke="#315b8e" stroke-width="1.25" stroke-dasharray="4 5"/>
+<line x1="601.100" y1="409.000" x2="694.085" y2="317.783" stroke="#315b8e" stroke-width="1.25" stroke-dasharray="4 5"/>
+<line x1="902.615" y1="500.217" x2="995.600" y2="409.000" stroke="#315b8e" stroke-width="1.25" stroke-dasharray="4 5"/>
+<line x1="539.100" y1="347.000" x2="601.100" y2="409.000" stroke="#315b8e" stroke-width="2" marker-end="url(#blue)"/>
+<line x1="601.100" y1="409.000" x2="663.100" y2="347.000" stroke="#086b65" stroke-width="2" marker-end="url(#teal)"/>
+<path d="M591.1,399.0 l10,-10 10,10" fill="none" stroke="#89500d" stroke-width="2"/>
+<text x="300" y="294" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#315b8e">First String · DOWN ⟶ THREE</text>
+<text x="670" y="294" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#086b65">Second String · THREE ⟶ UP</text>
+<text x="608.1" y="442.0" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#315b8e">[3, 2.4, −1]</text>
+<line x1="206.600" y1="553.000" x2="601.100" y2="553.000" stroke="#315b8e" stroke-width="1"/>
+<line x1="206.600" y1="545.000" x2="206.600" y2="561.000" stroke="#315b8e" stroke-width="1.5"/>
+<line x1="601.100" y1="545.000" x2="601.100" y2="561.000" stroke="#315b8e" stroke-width="1.5"/>
+<text x="403.85" y="545" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#315b8e">+1.50 in Z</text>
+<line x1="601.100" y1="553.000" x2="995.600" y2="553.000" stroke="#315b8e" stroke-width="1"/>
+<line x1="601.100" y1="545.000" x2="601.100" y2="561.000" stroke="#315b8e" stroke-width="1.5"/>
+<line x1="995.600" y1="545.000" x2="995.600" y2="561.000" stroke="#315b8e" stroke-width="1.5"/>
+<text x="798.35" y="545" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#315b8e">+1.50 in Z</text>
+<text x="52" y="583" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#315b8e">Tangent join  d₋ = (0,−1,+1)/√2   and   d₊ = (0,+1,+1)/√2   ·   d₋ · d₊ = 0   ·   Rₓ(−90°)d₋ = d₊</text>
+<rect x="26.000" y="612.000" width="1068.000" height="139.000" rx="7" fill="#ffffff" stroke="#bbced3" stroke-width="1"/>
+<rect x="27.000" y="613.000" width="1066.000" height="36.000" rx="0" fill="#edf5f5" stroke="none" stroke-width="1"/>
+<text x="40" y="637" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#142e38">B  ·  Keep the transition office, the trial joint and the transverse cursor distinguishable</text>
+<text x="44" y="664" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#142e38">TWO → THREE  ·  Crossing / Stringing passage with independent qualification and supported receiving office.</text>
+<text x="44" y="687" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#142e38">PRETEND THREE  ·  Exact joined material point in the trial. The strings use .50 extent tangent handles.</text>
+<text x="44" y="710" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#142e38">Transverse FOUR  ·  Model line [1,2.4,−1] → [5,2.4,−1]. Mounted height and finite throat stay YELLOW.</text>
+<text x="44" y="733" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#142e38">Downstream  ·  Exact coil /0…/48. Little ROUNDING at /12, /24, /36 and /48; each opportunity is ⅛ TURN.</text>
+<line x1="26.000" y1="766.000" x2="1094.000" y2="766.000" stroke="#bbced3" stroke-width="1"/>
+<text x="32" y="783" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#46616c">Sources at 3eb98bfa37b3431eed2a72486cda7059b9d9837d</text>
+<text x="32" y="802" font-family="system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#46616c">docs/architecture/constitutional-invariants/round-twelve-geometry.md</text>
+<text x="32" y="821" font-family="system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#46616c">docs/architecture/inspectioning/one-working-machine/vamp-geometry.mjs#/createVampGeometry</text>
+<text x="32" y="840" font-family="system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#46616c">docs/architecture/constitutional-operationings/aperture-and-seam.md</text>
+<text x="32" y="865" font-family="system-ui, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#46616c">Teal  inherited geometry     ·     Blue  signed calculation     ·     Amber  bounded comparison / YELLOW     ·     Red  refusal</text>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "comparison": "a3065f7c4ce4640dd750e935dab9e86794948e9b",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-twenty-eighth-re-standing-sources.json",
+    "A\tdocs/architecture/constitutional-operationings/twenty-eighth-re-standing.md",
+    "A\tdocs/architecture/inspectioning/gobs-twenty-eighth-re-standing.md",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/geometry/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/cage_census.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/seventh_reference_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
+    "M\ttest/browser/gobs_inaugural.mjs",
+    "M\ttest/browser/twenty_sixth_aligning.mjs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/twenty_sixth_aligning_test.exs"
+  ]
+}

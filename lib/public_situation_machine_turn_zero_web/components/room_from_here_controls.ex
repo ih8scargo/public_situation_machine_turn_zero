@@ -223,7 +223,7 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomFromHereControls do
           Native source-frame preview only; no common ROOM mounting is asserted. Each local XT TO XT reference has length ONE and local offset [0,0,1]. Midpoint bisections are measured chord candidates, not an appointed constitutional Footing law.
         </p>
         <p>
-          RE-STEP, NAV-STEP, accretioning, COB SCOOPING, Lanterning and RE-ZIPPERING retain distinct offices. Lanterning default ONE, options TWO or THREE, does not cap Footings.
+          RE-STEP, NAV-STEP, accretioning, COB SCOOPING, Lanterning and RE-ZIPPERING retain distinct offices. Lanterning begins at TWO. Voluntary RE-Appointmenting offers ONE or THREE. Footing acquisition retains its own qualification.
         </p>
         <pre>{inspect(@model.staircase,pretty: true,limit: :infinity)}</pre>
       </details>

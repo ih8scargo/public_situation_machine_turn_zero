@@ -1,5 +1,37 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Fourteenth’s first seated section](../inspectioning/gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.
+
+[Regional custody and responsive IN-VOLUMING](../inspectioning/gobs-twenty-eighth-re-standing.md) records the corrective RE-STEP witness, signed planar incidences and remaining registrations.
+
+[Gobs · Reciprocal SEVENTH in the elected Pocketing](../inspectioning/gobs-twenty-eighth-regional.md) registers the seated prospective frame, signed Road comparison and local +.15 at each qualified native election.
+
+[Never-Ending Stringing and the embodied UN-VANISHING office](../inspectioning/gobs-twenty-eighth-stringing.md) locates the signed bodily and axial comparisons carried by the ordinary aperture.
+
+[Supplemental SIX within SIX and Crossing midpoint](../constitutional-operationings/twenty-eighth-supplemental-volumes.md) records the appointed cylindrical extent and qualified sectional references.
+
+[Twenty-Eighth originating frame and Square comparisons](../inspectioning/gobs-twenty-eighth-originating-standing.md) · signed comparison and outstanding physical registrations.
+
+[Sounding alongside](../inspectioning/gobs-sounding-alongside.md) records the signed native readings and the bounded musical, Table-plane and Jacket comparisons.
+
+[Seventh constituted reference](../inspectioning/gobs-seventh-constituted-reference.md) records the prepared EIGHT cage charts, independent THREE and FOUR material widths, and the signed ordinary succession.
+
+[Sixth finite Ribbon closure](../inspectioning/gobs-sixth-finite-closure-correction.md) records the native Crossing comparison, authored section and eight affected handoffs through the ordinary aperture.
+
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
+[Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers signed Cup/Needle, finite Bridge, HERE hinge and reciprocal Resolutioning boundary comparisons.
+
+[Seventeenth E](../constitutional-invariants/round-seventeen-e.md) connects equal cages, two finite fold comparisons, carried ZERO and the revised signed obstructions.
+
+[Seventeenth D](../constitutional-invariants/round-seventeen-d.md) compares developed half intervals, the retained HERE Square and its folded Projectioning, and the arc toward the Table-side COB.
+
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) registers the intentional Reliable Points displacement, differentiated framing, three Squares, finite quarter-turn comparisons and particular material limits.
+
+[Tenth conjoint geometry](../constitutional-invariants/round-ten.md) registers the receiving platform as a Little ROUNDING Footing, preserves the signed Ninth trial as a comparison and brings the CUBICAL HALVES and World section into the ordinary Phoenix Machine. [Open geometrical scopes](../constitutional-invariants/round-ten-gallery.md)
+
 Maintained current architectural locality for the PUBLIC-SITUATION-MACHINE-. Principal operator and architectural author: **Richard Songbird**. Geometry contract: **`geometry-table-2026-11-16.v11`**, retaining the 13 November source commissions and addenda and incorporating the 14 November JANUSITE and 15 November inscribed CUBICAL / Projectioning Crossing commissions. Engineering implementation evidence is recorded separately; this is not a declaration of completed constitutional operation.
 
 **STANDING AHEAD OF OPERATIONING. BODY AHEAD OF THEORY.**
@@ -158,3 +190,15 @@ The [authoritative Registrationing and directed attachments](../inspectioning/on
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective round · ordinary Stage, HERE and conjoint SEAM reconciliation](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+[Fifth assembly · A/B, coiling, Cloth and finite SEAM](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning). The appointed local quarter-circle and historical helix retain separate metrics.
+
+[Sixth signed geometry and occupied comparisons](../constitutional-invariants/round-six-geometry.md) · [Current Sixth Constitutional Operationings](../constitutional-operationings/sixth-constitutional-succession.md)
+
+[Seventh signed embodiment, Collar, aperture-relative illumination and HERE reach](../constitutional-invariants/round-seven-embodiment.md) · [Seventh maintained Operationings](../constitutional-operationings/seventh-constitutional-succession.md)
+
+[Eighth signed frame, source, Floor, WEDGING and Projectioning correspondence](../constitutional-invariants/round-eight-geometry.md)
+
+[Ninth signed Table, platform, Tube, Gauge and Camera correspondence](../constitutional-invariants/round-nine-geometry.md)

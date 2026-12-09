@@ -1,0 +1,26 @@
+{
+  "comparison": "579fe908f99a1ed99085c3e96a5e3f653e43d466",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/round-twenty-one.md",
+    "A\tdocs/architecture/constitutional-invariants/twenty-first-changed-sources.json",
+    "A\tlib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex",
+    "A\ttest/browser/twenty_first_diorama.mjs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/card_threshold_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/responsive_approach_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "M\tlib/public_situation_machine_turn_zero_web/router.ex",
+    "M\tscripts/eighteenth-responsive-private.exs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/card_motor_test.exs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/responsive_approach_test.exs"
+  ]
+}
