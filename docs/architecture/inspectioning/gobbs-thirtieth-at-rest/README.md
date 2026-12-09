@@ -2,7 +2,11 @@
 
 **December 9, 2026 · FOR Human Furnishing Inspectioning · HELD at checkpoint**
 
-Open [the private AT REST appliance](http://127.0.0.1:4350/machine). It enters the same one-aperture ordinary shell at `/machine/at-rest`. The profile is `thirtieth-at-rest`. [The live status endpoint](http://127.0.0.1:4350/machine/status) returns the exact candidate **`e384826060146fbc6b1d967ba479c1c58e369a52`** on the local `experiment/gobbs-thirtieth-at-rest` branch. The exact native parent is `d6e37b6b165f369da9bcdaa40cbe79e14483495f`. The installed port-4310 Machine continued to report serving `9004965a38256989fd43fe004f97ba5542e96166` as candidate. Neither installation nor continuing branches were modified. This record and candidate stay in local custody.
+## RE-STANDING entrance
+
+Correspondencing Mobs can retrieve the build from `experiment/gobbs-thirtieth-at-rest` at exact checkpoint **`e384826060146fbc6b1d967ba479c1c58e369a52`**. Its native parent is `d6e37b6b165f369da9bcdaa40cbe79e14483495f`. [Experimental source tree](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/e384826060146fbc6b1d967ba479c1c58e369a52) · [Changed files](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/e384826060146fbc6b1d967ba479c1c58e369a52)
+
+The private WSL preview serves `thirtieth-at-rest` on loopback port `4350`. The entrance leads to `/machine/at-rest`. The status endpoint reports the same exact SHA. Use these URLs from the preview workstation. To Regard the build on another workstation, launch the exact checkout using the steps below. [Private preview](http://127.0.0.1:4350/machine) · [Live status](http://127.0.0.1:4350/machine/status)
 
 [Preliminary De-Conflictioning](../gobbs-thirtieth-deconfliction/README.md) · [Changed-source inventory](changed-sources.tsv) · [Connected measurements](browser.json)
 
@@ -49,13 +53,19 @@ The page’s boot timing is from navigation to first drawing with the COB in the
 
 The experimental scene furnishes the signed transverse relation and the rendered portions of the constituted AT REST references. An actual held optical contact, the mounted Groundward Cylinder, the occupied stationary ROUNDABOUT Half Pipe, and the helix–Rail–EIGHT–Letter–Toe join require their separate fit and source appointments. The independent historical analytic helix and inherited specimen are retained in their source charts. No spatial placement was assigned to them by this shell. The qualified later Card Motor and Groundward paths carry forward without change. Native and historical presentation remains reachable through its own custody.
 
-The route is running locally in a dedicated Phoenix process. To restart from a clean checkout of the exact candidate, use the repository’s [development prerequisites](../../../development.md), provide separate migrated development and test PostgreSQL databases, and use an absolute private Cabinet directory and session secret. The names below are examples within the required isolated prefix. Retain the same secret and Cabinet when intentionally checking an authorized continuity course.
+Use the repository’s development prerequisites and launch from a clean checkout of the exact candidate. The commands assume PostgreSQL on the default local port. Set `PGPORT` to your local PostgreSQL port if it differs. Use a dedicated PostgreSQL database, an absolute private Cabinet directory and a privately supplied session secret. Retain the same secret and Cabinet when intentionally checking an authorized continuity course. [Development prerequisites](../../../development.md)
 
 ```sh
-export PSM_DB_HOST=127.0.0.1 PGPORT=55488
+git fetch origin experiment/gobbs-thirtieth-at-rest
+git switch --detach e384826060146fbc6b1d967ba479c1c58e369a52
+export MIX_ENV=dev PSM_DB_HOST=127.0.0.1 PGPORT=5432
 export PSM_DEV_DATABASE=psm_thirtieth_at_rest PSM_TEST_DATABASE=psm_thirtieth_test
-export PSM_GROUNDWARD_CABINET_ROOT=/absolute/path/to/private/cabinet
-# Supply PSM_APPLIANCE_SECRET privately.
+export PSM_GROUNDWARD_CABINET_ROOT="$(mktemp -d "${TMPDIR:-/tmp}/psm-thirtieth-cabinet.XXXXXXXX")"
+export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+mix deps.get
+mix ecto.create
+mix ecto.migrate
+mix assets.setup
 mix assets.build
 mix esbuild public_situation_machine_turn_zero --minify
 mix tailwind public_situation_machine_turn_zero --minify
@@ -64,4 +74,4 @@ mix run --no-start --no-halt scripts/thirtieth-at-rest.exs
 
 From the candidate checkout use `THIRTIETH_EXPECT_BUILD="$(git rev-parse HEAD)" node test/browser/thirtieth_at_rest.mjs`. Set `STEERING_PLAYWRIGHT` and `STEERING_CHROMIUM` for existing external installations. `PSM_THIRTIETH_CAPTURES` optionally writes screenshots to a designated directory.
 
-**HOLD for Human Furnishing Inspectioning.** Subsequent Coming-Aboard Constructioning and publication require the Human’s release.
+**HOLD for Human Furnishing Inspectioning.** The Human released this checkpoint for publication to Correspondencing Mobs. Coming-Aboard Constructioning awaits its own Human release.
