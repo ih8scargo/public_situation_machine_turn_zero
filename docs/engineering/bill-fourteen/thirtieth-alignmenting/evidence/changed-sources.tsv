@@ -1,0 +1,12 @@
+A	assets/css/at_rest.css
+A	assets/js/at-rest-aperture.js
+A	lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex
+A	lib/public_situation_machine_turn_zero_web/components/at_rest_css.ex
+M	lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex
+M	lib/public_situation_machine_turn_zero_web/endpoint.ex
+A	lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex
+A	lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex
+M	lib/public_situation_machine_turn_zero_web/router.ex
+A	scripts/thirtieth-at-rest.exs
+A	test/browser/thirtieth_at_rest.mjs
+A	test/public_situation_machine_turn_zero/architecture/at_rest_scene_test.exs

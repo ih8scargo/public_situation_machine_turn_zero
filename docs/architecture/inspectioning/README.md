@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Fourteenth · Thirtieth Architectural Alignmenting](../../engineering/bill-fourteen/thirtieth-alignmenting/README.md) files the supplemental ledger, signed witnesses and proposed succeeding Constructioning Commissioning for Human issuance.
+
 [Bill Green the Fourteenth · Concluding Engineering for EARLINE](../../engineering/bill-fourteen/concluding/README.md) files the native geometric witness, ordinary affordment inventory and commissioned succession.
 
 [Bill Green the Fourteenth · Re-commissioning FROM WITHIN](../../engineering/bill-fourteen/recommissioned/README.md) files the generated SIX-platform comparison, owner-file Return and bounded next Commissioning.

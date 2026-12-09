@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="360" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
+  <title id="title">Thirtieth signed comparisons for Door and Table</title>
+  <desc id="desc">A local frontal four-unit drawing with an ideal two-unit Door at its lower edge, beside the native projected under-Table three-unit cube. Each panel has its own coordinate chart.</desc>
+  <rect width="940" height="360" fill="#10222a"/>
+  <g font-family="system-ui,sans-serif" fill="#eaf4f4">
+    <text x="28" y="35" font-size="20">Centered frontal comparison</text>
+    <text x="496" y="35" font-size="20">Native Table and THREE section</text>
+    <g fill="none" stroke-width="2">
+      <rect x="72" y="74" width="220" height="220" stroke="#93dce4"/>
+      <path d="M72 184H292" stroke="#93dce4" stroke-dasharray="6 4"/>
+      <rect x="127" y="184" width="110" height="110" stroke="#ffc180" fill="#ffc180" fill-opacity=".13"/>
+      <path d="M557 270H722V105H557Z M526 105H753 M639.5 105V61" stroke="#93dce4"/>
+      <path d="M526 103.9H753" stroke="#ffc180"/>
+    </g>
+    <circle cx="639.5" cy="61" r="4" fill="#ffc180"/>
+    <g font-size="14">
+      <text x="307" y="79">FOUR aperture</text>
+      <text x="307" y="189">Centerline · +2</text>
+      <text x="307" y="299">Lower edge · 0</text>
+      <text x="145" y="245" fill="#ffc180">TWO Door</text>
+      <text x="766" y="108">Table y=3 / skin 3.02</text>
+      <text x="734" y="274">Ground y=0</text>
+      <text x="652" y="63">Camera y=6</text>
+      <text x="652" y="80">Vertical spacing shown schematically</text>
+      <text x="573" y="191">THREE · six faces</text>
+      <text x="28" y="335" fill="#a7c6cc">Frontal local comparison only. Surveyed leaf 0.84 × 2.05.</text>
+      <text x="496" y="335" fill="#a7c6cc">Section at z=−2. Fitted mount and four supports open.</text>
+    </g>
+  </g>
+</svg>

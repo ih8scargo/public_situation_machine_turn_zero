@@ -1,0 +1,874 @@
+{
+  "scope": "Native functions and synthetic CardMotor only; no Repo, physical fit, capture or durable filing.",
+  "candidate": "e384826060146fbc6b1d967ba479c1c58e369a52",
+  "a_at_rest": {
+    "count": 26,
+    "reliable": {
+      "here": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "corners": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -5.0
+          ],
+          [
+            1.0,
+            2.4,
+            -5.0
+          ]
+        ],
+        "extent": 4
+      },
+      "monitor": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "center": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "corners": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.6,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.6,
+            -1.0
+          ]
+        ],
+        "extent": 4
+      },
+      "staging": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          [
+            0.0,
+            -0.707106781186548,
+            0.7071067811865469
+          ]
+        ],
+        "center": [
+          3.0,
+          3.8142135623730935,
+          0.41421356237309603
+        ],
+        "corners": [
+          [
+            1.0,
+            2.3999999999999995,
+            -1.0
+          ],
+          [
+            5.0,
+            2.3999999999999995,
+            -1.0
+          ],
+          [
+            5.0,
+            5.2284271247461875,
+            1.828427124746192
+          ],
+          [
+            1.0,
+            5.2284271247461875,
+            1.828427124746192
+          ]
+        ],
+        "extent": 4
+      }
+    },
+    "seam": {
+      "extent": 4.0,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "from": [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "toward": [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    "scene_revision": "8d82b3a8cdc0b6b986ec19646bb5e14d930c58c07ad6520734379f58f4195b69",
+    "center": [
+      4.5,
+      4.0,
+      -2.5
+    ],
+    "bar_extent": 2.4000000000000004,
+    "six": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ]
+  },
+  "b_approach": {
+    "surveyed": [
+      {
+        "height": 2.05,
+        "id": "ROOMING/01",
+        "installed": null,
+        "width": 0.8399999999999997
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/02",
+        "installed": null,
+        "width": 0.8399999999999996
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/03",
+        "installed": null,
+        "width": 0.8399999999999999
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/04",
+        "installed": null,
+        "width": 0.84
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/05",
+        "installed": null,
+        "width": 0.8399999999999996
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/06",
+        "installed": null,
+        "width": 0.8400000000000006
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/07",
+        "installed": null,
+        "width": 0.840000000000001
+      },
+      {
+        "height": 2.05,
+        "id": "ROOMING/08",
+        "installed": null,
+        "width": 0.8400000000000005
+      }
+    ],
+    "sampled_lower_edge": [
+      [
+        6.294243704427226,
+        0,
+        0.23795590084880286
+      ],
+      [
+        6.826163448243326,
+        0,
+        -0.41216823048198653
+      ]
+    ],
+    "sampled_ground_y": 0,
+    "threshold_from_survey_origin": 3.4142202623732407,
+    "pick": {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "door": "ROOMING/01",
+      "pocket": "rooming:pretend/01/pocketing/01"
+    },
+    "confirmed_material_turn": null,
+    "wrong_lock_refused": true,
+    "off_footprint_refused": true,
+    "unsurveyed_refused": true,
+    "centered_comparison": {
+      "aperture_lower_y": -1.6,
+      "aperture_center_y": 0.3999999999999999,
+      "door_height": 2,
+      "actual_survey_mount": null
+    }
+  },
+  "c_section": {
+    "optics": {
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+      "displacement": [
+        0,
+        3,
+        0
+      ],
+      "invariant_camera": [
+        6,
+        6,
+        -2
+      ],
+      "finished_table": [
+        6,
+        3.02,
+        -2
+      ],
+      "structural_table": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "intervening": {
+      "source": "responsive-registration.json#/screens/cabinet",
+      "extent": [
+        3.0,
+        3,
+        3.0
+      ],
+      "fitted_mount": null,
+      "center": [
+        6,
+        1.5,
+        -2
+      ],
+      "faces": [
+        [
+          [
+            4.5,
+            0,
+            -3.5
+          ],
+          [
+            4.5,
+            3,
+            -3.5
+          ],
+          [
+            7.5,
+            3,
+            -3.5
+          ],
+          [
+            7.5,
+            0,
+            -3.5
+          ],
+          [
+            4.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            0,
+            -0.5
+          ],
+          [
+            7.5,
+            0,
+            -0.5
+          ],
+          [
+            7.5,
+            3,
+            -0.5
+          ],
+          [
+            4.5,
+            3,
+            -0.5
+          ],
+          [
+            4.5,
+            0,
+            -0.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            0,
+            -3.5
+          ],
+          [
+            4.5,
+            0,
+            -0.5
+          ],
+          [
+            4.5,
+            3,
+            -0.5
+          ],
+          [
+            4.5,
+            3,
+            -3.5
+          ],
+          [
+            4.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            7.5,
+            0,
+            -3.5
+          ],
+          [
+            7.5,
+            3,
+            -3.5
+          ],
+          [
+            7.5,
+            3,
+            -0.5
+          ],
+          [
+            7.5,
+            0,
+            -0.5
+          ],
+          [
+            7.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            0,
+            -3.5
+          ],
+          [
+            7.5,
+            0,
+            -3.5
+          ],
+          [
+            7.5,
+            0,
+            -0.5
+          ],
+          [
+            4.5,
+            0,
+            -0.5
+          ],
+          [
+            4.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            3,
+            -3.5
+          ],
+          [
+            4.5,
+            3,
+            -0.5
+          ],
+          [
+            7.5,
+            3,
+            -0.5
+          ],
+          [
+            7.5,
+            3,
+            -3.5
+          ],
+          [
+            4.5,
+            3,
+            -3.5
+          ]
+        ]
+      ],
+      "bounds": [
+        [
+          4.5,
+          0,
+          -3.5
+        ],
+        [
+          7.5,
+          3,
+          -0.5
+        ]
+      ]
+    },
+    "axle": {
+      "bounds": [
+        [
+          2.94,
+          0,
+          -3.06
+        ],
+        [
+          3.06,
+          0.94,
+          -2.94
+        ]
+      ],
+      "revision": "8fafe992bf9f7abd76c28dc3227d74f3058b50c5cb57d2ab4bc588c503cdcc2a"
+    },
+    "p1": {
+      "approachMouthDistance": 1.7001096492955157,
+      "originatingToCage": {
+        "signed": 0.14537009403801773,
+        "point": [
+          4.869982785308543,
+          0.23527349048537727,
+          -2.8300015649719508
+        ],
+        "parameter": -2.3377822238027424,
+        "inside": false,
+        "uv": [
+          -1.0561328172950617,
+          -1.0540494297267096
+        ]
+      },
+      "remaining": "Exact bodily issue, mounted Voice-to-Cage transform and carrier thickness remain held.",
+      "seatedMouthDistance": 1.6661919337716586,
+      "seatedToCage": {
+        "signed": 0.18291308204030726,
+        "point": [
+          3.0,
+          0.5026921717452666,
+          -4.492296576014171
+        ],
+        "parameter": -1.8686937537385986,
+        "inside": false,
+        "uv": [
+          7.178029176753805,
+          0.5426309292662472
+        ]
+      }
+    }
+  },
+  "d_reciprocal": {
+    "angle_budget_degrees": [
+      135,
+      45,
+      180
+    ],
+    "common_axis": null,
+    "material_intervals": {
+      "footing_turn": 0.125,
+      "opening": 0.25,
+      "footing_here": 1.5,
+      "footing_there": 1.5,
+      "re_step_here": 0.5,
+      "re_step_over_across": 0.5
+    },
+    "camera_sample": {
+      "image": null,
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "available": false,
+      "aperture_parameter": 1.0465116279069768,
+      "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+      "blocker": null,
+      "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+      "inside_aperture": false,
+      "inside_tamping": true,
+      "material": "joints-witness.json#/seam/string/4",
+      "station": 0,
+      "tamping_parameter": 0.996203549544693,
+      "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+    },
+    "fold_witness": {
+      "crossingToStageEdge": 0.0,
+      "foldAxle": [
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "foldDegrees": 90,
+      "foldEdgeLengthResidual": 0.0,
+      "foldInverseResidual": 0.0,
+      "foldedNormal": [
+        0.0,
+        -1.0,
+        5.551115123125783e-17
+      ],
+      "nearNormal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "remaining": "The folded THERE and intervening Stage are rigid comparisons on the inherited Bar and S-E-A-M. Their mounted closing and finite OVER ACROSS passage remain open."
+    },
+    "transverse_axis": [
+      1,
+      0,
+      0
+    ]
+  },
+  "e_pocketing": {
+    "prospect": {
+      "basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "extent": 4
+    },
+    "center": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "basis": [
+      [
+        -0.6332377902572627,
+        0,
+        0.773957299203321
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -0.773957299203321,
+        0,
+        -0.6332377902572627
+      ]
+    ],
+    "spans": [
+      0.3,
+      0.2
+    ],
+    "constituted_cube_mount": null
+  },
+  "f_two_takings": {
+    "metadata_fields": [
+      "digest",
+      "office",
+      "revision"
+    ],
+    "stale_image_refused": true,
+    "turn_before": null,
+    "guarded_turn_after": 1,
+    "image_blob_receipt": null,
+    "repeat_refused": true
+  },
+  "g_material": {
+    "missing": {
+      "carrier_thickness": null,
+      "same_seam": null,
+      "lattice_to_carrier": null
+    },
+    "returns": [
+      {
+        "b": [
+          8.321871897609963,
+          3.9197133707717877,
+          -1.23
+        ],
+        "a": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "inverse": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "inverse": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "a": [
+          6,
+          6,
+          -2
+        ],
+        "inverse": [
+          6.0,
+          6.0,
+          -2.0
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "a": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "inverse": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        "a": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "inverse": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        "a": [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        "inverse": [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          4.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        "a": [
+          1.0,
+          2.4,
+          -5.0
+        ],
+        "inverse": [
+          1.0,
+          2.4,
+          -5.0
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          6.0,
+          2.005587688659521,
+          -2.4997922421184877
+        ],
+        "a": [
+          3.0,
+          2.8997922421184876,
+          -3.0144123113404784
+        ],
+        "inverse": [
+          3.0,
+          2.8997922421184876,
+          -3.0144123113404784
+        ],
+        "residual": 0.0
+      },
+      {
+        "b": [
+          6.042655656722529,
+          2.0648067266865344,
+          -2.501499918111439
+        ],
+        "a": [
+          3.0426556567225282,
+          2.9014999181114387,
+          -2.955193273313465
+        ],
+        "inverse": [
+          3.0426556567225287,
+          2.9014999181114387,
+          -2.955193273313465
+        ],
+        "residual": 4.440892098500626e-16
+      }
+    ],
+    "same_binding": true,
+    "source_specimen": {
+      "allocation": [
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "id": "inscription-letter-1",
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "letter": "T",
+      "source": "civic-registration.json#/registration/inscription/letters"
+    },
+    "analytic_helix": {
+      "version": "snail-radial-arc-v1",
+      "length": 8.150282364316192,
+      "samples": 145
+    }
+  },
+  "h_continuation": {
+    "survey_can_close": true,
+    "other_room_has_same_writer": false,
+    "unresolved_stage_refused": true
+  }
+}
