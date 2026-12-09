@@ -1,0 +1,36 @@
+{
+  "native": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "observations": [
+    {
+      "profile": "desktop",
+      "refused": [
+        "short-dimension"
+      ]
+    },
+    {
+      "profile": "portrait",
+      "refused": []
+    },
+    {
+      "profile": "landscape",
+      "refused": [
+        "short-dimension"
+      ]
+    },
+    {
+      "profile": "reduced-motion",
+      "refused": []
+    }
+  ],
+  "negativeControls": [
+    "missing or duplicated aperture",
+    "non-square aperture",
+    "nondominant short-dimension breach",
+    "missing central COB"
+  ],
+  "freshPortrait": {
+    "passed": 2,
+    "stalled": 1
+  },
+  "evidenceScope": "Saved source-bound browser data and disposable data mutations. Not a full interactive gate."
+}
