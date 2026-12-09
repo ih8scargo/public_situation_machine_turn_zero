@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Second Inspectioning and Deconflictioning](earline-second/README.md) files the conjoint comparison with Bill Green the Fourteenth, revised Barrier and Preservation dispositions, and the scoped native Return witness FOR the Twenty-Ninth Aligning-Menting Round.
+
 [EARLINE · Inaugural Inspectioning of Human Furnishing](earline-inaugural/README.md) files the sealed first encounter and its provenance correction, the exact-revision browser witnesses, and the Barrier and Preservation Registers FOR the Twenty-Ninth Aligning-Menting Round.
 
 [Bill Fourteenth’s first seated section](gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.
