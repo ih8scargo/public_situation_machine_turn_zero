@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Bill Green the Fourteenth · equalized Standing and the two seated WEDGINGS](../../engineering/bill-fourteen/inaugural/appointmentings.md) registers the December 8 Human Appointmentings and deprecates asymmetric hip motion and the separate deforming CUBICAL. The bounded fitted witness awaits issuance.
+
 [Full PITTONING joint ledger](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/ledger.md) records 25 measured or pending joints. The [Assignmenting Register](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/assignmenting.md) ties unassigned fields to their geometrical owner, actual consumer and required evidence.
 
 [Continuing geometrical closure register](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/register.md) records actual source, consumer, disposition and remaining prerequisite for each bounded joint.

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Fourteenth · inaugural Inspectioning](../../engineering/bill-fourteen/inaugural/README.md) registers the equalized Table, the paired Seat WEDGING Out-Readings, and the first bounded fitted witness for Human review.
+
 [Full PITTONING and Common Registrationing Inspectioning](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) files the signed seated plan, elevation and sections, the exact native witnesses and the bounded proposal for review.
 
 [Independent Geometrical Closure Inspectioning](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) qualifies the exact corrective checkpoint and furnishes the continuing closure register and bounded first course.

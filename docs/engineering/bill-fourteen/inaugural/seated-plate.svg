@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 452" role="img" aria-labelledby="title desc">
+  <title id="title">Fixed Seat, full PITTONING and Groundward WEDGING comparisons</title>
+  <desc id="desc">Signed World A projections of the two trial rear underside Pan corners, sacral PINNING, three PITTONING subdivisions and separate splay lines toward ZERO. Orthographic plan and front projection use the same scale. The Pan stock does not identify the operative ONE/TWO contact edge.</desc>
+  <style>
+    text {font: 15px system-ui, sans-serif; fill:#e8eff5}
+    .muted {fill:#aebdca}
+    .head {font-weight:650; font-size:19px}
+    .datum {font: 13px ui-monospace, monospace; fill:#aebdca}
+    .pan {fill:#1b3042; stroke:#9ab1c3}
+    .edge {stroke:#e8eff5; stroke-width:2.4}
+    .xt {stroke:#64dec2; stroke-width:2.5; fill:none}
+    .yt {stroke:#f6b472; stroke-width:2.5; fill:none}
+    .fan {stroke:#d1c9ff; fill:#514e71; fill-opacity:.65}
+    .axis {stroke:#8096a7; stroke-width:1}
+  </style>
+  <rect width="960" height="452" fill="#101c27"/>
+  <text x="36" y="40" class="head">Native Pan comparison · World A</text>
+  <text x="36" y="65" class="muted">Exact native b7626d36 · 140 px per World unit</text>
+  <path d="M480 84V403" stroke="#354858"/>
+  <text x="36" y="104" class="head">Plan · +X right, +Z down</text>
+  <text x="514" y="104" class="head">Front projection · +X right, +Y up</text>
+  <!-- Plan: x = 240 + 140(x−3), y = 190 + 140(z+3.35). -->
+  <path class="pan" d="M191 190H289V288H191Z"/>
+  <path class="fan" d="M191 190H289L240 214.5Z"/>
+  <path class="fan" d="M223.667 190L240 214.5L256.333 190"/>
+  <path class="xt" d="M289 190L240 379"/>
+  <path class="yt" d="M191 190L240 379"/>
+  <path class="edge" d="M191 190H289"/>
+  <circle cx="240" cy="214.5" r="4.5" fill="#d1c9ff"/>
+  <circle cx="240" cy="379" r="4.5" fill="#e8eff5"/>
+  <text x="76" y="184" fill="#f6b472">YT · right hip trial</text>
+  <text x="301" y="184" fill="#64dec2">XT · left hip trial</text>
+  <text x="301" y="221">Sacral PINNING</text>
+  <path class="axis" d="M245 214.5H290"/>
+  <text x="253" y="384">ZERO</text>
+  <!-- Front: x = 720 + 140(x−3), y = 379 − 140y. -->
+  <path class="fan" d="M671 233.4H769L720 225Z"/>
+  <path class="edge" d="M671 233.4H769"/>
+  <path class="xt" d="M769 233.4L720 379"/>
+  <path class="yt" d="M671 233.4L720 379"/>
+  <circle cx="720" cy="225" r="4.5" fill="#d1c9ff"/>
+  <circle cx="720" cy="379" r="4.5" fill="#e8eff5"/>
+  <text x="734" y="214" class="datum">S · Y 1.10</text>
+  <text x="782" y="240" class="datum">edge · Y 1.04</text>
+  <text x="733" y="384" class="datum">ZERO · Y 0</text>
+  <text x="36" y="430" class="muted">The stock edge and splay planes are comparison geometry. The ONE/TWO contact face and finite support remain open.</text>
+</svg>
