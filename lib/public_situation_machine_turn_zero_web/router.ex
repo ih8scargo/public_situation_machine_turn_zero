@@ -70,6 +70,10 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
 
       post "/profile", CoStewardingProfileController, :update
 
+      live_session :thirtieth_at_rest do
+        live "/at-rest", AtRestLive, :index
+      end
+
       live_session :private_machine do
         live "/", HumanApplianceLive, :ft
         live "/tf", HumanApplianceLive, :tf

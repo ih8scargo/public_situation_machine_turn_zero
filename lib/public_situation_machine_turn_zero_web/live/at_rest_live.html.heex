@@ -1,0 +1,154 @@
+<Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <style :type={PublicSituationMachineTurnZeroWeb.AtRestCSS}>
+    /* Scoped AT REST stylesheet. */
+  </style>
+  <main
+    id="at-rest"
+    class="at-rest"
+    data-build={@build}
+    data-profile="thirtieth-at-rest"
+    data-geometry-revision={@scene.geometry_revision}
+    data-standing={Jason.encode!(@standing)}
+    data-scene-read-us={@scene_read_us}
+  >
+    <header class="at-rest-header">
+      <div class="at-rest-title">
+        <p>-THE-PUBLIC-SITUATION-MACHINE-</p>
+        <h1>Situationing Dollhouse Theatre</h1>
+      </div>
+      <p class="at-rest-state"><span></span> AT REST</p>
+    </header>
+
+    <section id="at-rest-staging" class="at-rest-staging" aria-label="STAGING">
+      <div class="at-rest-square-space">
+        <div
+          id="at-rest-aperture"
+          class="at-rest-aperture"
+          phx-hook=".AtRestAperture"
+          phx-update="ignore"
+        >
+          <canvas
+            id="at-rest-canvas"
+            tabindex="0"
+            aria-label="Bug-Eyed aperture"
+            aria-describedby="at-rest-input-help"
+          >
+            Use the Thing list to Regard the registered Machine.
+          </canvas>
+          <div class="at-rest-aperture-caption" aria-hidden="true">BUG-EYED APERTURE</div>
+          <div class="at-rest-labels">
+            <button id="at-rest-cob" type="button" data-thing="cob">
+              <span></span> COB <span class="at-rest-cob-action">Regard</span>
+            </button>
+            <button id="at-rest-here" type="button" data-thing="here">HERE</button>
+            <span id="at-rest-inscription" hidden></span>
+            <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
+            <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
+          </div>
+          <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
+          <p id="at-rest-fallback" class="at-rest-fallback" hidden>
+            Spatial Viewing is unavailable. The Thing list carries the native readback.
+          </p>
+        </div>
+      </div>
+
+      <aside class="at-rest-readback" aria-label="OUT-Reading-Menting">
+        <div id="at-rest-current" phx-update="ignore">
+          <p class="at-rest-kicker">OUT-Reading-Menting</p>
+          <h2 id="at-rest-thing" aria-live="polite">Your Machine FROM HERE</h2>
+          <p id="at-rest-office">Regard the COB, or turn the Machine from its center.</p>
+          <p id="at-rest-source" hidden></p>
+          <dl id="at-rest-registration" hidden></dl>
+          <p id="at-rest-pick-status" class="sr-only" role="status"></p>
+        </div>
+        <details id="at-rest-things" class="at-rest-things">
+          <summary>Regard a Thing</summary>
+          <div id="at-rest-thing-list">
+            <%= for thing <- @scene.things do %>
+              <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
+                {thing.label}
+              </button>
+            <% end %>
+          </div>
+        </details>
+      </aside>
+    </section>
+
+    <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
+      <div class="at-rest-tools">
+        <button
+          id="at-rest-orbit"
+          type="button"
+          data-view="orbit"
+          aria-pressed="true"
+          title="Orbit · arrow keys"
+        >
+          <.icon name="hero-arrow-path" /> <span>Orbit</span>
+        </button>
+        <button
+          id="at-rest-pan"
+          type="button"
+          data-view="pan"
+          aria-pressed="false"
+          title="Pan · Shift and arrow keys"
+        >
+          <.icon name="hero-arrows-pointing-out" /> <span>Pan</span>
+        </button>
+        <button id="at-rest-toward" type="button" data-view="toward" title="Approach · Page Up">
+          <.icon name="hero-arrow-up" /> <span>Approach</span>
+        </button>
+        <button id="at-rest-away" type="button" data-view="away" title="Withdraw · Page Down">
+          <.icon name="hero-arrow-down" /> <span>Withdraw</span>
+        </button>
+        <button
+          id="at-rest-magnify"
+          type="button"
+          data-view="magnify"
+          aria-label="Magnify"
+          title="Magnify · plus"
+        >
+          <.icon name="hero-magnifying-glass-plus" />
+        </button>
+        <button
+          id="at-rest-reduce"
+          type="button"
+          data-view="reduce"
+          aria-label="Reduce"
+          title="Reduce · minus"
+        >
+          <.icon name="hero-magnifying-glass-minus" />
+        </button>
+        <button
+          id="at-rest-return"
+          type="button"
+          data-view="return"
+          title="Return to the complete Machine · Home"
+        >
+          <.icon name="hero-arrow-uturn-left" /> <span>Return</span>
+        </button>
+      </div>
+      <div class="at-rest-tools at-rest-particular">
+        <button id="at-rest-center" type="button" data-view="center" disabled>Center on Thing</button>
+        <button
+          id="at-rest-isolate"
+          type="button"
+          data-view="isolate"
+          aria-pressed="false"
+          disabled
+        >Isolate</button>
+      </div>
+      <details class="at-rest-help">
+        <summary>Controls</summary>
+        <p id="at-rest-input-help">
+          Drag or use arrow keys to orbit. Pan with Shift and arrows, or with two fingers.
+          Pinch, scroll, or use Page Up and Page Down to move closer or farther.
+          Use + and − to change magnification. Select a Thing to Regard it. Home restores the complete view.
+        </p>
+      </details>
+    </footer>
+    <div id="at-rest-scene-source" hidden data-scene={@scene_json}></div>
+    <script :type={Phoenix.LiveView.ColocatedHook} name=".AtRestAperture">
+      export {AtRestAperture as default} from "@/js/at-rest-aperture"
+    </script>
+  </main>
+</Layouts.app>

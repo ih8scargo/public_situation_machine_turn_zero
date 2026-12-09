@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.PrivateMachine do
   use PublicSituationMachineTurnZeroWeb, :controller
 
   alias PublicSituationMachineTurnZero.Architecture.{Composition, EighteenthFiling}
+  alias PublicSituationMachineTurnZero.Repo
 
   def status(conn, _params) do
     case fixture(conn) do
@@ -17,6 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.PrivateMachine do
 
   defp fixture(conn) do
     case get_session(conn, :appliance_presentation) do
+      "thirtieth-at-rest" -> Ecto.Adapters.SQL.query(Repo, "SELECT 1", [], timeout: 2_000)
       "eighteenth" -> EighteenthFiling.fetch()
       _ -> Composition.fetch()
     end

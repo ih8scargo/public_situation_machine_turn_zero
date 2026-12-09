@@ -57,11 +57,23 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
     settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
 
     cond do
-      settings[:standing_entrance] -> @session_options
-      settings[:responsive] -> Keyword.put(@session_options, :key, "_psm_responsive_appliance")
-      settings[:civic_instrument] -> Keyword.put(@session_options, :key, "_psm_civic_instrument")
-      settings[:direct_arrival] -> Keyword.put(@session_options, :key, "_psm_direct_arrival")
-      true -> @session_options
+      settings[:presentation] == "thirtieth-at-rest" ->
+        Keyword.put(@session_options, :key, "_psm_thirtieth_at_rest")
+
+      settings[:standing_entrance] ->
+        @session_options
+
+      settings[:responsive] ->
+        Keyword.put(@session_options, :key, "_psm_responsive_appliance")
+
+      settings[:civic_instrument] ->
+        Keyword.put(@session_options, :key, "_psm_civic_instrument")
+
+      settings[:direct_arrival] ->
+        Keyword.put(@session_options, :key, "_psm_direct_arrival")
+
+      true ->
+        @session_options
     end
   end
 
@@ -75,6 +87,9 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
       conn.host != "127.0.0.1" or conn.port != settings[:port] ->
         conn
 
+      settings[:presentation] == "thirtieth-at-rest" ->
+        at_rest_route(conn)
+
       settings[:presentation] == "eighteenth" ->
         current =
           settings[:responsive] && (settings[:standing_entrance] || settings[:diorama_course])
@@ -87,6 +102,20 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
       true ->
         conn
     end
+  end
+
+  defp at_rest_route(%{method: "GET", path_info: path} = conn)
+       when path in [["machine", "at-rest"], ["machine", "status"]],
+       do: conn
+
+  defp at_rest_route(%{method: "GET", path_info: path} = conn) when path in [[], ["machine"]] do
+    conn |> Phoenix.Controller.redirect(to: "/machine/at-rest") |> Plug.Conn.halt()
+  end
+
+  defp at_rest_route(conn) do
+    conn
+    |> Plug.Conn.send_resp(:not_found, "The AT REST entrance is /machine.")
+    |> Plug.Conn.halt()
   end
 
   defp eighteenth_route(%{method: "POST", path_info: ["machine", "profile"]} = conn, _, _),

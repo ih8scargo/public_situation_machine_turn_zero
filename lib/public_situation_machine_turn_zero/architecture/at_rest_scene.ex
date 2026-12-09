@@ -1,0 +1,275 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
+  @moduledoc "The signed native references consumed by the fresh AT REST aperture."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardThreshold,
+    CivicInstrument,
+    Computatorium,
+    EmbodiedRegarding,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    TraversalingPurchase,
+    VolumetricStanding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, unit: 1]
+
+  @world "docs/architecture/inspectioning/machine-atlas/source-world.json"
+  @civic "priv/grounding/eighteenth/civic-registration.json"
+  @approach "priv/grounding/eighteenth/responsive-registration.json"
+  @native "d6e37b6b165f369da9bcdaa40cbe79e14483495f"
+
+  def read do
+    frame = Computatorium.reference()
+    native = Computatorium.native_world()
+    civic = CivicInstrument.source()
+    survey = ResponsiveApproach.source()
+    here = ProjectioningManifold.reliable()["here"]
+    volume = VolumetricStanding.registration()["landinging"]
+    cob = civic["registration"]["cob"]
+    [from, toward] = frame.seam
+    direction = sub(toward, from)
+    threshold = CardThreshold.source()
+    [cage | _] = threshold["paths"]["c-cage"]
+    four = threshold["here"]
+
+    crossing =
+      ProjectioningManifold.square(
+        four["center"],
+        four["basis"],
+        Computatorium.measures().contiguous_square
+      )
+
+    [rail_from, rail_toward] = native["fixed"]["post"]
+
+    things =
+      [
+        thing(
+          "cob",
+          "COB",
+          @civic <> "#/registration/cob",
+          "Measured reference",
+          cob["point"],
+          lines(cob["paths"]) ++
+            [
+              %{
+                kind: :globe,
+                center: cob["point"],
+                radius: norm(sub(hd(hd(cob["paths"])), cob["point"]))
+              }
+            ]
+        ),
+        thing(
+          "here",
+          "HERE",
+          "ProjectioningManifold.reliable/0 · here",
+          "Reliable FOUR-by-FOUR Square",
+          here["center"],
+          [face(here["corners"])],
+          here |> Map.take(~w(basis extent corners))
+        ),
+        thing(
+          "working-seam",
+          "Working S-E-A-M · THREE",
+          "Computatorium.reference/0 · seam",
+          "Directed transverse registration",
+          from,
+          lines([frame.seam]),
+          %{from: from, toward: toward, axis: unit(direction), extent: norm(direction)}
+        ),
+        thing(
+          "transverse-bar",
+          "Transverse Bar",
+          "Computatorium.reference/0 · bar",
+          "Separate transverse registration",
+          hd(frame.bar),
+          lines([frame.bar])
+        ),
+        thing(
+          "projectioning-cross",
+          civic["cross"]["name"],
+          @civic <> "#/cross",
+          civic["cross"]["standing"],
+          civic["cross"]["point"],
+          lines(civic["cross"]["paths"])
+        ),
+        thing(
+          "projectioning-crossing",
+          "FOUR Projectioning Crossing",
+          "CardThreshold.source/0 · historical HERE frame",
+          "Signed framing comparison · mounted binding open",
+          crossing["center"],
+          [face(crossing["corners"])],
+          Map.take(crossing, ~w(basis extent corners))
+        ),
+        thing(
+          "table",
+          survey["table"]["name"],
+          @approach <> "#/table",
+          "Retained World Table · AT REST",
+          survey["table"]["point"],
+          lines(survey["table"]["paths"])
+        ),
+        thing(
+          "groundward-cylinder",
+          "Groundward Cylinder",
+          @approach <> "#/cylinder",
+          "Legacy opening · mounted Groundward binding open",
+          survey["cylinder"]["threshold"],
+          [face(survey["cylinder"]["points"])]
+        ),
+        thing(
+          "six",
+          "SIX Landinging",
+          @world <> "#/six · VolumetricStanding.registration/0",
+          "Inscribed cylinder · volumetric reference",
+          volume["base"],
+          lines(volume["ringsA"])
+        ),
+        thing(
+          "eight",
+          "EIGHT CUBICAL envelope",
+          @world <> "#/eight",
+          "Reference envelope · cage carrier join open",
+          nil,
+          [box(native["eight"], false)]
+        ),
+        thing(
+          "letter-cage",
+          "CUBICAL Letter Cage",
+          "CardThreshold.source/0 · paths/c-cage",
+          "Finite source comparison · mounted carrier join open",
+          nil,
+          lines([cage])
+        ),
+        thing(
+          "gallery-floor",
+          "Gallery Floor",
+          @civic <> "#/floor",
+          "Surveyed floor outline",
+          nil,
+          lines([civic["floor"]])
+        ),
+        thing(
+          "tunneling-reference",
+          "Tunneling reference",
+          @civic <> "#/card/paths",
+          "Prepared PUFFING comparison · stationary Half Pipe mount open",
+          nil,
+          lines(civic["card"]["paths"])
+        ),
+        thing(
+          "rail",
+          "RAIL LINE",
+          @world <> "#/fixed/post · Computatorium.vertical_rail/0",
+          "Vertical reference · fitted mount open",
+          rail_from,
+          lines([[rail_from, rail_toward]]),
+          %{
+            stations:
+              Enum.map(
+                Computatorium.vertical_rail().stations,
+                &Map.take(&1, [:id, :point, :office])
+              )
+          }
+        )
+      ] ++ body(native) ++ doors(survey)
+
+    %{
+      geometry_revision: digest(things),
+      frame: "Native World · A",
+      native_source: @native,
+      center: middle(native["eight"]),
+      world_bounds: native["eight"],
+      things: things
+    }
+  end
+
+  defp body(native) do
+    body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+    fittings = TraversalingPurchase.medium()["machinePiece"]["fittings"]
+
+    [
+      thing(
+        "seat",
+        "Traversaling Seat",
+        @world <> "#/stock/cb:seat",
+        "Native stock · keyed load path open",
+        body["seat"],
+        Enum.map(
+          ~w(cb:seat cb:seat-back cb:square-axle),
+          &box(native["stock"][&1]["bounds"], true)
+        )
+      ),
+      thing(
+        "seated-human",
+        "Seated Human",
+        "EmbodiedRegarding.read/4 · seated landmarks",
+        "Bodily reference · independent of the Viewing camera",
+        body["sacral"],
+        lines([
+          [body["hips"]["left"], body["sacral"], body["hips"]["right"]],
+          [body["seat"], body["sacral"], body["eye"]["origin"]]
+        ])
+      ),
+      thing(
+        "regarding-eye",
+        "Eye · Ray FOR Regarding",
+        "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+        "Finite source ray comparison",
+        body["eye"]["origin"],
+        lines(fittings["human-bearing"]),
+        body["eye"]
+      ),
+      thing(
+        "projectioning-light",
+        "Projectioning Light",
+        "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+        "Directed source comparison · receiver qualification open",
+        body["light"]["origin"],
+        lines(fittings["main-projection"]),
+        body["light"]
+      )
+    ]
+  end
+
+  defp doors(survey) do
+    Enum.with_index(survey["doors"], fn door, index ->
+      thing(
+        door["id"],
+        door["id"],
+        @approach <> "#/doors/#{index}",
+        "Surveyed Door · mounted opening unqualified",
+        nil,
+        [face(door["points"])],
+        Map.take(door, ~w(threshold bearing width height))
+      )
+    end)
+  end
+
+  defp thing(id, label, source, standing, origin, shapes, registration \\ %{}) do
+    %{
+      id: id,
+      label: label,
+      source: source,
+      standing: standing,
+      origin: origin || middle(hd(shapes).points),
+      shapes: shapes,
+      registration: registration
+    }
+  end
+
+  defp middle(points) do
+    points |> Enum.zip_with(fn coordinates -> Enum.sum(coordinates) / length(coordinates) end)
+  end
+
+  defp lines(paths), do: Enum.map(paths, &%{kind: :line, points: &1})
+  defp face(points), do: %{kind: :face, points: points}
+  defp box(points, solid), do: %{kind: :box, points: points, solid: solid}
+
+  defp digest(term) do
+    :sha256
+    |> :crypto.hash(:erlang.term_to_binary(term, [:deterministic]))
+    |> Base.encode16(case: :lower)
+  end
+end
