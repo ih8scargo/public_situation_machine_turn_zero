@@ -1,0 +1,31 @@
+{
+  "scope": "Native ordinary_regarding return on a synthetic draft with a live prospect and two frozen Regardings",
+  "after": {
+    "text": "Synthetic Road II",
+    "pocket": "rooming:pretend/01/pocketing/01",
+    "optical_purchase": false,
+    "frozen_slots": [
+      "five",
+      "two"
+    ],
+    "clasp": null,
+    "material_turn": null
+  },
+  "revision": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "before": {
+    "text": "Synthetic Road II",
+    "pocket": "rooming:pretend/01/pocketing/02",
+    "optical_purchase": true,
+    "frozen_slots": [
+      "five",
+      "two"
+    ],
+    "clasp": 2,
+    "material_turn": null
+  },
+  "retained_authored_region": true,
+  "retained_exact_frozen_regardings": true,
+  "occasion_changed": true,
+  "stale_clasp_refused": true,
+  "scope_limits": "No signed Bar staging, new RE-CLASPING operator, browser gesture or mounted passage was exercised."
+}

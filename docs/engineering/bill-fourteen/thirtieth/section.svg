@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="379" viewBox="0 0 880 379" role="img" aria-labelledby="title desc">
+  <title id="title">Signed seated section, World A and World B</title>
+  <desc id="desc">World A side section shows the seated Eye at Y 1.63 and Z minus 3, its horizontal hit and the raised centered Cross. Below, the Axle base is one extent from ZERO. A second panel shows the separately registered Crossing normal reaching the Table bore in World B.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+  <rect width="880" height="379" rx="16" fill="#f3f0e8"/>
+  <g font-family="system-ui,sans-serif" fill="#192924">
+    <text x="29" y="36" font-size="23" font-weight="650">Signed seated section</text>
+    <text x="30" y="64" font-size="14">World A · side section at X = 3</text>
+    <text x="585" y="64" font-size="14">World B · X = 6, Z = −2</text>
+    <path d="M555 76V331" stroke="#b6bcb4"/>
+    <!-- A transform: (Z,Y) ↦ (225+107(Z+3),310−90Y). -->
+    <g fill="none" stroke-width="2" marker-end="url(#a)">
+      <path d="M58 310H500M58 310V100" stroke="#686f68"/>
+      <path d="M225 163.3H439" stroke="#14634e"/>
+      <path d="M225 163.3L439 94" stroke="#14634e" stroke-dasharray="6 5"/>
+      <path d="M225 310H332" stroke="#814517"/>
+      <path d="M649 136V226" stroke="#25496e"/>
+    </g>
+    <path d="M439 88V300" stroke="#89918a" stroke-dasharray="4 4"/>
+    <path d="M225 310V225.4" stroke="#814517" stroke-width="8"/>
+    <path d="M187.6 216.4H262.4V211H187.6Z" fill="#b8885c" opacity=".75"/>
+    <path d="M187.6 209H188.7" stroke="#753b18" stroke-width="5"/>
+    <g fill="#192924">
+      <circle cx="225" cy="163.3" r="4"/><circle cx="439" cy="94" r="4"/>
+      <circle cx="206.3" cy="211" r="4"/><circle cx="332" cy="310" r="4"/>
+      <circle cx="649" cy="136" r="4"/><circle cx="649" cy="226" r="4"/>
+    </g>
+    <g font-size="12">
+      <text x="502" y="314">+Z</text><text x="46" y="91">+Y</text>
+      <text x="170" y="151">Eye [3, 1.63, −3]</text>
+      <text x="280" y="158">Native zero Eye direction</text>
+      <text x="270" y="119" transform="rotate(-18 270 119)">Centered Eye comparison</text>
+      <text x="448" y="97">Cross</text><text x="448" y="113">y=2.40</text>
+      <text x="448" y="167">Hit y=1.63</text>
+      <text x="79" y="206">Sacral PINNING</text>
+      <text x="172" y="240">Pan top y=1.10</text>
+      <text x="169" y="284">Axle</text>
+      <text x="212" y="328">z=−3</text><text x="285" y="328">ZERO z=−2</text>
+      <text x="658" y="139">Local Cross · y=4.02</text>
+      <text x="658" y="183">Projectioning normal · −Y</text>
+      <text x="658" y="229">Working Table bore · y=3.02</text>
+      <text x="31" y="355">Finite contact comparisons and independent rays. The loaded continuation through ZERO and mounted receiver remain open.</text>
+    </g>
+  </g>
+</svg>
