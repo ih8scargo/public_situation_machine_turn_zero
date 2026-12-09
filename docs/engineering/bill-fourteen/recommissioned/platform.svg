@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 605" role="img" aria-labelledby="title desc">
+<title id="title">Twenty-Eighth native geometry and bounded comparisons</title>
+<desc id="desc">Six generated orthographic panels from native stock and presentation frames. Open couplings and unregistered mounted geometry are left open.</desc>
+<style>
+text{font:600 15px system-ui;fill:#e7f0f6}.title{font-size:21px}.small{font:12px system-ui;fill:#adc2cd}
+.panel{fill:#172835;stroke:#39505e}polyline{fill:none;stroke-width:1.55}
+.grid{stroke:#54707d;stroke-width:.8}.stock{stroke:#b0c1cd}.ref{stroke:#66dfc2}
+.axis{stroke:#efbb7c}.cross{stroke:#bfaeff}.seam{stroke:#df9f84;stroke-dasharray:5 3}
+</style>
+<rect width="980" height="605" fill="#101e29"/>
+<text x="20" y="31" class="title">The SIX-extent platform and its native Relationings</text>
+<text x="20" y="52" class="small">Native d6e37b6 · exact source geometry with independently marked comparisons</text>
+<rect x="20" y="70" width="300" height="240" rx="6" class="panel"/>
+<text x="33" y="96">SIX platform and FOUR HERE</text>
+<text x="33" y="291" class="small">FOUR outline · plan only</text>
+<polyline class="grid" points="98.500,112.000 98.500,268.000"/>
+<polyline class="grid" points="98.500,112.000 254.500,112.000"/>
+<polyline class="grid" points="124.500,112.000 124.500,268.000"/>
+<polyline class="grid" points="98.500,138.000 254.500,138.000"/>
+<polyline class="grid" points="150.500,112.000 150.500,268.000"/>
+<polyline class="grid" points="98.500,164.000 254.500,164.000"/>
+<polyline class="grid" points="176.500,112.000 176.500,268.000"/>
+<polyline class="grid" points="98.500,190.000 254.500,190.000"/>
+<polyline class="grid" points="202.500,112.000 202.500,268.000"/>
+<polyline class="grid" points="98.500,216.000 254.500,216.000"/>
+<polyline class="grid" points="228.500,112.000 228.500,268.000"/>
+<polyline class="grid" points="98.500,242.000 254.500,242.000"/>
+<polyline class="grid" points="254.500,112.000 254.500,268.000"/>
+<polyline class="grid" points="98.500,268.000 254.500,268.000"/>
+<polyline class="stock" points="128.400,167.900 146.600,167.900"/>
+<polyline class="stock" points="128.400,186.100 146.600,186.100"/>
+<polyline class="stock" points="128.400,167.900 146.600,167.900"/>
+<polyline class="stock" points="128.400,186.100 146.600,186.100"/>
+<polyline class="stock" points="128.400,167.900 128.400,167.900"/>
+<polyline class="stock" points="128.400,186.100 128.400,186.100"/>
+<polyline class="stock" points="146.600,167.900 146.600,167.900"/>
+<polyline class="stock" points="146.600,186.100 146.600,186.100"/>
+<polyline class="stock" points="128.400,167.900 128.400,186.100"/>
+<polyline class="stock" points="128.400,167.900 128.400,186.100"/>
+<polyline class="stock" points="146.600,167.900 146.600,186.100"/>
+<polyline class="stock" points="146.600,167.900 146.600,186.100"/>
+<polyline class="stock" points="128.400,166.600 146.600,166.600"/>
+<polyline class="stock" points="128.400,168.160 146.600,168.160"/>
+<polyline class="stock" points="128.400,166.600 146.600,166.600"/>
+<polyline class="stock" points="128.400,168.160 146.600,168.160"/>
+<polyline class="stock" points="128.400,166.600 128.400,166.600"/>
+<polyline class="stock" points="128.400,168.160 128.400,168.160"/>
+<polyline class="stock" points="146.600,166.600 146.600,166.600"/>
+<polyline class="stock" points="146.600,168.160 146.600,168.160"/>
+<polyline class="stock" points="128.400,166.600 128.400,168.160"/>
+<polyline class="stock" points="128.400,166.600 128.400,168.160"/>
+<polyline class="stock" points="146.600,166.600 146.600,168.160"/>
+<polyline class="stock" points="146.600,166.600 146.600,168.160"/>
+<polyline class="stock" points="135.940,175.440 139.060,175.440"/>
+<polyline class="stock" points="135.940,178.560 139.060,178.560"/>
+<polyline class="stock" points="135.940,175.440 139.060,175.440"/>
+<polyline class="stock" points="135.940,178.560 139.060,178.560"/>
+<polyline class="stock" points="135.940,175.440 135.940,175.440"/>
+<polyline class="stock" points="135.940,178.560 135.940,178.560"/>
+<polyline class="stock" points="139.060,175.440 139.060,175.440"/>
+<polyline class="stock" points="139.060,178.560 139.060,178.560"/>
+<polyline class="stock" points="135.940,175.440 135.940,178.560"/>
+<polyline class="stock" points="135.940,175.440 135.940,178.560"/>
+<polyline class="stock" points="139.060,175.440 139.060,178.560"/>
+<polyline class="stock" points="139.060,175.440 139.060,178.560"/>
+<polyline class="seam" points="146.600,167.900 137.500,172.450 137.500,203.000 146.600,167.900"/>
+<polyline class="seam" points="128.400,167.900 137.500,172.450 137.500,203.000 128.400,167.900"/>
+<polyline class="ref" points="85.500,229.000 189.500,229.000 189.500,125.000 85.500,125.000 85.500,229.000"/>
+<rect x="340" y="70" width="300" height="240" rx="6" class="panel"/>
+<text x="353" y="96">Seat, Cushion and Axle</text>
+<text x="353" y="291" class="small">Open coupling · lower receiver unresolved</text>
+<polyline class="stock" points="387.486,175.291 387.486,175.291"/>
+<polyline class="stock" points="449.886,175.291 449.886,175.291"/>
+<polyline class="stock" points="387.486,169.943 387.486,169.943"/>
+<polyline class="stock" points="449.886,169.943 449.886,169.943"/>
+<polyline class="stock" points="387.486,175.291 387.486,169.943"/>
+<polyline class="stock" points="449.886,175.291 449.886,169.943"/>
+<polyline class="stock" points="387.486,175.291 387.486,169.943"/>
+<polyline class="stock" points="449.886,175.291 449.886,169.943"/>
+<polyline class="stock" points="387.486,175.291 449.886,175.291"/>
+<polyline class="stock" points="387.486,169.943 449.886,169.943"/>
+<polyline class="stock" points="387.486,175.291 449.886,175.291"/>
+<polyline class="stock" points="387.486,169.943 449.886,169.943"/>
+<polyline class="stock" points="383.029,169.943 383.029,169.943"/>
+<polyline class="stock" points="388.377,169.943 388.377,169.943"/>
+<polyline class="stock" points="383.029,112.000 383.029,112.000"/>
+<polyline class="stock" points="388.377,112.000 388.377,112.000"/>
+<polyline class="stock" points="383.029,169.943 383.029,112.000"/>
+<polyline class="stock" points="388.377,169.943 388.377,112.000"/>
+<polyline class="stock" points="383.029,169.943 383.029,112.000"/>
+<polyline class="stock" points="388.377,169.943 388.377,112.000"/>
+<polyline class="stock" points="383.029,169.943 388.377,169.943"/>
+<polyline class="stock" points="383.029,112.000 388.377,112.000"/>
+<polyline class="stock" points="383.029,169.943 388.377,169.943"/>
+<polyline class="stock" points="383.029,112.000 388.377,112.000"/>
+<polyline class="stock" points="413.337,268.000 413.337,268.000"/>
+<polyline class="stock" points="424.034,268.000 424.034,268.000"/>
+<polyline class="stock" points="413.337,184.206 413.337,184.206"/>
+<polyline class="stock" points="424.034,184.206 424.034,184.206"/>
+<polyline class="stock" points="413.337,268.000 413.337,184.206"/>
+<polyline class="stock" points="424.034,268.000 424.034,184.206"/>
+<polyline class="stock" points="413.337,268.000 413.337,184.206"/>
+<polyline class="stock" points="424.034,268.000 424.034,184.206"/>
+<polyline class="stock" points="413.337,268.000 424.034,268.000"/>
+<polyline class="stock" points="413.337,184.206 424.034,184.206"/>
+<polyline class="stock" points="413.337,268.000 424.034,268.000"/>
+<polyline class="stock" points="413.337,184.206 424.034,184.206"/>
+<polyline class="axis" points="418.686,184.206 422.097,184.206 424.989,184.206 426.921,184.206 427.600,184.206 426.921,184.206 424.989,184.206 422.097,184.206 418.686,184.206 415.274,184.206 412.382,184.206 410.450,184.206 409.771,184.206 410.450,184.206 412.382,184.206 415.274,184.206 418.686,184.206"/>
+<polyline class="axis" points="418.686,184.206 426.191,184.206 432.553,184.206 436.804,184.206 438.297,184.206 436.804,184.206 432.553,184.206 426.191,184.206 418.686,184.206 411.181,184.206 404.818,184.206 400.567,184.206 399.074,184.206 400.567,184.206 404.818,184.206 411.181,184.206 418.686,184.206"/>
+<polyline class="axis" points="418.686,175.291 422.097,175.291 424.989,175.291 426.921,175.291 427.600,175.291 426.921,175.291 424.989,175.291 422.097,175.291 418.686,175.291 415.274,175.291 412.382,175.291 410.450,175.291 409.771,175.291 410.450,175.291 412.382,175.291 415.274,175.291 418.686,175.291"/>
+<polyline class="axis" points="418.686,175.291 426.191,175.291 432.553,175.291 436.804,175.291 438.297,175.291 436.804,175.291 432.553,175.291 426.191,175.291 418.686,175.291 411.181,175.291 404.818,175.291 400.567,175.291 399.074,175.291 400.567,175.291 404.818,175.291 411.181,175.291 418.686,175.291"/>
+<polyline class="axis" points="507.829,268.000 418.686,268.000 418.686,178.857"/>
+<polyline class="cross" points="596.971,169.943 596.971,169.943"/>
+<polyline class="seam" points="596.971,169.943 596.971,169.943"/>
+<polyline class="ref" points="388.377,169.943 388.377,169.943"/>
+<polyline class="ref" points="448.994,169.943 448.994,169.943"/>
+<polyline class="ref" points="388.377,153.897 388.377,153.897"/>
+<polyline class="ref" points="448.994,153.897 448.994,153.897"/>
+<polyline class="ref" points="388.377,169.943 388.377,153.897"/>
+<polyline class="ref" points="448.994,169.943 448.994,153.897"/>
+<polyline class="ref" points="388.377,169.943 388.377,153.897"/>
+<polyline class="ref" points="448.994,169.943 448.994,153.897"/>
+<polyline class="ref" points="388.377,169.943 448.994,169.943"/>
+<polyline class="ref" points="388.377,153.897 448.994,153.897"/>
+<polyline class="ref" points="388.377,169.943 448.994,169.943"/>
+<polyline class="ref" points="388.377,153.897 448.994,153.897"/>
+<rect x="660" y="70" width="300" height="240" rx="6" class="panel"/>
+<text x="673" y="96">Cylindrical Standing</text>
+<text x="673" y="291" class="small">SIX diameter · known local Cross in violet</text>
+<polyline class="ref" points="869.091,249.091 871.297,250.944 872.913,252.780 873.922,254.580 874.317,256.327 874.091,258.005 873.249,259.596 871.797,261.087 869.751,262.462 867.128,263.708 863.956,264.813 860.264,265.767 856.088,266.561 851.468,267.186 846.449,267.637 841.079,267.909 835.409,268.000 829.495,267.909 823.393,267.637 817.162,267.186 810.862,266.561 804.554,265.767 798.298,264.813 792.155,263.708 786.183,262.462 780.441,261.087 774.984,259.596 769.864,258.005 765.131,256.327 760.829,254.580 757.002,252.780 753.684,250.944 750.909,249.091 748.703,247.237 747.087,245.402 746.078,243.602 745.683,241.855 745.909,240.177 746.751,238.586 748.203,237.095 750.249,235.720 752.872,234.474 756.044,233.369 759.736,232.415 763.912,231.621 768.532,230.996 773.551,230.545 778.921,230.273 784.591,230.182 790.505,230.273 796.607,230.545 802.838,230.996 809.138,231.621 815.446,232.415 821.702,233.369 827.845,234.474 833.817,235.720 839.559,237.095 845.016,238.586 850.136,240.177 854.869,241.855 859.171,243.602 862.998,245.402 866.316,247.237 869.091,249.091"/>
+<polyline class="ref" points="869.091,130.909 871.297,132.763 872.913,134.598 873.922,136.398 874.317,138.145 874.091,139.823 873.249,141.414 871.797,142.905 869.751,144.280 867.128,145.526 863.956,146.631 860.264,147.585 856.088,148.379 851.468,149.004 846.449,149.455 841.079,149.727 835.409,149.818 829.495,149.727 823.393,149.455 817.162,149.004 810.862,148.379 804.554,147.585 798.298,146.631 792.155,145.526 786.183,144.280 780.441,142.905 774.984,141.414 769.864,139.823 765.131,138.145 760.829,136.398 757.002,134.598 753.684,132.763 750.909,130.909 748.703,129.056 747.087,127.220 746.078,125.420 745.683,123.673 745.909,121.995 746.751,120.404 748.203,118.913 750.249,117.538 752.872,116.292 756.044,115.187 759.736,114.233 763.912,113.439 768.532,112.814 773.551,112.363 778.921,112.091 784.591,112.000 790.505,112.091 796.607,112.363 802.838,112.814 809.138,113.439 815.446,114.233 821.702,115.187 827.845,116.292 833.817,117.538 839.559,118.913 845.016,120.404 850.136,121.995 854.869,123.673 859.171,125.420 862.998,127.220 866.316,129.056 869.091,130.909"/>
+<polyline class="grid" points="869.091,249.091 869.091,130.909"/>
+<polyline class="grid" points="869.751,262.462 869.751,144.280"/>
+<polyline class="grid" points="835.409,268.000 835.409,149.818"/>
+<polyline class="grid" points="786.183,262.462 786.183,144.280"/>
+<polyline class="grid" points="750.909,249.091 750.909,130.909"/>
+<polyline class="grid" points="750.249,235.720 750.249,117.538"/>
+<polyline class="grid" points="784.591,230.182 784.591,112.000"/>
+<polyline class="grid" points="833.817,235.720 833.817,117.538"/>
+<polyline class="cross" points="773.462,230.970 812.856,230.970 812.856,191.576 773.462,191.576 773.462,230.970"/>
+<polyline class="cross" points="753.765,211.273 832.553,211.273"/>
+<polyline class="cross" points="793.159,250.667 793.159,171.879"/>
+<polyline class="axis" points="810.000,249.091 810.000,130.909"/>
+<rect x="20" y="330" width="300" height="240" rx="6" class="panel"/>
+<text x="33" y="356">Waistband and Handle</text>
+<text x="33" y="551" class="small">−45°, zero, +45° · native comparison</text>
+<polyline class="stock" points="130.954,458.106 158.235,458.106"/>
+<polyline class="stock" points="142.685,466.836 169.965,466.836"/>
+<polyline class="stock" points="130.954,455.768 158.235,455.768"/>
+<polyline class="stock" points="142.685,464.498 169.965,464.498"/>
+<polyline class="stock" points="130.954,458.106 130.954,455.768"/>
+<polyline class="stock" points="142.685,466.836 142.685,464.498"/>
+<polyline class="stock" points="158.235,458.106 158.235,455.768"/>
+<polyline class="stock" points="169.965,466.836 169.965,464.498"/>
+<polyline class="stock" points="130.954,458.106 142.685,466.836"/>
+<polyline class="stock" points="130.954,455.768 142.685,464.498"/>
+<polyline class="stock" points="158.235,458.106 169.965,466.836"/>
+<polyline class="stock" points="158.235,455.768 169.965,464.498"/>
+<polyline class="stock" points="130.116,455.144 157.397,455.144"/>
+<polyline class="stock" points="131.122,455.893 158.402,455.893"/>
+<polyline class="stock" points="130.116,429.813 157.397,429.813"/>
+<polyline class="stock" points="131.122,430.561 158.402,430.561"/>
+<polyline class="stock" points="130.116,455.144 130.116,429.813"/>
+<polyline class="stock" points="131.122,455.893 131.122,430.561"/>
+<polyline class="stock" points="157.397,455.144 157.397,429.813"/>
+<polyline class="stock" points="158.402,455.893 158.402,430.561"/>
+<polyline class="stock" points="130.116,455.144 131.122,455.893"/>
+<polyline class="stock" points="130.116,429.813 131.122,430.561"/>
+<polyline class="stock" points="157.397,455.144 158.402,455.893"/>
+<polyline class="stock" points="157.397,429.813 158.402,430.561"/>
+<polyline class="stock" points="147.116,502.254 151.793,502.254"/>
+<polyline class="stock" points="149.127,503.750 153.804,503.750"/>
+<polyline class="stock" points="147.116,465.620 151.793,465.620"/>
+<polyline class="stock" points="149.127,467.116 153.804,467.116"/>
+<polyline class="stock" points="147.116,502.254 147.116,465.620"/>
+<polyline class="stock" points="149.127,503.750 149.127,467.116"/>
+<polyline class="stock" points="151.793,502.254 151.793,465.620"/>
+<polyline class="stock" points="153.804,503.750 153.804,467.116"/>
+<polyline class="stock" points="147.116,502.254 149.127,503.750"/>
+<polyline class="stock" points="147.116,465.620 149.127,467.116"/>
+<polyline class="stock" points="151.793,502.254 153.804,503.750"/>
+<polyline class="stock" points="151.793,465.620 153.804,467.116"/>
+<polyline class="seam" points="106.032,485.075 132.552,485.474"/>
+<polyline class="seam" points="183.976,485.075 150.460,409.469"/>
+<polyline class="seam" points="261.920,485.075 301.000,436.943"/>
+<polyline class="ref" points="106.032,434.411 261.920,434.411 194.888,384.527 39.000,384.527 106.032,434.411"/>
+<polyline class="axis" points="167.218,515.473 150.460,503.002 150.460,464.030"/>
+<polyline class="cross" points="137.209,485.075 230.742,485.075"/>
+<polyline class="seam" points="106.032,485.075 261.920,485.075"/>
+<polyline class="seam" points="158.235,458.106 147.527,457.950 167.218,515.473 158.235,458.106"/>
+<polyline class="seam" points="130.954,458.106 147.527,457.950 167.218,515.473 130.954,458.106"/>
+<rect x="340" y="330" width="300" height="240" rx="6" class="panel"/>
+<text x="353" y="356">Flat and UPSTANDING Table</text>
+<text x="353" y="551" class="small">Same vertices · fixed native center</text>
+<polyline class="ref" points="568.000,450.000 573.045,454.869 574.898,459.552 573.488,463.867 568.871,467.649 561.222,470.753 550.836,473.060 538.113,474.480 523.540,474.960 507.678,474.480 491.138,473.060 474.553,470.753 458.562,467.649 443.779,463.867 430.773,459.552 420.042,454.869 412.000,450.000 406.955,445.131 405.102,440.448 406.512,436.133 411.129,432.351 418.778,429.247 429.164,426.940 441.887,425.520 456.460,425.040 472.322,425.520 488.862,426.940 505.447,429.247 521.438,432.351 536.221,436.133 549.227,440.448 559.958,445.131 568.000,450.000"/>
+<polyline class="seam" points="568.000,450.000 566.501,465.217 562.063,479.849 554.855,493.334 545.154,505.154 533.334,514.855 519.849,522.063 505.217,526.501 490.000,528.000 474.783,526.501 460.151,522.063 446.666,514.855 434.846,505.154 425.145,493.334 417.937,479.849 413.499,465.217 412.000,450.000 413.499,434.783 417.937,420.151 425.145,406.666 434.846,394.846 446.666,385.145 460.151,377.937 474.783,373.499 490.000,372.000 505.217,373.499 519.849,377.937 533.334,385.145 545.154,394.846 554.855,406.666 562.063,420.151 566.501,434.783 568.000,450.000"/>
+<rect x="660" y="330" width="300" height="240" rx="6" class="panel"/>
+<text x="673" y="356">Centered TWO Pocketing</text>
+<text x="673" y="551" class="small">Local bounds · reciprocal receiving fit open</text>
+<polyline class="ref" points="725.500,490.182 843.682,490.182"/>
+<polyline class="ref" points="776.318,528.000 894.500,528.000"/>
+<polyline class="ref" points="725.500,372.000 843.682,372.000"/>
+<polyline class="ref" points="776.318,409.818 894.500,409.818"/>
+<polyline class="ref" points="725.500,490.182 725.500,372.000"/>
+<polyline class="ref" points="776.318,528.000 776.318,409.818"/>
+<polyline class="ref" points="843.682,490.182 843.682,372.000"/>
+<polyline class="ref" points="894.500,528.000 894.500,409.818"/>
+<polyline class="ref" points="725.500,490.182 776.318,528.000"/>
+<polyline class="ref" points="725.500,372.000 776.318,409.818"/>
+<polyline class="ref" points="843.682,490.182 894.500,528.000"/>
+<polyline class="ref" points="843.682,372.000 894.500,409.818"/>
+<polyline class="cross" points="784.591,431.091 835.409,468.909"/>
+<polyline class="seam" points="835.409,468.909 894.500,468.909"/>
+</svg>

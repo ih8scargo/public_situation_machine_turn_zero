@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Re-commissioned SIX-platform and Seat inspection](../../engineering/bill-fourteen/recommissioned/geometry.md) carries the signed readback and scope of the next fitted witness.
+
 [Full PITTONING and Common Registrationing](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) recovers the FOUR HERE hip-corner frame, native Pan PINNING, Cushion Interpolationing and the signed Seat, Cage and helix evidence.
 
 [Twenty-Eighth Geometrical Closure](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) files the signed front section, reciprocal cage interfaces, configuration distinction and Wheel trial.
