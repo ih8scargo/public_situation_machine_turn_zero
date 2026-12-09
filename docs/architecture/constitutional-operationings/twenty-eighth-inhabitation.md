@@ -17,3 +17,9 @@ The [corrected material flow](../../engineering/bill-thirteen/twenty-eighth/inha
 **The COB stands Traversaling Furnishing.**
 
 The [four plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/plates.html) show current and proposed desktop and touch ordinary Regardings. The Constitutioning Human approves the plates before the [bounded Commissioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/README.md) is furnished toward Gobs. Issuance, separate commencement, installation and Human Furnishing acceptance remain reserved.
+
+### Continuing appointment · Full PITTONING
+
+The Constitutioning Human appoints both reliable hip corners FROM the FOUR-by-FOUR HERE Square. The TWO-by-TWO Projectioning Crossing retains its differentiated offices. Left stands XT and right stands YT. The historical anatomical .35 hip span retains its distinct source. The sacral three-quarter PINNING stands FROM WITHIN and the full PITTONING stands in Relationing to HERE-side IN-VOLUMING WEDGING.
+
+On the native .70 Seat Pan, the signed three-quarter depth resolves to A [3,1.10,−3.175]. The distinct surveyed .68 Cushion trial gives a forward +.005 at the same normalized address. The Engineering witness recovers the exact centered footprint comparison and its inverse. The mounted support edge and normal transfer retain their finite qualifications. [Full PITTONING Inspectioning and signed plates](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md)

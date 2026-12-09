@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Full PITTONING and Common Registrationing](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) recovers the FOUR HERE hip-corner frame, native Pan PINNING, Cushion Interpolationing and the signed Seat, Cage and helix evidence.
+
 [Twenty-Eighth Geometrical Closure](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) files the signed front section, reciprocal cage interfaces, configuration distinction and Wheel trial.
 
 [SWEEP, Wall and Observationing Harbor](../../engineering/bill-thirteen/twenty-eighth/harbor-traversaling/README.md) files the two acquired Road terminals, first developed eighth, folded planes and distinct screened receiving references.

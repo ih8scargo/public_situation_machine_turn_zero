@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Full PITTONING joint ledger](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/ledger.md) records 25 measured or pending joints. The [Assignmenting Register](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/assignmenting.md) ties unassigned fields to their geometrical owner, actual consumer and required evidence.
+
 [Continuing geometrical closure register](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/register.md) records actual source, consumer, disposition and remaining prerequisite for each bounded joint.
 
 [First regional checkpoint](../../engineering/bill-thirteen/twenty-eighth/regional-checkpoint/README.md) records the verified reciprocal projection, native material gate discrepancy and independent mounted qualifications.

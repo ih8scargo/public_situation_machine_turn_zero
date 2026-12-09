@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Full PITTONING and Common Registrationing Inspectioning](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) files the signed seated plan, elevation and sections, the exact native witnesses and the bounded proposal for review.
+
 [Independent Geometrical Closure Inspectioning](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) qualifies the exact corrective checkpoint and furnishes the continuing closure register and bounded first course.
 
 [Independent regional checkpoint Inspectioning](../../engineering/bill-thirteen/twenty-eighth/regional-checkpoint/README.md) qualifies reciprocal SEVENTH and reproduces an open consequential regional custody gate.

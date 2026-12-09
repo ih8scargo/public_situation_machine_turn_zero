@@ -1,0 +1,21 @@
+# Proposed first Constructioning TOWARD Gobs
+
+## Full PITTONING and signed common enclosing registration
+
+**FROM Bill Green the Thirteenth · Continuing Twenty-Eighth · FOR conjoint Regarding and Human issuance**
+
+**Native checkpoint b7626d36a3605f56e293aa49ecbb50a5939eebc4 · Continuing Engineering toward Bill Green the Fourteenth**
+
+Use the existing ordinary Motor, its same REAL REAL resource, View A REAL PRETEND antecedent, View B PRETEND PRETEND and one Bug-Eyed aperture. [Engineering and exact geometry](README.md) · [Field assignments](assignmenting.md) · [Closure dependencies](ledger.md)
+
+1. **Register the full PITTONING first.** Keep native Pan-derived sacral PINNING and FOUR HERE corner ordinates in both signed charts. Bind the actual finite supported corners. Recover the correct transverse hip foundation and the three source-addressed HERE-side triangles. Carry the distinct anatomical .35 trace and reversible .005 Cushion interpolation in their own readings. Derive actual Collar support and the later UP and OUT YT motion and DOWN toward the retained Tail from qualified joints rather than selecting a mechanical amplitude. Retain exact ZEROETH, offset ONE, TWO and signed FIVE relation.
+2. **Furnish a common section register from the native helix.** Begin with the independently verified thirteen-face comparison and measure the actual operative embedding and joining rail. Record exact directed helix/rail material interval, finite face and seam/stitch evidence, two rays, A/B signed chart and inverse. Furnish one actual Cage/rail/25-letter exemplar with signed six-office direction, common section and reserved Stationing. Preserve each independently prepared EIGHT cage and the underlying exact source. Demonstrate exterior, degenerate and opposite-direction refusals. Carry actual SEVENTH and zero through the shared reliable SIXTH, including U, with existing authored custody.
+3. **Close the enclosing frame through the registered sources.** Resolve the actual XT TOWARD YT rear edge, mounted front and opposing WEDGINGS. Register both actual THERE bounds and finite prospective sweep. Witness a valid position beyond the two experimental Pocketings, the exterior refusal, unchanged acquired material, and independent Eye and Projectioning incidence. Add signed Wheel and Mouth comparison/fitted states through existing supports. Retain configuration defaults SIX/SIX and separate the two reference families and voluntary Footholding. Verify nine independent prepared choices with applicable signed geometry and unsupported outcomes.
+4. **File one bounded checkpoint.** Require the ordinary Motor and the existing Out-Readings to show reliable and particularized coordinates, phase and developed address, exact source, finite qualification or withheld reason, and lawful inverse. Keep dormant consequence fields absent with their precise prerequisite. Submit exact native and historical controls, desktop and touch portrait, authenticated Return and wrong-audience and modified-byte refusals, mix precommit and all three named hosted Verification jobs. Preserve one set of signed furnishments.csv, relationings.csv and standing.csv.
+
+| Following course | Dependencies and stop condition |
+| --- | --- |
+| Finite material passage | Use that same mounted frame, Cage common point, directed DOWN legs, exact Wall TERM terminal, loaded Footing, Shoe and Ribbon, positive local .15, offset Mouth, and ordered Voice/Windbag/Valve/Needle/Cage and Collar/Horn circuit. Verify support and material/fold phase before signed interim Tail Confirmationing. Preserve separate qualified RE-STEP, exact 1.50 stock and replay refusal. |
+| Actual Traversaling | Wire the qualified Stationing and actual directed encounters into existing conditions and PENDING UN-BUTTONING. Witness independent Class Bell hail, ignore/elect, explicit own-COB RE-SOUNDING, actual successive evaluated TERMs and Gauge interpretation, authenticated Return and continuing ROUNDABOUT. |
+
+The common bound, mounted passage and actual evaluated TERM each retain independent acceptance. Historical and prepared numerical comparisons remain readable aboard the Machine. This proposal awaits Human issuance. **EARLINE remains HELD.**
