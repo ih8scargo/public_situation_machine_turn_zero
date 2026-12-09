@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 435" role="img" aria-labelledby="title desc">
+<title id="title">Constitutional Approach and text-bearing TAMPING section</title>
+<desc id="desc">The constitutional OVER and UP chart relates (0,8) and (8,0). An independent local TWO-depth plan places one text-bearing instrument at the front-wall center and gives the geometric deflection toward the back-wall edges.</desc>
+<style>
+text{font:15px system-ui;fill:#e5edf6}.title{font-weight:700;font-size:21px}.muted{fill:#b2c0cc}.sm{font-size:13px}.a{stroke:#9cb6cc;stroke-width:1.5;fill:none}.c{stroke:#6de1c6;stroke-width:2.5;fill:none}.b{stroke:#ecb780;stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6de1c6"/></marker></defs>
+<rect width="960" height="435" fill="#101c27"/>
+<text x="35" y="40" class="title">APPROACH, reciprocal FROM-STANDING and finite TAMPING</text>
+<path d="M463 68V374" stroke="#465969"/>
+<text x="35" y="86" class="title">Constitutional OVER / UP chart</text>
+<path class="a" d="M119 310V126M119 310H337"/>
+<path class="b" d="M119 126L303 310"/>
+<path class="c" d="M123 139Q201 282 291 306" marker-end="url(#arrow)"/>
+<circle cx="119" cy="126" r="6" fill="#6de1c6"/><circle cx="303" cy="310" r="6" fill="#6de1c6"/>
+<text x="131" y="123">(0,8) · originating APPROACH</text>
+<text x="130" y="336" class="sm">(0,0) chart reference</text>
+<text x="246" y="292" class="sm">(8,0) · FROM-STANDING</text>
+<text x="76" y="144" class="sm">UP</text><text x="346" y="316" class="sm">OVER</text>
+<text x="51" y="376" class="muted">Ordered roles bind to the elected Door and native frames.</text>
+<text x="487" y="86" class="title">TWO Pocketing · depth plan</text>
+<!-- x=730+100u, y=154+100d. -->
+<rect x="630" y="154" width="200" height="200" fill="#203547" stroke="#99b4c9"/>
+<path class="b" d="M630 354L730 154L830 354"/>
+<path class="c" d="M730 154V347" marker-end="url(#arrow)"/>
+<circle cx="730" cy="154" r="5" fill="#f3c899"/>
+<text x="621" y="133" class="sm">Front-wall center through registered S-E-A-M</text>
+<text x="842" y="356" class="sm">Back wall · 2</text>
+<text x="842" y="249" class="sm">Depth</text>
+<text x="485" y="211" class="sm">Flat text on</text>
+<text x="485" y="233" class="sm">the Letter Cage</text>
+<path d="M579 219L649 202" class="a"/>
+<path d="M645 182H701V209H645Z" fill="#e4eaf0"/>
+<text x="653" y="200" class="sm" style="fill:#1b2e3e">words</text>
+<text x="672" y="320" class="sm">±26.565°</text>
+<text x="35" y="413" class="muted">Local angular limits shown are projection tests. Source-indexed walls, fixed Seat and embodied sweep require the fitted witness.</text>
+</svg>

@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Fixed Seat, both WEDGINGS and axial Encountering-Menting](../../engineering/bill-fourteen/continuing/geometry.md) independently verifies the stock comparison and records separate FROM-STANDING and projected refusals. The mounted ONE/TWO support and receiver remain open.
+
 [Bill Green the Fourteenth · equalized Standing and the two seated WEDGINGS](../../engineering/bill-fourteen/inaugural/appointmentings.md) registers the December 8 Human Appointmentings and deprecates asymmetric hip motion and the separate deforming CUBICAL. The bounded fitted witness awaits issuance.
 
 [Full PITTONING joint ledger](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/ledger.md) records 25 measured or pending joints. The [Assignmenting Register](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/assignmenting.md) ties unassigned fields to their geometrical owner, actual consumer and required evidence.

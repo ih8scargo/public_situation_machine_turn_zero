@@ -1,0 +1,1699 @@
+{
+  "native_revision": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "raw_stock_A": {
+    "pan": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        3.35,
+        1.1,
+        -2.65
+      ]
+    ],
+    "back": [
+      [
+        2.65,
+        1.1,
+        -3.4
+      ],
+      [
+        3.35,
+        1.75,
+        -3.34
+      ]
+    ],
+    "axle": [
+      [
+        2.94,
+        0,
+        -3.06
+      ],
+      [
+        3.06,
+        0.94,
+        -2.94
+      ]
+    ]
+  },
+  "support": {
+    "strip": [
+      0.7000000000000002,
+      0.010000000000000231
+    ],
+    "strip_area": 0.007000000000000163,
+    "bearing": {
+      "axleBoreMargin": 0.013225714297937272,
+      "axleFaceArea": 0,
+      "from": {
+        "A": [
+          3,
+          0.94,
+          -3
+        ],
+        "B": [
+          6.0,
+          2.0199999999999996,
+          -0.54
+        ]
+      },
+      "keyedCoupling": null,
+      "panFaceArea": 0.11756035042255557,
+      "source": "CoBuilding.seat_bearing/0 · cb:pivot-one",
+      "toward": {
+        "A": [
+          3,
+          1.04,
+          -3
+        ],
+        "B": [
+          6.0,
+          2.0199999999999996,
+          -0.6400000000000001
+        ]
+      }
+    },
+    "one_two_edge_trial": [
+      {
+        "A": [
+          3.35,
+          1.04,
+          -3.35
+        ],
+        "B": [
+          6.35,
+          1.6699999999999995,
+          -0.6400000000000001
+        ]
+      },
+      {
+        "A": [
+          2.65,
+          1.04,
+          -3.35
+        ],
+        "B": [
+          5.65,
+          1.6699999999999995,
+          -0.6400000000000001
+        ]
+      }
+    ],
+    "held_sacrum": {
+      "A": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "B": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ]
+    },
+    "anatomical_hips": {
+      "left": {
+        "A": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "B": [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.78
+        ]
+      },
+      "right": {
+        "A": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ],
+        "B": [
+          5.842418738324553,
+          1.95909709009775,
+          -0.78
+        ]
+      }
+    },
+    "comparison_normals": [
+      [
+        0.42302832435605053,
+        0.6614844045301359,
+        0.6192619957303401
+      ],
+      [
+        0.42302832435605053,
+        -0.6614844045301359,
+        -0.6192619957303401
+      ]
+    ]
+  },
+  "handle_comparisons": [
+    {
+      "degrees": -45.0,
+      "XT_YT": [
+        0.22498048488552258,
+        -1.9170937823097247
+      ]
+    },
+    {
+      "degrees": 0.0,
+      "XT_YT": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "degrees": 45.0,
+      "XT_YT": [
+        0.1640585859915005,
+        1.5280547114327017
+      ]
+    }
+  ],
+  "direct_binding_count": 0,
+  "projection_trials": [
+    {
+      "segment": 0,
+      "side": "XT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.8423832461236866
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -2.1167178726283424
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.9528676996512715
+        }
+      }
+    },
+    {
+      "segment": 0,
+      "side": "YT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.5746913722980462
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -1.0841331360126478
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -1.028727294008469
+        }
+      }
+    },
+    {
+      "segment": 1,
+      "side": "XT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -2.434120236924671
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -3.755596215470794
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -9.092713470133157
+        }
+      }
+    },
+    {
+      "segment": 1,
+      "side": "YT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -1.2005896461475793
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -1.2383576024621288
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -3.6683732927329222
+        }
+      }
+    },
+    {
+      "segment": 2,
+      "side": "XT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -2.0449615700773105
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -4.66348386517402
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -6.84085166747737
+        }
+      }
+    },
+    {
+      "segment": 2,
+      "side": "YT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -2.258948224631392
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -3.7456391119033015
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -2.399505445642937
+        }
+      }
+    },
+    {
+      "segment": 3,
+      "side": "XT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.6198175548386549
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.7969556211358837
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.16042471326786423
+        }
+      }
+    },
+    {
+      "segment": 3,
+      "side": "YT",
+      "trials": {
+        "native_parallel_eye": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.6833914593114648
+        },
+        "native_parallel_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.8418287607571457
+        },
+        "central_projector": {
+          "disposition": "empty or grazing",
+          "open_source_interval": null,
+          "best_half_space_margin_in_trial_units": -0.7332334724937155
+        }
+      }
+    }
+  ],
+  "wharf_geometric_comparison": {
+    "phase_zero": "comparison World A +X",
+    "sectors": [
+      {
+        "id": 0,
+        "phase_degrees": [
+          0.0,
+          45.0
+        ],
+        "adjacent": [
+          7,
+          1
+        ],
+        "facets": [
+          {
+            "comparison_face": 0,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              0.0,
+              22.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.22,
+                0.94,
+                -3.0
+              ],
+              [
+                3.203253497152483,
+                0.94,
+                -2.91580964487968
+              ],
+              [
+                3.203253497152483,
+                1.04,
+                -2.91580964487968
+              ],
+              [
+                3.22,
+                1.04,
+                -3.0
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.1,
+                0.94,
+                -3.0
+              ],
+              [
+                3.0923879532511287,
+                0.94,
+                -2.961731656763491
+              ],
+              [
+                3.0923879532511287,
+                1.04,
+                -2.961731656763491
+              ],
+              [
+                3.1,
+                1.04,
+                -3.0
+              ]
+            ],
+            "outer_normal_A": [
+              0.9807852804032304,
+              0,
+              0.19509032201612825
+            ],
+            "bore_facing_normal_A": [
+              -0.9807852804032304,
+              0,
+              -0.19509032201612825
+            ],
+            "preceding_face": 15,
+            "succeeding_face": 1
+          },
+          {
+            "comparison_face": 1,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              22.5,
+              45.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.203253497152483,
+                0.94,
+                -2.91580964487968
+              ],
+              [
+                3.1555634918610407,
+                0.94,
+                -2.8444365081389598
+              ],
+              [
+                3.1555634918610407,
+                1.04,
+                -2.8444365081389598
+              ],
+              [
+                3.203253497152483,
+                1.04,
+                -2.91580964487968
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.0923879532511287,
+                0.94,
+                -2.961731656763491
+              ],
+              [
+                3.0707106781186546,
+                0.94,
+                -2.9292893218813454
+              ],
+              [
+                3.0707106781186546,
+                1.04,
+                -2.9292893218813454
+              ],
+              [
+                3.0923879532511287,
+                1.04,
+                -2.961731656763491
+              ]
+            ],
+            "outer_normal_A": [
+              0.8314696123025452,
+              0,
+              0.5555702330196022
+            ],
+            "bore_facing_normal_A": [
+              -0.8314696123025452,
+              0,
+              -0.5555702330196022
+            ],
+            "preceding_face": 0,
+            "succeeding_face": 2
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 1,
+        "phase_degrees": [
+          45.0,
+          90.0
+        ],
+        "adjacent": [
+          0,
+          2
+        ],
+        "facets": [
+          {
+            "comparison_face": 2,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              45.0,
+              67.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.1555634918610407,
+                0.94,
+                -2.8444365081389598
+              ],
+              [
+                3.08419035512032,
+                0.94,
+                -2.796746502847517
+              ],
+              [
+                3.08419035512032,
+                1.04,
+                -2.796746502847517
+              ],
+              [
+                3.1555634918610407,
+                1.04,
+                -2.8444365081389598
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.0707106781186546,
+                0.94,
+                -2.9292893218813454
+              ],
+              [
+                3.038268343236509,
+                0.94,
+                -2.9076120467488713
+              ],
+              [
+                3.038268343236509,
+                1.04,
+                -2.9076120467488713
+              ],
+              [
+                3.0707106781186546,
+                1.04,
+                -2.9292893218813454
+              ]
+            ],
+            "outer_normal_A": [
+              0.5555702330196023,
+              0,
+              0.8314696123025452
+            ],
+            "bore_facing_normal_A": [
+              -0.5555702330196023,
+              0,
+              -0.8314696123025452
+            ],
+            "preceding_face": 1,
+            "succeeding_face": 3
+          },
+          {
+            "comparison_face": 3,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              67.5,
+              90.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.08419035512032,
+                0.94,
+                -2.796746502847517
+              ],
+              [
+                3.0,
+                0.94,
+                -2.78
+              ],
+              [
+                3.0,
+                1.04,
+                -2.78
+              ],
+              [
+                3.08419035512032,
+                1.04,
+                -2.796746502847517
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.038268343236509,
+                0.94,
+                -2.9076120467488713
+              ],
+              [
+                3.0,
+                0.94,
+                -2.9
+              ],
+              [
+                3.0,
+                1.04,
+                -2.9
+              ],
+              [
+                3.038268343236509,
+                1.04,
+                -2.9076120467488713
+              ]
+            ],
+            "outer_normal_A": [
+              0.19509032201612833,
+              0,
+              0.9807852804032304
+            ],
+            "bore_facing_normal_A": [
+              -0.19509032201612833,
+              0,
+              -0.9807852804032304
+            ],
+            "preceding_face": 2,
+            "succeeding_face": 4
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 2,
+        "phase_degrees": [
+          90.0,
+          135.0
+        ],
+        "adjacent": [
+          1,
+          3
+        ],
+        "facets": [
+          {
+            "comparison_face": 4,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              90.0,
+              112.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.0,
+                0.94,
+                -2.78
+              ],
+              [
+                2.91580964487968,
+                0.94,
+                -2.796746502847517
+              ],
+              [
+                2.91580964487968,
+                1.04,
+                -2.796746502847517
+              ],
+              [
+                3.0,
+                1.04,
+                -2.78
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.0,
+                0.94,
+                -2.9
+              ],
+              [
+                2.961731656763491,
+                0.94,
+                -2.9076120467488713
+              ],
+              [
+                2.961731656763491,
+                1.04,
+                -2.9076120467488713
+              ],
+              [
+                3.0,
+                1.04,
+                -2.9
+              ]
+            ],
+            "outer_normal_A": [
+              -0.1950903220161282,
+              0,
+              0.9807852804032304
+            ],
+            "bore_facing_normal_A": [
+              0.1950903220161282,
+              0,
+              -0.9807852804032304
+            ],
+            "preceding_face": 3,
+            "succeeding_face": 5
+          },
+          {
+            "comparison_face": 5,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              112.5,
+              135.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.91580964487968,
+                0.94,
+                -2.796746502847517
+              ],
+              [
+                2.8444365081389598,
+                0.94,
+                -2.8444365081389593
+              ],
+              [
+                2.8444365081389598,
+                1.04,
+                -2.8444365081389593
+              ],
+              [
+                2.91580964487968,
+                1.04,
+                -2.796746502847517
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.961731656763491,
+                0.94,
+                -2.9076120467488713
+              ],
+              [
+                2.9292893218813454,
+                0.94,
+                -2.9292893218813454
+              ],
+              [
+                2.9292893218813454,
+                1.04,
+                -2.9292893218813454
+              ],
+              [
+                2.961731656763491,
+                1.04,
+                -2.9076120467488713
+              ]
+            ],
+            "outer_normal_A": [
+              -0.555570233019602,
+              0,
+              0.8314696123025455
+            ],
+            "bore_facing_normal_A": [
+              0.555570233019602,
+              0,
+              -0.8314696123025455
+            ],
+            "preceding_face": 4,
+            "succeeding_face": 6
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 3,
+        "phase_degrees": [
+          135.0,
+          180.0
+        ],
+        "adjacent": [
+          2,
+          4
+        ],
+        "facets": [
+          {
+            "comparison_face": 6,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              135.0,
+              157.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.8444365081389598,
+                0.94,
+                -2.8444365081389593
+              ],
+              [
+                2.796746502847517,
+                0.94,
+                -2.91580964487968
+              ],
+              [
+                2.796746502847517,
+                1.04,
+                -2.91580964487968
+              ],
+              [
+                2.8444365081389598,
+                1.04,
+                -2.8444365081389593
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.9292893218813454,
+                0.94,
+                -2.9292893218813454
+              ],
+              [
+                2.9076120467488713,
+                0.94,
+                -2.961731656763491
+              ],
+              [
+                2.9076120467488713,
+                1.04,
+                -2.961731656763491
+              ],
+              [
+                2.9292893218813454,
+                1.04,
+                -2.9292893218813454
+              ]
+            ],
+            "outer_normal_A": [
+              -0.8314696123025453,
+              0,
+              0.5555702330196022
+            ],
+            "bore_facing_normal_A": [
+              0.8314696123025453,
+              0,
+              -0.5555702330196022
+            ],
+            "preceding_face": 5,
+            "succeeding_face": 7
+          },
+          {
+            "comparison_face": 7,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              157.5,
+              180.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.796746502847517,
+                0.94,
+                -2.91580964487968
+              ],
+              [
+                2.78,
+                0.94,
+                -3.0
+              ],
+              [
+                2.78,
+                1.04,
+                -3.0
+              ],
+              [
+                2.796746502847517,
+                1.04,
+                -2.91580964487968
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.9076120467488713,
+                0.94,
+                -2.961731656763491
+              ],
+              [
+                2.9,
+                0.94,
+                -3.0
+              ],
+              [
+                2.9,
+                1.04,
+                -3.0
+              ],
+              [
+                2.9076120467488713,
+                1.04,
+                -2.961731656763491
+              ]
+            ],
+            "outer_normal_A": [
+              -0.9807852804032304,
+              0,
+              0.1950903220161286
+            ],
+            "bore_facing_normal_A": [
+              0.9807852804032304,
+              0,
+              -0.1950903220161286
+            ],
+            "preceding_face": 6,
+            "succeeding_face": 8
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 4,
+        "phase_degrees": [
+          180.0,
+          225.0
+        ],
+        "adjacent": [
+          3,
+          5
+        ],
+        "facets": [
+          {
+            "comparison_face": 8,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              180.0,
+              202.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.78,
+                0.94,
+                -3.0
+              ],
+              [
+                2.7967465028475167,
+                0.94,
+                -3.08419035512032
+              ],
+              [
+                2.7967465028475167,
+                1.04,
+                -3.08419035512032
+              ],
+              [
+                2.78,
+                1.04,
+                -3.0
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.9,
+                0.94,
+                -3.0
+              ],
+              [
+                2.9076120467488713,
+                0.94,
+                -3.038268343236509
+              ],
+              [
+                2.9076120467488713,
+                1.04,
+                -3.038268343236509
+              ],
+              [
+                2.9,
+                1.04,
+                -3.0
+              ]
+            ],
+            "outer_normal_A": [
+              -0.9807852804032304,
+              0,
+              -0.19509032201612836
+            ],
+            "bore_facing_normal_A": [
+              0.9807852804032304,
+              0,
+              0.19509032201612836
+            ],
+            "preceding_face": 7,
+            "succeeding_face": 9
+          },
+          {
+            "comparison_face": 9,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              202.5,
+              225.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.7967465028475167,
+                0.94,
+                -3.08419035512032
+              ],
+              [
+                2.8444365081389593,
+                0.94,
+                -3.1555634918610402
+              ],
+              [
+                2.8444365081389593,
+                1.04,
+                -3.1555634918610402
+              ],
+              [
+                2.7967465028475167,
+                1.04,
+                -3.08419035512032
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.9076120467488713,
+                0.94,
+                -3.038268343236509
+              ],
+              [
+                2.9292893218813454,
+                0.94,
+                -3.0707106781186546
+              ],
+              [
+                2.9292893218813454,
+                1.04,
+                -3.0707106781186546
+              ],
+              [
+                2.9076120467488713,
+                1.04,
+                -3.038268343236509
+              ]
+            ],
+            "outer_normal_A": [
+              -0.8314696123025455,
+              0,
+              -0.555570233019602
+            ],
+            "bore_facing_normal_A": [
+              0.8314696123025455,
+              0,
+              0.555570233019602
+            ],
+            "preceding_face": 8,
+            "succeeding_face": 10
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 5,
+        "phase_degrees": [
+          225.0,
+          270.0
+        ],
+        "adjacent": [
+          4,
+          6
+        ],
+        "facets": [
+          {
+            "comparison_face": 10,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              225.0,
+              247.49999999999997
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.8444365081389593,
+                0.94,
+                -3.1555634918610402
+              ],
+              [
+                2.91580964487968,
+                0.94,
+                -3.203253497152483
+              ],
+              [
+                2.91580964487968,
+                1.04,
+                -3.203253497152483
+              ],
+              [
+                2.8444365081389593,
+                1.04,
+                -3.1555634918610402
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.9292893218813454,
+                0.94,
+                -3.0707106781186546
+              ],
+              [
+                2.961731656763491,
+                0.94,
+                -3.0923879532511287
+              ],
+              [
+                2.961731656763491,
+                1.04,
+                -3.0923879532511287
+              ],
+              [
+                2.9292893218813454,
+                1.04,
+                -3.0707106781186546
+              ]
+            ],
+            "outer_normal_A": [
+              -0.5555702330196022,
+              0,
+              -0.8314696123025452
+            ],
+            "bore_facing_normal_A": [
+              0.5555702330196022,
+              0,
+              0.8314696123025452
+            ],
+            "preceding_face": 9,
+            "succeeding_face": 11
+          },
+          {
+            "comparison_face": 11,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              247.49999999999997,
+              270.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                2.91580964487968,
+                0.94,
+                -3.203253497152483
+              ],
+              [
+                3.0,
+                0.94,
+                -3.22
+              ],
+              [
+                3.0,
+                1.04,
+                -3.22
+              ],
+              [
+                2.91580964487968,
+                1.04,
+                -3.203253497152483
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                2.961731656763491,
+                0.94,
+                -3.0923879532511287
+              ],
+              [
+                3.0,
+                0.94,
+                -3.1
+              ],
+              [
+                3.0,
+                1.04,
+                -3.1
+              ],
+              [
+                2.961731656763491,
+                1.04,
+                -3.0923879532511287
+              ]
+            ],
+            "outer_normal_A": [
+              -0.19509032201612866,
+              0,
+              -0.9807852804032303
+            ],
+            "bore_facing_normal_A": [
+              0.19509032201612866,
+              0,
+              0.9807852804032303
+            ],
+            "preceding_face": 10,
+            "succeeding_face": 12
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 6,
+        "phase_degrees": [
+          270.0,
+          315.0
+        ],
+        "adjacent": [
+          5,
+          7
+        ],
+        "facets": [
+          {
+            "comparison_face": 12,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              270.0,
+              292.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.0,
+                0.94,
+                -3.22
+              ],
+              [
+                3.08419035512032,
+                0.94,
+                -3.203253497152483
+              ],
+              [
+                3.08419035512032,
+                1.04,
+                -3.203253497152483
+              ],
+              [
+                3.0,
+                1.04,
+                -3.22
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.0,
+                0.94,
+                -3.1
+              ],
+              [
+                3.038268343236509,
+                0.94,
+                -3.0923879532511287
+              ],
+              [
+                3.038268343236509,
+                1.04,
+                -3.0923879532511287
+              ],
+              [
+                3.0,
+                1.04,
+                -3.1
+              ]
+            ],
+            "outer_normal_A": [
+              0.1950903220161283,
+              0,
+              -0.9807852804032304
+            ],
+            "bore_facing_normal_A": [
+              -0.1950903220161283,
+              0,
+              0.9807852804032304
+            ],
+            "preceding_face": 11,
+            "succeeding_face": 13
+          },
+          {
+            "comparison_face": 13,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              292.5,
+              315.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.08419035512032,
+                0.94,
+                -3.203253497152483
+              ],
+              [
+                3.1555634918610402,
+                0.94,
+                -3.1555634918610407
+              ],
+              [
+                3.1555634918610402,
+                1.04,
+                -3.1555634918610407
+              ],
+              [
+                3.08419035512032,
+                1.04,
+                -3.203253497152483
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.038268343236509,
+                0.94,
+                -3.0923879532511287
+              ],
+              [
+                3.0707106781186546,
+                0.94,
+                -3.0707106781186546
+              ],
+              [
+                3.0707106781186546,
+                1.04,
+                -3.0707106781186546
+              ],
+              [
+                3.038268343236509,
+                1.04,
+                -3.0923879532511287
+              ]
+            ],
+            "outer_normal_A": [
+              0.5555702330196018,
+              0,
+              -0.8314696123025455
+            ],
+            "bore_facing_normal_A": [
+              -0.5555702330196018,
+              0,
+              0.8314696123025455
+            ],
+            "preceding_face": 12,
+            "succeeding_face": 14
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      },
+      {
+        "id": 7,
+        "phase_degrees": [
+          315.0,
+          360.0
+        ],
+        "adjacent": [
+          6,
+          0
+        ],
+        "facets": [
+          {
+            "comparison_face": 14,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              315.0,
+              337.5
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.1555634918610402,
+                0.94,
+                -3.1555634918610407
+              ],
+              [
+                3.203253497152483,
+                0.94,
+                -3.08419035512032
+              ],
+              [
+                3.203253497152483,
+                1.04,
+                -3.08419035512032
+              ],
+              [
+                3.1555634918610402,
+                1.04,
+                -3.1555634918610407
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.0707106781186546,
+                0.94,
+                -3.0707106781186546
+              ],
+              [
+                3.0923879532511287,
+                0.94,
+                -3.038268343236509
+              ],
+              [
+                3.0923879532511287,
+                1.04,
+                -3.038268343236509
+              ],
+              [
+                3.0707106781186546,
+                1.04,
+                -3.0707106781186546
+              ]
+            ],
+            "outer_normal_A": [
+              0.8314696123025452,
+              0,
+              -0.5555702330196022
+            ],
+            "bore_facing_normal_A": [
+              -0.8314696123025452,
+              0,
+              0.5555702330196022
+            ],
+            "preceding_face": 13,
+            "succeeding_face": 15
+          },
+          {
+            "comparison_face": 15,
+            "source": "CoBuilding.seat_bearing/0 · cb:pivot-one · comparison facet",
+            "angular_bounds_degrees": [
+              337.5,
+              360.0
+            ],
+            "reciprocal_chart": "reversed edge order on the same four corners; same face normal",
+            "outer_bounds_A": [
+              [
+                3.203253497152483,
+                0.94,
+                -3.08419035512032
+              ],
+              [
+                3.22,
+                0.94,
+                -3.0
+              ],
+              [
+                3.22,
+                1.04,
+                -3.0
+              ],
+              [
+                3.203253497152483,
+                1.04,
+                -3.08419035512032
+              ]
+            ],
+            "inner_bounds_A": [
+              [
+                3.0923879532511287,
+                0.94,
+                -3.038268343236509
+              ],
+              [
+                3.1,
+                0.94,
+                -3.0
+              ],
+              [
+                3.1,
+                1.04,
+                -3.0
+              ],
+              [
+                3.0923879532511287,
+                1.04,
+                -3.038268343236509
+              ]
+            ],
+            "outer_normal_A": [
+              0.9807852804032303,
+              0,
+              -0.19509032201612872
+            ],
+            "bore_facing_normal_A": [
+              -0.9807852804032303,
+              0,
+              0.19509032201612872
+            ],
+            "preceding_face": 14,
+            "succeeding_face": 0
+          }
+        ],
+        "reciprocal": "u → 1−u within the same registered interval"
+      }
+    ]
+  },
+  "approach": {
+    "constitutional_over_up": [
+      [
+        0,
+        8
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "comparison_exchange": "(o,u) → (u,o)",
+    "door_one_threshold_and_reference": [
+      [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    ],
+    "seated_support_A": [
+      3,
+      1,
+      -3
+    ],
+    "far_door_threshold_A": [
+      5.987679619403112,
+      1.63,
+      -2.7283927618724446
+    ],
+    "historical_approach_axis": [
+      0,
+      1,
+      0
+    ]
+  },
+  "fixed_section_chart_template": [
+    {
+      "index": 0,
+      "quartet": [
+        [
+          -2,
+          -2,
+          0
+        ],
+        [
+          2,
+          -2,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          -2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "quartet": [
+        [
+          -2,
+          -2,
+          1
+        ],
+        [
+          2,
+          -2,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          -2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "quartet": [
+        [
+          -2,
+          -2,
+          2
+        ],
+        [
+          2,
+          -2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          -2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "quartet": [
+        [
+          -2,
+          -2,
+          3
+        ],
+        [
+          2,
+          -2,
+          3
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          -2,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "quartet": [
+        [
+          -2,
+          -2,
+          4
+        ],
+        [
+          2,
+          -2,
+          4
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          -2,
+          2,
+          4
+        ]
+      ]
+    }
+  ],
+  "pointing_extent": 0.5,
+  "tamping": {
+    "two_depth_corner_angles_degrees": [
+      -26.56505117707799,
+      0.0,
+      26.56505117707799
+    ],
+    "box_bounds": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "native_cross_A": [
+      3,
+      2.4,
+      -1
+    ],
+    "registered_target_qualification": "local box comparison"
+  }
+}
