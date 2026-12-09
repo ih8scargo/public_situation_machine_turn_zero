@@ -1,0 +1,86 @@
+{
+  "build": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "bounds": [
+        374,
+        374,
+        374
+      ],
+      "door": "ROOMING/01",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.220001,
+        0.18
+      ],
+      "bearing": 49.53928869768182,
+      "turn": 0,
+      "reloadSameReceipt": true,
+      "authenticatedReturnSameReceipt": true,
+      "repeatSwipePreservedReceipt": true,
+      "staleTokenRejected": true,
+      "offFootprintRejected": true,
+      "authenticatedProcessRestart": {
+        "exactSection": true,
+        "exactCabinet": true,
+        "predecessor": true,
+        "cageCensusDigest": true,
+        "sectionTurn": 3,
+        "precedingTurn": 2,
+        "acquiredTurn": 3
+      },
+      "filings": {
+        "furnishments": {
+          "schema": [
+            "groundward-steering/1"
+          ],
+          "rows": 116,
+          "utf8Bytes": 46823,
+          "sha256": "94826c0336d6631f259aff8dbf6194d64a046fe63d131cd4e243dac1b8de9d21"
+        },
+        "relationings": {
+          "schema": [
+            "groundward-steering/1"
+          ],
+          "rows": 42,
+          "utf8Bytes": 20593,
+          "sha256": "36ec38832f3e20d1d6d237b72b9fa2573ac3a05774ab3abca03994399e7ef070"
+        },
+        "standing": {
+          "schema": [
+            "groundward-steering/1"
+          ],
+          "rows": 37,
+          "utf8Bytes": 144899,
+          "sha256": "ed372d0ec5575086f48c506d0e3053b570313371fd0a993cc1c7533f3125450c"
+        },
+        "EN-Furnishingmentings": {
+          "schema": [
+            "groundward-steering/2"
+          ],
+          "rows": 129,
+          "utf8Bytes": 51670,
+          "sha256": "7e0d5925018f923c43e209bb42a5db1ba83cc9eb47e89a21b090e46333a14cd9"
+        },
+        "RE-Relationings": {
+          "schema": [
+            "groundward-steering/2"
+          ],
+          "rows": 55,
+          "utf8Bytes": 26398,
+          "sha256": "8b46ac146ce34084a5ca58b3766b75e09cc3bc412c2177b58cbffee8fb8c04d6"
+        },
+        "RE-Standings": {
+          "schema": [
+            "groundward-steering/2"
+          ],
+          "rows": 50,
+          "utf8Bytes": 236930,
+          "sha256": "c27acc619e9b41e10072844f2e73ea7129c2166288542e8ab362a4d74e7e364b"
+        }
+      }
+    }
+  ]
+}

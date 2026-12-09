@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Inaugural Inspectioning of Human Furnishing](earline-inaugural/README.md) files the sealed first encounter and its provenance correction, the exact-revision browser witnesses, and the Barrier and Preservation Registers FOR the Twenty-Ninth Aligning-Menting Round.
+
 [Bill Fourteenth’s first seated section](gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.
 
 [Regional custody and responsive IN-VOLUMING](gobs-twenty-eighth-re-standing.md) records the corrective RE-STEP witness, signed planar incidences and remaining registrations.

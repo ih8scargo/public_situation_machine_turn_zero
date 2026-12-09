@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" role="img" aria-labelledby="title desc">
+<title id="title">HERE and folded THERE through the Stage</title>
+<desc id="desc">Native chart A coordinates are rendered with an oblique projection. Both squares have four-unit sides. Their connecting Stage is at the common edge. Mounted passage remains open.</desc>
+<rect width="940" height="430" fill="#fbf9f3"/>
+<g font-family="system-ui, sans-serif" fill="#17282d">
+<text x="30" y="45" font-size="25" font-weight="700">HERE and THERE through the Stage</text>
+<text x="30" y="72" font-size="14">Originating Standing · native chart A · oblique projection</text>
+<polygon points="280.0,203.2 500.0,203.2 420.0,283.2 200.0,283.2" fill="#a75620" fill-opacity=".22" stroke="#a75620" stroke-width="2"/>
+<polygon points="200.0,194.8 420.0,194.8 420.0,283.2 200.0,283.2" fill="#625991" fill-opacity=".22" stroke="#625991" stroke-width="2"/>
+<polygon points="200.0,194.8 420.0,194.8 500.0,114.8 280.0,114.8" fill="#17635d" fill-opacity=".22" stroke="#17635d" stroke-width="2"/>
+<line x1="420.0" y1="283.2" x2="200.0" y2="283.2" stroke="#625991" stroke-width="3"/>
+<path d="M555 101V345" stroke="#c5c3ba"/>
+<text x="585" y="125" fill="#17635d" font-size="17" font-weight="700">Near HERE · FOUR × FOUR</text>
+<text x="585" y="150" font-size="14">Upward normal · invariant reference</text>
+<text x="585" y="194" fill="#625991" font-size="17" font-weight="700">Stage S-E-A-M and Bar hinge</text>
+<text x="585" y="219" font-size="14">Cross-to-edge residual 0</text>
+<text x="585" y="263" fill="#a75620" font-size="17" font-weight="700">Folded THERE · FOUR × FOUR</text>
+<text x="585" y="288" font-size="14">Opposing normal · rigid +90° comparison</text>
+<text x="585" y="313" font-size="14">A/B inverse residual ≤ 4.44e-16</text>
+<path d="M30 366H908" stroke="#c5c3ba"/>
+<text x="30" y="392" font-size="14">Mounted closing and finite OVER ACROSS passage remain open.</text>
+</g>
+</svg>
