@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Independent Architectural Inspectioning](gobbs-one-working-machine/README.md) compares the installed entrance and pinned native course, follows one authored String, and proposes a single-aperture ordinary shell. Filed in isolated Inspectioning custody.
+
 [Bill Fourteenth’s first seated section](gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.
 
 [Regional custody and responsive IN-VOLUMING](gobs-twenty-eighth-re-standing.md) records the corrective RE-STEP witness, signed planar incidences and remaining registrations.

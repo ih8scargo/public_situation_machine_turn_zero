@@ -1,0 +1,412 @@
+{
+  "installed": {
+    "build": "9004965a38256989fd43fe004f97ba5542e96166",
+    "observations": [
+      {
+        "width": 1180,
+        "height": 920,
+        "hasTouch": false,
+        "opening": {
+          "heading": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.",
+          "phase": null,
+          "humanStanding": null,
+          "turn": null,
+          "holdingPresent": false,
+          "square": [
+            214,
+            70.4,
+            752,
+            752
+          ],
+          "cob": [
+            490.9,
+            382.8,
+            198.2,
+            197.1
+          ],
+          "cobId": "civic-rest-cob",
+          "glassLabel": "Touch the COB",
+          "sceneElements": 110,
+          "renderedControls": [
+            "Touch the COB",
+            "Touch the COB"
+          ]
+        },
+        "pageErrors": []
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "hasTouch": true,
+        "opening": {
+          "heading": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.",
+          "phase": null,
+          "humanStanding": null,
+          "turn": null,
+          "holdingPresent": false,
+          "square": [
+            8,
+            48.2,
+            374,
+            374
+          ],
+          "cob": [
+            145.7,
+            203.6,
+            98.6,
+            98
+          ],
+          "cobId": "civic-rest-cob",
+          "glassLabel": "Touch the COB",
+          "sceneElements": 110,
+          "renderedControls": [
+            "Touch the COB",
+            "Touch the COB"
+          ]
+        },
+        "pageErrors": []
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "hasTouch": true,
+        "opening": {
+          "heading": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.",
+          "phase": null,
+          "humanStanding": null,
+          "turn": null,
+          "holdingPresent": false,
+          "square": [
+            248.5,
+            75.1,
+            347.1,
+            347.1
+          ],
+          "cob": [
+            376.3,
+            219.3,
+            91.5,
+            91
+          ],
+          "cobId": "civic-rest-cob",
+          "glassLabel": "Touch the COB",
+          "sceneElements": 110,
+          "renderedControls": [
+            "Touch the COB",
+            "Touch the COB"
+          ]
+        },
+        "pageErrors": []
+      }
+    ]
+  },
+  "integratedFixture": {
+    "build": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+    "observations": [
+      {
+        "width": 1180,
+        "height": 920,
+        "hasTouch": false,
+        "opening": {
+          "heading": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.",
+          "phase": "rest",
+          "humanStanding": "BEFORE ENTRANCE",
+          "turn": "0",
+          "holdingPresent": false,
+          "square": [
+            38,
+            102.7,
+            1104,
+            1104
+          ],
+          "cob": [
+            579,
+            183.4,
+            84.6,
+            84.6
+          ],
+          "cobId": "civic-rest-cob",
+          "glassLabel": "Touch the COB",
+          "sceneElements": 1156,
+          "renderedControls": [
+            "Touch the COB",
+            "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.",
+            "AT REST · CUBICAL cages and SEVEN reference",
+            "Full signed reference",
+            "Face appointments and source gaps",
+            "Sounding through SEVEN",
+            "Enable browser audio",
+            "Mute",
+            "Table plane and Jacket",
+            "Still Regarding",
+            "Finite Ribbon passageway",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Registered Ribbonating section",
+            "Groundward Return",
+            "Close Groundward Return",
+            "Authenticate and Return",
+            "Ordinary Standing · Landinging, STAGING and Return",
+            "AT REST copyright Inscriptioning"
+          ]
+        },
+        "pageErrors": []
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "hasTouch": true,
+        "opening": {
+          "heading": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.",
+          "phase": "rest",
+          "humanStanding": "BEFORE ENTRANCE",
+          "turn": "0",
+          "holdingPresent": false,
+          "square": [
+            8,
+            80.5,
+            374,
+            374
+          ],
+          "cob": [
+            191.3,
+            107.9,
+            28.7,
+            28.7
+          ],
+          "cobId": "civic-rest-cob",
+          "glassLabel": "Touch the COB",
+          "sceneElements": 1156,
+          "renderedControls": [
+            "Touch the COB",
+            "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.",
+            "AT REST · CUBICAL cages and SEVEN reference",
+            "Full signed reference",
+            "Face appointments and source gaps",
+            "Sounding through SEVEN",
+            "Enable browser audio",
+            "Mute",
+            "Table plane and Jacket",
+            "Still Regarding",
+            "Finite Ribbon passageway",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Registered Ribbonating section",
+            "Groundward Return",
+            "Close Groundward Return",
+            "Authenticate and Return",
+            "Ordinary Standing · Landinging, STAGING and Return",
+            "AT REST copyright Inscriptioning"
+          ]
+        },
+        "pageErrors": []
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "hasTouch": true,
+        "opening": {
+          "heading": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE.",
+          "phase": "rest",
+          "humanStanding": "BEFORE ENTRANCE",
+          "turn": "0",
+          "holdingPresent": false,
+          "square": [
+            8,
+            95.2,
+            828,
+            828
+          ],
+          "cob": [
+            413.7,
+            155.9,
+            63.5,
+            63.5
+          ],
+          "cobId": "civic-rest-cob",
+          "glassLabel": "Touch the COB",
+          "sceneElements": 1156,
+          "renderedControls": [
+            "Touch the COB",
+            "PULL THE TAB TO STAND OPEN THE TOY BOX FROM HERE.",
+            "AT REST · CUBICAL cages and SEVEN reference",
+            "Full signed reference",
+            "Face appointments and source gaps",
+            "Sounding through SEVEN",
+            "Enable browser audio",
+            "Mute",
+            "Table plane and Jacket",
+            "Still Regarding",
+            "Finite Ribbon passageway",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Source, measurement and required registrations",
+            "Registered Ribbonating section",
+            "Groundward Return",
+            "Close Groundward Return",
+            "Authenticate and Return",
+            "Ordinary Standing · Landinging, STAGING and Return",
+            "AT REST copyright Inscriptioning"
+          ]
+        },
+        "pageErrors": []
+      }
+    ]
+  },
+  "connectedFixture": {
+    "build": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+    "results": [
+      {
+        "width": 1180,
+        "height": 920,
+        "door": "ROOMING/01",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "address": [
+          0,
+          0
+        ],
+        "bearing": 50.71059313749963,
+        "roundaboutBearings": {
+          "ROOMING/01": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "ROOMING/02": [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ],
+          "ROOMING/03": [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ],
+          "ROOMING/04": [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ],
+          "ROOMING/05": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "ROOMING/06": [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ],
+          "ROOMING/07": [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ],
+          "ROOMING/08": [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ]
+        },
+        "reloadSameReceipt": true,
+        "authenticatedReturnSameReceipt": true,
+        "repeatSwipePreservedReceipt": true,
+        "staleTokenRejected": true,
+        "offFootprintRejected": false,
+        "inauguralMaterialTurn": 0,
+        "authoredHead": "G",
+        "firstAuthoredSectionTurn": 1,
+        "finiteClosureAtFirstAuthoredTurn": false,
+        "recoveredSectionTurn": 3,
+        "recoveredPrecedingTurn": 2,
+        "exactSectionAfterRestart": true,
+        "exactCabinetAfterRestart": true
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "door": "ROOMING/01",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0.220001,
+          0.18
+        ],
+        "bearing": 49.53928869768182,
+        "roundaboutBearings": {
+          "ROOMING/01": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "ROOMING/08": [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ],
+          "ROOMING/07": [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ],
+          "ROOMING/06": [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ],
+          "ROOMING/05": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "ROOMING/04": [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ],
+          "ROOMING/03": [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ],
+          "ROOMING/02": [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ]
+        },
+        "reloadSameReceipt": true,
+        "authenticatedReturnSameReceipt": true,
+        "repeatSwipePreservedReceipt": true,
+        "staleTokenRejected": true,
+        "offFootprintRejected": true,
+        "inauguralMaterialTurn": 0,
+        "authoredHead": "G",
+        "firstAuthoredSectionTurn": 1,
+        "finiteClosureAtFirstAuthoredTurn": false,
+        "recoveredSectionTurn": 3,
+        "recoveredPrecedingTurn": 2,
+        "exactSectionAfterRestart": true,
+        "exactCabinetAfterRestart": true
+      }
+    ],
+    "restartPassed": true,
+    "rawWitnessCustody": "Disposable private verification. Summary excludes Holding, material IDs, Cabinet references, credentials, tokens and filings."
+  }
+}
