@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" role="img" aria-labelledby="title description">
+<title id="title">THREE motions, FOUR positions and FIVE reciprocal endpoints</title>
+<desc id="description">An ordinal diagram shows four positions at 0, 1, 4 and 5. Three intervals contain one, three and one reciprocal YT endpoints. A separate world section shows the Table center and invariant camera three extents above it, offset from the legacy square axle.</desc>
+<rect width="860" height="350" fill="#f6f2e8"/>
+<g font-family="sans-serif" fill="#222d33">
+<text x="26" y="38" font-size="23">THREE motions · FOUR positions · FIVE endpoints</text>
+<text x="26" y="62" font-size="14">Ordinal sequence. Physical spacing and detents await fitment.</text>
+<path d="M100 109H760 M100 109V131 M232 109V131 M628 109V131 M760 109V131" stroke="#275c66" fill="none" stroke-width="2"/>
+<g text-anchor="middle" font-size="15">
+<text x="100" y="101">0</text><text x="232" y="101">1</text><text x="628" y="101">4</text><text x="760" y="101">5</text>
+<text x="166" y="139">ONE</text><text x="430" y="139">TWO</text><text x="694" y="139">THREE</text>
+<text x="232" y="175">.5</text><text x="364" y="175">1</text><text x="496" y="175">1.5</text><text x="628" y="175">2</text><text x="760" y="175">2.5</text>
+</g>
+<path d="M26 198H834" stroke="#a3a49c"/>
+<text x="26" y="228" font-size="18">Native World X/Y section</text>
+<text x="26" y="252" font-size="14">Table line and Camera at Z = −2</text>
+<text x="26" y="273" font-size="14">Square axle centerline at Z = −3</text>
+<text x="26" y="300" font-size="14">Common cylindrical mounting remains open.</text>
+<path d="M488 324V309 M646 324V228 M567 276H725" stroke="#275c66" fill="none" stroke-width="2"/>
+<path d="M440 324H794" stroke="#a3a49c"/>
+<circle cx="646" cy="228" r="4" fill="#a7502e"/><circle cx="646" cy="276" r="4" fill="#a7502e"/>
+<text x="659" y="229" font-size="13">Camera [6,6,−2]</text><text x="648" y="293" font-size="13">Table datum [6,3,−2]</text>
+<text x="473" y="343" font-size="13">X=3</text><text x="632" y="343" font-size="13">X=6</text>
+</g>
+</svg>
