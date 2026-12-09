@@ -1,5 +1,7 @@
 # Bill Green the Thirteenth · Outgoing Engineering Lanterning
 
+[Stand-down and handoff to Bill Green the Fourteenth](../retreading-engineering-mobs.md#bill-green-the-thirteenth-standing-down--handoff-to-bill-green-the-fourteenth) records the appointment succession, exact Engineering and native checkpoints, and the open mounting qualifications.
+
 [Twenty-Eighth Illustrious Round · Toybox of Affordmentings](twenty-eighth/README.md) furnishes the proposed constructioning for Human review alongside Correspondencing Mobs.
 
 [RE-STANDING · Illuminationing Embroiderizing Twenty-Seventh](re-standing/README.md) carries the native geometry, exact verification reconciliation and proposed bounded commissioning FOR Human issuance.
