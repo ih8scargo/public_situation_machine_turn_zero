@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Following one Thing through the Machine](earline-approach/README.md) files the review for the revised Coming-Aboard and Human Furnishing Commissioning TOWARD Gobbs, with a native A/B Road and Letter Cage identity witness.
+
 [EARLINE · Second Inspectioning and Deconflictioning](earline-second/README.md) files the conjoint comparison with Bill Green the Fourteenth, revised Barrier and Preservation dispositions, and the scoped native Return witness FOR the Twenty-Ninth Aligning-Menting Round.
 
 [EARLINE · Inaugural Inspectioning of Human Furnishing](earline-inaugural/README.md) files the sealed first encounter and its provenance correction, the exact-revision browser witnesses, and the Barrier and Preservation Registers FOR the Twenty-Ninth Aligning-Menting Round.

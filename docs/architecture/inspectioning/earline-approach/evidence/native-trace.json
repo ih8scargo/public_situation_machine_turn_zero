@@ -1,0 +1,70 @@
+{
+  "scope": "In-memory prepared String and guarded computational TURN, followed through native A/B component inputs",
+  "prepared": {
+    "road_registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+    "material_turn": null,
+    "draft_revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+    "rooming": "ROOMING/01",
+    "pocketing": "rooming:pretend/01/pocketing/01",
+    "road_id": "ribbon-source-25"
+  },
+  "acquired": {
+    "binding": {
+      "authoredHead": null,
+      "cage": "inscription-letter-1",
+      "developedInterval": [
+        0,
+        0.07300216210888492
+      ],
+      "material": "card-pretend/3",
+      "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+      "road": "ribbon-source-25",
+      "roadRegistration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+      "sourceInterval": [
+        0,
+        0.04
+      ],
+      "sourcePurchase": [
+        0,
+        1
+      ],
+      "turn": 1
+    },
+    "turn": 1,
+    "same_head_and_tail_as_prepared": true,
+    "repeat_election_refused": true,
+    "a_and_b_same_ribbon_binding": true,
+    "a_and_b_same_cob_identity": true,
+    "source_specimen": {
+      "allocation": [
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "id": "inscription-letter-1",
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "letter": "T",
+      "source": "civic-registration.json#/registration/inscription/letters"
+    }
+  },
+  "baseline": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "withheld": {
+    "seam_common_point": null,
+    "carrier_thickness": null,
+    "inspected_lattice_cell": "EIGHT/7/7/7",
+    "lattice_to_carrier": null
+  },
+  "limits": "Ordinary approach, browser picking, actual Groundward filing, mounted transport and Human acceptance were not exercised."
+}
