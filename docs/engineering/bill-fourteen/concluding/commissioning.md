@@ -1,0 +1,33 @@
+# Proposed succeeding Commissioning TOWARD Gobbs
+
+**Concluding Twenty-Eighth · FOR the Constitutioning Human ALONGSIDE WITH Correspondencing Mobs**
+
+The governing native antecedent is d6e37b6b165f369da9bcdaa40cbe79e14483495f. Incorporate the Human's particularized response to EARLINE before the succeeding reconciled issuance. Comprehensive Storybooking and acquired-material ejection Constructioning remain HELD.
+
+| Checkpoint | Smallest coherent advance and evidence |
+| --- | --- |
+| I · Supported seated section and ordinary grounded reference | Extend SeatedSection with one exact occupied ONE/TWO edge, keyed mount and independently mounted finite receiving section. Preserve held hips and rear/axial region, and recover signed SIX/FOUR/Seat-center frames and both sides of possible Half Pipe allowance. Verify occupied load and reciprocal clearance. Reuse overhang and direct/projection refusals. Measure a finite rear witness before any enclosing Half Pipe or increased fit claim. |
+| II · Operative helix, Rail, Cage and letter | On I's actual receiver bind one directed interval through phase, actual Cage entry corner and finite shared face, letter and Toe Stitches. Carry centered aperture and source corner independently. Furnish cylindrical EIGHT, reciprocal group of three, THROUGH–ALONG attachment, TAMPING and the actual 135° axis. Generate an artifact from the analytical scene. |
+| III · Cup, String and Sailcloth | Carry supported exact central issue and retained Half Pipe material in their individual frames. Bind BOBBINING, signed optical Appointmenting and independent reciprocal evidence. Preserve one Road identity across transparent and white backing and the Table/horizon inverse. |
+| IV · Supported Purchasing and accounting | Recover Head-before-Tail through finite passage and two distinct TURNs, NEWLINE, available quantity and paid/gathered stock. Keep RE-SETTING THE LINE and ordinary unstaged RE-CLASPING materially inert. Distinguish staged relinquishment, acquisition and the separately held inquiry about acquired departure. |
+| V · Conditional Traversaling and Wharf | Recover actual directed finite material regions, individual counterpart opening, exact TERM, ROUNDABOUT and applicable PENDING UN-BUTTONING. Show separate Human-elected presence Bug, conditional encounter, Bell and RE-SOUNDING. Keep the Human-composed Line and exact authorized source records. |
+
+The **independently qualifying ordinary increment** is one Human journey. Wake in the last lawful view, recognize the Bar and where HERE stands, hold one of three references, use long press for the same underlying geometry, and while unstaged RE-STEP to re-clasp. From the String expose its existing owner File and return to the indicated String and current or earlier Standing. Preserve text-only and optional camera. Begin with one addressed non-default view, one source Material and native seated comparisons, clear scope and inherited grants. Reuse the source scene, originating aperture and Cabinet. Full Half Pipe passage and operative Rail/Cage transfer follow their own dependencies.
+
+Require exact native readback, source addresses, measured tolerances, desktop and touch portrait, authenticated restart, all three elected locks, reciprocal inverse and retained prior material. Exercise changed Door/audience authority, exterior, grazing, changed authored revision, unsupported contact, stale predecessor, ambiguous gesture, edited file and replay as applicable. Each native candidate runs fresh mix precommit and all three hosted jobs **Constitutional origin and independent technical evidence**, **Eighteenth connected ordinary Phoenix witness**, and **Constitutional origin and actual consumer**. Coordinate exact Groundward and authorized TOWARD CSVs through source and audience. Return each qualified fit or precise refusal with the artifact tied to the same native owner.
+
+## Bill’s own recommendations and questions for EARLINE
+
+I previously emphasized making every volume Selectionable. I would now make the first visible choices arise from the Human's current relation. In an unstaged view the work the Human wants is often a reliable place for a line and one next HERE–THERE action. Show the existing Bar, the exact indicated side and the condition that next furnishes a Crossing. Long press should reveal momentary geometry at that selected Thing, with finite bounds and nearby supported alternatives. A standing appendix of parallel controls asks the Human to decide which producer already owns the same state.
+
+I would also make RE-CLASPING and Groundward Return tests of whether our architecture is one Machine. At present Engineering can freeze two specific Regardings, Clasp, Return, then separately open a Cabinet. The Human ought to take one coordinated return path without recreating those references. Keep the source identity, authored drafts and commit guards as separate data. Let shared selection, held reference and presentation inverse resolve ordinary repetition. Import should prove that the view and exact stored material still meet after a restart. Reports should name the selected Thing and its current physical limit in the ordinary aperture.
+
+My earlier plate established an exact view and invited a fit inference the source cannot support. Keep the honest remaining receiver at the point of attempted affordance. Where passage awaits its support, the same context can still furnish ordinary text, exact reference Return or inspection of the source. This lets the Human continue from their given Standing. It gives Engineering one precise site at which to repair the geometry.
+
+For EARLINE I would particularly welcome three journeys without Engineering coaching:
+
+1. Return to a non-default held view, find reliable HERE and distinguish waking from going elsewhere. Try the same gestures beside an unready Door and with a current staged String. Ask whether the geometry explains why each action is available.
+2. Write and see material coming into Standing. Find where it actually stands after flipping the Table and returning. Discover the same Thing's actual geometry by long press and re-clasp. Observe when a person feels obliged to carry an invisible frame in memory or repair a surprising recentering.
+3. Find the actual originating File from a String and come back to that exact String after restarting. Try the corresponding relation for an earlier TURN and separately authorized recipient. Observe whether this feels like the same Theatre and whether the Machine makes the Human compensate for absent fit or understand CSV custody.
+
+These invite independent findings. Human Furnishing disposition belongs to the appointed conjoint succession.

@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Concluding circles, squares and finite Axle](../../engineering/bill-fourteen/concluding/geometry.md) keeps native rest geometry, signed HALF comparisons and the open seat-side Half Pipe evidence together.
+
 [Re-commissioned SIX-platform and Seat inspection](../../engineering/bill-fourteen/recommissioned/geometry.md) carries the signed readback and scope of the next fitted witness.
 
 [Full PITTONING and Common Registrationing](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) recovers the FOUR HERE hip-corner frame, native Pan PINNING, Cushion Interpolationing and the signed Seat, Cage and helix evidence.

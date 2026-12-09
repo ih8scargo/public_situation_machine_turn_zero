@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Fourteenth · Concluding Engineering for EARLINE](../../engineering/bill-fourteen/concluding/README.md) files the native geometric witness, ordinary affordment inventory and commissioned succession.
+
 [Bill Green the Fourteenth · Re-commissioning FROM WITHIN](../../engineering/bill-fourteen/recommissioned/README.md) files the generated SIX-platform comparison, owner-file Return and bounded next Commissioning.
 
 [Bill Green the Fourteenth · Continuing Inspectioning](../../engineering/bill-fourteen/continuing/README.md) records first seated-section verification, the open axial Relationing and the next fitted witness.
