@@ -264,11 +264,13 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                scope when is_binary(scope) <- row.standing["scope"],
                %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
                true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding,
+               cards = lane["cardMotor"] || inherited,
+               :ok <- expected_motor_sequence(cards, data),
                {:ok, evidence} <-
                  card_evidence(id, scope, row.standing["lanes"], role, operation, data),
                {:ok, next} <-
                  CardMotor.command(
-                   lane["cardMotor"] || inherited,
+                   cards,
                    role,
                    operation,
                    evidence |> Map.put("holding", holding)
@@ -302,6 +304,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       result
     end
   end
+
+  defp expected_motor_sequence(cards, %{"expected_sequence" => sequence}) do
+    if cards["sequence"] == sequence,
+      do: :ok,
+      else: {:error, "The signed native Standing has changed. Recover the current occasion."}
+  end
+
+  defp expected_motor_sequence(_, _), do: :ok
 
   defp card_evidence(id, scope, lanes, :ft, "appoint_harbor_mouthing", data) do
     with {:ok, entry} <- Cabinet.mouthing_source(id, lanes[scope], data["material"]) do

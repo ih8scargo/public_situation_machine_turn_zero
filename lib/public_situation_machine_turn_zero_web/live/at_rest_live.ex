@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestArrangement,
     AtRestComingAboard,
+    AtRestNativeIII,
     AtRestScene,
     CardMotor,
     TheatreStanding
@@ -44,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         address: nil,
         context: nil,
         rehearsal: AtRestComingAboard.initial(),
+        native_iii: AtRestNativeIII.initial(),
         disclosure: "hover"
       )
       |> refresh_context()
@@ -72,6 +74,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-native-iii", params, socket) when is_map(params) do
+    if current_packet?(socket, params) do
+      %{owner: owner, cards: cards, native_iii: local, address: selected} = socket.assigns
+
+      case AtRestNativeIII.operate(owner, cards, local, params, selected) do
+        {:ok, next} ->
+          socket = socket |> assign(:native_iii, next) |> refresh_context()
+          {:reply, %{context: socket.assigns.context}, socket}
+
+        {:error, reason} ->
+          socket = refresh_context(socket)
+          {:reply, %{refusal: reason, context: socket.assigns.context}, socket}
+      end
+    else
+      {:reply, %{refusal: "The signed native context has changed. Recover the current occasion."},
+       socket}
+    end
   end
 
   def handle_event("at-rest-rehearsal", params, socket) when is_map(params) do
@@ -217,14 +238,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           Map.take(thing, [:id, :source, :standing, :origin, :registration])
       end
 
-    # The read-only packet is scoped by the LiveView's signed owner session.
-    # Its receiver revision never grants a receiver or a material operation.
+    # LiveView scope and receiver revision identify the existing owner context.
+    # Each native operation also checks its own phase, Holding and sequence.
     packet = %{
       scope: socket.assigns.scope,
       geometry_revision: socket.assigns.scene.geometry_revision,
       receiver_revision: [standing["scope"], readback.revision, readback.sequence, address],
       frame: socket.assigns.scene.frame,
       selected: elected,
+      native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),
       standing: readback
     }
 
@@ -239,7 +261,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           Map.put(packet, :generation, 0)
       end
 
-    assign(socket, context: context, standing: readback)
+    assign(socket, context: context, standing: readback, cards: cards)
   end
 
   defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do

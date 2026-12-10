@@ -251,6 +251,25 @@
         <button type="button" data-sound="mute" aria-pressed="false">Mute</button>
         <span role="status">SOUNDING off</span>
       </div>
+      <details id="at-rest-native-iii" class="at-rest-help at-rest-rehearsal" phx-update="ignore">
+        <summary>Come Aboard</summary>
+        <div class="at-rest-rehearsal-instrument">
+          <button type="button" data-native-iii="touch">TOUCH · Come Aboard</button>
+          <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
+            <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
+              <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
+            <% end %>
+          </div>
+          <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
+          <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
+          <button type="button" data-native-iii="lock" hidden>LOCK Cross</button>
+          <button type="button" data-native-iii="unlock" hidden>Release LOCK</button>
+          <button type="button" data-native-iii="confirm" hidden>Confirm ROOMING</button>
+          <button type="button" data-native-iii="close" hidden>Withdraw from ROOMING</button>
+          <button type="button" data-native-iii="return" hidden>Return to prior view</button>
+        </div>
+        <p id="at-rest-native-status" role="status">AT REST</p>
+      </details>
       <details
         id="at-rest-coming-aboard"
         class="at-rest-help at-rest-rehearsal"

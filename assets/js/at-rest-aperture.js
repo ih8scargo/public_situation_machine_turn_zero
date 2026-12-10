@@ -180,6 +180,7 @@ class Aperture {
     this.retained = new Map()
     this.openRetained = new Set()
     this.rehearsal = {phase: "rest", step: 0}
+    this.native = {phase: "rest"}
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
     this.anchorSamples = new Map()
     this.mode = "orbit"
@@ -188,7 +189,7 @@ class Aperture {
     this.ray.params.Line2 = {threshold: 4}
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
-    this.listen(this.element("coming-aboard"), "toggle", event => {
+    for (const id of ["coming-aboard", "native-iii"]) this.listen(this.element(id), "toggle", event => {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
     })
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
@@ -826,6 +827,10 @@ class Aperture {
     const choice = event.target.closest("button[data-thing]")
     const view = event.target.closest("button[data-view]")
     const rehearsal = event.target.closest("button[data-rehearsal]")
+    const native = event.target.closest("button[data-native-iii]")
+    const door = event.target.closest("button[data-native-door]")
+    if (native) this.nativeAction(native.dataset.nativeIii)
+    if (door) this.select(door.dataset.nativeDoor)
     if (rehearsal) {
       const action = rehearsal.dataset.rehearsal
       const samples = action === "swirl" ? Array.from({length: 25}, (_, i) => {
@@ -1118,7 +1123,7 @@ class Aperture {
     this.invalidate()
   }
 
-  hitIds(event) {
+  hitIds(event, includeOccluded = false) {
     const bounds = this.canvas.getBoundingClientRect()
     const point = new THREE.Vector2(
       ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
@@ -1128,7 +1133,7 @@ class Aperture {
     const active = [...this.meshes.values()].filter(group => group.visible)
     const hits = this.ray.intersectObjects(active, true).filter(hit => this.withinSource(hit, point))
     const front = hits.find(hit => hit.object.isMesh && !hit.object.material.transparent)
-    const visible = front ? hits.filter(hit => hit.distance <= front.distance + 0.01) : hits
+    const visible = front && !includeOccluded ? hits.filter(hit => hit.distance <= front.distance + 0.01) : hits
     return [...new Set(visible.map(hit => hit.object.userData.id))]
   }
 
@@ -1142,7 +1147,8 @@ class Aperture {
   }
 
   pick(event) {
-    const ids = this.hitIds(event)
+    const visible = new Set(this.hitIds(event))
+    const ids = this.hitIds(event, true)
     const choices = this.element("hit-choices")
     if (!ids.length) {
       choices.hidden = true
@@ -1159,6 +1165,7 @@ class Aperture {
       button.type = "button"
       button.dataset.thing = id
       button.textContent = this.things.get(id).label
+      if (!visible.has(id)) button.textContent += " · behind foreground"
       return button
     }))
     this.element("pick-status").textContent = "Several Things meet here. Choose which to Regard."
@@ -1262,6 +1269,85 @@ class Aperture {
     })
   }
 
+  nativeAction(action, data = {}) {
+    if (action === "return") {
+      if (this.nativeView) {
+        this.model.view = this.nativeView
+        this.nativeView = null
+        this.invalidate()
+      } else this.act("return")
+      return
+    }
+    const params = {action, ...data}
+    if (action === "touch" && !this.nativeView)
+      this.nativeView = {...this.model.view, center: this.model.view.center.clone()}
+    if (action === "pocket") params.address = [0, 0]
+    if (action === "confirm") Object.assign(params, {token: this.native.token, face: "A"})
+    this.sendPreference("at-rest-native-iii", params, reply => {
+      if (reply.context) this.acceptReply(reply)
+      if (reply.refusal) this.element("native-status").textContent = reply.refusal
+    })
+  }
+
+  renderNative() {
+    const native = this.native
+    const panel = this.element("native-iii")
+    const rooming = native.phase === "rooming"
+    const within = native.phase === "within" || rooming
+    const selectedDoor = this.selected?.startsWith("ROOMING/")
+    const ordinal = selectedDoor && Number(this.selected.split("/")[1])
+    const visible = {touch: native.phase === "rest", door: within && selectedDoor,
+      pocket: rooming && !native.token, lock: rooming && Boolean(native.prospect) && !native.token,
+      unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
+      return: native.phase !== "rest"}
+    this.element("native-doors").hidden = !within
+    for (const button of panel.querySelectorAll("[data-native-door]"))
+      button.setAttribute("aria-pressed", String(button.dataset.nativeDoor === this.selected))
+    for (const button of panel.querySelectorAll("[data-native-iii]")) {
+      button.hidden = !visible[button.dataset.nativeIii]
+      if (button.dataset.nativeIii === "door" && ordinal) button.textContent = `Open ROOMING ${ordinal}`
+    }
+    const doorOrdinal = Number(native.door?.id.split("/")[1])
+    const notes = {
+      rest: "AT REST",
+      seated: "POOF · Draw the signed SWIRL in the aperture.",
+      within: "FROM WITHIN · Elect a Gallery Door.",
+      rooming: native.token ? `ROOMING ${doorOrdinal} · Cross locked for Confirmationing.` :
+        native.prospect ? `ROOMING ${doorOrdinal} · Cross prepared toward Pocketing 1.` :
+          `ROOMING ${doorOrdinal} · ${native.door?.floorSource}. The fitted passage remains open.`,
+      confirmed: `ROOMING 1 · Pocketing 1 confirmed · signed occasion ${native.receipt?.sequence}.`,
+      return: "Return to the signed Groundward Standing."
+    }
+    this.element("native-status").textContent = notes[native.phase]
+    panel.dataset.phase = native.phase
+    this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
+  }
+
+  renderNativeCross(table) {
+    if (!this.scene) return
+    const key = table ? JSON.stringify(table.table) : null
+    if (key === this.nativeCrossKey) return
+    this.nativeCrossKey = key
+    if (this.nativeCross) {
+      this.scene.remove(this.nativeCross)
+      for (const part of this.nativeCross.children) {
+        part.geometry.dispose()
+        part.material.dispose()
+      }
+      this.nativeCross = null
+    }
+    if (table) {
+      const [x, y, z] = table.table
+      const mark = 0.09
+      this.nativeCross = new THREE.Group()
+      this.nativeCross.add(line(table.tablePath, 0x93c9ba, 1.2),
+        line([[x - mark, y, z], [x + mark, y, z]], accent, 3),
+        line([[x, y, z - mark], [x, y, z + mark]], accent, 3))
+      this.scene.add(this.nativeCross)
+    }
+    this.invalidate()
+  }
+
   renderRehearsal() {
     const {phase, door, lock, reading} = this.rehearsal
     for (const button of this.element("coming-aboard").querySelectorAll("[data-rehearsal]")) {
@@ -1284,14 +1370,15 @@ class Aperture {
   rehearseGesture(event) {
     const {pointerId: id, type} = event
     const contact = this.rehearsalContact
+    const native = this.native.phase === "seated" && this.element("native-iii").open
+    const rehearsal = this.rehearsal.phase === "seated" && this.element("coming-aboard").open
     if (!contact && !(type === "pointerdown" && event.isPrimary && event.button === 0 &&
-        event.target === this.canvas && this.rehearsal.phase === "seated" &&
-        this.element("coming-aboard").open)) return false
+        event.target === this.canvas && (native || rehearsal))) return false
     if (contact && id !== contact.id) return true
     const rect = this.canvas.getBoundingClientRect()
     const sample = [550 * (event.clientX - rect.left) / rect.width, 544 * (event.clientY - rect.top) / rect.height]
     if (type === "pointerdown") {
-      this.rehearsalContact = {id, samples: [sample], yaw: this.model.view.yaw, radians: 0}
+      this.rehearsalContact = {id, native, samples: [sample], yaw: this.model.view.yaw, radians: 0}
       this.aperture.setPointerCapture(id)
       this.canvas.focus({preventScroll:true})
     } else if (type === "pointermove") {
@@ -1308,7 +1395,8 @@ class Aperture {
     } else {
       if (type === "pointerup") {
         contact.samples.push(sample)
-        this.rehearse("swirl", {samples: contact.samples})
+        if (contact.native) this.nativeAction("swirl", {samples: contact.samples})
+        else this.rehearse("swirl", {samples: contact.samples})
       }
       this.cancelRehearsalGesture()
     }

@@ -408,3 +408,6 @@
   padding-block: 0.3rem;
 }
 #at-rest-rehearsal-status { color: var(--muted); font-size: 0.78rem; }
+
+.at-rest-native-doors { display: flex; gap: 0.3rem; flex-wrap: wrap; inline-size: 100%; }
+#at-rest-native-status { color: var(--muted); font-size: 0.78rem; }

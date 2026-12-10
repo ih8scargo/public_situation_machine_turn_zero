@@ -1,0 +1,160 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
+  @moduledoc "Ordinary inaugural Holding, directed ROOMING and signed Confirmationing."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    FurnishingSurface,
+    InauguralComingAboard,
+    ResponsiveApproach,
+    StandingLandinging
+  }
+
+  alias PublicSituationMachineTurnZero.Grounding
+
+  def initial, do: %{prospect: nil, lock: nil}
+
+  def read(cards, local) do
+    phase = InauguralComingAboard.phase(cards)
+    room = InauguralComingAboard.elected_rooming(cards)
+
+    %{
+      phase: if(phase == "within" && room, do: "rooming", else: phase),
+      door: room && Map.take(room, ~w(id floorSource thresholdSource tableSource)),
+      prospect:
+        if(room && local.prospect && room["id"] == local.prospect["door"],
+          do: Map.take(local.prospect, ~w(door pocket address))
+        ),
+      token: if(local.lock && local.lock.sequence == cards["sequence"], do: local.lock.token),
+      table:
+        if(room || phase == "confirmed",
+          do: Map.take(FurnishingSurface.ordinary_table(cards), ~w(table tablePath tableSource))
+        ),
+      receipt: receipt(cards)
+    }
+  end
+
+  def operate(owner, cards, _local, %{"action" => "touch"}, _selected) do
+    with "rest" <- InauguralComingAboard.phase(cards),
+         {:ok, %{"id" => holding}} <- Grounding.open_personal(owner, :ft),
+         {:ok, _} <- command(owner, cards, holding, "inaugural_seat", %{}) do
+      {:ok, initial()}
+    else
+      {:error, reason} when is_binary(reason) -> {:error, reason}
+      _ -> {:error, "TOUCH requires AT REST and an available signed introductory Holding."}
+    end
+  end
+
+  def operate(owner, cards, _local, %{"action" => "swirl", "samples" => samples}, _selected) do
+    signed = InauguralComingAboard.signed_swirl(samples, StandingLandinging.aperture_origin())
+
+    if abs(signed) == 1 do
+      advance(owner, cards, "inaugural_within", %{"direction" => if(signed < 0, do: -1, else: 1)})
+    else
+      {:error, "The signed SWIRL stopped short of the native locative threshold."}
+    end
+  end
+
+  def operate(owner, cards, _local, %{"action" => "door"}, selected) do
+    with {id, [_ | _]} <- {selected, InauguralComingAboard.pockets(selected)},
+         %{"floorSource" => _, "thresholdSource" => _} <- ResponsiveApproach.rooming(id),
+         {:ok, next} <- advance(owner, cards, "inaugural_rooming", %{"door" => id}) do
+      {:ok, next}
+    else
+      {:error, _} = error -> error
+      _ -> {:error, "This surveyed Door has no directed receiver for ordinary inaugural ROOMING."}
+    end
+  end
+
+  def operate(owner, cards, _local, %{"action" => "close"}, _selected),
+    do: advance(owner, cards, "inaugural_rooming_close", %{})
+
+  def operate(_owner, cards, local, %{"action" => "pocket", "address" => address}, _selected) do
+    with "within" <- InauguralComingAboard.phase(cards),
+         %{"id" => door} <- InauguralComingAboard.elected_rooming(cards),
+         [pocket | _] <- InauguralComingAboard.pockets(door),
+         {:ok, prospect} <-
+           InauguralComingAboard.prospect(
+             door,
+             pocket["key"],
+             address,
+             ResponsiveApproach.initial()
+           ) do
+      {:ok, %{local | prospect: prospect, lock: nil}}
+    else
+      {:error, _} = error -> error
+      _ -> {:error, "Prepare a point in the directed first Pocketing from the elected ROOMING."}
+    end
+  end
+
+  def operate(
+        _owner,
+        cards,
+        %{prospect: %{} = prospect} = local,
+        %{"action" => "lock"},
+        _selected
+      ) do
+    door = prospect["door"]
+
+    case InauguralComingAboard.elected_rooming(cards) do
+      %{"id" => ^door} ->
+        {:ok, %{local | lock: %{token: Ecto.UUID.generate(), sequence: cards["sequence"]}}}
+
+      _ ->
+        {:error, "The prospective Cross must address the current signed ROOMING."}
+    end
+  end
+
+  def operate(_owner, _cards, local, %{"action" => "unlock"}, _selected),
+    do: {:ok, %{local | lock: nil}}
+
+  def operate(
+        owner,
+        cards,
+        %{lock: %{token: token, sequence: sequence}, prospect: prospect},
+        %{"action" => "confirm", "token" => token, "face" => "A"},
+        _selected
+      ) do
+    if cards["sequence"] == sequence do
+      advance(owner, cards, "inaugural_confirm", %{"lock" => prospect})
+    else
+      {:error, "The signed LOCK belongs to an earlier native Standing."}
+    end
+  end
+
+  def operate(_owner, _cards, _local, %{"action" => "confirm"}, _selected),
+    do: {:error, "Confirmationing needs the current unused LOCK on the originating Face."}
+
+  def operate(_, _, _, _, _), do: {:error, "This occasion has no appointed native III operation."}
+
+  defp advance(owner, cards, operation, data) do
+    with {:ok, %{"folder" => %{"id" => holding}}} <- Grounding.read(owner),
+         {:ok, _} <- command(owner, cards, holding, operation, data) do
+      {:ok, initial()}
+    else
+      {:error, reason} when is_binary(reason) -> {:error, reason}
+      _ -> {:error, "Recover the current signed Groundward Holding first."}
+    end
+  end
+
+  defp command(owner, cards, holding, operation, data) do
+    data =
+      Map.merge(data, %{"expected_holding" => holding, "expected_sequence" => cards["sequence"]})
+
+    Grounding.card_event(owner, :ft, operation, data, cards)
+  end
+
+  defp receipt(%{"inaugural_coming_aboard" => %{"phase" => "confirmed"} = standing} = cards) do
+    appointment = standing["evidence"]
+    event = Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm"))
+
+    %{
+      holding: standing["holding"],
+      sequence: event && event["occasion"],
+      source: event && event["reference"],
+      door: appointment["door"],
+      pocket: appointment["pocket"],
+      address: appointment["address"]
+    }
+  end
+
+  defp receipt(_), do: nil
+end
