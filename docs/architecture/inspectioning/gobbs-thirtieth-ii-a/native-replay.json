@@ -1,0 +1,149 @@
+{
+  "compiled_executable": "4d587abd43ce45e35dc11628aeb7670b4a372f2a",
+  "engineering_source": "93caf75ecd1dca6981ed7a83b95364f9d067280c",
+  "scope": "Native signed reference replay and scalar closure comparison",
+  "working_opening": [
+    3,
+    1.0999999999999999,
+    -1
+  ],
+  "prepared_tail": [
+    4.1609359488049815,
+    1.63,
+    -2.0501433146141057
+  ],
+  "chord": 1.6527169323439581,
+  "seam": [
+    [
+      1.0,
+      1.0999999999999999,
+      -1.0
+    ],
+    [
+      5.0,
+      1.0999999999999999,
+      -1.0
+    ]
+  ],
+  "transverse_purchase": [
+    [
+      1.8,
+      1.0999999999999999,
+      -1
+    ],
+    [
+      4.2,
+      1.0999999999999999,
+      -1
+    ]
+  ],
+  "prospective_waistband_developed_extent": 1.825054052722123,
+  "ordered_four_point_prospect": [
+    {
+      "inverse": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "order": 0,
+      "original": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_a": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_b": [
+        4.0,
+        4.02,
+        -2.0
+      ]
+    },
+    {
+      "inverse": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "order": 1,
+      "original": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_a": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_b": [
+        8.0,
+        4.02,
+        -2.0
+      ]
+    },
+    {
+      "inverse": [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      "order": 2,
+      "original": [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      "prospect_a": [
+        5.0,
+        3.4,
+        -5.0
+      ],
+      "prospect_b": [
+        8.0,
+        0.019999999999999574,
+        -3.0
+      ]
+    },
+    {
+      "inverse": [
+        1.0,
+        2.4,
+        -5.0
+      ],
+      "order": 3,
+      "original": [
+        1.0,
+        2.4,
+        -5.0
+      ],
+      "prospect_a": [
+        1.0,
+        3.4,
+        -5.0
+      ],
+      "prospect_b": [
+        4.0,
+        0.019999999999999574,
+        -3.0
+      ]
+    }
+  ],
+  "maximum_prospect_inverse_residual": 0.0,
+  "nominal_closure": {
+    "Table_datum": "3.02",
+    "unmounted_face_ceiling": "2.63",
+    "terminal_extent": "0.39",
+    "prospective_offsets": [
+      "0.00",
+      "0.13",
+      "0.26",
+      "0.39"
+    ],
+    "qualified_direction": null,
+    "mounted_transfer": null
+  }
+}

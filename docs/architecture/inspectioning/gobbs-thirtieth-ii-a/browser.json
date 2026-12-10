@@ -1,0 +1,465 @@
+{
+  "build": "4d587abd43ce45e35dc11628aeb7670b4a372f2a",
+  "profile": "thirtieth-at-rest",
+  "entrance": "http://127.0.0.1:4351/machine",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "input": "pointer and keyboard",
+      "square": {
+        "x": 207.671875,
+        "y": 85.375,
+        "width": 764.640625,
+        "height": 764.640625
+      },
+      "cob": {
+        "x": 539.0078125,
+        "y": 485.296875,
+        "width": 101.953125,
+        "height": 28
+      },
+      "boot": {
+        "usableFrameMs": 650,
+        "assets": [
+          {
+            "file": "/assets/css/app.css",
+            "bytes": 532962
+          },
+          {
+            "file": "/assets/js/app.js",
+            "bytes": 7032589
+          }
+        ]
+      },
+      "geometryBytes": 29143,
+      "nativeProducerUs": 966,
+      "sourceReadback": "Computatorium.reference/0 · seam",
+      "seam": {
+        "from": [
+          1,
+          1.0999999999999999,
+          -1
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "extent": 4,
+        "toward": [
+          5,
+          1.0999999999999999,
+          -1
+        ]
+      },
+      "yawTravelRadians": 9.7971643295514,
+      "aboveEye": [
+        4.877322570414084,
+        22.830394762126698,
+        -2.920647882433979
+      ],
+      "belowEye": [
+        4.877322570414084,
+        -14.830394762126698,
+        -2.920647882433979
+      ],
+      "initialCamera": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "initialSocketFrameBytes": [
+        73,
+        585,
+        940,
+        226,
+        52785,
+        63,
+        312,
+        402,
+        227,
+        342,
+        686,
+        227,
+        334,
+        666,
+        227,
+        353,
+        256,
+        230,
+        355,
+        258,
+        230,
+        342,
+        686,
+        230,
+        337,
+        141,
+        230,
+        585,
+        940,
+        226,
+        52788,
+        63,
+        343,
+        227,
+        687
+      ],
+      "readbackEvents": 9,
+      "clientOperations": 0,
+      "lifecycle": {
+        "unrelatedPatches": 2,
+        "retainedCanvas": true,
+        "receiverChangeCancelledCapture": true,
+        "staleGenerationIgnored": true,
+        "unknownAddressRefused": true,
+        "exactReturn": true,
+        "reconnectRestoredSource": true,
+        "generation": 3
+      },
+      "drag": {
+        "twoDragsMs": 487
+      },
+      "pointerFrames": [
+        9.2,
+        11.9,
+        13.1,
+        11.6,
+        11.9,
+        13.3,
+        12.4,
+        10.1,
+        12.2,
+        12.3,
+        10.5,
+        13.5,
+        11.6,
+        13.5,
+        13.3,
+        12.9,
+        12.7,
+        13.1,
+        12.9,
+        12.1,
+        13.3,
+        12.3,
+        12.6,
+        10.9,
+        12.9,
+        13.6,
+        11.5,
+        13.4
+      ],
+      "exactReturn": true,
+      "offFootprint": "refused",
+      "overlap": true,
+      "enlargedText": "125% CSS font",
+      "rotation": "viewport swap",
+      "unchangedStanding": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "emulated touch and keyboard",
+      "square": {
+        "x": 12,
+        "y": 190.53125,
+        "width": 366,
+        "height": 366
+      },
+      "cob": {
+        "x": 144.0234375,
+        "y": 388.203125,
+        "width": 101.953125,
+        "height": 28
+      },
+      "boot": {
+        "usableFrameMs": 631,
+        "assets": [
+          {
+            "file": "/assets/css/app.css",
+            "bytes": 532962
+          },
+          {
+            "file": "/assets/js/app.js",
+            "bytes": 7032589
+          }
+        ]
+      },
+      "geometryBytes": 29143,
+      "nativeProducerUs": 895,
+      "sourceReadback": "Computatorium.reference/0 · seam",
+      "seam": {
+        "from": [
+          1,
+          1.0999999999999999,
+          -1
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "extent": 4,
+        "toward": [
+          5,
+          1.0999999999999999,
+          -1
+        ]
+      },
+      "yawTravelRadians": 9.801768670557735,
+      "aboveEye": [
+        4.879255370261143,
+        22.830394762126698,
+        -2.9189061079384797
+      ],
+      "belowEye": [
+        4.879255370261143,
+        -14.830394762126698,
+        -2.9189061079384797
+      ],
+      "initialCamera": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "initialSocketFrameBytes": [
+        73,
+        585,
+        940,
+        226,
+        52785,
+        63,
+        312,
+        402,
+        227,
+        342,
+        686,
+        230
+      ],
+      "readbackEvents": 4,
+      "clientOperations": 0,
+      "lifecycle": null,
+      "drag": {
+        "twoDragsMs": 549
+      },
+      "pointerFrames": [
+        24.7,
+        32.6,
+        32.9,
+        30.1,
+        29.9,
+        29.2,
+        29.7,
+        29.7,
+        30.7,
+        30.1,
+        28.8,
+        29.4,
+        28,
+        25.7,
+        32.1,
+        32.7,
+        32.9,
+        30.1,
+        30.4,
+        30.3,
+        30.3,
+        29.7,
+        29.6,
+        30,
+        29.7,
+        29.9,
+        30.3,
+        30.1
+      ],
+      "exactReturn": true,
+      "offFootprint": "refused",
+      "overlap": true,
+      "enlargedText": "125% CSS font",
+      "rotation": "viewport swap",
+      "unchangedStanding": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "emulated touch and keyboard",
+      "square": {
+        "x": 308.828125,
+        "y": 63.171875,
+        "width": 226.34375,
+        "height": 226.34375
+      },
+      "cob": {
+        "x": 371.0234375,
+        "y": 190,
+        "width": 101.953125,
+        "height": 28
+      },
+      "boot": {
+        "usableFrameMs": 637,
+        "assets": [
+          {
+            "file": "/assets/css/app.css",
+            "bytes": 532962
+          },
+          {
+            "file": "/assets/js/app.js",
+            "bytes": 7032589
+          }
+        ]
+      },
+      "geometryBytes": 29143,
+      "nativeProducerUs": 829,
+      "sourceReadback": "Computatorium.reference/0 · seam",
+      "seam": {
+        "from": [
+          1,
+          1.0999999999999999,
+          -1
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "extent": 4,
+        "toward": [
+          5,
+          1.0999999999999999,
+          -1
+        ]
+      },
+      "yawTravelRadians": 9.81667781132751,
+      "aboveEye": [
+        4.885458518886572,
+        22.830394762126698,
+        -2.913205388829638
+      ],
+      "belowEye": [
+        4.885458518886572,
+        -14.830394762126698,
+        -2.913205388829638
+      ],
+      "initialCamera": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "initialSocketFrameBytes": [
+        73,
+        585,
+        940,
+        226,
+        52785,
+        63,
+        312,
+        402,
+        230,
+        342,
+        686,
+        227
+      ],
+      "readbackEvents": 4,
+      "clientOperations": 0,
+      "lifecycle": null,
+      "drag": {
+        "twoDragsMs": 590
+      },
+      "pointerFrames": [
+        33.2,
+        33.1,
+        33.2,
+        33.2,
+        30.4,
+        30.3,
+        29.7,
+        29.7,
+        30.4,
+        30.6,
+        29.9,
+        29.7,
+        30,
+        30.2,
+        32.3,
+        33,
+        33,
+        33.3,
+        30.2,
+        29.8,
+        29.7,
+        29.8,
+        30.4,
+        30.1,
+        30.7,
+        29.6,
+        29.5,
+        29.4
+      ],
+      "exactReturn": true,
+      "offFootprint": "refused",
+      "overlap": true,
+      "enlargedText": "125% CSS font",
+      "rotation": "viewport swap",
+      "unchangedStanding": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}
