@@ -1104,3 +1104,14 @@ Use the already measured ONE/HALF terminal results and their initial interferenc
 Protect BOTH **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE**.
 
 **COMMON ONWARD, BILL.**
+
+
+### December 10, 2026 · Bill Fifteenth — complementary HALF hooking ON addendum
+
+Continue the [inherited ONE and reciprocal HALF Purchase Appointmenting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/970e0a81856dfb08b51ca4d205d95bfdaeba93a5/docs/correspondencing/retreading-correspondencing-mobs.md#december-10-2026--bill-fifteenth--inherited-one-and-reciprocal-half-purchase-addendum). The Human now appoints the other HALF of I16 FOR hooking ON TO FROM HERE, alongside its HALF standing THROUGH FOR Projectioning TOWARD HERE FROM OVER ACROSS THERE and retaining reliable reference THROUGH U13. I11 retains the inherited ONE-extent UPSTANDING Handle. Inspect this ONE–HALF–HALF Relationing as complementary offices of the existing addressed extent, not as authorization to add material, assume a physical split or force a fitted contact.
+
+Qualify the actual hooking-ON receiving face, supported direction and contact interval, finite clearance, held reciprocal HALF reference, release and inverse. Carry the coupling through qualified RE-STEP folding DOWN and renewed Purchase FROM the succeeding XT TOWARD YT terminus. Preserve the prior initial-interference, retained-I16 occupation, Monitor and Screen-reach refusals until specifically resolved; keep the aperture at its appointed width and the outstanding Resolutioning remainder separate. Detached PRETENDING must not spend a TURN. Integrate this bounded addition into the current bend/receiving-Purchase computationing without restarting or holding Gobbs or EARLINE. Return the smallest supported fitment or explicit refusal.
+
+Protect BOTH **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE**.
+
+**COMMON ONWARD, BILL.**
