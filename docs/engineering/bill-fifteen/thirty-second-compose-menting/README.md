@@ -8,6 +8,10 @@ The seated Eye and sacral rays resolve a source-bound center for the ONE compari
 
 The native Motor prepared one synthetic authored **T** with no acquired material, receipt or TURN advancement. The same native historical T specimen is used for the detached shape comparison. The low signed sweep clears the modeled Monitor, Glass, Seat Back, Square Axle and mounted NINTH stock. The raised control intersects both Monitor and Glass. The same specimen reverses exactly in the signed sweep. Its separately prepared face-local transport reverses to numerical tolerance. Its mounted Tail, actual STAGING, consequential Phase V and authenticated acquired Return retain their own qualifications. [Executed native witness](evidence/native.json) · [Manifold and reciprocal comparison](evidence/comparisons.json)
 
+### Supplemental RIBBON and BRIDGE
+
+The Human appoints CUBICAL TWO as available STAGING space and the RIBBON as the material actually issued. The supplemental replay preserves the full-cube interference as a negative control. It finds a finite lower RIBBON and T passage in the detached comparison and a raised RIBBON refusal against Monitor and Glass. The source-bound issuing lip and candidate ONE still have measured misses, and installed thickness remains open. [Supplemental Return](ribbon/README.md) · [Plate E · The issued RIBBON and its BRIDGE](ribbon/plate-e-issued-ribbon.svg) · [Revised proposed Constructioning](constructioning.md)
+
 ### The four plates
 
 | Plate | Registered view and its scope |
@@ -30,4 +34,4 @@ node evidence/compare.mjs "$PSM_NINTH_CHECKOUT" | cmp - evidence/comparisons.jso
 python3 evidence/plates.py
 ```
 
-Take the [integrated proposed Constructioning toward Gobbs](constructioning.md) into conjoint Regarding after exact reconciliation of Gobbs's Thirty-First. The original 69 requirements and sixteen witnesses, the mounted NINTH, separately authorized native III and EARLINE's independent appointment carry forward. The Constitutioning Human retains issuance of the succeeding Constructioning and eventual Human Furnishing acceptance. [Engineering RE-TREADING](../../retreading-engineering-mobs.md)
+The [continuing Thirty-First Inspectioning](../thirty-first-cabinet-work/continuing-human-furnishing/README.md) reconciles Gobbs's published executable and Correspondencing Mobs' handoff. The [integrated proposed Constructioning toward Gobbs](constructioning.md) stands for conjoint Regarding. The original 69 requirements and sixteen witnesses, the mounted NINTH, separately authorized native III and EARLINE's independent appointment carry forward. The Constitutioning Human retains issuance of the succeeding Constructioning and eventual Human Furnishing acceptance. [Engineering RE-TREADING](../../retreading-engineering-mobs.md)
