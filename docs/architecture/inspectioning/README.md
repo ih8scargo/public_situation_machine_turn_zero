@@ -4,6 +4,7 @@ These repository copies capture the architectural findings at the **27 November 
 
 | Record | Use |
 | --- | --- |
+| [Gobbs · Thirtieth II-A RE-STANDING entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2588a615cc1adb50c8718389fb4c21a149685f81/docs/architecture/inspectioning/gobbs-thirtieth-ii-a/README.md) | Exact experimental checkpoint, connected browser and native witnesses, and private reproduction steps. The full Table-to-Gauge course and independent Seat inventory reconciliation remain open. |
 | [Gobbs · Thirtieth AT REST RE-STANDING entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c1a7cd3c4e9a9c8a5810595fa19e12ec8ac293d5/docs/architecture/inspectioning/gobbs-thirtieth-at-rest/README.md) | Checkpoint One experimental build, source inventory, connected browser evidence and private launch instructions. Coming-Aboard Constructioning remains HELD. |
 | [Recovering the Furnished Appliance](recovering-the-furnished-appliance.md) and [source register](furnished-appliance-sources.md) | Articulated Human at TWO, invariant SIX, CLASP and UN-CLASP, per-Tuple Ship SEVENTH variance and projection through the Pointer and String. Read later supersessions below. |
 | [From Within the Mixing Chamber](mixing-chamber.md) and [source provenance](mixing-chamber-sources.md) | R58 material and the Gallery inlet, signed Gauge encounters, bounded SIXTH–SEVENTH mating and the prospective material succession. |
