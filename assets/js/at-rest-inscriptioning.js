@@ -80,6 +80,19 @@ export function clearsFootprint({left, top, width, height}, footprint, margin = 
     clip(points, planes, mix).length === 0)
 }
 
+// Clip the protected shapes to the thin screen-space strip occupied by a connector.
+export function clearsConnection(from, to, footprint) {
+  const dx = to[0] - from[0]
+  const dy = to[1] - from[1]
+  const length = Math.hypot(dx, dy)
+  if (length < 4) return false
+  const along = ([x, y]) => ((x - from[0]) * dx + (y - from[1]) * dy) / length
+  const side = ([x, y]) => ((x - from[0]) * dy - (y - from[1]) * dx) / length
+  const planes = [along, p => length - along(p), p => 2 + side(p), p => 2 - side(p)]
+  const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
+  return footprint.every(({points}) => clip(points, planes, mix).length === 0)
+}
+
 const inset = 7
 const gap = 12
 
@@ -93,7 +106,7 @@ export function inscriptionBox(offset, anchor, size, viewport, footprint) {
     clearsFootprint(rect, footprint) ? rect : null
 }
 
-export function placeInscription(anchor, size, viewport, footprint, preferred, previous) {
+export function placeInscription(anchor, size, viewport, footprint, preferred, previous, subject = []) {
   const {width, height} = size
   const [x, y] = anchor
   const bounds = footprint.length
@@ -104,7 +117,13 @@ export function placeInscription(anchor, size, viewport, footprint, preferred, p
   const left = bounds.left - x - width - gap
   const right = bounds.right - x + gap
   const clamp = (value, max) => Math.max(inset, Math.min(value, max - inset))
+  const diagonals = subject.length ? [-1, 1].map(sign => {
+    const reach = Math.max(...subject.flatMap(({points}) =>
+      points.map(p => sign * (p[0] - x) + y - p[1]))) / 2 + gap
+    return [sign * reach - (sign < 0 ? width : 0), -reach - height]
+  }) : []
   const candidates = [
+    ...diagonals,
     [gap, -height - gap], [-width - gap, -height - gap],
     [gap, gap], [-width - gap, gap],
     [-width / 2, above], [-width / 2, below],

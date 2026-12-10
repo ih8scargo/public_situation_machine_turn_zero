@@ -46,8 +46,9 @@
             </div>
             <div id="at-rest-current" class="at-rest-readback" hidden>
               <span class="at-rest-connection" data-field="connection" aria-hidden="true" hidden></span>
+              <button id="at-rest-thing" type="button" class="at-rest-sign-title"></button>
               <details id="at-rest-readback-details">
-                <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
+                <summary id="at-rest-details-toggle">Source details</summary>
                 <div class="at-rest-source-detail">
                   <p id="at-rest-office"></p>
                   <dl id="at-rest-registration"></dl>
@@ -71,6 +72,7 @@
                   <div class="at-rest-sign-tools" aria-label="Arrange this Inscriptioning">
                     <button type="button" data-sign-width="-24">Narrower</button>
                     <button type="button" data-sign-width="24">Wider</button>
+                    <button type="button" data-sign-retain aria-pressed="false">Retain</button>
                     <button type="button" data-sign-hide>Hide</button>
                   </div>
                 </div>
@@ -92,16 +94,32 @@
             <div id="at-rest-retained"></div>
             <details id="at-rest-things" class="at-rest-things">
               <summary>Regard a Thing</summary>
-              <div id="at-rest-thing-list">
-                <%= for thing <- @scene.things do %>
-                  <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
-                    {thing.label}
+              <div class="at-rest-thing-menu">
+                <details id="at-rest-saved">
+                  <summary>Saved signs</summary>
+                  <button type="button" id="at-rest-reopen-retained" aria-pressed="false" hidden>
+                    Show retained signs
                   </button>
-                <% end %>
+                  <div id="at-rest-saved-list" class="at-rest-saved-list"></div>
+                </details>
+                <section id="at-rest-placement-reading" hidden>
+                  <p id="at-rest-placement-status" role="status"></p>
+                  <details>
+                    <summary>Read selected Thing</summary>
+                    <p id="at-rest-placement-office"></p>
+                    <p id="at-rest-placement-source"></p>
+                  </details>
+                </section>
+                <div id="at-rest-thing-list">
+                  <%= for thing <- @scene.things do %>
+                    <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
+                      {thing.label}
+                    </button>
+                  <% end %>
+                </div>
               </div>
             </details>
             <p id="at-rest-pick-status" class="sr-only" role="status"></p>
-            <p id="at-rest-placement-status" class="sr-only" role="status"></p>
             <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
             <p id="at-rest-fallback" class="at-rest-fallback" hidden>
               Spatial Viewing is unavailable. The Thing list carries the native readback.

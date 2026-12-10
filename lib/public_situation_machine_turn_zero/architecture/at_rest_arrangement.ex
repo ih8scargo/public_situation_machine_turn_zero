@@ -13,36 +13,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestArrangement do
   def arrange(owner, address, params) when is_map(params) do
     with true <- map_size(params) > 0,
          true <- Enum.all?(params, &valid?/1) do
-      change(owner, address, params, %{})
+      change(owner, address, params)
       :ok
     else
       _ -> {:error, :arrangement}
     end
   end
 
-  def elect(owner, address, source) do
-    change(owner, address, %{"source" => source, "hidden" => false}, %{"_active" => address})
+  def elect(owner, address, source, reopen) do
+    patch = if reopen, do: %{"source" => source, "hidden" => false}, else: %{"source" => source}
+    change(owner, address, patch)
   end
 
-  defp change(owner, address, patch, top) do
+  defp change(owner, address, patch) do
     # Merge a single field patch atomically. Concurrent signs and unrelated
     # fields of the same sign retain their own saved preferences.
     Repo.query!(
       """
       INSERT INTO at_rest_arrangements (owner, arrangement)
-      VALUES ($1, $5)
+      VALUES ($1, $4)
       ON CONFLICT (owner) DO UPDATE SET arrangement =
         jsonb_set(at_rest_arrangements.arrangement, ARRAY[$2::text],
-          COALESCE(at_rest_arrangements.arrangement->$2::text, '{}'::jsonb) || $3::jsonb)
-        || $4::jsonb
+          CASE
+            WHEN $3::jsonb ? 'source' AND
+                 at_rest_arrangements.arrangement->$2::text->>'source'
+                   IS DISTINCT FROM ($3::jsonb->>'source')
+            THEN $3::jsonb
+            ELSE COALESCE(at_rest_arrangements.arrangement->$2::text, '{}'::jsonb) || $3::jsonb
+          END)
       """,
-      [key(owner), address, patch, top, Map.put(top, address, patch)]
+      [key(owner), address, patch, %{address => patch}]
     )
   end
 
   defp key(owner), do: :sha256 |> :crypto.hash(owner) |> Base.encode16(case: :lower)
 
-  defp valid?({field, value}) when field in ~w(expanded hidden muted), do: is_boolean(value)
+  defp valid?({field, value}) when field in ~w(expanded hidden retained muted),
+    do: is_boolean(value)
+
   defp valid?({"offset", nil}), do: true
   defp valid?({"offset", [x, y]}), do: point?(x) and point?(y)
   defp valid?({"width", width}), do: is_integer(width) and width in 160..400

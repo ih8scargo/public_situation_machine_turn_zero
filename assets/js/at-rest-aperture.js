@@ -2,7 +2,7 @@ import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
-import {attachmentPoints, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
+import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {AtRestSounding} from "./at-rest-sounding"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
@@ -157,6 +157,7 @@ class Aperture {
     this.offsets = new Map()
     this.placements = new Map()
     this.retained = new Map()
+    this.openRetained = new Set()
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
     this.anchorSamples = new Map()
     this.mode = "orbit"
@@ -165,6 +166,14 @@ class Aperture {
     this.ray.params.Line2 = {threshold: 4}
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
+    this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
+    this.listen(this.element("saved-list"), "click", event => {
+      const address = event.target.closest("button[data-reopen]")?.dataset.reopen
+      if (!address) return
+      this.element("things").open = false
+      this.element("things").querySelector("summary").focus()
+      this.sendPreference("at-rest-reopen", {address}, reply => this.acceptReply(reply))
+    })
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -226,7 +235,8 @@ class Aperture {
 
   syncContext(restore = false) {
     const request = this.contextRequest = {}
-    const params = restore && this.selected ? {restore: this.selected} : {}
+    const params = restore && this.selected
+      ? {restore: this.selected, source: this.things.get(this.selected).source} : {}
     this.hook.pushEvent("at-rest-context", params, reply => {
       if (this.contextRequest !== request) return
       this.contextRequest = null
@@ -247,11 +257,13 @@ class Aperture {
         if (typeof stored?.source !== "string" || this.things.get(id)?.source !== stored.source) continue
         const state = this.offsets.get(id) ?? {}
         Object.assign(state, {known: true, preferred: stored.offset, width: stored.width,
-          openPreference: stored.expanded ?? true, hidden: stored.hidden ?? false})
+          openPreference: stored.expanded ?? true, hidden: stored.hidden ?? false,
+          retained: stored.retained === true})
         this.offsets.set(id, state)
       }
     }
     this.receiveContext(context, snapshot)
+    this.updateSavedSigns()
     this.placeLabelsIfReady()
   }
 
@@ -260,7 +272,7 @@ class Aperture {
   }) {
     if (!this.context) return
     this.hook.pushEvent(event, {...data, scope: this.context.scope,
-      geometry_revision: this.context.geometry_revision}, reply)
+      geometry_revision: this.context.geometry_revision, receiver_revision: this.context.receiver_revision}, reply)
   }
 
   saveSign(address, changes) {
@@ -270,7 +282,8 @@ class Aperture {
   field(panel, name) { return panel.querySelector(`[data-field="${name}"]`) }
 
   registerSign(panel) {
-    this.listen(this.field(panel, "thing"), "click", event => {
+    this.listen(this.field(panel, "thing"), "click", () => this.select(panel.dataset.source, true))
+    this.listen(this.field(panel, "details-toggle"), "click", event => {
       event.preventDefault()
       const id = panel.dataset.source
       const open = !this.field(panel, "readback-details").open
@@ -284,23 +297,63 @@ class Aperture {
     }
     this.listen(grip, "keydown", event => this.keyInscription(event, panel.dataset.source))
     this.listen(panel, "click", event => {
-      const control = event.target.closest("button[data-sign-width],button[data-sign-hide]")
+      const control = event.target.closest("button[data-sign-width],button[data-sign-hide],button[data-sign-retain]")
       if (!control) return
       const id = panel.dataset.source
       const state = this.offsets.get(id)
       if (control.hasAttribute("data-sign-hide")) {
         state.hidden = true
         this.saveSign(id, {hidden: true})
+      } else if (control.hasAttribute("data-sign-retain")) {
+        state.retained = !state.retained
+        if (state.retained) this.openRetained.add(id)
+        else this.openRetained.delete(id)
+        this.saveSign(id, {retained: state.retained})
       } else {
         state.width = Math.min(400, Math.max(160, (state.width ?? 216) + Number(control.dataset.signWidth)))
         this.saveSign(id, {width: state.width})
       }
+      this.updateSavedSigns()
       this.placeLabelsIfReady()
     })
     this.listen(this.field(panel, "follow"), "click", event =>
       this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
         reply => this.acceptReply(reply)))
     this.listen(this.field(panel, "coupon"), "click", () => this.inspectCoupon(panel))
+  }
+
+  updateSavedSigns() {
+    const list = this.element("saved-list")
+    const retained = []
+    for (const [address, state] of this.offsets) {
+      if (!state.known) continue
+      let button = list.querySelector(`[data-reopen="${CSS.escape(address)}"]`)
+      if (!button) {
+        button = document.createElement("button")
+        button.type = "button"
+        button.dataset.reopen = address
+        list.append(button)
+      }
+      button.textContent = `${state.hidden ? "Reveal" : "Reopen"} ${this.things.get(address).label}`
+      if (state.retained && !state.hidden) retained.push(address)
+    }
+    const control = this.element("reopen-retained")
+    control.hidden = retained.length === 0
+    const opened = retained.length > 0 && retained.every(id => this.openRetained.has(id))
+    control.setAttribute("aria-pressed", String(opened))
+    control.textContent = opened ? "Close retained signs" : "Show retained signs"
+  }
+
+  toggleRetained() {
+    const close = this.element("reopen-retained").getAttribute("aria-pressed") === "true"
+    this.openRetained.clear()
+    if (!close) {
+      for (const [id, state] of this.offsets) {
+        if (state.retained && !state.hidden) this.openRetained.add(id)
+      }
+    }
+    this.updateSavedSigns()
+    this.placeLabelsIfReady()
   }
 
   receiveContext(packet, snapshot = false) {
@@ -328,11 +381,15 @@ class Aperture {
     this.context = packet
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
-    if (packet.selected) {
-      this.selected = packet.selected.id
+    this.selected = packet.selected?.id
+    if (this.selected) {
       this.aperture.dataset.selected = this.selected
       this.renderReadback(packet.selected)
-      if (this.meshes && this.aperture.dataset.renderer === "three") this.updateSelection()
+    } else delete this.aperture.dataset.selected
+    if (this.meshes && this.aperture.dataset.renderer === "three") {
+      this.element("center").disabled = !this.selected
+      this.element("isolate").disabled = !this.selected
+      this.updateSelection()
     }
   }
 
@@ -494,7 +551,7 @@ class Aperture {
     else primary.hidden = true
     for (const [id, state] of this.offsets) {
       const existing = this.retained.get(id)
-      if (!state.known || state.hidden || fallback || id === active?.id) {
+      if (!state.retained || !this.openRetained.has(id) || state.hidden || fallback || id === active?.id) {
         if (existing) existing.hidden = true
         continue
       }
@@ -507,7 +564,7 @@ class Aperture {
       this.field(primary, "move-inscription").hidden = true
       primary.style.removeProperty("--at-rest-context-x")
       primary.style.removeProperty("--at-rest-context-y")
-      delete primary.dataset.edge
+      primary.toggleAttribute("data-active", true)
       this.field(primary, "connection").hidden = true
       return
     }
@@ -517,23 +574,38 @@ class Aperture {
       .map(control => screenBox(control.getBoundingClientRect(), viewport))
     const protectedIds = new Set(entries.filter(([id]) => !this.offsets.get(id)?.hidden)
       .flatMap(([id]) => [id, ...(relatedFootprints[id] ?? [])]))
-    const protectedThings = [...protectedIds].filter(id => this.meshes.get(id)?.visible)
-      .map(id => this.things.get(id))
-    if (this.comparisonPaths?.length) protectedThings.push({shapes: this.comparisonPaths})
-    this.protectedFootprint = screenFootprint(protectedThings, this.camera, viewport)
+    const footprints = new Map([...protectedIds].filter(id => this.meshes.get(id)?.visible)
+      .map(id => [id, screenFootprint([this.things.get(id)], this.camera, viewport)]))
+    this.protectedFootprint = [...footprints.values()].flat()
+    if (this.comparisonPaths?.length)
+      this.protectedFootprint.push(...screenFootprint([{shapes: this.comparisonPaths}], this.camera, viewport))
     for (const [id, panel] of entries) {
-      const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles)
+      panel.toggleAttribute("data-active", id === active?.id)
+      const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles, footprints.get(id))
       if (placement) {
         this.placements.set(id, placement)
-        obstacles.push(screenBox(panel.getBoundingClientRect(), viewport))
+        placement.obstacle = screenBox(panel.getBoundingClientRect(), viewport)
+        obstacles.push(placement.obstacle)
         if (id === active?.id) this.placement = placement
       }
     }
+    if (this.placement) {
+      const otherSources = [...footprints].filter(([id]) => id !== active.id).flatMap(([, parts]) => parts)
+      this.lightConnection(primary, this.things.get(active.id), this.placement,
+        [...otherSources, ...obstacles.filter(p => p !== this.placement.obstacle)])
+    }
     const status = this.element("placement-status")
-    const summary = active && !this.placement && !this.offsets.get(active.id)?.hidden
-      ? `${this.things.get(active.id).label} has no clear visible attachment in this view. The selection is retained.`
-      : ""
-    if (status.textContent !== summary) status.textContent = summary
+    const reading = this.element("placement-reading")
+    reading.hidden = !active || Boolean(this.placement)
+    if (!reading.hidden) {
+      const thing = this.things.get(active.id)
+      const hidden = this.offsets.get(active.id)?.hidden
+      const notice = hidden ? `${thing.label} · sign hidden.` :
+        `${thing.label} has no clear visible attachment in this view.`
+      if (status.textContent !== notice) status.textContent = notice
+      this.element("placement-office").textContent = thing.standing
+      this.element("placement-source").textContent = thing.source
+    }
   }
 
   makeRetained(id) {
@@ -545,10 +617,14 @@ class Aperture {
     return panel
   }
 
-  placeSign(thing, readback, viewport, obstacles) {
+  placeSign(thing, readback, viewport, obstacles, subject) {
     const details = this.field(readback, "readback-details")
     const state = this.offsets.get(thing.id) ?? {}
     this.field(readback, "move-inscription").hidden = false
+    this.field(readback, "connection").hidden = true
+    const retain = readback.querySelector("[data-sign-retain]")
+    retain.setAttribute("aria-pressed", String(Boolean(state.retained)))
+    retain.textContent = state.retained ? "Release" : "Retain"
     const attachment = !state.hidden && this.attachment(thing, state.point)
     if (!attachment) {
       this.hideReadback(readback)
@@ -560,7 +636,7 @@ class Aperture {
     readback.hidden = false
     readback.style.setProperty("--at-rest-preferred-width", `${state.width ?? 216}px`)
     const find = () => placeInscription(anchor, readback.getBoundingClientRect(), viewport, footprint,
-      state.preferred, details.open ? state.expanded : state.compact)
+      state.preferred, details.open ? state.expanded : state.compact, subject)
 
     details.open = state.openPreference ?? true
     readback.style.removeProperty("--at-rest-detail-limit")
@@ -583,39 +659,39 @@ class Aperture {
       return null
     }
 
-    const {left, top, width, height, offset} = box
+    const {left, top, offset} = box
     state[details.open ? "expanded" : "compact"] = offset
     state.point = point
     this.offsets.set(thing.id, state)
     readback.style.setProperty("--at-rest-context-x", `${left}px`)
     readback.style.setProperty("--at-rest-context-y", `${top}px`)
-    const dx = anchor[0] - left - width / 2
-    const dy = anchor[1] - top - height / 2
-    readback.dataset.edge = Math.abs(dx / width) > Math.abs(dy / height)
-      ? (dx < 0 ? "left" : "right") : (dy < 0 ? "top" : "bottom")
-    this.lightConnection(readback, box, [dx, dy], footprint)
     return {anchor, point, viewport, footprint, box}
   }
 
-  lightConnection(panel, box, [dx, dy], footprint) {
+  lightConnection(panel, thing, {anchor, point, box, viewport}, obstacles) {
     const connection = this.field(panel, "connection")
     const {left, top, width, height} = box
-    const distance = Math.hypot(dx, dy)
-    const edge = Math.min(Math.abs(width / (2 * dx)), Math.abs(height / (2 * dy)), 1)
-    const x = width / 2 + dx * edge
-    const y = height / 2 + dy * edge
-    connection.hidden = true
-    for (const length of [18, 12, 6]) {
-      if (distance * (1 - edge) < length + 5) continue
-      const horizontal = dx / distance * length
-      const vertical = dy / distance * length
-      const line = {left: left + x + Math.min(0, horizontal), top: top + y + Math.min(0, vertical),
-        width: Math.abs(horizontal), height: Math.abs(vertical)}
-      if (!clearsFootprint(line, footprint, 2)) continue
-      Object.assign(connection.style, {left: `${x}px`, top: `${y}px`, width: `${length}px`,
+    const visible = candidate => {
+      const projected = this.project(thing, candidate)
+      if (!projected || !this.visibleAttachment(thing, candidate, projected)) return null
+      return [(1 + projected.x) * viewport.width / 2, (1 - projected.y) * viewport.height / 2]
+    }
+    for (const candidate of [point, ...this.sampleAttachments(thing)]) {
+      const target = candidate === point ? anchor : visible(candidate)
+      if (!target) continue
+      const dx = target[0] - left - width / 2
+      const dy = target[1] - top - height / 2
+      const edge = Math.min(Math.abs(width / (2 * dx)), Math.abs(height / (2 * dy)), 1)
+      const x = width / 2 + dx * edge
+      const y = height / 2 + dy * edge
+      if (!clearsConnection([left + x, top + y], target, obstacles)) continue
+      Object.assign(connection.style, {left: `${x}px`, top: `${y}px`,
+        width: `${Math.hypot(dx, dy) * (1 - edge)}px`,
         transform: `rotate(${Math.atan2(dy, dx)}rad)`})
+      connection.dataset.source = thing.id
+      connection.dataset.anchor = JSON.stringify(candidate)
       connection.hidden = false
-      break
+      return
     }
   }
 
@@ -633,14 +709,16 @@ class Aperture {
     const registered = this.sourcePoint(thing).toArray()
     const retained = test(previous) ?? test(registered)
     if (retained) return retained
-    if (!this.anchorSamples.has(thing.id)) {
-      this.anchorSamples.set(thing.id, attachmentPoints(this.things.get(thing.id)))
-    }
-    for (const point of this.anchorSamples.get(thing.id)) {
+    for (const point of this.sampleAttachments(thing)) {
       const visible = test(point)
       if (visible) return visible
     }
     return null
+  }
+
+  sampleAttachments(thing) {
+    if (!this.anchorSamples.has(thing.id)) this.anchorSamples.set(thing.id, attachmentPoints(thing))
+    return this.anchorSamples.get(thing.id)
   }
 
   visibleAttachment(thing, point, projected) {
@@ -724,18 +802,18 @@ class Aperture {
     if (view) this.act(view.dataset.view)
   }
 
-  select(id) {
-    const thing = this.things.get(id)
-    if (!thing) return
-    this.selected = id
-    this.aperture.dataset.selected = id
+  select(id, fromSign = false) {
+    if (!this.things.has(id)) return
     this.element("pick-status").textContent = ""
     this.element("hit-choices").hidden = true
-    this.hook.pushEvent("at-rest-regard", {address: id}, reply => this.acceptReply(reply))
-    if (!this.meshes || this.aperture.dataset.renderer === "fallback") return
-    this.element("center").disabled = false
-    this.element("isolate").disabled = false
-    this.updateSelection()
+    this.hook.pushEvent("at-rest-regard", {address: id}, reply => {
+      this.acceptReply(reply)
+      if (fromSign && this.selected === id) {
+        const panel = this.element("current")
+        const target = panel.hidden ? this.element("things").querySelector("summary") : this.field(panel, "thing")
+        target.focus({preventScroll: true})
+      }
+    })
   }
 
   renderReadback(thing) {
@@ -747,7 +825,8 @@ class Aperture {
     panel.dataset.source = thing.id
     const title = this.field(panel, "thing")
     title.textContent = thing.label
-    title.setAttribute("aria-label", `Show furnishing geometry · ${thing.label}`)
+    title.setAttribute("aria-label", `Regard ${thing.label}`)
+    this.field(panel, "details-toggle").setAttribute("aria-label", `Show furnishing geometry · ${thing.label}`)
     this.field(panel, "office").textContent = thing.standing
     const source = this.field(panel, "source")
     source.textContent = thing.source

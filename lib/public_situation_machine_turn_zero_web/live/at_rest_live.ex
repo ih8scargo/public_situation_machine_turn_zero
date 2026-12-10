@@ -23,13 +23,6 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     started = System.monotonic_time()
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
-    arrangements = AtRestArrangement.read(owner)
-    address = arrangements["_active"]
-
-    address =
-      if sources[address] && get_in(arrangements, [address, "source"]) == sources[address].source,
-        do: address
-
     elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
 
     if connected?(socket) do
@@ -47,7 +40,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scene_read_us: elapsed,
         sources: sources,
         scope: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
-        address: address,
+        address: nil,
         context: nil,
         disclosure: "hover"
       )
@@ -61,9 +54,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   @impl true
   def handle_event("at-rest-context", params, socket) when is_map(params) do
     address = params["restore"]
+    source = params["source"]
 
     socket =
-      if is_nil(socket.assigns.address) and Map.has_key?(socket.assigns.sources, address) do
+      if is_nil(socket.assigns.address) and is_binary(source) and
+           match?(%{source: ^source}, socket.assigns.sources[address]) do
         assign(socket, :address, address)
       else
         socket
@@ -82,6 +77,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       elect(socket, thing)
     else
       {:reply, %{refusal: "No registered Thing at this address."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-reopen", %{"address" => address} = params, socket) do
+    with true <- current_packet?(socket, params),
+         %{source: source} = thing <- socket.assigns.sources[address],
+         %{"source" => ^source} <- AtRestArrangement.read(socket.assigns.owner)[address] do
+      elect(socket, thing, true)
+    else
+      _ ->
+        {:reply, %{refusal: "This owner has no saved arrangement for the current source."},
+         socket}
     end
   end
 
@@ -108,7 +115,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            get_in(AtRestArrangement.read(socket.assigns.owner), [address, "source"]) == source,
          true <-
            is_map(changes) and
-             Enum.all?(Map.keys(changes), &(&1 in ~w(offset width expanded hidden))),
+             Enum.all?(Map.keys(changes), &(&1 in ~w(offset width expanded hidden retained))),
          :ok <- AtRestArrangement.arrange(socket.assigns.owner, address, changes) do
       {:reply, %{saved: true}, socket}
     else
@@ -149,11 +156,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp current_packet?(socket, params) do
     params["scope"] == socket.assigns.scope &&
-      params["geometry_revision"] == socket.assigns.scene.geometry_revision
+      params["geometry_revision"] == socket.assigns.scene.geometry_revision &&
+      params["receiver_revision"] == socket.assigns.context.receiver_revision
   end
 
-  defp elect(socket, thing) do
-    AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source)
+  defp elect(socket, thing, reopen \\ false) do
+    AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source, reopen)
     socket = socket |> assign(:address, thing.id) |> refresh_context()
 
     {:reply,
