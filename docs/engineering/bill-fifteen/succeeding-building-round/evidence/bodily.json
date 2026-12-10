@@ -1,0 +1,375 @@
+{
+  "build": "c5099a8c3d40ff0de10b539af502f2031cfdcf60",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "follows": [
+        "bodily-cob → pointingable",
+        "waistband → prepared-pinning",
+        "prepared-pinning → table"
+      ],
+      "optical": [
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ]
+      ],
+      "renderedOptical": {
+        "points": [
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            3,
+            2.4000000953674316,
+            -1
+          ]
+        ],
+        "opacity": 0.38
+      },
+      "bodily": {
+        "down": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.16,
+            1,
+            -3
+          ]
+        ],
+        "b": [
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.16,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "a": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            6.16,
+            4,
+            -2
+          ]
+        ],
+        "inverse_residual": 0,
+        "feet": [
+          {
+            "contact": null,
+            "obligation": 1
+          },
+          {
+            "contact": null,
+            "obligation": 2
+          },
+          {
+            "contact": null,
+            "obligation": 3
+          },
+          {
+            "contact": null,
+            "obligation": 4
+          }
+        ]
+      },
+      "stations": [
+        0,
+        0.13,
+        0.26,
+        0.39
+      ],
+      "chord": 1.6527169323439581,
+      "pinningResidual": 8.881784197001252e-16,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "follows": [
+        "bodily-cob → pointingable",
+        "waistband → prepared-pinning"
+      ],
+      "optical": [
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ]
+      ],
+      "renderedOptical": {
+        "points": [
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            3,
+            2.4000000953674316,
+            -1
+          ]
+        ],
+        "opacity": 0.38
+      },
+      "bodily": {
+        "down": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.16,
+            1,
+            -3
+          ]
+        ],
+        "b": [
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.16,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "a": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            6.16,
+            4,
+            -2
+          ]
+        ],
+        "inverse_residual": 0,
+        "feet": [
+          {
+            "contact": null,
+            "obligation": 1
+          },
+          {
+            "contact": null,
+            "obligation": 2
+          },
+          {
+            "contact": null,
+            "obligation": 3
+          },
+          {
+            "contact": null,
+            "obligation": 4
+          }
+        ]
+      },
+      "stations": [
+        0,
+        0.13,
+        0.26,
+        0.39
+      ],
+      "chord": 1.6527169323439581,
+      "pinningResidual": 8.881784197001252e-16,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "follows": [],
+      "optical": [
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ]
+      ],
+      "renderedOptical": {
+        "points": [
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            3,
+            2.4000000953674316,
+            -1
+          ]
+        ],
+        "opacity": 0.38
+      },
+      "bodily": {
+        "down": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.16,
+            1,
+            -3
+          ]
+        ],
+        "b": [
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.16,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "a": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            6.16,
+            4,
+            -2
+          ]
+        ],
+        "inverse_residual": 0,
+        "feet": [
+          {
+            "contact": null,
+            "obligation": 1
+          },
+          {
+            "contact": null,
+            "obligation": 2
+          },
+          {
+            "contact": null,
+            "obligation": 3
+          },
+          {
+            "contact": null,
+            "obligation": 4
+          }
+        ]
+      },
+      "stations": [
+        0,
+        0.13,
+        0.26,
+        0.39
+      ],
+      "chord": 1.6527169323439581,
+      "pinningResidual": 8.881784197001252e-16,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}
