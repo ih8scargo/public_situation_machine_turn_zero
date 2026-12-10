@@ -1,0 +1,74 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
+  @moduledoc "Separate Ceiling and successor Flooring conditions for a prepared recursive ROOMING."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    ClosingFraming,
+    ConjointDiorama,
+    InauguralComingAboard,
+    OrdinaryFraming,
+    TheatreStanding,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomFromHere
+
+  def read(cards, holding) do
+    course = TraversalingPurchase.course(cards) || %{}
+    turns = course["turns"] || []
+    frame = ConjointDiorama.framing(turns, "A")
+    comparison_a = ClosingFraming.read("A")
+    comparison_b = ClosingFraming.read("B")
+    staircase = RoomFromHere.staircase()
+    receipt = get_in(cards, ~w(inaugural_coming_aboard evidence))
+    preceding = TheatreStanding.current_turn(cards)
+
+    pockets =
+      for pocket <- InauguralComingAboard.pockets(InauguralComingAboard.prepared()) do
+        key = pocket["key"]
+
+        %{
+          key: key,
+          center: pocket["center"],
+          ordinal: pocket["ordinal"],
+          native_receipt: is_map(receipt) && receipt["pocket"] == key,
+          material:
+            Enum.filter(turns, &(&1["pocket"] == key))
+            |> Enum.map(&Map.take(&1, ~w(index revision material)))
+        }
+      end
+
+    %{
+      frame: Map.take(frame, [:floor, :ceiling, :approaching_floor, :completed]),
+      local_out: Enum.at(staircase.references, 2),
+      local_up: %{extent: 1, mounted: nil},
+      ceiling: %{
+        a: comparison_a["acquiredCeiling"],
+        b: comparison_b["acquiredCeiling"],
+        normal: [0, 1, 0],
+        qualification: closure(cards, holding)
+      },
+      opening: %{
+        a: comparison_a["approachingFloor"],
+        b: comparison_b["approachingFloor"],
+        normal: [0, -1, 0],
+        next_ceiling: comparison_a["followingCeiling"],
+        eligible_native: OrdinaryFraming.available?(cards),
+        mounted_entry: nil
+      },
+      inherited_room: InauguralComingAboard.prepared(),
+      receipt_present: is_map(receipt),
+      pockets: pockets,
+      prior_turn: preceding && preceding["index"],
+      prior_boundary_b: CardRelationings.point(frame.ceiling, "B"),
+      acquired: false
+    }
+  end
+
+  defp closure(cards, holding) do
+    case OrdinaryFraming.inspect(cards, holding) do
+      {:ok, _, _, record} -> %{qualified: true, source: record["source"]}
+      {:error, reason} -> %{qualified: false, refusal: reason}
+    end
+  end
+end

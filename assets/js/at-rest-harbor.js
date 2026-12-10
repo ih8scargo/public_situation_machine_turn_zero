@@ -42,6 +42,7 @@ export class HarborRegarding {
         stroke(station.opening, station.nativeOcclusion ? ink.blocked : ink.light))
       for (const name of this.receiver === "both" ? ["eight","six"] : ["six"])
         group.add(stroke(bellows.sections[name], name === "eight" ? ink.reference : ink.sight, outline))
+      if (this.receiver === "six-four") group.add(stroke(harbor.four.face, ink.light, comparison))
       group.add(stroke(bellows.outer_rim.endpoints, ink.light))
       if (station.nativeOcclusion) group.add(marker(station.nativeOcclusion, ink.blocked, .06))
       return
@@ -82,7 +83,8 @@ export class HarborRegarding {
         angle: sample.angle, clear: !blocked, blocked, outer_rim: bellows.outer_rim, four_join: bellows.four_join,
         status: `Bellows ${sample.angle}° · holding ${this.hold.toUpperCase()} · ` +
           (blocked ? "Monitor refusal. " : "Clear sampled Sight. ") +
-          "EIGHT/SIX are prepared sections. Outer-rim WEDGING and SIX/FOUR fit remain open."}
+          (this.receiver === "six-four" ? "SIX and the source FOUR comparison retain separate frames. " : "EIGHT/SIX are prepared sections. ") +
+          "Outer-rim WEDGING and SIX/FOUR fit remain open."}
     }
     if (this.section === "rail") {
       return {mode, source, section: this.section, side: this.side, rail,

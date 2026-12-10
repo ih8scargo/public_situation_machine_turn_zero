@@ -95,10 +95,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     })
   end
 
-  def ordinary_draft(cards, %{"text" => text, "turn" => turn})
+  def ordinary_draft(cards, %{"text" => text, "turn" => turn} = data)
       when is_binary(text) and byte_size(text) <= 4096 do
     if ordinary?(cards) && at_working_table?(cards, ordinary_table(cards)["door"]) &&
-         to_string(SeatEqualization.read(cards)["turn"]) == turn do
+         to_string(SeatEqualization.read(cards)["turn"]) == turn &&
+         (is_nil(data["expected_occasion"]) ||
+            ordinary_occasion(cards) == data["expected_occasion"]) do
       state = read(cards)
       square = if state["text"] == "" && text != "", do: 1, else: state["square"]
 

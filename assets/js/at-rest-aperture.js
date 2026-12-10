@@ -1497,7 +1497,7 @@ class Aperture {
     this.renderRibbon()
   }
 
-  architectureAction(action, value) {
+  architectureAction(action, value, initialSection) {
     if (action === "return") return this.closeArchitecture()
     if (action === "open") {
       if (this.aperture.dataset.renderer !== "three") return
@@ -1526,6 +1526,7 @@ class Aperture {
         const Regarding = {glass: GlassRegarding, harbor: HarborRegarding, civic: CivicRegarding, framing: RecursiveRegarding}[value]
         this.architecture = new Regarding(reply.source,
           () => this.opaqueParts.filter(part => part.parent.visible && !part.isLineSegments2))
+        if (initialSection) this.architecture.control("framing-panel", initialSection)
         this.scene.add(this.architecture.group)
         this.viewFrom(...this.architecture.view())
         this.renderArchitecture()
@@ -1533,6 +1534,19 @@ class Aperture {
       return
     }
     if (!this.architecture) return
+    if (action === "stringing-save") {
+      const reading = this.architecture.read()
+      if (!reading.material?.eligible) return
+      const text = this.element("native-string").value
+      this.sendPreference("at-rest-fashion-string", {text, occasion: reading.occasion}, reply => {
+        if (reply.saved) {
+          this.acceptReply({context: reply.context})
+          this.closeArchitecture()
+          this.architectureAction("open", "framing", "stringing")
+        } else this.element("architecture-status").textContent = reply.refusal
+      })
+      return
+    }
     if (action === "civic-ribbon") {
       this.closeArchitecture()
       this.element("ribbon").open = true
@@ -1540,7 +1554,7 @@ class Aperture {
       return
     }
     this.architecture.control(action, value)
-    if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step", "framing-seat", "framing-panel"].includes(action))
+    if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step", "framing-seat", "framing-panel", "coiling-source"].includes(action))
       this.viewFrom(...this.architecture.view())
     this.renderArchitecture()
   }
@@ -1568,8 +1582,19 @@ class Aperture {
     if (reading.mode === "framing") {
       const list = this.element("framing-history")
       this.element("coiling-alternatives").hidden = reading.condition !== "unclasped"
+      panel.querySelector('[data-architecture="successor-floor"]').disabled = !reading.ceiling?.prepared || !reading.preparedCount
+      for (const choice of panel.querySelectorAll("[data-architecture=successor-pocket]"))
+        choice.setAttribute("aria-pressed", String(Boolean(reading.pockets?.[Number(choice.dataset.value)]?.elected)))
       for (const control of panel.querySelectorAll("[data-architecture=coiling-shift]"))
         control.disabled = control.dataset.value.startsWith(`${reading.hold}:`)
+      const draftInput = this.element("native-string")
+      const draft = reading.material
+      if (draft && draftInput.dataset.readRevision !== draft.draft_revision) {
+        draftInput.value = draft.draft
+        draftInput.dataset.readRevision = draft.draft_revision
+      }
+      draftInput.disabled = !draft?.eligible
+      panel.querySelector('[data-architecture="stringing-save"]').disabled = !draft?.eligible
       list.hidden = !reading.corner || !reading.chronology?.length
       list.replaceChildren(...(reading.chronology ?? []).slice().reverse().map(entry => {
         const row = document.createElement("li")

@@ -25,6 +25,12 @@ export class RecursiveRegarding {
     this.counts = source.coiling.footings.map(foot => foot.lanterns)
     this.condition = "clasped"
     this.dimension = 6
+    this.nativeCoil = false
+    this.electedPockets = new Set()
+    this.ceiling = false
+    this.flooring = false
+    this.segment = "contact"
+    this.snapshot = null
     this.ray = new THREE.Raycaster()
     this.draw()
   }
@@ -35,6 +41,28 @@ export class RecursiveRegarding {
     if (action === "framing-seat") this.seat = !this.seat
     if (action === "side") this.side = this.side === "A" ? "B" : "A"
     if (action === "coiling-footing") this.footing = Number(value)
+    if (action === "coiling-source") this.nativeCoil = !this.nativeCoil
+    if (action === "successor-pocket") {
+      const pocket = this.source.successor.pockets[Number(value)]
+      if (this.electedPockets.has(pocket.key)) this.electedPockets.delete(pocket.key)
+      else this.electedPockets.add(pocket.key)
+      this.flooring = false
+    }
+    if (action === "successor-ceiling") this.ceiling = true
+    if (action === "successor-floor" && this.ceiling && this.electedPockets.size) this.flooring = true
+    if (action === "successor-cancel") {
+      this.electedPockets.clear()
+      this.ceiling = false
+      this.flooring = false
+    }
+    if (action === "stringing-stop") this.segment = value
+    if (action === "stringing-snapshot") {
+      const material = this.source.material
+      const seam = this.seamReading()
+      this.snapshot = {source: seam.address, point: seam.point,
+        nativeTurn: material.acquired?.turn ?? null, revision: material.acquired?.revision ?? material.draft_revision,
+        state: "prepared reading", acquired: false}
+    }
     if (action === "coiling-unclasp") {
       if (this.source.coiling.native_clasped) this.refusal = "Native Traversaling holds this conditioning."
       else this.condition = "unclasped"
@@ -81,7 +109,9 @@ export class RecursiveRegarding {
   }
 
   view() {
-    if (this.section === "coiling") return [[6.9,4.7,5.2], [3,2,0.45]]
+    if (this.section === "coiling") return this.nativeCoil ? [[3,1.4,3.8], [0,-1.3,0]] : [[6.9,4.7,5.2], [3,2,0.45]]
+    if (this.section === "successor") return this.side === "A" ? [[10,8,9], [3.5,4.2,-2]] : [[3.7,0,3],[3,6,-2]]
+    if (this.section === "stringing") return this.side === "A" ? [[7.2,4.4,3.5], [3.8,1.65,-1.75]] : [[-1,3.2,-6],[3.8,1.65,-1.75]]
     if (this.seat) return [[5.9, 3.1, -4.5], [3.6, 1.8, -2.6]]
     return this.side === "A" ? [[13, 11, 12], [4, 3.2, -2.5]] : [[-6, 9, -13], [4, 3.2, -2.5]]
   }
@@ -89,6 +119,8 @@ export class RecursiveRegarding {
   draw() {
     discard(this.group)
     if (this.section === "coiling") return this.drawCoiling()
+    if (this.section === "successor") return this.drawSuccessor()
+    if (this.section === "stringing") return this.drawStringing()
     const {volumes, four, divisions, body, voicing, transverse, ninth, five, seat_back: seat} = this.source
     this.group.add(envelope(volumes.eight, color.outer), envelope(volumes.six, color.six),
       stroke(four.corners, color.four, outlined), stroke(transverse, color.six),
@@ -113,6 +145,14 @@ export class RecursiveRegarding {
   drawCoiling() {
     const {coiling} = this.source
     const selected = coiling.footings[this.footing]
+    if (this.nativeCoil) {
+      this.group.add(stroke(coiling.native.map(station => station.point), color.six))
+      for (const frame of coiling.reverse) this.group.add(stroke(frame.xt_to_xt, color.outer))
+      for (const address of this.stations)
+        this.group.add(marker(coiling.native[address].point, color.active, .045))
+      this.group.add(marker(selected.native.point, color.four, .055))
+      return
+    }
     this.group.add(stroke([[3,0,0], selected.trial.entrance], color.outer, comparison))
     for (const footing of coiling.footings) {
       this.group.add(stroke(footing.trial.points, footing === selected ? color.active : color.six),
@@ -121,6 +161,37 @@ export class RecursiveRegarding {
     this.group.add(marker(selected.trial.entrance, color.blocked, .06))
     for (let i = 1; i <= this.counts[this.footing]; i++)
       this.group.add(marker(selected.trial.points[i * 2], color.outer, .035))
+  }
+
+  drawSuccessor() {
+    const {successor, volumes} = this.source
+    const [[left,,near],[right,,far]] = volumes.six
+    const boundary = (height, ink) => stroke([[left,height,near],[right,height,near],
+      [right,height,far],[left,height,far]], ink, outlined)
+    this.group.add(boundary(successor.ceiling.a[1], this.ceiling ? color.active : color.outer),
+      boundary(successor.frame.floor[1], color.six))
+    if (this.flooring) this.group.add(boundary(successor.opening.next_ceiling[1], color.six))
+    for (const pocket of successor.pockets)
+      this.group.add(marker(pocket.center, this.electedPockets.has(pocket.key) ? color.active : color.outer, .075))
+  }
+
+  seamReading() {
+    const seams = this.source.material.seams
+    return this.segment === "contact" ? seams.contacts[0] : seams.closestSubsequentQuarterSegment
+  }
+
+  drawStringing() {
+    const {material} = this.source
+    this.group.add(stroke(material.seams.bar, color.four), stroke(material.table.tablePath, color.six))
+    for (const path of material.body) this.group.add(stroke(path, color.outer))
+    for (const shape of [...material.floor, ...material.mixing]) this.group.add(stroke(shape.points, color.outer))
+    if (material.section) {
+      this.group.add(stroke(material.section.path, color.six), stroke(material.section.toes, color.active, comparison))
+      for (const path of material.section.ribbon) this.group.add(stroke(path, color.four))
+    }
+    if (material.acquired?.path) this.group.add(stroke(material.acquired.path, color.active))
+    const seam = this.seamReading()
+    this.group.add(marker(seam.point, this.segment === "contact" ? color.active : color.blocked, .058))
   }
 
   read() {
@@ -136,9 +207,33 @@ export class RecursiveRegarding {
         nativeClasped: coiling.native_clasped, extent: coiling.extent, alternative: this.dimension,
         relations: this.stations.map(index => coiling.native[index]),
         objective: coiling.native[this.stations[2]], progress: foot.native,
-        interference: coiling.interference, nativePresence: coiling.native_presence,
+        interference: coiling.interference, nativePresence: coiling.native_presence, nativeCoil: this.nativeCoil,
         status: this.refusal ?? `${foot.id} · ${appointment.label} present · sleeping · ${appointment.inscription} ` +
-          `Holding ${this.hold.toUpperCase()}. Trial common aperture refused. This ${this.condition} reference is prepared.`}
+          `Prepared sample ${foot.station} toward source station ${this.stations[2]}. Holding ${this.hold.toUpperCase()}. ` +
+          `Framing extent ${this.dimension} comparison. Trial common aperture refused.`}
+    }
+    if (this.section === "successor") {
+      const successor = this.source.successor
+      return {mode: "framing", section: this.section, source, side: this.side,
+        inherited: successor.inherited_room, priorTurn: successor.prior_turn,
+        ceiling: {...successor.ceiling, prepared: this.ceiling},
+        opening: {...successor.opening, prepared: this.flooring}, acquired: successor.acquired,
+        localOut: successor.local_out, localUp: successor.local_up,
+        preparedCount: this.electedPockets.size,
+        pockets: successor.pockets.map(pocket => ({...pocket, elected: this.electedPockets.has(pocket.key)})),
+        status: `Ceiling ${this.ceiling ? "prepared" : "available"} · succeeding Flooring ${this.flooring ? "prepared" : "available"}. ` +
+          `${this.electedPockets.size} elected Pocketings. Local OUT reference ${successor.local_out.id}. ` +
+          "UP ONE receiving fit remains open."}
+    }
+    if (this.section === "stringing") {
+      const material = this.source.material
+      const native = material.acquired ? `TURN ${material.acquired.turn}` : "Prepared material account"
+      return {mode: "framing", section: this.section, source, side: this.side,
+        material, seam: this.seamReading(), snapshot: this.snapshot, occasion: this.source.draft_occasion,
+        status: `${native} · ${material.pocket ?? "available before confirmed Pocketing"} · ` +
+          (this.segment === "contact" ? "Working S-E-A-M contact." : "Subsequent finite working-line miss.") +
+          (this.snapshot ? ` Snapshot ${this.snapshot.source} elected.` : "") +
+          " Installed Valve and receiving fit remain open."}
     }
     const corner = this.source.corners[this.corner]
     return {mode: "framing", section: this.section, source, side: this.side, volumes, divisions,

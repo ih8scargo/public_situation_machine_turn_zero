@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestRecursive,
     AtRestRibbon,
     AtRestScene,
+    AtRestStringing,
     CardMotor,
     TheatreStanding
   }
@@ -121,16 +122,42 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     if current_packet?(socket, params) do
       source =
         case view do
-          "glass" -> AtRestGlass.read(socket.assigns.cards)
-          "harbor" -> AtRestHarbor.read(socket.assigns.sources)
-          "civic" -> AtRestFurnishing.read(socket.assigns.sources, socket.assigns.cards)
-          "framing" -> AtRestRecursive.read(socket.assigns.cards, socket.assigns.sources)
+          "glass" ->
+            AtRestGlass.read(socket.assigns.cards)
+
+          "harbor" ->
+            AtRestHarbor.read(socket.assigns.sources)
+
+          "civic" ->
+            AtRestFurnishing.read(socket.assigns.sources, socket.assigns.cards)
+
+          "framing" ->
+            AtRestRecursive.read(
+              socket.assigns.cards,
+              socket.assigns.sources,
+              socket.assigns.holding
+            )
         end
 
       {:reply, %{source: source}, socket}
     else
       {:reply, %{refusal: "Recover the current signed source before opening this Regarding."},
        socket}
+    end
+  end
+
+  def handle_event("at-rest-fashion-string", params, socket) when is_map(params) do
+    with true <- current_packet?(socket, params),
+         {:ok, _} <- AtRestStringing.save(socket.assigns.owner, socket.assigns.cards, params) do
+      socket = refresh_context(socket)
+      {:reply, %{saved: true, context: socket.assigns.context}, socket}
+    else
+      {:error, reason} ->
+        {:reply, %{refusal: reason}, socket}
+
+      _ ->
+        {:reply, %{refusal: "The signed draft context is stale. Recover its current Standing."},
+         socket}
     end
   end
 
@@ -317,7 +344,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           Map.put(packet, :generation, 0)
       end
 
-    assign(socket, context: context, standing: readback, cards: cards)
+    assign(socket,
+      context: context,
+      standing: readback,
+      cards: cards,
+      holding: get_in(standing, ["folder", "id"])
+    )
   end
 
   defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do

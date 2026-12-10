@@ -369,6 +369,7 @@
             <button type="button" data-architecture="bellows-station" data-value="blocked">12° Monitor refusal</button>
             <button type="button" data-architecture="bellows-receiver" data-value="both">EIGHT with SIX</button>
             <button type="button" data-architecture="bellows-receiver" data-value="six">SIX</button>
+            <button type="button" data-architecture="bellows-receiver" data-value="six-four">SIX / FOUR inquiry</button>
           </div>
         </div>
         <div class="at-rest-theatre-controls" data-architecture-tools="civic" hidden>
@@ -402,6 +403,8 @@
         <div class="at-rest-theatre-controls" data-architecture-tools="framing" hidden>
           <button type="button" data-architecture="framing-panel" data-value="diorama">Common Diorama</button>
           <button type="button" data-architecture="framing-panel" data-value="coiling">Coiling and Lanterning</button>
+          <button type="button" data-architecture="framing-panel" data-value="successor">Ceiling and Flooring</button>
+          <button type="button" data-architecture="framing-panel" data-value="stringing">Fashion Stringing</button>
           <button type="button" data-architecture="side">Reciprocal Regard</button>
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <button type="button" data-architecture="framing-corner" data-value="3">Upper-left WEDGING</button>
@@ -415,6 +418,7 @@
           <div class="at-rest-theatre-controls" data-architecture-section="coiling" hidden>
             <button type="button" data-architecture="coiling-footing" data-value="0">First Footing</button>
             <button type="button" data-architecture="coiling-footing" data-value="1">Second Footing</button>
+            <button type="button" data-architecture="coiling-source">Native arc / finite trials</button>
             <button type="button" data-architecture="coiling-unclasp">UN-CLASP</button>
             <div class="at-rest-theatre-controls" id="at-rest-coiling-alternatives" hidden>
               <button type="button" data-architecture="coiling-count" data-value="1">ONE · snug</button>
@@ -441,6 +445,27 @@
               <button type="button" data-architecture="coiling-reclasp">Prepare RE-CLASPING</button>
             </div>
             <button type="button" data-architecture="coiling-cancel">Cancel re-reference</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="successor" hidden>
+            <button type="button" data-architecture="successor-pocket" data-value="0">Elect Pocketing 1</button>
+            <button type="button" data-architecture="successor-pocket" data-value="1">Elect Pocketing 2</button>
+            <button type="button" data-architecture="successor-ceiling">Prepare preceding Ceiling</button>
+            <button type="button" data-architecture="successor-floor" disabled>Prepare succeeding Flooring</button>
+            <button type="button" data-architecture="successor-cancel">Cancel prepared successor</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="stringing" hidden>
+            <.input
+              id="at-rest-native-string"
+              name="native-string"
+              type="text"
+              value=""
+              label="Signed Stringing draft"
+              maxlength="4096"
+            />
+            <button type="button" data-architecture="stringing-save" disabled>Save signed draft</button>
+            <button type="button" data-architecture="stringing-stop" data-value="contact">Working S-E-A-M</button>
+            <button type="button" data-architecture="stringing-stop" data-value="miss">Later finite miss</button>
+            <button type="button" data-architecture="stringing-snapshot">Elect source Snapshot</button>
           </div>
         </div>
         <p id="at-rest-architecture-status" role="status" hidden></p>

@@ -3,6 +3,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFootings,
+    AtRestSuccessor,
+    AtRestStringing,
+    FurnishingSurface,
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
@@ -15,7 +18,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
   @revision "9360fd15bc0135c83901158243a61214cac502fc"
   @corner_offices ["TOWARD Folder", "Succeeding FROM", "TOWARD File File", "Inherited FROM"]
 
-  def read(cards, sources) do
+  def read(cards, sources, holding) do
     world = Computatorium.native_world()
     reference = ProjectioningManifold.reliable()
     table = Computatorium.registration().optics
@@ -41,6 +44,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       corners: corners(reference["here"]["corners"]),
       chronology: chronology(cards),
       coiling: AtRestFootings.read(cards),
+      successor: AtRestSuccessor.read(cards, holding),
+      material: AtRestStringing.read(cards, sources, holding),
+      draft_occasion: FurnishingSurface.ordinary_occasion(cards),
       seat_back: %{
         source: sources["seat-back"].source,
         wedgings: [[a, b, c], [a, c, d]],
