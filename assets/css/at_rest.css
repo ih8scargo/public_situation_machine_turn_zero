@@ -272,6 +272,12 @@
 .at-rest-provenance summary { padding: 0.35rem 0; color: var(--muted); }
 .at-rest-sign-tools { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-block-start: 0.45rem; }
 .at-rest-sign-tools button { min-block-size: 1.7rem; font-size: 0.75rem; }
+.at-rest button.at-rest-follow {
+  display: block;
+  min-block-size: 1.65rem;
+  margin: 0.15rem 0.45rem 0.45rem;
+  font-size: 0.73rem;
+}
 .at-rest-sounding [role="status"] { color: var(--muted); font-size: 0.76rem; }
 .at-rest-sounding output { min-inline-size: 2.65ch; }
 

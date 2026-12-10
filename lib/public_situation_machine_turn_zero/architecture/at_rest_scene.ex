@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
   @moduledoc "The signed native references consumed by the fresh AT REST aperture."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
     CardThreshold,
     CardRelationings,
     CardMotor,
@@ -125,7 +126,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
           @approach <> "#/table",
           "Retained World Table · AT REST",
           survey["table"]["point"],
-          lines(survey["table"]["paths"])
+          lines(survey["table"]["paths"]),
+          AtRestTableGauge.table()
         ),
         thing(
           "groundward-cylinder",
@@ -190,7 +192,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
               )
           }
         )
-      ] ++ body(native) ++ surfaces(native, here) ++ doors(survey)
+      ] ++ body(native) ++ surfaces(native, here) ++ doors(survey) ++ table_gauge()
 
     %{
       geometry_revision: digest(things),
@@ -200,6 +202,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
       world_bounds: native["eight"],
       things: things
     }
+  end
+
+  defp table_gauge do
+    gauge = AtRestTableGauge.gauge()
+    flats = AtRestTableGauge.flats()
+
+    [
+      thing(
+        "gauge",
+        gauge.title,
+        gauge.source,
+        "FOUR return-inspection with SIX fixed. The finite Seat-back test and reciprocal read are available. Material and sensing receipt are empty.",
+        hd(gauge.section),
+        lines([gauge.section]),
+        %{
+          reference: gauge.fixed,
+          stock: gauge.stock,
+          relation: %{
+            toward: "paired-flats",
+            office: "Regard the paired Flats",
+            refusal:
+              "The paired Flats carry a separate signed comparison. Physical passage stays open."
+          }
+        }
+      ),
+      thing(
+        "paired-flats",
+        "FROM and TOWARD · paired reliable Flats",
+        "ProjectioningManifold.reliable/0 · FurnishingSurface.coupled_corner/4",
+        "The finite common edge retains all four ordered points through the signed prospect and inverse.",
+        middle(flats.common_edge),
+        [face(flats.from["corners"]), face(flats.toward["corners"])] ++
+          lines([flats.common_edge]),
+        %{
+          flats: flats,
+          relation: %{
+            toward: "table",
+            office: "Return to the invariant Table",
+            refusal: "Read-only Return."
+          }
+        }
+      )
+    ]
   end
 
   defp surfaces(native, here) do

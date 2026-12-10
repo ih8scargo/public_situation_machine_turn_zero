@@ -4,6 +4,7 @@ import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {AtRestSounding} from "./at-rest-sounding"
+import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
 const vector = values => new THREE.Vector3(...values)
 const accent = 0xffcf89
@@ -84,6 +85,7 @@ function addThing(scene, thing) {
 const fieldOfView = 44
 const relatedFootprints = {
   cob: ["projectioning-crossing"],
+  gauge: ["seat-back"],
   "transverse-bar": ["working-seam"],
   "working-seam": ["transverse-bar"]
 }
@@ -154,6 +156,7 @@ class Aperture {
     this.offsets = new Map()
     this.placements = new Map()
     this.retained = new Map()
+    this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
     this.anchorSamples = new Map()
     this.mode = "orbit"
     this.renderCount = 0
@@ -289,6 +292,13 @@ class Aperture {
     this.listen(this.field(panel, "follow"), "click", event =>
       this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
         reply => this.acceptReply(reply)))
+    for (const control of panel.querySelectorAll("[data-gauge]")) {
+      this.listen(control, "click", () => {
+        this.changeComparison(control.dataset.gauge)
+        this.fillComparison(panel)
+        this.placeLabelsIfReady()
+      })
+    }
   }
 
   receiveContext(packet, snapshot = false) {
@@ -505,8 +515,10 @@ class Aperture {
       .map(control => screenBox(control.getBoundingClientRect(), viewport))
     const protectedIds = new Set(entries.filter(([id]) => !this.offsets.get(id)?.hidden)
       .flatMap(([id]) => [id, ...(relatedFootprints[id] ?? [])]))
-    this.protectedFootprint = screenFootprint([...protectedIds].filter(id => this.meshes.get(id)?.visible)
-      .map(id => this.things.get(id)), this.camera, viewport)
+    const protectedThings = [...protectedIds].filter(id => this.meshes.get(id)?.visible)
+      .map(id => this.things.get(id))
+    if (this.comparisonPaths?.length) protectedThings.push({shapes: this.comparisonPaths})
+    this.protectedFootprint = screenFootprint(protectedThings, this.camera, viewport)
     for (const [id, panel] of entries) {
       const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles)
       if (placement) {
@@ -733,13 +745,16 @@ class Aperture {
     const source = this.field(panel, "source")
     source.textContent = thing.source
     const details = this.field(panel, "registration")
-    const {from, toward, axis, extent, basis, normal, local, pan_trial, reciprocal, relation, bounds} = thing.registration
+    const {from, toward, axis, extent, basis, normal, local, pan_trial, reciprocal, relation, bounds,
+      structural_table, finished_table, invariant_camera, support} = thing.registration
     const fields = [["World", thing.origin], ["Frame", this.data.frame]]
     if (from) fields.push(["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent])
     if (Array.isArray(basis)) fields.push(["Ordered basis", basis])
     if (normal) fields.push(["Outward normal", normal])
     if (local) fields.push(["FOUR HERE", local], ["View B", reciprocal], ["Pan comparison", pan_trial])
     if (bounds) fields.push(["Finite bounds", bounds])
+    if (structural_table) fields.push(["Structural Table", structural_table], ["Finished Table", finished_table],
+      ["Invariant Camera", invariant_camera], ["Support reference", support.points])
     if (relation) fields.push(["Common interval", relation.interval])
     details.replaceChildren(...fields.flatMap(([label, value]) => {
       const term = document.createElement("dt")
@@ -754,9 +769,74 @@ class Aperture {
     note.hidden = !relation
     if (relation) {
       follow.dataset.toward = relation.toward
-      follow.textContent = relation.office
+      follow.textContent = "Follow relation"
+      follow.setAttribute("aria-label", relation.office)
+      follow.title = relation.office
       note.textContent = relation.refusal
     }
+    this.fillComparison(panel)
+  }
+
+  changeComparison(action) {
+    const state = this.gauge
+    if (action === "down") state.address = Math.max(0, state.address - 1)
+    else if (action === "up") state.address = Math.min(24, state.address + 1)
+    else if (action === "pivot-back") state.pivot = Math.max(0, state.pivot - 15)
+    else if (action === "pivot") state.pivot = Math.min(90, state.pivot + 15)
+    else if (action === "bearing") { state.reciprocal = !state.reciprocal; state.refusal = false }
+    else if (action === "refusal") state.refusal = !state.refusal
+    else if (action === "return") Object.assign(state, {address: 12, pivot: 0, refusal: false, reciprocal: false})
+    else if (action === "prospect" || action === "inverse") state.prospect = action === "prospect"
+  }
+
+  fillComparison(panel) {
+    const active = panel === this.element("current")
+    const id = panel.dataset.source
+    const gauge = id === "gauge"
+    const flats = id === "paired-flats"
+    this.field(panel, "comparison").hidden = !gauge && !flats
+    this.field(panel, "gauge-tools").hidden = !active || !gauge
+    this.field(panel, "flats-tools").hidden = !active || !flats
+    if (active) this.clearComparison()
+    if (!gauge && !flats) return
+
+    const report = this.field(panel, "comparison-report")
+    const paths = []
+    const readPath = (points, color) => paths.push({kind: "line", points, color})
+    if (gauge) {
+      const {pivot, address, refusal, reciprocal} = this.gauge
+      const {station, returnInspection} = fountainGaugeGeometry(pivot, address)
+      const readings = station.readings.map(({bearing, delta}) => `${bearing}: ${formatValue(delta)}`).join(" · ")
+      const finite = refusal ? returnInspection.raisedControl :
+        (reciprocal ? returnInspection.fromTwo : returnInspection.fromThere)
+      report.textContent = `A04 ${address + 1} of 25 · ${formatValue(station.angle)}° · X pivot ${pivot}°. ${readings}. ${finite.interior ? "Finite Seat-back incidence" : "Refusal outside the finite Seat-back face"} · ${!refusal && reciprocal ? "FROM TWO" : "FROM THERE"} · signed margin ${formatValue(finite.edgeMargin)}. Material receipt empty.`
+      for (const {from, toward, bearing} of station.readings) readPath([from, toward], bearing === 6 ? 0x83dfd3 : accent)
+      readPath([finite.from, finite.toward], finite.interior ? 0x83dfd3 : 0xf4a09b)
+    } else {
+      const {flats} = this.things.get(id).registration
+      const points = flats.points.map(point => this.gauge.prospect ? point.prospect : point.returned)
+      const residual = Math.max(...flats.points.map(point => point.residual))
+      report.textContent = `${this.gauge.prospect ? "UP OVER prospect" : "Four original points restored"} · ${points.map(formatValue).join(" / ")}. Signed A→B→A residual ${residual.toExponential(2)}. The mounted passage remains open.`
+      readPath([...points, points[0]], accent)
+    }
+    if (active && this.scene) {
+      this.comparisonMesh = new THREE.Group()
+      this.comparisonPaths = paths
+      this.comparisonMesh.add(...paths.map(path => line(path.points, path.color, 2)))
+      this.scene.add(this.comparisonMesh)
+      this.invalidate()
+    }
+  }
+
+  clearComparison() {
+    if (!this.comparisonMesh) return
+    this.comparisonMesh.removeFromParent()
+    for (const part of this.comparisonMesh.children) {
+      part.geometry.dispose()
+      part.material.dispose()
+    }
+    this.comparisonMesh = null
+    this.comparisonPaths = null
   }
 
   updateSelection() {

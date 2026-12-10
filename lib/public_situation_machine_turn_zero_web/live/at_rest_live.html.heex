@@ -52,7 +52,22 @@
                   <p id="at-rest-office"></p>
                   <dl id="at-rest-registration"></dl>
                   <p id="at-rest-relation-note" hidden></p>
-                  <button id="at-rest-follow" type="button" hidden></button>
+                  <div id="at-rest-comparison" hidden>
+                    <div class="at-rest-sign-tools" id="at-rest-gauge-tools" hidden>
+                      <button type="button" data-gauge="down">DOWNSHIFT</button>
+                      <button type="button" data-gauge="up">UPSHIFT</button>
+                      <button type="button" data-gauge="pivot-back">Reverse pivot</button>
+                      <button type="button" data-gauge="pivot">Pivot</button>
+                      <button type="button" data-gauge="bearing">Reverse section</button>
+                      <button type="button" data-gauge="refusal">Seat-back refusal</button>
+                      <button type="button" data-gauge="return">Return</button>
+                    </div>
+                    <div class="at-rest-sign-tools" id="at-rest-flats-tools" hidden>
+                      <button type="button" data-gauge="prospect">Regard signed prospect</button>
+                      <button type="button" data-gauge="inverse">Restore the four points</button>
+                    </div>
+                    <p id="at-rest-comparison-report" aria-live="polite"></p>
+                  </div>
                   <details class="at-rest-provenance">
                     <summary>Source and frame</summary>
                     <p id="at-rest-source"></p>
@@ -64,6 +79,7 @@
                   </div>
                 </div>
               </details>
+              <button id="at-rest-follow" type="button" class="at-rest-follow" hidden></button>
               <button
                 id="at-rest-move-inscription"
                 type="button"
