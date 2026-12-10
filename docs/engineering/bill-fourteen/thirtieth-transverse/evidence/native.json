@@ -1,0 +1,912 @@
+{
+  "scope": "Native registered comparisons. No acquired TURN, mechanical drive or mounted passage.",
+  "native_contacts": {
+    "bar": [
+      [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    ],
+    "bellowsSegmentCount": 8,
+    "closestSubsequentQuarterSegment": {
+      "address": "/seam/halfSections/0/path/1→2",
+      "toward": [
+        3.0,
+        0.9318019007583025,
+        -1.0512490363012406
+      ],
+      "point": [
+        3.0,
+        1.015271903766348,
+        -1.0235600023617584
+      ],
+      "from": [
+        3.0,
+        1.015271903766348,
+        -1.0235600023617584
+      ],
+      "parameter": 0,
+      "residual": 0.0879427313805128,
+      "closest": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    "contacts": [
+      {
+        "address": "/seam/halfSections/0/path/0→1",
+        "toward": [
+          3.0,
+          1.015271903766348,
+          -1.0235600023617584
+        ],
+        "point": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "from": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "parameter": 0,
+        "residual": 0.0,
+        "closest": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      },
+      {
+        "address": "/bellows/0/comparator",
+        "toward": [
+          3.0,
+          1.0999999999999999,
+          -0.8849999999999999
+        ],
+        "point": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "from": [
+          3.0,
+          1.0999999999999999,
+          -1.1849999999999998
+        ],
+        "parameter": 0.6166666666666663,
+        "residual": 0.0,
+        "closest": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      }
+    ],
+    "distinctContacts": 1,
+    "quarterSegmentCount": 33
+  },
+  "candidate": "e384826060146fbc6b1d967ba479c1c58e369a52",
+  "flats": {
+    "here": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "extent": 4
+    },
+    "toward": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "center": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.6,
+          -1.0
+        ]
+      ],
+      "extent": 4
+    },
+    "corner_map": [
+      {
+        "from_flat": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "toward_flat": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "toward_view_b": [
+          4.0,
+          4.02,
+          -2.0
+        ]
+      },
+      {
+        "from_flat": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "toward_flat": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "toward_view_b": [
+          8.0,
+          4.02,
+          -2.0
+        ]
+      },
+      {
+        "from_flat": [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        "toward_flat": [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        "toward_view_b": [
+          8.0,
+          4.02,
+          2.0
+        ]
+      },
+      {
+        "from_flat": [
+          1.0,
+          2.4,
+          -5.0
+        ],
+        "toward_flat": [
+          1.0,
+          -1.6,
+          -1.0
+        ],
+        "toward_view_b": [
+          4.0,
+          4.02,
+          2.0
+        ]
+      }
+    ],
+    "seam": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ]
+    ]
+  },
+  "four_point_prospect": [
+    {
+      "inverse": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "order": 0,
+      "original": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_a": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_b": [
+        4.0,
+        4.02,
+        -2.0
+      ]
+    },
+    {
+      "inverse": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "order": 1,
+      "original": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_a": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "prospect_b": [
+        8.0,
+        4.02,
+        -2.0
+      ]
+    },
+    {
+      "inverse": [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      "order": 2,
+      "original": [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      "prospect_a": [
+        5.0,
+        3.4,
+        -5.0
+      ],
+      "prospect_b": [
+        8.0,
+        0.019999999999999574,
+        -3.0
+      ]
+    },
+    {
+      "inverse": [
+        1.0,
+        2.4,
+        -5.0
+      ],
+      "order": 3,
+      "original": [
+        1.0,
+        2.4,
+        -5.0
+      ],
+      "prospect_a": [
+        1.0,
+        3.4,
+        -5.0
+      ],
+      "prospect_b": [
+        4.0,
+        0.019999999999999574,
+        -3.0
+      ]
+    }
+  ],
+  "working_swing": [
+    {
+      "b": {
+        "bar": [
+          [
+            4.8,
+            4.02,
+            -0.7
+          ],
+          [
+            7.2,
+            4.02,
+            -0.7
+          ]
+        ],
+        "foldDegrees": -45.0,
+        "grip": [
+          4.0,
+          4.02,
+          -0.7
+        ],
+        "seam": [
+          [
+            4.0,
+            4.02,
+            -0.7
+          ],
+          [
+            8.0,
+            4.02,
+            -0.7
+          ]
+        ]
+      },
+      "a": {
+        "fold": -45.0,
+        "fraction": 1.0,
+        "target": [
+          2.1609359488049815,
+          0.732203135047518,
+          -2.1173300530102224
+        ],
+        "grip": [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "bar": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "seam": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "remaining": 0.0
+      },
+      "station": -5
+    },
+    {
+      "b": {
+        "bar": [
+          [
+            4.8,
+            4.02,
+            -0.7
+          ],
+          [
+            7.2,
+            4.02,
+            -0.7
+          ]
+        ],
+        "foldDegrees": 0.0,
+        "grip": [
+          6.0,
+          4.02,
+          -0.7
+        ],
+        "seam": [
+          [
+            4.0,
+            4.02,
+            -0.7
+          ],
+          [
+            8.0,
+            4.02,
+            -0.7
+          ]
+        ]
+      },
+      "a": {
+        "fold": 0.0,
+        "fraction": 0.0,
+        "target": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "grip": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "bar": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "seam": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "remaining": 1.825054052722123
+      },
+      "station": 0
+    },
+    {
+      "b": {
+        "bar": [
+          [
+            4.8,
+            4.02,
+            -0.7
+          ],
+          [
+            7.2,
+            4.02,
+            -0.7
+          ]
+        ],
+        "foldDegrees": 45.0,
+        "grip": [
+          8.0,
+          4.02,
+          -0.7
+        ],
+        "seam": [
+          [
+            4.0,
+            4.02,
+            -0.7
+          ],
+          [
+            8.0,
+            4.02,
+            -0.7
+          ]
+        ]
+      },
+      "a": {
+        "fold": 45.0,
+        "fraction": 1.0,
+        "target": [
+          6.1609359488049815,
+          2.2173300530102225,
+          -1.367796864952482
+        ],
+        "grip": [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "bar": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "seam": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "remaining": 0.0
+      },
+      "station": 5
+    }
+  ],
+  "proposed_fashioning_half": {
+    "translation": [
+      0,
+      0.09999999999999987,
+      1.5
+    ],
+    "original_seat": [
+      3,
+      1,
+      -3
+    ],
+    "working_opening": [
+      3,
+      1.0999999999999999,
+      -1
+    ],
+    "seat_local_terminus": [
+      3,
+      1,
+      -2.5
+    ],
+    "opening_chart_origin": [
+      3,
+      1.0999999999999999,
+      -1.5
+    ],
+    "reciprocal": [
+      [
+        6.0,
+        3.5199999999999996,
+        -0.7
+      ],
+      [
+        6.0,
+        4.02,
+        -0.7
+      ]
+    ],
+    "raw_distance": 2.0024984394500787
+  },
+  "embodied": {
+    "seam": [
+      [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    ],
+    "chest": [
+      3,
+      1.43,
+      -2.96
+    ],
+    "cage_opening": [
+      4.27512825676143,
+      0.49555216603213137,
+      -2.9470434749072902
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "leading_letter_cage": {
+      "allocation": [
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "id": "inscription-letter-1",
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "letter": "T",
+      "source": "civic-registration.json#/registration/inscription/letters"
+    },
+    "direct_segment_crosses_monitor": false,
+    "monitor_z": -1.0,
+    "p1": {
+      "approachMouthDistance": 1.7001096492955157,
+      "originatingToCage": {
+        "signed": 0.14537009403801773,
+        "point": [
+          4.869982785308543,
+          0.23527349048537727,
+          -2.8300015649719508
+        ],
+        "inside": false,
+        "parameter": -2.3377822238027424,
+        "uv": [
+          -1.0561328172950617,
+          -1.0540494297267096
+        ]
+      },
+      "remaining": "Exact bodily issue, mounted Voice-to-Cage transform and carrier thickness remain held.",
+      "seatedMouthDistance": 1.6661919337716586,
+      "seatedToCage": {
+        "signed": 0.18291308204030726,
+        "point": [
+          3.0,
+          0.5026921717452666,
+          -4.492296576014171
+        ],
+        "inside": false,
+        "parameter": -1.8686937537385986,
+        "uv": [
+          7.178029176753805,
+          0.5426309292662472
+        ]
+      }
+    },
+    "ninth": {
+      "reference": "perch-plates/measurements.json#/perchTrial",
+      "opening": [
+        4.5,
+        6.5,
+        1.5
+      ],
+      "reciprocal": [
+        [
+          4.5,
+          6.5,
+          1.5
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "fitted_mount": null,
+      "joining": [
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "down_for_regarding": [
+        [
+          4.5,
+          8.0,
+          0.0
+        ],
+        [
+          4.5,
+          6.5,
+          1.5
+        ]
+      ],
+      "elevation_degrees": -45.0,
+      "historical_slate_refusal": [
+        3,
+        8,
+        -6.635
+      ],
+      "perch": [
+        4.5,
+        8.0,
+        0.0
+      ],
+      "signed_direction": [
+        0.0,
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "translation_from_rail": [
+        1.5,
+        0.0,
+        3.0
+      ],
+      "world_source": "source-world.json#/eight"
+    },
+    "pointing": {
+      "cobAtTerminalComparison": [
+        3.0,
+        2.7535533905932734,
+        -0.6464466094067259
+      ],
+      "extent": 0.5,
+      "inheritedPointing": {
+        "extent": 0.5,
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "id": "embodied:near",
+        "point": [
+          3,
+          1.63,
+          -2.5
+        ],
+        "source": "AR-08"
+      },
+      "ninth": {
+        "reference": "perch-plates/measurements.json#/perchTrial",
+        "opening": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "reciprocal": [
+          [
+            4.5,
+            6.5,
+            1.5
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "fitted_mount": null,
+        "joining": [
+          [
+            3,
+            8,
+            -3
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "down_for_regarding": [
+          [
+            4.5,
+            8.0,
+            0.0
+          ],
+          [
+            4.5,
+            6.5,
+            1.5
+          ]
+        ],
+        "elevation_degrees": -45.0,
+        "historical_slate_refusal": [
+          3,
+          8,
+          -6.635
+        ],
+        "perch": [
+          4.5,
+          8.0,
+          0.0
+        ],
+        "signed_direction": [
+          0.0,
+          -0.7071067811865476,
+          0.7071067811865476
+        ],
+        "translation_from_rail": [
+          1.5,
+          0.0,
+          3.0
+        ],
+        "world_source": "source-world.json#/eight"
+      },
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "outAngleFromSeatedEyeDegrees": 23.94329440929518,
+      "outComparison": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ]
+      ],
+      "outElevationDegrees": 44.999999999999964,
+      "reciprocalComparison": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3.0,
+          2.0464466094067264,
+          -1.353553390593274
+        ]
+      ],
+      "remaining": "The prior finite extent has a Cross-centered comparison. The TENTH S-E-A-M, dashboard mount and supported under-Table sweep remain open.",
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+      "tenthSeamMount": null
+    }
+  }
+}

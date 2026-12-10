@@ -1,0 +1,33 @@
+--- browser.mjs
++++ browser.mjs
+@@ -81,6 +81,21 @@
+     await call("Page.navigate", {url: base + "/machine"});
+   }
+   const original = await eventual(stable);
++  const desktopLayout = await run(`(() => {
++    const bounds = selector => {
++      const {x, y, width, height} = document.querySelector(selector).getBoundingClientRect();
++      return {x, y, width, height};
++    };
++    const readback = document.querySelector(".at-rest-readback");
++    const aperture = bounds("#at-rest-aperture");
++    const aside = bounds(".at-rest-readback");
++    return {viewport: [innerWidth, innerHeight], aperture, aside,
++      independentAside: !document.querySelector("#at-rest-aperture").contains(readback),
++      gridColumns: getComputedStyle(document.querySelector(".at-rest-staging")).gridTemplateColumns,
++      offsetFromViewportCenter: aperture.x + aperture.width / 2 - innerWidth / 2};
++  })()`);
++  assert.equal(desktopLayout.independentAside, true);
++  assert.ok(desktopLayout.aside.x > desktopLayout.aperture.x + desktopLayout.aperture.width);
+   assert.equal(original.build, declared);
+   assert.equal(original.canvas, 1);
+   assert.ok(original.cob && original.here);
+@@ -121,7 +136,7 @@
+   assert.equal(returned.picked, "working-seam");
+   const historical = await fetch(base + "/machine/tf");
+   assert.equal(historical.status, 404);
+-  console.log(JSON.stringify({build: declared, sizes, original, source, near: near.view,
++  console.log(JSON.stringify({build: declared, desktopLayout, sizes, original, source, near: near.view,
+     magnified: zoom.view, returned: returned.view, preserved: returned.standing,
+     tf_on_experimental_profile: historical.status}, null, 2));
+ } finally {
