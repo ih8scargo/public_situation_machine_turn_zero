@@ -1,0 +1,71 @@
+{
+  "build": "7332d3e60ea131528fed48f62b22463d7cfc242e",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exactScene": "caab7aeda116917b36bcf217a21bd328b7492a8e45172c2eed460df3be7f9292",
+      "sourceCount": 34,
+      "retainedCount": 4,
+      "ownerIsolation": true,
+      "activeAfterRefresh": "transverse-bar",
+      "baselineDb": -31.874622127224875,
+      "reducedDb": -36.31159713833805,
+      "muted": true,
+      "suspendedAndResumed": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactScene": "caab7aeda116917b36bcf217a21bd328b7492a8e45172c2eed460df3be7f9292",
+      "sourceCount": 34,
+      "retainedCount": 4,
+      "ownerIsolation": true,
+      "activeAfterRefresh": "transverse-bar",
+      "baselineDb": -31.874622127224875,
+      "reducedDb": -36.316285339442345,
+      "muted": true,
+      "suspendedAndResumed": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactScene": "caab7aeda116917b36bcf217a21bd328b7492a8e45172c2eed460df3be7f9292",
+      "sourceCount": 34,
+      "retainedCount": 4,
+      "ownerIsolation": true,
+      "activeAfterRefresh": "transverse-bar",
+      "baselineDb": -31.874622127224875,
+      "reducedDb": -36.31159713833805,
+      "muted": true,
+      "suspendedAndResumed": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}
