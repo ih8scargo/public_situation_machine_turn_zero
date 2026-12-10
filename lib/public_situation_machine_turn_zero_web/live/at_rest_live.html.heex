@@ -345,6 +345,7 @@
           <button type="button" data-architecture="open" data-value="glass">Glass and Letter Cage</button>
           <button type="button" data-architecture="open" data-value="harbor">Harbor and Bellows</button>
           <button type="button" data-architecture="open" data-value="civic">COB, Lettering and Gallery</button>
+          <button type="button" data-architecture="open" data-value="framing">Recursive framing</button>
           <button type="button" data-architecture="return" hidden>Return to prior Bearing</button>
         </div>
         <div class="at-rest-theatre-controls" data-architecture-tools="glass" hidden>
@@ -396,6 +397,50 @@
               maxlength="36"
             />
             <button type="button" data-architecture="elect-draft">Elect draft for Pocketing</button>
+          </div>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="framing" hidden>
+          <button type="button" data-architecture="framing-panel" data-value="diorama">Common Diorama</button>
+          <button type="button" data-architecture="framing-panel" data-value="coiling">Coiling and Lanterning</button>
+          <button type="button" data-architecture="side">Reciprocal Regard</button>
+          <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
+            <button type="button" data-architecture="framing-corner" data-value="3">Upper-left WEDGING</button>
+            <button type="button" data-architecture="framing-corner" data-value="1">Lower-right WEDGING</button>
+            <button type="button" data-architecture="framing-corner" data-value="0">Lower-left WEDGING</button>
+            <button type="button" data-architecture="framing-corner" data-value="2">Upper-right WEDGING</button>
+            <button type="button" data-architecture="framing-seat">Seat-back WEDGINGS</button>
+            <ol id="at-rest-framing-history" aria-label="Source TURNs, oldest beneath" hidden>
+            </ol>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="coiling" hidden>
+            <button type="button" data-architecture="coiling-footing" data-value="0">First Footing</button>
+            <button type="button" data-architecture="coiling-footing" data-value="1">Second Footing</button>
+            <button type="button" data-architecture="coiling-unclasp">UN-CLASP</button>
+            <div class="at-rest-theatre-controls" id="at-rest-coiling-alternatives" hidden>
+              <button type="button" data-architecture="coiling-count" data-value="1">ONE · snug</button>
+              <button type="button" data-architecture="coiling-count" data-value="2">TWO · medium</button>
+              <button type="button" data-architecture="coiling-count" data-value="3">THREE · loose</button>
+              <%= for relation <- ~w(from through toward) do %>
+                <button type="button" data-architecture="coiling-hold" data-value={relation}>Hold {String.upcase(
+                  relation
+                )}</button>
+                <button
+                  type="button"
+                  data-architecture="coiling-shift"
+                  data-value={"#{relation}:-1"}
+                >{String.upcase(relation)} earlier</button>
+                <button
+                  type="button"
+                  data-architecture="coiling-shift"
+                  data-value={"#{relation}:1"}
+                >{String.upcase(relation)} later</button>
+              <% end %>
+              <%= for extent <- [3, 6, 12] do %>
+                <button type="button" data-architecture="coiling-extent" data-value={extent}>Extent {extent}</button>
+              <% end %>
+              <button type="button" data-architecture="coiling-reclasp">Prepare RE-CLASPING</button>
+            </div>
+            <button type="button" data-architecture="coiling-cancel">Cancel re-reference</button>
           </div>
         </div>
         <p id="at-rest-architecture-status" role="status" hidden></p>

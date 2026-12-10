@@ -7,6 +7,7 @@ import {NinthInscription} from "./at-rest-ninth-inscription"
 import {discard, GlassRegarding} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
+import {RecursiveRegarding} from "./at-rest-recursive"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
@@ -1320,9 +1321,11 @@ class Aperture {
 
     this.contacts.delete(id)
     clearTimeout(contact.disclosure)
-    if (!this.architecture && event.type === "pointerup" && !contact.moved && !contact.disclosed &&
+    if (event.type === "pointerup" && !contact.moved && !contact.disclosed &&
         Math.hypot(x - contact.originX, y - contact.originY) <= 5) {
-      if (contact.thing) this.select(contact.thing)
+      if (this.architecture) {
+        if (this.architecture.pick?.(event, this.canvas, this.camera)) this.renderArchitecture()
+      } else if (contact.thing) this.select(contact.thing)
       else this.pick(event)
     }
   }
@@ -1520,7 +1523,7 @@ class Aperture {
         if (prior.ninth) this.ninthInscription.mesh.visible = false
         if (prior.ribbon) this.ribbonPreview.group.visible = false
         this.architecturePrior = prior
-        const Regarding = {glass: GlassRegarding, harbor: HarborRegarding, civic: CivicRegarding}[value]
+        const Regarding = {glass: GlassRegarding, harbor: HarborRegarding, civic: CivicRegarding, framing: RecursiveRegarding}[value]
         this.architecture = new Regarding(reply.source,
           () => this.opaqueParts.filter(part => part.parent.visible && !part.isLineSegments2))
         this.scene.add(this.architecture.group)
@@ -1537,7 +1540,7 @@ class Aperture {
       return
     }
     this.architecture.control(action, value)
-    if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step"].includes(action))
+    if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step", "framing-seat", "framing-panel"].includes(action))
       this.viewFrom(...this.architecture.view())
     this.renderArchitecture()
   }
@@ -1561,6 +1564,18 @@ class Aperture {
       panel.querySelector('[data-architecture="elect-draft"]').disabled = !reading.eligible || !reading.draft?.trim()
       if (reading.section === "gallery" && this.element("gallery-draft").value !== reading.draft)
         this.element("gallery-draft").value = reading.draft
+    }
+    if (reading.mode === "framing") {
+      const list = this.element("framing-history")
+      this.element("coiling-alternatives").hidden = reading.condition !== "unclasped"
+      for (const control of panel.querySelectorAll("[data-architecture=coiling-shift]"))
+        control.disabled = control.dataset.value.startsWith(`${reading.hold}:`)
+      list.hidden = !reading.corner || !reading.chronology?.length
+      list.replaceChildren(...(reading.chronology ?? []).slice().reverse().map(entry => {
+        const row = document.createElement("li")
+        row.textContent = `TURN ${entry.turn} · ${entry.source ?? "signed source"}`
+        return row
+      }))
     }
     panel.querySelector('[data-architecture="return"]').hidden = false
     panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
