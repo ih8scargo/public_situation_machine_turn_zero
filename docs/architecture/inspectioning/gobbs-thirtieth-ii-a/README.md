@@ -1,10 +1,14 @@
 # Gobbs · Thirtieth II-A · First Constructioning return
 
-**December 9, 2026 · Local Engineering Inspectioning**
+**December 9, 2026 · Engineering checkpoint FOR Correspondencing Mobs**
 
 The Constitutioning Human issued the integrated course alongside the bounded handoff on the curving PITTONING Thing, threefold closure and RE-CLASPING. This return begins II-A from the clean AT REST baseline `e384826060146fbc6b1d967ba479c1c58e369a52` on `experiment/gobbs-thirtieth-at-rest`. The native Seat seal is `d6e37b6b165f369da9bcdaa40cbe79e14483495f`. The furnished handoff text has SHA-256 `f560721ee14c1f75f204f25f4b3226ddd12dc25de81a26c6531edab42cb5644c`. [Integrated Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93caf75ecd1dca6981ed7a83b95364f9d067280c/docs/engineering/bill-fourteen/thirtieth-pinning/commissioning.md) · [AT REST baseline](../gobbs-thirtieth-at-rest/README.md)
 
-The executable is `4d587abd43ce45e35dc11628aeb7670b4a372f2a` on `experiment/gobbs-thirtieth-ii-a`. Its launch profile is `thirtieth-at-rest`, with a dedicated database and Cabinet. Windows localhost returned HTTP 200 on port 4351 and the status endpoint returned the exact SHA. [Private entrance](http://127.0.0.1:4351/machine) · [Served SHA](http://127.0.0.1:4351/machine/status) · [Changed-source inventory](changed-sources.tsv)
+## RE-STANDING entrance
+
+Correspondencing Mobs can retrieve exact executable `4d587abd43ce45e35dc11628aeb7670b4a372f2a` on `experiment/gobbs-thirtieth-ii-a`. The source inventory and numerical and connected browser witnesses accompany this record. [Experimental source tree](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/4d587abd43ce45e35dc11628aeb7670b4a372f2a) · [Changed-source inventory](changed-sources.tsv)
+
+The private workstation serves `thirtieth-at-rest` on loopback port 4351 with a dedicated database and Cabinet. Windows localhost returned HTTP 200 and the status endpoint returned the exact SHA. Run the exact source checkout to Regard the build from a separate workstation. [Private entrance](http://127.0.0.1:4351/machine) · [Served SHA](http://127.0.0.1:4351/machine/status)
 
 ## One centered aperture and persistent readback
 
@@ -19,7 +23,28 @@ HEEx furnishes the canvas, source controls and readback inside one square fitted
 
 The historical Seat inventory reproduced at its own sealed revision across all 20 paths. On the II-A successor, `mix precommit` reaches the same exact Seat assertion and refuses the larger consuming inventory. Both the historical verifier and the Seat manifest match their sealed bytes. Successor source qualification requires the separately appointed independent reconciliation and named hosted checks. [Commissioning verification requirements](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93caf75ecd1dca6981ed7a83b95364f9d067280c/docs/engineering/bill-fourteen/thirtieth-pinning/commissioning.md#inherited-requirements-verification-and-custody)
 
-Run the exact clean checkout with the AT REST launch procedure and a dedicated database and Cabinet. Set `PSM_THIRTIETH_PORT=4351`. For the browser witness set `THIRTIETH_EXPECT_BUILD` to the executable SHA, `PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4351/machine` and use `node test/browser/thirtieth_at_rest.mjs`. Existing Playwright and Chromium installations can be supplied through `STEERING_PLAYWRIGHT` and `STEERING_CHROMIUM`. [Setup and launch](../gobbs-thirtieth-at-rest/README.md#scope-carried-forward)
+## Reproduce the private witness
+
+From a fresh clone of the GitHub repository, fetch the exact II-A checkpoint. The commands assume local PostgreSQL on port 5432. Set the database host, port and role for your workstation as needed. [Development prerequisites](../../../development.md)
+
+```sh
+git fetch origin experiment/gobbs-thirtieth-ii-a
+git switch --detach 4d587abd43ce45e35dc11628aeb7670b4a372f2a
+export MIX_ENV=dev PSM_DB_HOST=127.0.0.1 PGPORT=5432 PSM_THIRTIETH_PORT=4351
+export PSM_DEV_DATABASE=psm_thirtieth_ii_a PSM_TEST_DATABASE=psm_thirtieth_ii_a_test
+export PSM_GROUNDWARD_CABINET_ROOT="$(mktemp -d "${TMPDIR:-/tmp}/psm-thirtieth-ii-a.XXXXXXXX")"
+export PSM_APPLIANCE_SECRET="$(openssl rand -hex 64)"
+mix deps.get
+mix ecto.create
+mix ecto.migrate
+mix assets.setup
+mix assets.build
+mix esbuild public_situation_machine_turn_zero --minify
+mix tailwind public_situation_machine_turn_zero --minify
+mix run --no-start --no-halt scripts/thirtieth-at-rest.exs
+```
+
+For the browser witness, set `THIRTIETH_EXPECT_BUILD` to the executable SHA and `PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4351/machine`, then run `node test/browser/thirtieth_at_rest.mjs` from a second terminal in that checkout. Supply existing Playwright and Chromium installations through `STEERING_PLAYWRIGHT` and `STEERING_CHROMIUM` when needed.
 
 ## Bounded handoff through the continuing checkpoints
 
