@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Thirty-First · The issued NINTH Perch mounting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c09b8522593a971d3447b611a4523314fbf72cbb/docs/engineering/bill-fifteen/thirty-first-cabinet-work/ninth-mounting/README.md) registers the finite Groundward-mounted NINTH, its distinct readable Flat and seated optical passage to EIGHTH. The historical upper Perch and its refusal retain their own scope.
+
 Maintained current architectural locality for the PUBLIC-SITUATION-MACHINE-. Principal operator and architectural author: **Richard Songbird**. Geometry contract: **`geometry-table-2026-11-16.v11`**, retaining the 13 November source commissions and addenda and incorporating the 14 November JANUSITE and 15 November inscribed CUBICAL / Projectioning Crossing commissions. Engineering implementation evidence is recorded separately; this is not a declaration of completed constitutional operation.
 
 **STANDING AHEAD OF OPERATIONING. BODY AHEAD OF THEORY.**

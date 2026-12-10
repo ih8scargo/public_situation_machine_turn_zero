@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Thirty-First · The issued NINTH Perch mounting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c09b8522593a971d3447b611a4523314fbf72cbb/docs/engineering/bill-fifteen/thirty-first-cabinet-work/ninth-mounting/README.md) registers the finite Groundward-mounted NINTH, its distinct readable Flat and seated optical passage to EIGHTH. The historical upper Perch and its refusal retain their own scope.
+
 [Geometry RE-surfacing Table](README.md) · `geometry-table-2026-11-13.v4`. This is an inspection inventory, not an automatic migration plan. “Retain” means retain under the named source version, not endorse its old coordinates as current canon. New architectural requirements govern future construction.
 
 | File / symbol | Existing model / inherited assumption | Current relation and compatibility | Action / status / unresolved witness |
