@@ -87,6 +87,14 @@ const relatedFootprints = {
   "working-seam": ["transverse-bar"]
 }
 
+function screenBox(rect, viewport) {
+  const left = rect.left - viewport.left
+  const right = rect.right - viewport.left
+  const top = rect.top - viewport.top
+  const bottom = rect.bottom - viewport.top
+  return {bounds: {left, right, top, bottom}, points: [[left, top], [right, top], [right, bottom], [left, bottom]]}
+}
+
 function viewModel(data) {
   const span = vector(data.world_bounds[1]).sub(vector(data.world_bounds[0])).length()
   const center = vector(data.center)
@@ -342,6 +350,11 @@ class Aperture {
     const hint = this.element("hover")
     hint.textContent = hovered?.label ?? ""
     this.placeReadback()
+    const caption = this.element("caption")
+    const {bounds} = screenBox(caption.getBoundingClientRect(), this.canvas.getBoundingClientRect())
+    caption.style.visibility = clearsFootprint({
+      left: bounds.left, top: bounds.top, width: bounds.right - bounds.left, height: bounds.bottom - bounds.top
+    }, this.protectedFootprint, 1) ? "" : "hidden"
     this.place(this.element("cob"), selected?.id === "cob" ? null : this.things.get("cob"))
     this.place(this.element("here"), selected?.id === "here" ? null : this.things.get("here"))
     this.place(hint, hovered && ![this.selected, "cob", "here"].includes(hovered.id) ? hovered : null)
@@ -375,14 +388,14 @@ class Aperture {
     label.style.left = `${50 + projected.x * 50}%`
     label.style.top = `${50 - projected.y * 50}%`
     label.dataset.source = thing.id
-    if (this.placement) {
+    if (this.protectedFootprint?.length) {
       const box = label.getBoundingClientRect()
       const {x, y} = this.canvas.getBoundingClientRect()
       const rect = {left: box.left - x, top: box.top - y, width: box.width, height: box.height}
-      const {left, top, width, height} = this.placement.box
-      const sign = rect.left < left + width && rect.left + rect.width > left &&
-        rect.top < top + height && rect.top + rect.height > top
-      if (sign || !clearsFootprint(rect, this.placement.footprint, 1)) label.hidden = true
+      const placed = this.placement?.box
+      if (!clearsFootprint(rect, this.protectedFootprint, 1) ||
+          (placed && rect.left < placed.left + placed.width && rect.left + rect.width > placed.left &&
+            rect.top < placed.top + placed.height && rect.top + rect.height > placed.top)) label.hidden = true
     }
   }
 
@@ -393,6 +406,7 @@ class Aperture {
     const grip = this.element("move-inscription")
     const fallback = this.aperture.dataset.renderer === "fallback"
     this.placement = null
+    this.protectedFootprint = []
     grip.hidden = fallback
     if (!thing || thing.id !== this.selected) {
       readback.hidden = true
@@ -408,18 +422,22 @@ class Aperture {
       return
     }
 
+    if (!this.camera) return
+    const viewport = this.canvas.getBoundingClientRect()
+    const ids = [thing.id, ...(relatedFootprints[thing.id] ?? [])]
+    this.protectedFootprint = screenFootprint(ids.filter(id => this.meshes.get(id)?.visible)
+      .map(id => this.things.get(id)), this.camera, viewport)
     const offsets = this.offsets.get(thing.id) ?? {}
-    const attachment = this.camera && this.attachment(thing, offsets.point)
+    const attachment = this.attachment(thing, offsets.point)
     if (!attachment) {
       this.hideReadback(readback)
       return
     }
     const {projected, point} = attachment
-    const viewport = this.canvas.getBoundingClientRect()
     const anchor = [(1 + projected.x) * viewport.width / 2, (1 - projected.y) * viewport.height / 2]
-    const ids = [thing.id, ...(relatedFootprints[thing.id] ?? [])]
-    const footprint = screenFootprint(ids.filter(id => this.meshes.get(id)?.visible)
-      .map(id => this.things.get(id)), this.camera, viewport)
+    const obstacles = [this.element("things").querySelector("summary"), this.element("caption")]
+      .map(control => screenBox(control.getBoundingClientRect(), viewport))
+    const footprint = [...this.protectedFootprint, ...obstacles]
     readback.hidden = false
     const measure = () => readback.getBoundingClientRect()
     const find = () => placeInscription(anchor, measure(), viewport, footprint,

@@ -48,14 +48,20 @@ try {
     const sources = [];
     for (const id of ["transverse-bar", "cob", "working-seam", "here", "seat", "ROOMING/01", "projectioning-crossing"]) {
       await elect(page, id);
+      const isolated = !await page.locator("#at-rest-current").isVisible();
+      if (isolated) {
+        await page.locator("#at-rest-isolate").click();
+        await page.locator("#at-rest-current").waitFor();
+      }
       if (await isExpanded(page)) await page.locator("#at-rest-thing").press("Enter");
       const compact = await measure(page, id);
       await page.locator("#at-rest-thing").press("Enter");
       const expanded = await measure(page, id);
       assert.ok(expanded.expanded || width < 1000, `Roomy viewport should disclose ${id}`);
-      sources.push({id, compact, expanded});
+      sources.push({id, compact, expanded, isolated});
       if (captures && width === 390 && ["transverse-bar", "cob"].includes(id))
         await page.screenshot({path: join(captures, `after-${id}.png`)});
+      if (isolated) await page.locator("#at-rest-isolate").click();
     }
 
     const motions = [];
