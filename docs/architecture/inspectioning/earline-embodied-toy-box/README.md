@@ -10,6 +10,10 @@ I receive the RE-APPOINTMENTING at `3dd1ae1ec2691288f4f0035ed53a31416442698c` an
 
 Start with one optional Gauge station in the ordinary Bug-Eyed Aperture. From the Traversaling Seat, point to the Gauge or focus its source-bound control, Open its Reading, work the existing Gauge controls, and Return to the exact preceding view, focus and elected Reading. The mounted prospective NINTH Plate, Cylinders, Airiness and their extent remain open. The alternate Seat-back Reading on this executable already demonstrates a narrower version of the required election and Return, with its separate prospective receiver and the first native Pocketing retained. [Gauge card and contextual Return](toy-box.md)
 
+## Second Recommendationing · Crossing and Purchase
+
+Hold originating ZEROETH, U13 and I11 FOR HERE while proposing the draw through I16. Show bilateral remainder and open aperture as distinguishable Readings. Continue centered ON-ON and both full Table optical Regards while Bill fits the bend, two-sided incidence and held-width remainder. [I-UAT-I and centered ON-ON](crossing-and-purchase.md)
+
 ## Reproduction
 
 From the compatible dependency and asset environment at exact executable `23fd444285ea6d6d435c3d5c61f90844a8f73564`, set `earline_evidence` to the absolute path of this Return's `evidence` directory. The Elixir fixture evaluates native modules in memory under a synthetic Holding. Use the emitted files to compare to the committed witnesses.
