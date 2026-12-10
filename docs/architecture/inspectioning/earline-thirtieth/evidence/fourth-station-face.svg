@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 694 344" role="img" aria-labelledby="title description">
+  <title id="title">FOUR · finite receiving face and second incidence</title>
+  <desc id="description">On the same normalized face chart, one prepared course meets the center and the other meets the receiving plane beyond the right edge. The native signed incidence angle of the exterior course is plus 81.122189 degrees from the plane.</desc>
+  <rect width="694" height="344" rx="12" fill="#f9f7f0"/>
+  <g font-family="system-ui, sans-serif" fill="#1a211e">
+    <text x="32" y="37" font-size="23" font-weight="650">FOUR · finite receiving face</text>
+    <text x="32" y="61" font-size="14">Native ordered face chart · normalized u, v · side 0.734426 extents</text>
+    <rect x="76" y="91" width="196" height="196" fill="#e4ede4" stroke="#395746" stroke-width="2"/>
+    <path d="M 76 189 H 329 M 174 91 V 287" stroke="#536d5d" stroke-dasharray="4 5" fill="none"/>
+    <text x="66" y="307" font-size="13">0, 0</text>
+    <text x="251" y="307" font-size="13">1, 0</text>
+    <text x="45" y="95" font-size="13">v=1</text>
+    <circle cx="174" cy="189" r="7" fill="#286548" stroke="#f9f7f0" stroke-width="2"/>
+    <path d="M 176 182 L 216 126 H 340" stroke="#286548" stroke-width="1.4" fill="none"/>
+    <text x="350" y="130" font-size="16" font-weight="650">Prepared centered alternative</text>
+    <text x="350" y="151" font-size="14">[0.500000, 0.500000] · within the face</text>
+    <path d="M 301 182 L 314 195 M 314 182 L 301 195" stroke="#95382b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 314 199 L 340 221" stroke="#95382b" stroke-width="1.4" fill="none"/>
+    <text x="350" y="221" font-size="16" font-weight="650" fill="#862e22">Measured finite refusal</text>
+    <text x="350" y="242" font-size="14">[1.180804, 0.500000] · outside the face</text>
+    <text x="350" y="263" font-size="14">Signed incidence +81.122189° from its plane</text>
+    <text x="32" y="326" font-size="13" fill="#395746">Source · signed native replay, interpolation_probes · plane positions only</text>
+  </g>
+</svg>

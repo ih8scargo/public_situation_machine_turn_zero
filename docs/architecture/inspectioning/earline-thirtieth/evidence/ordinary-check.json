@@ -1,0 +1,122 @@
+{
+  "build": "e384826060146fbc6b1d967ba479c1c58e369a52",
+  "checks": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "touchEmulated": false,
+      "aperture": [
+        764.640625,
+        764.640625
+      ],
+      "geometryDigest": "087ffbbfa64796e3b974f6ac6fc2230ff6b84421b3d72a7fd83b87916f66f4a8",
+      "renderer": "three",
+      "profile": "thirtieth-at-rest",
+      "labels": {
+        "shell": [
+          1180,
+          920
+        ],
+        "viewport": [
+          1180,
+          920
+        ]
+      },
+      "approachChangedEye": true,
+      "magnificationHeldEye": true,
+      "exactViewReturn": true,
+      "retainedSelection": "cob",
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "channelMessages": {
+        "phx_join": 2,
+        "heartbeat": 1
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchEmulated": true,
+      "aperture": [
+        366,
+        366
+      ],
+      "geometryDigest": "087ffbbfa64796e3b974f6ac6fc2230ff6b84421b3d72a7fd83b87916f66f4a8",
+      "renderer": "three",
+      "profile": "thirtieth-at-rest",
+      "labels": {
+        "shell": [
+          390,
+          844
+        ],
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "approachChangedEye": true,
+      "magnificationHeldEye": true,
+      "exactViewReturn": true,
+      "retainedSelection": "cob",
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "channelMessages": {
+        "phx_join": 2,
+        "heartbeat": 1
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touchEmulated": true,
+      "aperture": [
+        267.453125,
+        267.453125
+      ],
+      "geometryDigest": "087ffbbfa64796e3b974f6ac6fc2230ff6b84421b3d72a7fd83b87916f66f4a8",
+      "renderer": "three",
+      "profile": "thirtieth-at-rest",
+      "labels": {
+        "shell": [
+          844,
+          390
+        ],
+        "viewport": [
+          844,
+          390
+        ]
+      },
+      "approachChangedEye": true,
+      "magnificationHeldEye": true,
+      "exactViewReturn": true,
+      "retainedSelection": "cob",
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "channelMessages": {
+        "phx_join": 2,
+        "heartbeat": 1
+      }
+    }
+  ]
+}
