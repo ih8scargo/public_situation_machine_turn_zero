@@ -1,0 +1,816 @@
+{
+  "executable": "23fd444285ea6d6d435c3d5c61f90844a8f73564",
+  "ninth": {
+    "plate": "ninth-flat",
+    "basis": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "determinant": 1,
+    "origin": {
+      "a": [
+        1.97,
+        3.91,
+        -1
+      ],
+      "b": [
+        4.97,
+        4.02,
+        -3.5100000000000002
+      ],
+      "returnError": 2.220446049250313e-16
+    },
+    "throughHalfInscription": {
+      "a": [
+        1.97,
+        3.91,
+        -1.5
+      ],
+      "b": [
+        4.97,
+        3.5199999999999996,
+        -3.5100000000000002
+      ],
+      "returnError": 2.220446049250313e-16
+    },
+    "throughHalfSegment": [
+      0,
+      0,
+      -0.5
+    ],
+    "openingThrough": [
+      {
+        "signed": 4.5,
+        "parameter": 0.4444444444444444,
+        "point": [
+          3.6666666666666665,
+          3.7944444444444443,
+          -1
+        ],
+        "uv": [
+          0.42745098039215684,
+          0.34384384384384353
+        ],
+        "margin": 0.34384384384384353,
+        "inside": true,
+        "forward": true
+      },
+      {
+        "signed": 4.5,
+        "parameter": 0.47111111111111115,
+        "point": [
+          3.706666666666667,
+          3.9243111111111113,
+          -0.8799999999999999
+        ],
+        "uv": [
+          0.450980392156863,
+          0.5193393393393394
+        ],
+        "margin": 0.450980392156863,
+        "inside": true,
+        "forward": true
+      }
+    ],
+    "mountingOfGaugePlate": null
+  },
+  "sourceTable": {
+    "structural": [
+      6,
+      3,
+      -2
+    ],
+    "finished": {
+      "a": [
+        6,
+        3.02,
+        -2
+      ],
+      "b": [
+        9,
+        3.0199999999999996,
+        -2.62
+      ],
+      "returnError": 0
+    },
+    "tableFace": [
+      [
+        4.5,
+        3.02,
+        -0.5
+      ],
+      [
+        7.5,
+        3.02,
+        -0.5
+      ],
+      [
+        7.5,
+        3.02,
+        -3.5
+      ],
+      [
+        4.5,
+        3.02,
+        -3.5
+      ]
+    ],
+    "nativeHalf": {
+      "a": [
+        [
+          6,
+          3.02,
+          -2
+        ],
+        [
+          6,
+          3.02,
+          -2.5
+        ]
+      ],
+      "b": [
+        [
+          9,
+          3.0199999999999996,
+          -2.62
+        ],
+        [
+          9,
+          2.5199999999999996,
+          -2.62
+        ]
+      ],
+      "extent": -0.5,
+      "source": "Finished Table to the EIGHT midplane"
+    }
+  },
+  "five": {
+    "office": "FIVE extent centered on retained Pillar dependency, worked comparison",
+    "pillar": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        6,
+        -3
+      ]
+    ],
+    "center": {
+      "a": [
+        3,
+        3.02,
+        -3
+      ],
+      "b": [
+        6,
+        2.0199999999999996,
+        -2.62
+      ],
+      "returnError": 0
+    },
+    "span": [
+      2.5,
+      2.5
+    ],
+    "marks": [
+      {
+        "offset": [
+          -2.5,
+          0,
+          0
+        ],
+        "mark": {
+          "a": [
+            0.5,
+            3.02,
+            -3
+          ],
+          "b": [
+            3.5,
+            2.0199999999999996,
+            -2.62
+          ],
+          "returnError": 0
+        },
+        "table": {
+          "signed": -0.8900000000000001,
+          "parameter": 1,
+          "point": [
+            0.5,
+            3.02,
+            -3
+          ],
+          "uv": [
+            -1.3333333333333333,
+            0.8333333333333334
+          ],
+          "margin": -1.3333333333333333,
+          "inside": false,
+          "forward": true
+        }
+      },
+      {
+        "offset": [
+          2.5,
+          0,
+          0
+        ],
+        "mark": {
+          "a": [
+            5.5,
+            3.02,
+            -3
+          ],
+          "b": [
+            8.5,
+            2.0199999999999996,
+            -2.62
+          ],
+          "returnError": 0
+        },
+        "table": {
+          "signed": -0.8900000000000001,
+          "parameter": 1,
+          "point": [
+            5.5,
+            3.02,
+            -3
+          ],
+          "uv": [
+            0.3333333333333333,
+            0.8333333333333334
+          ],
+          "margin": 0.16666666666666663,
+          "inside": true,
+          "forward": true
+        }
+      },
+      {
+        "offset": [
+          0,
+          0,
+          -2.5
+        ],
+        "mark": {
+          "a": [
+            3,
+            3.02,
+            -5.5
+          ],
+          "b": [
+            6,
+            -0.4800000000000004,
+            -2.62
+          ],
+          "returnError": 0
+        },
+        "table": {
+          "signed": -0.8900000000000001,
+          "parameter": 1,
+          "point": [
+            3,
+            3.02,
+            -5.5
+          ],
+          "uv": [
+            -0.5,
+            1.6666666666666667
+          ],
+          "margin": -0.6666666666666667,
+          "inside": false,
+          "forward": true
+        }
+      },
+      {
+        "offset": [
+          0,
+          0,
+          2.5
+        ],
+        "mark": {
+          "a": [
+            3,
+            3.02,
+            -0.5
+          ],
+          "b": [
+            6,
+            4.52,
+            -2.62
+          ],
+          "returnError": 0
+        },
+        "table": {
+          "signed": -0.8900000000000001,
+          "parameter": 1,
+          "point": [
+            3,
+            3.02,
+            -0.5
+          ],
+          "uv": [
+            -0.5,
+            0
+          ],
+          "margin": -0.5,
+          "inside": false,
+          "forward": true
+        }
+      }
+    ]
+  },
+  "marks": [
+    {
+      "bearing": 4,
+      "radius": 1,
+      "mark": {
+        "a": [
+          6.707106781186548,
+          3.02,
+          -2.7071067811865475
+        ],
+        "b": [
+          9.707106781186548,
+          2.312893218813452,
+          -2.62
+        ],
+        "returnError": 0
+      },
+      "tableFromPerch": {
+        "signed": -0.8900000000000001,
+        "parameter": 1,
+        "point": [
+          6.707106781186548,
+          3.02,
+          -2.7071067811865475
+        ],
+        "uv": [
+          0.735702260395516,
+          0.7357022603955158
+        ],
+        "margin": 0.264297739604484,
+        "inside": true,
+        "forward": true
+      },
+      "ninthFromEye": {
+        "signed": -0.29289321881345254,
+        "parameter": 6.828427124746189,
+        "point": [
+          28.31370849898476,
+          11.121513703397202,
+          -1
+        ],
+        "uv": [
+          -14.99629911704986,
+          10.245288788374594
+        ],
+        "margin": -14.99629911704986,
+        "inside": false,
+        "forward": true
+      },
+      "lengthAt135": 2.356194490192345
+    },
+    {
+      "bearing": 6,
+      "radius": 1.5,
+      "mark": {
+        "a": [
+          7.060660171779821,
+          3.02,
+          -3.060660171779821
+        ],
+        "b": [
+          10.060660171779821,
+          1.9593398282201786,
+          -2.62
+        ],
+        "returnError": 0
+      },
+      "tableFromPerch": {
+        "signed": -0.8900000000000001,
+        "parameter": 1,
+        "point": [
+          7.060660171779821,
+          3.02,
+          -3.060660171779821
+        ],
+        "uv": [
+          0.8535533905932736,
+          0.8535533905932736
+        ],
+        "margin": 0.14644660940672638,
+        "inside": true,
+        "forward": true
+      },
+      "ninthFromEye": {
+        "signed": 0.06066017177982097,
+        "parameter": -32.97056274847731,
+        "point": [
+          -130.88225099390925,
+          -44.19908222038347,
+          -1
+        ],
+        "uv": [
+          78.64838293759368,
+          -64.51227327078846
+        ],
+        "margin": -77.64838293759368,
+        "inside": false,
+        "forward": false
+      },
+      "lengthAt135": 3.5342917352885173
+    },
+    {
+      "bearing": 8,
+      "radius": 2,
+      "mark": {
+        "a": [
+          7.414213562373096,
+          3.02,
+          -3.414213562373095
+        ],
+        "b": [
+          10.414213562373096,
+          1.6057864376269047,
+          -2.62
+        ],
+        "returnError": 0
+      },
+      "tableFromPerch": {
+        "signed": -0.8900000000000001,
+        "parameter": 1,
+        "point": [
+          7.414213562373096,
+          3.02,
+          -3.414213562373095
+        ],
+        "uv": [
+          0.9714045207910319,
+          0.9714045207910316
+        ],
+        "margin": 0.0285954792089681,
+        "inside": true,
+        "forward": true
+      },
+      "ninthFromEye": {
+        "signed": 0.4142135623730949,
+        "parameter": -4.828427124746192,
+        "point": [
+          -18.31370849898477,
+          -5.081513703397207,
+          -1
+        ],
+        "uv": [
+          12.431593234696926,
+          -11.650694193780007
+        ],
+        "margin": -11.650694193780007,
+        "inside": false,
+        "forward": false
+      },
+      "lengthAt135": 4.71238898038469
+    }
+  ],
+  "testedDirections": [
+    {
+      "office": "SEVEN toward TWO opening",
+      "test": {
+        "signed": 1.288269230769231,
+        "parameter": 1,
+        "point": [
+          3,
+          1.63,
+          -2.288269230769231
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "margin": 0.5,
+        "inside": true,
+        "forward": true
+      }
+    },
+    {
+      "office": "TWO toward Glass",
+      "test": {
+        "signed": 1.288269230769231,
+        "parameter": 0.9805941185251531,
+        "point": [
+          3,
+          2.3850574712643677,
+          -1.025
+        ],
+        "uv": [
+          0.5,
+          0.4885057471264368
+        ],
+        "margin": 0.4885057471264368,
+        "inside": true,
+        "forward": true
+      }
+    },
+    {
+      "office": "FOUR toward finished THREE",
+      "test": {
+        "signed": 0.6200000000000001,
+        "parameter": 1,
+        "point": [
+          6,
+          3.02,
+          -2
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "margin": 0.5,
+        "inside": true,
+        "forward": true
+      }
+    },
+    {
+      "office": "THREE toward FOUR",
+      "test": {
+        "signed": -0.6200000000000001,
+        "parameter": 1,
+        "point": [
+          3,
+          2.4,
+          -3
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "margin": 0.5,
+        "inside": true,
+        "forward": true
+      }
+    },
+    {
+      "office": "THREE toward Pocketing TWO receiving",
+      "test": {
+        "signed": 1.4551096878672263,
+        "parameter": 0.9999999999999999,
+        "point": [
+          4.1609359488049815,
+          1.6300000000000001,
+          -2.0501433146141057
+        ],
+        "uv": [
+          0.49999999999999967,
+          0.5000000000000011
+        ],
+        "margin": 0.4999999999999989,
+        "inside": true,
+        "forward": true
+      }
+    }
+  ],
+  "fixedThree": [
+    6,
+    3.02,
+    -2
+  ],
+  "heldSix": [
+    [
+      1.5,
+      0,
+      -5.5
+    ],
+    [
+      7.5,
+      6,
+      0.5
+    ]
+  ],
+  "road": [
+    {
+      "available": 0.13896390092121758,
+      "four": {
+        "developed": 1.825054052722123,
+        "return": 1.6860901518009055
+      },
+      "humanFraction": null,
+      "particular": null,
+      "reciprocalResidual": 0,
+      "remaining": 0.13896390092121758,
+      "three": {
+        "projected": 1.6860901518009055,
+        "reliable": 1.6860901518009055
+      }
+    },
+    {
+      "available": 0.13896390092121758,
+      "four": {
+        "developed": 1.825054052722123,
+        "return": 1.6860901518009055
+      },
+      "humanFraction": 0,
+      "particular": 0,
+      "reciprocalResidual": 0,
+      "remaining": 0.13896390092121758,
+      "three": {
+        "projected": 1.6860901518009055,
+        "reliable": 1.6860901518009055
+      }
+    },
+    {
+      "available": 0.13896390092121758,
+      "four": {
+        "developed": 1.825054052722123,
+        "return": 1.72083112703121
+      },
+      "humanFraction": 0.25,
+      "particular": 0.034740975230304394,
+      "reciprocalResidual": 0,
+      "remaining": 0.10422292569091318,
+      "three": {
+        "projected": 1.72083112703121,
+        "reliable": 1.6860901518009055
+      }
+    },
+    {
+      "available": 0.13896390092121758,
+      "four": {
+        "developed": 1.825054052722123,
+        "return": 1.7555721022615143
+      },
+      "humanFraction": 0.5,
+      "particular": 0.06948195046060879,
+      "reciprocalResidual": 0,
+      "remaining": 0.06948195046060879,
+      "three": {
+        "projected": 1.7555721022615143,
+        "reliable": 1.6860901518009055
+      }
+    },
+    {
+      "available": 0.13896390092121758,
+      "four": {
+        "developed": 1.825054052722123,
+        "return": 1.7903130774918186
+      },
+      "humanFraction": 0.75,
+      "particular": 0.10422292569091318,
+      "reciprocalResidual": 0,
+      "remaining": 0.034740975230304394,
+      "three": {
+        "projected": 1.7903130774918186,
+        "reliable": 1.6860901518009055
+      }
+    },
+    {
+      "available": 0.13896390092121758,
+      "four": {
+        "developed": 1.825054052722123,
+        "return": 1.825054052722123
+      },
+      "humanFraction": 1,
+      "particular": 0.13896390092121758,
+      "reciprocalResidual": 0,
+      "remaining": 0,
+      "three": {
+        "projected": 1.825054052722123,
+        "reliable": 1.6860901518009055
+      }
+    }
+  ],
+  "cylinders": {
+    "legacySurvey": {
+      "source": {
+        "entry": "lower-door",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+        "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+      },
+      "threshold": {
+        "a": [
+          3,
+          0.5215,
+          -2.6087876341103406
+        ],
+        "b": [
+          6,
+          2.411212365889659,
+          -0.12150000000000005
+        ],
+        "returnError": 0
+      },
+      "width": 0.16676791987687967,
+      "height": 0.2919999999999999,
+      "frontBearing": [
+        0,
+        0,
+        1
+      ],
+      "mounted": null,
+      "sectionOnly": true
+    },
+    "registeredSIX": {
+      "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+      "base": {
+        "a": [
+          4.5,
+          0,
+          -2.5
+        ],
+        "b": [
+          7.5,
+          2.5199999999999996,
+          0.3999999999999999
+        ],
+        "returnError": 0
+      },
+      "top": {
+        "a": [
+          4.5,
+          6,
+          -2.5
+        ],
+        "b": [
+          7.5,
+          2.5199999999999996,
+          -5.6
+        ],
+        "returnError": 0
+      },
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "diameter": 6,
+      "height": 6,
+      "mounted": null,
+      "legacyThresholdRadialDistance": 1.5039397425878889,
+      "radialMarginAtLegacyThreshold": 1.4960602574121111,
+      "nativePostRadialOffset": 1.5811388300841898
+    },
+    "commonMount": null,
+    "reciprocalProjectionQualified": false
+  },
+  "seatBack": {
+    "delta": [
+      -0.2200000000000002,
+      -0.10000000000000009,
+      0.4900000000000002
+    ],
+    "horizontal": [
+      -0.2200000000000002,
+      0,
+      0.4900000000000002
+    ],
+    "vertical": -0.10000000000000009,
+    "obstruction": {
+      "entry": 0.18367346938775564,
+      "exit": 0.30612244897959245
+    },
+    "atEntry": [
+      3.179591836734694,
+      1.7116326530612245,
+      -3.4
+    ],
+    "A": [
+      [
+        3.22,
+        1.73,
+        -3.49
+      ],
+      [
+        3,
+        1.63,
+        -3
+      ]
+    ],
+    "B": [
+      [
+        6.220000000000001,
+        1.5299999999999994,
+        -1.33
+      ],
+      [
+        6,
+        2.0199999999999996,
+        -1.23
+      ]
+    ]
+  },
+  "dedicatedPlateAndInstalledAirinessMeasurement": null
+}
