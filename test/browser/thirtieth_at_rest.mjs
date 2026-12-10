@@ -307,9 +307,19 @@ async function checkContext(page, at, read, initial) {
   assert.equal(await aperture.getAttribute("data-selected"), "working-seam");
   await at("canvas").press("Home");
   await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === JSON.stringify(view), initial);
+  await page.evaluate(() => window.liveSocket.disconnect());
+  await page.waitForFunction(() => !window.liveSocket.isConnected());
+  await page.evaluate(() => window.liveSocket.connect());
+  await page.waitForFunction(old => {
+    const hook = document.querySelector("#at-rest-hook");
+    const context = window.liveSocket.owner(hook).getHook(hook).appliance.context;
+    return context.scope !== old && context.selected?.id === "working-seam";
+  }, changed.scope);
+  assert.deepEqual(await read(), initial);
+  assert.ok(await stableCanvas.evaluate(canvas => canvas === document.querySelector("#at-rest-canvas")));
   return {unrelatedPatches: 2, retainedCanvas: true, receiverChangeCancelledCapture: true,
     staleGenerationIgnored: true, unknownAddressRefused: true, exactReturn: true,
-    generation: changed.generation};
+    reconnectRestoredSource: true, generation: changed.generation};
 }
 
 async function containedSquare(page, aperture) {

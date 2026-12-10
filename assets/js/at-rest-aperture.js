@@ -183,9 +183,10 @@ class Aperture {
 
   element(id) { return this.root.querySelector("#at-rest-" + id) }
 
-  syncContext() {
+  syncContext(restore = false) {
     const request = this.contextRequest = {}
-    this.hook.pushEvent("at-rest-context", {}, ({context}) => {
+    const params = restore && this.selected ? {restore: this.selected} : {}
+    this.hook.pushEvent("at-rest-context", params, ({context}) => {
       if (this.contextRequest !== request) return
       this.contextRequest = null
       this.receiveContext(context, true)
@@ -619,6 +620,6 @@ export const AtRestAperture = {
     this.appliance.syncContext()
   },
   disconnected() { this.appliance.cancelInput() },
-  reconnected() { this.appliance.syncContext() },
+  reconnected() { this.appliance.syncContext(true) },
   destroyed() { this.appliance.destroy() }
 }

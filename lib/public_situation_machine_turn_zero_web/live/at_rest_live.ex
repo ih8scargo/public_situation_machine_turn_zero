@@ -45,8 +45,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def mount(_params, _session, socket), do: {:ok, redirect(socket, to: "/machine")}
 
   @impl true
-  def handle_event("at-rest-context", _params, socket) do
-    socket = refresh_context(socket)
+  def handle_event("at-rest-context", params, socket) when is_map(params) do
+    address = params["restore"]
+
+    socket =
+      if is_nil(socket.assigns.address) and Map.has_key?(socket.assigns.sources, address) do
+        assign(socket, :address, address)
+      else
+        socket
+      end
+      |> refresh_context()
+
     {:reply, %{context: socket.assigns.context}, socket}
   end
 

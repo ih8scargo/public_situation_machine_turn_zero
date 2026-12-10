@@ -302,6 +302,14 @@
 @media (height < 34rem) and (orientation: landscape) {
   .at-rest-header { padding-block-end: 0.3rem; }
   .at-rest-instruments { padding-block-start: 0.3rem; }
+  #at-rest-here { translate: -50% 1.85rem; }
+  #at-rest-here::before {
+    content: "";
+    position: absolute;
+    inset: -1.85rem auto 100% 50%;
+    border-inline-start: 1px solid currentColor;
+    pointer-events: none;
+  }
 }
 
 @media (width < 33rem), (height < 25rem) {
