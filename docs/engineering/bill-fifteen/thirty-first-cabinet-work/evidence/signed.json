@@ -1,0 +1,747 @@
+{
+  "monitor": {
+    "id": "monitor-native-here-face",
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "origin": [
+      3,
+      2.4,
+      -1.01
+    ],
+    "perpendicularResidual": 0,
+    "seatOffset": 1.99,
+    "stock": [
+      2.4000000000000004,
+      1.7999999999999998
+    ]
+  },
+  "reference": {
+    "upper": [
+      [
+        1.0,
+        1.0999999999999996,
+        -1.0
+      ],
+      [
+        5.0,
+        1.0999999999999996,
+        -1.0
+      ],
+      [
+        5.0,
+        5.1,
+        -1.0
+      ],
+      [
+        1.0,
+        5.1,
+        -1.0
+      ]
+    ],
+    "lower": [
+      [
+        1.0,
+        -2.9000000000000004,
+        -1.0
+      ],
+      [
+        5.0,
+        -2.9000000000000004,
+        -1.0
+      ],
+      [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    ],
+    "bar": [
+      [
+        1.8,
+        1.0999999999999999,
+        -1
+      ],
+      [
+        4.2,
+        1.0999999999999999,
+        -1
+      ]
+    ],
+    "seam": [
+      [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    ]
+  },
+  "road": {
+    "comparison": {
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+      "prospective": [
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          5.50018575063699,
+          4.0,
+          -2.013627770679405
+        ]
+      ],
+      "rise": [
+        [
+          6,
+          3,
+          -2
+        ],
+        [
+          6,
+          4,
+          -2
+        ]
+      ]
+    },
+    "receiving_frame": {
+      "basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    },
+    "originating_frame": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    "developed": 1.825054052722123,
+    "chord": 1.6860901518009055,
+    "interval": [
+      0,
+      0.22813175659026538
+    ]
+  },
+  "optics": {
+    "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+    "displacement": [
+      0,
+      3,
+      0
+    ],
+    "finished_table": [
+      6,
+      3.02,
+      -2
+    ],
+    "invariant_camera": [
+      6,
+      6,
+      -2
+    ],
+    "structural_table": [
+      6,
+      3,
+      -2
+    ]
+  },
+  "receipt": null,
+  "scene_revision": "92fd223a9883272dda98570ca2c4d0f76c3af9b32f5eaf5f9e0eeea2b4b3cdf6",
+  "native_axes": {
+    "out": [
+      0,
+      0.7071067811865469,
+      0.707106781186548
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "across": [
+      1,
+      0,
+      0
+    ]
+  },
+  "native_chart": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "native": [
+      3,
+      2.4,
+      -1
+    ],
+    "source": "seventeenth-c-quarter.mjs · proper −90° X image and ONE UP",
+    "table": [
+      6,
+      4.02,
+      -2
+    ]
+  },
+  "native_counterpoints": {
+    "seat": {
+      "a": [
+        3,
+        1,
+        -3
+      ],
+      "b": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "recovered": [
+        3.0,
+        1.0,
+        -3.0
+      ]
+    },
+    "cob_body": {
+      "a": [
+        6,
+        4,
+        -2
+      ],
+      "b": [
+        9.0,
+        3.0199999999999996,
+        -3.6
+      ],
+      "recovered": [
+        6.0,
+        4.0,
+        -2.0
+      ]
+    },
+    "cross": {
+      "a": [
+        3,
+        2.4,
+        -1
+      ],
+      "b": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "recovered": [
+        3.0,
+        2.4,
+        -1.0
+      ]
+    },
+    "foot": {
+      "a": [
+        3,
+        0,
+        -3
+      ],
+      "b": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "recovered": [
+        3.0,
+        0.0,
+        -3.0
+      ]
+    },
+    "bar_from": {
+      "a": [
+        1.8,
+        1.0999999999999999,
+        -1
+      ],
+      "b": [
+        4.8,
+        4.02,
+        -0.7
+      ],
+      "recovered": [
+        1.7999999999999998,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    "bar_toward": {
+      "a": [
+        4.2,
+        1.0999999999999999,
+        -1
+      ],
+      "b": [
+        7.2,
+        4.02,
+        -0.7
+      ],
+      "recovered": [
+        4.2,
+        1.0999999999999999,
+        -1.0
+      ]
+    }
+  },
+  "bodily_compare": {
+    "cob": [
+      6,
+      4,
+      -2
+    ],
+    "chord": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6,
+        4,
+        -2
+      ]
+    ],
+    "optical_comparison": [
+      [
+        6,
+        4,
+        -2
+      ],
+      [
+        3,
+        2.4,
+        -1
+      ]
+    ],
+    "feet": [
+      {
+        "contact": null,
+        "obligation": 1
+      },
+      {
+        "contact": null,
+        "obligation": 2
+      },
+      {
+        "contact": null,
+        "obligation": 3
+      },
+      {
+        "contact": null,
+        "obligation": 4
+      }
+    ]
+  },
+  "displayed_sources": [
+    {
+      "id": "cob",
+      "origin": [
+        3,
+        6.13,
+        1.5
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+      "standing": "Measured reference"
+    },
+    {
+      "id": "working-seam",
+      "origin": [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "source": "Computatorium.reference/0 · seam",
+      "standing": "Directed transverse registration"
+    },
+    {
+      "id": "transverse-bar",
+      "origin": [
+        1.8,
+        1.0999999999999999,
+        -1
+      ],
+      "source": "Computatorium.reference/0 · bar",
+      "standing": "Separate transverse registration"
+    },
+    {
+      "id": "projectioning-cross",
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+      "standing": "YELLOW · Proposed registration"
+    },
+    {
+      "id": "projectioning-crossing",
+      "origin": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "source": "CardThreshold.source/0 · historical HERE frame",
+      "standing": "Signed framing comparison · mounted binding open"
+    },
+    {
+      "id": "seat",
+      "origin": [
+        3,
+        1,
+        -3
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+      "standing": "Native stock · keyed load path open"
+    },
+    {
+      "id": "regarding-eye",
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+      "standing": "Finite source ray comparison"
+    },
+    {
+      "id": "un-vanishing",
+      "origin": [
+        3,
+        1.43,
+        -2.96
+      ],
+      "source": "StringingStanding.read/3 · unVanishing/chestLandmark",
+      "standing": "Read the chest landmark and seated relation. The actual bodily origin and mounted axial transform remain open."
+    },
+    {
+      "id": "projectioning-light",
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+      "standing": "Directed source comparison · receiver qualification open"
+    },
+    {
+      "id": "seat-underside",
+      "origin": [
+        3.0,
+        1.04,
+        -3.0
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+      "standing": "Native lower face. ONE/TWO load path and mounted WEDGING remain open."
+    },
+    {
+      "id": "seat-axle",
+      "origin": [
+        3.0,
+        0.47,
+        -3.0
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+      "standing": "Native stock beside the Seat Pan. The mounted load path and supported material passage remain open."
+    },
+    {
+      "id": "paired-flats",
+      "origin": [
+        3.0,
+        2.4,
+        -1.0
+      ],
+      "source": "ProjectioningManifold.reliable/0 · FurnishingSurface.coupled_corner/4",
+      "standing": "The finite common edge retains all four ordered points through the signed prospect and inverse."
+    },
+    {
+      "id": "bodily-cob",
+      "origin": [
+        6,
+        4,
+        -2
+      ],
+      "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+      "standing": "Bodily COB · registered Table bore and signed axial comparison. The historical Little Crystal Ball, current Steering Cylinder, and orange measuring globe have independent sources. Four Roller Feet are appointed. All four contacts, their earlier assembly source, axle coupling and loaded support remain open. The solid Pan and closed THREE retain their passage refusals."
+    },
+    {
+      "id": "pointingable",
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+      "standing": "Cross-centered OUT and reciprocal comparison. The carried COB mount, TENTH S-E-A-M and under-Table sweep remain open. The faint line uses the comparative bodily COB center and the appointed Cross. It confers no optical or material receipt."
+    }
+  ],
+  "cross_center": [
+    3,
+    2.4,
+    -1
+  ],
+  "here": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "center": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "corners": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      [
+        1.0,
+        2.4,
+        -5.0
+      ]
+    ],
+    "extent": 4
+  },
+  "pointing": {
+    "extent": 0.5,
+    "origin": [
+      3,
+      2.4,
+      -1
+    ],
+    "outComparison": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.7535533905932734,
+        -0.6464466094067259
+      ]
+    ],
+    "reciprocalComparison": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.0464466094067264,
+        -1.353553390593274
+      ]
+    ],
+    "tenthSeamMount": null
+  },
+  "door_pointer_comparison": {
+    "cob": [
+      3.0,
+      0.5214999999999999,
+      -2.9837876341103406
+    ],
+    "extent": 0.5,
+    "tip": [
+      3.0,
+      0.5214999999999999,
+      -2.4837876341103406
+    ]
+  },
+  "confirmed_pocket_comparison": {
+    "cross": [
+      3,
+      2.4,
+      -1
+    ],
+    "crossing": [
+      3,
+      1.75,
+      -2.0875
+    ],
+    "cupBearing": [
+      0,
+      1,
+      0
+    ],
+    "hereToPocketAxes": [
+      [
+        -0.6332377902572627,
+        0,
+        -0.773957299203321
+      ],
+      [
+        0.6643357273170708,
+        0.5130441023431512,
+        -0.5435474132594216
+      ],
+      [
+        0.39707422782169755,
+        -0.8583622481510413,
+        -0.324878913672298
+      ]
+    ],
+    "hereToPocketOrigin": [
+      0.7062360355230303,
+      0.1200000000000001,
+      0.9221705163902478
+    ],
+    "inHereBasis": [
+      1.1609359488049815,
+      -0.0294997238298709,
+      0.12216909689844666
+    ],
+    "localView": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "nativeOrdinates": [
+      0.0,
+      0.0,
+      0
+    ],
+    "pocketBasis": [
+      [
+        -0.6332377902572627,
+        0,
+        0.773957299203321
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -0.773957299203321,
+        0,
+        -0.6332377902572627
+      ]
+    ],
+    "pocketCenter": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "point": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "reciprocal": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+    ],
+    "reciprocalReturn": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "recoveredPoint": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "road": "rooming:pretend/01/road/1",
+    "signedApproach": [
+      0.773957299203321,
+      0,
+      0.6332377902572627
+    ],
+    "source": "rooming:pretend/01/pocketing/01",
+    "sourceAddress": [
+      0,
+      0
+    ],
+    "sourceTurn": 0
+  }
+}
