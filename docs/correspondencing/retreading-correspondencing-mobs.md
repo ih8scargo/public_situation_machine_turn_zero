@@ -1163,3 +1163,8 @@ Supplement the continuing Aligningmenting RE-COMMISSIONING at cad12bfa0ca831d559
 Protect BOTH **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE**.
 
 **COMMON ONWARD, BILL.**
+
+
+### December 10, 2026 · Protected EN-FURNISHING-MENTING-ABLE morphology
+
+The Constitutioning Human corrects the XT TOWARD YT Nozzle Inscriptioning to **THIS ONE NOZZLE FOR MOUNTING EN-FURNISHING-MENTING-ABLE STANDING, STANDING TOWARD HERE.** Preserve EN-FURNISHING-MENTING-ABLE exactly: EN prefix, FURNISHING, MENTING, ABLE, each joined by a hyphen. In this morphology, speech-to-text rendering EN as the conjunction 'and' is never correct. Correspondencing Mobs must recover the protected morphology before printing, relaying or registering the Inscriptioning; do not propagate the conjunction or omit the prefix. This is a standing Retreading instruction for successors and subsequent Commissionings, not an isolated spelling correction. Preserve genuine conjunctions in unrelated language and distinct appointed IN-/EN- morphologies. The Nozzle's material mounting remains separately qualified.
