@@ -129,12 +129,68 @@ try {
       harbor = {positive: five.four.center, offFace: five.four.off_face, gauge: five.gauge.seat_back,
         bellowsClear: clear.through, bellowsRefused: blocked.blocked, rail: rail.rail.gate, exactReturn: true}
     }
+    let civic
+    if (await button("open", "civic").count()) {
+      await press("open", "civic")
+      await aperture.and(page.locator("[data-architecture-reading]")).waitFor()
+      const cob = await read()
+      assert.equal(cob.cob.fitted_ball, null)
+      assert.equal(cob.cob.supported_tip, null)
+      assert.ok(Math.abs(cob.cob.pointing_gap - .025) < 1e-12)
+      assert.ok(await button("civic-ribbon").isDisabled())
+      await press("civic-panel", "letters")
+      const native = await read()
+      assert.equal(native.native.length, 25)
+      assert.equal(native.native.map(letter => letter[1]).join(""), "THEPUBLICSITUATIONMACHINE")
+      assert.deepEqual(native.native[0], ["inscription-letter-1", "T", [0,.04]])
+      assert.equal(native.native.at(-1)[2][1], 1)
+      await press("letter-view", "face")
+      await frame()
+      const face = await read()
+      assert.ok(face.exposure.eye > .999999)
+      assert.equal(face.letter, native.letter)
+      assert.equal(face.span, native.span)
+      if (process.env.WITNESS_SCREENSHOTS)
+        await aperture.screenshot({path: join(process.env.WITNESS_SCREENSHOTS, `letter-${width}.png`)})
+      await press("letter-view", "edge")
+      await frame()
+      const edge = await read()
+      assert.ok(Math.abs(edge.exposure.eye) < 1e-9)
+      assert.deepEqual(edge.basis, face.basis)
+      assert.equal(edge.exposure.light, face.exposure.light)
+      await press("letter-step", "1")
+      assert.equal((await read()).letter, "inscription-letter-2")
+      await press("civic-panel", "gallery")
+      const draft = page.locator("#at-rest-gallery-draft")
+      await draft.fill("Fixture Door 1")
+      const door = await read()
+      assert.equal(door.door, "ROOMING/01")
+      assert.equal(door.doorCount, 8)
+      assert.equal(door.draft, "Fixture Door 1")
+      assert.ok(await button("elect-draft").isDisabled())
+      const addresses = [door.sourceAddress]
+      for (let i = 1; i < 8; i++) {
+        await press("door-step", "1")
+        const other = await read()
+        assert.equal(other.draft, "")
+        addresses.push(other.sourceAddress)
+      }
+      assert.equal(new Set(addresses).size, 8)
+      await press("door-step", "1")
+      assert.equal(await draft.inputValue(), "Fixture Door 1")
+      assert.equal((await read()).promotion, null)
+      await press("return")
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, priorView)
+      assert.equal(await standing(), priorStanding)
+      civic = {sequence: native.native, face: face.exposure, edge: edge.exposure, source: native.road,
+        doorAddresses: addresses, exactReturn: true, materialPromoted: false}
+    }
     assert.equal(await root.locator("canvas").count(), 1)
     assert.deepEqual(errors, [])
     results.push({viewport: [width,height], glass: {head: center.head, post: center.post, gap: center.gap,
       receiver: center.receiver, reciprocal: reciprocal.receiver, lowerLeft: xt.address, xtExtent: xt.xt,
       receiverRefusal: receiver.receiver, opticalStop: center.eye.monitor, stockHit: center.stock_hit},
-      harbor, exactReturn: true, standing: JSON.parse(priorStanding)})
+      harbor, civic, exactReturn: true, standing: JSON.parse(priorStanding)})
     await page.close()
   }
 } finally {

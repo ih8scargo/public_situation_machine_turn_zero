@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestArrangement,
     AtRestComingAboard,
+    AtRestFurnishing,
     AtRestGlass,
     AtRestHarbor,
     AtRestNativeIII,
@@ -115,12 +116,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-architecture", %{"view" => view} = params, socket)
-      when view in ["glass", "harbor"] do
+      when view in ["glass", "harbor", "civic"] do
     if current_packet?(socket, params) do
       source =
         case view do
           "glass" -> AtRestGlass.read(socket.assigns.cards)
           "harbor" -> AtRestHarbor.read(socket.assigns.sources)
+          "civic" -> AtRestFurnishing.read(socket.assigns.sources, socket.assigns.cards)
         end
 
       {:reply, %{source: source}, socket}

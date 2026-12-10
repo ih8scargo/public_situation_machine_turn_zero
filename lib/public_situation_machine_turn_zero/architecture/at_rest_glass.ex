@@ -19,13 +19,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
 
   @source "af3e49c5d8dace7fe781a0bd90dc013ab8966f00"
 
+  def origin(world) do
+    [_, [_, _, z]] = world["stock"]["cb:glass"]["bounds"]
+    [left, right] = ProjectioningManifold.reliable()["seam"]
+    [x, y, _] = scale(add(left, right), 0.5)
+    [x, y, z]
+  end
+
   def read(cards) do
     world = Computatorium.native_world()
     glass = world["stock"]["cb:glass"]["bounds"]
-    [_, [_, _, z]] = glass
     [left, right] = edge = ProjectioningManifold.reliable()["seam"]
-    [x, y, _] = scale(add(left, right), 0.5)
-    head = [x, y, z]
+    [_, _, z] = head = origin(world)
     across = unit(sub(right, left))
     up = Computatorium.axes().up
     basis = [across, up, cross(across, up)]

@@ -344,6 +344,7 @@
         <div class="at-rest-theatre-controls">
           <button type="button" data-architecture="open" data-value="glass">Glass and Letter Cage</button>
           <button type="button" data-architecture="open" data-value="harbor">Harbor and Bellows</button>
+          <button type="button" data-architecture="open" data-value="civic">COB, Lettering and Gallery</button>
           <button type="button" data-architecture="return" hidden>Return to prior Bearing</button>
         </div>
         <div class="at-rest-theatre-controls" data-architecture-tools="glass" hidden>
@@ -367,6 +368,34 @@
             <button type="button" data-architecture="bellows-station" data-value="blocked">12° Monitor refusal</button>
             <button type="button" data-architecture="bellows-receiver" data-value="both">EIGHT with SIX</button>
             <button type="button" data-architecture="bellows-receiver" data-value="six">SIX</button>
+          </div>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="civic" hidden>
+          <button type="button" data-architecture="civic-panel" data-value="cob">COB</button>
+          <button type="button" data-architecture="civic-panel" data-value="letters">Native Letters</button>
+          <button type="button" data-architecture="civic-panel" data-value="gallery">Gallery drafts</button>
+          <div class="at-rest-theatre-controls" data-architecture-section="cob" hidden>
+            <button type="button" data-architecture="civic-ribbon">Take Purchase on prepared RIBBON</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="letters" hidden>
+            <button type="button" data-architecture="letter-step" data-value="-1">Previous Letter</button>
+            <button type="button" data-architecture="letter-step" data-value="1">Next Letter</button>
+            <button type="button" data-architecture="letter-view" data-value="all">All 25 Letters</button>
+            <button type="button" data-architecture="letter-view" data-value="face">Magnify face</button>
+            <button type="button" data-architecture="letter-view" data-value="edge">Edge-on Regard</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="gallery" hidden>
+            <button type="button" data-architecture="door-step" data-value="-1">Previous Door</button>
+            <button type="button" data-architecture="door-step" data-value="1">Next Door</button>
+            <.input
+              id="at-rest-gallery-draft"
+              type="text"
+              name="local-draft"
+              value=""
+              label="Door draft"
+              maxlength="36"
+            />
+            <button type="button" data-architecture="elect-draft">Elect draft for Pocketing</button>
           </div>
         </div>
         <p id="at-rest-architecture-status" role="status" hidden></p>

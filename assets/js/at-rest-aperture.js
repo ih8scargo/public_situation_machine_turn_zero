@@ -6,6 +6,7 @@ import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, pla
 import {NinthInscription} from "./at-rest-ninth-inscription"
 import {discard, GlassRegarding} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
+import {CivicRegarding} from "./at-rest-civic"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
@@ -223,6 +224,7 @@ class Aperture {
     this.listen(this.element("architecture"), "toggle", () => {
       if (!this.element("architecture").open) this.closeArchitecture()
     })
+    this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -555,6 +557,10 @@ class Aperture {
     this.camera.zoom = zoom
     this.camera.updateMatrixWorld()
     this.camera.updateProjectionMatrix()
+    if (this.architecture?.updateEye) {
+      this.architecture.updateEye(this.camera.position.toArray())
+      this.renderArchitecture(false)
+    }
     this.renderer.render(this.scene, this.camera)
     this.placeLabels()
     this.aperture.dataset.renderer = "three"
@@ -1514,8 +1520,9 @@ class Aperture {
         if (prior.ninth) this.ninthInscription.mesh.visible = false
         if (prior.ribbon) this.ribbonPreview.group.visible = false
         this.architecturePrior = prior
-        const Regarding = {glass: GlassRegarding, harbor: HarborRegarding}[value]
-        this.architecture = new Regarding(reply.source)
+        const Regarding = {glass: GlassRegarding, harbor: HarborRegarding, civic: CivicRegarding}[value]
+        this.architecture = new Regarding(reply.source,
+          () => this.opaqueParts.filter(part => part.parent.visible && !part.isLineSegments2))
         this.scene.add(this.architecture.group)
         this.viewFrom(...this.architecture.view())
         this.renderArchitecture()
@@ -1523,12 +1530,19 @@ class Aperture {
       return
     }
     if (!this.architecture) return
+    if (action === "civic-ribbon") {
+      this.closeArchitecture()
+      this.element("ribbon").open = true
+      this.ribbonAction("prepare")
+      return
+    }
     this.architecture.control(action, value)
-    if (action === "side" || action === "harbor-panel") this.viewFrom(...this.architecture.view())
+    if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step"].includes(action))
+      this.viewFrom(...this.architecture.view())
     this.renderArchitecture()
   }
 
-  renderArchitecture() {
+  renderArchitecture(redraw = true) {
     const reading = this.architecture.read()
     this.aperture.dataset.architectureReading = JSON.stringify(reading)
     const panel = this.element("architecture")
@@ -1542,11 +1556,18 @@ class Aperture {
       station.disabled = reading.hold === "through"
     for (const receiver of panel.querySelectorAll("[data-architecture=bellows-receiver]"))
       receiver.disabled = reading.hold === "toward"
+    if (reading.mode === "civic") {
+      panel.querySelector('[data-architecture="civic-ribbon"]').disabled = !reading.cob?.ribbon_ready
+      panel.querySelector('[data-architecture="elect-draft"]').disabled = !reading.eligible || !reading.draft?.trim()
+      if (reading.section === "gallery" && this.element("gallery-draft").value !== reading.draft)
+        this.element("gallery-draft").value = reading.draft
+    }
     panel.querySelector('[data-architecture="return"]').hidden = false
     panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
     this.element("architecture-status").hidden = false
-    this.element("architecture-status").textContent = reading.status
-    this.invalidate()
+    if (this.element("architecture-status").textContent !== reading.status)
+      this.element("architecture-status").textContent = reading.status
+    if (redraw) this.invalidate()
   }
 
   closeArchitecture(restorePresentation = true) {
