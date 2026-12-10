@@ -1,0 +1,488 @@
+{
+  "build": "c5099a8c3d40ff0de10b539af502f2031cfdcf60",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "touch": false,
+      "initial": {
+        "active": null,
+        "canvas": 1,
+        "labels": 40,
+        "rendered": []
+      },
+      "assetTransfer": {
+        "geometryBytes": 46895,
+        "assets": {
+          "/assets/css/app.css": {
+            "transferred": 637979,
+            "encoded": 637679,
+            "elapsedMs": 4.5
+          },
+          "/assets/js/app.js": {
+            "transferred": 17741514,
+            "encoded": 17741214,
+            "elapsedMs": 77.3
+          }
+        }
+      },
+      "motionWire": {
+        "sent": [],
+        "received": [],
+        "exactReturn": true
+      },
+      "geometryClick": true,
+      "afterThing": {
+        "active": "working-seam",
+        "canvas": 1,
+        "labels": 40,
+        "rendered": [
+          {
+            "id": "working-seam",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 8
+          }
+        ]
+      },
+      "signClick": {
+        "before": "transverse-bar",
+        "after": "transverse-bar",
+        "expansionChanged": true,
+        "retainsConnectionReadback": [
+          {
+            "id": "transverse-bar",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 9
+          },
+          {
+            "id": "working-seam",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 18
+          }
+        ]
+      },
+      "afterElections": {
+        "active": "ROOMING/03",
+        "canvas": 1,
+        "labels": 40,
+        "rendered": [
+          {
+            "id": "ROOMING/03",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 5
+          },
+          {
+            "id": "working-seam",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 1
+          },
+          {
+            "id": "transverse-bar",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 8
+          },
+          {
+            "id": "cob",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 18
+          },
+          {
+            "id": "here",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 14
+          },
+          {
+            "id": "table",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 11
+          },
+          {
+            "id": "ROOMING/01",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 1
+          },
+          {
+            "id": "ROOMING/02",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 18
+          }
+        ]
+      },
+      "reopened": {
+        "active": "ROOMING/03",
+        "canvas": 1,
+        "labels": 40,
+        "rendered": [
+          {
+            "id": "ROOMING/03",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 5
+          },
+          {
+            "id": "ROOMING/01",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 1
+          },
+          {
+            "id": "ROOMING/02",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 18
+          },
+          {
+            "id": "cob",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": true,
+            "cue": 14
+          },
+          {
+            "id": "here",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 1
+          },
+          {
+            "id": "table",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 1
+          },
+          {
+            "id": "transverse-bar",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 17
+          },
+          {
+            "id": "working-seam",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 1
+          }
+        ]
+      },
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "initial": {
+        "active": null,
+        "canvas": 1,
+        "labels": 40,
+        "rendered": []
+      },
+      "assetTransfer": {
+        "geometryBytes": 46895,
+        "assets": {
+          "/assets/css/app.css": {
+            "transferred": 637979,
+            "encoded": 637679,
+            "elapsedMs": 4
+          },
+          "/assets/js/app.js": {
+            "transferred": 17741514,
+            "encoded": 17741214,
+            "elapsedMs": 76.3
+          }
+        }
+      },
+      "motionWire": {
+        "sent": [],
+        "received": [],
+        "exactReturn": false
+      },
+      "geometryClick": false,
+      "afterThing": {
+        "active": "working-seam",
+        "canvas": 1,
+        "labels": 40,
+        "rendered": [
+          {
+            "id": "working-seam",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "eight",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          }
+        ]
+      },
+      "signClick": null,
+      "afterElections": {
+        "active": "ROOMING/03",
+        "canvas": 1,
+        "labels": 40,
+        "rendered": [
+          {
+            "id": "ROOMING/03",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 18
+          },
+          {
+            "id": "eight",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "working-seam",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "transverse-bar",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "cob",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 6
+          },
+          {
+            "id": "here",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 13
+          },
+          {
+            "id": "table",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "ROOMING/01",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 7
+          },
+          {
+            "id": "ROOMING/02",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          }
+        ]
+      },
+      "reopened": {
+        "active": "ROOMING/03",
+        "canvas": 1,
+        "labels": 40,
+        "rendered": [
+          {
+            "id": "ROOMING/03",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "active",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 18
+          },
+          {
+            "id": "ROOMING/01",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 7
+          },
+          {
+            "id": "ROOMING/02",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "cob",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 6
+          },
+          {
+            "id": "eight",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "here",
+            "visible": true,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 13
+          },
+          {
+            "id": "table",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "transverse-bar",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          },
+          {
+            "id": "working-seam",
+            "visible": false,
+            "color": "rgba(18, 31, 40, 0.96)",
+            "group": "retained",
+            "selectedMarker": null,
+            "expanded": false,
+            "cue": 0
+          }
+        ]
+      },
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}
