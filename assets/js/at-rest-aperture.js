@@ -799,6 +799,8 @@ class Aperture {
     const gauge = id === "gauge"
     const flats = id === "paired-flats"
     this.field(panel, "comparison").hidden = !gauge && !flats
+    const current = this.field(panel, "comparison-current")
+    current.hidden = !active || (!gauge && !flats)
     this.field(panel, "gauge-tools").hidden = !active || !gauge
     this.field(panel, "flats-tools").hidden = !active || !flats
     if (active) this.clearComparison()
@@ -814,6 +816,7 @@ class Aperture {
       const finite = refusal ? returnInspection.raisedControl :
         (reciprocal ? returnInspection.fromTwo : returnInspection.fromThere)
       report.textContent = `A04 ${address + 1} of 25 · ${formatValue(station.angle)}° · X pivot ${pivot}°. ${readings}. ${finite.interior ? "Finite Seat-back incidence" : "Refusal outside the finite Seat-back face"} · ${!refusal && reciprocal ? "FROM TWO" : "FROM THERE"} · signed margin ${formatValue(finite.edgeMargin)}. Material receipt empty.`
+      current.textContent = `A04 ${address + 1}/25 · ${pivot}° · ${finite.interior ? (!refusal && reciprocal ? "FROM TWO" : "FROM THERE") : "Finite refusal"}`
       for (const {from, toward, bearing} of station.readings) readPath([from, toward], bearing === 6 ? 0x83dfd3 : accent)
       readPath([finite.from, finite.toward], finite.interior ? 0x83dfd3 : 0xf4a09b)
     } else {
@@ -821,6 +824,7 @@ class Aperture {
       const points = flats.points.map(point => this.gauge.prospect ? point.prospect : point.returned)
       const residual = Math.max(...flats.points.map(point => point.residual))
       report.textContent = `${this.gauge.prospect ? "UP OVER prospect" : "Four original points restored"} · ${points.map(formatValue).join(" / ")}. Signed A→B→A residual ${residual.toExponential(2)}. The mounted passage remains open.`
+      current.textContent = this.gauge.prospect ? "UP OVER prospect" : "Four original points"
       readPath([...points, points[0]], accent)
     }
     if (active && this.scene) {
