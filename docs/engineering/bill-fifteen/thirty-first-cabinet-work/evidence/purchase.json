@@ -1,0 +1,158 @@
+{
+  "build": "213dce21ad50375ac3c0e76a51026cda9eb1469a",
+  "viewport": [
+    1180,
+    920
+  ],
+  "followed": "working-seam to transverse-bar",
+  "rays": {
+    "matched": null,
+    "blocked": {
+      "clientX": 499.265625,
+      "clientY": 553.375,
+      "shown": [
+        "projectioning-cross"
+      ],
+      "firstOpaque": "projectioning-cross",
+      "nativeHits": [
+        "projectioning-cross",
+        "here",
+        "paired-flats",
+        "waistband",
+        "seat",
+        "seat-cushion",
+        "seat-back",
+        "six"
+      ]
+    },
+    "ambiguous": {
+      "clientX": 508.265625,
+      "clientY": 556.375,
+      "shown": [
+        "here",
+        "paired-flats",
+        "waistband",
+        "seat"
+      ],
+      "firstOpaque": "seat",
+      "nativeHits": [
+        "here",
+        "paired-flats",
+        "waistband",
+        "seat",
+        "seat-cushion",
+        "seat-underside",
+        "projectioning-crossing"
+      ]
+    }
+  },
+  "effects": {
+    "blocked": {
+      "selected": "projectioning-cross",
+      "choices": []
+    },
+    "ambiguous": {
+      "selected": "projectioning-cross",
+      "choices": [
+        "here",
+        "paired-flats",
+        "waistband",
+        "seat"
+      ]
+    },
+    "resolvedSeat": "seat"
+  },
+  "placement": {
+    "candidates": {
+      "insideFootprint": [
+        -24,
+        24
+      ],
+      "clear": [
+        -24,
+        -180
+      ],
+      "outsideViewport": [
+        -240,
+        -180
+      ]
+    },
+    "footprintCount": 4,
+    "viewport": [
+      721.453125,
+      721.453125
+    ]
+  },
+  "movement": {
+    "insideFootprint": {
+      "delta": [
+        -24,
+        24
+      ],
+      "before": {
+        "preferred": null,
+        "box": [
+          -228,
+          -271.359375
+        ]
+      },
+      "after": {
+        "preferred": null,
+        "box": [
+          -228,
+          -271.359375
+        ]
+      }
+    },
+    "outsideViewport": {
+      "delta": [
+        -240,
+        -180
+      ],
+      "before": {
+        "preferred": null,
+        "box": [
+          -228,
+          -271.359375
+        ]
+      },
+      "after": {
+        "preferred": null,
+        "box": [
+          -228,
+          -271.359375
+        ]
+      }
+    },
+    "clear": {
+      "delta": [
+        -24,
+        -180
+      ],
+      "before": {
+        "preferred": null,
+        "box": [
+          -228,
+          -271.359375
+        ]
+      },
+      "after": {
+        "preferred": [
+          -252,
+          -451.359375
+        ],
+        "box": [
+          -252,
+          -451.359375
+        ]
+      }
+    }
+  },
+  "standing": {
+    "revision": 0,
+    "holding": false,
+    "material_present": false,
+    "sequence": 0,
+    "turn": 0
+  }
+}
