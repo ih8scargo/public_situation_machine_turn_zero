@@ -76,6 +76,13 @@ try {
       if (!await locator.isVisible()) {
         const isolate = page.locator("#at-rest-isolate[aria-pressed=false]")
         if (await isolate.isVisible()) await act(isolate)
+        await act(page.locator("#at-rest-center"))
+      }
+      for (let step = 0; step < 3 && !await locator.isVisible(); step++) {
+        const aperture = page.locator("#at-rest-aperture")
+        const before = await aperture.getAttribute("data-draws")
+        await act(page.locator("#at-rest-away"))
+        await page.waitForFunction(draws => document.querySelector("#at-rest-aperture").dataset.draws !== draws, before)
       }
       await locator.waitFor()
     }
@@ -93,8 +100,7 @@ try {
       assert.ok(link?.width > 18)
       assert.equal(link.source,"working-seam")
     }
-    if (await page.locator("#at-rest-isolate[aria-pressed=true]").isVisible())
-      await act(page.locator("#at-rest-isolate[aria-pressed=true]"))
+    await act(page.locator("#at-rest-return"))
     await elect("transverse-bar")
     const retained = page.locator("#at-rest-retained [data-source=working-seam]")
     await retained.waitFor()

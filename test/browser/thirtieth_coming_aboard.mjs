@@ -65,10 +65,18 @@ try {
     await act(page.locator("#at-rest-things > summary"))
     await act(page.locator("#at-rest-choice-prepared-pinning"))
     await aperture.and(page.locator("[data-selected=prepared-pinning]")).waitFor()
-    if (!await section.isVisible()) await act(page.locator("#at-rest-isolate[aria-pressed=false]"))
-    await section.waitFor()
+    await section.waitFor({state:"attached"})
+    await act(page.locator("#at-rest-center"))
+    if (await page.locator("#at-rest-isolate[aria-pressed=false]").isVisible())
+      await act(page.locator("#at-rest-isolate[aria-pressed=false]"))
+    await page.waitForFunction(() => {
+      const hook = document.querySelector("#at-rest-hook")
+      const app = window.liveSocket.owner(hook).getHook(hook).appliance
+      return JSON.parse(app.aperture.dataset.view).center.every((value, index) =>
+        Math.abs(value - app.model.view.center.toArray()[index]) < 1e-6)
+    })
     const before = await aperture.getAttribute("data-view")
-    await act(section.locator("#at-rest-out-bearing"))
+    await act(page.locator("#at-rest-out-bearing"))
     await page.waitForFunction(previous => document.querySelector("#at-rest-aperture").dataset.view !== previous,before)
     const out = await aperture.getAttribute("data-out-bearing")
     const angle = await page.locator("#at-rest-hook").evaluate(el => {

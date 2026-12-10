@@ -79,9 +79,6 @@
               </details>
               <button id="at-rest-coupon" type="button" class="at-rest-follow" hidden>Measure axle and bore</button>
               <button id="at-rest-follow" type="button" class="at-rest-follow" hidden></button>
-              <button id="at-rest-out-bearing" type="button" class="at-rest-follow" hidden>
-                45° OUT Bearing
-              </button>
               <button
                 id="at-rest-move-inscription"
                 type="button"
@@ -154,6 +151,9 @@
     </section>
 
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
+      <button id="at-rest-out-bearing" type="button" hidden phx-update="ignore">
+        45° OUT Bearing
+      </button>
       <div class="at-rest-tools">
         <button
           id="at-rest-orbit"

@@ -171,6 +171,7 @@ class Aperture {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
     })
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
+    this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("saved-list"), "click", event => {
       const address = event.target.closest("button[data-reopen]")?.dataset.reopen
       if (!address) return
@@ -324,7 +325,6 @@ class Aperture {
       this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
         reply => this.acceptReply(reply)))
     this.listen(this.field(panel, "coupon"), "click", () => this.inspectCoupon(panel))
-    this.listen(this.field(panel, "out-bearing"), "click", () => this.toggleBearing(panel.dataset.source))
   }
 
   updateSavedSigns() {
@@ -388,6 +388,7 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
+    this.element("out-bearing").hidden = !this.things.get(this.selected)?.registration.out_bearing
     if (this.selected) {
       this.aperture.dataset.selected = this.selected
       this.renderReadback(packet.selected)
@@ -843,9 +844,6 @@ class Aperture {
     title.textContent = thing.label
     title.setAttribute("aria-label", `Regard ${thing.label}`)
     this.field(panel, "details-toggle").setAttribute("aria-label", `Show furnishing geometry · ${thing.label}`)
-    const bearing = this.field(panel, "out-bearing")
-    bearing.hidden = panel !== this.element("current") || !thing.registration.out_bearing
-    bearing.textContent = this.bearingView ? "Return from OUT Bearing" : "45° OUT Bearing"
     this.field(panel, "office").textContent = thing.standing
     const source = this.field(panel, "source")
     source.textContent = thing.source
@@ -1269,7 +1267,7 @@ class Aperture {
     view.yaw = Math.atan2(sight.x, sight.z)
     view.elevation = Math.asin(sight.y)
     this.aperture.dataset.outBearing = address
-    this.field(this.element("current"), "out-bearing").textContent = "Return from OUT Bearing"
+    this.element("out-bearing").textContent = "Return from OUT Bearing"
     this.invalidate()
   }
 
@@ -1278,7 +1276,7 @@ class Aperture {
     this.model.view = this.bearingView
     this.bearingView = null
     delete this.aperture.dataset.outBearing
-    this.field(this.element("current"), "out-bearing").textContent = "45° OUT Bearing"
+    this.element("out-bearing").textContent = "45° OUT Bearing"
     this.invalidate()
     return true
   }
