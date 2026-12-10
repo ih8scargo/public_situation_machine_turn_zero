@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestArrangement,
     AtRestComingAboard,
     AtRestGlass,
+    AtRestHarbor,
     AtRestNativeIII,
     AtRestRibbon,
     AtRestScene,
@@ -113,9 +114,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
-  def handle_event("at-rest-architecture", %{"view" => "glass"} = params, socket) do
+  def handle_event("at-rest-architecture", %{"view" => view} = params, socket)
+      when view in ["glass", "harbor"] do
     if current_packet?(socket, params) do
-      {:reply, %{source: AtRestGlass.read(socket.assigns.cards)}, socket}
+      source =
+        case view do
+          "glass" -> AtRestGlass.read(socket.assigns.cards)
+          "harbor" -> AtRestHarbor.read(socket.assigns.sources)
+        end
+
+      {:reply, %{source: source}, socket}
     else
       {:reply, %{refusal: "Recover the current signed source before opening this Regarding."},
        socket}

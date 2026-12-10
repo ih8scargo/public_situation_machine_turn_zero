@@ -19,7 +19,7 @@ try {
     const root = page.locator("#at-rest")
     const read = () => aperture.getAttribute("data-architecture-reading").then(JSON.parse)
     const button = (action, value) => panel.locator(`[data-architecture="${action}"]` +
-      (value === undefined ? "" : `[data-value="${value}"]`))
+      (value === undefined ? "" : `[data-value="${value}"]`) + ":visible")
     const press = (action, value) => button(action, value).press("Enter")
     const frame = () => aperture.evaluate(() => new Promise(resolve =>
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
@@ -81,12 +81,60 @@ try {
     await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, priorView)
     assert.equal(await aperture.getAttribute("data-architecture-reading"), null)
     assert.equal(await standing(), priorStanding)
+    let harbor
+    if (await button("open", "harbor").count()) {
+      await press("open", "harbor")
+      await aperture.and(page.locator("[data-architecture-reading]")).waitFor()
+      const five = await read()
+      assert.deepEqual(five.order, ["FIVE","FOUR","THREE"])
+      assert.equal(five.four.center.inside, true)
+      assert.equal(five.four.off_face.inside, false)
+      assert.ok(five.four.inverse_residual < 1e-12)
+      assert.equal(five.direct_five, false)
+      assert.equal(five.eye.through && five.light.through, true)
+      assert.ok(five.gauge.seat_back[0] > 0 && five.gauge.seat_back[1] > five.gauge.seat_back[0])
+      await press("side")
+      assert.deepEqual((await read()).order, ["THREE","FOUR","FIVE"])
+      await press("harbor-panel", "bellows")
+      const clear = await read()
+      assert.equal(clear.angle, 0)
+      assert.equal(clear.clear, true)
+      assert.equal(clear.outer_rim.endpoints.length, 2)
+      await press("bellows-station", "blocked")
+      const blocked = await read()
+      assert.equal(blocked.angle, 12)
+      assert.equal(blocked.clear, false)
+      assert.deepEqual(blocked.from, clear.from)
+      assert.ok(Math.abs(blocked.blocked[2] + 1.01) < 1e-9)
+      await press("bellows-hold", "through")
+      assert.ok(await button("bellows-station","clear").isDisabled())
+      await press("bellows-receiver", "six")
+      assert.equal((await read()).receiver, "six")
+      assert.deepEqual((await read()).through, blocked.through)
+      await press("bellows-hold", "toward")
+      assert.ok(await button("bellows-receiver","both").isDisabled())
+      await press("bellows-station", "clear")
+      assert.equal((await read()).receiver, "six")
+      await press("harbor-panel", "rail")
+      const rail = await read()
+      assert.equal(rail.rail.title, "KNOTTING RAIL")
+      assert.equal(rail.rail.gate, "PENDING UN-BUTTONING")
+      assert.equal(rail.rail.acquired_exchange, null)
+      assert.equal(rail.rail.mounted_route, null)
+      await press("side")
+      assert.deepEqual((await read()).order, [...rail.order].reverse())
+      await press("return")
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, priorView)
+      assert.equal(await standing(), priorStanding)
+      harbor = {positive: five.four.center, offFace: five.four.off_face, gauge: five.gauge.seat_back,
+        bellowsClear: clear.through, bellowsRefused: blocked.blocked, rail: rail.rail.gate, exactReturn: true}
+    }
     assert.equal(await root.locator("canvas").count(), 1)
     assert.deepEqual(errors, [])
     results.push({viewport: [width,height], glass: {head: center.head, post: center.post, gap: center.gap,
       receiver: center.receiver, reciprocal: reciprocal.receiver, lowerLeft: xt.address, xtExtent: xt.xt,
       receiverRefusal: receiver.receiver, opticalStop: center.eye.monitor, stockHit: center.stock_hit},
-      exactReturn: true, standing: JSON.parse(priorStanding)})
+      harbor, exactReturn: true, standing: JSON.parse(priorStanding)})
     await page.close()
   }
 } finally {

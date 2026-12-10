@@ -457,7 +457,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         "seat-back",
         "Back of the Traversaling Seat",
         @world <> "#/stock/cb:seat-back",
-        "Native rear face and appointed Nodding Rail locality. Its fitted rail, exact Inscriptioning and Crossing remain open.",
+        "Native rear face and appointed KNOTTING RAIL locality. The inherited Stitching is available. The fitted rail and Crossing remain open.",
         middle(back),
         [face(back)],
         %{corners: back, normal: [0, 0, -1]}

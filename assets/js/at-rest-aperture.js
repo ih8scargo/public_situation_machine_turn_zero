@@ -5,6 +5,7 @@ import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {NinthInscription} from "./at-rest-ninth-inscription"
 import {discard, GlassRegarding} from "./at-rest-architecture"
+import {HarborRegarding} from "./at-rest-harbor"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
@@ -1513,7 +1514,8 @@ class Aperture {
         if (prior.ninth) this.ninthInscription.mesh.visible = false
         if (prior.ribbon) this.ribbonPreview.group.visible = false
         this.architecturePrior = prior
-        this.architecture = new GlassRegarding(reply.source)
+        const Regarding = {glass: GlassRegarding, harbor: HarborRegarding}[value]
+        this.architecture = new Regarding(reply.source)
         this.scene.add(this.architecture.group)
         this.viewFrom(...this.architecture.view())
         this.renderArchitecture()
@@ -1522,7 +1524,7 @@ class Aperture {
     }
     if (!this.architecture) return
     this.architecture.control(action, value)
-    if (action === "side") this.viewFrom(...this.architecture.view())
+    if (action === "side" || action === "harbor-panel") this.viewFrom(...this.architecture.view())
     this.renderArchitecture()
   }
 
@@ -1532,6 +1534,14 @@ class Aperture {
     const panel = this.element("architecture")
     for (const tools of panel.querySelectorAll("[data-architecture-tools]"))
       tools.hidden = tools.dataset.architectureTools !== reading.mode
+    for (const tools of panel.querySelectorAll("[data-architecture-section]"))
+      tools.hidden = tools.dataset.architectureSection !== reading.section
+    for (const choice of panel.querySelectorAll("[data-architecture=bellows-hold]"))
+      choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.hold))
+    for (const station of panel.querySelectorAll("[data-architecture=bellows-station]"))
+      station.disabled = reading.hold === "through"
+    for (const receiver of panel.querySelectorAll("[data-architecture=bellows-receiver]"))
+      receiver.disabled = reading.hold === "toward"
     panel.querySelector('[data-architecture="return"]').hidden = false
     panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
     this.element("architecture-status").hidden = false
