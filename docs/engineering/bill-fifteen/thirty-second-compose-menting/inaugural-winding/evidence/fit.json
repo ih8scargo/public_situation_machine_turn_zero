@@ -1,0 +1,2378 @@
+{
+  "executable": "f4371181f2b623b21535b76e65f644fde1f39716",
+  "cageTrial": {
+    "indices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "sourceLeadingCenterSpacing": [
+      0.278898376792506,
+      0.2788983767925065,
+      0.2788983767925059,
+      0.27889837679250623,
+      0.278898376792506
+    ],
+    "centerChordBetweenI": 1.352378437570238,
+    "interveningDevelopedLength": 1.3962357112553436,
+    "midpointUA": [
+      1.6,
+      0.2943441224772666,
+      2.5142300877492314
+    ],
+    "distanceMidpointToUMidGlyph": 0.5000370682518339,
+    "ringCellsI11": 8,
+    "heldU13Volume": 0.2792326051684676,
+    "identicalNestedUCoincidence": 0.27923260516846765,
+    "UATPairOverlaps": [
+      0.002727155078951771,
+      0.002727155078953064
+    ],
+    "T12ToU13Overlap": 0.00272715507895491,
+    "posts": {
+      "width": 0.35999999999999993,
+      "comparisonThickness": 0.020000000000000948,
+      "extent": 1,
+      "I11": {
+        "origin": [
+          3.024307595180467,
+          3.7657264617064428,
+          0.09541817422651544
+        ],
+        "footprint": [
+          [
+            2.84432843520978,
+            3.7657264617064428,
+            0.10578649020578335
+          ],
+          [
+            3.2043276814751915,
+            3.7657264617064428,
+            0.10504981637310466
+          ],
+          [
+            3.204286755151154,
+            3.7657264617064428,
+            0.08504985824724753
+          ],
+          [
+            2.8442875088857424,
+            3.7657264617064428,
+            0.08578653207992622
+          ]
+        ],
+        "startOwnCageArea": 0.0017698590165678985,
+        "firstOccupiedOne": 0,
+        "lastOccupiedOne": 0.3580555797997711,
+        "one": {
+          "stroke": 1,
+          "endpoint": [
+            3.024307595180467,
+            4.765726461706443,
+            0.09541817422651544
+          ],
+          "volume": 0.007200000000000347,
+          "protectedOverlap": {
+            "cb:glass": 0,
+            "cb:monitor": 0,
+            "cb:seat": 0,
+            "cb:seat-back": 0,
+            "cb:square-axle": 0,
+            "cb:table": 0,
+            "ninth:divider": 0,
+            "ninth:header": 0,
+            "ninth:left-stile": 0,
+            "ninth:presentationing-stock": 0,
+            "ninth:right-stile": 0,
+            "ninth:sill": 0
+          },
+          "closestProtectedByBounds": {
+            "id": "ninth:divider",
+            "guaranteedAABBSeparation": 0.9650498582472475
+          },
+          "sweptOwnCage": 0.0008599522026647322,
+          "terminalOwnCageArea": 0,
+          "signedAxialMarginPastOwnCage": 0.6419444202002289,
+          "firstOccupiedAlongRise": 0,
+          "lastOccupiedAlongRise": 0.3580555797997711,
+          "finiteEyeSegmentToGlass": null
+        },
+        "half": {
+          "stroke": 0.5,
+          "endpoint": [
+            3.024307595180467,
+            4.265726461706443,
+            0.09541817422651544
+          ],
+          "volume": 0.0036000000000001734,
+          "protectedOverlap": {
+            "cb:glass": 0,
+            "cb:monitor": 0,
+            "cb:seat": 0,
+            "cb:seat-back": 0,
+            "cb:square-axle": 0,
+            "cb:table": 0,
+            "ninth:divider": 0,
+            "ninth:header": 0,
+            "ninth:left-stile": 0,
+            "ninth:presentationing-stock": 0,
+            "ninth:right-stile": 0,
+            "ninth:sill": 0
+          },
+          "closestProtectedByBounds": {
+            "id": "ninth:divider",
+            "guaranteedAABBSeparation": 0.9650498582472475
+          },
+          "sweptOwnCage": 0.0008599522026647333,
+          "terminalOwnCageArea": 0,
+          "signedAxialMarginPastOwnCage": 0.1419444202002289,
+          "firstOccupiedAlongRise": 0,
+          "lastOccupiedAlongRise": 0.3580555797997711,
+          "finiteEyeSegmentToGlass": null
+        },
+        "halfCageBoundaryInsideCap": []
+      },
+      "I16": {
+        "origin": [
+          3.8,
+          4.873464114721713,
+          0.10750219683607809
+        ],
+        "footprint": [
+          [
+            3.6202275365980205,
+            4.873464114721713,
+            0.12098779665158714
+          ],
+          [
+            3.980159960837531,
+            4.873464114721713,
+            0.1140128428116539
+          ],
+          [
+            3.979772463401979,
+            4.873464114721713,
+            0.09401659702056904
+          ],
+          [
+            3.6198400391624688,
+            4.873464114721713,
+            0.10099155086050228
+          ]
+        ],
+        "startOwnCageArea": 0.0014873435016158343,
+        "firstOccupiedOne": 0,
+        "lastOccupiedOne": 0.5857856571898239,
+        "one": {
+          "stroke": 1,
+          "endpoint": [
+            3.8,
+            5.873464114721713,
+            0.10750219683607809
+          ],
+          "volume": 0.007200000000000344,
+          "protectedOverlap": {
+            "cb:glass": 0,
+            "cb:monitor": 0,
+            "cb:seat": 0,
+            "cb:seat-back": 0,
+            "cb:square-axle": 0,
+            "cb:table": 0,
+            "ninth:divider": 0,
+            "ninth:header": 0,
+            "ninth:left-stile": 0,
+            "ninth:presentationing-stock": 0,
+            "ninth:right-stile": 0,
+            "ninth:sill": 0
+          },
+          "closestProtectedByBounds": {
+            "id": "ninth:header",
+            "guaranteedAABBSeparation": 1.0829942747774546
+          },
+          "sweptOwnCage": 0.0010074794715368872,
+          "terminalOwnCageArea": 0,
+          "signedAxialMarginPastOwnCage": 0.4142143428101761,
+          "firstOccupiedAlongRise": 0,
+          "lastOccupiedAlongRise": 0.5857856571898239,
+          "finiteEyeSegmentToGlass": null
+        },
+        "half": {
+          "stroke": 0.5,
+          "endpoint": [
+            3.8,
+            5.373464114721713,
+            0.10750219683607809
+          ],
+          "volume": 0.0036000000000001725,
+          "protectedOverlap": {
+            "cb:glass": 0,
+            "cb:monitor": 0,
+            "cb:seat": 0,
+            "cb:seat-back": 0,
+            "cb:square-axle": 0,
+            "cb:table": 0,
+            "ninth:divider": 0,
+            "ninth:header": 0,
+            "ninth:left-stile": 0,
+            "ninth:presentationing-stock": 0,
+            "ninth:right-stile": 0,
+            "ninth:sill": 0
+          },
+          "closestProtectedByBounds": {
+            "id": "ninth:header",
+            "guaranteedAABBSeparation": 1.0829942747774546
+          },
+          "sweptOwnCage": 0.0009672980803344911,
+          "terminalOwnCageArea": 0.0010936864444439642,
+          "signedAxialMarginPastOwnCage": -0.0857856571898239,
+          "firstOccupiedAlongRise": 0,
+          "lastOccupiedAlongRise": 0.5,
+          "finiteEyeSegmentToGlass": null
+        },
+        "halfCageBoundaryInsideCap": [
+          {
+            "span": [
+              [
+                3.6760166884465386,
+                5.373464114721713,
+                0.11990668605218888
+              ],
+              [
+                3.675858629427929,
+                5.373464114721713,
+                0.11295656706564988
+              ]
+            ],
+            "outwardNormal": [
+              -0.4324734868503876,
+              0.9015930071421058,
+              0.009835275487872528
+            ],
+            "signedDotAlongUp": 0.9015930071421058
+          },
+          {
+            "span": [
+              [
+                3.675858629427929,
+                5.373464114721713,
+                0.11295656706564987
+              ],
+              [
+                3.7201898551228947,
+                5.373464114721713,
+                0.11295656822073351
+              ]
+            ],
+            "outwardNormal": [
+              2.6054206576676573e-8,
+              0.010908103126042595,
+              -0.9999405048732606
+            ],
+            "signedDotAlongUp": 0.010908103126042595
+          },
+          {
+            "span": [
+              [
+                3.7201898551228947,
+                5.373464114721713,
+                0.11295656822073351
+              ],
+              [
+                3.720697504688747,
+                5.373464114721713,
+                0.11295656825810527
+              ]
+            ],
+            "outwardNormal": [
+              7.361285023808717e-8,
+              0.010908123928104824,
+              -0.9999405046463332
+            ],
+            "signedDotAlongUp": 0.010908123928104824
+          },
+          {
+            "span": [
+              [
+                3.720697504688747,
+                5.373464114721713,
+                0.11295656825810527
+              ],
+              [
+                3.720666553741776,
+                5.373464114721713,
+                0.1190414382211508
+              ]
+            ],
+            "outwardNormal": [
+              0.9063078203510535,
+              0.42259304646539436,
+              0.0046099728437024425
+            ],
+            "signedDotAlongUp": 0.42259304646539436
+          },
+          {
+            "span": [
+              [
+                3.770285073576972,
+                5.373464114721713,
+                0.1129565681291819
+              ],
+              [
+                3.721216640577853,
+                5.373464114721713,
+                0.1129565682478922
+              ]
+            ],
+            "outwardNormal": [
+              -2.4191365468944415e-9,
+              0.010908088985490751,
+              -0.9999405050275164
+            ],
+            "signedDotAlongUp": 0.010908088985490751
+          },
+          {
+            "span": [
+              [
+                3.720666553743621,
+                5.373464114721713,
+                0.11904143822111501
+              ],
+              [
+                3.720697504688747,
+                5.373464114721713,
+                0.1129565682581053
+              ]
+            ],
+            "outwardNormal": [
+              -0.9063078203510534,
+              -0.4225930464683916,
+              -0.00460997256894301
+            ],
+            "signedDotAlongUp": -0.4225930464683916
+          },
+          {
+            "span": [
+              [
+                3.720697504688747,
+                5.373464114721713,
+                0.11295656825810527
+              ],
+              [
+                3.721216640577853,
+                5.373464114721713,
+                0.1129565682478922
+              ]
+            ],
+            "outwardNormal": [
+              -1.9672023139119292e-8,
+              0.010908080431250964,
+              -0.9999405051208323
+            ],
+            "signedDotAlongUp": 0.010908080431250964
+          },
+          {
+            "span": [
+              [
+                3.818929730326275,
+                5.373464114721713,
+                0.11295656831808851
+              ],
+              [
+                3.8174136774444887,
+                5.373464114721713,
+                0.11295656850302047
+              ]
+            ],
+            "outwardNormal": [
+              -1.2197526626857934e-7,
+              0.010908043348732748,
+              -0.9999405055253473
+            ],
+            "signedDotAlongUp": 0.010908043348732748
+          },
+          {
+            "span": [
+              [
+                3.8174136774444887,
+                5.373464114721713,
+                0.11295656850302045
+              ],
+              [
+                3.770285073576972,
+                5.373464114721713,
+                0.1129565681291819
+              ]
+            ],
+            "outwardNormal": [
+              7.931835149630931e-9,
+              0.010908093539756414,
+              -0.9999405049778349
+            ],
+            "signedDotAlongUp": 0.010908093539756414
+          },
+          {
+            "span": [
+              [
+                3.820476242996617,
+                5.373464114721713,
+                0.11295656854368452
+              ],
+              [
+                3.818929730326275,
+                5.373464114721713,
+                0.11295656831808851
+              ]
+            ],
+            "outwardNormal": [
+              1.4586533809748047e-7,
+              0.010908154285271499,
+              -0.9999405043151655
+            ],
+            "signedDotAlongUp": 0.010908154285271499
+          },
+          {
+            "span": [
+              [
+                3.8667028045610206,
+                5.373464114721713,
+                0.11295657121662538
+              ],
+              [
+                3.820476242996617,
+                5.373464114721713,
+                0.11295656854368452
+              ]
+            ],
+            "outwardNormal": [
+              5.7819178840165575e-8,
+              0.0109081153181975,
+              -0.9999405047402578
+            ],
+            "signedDotAlongUp": 0.0109081153181975
+          },
+          {
+            "span": [
+              [
+                3.8691556776647102,
+                5.373464114721713,
+                0.11295657123617206
+              ],
+              [
+                3.8667028045610206,
+                5.373464114721713,
+                0.11295657121662538
+              ]
+            ],
+            "outwardNormal": [
+              7.968420706602105e-9,
+              0.010908095933443716,
+              -0.9999405049517229
+            ],
+            "signedDotAlongUp": 0.010908095933443716
+          },
+          {
+            "span": [
+              [
+                3.908922123529694,
+                5.373464114721713,
+                0.11539332590630333
+              ],
+              [
+                3.9089321277033977,
+                5.373464114721713,
+                0.11295656839771534
+              ]
+            ],
+            "outwardNormal": [
+              0.9359059564171232,
+              0.3522290118713642,
+              0.003842387158003231
+            ],
+            "signedDotAlongUp": 0.3522290118713642
+          },
+          {
+            "span": [
+              [
+                3.9089321277033977,
+                5.373464114721713,
+                0.11295656839771534
+              ],
+              [
+                3.8691556776647102,
+                5.373464114721713,
+                0.11295657123617206
+              ]
+            ],
+            "outwardNormal": [
+              -7.135598697006877e-8,
+              0.010908062368308066,
+              -0.9999405053178735
+            ],
+            "signedDotAlongUp": 0.010908062368308066
+          }
+        ]
+      }
+    }
+  },
+  "optics": {
+    "sampledBodySweep": [
+      {
+        "degrees": 0,
+        "eyeOrigin": [
+          3,
+          1.63,
+          -3
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 1.99,
+          "exit": 2.01
+        }
+      },
+      {
+        "degrees": 1,
+        "eyeOrigin": [
+          2.9969458288734754,
+          1.63,
+          -3.0000266533476316
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 1.9903297902150603,
+          "exit": 2.0103328367759388
+        }
+      },
+      {
+        "degrees": 2,
+        "eyeOrigin": [
+          2.9938925880770624,
+          1.63,
+          -3.0001066052716583
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 1.9913196634069494,
+          "exit": 2.0113318542929255
+        }
+      },
+      {
+        "degrees": 3,
+        "eyeOrigin": [
+          2.9908412076574846,
+          1.63,
+          -3.0002398314179497
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 1.992971129085499,
+          "exit": 2.0129985760054576
+        }
+      },
+      {
+        "degrees": 4,
+        "eyeOrigin": [
+          2.987792617094778,
+          1.63,
+          -3.0004262912045307
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 1.9952867093457374,
+          "exit": 2.0153355473073606
+        }
+      },
+      {
+        "degrees": 5,
+        "eyeOrigin": [
+          2.9847477450191597,
+          1.63,
+          -3.0006659278339445
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 1.998269948281347,
+          "exit": 2.0183463450322137
+        }
+      },
+      {
+        "degrees": 6,
+        "eyeOrigin": [
+          2.9817075189281605,
+          1.63,
+          -3.000958668310552
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.001925425255013,
+          "exit": 2.0220355908462837
+        }
+      },
+      {
+        "degrees": 7,
+        "eyeOrigin": [
+          2.978672864904099,
+          1.63,
+          -3.0013044234627686
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.006258772118407,
+          "exit": 2.026408968627584
+        }
+      },
+      {
+        "degrees": 8,
+        "eyeOrigin": [
+          2.9756447073319885,
+          1.63,
+          -3.0017030879702253
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.0112766945028087,
+          "exit": 2.031473245953181
+        }
+      },
+      {
+        "degrees": 9,
+        "eyeOrigin": [
+          2.9726239686179596,
+          1.63,
+          -3.0021545403958507
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.016986997331026,
+          "exit": 2.037236299846786
+        }
+      },
+      {
+        "degrees": 10,
+        "eyeOrigin": [
+          2.969611568908287,
+          1.63,
+          -3.0026586432228637
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.0233986147326384,
+          "exit": 2.043707146970353
+        }
+      },
+      {
+        "degrees": 11,
+        "eyeOrigin": [
+          2.9666084258091048,
+          1.63,
+          -3.0032152428966588
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.0305216445780387,
+          "exit": 2.0508959784771434
+        }
+      },
+      {
+        "degrees": 12,
+        "eyeOrigin": [
+          2.963615454106892,
+          1.63,
+          -3.003824169871584
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.0383673878827886,
+          "exit": 2.058814199780089
+        }
+      },
+      {
+        "degrees": 13,
+        "eyeOrigin": [
+          2.9606335654898235,
+          1.63,
+          -3.0044852386625838
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.046948393372693,
+          "exit": 2.0674744755285603
+        }
+      },
+      {
+        "degrees": 14,
+        "eyeOrigin": [
+          2.957663668270058,
+          1.63,
+          -3.0051982479017005
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.0562785075425296,
+          "exit": 2.0768907801295278
+        }
+      },
+      {
+        "degrees": 15,
+        "eyeOrigin": [
+          2.9547066671070588,
+          1.63,
+          -3.005962980399413
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.06637293058783,
+          "exit": 2.0870784541960314
+        }
+      },
+      {
+        "degrees": 16,
+        "eyeOrigin": [
+          2.9517634627320253,
+          1.63,
+          -3.0067792032107943
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.077248278640369,
+          "exit": 2.0980542673576013
+        }
+      },
+      {
+        "degrees": 17,
+        "eyeOrigin": [
+          2.948834951673521,
+          1.63,
+          -3.0076466677064686
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.0889226527946754,
+          "exit": 2.1098364879244187
+        }
+      },
+      {
+        "degrees": 18,
+        "eyeOrigin": [
+          2.9459220259843844,
+          1.63,
+          -3.008565109648348
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.101415715475848,
+          "exit": 2.1224449599606134
+        }
+      },
+      {
+        "degrees": 19,
+        "eyeOrigin": [
+          2.9430255729699977,
+          1.63,
+          -3.0095342492701196
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.1147487747691422,
+          "exit": 2.1359011883928756
+        }
+      },
+      {
+        "degrees": 20,
+        "eyeOrigin": [
+          2.940146474918008,
+          1.63,
+          -3.010553791362466
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.12894487741035,
+          "exit": 2.1502284328598678
+        }
+      },
+      {
+        "degrees": 21,
+        "eyeOrigin": [
+          2.9372856088295727,
+          1.63,
+          -3.01162342536299
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.1440289112241677,
+          "exit": 2.1654518110969088
+        }
+      },
+      {
+        "degrees": 22,
+        "eyeOrigin": [
+          2.9344438461522153,
+          1.63,
+          -3.012742825450812
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.1600277178969685,
+          "exit": 2.1815984127505197
+        }
+      },
+      {
+        "degrees": 23,
+        "eyeOrigin": [
+          2.9316220525143772,
+          1.63,
+          -3.013911650645823
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.1769702170824665,
+          "exit": 2.1986974246305717
+        }
+      },
+      {
+        "degrees": 24,
+        "eyeOrigin": [
+          2.928821087461735,
+          1.63,
+          -3.015129544912545
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.194887542965591,
+          "exit": 2.2167802685357123
+        }
+      },
+      {
+        "degrees": 25,
+        "eyeOrigin": [
+          2.9260418041953775,
+          1.63,
+          -3.016396137268586
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.213813194553795,
+          "exit": 2.2358807529330447
+        }
+      },
+      {
+        "degrees": 26,
+        "eyeOrigin": [
+          2.9232850493119114,
+          1.63,
+          -3.0177110418976456
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.233783201128784,
+          "exit": 2.2560352399382873
+        }
+      },
+      {
+        "degrees": 27,
+        "eyeOrigin": [
+          2.9205516625455794,
+          1.63,
+          -3.019073858267036
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.2548363044783915,
+          "exit": 2.277282829231078
+        }
+      },
+      {
+        "degrees": 28,
+        "eyeOrigin": [
+          2.9178424765124693,
+          1.63,
+          -3.020484171249688
+        ],
+        "glass": null,
+        "monitor": {
+          "entry": 2.2770141597417703,
+          "exit": 2.2996655607555505
+        }
+      },
+      {
+        "degrees": 29,
+        "eyeOrigin": [
+          2.9151583164568913,
+          1.63,
+          -3.0219415512506056
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 30,
+        "eyeOrigin": [
+          2.9125,
+          1.63,
+          -3.023445554337723
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 31,
+        "eyeOrigin": [
+          2.9098683368907405,
+          1.63,
+          -3.02499572237713
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 32,
+        "eyeOrigin": [
+          2.907264128759189,
+          1.63,
+          -3.0265915831726256
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 33,
+        "eyeOrigin": [
+          2.9046881688723705,
+          1.63,
+          -3.0282326506095507
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 34,
+        "eyeOrigin": [
+          2.9021412418926196,
+          1.63,
+          -3.029918424802868
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 35,
+        "eyeOrigin": [
+          2.899624123638567,
+          1.63,
+          -3.0316483922494264
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 36,
+        "eyeOrigin": [
+          2.8971375808488173,
+          1.63,
+          -3.0334220259843843
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 37,
+        "eyeOrigin": [
+          2.8946823709483915,
+          1.63,
+          -3.035238785741724
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 38,
+        "eyeOrigin": [
+          2.8922592418180098,
+          1.63,
+          -3.0370981181188235
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 39,
+        "eyeOrigin": [
+          2.8898689315662787,
+          1.63,
+          -3.0389994567450302
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 40,
+        "eyeOrigin": [
+          2.887512168304856,
+          1.63,
+          -3.040942222454179
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 41,
+        "eyeOrigin": [
+          2.8851896699266613,
+          1.63,
+          -3.042925823461015
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 42,
+        "eyeOrigin": [
+          2.8829021438872,
+          1.63,
+          -3.044949655541456
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 43,
+        "eyeOrigin": [
+          2.880650286989063,
+          1.63,
+          -3.047013102216645
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 44,
+        "eyeOrigin": [
+          2.8784347851696754,
+          1.63,
+          -3.049115534940736
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 45,
+        "eyeOrigin": [
+          2.8762563132923544,
+          1.63,
+          -3.0512563132923542
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 46,
+        "eyeOrigin": [
+          2.8741155349407363,
+          1.63,
+          -3.0534347851696753
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 47,
+        "eyeOrigin": [
+          2.8720131022166453,
+          1.63,
+          -3.0556502869890627
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 48,
+        "eyeOrigin": [
+          2.8699496555414563,
+          1.63,
+          -3.0579021438872
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 49,
+        "eyeOrigin": [
+          2.867925823461015,
+          1.63,
+          -3.060189669926661
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 50,
+        "eyeOrigin": [
+          2.865942222454179,
+          1.63,
+          -3.0625121683048557
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 51,
+        "eyeOrigin": [
+          2.8639994567450304,
+          1.63,
+          -3.0648689315662785
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 52,
+        "eyeOrigin": [
+          2.8620981181188236,
+          1.63,
+          -3.0672592418180096
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 53,
+        "eyeOrigin": [
+          2.860238785741724,
+          1.63,
+          -3.0696823709483914
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 54,
+        "eyeOrigin": [
+          2.8584220259843844,
+          1.63,
+          -3.072137580848817
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 55,
+        "eyeOrigin": [
+          2.8566483922494266,
+          1.63,
+          -3.074624123638567
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 56,
+        "eyeOrigin": [
+          2.854918424802868,
+          1.63,
+          -3.0771412418926194
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 57,
+        "eyeOrigin": [
+          2.853232650609551,
+          1.63,
+          -3.0796881688723703
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 58,
+        "eyeOrigin": [
+          2.8515915831726257,
+          1.63,
+          -3.082264128759189
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 59,
+        "eyeOrigin": [
+          2.8499957223771304,
+          1.63,
+          -3.0848683368907404
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 60,
+        "eyeOrigin": [
+          2.848445554337723,
+          1.63,
+          -3.0875
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 61,
+        "eyeOrigin": [
+          2.8469415512506058,
+          1.63,
+          -3.090158316456891
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 62,
+        "eyeOrigin": [
+          2.845484171249688,
+          1.63,
+          -3.092842476512469
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 63,
+        "eyeOrigin": [
+          2.844073858267036,
+          1.63,
+          -3.0955516625455792
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 64,
+        "eyeOrigin": [
+          2.842711041897646,
+          1.63,
+          -3.098285049311911
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 65,
+        "eyeOrigin": [
+          2.8413961372685863,
+          1.63,
+          -3.1010418041953773
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 66,
+        "eyeOrigin": [
+          2.840129544912545,
+          1.63,
+          -3.1038210874617347
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 67,
+        "eyeOrigin": [
+          2.838911650645823,
+          1.63,
+          -3.106622052514377
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 68,
+        "eyeOrigin": [
+          2.837742825450812,
+          1.63,
+          -3.109443846152215
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 69,
+        "eyeOrigin": [
+          2.83662342536299,
+          1.63,
+          -3.1122856088295725
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 70,
+        "eyeOrigin": [
+          2.835553791362466,
+          1.63,
+          -3.115146474918008
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 71,
+        "eyeOrigin": [
+          2.8345342492701198,
+          1.63,
+          -3.1180255729699975
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 72,
+        "eyeOrigin": [
+          2.8335651096483483,
+          1.63,
+          -3.120922025984384
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 73,
+        "eyeOrigin": [
+          2.832646667706469,
+          1.63,
+          -3.123834951673521
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 74,
+        "eyeOrigin": [
+          2.8317792032107945,
+          1.63,
+          -3.126763462732025
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 75,
+        "eyeOrigin": [
+          2.830962980399413,
+          1.63,
+          -3.1297066671070586
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 76,
+        "eyeOrigin": [
+          2.8301982479017007,
+          1.63,
+          -3.132663668270058
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 77,
+        "eyeOrigin": [
+          2.829485238662584,
+          1.63,
+          -3.1356335654898233
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 78,
+        "eyeOrigin": [
+          2.8288241698715844,
+          1.63,
+          -3.138615454106892
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 79,
+        "eyeOrigin": [
+          2.828215242896659,
+          1.63,
+          -3.1416084258091046
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 80,
+        "eyeOrigin": [
+          2.827658643222864,
+          1.63,
+          -3.144611568908287
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 81,
+        "eyeOrigin": [
+          2.827154540395851,
+          1.63,
+          -3.1476239686179595
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 82,
+        "eyeOrigin": [
+          2.8267030879702255,
+          1.63,
+          -3.1506447073319883
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 83,
+        "eyeOrigin": [
+          2.8263044234627688,
+          1.63,
+          -3.153672864904099
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 84,
+        "eyeOrigin": [
+          2.825958668310552,
+          1.63,
+          -3.1567075189281604
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 85,
+        "eyeOrigin": [
+          2.8256659278339447,
+          1.63,
+          -3.1597477450191596
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 86,
+        "eyeOrigin": [
+          2.825426291204531,
+          1.63,
+          -3.162792617094778
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 87,
+        "eyeOrigin": [
+          2.82523983141795,
+          1.63,
+          -3.1658412076574844
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 88,
+        "eyeOrigin": [
+          2.8251066052716585,
+          1.63,
+          -3.168892588077062
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 89,
+        "eyeOrigin": [
+          2.825026653347632,
+          1.63,
+          -3.171945828873475
+        ],
+        "glass": null,
+        "monitor": null
+      },
+      {
+        "degrees": 90,
+        "eyeOrigin": [
+          2.825,
+          1.63,
+          -3.175
+        ],
+        "glass": null,
+        "monitor": null
+      }
+    ],
+    "addressedBarAim": [
+      {
+        "station": -5,
+        "angle": -45,
+        "projectedGrip": [
+          1,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": true,
+        "eyeTowardGrip": {
+          "ninth:left-stile": {
+            "entry": 1,
+            "exit": 1
+          }
+        }
+      },
+      {
+        "station": -4,
+        "angle": -36,
+        "projectedGrip": [
+          1.4,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": true,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": -3,
+        "angle": -27,
+        "projectedGrip": [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": -2,
+        "angle": -18,
+        "projectedGrip": [
+          2.2,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": -1,
+        "angle": -9,
+        "projectedGrip": [
+          2.6,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": 0,
+        "angle": 0,
+        "projectedGrip": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": 1,
+        "angle": 9,
+        "projectedGrip": [
+          3.4,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": 2,
+        "angle": 18,
+        "projectedGrip": [
+          3.8,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": 3,
+        "angle": 27,
+        "projectedGrip": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": false,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": 4,
+        "angle": 36,
+        "projectedGrip": [
+          4.6,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": true,
+        "eyeTowardGrip": {}
+      },
+      {
+        "station": 5,
+        "angle": 45,
+        "projectedGrip": [
+          5,
+          1.0999999999999999,
+          -1
+        ],
+        "carriesPastOriginalBar": true,
+        "eyeTowardGrip": {}
+      }
+    ],
+    "independentLight": null,
+    "nativeMaxGripToHere": {
+      "from": [
+        5,
+        1.0999999999999999,
+        -1
+      ],
+      "toward": [
+        3,
+        2.4,
+        -3
+      ],
+      "stock": {}
+    },
+    "signed135": {
+      "nativeAxis": [
+        0,
+        -1,
+        0
+      ],
+      "directionAt135": [
+        -0.7071067811865475,
+        0.7071067811865476,
+        0
+      ],
+      "reciprocal": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ],
+      "primaryPlaneBasis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "distinctAxis45Then90": [
+        -0.7071067811865476,
+        -0.7071067811865474,
+        4.329780281177467e-17
+      ],
+      "distinctAxis90Then45": [
+        -1,
+        -4.329780281177466e-17,
+        4.329780281177467e-17
+      ],
+      "separationDegrees": 44.99999999999999,
+      "inheritedUpperPivot": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "step": 45
+      }
+    },
+    "trial135Glass": null
+  },
+  "tableEyeComparison": {
+    "heldHere": [
+      3,
+      2.4,
+      -3
+    ],
+    "retainedHere": [
+      3,
+      2.4,
+      -3
+    ],
+    "retainedMonitor": [
+      3,
+      0.3999999999999999,
+      -1
+    ],
+    "fullOutTrial": [
+      3,
+      3.8142135623730935,
+      0.41421356237309603
+    ],
+    "signedVerticalQuarterDirection": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3,
+        3.107106781186547,
+        -0.292893218813452
+      ]
+    ],
+    "eyeOnFlatHere": [
+      {
+        "t": -5.329751401331955,
+        "point": [
+          13.65950280266391,
+          -2.473908579025606,
+          -13.65950280266391
+        ],
+        "uv": [
+          -3.2499999999999964,
+          -0.5259771447564014
+        ],
+        "inner": false
+      },
+      {
+        "t": 0.5329751401331961,
+        "point": [
+          4.065950280266392,
+          2.040390857902561,
+          -1.9340497197336077
+        ],
+        "uv": [
+          0.5375,
+          0.6025977144756403
+        ],
+        "inner": true
+      },
+      {
+        "t": 5.329751401331955,
+        "point": [
+          13.65950280266391,
+          5.733908579025606,
+          -13.65950280266391
+        ],
+        "uv": [
+          -3.2499999999999964,
+          1.5259771447564014
+        ],
+        "inner": false
+      },
+      {
+        "t": -0.5329751401331961,
+        "point": [
+          4.065950280266392,
+          1.2196091420974389,
+          -1.9340497197336077
+        ],
+        "uv": [
+          0.5375,
+          0.39740228552435974
+        ],
+        "inner": false
+      }
+    ],
+    "eyeOnFlatMonitor": [
+      {
+        "t": -5.329751401331955,
+        "point": [
+          13.65950280266391,
+          -2.473908579025606,
+          -13.65950280266391
+        ],
+        "uv": [
+          -3.2499999999999964,
+          -0.5259771447564014
+        ],
+        "inner": false
+      },
+      {
+        "t": 0.5329751401331961,
+        "point": [
+          4.065950280266392,
+          2.040390857902561,
+          -1.9340497197336077
+        ],
+        "uv": [
+          0.5375,
+          0.6025977144756403
+        ],
+        "inner": true
+      },
+      {
+        "t": 0.5329751401331961,
+        "point": [
+          4.065950280266392,
+          -0.09150970263022362,
+          -1.9340497197336077
+        ],
+        "uv": [
+          0.5375,
+          0.06962257434244412
+        ],
+        "inner": true
+      },
+      {
+        "t": -5.329751401331955,
+        "point": [
+          13.65950280266391,
+          18.845097026302213,
+          -13.65950280266391
+        ],
+        "uv": [
+          -3.2499999999999964,
+          4.8037742565755535
+        ],
+        "inner": false
+      }
+    ],
+    "eyeOnRaisedTrial": [
+      {
+        "t": -11.227306811150015,
+        "point": [
+          25.45461362230003,
+          -7.015026244585507,
+          -25.45461362230003
+        ],
+        "uv": [
+          -7.906667290357138,
+          -1.005972626722146
+        ],
+        "inner": false
+      },
+      {
+        "t": 1.1227306811150028,
+        "point": [
+          5.245461362230006,
+          2.4945026244585518,
+          -0.7545386377699943
+        ],
+        "uv": [
+          0.07183327096428545,
+          1.3714095905388686
+        ],
+        "inner": false
+      },
+      {
+        "t": 0.6860995812750487,
+        "point": [
+          4.372199162550097,
+          4.098879343537137,
+          0.31278182850544933
+        ],
+        "uv": [
+          0.41659404374015385,
+          1.7725037703085147
+        ],
+        "inner": false
+      },
+      {
+        "t": 2.0930999958679717,
+        "point": [
+          -1.1861999917359434,
+          9.161867799937443,
+          7.106380794855056
+        ],
+        "uv": [
+          2.61103002016374,
+          3.0382508844085914
+        ],
+        "inner": false
+      }
+    ]
+  },
+  "gauge": {
+    "signedDelta": [
+      -0.2200000000000002,
+      -0.10000000000000009,
+      0.4900000000000002
+    ],
+    "stock": {
+      "cb:seat-back": {
+        "entry": 0.18367346938775564,
+        "exit": 0.30612244897959245
+      }
+    },
+    "hypotheticalRadii": [
+      {
+        "radius": 1,
+        "arc135": 2.356194490192345
+      },
+      {
+        "radius": 1.5,
+        "arc135": 3.5342917352885173
+      },
+      {
+        "radius": 2,
+        "arc135": 4.71238898038469
+      }
+    ]
+  },
+  "retainedI16": {
+    "screen": [
+      {
+        "id": "cb:glass",
+        "bounds": [
+          [
+            2.2,
+            1.75,
+            -1.034
+          ],
+          [
+            3.8,
+            3.05,
+            -1.025
+          ]
+        ],
+        "normalTowardHere": [
+          0,
+          0,
+          -1
+        ],
+        "normalTowardOverAcross": [
+          0,
+          0,
+          1
+        ],
+        "signedUpIncidence": 0,
+        "retainedOriginDistance": 2.1465280346448736,
+        "terminalPurchaseDistance": 2.5847720824548728
+      },
+      {
+        "id": "cb:monitor",
+        "bounds": [
+          [
+            1.8,
+            1.5,
+            -1.01
+          ],
+          [
+            4.2,
+            3.3,
+            -0.99
+          ]
+        ],
+        "normalTowardHere": [
+          0,
+          0,
+          -1
+        ],
+        "normalTowardOverAcross": [
+          0,
+          0,
+          1
+        ],
+        "signedUpIncidence": 0,
+        "retainedOriginDistance": 1.9184109029029737,
+        "terminalPurchaseDistance": 2.3460103382335546
+      }
+    ],
+    "pivotReachAtOriginAndTerminal": [
+      0.5315072906367325,
+      0.5315072906367325
+    ],
+    "axialFirstScreenContact": null,
+    "finiteScreenReachForAnyFixedPivot": false,
+    "heldSourceAxis": [
+      1,
+      0,
+      0
+    ],
+    "sampledAngleScope": [
+      -45,
+      45
+    ],
+    "sampledAngles": 91,
+    "samples": [
+      {
+        "degrees": -45,
+        "ownCage": 0.000006294178386166816,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      },
+      {
+        "degrees": -9,
+        "ownCage": 0.000040383058967579005,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      },
+      {
+        "degrees": -1,
+        "ownCage": 0.00039294453014152985,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      },
+      {
+        "degrees": 0,
+        "ownCage": 0.0009672980803344911,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      },
+      {
+        "degrees": 1,
+        "ownCage": 0.0016412400656226104,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      },
+      {
+        "degrees": 9,
+        "ownCage": 0.0027898138672860554,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      },
+      {
+        "degrees": 45,
+        "ownCage": 0.002763230224206706,
+        "heldU": 0,
+        "protectedOverlap": {
+          "cb:glass": 0,
+          "cb:monitor": 0,
+          "cb:seat": 0,
+          "cb:seat-back": 0,
+          "cb:square-axle": 0,
+          "cb:table": 0,
+          "ninth:divider": 0,
+          "ninth:header": 0,
+          "ninth:left-stile": 0,
+          "ninth:presentationing-stock": 0,
+          "ninth:right-stile": 0,
+          "ninth:sill": 0
+        }
+      }
+    ],
+    "clearOwnCageSampleAngles": []
+  },
+  "machineOverlay": {
+    "one": [
+      {
+        "source": "inscription-letter-19",
+        "letter": "M",
+        "toe": [
+          4.60701225371178,
+          5.087810178961078,
+          0.10988961947614051
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.1695884390465747,
+        "residual": 4.1593441749292674
+      },
+      {
+        "source": "inscription-letter-20",
+        "letter": "A",
+        "toe": [
+          5.074119460908015,
+          5.08721884559699,
+          0.16409691898637102
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.3642164420450063,
+        "residual": 4.244657888618996
+      },
+      {
+        "source": "inscription-letter-21",
+        "letter": "C",
+        "toe": [
+          5.517452338583874,
+          5.085508538817038,
+          0.32088007634829685
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.5489384744099477,
+        "residual": 4.4005321443568075
+      },
+      {
+        "source": "inscription-letter-22",
+        "letter": "H",
+        "toe": [
+          5.914780325055796,
+          5.082765020544789,
+          0.5723773293823358
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.7144918021065814,
+        "residual": 4.612511164000487
+      },
+      {
+        "source": "inscription-letter-23",
+        "letter": "I",
+        "toe": [
+          6.246179735984901,
+          5.079125862242346,
+          0.9059775556602929
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.8525748899937085,
+        "residual": 4.863439583484298
+      },
+      {
+        "source": "inscription-letter-24",
+        "letter": "N",
+        "toe": [
+          6.495032821103771,
+          5.074773546502799,
+          1.3049526468433537
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.9562636754599045,
+        "residual": 5.136030286136576
+      },
+      {
+        "source": "inscription-letter-25",
+        "letter": "E",
+        "toe": [
+          6.64886104760456,
+          5.069926316611014,
+          1.7492963258847065
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 2.0203587698352337,
+        "residual": 5.414412773082483
+      }
+    ],
+    "half": [
+      {
+        "source": "inscription-letter-19",
+        "letter": "M",
+        "toe": [
+          4.60701225371178,
+          5.087810178961078,
+          0.10988961947614051
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.1695884390465747,
+        "residual": 4.1593441749292674
+      },
+      {
+        "source": "inscription-letter-20",
+        "letter": "A",
+        "toe": [
+          5.074119460908015,
+          5.08721884559699,
+          0.16409691898637102
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.3642164420450063,
+        "residual": 4.244657888618996
+      },
+      {
+        "source": "inscription-letter-21",
+        "letter": "C",
+        "toe": [
+          5.517452338583874,
+          5.085508538817038,
+          0.32088007634829685
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.5489384744099477,
+        "residual": 4.4005321443568075
+      },
+      {
+        "source": "inscription-letter-22",
+        "letter": "H",
+        "toe": [
+          5.914780325055796,
+          5.082765020544789,
+          0.5723773293823358
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.7144918021065814,
+        "residual": 4.612511164000487
+      },
+      {
+        "source": "inscription-letter-23",
+        "letter": "I",
+        "toe": [
+          6.246179735984901,
+          5.079125862242346,
+          0.9059775556602929
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.8525748899937085,
+        "residual": 4.863439583484298
+      },
+      {
+        "source": "inscription-letter-24",
+        "letter": "N",
+        "toe": [
+          6.495032821103771,
+          5.074773546502799,
+          1.3049526468433537
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 1.9562636754599045,
+        "residual": 5.136030286136576
+      },
+      {
+        "source": "inscription-letter-25",
+        "letter": "E",
+        "toe": [
+          6.64886104760456,
+          5.069926316611014,
+          1.7492963258847065
+        ],
+        "projection": [
+          4.2,
+          1.0999999999999999,
+          -1
+        ],
+        "barParameter": 2.0203587698352337,
+        "residual": 5.414412773082483
+      }
+    ],
+    "changedCoupling": false
+  }
+}
