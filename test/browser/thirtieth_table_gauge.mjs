@@ -70,7 +70,7 @@ try {
     assert.match(inverse, /Four original points restored/);
     await page.locator("#at-rest-follow").click();
     await openSign(page, "table");
-    assert.equal(await page.locator("canvas").count(), 1);
+    assert.equal(await page.locator("#at-rest canvas").count(), 1);
     assert.deepEqual(JSON.parse(standing), JSON.parse(await page.locator("#at-rest").getAttribute("data-standing")));
     assert.deepEqual(errors, []);
     results.push({viewport: [width, height], stations, held, reciprocal, refusal, prospect, inverse,

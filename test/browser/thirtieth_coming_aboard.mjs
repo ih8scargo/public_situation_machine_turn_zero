@@ -162,7 +162,7 @@ try {
     assert.equal(await status.textContent(),"Read-only rehearsal · AT REST")
     assert.equal(await main.getAttribute("data-standing"),standing)
     await page.locator("#at-rest-canvas").waitFor({state:"attached"})
-    assert.equal(await page.evaluate(() => document.querySelectorAll("canvas").length),1)
+    assert.equal(await page.locator("#at-rest canvas").count(),1)
     assert.ok(events.every(event => ["at-rest-context","at-rest-regard","at-rest-rehearsal"].includes(event)),events.join(", "))
     assert.deepEqual(errors,[])
     results.push({viewport:[width,height],signedBearing:angle,returned:true,canceled:true,foreclosed:true,

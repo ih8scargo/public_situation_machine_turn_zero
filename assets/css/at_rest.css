@@ -376,6 +376,15 @@
 }
 
 @media (width < 46rem) and (orientation: portrait) {
+  .at-rest {
+    --at-rest-stage-min: min(calc(100vw - 1.5rem), 25rem);
+    block-size: auto;
+    min-block-size: 100dvh;
+  }
+  .at-rest-staging { min-block-size: var(--at-rest-stage-min); }
+  .at-rest-staging:has(.at-rest-has-comparison) {
+    min-block-size: calc(var(--at-rest-stage-min) + 4.75rem);
+  }
   .at-rest-particular { margin-inline-start: 0; }
 }
 

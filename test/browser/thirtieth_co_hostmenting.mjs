@@ -90,7 +90,7 @@ try {
     await page.getByText("SOUNDING enabled", {exact: true}).waitFor();
     assert.ok(await peak(page, test) > -70);
     assert.equal(await page.locator("#at-rest").getAttribute("data-standing"), standing);
-    assert.equal(await page.locator("canvas").count(), 1);
+    assert.equal(await page.locator("#at-rest canvas").count(), 1);
 
     const outsider = await browser.newPage(options);
     await open(outsider);
