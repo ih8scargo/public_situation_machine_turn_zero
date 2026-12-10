@@ -1,0 +1,15 @@
+{
+  "comparison": "Exact finite v13 coupon; warm Node process and exported WASM memory",
+  "iterations": 40,
+  "elapsedMs": 42.82032100000001,
+  "before": {
+    "wasmHeapBytes": 16777216,
+    "rssBytes": 75419648
+  },
+  "after": {
+    "wasmHeapBytes": 16777216,
+    "rssBytes": 85946368
+  },
+  "invalid": "Not manifold",
+  "displacedVolume": 9.419920487314957e-7
+}

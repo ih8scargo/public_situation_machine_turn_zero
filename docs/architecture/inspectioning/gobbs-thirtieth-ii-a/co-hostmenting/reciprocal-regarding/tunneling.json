@@ -1,0 +1,74 @@
+{
+  "b": [
+    [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+    ],
+    [
+      6.0,
+      2.0199999999999996,
+      -0.6000000000000001
+    ]
+  ],
+  "a": [
+    [
+      3,
+      0,
+      -3
+    ],
+    [
+      3,
+      1,
+      -3
+    ]
+  ],
+  "endpoints": [
+    {
+      "id": "vertical-rail-0",
+      "source": "source-world.json#/fixed/post/0",
+      "point": [
+        3,
+        0,
+        -3
+      ],
+      "office": "Post foot"
+    },
+    {
+      "id": "vertical-rail-1",
+      "source": "source-world.json#/fixed/zero_one/2",
+      "point": [
+        3,
+        1,
+        -3
+      ],
+      "office": "Seated locality"
+    }
+  ],
+  "comparison": "Adjacent native Rail LINE references. Contemporary Tunneling support remains open.",
+  "return_residual": 0.0,
+  "extent": 1.0,
+  "retained_rail": "sail-cloth:acquisitions/1-to-3",
+  "rail_mount": null,
+  "mounted_tunnel": null,
+  "staged_horn": null,
+  "roller_feet": [
+    {
+      "contact": null,
+      "obligation": 1
+    },
+    {
+      "contact": null,
+      "obligation": 2
+    },
+    {
+      "contact": null,
+      "obligation": 3
+    },
+    {
+      "contact": null,
+      "obligation": 4
+    }
+  ],
+  "accepted_continuous_course": null
+}

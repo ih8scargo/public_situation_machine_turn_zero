@@ -1,0 +1,39 @@
+{
+  "build": "213dce21ad50375ac3c0e76a51026cda9eb1469a",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "reading": "v13 floor section · 0.12–0.16. centered: positive clearance, margin 0.04, volume 0.000e+0. rotated: positive clearance, margin 0.015147, volume 0.000e+0. boundary: boundary contact, margin 0, volume 0.000e+0. displaced: positive-volume interference, margin -0.004853, volume 9.420e-7. Open mesh refused. Mounted load path remains open.",
+      "wasm": "/assets/js/manifold-52T2UEPM.wasm",
+      "paperBytes": 2208,
+      "inverseResidual": 4.652682298944613e-16,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "reading": "v13 floor section · 0.12–0.16. centered: positive clearance, margin 0.04, volume 0.000e+0. rotated: positive clearance, margin 0.015147, volume 0.000e+0. boundary: boundary contact, margin 0, volume 0.000e+0. displaced: positive-volume interference, margin -0.004853, volume 9.420e-7. Open mesh refused. Mounted load path remains open.",
+      "wasm": "/assets/js/manifold-52T2UEPM.wasm",
+      "paperBytes": 2208,
+      "inverseResidual": 4.652682298944613e-16,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}

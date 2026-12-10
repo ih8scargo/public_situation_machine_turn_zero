@@ -1,0 +1,81 @@
+{
+  "build": "213dce21ad50375ac3c0e76a51026cda9eb1469a",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "scene": {
+        "bytes": 46950,
+        "readMicroseconds": 2362,
+        "assets": [
+          {
+            "path": "/assets/css/app.css",
+            "decodedBodySize": 638373,
+            "encodedBodySize": 638373,
+            "transferSize": 638673
+          },
+          {
+            "path": "/assets/js/app.js",
+            "decodedBodySize": 7360753,
+            "encodedBodySize": 7360753,
+            "transferSize": 7361053
+          }
+        ]
+      },
+      "localMotion": {
+        "commands": 6,
+        "sent": 0,
+        "received": 0
+      },
+      "signedRoundTrips": [
+        2.2,
+        2,
+        1.4,
+        1.6,
+        1.5,
+        2.5,
+        2.1
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "scene": {
+        "bytes": 46950,
+        "readMicroseconds": 2312,
+        "assets": [
+          {
+            "path": "/assets/css/app.css",
+            "decodedBodySize": 638373,
+            "encodedBodySize": 638373,
+            "transferSize": 638673
+          },
+          {
+            "path": "/assets/js/app.js",
+            "decodedBodySize": 7360753,
+            "encodedBodySize": 7360753,
+            "transferSize": 7361053
+          }
+        ]
+      },
+      "localMotion": {
+        "commands": 6,
+        "sent": 0,
+        "received": 0
+      },
+      "signedRoundTrips": [
+        2.8,
+        1.5,
+        1.8,
+        1.9,
+        1.7,
+        1.5,
+        2.3
+      ]
+    }
+  ]
+}
