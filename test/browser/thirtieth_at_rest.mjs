@@ -123,6 +123,8 @@ async function exercise(page, width, height, touch, context) {
   assert.notEqual(await aperture.getAttribute("data-selected"), "working-seam");
   assert.equal(await at("hit-choices").locator("[data-thing='working-seam']").count(), 0);
   const interior = await project(initial, 0.28);
+  assert.equal(await page.evaluate(({x, y}) => document.elementFromPoint(x, y)?.id, interior),
+    "at-rest-canvas", `The finite seam must remain pointable at ${width}×${height}`);
   const clip = {x: Math.floor(interior.x)-7, y: Math.floor(interior.y)-7, width: 14, height: 14};
   const beforeLight = await page.screenshot({clip});
   await click(interior.x, interior.y);
