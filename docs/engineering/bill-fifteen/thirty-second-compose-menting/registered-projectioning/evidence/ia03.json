@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "path": "docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt",
+      "sha256": "8c3db83a0653e85a90fe7d26ed859003724f224f336f806aa1dd551bbd3b535c",
+      "verified": true
+    },
+    {
+      "path": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+      "sha256": "39b118e7cc8ab4c525ad965c0f0dff55ec0a51cbe4dfc7097ecf063cd16832bd",
+      "verified": true
+    },
+    {
+      "path": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "sha256": "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
+      "verified": true
+    },
+    {
+      "path": "docs/machine-instructionings/cob-alongside-source.txt",
+      "sha256": "9afec9b4d910003dfb4b6f5a5758d808b3cee6a87748d50845dac44a946534a0",
+      "verified": true
+    },
+    {
+      "path": "giraffe/GIRAFFE-M01-M18-ADJUDICATIONS.md",
+      "sha256": "d3fc78b26f188a43376acce28d232247079a60f9225f5f20de1ecde4d53ff734",
+      "verified": true
+    },
+    {
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "sha256": "2c88047dccb6f9e2eb8841769cb3d842042528248b3c45dcd84f6ca0d1a2020b",
+      "verified": true
+    },
+    {
+      "path": "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md",
+      "sha256": "1687a1e2a3762b00303a153c7d19f443a96f1dbc3fc29deabcaa584dd9932344",
+      "verified": true
+    }
+  ],
+  "standing": "complete",
+  "specimens": 18,
+  "all_specimens_verified": true
+}

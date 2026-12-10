@@ -1,0 +1,68 @@
+{
+  "sealed": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "seal_comparison": "b7626d36a3605f56e293aa49ecbb50a5939eebc4",
+  "sealed_path_count": 20,
+  "descendant_path_count": 70,
+  "seat_manifest_blob": "42eb42862960f12d71c0fe8b8cb102816a71246d",
+  "gate_ancestor_blob": "75b99732d0a64baa70819bf41069cb7a8cd9ea2b",
+  "gate_executable_blob": "75b99732d0a64baa70819bf41069cb7a8cd9ea2b",
+  "candidate": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "candidate_parent": "3ba1646e7e8c73204ba45cf7cd2f8f0a827f09d3",
+  "published_report": "520e869efd62f60af9c36e6d5268ddf6c44633a6",
+  "exact_successor_delta": [
+    {
+      "status": "M",
+      "path": "assets/css/at_rest.css",
+      "antecedent_blob": "2296561cd2c1e318bfd21705817b6f4f45010c17",
+      "successor_blob": "3a1c01019455135abcf1070fc06b4158e2438903"
+    },
+    {
+      "status": "M",
+      "path": "assets/js/at-rest-aperture.js",
+      "antecedent_blob": "27f639a89a361366bb87719a60eeef1ca73a9354",
+      "successor_blob": "3dceb3474505e1d187705d972189cbc9c7b818f7"
+    },
+    {
+      "status": "A",
+      "path": "assets/js/at-rest-ribbon.js",
+      "antecedent_blob": "",
+      "successor_blob": "ae256bf2ffab9a6dfc15a1fe6fe04534d719bc17"
+    },
+    {
+      "status": "A",
+      "path": "assets/js/at-rest-surface-purchase.js",
+      "antecedent_blob": "",
+      "successor_blob": "ad4f661559e866a2d84f7db704be83cd2894c65a"
+    },
+    {
+      "status": "A",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon.ex",
+      "antecedent_blob": "",
+      "successor_blob": "29d9567d734425dbe14d07d1af4ffa0a543020a7"
+    },
+    {
+      "status": "M",
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+      "antecedent_blob": "9ea4795bbcd2a3653adae4969c66a8c0cf0befab",
+      "successor_blob": "d918660569c94923b5208a98aa3cbb1d219f9b2f"
+    },
+    {
+      "status": "M",
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex",
+      "antecedent_blob": "86e782947966db96a790aa85ea56facc57c0aa3c",
+      "successor_blob": "d65ef1fc233accede13644ef1f3dd4196c6b8851"
+    },
+    {
+      "status": "A",
+      "path": "priv/at_rest/ribbon_comparison.json",
+      "antecedent_blob": "",
+      "successor_blob": "f2567fcebad0932fc2fab49080cde04b43ea4624"
+    },
+    {
+      "status": "A",
+      "path": "test/browser/thirty_first_ribbon.mjs",
+      "antecedent_blob": "",
+      "successor_blob": "628c367ac861233d5865e4da928979c34f4cb7a7"
+    }
+  ]
+}
