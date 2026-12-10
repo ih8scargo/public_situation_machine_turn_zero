@@ -247,7 +247,7 @@
 
 .at-rest-source-detail {
   padding: 0.25rem 0.6rem 0.6rem;
-  max-block-size: min(38cqh, 13rem);
+  max-block-size: min(38cqh, var(--at-rest-detail-limit, 13rem));
   overflow: auto;
 }
 #at-rest-office { color: #c5d2cf; }

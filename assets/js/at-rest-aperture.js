@@ -2,7 +2,7 @@ import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
-import {clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
+import {attachmentPoints, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 
 const vector = values => new THREE.Vector3(...values)
 const accent = 0xffcf89
@@ -143,6 +143,7 @@ class Aperture {
     this.abort = new AbortController()
     this.contacts = new Map()
     this.offsets = new Map()
+    this.anchorSamples = new Map()
     this.mode = "orbit"
     this.renderCount = 0
     this.ray = new THREE.Raycaster()
@@ -405,24 +406,30 @@ class Aperture {
       return
     }
 
-    const projected = this.camera && this.project(thing)
-    if (!projected || !this.visibleAttachment(thing, projected)) {
+    const offsets = this.offsets.get(thing.id) ?? {}
+    const attachment = this.camera && this.attachment(thing, offsets.point)
+    if (!attachment) {
       this.hideReadback(readback)
       return
     }
+    const {projected, point} = attachment
     const viewport = this.canvas.getBoundingClientRect()
     const anchor = [(1 + projected.x) * viewport.width / 2, (1 - projected.y) * viewport.height / 2]
     const ids = [thing.id, ...(relatedFootprints[thing.id] ?? [])]
     const footprint = screenFootprint(ids.filter(id => this.meshes.get(id)?.visible)
       .map(id => this.things.get(id)), this.camera, viewport)
-    const offsets = this.offsets.get(thing.id) ?? {}
     readback.hidden = false
     const measure = () => readback.getBoundingClientRect()
     const find = () => placeInscription(anchor, measure(), viewport, footprint,
       offsets.preferred, details.open ? offsets.expanded : offsets.compact)
 
     details.open = Boolean(this.wantsReadback)
+    readback.style.removeProperty("--at-rest-detail-limit")
     let box = find()
+    if (!box && details.open) {
+      readback.style.setProperty("--at-rest-detail-limit", `${Math.max(48, viewport.height * 0.28)}px`)
+      box = find()
+    }
     if (!box && details.open) {
       details.open = false
       box = find()
@@ -434,8 +441,9 @@ class Aperture {
 
     const {left, top, width, height, offset} = box
     offsets[details.open ? "expanded" : "compact"] = offset
+    offsets.point = point
     this.offsets.set(thing.id, offsets)
-    this.placement = {anchor, viewport, footprint, box}
+    this.placement = {anchor, point, viewport, footprint, box}
     readback.style.setProperty("--at-rest-context-x", `${left}px`)
     readback.style.setProperty("--at-rest-context-y", `${top}px`)
     const dx = anchor[0] - left - width / 2
@@ -449,9 +457,28 @@ class Aperture {
     readback.hidden = true
   }
 
-  visibleAttachment(thing, projected) {
+  attachment(thing, previous) {
+    const test = point => {
+      if (!point) return null
+      const projected = this.project(thing, point)
+      return projected && this.visibleAttachment(thing, point, projected) ? {point, projected} : null
+    }
+    const registered = this.sourcePoint(thing).toArray()
+    const retained = test(previous) ?? test(registered)
+    if (retained) return retained
+    if (!this.anchorSamples.has(thing.id)) {
+      this.anchorSamples.set(thing.id, attachmentPoints(thing))
+    }
+    for (const point of this.anchorSamples.get(thing.id)) {
+      const visible = test(point)
+      if (visible) return visible
+    }
+    return null
+  }
+
+  visibleAttachment(thing, point, projected) {
     this.ray.setFromCamera(projected, this.camera)
-    const depth = this.sourcePoint(thing).sub(this.ray.ray.origin).dot(this.ray.ray.direction)
+    const depth = vector(point).sub(this.ray.ray.origin).dot(this.ray.ray.direction)
     return !this.ray.intersectObjects(this.opaqueParts, false).some(hit =>
       hit.object.parent.visible && hit.object.userData.id !== thing.id && hit.distance < depth - 0.001)
   }

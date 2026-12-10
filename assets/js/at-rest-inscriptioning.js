@@ -43,6 +43,13 @@ function polygons(shape) {
     [1, 2, 4].filter(bit => !(i & bit)).map(bit => [point, corners[i | bit]]))
 }
 
+export function attachmentPoints(thing) {
+  return thing.shapes.flatMap(polygons).flatMap(points => [
+    points[0].map((_, axis) => points.reduce((sum, point) => sum + point[axis], 0) / points.length),
+    ...points
+  ])
+}
+
 export function screenFootprint(things, camera, {width, height}) {
   const projection = new Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse)
   return things.flatMap(thing => thing.shapes.flatMap(polygons)).flatMap(points => {

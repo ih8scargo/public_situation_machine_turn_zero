@@ -375,8 +375,14 @@ async function uncoveredStartingRow(page) {
 async function pinch(context, page, box) {
   const session = await context.newCDPSession(page);
   const dispatch = (type, touchPoints) => session.send("Input.dispatchTouchEvent", {type, touchPoints});
+  const row = await page.locator("#at-rest-canvas").evaluate(canvas => {
+    const {x, y, width, height} = canvas.getBoundingClientRect();
+    return [0.5, 0.3, 0.7, 0.82].find(row => [0.42, 0.58].every(column =>
+      document.elementFromPoint(x + column * width, y + row * height) === canvas));
+  });
+  assert.ok(row, "Both touches start on the uncovered canvas");
   const pair = (spread, slide) => [-1, 1].map((sign, index) => ({
-    x: box.x + box.width * (0.5 + sign * spread + slide), y: box.y + box.height * 0.5, id: index
+    x: box.x + box.width * (0.5 + sign * spread + slide), y: box.y + box.height * row, id: index
   }));
   await dispatch("touchStart", pair(0.08, 0));
   for (let i = 1; i <= 7; i++) await dispatch("touchMove", pair(0.08 + i * 0.013, i * 0.01));
