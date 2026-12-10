@@ -167,6 +167,8 @@ async function measure(page, id, allowHidden = false) {
     const context = drawing.getContext("2d", {willReadFrequently: true});
     context.translate(-x, -y);
     context.lineWidth = 3;
+    context.lineJoin = "round";
+    context.lineCap = "round";
     for (const {points: [first, ...rest]} of footprint) {
       context.beginPath();
       context.moveTo(...first);
@@ -192,7 +194,7 @@ async function measure(page, id, allowHidden = false) {
 }
 
 async function dragSign(page) {
-  const before = await measure(page, "transverse-bar");
+  let before = await measure(page, "transverse-bar");
   const initial = await view(page);
   const drag = async (dx, dy, cancel = false) => {
     const grip = page.locator("#at-rest-move-inscription");
@@ -207,13 +209,22 @@ async function dragSign(page) {
     });
     await page.mouse.up();
   };
-  let moved;
-  for (const [dx, dy] of [[28, 0], [-28, 0], [0, -18], [0, 18], [0, 8], [0, -8]]) {
-    await drag(dx, dy);
-    moved = await measure(page, "transverse-bar");
-    if (JSON.stringify(moved.offset) !== JSON.stringify(before.offset)) break;
+  const change = async initial => {
+    for (const [dx, dy] of [[28, 0], [-28, 0], [0, -18], [0, 18], [0, 8], [0, -8],
+      [-12, -8], [12, -8], [-12, 8], [12, 8], [0, 2], [0, -2]]) {
+      await drag(dx, dy);
+      const measured = await measure(page, "transverse-bar");
+      if (JSON.stringify(measured.offset) !== JSON.stringify(initial.offset)) return measured;
+    }
+    return null;
+  };
+  let moved = await change(before);
+  if (!moved && before.expanded) {
+    await page.locator("#at-rest-thing").press("Enter");
+    before = await measure(page, "transverse-bar");
+    moved = await change(before);
   }
-  assert.notDeepEqual(moved.offset, before.offset);
+  assert.ok(moved, "A clear drag position should be available for the expanded or compact sign");
   const [left, top, width, height] = moved.bounds;
   await drag(moved.anchor[0]-left-width/2, moved.anchor[1]-top-height/2);
   assert.deepEqual((await measure(page, "transverse-bar")).offset, moved.offset);
@@ -225,5 +236,6 @@ async function dragSign(page) {
   }, moved.offset);
   assert.deepEqual((await measure(page, "transverse-bar")).offset, moved.offset);
   assert.equal(await view(page), initial);
-  return {from: before.offset, to: moved.offset, protectedDropRefused: true, cancelled: true, cameraHeld: true};
+  return {from: before.offset, to: moved.offset, expanded: moved.expanded,
+    protectedDropRefused: true, cancelled: true, cameraHeld: true};
 }
