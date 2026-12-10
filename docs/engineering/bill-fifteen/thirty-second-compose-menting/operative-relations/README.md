@@ -6,7 +6,8 @@ The next connected work is to carry a lawful NINTH instrument movement through t
 
 - [Independent Inspectioning, custody and Verification](inspectioning.md)
 - [Signed registration and fitted-joint account](registration.md)
-- [One proposed Constructioning toward Gobs, with witnesses A–Q](constructioning.md)
+- [Conjoint Diorama Commissioning toward Gobbs, with witnesses A–Q](constructioning.md)
+- [First fitments and executed native and Manifold comparisons](fitments.md)
 - [Re-Standing toward Correspondencing Mobs and EARLINE](re-standing.md)
 - [Extent and assertion continuation](evidence/crosswalk.tsv) · [Native replay](evidence/native.exs) · [Exact source inventory replay](evidence/inventory.py)
 
