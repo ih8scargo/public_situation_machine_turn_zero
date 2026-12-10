@@ -1051,3 +1051,14 @@ Appoint a separate HALF-extent UPSTANDING trial for BOTH I11 and I16, retaining 
 Recalculate all seven M19–E25 MACHINE-to-finite-Bar correspondences under the HALF-extent trial using only the actual supported coupling; if Bar and Letter addresses do not move under that trial, explicitly report unchanged misses rather than inventing a transform. Compare ONE and HALF in the same inherited Glass chart; report actual per-address distances and finite incidence, and any separate lawful fitting hypothesis only with its own source and refusal. Preserve both THIS ONE MACHINE FOR EVERY ONE and THIS ONE MACHINE FOUR EVERY ONE. This is a bounded addition to Bill's existing Engineering, not a hold on Gobbs, not a consequential RE-STEP, and not a request to reopen the Architecture. Include the smallest actionable fitting recommendation in Bill's pinned Return.
 
 **COMMON ONWARD, BILL.**
+
+
+### December 10, 2026 · Bill Fifteenth — retained I16 Purchase and Screen arrest addendum
+
+Continue the preceding HALF-extent comparison. The Human receives Bill's interim computationing: I11 clears its own cage at the HALF terminal pose, I16 remains occupied by its own cage at HALF, both retain their starting overlap, and all seven MACHINE misses remain unchanged because the Letter and Bar frames were held. Preserve these as reported results pending exact Engineering readback.
+
+The Human expressly appoints the differentiated HALF condition as the next PRETENDING candidate: I11 released, I16 retained WITHIN its Cage FOR possible arrest at the Screen and subsequent UPSTANDING RE-Relationing. Do not seek to clear I16 merely for symmetry. Recover the actual finite I16 Cage boundary, Screen plane and bounds, signed contact normal, first contact along the approach, terminal overlap/clearance and lawful available pivoting direction from the retained Purchase. Distinguish inadmissible volumetric interference from a designed holding Purchase and actual Screen arrest; occupation alone is not proof of arrest. Test whether the existing geometry permits the approach and subsequent RE-Relationing while preserving the held U13, native helical Letter Caging, originating HERE and other protected stock. Compare the released I11 condition without inventing a common mounting or arbitrary relocation. If the retained condition cannot lawfully be attained, return the exact refusal and smallest source-supported fitting trial; do not force a pass.
+
+Keep the seven unchanged M19–E25 MACHINE misses as the held-frame control; only recompute overlay for a separately identified lawful RE-Relationing with actual supported frame change. Preserve BOTH THIS ONE MACHINE FOR EVERY ONE and THIS ONE MACHINE FOUR EVERY ONE. No consequential RE-STEP, new construction dispatch, comprehensive survey or hold on Gobbs. Fold this bounded addendum into the continuing pinned Engineering Return.
+
+**COMMON ONWARD, BILL.**
