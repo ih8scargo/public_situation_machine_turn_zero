@@ -1,0 +1,71 @@
+{
+  "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "results": [
+    {
+      "width": 1180,
+      "height": 920,
+      "touch": false,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "seated": {
+        "front": 768,
+        "texturePick": [
+          "here",
+          "paired-flats",
+          "waistband",
+          "ninth-perch"
+        ],
+        "groundward": {
+          "file": null,
+          "folder": null
+        },
+        "EIGHTH": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "opticalPaths": 3
+      },
+      "returned": true,
+      "manifold": "NINTH mounting measured. 1 connected solid · 0.263912 cubic extents · 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control."
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "seated": {
+        "front": 768,
+        "texturePick": [
+          "here",
+          "paired-flats",
+          "waistband",
+          "ninth-perch"
+        ],
+        "groundward": {
+          "file": null,
+          "folder": null
+        },
+        "EIGHTH": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "opticalPaths": 3
+      },
+      "returned": true,
+      "manifold": "NINTH mounting measured. 1 connected solid · 0.263912 cubic extents · 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control."
+    }
+  ]
+}

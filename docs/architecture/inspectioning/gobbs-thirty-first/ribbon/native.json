@@ -1,0 +1,67 @@
+{
+  "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "receipt": {
+        "address": [
+          0,
+          0
+        ],
+        "source": "eighteenth:configuration/here/0",
+        "sequence": 4,
+        "door": "ROOMING/01",
+        "pocket": "rooming:pretend/01/pocketing/01"
+      },
+      "holdingRecovered": true,
+      "canceled": true,
+      "partial": true,
+      "unsupportedDoor": true,
+      "offFootprint": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+      "wrongFace": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "stale": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "replay": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "standing": {
+        "revision": 1,
+        "holding": true,
+        "material_present": false,
+        "sequence": 4,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "receipt": {
+        "address": [
+          0,
+          0
+        ],
+        "source": "eighteenth:configuration/here/0",
+        "sequence": 4,
+        "door": "ROOMING/01",
+        "pocket": "rooming:pretend/01/pocketing/01"
+      },
+      "holdingRecovered": true,
+      "canceled": true,
+      "partial": true,
+      "unsupportedDoor": true,
+      "offFootprint": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+      "wrongFace": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "stale": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "replay": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "standing": {
+        "revision": 1,
+        "holding": true,
+        "material_present": false,
+        "sequence": 4,
+        "turn": 0
+      }
+    }
+  ]
+}

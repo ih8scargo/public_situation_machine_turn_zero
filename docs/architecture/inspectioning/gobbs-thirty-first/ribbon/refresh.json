@@ -1,0 +1,15 @@
+{
+  "entrance": "http://127.0.0.1:4351/machine",
+  "before": "3ba1646e7e8c73204ba45cf7cd2f8f0a827f09d3",
+  "after": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "quiet": true,
+  "recoveredOnElection": "transverse-bar",
+  "profile": "thirtieth-at-rest",
+  "standing": {
+    "revision": 0,
+    "holding": false,
+    "material_present": false,
+    "sequence": 0,
+    "turn": 0
+  }
+}
