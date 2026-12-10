@@ -4,3 +4,4 @@ Constructioning follows the issued three-tranche register from exact `310f4240c4
 
 1. [Glass, ONE-CUBICAL Letter Cage and the screen-local bend](glass/README.md)
 2. [Harbor, reciprocal FIVE, Bellows and the Knotting Rail](harbor/README.md)
+3. [One COB, the native Letters and Gallery drafts](civic/README.md)
