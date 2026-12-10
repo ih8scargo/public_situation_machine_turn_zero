@@ -23,13 +23,15 @@ export function theatrePresentation(source, line) {
     {points:[[x,b,z],[a,b,z],[a,y,z],[x,y,z]], color:0x2c3f47},
     {points:[[a,y,z],[a,y,c],[x,y,c],[x,y,z]], color:0x3a5057}
   ]
-  for (const {points, color} of surfaces) {
+  let roof
+  for (const [index, {points, color}] of surfaces.entries()) {
     const geometry = new THREE.BufferGeometry()
     geometry.setAttribute("position", new THREE.Float32BufferAttribute(points.flat(), 3))
     geometry.setIndex([0,1,2,0,2,3])
     const mesh = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({
       color, side:THREE.FrontSide, transparent:true, opacity:0.72, depthWrite:false
     }))
+    if (index === 5) roof = mesh
     shell.add(mesh)
   }
   // The division is the same signed midplane on the floor and its enclosing face.
@@ -63,6 +65,7 @@ export function theatrePresentation(source, line) {
     group,
     show(mode) {
       group.visible = mode !== "machine"
+      roof.visible = mode !== "cutaway"
       for (const [name, view] of Object.entries(extensions)) view.visible = name === mode
     }
   }

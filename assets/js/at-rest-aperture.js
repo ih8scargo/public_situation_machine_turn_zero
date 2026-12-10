@@ -101,6 +101,7 @@ function addThing(scene, thing) {
       group.add(part)
     }
   }
+  group.visible = !thing.registration.elective
   scene.add(group)
   return group
 }
@@ -1135,7 +1136,8 @@ class Aperture {
   updateSelection() {
     this.element("isolate").setAttribute("aria-pressed", String(Boolean(this.isolated)))
     for (const [id, group] of this.meshes) {
-      group.visible = this.theatreMode === "machine" && (!this.isolated || this.selected === id)
+      group.visible = this.theatreMode === "machine" &&
+        (this.selected === id || (!this.isolated && !this.things.get(id).registration.elective))
       for (const part of group.children) {
         const selected = id === this.selected
         part.material.color.copy(part.userData.color)
@@ -1407,6 +1409,13 @@ class Aperture {
       const initial = this.model.initial
       this.model.view = {...initial, center:initial.center.clone()}
     }
+    if (mode === "through-ninth") {
+      const perch = this.things.get("ninth-perch").registration.perch
+      this.viewFrom(perch.optics.eye.from, perch.optics.eye.toward)
+    } else if (mode !== "machine" && this.theatreMode === "through-ninth") {
+      const initial = this.model.initial
+      this.model.view = {...initial,center:initial.center.clone()}
+    }
     this.theatreMode = mode
     this.theatre.show(mode)
     this.stageLight.visible = mode === "machine"
@@ -1421,6 +1430,7 @@ class Aperture {
     reading.textContent = {
       empty: "8 × 8 × 8 Snailhouse · FOUR FROM HERE · FOUR OVER ACROSS",
       cutaway: this.data.theatre.cutaway.refusal,
+      "through-ninth": "Seated Eye through the mounted NINTH to the signed EIGHTH target.",
       contraption: "6 × 6 × 6 Contraptioning geometry within the Snailhouse",
       gallery: "Eight opening slices and the surveyed Doors. Fitted receivers have their own qualification.",
       bellows: "Signed Bellows section at the retained CAB. Outer-rim mounting remains open."
@@ -1443,7 +1453,7 @@ class Aperture {
     if (action === "pocket") params.address = [0, 0]
     if (action === "confirm") Object.assign(params, {token: this.native.token, face: "A"})
     this.sendPreference("at-rest-native-iii", params, reply => {
-      if (reply.context) this.acceptReply(reply)
+      if (reply.context) this.acceptReply({context:reply.context})
       if (reply.refusal) this.element("native-status").textContent = reply.refusal
     })
   }

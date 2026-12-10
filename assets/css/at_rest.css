@@ -427,3 +427,13 @@
   font-size: 0.76rem;
 }
 .at-rest-build dt { color: var(--muted); }
+
+.at-rest-help #at-rest-theatre-status,
+.at-rest-help #at-rest-native-status,
+.at-rest-help #at-rest-rehearsal-status {
+  position: static;
+  inline-size: auto;
+  padding: 0.15rem 0 0.3rem;
+  border: 0;
+  background: transparent;
+}

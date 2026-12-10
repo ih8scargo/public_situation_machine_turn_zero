@@ -56,8 +56,13 @@ export class NinthInscription {
   }
 
   reading() {
+    const [u,v] = this.address
+    const [w,h] = this.spec.extent
     return {
       source: this.thing.source,
+      wedging: this.thing.shapes.find(shape => shape.kind === "face").points,
+      chaining: {from: this.thing.origin, toward: this.resolve(this.near,u+w/2,v+h/2).toArray(),
+        mountedHeadAttachment: null},
       address: this.address,
       a: this.chart.map(([u,v]) => this.resolve(this.near,u,v).toArray()),
       b: this.chart.map(([u,v]) => this.resolve(this.far,u,v).toArray()),

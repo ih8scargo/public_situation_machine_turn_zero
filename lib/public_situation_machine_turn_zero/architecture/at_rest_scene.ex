@@ -32,6 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
 
   def read do
     frame = Computatorium.reference()
+    perch = NinthPerch.read()
     native = Computatorium.native_world()
     civic = CivicInstrument.source()
     survey = ResponsiveApproach.source()
@@ -197,8 +198,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
               )
           }
         ),
-        ninth_perch()
+        ninth_perch(perch)
       ] ++
+        optical_regards(perch, civic) ++
         body(native) ++
         surfaces(native, here) ++ doors(survey) ++ table_gauge() ++ bodily_comparisons()
 
@@ -216,8 +218,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     }
   end
 
-  defp ninth_perch do
-    perch = NinthPerch.read()
+  defp ninth_perch(perch) do
     shapes = Enum.map(perch.supports ++ [perch.plate], &box(&1.bounds, true))
 
     readable =
@@ -243,6 +244,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         }
       }
     )
+  end
+
+  defp optical_regards(perch, civic) do
+    table = Computatorium.registration().optics.structural_table
+    five = perch.optics.five_control.from
+    four = Enum.zip_with(table, five, fn a, b -> a + (b - a) / 1.5 end)
+    crossing = civic["cross"]["point"]
+
+    [
+      thing(
+        "reciprocal-five",
+        "Reciprocal FIVE · FROM seated HERE",
+        "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "Signed FIVE THROUGH FOUR TOWARD THREE. The direct NINTH cast misses its finite opening. The ordinary seated receiver remains open; the Seat back keeps its stock and its separate Gauge refusal.",
+        five,
+        lines([[five, four, table], [five, perch.eighth_reference]]),
+        %{
+          elective: true,
+          from: five,
+          toward: table,
+          reciprocal_five: [five, four, table],
+          direct_miss: perch.optics.five_control
+        }
+      ),
+      thing(
+        "lanterning-passages",
+        "Lanterning · elected optical passages",
+        "CivicInstrument.source/0 · Cross; NinthPerch.read/0 · the separate Eye and aimed Light",
+        "Read the registered Cross and both independent NINTH passages. The carried COB emitter and first-Pocketing Monitor passage remain open.",
+        crossing,
+        lines([
+          [table, crossing],
+          [perch.optics.eye.from, perch.optics.eye.toward],
+          [perch.optics.aimed_light.from, perch.optics.aimed_light.toward]
+        ]),
+        %{elective: true, eye: perch.optics.eye, light: perch.optics.aimed_light}
+      )
+    ]
   end
 
   defp bodily_comparisons do
