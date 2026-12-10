@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Inaugural winding and conjoint Purchase](earline-inaugural-winding/README.md) files the supplemental independent Human Furnishing Inspectioning, preserving the two PUFFING occasions, reciprocal POOFING, signed ON-ON sweep, Letter Caging and exact FOR–FOUR offices.
+
 [EARLINE · Passageways, embodied Purchase and WAISTBAND](earline-passageways-waistband/README.md) files the independent Recommendationing TOWARD Bill Fifteenth from the exact conjoint ON-ON and Convergence and Closure.
 
 [EARLINE · Centered Human Regarding and offset geometry](earline-centered-regarding/README.md) files the independent source Inspectioning and the proposal for recognizing FROM HERE alongside an offset Regard through the same aperture.
