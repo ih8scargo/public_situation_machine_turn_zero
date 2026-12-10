@@ -1,0 +1,2200 @@
+{
+  "COBTowardHERE": {
+    "candidateHereSideFromCOBCenter": 1.0,
+    "candidateHereSideOfPlane": 2.0,
+    "certifiedCOBTransfer": null,
+    "fromMeasuredCenterToCross": {
+      "A": [
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ]
+      ],
+      "B": [
+        [
+          9.0,
+          3.0199999999999996,
+          -3.6
+        ],
+        [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "residual": 0.0
+    },
+    "measuredCenter": [
+      6,
+      4,
+      -2
+    ],
+    "measuredCenterToCrossAtWorkingSeamZ": {
+      "onFiniteSeam": false,
+      "parameter": 1.0,
+      "point": [
+        3.0,
+        2.4,
+        -1.0
+      ]
+    },
+    "pointingOUTcomparison": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.7535533905932734,
+        -0.6464466094067259
+      ]
+    ],
+    "pointingReciprocalComparison": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.0464466094067264,
+        -1.353553390593274
+      ]
+    ],
+    "reciprocalAtWorkingSeamZ": {
+      "onFiniteSeam": false,
+      "parameter": -0.0,
+      "point": [
+        3.0,
+        2.4,
+        -1.0
+      ]
+    },
+    "tenthMount": null
+  },
+  "FIVE": {
+    "FIVEToTHREEHitsSeatBack": null,
+    "TWOToTHREEHitsSeatBack": null,
+    "fiveThroughFourTowardThree": [
+      -0.8705018627683756,
+      -0.3975291839975582,
+      -0.29016728758945853
+    ],
+    "gaugeHitsSeatBack": {
+      "end": [
+        3.15265306122449,
+        1.6993877551020407,
+        -3.34
+      ],
+      "entry": 0.18367346938775564,
+      "exit": 0.30612244897959245,
+      "start": [
+        3.179591836734694,
+        1.7116326530612245,
+        -3.4
+      ]
+    },
+    "gaugeReturnSection": {
+      "A": [
+        [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        [
+          3,
+          1.63,
+          -3
+        ]
+      ],
+      "B": [
+        [
+          6.220000000000001,
+          1.5299999999999994,
+          -1.33
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "residual": 4.440892098500626e-16
+    },
+    "nativeSeatBackBounds": [
+      [
+        2.65,
+        1.1,
+        -3.4
+      ],
+      [
+        3.35,
+        1.75,
+        -3.34
+      ]
+    ],
+    "orderedR59": {
+      "A": [
+        [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        [
+          6,
+          3,
+          -2
+        ],
+        [
+          6.870501862768376,
+          3.397529183997558,
+          -1.7098327124105415
+        ],
+        [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        [
+          9.870501862768375,
+          3.310167287589458,
+          -2.997529183997558
+        ],
+        [
+          10.305752794152564,
+          3.4552509313841875,
+          -3.1962937759963377
+        ]
+      ],
+      "residual": 9.155133597044475e-16
+    },
+    "theatreSourceSegment": {
+      "A": [
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          3,
+          1.75,
+          -2.0875
+        ]
+      ],
+      "B": [
+        [
+          4.0,
+          4.649224496302082,
+          -2.3760882046863023
+        ],
+        [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ]
+      ],
+      "residual": 0.0
+    },
+    "twoTowardThree": [
+      0.8705018627683756,
+      0.3975291839975582,
+      0.29016728758945853
+    ]
+  },
+  "directedReceiverComparisons": [
+    {
+      "A": {
+        "address": [
+          0,
+          0
+        ],
+        "bearing": 50.71059313749963,
+        "directedReceiving": true,
+        "eye": {
+          "aperture": {
+            "inside": false,
+            "parameter": 2.105580800526206,
+            "point": [
+              5.444444444444443,
+              1.63,
+              -1.0
+            ],
+            "signed": -0.9498566853858943,
+            "uv": [
+              1.1111111111111107,
+              0.1925
+            ]
+          },
+          "direction": [
+            0.7739572992033208,
+            0.0,
+            0.6332377902572627
+          ],
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "signed": -1.5,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "face": "A",
+        "includedAngle": 84.72442732650934,
+        "invariantCamera": [
+          6,
+          6,
+          -2
+        ],
+        "monitorDatum": "monitorPlane",
+        "monitorObstruction": {
+          "datum": "monitorPlane",
+          "eyeBetween": false,
+          "eyeSignedDepth": 2.0,
+          "geometricThrough": false,
+          "office": "Appointed obstruction",
+          "projectionBetween": false,
+          "projectionSignedDepth": 0.0,
+          "separatedOrigins": true,
+          "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+          "throughAvailable": false,
+          "verified": true
+        },
+        "monitorThrough": false,
+        "pivot": 0,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "projection": {
+          "aperture": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.0501433146141057,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "direction": [
+            0.4570977710858086,
+            -0.787464237895856,
+            -0.41347515246201244
+          ],
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "signed": -0.23352441948547564,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      },
+      "B": {
+        "address": [
+          0,
+          0
+        ],
+        "bearing": -50.71059313749963,
+        "directedReceiving": true,
+        "eye": {
+          "aperture": {
+            "inside": false,
+            "parameter": 2.105580800526206,
+            "point": [
+              8.444444444444443,
+              4.02,
+              -1.23
+            ],
+            "signed": -0.9498566853858943,
+            "uv": [
+              1.1111111111111107,
+              0.1925
+            ]
+          },
+          "direction": [
+            0.773957299203321,
+            0.6332377902572626,
+            0.0
+          ],
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "signed": -1.5,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "face": "B",
+        "includedAngle": 84.72442732650934,
+        "invariantCamera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "monitorDatum": "monitorPlane",
+        "monitorObstruction": {
+          "datum": "monitorPlane",
+          "eyeBetween": false,
+          "eyeSignedDepth": 2.0,
+          "geometricThrough": false,
+          "office": "Appointed obstruction",
+          "projectionBetween": false,
+          "projectionSignedDepth": 0.0,
+          "separatedOrigins": true,
+          "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+          "throughAvailable": false,
+          "verified": true
+        },
+        "monitorThrough": false,
+        "pivot": 0,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "projection": {
+          "aperture": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              6.0,
+              4.02,
+              -3.23
+            ],
+            "signed": 1.0501433146141057,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "direction": [
+            0.4570977710858086,
+            -0.41347515246201283,
+            0.7874642378958558
+          ],
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "signed": -0.23352441948547564,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      "degrees": 0,
+      "inverseResidual": 0.0
+    },
+    {
+      "A": {
+        "address": [
+          0,
+          0
+        ],
+        "bearing": 51.73307645667959,
+        "directedReceiving": true,
+        "eye": {
+          "aperture": {
+            "inside": false,
+            "parameter": 2.0957005778197964,
+            "point": [
+              5.492227406098607,
+              1.63,
+              -1.0
+            ],
+            "signed": -0.9584217950342424,
+            "uv": [
+              1.1230568515246517,
+              0.1925
+            ]
+          },
+          "direction": [
+            0.7851340338855006,
+            0.0,
+            0.6193258825809571
+          ],
+          "origin": [
+            2.9459220259843844,
+            1.63,
+            -3.008565109648348
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "signed": -1.5472777938225444,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "face": "A",
+        "includedAngle": 84.0991580825966,
+        "invariantCamera": [
+          6,
+          6,
+          -2
+        ],
+        "monitorDatum": "monitorPlane",
+        "monitorObstruction": {
+          "datum": "monitorPlane",
+          "eyeBetween": false,
+          "eyeSignedDepth": 2.008565109648348,
+          "geometricThrough": false,
+          "office": "Appointed obstruction",
+          "projectionBetween": false,
+          "projectionSignedDepth": 0.0,
+          "separatedOrigins": true,
+          "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+          "throughAvailable": false,
+          "verified": true
+        },
+        "monitorThrough": false,
+        "pivot": 18,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "projection": {
+          "aperture": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.0501433146141057,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "direction": [
+            0.4570977710858086,
+            -0.787464237895856,
+            -0.41347515246201244
+          ],
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "signed": -0.23352441948547564,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      },
+      "B": {
+        "address": [
+          0,
+          0
+        ],
+        "bearing": -51.73307645667959,
+        "directedReceiving": true,
+        "eye": {
+          "aperture": {
+            "inside": false,
+            "parameter": 2.0957005778197964,
+            "point": [
+              8.492227406098607,
+              4.02,
+              -1.23
+            ],
+            "signed": -0.9584217950342424,
+            "uv": [
+              1.1230568515246517,
+              0.1925
+            ]
+          },
+          "direction": [
+            0.7851340338855008,
+            0.6193258825809576,
+            0.0
+          ],
+          "origin": [
+            5.945922025984384,
+            2.0114348903516515,
+            -1.23
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "signed": -1.5472777938225444,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "face": "B",
+        "includedAngle": 84.0991580825966,
+        "invariantCamera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "monitorDatum": "monitorPlane",
+        "monitorObstruction": {
+          "datum": "monitorPlane",
+          "eyeBetween": false,
+          "eyeSignedDepth": 2.008565109648348,
+          "geometricThrough": false,
+          "office": "Appointed obstruction",
+          "projectionBetween": false,
+          "projectionSignedDepth": 0.0,
+          "separatedOrigins": true,
+          "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+          "throughAvailable": false,
+          "verified": true
+        },
+        "monitorThrough": false,
+        "pivot": 18,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "projection": {
+          "aperture": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              6.0,
+              4.02,
+              -3.23
+            ],
+            "signed": 1.0501433146141057,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "direction": [
+            0.4570977710858086,
+            -0.41347515246201283,
+            0.7874642378958558
+          ],
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "signed": -0.23352441948547564,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      "degrees": 18,
+      "inverseResidual": 4.440892098500626e-16
+    },
+    {
+      "A": {
+        "address": [
+          0,
+          0
+        ],
+        "bearing": 52.07176360789373,
+        "directedReceiving": true,
+        "eye": {
+          "aperture": {
+            "inside": false,
+            "parameter": 2.0489758059285923,
+            "point": [
+              5.5085338048268895,
+              1.63,
+              -1.0
+            ],
+            "signed": -1.0011129986782485,
+            "uv": [
+              1.1271334512067224,
+              0.1925
+            ]
+          },
+          "direction": [
+            0.7887812582140972,
+            0.0,
+            0.6146740003369152
+          ],
+          "origin": [
+            2.8762563132923544,
+            1.63,
+            -3.0512563132923542
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0000000000000002,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "signed": -1.6282297641236958,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "face": "A",
+        "includedAngle": 83.89229831757153,
+        "invariantCamera": [
+          6,
+          6,
+          -2
+        ],
+        "monitorDatum": "monitorPlane",
+        "monitorObstruction": {
+          "datum": "monitorPlane",
+          "eyeBetween": false,
+          "eyeSignedDepth": 2.0512563132923542,
+          "geometricThrough": false,
+          "office": "Appointed obstruction",
+          "projectionBetween": false,
+          "projectionSignedDepth": 0.0,
+          "separatedOrigins": true,
+          "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+          "throughAvailable": false,
+          "verified": true
+        },
+        "monitorThrough": false,
+        "pivot": 45,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "projection": {
+          "aperture": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.0501433146141057,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "direction": [
+            0.4570977710858086,
+            -0.787464237895856,
+            -0.41347515246201244
+          ],
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "signed": -0.23352441948547564,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      },
+      "B": {
+        "address": [
+          0,
+          0
+        ],
+        "bearing": -52.07176360789373,
+        "directedReceiving": true,
+        "eye": {
+          "aperture": {
+            "inside": false,
+            "parameter": 2.0489758059285923,
+            "point": [
+              8.50853380482689,
+              4.02,
+              -1.23
+            ],
+            "signed": -1.0011129986782485,
+            "uv": [
+              1.1271334512067224,
+              0.1925
+            ]
+          },
+          "direction": [
+            0.7887812582140974,
+            0.6146740003369153,
+            0.0
+          ],
+          "origin": [
+            5.876256313292354,
+            1.9687436867076453,
+            -1.23
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0000000000000002,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "signed": -1.6282297641236958,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "face": "B",
+        "includedAngle": 83.89229831757153,
+        "invariantCamera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "monitorDatum": "monitorPlane",
+        "monitorObstruction": {
+          "datum": "monitorPlane",
+          "eyeBetween": false,
+          "eyeSignedDepth": 2.0512563132923542,
+          "geometricThrough": false,
+          "office": "Appointed obstruction",
+          "projectionBetween": false,
+          "projectionSignedDepth": 0.0,
+          "separatedOrigins": true,
+          "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+          "throughAvailable": false,
+          "verified": true
+        },
+        "monitorThrough": false,
+        "pivot": 45,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "projection": {
+          "aperture": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              6.0,
+              4.02,
+              -3.23
+            ],
+            "signed": 1.0501433146141057,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "direction": [
+            0.4570977710858086,
+            -0.41347515246201283,
+            0.7874642378958558
+          ],
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "receiving": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "signed": -0.23352441948547564,
+            "uv": [
+              0.49999999999999967,
+              0.5
+            ]
+          }
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      "degrees": 45,
+      "inverseResidual": 0.0
+    }
+  ],
+  "fourFoldedWEDGINGS": {
+    "A": {
+      "face": "A",
+      "foldDegrees": 45.0,
+      "netting": {
+        "corners": [
+          [
+            4.19383345987845,
+            1.5299999999999998,
+            -1.9037952576909916
+          ],
+          [
+            4.128038437731513,
+            1.5299999999999998,
+            -2.1964913715372196
+          ],
+          [
+            4.128038437731513,
+            1.73,
+            -2.1964913715372196
+          ],
+          [
+            4.19383345987845,
+            1.73,
+            -1.9037952576909916
+          ]
+        ],
+        "crossing": {
+          "corners": [
+            [
+              2,
+              1.4,
+              -1
+            ],
+            [
+              4,
+              1.4,
+              -1
+            ],
+            [
+              4,
+              3.4,
+              -1
+            ],
+            [
+              2,
+              3.4,
+              -1
+            ]
+          ],
+          "readings": {
+            "eye": {
+              "facing": 0.6162346644182711,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 3.272123841283864,
+              "point": [
+                5.503044142243715,
+                1.63,
+                -1.0
+              ]
+            },
+            "projection": {
+              "facing": -0.41347515246201244,
+              "illuminated": false,
+              "interior": false,
+              "parameter": -0.0,
+              "point": [
+                3.0,
+                3.63,
+                -1.0
+              ]
+            },
+            "towardHERE": {
+              "facing": -0.9498566853858943,
+              "illuminated": false,
+              "interior": false,
+              "parameter": -1.105580800526206,
+              "point": [
+                5.444444444444444,
+                2.32651590433151,
+                -1.0
+              ]
+            }
+          },
+          "source": "civic-registration.json#/cross/paths/0"
+        },
+        "evaluatedTerm": null,
+        "mountedReceiver": null,
+        "office": "Prospective Observationary Netting",
+        "rays": {
+          "eye": {
+            "facing": 0.6332377902572611,
+            "illuminated": true,
+            "interior": true,
+            "parameter": 1.5679949188944575,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          },
+          "projection": {
+            "facing": 0.5366511601934499,
+            "illuminated": true,
+            "interior": true,
+            "parameter": 2.539797877480888,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          }
+        },
+        "survey": {
+          "inlet": [
+            3.42,
+            1.55,
+            -2.18
+          ],
+          "source": "machine-atlas/third/measurements.json#/reinspection/localities/15"
+        },
+        "towardHERE": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ]
+      },
+      "planes": [
+        {
+          "corners": [
+            [
+              3.0,
+              2.019238815542512,
+              -0.08076118445748826
+            ],
+            [
+              7.0,
+              2.019238815542512,
+              -0.08076118445748826
+            ],
+            [
+              7.0,
+              4.847665940288701,
+              -2.9091883092036785
+            ],
+            [
+              3.0,
+              4.847665940288701,
+              -2.9091883092036785
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.43574371001237594,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 5.395466954933977,
+              "point": [
+                7.175309751300923,
+                1.63,
+                0.3084776310850246
+              ]
+            },
+            "projection": {
+              "facing": -0.8491923867160871,
+              "illuminated": true,
+              "interior": true,
+              "parameter": 0.5758178759620083,
+              "point": [
+                3.2632050676535984,
+                3.1765640151387666,
+                -1.2380863840537435
+              ]
+            }
+          },
+          "station": 1
+        },
+        {
+          "corners": [
+            [
+              4.029368251343,
+              1.9423299552652873,
+              -2.7863306585705945
+            ],
+            [
+              6.397219513077084,
+              4.178277674467493,
+              -3.020158365779597
+            ],
+            [
+              6.397219513077084,
+              4.517878317163685,
+              0.22722960008468918
+            ],
+            [
+              4.029368251343,
+              2.2819305979614795,
+              0.46105730729369254
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.5887473720187538,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 0.9371782153621238,
+              "point": [
+                3.6641283098725457,
+                1.63,
+                -2.4388744342247937
+              ]
+            },
+            "projection": {
+              "facing": 0.8515138877414477,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 2.10364330410655,
+              "point": [
+                3.96157066546669,
+                1.9734561287270151,
+                -1.8698042358911473
+              ]
+            }
+          },
+          "station": 2
+        },
+        {
+          "corners": [
+            [
+              5.681477310335062,
+              2.171063619326188,
+              -1.537793698829945
+            ],
+            [
+              6.214083778054605,
+              2.6740007066235205,
+              -1.5903891262557122
+            ],
+            [
+              6.214083778054605,
+              2.750387894309137,
+              -0.8599463565746135
+            ],
+            [
+              5.681477310335062,
+              2.2474508070118047,
+              -0.8073509291488461
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.5887473720187536,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 2.749050009338273,
+              "point": [
+                5.091090758667987,
+                1.63,
+                -1.3223362272949706
+              ]
+            },
+            "projection": {
+              "facing": 0.8515138877414478,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 3.356394166418104,
+              "point": [
+                4.534200292355126,
+                0.986959625663471,
+                -2.387785589682335
+              ]
+            }
+          },
+          "station": 3
+        },
+        {
+          "corners": [
+            [
+              6.599569429784553,
+              -0.5766662222136578,
+              -1.4022277144747917
+            ],
+            [
+              5.7223024678254095,
+              2.1828992034879118,
+              -4.161793140176362
+            ],
+            [
+              5.7223024678254095,
+              5.0113263282341025,
+              -1.333366015430172
+            ],
+            [
+              6.599569429784553,
+              2.2517609025325327,
+              1.4261994102713982
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.6728224780654541,
+              "illuminated": true,
+              "interior": true,
+              "parameter": 4.446276058877343,
+              "point": [
+                6.427762507663472,
+                1.63,
+                -0.2764467022153134
+              ]
+            },
+            "projection": {
+              "facing": 0.3879707775606579,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 7.531339408903492,
+              "point": [
+                6.442558457100498,
+                -2.300660447967215,
+                -4.114021710339534
+              ]
+            }
+          },
+          "station": 4
+        }
+      ],
+      "seatedCeiling": null,
+      "tamping": {
+        "degrees": 90,
+        "reading": [
+          0.975653712820761,
+          0.0,
+          -0.21931674048978556
+        ],
+        "source": "ResponsiveApproach.tamping/1 · elected receiving basis",
+        "transverse": [
+          -0.21931674048978556,
+          0.0,
+          -0.975653712820761
+        ]
+      }
+    },
+    "B": {
+      "face": "B",
+      "foldDegrees": -45.0,
+      "netting": {
+        "corners": [
+          [
+            7.19383345987845,
+            3.116204742309008,
+            -1.13
+          ],
+          [
+            7.128038437731513,
+            2.82350862846278,
+            -1.13
+          ],
+          [
+            7.128038437731513,
+            2.82350862846278,
+            -1.33
+          ],
+          [
+            7.19383345987845,
+            3.116204742309008,
+            -1.33
+          ]
+        ],
+        "crossing": {
+          "corners": [
+            [
+              5.0,
+              4.02,
+              -1.0
+            ],
+            [
+              7.0,
+              4.02,
+              -1.0
+            ],
+            [
+              7.0,
+              4.02,
+              -3.0
+            ],
+            [
+              5.0,
+              4.02,
+              -3.0
+            ]
+          ],
+          "readings": {
+            "eye": {
+              "facing": 0.6162346644182711,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 3.272123841283864,
+              "point": [
+                8.503044142243715,
+                4.02,
+                -1.23
+              ]
+            },
+            "projection": {
+              "facing": -0.41347515246201244,
+              "illuminated": false,
+              "interior": false,
+              "parameter": -0.0,
+              "point": [
+                6.0,
+                4.02,
+                -3.23
+              ]
+            },
+            "towardHERE": {
+              "facing": -0.9498566853858943,
+              "illuminated": false,
+              "interior": false,
+              "parameter": -1.105580800526206,
+              "point": [
+                8.444444444444443,
+                4.02,
+                -1.9265159043315099
+              ]
+            }
+          },
+          "source": "civic-registration.json#/cross/paths/0"
+        },
+        "evaluatedTerm": null,
+        "mountedReceiver": null,
+        "office": "Prospective Observationary Netting",
+        "rays": {
+          "eye": {
+            "facing": 0.6332377902572611,
+            "illuminated": true,
+            "interior": true,
+            "parameter": 1.5679949188944575,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          },
+          "projection": {
+            "facing": 0.5366511601934499,
+            "illuminated": true,
+            "interior": true,
+            "parameter": 2.539797877480888,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          }
+        },
+        "survey": {
+          "inlet": [
+            6.42,
+            2.8399999999999994,
+            -1.1500000000000001
+          ],
+          "source": "machine-atlas/third/measurements.json#/reinspection/localities/15"
+        },
+        "towardHERE": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ]
+      },
+      "planes": [
+        {
+          "corners": [
+            [
+              6.0,
+              4.939238815542511,
+              -1.619238815542512
+            ],
+            [
+              10.0,
+              4.939238815542511,
+              -1.619238815542512
+            ],
+            [
+              10.0,
+              2.110811690796321,
+              -4.447665940288701
+            ],
+            [
+              6.0,
+              2.110811690796321,
+              -4.447665940288701
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.43574371001237594,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 5.395466954933977,
+              "point": [
+                10.175309751300922,
+                5.328477631085024,
+                -1.23
+              ]
+            },
+            "projection": {
+              "facing": -0.8491923867160871,
+              "illuminated": true,
+              "interior": true,
+              "parameter": 0.5758178759620083,
+              "point": [
+                6.263205067653598,
+                3.781913615946256,
+                -2.7765640151387667
+              ]
+            }
+          },
+          "station": 1
+        },
+        {
+          "corners": [
+            [
+              7.029368251343,
+              2.233669341429405,
+              -1.5423299552652874
+            ],
+            [
+              9.397219513077083,
+              1.9998416342204024,
+              -3.778277674467493
+            ],
+            [
+              9.397219513077083,
+              5.2472296000846885,
+              -4.117878317163685
+            ],
+            [
+              7.029368251343,
+              5.481057307293693,
+              -1.8819305979614795
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.5887473720187538,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 0.9371782153621238,
+              "point": [
+                6.664128309872545,
+                2.581125565775206,
+                -1.23
+              ]
+            },
+            "projection": {
+              "facing": 0.8515138877414477,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 2.10364330410655,
+              "point": [
+                6.96157066546669,
+                3.1501957641088523,
+                -1.5734561287270152
+              ]
+            }
+          },
+          "station": 2
+        },
+        {
+          "corners": [
+            [
+              8.681477310335062,
+              3.482206301170055,
+              -1.771063619326188
+            ],
+            [
+              9.214083778054604,
+              3.4296108737442874,
+              -2.2740007066235206
+            ],
+            [
+              9.214083778054604,
+              4.160053643425386,
+              -2.350387894309137
+            ],
+            [
+              8.681477310335062,
+              4.212649070851153,
+              -1.8474508070118048
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.5887473720187536,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 2.749050009338273,
+              "point": [
+                8.091090758667988,
+                3.697663772705029,
+                -1.23
+              ]
+            },
+            "projection": {
+              "facing": 0.8515138877414478,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 3.356394166418104,
+              "point": [
+                7.534200292355126,
+                2.6322144103176646,
+                -0.586959625663471
+              ]
+            }
+          },
+          "station": 3
+        },
+        {
+          "corners": [
+            [
+              9.599569429784552,
+              3.617772285525208,
+              0.976666222213658
+            ],
+            [
+              8.72230246782541,
+              0.8582068598236372,
+              -1.7828992034879119
+            ],
+            [
+              8.72230246782541,
+              3.6866339845698275,
+              -4.611326328234103
+            ],
+            [
+              9.599569429784552,
+              6.446199410271397,
+              -1.8517609025325328
+            ]
+          ],
+          "rays": {
+            "eye": {
+              "facing": 0.6728224780654541,
+              "illuminated": true,
+              "interior": true,
+              "parameter": 4.446276058877343,
+              "point": [
+                9.427762507663472,
+                4.743553297784686,
+                -1.23
+              ]
+            },
+            "projection": {
+              "facing": 0.3879707775606579,
+              "illuminated": false,
+              "interior": false,
+              "parameter": 7.531339408903492,
+              "point": [
+                9.442558457100498,
+                0.9059782896604656,
+                2.7006604479672145
+              ]
+            }
+          },
+          "station": 4
+        }
+      ],
+      "seatedCeiling": null,
+      "tamping": {
+        "degrees": 90,
+        "reading": [
+          0.9756537128207601,
+          -0.21931674048978556,
+          0.0
+        ],
+        "source": "ResponsiveApproach.tamping/1 · elected receiving basis",
+        "transverse": [
+          -0.219316740489786,
+          -0.975653712820761,
+          0.0
+        ]
+      }
+    },
+    "materialTurn": null
+  },
+  "hereSquares": {
+    "anchoredOfficeReadbackExample": {
+      "anchor": null,
+      "line": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          6,
+          3,
+          -2
+        ]
+      ],
+      "office": "YT TOWARD YT FROM HERE",
+      "return": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "groundwardDirectionA": [
+      0,
+      1,
+      0
+    ],
+    "groundwardUp": {
+      "A": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          1,
+          -3
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      ],
+      "residual": 0.0
+    },
+    "hereDirectedA": [
+      0,
+      0,
+      -1
+    ],
+    "hereDirectedB": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "historicalSeparateFOUR": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0.5130441023431512,
+          0.8583622481510413
+        ],
+        [
+          0,
+          -0.8583622481510413,
+          0.5130441023431512
+        ]
+      ],
+      "center": [
+        3,
+        1.75,
+        -2.0875
+      ]
+    },
+    "reliableHERE": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "extent": 4
+    },
+    "reliableHEREAndTOWARDReciprocal": [
+      {
+        "A": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -5.0
+          ],
+          [
+            1.0,
+            2.4,
+            -5.0
+          ]
+        ],
+        "B": [
+          [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            -2.0
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            -2.0
+          ]
+        ],
+        "residual": 0.0
+      },
+      {
+        "A": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.6,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.6,
+            -1.0
+          ]
+        ],
+        "B": [
+          [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            4.02,
+            2.0
+          ],
+          [
+            4.0,
+            4.02,
+            2.0
+          ]
+        ],
+        "residual": 0.0
+      }
+    ],
+    "reliableTOWARD": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "center": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.6,
+          -1.0
+        ]
+      ],
+      "extent": 4
+    },
+    "seamVectorA": [
+      4.0,
+      0.0,
+      0.0
+    ],
+    "workingSEAM": {
+      "A": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "B": [
+        [
+          4.0,
+          4.02,
+          -0.7
+        ],
+        [
+          8.0,
+          4.02,
+          -0.7
+        ]
+      ],
+      "residual": 0.0
+    }
+  },
+  "native": {
+    "camera": [
+      6,
+      6,
+      -2
+    ],
+    "cross": [
+      3.0,
+      1.63,
+      -2.288269230769231
+    ],
+    "eye": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ]
+    },
+    "light": {
+      "direction": [
+        -0.32103687352042604,
+        -0.2691058017993423,
+        0.9080294011088863
+      ],
+      "origin": [
+        3,
+        3.63,
+        -1
+      ]
+    },
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ]
+  },
+  "nativeFittings": {
+    "human-bearing": [
+      [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3,
+          1.63,
+          -1.7
+        ]
+      ],
+      [
+        [
+          3.085,
+          1.63,
+          -1.8599999999999999
+        ],
+        [
+          3,
+          1.63,
+          -1.7
+        ],
+        [
+          2.915,
+          1.63,
+          -1.8599999999999999
+        ]
+      ]
+    ],
+    "main-projection": [
+      [
+        [
+          3,
+          3.63,
+          -1
+        ],
+        [
+          2.91,
+          3.5545584412271576,
+          -0.7454415587728429
+        ]
+      ]
+    ]
+  },
+  "nativeSourceSegmentsAtMonitor": {
+    "human-bearing": {
+      "signed": -1.3,
+      "point": [
+        3.0,
+        1.63,
+        -1.0
+      ],
+      "inside": true,
+      "parameter": 1.5384615384615383,
+      "uv": [
+        0.5,
+        0.1925
+      ]
+    },
+    "main-projection": {
+      "signed": -0.2545584412271571,
+      "point": [
+        3.0,
+        3.63,
+        -1.0
+      ],
+      "inside": false,
+      "parameter": -0.0,
+      "uv": [
+        0.5,
+        -0.3075
+      ]
+    }
+  },
+  "syntheticGroundwardCatalogue": {
+    "contentPublished": false,
+    "folder": {
+      "id": "garden",
+      "label": "Garden Situationing",
+      "parent": "personal"
+    },
+    "readable": true,
+    "resource": {
+      "id": "garden-notes",
+      "kind": "text",
+      "label": "Garden Notes",
+      "source": "priv/grounding/garden-notes.txt"
+    }
+  },
+  "thisLivePacket": [
+    {
+      "id": "projectioning-cross",
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+      "standing": "YELLOW · Proposed registration"
+    },
+    {
+      "id": "projectioning-crossing",
+      "origin": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "source": "CardThreshold.source/0 · historical HERE frame",
+      "standing": "Signed framing comparison · mounted binding open"
+    },
+    {
+      "id": "regarding-eye",
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+      "standing": "Finite source ray comparison"
+    },
+    {
+      "id": "projectioning-light",
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+      "standing": "Directed source comparison · receiver qualification open"
+    },
+    {
+      "id": "seat-back",
+      "origin": [
+        3.0,
+        1.425,
+        -3.4
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat-back",
+      "standing": "Native rear face. The adjoining supported passage remains open."
+    },
+    {
+      "id": "bodily-cob",
+      "origin": [
+        6,
+        4,
+        -2
+      ],
+      "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+      "standing": "Bodily COB · registered Table bore and signed axial comparison. The historical Little Crystal Ball, current Steering Cylinder, and orange measuring globe have independent sources. Four Roller Feet are appointed. All four contacts, their earlier assembly source, axle coupling and loaded support remain open. The solid Pan and closed THREE retain their passage refusals."
+    },
+    {
+      "id": "pointingable",
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+      "standing": "Cross-centered OUT and reciprocal comparison. The carried COB mount, TENTH S-E-A-M and under-Table sweep remain open. The faint line uses the comparative bodily COB center and the appointed Cross. It confers no optical or material receipt."
+    }
+  ]
+}

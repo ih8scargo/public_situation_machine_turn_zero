@@ -1,0 +1,125 @@
+{
+  "build": "213dce21ad50375ac3c0e76a51026cda9eb1469a",
+  "results": [
+    {
+      "viewport": {
+        "width": 1180,
+        "height": 920
+      },
+      "touch": false,
+      "initialActive": null,
+      "selected": [
+        "regarding-eye",
+        "projectioning-light",
+        "pointingable",
+        "bodily-cob",
+        "gauge"
+      ],
+      "initialVisible": [
+        "regarding-eye",
+        "projectioning-light",
+        "bodily-cob",
+        "pointingable",
+        "gauge"
+      ],
+      "sources": [
+        {
+          "id": "regarding-eye",
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        {
+          "id": "projectioning-light",
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+        },
+        {
+          "id": "bodily-cob",
+          "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+        },
+        {
+          "id": "pointingable",
+          "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+        },
+        {
+          "id": "gauge",
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
+        }
+      ],
+      "finiteRefusal": "A04 13 of 25 · 45° · X pivot 0°. 4: -0.5 · 6: 0 · 8: 0.5. Refusal outside the finite Seat-back face · FROM THERE · signed margin -0.061633. Material receipt empty.",
+      "reciprocalReadout": "A04 13 of 25 · 45° · X pivot 0°. 4: -0.5 · 6: 0 · 8: 0.5. Finite Seat-back incidence · FROM TWO · signed margin 0.050612. Material receipt empty.",
+      "reflectedGaugeControl": {
+        "address": 12,
+        "pivot": 0,
+        "refusal": false,
+        "reciprocal": true,
+        "prospect": false
+      },
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "initialActive": null,
+      "selected": [
+        "regarding-eye",
+        "projectioning-light",
+        "pointingable",
+        "bodily-cob",
+        "gauge"
+      ],
+      "initialVisible": [
+        "regarding-eye",
+        "projectioning-light",
+        "bodily-cob",
+        "pointingable",
+        "gauge"
+      ],
+      "sources": [
+        {
+          "id": "regarding-eye",
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        {
+          "id": "projectioning-light",
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+        },
+        {
+          "id": "bodily-cob",
+          "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+        },
+        {
+          "id": "pointingable",
+          "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+        },
+        {
+          "id": "gauge",
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
+        }
+      ],
+      "finiteRefusal": "A04 13 of 25 · 45° · X pivot 0°. 4: -0.5 · 6: 0 · 8: 0.5. Refusal outside the finite Seat-back face · FROM THERE · signed margin -0.061633. Material receipt empty.",
+      "reciprocalReadout": "A04 13 of 25 · 45° · X pivot 0°. 4: -0.5 · 6: 0 · 8: 0.5. Finite Seat-back incidence · FROM TWO · signed margin 0.050612. Material receipt empty.",
+      "reflectedGaugeControl": {
+        "address": 12,
+        "pivot": 0,
+        "refusal": false,
+        "reciprocal": true,
+        "prospect": false
+      },
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}
