@@ -1,0 +1,1124 @@
+{
+  "build": "6f4f58e541c0603d24b8876c6a07c5875802837a",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "glass": {
+        "head": [
+          3,
+          2.4,
+          -1.025
+        ],
+        "post": [
+          [
+            3,
+            2.4,
+            -1.025
+          ],
+          [
+            3,
+            3.4,
+            -1.025
+          ]
+        ],
+        "gap": 0,
+        "receiver": {
+          "signed": -0.24935536424190718,
+          "parameter": 1,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        },
+        "reciprocal": {
+          "signed": -0.2493553642419064,
+          "parameter": 1,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "lowerLeft": [
+          -1,
+          -1
+        ],
+        "xtExtent": 1.4142135623730951,
+        "receiverRefusal": {
+          "signed": -0.09456390440124274,
+          "parameter": 1.000000000000001,
+          "point": [
+            4.03428839075353,
+            1.629999999999999,
+            -1.8953518547734425
+          ],
+          "inside": false,
+          "uv": [
+            1.1666666666666623,
+            0.49999999999999556
+          ]
+        },
+        "opticalStop": {
+          "signed": 1,
+          "parameter": 1.99,
+          "point": [
+            3,
+            1.63,
+            -1.01
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999994,
+            0.07222222222222217
+          ]
+        },
+        "stockHit": [
+          3.0050960794409405,
+          2.3966199847859277,
+          -1.0295
+        ]
+      },
+      "harbor": {
+        "positive": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "offFace": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            7.313450472205857,
+            2.764723460896982,
+            -2.171734700075196
+          ],
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "gauge": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "bellowsClear": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "bellowsRefused": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.01
+        ],
+        "rail": "PENDING UN-BUTTONING",
+        "exactReturn": true
+      },
+      "civic": {
+        "sequence": [
+          [
+            "inscription-letter-1",
+            "T",
+            [
+              0,
+              0.04
+            ]
+          ],
+          [
+            "inscription-letter-2",
+            "H",
+            [
+              0.04,
+              0.08
+            ]
+          ],
+          [
+            "inscription-letter-3",
+            "E",
+            [
+              0.08,
+              0.12
+            ]
+          ],
+          [
+            "inscription-letter-4",
+            "P",
+            [
+              0.12,
+              0.16
+            ]
+          ],
+          [
+            "inscription-letter-5",
+            "U",
+            [
+              0.16,
+              0.2
+            ]
+          ],
+          [
+            "inscription-letter-6",
+            "B",
+            [
+              0.2,
+              0.24
+            ]
+          ],
+          [
+            "inscription-letter-7",
+            "L",
+            [
+              0.24,
+              0.28
+            ]
+          ],
+          [
+            "inscription-letter-8",
+            "I",
+            [
+              0.28,
+              0.32
+            ]
+          ],
+          [
+            "inscription-letter-9",
+            "C",
+            [
+              0.32,
+              0.36
+            ]
+          ],
+          [
+            "inscription-letter-10",
+            "S",
+            [
+              0.36,
+              0.4
+            ]
+          ],
+          [
+            "inscription-letter-11",
+            "I",
+            [
+              0.4,
+              0.44
+            ]
+          ],
+          [
+            "inscription-letter-12",
+            "T",
+            [
+              0.44,
+              0.48
+            ]
+          ],
+          [
+            "inscription-letter-13",
+            "U",
+            [
+              0.48,
+              0.52
+            ]
+          ],
+          [
+            "inscription-letter-14",
+            "A",
+            [
+              0.52,
+              0.56
+            ]
+          ],
+          [
+            "inscription-letter-15",
+            "T",
+            [
+              0.56,
+              0.6
+            ]
+          ],
+          [
+            "inscription-letter-16",
+            "I",
+            [
+              0.6,
+              0.64
+            ]
+          ],
+          [
+            "inscription-letter-17",
+            "O",
+            [
+              0.64,
+              0.68
+            ]
+          ],
+          [
+            "inscription-letter-18",
+            "N",
+            [
+              0.68,
+              0.72
+            ]
+          ],
+          [
+            "inscription-letter-19",
+            "M",
+            [
+              0.72,
+              0.76
+            ]
+          ],
+          [
+            "inscription-letter-20",
+            "A",
+            [
+              0.76,
+              0.8
+            ]
+          ],
+          [
+            "inscription-letter-21",
+            "C",
+            [
+              0.8,
+              0.84
+            ]
+          ],
+          [
+            "inscription-letter-22",
+            "H",
+            [
+              0.84,
+              0.88
+            ]
+          ],
+          [
+            "inscription-letter-23",
+            "I",
+            [
+              0.88,
+              0.92
+            ]
+          ],
+          [
+            "inscription-letter-24",
+            "N",
+            [
+              0.92,
+              0.96
+            ]
+          ],
+          [
+            "inscription-letter-25",
+            "E",
+            [
+              0.96,
+              1
+            ]
+          ]
+        ],
+        "face": {
+          "eye": 1.0000000000000002,
+          "light": -0.3584848982900853,
+          "occluded": true
+        },
+        "edge": {
+          "eye": 0,
+          "light": -0.3584848982900853,
+          "occluded": true
+        },
+        "source": "ribbon-source-25",
+        "doorAddresses": [
+          "ca-door-draft-0",
+          "ca-door-draft-1",
+          "ca-door-draft-2",
+          "ca-door-draft-3",
+          "ca-door-draft-4",
+          "ca-door-draft-5",
+          "ca-door-draft-6",
+          "ca-door-draft-7"
+        ],
+        "exactReturn": true,
+        "materialPromoted": false
+      },
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "glass": {
+        "head": [
+          3,
+          2.4,
+          -1.025
+        ],
+        "post": [
+          [
+            3,
+            2.4,
+            -1.025
+          ],
+          [
+            3,
+            3.4,
+            -1.025
+          ]
+        ],
+        "gap": 0,
+        "receiver": {
+          "signed": -0.24935536424190718,
+          "parameter": 1,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        },
+        "reciprocal": {
+          "signed": -0.2493553642419064,
+          "parameter": 1,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "lowerLeft": [
+          -1,
+          -1
+        ],
+        "xtExtent": 1.4142135623730951,
+        "receiverRefusal": {
+          "signed": -0.09456390440124274,
+          "parameter": 1.000000000000001,
+          "point": [
+            4.03428839075353,
+            1.629999999999999,
+            -1.8953518547734425
+          ],
+          "inside": false,
+          "uv": [
+            1.1666666666666623,
+            0.49999999999999556
+          ]
+        },
+        "opticalStop": {
+          "signed": 1,
+          "parameter": 1.99,
+          "point": [
+            3,
+            1.63,
+            -1.01
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999994,
+            0.07222222222222217
+          ]
+        },
+        "stockHit": [
+          3.0050960794409405,
+          2.3966199847859277,
+          -1.0295
+        ]
+      },
+      "harbor": {
+        "positive": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "offFace": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            7.313450472205857,
+            2.764723460896982,
+            -2.171734700075196
+          ],
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "gauge": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "bellowsClear": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "bellowsRefused": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.01
+        ],
+        "rail": "PENDING UN-BUTTONING",
+        "exactReturn": true
+      },
+      "civic": {
+        "sequence": [
+          [
+            "inscription-letter-1",
+            "T",
+            [
+              0,
+              0.04
+            ]
+          ],
+          [
+            "inscription-letter-2",
+            "H",
+            [
+              0.04,
+              0.08
+            ]
+          ],
+          [
+            "inscription-letter-3",
+            "E",
+            [
+              0.08,
+              0.12
+            ]
+          ],
+          [
+            "inscription-letter-4",
+            "P",
+            [
+              0.12,
+              0.16
+            ]
+          ],
+          [
+            "inscription-letter-5",
+            "U",
+            [
+              0.16,
+              0.2
+            ]
+          ],
+          [
+            "inscription-letter-6",
+            "B",
+            [
+              0.2,
+              0.24
+            ]
+          ],
+          [
+            "inscription-letter-7",
+            "L",
+            [
+              0.24,
+              0.28
+            ]
+          ],
+          [
+            "inscription-letter-8",
+            "I",
+            [
+              0.28,
+              0.32
+            ]
+          ],
+          [
+            "inscription-letter-9",
+            "C",
+            [
+              0.32,
+              0.36
+            ]
+          ],
+          [
+            "inscription-letter-10",
+            "S",
+            [
+              0.36,
+              0.4
+            ]
+          ],
+          [
+            "inscription-letter-11",
+            "I",
+            [
+              0.4,
+              0.44
+            ]
+          ],
+          [
+            "inscription-letter-12",
+            "T",
+            [
+              0.44,
+              0.48
+            ]
+          ],
+          [
+            "inscription-letter-13",
+            "U",
+            [
+              0.48,
+              0.52
+            ]
+          ],
+          [
+            "inscription-letter-14",
+            "A",
+            [
+              0.52,
+              0.56
+            ]
+          ],
+          [
+            "inscription-letter-15",
+            "T",
+            [
+              0.56,
+              0.6
+            ]
+          ],
+          [
+            "inscription-letter-16",
+            "I",
+            [
+              0.6,
+              0.64
+            ]
+          ],
+          [
+            "inscription-letter-17",
+            "O",
+            [
+              0.64,
+              0.68
+            ]
+          ],
+          [
+            "inscription-letter-18",
+            "N",
+            [
+              0.68,
+              0.72
+            ]
+          ],
+          [
+            "inscription-letter-19",
+            "M",
+            [
+              0.72,
+              0.76
+            ]
+          ],
+          [
+            "inscription-letter-20",
+            "A",
+            [
+              0.76,
+              0.8
+            ]
+          ],
+          [
+            "inscription-letter-21",
+            "C",
+            [
+              0.8,
+              0.84
+            ]
+          ],
+          [
+            "inscription-letter-22",
+            "H",
+            [
+              0.84,
+              0.88
+            ]
+          ],
+          [
+            "inscription-letter-23",
+            "I",
+            [
+              0.88,
+              0.92
+            ]
+          ],
+          [
+            "inscription-letter-24",
+            "N",
+            [
+              0.92,
+              0.96
+            ]
+          ],
+          [
+            "inscription-letter-25",
+            "E",
+            [
+              0.96,
+              1
+            ]
+          ]
+        ],
+        "face": {
+          "eye": 1.0000000000000002,
+          "light": -0.3584848982900853,
+          "occluded": true
+        },
+        "edge": {
+          "eye": 0,
+          "light": -0.3584848982900853,
+          "occluded": true
+        },
+        "source": "ribbon-source-25",
+        "doorAddresses": [
+          "ca-door-draft-0",
+          "ca-door-draft-1",
+          "ca-door-draft-2",
+          "ca-door-draft-3",
+          "ca-door-draft-4",
+          "ca-door-draft-5",
+          "ca-door-draft-6",
+          "ca-door-draft-7"
+        ],
+        "exactReturn": true,
+        "materialPromoted": false
+      },
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "glass": {
+        "head": [
+          3,
+          2.4,
+          -1.025
+        ],
+        "post": [
+          [
+            3,
+            2.4,
+            -1.025
+          ],
+          [
+            3,
+            3.4,
+            -1.025
+          ]
+        ],
+        "gap": 0,
+        "receiver": {
+          "signed": -0.24935536424190718,
+          "parameter": 1,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        },
+        "reciprocal": {
+          "signed": -0.2493553642419064,
+          "parameter": 1,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "lowerLeft": [
+          -1,
+          -1
+        ],
+        "xtExtent": 1.4142135623730951,
+        "receiverRefusal": {
+          "signed": -0.09456390440124274,
+          "parameter": 1.000000000000001,
+          "point": [
+            4.03428839075353,
+            1.629999999999999,
+            -1.8953518547734425
+          ],
+          "inside": false,
+          "uv": [
+            1.1666666666666623,
+            0.49999999999999556
+          ]
+        },
+        "opticalStop": {
+          "signed": 1,
+          "parameter": 1.99,
+          "point": [
+            3,
+            1.63,
+            -1.01
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999994,
+            0.07222222222222217
+          ]
+        },
+        "stockHit": [
+          3.0050960794409405,
+          2.3966199847859277,
+          -1.0295
+        ]
+      },
+      "harbor": {
+        "positive": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "offFace": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            7.313450472205857,
+            2.764723460896982,
+            -2.171734700075196
+          ],
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "gauge": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "bellowsClear": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "bellowsRefused": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.01
+        ],
+        "rail": "PENDING UN-BUTTONING",
+        "exactReturn": true
+      },
+      "civic": {
+        "sequence": [
+          [
+            "inscription-letter-1",
+            "T",
+            [
+              0,
+              0.04
+            ]
+          ],
+          [
+            "inscription-letter-2",
+            "H",
+            [
+              0.04,
+              0.08
+            ]
+          ],
+          [
+            "inscription-letter-3",
+            "E",
+            [
+              0.08,
+              0.12
+            ]
+          ],
+          [
+            "inscription-letter-4",
+            "P",
+            [
+              0.12,
+              0.16
+            ]
+          ],
+          [
+            "inscription-letter-5",
+            "U",
+            [
+              0.16,
+              0.2
+            ]
+          ],
+          [
+            "inscription-letter-6",
+            "B",
+            [
+              0.2,
+              0.24
+            ]
+          ],
+          [
+            "inscription-letter-7",
+            "L",
+            [
+              0.24,
+              0.28
+            ]
+          ],
+          [
+            "inscription-letter-8",
+            "I",
+            [
+              0.28,
+              0.32
+            ]
+          ],
+          [
+            "inscription-letter-9",
+            "C",
+            [
+              0.32,
+              0.36
+            ]
+          ],
+          [
+            "inscription-letter-10",
+            "S",
+            [
+              0.36,
+              0.4
+            ]
+          ],
+          [
+            "inscription-letter-11",
+            "I",
+            [
+              0.4,
+              0.44
+            ]
+          ],
+          [
+            "inscription-letter-12",
+            "T",
+            [
+              0.44,
+              0.48
+            ]
+          ],
+          [
+            "inscription-letter-13",
+            "U",
+            [
+              0.48,
+              0.52
+            ]
+          ],
+          [
+            "inscription-letter-14",
+            "A",
+            [
+              0.52,
+              0.56
+            ]
+          ],
+          [
+            "inscription-letter-15",
+            "T",
+            [
+              0.56,
+              0.6
+            ]
+          ],
+          [
+            "inscription-letter-16",
+            "I",
+            [
+              0.6,
+              0.64
+            ]
+          ],
+          [
+            "inscription-letter-17",
+            "O",
+            [
+              0.64,
+              0.68
+            ]
+          ],
+          [
+            "inscription-letter-18",
+            "N",
+            [
+              0.68,
+              0.72
+            ]
+          ],
+          [
+            "inscription-letter-19",
+            "M",
+            [
+              0.72,
+              0.76
+            ]
+          ],
+          [
+            "inscription-letter-20",
+            "A",
+            [
+              0.76,
+              0.8
+            ]
+          ],
+          [
+            "inscription-letter-21",
+            "C",
+            [
+              0.8,
+              0.84
+            ]
+          ],
+          [
+            "inscription-letter-22",
+            "H",
+            [
+              0.84,
+              0.88
+            ]
+          ],
+          [
+            "inscription-letter-23",
+            "I",
+            [
+              0.88,
+              0.92
+            ]
+          ],
+          [
+            "inscription-letter-24",
+            "N",
+            [
+              0.92,
+              0.96
+            ]
+          ],
+          [
+            "inscription-letter-25",
+            "E",
+            [
+              0.96,
+              1
+            ]
+          ]
+        ],
+        "face": {
+          "eye": 1.0000000000000002,
+          "light": -0.3584848982900853,
+          "occluded": true
+        },
+        "edge": {
+          "eye": 0,
+          "light": -0.3584848982900853,
+          "occluded": true
+        },
+        "source": "ribbon-source-25",
+        "doorAddresses": [
+          "ca-door-draft-0",
+          "ca-door-draft-1",
+          "ca-door-draft-2",
+          "ca-door-draft-3",
+          "ca-door-draft-4",
+          "ca-door-draft-5",
+          "ca-door-draft-6",
+          "ca-door-draft-7"
+        ],
+        "exactReturn": true,
+        "materialPromoted": false
+      },
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}

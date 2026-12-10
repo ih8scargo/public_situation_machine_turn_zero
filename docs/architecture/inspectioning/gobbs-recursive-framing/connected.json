@@ -1,0 +1,1019 @@
+{
+  "build": "6f4f58e541c0603d24b8876c6a07c5875802837a",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "divisions": [
+        {
+          "offset": -4.5,
+          "a": [
+            6,
+            3.02,
+            -6.5
+          ],
+          "b": [
+            9,
+            -1.4800000000000004,
+            -2.62
+          ],
+          "z": -6.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -6.5
+            ],
+            [
+              8.5,
+              3.02,
+              -6.5
+            ]
+          ]
+        },
+        {
+          "offset": -2.5,
+          "a": [
+            6,
+            3.02,
+            -4.5
+          ],
+          "b": [
+            9,
+            0.5199999999999996,
+            -2.62
+          ],
+          "z": -4.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -4.5
+            ],
+            [
+              8.5,
+              3.02,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "offset": -0.5,
+          "a": [
+            6,
+            3.02,
+            -2.5
+          ],
+          "b": [
+            9,
+            2.5199999999999996,
+            -2.62
+          ],
+          "z": -2.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -2.5
+            ],
+            [
+              8.5,
+              3.02,
+              -2.5
+            ]
+          ]
+        },
+        {
+          "offset": 1.5,
+          "a": [
+            6,
+            3.02,
+            -0.5
+          ],
+          "b": [
+            9,
+            4.52,
+            -2.62
+          ],
+          "z": -0.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -0.5
+            ],
+            [
+              8.5,
+              3.02,
+              -0.5
+            ]
+          ]
+        },
+        {
+          "offset": 3.5,
+          "a": [
+            6,
+            3.02,
+            1.5
+          ],
+          "b": [
+            9,
+            6.52,
+            -2.62
+          ],
+          "z": 1.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              1.5
+            ],
+            [
+              8.5,
+              3.02,
+              1.5
+            ]
+          ]
+        }
+      ],
+      "corners": 4,
+      "twoWedgings": 2,
+      "footings": [
+        {
+          "id": "snail-radial-arc-v1/12",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        },
+        {
+          "id": "snail-radial-arc-v1/24",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        }
+      ],
+      "commonAperture": {
+        "reason": "occupied_common_aperture_contact",
+        "material_a": "coil-candidate-1",
+        "material_b": "coil-candidate-2",
+        "segment_a": "coil-candidate-1:segment-0",
+        "segment_b": "coil-candidate-2:segment-0"
+      },
+      "prospectiveClosure": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "qualification": {
+          "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+          "qualified": false
+        },
+        "prepared": true
+      },
+      "prospectiveOpening": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "eligible_native": false,
+        "mounted_entry": null,
+        "next_ceiling": [
+          3,
+          12,
+          -2
+        ],
+        "prepared": true
+      },
+      "pockets": [
+        {
+          "key": "rooming:pretend/01/pocketing/01",
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "ordinal": 1,
+          "material": [],
+          "native_receipt": false,
+          "elected": true
+        },
+        {
+          "key": "rooming:pretend/01/pocketing/02",
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "ordinal": 2,
+          "material": [],
+          "native_receipt": false,
+          "elected": false
+        }
+      ],
+      "seamContact": [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      "seamMiss": 0.0879427313805128,
+      "drafting": {
+        "revision": "fb6ca29024bd42f1894620ffa45fd976217e72d988b04ee02bb4793ab9d0c862",
+        "road": "ribbon-source-25",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "recovered": true
+      },
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "divisions": [
+        {
+          "offset": -4.5,
+          "a": [
+            6,
+            3.02,
+            -6.5
+          ],
+          "b": [
+            9,
+            -1.4800000000000004,
+            -2.62
+          ],
+          "z": -6.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -6.5
+            ],
+            [
+              8.5,
+              3.02,
+              -6.5
+            ]
+          ]
+        },
+        {
+          "offset": -2.5,
+          "a": [
+            6,
+            3.02,
+            -4.5
+          ],
+          "b": [
+            9,
+            0.5199999999999996,
+            -2.62
+          ],
+          "z": -4.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -4.5
+            ],
+            [
+              8.5,
+              3.02,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "offset": -0.5,
+          "a": [
+            6,
+            3.02,
+            -2.5
+          ],
+          "b": [
+            9,
+            2.5199999999999996,
+            -2.62
+          ],
+          "z": -2.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -2.5
+            ],
+            [
+              8.5,
+              3.02,
+              -2.5
+            ]
+          ]
+        },
+        {
+          "offset": 1.5,
+          "a": [
+            6,
+            3.02,
+            -0.5
+          ],
+          "b": [
+            9,
+            4.52,
+            -2.62
+          ],
+          "z": -0.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -0.5
+            ],
+            [
+              8.5,
+              3.02,
+              -0.5
+            ]
+          ]
+        },
+        {
+          "offset": 3.5,
+          "a": [
+            6,
+            3.02,
+            1.5
+          ],
+          "b": [
+            9,
+            6.52,
+            -2.62
+          ],
+          "z": 1.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              1.5
+            ],
+            [
+              8.5,
+              3.02,
+              1.5
+            ]
+          ]
+        }
+      ],
+      "corners": 4,
+      "twoWedgings": 2,
+      "footings": [
+        {
+          "id": "snail-radial-arc-v1/12",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        },
+        {
+          "id": "snail-radial-arc-v1/24",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        }
+      ],
+      "commonAperture": {
+        "reason": "occupied_common_aperture_contact",
+        "material_a": "coil-candidate-1",
+        "material_b": "coil-candidate-2",
+        "segment_a": "coil-candidate-1:segment-0",
+        "segment_b": "coil-candidate-2:segment-0"
+      },
+      "prospectiveClosure": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "qualification": {
+          "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+          "qualified": false
+        },
+        "prepared": true
+      },
+      "prospectiveOpening": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "eligible_native": false,
+        "mounted_entry": null,
+        "next_ceiling": [
+          3,
+          12,
+          -2
+        ],
+        "prepared": true
+      },
+      "pockets": [
+        {
+          "key": "rooming:pretend/01/pocketing/01",
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "ordinal": 1,
+          "material": [],
+          "native_receipt": false,
+          "elected": true
+        },
+        {
+          "key": "rooming:pretend/01/pocketing/02",
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "ordinal": 2,
+          "material": [],
+          "native_receipt": false,
+          "elected": false
+        }
+      ],
+      "seamContact": [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      "seamMiss": 0.0879427313805128,
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "divisions": [
+        {
+          "offset": -4.5,
+          "a": [
+            6,
+            3.02,
+            -6.5
+          ],
+          "b": [
+            9,
+            -1.4800000000000004,
+            -2.62
+          ],
+          "z": -6.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -6.5
+            ],
+            [
+              8.5,
+              3.02,
+              -6.5
+            ]
+          ]
+        },
+        {
+          "offset": -2.5,
+          "a": [
+            6,
+            3.02,
+            -4.5
+          ],
+          "b": [
+            9,
+            0.5199999999999996,
+            -2.62
+          ],
+          "z": -4.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -4.5
+            ],
+            [
+              8.5,
+              3.02,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "offset": -0.5,
+          "a": [
+            6,
+            3.02,
+            -2.5
+          ],
+          "b": [
+            9,
+            2.5199999999999996,
+            -2.62
+          ],
+          "z": -2.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -2.5
+            ],
+            [
+              8.5,
+              3.02,
+              -2.5
+            ]
+          ]
+        },
+        {
+          "offset": 1.5,
+          "a": [
+            6,
+            3.02,
+            -0.5
+          ],
+          "b": [
+            9,
+            4.52,
+            -2.62
+          ],
+          "z": -0.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -0.5
+            ],
+            [
+              8.5,
+              3.02,
+              -0.5
+            ]
+          ]
+        },
+        {
+          "offset": 3.5,
+          "a": [
+            6,
+            3.02,
+            1.5
+          ],
+          "b": [
+            9,
+            6.52,
+            -2.62
+          ],
+          "z": 1.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              1.5
+            ],
+            [
+              8.5,
+              3.02,
+              1.5
+            ]
+          ]
+        }
+      ],
+      "corners": 4,
+      "twoWedgings": 2,
+      "footings": [
+        {
+          "id": "snail-radial-arc-v1/12",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        },
+        {
+          "id": "snail-radial-arc-v1/24",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        }
+      ],
+      "commonAperture": {
+        "reason": "occupied_common_aperture_contact",
+        "material_a": "coil-candidate-1",
+        "material_b": "coil-candidate-2",
+        "segment_a": "coil-candidate-1:segment-0",
+        "segment_b": "coil-candidate-2:segment-0"
+      },
+      "prospectiveClosure": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "qualification": {
+          "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+          "qualified": false
+        },
+        "prepared": true
+      },
+      "prospectiveOpening": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "eligible_native": false,
+        "mounted_entry": null,
+        "next_ceiling": [
+          3,
+          12,
+          -2
+        ],
+        "prepared": true
+      },
+      "pockets": [
+        {
+          "key": "rooming:pretend/01/pocketing/01",
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "ordinal": 1,
+          "material": [],
+          "native_receipt": false,
+          "elected": true
+        },
+        {
+          "key": "rooming:pretend/01/pocketing/02",
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "ordinal": 2,
+          "material": [],
+          "native_receipt": false,
+          "elected": false
+        }
+      ],
+      "seamContact": [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      "seamMiss": 0.0879427313805128,
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "divisions": [
+        {
+          "offset": -4.5,
+          "a": [
+            6,
+            3.02,
+            -6.5
+          ],
+          "b": [
+            9,
+            -1.4800000000000004,
+            -2.62
+          ],
+          "z": -6.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -6.5
+            ],
+            [
+              8.5,
+              3.02,
+              -6.5
+            ]
+          ]
+        },
+        {
+          "offset": -2.5,
+          "a": [
+            6,
+            3.02,
+            -4.5
+          ],
+          "b": [
+            9,
+            0.5199999999999996,
+            -2.62
+          ],
+          "z": -4.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -4.5
+            ],
+            [
+              8.5,
+              3.02,
+              -4.5
+            ]
+          ]
+        },
+        {
+          "offset": -0.5,
+          "a": [
+            6,
+            3.02,
+            -2.5
+          ],
+          "b": [
+            9,
+            2.5199999999999996,
+            -2.62
+          ],
+          "z": -2.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -2.5
+            ],
+            [
+              8.5,
+              3.02,
+              -2.5
+            ]
+          ]
+        },
+        {
+          "offset": 1.5,
+          "a": [
+            6,
+            3.02,
+            -0.5
+          ],
+          "b": [
+            9,
+            4.52,
+            -2.62
+          ],
+          "z": -0.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              -0.5
+            ],
+            [
+              8.5,
+              3.02,
+              -0.5
+            ]
+          ]
+        },
+        {
+          "offset": 3.5,
+          "a": [
+            6,
+            3.02,
+            1.5
+          ],
+          "b": [
+            9,
+            6.52,
+            -2.62
+          ],
+          "z": 1.5,
+          "horizon": [
+            [
+              0.5,
+              3.02,
+              1.5
+            ],
+            [
+              8.5,
+              3.02,
+              1.5
+            ]
+          ]
+        }
+      ],
+      "corners": 4,
+      "twoWedgings": 2,
+      "footings": [
+        {
+          "id": "snail-radial-arc-v1/12",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        },
+        {
+          "id": "snail-radial-arc-v1/24",
+          "extent": 3,
+          "inherited": 2,
+          "present": 2,
+          "awake": false,
+          "acquired": false
+        }
+      ],
+      "commonAperture": {
+        "reason": "occupied_common_aperture_contact",
+        "material_a": "coil-candidate-1",
+        "material_b": "coil-candidate-2",
+        "segment_a": "coil-candidate-1:segment-0",
+        "segment_b": "coil-candidate-2:segment-0"
+      },
+      "prospectiveClosure": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "qualification": {
+          "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+          "qualified": false
+        },
+        "prepared": true
+      },
+      "prospectiveOpening": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ],
+        "b": [
+          6,
+          3.0199999999999996,
+          -5.6
+        ],
+        "eligible_native": false,
+        "mounted_entry": null,
+        "next_ceiling": [
+          3,
+          12,
+          -2
+        ],
+        "prepared": true
+      },
+      "pockets": [
+        {
+          "key": "rooming:pretend/01/pocketing/01",
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "ordinal": 1,
+          "material": [],
+          "native_receipt": false,
+          "elected": true
+        },
+        {
+          "key": "rooming:pretend/01/pocketing/02",
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "ordinal": 2,
+          "material": [],
+          "native_receipt": false,
+          "elected": false
+        }
+      ],
+      "seamContact": [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      "seamMiss": 0.0879427313805128,
+      "exactReturn": true,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}

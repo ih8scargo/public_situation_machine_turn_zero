@@ -1,0 +1,127 @@
+{
+  "build": "6f4f58e541c0603d24b8876c6a07c5875802837a",
+  "results": [
+    {
+      "viewport": {
+        "width": 1180,
+        "height": 920
+      },
+      "stages": [
+        "HERE",
+        "first incidence",
+        "partial passage",
+        "through",
+        "trailing contact",
+        "OVER ACROSS"
+      ],
+      "draft": "e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3",
+      "road": "9f84ffd5f013e41f7fdb8863c501d93392055e70a74a7b5745b20f934f42a604",
+      "width": 0.35999999999999993,
+      "developed": 0.7300178972467689,
+      "marker": "transverse:letter:2",
+      "orderAtReturn": [
+        "FOUR",
+        "THREE"
+      ],
+      "orderAcross": [
+        "THREE",
+        "FOUR"
+      ],
+      "raisedStock": {
+        "cb:glass": 0.00006650727845904244,
+        "cb:monitor": 0.00014853518630313726,
+        "cb:seat": 0,
+        "cb:seat-back": 0,
+        "cb:square-axle": 0,
+        "cb:table": 0,
+        "ninth:divider": 0,
+        "ninth:header": 0,
+        "ninth:left-stile": 0,
+        "ninth:presentationing-stock": 0,
+        "ninth:right-stile": 0,
+        "ninth:sill": 0
+      },
+      "pickup": {
+        "source": "ribbon-source-25",
+        "contact": [
+          2.9992013852556862,
+          1.109291770017106,
+          -0.8179465705975405
+        ],
+        "offset": [
+          -0.8179465705975405
+        ]
+      },
+      "displacement": 0.37017888560263956,
+      "exactReturn": true,
+      "ownerStanding": {
+        "revision": 1,
+        "holding": true,
+        "material_present": false,
+        "sequence": 4,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stages": [
+        "HERE",
+        "first incidence",
+        "partial passage",
+        "through",
+        "trailing contact",
+        "OVER ACROSS"
+      ],
+      "draft": "e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3",
+      "road": "9f84ffd5f013e41f7fdb8863c501d93392055e70a74a7b5745b20f934f42a604",
+      "width": 0.35999999999999993,
+      "developed": 0.7300178972467689,
+      "marker": "transverse:letter:2",
+      "orderAtReturn": [
+        "FOUR",
+        "THREE"
+      ],
+      "orderAcross": [
+        "THREE",
+        "FOUR"
+      ],
+      "raisedStock": {
+        "cb:glass": 0.00006650727845904244,
+        "cb:monitor": 0.00014853518630313726,
+        "cb:seat": 0,
+        "cb:seat-back": 0,
+        "cb:square-axle": 0,
+        "cb:table": 0,
+        "ninth:divider": 0,
+        "ninth:header": 0,
+        "ninth:left-stile": 0,
+        "ninth:presentationing-stock": 0,
+        "ninth:right-stile": 0,
+        "ninth:sill": 0
+      },
+      "pickup": {
+        "source": "ribbon-source-25",
+        "contact": [
+          2.99920143333068,
+          1.109291771131672,
+          -0.8179468570955525
+        ],
+        "offset": [
+          -0.8179468570955525
+        ]
+      },
+      "displacement": 0.3701791753041268,
+      "exactReturn": true,
+      "ownerStanding": {
+        "revision": 1,
+        "holding": true,
+        "material_present": false,
+        "sequence": 4,
+        "turn": 0
+      }
+    }
+  ]
+}
