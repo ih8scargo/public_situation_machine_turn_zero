@@ -1,0 +1,309 @@
+{
+  "base": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "head": "69428a7a5a583a8496b612149f1fe320f5b3c6bb",
+  "report": "fce3f19147b1fff75c9c4aeb3ee9f61bab19779d",
+  "tranches": [
+    {
+      "parent": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+      "commit": "ad05511eaddbfede554cb797f994507c5e5807c1",
+      "sources": [
+        {
+          "path": "assets/css/at_rest.css",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "3a1c01019455135abcf1070fc06b4158e2438903",
+          "new_blob": "4b8e06c8daac7de4e818c060001aebcbb31ecae5"
+        },
+        {
+          "path": "assets/js/at-rest-aperture.js",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "3dceb3474505e1d187705d972189cbc9c7b818f7",
+          "new_blob": "313325805db0142c0699828134c1e9ace9a390e4"
+        },
+        {
+          "path": "assets/js/at-rest-architecture.js",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9cb89505d80cde2221e9737667941be2d52517ba"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "96d9552b0f24cb2ddaa3657ebd1bfe209a7a8d80"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon.ex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "29d9567d734425dbe14d07d1af4ffa0a543020a7",
+          "new_blob": "aab83a492f944fca1282189c06f0566096f99e11"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "d918660569c94923b5208a98aa3cbb1d219f9b2f",
+          "new_blob": "115506201d522e09ef2b6e48252cbfd36d21f431"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "d65ef1fc233accede13644ef1f3dd4196c6b8851",
+          "new_blob": "9c800fc2ac3a14965d5de98172f8517155afcdbb"
+        },
+        {
+          "path": "test/browser/thirty_second_architecture.mjs",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "9906b22d9cb71fe7b3f890bd99f4ff62fa299c64"
+        }
+      ]
+    },
+    {
+      "parent": "ad05511eaddbfede554cb797f994507c5e5807c1",
+      "commit": "3111dad8b713bad9ab48f0394b390e2e365a0a22",
+      "sources": [
+        {
+          "path": "assets/js/at-rest-aperture.js",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "313325805db0142c0699828134c1e9ace9a390e4",
+          "new_blob": "d39ab13323ebd907c0ccaa763a7472fb028c1251"
+        },
+        {
+          "path": "assets/js/at-rest-harbor.js",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "e2ae1c18906f5ce35fa53b7a2c0479288f8b412d"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "6901a9f3462a3862ffe5cfaf8240d97fbe807167"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "1fb1c848c29e02969680ff71d2867e205f7fbc33",
+          "new_blob": "6920a1ac020ae85820f748d4b974e07d60e2fafe"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "115506201d522e09ef2b6e48252cbfd36d21f431",
+          "new_blob": "28960baed7368d5b79c0fcaba9f1a99460ba104c"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "9c800fc2ac3a14965d5de98172f8517155afcdbb",
+          "new_blob": "3085c8f862573870323a67e7725abb4255efe030"
+        },
+        {
+          "path": "test/browser/thirty_second_architecture.mjs",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "9906b22d9cb71fe7b3f890bd99f4ff62fa299c64",
+          "new_blob": "dcd35987e083781f2433e93f889783466d2bef6b"
+        }
+      ]
+    },
+    {
+      "parent": "3111dad8b713bad9ab48f0394b390e2e365a0a22",
+      "commit": "69428a7a5a583a8496b612149f1fe320f5b3c6bb",
+      "sources": [
+        {
+          "path": "assets/js/at-rest-aperture.js",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "d39ab13323ebd907c0ccaa763a7472fb028c1251",
+          "new_blob": "ff880d32bb714a6212ac632966bb8f99e2a43e98"
+        },
+        {
+          "path": "assets/js/at-rest-civic.js",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "a0f53a356de861b8c78e77a0ee0fb849e8ff75f1"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_furnishing.ex",
+          "status": "A",
+          "from_mode": "000000",
+          "to_mode": "100644",
+          "old_blob": "0000000000000000000000000000000000000000",
+          "new_blob": "7a52da571e1b8d67790f6ff0c0fb891740ae96c8"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "96d9552b0f24cb2ddaa3657ebd1bfe209a7a8d80",
+          "new_blob": "c75b71db6ba3ecac973d10ee343148596873dffc"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "28960baed7368d5b79c0fcaba9f1a99460ba104c",
+          "new_blob": "9f109adbae3963dae0a9ce43eab3a8b1e9f5cafa"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "3085c8f862573870323a67e7725abb4255efe030",
+          "new_blob": "ab0675102b7019d4aa43c443875adf52c02fa55e"
+        },
+        {
+          "path": "test/browser/thirty_second_architecture.mjs",
+          "status": "M",
+          "from_mode": "100644",
+          "to_mode": "100644",
+          "old_blob": "dcd35987e083781f2433e93f889783466d2bef6b",
+          "new_blob": "e5e051488ec2d18d6a2a9d7c6d14abee670e334e"
+        }
+      ]
+    }
+  ],
+  "cumulative_sources": [
+    {
+      "path": "assets/css/at_rest.css",
+      "status": "M",
+      "from_mode": "100644",
+      "to_mode": "100644",
+      "old_blob": "3a1c01019455135abcf1070fc06b4158e2438903",
+      "new_blob": "4b8e06c8daac7de4e818c060001aebcbb31ecae5"
+    },
+    {
+      "path": "assets/js/at-rest-aperture.js",
+      "status": "M",
+      "from_mode": "100644",
+      "to_mode": "100644",
+      "old_blob": "3dceb3474505e1d187705d972189cbc9c7b818f7",
+      "new_blob": "ff880d32bb714a6212ac632966bb8f99e2a43e98"
+    },
+    {
+      "path": "assets/js/at-rest-architecture.js",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "9cb89505d80cde2221e9737667941be2d52517ba"
+    },
+    {
+      "path": "assets/js/at-rest-civic.js",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "a0f53a356de861b8c78e77a0ee0fb849e8ff75f1"
+    },
+    {
+      "path": "assets/js/at-rest-harbor.js",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "e2ae1c18906f5ce35fa53b7a2c0479288f8b412d"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_furnishing.ex",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "7a52da571e1b8d67790f6ff0c0fb891740ae96c8"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "c75b71db6ba3ecac973d10ee343148596873dffc"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "6901a9f3462a3862ffe5cfaf8240d97fbe807167"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon.ex",
+      "status": "M",
+      "from_mode": "100644",
+      "to_mode": "100644",
+      "old_blob": "29d9567d734425dbe14d07d1af4ffa0a543020a7",
+      "new_blob": "aab83a492f944fca1282189c06f0566096f99e11"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "status": "M",
+      "from_mode": "100644",
+      "to_mode": "100644",
+      "old_blob": "1fb1c848c29e02969680ff71d2867e205f7fbc33",
+      "new_blob": "6920a1ac020ae85820f748d4b974e07d60e2fafe"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+      "status": "M",
+      "from_mode": "100644",
+      "to_mode": "100644",
+      "old_blob": "d918660569c94923b5208a98aa3cbb1d219f9b2f",
+      "new_blob": "9f109adbae3963dae0a9ce43eab3a8b1e9f5cafa"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex",
+      "status": "M",
+      "from_mode": "100644",
+      "to_mode": "100644",
+      "old_blob": "d65ef1fc233accede13644ef1f3dd4196c6b8851",
+      "new_blob": "ab0675102b7019d4aa43c443875adf52c02fa55e"
+    },
+    {
+      "path": "test/browser/thirty_second_architecture.mjs",
+      "status": "A",
+      "from_mode": "000000",
+      "to_mode": "100644",
+      "old_blob": "0000000000000000000000000000000000000000",
+      "new_blob": "e5e051488ec2d18d6a2a9d7c6d14abee670e334e"
+    }
+  ],
+  "historical_seat_paths": 20,
+  "descendant_seat_paths": 77
+}
