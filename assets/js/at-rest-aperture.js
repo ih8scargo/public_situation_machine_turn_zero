@@ -86,6 +86,7 @@ const fieldOfView = 44
 const relatedFootprints = {
   cob: ["projectioning-crossing"],
   gauge: ["seat-back"],
+  pointingable: ["bodily-cob"],
   "transverse-bar": ["working-seam"],
   "working-seam": ["transverse-bar"]
 }
@@ -752,7 +753,7 @@ class Aperture {
     source.textContent = thing.source
     const details = this.field(panel, "registration")
     const {from, toward, axis, extent, basis, normal, local, pan_trial, reciprocal, relation, bounds,
-      structural_table, finished_table, invariant_camera, support} = thing.registration
+      structural_table, finished_table, invariant_camera, support, bodily, waistband, optical_comparison, pinning} = thing.registration
     const fields = [["World", thing.origin], ["Frame", this.data.frame]]
     if (from) fields.push(["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent])
     if (Array.isArray(basis)) fields.push(["Ordered basis", basis])
@@ -762,6 +763,18 @@ class Aperture {
     if (structural_table) fields.push(["Structural Table", structural_table], ["Finished Table", finished_table],
       ["Invariant Camera", invariant_camera], ["Support reference", support.points])
     if (relation) fields.push(["Common interval", relation.interval])
+    if (bodily) fields.push(["World A section", bodily.a], ["DOWN UNDER counterpart", bodily.down],
+      ["Signed View B", bodily.b], ["Inverse residual", bodily.inverse_residual.toExponential(3)],
+      ["Roller Feet", bodily.feet.map(foot => `${foot.obligation} · contact open`)])
+    if (waistband) fields.push(["Full S-E-A-M", waistband.seam], ["Short Bar", waistband.bar],
+      ["HERE direction", waistband.here_direction], ["Receiving prospect", Object.values(waistband.comparison)])
+    if (pinning) fields.push(["Seat-local HALF", pinning.half], ["Translated HALF", pinning.translated],
+      ["Lower-left TWO purchase", pinning.purchase], ["Radial extent", pinning.radial_extent],
+      ["Independent finite receiver", pinning.receiver_extent], ["Face normal", pinning.normal],
+      ["Prepared YT", pinning.there], ["Earlier XT", pinning.earlier], ["Tail chord", pinning.chord.toFixed(9)],
+      ["Appointed station extents", pinning.stations], ["Signed View B", pinning.signed],
+      ["Inverse residual", pinning.inverse_residual.toExponential(3)])
+    if (optical_comparison) fields.push(["Comparative optical segment", optical_comparison])
     details.replaceChildren(...fields.flatMap(([label, value]) => {
       const term = document.createElement("dt")
       const definition = document.createElement("dd")
@@ -863,6 +876,16 @@ class Aperture {
       this.element("gauge-tools").hidden = !gauge
       this.element("flats-tools").hidden = !flats
       this.clearComparison()
+    }
+    if (active && id === "pointingable" && this.scene) {
+      const points = this.things.get(id).registration.optical_comparison
+      const optical = line(points, 0xa6d3d4, 1)
+      optical.material.transparent = true
+      optical.material.opacity = 0.38
+      this.comparisonMesh = new THREE.Group()
+      this.comparisonMesh.add(optical)
+      this.scene.add(this.comparisonMesh)
+      this.invalidate()
     }
     if (!gauge && !flats) return
 

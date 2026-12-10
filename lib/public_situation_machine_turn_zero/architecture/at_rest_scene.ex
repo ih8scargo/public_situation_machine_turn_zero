@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestAxleSection,
+    AtRestBodilySection,
     AtRestTableGauge,
     CardThreshold,
     CardRelationings,
@@ -193,7 +194,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
               )
           }
         )
-      ] ++ body(native) ++ surfaces(native, here) ++ doors(survey) ++ table_gauge()
+      ] ++
+        body(native) ++
+        surfaces(native, here) ++ doors(survey) ++ table_gauge() ++ bodily_comparisons()
 
     %{
       geometry_revision: digest(things),
@@ -203,6 +206,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
       world_bounds: native["eight"],
       things: things
     }
+  end
+
+  defp bodily_comparisons do
+    section = AtRestBodilySection.read()
+    pointing = section.pointing
+    waistband = AtRestBodilySection.waistband()
+    pinning = AtRestBodilySection.pinning()
+
+    [
+      thing(
+        "bodily-cob",
+        "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+        section.source,
+        "Bodily COB · registered Table bore and signed axial comparison. The historical Little Crystal Ball, current Steering Cylinder, and orange measuring globe have independent sources. Four Roller Feet are appointed. All four contacts, their earlier assembly source, axle coupling and loaded support remain open. The solid Pan and closed THREE retain their passage refusals.",
+        section.cob,
+        lines([section.chord, section.axial_comparison]),
+        %{
+          bodily: Map.take(section, [:a, :down, :b, :inverse_residual, :feet]),
+          relation: %{
+            toward: "pointingable",
+            office: "Regard THIS ONE POINTINGABLE THING",
+            refusal:
+              "The held Cross-centered ray is a signed comparison. The carried origin and support remain open.",
+            interval: section.optical_comparison
+          }
+        }
+      ),
+      thing(
+        "pointingable",
+        "THIS ONE POINTINGABLE THING",
+        pointing["source"],
+        "Cross-centered OUT and reciprocal comparison. The carried COB mount, TENTH S-E-A-M and under-Table sweep remain open. The faint line uses the comparative bodily COB center and the appointed Cross. It confers no optical or material receipt.",
+        pointing["origin"],
+        lines([pointing["outComparison"], pointing["reciprocalComparison"]]),
+        %{
+          from: pointing["origin"],
+          toward: List.last(pointing["outComparison"]),
+          axis: unit(sub(List.last(pointing["outComparison"]), pointing["origin"])),
+          extent: pointing["extent"],
+          optical_comparison: section.optical_comparison
+        }
+      ),
+      thing(
+        "waistband",
+        "Waistband Affordmentings",
+        "TransverseRegarding.waistband/3 · inaugural proposal at zero station",
+        "Held HERE and the prospective receiving comparison retain their separate normals. WEDGING, supported contact and THERE–HERE ENGAGING-MENTING remain open.",
+        waistband.grip,
+        [face(waistband.outline)] ++ lines(waistband.crossing),
+        %{
+          waistband:
+            Map.take(waistband, [:seam, :bar, :held, :comparison, :here_direction, :sources]),
+          relation: %{
+            toward: "prepared-pinning",
+            office: "Regard the prepared Seat-local HALF and Tail",
+            refusal: "Exact fitted passage between the held Waistband and the Tail remains open.",
+            interval: waistband.bar
+          }
+        }
+      ),
+      thing(
+        "prepared-pinning",
+        "PINNING · YT TOWARD YT FROM THERE, STANDING FROM HERE",
+        "Thirtieth PINNING · 93caf75 · CardThreshold and CollarRegistration",
+        "Prepared signed comparison at LOCK ONE / RELATION TWO. Keep original seated arranging and earlier XT directed office. The three .13 advances are measured stations on the one appointed course. The supported path, material Tail, developed curving PITTONING and consequential receipt remain open. Qualified RE-STEP requires the third station fully STAGED.",
+        List.last(pinning.translated),
+        [face(pinning.face)] ++ lines([pinning.half, pinning.translated, pinning.there]),
+        %{
+          pinning: Map.drop(pinning, [:face]),
+          relation: %{
+            toward: "table",
+            office: "Return from the prepared PINNING to the invariant Table",
+            refusal:
+              "This comparison restores the read-only Table context. Acquired material Return needs its own original receipt.",
+            interval: pinning.translated
+          }
+        }
+      )
+    ]
   end
 
   defp table_gauge do
