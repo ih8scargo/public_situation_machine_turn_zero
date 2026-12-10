@@ -1,0 +1,47 @@
+{
+  "build": "6f4f58e541c0603d24b8876c6a07c5875802837a",
+  "browser": "Chromium",
+  "device_scope": "emulated viewports",
+  "viewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exact_return": true,
+      "final_turn": 0,
+      "acquired_material_present": false,
+      "persistent_draft_replay": true
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "exact_return": true,
+      "final_turn": 0,
+      "acquired_material_present": false,
+      "persistent_draft_replay": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exact_return": true,
+      "final_turn": 0,
+      "acquired_material_present": false,
+      "persistent_draft_replay": false
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exact_return": true,
+      "final_turn": 0,
+      "acquired_material_present": false,
+      "persistent_draft_replay": false
+    }
+  ]
+}
