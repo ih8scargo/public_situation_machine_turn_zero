@@ -191,6 +191,11 @@ class Aperture {
     this.renderCount = 0
     this.ray = new THREE.Raycaster()
     this.ray.params.Line2 = {threshold: 4}
+    const chooser = this.element("hit-choices")
+    this.listen(chooser, "pointerdown", event => {
+      this.overlapPress = event.target.closest("button[data-thing]")
+    })
+    this.listen(chooser, "pointercancel", () => { this.overlapPress = null })
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
     for (const id of ["coming-aboard", "native-iii"]) this.listen(this.element(id), "toggle", event => {
@@ -459,6 +464,7 @@ class Aperture {
     for (const id of ids) {
       if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
     }
+    this.overlapPress = null
     this.element("hit-choices").hidden = true
   }
 
@@ -866,6 +872,10 @@ class Aperture {
     if (choice) {
       const fromList = choice.closest("#at-rest-thing-list")
       const fromOverlap = choice.closest("#at-rest-hit-choices")
+      // A touch that opened the menu may dispatch its compatibility click
+      // onto a new button. Require a fresh press on the offered choice.
+      if (fromOverlap && event.detail > 0 && this.overlapPress !== choice) return
+      this.overlapPress = null
       if (event.detail > 0 && !fromList && !fromOverlap && this.aperture.dataset.renderer === "three") return
       if (fromList) this.element("things").open = false
       this.select(choice.dataset.thing)
@@ -1185,6 +1195,7 @@ class Aperture {
       this.select(ids[0])
       return
     }
+    this.overlapPress = null
     choices.hidden = false
     choices.replaceChildren(...ids.map(id => {
       const button = document.createElement("button")
