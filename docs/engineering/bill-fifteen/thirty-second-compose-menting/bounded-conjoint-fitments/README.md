@@ -13,6 +13,7 @@ The exact native baseline is `23fd444285ea6d6d435c3d5c61f90844a8f73564`. I match
    [Supplemental inherited ONE and reciprocal HALF Purchase](one-half.md)
    [Complementary HALF hooking ON TO FROM HERE](hooking.md)
 3. [THIS ONE OSCILLATIONING AIRINESS GAUGE](gauge.md)
+4. [The walking RE-STEPPING apparatus](walking.md)
 
 ## Reproduction
 
@@ -25,6 +26,7 @@ Set `FITMENTS` to this directory and `CHECKOUT` to the exact compiled Gobbs chec
 (cd "$FITMENTS" && node evidence/one-half.mjs) > /tmp/conjoint-one-half.json
 (cd "$FITMENTS" && node evidence/hooking.mjs) > /tmp/conjoint-hooking.json
 (cd "$FITMENTS" && node evidence/gauge.mjs) > /tmp/conjoint-gauge.json
+(cd "$FITMENTS" && node evidence/walking.mjs) > /tmp/conjoint-walking.json
 ```
 
 [charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3dd1ae1ec2691288f4f0035ed53a31416442698c/docs/correspondencing/retreading-correspondencing-mobs.md#bill-green-the-fifteenth--bounded-conjoint-fitments

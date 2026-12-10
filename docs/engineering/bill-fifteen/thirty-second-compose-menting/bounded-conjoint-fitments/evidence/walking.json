@@ -1,0 +1,433 @@
+{
+  "executable": "23fd444285ea6d6d435c3d5c61f90844a8f73564",
+  "fixedPedal": {
+    "id": "fifteenth:restep-pedal",
+    "pan": "cb:seat",
+    "hold": {
+      "point": [
+        3.175,
+        1.11,
+        -3
+      ],
+      "b": [
+        6.175,
+        2.0199999999999996,
+        -0.7100000000000002
+      ],
+      "residual": 0
+    },
+    "contact": {
+      "point": [
+        3.175,
+        1.1,
+        -3
+      ],
+      "b": [
+        6.175,
+        2.0199999999999996,
+        -0.7000000000000002
+      ],
+      "residual": 0
+    },
+    "panHeight": 1.1,
+    "heldPadBounds": [
+      [
+        3.125,
+        1.1,
+        -3.0675
+      ],
+      [
+        3.2249999999999996,
+        1.12,
+        -2.9325
+      ]
+    ],
+    "boundaryContactArea": 0.013499999999999979,
+    "panInteriorOverlap": 0,
+    "opposedBearingRefusal": "pedal_contact",
+    "historicalPedalStroke": 0.17656854249492387,
+    "historicalStartSeparation": 0.12485281374238574,
+    "contextualPretendReturn": true
+  },
+  "swingingFoot": {
+    "comparisonAxis": [
+      0.9999999999999999,
+      0,
+      0
+    ],
+    "installedPivot": null,
+    "feet": [
+      {
+        "side": "L",
+        "knee": {
+          "point": [
+            3.175,
+            0.7853753470121125,
+            -2.7513683664301434
+          ],
+          "b": [
+            6.175,
+            2.268631633569856,
+            -0.3853753470121126
+          ],
+          "residual": 0
+        },
+        "ankle": {
+          "point": [
+            3.175,
+            0.245,
+            -2.57
+          ],
+          "b": [
+            6.175,
+            2.4499999999999997,
+            0.15499999999999992
+          ],
+          "residual": 0
+        },
+        "toe": {
+          "point": [
+            3.175,
+            0.21,
+            -2.4349999999999996
+          ],
+          "b": [
+            6.175,
+            2.585,
+            0.18999999999999992
+          ],
+          "residual": 0
+        },
+        "minimumShoeCenterlineRadius": 0.5699999999999998,
+        "conservativeFootRadiusMin": 0.501763279680219,
+        "heldPedalRadiusMax": 0.4603399484411604,
+        "allAnglePadRadialMargin": 0.04142333123905867,
+        "allAngleSquareAxleLateralMargin": 0.06499999999999995
+      },
+      {
+        "side": "R",
+        "knee": {
+          "point": [
+            2.825,
+            0.7853753470121125,
+            -2.7513683664301434
+          ],
+          "b": [
+            5.825,
+            2.268631633569856,
+            -0.3853753470121126
+          ],
+          "residual": 0
+        },
+        "ankle": {
+          "point": [
+            2.825,
+            0.245,
+            -2.57
+          ],
+          "b": [
+            5.825,
+            2.4499999999999997,
+            0.15499999999999992
+          ],
+          "residual": 0
+        },
+        "toe": {
+          "point": [
+            2.825,
+            0.21,
+            -2.4349999999999996
+          ],
+          "b": [
+            5.825,
+            2.585,
+            0.18999999999999992
+          ],
+          "residual": 0
+        },
+        "minimumShoeCenterlineRadius": 0.5699999999999998,
+        "conservativeFootRadiusMin": 0.501763279680219,
+        "heldPedalRadiusMax": 0.4603399484411604,
+        "allAnglePadRadialMargin": 0.04142333123905867,
+        "allAngleSquareAxleLateralMargin": 0.06499999999999995
+      }
+    ]
+  },
+  "road": {
+    "source": "renewal:pocketing/interval-R",
+    "profile": {
+      "id": "R58 /63",
+      "thickness": 0.020000000000000948,
+      "width": 0.12000000000000005
+    },
+    "underToCrossing": [
+      0,
+      0,
+      -0.12
+    ],
+    "upFromCrossing": [
+      0,
+      0.1200000000000001,
+      0
+    ],
+    "atUnder": {
+      "point": [
+        3,
+        1.38,
+        -0.88
+      ],
+      "b": [
+        6,
+        4.14,
+        -0.98
+      ],
+      "residual": 1.1102230246251565e-16
+    },
+    "atCrossing": {
+      "point": [
+        3,
+        1.38,
+        -1
+      ],
+      "b": [
+        6,
+        4.02,
+        -0.98
+      ],
+      "residual": 0
+    },
+    "atDeparture": {
+      "point": [
+        3,
+        1.5,
+        -1
+      ],
+      "b": [
+        6,
+        4.02,
+        -1.1
+      ],
+      "residual": 0
+    },
+    "signedDirectionTowardReceiver": [
+      0.5113312110872946,
+      -0.2900087465868238,
+      -0.8089717667948244
+    ],
+    "signedComparisonProjection": {
+      "axes": [
+        [
+          -0.7029697815608044,
+          0.06506409723803705,
+          -0.708237353902598
+        ],
+        [
+          -0.5646202408686174,
+          0.5544761910065013,
+          0.6113592538012217
+        ],
+        [
+          0.4324782882571325,
+          0.8296522264524583,
+          -0.35304350061806744
+        ]
+      ],
+      "axis": [
+        0.7872751579036824,
+        -0.156608499152883,
+        0.5963820954227357
+      ],
+      "inverse": -77.48315521657752,
+      "turn": 77.48315521657752,
+      "determinant": 0.9999999999999999
+    },
+    "receivingFrame": {
+      "axes": [
+        [
+          -0.6323764899122607,
+          0,
+          -0.7746612001425193
+        ],
+        [
+          -0.6426993894445747,
+          0.5582805595240431,
+          0.5246525628118978
+        ],
+        [
+          0.43247828825713247,
+          0.8296522264524585,
+          -0.3530435006180674
+        ]
+      ],
+      "origin": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "determinant": 1
+    },
+    "heldDraft": {
+      "developed": 1.825054052722123,
+      "chord": 1.6860901518009055,
+      "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses",
+      "first": [
+        3,
+        2.4,
+        -3
+      ],
+      "last": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    },
+    "protectedOccupiedRefusal": {
+      "from": [
+        3.18,
+        0.92,
+        -3.02
+      ],
+      "hit": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "id": "native-ribbon:station-24",
+      "margin": -0.15,
+      "receipt": null,
+      "solid": "cb:seat",
+      "station": 24,
+      "toward": [
+        3.18,
+        1.19,
+        -3.02
+      ]
+    },
+    "attachedFootToRoad": null,
+    "tractionReceipt": null
+  },
+  "materialAxle": {
+    "source": "cb:square-axle",
+    "stock": [
+      [
+        2.94,
+        0,
+        -3.06
+      ],
+      [
+        3.06,
+        0.94,
+        -2.94
+      ]
+    ],
+    "axialDirection": [
+      0,
+      1,
+      0
+    ],
+    "up": {
+      "entry": 0.5,
+      "exit": 1.44
+    },
+    "down": {
+      "entry": 0.5,
+      "exit": 1.44
+    },
+    "alongAxialOfficeFromBelow": {
+      "point": [
+        3,
+        -0.5,
+        -3
+      ],
+      "b": [
+        6,
+        2.0199999999999996,
+        0.8999999999999999
+      ],
+      "residual": 0
+    },
+    "towardHereFromAbove": {
+      "point": [
+        3,
+        1.44,
+        -3
+      ],
+      "b": [
+        6,
+        2.0199999999999996,
+        -1.04
+      ],
+      "residual": 0
+    },
+    "comparisonTableBoreRay": [
+      [
+        6,
+        4.02,
+        -2
+      ],
+      [
+        6,
+        3.02,
+        -2
+      ]
+    ],
+    "comparisonTableBorePositive": true,
+    "alongTableBoreReversedFromSameOrigin": -0.9999999999999996,
+    "actualAxleToBoreLateralOffset": 3.1622776601683795,
+    "coupon": {
+      "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+      "frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "determinant": 1,
+      "interval": [
+        0.12,
+        0.16
+      ],
+      "width": 0.1200000000000001,
+      "bore": 0.2,
+      "clearancePerSide": 0.03999999999999995,
+      "floorOnlyAxialUp": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "floorOnlyAxialDown": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "offAxisFloor": [
+        null,
+        {
+          "entry": 0.62,
+          "exit": 0.66
+        },
+        null,
+        null
+      ],
+      "reciprocalResidual": 4.652682298944613e-16
+    },
+    "mountedSharedSource": null
+  },
+  "componentReturn": {
+    "exact": true,
+    "newTurn": null
+  }
+}

@@ -1,5 +1,7 @@
 alias PublicSituationMachineTurnZero.Architecture.{
   AnchoredProjectioning,
+  AtRestAxleSection,
+  AtRestBoundedFurnishing,
   AtRestGlass,
   AtRestOnOn,
   AtRestScene,
@@ -155,9 +157,30 @@ true = rehearsal == FifteenthContraption.inactive()
 {executable, 0} = System.cmd("git", ["rev-parse", "HEAD"])
 b_point = &CardRelationings.point(&1, "B")
 
+bounded =
+  if Code.ensure_loaded?(AtRestBoundedFurnishing) do
+    modes =
+      for mode <- ~w(toy tables pedal), into: %{} do
+        {mode, apply(AtRestBoundedFurnishing, :read, [mode, draft, sources, moved])}
+      end
+
+    scans =
+      for state <- [moved, full] do
+        {:ok, unchanged, result} =
+          apply(AtRestOnOn, :scan, [state, revision, %{"token" => state.token}])
+
+        true = unchanged == state
+        nil = result.scan.receipt
+        result.scan
+      end
+
+    %{modes: modes, scans: scans}
+  end
+
 IO.puts(
   Jason.encode!(%{
     executable: String.trim(executable),
+    bounded_furnishing: bounded,
     chart: %{
       origin: b_point.([0, 0, 0]),
       unit_points: Enum.map([[1, 0, 0], [0, 1, 0], [0, 0, 1]], b_point)
@@ -199,6 +222,18 @@ IO.puts(
     on_on: %{stations: stations, refused_station: refused_station},
     walking: %{
       native_pedal: pedal,
+      axle_coupon: AtRestAxleSection.read(),
+      body_landmarks:
+        Map.take(
+          gauge_source["body"]["landmarks"],
+          ~w(Lhip Rhip Lknee Rknee Lankle Rankle Ltoe Rtoe)
+        ),
+      road_under:
+        Map.take(
+          gauge_source["route"],
+          ~w(id under lowCrossing departure profile projection receiver nativeRefusal)
+        ),
+      draft_road: Map.take(road, ~w(source developed chord path)),
       foot_comparison: shoe_authority["pedal"],
       pan: shoe_authority["pan"],
       retained_refusal: shoe_authority["nativeRefusal"],
