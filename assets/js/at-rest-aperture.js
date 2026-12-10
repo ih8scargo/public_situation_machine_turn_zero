@@ -573,7 +573,15 @@ class Aperture {
     }
     if (!box && details.open) {
       details.open = false
+      readback.style.setProperty("--at-rest-preferred-width", `${state.width ?? 216}px`)
       box = find()
+    }
+    if (!box && !this.field(readback, "comparison-current").hidden) {
+      for (const width of [244, 270]) {
+        readback.style.setProperty("--at-rest-preferred-width", `${width}px`)
+        box = find()
+        if (box) break
+      }
     }
     if (!box) {
       this.hideReadback(readback)
