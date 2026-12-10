@@ -209,12 +209,12 @@
   background: #121f28f5;
 }
 
-.at-rest-readback:has(> details[open]) { inline-size: min(13.5rem, 100% - 0.9rem); }
+.at-rest-readback:has(> details[open]) {
+  inline-size: min(var(--at-rest-preferred-width, 216px), 100% - 0.9rem);
+}
 .at-rest-readback summary {
   padding-inline: 0.5rem 2.45rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .at-rest-readback::after {
@@ -230,6 +230,14 @@
 .at-rest-readback[data-edge="bottom"]::after { inset: auto auto 0.12rem 50%; }
 .at-rest-readback[data-edge="left"]::after { inset: 50% auto auto 0.12rem; }
 .at-rest-readback[data-edge="right"]::after { inset: 50% 0.12rem auto auto; }
+.at-rest-connection {
+  position: absolute;
+  pointer-events: none;
+  block-size: 1px;
+  background: var(--accent);
+  box-shadow: 0 0 0.28rem var(--accent);
+  transform-origin: left center;
+}
 
 .at-rest button.at-rest-move-inscription {
   position: absolute;
@@ -250,9 +258,9 @@
   max-block-size: min(38cqh, var(--at-rest-detail-limit, 13rem));
   overflow: auto;
 }
-#at-rest-office { color: #c5d2cf; }
-#at-rest-source { margin-block-start: 0.5rem; color: var(--muted); overflow-wrap: anywhere; }
-#at-rest-registration {
+.at-rest-readback [data-field="office"] { color: #c5d2cf; }
+.at-rest-readback [data-field="source"] { margin-block-start: 0.5rem; color: var(--muted); overflow-wrap: anywhere; }
+.at-rest-readback [data-field="registration"] {
   margin-block-start: 0.5rem;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -260,7 +268,12 @@
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
-#at-rest-registration dt { color: var(--muted); }
+.at-rest-readback [data-field="registration"] dt { color: var(--muted); }
+.at-rest-provenance summary { padding: 0.35rem 0; color: var(--muted); }
+.at-rest-sign-tools { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-block-start: 0.45rem; }
+.at-rest-sign-tools button { min-block-size: 1.7rem; font-size: 0.75rem; }
+.at-rest-sounding [role="status"] { color: var(--muted); font-size: 0.76rem; }
+.at-rest-sounding output { min-inline-size: 2.65ch; }
 
 .at-rest-things {
   position: absolute;

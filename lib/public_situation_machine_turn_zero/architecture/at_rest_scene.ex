@@ -3,11 +3,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardThreshold,
+    CardRelationings,
+    CardMotor,
     CivicInstrument,
     Computatorium,
     EmbodiedRegarding,
+    FurnishingSurface,
     ProjectioningManifold,
+    ReciprocalRegistration,
     ResponsiveApproach,
+    SeatEqualization,
     TraversalingPurchase,
     VolumetricStanding
   }
@@ -75,7 +80,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
           "Directed transverse registration",
           from,
           lines([frame.seam]),
-          %{from: from, toward: toward, axis: unit(direction), extent: norm(direction)}
+          %{
+            from: from,
+            toward: toward,
+            axis: unit(direction),
+            extent: norm(direction),
+            relation: %{
+              toward: "transverse-bar",
+              office: "Regard the transverse Bar through the working S-E-A-M",
+              interval: frame.bar,
+              refusal:
+                "The finite overlap carries Regarding. Supported passage and material fit remain open."
+            }
+          }
         ),
         thing(
           "transverse-bar",
@@ -173,7 +190,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
               )
           }
         )
-      ] ++ body(native) ++ doors(survey)
+      ] ++ body(native) ++ surfaces(native, here) ++ doors(survey)
 
     %{
       geometry_revision: digest(things),
@@ -185,9 +202,104 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     }
   end
 
+  defp surfaces(native, here) do
+    stock = native["stock"]
+    [[x, bottom, z], [xx, top, zz]] = stock["cb:seat"]["bounds"]
+    [[bx, by, bz], [bxx, byy, _]] = stock["cb:seat-back"]["bounds"]
+    pan = [[x, bottom, z], [xx, bottom, z], [xx, bottom, zz], [x, bottom, zz]]
+    back = [[bx, by, bz], [bxx, by, bz], [bxx, byy, bz], [bx, byy, bz]]
+    cushion = get_in(SeatEqualization.read(CardMotor.initial()), ~w(airCourse cushionTrial))
+    mixing = ReciprocalRegistration.source()["mixing"]
+    axle = stock["cb:square-axle"]["bounds"]
+    here_frame = here["basis"]
+    center = middle([[x, top, z], [xx, top, zz]])
+    factor = (xx - x) / here["extent"]
+
+    hips =
+      for {id, name, u} <- [
+            {"left-xt-hip", "Left XT hip corner", 2},
+            {"right-yt-hip", "Right YT hip corner", -2}
+          ] do
+        local = [u, 2, 0]
+        reliable = CardThreshold.resolve(local, here["center"], here_frame)
+
+        pan_trial =
+          CardThreshold.resolve([u * factor, 2 * factor, bottom - top], center, here_frame)
+
+        marker =
+          for axis <- [[0.06, 0, 0], [0, 0, 0.06]],
+              do: [sub(reliable, axis), Enum.zip_with(reliable, axis, &+/2)]
+
+        thing(
+          id,
+          name,
+          "Full PITTONING · f412118 · FOUR HERE hip-corner registration",
+          "Reliable FOUR HERE source · rear lower Pan comparison. The supported bodily corner and normal offset remain open.",
+          reliable,
+          lines(marker),
+          %{
+            local: local,
+            basis: here_frame,
+            reciprocal: CardRelationings.point(reliable, "B"),
+            pan_trial: pan_trial,
+            pan_trial_reciprocal: CardRelationings.point(pan_trial, "B")
+          }
+        )
+      end
+
+    [
+      thing(
+        "seat-back",
+        "Back of the Traversaling Seat",
+        @world <> "#/stock/cb:seat-back",
+        "Native rear face. The adjoining supported passage remains open.",
+        middle(back),
+        [face(back)],
+        %{corners: back, normal: [0, 0, -1]}
+      ),
+      thing(
+        "seat-underside",
+        "Traversaling Seat Pan · DOWN UNDER",
+        @world <> "#/stock/cb:seat",
+        "Native lower face. ONE/TWO load path and mounted WEDGING remain open.",
+        middle(pan),
+        [face(pan)],
+        %{corners: pan, normal: [0, -1, 0]}
+      ),
+      thing(
+        "seat-cushion",
+        "Seat Cushion · supporting Relationings",
+        "SeatEqualization.read/1 · airCourse/cushionTrial",
+        "Signed Cushion trial registered to the Pan comparison. Actual contact and loaded transmission remain open.",
+        middle(cushion),
+        [box(cushion, false)],
+        %{bounds: cushion}
+      ),
+      thing(
+        "mixing-down-under",
+        "Mixing Region · DOWN UNDER",
+        "nineteenth-registration.json#/mixing",
+        "Frozen reciprocal reference. Mounted Valve actuation and physical receipt remain open.",
+        hd(mixing["through"]),
+        lines(mixing["shape"]),
+        %{through: mixing["through"]}
+      ),
+      thing(
+        "seat-axle",
+        "Seat-side square Axle",
+        @world <> "#/stock/cb:square-axle",
+        "Native stock beside the Seat Pan. The mounted load path and supported material passage remain open.",
+        middle(axle),
+        [box(axle, false)],
+        %{bounds: axle}
+      )
+    ] ++ hips
+  end
+
   defp body(native) do
     body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
     fittings = TraversalingPurchase.medium()["machinePiece"]["fittings"]
+    chest = FurnishingSurface.chest_reference()
 
     [
       thing(
@@ -222,6 +334,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         body["eye"]
       ),
       thing(
+        "un-vanishing",
+        "UN-VANISHING Point · embodied reference",
+        "StringingStanding.read/3 · unVanishing/chestLandmark",
+        "Read the chest landmark and seated relation. The actual bodily origin and mounted axial transform remain open.",
+        chest,
+        lines([[chest, body["sacral"]]]),
+        %{reciprocal: CardRelationings.point(chest, "B")}
+      ),
+      thing(
         "projectioning-light",
         "Projectioning Light",
         "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
@@ -239,7 +360,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         door["id"],
         door["id"],
         @approach <> "#/doors/#{index}",
-        "Surveyed Door · mounted opening unqualified",
+        "Surveyed Door. The registered comparison is available. Exact Gallery Floor binding and mounted receiving remain open.",
         nil,
         [face(door["points"])],
         Map.take(door, ~w(threshold bearing width height))

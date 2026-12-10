@@ -45,12 +45,23 @@
               <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
             </div>
             <div id="at-rest-current" class="at-rest-readback" hidden>
+              <span class="at-rest-connection" data-field="connection" aria-hidden="true" hidden></span>
               <details id="at-rest-readback-details">
                 <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
                 <div class="at-rest-source-detail">
                   <p id="at-rest-office"></p>
-                  <p id="at-rest-source"></p>
                   <dl id="at-rest-registration"></dl>
+                  <p id="at-rest-relation-note" hidden></p>
+                  <button id="at-rest-follow" type="button" hidden></button>
+                  <details class="at-rest-provenance">
+                    <summary>Source and frame</summary>
+                    <p id="at-rest-source"></p>
+                  </details>
+                  <div class="at-rest-sign-tools" aria-label="Arrange this Inscriptioning">
+                    <button type="button" data-sign-width="-24">Narrower</button>
+                    <button type="button" data-sign-width="24">Wider</button>
+                    <button type="button" data-sign-hide>Hide</button>
+                  </div>
                 </div>
               </details>
               <button
@@ -65,6 +76,7 @@
                 Use arrow keys to move the Inscriptioning. Home resets its position.
               </span>
             </div>
+            <div id="at-rest-retained"></div>
             <details id="at-rest-things" class="at-rest-things">
               <summary>Regard a Thing</summary>
               <div id="at-rest-thing-list">
@@ -76,6 +88,7 @@
               </div>
             </details>
             <p id="at-rest-pick-status" class="sr-only" role="status"></p>
+            <p id="at-rest-placement-status" class="sr-only" role="status"></p>
             <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
             <p id="at-rest-fallback" class="at-rest-fallback" hidden>
               Spatial Viewing is unavailable. The Thing list carries the native readback.
@@ -163,6 +176,21 @@
             aria-pressed={to_string(@disclosure == mode)}
           >{label}</button>
         <% end %>
+      </div>
+      <div
+        id="at-rest-sounding"
+        class="at-rest-tools at-rest-sounding"
+        phx-update="ignore"
+        role="group"
+        aria-label="SOUNDING"
+      >
+        <button type="button" data-sound="enable">Enable SOUNDING</button>
+        <button type="button" data-sound="test" disabled>Test SOUNDING</button>
+        <button type="button" data-sound="less" aria-label="Lower SOUNDING level">−</button>
+        <output aria-label="SOUNDING level">25%</output>
+        <button type="button" data-sound="more" aria-label="Raise SOUNDING level">+</button>
+        <button type="button" data-sound="mute" aria-pressed="false">Mute</button>
+        <span role="status">SOUNDING off</span>
       </div>
       <details class="at-rest-help">
         <summary>Controls</summary>

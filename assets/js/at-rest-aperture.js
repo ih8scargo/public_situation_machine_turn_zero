@@ -3,6 +3,7 @@ import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
+import {AtRestSounding} from "./at-rest-sounding"
 
 const vector = values => new THREE.Vector3(...values)
 const accent = 0xffcf89
@@ -151,6 +152,8 @@ class Aperture {
     this.abort = new AbortController()
     this.contacts = new Map()
     this.offsets = new Map()
+    this.placements = new Map()
+    this.retained = new Map()
     this.anchorSamples = new Map()
     this.mode = "orbit"
     this.renderCount = 0
@@ -158,11 +161,14 @@ class Aperture {
     this.ray.params.Line2 = {threshold: 4}
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
-    this.listen(this.element("thing"), "click", event => {
-      event.preventDefault()
-      this.wantsReadback = !this.element("readback-details").open
-      this.placeLabelsIfReady()
-    })
+    const panel = this.element("current")
+    for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
+    this.signTemplate = panel.cloneNode(true)
+    this.signTemplate.removeAttribute("id")
+    for (const element of this.signTemplate.querySelectorAll("[id]")) element.removeAttribute("id")
+    this.registerSign(panel)
+    this.sounding = new AtRestSounding(this.element("sounding"), this.abort.signal,
+      changes => this.sendPreference("at-rest-sounding-preference", {changes}))
     this.listen(this.aperture, "pointerleave", () => this.hover(null))
     this.disclosure = root.dataset.disclosure
     this.observeDisclosure = new MutationObserver(() => this.updateDisclosure())
@@ -182,11 +188,6 @@ class Aperture {
     this.meshes = new Map(this.data.things.map(thing => [thing.id, addThing(this.scene, thing)]))
     this.opaqueParts = [...this.meshes.values()].flatMap(group =>
       group.children.filter(part => part.isMesh && !part.material.transparent))
-    const grip = this.element("move-inscription")
-    for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"]) {
-      this.listen(grip, type, event => this.moveInscription(event))
-    }
-    this.listen(grip, "keydown", event => this.keyInscription(event))
     this.watchSize = new ResizeObserver(() => this.resize())
     this.watchSize.observe(this.canvas)
     this.watchSize.observe(this.element("current"))
@@ -215,11 +216,79 @@ class Aperture {
   syncContext(restore = false) {
     const request = this.contextRequest = {}
     const params = restore && this.selected ? {restore: this.selected} : {}
-    this.hook.pushEvent("at-rest-context", params, ({context}) => {
+    this.hook.pushEvent("at-rest-context", params, reply => {
       if (this.contextRequest !== request) return
       this.contextRequest = null
-      this.receiveContext(context, true)
+      this.acceptReply(reply, true)
     })
+  }
+
+  acceptReply({context, arrangements, refusal}, snapshot = false) {
+    if (refusal) {
+      this.element("pick-status").textContent = refusal
+      return
+    }
+    if (arrangements && context?.geometry_revision === this.data.geometry_revision &&
+        (snapshot || !this.context || (this.context.scope === context.scope &&
+          this.context.generation <= context.generation))) {
+      for (const [id, stored] of Object.entries(arrangements)) {
+        if (id === "_sound") this.sounding.apply(stored)
+        if (typeof stored?.source !== "string" || this.things.get(id)?.source !== stored.source) continue
+        const state = this.offsets.get(id) ?? {}
+        Object.assign(state, {known: true, preferred: stored.offset, width: stored.width,
+          openPreference: stored.expanded ?? true, hidden: stored.hidden ?? false})
+        this.offsets.set(id, state)
+      }
+    }
+    this.receiveContext(context, snapshot)
+    this.placeLabelsIfReady()
+  }
+
+  sendPreference(event, data, reply = result => {
+    if (result.refusal) this.element("pick-status").textContent = result.refusal
+  }) {
+    if (!this.context) return
+    this.hook.pushEvent(event, {...data, scope: this.context.scope,
+      geometry_revision: this.context.geometry_revision}, reply)
+  }
+
+  saveSign(address, changes) {
+    this.sendPreference("at-rest-arrange", {address, changes})
+  }
+
+  field(panel, name) { return panel.querySelector(`[data-field="${name}"]`) }
+
+  registerSign(panel) {
+    this.listen(this.field(panel, "thing"), "click", event => {
+      event.preventDefault()
+      const id = panel.dataset.source
+      const open = !this.field(panel, "readback-details").open
+      this.offsets.get(id).openPreference = open
+      this.saveSign(id, {expanded: open})
+      this.placeLabelsIfReady()
+    })
+    const grip = this.field(panel, "move-inscription")
+    for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"]) {
+      this.listen(grip, type, event => this.moveInscription(event, panel.dataset.source))
+    }
+    this.listen(grip, "keydown", event => this.keyInscription(event, panel.dataset.source))
+    this.listen(panel, "click", event => {
+      const control = event.target.closest("button[data-sign-width],button[data-sign-hide]")
+      if (!control) return
+      const id = panel.dataset.source
+      const state = this.offsets.get(id)
+      if (control.hasAttribute("data-sign-hide")) {
+        state.hidden = true
+        this.saveSign(id, {hidden: true})
+      } else {
+        state.width = Math.min(400, Math.max(160, (state.width ?? 216) + Number(control.dataset.signWidth)))
+        this.saveSign(id, {width: state.width})
+      }
+      this.placeLabelsIfReady()
+    })
+    this.listen(this.field(panel, "follow"), "click", event =>
+      this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
+        reply => this.acceptReply(reply)))
   }
 
   receiveContext(packet, snapshot = false) {
@@ -270,7 +339,8 @@ class Aperture {
     if (mode === this.disclosure) return
     this.disclosure = mode
     this.hover(null)
-    this.wantsReadback = mode === "all"
+    const state = this.offsets.get(this.selected)
+    if (state) state.openPreference = mode === "all"
     this.placeLabelsIfReady()
   }
 
@@ -400,50 +470,84 @@ class Aperture {
   }
 
   placeReadback() {
-    const readback = this.element("current")
-    const details = this.element("readback-details")
-    const thing = this.context?.selected
-    const grip = this.element("move-inscription")
+    const active = this.context?.selected
+    const primary = this.element("current")
     const fallback = this.aperture.dataset.renderer === "fallback"
     this.placement = null
+    this.placements.clear()
     this.protectedFootprint = []
-    grip.hidden = fallback
-    if (!thing || thing.id !== this.selected) {
-      readback.hidden = true
+    const entries = []
+    if (active?.id === this.selected && active) entries.push([active.id, primary])
+    else primary.hidden = true
+    for (const [id, state] of this.offsets) {
+      const existing = this.retained.get(id)
+      if (!state.known || state.hidden || fallback || id === active?.id) {
+        if (existing) existing.hidden = true
+        continue
+      }
+      const panel = existing ?? this.makeRetained(id)
+      entries.push([id, panel])
+    }
+    if (fallback && active) {
+      primary.hidden = Boolean(this.offsets.get(active.id)?.hidden)
+      this.field(primary, "readback-details").open = this.offsets.get(active.id)?.openPreference ?? true
+      this.field(primary, "move-inscription").hidden = true
+      primary.style.removeProperty("--at-rest-context-x")
+      primary.style.removeProperty("--at-rest-context-y")
+      delete primary.dataset.edge
+      this.field(primary, "connection").hidden = true
       return
     }
-    readback.dataset.source = thing.id
-    if (fallback) {
-      readback.hidden = false
-      details.open = Boolean(this.wantsReadback)
-      readback.style.removeProperty("--at-rest-context-x")
-      readback.style.removeProperty("--at-rest-context-y")
-      delete readback.dataset.edge
-      return
-    }
-
     if (!this.camera) return
     const viewport = this.canvas.getBoundingClientRect()
-    const ids = [thing.id, ...(relatedFootprints[thing.id] ?? [])]
-    this.protectedFootprint = screenFootprint(ids.filter(id => this.meshes.get(id)?.visible)
+    const obstacles = [this.element("things").querySelector("summary"), this.element("caption")]
+      .map(control => screenBox(control.getBoundingClientRect(), viewport))
+    const protectedIds = new Set(entries.filter(([id]) => !this.offsets.get(id)?.hidden)
+      .flatMap(([id]) => [id, ...(relatedFootprints[id] ?? [])]))
+    this.protectedFootprint = screenFootprint([...protectedIds].filter(id => this.meshes.get(id)?.visible)
       .map(id => this.things.get(id)), this.camera, viewport)
-    const offsets = this.offsets.get(thing.id) ?? {}
-    const attachment = this.attachment(thing, offsets.point)
+    for (const [id, panel] of entries) {
+      const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles)
+      if (placement) {
+        this.placements.set(id, placement)
+        obstacles.push(screenBox(panel.getBoundingClientRect(), viewport))
+        if (id === active?.id) this.placement = placement
+      }
+    }
+    const status = this.element("placement-status")
+    const summary = active && !this.placement && !this.offsets.get(active.id)?.hidden
+      ? `${this.things.get(active.id).label} has no clear visible attachment in this view. The selection is retained.`
+      : ""
+    if (status.textContent !== summary) status.textContent = summary
+  }
+
+  makeRetained(id) {
+    const panel = this.signTemplate.cloneNode(true)
+    this.registerSign(panel)
+    this.fillSign(this.things.get(id), panel)
+    this.retained.set(id, panel)
+    this.element("retained").append(panel)
+    return panel
+  }
+
+  placeSign(thing, readback, viewport, obstacles) {
+    const details = this.field(readback, "readback-details")
+    const state = this.offsets.get(thing.id) ?? {}
+    this.field(readback, "move-inscription").hidden = false
+    const attachment = !state.hidden && this.attachment(thing, state.point)
     if (!attachment) {
       this.hideReadback(readback)
-      return
+      return null
     }
     const {projected, point} = attachment
     const anchor = [(1 + projected.x) * viewport.width / 2, (1 - projected.y) * viewport.height / 2]
-    const obstacles = [this.element("things").querySelector("summary"), this.element("caption")]
-      .map(control => screenBox(control.getBoundingClientRect(), viewport))
     const footprint = [...this.protectedFootprint, ...obstacles]
     readback.hidden = false
-    const measure = () => readback.getBoundingClientRect()
-    const find = () => placeInscription(anchor, measure(), viewport, footprint,
-      offsets.preferred, details.open ? offsets.expanded : offsets.compact)
+    readback.style.setProperty("--at-rest-preferred-width", `${state.width ?? 216}px`)
+    const find = () => placeInscription(anchor, readback.getBoundingClientRect(), viewport, footprint,
+      state.preferred, details.open ? state.expanded : state.compact)
 
-    details.open = Boolean(this.wantsReadback)
+    details.open = state.openPreference ?? true
     readback.style.removeProperty("--at-rest-detail-limit")
     let box = find()
     if (!box && details.open) {
@@ -456,20 +560,43 @@ class Aperture {
     }
     if (!box) {
       this.hideReadback(readback)
-      return
+      return null
     }
 
     const {left, top, width, height, offset} = box
-    offsets[details.open ? "expanded" : "compact"] = offset
-    offsets.point = point
-    this.offsets.set(thing.id, offsets)
-    this.placement = {anchor, point, viewport, footprint, box}
+    state[details.open ? "expanded" : "compact"] = offset
+    state.point = point
+    this.offsets.set(thing.id, state)
     readback.style.setProperty("--at-rest-context-x", `${left}px`)
     readback.style.setProperty("--at-rest-context-y", `${top}px`)
     const dx = anchor[0] - left - width / 2
     const dy = anchor[1] - top - height / 2
     readback.dataset.edge = Math.abs(dx / width) > Math.abs(dy / height)
       ? (dx < 0 ? "left" : "right") : (dy < 0 ? "top" : "bottom")
+    this.lightConnection(readback, box, [dx, dy], footprint)
+    return {anchor, point, viewport, footprint, box}
+  }
+
+  lightConnection(panel, box, [dx, dy], footprint) {
+    const connection = this.field(panel, "connection")
+    const {left, top, width, height} = box
+    const distance = Math.hypot(dx, dy)
+    const edge = Math.min(Math.abs(width / (2 * dx)), Math.abs(height / (2 * dy)), 1)
+    const x = width / 2 + dx * edge
+    const y = height / 2 + dy * edge
+    connection.hidden = true
+    for (const length of [18, 12, 6]) {
+      if (distance * (1 - edge) < length + 5) continue
+      const horizontal = dx / distance * length
+      const vertical = dy / distance * length
+      const line = {left: left + x + Math.min(0, horizontal), top: top + y + Math.min(0, vertical),
+        width: Math.abs(horizontal), height: Math.abs(vertical)}
+      if (!clearsFootprint(line, footprint, 2)) continue
+      Object.assign(connection.style, {left: `${x}px`, top: `${y}px`, width: `${length}px`,
+        transform: `rotate(${Math.atan2(dy, dx)}rad)`})
+      connection.hidden = false
+      break
+    }
   }
 
   hideReadback(readback) {
@@ -497,34 +624,40 @@ class Aperture {
   }
 
   visibleAttachment(thing, point, projected) {
+    if (thing.registration.normal &&
+        vector(thing.registration.normal).dot(this.camera.position.clone().sub(vector(point))) <= 0) return false
     this.ray.setFromCamera(projected, this.camera)
     const depth = vector(point).sub(this.ray.ray.origin).dot(this.ray.ray.direction)
     return !this.ray.intersectObjects(this.opaqueParts, false).some(hit =>
       hit.object.parent.visible && hit.object.userData.id !== thing.id && hit.distance < depth - 0.001)
   }
 
-  preferInscription(offset) {
-    const {anchor, box, viewport, footprint} = this.placement
+  preferInscription(address, offset) {
+    const {anchor, box, viewport, footprint} = this.placements.get(address)
     if (!inscriptionBox(offset, anchor, box, viewport, footprint)) return
-    this.offsets.get(this.selected).preferred = offset
+    this.offsets.get(address).preferred = offset
     this.placeLabels()
   }
 
-  moveInscription(event) {
+  moveInscription(event, address) {
     const grip = event.currentTarget
+    const placement = this.placements.get(address)
     if (event.type === "pointerdown") {
-      if (event.button !== 0 || !this.placement || this.inscriptionDrag) return
-      const state = this.offsets.get(this.selected)
-      this.inscriptionDrag = {id: event.pointerId, state, previous: {...state},
-        start: [event.clientX, event.clientY], offset: this.placement.box.offset}
+      if (event.button !== 0 || !placement || this.inscriptionDrag) return
+      const state = this.offsets.get(address)
+      this.inscriptionDrag = {id: event.pointerId, address, grip, state, previous: {...state},
+        start: [event.clientX, event.clientY], offset: placement.box.offset}
       grip.setPointerCapture(event.pointerId)
       return
     }
     const drag = this.inscriptionDrag
-    if (drag?.id !== event.pointerId) return
-    if (event.type === "pointerup") this.inscriptionDrag = null
-    else if (event.type === "pointermove" && this.placement) {
-      this.preferInscription([drag.offset[0] + event.clientX - drag.start[0],
+    if (drag?.id !== event.pointerId || drag.address !== address) return
+    if (event.type === "pointerup") {
+      this.inscriptionDrag = null
+      if (drag.state.preferred !== drag.previous.preferred)
+        this.saveSign(address, {offset: drag.state.preferred})
+    } else if (event.type === "pointermove" && placement) {
+      this.preferInscription(address, [drag.offset[0] + event.clientX - drag.start[0],
         drag.offset[1] + event.clientY - drag.start[1]])
     } else this.cancelInscription()
   }
@@ -534,19 +667,24 @@ class Aperture {
     if (!drag) return
     this.inscriptionDrag = null
     Object.assign(drag.state, drag.previous, {preferred: drag.previous.preferred})
-    const grip = this.element("move-inscription")
+    const grip = drag.grip
     if (grip.hasPointerCapture(drag.id)) grip.releasePointerCapture(drag.id)
     this.invalidate()
   }
 
-  keyInscription(event) {
-    if (!this.placement) return
+  keyInscription(event, address) {
+    const placement = this.placements.get(address)
+    if (!placement) return
+    const state = this.offsets.get(address)
     const steps = {ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -12], ArrowDown: [0, 12]}
     if (event.key === "Home") {
-      this.offsets.delete(this.selected)
+      Object.assign(state, {preferred: null, compact: null, expanded: null})
+      this.saveSign(address, {offset: null})
       this.placeLabels()
     } else if (steps[event.key]) {
-      this.preferInscription(this.placement.box.offset.map((value, i) => value + steps[event.key][i]))
+      const before = state.preferred
+      this.preferInscription(address, placement.box.offset.map((value, i) => value + steps[event.key][i]))
+      if (before !== state.preferred) this.saveSign(address, {offset: state.preferred})
     } else return
     event.preventDefault()
   }
@@ -573,10 +711,7 @@ class Aperture {
     this.aperture.dataset.selected = id
     this.element("pick-status").textContent = ""
     this.element("hit-choices").hidden = true
-    this.hook.pushEvent("at-rest-regard", {address: id}, ({context, refusal}) => {
-      if (refusal) this.element("pick-status").textContent = refusal
-      else this.receiveContext(context)
-    })
+    this.hook.pushEvent("at-rest-regard", {address: id}, reply => this.acceptReply(reply))
     if (!this.meshes || this.aperture.dataset.renderer === "fallback") return
     this.element("center").disabled = false
     this.element("isolate").disabled = false
@@ -584,17 +719,27 @@ class Aperture {
   }
 
   renderReadback(thing) {
-    this.wantsReadback ??= this.disclosure === "all"
-    this.element("thing").textContent = this.things.get(thing.id).label
-    this.element("thing").setAttribute("aria-label", `Show furnishing geometry · ${this.things.get(thing.id).label}`)
-    this.element("office").textContent = thing.standing
-    const source = this.element("source")
+    this.fillSign(this.things.get(thing.id), this.element("current"))
+    this.placeLabelsIfReady()
+  }
+
+  fillSign(thing, panel) {
+    panel.dataset.source = thing.id
+    const title = this.field(panel, "thing")
+    title.textContent = thing.label
+    title.setAttribute("aria-label", `Show furnishing geometry · ${thing.label}`)
+    this.field(panel, "office").textContent = thing.standing
+    const source = this.field(panel, "source")
     source.textContent = thing.source
-    const details = this.element("registration")
-    const {from, toward, axis, extent, basis} = thing.registration
-    const fields = [["World", thing.origin], ["Frame", this.context.frame]]
+    const details = this.field(panel, "registration")
+    const {from, toward, axis, extent, basis, normal, local, pan_trial, reciprocal, relation, bounds} = thing.registration
+    const fields = [["World", thing.origin], ["Frame", this.data.frame]]
     if (from) fields.push(["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent])
     if (Array.isArray(basis)) fields.push(["Ordered basis", basis])
+    if (normal) fields.push(["Outward normal", normal])
+    if (local) fields.push(["FOUR HERE", local], ["View B", reciprocal], ["Pan comparison", pan_trial])
+    if (bounds) fields.push(["Finite bounds", bounds])
+    if (relation) fields.push(["Common interval", relation.interval])
     details.replaceChildren(...fields.flatMap(([label, value]) => {
       const term = document.createElement("dt")
       const definition = document.createElement("dd")
@@ -602,7 +747,15 @@ class Aperture {
       definition.textContent = formatValue(value)
       return [term, definition]
     }))
-    this.placeLabelsIfReady()
+    const follow = this.field(panel, "follow")
+    const note = this.field(panel, "relation-note")
+    follow.hidden = !relation || panel !== this.element("current")
+    note.hidden = !relation
+    if (relation) {
+      follow.dataset.toward = relation.toward
+      follow.textContent = relation.office
+      note.textContent = relation.refusal
+    }
   }
 
   updateSelection() {
@@ -795,6 +948,7 @@ class Aperture {
   }
 
   destroy() {
+    this.sounding.destroy()
     this.abort.abort()
     this.observeDisclosure.disconnect()
     this.watchSize?.disconnect()

@@ -1,0 +1,91 @@
+import {Gain, Meter, Oscillator, getContext, getDestination, now, start} from "tone"
+
+export class AtRestSounding {
+  constructor(root, signal, save) {
+    this.root = root
+    this.save = save
+    this.preferences = {level: 25, muted: false}
+    this.voices = new Set()
+    const listen = (element, name, action) => element.addEventListener(name, action, {signal})
+    const control = name => root.querySelector(`[data-sound="${name}"]`)
+    this.enable = control("enable")
+    this.test = control("test")
+    this.mute = control("mute")
+    this.level = root.querySelector("output")
+    this.status = root.querySelector("[role='status']")
+    listen(this.enable, "click", event => this.resume(event))
+    listen(this.test, "click", event => { if (event.isTrusted) this.sound() })
+    listen(this.mute, "click", () => this.change({muted: !this.preferences.muted}))
+    listen(control("less"), "click", () => this.change({level: Math.max(0, this.preferences.level - 5)}))
+    listen(control("more"), "click", () => this.change({level: Math.min(100, this.preferences.level + 5)}))
+    this.render()
+  }
+
+  async resume(event) {
+    if (!event.isTrusted) return
+    try {
+      // Begin browser authorization in the trusted gesture, before any server work.
+      await start()
+      if (!this.output) {
+        this.context = getContext().rawContext
+        this.output = new Gain(0).connect(getDestination())
+        this.meter = new Meter({smoothing: 0})
+        this.output.connect(this.meter)
+        this.onState = () => this.render()
+        this.context.addEventListener("statechange", this.onState)
+      }
+      this.apply(this.preferences)
+    } catch {
+      this.unavailable = true
+      this.render()
+    }
+  }
+
+  apply(preferences) {
+    Object.assign(this.preferences, preferences)
+    const {level, muted} = this.preferences
+    this.output?.gain.rampTo(muted ? 0 : level * 0.0015, 0.025)
+    this.render()
+  }
+
+  change(preferences) {
+    this.apply(preferences)
+    this.save(preferences)
+  }
+
+  render() {
+    const running = this.context?.state === "running"
+    this.test.disabled = !running || this.preferences.muted || this.preferences.level === 0
+    this.enable.textContent = this.context ? "Resume SOUNDING" : "Enable SOUNDING"
+    this.enable.disabled = !!running
+    this.mute.setAttribute("aria-pressed", String(this.preferences.muted))
+    this.level.value = `${this.preferences.level}%`
+    this.status.textContent = this.unavailable ? "SOUNDING unavailable" : running
+      ? (this.preferences.muted ? "Muted" : "SOUNDING enabled")
+      : this.context ? "SOUNDING suspended" : "SOUNDING off"
+  }
+
+  sound() {
+    if (this.test.disabled || this.voices.size) return
+    const envelope = new Gain(0).connect(this.output)
+    const oscillator = new Oscillator(440, "sine").connect(envelope)
+    const time = now()
+    envelope.gain.setValueAtTime(0, time)
+    envelope.gain.linearRampToValueAtTime(1, time + 0.02)
+    envelope.gain.linearRampToValueAtTime(0, time + 0.24)
+    oscillator.onstop = () => {
+      if (!this.voices.delete(oscillator)) return
+      oscillator.dispose()
+      envelope.dispose()
+    }
+    this.voices.add(oscillator)
+    oscillator.start(time).stop(time + 0.26)
+  }
+
+  destroy() {
+    this.context?.removeEventListener("statechange", this.onState)
+    for (const oscillator of this.voices) oscillator.stop()
+    this.meter?.dispose()
+    this.output?.dispose()
+  }
+}

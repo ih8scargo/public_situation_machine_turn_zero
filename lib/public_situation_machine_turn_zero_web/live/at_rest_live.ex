@@ -1,7 +1,13 @@
 defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   use PublicSituationMachineTurnZeroWeb, :live_view
 
-  alias PublicSituationMachineTurnZero.Architecture.{AtRestScene, CardMotor, TheatreStanding}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestArrangement,
+    AtRestScene,
+    CardMotor,
+    TheatreStanding
+  }
+
   alias PublicSituationMachineTurnZero.Grounding
 
   @impl true
@@ -16,6 +22,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       ) do
     started = System.monotonic_time()
     scene = AtRestScene.read()
+    sources = Map.new(scene.things, &{&1.id, &1})
+    arrangements = AtRestArrangement.read(owner)
+    address = arrangements["_active"]
+
+    address =
+      if sources[address] && get_in(arrangements, [address, "source"]) == sources[address].source,
+        do: address
+
     elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
 
     if connected?(socket) do
@@ -31,9 +45,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scene: scene,
         scene_json: Jason.encode!(scene),
         scene_read_us: elapsed,
-        sources: Map.new(scene.things, &{&1.id, &1}),
+        sources: sources,
         scope: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
-        address: nil,
+        address: address,
         context: nil,
         disclosure: "hover"
       )
@@ -56,15 +70,61 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
       |> refresh_context()
 
-    {:reply, %{context: socket.assigns.context}, socket}
+    {:reply,
+     %{
+       context: socket.assigns.context,
+       arrangements: AtRestArrangement.read(socket.assigns.owner)
+     }, socket}
   end
 
   def handle_event("at-rest-regard", %{"address" => address}, socket) when is_binary(address) do
-    if Map.has_key?(socket.assigns.sources, address) do
-      socket = socket |> assign(:address, address) |> refresh_context()
-      {:reply, %{context: socket.assigns.context}, socket}
+    if thing = socket.assigns.sources[address] do
+      elect(socket, thing)
     else
       {:reply, %{refusal: "No registered Thing at this address."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-follow", params, socket) do
+    with true <- current_packet?(socket, params),
+         %{registration: %{relation: %{toward: toward}}} <-
+           socket.assigns.sources[socket.assigns.address],
+         true <- params["address"] == toward,
+         %{id: _} = destination <- socket.assigns.sources[toward] do
+      elect(socket, destination)
+    else
+      _ -> {:reply, %{refusal: "The directed reference is unavailable in this context."}, socket}
+    end
+  end
+
+  def handle_event(
+        "at-rest-arrange",
+        %{"address" => address, "changes" => changes} = params,
+        socket
+      ) do
+    with true <- current_packet?(socket, params),
+         %{source: source} <- socket.assigns.sources[address],
+         true <-
+           get_in(AtRestArrangement.read(socket.assigns.owner), [address, "source"]) == source,
+         true <-
+           is_map(changes) and
+             Enum.all?(Map.keys(changes), &(&1 in ~w(offset width expanded hidden))),
+         :ok <- AtRestArrangement.arrange(socket.assigns.owner, address, changes) do
+      {:reply, %{saved: true}, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "The arrangement does not match the current source and owner."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-sounding-preference", %{"changes" => changes} = params, socket) do
+    with true <- current_packet?(socket, params),
+         true <- is_map(changes) and Enum.all?(Map.keys(changes), &(&1 in ~w(muted level))),
+         :ok <- AtRestArrangement.arrange(socket.assigns.owner, "_sound", changes) do
+      {:reply, %{saved: true}, socket}
+    else
+      _ -> {:reply, %{refusal: "The SOUNDING preference is outside this session."}, socket}
     end
   end
 
@@ -85,6 +145,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       {:noreply, push_event(socket, "at-rest:context", socket.assigns.context)}
     end
+  end
+
+  defp current_packet?(socket, params) do
+    params["scope"] == socket.assigns.scope &&
+      params["geometry_revision"] == socket.assigns.scene.geometry_revision
+  end
+
+  defp elect(socket, thing) do
+    AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source)
+    socket = socket |> assign(:address, thing.id) |> refresh_context()
+
+    {:reply,
+     %{
+       context: socket.assigns.context,
+       arrangements: AtRestArrangement.read(socket.assigns.owner)
+     }, socket}
   end
 
   defp refresh_context(socket) do
