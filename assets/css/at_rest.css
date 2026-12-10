@@ -131,6 +131,22 @@
   white-space: nowrap;
 }
 
+.at-rest-labels > .at-rest-standing-origin,
+.at-rest-standing-mark {
+  background: #121f28ed;
+  border: 1px solid #527079;
+  border-radius: 0.4rem;
+  padding: 0.23em 0.6em;
+  font-size: 0.72rem;
+}
+
+.at-rest-labels > .at-rest-standing-origin {
+  inset: auto auto 0.65rem 0.65rem;
+  max-inline-size: calc(100% - 1.3rem);
+  translate: none;
+  white-space: normal;
+}
+
 .at-rest button,
 .at-rest summary {
   font: inherit;
@@ -431,6 +447,8 @@
 #at-rest-native-status { color: var(--muted); font-size: 0.78rem; }
 
 .at-rest-theatre-controls { display: flex; gap: 0.3rem; flex-wrap: wrap; padding-block: 0.25rem; }
+#at-rest-closure-tools fieldset { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+#at-rest-closure-tools legend { color: var(--muted); font-size: 0.78rem; }
 #at-rest-theatre-status { color: var(--muted); font-size: 0.78rem; }
 .at-rest-ribbon-controls > output,
 #at-rest-ribbon-status { color: var(--muted); font-size: 0.78rem; }

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFootings,
     AtRestOnOn,
+    AtRestSeatBack,
     AtRestSuccessor,
     AtRestStringing,
     FurnishingSurface,
@@ -24,9 +25,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     reference = ProjectioningManifold.reliable()
     table = Computatorium.registration().optics
     perch = NinthPerch.read()
-    [pocket | _] = CardThreshold.source()["pockets"]
-    [a, b, c, d] = sources["seat-back"].registration.corners
-    toward = ProjectioningManifold.square(pocket["center"], pocket["basis"], 2)["corners"]
 
     %{
       source: @revision,
@@ -49,18 +47,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       successor: AtRestSuccessor.read(cards, holding),
       material: AtRestStringing.read(cards, sources, holding),
       draft_occasion: FurnishingSurface.ordinary_occasion(cards),
-      seat_back: %{
-        source: sources["seat-back"].source,
-        wedgings: [[a, b, c], [a, c, d]],
-        toward_wedgings: triangles(toward),
-        here_here: pocket["center"],
-        pocket: pocket["key"],
-        mounted: false
-      }
+      seat_back: AtRestSeatBack.read(cards, sources)
     }
   end
-
-  defp triangles([a, b, c, d]), do: [[a, b, c], [a, c, d]]
 
   defp corners(points) do
     Enum.zip_with(

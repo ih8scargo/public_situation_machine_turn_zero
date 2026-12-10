@@ -18,6 +18,8 @@ export class RecursiveRegarding {
     this.section = "diorama"
     this.corner = null
     this.seat = false
+    this.seatReading = null
+    this.seatRefusal = null
     this.side = "A"
     this.footing = 0
     this.hold = "from"
@@ -34,6 +36,7 @@ export class RecursiveRegarding {
     this.onOn = null
     this.onOnRefusal = null
     this.onOnPreview = null
+    this.closure = null
     this.ray = new THREE.Raycaster()
     this.draw()
   }
@@ -41,7 +44,10 @@ export class RecursiveRegarding {
   control(action, value) {
     if (action === "framing-panel") this.section = value
     if (action === "framing-corner") this.corner = Number(value)
-    if (action === "framing-seat") this.seat = !this.seat
+    if (action === "framing-seat") {
+      this.seat = !this.seat
+      this.seatReading = this.seatRefusal = this.seatPrior = null
+    }
     if (action === "side") this.side = this.side === "A" ? "B" : "A"
     if (action === "coiling-footing") this.footing = Number(value)
     if (action === "coiling-source") this.nativeCoil = !this.nativeCoil
@@ -126,7 +132,7 @@ export class RecursiveRegarding {
     if (this.section === "coiling") return this.drawCoiling()
     if (this.section === "successor") return this.drawSuccessor()
     if (this.section === "stringing") return this.drawStringing()
-    const {volumes, four, divisions, body, voicing, transverse, ninth, five, seat_back: seat} = this.source
+    const {volumes, four, divisions, body, voicing, transverse, ninth, five} = this.source
     this.group.add(envelope(volumes.eight, color.outer), envelope(volumes.six, color.six),
       stroke(four.corners, color.four, outlined), stroke(transverse, color.six),
       stroke(ninth, color.four), stroke(five, color.outer), stroke(voicing, color.six))
@@ -141,13 +147,16 @@ export class RecursiveRegarding {
     if (this.corner !== null)
       for (const entry of this.source.chronology) this.group.add(marker(entry.point, color.active, .04))
     if (this.seat) {
+      const seat = this.seatReading ?? this.source.seat_back
       for (const wedge of seat.wedgings) this.group.add(stroke(wedge, color.active, outlined))
       for (const wedge of seat.toward_wedgings) this.group.add(stroke(wedge, color.six, outlined))
-      this.group.add(marker(seat.here_here, color.six, .07))
+      this.group.add(marker(seat.here_here, color.six, .05), marker(seat.from_here, color.four, .05),
+        marker(seat.over_across, color.active, .03), marker(seat.table, color.outer, .04))
     }
   }
 
   drawOnOn() {
+    if (this.closure) return this.drawClosure()
     const instrument = this.source.on_on
     const reading = this.onOn
     this.group.add(envelope(instrument.six, color.six),
@@ -169,6 +178,20 @@ export class RecursiveRegarding {
         marker(reading.tail.point, color.six, .06), marker(reading.grip, color.active, .06))
     }
     if (this.onOnPreview) this.group.add(marker(this.onOnPreview, color.active, .055))
+  }
+
+  drawClosure() {
+    const {fit, selected, light} = this.closure
+    for (const {opening, outside} of fit.interfaces)
+      this.group.add(stroke(opening, color.four, outlined), stroke(outside, color.outer, outlined))
+    for (const [key, carrier] of Object.entries(fit.carriers)) {
+      const ink = key === selected ? color.active : color.blocked
+      for (const section of carrier.section) this.group.add(stroke(section, ink, outlined))
+      const [near, far] = carrier.section
+      for (let i = 0; i < near.length; i++) this.group.add(stroke([near[i], far[i]], ink))
+    }
+    this.group.add(stroke([light.light_origin, light.a], color.six, comparison),
+      marker(light.a, color.six, .02), marker(fit.a, color.four, .015))
   }
 
   drawCoiling() {
@@ -224,13 +247,14 @@ export class RecursiveRegarding {
   }
 
   read() {
-    const {source, volumes, divisions, seat_back: seat, chronology, purchasing, table, gauge} = this.source
+    const {source, volumes, divisions, chronology, purchasing, table, gauge} = this.source
+    const seat = this.seatReading ?? this.source.seat_back
     if (this.section === "on-on") {
       const reading = this.onOn
       return {mode: "framing", section: this.section, source, side: this.side,
-        instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal,
+        instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
         occupied: this.source.coiling.interference,
-        status: this.onOnRefusal ?? (reading ?
+        status: this.onOnRefusal ?? (this.closure ? "Shared Ceiling and approaching Flooring · trial fit at the signed boundary." : reading ?
           `ON-ON station ${reading.station} · ${reading.fold}° · ${reading.reading}` :
           "FROM HERE · Take hold of the gold Bar and draw along it, or use the station controls.")}
     }
@@ -274,10 +298,15 @@ export class RecursiveRegarding {
           " Installed Valve and receiving fit remain open."}
     }
     const corner = this.source.corners[this.corner]
+    const receiver = seat.receivers.find(item => item.key === seat.pocket)
     return {mode: "framing", section: this.section, source, side: this.side, volumes, divisions,
       corner: corner && {location: corner.location, office: corner.office, point: corner[this.side.toLowerCase()]},
       chronology, seat: this.seat ? seat : null, purchasing, table, gauge,
-      status: this.seat ? "Seat-back · two prepared WEDGINGS · Pocketing-local HERE-HERE. The physical Seat remains in its signed stock." :
+      status: this.seat ? this.seatRefusal ?? (this.seatReading
+        ? `HERE-HERE · Pocketing ${receiver.ordinal} · signed Seat depth ${receiver.signed_seat_depth.toFixed(3)}. ` +
+          `Flat diagonal √2 · finite Seat chord ${seat.seat_chord.toFixed(6)}. ` +
+          "The direct Seat-back rays and opaque Monitor refuse mounted transfer."
+        : "Seat-back · two WEDGINGS · Regard an elected Pocketing from the held FROM HERE.") :
         corner ? `${corner.location} · ${corner.office} · ${chronology.length ? "signed TURN stack" : "no acquired TURN in this Holding"}.` :
           "FOUR Resolutioning · SIX RE-STEPPING · EIGHT enclosure. Table quarter divisions and midplane retain their signed World coordinates."}
   }

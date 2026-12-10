@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
+    AtRestClosure,
     AtRestStringing,
     AtRestTableGauge,
     Bearingings,
@@ -77,6 +78,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
          token: token(),
          approach: approach,
          prior: approach,
+         closure: nil,
          contact: nil,
          side: nil
        }}
@@ -112,11 +114,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         "token" => token,
         "operation" => "return"
       }) do
-    next = %{state | token: token(), approach: state.prior, contact: nil, side: nil}
+    next = %{state | token: token(), approach: state.prior, contact: nil, side: nil, closure: nil}
     {:ok, next, %{token: next.token, returned: true, station: state.prior.bar_scan}}
   end
 
-  def operate(%{revision: revision, token: token} = state, revision, %{
+  def operate(%{revision: revision, token: token, closure: nil} = state, revision, %{
         "token" => token,
         "operation" => "move",
         "station" => station,
@@ -157,6 +159,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   def operate(_, _, _),
     do: {:error, "The ON-ON election is stale. Recover the current signed source."}
+
+  def closure(
+        %{revision: revision, token: token, contact: [_ | _]} = state,
+        revision,
+        cards,
+        holding,
+        %{"token" => token} = params
+      ) do
+    with :ok <- eligible(cards, holding),
+         {:ok, closure} <- closure_step(state, cards, holding, params) do
+      next = %{state | closure: closure, token: token()}
+      {:ok, next, %{token: next.token, closure: AtRestClosure.read(closure)}}
+    end
+  end
+
+  def closure(_, _, _, _, _),
+    do: {:error, "Take the current signed ON-ON Purchase before re-referencing the Footings."}
+
+  defp closure_step(%{closure: nil} = state, cards, holding, %{"action" => "begin"}),
+    do: AtRestClosure.begin(cards, holding, state)
+
+  defp closure_step(%{closure: %{} = closure}, _cards, _holding, params),
+    do: AtRestClosure.operate(closure, params)
+
+  defp closure_step(_, _, _, _), do: {:error, "Open the held Footing fitting first."}
 
   defp subject(cards, proposal) do
     road = FurnishingSurface.road_registration(proposal)

@@ -592,6 +592,52 @@ class Aperture {
     const directed = selected?.registration.from ? selected : null
     this.place(this.element("directed-from"), directed, directed?.registration.from)
     this.place(this.element("directed-toward"), directed, directed?.registration.toward)
+    this.placeStanding()
+  }
+
+  placeStanding() {
+    const architecture = this.architecture
+    const origin = this.element("standing-origin")
+    const near = this.element("standing-near")
+    const far = this.element("standing-far")
+    const seated = architecture?.section === "diorama" && architecture.seat
+    const seat = seated && (architecture.seatReading ?? architecture.source.seat_back)
+    const onOn = architecture?.section === "on-on" && architecture.source.on_on
+    if (!seat && !onOn) {
+      origin.hidden = near.hidden = far.hidden = true
+      return
+    }
+
+    const status = this.standingMark((seat || onOn).from_here)
+    origin.hidden = false
+    let offset = ""
+    if (seat) {
+      this.standingMark(seat.here_here, near)
+      const regard = this.standingMark(seat.over_across, far)
+      if (regard !== "visible") offset = ` · OVER ACROSS ${regard}`
+    } else near.hidden = far.hidden = true
+    origin.textContent = `FROM HERE · ${status}${offset}`
+  }
+
+  standingMark(point, label) {
+    const world = vector(point)
+    const projected = world.clone().project(this.camera)
+    const within = Math.max(Math.abs(projected.x), Math.abs(projected.y), Math.abs(projected.z)) < .98
+    let status = "outside the aperture"
+    if (within) {
+      const direction = world.sub(this.camera.position)
+      const distance = direction.length()
+      this.ray.set(this.camera.position, direction.normalize())
+      const solid = this.opaqueParts.filter(part => part.parent.visible)
+      const occluded = this.ray.intersectObjects(solid, false).some(hit => hit.distance < distance - .01)
+      status = occluded ? "occluded" : "visible"
+    }
+    if (label) {
+      label.hidden = status !== "visible"
+      label.style.left = `${50 + projected.x * 50}%`
+      label.style.top = `${50 - projected.y * 50}%`
+    }
+    return status
   }
 
   placeLabelsIfReady() {
@@ -1536,6 +1582,11 @@ class Aperture {
       return
     }
     if (!this.architecture) return
+    if (action === "seat-receiver" || action === "seat-return") {
+      this.regardSeat(action, value)
+      return
+    }
+    if (action === "framing-seat") this.seatRequest = null
     if (action === "on-on-step") {
       const reading = this.architecture.onOn
       const contact = reading?.contact ?? this.architecture.source.on_on.bar.center
@@ -1544,6 +1595,16 @@ class Aperture {
     }
     if (action === "on-on-return") {
       this.requestOnOn("return")
+      return
+    }
+    if (action.startsWith("closure-")) {
+      const command = action.slice("closure-".length)
+      const data = {action: command, value}
+      if (command === "shift") {
+        const [relation, delta] = value.split(":")
+        Object.assign(data, {relation, delta: Number(delta)})
+      }
+      this.requestOnOn("closure", data)
       return
     }
     if (action === "on-on-source") {
@@ -1583,9 +1644,39 @@ class Aperture {
     this.renderArchitecture()
   }
 
+  regardSeat(action, value) {
+    const architecture = this.architecture
+    if (architecture.section !== "diorama" || !architecture.seat) return
+    if (action === "seat-return") {
+      architecture.seatReading = architecture.seatRefusal = null
+      if (architecture.seatPrior) this.model.view = architecture.seatPrior
+      architecture.seatPrior = null
+      this.seatRequest = null
+      architecture.draw()
+      this.renderArchitecture()
+      return
+    }
+
+    const receiver = architecture.source.seat_back.receivers[Number(value)]
+    const request = this.seatRequest = Symbol()
+    const context = this.context
+    const view = {...this.model.view, center: this.model.view.center.clone()}
+    this.sendPreference("at-rest-seat-back", {address: receiver.key}, reply => {
+      if (this.seatRequest !== request || this.context !== context || this.architecture !== architecture ||
+          architecture.section !== "diorama" || !architecture.seat) return
+      architecture.seatRefusal = reply.refusal ?? null
+      if (reply.source) {
+        architecture.seatPrior ??= view
+        architecture.seatReading = reply.source
+      }
+      architecture.draw()
+      this.renderArchitecture()
+    })
+  }
+
   purchaseOnOn(event) {
     const architecture = this.architecture
-    if (architecture?.section !== "on-on") return false
+    if (architecture?.section !== "on-on" || architecture.closure) return false
     const drag = this.onOnDrag
     if (event.type === "pointerdown") {
       if (!event.isPrimary || event.button !== 0 || event.target !== this.canvas ||
@@ -1664,10 +1755,19 @@ class Aperture {
         this.onOnPrior ??= view
         architecture.onOn = reply.reading
       }
+      if (reply.closure) {
+        const opening = !architecture.closure
+        architecture.closure = reply.closure
+        if (opening) {
+          const [x, y, z] = reply.closure.fit.a
+          this.viewFrom([x + .55, y + .4, z + .65], [x, y, z])
+        }
+      }
       if (reply.returned) {
         this.model.view = this.onOnPrior ?? this.model.view
         this.onOnPrior = null
         architecture.onOn = null
+        architecture.closure = null
       }
       if (reply.selectioning) this.sounding.selection(reply.selectioning)
       architecture.draw()
@@ -1684,6 +1784,7 @@ class Aperture {
     this.onOnPrior = null
     this.architecture.onOn = null
     this.architecture.onOnRefusal = null
+    this.architecture.closure = null
   }
 
   renderArchitecture(redraw = true) {
@@ -1707,8 +1808,15 @@ class Aperture {
         this.element("gallery-draft").value = reading.draft
     }
     if (reading.mode === "framing") {
+      this.element("seat-receivers").hidden = !reading.seat || !this.context?.native_iii.receipt
+      for (const choice of panel.querySelectorAll('[data-architecture="seat-receiver"]')) {
+        const receiver = reading.seat?.receivers[Number(choice.dataset.value)]
+        choice.setAttribute("aria-pressed", String(Boolean(receiver && reading.seat.pocket === receiver.key)))
+      }
+      panel.querySelector('[data-architecture="seat-return"]').disabled = !this.architecture.seatReading
       this.element("on-on-return").disabled = !reading.readback
       if (reading.section === "on-on") {
+        this.renderClosure(reading)
         const {bar, eye, light, half, piton} = reading.instrument
         const hit = sight => sight.hit ? `${sight.hit.inside ? "within face" : "outside face"} ` +
           `at ${formatValue(sight.hit.point)} · t ${formatValue(sight.hit.parameter)}` : "parallel"
@@ -1747,6 +1855,34 @@ class Aperture {
     if (this.element("architecture-status").textContent !== reading.status)
       this.element("architecture-status").textContent = reading.status
     if (redraw) this.invalidate()
+  }
+
+  renderClosure(reading) {
+    const closure = reading.closure
+    const tools = this.element("closure-tools")
+    tools.hidden = !closure
+    this.element("open-closure").disabled = !reading.readback || Boolean(closure)
+    this.element("on-on-back").disabled = Boolean(closure)
+    this.element("on-on-ahead").disabled = Boolean(closure)
+    if (!closure) return
+
+    for (const button of tools.querySelectorAll('[data-architecture="closure-hold"]')) {
+      button.disabled = closure.reclasp
+      button.setAttribute("aria-pressed", String(button.dataset.value === closure.hold))
+    }
+    for (const button of tools.querySelectorAll('[data-architecture="closure-shift"]'))
+      button.disabled = closure.reclasp || button.dataset.value.startsWith(`${closure.hold}:`)
+    tools.querySelector('[data-architecture="closure-reclasp"]').disabled = closure.reclasp
+    tools.querySelector('[data-architecture="closure-half"]').disabled = !closure.selected || closure.half === 2
+    const carrier = closure.fit.carriers[closure.selected]
+    const stations = closure.relations.map(at => at.index).join(" → ")
+    const light = closure.light.crossing
+    this.element("closure-reading").textContent = `FROM HERE ${formatValue(closure.from_here)}. ` +
+      `Native relations ${stations}. ${closure.reclasp ? "RE-CLASPING prepared." : `Holding ${closure.hold.toUpperCase()}.`} ` +
+      (carrier ? `Centered trial ${carrier.address} clears with margins ${formatValue(carrier.margins)}. ` : "Both occupied trial sections share this inlet. ") +
+      `HALF ${closure.half} · local ${formatValue(closure.light.local_height)}. ` +
+      `Light ${light?.parameter < 0 ? "reaches the Crossing plane behind its origin" : "awaits a qualified forward receiver"}. ` +
+      "Actual outer-stock mount and successor receipt remain open."
   }
 
   closeArchitecture(restorePresentation = true) {

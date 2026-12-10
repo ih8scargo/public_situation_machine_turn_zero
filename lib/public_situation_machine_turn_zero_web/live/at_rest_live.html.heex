@@ -43,6 +43,19 @@
               <span id="at-rest-hover" aria-hidden="true" hidden></span>
               <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
               <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
+              <span id="at-rest-standing-origin" class="at-rest-standing-origin" hidden></span>
+              <span
+                id="at-rest-standing-near"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              >HERE-HERE</span>
+              <span
+                id="at-rest-standing-far"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              >OVER ACROSS</span>
             </div>
             <div id="at-rest-current" class="at-rest-readback" hidden>
               <span class="at-rest-connection" data-field="connection" aria-hidden="true" hidden></span>
@@ -413,6 +426,21 @@
             <button type="button" data-architecture="framing-corner" data-value="0">Lower-left WEDGING</button>
             <button type="button" data-architecture="framing-corner" data-value="2">Upper-right WEDGING</button>
             <button type="button" data-architecture="framing-seat">Seat-back WEDGINGS</button>
+            <div class="at-rest-theatre-controls" id="at-rest-seat-receivers" hidden>
+              <button
+                type="button"
+                data-architecture="seat-receiver"
+                data-value="0"
+                aria-pressed="false"
+              >Regard Pocketing 1</button>
+              <button
+                type="button"
+                data-architecture="seat-receiver"
+                data-value="1"
+                aria-pressed="false"
+              >Regard Pocketing 2</button>
+              <button type="button" data-architecture="seat-return">Return to original HERE-HERE</button>
+            </div>
             <ol id="at-rest-framing-history" aria-label="Source TURNs, oldest beneath" hidden>
             </ol>
           </div>
@@ -450,6 +478,45 @@
               ON-ON source and limits
             </button>
             <p id="at-rest-on-on-detail" hidden></p>
+            <button
+              type="button"
+              id="at-rest-open-closure"
+              data-architecture="closure-begin"
+              disabled
+            >
+              Regard the adjoining Footing fit
+            </button>
+            <div class="at-rest-theatre-controls" id="at-rest-closure-tools" hidden>
+              <fieldset>
+                <legend>Hold one native relation</legend>
+                <%= for relation <- ~w(from through toward) do %>
+                  <button
+                    type="button"
+                    data-architecture="closure-hold"
+                    data-value={relation}
+                    aria-pressed="false"
+                  >Hold {String.upcase(relation)}</button>
+                <% end %>
+              </fieldset>
+              <fieldset>
+                <legend>Vary the remaining relations</legend>
+                <%= for relation <- ~w(from through toward), delta <- [-1, 1] do %>
+                  <button
+                    type="button"
+                    data-architecture="closure-shift"
+                    data-value={"#{relation}:#{delta}"}
+                  >{String.upcase(relation)} {if(delta > 0, do: "+1", else: "−1")}</button>
+                <% end %>
+              </fieldset>
+              <button type="button" data-architecture="closure-reclasp">Prepare RE-CLASPING</button>
+              <button type="button" data-architecture="closure-fit" data-value="first">Fit Footing /12</button>
+              <button type="button" data-architecture="closure-fit" data-value="second">Fit Footing /24</button>
+              <button type="button" data-architecture="closure-fit" data-value="coincident">Check both together</button>
+              <button type="button" data-architecture="closure-fit" data-value="offset">Check offset</button>
+              <button type="button" data-architecture="closure-half">Prepare next HALF</button>
+              <button type="button" data-architecture="closure-entry">Check successor eligibility</button>
+              <p id="at-rest-closure-reading"></p>
+            </div>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="coiling" hidden>
             <button type="button" data-architecture="coiling-footing" data-value="0">First Footing</button>

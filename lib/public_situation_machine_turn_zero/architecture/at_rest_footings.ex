@@ -51,7 +51,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFootings do
                 :width,
                 :thickness,
                 :material_length
-              ]),
+              ])
+              |> Map.put(:entry_sections, Enum.take(trial.sections, 2)),
             aperture: hd(trial.sections).corners,
             extent: 3,
             lanterns: Lanterning.footing_lights(),

@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestOnOn,
     AtRestRecursive,
     AtRestRibbon,
+    AtRestSeatBack,
     AtRestScene,
     AtRestStringing,
     CardMotor,
@@ -163,6 +164,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-seat-back", %{"address" => address} = params, socket) do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+    %{cards: cards, sources: sources, holding: holding, context: context} = socket.assigns
+
+    socket =
+      if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
+
+    if current_packet?(socket, params) do
+      case AtRestSeatBack.elect(cards, sources, holding, address) do
+        {:ok, source} -> {:reply, %{source: source}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      {:reply, %{refusal: "The Seat-back receiver revision is stale."}, socket}
+    end
+  end
+
   def handle_event("at-rest-on-on", params, socket) when is_map(params) do
     previous = socket.assigns.context
     socket = refresh_context(socket)
@@ -183,6 +202,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             {:ok, next} -> {:ok, next, %{token: next.token}}
             error -> error
           end
+
+        params["operation"] == "closure" ->
+          AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
 
         true ->
           AtRestOnOn.operate(state, context.receiver_revision, params)

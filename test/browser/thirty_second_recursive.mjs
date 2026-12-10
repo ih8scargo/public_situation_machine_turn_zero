@@ -290,6 +290,141 @@ try {
       assert.deepEqual(drawn.contact.slice(1),instrument.bar.center.slice(1))
       onOn = {movement:moved, controls, audio, capturedPointer:drawn.contact, canceledSilent:true,
         exactReturn:true, standing:fixtureStanding}
+
+      await press("closure-begin")
+      const waitClosure = () => page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).closure).then(handle => handle.jsonValue())
+      const starting = await waitClosure()
+      assert.deepEqual(starting.held,drawn.subject)
+      assert.deepEqual(starting.fit.a,[3,6,-2])
+      assert.ok(starting.fit.b.every((value,i) => Math.abs(value - [6,3.02,-5.6][i]) < 1e-12))
+      assert.deepEqual(starting.fit.normals,{a:[[0,1,0],[0,-1,0]],b:[[0,0,-1],[0,0,1]]})
+      assert.deepEqual(starting.fit.inside,[.3,.2])
+      assert.ok(Math.abs(starting.fit.contact_area - .0464) < 1e-12)
+      assert.equal(starting.fit.mounted,null)
+      assert.equal(starting.fit.receipt,null)
+      assert.equal(starting.ceiling.qualification.qualified,false)
+      assert.equal(starting.opening.mounted_entry,null)
+      const settle = async (action,value) => {
+        await press(action,value)
+        await page.waitForFunction(() => !window.liveSocket.owner(document.querySelector("#at-rest-hook"))
+          .getHook(document.querySelector("#at-rest-hook")).appliance.onOnRequest)
+        return read()
+      }
+      const holds = []
+      const relations = ["from","through","toward"]
+      for (const [i, name] of relations.entries()) {
+        const held = (await settle("closure-hold",name)).closure
+        assert.equal(held.hold,name)
+        assert.ok(await button("closure-shift",`${name}:1`).isDisabled())
+        for (const other of relations.filter(relation => relation !== name))
+          await settle("closure-shift",`${other}:1`)
+        const shifted = (await waitClosure()).relations
+        assert.deepEqual(shifted[i],held.relations[i])
+        assert.equal(shifted.filter((relation,index) => relation.index !== held.relations[index].index).length,2)
+        holds.push({held:name,before:held.relations,after:shifted})
+      }
+      const nativeRefusal = await hook.evaluate(async el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const send = params => new Promise(resolve => app.sendPreference("at-rest-on-on", {
+          operation:"closure", token:app.onOnToken, ...params
+        }, resolve))
+        return {stale:await send({action:"hold",value:"from",token:"stale"}),
+          held:await send({action:"shift",relation:"toward",delta:1})}
+      })
+      assert.match(nativeRefusal.stale.refusal,/current signed ON-ON/)
+      assert.match(nativeRefusal.held.refusal,/held TOWARD reference/)
+      assert.equal((await settle("closure-reclasp")).closure.reclasp,true)
+      const first = (await settle("closure-fit","first")).closure
+      assert.equal(first.selected,"first")
+      assert.ok(first.fit.carriers.first.centered_clear)
+      const offset = await settle("closure-fit","offset")
+      assert.match(offset.refused,/interferes with both collars/)
+      assert.deepEqual(offset.closure,first)
+      const coincident = await settle("closure-fit","coincident")
+      assert.match(coincident.refused,/Coincident Footings occupy the shared section/)
+      assert.deepEqual(coincident.closure,first)
+      const second = (await settle("closure-fit","second")).closure
+      assert.equal(second.selected,"second")
+      assert.ok(second.fit.carriers.second.centered_clear)
+      const half = (await settle("closure-half")).closure
+      assert.equal(half.light.local_height,11/12)
+      const full = (await settle("closure-half")).closure
+      assert.equal(full.light.local_height,1)
+      assert.equal(full.light.qualified,false)
+      assert.ok(full.light.crossing.parameter < 0)
+      assert.deepEqual(full.six,starting.six)
+      const premature = await settle("closure-entry")
+      assert.match(premature.refused,/outer-stock mount/)
+      assert.deepEqual(premature.closure,full)
+      assert.deepEqual(await standing(),fixtureStanding)
+      assert.equal(await hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.onOnAudio.count),2)
+      const back = await settle("on-on-return")
+      assert.equal(back.closure,null)
+      assert.equal(back.readback,null)
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, fixtureView)
+      assert.deepEqual(await standing(),fixtureStanding)
+      onOn.closure = {starting,holds,nativeRefusal,offset:offset.refused,coincident:coincident.refused,
+        half:half.light,full,premature:premature.refused,exactReturn:true,standing:fixtureStanding}
+
+      await press("framing-panel","diorama")
+      await press("framing-seat")
+      await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.view).center.join(",") === "3.6,1.8,-2.6")
+      const seatView = await view()
+      const seatOrigin = (await read()).seat
+      const regardPocket = async (index) => {
+        await press("seat-receiver",String(index))
+        return page.waitForFunction(index => {
+          const seat = JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading).seat
+          return seat && seat.pocket === seat.receivers[index].key &&
+            document.querySelector("#at-rest-architecture-status").textContent.includes("signed Seat depth") && seat
+        }, index).then(handle => handle.jsonValue())
+      }
+      const firstSeat = await regardPocket(0)
+      const secondSeat = await regardPocket(1)
+      assert.notEqual(secondSeat.pocket,firstSeat.pocket)
+      assert.deepEqual(firstSeat.from_here,secondSeat.from_here)
+      assert.deepEqual(firstSeat.wedgings,secondSeat.wedgings)
+      assert.equal(secondSeat.wedgings.length,2)
+      assert.equal(firstSeat.mounted,false)
+      assert.equal(secondSeat.mounted,false)
+      assert.ok(Math.abs(secondSeat.seat_chord - .955248659) < 1e-9)
+      const seatReceivers = [firstSeat.receivers[0],secondSeat.receivers[1]]
+      assert.deepEqual(seatReceivers.map(receiver => receiver.native_receipt),[true,false])
+      for (const receiver of seatReceivers) {
+        assert.ok(Math.abs(receiver.flat_diagonal - Math.SQRT2) < 1e-12)
+        assert.ok(receiver.seat_forward.parameter < 0)
+        assert.equal(receiver.seat_forward.inside,false)
+        assert.equal(receiver.seat_return.inside,false)
+        assert.equal(receiver.monitor_through,false)
+        assert.ok(receiver.target.every((value,i) => Math.abs(value - receiver.target_return[i]) < 1e-12))
+      }
+      const origin = page.locator("#at-rest-standing-origin")
+      assert.ok(await origin.isVisible())
+      assert.match(await origin.textContent(), /^FROM HERE · /)
+      const badSeat = await hook.evaluate(async el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const address = app.architecture.seatReading.pocket
+        const send = data => new Promise(resolve => app.hook.pushEvent("at-rest-seat-back", {
+          address, scope:app.context.scope, geometry_revision:app.context.geometry_revision,
+          receiver_revision:app.context.receiver_revision, ...data
+        }, resolve))
+        return {unrelated:await send({address:"unrelated"}), stale:await send({receiver_revision:[]})}
+      })
+      assert.match(badSeat.unrelated.refusal,/signed ROOMING/)
+      assert.match(badSeat.stale.refusal,/stale/)
+      assert.deepEqual((await read()).seat,secondSeat)
+      await canvas.scrollIntoViewIfNeeded()
+      await canvas.hover()
+      await page.mouse.wheel(0,60)
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view !== prior, seatView)
+      await press("seat-return")
+      assert.deepEqual((await read()).seat,seatOrigin)
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, seatView)
+      assert.deepEqual(await standing(),fixtureStanding)
+      onOn.seat = {receivers:seatReceivers,fromHere:secondSeat.from_here,seatChord:secondSeat.seat_chord,
+        badSeat,exactReturn:true}
     }
     assert.deepEqual(errors,[])
     results.push({viewport:[width,height], divisions:diorama.divisions, corners:4, twoWedgings:seat.wedgings.length,
