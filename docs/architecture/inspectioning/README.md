@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Passageways, embodied Purchase and WAISTBAND](earline-passageways-waistband/README.md) files the independent Recommendationing TOWARD Bill Fifteenth from the exact conjoint ON-ON and Convergence and Closure.
+
 [EARLINE · Centered Human Regarding and offset geometry](earline-centered-regarding/README.md) files the independent source Inspectioning and the proposal for recognizing FROM HERE alongside an offset Regard through the same aperture.
 
 [EARLINE · Independent Thirtieth Inspectioning](earline-thirtieth/README.md) files the sealed AT REST Regarding, source-addressed Human Furnishing findings, native reexecution and amendments FOR Bill's integrated Commissioning.

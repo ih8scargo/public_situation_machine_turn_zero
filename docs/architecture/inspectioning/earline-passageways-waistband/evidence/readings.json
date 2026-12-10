@@ -1,0 +1,1025 @@
+{
+  "reference": {
+    "seatedEye": [
+      3.0,
+      1.63,
+      -3.0
+    ],
+    "seatedLeftHip": [
+      3.187101451878825,
+      1.18,
+      -3.121679772085675
+    ],
+    "seatedRightHip": [
+      2.842418738324553,
+      1.18,
+      -3.0609029099022496
+    ],
+    "seatedSacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seatedSupport": [
+      3,
+      1,
+      -3
+    ]
+  },
+  "instrument": {
+    "limit": 5,
+    "bar": {
+      "id": "transverse-bar",
+      "source": "Computatorium.reference/0 · bar",
+      "center": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "endpoints": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ]
+    },
+    "from_here": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "eye": {
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+      "hit": {
+        "signed": 0.5130441023431512,
+        "point": [
+          3.0,
+          1.63,
+          -2.2882692307692305
+        ],
+        "parameter": 0.7117307692307696,
+        "inside": true,
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ]
+      },
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "light": {
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+      "hit": {
+        "signed": 0.6968493900160698,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "parameter": 1.5150842927500219,
+        "inside": false,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      },
+      "direction": [
+        -0.32103687352042604,
+        -0.2691058017993423,
+        0.9080294011088863
+      ]
+    }
+  },
+  "chest": [
+    3,
+    1.43,
+    -2.96
+  ],
+  "mouth": [
+    3,
+    1.568,
+    -2.9570000000000003
+  ],
+  "neck": [
+    3,
+    1.5,
+    -3.055
+  ],
+  "glass": {
+    "head": [
+      3.0,
+      2.4,
+      -1.025
+    ],
+    "bounds": [
+      [
+        2.2,
+        1.75,
+        -1.034
+      ],
+      [
+        3.8,
+        3.05,
+        -1.025
+      ]
+    ],
+    "basis": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "hand_comparisons": {
+    "gear_trial": {
+      "point": [
+        3,
+        1.5,
+        -3.5
+      ],
+      "chest_offset": [
+        0,
+        0.07000000000000006,
+        -0.54
+      ],
+      "distance": 0.5445181356024793
+    },
+    "wheel_historical": {
+      "point": [
+        3,
+        1.5,
+        -2.48
+      ],
+      "chest_offset": [
+        0,
+        0.07000000000000006,
+        0.48
+      ],
+      "distance": 0.4850773134253962
+    },
+    "pedal": {
+      "point": [
+        3.175,
+        1.1,
+        -3
+      ],
+      "chest_offset": [
+        0.17499999999999982,
+        -0.32999999999999985,
+        -0.040000000000000036
+      ],
+      "distance": 0.3756660751252365
+    },
+    "on_on_center": {
+      "point": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "chest_offset": [
+        0.0,
+        -0.33000000000000007,
+        1.96
+      ],
+      "distance": 1.9875864761061341
+    },
+    "on_on_plus_one": {
+      "point": [
+        3.4,
+        1.0999999999999999,
+        -1.0
+      ],
+      "chest_offset": [
+        0.3999999999999999,
+        -0.33000000000000007,
+        1.96
+      ],
+      "distance": 2.0274368054269902
+    },
+    "table_handle_nearest": {
+      "point": [
+        3.447258931182238,
+        1.025,
+        -1.4855848988902138
+      ],
+      "chest_offset": [
+        0.44725893118223814,
+        -0.405,
+        1.4744151011097861
+      ],
+      "distance": 1.5930993195349934
+    },
+    "horn_mouth_trial": {
+      "point": [
+        3,
+        1.6360000000000001,
+        -2.8590000000000004
+      ],
+      "chest_offset": [
+        0,
+        0.20600000000000018,
+        0.10099999999999953
+      ],
+      "distance": 0.2294275484766378
+    },
+    "second_cross": {
+      "point": [
+        3,
+        2.4,
+        -1
+      ],
+      "chest_offset": [
+        0,
+        0.97,
+        1.96
+      ],
+      "distance": 2.1868927728629037
+    }
+  },
+  "sight_line_stock": {
+    "gear_trial": [
+      {
+        "id": "cb:seat-back",
+        "interval": [
+          0.7037037037037035,
+          0.8148148148148147
+        ]
+      }
+    ],
+    "wheel_historical": [],
+    "pedal": [
+      {
+        "id": "cb:seat",
+        "interval": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "on_on_center": [],
+    "on_on_plus_one": [],
+    "table_handle_nearest": [],
+    "horn_mouth_trial": [],
+    "second_cross": [
+      {
+        "id": "cb:monitor",
+        "interval": [
+          0.9948979591836735,
+          1.0
+        ]
+      },
+      {
+        "id": "cb:glass",
+        "interval": [
+          0.9826530612244898,
+          0.9872448979591837
+        ]
+      }
+    ]
+  },
+  "wheel_trial_point_radius": 0.6129437168288782,
+  "horn_mouth_delta": [
+    0,
+    0.06800000000000006,
+    0.09799999999999986
+  ],
+  "table_handle_axis": [
+    1,
+    0.0,
+    0
+  ],
+  "glass_trials": [
+    {
+      "label": "Center",
+      "address": [
+        0,
+        0
+      ],
+      "two": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "stock_hit": [
+        3.0050960794409405,
+        2.3966199847859277,
+        -1.0295
+      ],
+      "computational": true,
+      "physical": false,
+      "reciprocal_error": 0.0
+    },
+    {
+      "label": "Interior",
+      "address": [
+        0.1,
+        -0.05
+      ],
+      "two": [
+        4.097612169779255,
+        1.5799999999999998,
+        -1.9727475846937736
+      ],
+      "stock_hit": [
+        3.1047367620202984,
+        2.3463439632493293,
+        -1.0295
+      ],
+      "computational": true,
+      "physical": false,
+      "reciprocal_error": 2.220446049250313e-16
+    },
+    {
+      "label": "Finite receiver refusal",
+      "address": [
+        0.2,
+        0
+      ],
+      "two": [
+        4.034288390753529,
+        1.63,
+        -1.8953518547734416
+      ],
+      "stock_hit": [
+        3.204313540251337,
+        2.3960188514782885,
+        -1.0295
+      ],
+      "computational": false,
+      "physical": false,
+      "reciprocal_error": 0.0
+    },
+    {
+      "label": "Lower-left XT",
+      "address": [
+        -1,
+        -1
+      ],
+      "two": [
+        4.794173739062244,
+        0.6299999999999999,
+        -2.8241006138174267
+      ],
+      "stock_hit": null,
+      "computational": false,
+      "physical": false,
+      "reciprocal_error": 0.0
+    }
+  ],
+  "rail": [
+    {
+      "id": "vertical-rail-0",
+      "source": "source-world.json#/fixed/post/0",
+      "point": [
+        3,
+        0,
+        -3
+      ],
+      "ordinal": "ZERO"
+    },
+    {
+      "id": "vertical-rail-1",
+      "source": "source-world.json#/fixed/zero_one/2",
+      "point": [
+        3,
+        1,
+        -3
+      ],
+      "ordinal": "ONE"
+    },
+    {
+      "id": "vertical-rail-2",
+      "source": "civic-registration.json#/registration/eye",
+      "point": [
+        3,
+        1.63,
+        -3
+      ],
+      "ordinal": "TWO"
+    },
+    {
+      "id": "vertical-rail-3",
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+      "point": [
+        3,
+        3,
+        -3
+      ],
+      "ordinal": "THREE"
+    },
+    {
+      "id": "vertical-rail-4",
+      "source": "source-world.json#/eight",
+      "point": [
+        3,
+        4.0,
+        -3
+      ],
+      "ordinal": "FOUR"
+    },
+    {
+      "id": "vertical-rail-5",
+      "source": "source-world.json#/fixed/post/1",
+      "point": [
+        3,
+        5,
+        -3
+      ],
+      "ordinal": "FIVE"
+    },
+    {
+      "id": "vertical-rail-6",
+      "source": "source-world.json#/six/1",
+      "point": [
+        3,
+        6,
+        -3
+      ],
+      "ordinal": "SIX"
+    },
+    {
+      "id": "vertical-rail-7",
+      "source": "source-world.json#/six/1 → /eight/1",
+      "point": [
+        3,
+        6.666666666666667,
+        -3
+      ],
+      "ordinal": "SEVEN"
+    },
+    {
+      "id": "vertical-rail-8",
+      "source": "source-world.json#/six/1 → /eight/1",
+      "point": [
+        3,
+        7.333333333333333,
+        -3
+      ],
+      "ordinal": "EIGHT"
+    },
+    {
+      "id": "vertical-rail-9",
+      "source": "source-world.json#/eight/1",
+      "point": [
+        3,
+        8,
+        -3
+      ],
+      "ordinal": "NINE"
+    }
+  ],
+  "rail_cards": [
+    {
+      "id": "landinging",
+      "label": "STANDINGING LANDINGING",
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "source": "civic-registration.json#/registration/landinging",
+      "point": [
+        3,
+        1,
+        -3
+      ],
+      "office": "GROUNDING EN-STANDING-MENTING"
+    },
+    {
+      "id": "groundward",
+      "label": "Groundward Regarding",
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "source": "responsive-registration.json#/floor",
+      "point": [
+        5.717356518251885,
+        0,
+        0.9430402395075528
+      ],
+      "office": "Steering"
+    },
+    {
+      "id": "here-square",
+      "label": "HERE Square",
+      "origin": [
+        1,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      "source": "responsive-registration.json#/screens/here",
+      "point": [
+        5,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      "office": "Particularizationing"
+    },
+    {
+      "id": "waistband",
+      "label": "Waistband · FOUR Squares",
+      "origin": [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "source": "FurnishingSurface.geometry/1 · seam",
+      "point": [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "office": "RE-CLASPING and STAGING"
+    },
+    {
+      "id": "gallery",
+      "label": "LONGHOUSE Gallery",
+      "origin": [
+        3.599016785511102,
+        0,
+        -2.7900483240285636
+      ],
+      "source": "civic-registration.json#/wedgings/0",
+      "point": [
+        6.294243704427226,
+        2.05,
+        0.23795590084880286
+      ],
+      "office": "ROUNDABOUT Gallery Regarding"
+    },
+    {
+      "id": "footing",
+      "label": "Little ROUNDING Footing",
+      "origin": [
+        3,
+        3.936396103067893,
+        -0.3636038969321074
+      ],
+      "source": "twentieth-c-relationings.json#/tongue/footing",
+      "point": [
+        3,
+        4.007106781186548,
+        -0.29289321881345265
+      ],
+      "office": "RE-STEPPING"
+    },
+    {
+      "id": "table",
+      "label": "RE-Surfacing Table",
+      "origin": [
+        6,
+        3,
+        -2
+      ],
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers/tableSurface",
+      "point": [
+        6,
+        3.02,
+        -2
+      ],
+      "office": "Fashioning"
+    },
+    {
+      "id": "human-consoling",
+      "label": "Human Consoling · FROM DOWN UNDER",
+      "origin": [
+        3,
+        1.7,
+        -1
+      ],
+      "source": "TheatreStanding.referent/1 · understage",
+      "point": [
+        3,
+        1,
+        -3
+      ],
+      "office": "Reciprocal OUT-Reading-Menting"
+    },
+    {
+      "id": "cob-consoling",
+      "label": "COB Consoling",
+      "origin": [
+        3,
+        1,
+        -3
+      ],
+      "source": "civic-registration.json#/registration/cob",
+      "point": [
+        3,
+        6.13,
+        1.5
+      ],
+      "office": "Regarding beside the Human"
+    },
+    {
+      "id": "projectioning-cross",
+      "label": "Projectioning Cross",
+      "origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "source": "civic-registration.json#/cross",
+      "point": [
+        3,
+        2.4,
+        -1
+      ],
+      "office": "Election TOWARD FOUR"
+    },
+    {
+      "id": "stage",
+      "label": "Situationing Stage",
+      "origin": [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      "source": "responsive-registration.json#/screens/apron",
+      "point": [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      "office": "Regarding the projection"
+    },
+    {
+      "id": "flat-ninth",
+      "label": "Flat Presentationing · NINTH Perch",
+      "origin": [
+        3,
+        8,
+        -3
+      ],
+      "source": "perch-plates/measurements.json#/perchTrial",
+      "point": [
+        4.5,
+        8.0,
+        0.0
+      ],
+      "office": "Regarding level material"
+    },
+    {
+      "id": "understage",
+      "label": "UNDERSTAGE",
+      "origin": [
+        1,
+        -1.2239117953136969,
+        -0.3707755036979177
+      ],
+      "source": "responsive-registration.json#/screens/down",
+      "point": [
+        3,
+        1.7,
+        -1
+      ],
+      "office": "Prospective WEDGING"
+    },
+    {
+      "id": "toy-box",
+      "label": "Toy Box",
+      "origin": [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "source": "civic-registration.json#/registration/monitor",
+      "point": [
+        3,
+        2.4,
+        -1.01
+      ],
+      "office": "PRETENDING"
+    },
+    {
+      "id": "post",
+      "label": "Post · ZERO THROUGH NINE",
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "source": "civic-registration.json#/registration/seat",
+      "point": [
+        3,
+        1,
+        -3
+      ],
+      "office": "Standing through the seated locality"
+    }
+  ],
+  "perch": {
+    "origin": [
+      1.97,
+      3.91,
+      -1.0
+    ],
+    "eighth_reference": [
+      4.5,
+      6.5,
+      1.5
+    ]
+  },
+  "axle_trial": {
+    "origin": [
+      3,
+      0.12,
+      -3
+    ],
+    "width": 0.1200000000000001,
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "bore": 0.2,
+    "axial_interval": [
+      0.12,
+      0.16
+    ],
+    "inverse_residual": 4.652682298944613e-16
+  },
+  "sections": {
+    "guide": {
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "degrees": 0,
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "width": 0
+    },
+    "here": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "extent": 4
+    },
+    "monitor": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "center": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.6,
+          -1.0
+        ]
+      ],
+      "extent": 4
+    },
+    "seam": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ]
+    ],
+    "staging": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0.7071067811865469,
+          0.707106781186548
+        ],
+        [
+          0.0,
+          -0.707106781186548,
+          0.7071067811865469
+        ]
+      ],
+      "center": [
+        3.0,
+        3.8142135623730935,
+        0.41421356237309603
+      ],
+      "corners": [
+        [
+          1.0,
+          2.3999999999999995,
+          -1.0
+        ],
+        [
+          5.0,
+          2.3999999999999995,
+          -1.0
+        ],
+        [
+          5.0,
+          5.2284271247461875,
+          1.828427124746192
+        ],
+        [
+          1.0,
+          5.2284271247461875,
+          1.828427124746192
+        ]
+      ],
+      "extent": 4
+    }
+  },
+  "square_corners": [
+    {
+      "a": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "b": [
+        4.0,
+        4.02,
+        -2.0
+      ],
+      "recovered": [
+        1.0,
+        2.4,
+        -1.0
+      ]
+    },
+    {
+      "a": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "b": [
+        8.0,
+        4.02,
+        -2.0
+      ],
+      "recovered": [
+        5.0,
+        2.4,
+        -1.0
+      ]
+    },
+    {
+      "a": [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      "b": [
+        8.0,
+        0.019999999999999574,
+        -2.0
+      ],
+      "recovered": [
+        5.0,
+        2.4,
+        -5.0
+      ]
+    },
+    {
+      "a": [
+        1.0,
+        2.4,
+        -5.0
+      ],
+      "b": [
+        4.0,
+        0.019999999999999574,
+        -2.0
+      ],
+      "recovered": [
+        1.0,
+        2.4,
+        -5.0
+      ]
+    }
+  ]
+}
