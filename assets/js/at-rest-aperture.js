@@ -477,6 +477,7 @@ class Aperture {
   cancelInput() {
     this.cancelRibbonPurchase()
     this.cancelNinthDrag()
+    this.cancelOnOnDrag()
     this.cancelRehearsalGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
@@ -1252,6 +1253,7 @@ class Aperture {
   }
 
   pointer(event) {
+    if (this.purchaseOnOn(event)) return
     const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
     if (purchased || this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
@@ -1534,6 +1536,28 @@ class Aperture {
       return
     }
     if (!this.architecture) return
+    if (action === "on-on-step") {
+      const reading = this.architecture.onOn
+      const contact = reading?.contact ?? this.architecture.source.on_on.bar.center
+      this.moveOnOn((reading?.station ?? this.architecture.source.on_on.station) + Number(value), contact)
+      return
+    }
+    if (action === "on-on-return") {
+      this.requestOnOn("return")
+      return
+    }
+    if (action === "on-on-source") {
+      const detail = this.element("on-on-detail")
+      detail.hidden = !detail.hidden
+      this.element("architecture").querySelector('[data-architecture="on-on-source"]')
+        .setAttribute("aria-expanded", String(!detail.hidden))
+      return
+    }
+    if (this.architecture.section === "on-on" && ["side", "framing-panel"].includes(action)) {
+      this.cancelOnOnDrag()
+      if (action === "side" && (this.architecture.onOn || this.onOnRequest)) return
+      if (action === "framing-panel" && value !== "on-on") this.resetOnOn()
+    }
     if (action === "stringing-save") {
       const reading = this.architecture.read()
       if (!reading.material?.eligible) return
@@ -1559,6 +1583,109 @@ class Aperture {
     this.renderArchitecture()
   }
 
+  purchaseOnOn(event) {
+    const architecture = this.architecture
+    if (architecture?.section !== "on-on") return false
+    const drag = this.onOnDrag
+    if (event.type === "pointerdown") {
+      if (!event.isPrimary || event.button !== 0 || event.target !== this.canvas ||
+          drag || this.onOnRequest) return false
+      const [from, toward] = architecture.source.on_on.bar.endpoints.map(vector)
+      const bounds = this.canvas.getBoundingClientRect()
+      const ndc = new THREE.Vector2(2 * (event.clientX - bounds.left) / bounds.width - 1,
+        1 - 2 * (event.clientY - bounds.top) / bounds.height)
+      this.ray.setFromCamera(ndc, this.camera)
+      const contact = new THREE.Vector3()
+      this.ray.ray.distanceSqToSegment(from, toward, undefined, contact)
+      const hit = contact.clone().project(this.camera)
+      if (Math.hypot((hit.x - ndc.x) * bounds.width / 2, (hit.y - ndc.y) * bounds.height / 2) > 12)
+        return false
+      from.project(this.camera)
+      toward.project(this.camera)
+      const axis = new THREE.Vector2((toward.x - from.x) * bounds.width / 2,
+        (from.y - toward.y) * bounds.height / 2)
+      const span = axis.length()
+      if (span < 16) return false
+      const station = architecture.onOn?.station ?? architecture.source.on_on.station
+      this.onOnDrag = {id: event.pointerId, start: [event.clientX, event.clientY],
+        axis: axis.normalize(), span, point: architecture.onOn?.contact ?? contact.toArray(),
+        station, current: station}
+      this.aperture.setPointerCapture(event.pointerId)
+      return true
+    }
+    if (drag?.id !== event.pointerId) return false
+    if (event.type === "pointermove") {
+      const displacement = new THREE.Vector2(event.clientX - drag.start[0], event.clientY - drag.start[1])
+      drag.current = drag.station + Math.round(displacement.dot(drag.axis) * 6 / drag.span)
+      const [left, right] = architecture.source.on_on.bar.endpoints.map(vector)
+      const fraction = Math.min(1, Math.max(0, .5 + drag.current / 6))
+      architecture.onOnPreview = left.lerp(right, fraction).toArray()
+      architecture.draw()
+      this.invalidate()
+    } else {
+      this.cancelOnOnDrag()
+      if (event.type === "pointerup" && drag.current !== drag.station) this.moveOnOn(drag.current, drag.point)
+    }
+    return true
+  }
+
+  cancelOnOnDrag() {
+    const drag = this.onOnDrag
+    if (!drag) return
+    this.onOnDrag = null
+    if (this.aperture.hasPointerCapture(drag.id)) this.aperture.releasePointerCapture(drag.id)
+    this.architecture.onOnPreview = null
+    this.architecture.draw()
+    this.invalidate()
+  }
+
+  moveOnOn(station, point) {
+    if (this.onOnRequest || this.architecture?.section !== "on-on") return
+    const {bar} = this.architecture.source.on_on
+    const input = {station, point, source: bar.source, side: this.architecture.side}
+    if (this.onOnToken) this.requestOnOn("move", input)
+    else this.requestOnOn("begin", {}, () => this.requestOnOn("move", input))
+  }
+
+  requestOnOn(operation, data = {}, then) {
+    if (this.onOnRequest) return
+    const architecture = this.architecture
+    const request = this.onOnRequest = Symbol()
+    const context = this.context
+    const view = operation === "move" && !architecture.onOn ?
+      {...this.model.view, center: this.model.view.center.clone()} : null
+    this.sendPreference("at-rest-on-on", {operation, token: this.onOnToken, ...data}, reply => {
+      if (this.onOnRequest !== request) return
+      this.onOnRequest = null
+      if (this.context !== context || this.architecture !== architecture || architecture.section !== "on-on") return
+      if (reply.token) this.onOnToken = reply.token
+      architecture.onOnRefusal = reply.refusal ?? null
+      if (reply.reading) {
+        this.onOnPrior ??= view
+        architecture.onOn = reply.reading
+      }
+      if (reply.returned) {
+        this.model.view = this.onOnPrior ?? this.model.view
+        this.onOnPrior = null
+        architecture.onOn = null
+      }
+      if (reply.selectioning) this.sounding.selection(reply.selectioning)
+      architecture.draw()
+      this.renderArchitecture()
+      if (reply.token) then?.()
+    })
+  }
+
+  resetOnOn() {
+    this.cancelOnOnDrag()
+    if (this.onOnToken) this.sendPreference("at-rest-on-on", {operation: "return", token: this.onOnToken}, () => {})
+    this.onOnRequest = null
+    this.onOnToken = null
+    this.onOnPrior = null
+    this.architecture.onOn = null
+    this.architecture.onOnRefusal = null
+  }
+
   renderArchitecture(redraw = true) {
     const reading = this.architecture.read()
     this.aperture.dataset.architectureReading = JSON.stringify(reading)
@@ -1580,6 +1707,18 @@ class Aperture {
         this.element("gallery-draft").value = reading.draft
     }
     if (reading.mode === "framing") {
+      this.element("on-on-return").disabled = !reading.readback
+      if (reading.section === "on-on") {
+        const {bar, eye, light, half, piton} = reading.instrument
+        const hit = sight => sight.hit ? `${sight.hit.inside ? "within face" : "outside face"} ` +
+          `at ${formatValue(sight.hit.point)} · t ${formatValue(sight.hit.parameter)}` : "parallel"
+        const receivers = reading.readback?.receivers.map(receiver =>
+          `${receiver.office} ${receiver.finite ? "finite hit" : "finite refusal"} at ${receiver.source}`)
+        this.element("on-on-detail").textContent = `${bar.source}. Eye ${hit(eye)}. ` +
+          `Projectioning Light ${hit(light)}. Table HALF ${half.extent}. ` +
+          (receivers ? `${receivers.join(". ")}. Mounted passage held. ` : "") +
+          `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal}`
+      }
       const list = this.element("framing-history")
       this.element("coiling-alternatives").hidden = reading.condition !== "unclasped"
       panel.querySelector('[data-architecture="successor-floor"]').disabled = !reading.ceiling?.prepared || !reading.preparedCount
@@ -1613,6 +1752,7 @@ class Aperture {
   closeArchitecture(restorePresentation = true) {
     this.architectureRequest = null
     if (!this.architecture) return
+    if (this.architecture.section === "on-on") this.resetOnOn()
     const group = this.architecture.group
     group.removeFromParent()
     discard(group)

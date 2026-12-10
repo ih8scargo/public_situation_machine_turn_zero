@@ -114,7 +114,23 @@ try {
     assert.deepEqual(await standing(),before)
     assert.equal(await root.locator("canvas").count(),1)
 
+    await press("open","framing")
+    await opened()
+    await press("framing-panel","on-on")
+    const instrument = (await read()).instrument
+    assert.equal(instrument.eye.hit.inside,true)
+    assert.ok(instrument.eye.hit.parameter > 0)
+    assert.equal(instrument.light.hit.inside,false)
+    assert.equal(instrument.half.extent,-.5)
+    await press("on-on-step","1")
+    await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+      .dataset.architectureReading).refused?.includes("Holding"))
+    assert.equal((await read()).readback,null)
+    await press("return")
+    await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, original)
+
     let drafting
+    let onOn
     if (width === 1180) {
       await panel.locator("summary").press("Enter")
       await native.locator("summary").press("Enter")
@@ -164,12 +180,122 @@ try {
       await signedDraft()
       assert.equal((await read()).material.draft_revision,saved.draft_revision)
       drafting = {revision:saved.draft_revision, road:saved.section.road, pocket:saved.pocket, recovered:true}
+
+      const fixtureStanding = await standing()
+      await press("framing-panel","on-on")
+      await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.view).center.join(",") === "3,2,-1.05")
+      const fixtureView = await view()
+      const hook = page.locator("#at-rest-hook")
+      const enable = page.locator('#at-rest-sounding [data-sound="enable"]')
+      await enable.press("Enter")
+      await page.waitForFunction(() => document.querySelector("#at-rest-sounding [role=status]")
+        .textContent === "SOUNDING enabled")
+      await hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const play = app.sounding.play.bind(app.sounding)
+        app.onOnAudio = {count:0, peak:0}
+        app.sounding.play = (...args) => {
+          play(...args)
+          app.onOnAudio.count++
+          const meterUntil = performance.now() + 200
+          function meter() {
+            app.onOnAudio.peak = Math.max(app.onOnAudio.peak, 10 ** (app.sounding.meter.getValue() / 20))
+            if (performance.now() < meterUntil) requestAnimationFrame(meter)
+          }
+          requestAnimationFrame(meter)
+        }
+      })
+      await press("on-on-step","1")
+      const moved = await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).readback).then(handle => handle.jsonValue())
+      assert.equal(moved.station,1)
+      assert.ok(Math.abs(moved.fold - 9) < 1e-12)
+      assert.ok(moved.grip.every((n,i) => Math.abs(n - [3.4,1.1,-1][i]) < 1e-12))
+      assert.notDeepEqual(moved.section,moved.original)
+      assert.ok(moved.return_residual < 1e-12)
+      assert.equal(moved.subject.revision,saved.draft_revision)
+      assert.equal(moved.subject.source.road,saved.section.road)
+      assert.deepEqual(moved.tail,saved.section.tail)
+      assert.deepEqual(moved.receivers.map(receiver => receiver.office),["TWO–THREE","THREE–FOUR"])
+      assert.ok(moved.receivers.every(receiver => !receiver.mounted && receiver.returned.length === 2))
+      await page.waitForFunction(() => window.liveSocket.owner(document.querySelector("#at-rest-hook"))
+        .getHook(document.querySelector("#at-rest-hook")).appliance.onOnAudio.peak > 0)
+
+      const controls = await hook.evaluate(async el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const bar = app.architecture.source.on_on.bar
+        const token = app.onOnToken
+        const request = (params) => new Promise(resolve => app.sendPreference("at-rest-on-on", {
+          operation:"move", token, point:bar.center, side:"A", source:bar.source, ...params
+        }, resolve))
+        return {outer:await request({station:6}), duplicate:await request({station:1}),
+          unrelated:await request({station:2,source:"table"}), stale:await request({station:2,token:"old"}),
+          missed:await request({station:2,point:[3,1.1,-1.1]})}
+      })
+      assert.match(controls.outer.refusal,/signed Bar limits/)
+      assert.match(controls.duplicate.refusal,/already at that station/)
+      assert.match(controls.unrelated.refusal,/finite Bar contact/)
+      assert.match(controls.stale.refusal,/stale/)
+      assert.match(controls.missed.refusal,/finite Bar contact/)
+      assert.ok(Object.values(controls).every(result => !result.selectioning && !result.reading))
+      assert.deepEqual((await read()).readback,moved)
+      const audio = await hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.onOnAudio)
+      assert.equal(audio.count,1)
+      await canvas.scrollIntoViewIfNeeded()
+      await canvas.hover()
+      await page.mouse.wheel(0,80)
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view !== prior, fixtureView)
+      await press("on-on-return")
+      await page.waitForFunction(() => !JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).readback)
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, fixtureView)
+      assert.deepEqual(await standing(),fixtureStanding)
+
+      const points = await hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const {center,endpoints:[,toward]} = app.architecture.source.on_on.bar
+        return [center,toward].map(point => {
+          const bounds = app.canvas.getBoundingClientRect()
+          const ndc = app.camera.position.clone().fromArray(point).project(app.camera)
+          return [bounds.left + (ndc.x + 1) * bounds.width / 2, bounds.top + (1 - ndc.y) * bounds.height / 2]
+        })
+      })
+      const [[x,y],[endX,endY]] = points
+      const to = [x + (endX - x) / 3,y + (endY - y) / 3]
+      await page.mouse.move(x,y)
+      await page.mouse.down()
+      await page.mouse.move(...to)
+      assert.equal((await read()).readback,null)
+      await hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        assertCapture(app)
+        app.aperture.dispatchEvent(new PointerEvent("pointercancel", {pointerId:app.onOnDrag.id}))
+        function assertCapture(app) {
+          if (!app.onOnDrag || !app.aperture.hasPointerCapture(app.onOnDrag.id))
+            throw new Error("ON-ON did not capture the selected Bar contact")
+        }
+      })
+      await page.mouse.up()
+      assert.equal((await read()).readback,null)
+      assert.equal(await hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.onOnAudio.count),1)
+      await page.mouse.move(x,y)
+      await page.mouse.down()
+      await page.mouse.move(...to)
+      await page.mouse.up()
+      const drawn = await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).readback).then(handle => handle.jsonValue())
+      assert.equal(drawn.station,1)
+      assert.ok(Math.abs(drawn.contact[0] - instrument.bar.center[0]) < .06)
+      assert.deepEqual(drawn.contact.slice(1),instrument.bar.center.slice(1))
+      onOn = {movement:moved, controls, audio, capturedPointer:drawn.contact, canceledSilent:true,
+        exactReturn:true, standing:fixtureStanding}
     }
     assert.deepEqual(errors,[])
     results.push({viewport:[width,height], divisions:diorama.divisions, corners:4, twoWedgings:seat.wedgings.length,
       footings:coiling.footings, commonAperture:coiling.interference, prospectiveClosure:next.ceiling,
       prospectiveOpening:next.opening, pockets:next.pockets, seamContact:contact.point, seamMiss:missed.residual,
-      drafting, exactReturn:true, standing:before})
+      drafting, onOn, exactReturn:true, standing:before})
     await page.close()
   }
 } finally { await browser.close() }

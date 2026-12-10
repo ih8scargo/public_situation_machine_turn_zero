@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFootings,
+    AtRestOnOn,
     AtRestSuccessor,
     AtRestStringing,
     FurnishingSurface,
@@ -44,6 +45,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       corners: corners(reference["here"]["corners"]),
       chronology: chronology(cards),
       coiling: AtRestFootings.read(cards),
+      on_on: Map.put(AtRestOnOn.instrument(sources), :station, AtRestOnOn.initial_station(cards)),
       successor: AtRestSuccessor.read(cards, holding),
       material: AtRestStringing.read(cards, sources, holding),
       draft_occasion: FurnishingSurface.ordinary_occasion(cards),

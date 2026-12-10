@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestGlass,
     AtRestHarbor,
     AtRestNativeIII,
+    AtRestOnOn,
     AtRestRecursive,
     AtRestRibbon,
     AtRestScene,
@@ -54,6 +55,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         context: nil,
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
+        on_on: nil,
         disclosure: "hover"
       )
       |> refresh_context()
@@ -158,6 +160,37 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       _ ->
         {:reply, %{refusal: "The signed draft context is stale. Recover its current Standing."},
          socket}
+    end
+  end
+
+  def handle_event("at-rest-on-on", params, socket) when is_map(params) do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+
+    %{cards: cards, sources: sources, holding: holding, context: context, on_on: state} =
+      socket.assigns
+
+    socket =
+      if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
+
+    result =
+      cond do
+        !current_packet?(socket, params) ->
+          {:error, "The signed ON-ON context has changed. Recover the current occasion."}
+
+        params["operation"] == "begin" ->
+          case AtRestOnOn.begin(cards, sources, holding, context.receiver_revision) do
+            {:ok, next} -> {:ok, next, %{token: next.token}}
+            error -> error
+          end
+
+        true ->
+          AtRestOnOn.operate(state, context.receiver_revision, params)
+      end
+
+    case result do
+      {:ok, next, reply} -> {:reply, reply, assign(socket, :on_on, next)}
+      {:error, reason} -> {:reply, %{refusal: reason}, socket}
     end
   end
 
@@ -344,10 +377,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           Map.put(packet, :generation, 0)
       end
 
+    on_on = socket.assigns.on_on
+    on_on = if on_on && on_on.revision == packet.receiver_revision, do: on_on
+
     assign(socket,
       context: context,
       standing: readback,
       cards: cards,
+      on_on: on_on,
       holding: get_in(standing, ["folder", "id"])
     )
   end

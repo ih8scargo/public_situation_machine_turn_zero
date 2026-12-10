@@ -24,6 +24,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
 
   def limit, do: length(CardThreshold.source()["seam"]["halfSections"])
 
+  @doc "Resolve a fixed source section and its inverse through the signed Bar pose."
+  def move_section(reference, state, points) do
+    %{center: center, grip: grip, fold: fold, axis: axis} = bar_pose(reference, state.bar_scan)
+    radians = fold * :math.pi() / 180
+    moved = Enum.map(points, &add(grip, RoomRibbon.rotate(sub(&1, center), axis, radians)))
+    inverse = Enum.map(moved, &add(center, RoomRibbon.rotate(sub(&1, grip), axis, -radians)))
+    %{grip: grip, fold: fold, points: moved, inverse: inverse}
+  end
+
   def locked_curve(reference, state, proposal, face) do
     path = Enum.map(proposal["wedgings"], & &1["center"])
     [a, b] = reference.seam
@@ -267,13 +276,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
   end
 
   defp resolve(reference, state, proposal) do
-    [left, right] = reference.seam
-    bar = sub(right, left)
-    axis = unit(bar)
-    center = add(left, scale(bar, 0.5))
-    offset = scale(bar, state.bar_scan / (2 * limit()))
-    grip = add(center, offset)
-    fold = CardRelationings.continuing()["pivot"]["upper"]["step"] * state.bar_scan / limit()
+    %{center: center, grip: grip, fold: fold, axis: axis, offset: offset} =
+      bar_pose(reference, state.bar_scan)
+
     rotate = &RoomRibbon.rotate(&1, axis, fold * :math.pi() / 180)
     fold_at = &add(grip, rotate.(sub(&1, center)))
     receiving = (proposal && proposal["plane"]) || ProjectioningManifold.reliable()["here"]
@@ -300,6 +305,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
       outline: Enum.map(section["corners"], fold_at),
       path: Enum.map(sections, & &1["center"])
     }
+  end
+
+  defp bar_pose(reference, position) do
+    [left, right] = reference.seam
+    bar = sub(right, left)
+    center = add(left, scale(bar, 0.5))
+    offset = scale(bar, position / (2 * limit()))
+    fold = CardRelationings.continuing()["pivot"]["upper"]["step"] * position / limit()
+    %{center: center, grip: add(center, offset), fold: fold, axis: unit(bar), offset: offset}
   end
 
   def elected_incidence(reference, position, fold, path, face) do

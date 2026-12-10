@@ -31,6 +31,9 @@ export class RecursiveRegarding {
     this.flooring = false
     this.segment = "contact"
     this.snapshot = null
+    this.onOn = null
+    this.onOnRefusal = null
+    this.onOnPreview = null
     this.ray = new THREE.Raycaster()
     this.draw()
   }
@@ -109,6 +112,7 @@ export class RecursiveRegarding {
   }
 
   view() {
+    if (this.section === "on-on") return this.side === "A" ? [[7,4.8,4], [3,2,-1.05]] : [[-1,4.8,4],[3,2,-1.05]]
     if (this.section === "coiling") return this.nativeCoil ? [[3,1.4,3.8], [0,-1.3,0]] : [[6.9,4.7,5.2], [3,2,0.45]]
     if (this.section === "successor") return this.side === "A" ? [[10,8,9], [3.5,4.2,-2]] : [[3.7,0,3],[3,6,-2]]
     if (this.section === "stringing") return this.side === "A" ? [[7.2,4.4,3.5], [3.8,1.65,-1.75]] : [[-1,3.2,-6],[3.8,1.65,-1.75]]
@@ -118,6 +122,7 @@ export class RecursiveRegarding {
 
   draw() {
     discard(this.group)
+    if (this.section === "on-on") return this.drawOnOn()
     if (this.section === "coiling") return this.drawCoiling()
     if (this.section === "successor") return this.drawSuccessor()
     if (this.section === "stringing") return this.drawStringing()
@@ -140,6 +145,30 @@ export class RecursiveRegarding {
       for (const wedge of seat.toward_wedgings) this.group.add(stroke(wedge, color.six, outlined))
       this.group.add(marker(seat.here_here, color.six, .07))
     }
+  }
+
+  drawOnOn() {
+    const instrument = this.source.on_on
+    const reading = this.onOn
+    this.group.add(envelope(instrument.six, color.six),
+      stroke(instrument.bar.endpoints, color.active),
+      stroke(instrument.crossing.corners, color.six, outlined),
+      stroke(instrument.half.a, color.four), marker(instrument.from_here, color.four, .065))
+    const {eye, light} = instrument
+    if (eye.hit?.parameter > 0) this.group.add(stroke([eye.origin, eye.hit.point], color.six),
+      marker(eye.hit.point, color.six, .05))
+    this.group.add(stroke([light.origin, vector(light.origin).addScaledVector(vector(light.direction), .6).toArray()],
+      color.four, comparison))
+    for (const footing of this.source.coiling.footings)
+      this.group.add(stroke(footing.aperture, color.blocked, outlined))
+    this.group.add(marker(this.source.coiling.footings[0].trial.entrance, color.blocked, .06))
+    if (reading) {
+      this.group.add(stroke(reading.original, color.outer, outlined),
+        stroke(reading.section, color.active, outlined), stroke(reading.draw, color.six, comparison),
+        stroke(reading.receivers[1].corners, color.six, outlined),
+        marker(reading.tail.point, color.six, .06), marker(reading.grip, color.active, .06))
+    }
+    if (this.onOnPreview) this.group.add(marker(this.onOnPreview, color.active, .055))
   }
 
   drawCoiling() {
@@ -196,6 +225,15 @@ export class RecursiveRegarding {
 
   read() {
     const {source, volumes, divisions, seat_back: seat, chronology, purchasing, table, gauge} = this.source
+    if (this.section === "on-on") {
+      const reading = this.onOn
+      return {mode: "framing", section: this.section, source, side: this.side,
+        instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal,
+        occupied: this.source.coiling.interference,
+        status: this.onOnRefusal ?? (reading ?
+          `ON-ON station ${reading.station} · ${reading.fold}° · ${reading.reading}` :
+          "FROM HERE · Take hold of the gold Bar and draw along it, or use the station controls.")}
+    }
     if (this.section === "coiling") {
       const {coiling} = this.source
       const foot = coiling.footings[this.footing]

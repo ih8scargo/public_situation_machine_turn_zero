@@ -402,6 +402,7 @@
         </div>
         <div class="at-rest-theatre-controls" data-architecture-tools="framing" hidden>
           <button type="button" data-architecture="framing-panel" data-value="diorama">Common Diorama</button>
+          <button type="button" data-architecture="framing-panel" data-value="on-on">NINTH · ON-ON</button>
           <button type="button" data-architecture="framing-panel" data-value="coiling">Coiling and Lanterning</button>
           <button type="button" data-architecture="framing-panel" data-value="successor">Ceiling and Flooring</button>
           <button type="button" data-architecture="framing-panel" data-value="stringing">Fashion Stringing</button>
@@ -414,6 +415,41 @@
             <button type="button" data-architecture="framing-seat">Seat-back WEDGINGS</button>
             <ol id="at-rest-framing-history" aria-label="Source TURNs, oldest beneath" hidden>
             </ol>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="on-on" hidden>
+            <button
+              type="button"
+              id="at-rest-on-on-back"
+              data-architecture="on-on-step"
+              data-value="-1"
+            >
+              Draw −1 station
+            </button>
+            <button
+              type="button"
+              id="at-rest-on-on-ahead"
+              data-architecture="on-on-step"
+              data-value="1"
+            >
+              Draw +1 station
+            </button>
+            <button
+              type="button"
+              id="at-rest-on-on-return"
+              data-architecture="on-on-return"
+              disabled
+            >
+              Return ON-ON
+            </button>
+            <button
+              type="button"
+              data-architecture="on-on-source"
+              aria-expanded="false"
+              aria-controls="at-rest-on-on-detail"
+            >
+              ON-ON source and limits
+            </button>
+            <p id="at-rest-on-on-detail" hidden></p>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="coiling" hidden>
             <button type="button" data-architecture="coiling-footing" data-value="0">First Footing</button>

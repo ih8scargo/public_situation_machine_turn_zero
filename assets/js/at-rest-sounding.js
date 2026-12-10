@@ -67,20 +67,34 @@ export class AtRestSounding {
   }
 
   sound() {
-    if (this.test.disabled || this.voices.size) return
+    if (this.voices.size) return
+    this.play(440, 440, .26)
+  }
+
+  selection(event) {
+    if (event.kind !== "Selectioning" || event.sound !== "THUMP/CLUNK" ||
+        this.lastSelection === event.id) return
+    this.lastSelection = event.id
+    this.play(120, 46, .17)
+  }
+
+  play(from, toward, duration) {
+    if (this.test.disabled) return
     const envelope = new Gain(0).connect(this.output)
-    const oscillator = new Oscillator(440, "sine").connect(envelope)
+    const oscillator = new Oscillator(from, "sine").connect(envelope)
     const time = now()
+    oscillator.frequency.setValueAtTime(from, time)
+    oscillator.frequency.exponentialRampToValueAtTime(toward, time + duration)
     envelope.gain.setValueAtTime(0, time)
     envelope.gain.linearRampToValueAtTime(1, time + 0.02)
-    envelope.gain.linearRampToValueAtTime(0, time + 0.24)
+    envelope.gain.linearRampToValueAtTime(0, time + duration - 0.02)
     oscillator.onstop = () => {
       if (!this.voices.delete(oscillator)) return
       oscillator.dispose()
       envelope.dispose()
     }
     this.voices.set(oscillator, envelope)
-    oscillator.start(time).stop(time + 0.26)
+    oscillator.start(time).stop(time + duration)
   }
 
   destroy() {

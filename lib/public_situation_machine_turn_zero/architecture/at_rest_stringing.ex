@@ -73,7 +73,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
   def save(_, _, _),
     do: {:error, "Recover an appointed local text draft and its current revision."}
 
-  defp authorized?(cards, holding) do
+  def authorized?(cards, holding) do
     case receipt(cards) do
       %{holding: ^holding} when is_binary(holding) -> FurnishingSurface.ordinary?(cards)
       _ -> false

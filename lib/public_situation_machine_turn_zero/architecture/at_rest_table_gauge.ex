@@ -44,6 +44,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     }
   end
 
+  def signed_half do
+    origin = Computatorium.registration().optics.finished_table
+    [[_, _, near], [_, _, far]] = Computatorium.native_world()["eight"]
+    [x, y, z] = origin
+    points = [origin, [x, y, (near + far) / 2]]
+
+    %{
+      source: "Finished Table to the EIGHT midplane",
+      a: points,
+      b: Enum.map(points, &CardRelationings.point(&1, "B")),
+      extent: (near + far) / 2 - z
+    }
+  end
+
   def flats do
     native = ProjectioningManifold.reliable()
     from = native["here"]
