@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Fourteenth · Terminating Supplemental Constitutional Inspectioning](../../engineering/bill-fourteen/thirtieth-terminating/README.md) files the final signed witnesses and the completed integrated Constructioning Commissioning for Human and Correspondencing Mobs Regarding.
+
 [Bill Green the Fourteenth · Conjoint Registrationing and Embodied Resolutioning](../../engineering/bill-fourteen/thirtieth-embodied/README.md) files the supplemental signed witnesses and the integrated continuing Constructioning Commissioning for Human issuance.
 
 [Bill Green the Fourteenth · Conjoint AT REST Registrationing and Fitmenting](../../engineering/bill-fourteen/thirtieth-conjoint/README.md) files the signed section account, Human questions and revised integrated Constructioning Commissioning.
