@@ -79,6 +79,9 @@
               </details>
               <button id="at-rest-coupon" type="button" class="at-rest-follow" hidden>Measure axle and bore</button>
               <button id="at-rest-follow" type="button" class="at-rest-follow" hidden></button>
+              <button id="at-rest-out-bearing" type="button" class="at-rest-follow" hidden>
+                45° OUT Bearing
+              </button>
               <button
                 id="at-rest-move-inscription"
                 type="button"
@@ -244,6 +247,23 @@
         <button type="button" data-sound="mute" aria-pressed="false">Mute</button>
         <span role="status">SOUNDING off</span>
       </div>
+      <details
+        id="at-rest-coming-aboard"
+        class="at-rest-help at-rest-rehearsal"
+        phx-update="ignore"
+      >
+        <summary>Rehearse Coming-Aboard</summary>
+        <div class="at-rest-rehearsal-instrument">
+          <button type="button" data-rehearsal="touch">Rehearse TOUCH</button>
+          <button type="button" data-rehearsal="swirl" hidden>Replay signed SWIRL</button>
+          <button type="button" data-rehearsal="door" data-door="ROOMING/01" hidden>Regard Door 1</button>
+          <button type="button" data-rehearsal="door" data-door="ROOMING/02" hidden>Regard Door 2</button>
+          <button type="button" data-rehearsal="lock" hidden>LOCK Pocketing 1</button>
+          <button type="button" data-rehearsal="confirm" hidden>Check Confirmationing</button>
+          <button type="button" data-rehearsal="reset" hidden>Return AT REST</button>
+        </div>
+        <p id="at-rest-rehearsal-status" role="status">Read-only rehearsal · AT REST</p>
+      </details>
       <details class="at-rest-help">
         <summary>Controls</summary>
         <p id="at-rest-input-help">

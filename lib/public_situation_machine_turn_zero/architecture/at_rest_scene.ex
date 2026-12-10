@@ -275,6 +275,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         [face(pinning.face)] ++ lines([pinning.half, pinning.translated, pinning.there]),
         %{
           pinning: Map.drop(pinning, [:face]),
+          out_bearing: Computatorium.axes().out,
           relation: %{
             toward: "table",
             office: "Return from the prepared PINNING to the invariant Table",

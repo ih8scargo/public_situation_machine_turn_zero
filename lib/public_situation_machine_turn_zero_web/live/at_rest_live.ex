@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestArrangement,
+    AtRestComingAboard,
     AtRestScene,
     CardMotor,
     TheatreStanding
@@ -42,6 +43,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scope: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
         address: nil,
         context: nil,
+        rehearsal: AtRestComingAboard.initial(),
         disclosure: "hover"
       )
       |> refresh_context()
@@ -70,6 +72,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-rehearsal", params, socket) when is_map(params) do
+    rehearsal = socket.assigns.rehearsal
+
+    if current_packet?(socket, params) do
+      case AtRestComingAboard.step(rehearsal, params) do
+        {:ok, next} ->
+          {:reply, %{rehearsal: AtRestComingAboard.read(next)}, assign(socket, :rehearsal, next)}
+
+        {:error, reason} ->
+          {:reply, %{rehearsal: AtRestComingAboard.read(rehearsal), refusal: reason}, socket}
+      end
+    else
+      {:reply, %{refusal: "The signed rehearsal context has changed."}, socket}
+    end
   end
 
   def handle_event("at-rest-regard", %{"address" => address}, socket) when is_binary(address) do

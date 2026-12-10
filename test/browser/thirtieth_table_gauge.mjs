@@ -21,7 +21,7 @@ try {
     const sources = Object.fromEntries(scene.things.map(thing => [thing.id, thing]));
     const control = id => page.locator(`#at-rest-comparison-tray [data-gauge="${id}"]`);
     const text = () => page.locator("#at-rest-comparison-report").textContent();
-    await page.locator("#at-rest-things summary").press("Enter");
+    await page.locator("#at-rest-things > summary").press("Enter");
     await page.locator("#at-rest-choice-table").press("Enter");
     await openSign(page, "table");
     await page.locator("#at-rest-follow").click();
@@ -96,5 +96,5 @@ async function openSign(page, id) {
   }
   await panel.waitFor();
   if (await panel.locator("#at-rest-readback-details").getAttribute("open") === null)
-    await panel.locator("#at-rest-thing").press("Enter");
+    await panel.locator("#at-rest-details-toggle").press("Enter");
 }

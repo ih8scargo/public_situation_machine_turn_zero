@@ -158,6 +158,7 @@ class Aperture {
     this.placements = new Map()
     this.retained = new Map()
     this.openRetained = new Set()
+    this.rehearsal = {phase: "rest", step: 0}
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
     this.anchorSamples = new Map()
     this.mode = "orbit"
@@ -166,6 +167,9 @@ class Aperture {
     this.ray.params.Line2 = {threshold: 4}
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
+    this.listen(this.element("coming-aboard"), "toggle", event => {
+      if (!event.currentTarget.open) this.cancelRehearsalGesture()
+    })
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("saved-list"), "click", event => {
       const address = event.target.closest("button[data-reopen]")?.dataset.reopen
@@ -320,6 +324,7 @@ class Aperture {
       this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
         reply => this.acceptReply(reply)))
     this.listen(this.field(panel, "coupon"), "click", () => this.inspectCoupon(panel))
+    this.listen(this.field(panel, "out-bearing"), "click", () => this.toggleBearing(panel.dataset.source))
   }
 
   updateSavedSigns() {
@@ -377,6 +382,7 @@ class Aperture {
     if (current && (current.scope !== packet.scope ||
         current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
       this.cancelInput()
+      this.restoreBearing()
     }
     this.context = packet
     this.aperture.dataset.contextGeneration = String(packet.generation)
@@ -394,6 +400,7 @@ class Aperture {
   }
 
   cancelInput() {
+    this.cancelRehearsalGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
@@ -790,6 +797,15 @@ class Aperture {
   click(event) {
     const choice = event.target.closest("button[data-thing]")
     const view = event.target.closest("button[data-view]")
+    const rehearsal = event.target.closest("button[data-rehearsal]")
+    if (rehearsal) {
+      const action = rehearsal.dataset.rehearsal
+      const samples = action === "swirl" ? Array.from({length: 25}, (_, i) => {
+        const angle = Math.PI * i / 14
+        return [275 + 100 * Math.cos(angle), 272 + 100 * Math.sin(angle)]
+      }) : undefined
+      this.rehearse(action, {door: rehearsal.dataset.door, address: action === "lock" ? [0, 0] : undefined, samples})
+    }
     if (choice) {
       const fromList = choice.closest("#at-rest-thing-list")
       const fromOverlap = choice.closest("#at-rest-hit-choices")
@@ -827,6 +843,9 @@ class Aperture {
     title.textContent = thing.label
     title.setAttribute("aria-label", `Regard ${thing.label}`)
     this.field(panel, "details-toggle").setAttribute("aria-label", `Show furnishing geometry · ${thing.label}`)
+    const bearing = this.field(panel, "out-bearing")
+    bearing.hidden = panel !== this.element("current") || !thing.registration.out_bearing
+    bearing.textContent = this.bearingView ? "Return from OUT Bearing" : "45° OUT Bearing"
     this.field(panel, "office").textContent = thing.standing
     const source = this.field(panel, "source")
     source.textContent = thing.source
@@ -1083,6 +1102,7 @@ class Aperture {
   }
 
   pointer(event) {
+    if (this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
       const label = event.target.closest(".at-rest-labels [data-thing]")
@@ -1097,9 +1117,14 @@ class Aperture {
         this.hitIds(event).includes(this.selected))) {
         const contact = this.contacts.get(id)
         const address = this.selected
+        contact.pressSource = address
         contact.disclosure = setTimeout(() => {
           if (this.contacts.get(id) !== contact || contact.moved || address !== this.selected) return
           contact.disclosed = true
+          if (this.things.get(address).registration.out_bearing) {
+            this.toggleBearing(address)
+            return
+          }
           this.offsets.get(address).openPreference = true
           this.saveSign(address, {expanded: true})
           this.placeLabelsIfReady()
@@ -1120,6 +1145,12 @@ class Aperture {
       const dx = x - contact.x
       const dy = y - contact.y
       if (Math.hypot(x - contact.originX, y - contact.originY) > 5) contact.moved = true
+      if (!contact.disclosed && contact.pressSource &&
+          (contact.thing ? document.elementFromPoint(x, y)?.closest("[data-thing]")?.dataset.thing !== contact.thing :
+            !this.hitIds(event).includes(contact.pressSource))) {
+        clearTimeout(contact.disclosure)
+        contact.pressSource = null
+      }
       if (!contact.moved || contact.disclosed) return
       clearTimeout(contact.disclosure)
       if (this.contacts.size > 1) {
@@ -1144,6 +1175,112 @@ class Aperture {
       if (contact.thing) this.select(contact.thing)
       else this.pick(event)
     }
+  }
+
+  rehearse(action, data = {}) {
+    this.sendPreference("at-rest-rehearsal", {step: this.rehearsal.step, action, ...data}, reply => {
+      if (reply.rehearsal && reply.rehearsal.step >= this.rehearsal.step) {
+        this.rehearsal = reply.rehearsal
+        this.renderRehearsal()
+      }
+      if (reply.refusal) this.element("rehearsal-status").textContent = reply.refusal
+    })
+  }
+
+  renderRehearsal() {
+    const {phase, door, lock, reading} = this.rehearsal
+    for (const button of this.element("coming-aboard").querySelectorAll("[data-rehearsal]")) {
+      const visible = {touch: phase === "rest", swirl: phase === "seated", door: phase === "within",
+        lock: phase === "within" && Boolean(door), confirm: Boolean(lock), reset: phase !== "rest"}
+      button.hidden = !visible[button.dataset.rehearsal]
+    }
+    const status = {
+      rest: "Read-only rehearsal · AT REST",
+      seated: "Rehearsal POOF · Draw the signed SWIRL in the aperture, or replay it.",
+      within: lock ? "Rehearsal LOCK · ROOMING 1 · Pocketing 1" :
+        door ? `Surveyed Door 1 · ${door.floorSource}. Mounted passage remains open.` :
+          "Rehearsal FROM WITHIN · Regard a Gallery Door.",
+      confirmed: `Rehearsal Confirmationing · ROOMING 1 · Pocketing 1 · ${reading.pocket}`
+    }
+    this.element("coming-aboard").dataset.phase = phase
+    this.element("rehearsal-status").textContent = status[phase]
+  }
+
+  rehearseGesture(event) {
+    const {pointerId: id, type} = event
+    const contact = this.rehearsalContact
+    if (!contact && !(type === "pointerdown" && event.isPrimary && event.button === 0 &&
+        event.target === this.canvas && this.rehearsal.phase === "seated" &&
+        this.element("coming-aboard").open)) return false
+    if (contact && id !== contact.id) return true
+    const rect = this.canvas.getBoundingClientRect()
+    const sample = [550 * (event.clientX - rect.left) / rect.width, 544 * (event.clientY - rect.top) / rect.height]
+    if (type === "pointerdown") {
+      this.rehearsalContact = {id, samples: [sample], yaw: this.model.view.yaw, radians: 0}
+      this.aperture.setPointerCapture(id)
+      this.canvas.focus({preventScroll:true})
+    } else if (type === "pointermove") {
+      if (contact.samples.length < 95) {
+        const [x, y] = contact.samples.at(-1)
+        const from = [x - 275, y - 272]
+        const to = [sample[0] - 275, sample[1] - 272]
+        contact.radians += Math.atan2(from[0] * to[1] - from[1] * to[0],
+          from[0] * to[0] + from[1] * to[1])
+        contact.samples.push(sample)
+        this.model.view.yaw = contact.yaw + THREE.MathUtils.clamp(contact.radians / 8, -0.6, 0.6)
+        this.invalidate()
+      }
+    } else {
+      if (type === "pointerup") {
+        contact.samples.push(sample)
+        this.rehearse("swirl", {samples: contact.samples})
+      }
+      this.cancelRehearsalGesture()
+    }
+    return true
+  }
+
+  cancelRehearsalGesture() {
+    const contact = this.rehearsalContact
+    if (!contact) return
+    this.rehearsalContact = null
+    this.model.view.yaw = contact.yaw
+    if (this.aperture.hasPointerCapture(contact.id)) this.aperture.releasePointerCapture(contact.id)
+    this.invalidate()
+  }
+
+  toggleBearing(address) {
+    if (this.bearingView) {
+      this.restoreBearing()
+      return
+    }
+    const thing = this.things.get(address)
+    const {pinning, out_bearing: out} = thing?.registration ?? {}
+    if (!this.camera || !pinning || !out || address !== this.context?.selected?.id) return
+    const normal = vector(pinning.normal).normalize()
+    const outInFace = vector(out).addScaledVector(normal, -vector(out).dot(normal))
+    if (outInFace.lengthSq() < 1e-12) return
+    const sight = normal.clone().add(outInFace.normalize()).normalize()
+    const view = this.model.view
+    this.bearingView = {...view, center: view.center.clone()}
+    const corners = thing.shapes.find(shape => shape.kind === "face").points
+    view.center = corners.reduce((center, p) => center.add(vector(p)), new THREE.Vector3())
+      .divideScalar(corners.length)
+    view.yaw = Math.atan2(sight.x, sight.z)
+    view.elevation = Math.asin(sight.y)
+    this.aperture.dataset.outBearing = address
+    this.field(this.element("current"), "out-bearing").textContent = "Return from OUT Bearing"
+    this.invalidate()
+  }
+
+  restoreBearing() {
+    if (!this.bearingView) return false
+    this.model.view = this.bearingView
+    this.bearingView = null
+    delete this.aperture.dataset.outBearing
+    this.field(this.element("current"), "out-bearing").textContent = "45° OUT Bearing"
+    this.invalidate()
+    return true
   }
 
   orbit(dx, dy) {
@@ -1192,6 +1329,7 @@ class Aperture {
         this.updateSelection()
         break
       case "return":
+        if (this.restoreBearing()) break
         model.view = {...model.initial, center: model.initial.center.clone()}
         this.isolated = false
         this.updateSelection()
@@ -1202,6 +1340,10 @@ class Aperture {
 
   key(event) {
     if (!this.renderer || this.aperture.dataset.renderer === "fallback" || event.ctrlKey || event.metaKey) return
+    if (event.key === "Escape" && this.restoreBearing()) {
+      event.preventDefault()
+      return
+    }
     const arrows = {ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, 24], ArrowDown: [0, -24]}
     const actions = {PageUp: "toward", PageDown: "away", "+": "magnify", "=": "magnify", "-": "reduce", Home: "return"}
     if (arrows[event.key]) {

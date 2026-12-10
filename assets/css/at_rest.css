@@ -400,3 +400,11 @@
 @media (prefers-reduced-motion: reduce) {
   .at-rest button { transition: none; }
 }
+
+.at-rest-rehearsal-instrument {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  padding-block: 0.3rem;
+}
+#at-rest-rehearsal-status { color: var(--muted); font-size: 0.78rem; }

@@ -22,7 +22,7 @@ try {
     for (const id of ["transverse-bar", "cob"]) {
       await elect(page, id);
       if (await page.locator("#at-rest-current").getAttribute("open") === null)
-        await page.locator("#at-rest-thing").press("Enter");
+        await page.locator("#at-rest-details-toggle").press("Enter");
       const witness = await page.evaluate(() => {
         const hook = document.querySelector("#at-rest-hook");
         const app = window.liveSocket.owner(hook).getHook(hook).appliance;
@@ -53,9 +53,9 @@ try {
         await page.locator("#at-rest-isolate").click();
         await page.locator("#at-rest-current").waitFor();
       }
-      if (await isExpanded(page)) await page.locator("#at-rest-thing").press("Enter");
+      if (await isExpanded(page)) await page.locator("#at-rest-details-toggle").press("Enter");
       const compact = await measure(page, id);
-      await page.locator("#at-rest-thing").press("Enter");
+      await page.locator("#at-rest-details-toggle").press("Enter");
       const expanded = await measure(page, id);
       assert.ok(expanded.expanded || width < 1000, `Roomy viewport should disclose ${id}`);
       sources.push({id, compact, expanded, isolated});
@@ -83,7 +83,7 @@ try {
     }
 
     await elect(page, "transverse-bar");
-    if (!await isExpanded(page)) await page.locator("#at-rest-thing").press("Enter");
+    if (!await isExpanded(page)) await page.locator("#at-rest-details-toggle").press("Enter");
     const drag = await dragSign(page);
     const beforePan = await measure(page, "transverse-bar");
     await moveView(page, "PageUp");
@@ -120,7 +120,7 @@ async function open(page, url, expected) {
 }
 
 async function elect(page, id) {
-  await page.locator("#at-rest-things summary").press("Enter");
+  await page.locator("#at-rest-things > summary").press("Enter");
   await page.locator(`[id="at-rest-choice-${id}"]`).press("Enter");
   await page.waitForFunction(id => {
     const hook = document.querySelector("#at-rest-hook");
@@ -220,7 +220,7 @@ async function dragSign(page) {
   };
   let moved = await change(before);
   if (!moved && before.expanded) {
-    await page.locator("#at-rest-thing").press("Enter");
+    await page.locator("#at-rest-details-toggle").press("Enter");
     before = await measure(page, "transverse-bar");
     moved = await change(before);
   }

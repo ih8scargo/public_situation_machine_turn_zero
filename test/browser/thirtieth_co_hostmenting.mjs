@@ -38,10 +38,9 @@ try {
       assert.ok(width < 1000, "The primary relation must be accessible on desktop");
       await elect(page, "transverse-bar");
     }
-    await page.locator("#at-rest-retained [data-source='working-seam']").waitFor({state: "attached"});
     for (const id of ["mixing-down-under", "seat-back", "seat-cushion"]) await elect(page, id);
     const retainedCount = await page.locator("#at-rest-retained [data-source]").count();
-    assert.ok(retainedCount >= 4);
+    assert.equal(retainedCount, 0);
     await elect(page, "seat-underside");
     const canvas = page.locator("#at-rest-canvas");
     for (let step = 0; step < 15; step++) await canvas.press("ArrowDown");
@@ -50,13 +49,18 @@ try {
     await canvas.press("Home");
     await elect(page, "transverse-bar");
     if (width === 1180) {
-      const summary = page.locator("#at-rest-thing");
+      const summary = page.locator("#at-rest-details-toggle");
       await summary.press("Enter");
       assert.equal(await page.locator("#at-rest-readback-details").getAttribute("open"), null);
     }
     await page.reload();
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation]").waitFor();
+    assert.equal(await page.locator("#at-rest-aperture").getAttribute("data-selected"), null);
+    assert.equal(await page.locator(".at-rest-readback:visible").count(), 0);
+    await page.locator("#at-rest-things > summary").press("Enter");
+    await page.locator("#at-rest-saved > summary").press("Enter");
+    await page.locator("[data-reopen=transverse-bar]").press("Enter");
     await selected(page, "transverse-bar");
-    assert.ok(await page.locator("#at-rest-retained [data-source='working-seam']").count());
     if (width === 1180) assert.equal(await page.locator("#at-rest-readback-details").getAttribute("open"), null);
 
     const enable = page.locator("[data-sound=enable]");
@@ -96,9 +100,9 @@ try {
     await context.close();
     assert.deepEqual(errors, []);
     assert.ok(events.every(event => ["at-rest-context", "at-rest-regard", "at-rest-follow",
-      "at-rest-arrange", "at-rest-sounding-preference"].includes(event)), events.join(", "));
+      "at-rest-arrange", "at-rest-reopen", "at-rest-sounding-preference"].includes(event)), events.join(", "));
     results.push({viewport: [width, height], exactScene: scene.geometry_revision, sourceCount: scene.things.length,
-      retainedCount, ownerIsolation: true, activeAfterRefresh: "transverse-bar", baselineDb: baseline,
+      retainedCount, ownerIsolation: true, quietRefresh: true, explicitRecovery: "transverse-bar", baselineDb: baseline,
       reducedDb: reduced, muted: true, suspendedAndResumed: true, standing: JSON.parse(standing)});
   }
 } finally {
@@ -121,7 +125,7 @@ async function selected(page, address) {
 }
 
 async function elect(page, address) {
-  await page.locator("#at-rest-things summary").press("Enter");
+  await page.locator("#at-rest-things > summary").press("Enter");
   await page.locator(`[id="at-rest-choice-${address}"]`).press("Enter");
   await selected(page, address);
 }
