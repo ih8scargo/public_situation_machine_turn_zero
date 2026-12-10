@@ -1,7 +1,7 @@
 # Start from a clean experimental checkout with a separate migrated database.
 app = :public_situation_machine_turn_zero
 endpoint = PublicSituationMachineTurnZeroWeb.Endpoint
-port = 4350
+port = String.to_integer(System.get_env("PSM_THIRTIETH_PORT", "4350"))
 address = "http://127.0.0.1:#{port}"
 database = System.fetch_env!("PSM_DEV_DATABASE")
 cabinet = System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT")
@@ -9,7 +9,7 @@ cabinet = System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT")
 {status, 0} = System.cmd("git", ["status", "--porcelain"])
 build = String.trim(build)
 
-unless Mix.env() == :dev and status == "" and
+unless Mix.env() == :dev and status == "" and port in 1..65_535 and
          String.starts_with?(database, "psm_thirtieth_") and
          database != System.get_env("PSM_TEST_DATABASE") and
          database != System.get_env("PSM_MACHINE_DB") and Path.type(cabinet) == :absolute and

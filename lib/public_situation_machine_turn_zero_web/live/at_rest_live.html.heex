@@ -8,6 +8,7 @@
     data-build={@build}
     data-profile="thirtieth-at-rest"
     data-geometry-revision={@scene.geometry_revision}
+    data-disclosure={@disclosure}
     data-standing={Jason.encode!(@standing)}
     data-scene-read-us={@scene_read_us}
   >
@@ -42,36 +43,35 @@
             </button>
             <button id="at-rest-here" type="button" data-thing="here">HERE</button>
             <span id="at-rest-inscription" hidden></span>
+            <span id="at-rest-hover" aria-hidden="true" hidden></span>
             <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
             <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
           </div>
+          <details id="at-rest-current" class="at-rest-readback" hidden>
+            <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
+            <div class="at-rest-source-detail">
+              <p id="at-rest-office"></p>
+              <p id="at-rest-source"></p>
+              <dl id="at-rest-registration"></dl>
+            </div>
+          </details>
+          <details id="at-rest-things" class="at-rest-things">
+            <summary>Regard a Thing</summary>
+            <div id="at-rest-thing-list">
+              <%= for thing <- @scene.things do %>
+                <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
+                  {thing.label}
+                </button>
+              <% end %>
+            </div>
+          </details>
+          <p id="at-rest-pick-status" class="sr-only" role="status"></p>
           <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
           <p id="at-rest-fallback" class="at-rest-fallback" hidden>
             Spatial Viewing is unavailable. The Thing list carries the native readback.
           </p>
         </div>
       </div>
-
-      <aside class="at-rest-readback" aria-label="OUT-Reading-Menting">
-        <div id="at-rest-current" phx-update="ignore">
-          <p class="at-rest-kicker">OUT-Reading-Menting</p>
-          <h2 id="at-rest-thing" aria-live="polite">Your Machine FROM HERE</h2>
-          <p id="at-rest-office">Regard the COB, or turn the Machine from its center.</p>
-          <p id="at-rest-source" hidden></p>
-          <dl id="at-rest-registration" hidden></dl>
-          <p id="at-rest-pick-status" class="sr-only" role="status"></p>
-        </div>
-        <details id="at-rest-things" class="at-rest-things">
-          <summary>Regard a Thing</summary>
-          <div id="at-rest-thing-list">
-            <%= for thing <- @scene.things do %>
-              <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
-                {thing.label}
-              </button>
-            <% end %>
-          </div>
-        </details>
-      </aside>
     </section>
 
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
@@ -136,6 +136,22 @@
           aria-pressed="false"
           disabled
         >Isolate</button>
+      </div>
+      <div
+        id="at-rest-disclosure"
+        class="at-rest-tools"
+        role="group"
+        aria-label="Furnishing geometry"
+      >
+        <%= for {mode, label} <- [{"off", "Off"}, {"hover", "Hover"}, {"all", "All"}] do %>
+          <button
+            id={"at-rest-disclosure-#{mode}"}
+            type="button"
+            phx-click="at-rest-disclosure"
+            phx-value-mode={mode}
+            aria-pressed={to_string(@disclosure == mode)}
+          >{label}</button>
+        <% end %>
       </div>
       <details class="at-rest-help">
         <summary>Controls</summary>

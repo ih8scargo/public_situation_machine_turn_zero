@@ -126,8 +126,9 @@ function formatValue(value) {
 }
 
 class Aperture {
-  constructor(root) {
+  constructor(root, hook) {
     this.root = root
+    this.hook = hook
     this.canvas = this.element("canvas")
     this.aperture = this.element("aperture")
     this.data = JSON.parse(this.element("scene-source").dataset.scene)
@@ -141,6 +142,10 @@ class Aperture {
     this.ray.params.Line2 = {threshold: 4}
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
+    this.listen(this.aperture, "pointerleave", () => this.hover(null))
+    this.disclosure = root.dataset.disclosure
+    this.observeDisclosure = new MutationObserver(() => this.updateDisclosure())
+    this.observeDisclosure.observe(root, {attributes: true, attributeFilter: ["data-disclosure"]})
     try {
       this.renderer = new THREE.WebGLRenderer({canvas: this.canvas, alpha: true, antialias: true})
     } catch {
@@ -178,6 +183,66 @@ class Aperture {
 
   element(id) { return this.root.querySelector("#at-rest-" + id) }
 
+  syncContext() {
+    const request = this.contextRequest = {}
+    this.hook.pushEvent("at-rest-context", {}, ({context}) => {
+      if (this.contextRequest !== request) return
+      this.contextRequest = null
+      this.receiveContext(context, true)
+    })
+  }
+
+  receiveContext(packet, snapshot = false) {
+    const current = this.context
+    if (!packet || !Array.isArray(packet.receiver_revision) ||
+        !Number.isSafeInteger(packet.generation)) return
+    if (current?.scope === packet.scope && packet.generation <= current.generation) return
+    if (packet.geometry_revision !== this.data.geometry_revision ||
+        (packet.selected && this.things.get(packet.selected.id)?.source !== packet.selected.source)) {
+      this.cancelInput()
+      this.element("pick-status").textContent = "The registered geometry has changed. Open the current Machine."
+      return
+    }
+    if (!snapshot && (!current || packet.scope !== current.scope ||
+        packet.generation !== current.generation + 1)) {
+      this.cancelInput()
+      if (!this.contextRequest) this.syncContext()
+      return
+    }
+
+    if (current && (current.scope !== packet.scope ||
+        current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
+      this.cancelInput()
+    }
+    this.context = packet
+    this.aperture.dataset.contextGeneration = String(packet.generation)
+    this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
+    if (packet.selected) {
+      this.selected = packet.selected.id
+      this.aperture.dataset.selected = this.selected
+      this.renderReadback(packet.selected)
+      if (this.meshes && this.aperture.dataset.renderer === "three") this.updateSelection()
+    }
+  }
+
+  cancelInput() {
+    const ids = [...this.contacts.keys()]
+    this.contacts.clear()
+    for (const id of ids) {
+      if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    }
+    this.element("hit-choices").hidden = true
+  }
+
+  updateDisclosure() {
+    const mode = this.root.dataset.disclosure
+    if (mode === this.disclosure) return
+    this.disclosure = mode
+    this.hover(null)
+    const readback = this.element("current")
+    readback.open = mode === "all" && !readback.hidden
+  }
+
   listen(target, name, handler, options = {}) {
     target.addEventListener(name, handler, {...options, signal: this.abort.signal})
   }
@@ -202,6 +267,9 @@ class Aperture {
     if (this.aperture.dataset.renderer === "fallback") return
     const bounds = this.canvas.getBoundingClientRect()
     if (!bounds.width || !bounds.height) return
+    if (this.bounds && (this.bounds.width !== bounds.width || this.bounds.height !== bounds.height ||
+        this.bounds.x !== bounds.x || this.bounds.y !== bounds.y)) this.cancelInput()
+    this.bounds = bounds
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     this.renderer.setSize(bounds.width, bounds.height, false)
     this.camera.aspect = bounds.width / bounds.height
@@ -240,26 +308,50 @@ class Aperture {
   placeLabels() {
     const selected = this.things.get(this.selected)
     const inscription = this.element("inscription")
+    const hovered = this.things.get(this.hovered)
+    const hint = this.element("hover")
+    hint.textContent = hovered?.label ?? ""
     inscription.textContent = selected?.label ?? ""
     this.place(this.element("cob"), this.things.get("cob"))
     this.place(this.element("here"), this.things.get("here"))
     this.place(inscription, selected && !["cob", "here"].includes(selected.id) ? selected : null)
+    this.place(hint, hovered && ![this.selected, "cob", "here"].includes(hovered.id) ? hovered : null)
     const directed = selected?.registration.from ? selected : null
     this.place(this.element("directed-from"), directed, directed?.registration.from)
     this.place(this.element("directed-toward"), directed, directed?.registration.toward)
+    this.placeReadback()
   }
 
-  place(label, thing, endpoint = null) {
+  project(thing, endpoint = null) {
     const point = thing && (endpoint ? vector(endpoint) : vector(thing.origin))
     if (!endpoint && thing?.registration.toward) point.lerp(vector(thing.registration.toward), 0.5)
     const projected = point?.project(this.camera)
-    const visible = projected && this.meshes.get(thing.id).visible &&
+    return projected && this.meshes.get(thing.id).visible &&
       Math.abs(projected.x) < 0.96 && Math.abs(projected.y) < 0.96 && Math.abs(projected.z) < 1
-    label.hidden = !visible
-    if (!visible) return
+      ? projected : null
+  }
+
+  place(label, thing, endpoint = null) {
+    const projected = this.project(thing, endpoint)
+    label.hidden = !projected
+    if (!projected) return
     label.style.left = `${50 + projected.x * 50}%`
     label.style.top = `${50 - projected.y * 50}%`
     label.dataset.source = thing.id
+  }
+
+  placeReadback() {
+    const readback = this.element("current")
+    const thing = this.context?.selected
+    const projected = this.camera && this.project(thing)
+    if (projected) {
+      readback.style.setProperty("--at-rest-context-x", `calc(${50 + projected.x * 50}% + 0.65rem)`)
+      readback.style.setProperty("--at-rest-context-y", `calc(${50 - projected.y * 50}% - 1.8rem)`)
+    } else {
+      readback.style.removeProperty("--at-rest-context-x")
+      readback.style.removeProperty("--at-rest-context-y")
+    }
+    if (thing) readback.dataset.source = thing.id
   }
 
   click(event) {
@@ -268,6 +360,7 @@ class Aperture {
     if (choice) {
       const fromList = choice.closest("#at-rest-thing-list")
       const fromOverlap = choice.closest("#at-rest-hit-choices")
+      if (event.detail > 0 && !fromList && !fromOverlap && this.aperture.dataset.renderer === "three") return
       if (fromList) this.element("things").open = false
       this.select(choice.dataset.thing)
       if (fromList) this.element("things").querySelector("summary").focus()
@@ -281,15 +374,32 @@ class Aperture {
     if (!thing) return
     this.selected = id
     this.aperture.dataset.selected = id
-    this.element("thing").textContent = thing.label
+    this.element("pick-status").textContent = ""
+    this.element("hit-choices").hidden = true
+    this.hook.pushEvent("at-rest-regard", {address: id}, ({context, refusal}) => {
+      if (refusal) this.element("pick-status").textContent = refusal
+      else this.receiveContext(context)
+    })
+    if (!this.meshes || this.aperture.dataset.renderer === "fallback") return
+    this.element("center").disabled = false
+    this.element("isolate").disabled = false
+    this.updateSelection()
+  }
+
+  renderReadback(thing) {
+    const readback = this.element("current")
+    readback.hidden = false
+    readback.open ||= this.disclosure === "all"
+    this.element("thing").textContent = this.things.get(thing.id).label
+    this.element("thing").setAttribute("aria-label", `Show furnishing geometry · ${this.things.get(thing.id).label}`)
     this.element("office").textContent = thing.standing
     const source = this.element("source")
-    source.hidden = false
     source.textContent = thing.source
     const details = this.element("registration")
-    const {from, toward, axis, extent} = thing.registration
-    const fields = from ? [["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent]]
-      : [["Address", id], ["World", thing.origin]]
+    const {from, toward, axis, extent, basis} = thing.registration
+    const fields = [["World", thing.origin], ["Frame", this.context.frame]]
+    if (from) fields.push(["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent])
+    if (Array.isArray(basis)) fields.push(["Ordered basis", basis])
     details.replaceChildren(...fields.flatMap(([label, value]) => {
       const term = document.createElement("dt")
       const definition = document.createElement("dd")
@@ -297,13 +407,7 @@ class Aperture {
       definition.textContent = formatValue(value)
       return [term, definition]
     }))
-    details.hidden = false
-    this.element("pick-status").textContent = ""
-    this.element("hit-choices").hidden = true
-    if (!this.meshes || this.aperture.dataset.renderer === "fallback") return
-    this.element("center").disabled = false
-    this.element("isolate").disabled = false
-    this.updateSelection()
+    this.placeReadback()
   }
 
   updateSelection() {
@@ -321,7 +425,7 @@ class Aperture {
     this.invalidate()
   }
 
-  pick(event) {
+  hitIds(event) {
     const bounds = this.canvas.getBoundingClientRect()
     const point = new THREE.Vector2(
       ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
@@ -332,7 +436,20 @@ class Aperture {
     const hits = this.ray.intersectObjects(active, true).filter(hit => this.withinSource(hit, point))
     const front = hits.find(hit => hit.object.isMesh && !hit.object.material.transparent)
     const visible = front ? hits.filter(hit => hit.distance <= front.distance + 0.01) : hits
-    const ids = [...new Set(visible.map(hit => hit.object.userData.id))]
+    return [...new Set(visible.map(hit => hit.object.userData.id))]
+  }
+
+  hover(event) {
+    const next = event && this.disclosure === "hover" && event.pointerType === "mouse" &&
+      event.target === this.canvas && this.aperture.dataset.renderer === "three"
+      ? this.hitIds(event)[0] : null
+    if (next === this.hovered) return
+    this.hovered = next
+    if (this.camera) this.placeLabels()
+  }
+
+  pick(event) {
+    const ids = this.hitIds(event)
     const choices = this.element("hit-choices")
     if (!ids.length) {
       choices.hidden = true
@@ -382,7 +499,10 @@ class Aperture {
     }
 
     const contact = this.contacts.get(id)
-    if (!contact) return
+    if (!contact) {
+      if (event.type === "pointermove") this.hover(event)
+      return
+    }
     if (event.type === "pointermove") {
       const dx = x - contact.x
       const dy = y - contact.y
@@ -481,6 +601,7 @@ class Aperture {
 
   destroy() {
     this.abort.abort()
+    this.observeDisclosure.disconnect()
     this.watchSize?.disconnect()
     if (this.frame) cancelAnimationFrame(this.frame)
     this.scene?.traverse(part => {
@@ -492,6 +613,12 @@ class Aperture {
 }
 
 export const AtRestAperture = {
-  mounted() { this.appliance = new Aperture(this.el.closest("#at-rest")) },
+  mounted() {
+    this.appliance = new Aperture(this.el.closest("#at-rest"), this)
+    this.handleEvent("at-rest:context", packet => this.appliance.receiveContext(packet))
+    this.appliance.syncContext()
+  },
+  disconnected() { this.appliance.cancelInput() },
+  reconnected() { this.appliance.syncContext() },
   destroyed() { this.appliance.destroy() }
 }

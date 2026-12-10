@@ -62,12 +62,16 @@ async function exercise(page, width, height, touch, context) {
   const response = await page.goto(entrance);
   assert.equal(response.status(), 200);
   await page.locator(".phx-connected #at-rest-aperture[data-renderer='three']").waitFor();
+  await page.locator("#at-rest-aperture[data-context-generation]").waitFor();
   assert.equal(await root.getAttribute("data-build"), build);
   assert.equal(await root.getAttribute("data-profile"), "thirtieth-at-rest");
   await at("cob").waitFor();
   await at("here").waitFor();
   assert.equal(await page.locator("canvas").count(), 1);
   const bounds = await containedSquare(page, aperture);
+  assert.equal(await page.locator(".at-rest-staging > aside").count(), 0);
+  const staged = await page.locator(".at-rest-staging").boundingBox();
+  assert.ok(Math.abs(bounds.x + bounds.width / 2 - staged.x - staged.width / 2) < 1);
   const standing = await root.getAttribute("data-standing");
   assert.deepEqual(JSON.parse(standing), {
     holding: false, material_present: false, revision: 0, sequence: 0, turn: 0
@@ -125,6 +129,7 @@ async function exercise(page, width, height, touch, context) {
   const overlap = await at("hit-choices").isVisible();
   if (overlap) await at("hit-choices").locator("[data-thing='working-seam']").click();
   await page.locator("#at-rest-aperture[data-selected='working-seam']").waitFor();
+  await aperture.locator("#at-rest-current[data-source='working-seam']").waitFor();
   const sourceReadback = await at("source").textContent();
   assert.match(sourceReadback, /Computatorium.reference\/0 · seam/);
   assert.ok((await at("registration").textContent()).includes("Extent4"));
@@ -222,6 +227,7 @@ async function exercise(page, width, height, touch, context) {
   await at("things").locator("summary").click();
   await at("choice-here").press("Enter");
   assert.equal(await aperture.getAttribute("data-selected"), "here");
+  const lifecycle = touch ? null : await checkContext(page, at, read, initial);
   assert.equal(await root.getAttribute("data-standing"), standing);
   const heartbeatBytes = serverFrames.slice();
   const reloaded = await page.reload();
@@ -229,7 +235,8 @@ async function exercise(page, width, height, touch, context) {
   await page.locator(".phx-connected #at-rest-aperture[data-renderer='three']").waitFor();
   assert.equal(await root.getAttribute("data-standing"), standing);
   assert.equal(await at("scene-source").getAttribute("data-scene"), sceneText);
-  assert.deepEqual(clientEvents, []);
+  const allowedReadback = new Set(["at-rest-context", "at-rest-regard", "at-rest-disclosure"]);
+  assert.deepEqual(clientEvents.filter(event => !allowedReadback.has(event.event)), []);
   assert.deepEqual(errors, []);
   return {
     viewport: [width, height], input: touch ? "emulated touch and keyboard" : "pointer and keyboard",
@@ -237,10 +244,66 @@ async function exercise(page, width, height, touch, context) {
     nativeProducerUs: Number(await root.getAttribute("data-scene-read-us")), sourceReadback,
     seam: seam.registration, yawTravelRadians: Math.abs(yaw - initial.yaw),
     aboveEye: above.eye, belowEye: below.eye, initialCamera: initial, initialSocketFrameBytes: heartbeatBytes,
-    clientOperations: clientEvents.length, drag, pointerFrames, exactReturn: true,
+    readbackEvents: clientEvents.length, clientOperations: 0, lifecycle, drag, pointerFrames, exactReturn: true,
     offFootprint: "refused", overlap, enlargedText: "125% CSS font", rotation: "viewport swap",
     unchangedStanding: JSON.parse(standing)
   };
+}
+
+async function checkContext(page, at, read, initial) {
+  const aperture = at("aperture");
+  await page.locator("#at-rest-current[data-source='here']").waitFor();
+  const stableCanvas = await at("canvas").elementHandle();
+  const readContext = () => page.evaluate(() => {
+    const aperture = document.querySelector("#at-rest-aperture");
+    return window.liveSocket.owner(aperture).getHook(aperture).appliance.context;
+  });
+  const stale = await readContext();
+  const point = await at("canvas").evaluate(canvas => {
+    const {x, y, width, height} = canvas.getBoundingClientRect();
+    return {x: x + width * 0.2, y: y + height * 0.78};
+  });
+  await page.mouse.move(point.x, point.y);
+  await page.mouse.down();
+  await page.mouse.move(point.x + 28, point.y);
+  await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(view), initial);
+  const firstOrbit = await read();
+
+  const patch = async mode => {
+    await at("disclosure-" + mode).evaluate(button => button.click());
+    await page.locator(`#at-rest[data-disclosure="${mode}"]`).waitFor();
+  };
+  await patch("off");
+  await page.mouse.move(point.x + 51, point.y);
+  await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(view), firstOrbit);
+  await patch("hover");
+  const beforeChange = await read();
+
+  await page.evaluate(() => {
+    const aperture = document.querySelector("#at-rest-aperture");
+    window.liveSocket.owner(aperture).getHook(aperture).appliance.select("working-seam");
+  });
+  await page.locator("#at-rest-current[data-source='working-seam']").waitFor();
+  const changed = await readContext();
+  await page.evaluate(packet => window.dispatchEvent(new CustomEvent("phx:at-rest:context", {detail: packet})), stale);
+  await page.mouse.move(point.x + 83, point.y);
+  await page.mouse.up();
+  assert.deepEqual(await read(), beforeChange);
+  assert.equal(await aperture.getAttribute("data-selected"), "working-seam");
+  assert.equal((await readContext()).generation, changed.generation);
+  assert.ok(await stableCanvas.evaluate(canvas => canvas === document.querySelector("#at-rest-canvas")));
+
+  const refusal = await page.evaluate(() => new Promise(resolve => {
+    const aperture = document.querySelector("#at-rest-aperture");
+    window.liveSocket.owner(aperture).getHook(aperture).pushEvent("at-rest-regard", {address: "unknown"}, resolve);
+  }));
+  assert.deepEqual(refusal, {refusal: "No registered Thing at this address."});
+  assert.equal(await aperture.getAttribute("data-selected"), "working-seam");
+  await at("canvas").press("Home");
+  await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === JSON.stringify(view), initial);
+  return {unrelatedPatches: 2, retainedCanvas: true, receiverChangeCancelledCapture: true,
+    staleGenerationIgnored: true, unknownAddressRefused: true, exactReturn: true,
+    generation: changed.generation};
 }
 
 async function containedSquare(page, aperture) {
