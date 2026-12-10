@@ -1,0 +1,263 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
+  @moduledoc "Glass chart and source-addressed ONE to TWO Projectioning."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRibbon,
+    CardRelationings,
+    CardThreshold,
+    Computatorium,
+    EmbodiedRegarding,
+    FurnishingSurface,
+    HeadTailRegistration,
+    InscriptionResolution,
+    ProjectioningManifold,
+    RibbonSection
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @source "af3e49c5d8dace7fe781a0bd90dc013ab8966f00"
+
+  def read(cards) do
+    world = Computatorium.native_world()
+    glass = world["stock"]["cb:glass"]["bounds"]
+    [_, [_, _, z]] = glass
+    [left, right] = edge = ProjectioningManifold.reliable()["seam"]
+    [x, y, _] = scale(add(left, right), 0.5)
+    head = [x, y, z]
+    across = unit(sub(right, left))
+    up = Computatorium.axes().up
+    basis = [across, up, cross(across, up)]
+    body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+    eye = body["eye"]["origin"]
+    sight = body["eye"]["direction"]
+    one_normal = scale(sight, -1)
+    hip = sub(body["hips"]["right"], body["hips"]["left"])
+    one_across = unit(sub(hip, scale(one_normal, dot(hip, one_normal))))
+
+    one =
+      ProjectioningManifold.square(
+        body["cross"],
+        [one_across, cross(one_normal, one_across), one_normal],
+        1
+      )
+
+    [pocket | _] = CardThreshold.source()["pockets"]
+    two = ProjectioningManifold.square(pocket["center"], pocket["basis"], 2)
+    [[_, _, monitor_z], _] = monitor = world["stock"]["cb:monitor"]["bounds"]
+    needle = RibbonSection.head(pocket["center"], eye)
+    profile = AtRestRibbon.comparison()
+
+    context = %{
+      head: head,
+      basis: basis,
+      glass: glass,
+      one: one,
+      two: two,
+      receiver: pocket["footprint"]
+    }
+
+    toward = EmbodiedRegarding.receiving(pocket, [0, 0], 0, "A")
+
+    %{
+      source: @source,
+      glass: %{
+        head: head,
+        head_b: reciprocal(head),
+        basis: basis,
+        post: [head, add(head, up)],
+        face: face_at(glass, z),
+        edge: edge,
+        issuing_separation: 0,
+        bounds: glass
+      },
+      body: %{
+        chest: FurnishingSurface.chest_reference(),
+        sacrum: body["sacral"],
+        hips: body["hips"],
+        voice: [
+          needle["voiceTerminus"],
+          needle["bodilyOrigin"]["neck"],
+          needle["bodilyOrigin"]["rearCup"]
+        ]
+      },
+      cage: cage(head, basis),
+      needle: Map.take(needle, ~w(cageSource opening openingCenter needle frame)),
+      ribbon: %{
+        width: profile["profile"]["sourceWidth"],
+        alternate_width: 0.12,
+        thickness: profile["profile"]["mountedThickness"],
+        comparison_thickness: profile["profile"]["borrowedComparisonThickness"],
+        profile: trial_profile(needle, profile["profile"]),
+        opening_margin: profile["lip"]["comparisonMargins"] |> List.flatten() |> Enum.min(),
+        road: InscriptionResolution.road_identity(),
+        held_tail: nil,
+        prospect: prospect(cards)
+      },
+      one: one,
+      two: two,
+      receiver: pocket["footprint"],
+      eye: %{
+        from: eye,
+        direction: sight,
+        one: ProjectioningManifold.incidence(one["corners"], eye, sight),
+        monitor: ProjectioningManifold.incidence(face_at(monitor, monitor_z), eye, sight),
+        direct_two: ProjectioningManifold.incidence(two["corners"], eye, sight),
+        aimed_monitor_through: toward["monitorThrough"]
+      },
+      light: toward["projection"],
+      addresses:
+        for(
+          {label, address} <- [
+            {"Center", [0, 0]},
+            {"Interior", [0.1, -0.05]},
+            {"Finite receiver refusal", [0.2, 0]},
+            {"Lower-left XT", [-1, -1]}
+          ],
+          do: relay(context, label, address)
+        )
+    }
+  end
+
+  defp face_at([[low_x, low_y, _], [high_x, high_y, _]], z) do
+    [[low_x, low_y, z], [high_x, low_y, z], [high_x, high_y, z], [low_x, high_y, z]]
+  end
+
+  defp trial_profile(needle, profile) do
+    [axis, across, normal] = get_in(needle, ~w(proposedVoiceTransform receiver basis))
+    opening = Enum.take(needle["opening"], 4)
+    center = needle["openingCenter"]
+
+    corners =
+      for {u, v} <- [{-1, -1}, {1, -1}, {1, 1}, {-1, 1}] do
+        offset =
+          add(
+            scale(across, u * profile["sourceWidth"] / 2),
+            scale(normal, v * profile["borrowedComparisonThickness"] / 2)
+          )
+
+        add(center, offset)
+      end
+
+    %{
+      corners: corners,
+      hits: Enum.map(corners, &ProjectioningManifold.incidence(opening, &1, axis))
+    }
+  end
+
+  defp cage(head, [across, up, outward]) do
+    cage = InscriptionResolution.leading_cage()
+    native = cage["native"]
+    source_basis = native["from"]["basis"]
+    source_toe = native["leadingToe"]
+    chart = [outward, across, up]
+
+    transform = fn point ->
+      point |> CardThreshold.chart(source_toe, source_basis) |> CardThreshold.resolve(head, chart)
+    end
+
+    toes = Enum.map([source_toe, native["trailingToe"]], transform)
+
+    %{
+      source: cage["source"],
+      id: cage["id"],
+      interval: cage["interval"],
+      letter: cage["letter"],
+      allocation: cage["allocation"],
+      ordered_faces: Enum.map(native["faces"], &Enum.map(&1, transform)),
+      toes: toes,
+      native_toes: [source_toe, native["trailingToe"]],
+      ribbon: Enum.map(native["ribbon"], &Enum.map(&1, transform)),
+      native_basis: source_basis,
+      glass_basis: chart,
+      inverse_residual:
+        norm(
+          sub(
+            CardThreshold.resolve(
+              CardThreshold.chart(hd(toes), head, chart),
+              source_toe,
+              source_basis
+            ),
+            source_toe
+          )
+        ),
+      support: nil
+    }
+  end
+
+  defp relay(
+         %{head: head, basis: basis, one: one, two: two, receiver: receiver, glass: glass},
+         label,
+         [u, v] = address
+       ) do
+    local = [u, v, 0]
+    input = CardThreshold.resolve(local, one["center"], one["basis"])
+    screen = CardThreshold.resolve(local, head, basis)
+    target = CardThreshold.resolve(local, two["center"], two["basis"])
+    direction = sub(target, screen)
+    [[low_x, low_y, low_z], [high_x, high_y, high_z]] = glass
+    parameter = ((low_z + high_z) / 2 - high_z) / List.last(direction)
+    [sx, sy, _] = stock = add(screen, scale(direction, parameter))
+
+    stock_hit =
+      parameter > 0 and parameter < 1 and sx > low_x and sx < high_x and sy > low_y and
+        sy < high_y
+
+    qualified = abs(u) <= 0.5 and abs(v) <= 0.5
+    recovered = CardThreshold.chart(target, two["center"], two["basis"])
+
+    reverse =
+      ProjectioningManifold.incidence(face_at(glass, high_z), target, scale(direction, -1))
+
+    target_b = reciprocal(target)
+    screen_b = reciprocal(screen)
+    incidence = ProjectioningManifold.incidence(receiver, screen, direction)
+
+    incidence_b =
+      ProjectioningManifold.incidence(
+        Enum.map(receiver, &reciprocal/1),
+        screen_b,
+        sub(target_b, screen_b)
+      )
+
+    %{
+      label: label,
+      address: address,
+      one: input,
+      glass: screen,
+      two: target,
+      b: %{one: reciprocal(input), glass: screen_b, two: target_b, receiving: incidence_b},
+      receiving: incidence,
+      reverse: reverse,
+      returned: recovered,
+      source_error:
+        norm(sub(CardThreshold.resolve(recovered, one["center"], one["basis"]), input)),
+      reciprocal_error: norm(sub(CardRelationings.native_point(target_b, "B"), target)),
+      xt_extent: norm(sub(target, two["center"])),
+      in_one: qualified,
+      in_two: abs(u) <= 1 and abs(v) <= 1,
+      computational: qualified and incidence.inside,
+      physical: false,
+      stock_hit: if(stock_hit, do: stock)
+    }
+  end
+
+  defp prospect(cards) do
+    with {:ok, proposal, road} <- AtRestRibbon.registered_prospect(cards) do
+      head_tail = HeadTailRegistration.read(proposal, road, nil)
+
+      %{
+        draft: proposal["draftDigest"],
+        road: head_tail["road"],
+        head: head_tail["head"],
+        tail: head_tail["tail"],
+        receiving: head_tail["receiving"]
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp reciprocal(point), do: CardRelationings.point(point, "B")
+end

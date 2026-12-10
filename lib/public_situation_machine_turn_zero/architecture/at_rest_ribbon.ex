@@ -26,6 +26,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbon do
   end
 
   def prepare(cards) do
+    with {:ok, prospect, road} <- registered_prospect(cards) do
+      {:ok,
+       %{
+         source: road["identity"],
+         road: road["registration"],
+         draft: prospect["draftDigest"],
+         pocket: prospect["pocket"],
+         address: prospect["address"],
+         receiver: prospect["plane"]["center"],
+         bearing: prospect["bearing"],
+         turn: 0
+       }}
+    end
+  end
+
+  def registered_prospect(cards) do
     point = %{
       "action" => "point",
       "along" => 0,
@@ -43,22 +59,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbon do
            {:ok, elected} <- CardMotor.command(authored, :ft, "ordinary_square", %{"index" => 3}),
            %{"pocket" => @pocket, "plane" => %{"center" => center}} = prospect <-
              FurnishingSurface.ordinary_proposal(elected),
-           %{"identity" => identity, "registration" => registration} <-
+           %{"registration" => registration} = road <-
              FurnishingSurface.road_registration(prospect),
            true <- FurnishingSurface.ordinary_ready?(elected, prospect),
            true <- registration == @comparison["road"]["registration"],
            true <- same_point?(center, @comparison["two"]["centerOfFront"]) do
-        {:ok,
-         %{
-           source: identity,
-           road: registration,
-           draft: prospect["draftDigest"],
-           pocket: prospect["pocket"],
-           address: prospect["address"],
-           receiver: center,
-           bearing: prospect["bearing"],
-           turn: 0
-         }}
+        {:ok, prospect, road}
       else
         _ -> {:error, "The prepared T and RIBBON comparison have no common signed receiver here."}
       end

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestArrangement,
     AtRestComingAboard,
+    AtRestGlass,
     AtRestNativeIII,
     AtRestRibbon,
     AtRestScene,
@@ -109,6 +110,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
     else
       {:reply, %{refusal: "Recover the present signed Pocketing before preparing the T."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-architecture", %{"view" => "glass"} = params, socket) do
+    if current_packet?(socket, params) do
+      {:reply, %{source: AtRestGlass.read(socket.assigns.cards)}, socket}
+    else
+      {:reply, %{refusal: "Recover the current signed source before opening this Regarding."},
+       socket}
     end
   end
 

@@ -389,6 +389,15 @@
 }
 
 @media (height < 34rem) and (orientation: landscape) {
+  .at-rest {
+    --at-rest-stage-min: min(68vw, 20rem);
+    block-size: auto;
+    min-block-size: 100dvh;
+  }
+  .at-rest-staging { min-block-size: var(--at-rest-stage-min); }
+  .at-rest-staging:has(.at-rest-has-comparison) {
+    min-block-size: calc(var(--at-rest-stage-min) + 4.75rem);
+  }
   .at-rest-header { padding-block-end: 0.3rem; }
   .at-rest-instruments { padding-block-start: 0.3rem; }
   #at-rest-here { translate: -50% 3.15rem; }
@@ -443,7 +452,8 @@
 .at-rest-help #at-rest-theatre-status,
 .at-rest-help #at-rest-native-status,
 .at-rest-help #at-rest-rehearsal-status,
-.at-rest-help #at-rest-ribbon-status {
+.at-rest-help #at-rest-ribbon-status,
+.at-rest-help #at-rest-architecture-status {
   position: static;
   inline-size: auto;
   padding: 0.15rem 0 0.3rem;

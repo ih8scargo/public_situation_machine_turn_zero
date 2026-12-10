@@ -4,6 +4,7 @@ import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {NinthInscription} from "./at-rest-ninth-inscription"
+import {discard, GlassRegarding} from "./at-rest-architecture"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
@@ -218,6 +219,9 @@ class Aperture {
     this.listen(this.element("ribbon"), "toggle", () => {
       if (!this.element("ribbon").open) this.closeRibbon()
     })
+    this.listen(this.element("architecture"), "toggle", () => {
+      if (!this.element("architecture").open) this.closeArchitecture()
+    })
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -427,6 +431,7 @@ class Aperture {
 
     if (current && (current.scope !== packet.scope ||
         current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
+      this.closeArchitecture(false)
       this.closeRibbon(false)
       this.cancelInput()
       this.restoreBearing()
@@ -495,6 +500,7 @@ class Aperture {
   }
 
   fallback() {
+    this.closeArchitecture()
     this.aperture.dataset.renderer = "fallback"
     this.element("fallback").hidden = false
     this.canvas.hidden = true
@@ -871,6 +877,8 @@ class Aperture {
     const door = event.target.closest("button[data-native-door]")
     const theatre = event.target.closest("button[data-theatre]")
     const ribbon = event.target.closest("button[data-ribbon]")
+    const architecture = event.target.closest("button[data-architecture]")
+    if (architecture) this.architectureAction(architecture.dataset.architecture, architecture.dataset.value)
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
@@ -901,6 +909,7 @@ class Aperture {
 
   select(id, fromSign = false) {
     if (!this.things.has(id)) return
+    this.closeArchitecture(false)
     if (this.theatreMode !== "machine") this.showTheatre("machine")
     this.element("pick-status").textContent = ""
     this.element("hit-choices").hidden = true
@@ -1235,7 +1244,7 @@ class Aperture {
   }
 
   pointer(event) {
-    const purchased = this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event)
+    const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
     if (purchased || this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
@@ -1247,7 +1256,7 @@ class Aperture {
           contact.moved = true
           clearTimeout(contact.disclosure)
         }
-      } else if (this.selected && (label ? label.dataset.thing === this.selected :
+      } else if (!this.architecture && this.selected && (label ? label.dataset.thing === this.selected :
         this.hitIds(event).includes(this.selected))) {
         const contact = this.contacts.get(id)
         const address = this.selected
@@ -1304,7 +1313,7 @@ class Aperture {
 
     this.contacts.delete(id)
     clearTimeout(contact.disclosure)
-    if (event.type === "pointerup" && !contact.moved && !contact.disclosed &&
+    if (!this.architecture && event.type === "pointerup" && !contact.moved && !contact.disclosed &&
         Math.hypot(x - contact.originX, y - contact.originY) <= 5) {
       if (contact.thing) this.select(contact.thing)
       else this.pick(event)
@@ -1324,6 +1333,7 @@ class Aperture {
   toggleNinthInscription() {
     const flat = this.ninthInscription
     if (!flat || this.selected !== flat.spec.source) return
+    this.closeArchitecture()
     this.closeRibbon()
     if (flat.mesh.visible) {
       this.closeNinthInscription()
@@ -1402,6 +1412,7 @@ class Aperture {
   }
 
   ribbonAction(action) {
+    this.closeArchitecture()
     if (action === "prepare") {
       if (this.aperture.dataset.renderer !== "three") {
         this.element("ribbon-status").textContent = "Direct RIBBON Purchase needs the live WebGL aperture."
@@ -1474,6 +1485,79 @@ class Aperture {
         break
     }
     this.renderRibbon()
+  }
+
+  architectureAction(action, value) {
+    if (action === "return") return this.closeArchitecture()
+    if (action === "open") {
+      if (this.aperture.dataset.renderer !== "three") return
+      const context = this.context
+      const panel = this.element("architecture")
+      const request = this.architectureRequest = Symbol()
+      this.sendPreference("at-rest-architecture", {view: value}, reply => {
+        if (this.architectureRequest !== request || this.context !== context || !panel.open) return
+        if (!reply.source) {
+          this.element("architecture-status").hidden = false
+          this.element("architecture-status").textContent = reply.refusal
+          return
+        }
+        this.closeArchitecture()
+        const prior = {
+          view: {...this.model.view, center: this.model.view.center.clone()},
+          theatre: this.theatreMode,
+          ninth: this.ninthInscription.mesh.visible,
+          ribbon: this.ribbonPreview?.group.visible
+        }
+        if (this.theatreMode !== "machine") this.showTheatre("machine")
+        this.cancelInput()
+        if (prior.ninth) this.ninthInscription.mesh.visible = false
+        if (prior.ribbon) this.ribbonPreview.group.visible = false
+        this.architecturePrior = prior
+        this.architecture = new GlassRegarding(reply.source)
+        this.scene.add(this.architecture.group)
+        this.viewFrom(...this.architecture.view())
+        this.renderArchitecture()
+      })
+      return
+    }
+    if (!this.architecture) return
+    this.architecture.control(action, value)
+    if (action === "side") this.viewFrom(...this.architecture.view())
+    this.renderArchitecture()
+  }
+
+  renderArchitecture() {
+    const reading = this.architecture.read()
+    this.aperture.dataset.architectureReading = JSON.stringify(reading)
+    const panel = this.element("architecture")
+    for (const tools of panel.querySelectorAll("[data-architecture-tools]"))
+      tools.hidden = tools.dataset.architectureTools !== reading.mode
+    panel.querySelector('[data-architecture="return"]').hidden = false
+    panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
+    this.element("architecture-status").hidden = false
+    this.element("architecture-status").textContent = reading.status
+    this.invalidate()
+  }
+
+  closeArchitecture(restorePresentation = true) {
+    this.architectureRequest = null
+    if (!this.architecture) return
+    const group = this.architecture.group
+    group.removeFromParent()
+    discard(group)
+    this.architecture = null
+    const prior = this.architecturePrior
+    this.architecturePrior = null
+    if (restorePresentation && prior.theatre !== "machine") this.showTheatre(prior.theatre)
+    if (prior.ninth) this.ninthInscription.mesh.visible = true
+    if (prior.ribbon && this.ribbonPreview) this.ribbonPreview.group.visible = true
+    this.model.view = prior.view
+    const panel = this.element("architecture")
+    for (const tools of panel.querySelectorAll("[data-architecture-tools]")) tools.hidden = true
+    panel.querySelector('[data-architecture="return"]').hidden = true
+    this.element("architecture-status").hidden = true
+    delete this.aperture.dataset.architectureReading
+    this.invalidate()
   }
 
   closeRibbon(restorePresentation = true) {
@@ -1573,6 +1657,7 @@ class Aperture {
 
   showTheatre(mode) {
     if (!this.theatre) return
+    if (mode !== "machine") this.closeArchitecture(false)
     if (mode !== "machine") this.closeRibbon(false)
     if (mode !== "machine" && this.ninthInscription?.mesh.visible) this.closeNinthInscription()
     if (mode === "machine" && this.theatreView) {
@@ -1613,6 +1698,7 @@ class Aperture {
   }
 
   nativeAction(action, data = {}) {
+    this.closeArchitecture()
     if (action === "return") {
       if (this.nativeView) {
         this.model.view = this.nativeView
@@ -1887,6 +1973,8 @@ class Aperture {
     this.watchSize?.disconnect()
     if (this.frame) cancelAnimationFrame(this.frame)
     this.ninthInscription?.mesh.removeFromParent()
+    this.architecture?.group.removeFromParent()
+    if (this.architecture) discard(this.architecture.group)
     this.ribbonPreview?.destroy()
     this.scene?.traverse(part => {
       part.geometry?.dispose()

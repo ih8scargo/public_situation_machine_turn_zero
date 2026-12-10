@@ -339,6 +339,22 @@
           Confirm ROOMING 1 · Pocketing 1 to prepare the T.
         </p>
       </details>
+      <details id="at-rest-architecture" class="at-rest-help" phx-update="ignore">
+        <summary>Registered architecture</summary>
+        <div class="at-rest-theatre-controls">
+          <button type="button" data-architecture="open" data-value="glass">Glass and Letter Cage</button>
+          <button type="button" data-architecture="return" hidden>Return to prior Bearing</button>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="glass" hidden>
+          <button type="button" data-architecture="address" data-value="0">Center</button>
+          <button type="button" data-architecture="address" data-value="1">Interior</button>
+          <button type="button" data-architecture="address" data-value="2">Receiver refusal</button>
+          <button type="button" data-architecture="address" data-value="3">Lower-left XT</button>
+          <button type="button" data-architecture="side">Reciprocal A / B</button>
+          <button type="button" data-architecture="profile" aria-pressed="false">.02 comparison</button>
+        </div>
+        <p id="at-rest-architecture-status" role="status" hidden></p>
+      </details>
       <details class="at-rest-help at-rest-build">
         <summary>Build and entrance</summary>
         <dl>
