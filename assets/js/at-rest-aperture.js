@@ -568,6 +568,10 @@ class Aperture {
       box = find()
     }
     if (!box && details.open) {
+      readback.style.setProperty("--at-rest-preferred-width", `${Math.min(state.width ?? 216, 178)}px`)
+      box = find()
+    }
+    if (!box && details.open) {
       details.open = false
       box = find()
     }

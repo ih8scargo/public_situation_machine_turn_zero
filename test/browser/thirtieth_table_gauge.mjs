@@ -26,6 +26,9 @@ try {
     await openSign(page, "table");
     await page.locator("#at-rest-follow").click();
     await openSign(page, "gauge");
+    if (await page.locator("#at-rest-isolate").getAttribute("aria-pressed") === "false")
+      await page.locator("#at-rest-isolate").click();
+    await openSign(page, "gauge");
     const held = await text();
     assert.match(held, /13 of 25.*0°.*6: 0.*Finite Seat-back incidence/);
     for (let i = 0; i < 12; i++) await control("down").click();
@@ -82,7 +85,7 @@ console.log(JSON.stringify({build, results}, null, 2));
 async function openSign(page, id) {
   const panel = page.locator(`#at-rest-current[data-source="${id}"]`);
   await panel.waitFor({state: "attached"});
-  if (!await panel.isVisible()) {
+  if (!await panel.isVisible() && await page.locator("#at-rest-isolate").getAttribute("aria-pressed") === "false") {
     await page.locator("#at-rest-isolate[aria-pressed=false]").click();
     await panel.waitFor();
   }
