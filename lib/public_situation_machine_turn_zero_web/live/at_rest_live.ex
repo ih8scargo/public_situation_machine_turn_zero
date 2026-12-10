@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestSeatBack,
     AtRestScene,
     AtRestStringing,
+    AtRestTableGauge,
     CardMotor,
     TheatreStanding
   }
@@ -58,6 +59,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
         on_on: nil,
+        selection_sequence: 0,
+        gauge_station: AtRestTableGauge.toy_station(),
         disclosure: "hover"
       )
       |> refresh_context()
@@ -184,7 +187,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-bounded-furnishing", %{"mode" => mode} = params, socket)
-      when mode in ~w(toy tables pedal) do
+      when mode in ~w(toy tables pedal gauge) do
     previous = socket.assigns.context
     socket = refresh_context(socket)
     %{cards: cards, sources: sources, context: context, on_on: on_on} = socket.assigns
@@ -192,11 +195,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     socket =
       if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
 
-    if current_packet?(socket, params) do
-      {:reply, %{source: AtRestBoundedFurnishing.read(mode, cards, sources, on_on)}, socket}
-    else
-      {:reply, %{refusal: "This Furnishing refers to an earlier Standing."}, socket}
-    end
+    result =
+      cond do
+        !current_packet?(socket, params) ->
+          %{refusal: "This Furnishing refers to an earlier Standing."}
+
+        mode == "gauge" && !gauge_station?(params, socket) ->
+          %{
+            refusal: "Elect the registered Gauge station and Thing in the current signed Holding."
+          }
+
+        true ->
+          %{source: AtRestBoundedFurnishing.read(mode, cards, sources, on_on)}
+      end
+
+    {:reply, Map.merge(result, %{scope: context.scope, request: params["request"]}), socket}
   end
 
   def handle_event("at-rest-on-on", params, socket) when is_map(params) do
@@ -231,8 +244,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
 
     case result do
-      {:ok, next, reply} -> {:reply, reply, assign(socket, :on_on, next)}
-      {:error, reason} -> {:reply, %{refusal: reason}, socket}
+      {:ok, next, %{selectioning: event} = reply} ->
+        sequence = socket.assigns.selection_sequence + 1
+        event = Map.merge(event, %{scope: context.scope, sequence: sequence})
+
+        {:reply, %{reply | selectioning: event},
+         assign(socket, on_on: next, selection_sequence: sequence)}
+
+      {:ok, next, reply} ->
+        {:reply, reply, assign(socket, :on_on, next)}
+
+      {:error, reason} ->
+        {:reply, %{refusal: reason}, socket}
     end
   end
 
@@ -354,6 +377,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     params["scope"] == socket.assigns.scope &&
       params["geometry_revision"] == socket.assigns.scene.geometry_revision &&
       params["receiver_revision"] == socket.assigns.context.receiver_revision
+  end
+
+  defp gauge_station?(params, socket) do
+    %{gauge_station: gauge, sources: sources, holding: holding} = socket.assigns
+
+    is_binary(holding) && sources[gauge.thing].source == gauge.source &&
+      Enum.all?(gauge, fn {key, expected} -> params[Atom.to_string(key)] == expected end) &&
+      is_integer(params["request"]) && params["request"] > 0
   end
 
   defp elect(socket, thing, reopen \\ false) do

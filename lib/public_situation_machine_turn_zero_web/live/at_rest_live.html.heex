@@ -432,10 +432,31 @@
           <button type="button" data-architecture="framing-panel" data-value="successor">Ceiling and Flooring</button>
           <button type="button" data-architecture="framing-panel" data-value="stringing">Fashion Stringing</button>
           <button type="button" data-architecture="furnishing-open" data-value="toy">Toy Box · Rail THREE</button>
+          <button
+            type="button"
+            id="at-rest-toy-gauge"
+            data-architecture="furnishing-open"
+            data-value="gauge"
+            data-station={@gauge_station.station}
+            data-thing-id={@gauge_station.thing}
+            data-source={@gauge_station.source}
+            data-purpose={@gauge_station.purpose}
+          >Open Gauge Reading</button>
           <button type="button" data-architecture="furnishing-open" data-value="tables">Two full Table Regards</button>
           <button type="button" data-architecture="furnishing-open" data-value="pedal">PRETEND RE-STEPPING Pedal</button>
           <button type="button" data-architecture="side">Reciprocal Regard</button>
           <div class="at-rest-theatre-controls" data-architecture-section="furnishing" hidden>
+            <div id="at-rest-furnishing-gauge" class="at-rest-theatre-controls" hidden>
+              <button type="button" data-architecture="furnishing-gauge" data-value="down">DOWNSHIFT</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="up">UPSHIFT</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="pivot-back">Reverse pivot</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="pivot">Pivot</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="bearing">Reverse section</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="refusal">Seat-back refusal</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="half">Read HALF</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="full">Read full prospective extent</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="return">Reset Gauge</button>
+            </div>
             <div id="at-rest-furnishing-tables" class="at-rest-theatre-controls" hidden>
               <button type="button" data-architecture="furnishing-pivot" data-value="xt:-1">XT Table · left</button>
               <button type="button" data-architecture="furnishing-pivot" data-value="xt:1">XT Table · right</button>
@@ -462,7 +483,7 @@
               </button>
               <button type="button" data-architecture="furnishing-cancel">Cancel Pedal</button>
             </div>
-            <button type="button" data-architecture="furnishing-return">Return to held Regarding</button>
+            <button type="button" id="at-rest-toy-return" data-architecture="furnishing-return">Return to held Regarding</button>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <button type="button" data-architecture="framing-corner" data-value="3">Upper-left WEDGING</button>
@@ -564,6 +585,15 @@
               <button type="button" data-architecture="closure-half">Prepare next HALF</button>
               <button type="button" data-architecture="closure-entry">Check successor eligibility</button>
               <p id="at-rest-closure-reading"></p>
+              <.input
+                id="at-rest-closure-letter"
+                type="select"
+                name="closure-letter"
+                label="Native Letter address"
+                value="1"
+                options={[]}
+              />
+              <p id="at-rest-closure-letter-reading"></p>
             </div>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="coiling" hidden>

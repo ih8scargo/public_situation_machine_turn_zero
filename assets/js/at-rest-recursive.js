@@ -181,7 +181,7 @@ export class RecursiveRegarding {
   }
 
   drawClosure() {
-    const {fit, selected, light} = this.closure
+    const {fit, selected, light, encompassing, letter: address} = this.closure
     for (const {opening, outside} of fit.interfaces)
       this.group.add(stroke(opening, color.four, outlined), stroke(outside, color.outer, outlined))
     for (const [key, carrier] of Object.entries(fit.carriers)) {
@@ -192,6 +192,9 @@ export class RecursiveRegarding {
     }
     this.group.add(stroke([light.light_origin, light.a], color.six, comparison),
       marker(light.a, color.six, .02), marker(fit.a, color.four, .015))
+    const letter = encompassing.letters.find(item => item.index === address)
+    this.group.add(stroke(encompassing.road.path, color.six, comparison),
+      stroke(letter.authored_path, color.active), marker(letter.glyph.a, color.four, .04))
   }
 
   drawCoiling() {

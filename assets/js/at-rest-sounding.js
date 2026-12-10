@@ -71,10 +71,17 @@ export class AtRestSounding {
     this.play(440, 440, .26)
   }
 
+  receiveScope(scope) {
+    if (scope === this.selectionScope) return
+    this.selectionScope = scope
+    this.selectionSequence = 0
+  }
+
   selection(event) {
     if (event.kind !== "Selectioning" || event.sound !== "THUMP/CLUNK" ||
-        this.lastSelection === event.id) return
-    this.lastSelection = event.id
+        event.scope !== this.selectionScope || !Number.isSafeInteger(event.sequence) ||
+        event.sequence <= this.selectionSequence) return
+    this.selectionSequence = event.sequence
     this.play(120, 46, .17)
   }
 

@@ -11,7 +11,7 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
 const results = []
 try {
   for (const [width,height] of [[1180,920],[820,1180],[390,844],[844,390]]) {
-    const page = await browser.newPage({viewport:{width,height}, hasTouch: width < 1000})
+    const page = await browser.newPage({viewport:{width,height}, hasTouch: true})
     page.setDefaultTimeout(13000)
     const errors = []
     page.on("pageerror", e => errors.push(e.message))
@@ -402,6 +402,27 @@ try {
       assert.equal(full.light.qualified,false)
       assert.ok(full.light.crossing.parameter < 0)
       assert.deepEqual(full.six,starting.six)
+      const encompassing = full.encompassing
+      assert.equal(encompassing.road.identity,saved.section.road)
+      assert.equal(encompassing.held.revision,saved.draft_revision)
+      assert.deepEqual(encompassing.letters.map(letter => letter.letter).join(""),"THEPUBLICSITUATIONMACHINE")
+      assert.deepEqual(encompassing.letters.map(letter => letter.id),Array.from({length:25},(_,i)=>`inscription-letter-${i+1}`))
+      assert.deepEqual(encompassing.relations.receiving.a,[...encompassing.relations.excursion.a].reverse())
+      assert.equal(encompassing.inherited_entry.prepared,false)
+      assert.equal(encompassing.scan_receipt,null)
+      assert.equal(encompassing.landing_receipt,null)
+      await page.locator("#at-rest-closure-letter").selectOption("16")
+      await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).closure.letter === 16)
+      const electedLetter = (await read()).closure.encompassing.letters[15]
+      assert.equal(electedLetter.letter,"I")
+      assert.notDeepEqual(electedLetter.glyph.a,electedLetter.toes.a[0])
+      assert.equal(encompassing.projection.humanFraction,null)
+      assert.deepEqual(electedLetter.projected_glyph,electedLetter.glyph.a)
+      assert.ok(full.fit.nearest_stock.bound_separation > 0)
+      await page.locator("#at-rest-closure-letter").selectOption("1")
+      await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).closure.letter === 1)
       const premature = await settle("closure-entry")
       assert.match(premature.refused,/outer-stock mount/)
       assert.deepEqual(premature.closure,full)
@@ -426,6 +447,11 @@ try {
       assert.deepEqual(heldTables.held,toy.held)
       await press("furnishing-pivot","yt:1")
       assert.deepEqual((await furnished()).held,toy.held)
+      const priorTables = await furnished()
+      const tableGauge = await openFurnishing("gauge")
+      assert.deepEqual(tableGauge.held,heldTables.held)
+      await press("furnishing-return")
+      assert.deepEqual(await furnished(),priorTables)
       await press("furnishing-return")
       assert.deepEqual(await read(),scan)
 
@@ -519,6 +545,99 @@ try {
       assert.match(badSeat.unrelated.refusal,/signed ROOMING/)
       assert.match(badSeat.stale.refusal,/stale/)
       assert.deepEqual((await read()).seat,secondSeat)
+      const arrangements = () => hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        return new Promise(resolve=>app.sendPreference("at-rest-context",{},reply=>resolve(reply.arrangements)))
+      })
+      const arrangementsBefore = await arrangements()
+      const beforeGauge = await view()
+      const gauge = await openFurnishing("gauge")
+      assert.equal(gauge.gauge.station.station,"toy-box/rail/gauge/gauge")
+      assert.equal(gauge.gauge.station.thing,"gauge")
+      assert.deepEqual(gauge.gauge.perch.origin,[1.97,3.91,-1])
+      assert.equal(gauge.held.draft_revision,saved.draft_revision)
+      assert.equal(gauge.held.pocket,firstSeat.pocket)
+      assert.equal(gauge.gauge.receipt,null)
+      const request = (params) => hook.evaluate((el,extra)=>{
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const {station,thingId,source,purpose} = app.element("toy-gauge").dataset
+        return new Promise(resolve => app.hook.pushEvent("at-rest-bounded-furnishing", {
+          mode:"gauge",station,thing:thingId,source,purpose,request:101,scope:app.context.scope,
+          receiver_revision:app.context.receiver_revision,geometry_revision:app.context.geometry_revision,...extra
+        },resolve))
+      }, params)
+      const wrong = await request({thing:"table"})
+      const staleScope = await request({scope:"old"})
+      assert.equal(wrong.request,101)
+      assert.match(wrong.refusal,/registered Gauge station/)
+      assert.match(staleScope.refusal,/earlier Standing/)
+      await press("furnishing-gauge","up")
+      await press("furnishing-gauge","pivot")
+      await press("furnishing-gauge","bearing")
+      await press("furnishing-gauge","full")
+      assert.equal((await furnished()).variance.remaining,0)
+      await press("furnishing-gauge","refusal")
+      const priorGauge = await furnished()
+      assert.equal(priorGauge.controls.address,13)
+      assert.equal(priorGauge.controls.pivot,15)
+      assert.equal(priorGauge.finite.interior,false)
+      assert.ok(priorGauge.finite.edgeMargin<0)
+      await button("furnishing-open","gauge").tap()
+      await page.waitForFunction(() => window.liveSocket.owner(document.querySelector("#at-rest-hook"))
+        .getHook(document.querySelector("#at-rest-hook")).appliance.furnishingHistory.length === 2)
+      assert.deepEqual(await furnished(),priorGauge)
+      await press("furnishing-gauge","return")
+      assert.equal((await furnished()).controls.address,12)
+      await press("furnishing-return")
+      assert.deepEqual(await furnished(),priorGauge)
+      await canvas.focus()
+      for (let i=0;i<18;i++) await canvas.press("Shift+ArrowRight")
+      await page.waitForFunction(() => /Gauge (occluded|outside the aperture)/.test(
+        document.querySelector("#at-rest-standing-origin").textContent))
+      assert.deepEqual(await furnished(),priorGauge)
+      await press("furnishing-return")
+      await page.waitForFunction(prior=>document.querySelector("#at-rest-aperture").dataset.view===prior,beforeGauge)
+      assert.deepEqual((await read()).seat,secondSeat)
+      assert.ok(await button("furnishing-open","gauge").evaluate(el => el === document.activeElement))
+      assert.deepEqual(await standing(),fixtureStanding)
+      assert.deepEqual(await arrangements(),arrangementsBefore)
+
+      await hook.evaluate(el=>{
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const send = app.sendPreference.bind(app)
+        app.sendPreference = (event,data,reply) => send(event,data,value=>{
+          if (event === "at-rest-bounded-furnishing" && data.mode === "gauge") app.lateGauge = () => reply(value)
+          else reply(value)
+        })
+        app.restoreBoundedSend = () => { app.sendPreference = send }
+      })
+      await press("furnishing-open","gauge")
+      await page.waitForFunction(() => window.liveSocket.owner(document.querySelector("#at-rest-hook"))
+        .getHook(document.querySelector("#at-rest-hook")).appliance.lateGauge)
+      await button("furnishing-open","gauge").press("Escape")
+      await hook.evaluate(el=>{
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        app.restoreBoundedSend()
+      })
+      assert.equal(await furnished(),null)
+      assert.deepEqual((await read()).seat,secondSeat)
+      await openFurnishing("gauge")
+      await press("furnishing-gauge","down")
+      const laterGauge = await furnished()
+      await hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.lateGauge())
+      assert.deepEqual(await furnished(),laterGauge)
+      await press("furnishing-return")
+      const audioReplay = await hook.evaluate(el=>{
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const sound = app.sounding
+        const before = app.onOnAudio.count
+        const a = {kind:"Selectioning",sound:"THUMP/CLUNK",scope:app.context.scope,sequence:sound.selectionSequence+1,id:"a"}
+        const b = {...a,id:"b",sequence:a.sequence+1}
+        for (const event of [a,a,b,a,{...b,sequence:b.sequence+1,scope:"old"}]) sound.selection(event)
+        return app.onOnAudio.count-before
+      })
+      assert.equal(audioReplay,2)
+      onOn.gauge = {priorGauge,gauge,wrong,staleScope,canceledLateReply:true,exactReturn:true,audioReplay}
       await canvas.scrollIntoViewIfNeeded()
       await canvas.hover()
       await page.mouse.wheel(0,60)

@@ -2,10 +2,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
   @moduledoc "The finite Footing comparison bound to the held ON-ON occasion."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestEncompassing,
     AtRestFootings,
     AtRestSuccessor,
     CardRelationings,
     CardThreshold,
+    Computatorium,
     InauguralComingAboard,
     ProjectioningManifold
   }
@@ -47,7 +49,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
          half: 0,
          approach: light_approach(fit, pocket, election.instrument),
          opening: successor.opening,
-         ceiling: successor.ceiling
+         ceiling: successor.ceiling,
+         encompassing: AtRestEncompassing.read(cards, election),
+         letter: 1
        }}
     else
       _ -> {:error, "The held ON-ON subject needs an elected Pocketing in the signed ROOMING."}
@@ -82,6 +86,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
 
   def operate(%{reclasp: false} = state, %{"action" => "reclasp"}),
     do: {:ok, %{state | reclasp: true}}
+
+  def operate(state, %{"action" => "letter", "value" => address}) when is_integer(address) do
+    if Enum.any?(state.encompassing.letters, &(&1["index"] == address)),
+      do: {:ok, %{state | letter: address}},
+      else: {:error, "Elect a native inscription-letter address from this held Road."}
+  end
 
   def operate(state, %{"action" => "fit", "value" => which}) when which in @footings do
     if state.fit.carriers[which].centered_clear,
@@ -165,6 +175,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
         Enum.map(section.corners, &sub(&1, first.trial.entrance))
       end)
 
+    interfaces =
+      for w <- [-stock, 0, stock] do
+        %{
+          opening: frame_edges(w, u, v, place),
+          outside: frame_edges(w, u + stock, v + stock, place)
+        }
+      end
+
     %{
       authority: "cd17d508f7e84965afe9a6ce66a3fb50ead3b183 · Footing inlet trial",
       a: boundary,
@@ -177,14 +195,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       contact_area: 4 * ((u + stock) * (v + stock) - u * v),
       normals: %{a: [up, scale(up, -1)], b: [vector(up, "B"), vector(scale(up, -1), "B")]},
       axial_intervals: [[-stock, 0], [0, stock]],
-      interfaces:
-        for(
-          w <- [-stock, 0, stock],
-          do: %{
-            opening: frame_edges(w, u, v, place),
-            outside: frame_edges(w, u + stock, v + stock, place)
-          }
-        ),
+      interfaces: interfaces,
+      nearest_stock: nearest_stock(interfaces),
       carriers: carriers,
       offset_margin: v - max_abs(first_vertices, 2, stock),
       interference: footings.interference,
@@ -195,6 +207,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
 
   defp frame_edges(w, u, v, place),
     do: Enum.map([[w, -u, -v], [w, u, -v], [w, u, v], [w, -u, v]], place)
+
+  defp nearest_stock(interfaces) do
+    axes = interfaces |> Enum.flat_map(& &1.outside) |> Enum.zip_with(&Enum.min_max/1)
+
+    Computatorium.native_world()["stock"]
+    |> Enum.map(fn {id, %{"bounds" => [low, high]}} ->
+      distances =
+        Enum.zip_with([axes, low, high], fn [{a, b}, lo, hi] -> max(0, max(lo - b, a - hi)) end)
+
+      %{id: id, bound_separation: norm(distances)}
+    end)
+    |> Enum.min_by(& &1.bound_separation)
+  end
 
   defp max_abs(points, axis, offset),
     do: points |> Enum.map(&abs(Enum.at(&1, axis) + offset)) |> Enum.max()

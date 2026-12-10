@@ -8,7 +8,7 @@ import {discard, GlassRegarding} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
-import {BoundedFurnishing} from "./at-rest-bounded-furnishing"
+import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
@@ -192,6 +192,8 @@ class Aperture {
     this.rehearsal = {phase: "rest", step: 0}
     this.native = {phase: "rest"}
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
+    this.furnishingHistory = []
+    this.furnishingSequence = 0
     this.anchorSamples = new Map()
     this.mode = "orbit"
     this.theatreMode = "machine"
@@ -205,6 +207,9 @@ class Aperture {
     this.listen(chooser, "pointercancel", () => { this.overlapPress = null })
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
+    this.listen(this.element("architecture"), "keydown", event => {
+      if (event.key === "Escape" && this.escapeFurnishing()) event.preventDefault()
+    })
     for (const id of ["coming-aboard", "native-iii"]) this.listen(this.element(id), "toggle", event => {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
     })
@@ -227,6 +232,8 @@ class Aperture {
       if (!this.element("architecture").open) this.closeArchitecture()
     })
     this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
+    this.listen(this.element("closure-letter"), "change", event =>
+      this.requestOnOn("closure", {action: "letter", value: Number(event.target.value)}))
     const pedal = this.element("furnishing-pedal")
     for (const type of ["pointerdown", "pointerup", "pointercancel", "lostpointercapture"])
       this.listen(pedal, type, event => this.furnishingPedal(event, pedal))
@@ -439,12 +446,19 @@ class Aperture {
 
     if (current && (current.scope !== packet.scope ||
         current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
+      const restoring = this.furnishing || this.furnishingRequest
       this.closeArchitecture(false)
       this.closeRibbon(false)
       this.cancelInput()
       this.restoreBearing()
+      if (restoring) {
+        const status = this.element("architecture-status")
+        status.hidden = false
+        status.textContent = "The source Standing changed. Open the current Reading to continue."
+      }
     }
     this.context = packet
+    this.sounding.receiveScope(packet.scope)
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
@@ -609,12 +623,14 @@ class Aperture {
     const seat = seated && (architecture.seatReading ?? architecture.source.seat_back)
     const onOn = architecture?.section === "on-on" && architecture.source.on_on
     const markers = this.furnishing?.marks() ?? []
+    let gaugeVisibility = ""
     for (let i = 0; i < 2; i++) {
       const label = this.element(`furnishing-mark-${i + 1}`)
       label.hidden = !markers[i]
       if (markers[i]) {
         label.textContent = markers[i][1]
-        this.standingMark(markers[i][0], label)
+        const visibility = this.standingMark(markers[i][0], label)
+        if (i === 0 && this.furnishing.gauge && visibility !== "visible") gaugeVisibility = ` · Gauge ${visibility}`
       }
     }
     if (!seat && !onOn && !this.furnishing) {
@@ -630,7 +646,7 @@ class Aperture {
       const regard = this.standingMark(seat.over_across, far)
       if (regard !== "visible") offset = ` · OVER ACROSS ${regard}`
     } else near.hidden = far.hidden = true
-    origin.textContent = `FROM HERE · ${status}${offset}`
+    origin.textContent = `FROM HERE · ${status}${offset}${gaugeVisibility}`
   }
 
   standingMark(point, label) {
@@ -1143,15 +1159,8 @@ class Aperture {
   }
 
   changeComparison(action) {
-    const state = this.gauge
-    if (action === "down") state.address = Math.max(0, state.address - 1)
-    else if (action === "up") state.address = Math.min(24, state.address + 1)
-    else if (action === "pivot-back") state.pivot = Math.max(0, state.pivot - 15)
-    else if (action === "pivot") state.pivot = Math.min(90, state.pivot + 15)
-    else if (action === "bearing") { state.reciprocal = !state.reciprocal; state.refusal = false }
-    else if (action === "refusal") state.refusal = !state.refusal
-    else if (action === "return") Object.assign(state, {address: 12, pivot: 0, refusal: false, reciprocal: false})
-    else if (action === "prospect" || action === "inverse") state.prospect = action === "prospect"
+    if (action === "prospect" || action === "inverse") this.gauge.prospect = action === "prospect"
+    else changeGauge(this.gauge, action)
   }
 
   fillComparison(panel) {
@@ -1602,7 +1611,7 @@ class Aperture {
       return
     }
     this.furnishingRequest = null
-    if (this.furnishing) this.closeFurnishing(false)
+    if (this.furnishing) this.closeFurnishing(false, true)
     if (action === "seat-receiver" || action === "seat-return") {
       this.regardSeat(action, value)
       return
@@ -1672,21 +1681,27 @@ class Aperture {
   furnishingAction(action, value) {
     if (action === "furnishing-open") {
       if (this.onOnRequest) return
-      const request = this.furnishingRequest = Symbol()
+      const request = this.furnishingRequest = ++this.furnishingSequence
       const parent = this.architecture
       const context = this.context
       const focus = document.activeElement
-      this.sendPreference("at-rest-bounded-furnishing", {mode: value}, reply => {
-        if (request !== this.furnishingRequest || parent !== this.architecture || context !== this.context) return
+      const {station, thingId, source, purpose} = this.element("toy-gauge").dataset
+      const election = value === "gauge" ? {station, thing: thingId, source, purpose} : {}
+      this.sendPreference("at-rest-bounded-furnishing", {mode: value, request, ...election}, reply => {
+        if (request !== this.furnishingRequest || parent !== this.architecture || context !== this.context ||
+            reply.request !== request || reply.scope !== context.scope) return
+        this.furnishingRequest = null
         if (!reply.source) {
           this.element("architecture-status").textContent = reply.refusal
           return
         }
-        this.closeFurnishing(false)
+        if (value !== "gauge") this.closeFurnishing(false, true)
         this.cancelInput()
         const view = this.model.view
-        this.furnishingPrior = {view: {...view, center: view.center.clone()}, focus}
-        this.furnishing = new BoundedFurnishing(reply.source)
+        const previous = this.furnishing
+        this.furnishingHistory.push({view: {...view, center: view.center.clone()}, focus, previous, context})
+        if (previous) previous.group.visible = false
+        this.furnishing = new BoundedFurnishing(reply.source, previous?.gauge)
         parent.group.visible = false
         this.scene.add(this.furnishing.group)
         this.viewFrom(...this.furnishing.view())
@@ -1696,6 +1711,7 @@ class Aperture {
     }
     if (!this.furnishing) return
     if (action === "furnishing-return") return this.closeFurnishing()
+    if (action === "furnishing-gauge" && this.furnishing.gauge) this.furnishing.gaugeAction(value)
     if (action === "furnishing-pivot") {
       const [table, direction] = value.split(":")
       this.furnishing.pivot(table, Number(direction))
@@ -1734,18 +1750,36 @@ class Aperture {
     }
   }
 
-  closeFurnishing(focus = true) {
+  closeFurnishing(focus = true, all = false) {
     this.furnishingRequest = null
     if (!this.furnishing) return
     this.cancelFurnishingPedal()
-    const prior = this.furnishingPrior
-    this.furnishing.destroy()
-    this.furnishing = this.furnishingPrior = null
-    this.architecture.group.visible = true
+    let prior
+    do {
+      prior = this.furnishingHistory.pop()
+      this.furnishing.destroy()
+      this.furnishing = prior.previous
+    } while (all && this.furnishing)
+    if (this.furnishing) this.furnishing.group.visible = true
+    else this.architecture.group.visible = true
     this.model.view = prior.view
     delete this.aperture.dataset.furnishingReading
     this.renderArchitecture()
-    if (focus && prior.focus?.isConnected) prior.focus.focus({preventScroll: true})
+    if (focus && prior.context === this.context && prior.focus?.isConnected) prior.focus.focus({preventScroll: true})
+  }
+
+  escapeFurnishing() {
+    if (this.furnishingRequest) {
+      this.furnishingRequest = null
+      return true
+    }
+    if (this.furnishingPress != null) {
+      this.cancelFurnishingPedal()
+      return true
+    }
+    if (!this.furnishing) return false
+    this.closeFurnishing()
+    return true
   }
 
   regardSeat(action, value) {
@@ -1905,6 +1939,11 @@ class Aperture {
       tools.hidden = tools.dataset.architectureSection !== (furnishing ? "furnishing" : reading.section)
     this.element("furnishing-tables").hidden = furnishing?.mode !== "tables"
     this.element("furnishing-pedal-tools").hidden = furnishing?.mode !== "pedal"
+    this.element("furnishing-gauge").hidden = furnishing?.mode !== "gauge"
+    const previous = this.furnishingHistory.at(-1)?.previous?.source.mode
+    const priorLabel = {toy: "Rail THREE", tables: "Table Regards", pedal: "PRETEND Pedal", gauge: "prior Gauge"}[previous]
+    const returnLabel = priorLabel ?? (reading.seat ? "Seat-back" : "held Regarding")
+    this.element("toy-return").textContent = `Return to ${returnLabel}`
     if (furnishing?.mode === "tables")
       panel.querySelector('[data-architecture="furnishing-side"]').setAttribute("aria-pressed", String(furnishing.side === "B"))
     if (furnishing?.mode === "pedal") {
@@ -1997,6 +2036,24 @@ class Aperture {
     tools.querySelector('[data-architecture="closure-reclasp"]').disabled = closure.reclasp
     tools.querySelector('[data-architecture="closure-half"]').disabled = !closure.selected || closure.half === 2
     const carrier = closure.fit.carriers[closure.selected]
+    const letterControl = this.element("closure-letter")
+    const {letters, road, inscriptions, inherited_entry: entry} = closure.encompassing
+    if (letterControl.dataset.registration !== road.registration) {
+      letterControl.dataset.registration = road.registration
+      letterControl.replaceChildren(...letters.map(letter => {
+        const option = document.createElement("option")
+        option.value = letter.index
+        option.textContent = `${letter.word} · ${letter.letter}${letter.index}`
+        return option
+      }))
+    }
+    letterControl.value = closure.letter
+    const letter = letters.find(item => item.index === closure.letter)
+    const side = closure.side.toLowerCase()
+    this.element("closure-letter-reading").textContent = `${letter.id} · ${road.identity} · ${closure.side} ` +
+      `Toes ${formatValue(letter.toes[side])} · glyph ${formatValue(letter.glyph[side])}. ` +
+      `Projected glyph ${formatValue(letter.projected_glyph)}. ${inscriptions.join(" · ")}. ` +
+      (entry.prepared ? `Native entry prepared · ${entry.stage}.` : entry.refusal)
     const stations = closure.relations.map(at => at.index).join(" → ")
     const light = closure.light.crossing
     this.element("closure-reading").textContent = `FROM HERE ${formatValue(closure.from_here)}. ` +
@@ -2004,13 +2061,14 @@ class Aperture {
       (carrier ? `Centered trial ${carrier.address} clears with margins ${formatValue(carrier.margins)}. ` : "Both occupied trial sections share this inlet. ") +
       `HALF ${closure.half} · local ${formatValue(closure.light.local_height)}. ` +
       `Light ${light?.parameter < 0 ? "reaches the Crossing plane behind its origin" : "awaits a qualified forward receiver"}. ` +
+      `Nearest named stock ${closure.fit.nearest_stock.id} · bounds separation ${formatValue(closure.fit.nearest_stock.bound_separation)}. ` +
       "Actual outer-stock mount and successor receipt remain open."
   }
 
   closeArchitecture(restorePresentation = true) {
     this.architectureRequest = null
     if (!this.architecture) return
-    this.closeFurnishing(false)
+    this.closeFurnishing(false, true)
     if (this.architecture.section === "on-on") this.resetOnOn()
     const group = this.architecture.group
     group.removeFromParent()
@@ -2419,8 +2477,7 @@ class Aperture {
 
   key(event) {
     if (!this.renderer || this.aperture.dataset.renderer === "fallback" || event.ctrlKey || event.metaKey) return
-    if (event.key === "Escape" && this.furnishing) {
-      this.closeFurnishing()
+    if (event.key === "Escape" && this.escapeFurnishing()) {
       event.preventDefault()
       return
     }

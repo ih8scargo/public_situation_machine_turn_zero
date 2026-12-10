@@ -2,10 +2,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   @moduledoc "The invariant Table, retained Gauge sources and reciprocal Flat comparisons."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardRelationings,
     CardThreshold,
     Computatorium,
     FurnishingSurface,
+    NinthPerch,
     ProjectioningManifold
   }
 
@@ -17,6 +19,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   @external_resource @gauge_file
   @gauge @gauge_file |> File.read!() |> Jason.decode!()
   @rise 0.5
+
+  def toy_station do
+    %{
+      station: "toy-box/rail/gauge/gauge",
+      thing: "gauge",
+      source: @office,
+      purpose: "read-prepared-gauge"
+    }
+  end
+
+  def toy_read(proposal) do
+    gauge = gauge()
+    perch = NinthPerch.read()
+    [from, toward] = gauge.section
+    road = if proposal["authoringFrame"], do: FurnishingSurface.road_registration(proposal)
+
+    readings =
+      case road do
+        %{"developed" => developed, "chord" => chord} ->
+          Map.new([{"held", nil}, {"half", 0.5}, {"full", 1}], fn {key, fraction} ->
+            {key, AnchoredProjectioning.variance(developed, chord, fraction)}
+          end)
+
+        _ ->
+          nil
+      end
+
+    %{
+      station: toy_station(),
+      title: gauge.title,
+      section: gauge.section,
+      seat_back: gauge.stock,
+      a: section_components(from, toward, "A"),
+      b: section_components(from, toward, "B"),
+      perch: Map.take(perch, [:source, :origin, :readable, :eighth_reference, :optics]),
+      table: table().finished_table,
+      half: signed_half(),
+      road: road && Map.take(road, ~w(identity registration)),
+      readings: readings,
+      receipt: nil,
+      mounted_gauge: nil
+    }
+  end
+
+  defp section_components(from, toward, side) do
+    [x, y, z] = sub(toward, from)
+    chart = &CardRelationings.point(&1, side)
+    vector = &sub(chart.(&1), chart.([0, 0, 0]))
+
+    %{
+      from: chart.(from),
+      toward: chart.(toward),
+      horizontal: vector.([x, 0, z]),
+      vertical: vector.([0, y, 0])
+    }
+  end
 
   def table do
     registration = Computatorium.registration()

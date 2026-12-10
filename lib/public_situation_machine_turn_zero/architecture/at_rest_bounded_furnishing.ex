@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBodilySection,
     AtRestOnOn,
+    AtRestTableGauge,
     CardRelationings,
     Computatorium,
     FifteenthContraption,
@@ -18,7 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
   @return "622d5552b2c275154147ef6c7e8211deddb8505a4979bbad"
   @charts [{"xt", "here", "Reliable FOUR"}, {"yt", "staging", "Stage · OUT 45°"}]
 
-  def read(mode, cards, sources, on_on) when mode in ~w(toy tables pedal) do
+  def read(mode, cards, sources, on_on) when mode in ~w(toy tables pedal gauge) do
     instrument = AtRestOnOn.instrument(sources)
     from = FurnishingSurface.ordinary_proposal(cards)
     frame = from["authoringFrame"]
@@ -38,7 +39,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
       perch: NinthPerch.read().origin
     }
 
-    fill(mode, context, instrument, sources)
+    if mode == "gauge",
+      do: Map.put(context, :gauge, AtRestTableGauge.toy_read(from)),
+      else: fill(mode, context, instrument, sources)
   end
 
   defp fill("toy", context, _instrument, sources) do
