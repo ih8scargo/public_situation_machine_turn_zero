@@ -423,6 +423,9 @@
 
 .at-rest-theatre-controls { display: flex; gap: 0.3rem; flex-wrap: wrap; padding-block: 0.25rem; }
 #at-rest-theatre-status { color: var(--muted); font-size: 0.78rem; }
+.at-rest-ribbon-controls > output,
+#at-rest-ribbon-status { color: var(--muted); font-size: 0.78rem; }
+.at-rest-aperture[data-ribbon-preview] canvas { cursor: grab; }
 
 .at-rest-mounted-reading { color: var(--muted); font-size: 0.78rem; }
 .at-rest-aperture[data-ninth-flat] canvas { cursor: move; }
@@ -439,7 +442,8 @@
 
 .at-rest-help #at-rest-theatre-status,
 .at-rest-help #at-rest-native-status,
-.at-rest-help #at-rest-rehearsal-status {
+.at-rest-help #at-rest-rehearsal-status,
+.at-rest-help #at-rest-ribbon-status {
   position: static;
   inline-size: auto;
   padding: 0.15rem 0 0.3rem;

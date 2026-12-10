@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestArrangement,
     AtRestComingAboard,
     AtRestNativeIII,
+    AtRestRibbon,
     AtRestScene,
     CardMotor,
     TheatreStanding
@@ -94,6 +95,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       {:reply, %{refusal: "The signed native context has changed. Recover the current occasion."},
        socket}
+    end
+  end
+
+  def handle_event("at-rest-prepare-ribbon", params, socket) when is_map(params) do
+    if current_packet?(socket, params) do
+      case AtRestRibbon.prepare(socket.assigns.cards) do
+        {:ok, prepared} ->
+          {:reply, %{prepared: prepared, comparison: AtRestRibbon.comparison()}, socket}
+
+        {:error, reason} ->
+          {:reply, %{refusal: reason}, socket}
+      end
+    else
+      {:reply, %{refusal: "Recover the present signed Pocketing before preparing the T."}, socket}
     end
   end
 
@@ -265,6 +280,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       frame: socket.assigns.scene.frame,
       selected: elected,
       native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),
+      ribbon_available: AtRestRibbon.available?(cards),
       standing: readback
     }
 

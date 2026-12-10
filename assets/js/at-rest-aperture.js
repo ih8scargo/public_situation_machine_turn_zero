@@ -4,6 +4,8 @@ import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {NinthInscription} from "./at-rest-ninth-inscription"
+import {RibbonPreview} from "./at-rest-ribbon"
+import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
 import {AtRestSounding} from "./at-rest-sounding"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
@@ -213,6 +215,9 @@ class Aperture {
     })
     this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
     this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
+    this.listen(this.element("ribbon"), "toggle", () => {
+      if (!this.element("ribbon").open) this.closeRibbon()
+    })
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -422,6 +427,7 @@ class Aperture {
 
     if (current && (current.scope !== packet.scope ||
         current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
+      this.closeRibbon(false)
       this.cancelInput()
       this.restoreBearing()
     }
@@ -431,6 +437,11 @@ class Aperture {
     this.selected = packet.selected?.id
     this.native = packet.native_iii
     this.renderNative()
+    const ribbonPrepare = this.element("ribbon").querySelector('[data-ribbon="prepare"]')
+    ribbonPrepare.disabled = !packet.ribbon_available || Boolean(this.ribbonPreview)
+    if (!this.ribbonPreview) this.element("ribbon-status").textContent = packet.ribbon_available
+      ? "Prepare the T from the signed center of Pocketing 1."
+      : "Confirm ROOMING 1 · Pocketing 1 at its center and recover the empty TURN 0."
     const flatAddress = this.data.ninth_inscription.source
     if (this.selected !== flatAddress && this.ninthInscription?.mesh.visible)
       this.closeNinthInscription()
@@ -455,6 +466,7 @@ class Aperture {
   }
 
   cancelInput() {
+    this.cancelRibbonPurchase()
     this.cancelNinthDrag()
     this.cancelRehearsalGesture()
     this.cancelInscription()
@@ -858,6 +870,8 @@ class Aperture {
     const native = event.target.closest("button[data-native-iii]")
     const door = event.target.closest("button[data-native-door]")
     const theatre = event.target.closest("button[data-theatre]")
+    const ribbon = event.target.closest("button[data-ribbon]")
+    if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
     if (door) this.select(door.dataset.nativeDoor)
@@ -1221,7 +1235,8 @@ class Aperture {
   }
 
   pointer(event) {
-    if (this.purchaseNinth(event) || this.rehearseGesture(event)) return
+    const purchased = this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event)
+    if (purchased || this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
       const label = event.target.closest(".at-rest-labels [data-thing]")
@@ -1309,6 +1324,7 @@ class Aperture {
   toggleNinthInscription() {
     const flat = this.ninthInscription
     if (!flat || this.selected !== flat.spec.source) return
+    this.closeRibbon()
     if (flat.mesh.visible) {
       this.closeNinthInscription()
       return
@@ -1342,14 +1358,14 @@ class Aperture {
     if (!flat?.mesh.visible) return false
     const drag = this.ninthDrag
     if (event.type === "pointerdown" && event.target === this.canvas && event.button === 0 && !drag) {
-      const grip = flat.pickup(flat.point(event,this.canvas,this.camera))
-      if (!grip) return false
-      this.ninthDrag = {id:event.pointerId, grip, previous:[...flat.address]}
+      const point = flat.point(event,this.canvas,this.camera)
+      if (!flat.pickup(point)) return false
+      this.ninthDrag = {id:event.pointerId, ...takeSurfacePurchase(point, flat.address)}
       this.aperture.setPointerCapture(event.pointerId)
     } else if (drag?.id !== event.pointerId) return false
     else if (event.type === "pointermove") {
       const point = flat.point(event,this.canvas,this.camera)
-      if (point) flat.move(point.map((value,i) => value-drag.grip[i]))
+      if (point) flat.move(purchasedPosition(drag, point))
     } else if (event.type === "pointerup") {
       this.ninthDrag = null
       const position = flat.address
@@ -1385,6 +1401,152 @@ class Aperture {
     output.textContent = `Waistband · Flat TOWARD HERE · ${reading.address.map(x => x.toFixed(3)).join(" / ")}. Head-through-XT fit remains open.`
   }
 
+  ribbonAction(action) {
+    if (action === "prepare") {
+      if (this.aperture.dataset.renderer !== "three") {
+        this.element("ribbon-status").textContent = "Direct RIBBON Purchase needs the live WebGL aperture."
+        return
+      }
+      const context = this.context
+      this.sendPreference("at-rest-prepare-ribbon", {}, reply => {
+        if (this.context !== context || !this.element("ribbon").open || this.ribbonPreview) return
+        if (!reply.prepared) {
+          this.element("ribbon-status").textContent = reply.refusal
+          return
+        }
+        const prior = {
+          view: {...this.model.view, center: this.model.view.center.clone()},
+          theatre: this.theatreMode,
+          ninth: this.ninthInscription.mesh.visible
+        }
+        if (this.theatreMode !== "machine") this.showTheatre("machine")
+        this.cancelInput()
+        if (prior.ninth) this.ninthInscription.mesh.visible = false
+        this.ribbonPreview = new RibbonPreview(reply.prepared, reply.comparison)
+        this.scene.add(this.ribbonPreview.group)
+        this.ribbonReverse = false
+        this.ribbonPrior = prior
+        this.viewFrom([4.65, 2.7, 0.5], reply.comparison.coupon.origin)
+        this.aperture.dataset.ribbonPreview = reply.prepared.source
+        this.element("ribbon-controls").hidden = false
+        this.element("ribbon").querySelector('[data-ribbon="prepare"]').disabled = true
+        this.renderRibbon()
+      })
+      return
+    }
+    const preview = this.ribbonPreview
+    if (!preview) return
+    if (action === "return") return this.closeRibbon()
+    this.cancelRibbonPurchase()
+    switch (action) {
+      case "push": preview.step(1); break
+      case "draw": preview.step(-1); break
+      case "reverse":
+        this.ribbonReverse = !this.ribbonReverse
+        this.viewFrom(this.ribbonReverse ? [4.65, 2.7, -2.5] : [4.65, 2.7, 0.5],
+          preview.source.coupon.origin)
+        break
+      case "cob": {
+        const [from, toward] = this.things.get("pointingable").registration.optical_comparison
+        this.viewFrom(from, toward)
+        break
+      }
+      case "raised":
+        if (preview.raised) preview.move(this.ribbonBeforeRaised)
+        else {
+          this.ribbonBeforeRaised = preview.translation
+          preview.move(preview.stations[3].translation, true)
+        }
+        break
+      case "optics":
+        if (preview.optics.visible) {
+          preview.optics.visible = false
+          this.model.view = this.ribbonOpticalView
+          this.ribbonOpticalView = null
+        } else {
+          preview.optics.visible = true
+          this.ribbonOpticalView = this.viewFrom([8, 4.4, 2], preview.source.two.centerOfFront)
+        }
+        break
+      case "cancel":
+        this.lastRibbonPurchase = null
+        preview.move(preview.start)
+        break
+    }
+    this.renderRibbon()
+  }
+
+  closeRibbon(restorePresentation = true) {
+    if (!this.ribbonPreview) return
+    this.cancelRibbonPurchase()
+    this.ribbonPreview.destroy()
+    this.ribbonPreview = null
+    this.lastRibbonPurchase = null
+    this.ribbonOpticalView = null
+    const prior = this.ribbonPrior
+    this.ribbonPrior = null
+    if (restorePresentation && prior.theatre !== "machine") this.showTheatre(prior.theatre)
+    if (prior.ninth) this.ninthInscription.mesh.visible = true
+    this.model.view = prior.view
+    const panel = this.element("ribbon")
+    panel.querySelector('[data-ribbon="prepare"]').disabled = !this.context?.ribbon_available
+    this.element("ribbon-controls").hidden = true
+    this.element("ribbon-status").textContent = "Returned to the prior Bearing and exact native Standing."
+    delete this.aperture.dataset.ribbonPreview
+    delete this.aperture.dataset.ribbonReading
+    this.invalidate()
+  }
+
+  purchaseRibbon(event) {
+    const preview = this.ribbonPreview
+    if (!preview) return false
+    const drag = this.ribbonDrag
+    if (event.type === "pointerdown" && event.target === this.canvas && event.isPrimary && event.button === 0 && !drag) {
+      const purchase = preview.purchase(event, this.canvas, this.camera)
+      if (!purchase) return false
+      this.ribbonDrag = {id: event.pointerId, ...purchase}
+      this.lastRibbonPurchase = this.ribbonDrag
+      this.aperture.setPointerCapture(event.pointerId)
+    } else if (drag?.id !== event.pointerId) return false
+    else if (event.type === "pointermove") preview.drag(drag, event, this.canvas, this.camera)
+    else if (event.type === "pointerup") this.ribbonDrag = null
+    else this.cancelRibbonPurchase()
+    this.renderRibbon()
+    return true
+  }
+
+  cancelRibbonPurchase() {
+    if (!this.ribbonDrag) return
+    const {id, previous} = this.ribbonDrag
+    this.ribbonDrag = null
+    this.lastRibbonPurchase = null
+    this.ribbonPreview.move(previous[0])
+    if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    this.renderRibbon()
+  }
+
+  renderRibbon() {
+    const preview = this.ribbonPreview
+    const reading = preview.reading(this.lastRibbonPurchase)
+    const panel = this.element("ribbon")
+    panel.querySelector('[data-ribbon="optics"]').setAttribute("aria-pressed", String(preview.optics.visible))
+    panel.querySelector('[data-ribbon="raised"]').setAttribute("aria-pressed", String(reading.raised))
+    for (const direction of ["draw", "push"])
+      panel.querySelector(`[data-ribbon="${direction}"]`).disabled = reading.raised
+    this.aperture.dataset.ribbonReading = JSON.stringify(reading)
+    this.element("ribbon-reading").textContent =
+      `${reading.phase} · signed bounds ${reading.limits.map(x => x.toFixed(3)).join(" / ")} · ` +
+      `developed ${reading.developed.toFixed(6)} · chord ${reading.chord.toFixed(6)} · ` +
+      `axial ${reading.axial.toFixed(6)} · projected ${reading.projected.toFixed(6)}.`
+    this.element("ribbon-status").textContent = reading.raised
+      ? `Raised RIBBON refused · Monitor ${reading.stock["cb:monitor"].toFixed(9)} · Glass ${reading.stock["cb:glass"].toFixed(9)}.`
+      : preview.optics.visible
+        ? `Neutral Eye hits ONE and misses TWO. Aimed Eye hits TWO and misses ONE. The independent Light goes to the Slate. ` +
+          `Trial lip margin ${Math.min(...preview.source.lip.comparisonMargins.flat()).toFixed(6)}. Mounted lip remains open.`
+        : "Detached RIBBON and prepared T · width .36 · comparison thickness .02 · TURN 0. Drag the ribbon or T to take Purchase."
+    this.invalidate()
+  }
+
   toggleCobBearing() {
     if (this.bearingView) {
       this.restoreBearing()
@@ -1411,6 +1573,7 @@ class Aperture {
 
   showTheatre(mode) {
     if (!this.theatre) return
+    if (mode !== "machine") this.closeRibbon(false)
     if (mode !== "machine" && this.ninthInscription?.mesh.visible) this.closeNinthInscription()
     if (mode === "machine" && this.theatreView) {
       this.model.view = this.theatreView
@@ -1724,6 +1887,7 @@ class Aperture {
     this.watchSize?.disconnect()
     if (this.frame) cancelAnimationFrame(this.frame)
     this.ninthInscription?.mesh.removeFromParent()
+    this.ribbonPreview?.destroy()
     this.scene?.traverse(part => {
       part.geometry?.dispose()
       part.material?.map?.dispose()
