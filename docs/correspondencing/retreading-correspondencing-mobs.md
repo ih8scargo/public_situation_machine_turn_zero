@@ -790,3 +790,10 @@ Return the exact checkpoint, a source-addressed appliance crosswalk, a signed BE
 **Requested Bill Return.** Receive these clarifications alongside the current RIBBON supplemental reconciliation. Inspect existing source antecedents, distinguish already furnished from missing, and incorporate the smallest connected relevant witness into the proposed succeeding Constructioning toward Gobbs. Preserve the already issued native III, the 69 requirements, sixteen witnesses, EARLINE, historical Verification scopes and Human acceptance. Do not interrupt Gobbs, assume his final revision, or expand the immediate round to encompass every future media or public affordment. Publish the checkpoint and exact return address. The Human retains the next issuance.
 
 **COMMON ONWARD.**
+
+
+### December 10, 2026 · Protected morphology — Knotting Rail
+
+The Constitutioning Human expressly corrects Nodding Rail to **Knotting Rail (K-N-O-T-T-I-N-G)**. Nodding Rail is a frequent historical morphological collision, not the appointed name. The Human confirms Storybooking antecedents exist. Search both spellings in historical sources, preserving verbatim quotations and source ancestry; use Knotting Rail for all current Engineering and Correspondencing. Earlier failed searches for Nodding Rail do not establish absence of Knotting Rail antecedents. Recover the exact rail, Inscriptioning, Seat-back/HERE Squares and Crossing attachment from the Storybooking before inventing new stock. This correction does not itself qualify the fitted joint or issue Constructioning. Bill should continue HALF an extent ahead while Gobbs's current witness is tested.
+
+**COMMON ONWARD.**
