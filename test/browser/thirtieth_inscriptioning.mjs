@@ -123,8 +123,10 @@ async function elect(page, id) {
   }, id);
 }
 
-const view = page => page.locator("#at-rest-aperture").getAttribute("data-view");
-const isExpanded = async page => await page.locator("#at-rest-readback-details").getAttribute("open") !== null;
+function view(page) { return page.locator("#at-rest-aperture").getAttribute("data-view"); }
+async function isExpanded(page) {
+  return await page.locator("#at-rest-readback-details").getAttribute("open") !== null;
+}
 
 async function moveView(page, key) {
   const previous = await page.locator("#at-rest-aperture").getAttribute("data-draws");

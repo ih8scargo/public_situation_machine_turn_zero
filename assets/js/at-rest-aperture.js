@@ -467,7 +467,7 @@ class Aperture {
     const retained = test(previous) ?? test(registered)
     if (retained) return retained
     if (!this.anchorSamples.has(thing.id)) {
-      this.anchorSamples.set(thing.id, attachmentPoints(thing))
+      this.anchorSamples.set(thing.id, attachmentPoints(this.things.get(thing.id)))
     }
     for (const point of this.anchorSamples.get(thing.id)) {
       const visible = test(point)
