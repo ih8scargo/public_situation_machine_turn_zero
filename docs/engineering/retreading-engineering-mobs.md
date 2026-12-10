@@ -10,6 +10,8 @@ Begin here through the [inaugural direction](../../AGENTS.md). The Constitutioni
 
 Every incoming Engineering Mobs independently inspects the Machine before consequential laboring. A pinned source secures retrieval. Its operative implementation, historical witness, Human Appointmenting and Engineering proposal have distinct authority. A passing PRETEND test preserves its stated scope. The incoming Mobs returns its inaugural Standing to the Constitutioning Human before its first particular commissioning. The commissioning appointing Bill Green Twelve is a separate Human issuance.
 
+The Constitutioning Human’s standing publication appointment directs Engineering Mobs, Correspondencing Mobs, EARLINE and Gobbs to commit and publish each completed Return immediately on its designated GitHub branch and provide an exact, verified return address. Record substantive partial findings, failed checks and their limits in the published checkpoint. The [Engineering Hall working arrangement](../../AGENTS.md#repository-first-engineering-hall-working-arrangement) carries this requirement into each succession.
+
 ## Opening Standing · Bill Green Eleven TOWARD Bill Green Twelve
 
 The Human's RE-TREADING Appointmenting has SHA-256 `8cc8098bed0dd9ab3eff8319559f4139c8dc534b49ee51e484b441695e738206`. The source remains in private custody. This bounded succession begins at the exact Twentieth C candidate. The outgoing Mobs reopens the [Circumambulationing](../architecture/inspectioning/one-working-machine/circumambulationing.md), [Machine Atlas](../architecture/inspectioning/one-working-machine/README.md), Draft #25, the installed private status and the live Correspondencing branch. The succession record and its permanent AGENTS.md direction are published separately on `codex/engineering-retreading`. The source gate recognizes this bounded succession diff and keeps the exact Twentieth C source manifest pinned.
@@ -521,3 +523,7 @@ The [revised Thirtieth Engineering return](bill-fourteen/thirtieth-furnishing/RE
 **December 9, 2026 · The Thirtieth Building Round**
 
 The Constitutioning Human directs Bill Green the Fourteenth to stand down. Begin with the [outgoing Engineering Inspectioning and succession package](bill-fourteen/outgoing/README.md). It carries the integrated Engineering Commissioning at `93caf75`, Gobbs’s published II-A Inspectioning at `2588a61` and executable `4d587ab`, EARLINE’s independent `b21632d` return, and the Human’s latest review through Correspondencing `718c697`. The outgoing report retains the exact verification scopes, protected inventory refusal, Inscriptioning obstruction and bounded route forward. The Constitutioning Human retains the appointment of Bill Green the Fifteenth.
+
+## Bill Green the Fifteenth · Inaugural Outreading · December 9, 2026
+
+The Constitutioning Human appoints Bill Green the Fifteenth. The [inaugural Outreading](bill-fifteen/inaugural/README.md) verifies the two private served revisions and the sealed II-A ancestry, reads the source-anchored Inscriptioning placement, and records the outstanding clearance and drag witness. The room carries the Human’s standing appointment to publish Engineering Hall Returns immediately, with a verified return address for each role.
