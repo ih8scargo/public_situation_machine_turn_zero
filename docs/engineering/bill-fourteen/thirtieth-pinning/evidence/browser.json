@@ -1,0 +1,155 @@
+{
+  "build": "e384826060146fbc6b1d967ba479c1c58e369a52",
+  "desktopLayout": {
+    "viewport": [
+      1180,
+      920
+    ],
+    "aperture": {
+      "x": 43.875,
+      "y": 85.375,
+      "width": 764.640625,
+      "height": 764.640625
+    },
+    "aside": {
+      "x": 864,
+      "y": 85.375,
+      "width": 304,
+      "height": 172.78125
+    },
+    "independentAside": true,
+    "gridColumns": "828.406px 304px",
+    "offsetFromViewportCenter": -163.8046875
+  },
+  "sizes": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "aperture": {
+        "x": 43.875,
+        "y": 85.375,
+        "width": 764.640625,
+        "height": 764.640625
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "aperture": {
+        "x": 12,
+        "y": 89.375,
+        "width": 366,
+        "height": 366
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "aperture": {
+        "x": 127.828125,
+        "y": 63.171875,
+        "width": 267.453125,
+        "height": 267.453125
+      }
+    }
+  ],
+  "original": {
+    "build": "e384826060146fbc6b1d967ba479c1c58e369a52",
+    "rectangle": {
+      "x": 43.875,
+      "y": 85.375,
+      "width": 764.640625,
+      "height": 764.640625
+    },
+    "standing": {
+      "revision": 0,
+      "holding": false,
+      "material_present": false,
+      "sequence": 0,
+      "turn": 0
+    },
+    "view": {
+      "center": [
+        4.5,
+        4,
+        -2.5
+      ],
+      "yaw": -0.35877067027057225,
+      "elevation": 0.48,
+      "range": 18.83887161856221,
+      "zoom": 1,
+      "eye": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+      ]
+    },
+    "picked": null,
+    "canvas": 1,
+    "cob": true,
+    "here": true
+  },
+  "source": "Computatorium.reference/0 \u00b7 seam",
+  "near": {
+    "center": [
+      4.5,
+      4,
+      -2.5
+    ],
+    "yaw": -0.35877067027057225,
+    "elevation": 0.48,
+    "range": 15.824652159592254,
+    "zoom": 1,
+    "eye": [
+      -0.4285042020255734,
+      11.307494827487258,
+      10.642677872068196
+    ]
+  },
+  "magnified": {
+    "center": [
+      4.5,
+      4,
+      -2.5
+    ],
+    "yaw": -0.35877067027057225,
+    "elevation": 0.48,
+    "range": 15.824652159592254,
+    "zoom": 1.2,
+    "eye": [
+      -0.4285042020255734,
+      11.307494827487258,
+      10.642677872068196
+    ]
+  },
+  "returned": {
+    "center": [
+      4.5,
+      4,
+      -2.5
+    ],
+    "yaw": -0.35877067027057225,
+    "elevation": 0.48,
+    "range": 18.83887161856221,
+    "zoom": 1,
+    "eye": [
+      -1.3672669071733017,
+      12.699398604151499,
+      13.146045085795473
+    ]
+  },
+  "preserved": {
+    "revision": 0,
+    "holding": false,
+    "material_present": false,
+    "sequence": 0,
+    "turn": 0
+  },
+  "tf_on_experimental_profile": 404
+}
