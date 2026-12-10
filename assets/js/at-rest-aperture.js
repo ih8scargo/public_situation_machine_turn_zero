@@ -327,6 +327,7 @@ class Aperture {
   cancelInput() {
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
+    for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
     this.contacts.clear()
     for (const id of ids) {
       if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
@@ -838,7 +839,21 @@ class Aperture {
       if (event.button !== 0 || (event.target !== this.canvas && !label)) return
       this.contacts.set(id, {x, y, originX: x, originY: y, moved: false, thing: label?.dataset.thing})
       if (this.contacts.size > 1) {
-        for (const contact of this.contacts.values()) contact.moved = true
+        for (const contact of this.contacts.values()) {
+          contact.moved = true
+          clearTimeout(contact.disclosure)
+        }
+      } else if (this.selected && (label ? label.dataset.thing === this.selected :
+        this.hitIds(event).includes(this.selected))) {
+        const contact = this.contacts.get(id)
+        const address = this.selected
+        contact.disclosure = setTimeout(() => {
+          if (this.contacts.get(id) !== contact || contact.moved || address !== this.selected) return
+          contact.disclosed = true
+          this.offsets.get(address).openPreference = true
+          this.saveSign(address, {expanded: true})
+          this.placeLabelsIfReady()
+        }, 450)
       }
       this.element("hit-choices").hidden = true
       if (!label) this.canvas.focus({preventScroll: true})
@@ -855,7 +870,8 @@ class Aperture {
       const dx = x - contact.x
       const dy = y - contact.y
       if (Math.hypot(x - contact.originX, y - contact.originY) > 5) contact.moved = true
-      if (!contact.moved) return
+      if (!contact.moved || contact.disclosed) return
+      clearTimeout(contact.disclosure)
       if (this.contacts.size > 1) {
         const peer = [...this.contacts].find(([other]) => other !== id)[1]
         const before = Math.hypot(contact.x - peer.x, contact.y - peer.y)
@@ -872,7 +888,8 @@ class Aperture {
     }
 
     this.contacts.delete(id)
-    if (event.type === "pointerup" && !contact.moved &&
+    clearTimeout(contact.disclosure)
+    if (event.type === "pointerup" && !contact.moved && !contact.disclosed &&
         Math.hypot(x - contact.originX, y - contact.originY) <= 5) {
       if (contact.thing) this.select(contact.thing)
       else this.pick(event)
@@ -948,6 +965,7 @@ class Aperture {
   }
 
   destroy() {
+    for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
     this.sounding.destroy()
     this.abort.abort()
     this.observeDisclosure.disconnect()

@@ -5,7 +5,7 @@ export class AtRestSounding {
     this.root = root
     this.save = save
     this.preferences = {level: 25, muted: false}
-    this.voices = new Set()
+    this.voices = new Map()
     const listen = (element, name, action) => element.addEventListener(name, action, {signal})
     const control = name => root.querySelector(`[data-sound="${name}"]`)
     this.enable = control("enable")
@@ -26,6 +26,7 @@ export class AtRestSounding {
     try {
       // Begin browser authorization in the trusted gesture, before any server work.
       await start()
+      this.unavailable = false
       if (!this.output) {
         this.context = getContext().rawContext
         this.output = new Gain(0).connect(getDestination())
@@ -78,13 +79,18 @@ export class AtRestSounding {
       oscillator.dispose()
       envelope.dispose()
     }
-    this.voices.add(oscillator)
+    this.voices.set(oscillator, envelope)
     oscillator.start(time).stop(time + 0.26)
   }
 
   destroy() {
     this.context?.removeEventListener("statechange", this.onState)
-    for (const oscillator of this.voices) oscillator.stop()
+    const voices = [...this.voices]
+    this.voices.clear()
+    for (const [oscillator, envelope] of voices) {
+      oscillator.dispose()
+      envelope.dispose()
+    }
     this.meter?.dispose()
     this.output?.dispose()
   }
