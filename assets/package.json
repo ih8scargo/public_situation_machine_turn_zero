@@ -2,6 +2,7 @@
   "name": "psm-appliance-assets",
   "private": true,
   "dependencies": {
+    "manifold-3d": "3.5.5",
     "paper": "0.12.19",
     "three": "0.184.0",
     "tone": "15.5.57"

@@ -299,7 +299,7 @@ class Aperture {
     this.listen(this.field(panel, "follow"), "click", event =>
       this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
         reply => this.acceptReply(reply)))
-
+    this.listen(this.field(panel, "coupon"), "click", () => this.inspectCoupon(panel))
   }
 
   receiveContext(packet, snapshot = false) {
@@ -781,6 +781,59 @@ class Aperture {
       note.textContent = relation.refusal
     }
     this.fillComparison(panel)
+    const coupon = thing.registration.coupon && panel === this.element("current")
+    this.field(panel, "coupon").hidden = !coupon
+    this.field(panel, "coupon-reading").hidden = !coupon || !this.couponResult
+    if (coupon && this.couponResult) this.showCoupon(panel, thing.registration.coupon, this.couponResult)
+  }
+
+  async inspectCoupon(panel) {
+    const address = panel.dataset.source
+    const coupon = this.things.get(address)?.registration.coupon
+    if (!coupon || this.selected !== address) return
+    const request = {}
+    this.couponRequest = request
+    const packet = this.context
+    const output = this.field(panel, "coupon-report")
+    this.field(panel, "readback-details").open = true
+    this.offsets.get(address).openPreference = true
+    this.field(panel, "coupon-reading").hidden = false
+    output.textContent = "Calculating the finite Manifold section…"
+    this.placeLabelsIfReady()
+    try {
+      const {readAxleSection} = await import("./at-rest-manifold")
+      const result = await readAxleSection(coupon)
+      if (this.selected !== address || this.context !== packet || this.couponRequest !== request) return
+      this.couponResult = result
+      this.showCoupon(panel, coupon, result)
+    } catch {
+      if (this.selected !== address || this.couponRequest !== request) return
+      output.textContent = "The Manifold section is unavailable. The signed native axle and bore readings remain available."
+    }
+    this.placeLabelsIfReady()
+  }
+
+  showCoupon(panel, coupon, result) {
+    const measured = result.cases.map(row =>
+      `${row.id}: ${row.disposition}, margin ${formatValue(row.margin)}, volume ${row.volume.toExponential(3)}`)
+    this.field(panel, "coupon-report").textContent =
+      `v13 floor section · ${coupon.axial_interval.join("–")}. ${measured.join(". ")}. Open mesh refused. Mounted load path remains open.`
+    const image = this.field(panel, "coupon-paper")
+    image.src = result.paper
+    image.hidden = false
+    if (!this.scene) return
+    this.clearComparison()
+    const section = result.floor.map(points => ({points, color: 0x8bb5b6}))
+      .concat(result.displaced.shaft.map(points => ({points, color: accent})),
+        result.displaced.contact.map(points => ({points, color: 0xe87670})))
+    const resolve = ([x, y]) => [coupon.origin[0] + x, coupon.origin[1] + result.height / 2, coupon.origin[2] - y]
+    this.comparisonPaths = section.map(({points, color}) => ({
+      kind: "line", color, points: [...points, points[0]].map(resolve)
+    }))
+    this.comparisonMesh = new THREE.Group()
+    this.comparisonMesh.add(...this.comparisonPaths.map(path => line(path.points, path.color, 2)))
+    this.scene.add(this.comparisonMesh)
+    this.invalidate()
   }
 
   changeComparison(action) {

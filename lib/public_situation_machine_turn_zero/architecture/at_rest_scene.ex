@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
   @moduledoc "The signed native references consumed by the fresh AT REST aperture."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleSection,
     AtRestTableGauge,
     CardThreshold,
     CardRelationings,
@@ -336,7 +337,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         "Native stock beside the Seat Pan. The mounted load path and supported material passage remain open.",
         middle(axle),
         [box(axle, false)],
-        %{bounds: axle}
+        %{bounds: axle, coupon: AtRestAxleSection.read()}
       )
     ] ++ hips
   end
