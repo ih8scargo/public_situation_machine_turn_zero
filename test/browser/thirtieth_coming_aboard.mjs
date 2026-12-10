@@ -84,6 +84,33 @@ try {
     await page.waitForFunction(previous => document.querySelector("#at-rest-aperture").dataset.view === previous,before)
     assert.equal(await aperture.getAttribute("data-out-bearing"),null)
     assert.equal(await aperture.getAttribute("data-selected"),"prepared-pinning")
+    const target = await page.locator("#at-rest-hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const rect = app.canvas.getBoundingClientRect()
+      for (let y = rect.height * 0.15; y < rect.height * 0.85; y += 4) {
+        for (let x = rect.width * 0.15; x < rect.width * 0.85; x += 4) {
+          const clientX = Math.round(rect.x+x), clientY = Math.round(rect.y+y)
+          if (document.elementFromPoint(clientX,clientY) === app.canvas &&
+              app.hitIds({clientX,clientY}).includes("prepared-pinning")) return {x:clientX,y:clientY}
+        }
+      }
+      return null
+    })
+    assert.ok(target, "The prepared receiving face has an eligible physical hold point")
+    if (touch) {
+      const cdp = await page.context().newCDPSession(page)
+      await cdp.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[target]})
+      await aperture.and(page.locator("[data-out-bearing=prepared-pinning]")).waitFor()
+      await cdp.send("Input.dispatchTouchEvent",{type:"touchEnd",touchPoints:[]})
+      await cdp.detach()
+    } else {
+      await page.mouse.move(target.x,target.y)
+      await page.mouse.down()
+      await aperture.and(page.locator("[data-out-bearing=prepared-pinning]")).waitFor()
+      await page.mouse.up()
+    }
+    await canvas.press("Escape")
+    await page.waitForFunction(previous => document.querySelector("#at-rest-aperture").dataset.view === previous,before)
     await canvas.press("Home")
 
     await act(rehearsal.locator("summary"))

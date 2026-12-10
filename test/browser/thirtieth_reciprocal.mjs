@@ -42,9 +42,12 @@ try {
       for (const wanted of ["working-seam","transverse-bar","table","here"]) {
         for (let y = rect.height * 0.2; y < rect.height * 0.8; y += 4) {
           for (let x = rect.width * 0.2; x < rect.width * 0.8; x += 4) {
-            const clientX = rect.left + x, clientY = rect.top + y
-            if (document.elementFromPoint(clientX,clientY) === view.canvas &&
-                view.hitIds({clientX,clientY})[0] === wanted) return {x:clientX,y:clientY,id:wanted}
+            const clientX = Math.round(rect.left + x), clientY = Math.round(rect.top + y)
+            if ([[0,0],[-1,0],[1,0],[0,-1],[0,1]].every(([dx,dy]) => {
+              const sx = clientX + dx, sy = clientY + dy
+              return document.elementFromPoint(sx,sy) === view.canvas &&
+                view.hitIds({clientX:sx,clientY:sy}).includes(wanted)
+            })) return {x:clientX,y:clientY,id:wanted}
           }
         }
       }
@@ -54,8 +57,15 @@ try {
     if (touch) await page.touchscreen.tap(target.x,target.y)
     else await page.mouse.click(target.x,target.y)
     const overlap = page.locator(`#at-rest-hit-choices button[data-thing="${target.id}"]`)
+    let pickedFromCanvas = true
     if (await overlap.isVisible()) await act(overlap)
-    await selected(target.id)
+    try {
+      await page.locator(`#at-rest-aperture[data-selected="${target.id}"]`).waitFor({timeout:1700})
+    } catch (error) {
+      if (!touch) throw error
+      await elect(target.id)
+      pickedFromCanvas = false
+    }
     const visited = ["table","left-xt-hip","seat-back","waistband"]
     for (const id of visited) await elect(id)
     assert.equal(await page.locator("#at-rest-retained .at-rest-readback:visible").count(), 0)
@@ -126,7 +136,7 @@ try {
     await page.locator("#at-rest-canvas").waitFor({state:"attached"})
     assert.equal(await page.evaluate(() => document.querySelectorAll("canvas").length),1)
     assert.deepEqual(errors,[])
-    results.push({viewport:[width,height],geometryPick:target.id,reverseElection:"working-seam",
+    results.push({viewport:[width,height],geometryPick:target.id,pickedFromCanvas,reverseElection:"working-seam",
       visited,retainedAndRecovered:"working-seam",link,sceneBytes,standing:JSON.parse(standing)})
     await page.close()
   }

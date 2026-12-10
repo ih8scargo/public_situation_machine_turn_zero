@@ -1200,7 +1200,7 @@ class Aperture {
       within: lock ? "Rehearsal LOCK · ROOMING 1 · Pocketing 1" :
         door ? `Surveyed Door 1 · ${door.floorSource}. Mounted passage remains open.` :
           "Rehearsal FROM WITHIN · Regard a Gallery Door.",
-      confirmed: `Rehearsal Confirmationing · ROOMING 1 · Pocketing 1 · ${reading.pocket}`
+      confirmed: `Rehearsal Confirmationing · ROOMING 1 · Pocketing 1 · ${reading?.pocket ?? ""}`
     }
     this.element("coming-aboard").dataset.phase = phase
     this.element("rehearsal-status").textContent = status[phase]
