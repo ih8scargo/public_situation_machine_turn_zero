@@ -326,11 +326,12 @@ async function containedSquare(page, aperture) {
 
 async function mouseDrag(page, box) {
   const point = (h, v) => [box.x + h * box.width, box.y + v * box.height];
+  const row = await uncoveredStartingRow(page);
   const start = performance.now();
   for (let pass = 0; pass < 2; pass++) {
-    await page.mouse.move(...point(0.10, 0.48));
+    await page.mouse.move(...point(0.10, row));
     await page.mouse.down();
-    await page.mouse.move(...point(0.88, 0.48), {steps: 14});
+    await page.mouse.move(...point(0.88, row), {steps: 14});
     await page.mouse.up();
   }
   return {twoDragsMs: Math.round(performance.now() - start)};
@@ -339,7 +340,8 @@ async function mouseDrag(page, box) {
 async function touchDrag(context, page, box) {
   const session = await context.newCDPSession(page);
   const dispatch = (type, touchPoints) => session.send("Input.dispatchTouchEvent", {type, touchPoints});
-  const point = fraction => ({x: box.x + fraction * box.width, y: box.y + box.height * 0.48});
+  const row = await uncoveredStartingRow(page);
+  const point = fraction => ({x: box.x + fraction * box.width, y: box.y + box.height * row});
   const start = performance.now();
   for (let pass = 0; pass < 2; pass++) {
     await dispatch("touchStart", [point(0.10)]);
@@ -348,6 +350,16 @@ async function touchDrag(context, page, box) {
   }
   await session.detach();
   return {twoDragsMs: Math.round(performance.now() - start)};
+}
+
+async function uncoveredStartingRow(page) {
+  const row = await page.locator("#at-rest-canvas").evaluate(canvas => {
+    const {x, y, width, height} = canvas.getBoundingClientRect();
+    return [0.48, 0.32, 0.70, 0.82].find(row =>
+      document.elementFromPoint(x + 0.10 * width, y + row * height) === canvas);
+  });
+  assert.ok(row, "The orbit witness needs a canvas point clear of the contextual controls");
+  return row;
 }
 
 async function pinch(context, page, box) {

@@ -175,6 +175,7 @@
 .at-rest-labels button {
   min-block-size: 1.75rem;
   pointer-events: auto;
+  touch-action: none;
 }
 
 #at-rest-cob {
