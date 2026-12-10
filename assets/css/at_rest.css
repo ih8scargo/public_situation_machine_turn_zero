@@ -209,7 +209,8 @@
   background: #121f28f5;
 }
 
-.at-rest-readback:has(> details[open]) {
+.at-rest-readback:has(> details[open]),
+.at-rest-readback:has([data-field="comparison-current"]:not([hidden])) {
   inline-size: min(var(--at-rest-preferred-width, 216px), 100% - 0.9rem);
 }
 .at-rest-readback summary {

@@ -87,8 +87,14 @@ async function openSign(page, id) {
   await panel.waitFor({state: "attached"});
   if (!await panel.isVisible() && await page.locator("#at-rest-isolate").getAttribute("aria-pressed") === "false") {
     await page.locator("#at-rest-isolate[aria-pressed=false]").click();
-    await panel.waitFor();
   }
+  const aperture = page.locator("#at-rest-aperture");
+  for (let step = 0; step < 3 && !await panel.isVisible(); step++) {
+    const draws = await aperture.getAttribute("data-draws");
+    await page.locator("#at-rest-away").click();
+    await page.waitForFunction(draws => document.querySelector("#at-rest-aperture").dataset.draws !== draws, draws);
+  }
+  await panel.waitFor();
   if (await panel.locator("#at-rest-readback-details").getAttribute("open") === null)
     await panel.locator("#at-rest-thing").press("Enter");
 }
