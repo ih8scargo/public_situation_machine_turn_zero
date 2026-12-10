@@ -814,7 +814,7 @@ class Aperture {
     output.textContent = "Calculating the finite Manifold section…"
     this.placeLabelsIfReady()
     try {
-      const {readAxleSection} = await import("./at-rest-manifold")
+      const {readAxleSection} = await import("../manifold-service/read-axle-section")
       const result = await readAxleSection(coupon)
       if (this.selected !== address || this.context !== packet || this.couponRequest !== request) return
       this.couponResult = result

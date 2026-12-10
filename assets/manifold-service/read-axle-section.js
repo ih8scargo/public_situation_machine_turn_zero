@@ -1,6 +1,6 @@
 import wasmPath from "manifold-3d/manifold.wasm"
 import paper from "paper"
-import {measureAxleCoupon} from "./at-rest-manifold-coupon"
+import {measureAxleCoupon} from "../js/at-rest-manifold-coupon"
 
 let modulePromise
 

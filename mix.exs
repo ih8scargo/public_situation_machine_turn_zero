@@ -87,6 +87,7 @@ defmodule PublicSituationMachineTurnZero.MixProject do
       setup: ["deps.get", "assets.setup", "assets.build"],
       "assets.setup": [
         "cmd --cd assets npm ci --ignore-scripts",
+        "cmd --cd assets/manifold-service npm ci --ignore-scripts",
         "tailwind.install --if-missing",
         "esbuild.install --if-missing"
       ],
