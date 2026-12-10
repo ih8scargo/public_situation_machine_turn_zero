@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="590" viewBox="0 0 940 590" role="img" aria-labelledby="title">
+<title id="title">B · One T specimen at the signed S-E-A-M</title>
+<style>
+text{font:13px system-ui,sans-serif;fill:#162b43}.title{font-size:25px;font-weight:700}
+.meta{fill:#536277}.section{font-size:16px;font-weight:650}.tick{font:11px monospace;fill:#647589}
+.caption{font-size:12px;font-weight:600;paint-order:stroke;stroke:white;stroke-width:3px}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="940" height="590" fill="#f0f4f8"/>
+<text x="25.00" y="39.00" class="title">B · One T specimen at the signed S-E-A-M</text>
+<text x="25.00" y="63.00" class="meta">Detached axial section · signed depth relative to Z = −1 · native specimen, no material receipt</text>
+<rect x="25.00" y="89.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="37.00" y="113.00" class="section">HERE</text>
+<polyline points="132.00,125.00 132.00,195.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="53.03" y="133.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="53.03,155.00 71.05,155.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="71.05,175.00 53.03,175.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="37.00" y="207.00" class="tick">-0.3725 … -0.2875</text>
+<text x="37.00" y="228.00" class="caption">FOUR → THREE</text>
+<rect x="249.00" y="89.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="261.00" y="113.00" class="section">First incidence</text>
+<polyline points="356.00,125.00 356.00,195.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="337.98" y="133.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="337.98,155.00 356.00,155.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="356.00,175.00 337.98,175.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="356.00" cy="154.00" r="4" fill="#8d5918" stroke="white"/>
+<text x="261.00" y="207.00" class="tick">-0.0850 … +0.0000</text>
+<text x="261.00" y="228.00" class="caption">Contact / mixed side</text>
+<rect x="473.00" y="89.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="485.00" y="113.00" class="section">Partial passage</text>
+<polyline points="580.00,125.00 580.00,195.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="566.49" y="133.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="566.49,155.00 584.50,155.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="584.50,175.00 566.49,175.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="580.00" cy="154.00" r="4" fill="#8d5918" stroke="white"/>
+<text x="485.00" y="207.00" class="tick">-0.0637 … +0.0212</text>
+<text x="485.00" y="228.00" class="caption">Contact / mixed side</text>
+<rect x="697.00" y="89.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="709.00" y="113.00" class="section">Through</text>
+<polyline points="804.00,125.00 804.00,195.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="794.99" y="133.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="794.99,155.00 813.01,155.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="813.01,175.00 794.99,175.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="804.00" cy="154.00" r="4" fill="#8d5918" stroke="white"/>
+<text x="709.00" y="207.00" class="tick">-0.0425 … +0.0425</text>
+<text x="709.00" y="228.00" class="caption">Contact / mixed side</text>
+<rect x="25.00" y="255.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="37.00" y="279.00" class="section">Trailing edge</text>
+<polyline points="132.00,291.00 132.00,361.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="132.00" y="299.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="132.00,321.00 150.02,321.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="150.02,341.00 132.00,341.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="132.00" cy="320.00" r="4" fill="#8d5918" stroke="white"/>
+<text x="37.00" y="373.00" class="tick">+0.0000 … +0.0850</text>
+<text x="37.00" y="394.00" class="caption">Contact / mixed side</text>
+<rect x="249.00" y="255.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="261.00" y="279.00" class="section">OVER ACROSS</text>
+<polyline points="356.00,291.00 356.00,361.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="416.95" y="299.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="416.95,321.00 434.97,321.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="434.97,341.00 416.95,341.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="261.00" y="373.00" class="tick">+0.2875 … +0.3725</text>
+<text x="261.00" y="394.00" class="caption">THREE → FOUR</text>
+<rect x="473.00" y="255.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="485.00" y="279.00" class="section">Withdrawal</text>
+<polyline points="580.00,291.00 580.00,361.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="570.99" y="299.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="570.99,321.00 589.01,321.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="589.01,341.00 570.99,341.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="580.00" cy="320.00" r="4" fill="#8d5918" stroke="white"/>
+<text x="485.00" y="373.00" class="tick">-0.0425 … +0.0425</text>
+<text x="485.00" y="394.00" class="caption">Contact / mixed side</text>
+<rect x="697.00" y="255.00" width="214.00" height="155.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="709.00" y="279.00" class="section">Exact Return</text>
+<polyline points="804.00,291.00 804.00,361.00" stroke="#657487" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<rect x="725.03" y="299.00" width="18.02" height="54.00" rx="0" stroke="#167267" fill="#d2eee8"/>
+<polyline points="725.03,321.00 743.05,321.00" stroke="#167267" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<polyline points="743.05,341.00 725.03,341.00" stroke="#a04756" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="709.00" y="373.00" class="tick">-0.3725 … -0.2875</text>
+<text x="709.00" y="394.00" class="caption">FOUR → THREE</text>
+<rect x="25.00" y="425.00" width="886.00" height="108.00" rx="8" stroke="#cdd8e5" fill="white"/>
+<text x="40.00" y="449.00" class="section">Fixed source direction and reciprocal endpoint order</text>
+<text x="40.00" y="473.00" class="">The forward vector stays +.085 Z. Reading the same endpoints in reverse gives −.085 Z.</text>
+<text x="40.00" y="495.00" class="">The lower sweep clears the modeled stock. At Y = 2.4 the same specimen intersects Monitor and Glass.</text>
+<text x="40.00" y="517.00" class="">Touch, partial and trailing-boundary states have no whole-side order. The full rear geometry returns exactly.</text>
+<text x="25.00" y="561.00" class="meta">The plotted line is the registered working SEAM control. The distinct mounted ONE→Crossing joint is still open.</text>
+</svg>
