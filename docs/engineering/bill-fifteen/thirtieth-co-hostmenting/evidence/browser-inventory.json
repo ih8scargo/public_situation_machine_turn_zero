@@ -1,0 +1,112 @@
+{
+  "build": "7affbf9745fe16618d524d1e2e9134bbb36dea6b",
+  "geometryRevision": "8d82b3a8cdc0b6b986ec19646bb5e14d930c58c07ad6520734379f58f4195b69",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "touch": false,
+      "listedCount": 26,
+      "samples": [
+        {
+          "id": "gallery-floor",
+          "visible": true,
+          "expanded": false,
+          "name": "Gallery Floor",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        },
+        {
+          "id": "ROOMING/01",
+          "visible": true,
+          "expanded": false,
+          "name": "ROOMING/01",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        },
+        {
+          "id": "here",
+          "visible": true,
+          "expanded": false,
+          "name": "HERE",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        },
+        {
+          "id": "letter-cage",
+          "visible": true,
+          "expanded": false,
+          "name": "CUBICAL Letter Cage",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        }
+      ],
+      "turn": 0,
+      "standingUnchanged": true,
+      "independentUnVanishing": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "listedCount": 26,
+      "samples": [
+        {
+          "id": "gallery-floor",
+          "visible": true,
+          "expanded": false,
+          "name": "Gallery Floor",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        },
+        {
+          "id": "ROOMING/01",
+          "visible": true,
+          "expanded": false,
+          "name": "ROOMING/01",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        },
+        {
+          "id": "here",
+          "visible": true,
+          "expanded": false,
+          "name": "HERE",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        },
+        {
+          "id": "letter-cage",
+          "visible": true,
+          "expanded": false,
+          "name": "CUBICAL Letter Cage",
+          "nameOverflow": false,
+          "relationActions": 0,
+          "readbackShells": 1,
+          "canvasCount": 1
+        }
+      ],
+      "turn": 0,
+      "standingUnchanged": true,
+      "independentUnVanishing": false
+    }
+  ]
+}

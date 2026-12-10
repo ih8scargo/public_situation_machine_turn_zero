@@ -1,0 +1,384 @@
+{
+  "frame": "Native World · A",
+  "geometry_revision": "8d82b3a8cdc0b6b986ec19646bb5e14d930c58c07ad6520734379f58f4195b69",
+  "native_source": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "things": [
+    {
+      "id": "cob",
+      "label": "COB",
+      "origin": [
+        3,
+        6.13,
+        1.5
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+      "standing": "Measured reference",
+      "shapes": [
+        "line",
+        "line",
+        "line",
+        "globe"
+      ]
+    },
+    {
+      "id": "here",
+      "label": "HERE",
+      "origin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "source": "ProjectioningManifold.reliable/0 · here",
+      "standing": "Reliable FOUR-by-FOUR Square",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "working-seam",
+      "label": "Working S-E-A-M · THREE",
+      "origin": [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "source": "Computatorium.reference/0 · seam",
+      "standing": "Directed transverse registration",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "transverse-bar",
+      "label": "Transverse Bar",
+      "origin": [
+        1.8,
+        1.0999999999999999,
+        -1
+      ],
+      "source": "Computatorium.reference/0 · bar",
+      "standing": "Separate transverse registration",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "projectioning-cross",
+      "label": "TWO Projectioning Cross",
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+      "standing": "YELLOW · Proposed registration",
+      "shapes": [
+        "line",
+        "line",
+        "line"
+      ]
+    },
+    {
+      "id": "projectioning-crossing",
+      "label": "FOUR Projectioning Crossing",
+      "origin": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "source": "CardThreshold.source/0 · historical HERE frame",
+      "standing": "Signed framing comparison · mounted binding open",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "table",
+      "label": "RE-Surfacing Table",
+      "origin": [
+        6,
+        3.02,
+        -2
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+      "standing": "Retained World Table · AT REST",
+      "shapes": [
+        "line",
+        "line",
+        "line",
+        "line"
+      ]
+    },
+    {
+      "id": "groundward-cylinder",
+      "label": "Groundward Cylinder",
+      "origin": [
+        3,
+        0.5215,
+        -2.6087876341103406
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+      "standing": "Legacy opening · mounted Groundward binding open",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "six",
+      "label": "SIX Landinging",
+      "origin": [
+        4.5,
+        0,
+        -2.5
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six · VolumetricStanding.registration/0",
+      "standing": "Inscribed cylinder · volumetric reference",
+      "shapes": [
+        "line",
+        "line"
+      ]
+    },
+    {
+      "id": "eight",
+      "label": "EIGHT CUBICAL envelope",
+      "origin": [
+        4.5,
+        4.0,
+        -2.5
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/eight",
+      "standing": "Reference envelope · cage carrier join open",
+      "shapes": [
+        "box"
+      ]
+    },
+    {
+      "id": "letter-cage",
+      "label": "CUBICAL Letter Cage",
+      "origin": [
+        4.313380533142135,
+        0.47880374924641006,
+        -2.9395432157873715
+      ],
+      "source": "CardThreshold.source/0 · paths/c-cage",
+      "standing": "Finite source comparison · mounted carrier join open",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "gallery-floor",
+      "label": "Gallery Floor",
+      "origin": [
+        3.8343878669267446,
+        0.0,
+        -2.375260705857884
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+      "standing": "Surveyed floor outline",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "tunneling-reference",
+      "label": "Tunneling reference",
+      "origin": [
+        3.806272168674277,
+        1.9068112994237416,
+        -2.011796009702899
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+      "standing": "Prepared PUFFING comparison · stationary Half Pipe mount open",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "rail",
+      "label": "RAIL LINE",
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+      "standing": "Vertical reference · fitted mount open",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "seat",
+      "label": "Traversaling Seat",
+      "origin": [
+        3,
+        1,
+        -3
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+      "standing": "Native stock · keyed load path open",
+      "shapes": [
+        "box",
+        "box",
+        "box"
+      ]
+    },
+    {
+      "id": "seated-human",
+      "label": "Seated Human",
+      "origin": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "source": "EmbodiedRegarding.read/4 · seated landmarks",
+      "standing": "Bodily reference · independent of the Viewing camera",
+      "shapes": [
+        "line",
+        "line"
+      ]
+    },
+    {
+      "id": "regarding-eye",
+      "label": "Eye · Ray FOR Regarding",
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+      "standing": "Finite source ray comparison",
+      "shapes": [
+        "line",
+        "line"
+      ]
+    },
+    {
+      "id": "projectioning-light",
+      "label": "Projectioning Light",
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+      "standing": "Directed source comparison · receiver qualification open",
+      "shapes": [
+        "line"
+      ]
+    },
+    {
+      "id": "ROOMING/01",
+      "label": "ROOMING/01",
+      "origin": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659182
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/0",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/02",
+      "label": "ROOMING/02",
+      "origin": [
+        4.454647723677454,
+        1.025,
+        1.3639431710323633
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/1",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/03",
+      "label": "ROOMING/03",
+      "origin": [
+        0.7660425165782926,
+        1.025,
+        1.0211234701590728
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/2",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/04",
+      "label": "ROOMING/04",
+      "origin": [
+        -1.510671108178233,
+        1.025,
+        -2.0978657783643535
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/3",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/05",
+      "label": "ROOMING/05",
+      "origin": [
+        0.32630430889215667,
+        1.025,
+        -6.74317396755098
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/4",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/06",
+      "label": "ROOMING/06",
+      "origin": [
+        4.812028773464171,
+        1.025,
+        -7.228067138083065
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/5",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/07",
+      "label": "ROOMING/07",
+      "origin": [
+        6.880842843567693,
+        1.025,
+        -5.469627264088532
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/6",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    },
+    {
+      "id": "ROOMING/08",
+      "label": "ROOMING/08",
+      "origin": [
+        7.581108749751437,
+        1.025,
+        -2.5835355682044145
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/7",
+      "standing": "Surveyed Door · mounted opening unqualified",
+      "shapes": [
+        "face"
+      ]
+    }
+  ]
+}
