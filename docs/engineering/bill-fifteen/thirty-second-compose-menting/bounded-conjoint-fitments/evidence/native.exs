@@ -102,6 +102,19 @@ nil = draft["piece"]
 true = restored.approach == origin.approach
 nil = restored.closure
 
+xt_toward_yt = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "xt-toward-yt"))
+[_, terminus] = xt_toward_yt.points
+
+{:error, terminus_purchase} =
+  AtRestOnOn.operate(restored, revision, %{
+    "token" => restored.token,
+    "operation" => "move",
+    "station" => 1,
+    "source" => restored.instrument.bar.source,
+    "point" => terminus,
+    "side" => "A"
+  })
+
 glass = AtRestGlass.read(draft)
 perch = NinthPerch.read()
 world = Computatorium.native_world()
@@ -194,8 +207,8 @@ IO.puts(
     },
     recursive: %{
       alignment: prospective_purchase,
-      xt_toward_yt:
-        Enum.find(Computatorium.registration().inscriptions, &(&1.id == "xt-toward-yt")),
+      xt_toward_yt: xt_toward_yt,
+      refused_terminus_purchase: terminus_purchase,
       source:
         AtRestSuccessor.read(draft, holding)
         |> Map.take([:frame, :local_out, :local_up, :ceiling, :opening, :acquired]),
