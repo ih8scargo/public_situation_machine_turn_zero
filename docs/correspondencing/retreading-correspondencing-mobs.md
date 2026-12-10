@@ -1091,3 +1091,16 @@ Use the common antecedent above and latest exact Engineering/Gobbs/EARLINE Retur
 Work alongside Bill, using the common antecedent and his latest Return, not waiting for final fitments. PRETEND from the Traversaling Seat: take Purchase on usable bent ON-ON Bar, sweep ROUNDABOUT and pinpoint within the appointed WEDGING, hold first I while drawing Stringing through second I, read the NINTH Gauge Plate and Table marks, recognize zero outstanding remainder with aperture held open, and begin Fashioning again FROM the new XT TOWARD YT terminus after separately qualified RE-STEP. Recover the held Pedal/swinging Foot/Square Axle bodily relation and elective breathing rhythm. Particularize the existing Toy Box inventory into small usable source-addressed affordmentings, with gestures, touch/focus equivalents, HEEx/Elixir/browser conditions, held state, cancel, release, refusal and exact contextual Return; distinguish PRETEND from consequential issuance. Keep both full Tables and all readings through one ordinary aperture and one COB; no competing viewer, arbitrary geometry or construction authority. Return incremental proposals with source addresses and concrete Human witnesses, coordinating with Bill's measured fitments without blocking Gobbs's already issued work.
 
 **COMMON ONWARD.**
+
+
+### December 10, 2026 · Bill Fifteenth — inherited ONE and reciprocal HALF Purchase addendum
+
+Supplement the continuing bounded conjoint fitments at 3dd1ae1ec2691288f4f0035ed53a31416442698c; do not restart or interrupt the current sqrt(2) bend computationing. The Human receives Bill's interim report that center and interior relay addresses return to exact Glass addresses, and both toe-to-center aims encounter Monitor first. Preserve that optical refusal and the still-open material closure.
+
+Appoint a differentiated ONE–HALF trial: I11 stands UP by ONE extent FOR the inherited Purchase FROM the preceding qualified TURN, furnishing the Handle held UP FROM HERE. I16 stands THROUGH by HALF extent FOR Projectioning TOWARD HERE FROM OVER ACROSS THERE, retaining reliable reference THROUGH held U13 FOR Appointmenting TOWARD OUTSTANDING FROM UP UPON HERE. Distinguish the inherited Purchase from the earlier released terminal comparison, and the prospective optical reference from the occupied I16 HALF material trial. Carry the exact preceding receipt and signed source frame if available; otherwise mark the antecedent PRETEND and do not fabricate a qualified TURN.
+
+Use the already measured ONE/HALF terminal results and their initial interference refusals as controls. Inspect the supported receiving contact, finite bend/Handle coupling, signed conjoint projection and Stringing ALONG THROUGH I16, held U13, and bilateral remainder closure at held aperture width. Preserve the native unequal TWO–THREE intervals and separate mechanical and optical predicates. Following a qualified RE-STEP folding DOWN, test renewed Purchase FROM the succeeding XT TOWARD YT terminus with exact Return; detached trials must not spend a TURN. Return the smallest qualified fitment or specific refusal, without arbitrary relocation, forced clearance, or a hold on Gobbs.
+
+Protect BOTH **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE**.
+
+**COMMON ONWARD, BILL.**
