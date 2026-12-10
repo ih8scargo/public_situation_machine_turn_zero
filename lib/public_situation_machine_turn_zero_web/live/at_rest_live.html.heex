@@ -22,54 +22,51 @@
 
     <section id="at-rest-staging" class="at-rest-staging" aria-label="STAGING">
       <div class="at-rest-square-space">
-        <div
-          id="at-rest-aperture"
-          class="at-rest-aperture"
-          phx-hook=".AtRestAperture"
-          phx-update="ignore"
-        >
-          <canvas
-            id="at-rest-canvas"
-            tabindex="0"
-            aria-label="Bug-Eyed aperture"
-            aria-describedby="at-rest-input-help"
-          >
-            Use the Thing list to Regard the registered Machine.
-          </canvas>
-          <div class="at-rest-aperture-caption" aria-hidden="true">BUG-EYED APERTURE</div>
-          <div class="at-rest-labels">
-            <button id="at-rest-cob" type="button" data-thing="cob">
-              <span></span> COB <span class="at-rest-cob-action">Regard</span>
-            </button>
-            <button id="at-rest-here" type="button" data-thing="here">HERE</button>
-            <span id="at-rest-inscription" hidden></span>
-            <span id="at-rest-hover" aria-hidden="true" hidden></span>
-            <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
-            <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
+        <div id="at-rest-hook" phx-hook=".AtRestAperture" phx-update="ignore">
+          <div id="at-rest-aperture" class="at-rest-aperture">
+            <canvas
+              id="at-rest-canvas"
+              tabindex="0"
+              aria-label="Bug-Eyed aperture"
+              aria-describedby="at-rest-input-help"
+            >
+              Use the Thing list to Regard the registered Machine.
+            </canvas>
+            <div class="at-rest-aperture-caption" aria-hidden="true">BUG-EYED APERTURE</div>
+            <div class="at-rest-labels">
+              <button id="at-rest-cob" type="button" data-thing="cob">
+                <span></span> COB <span class="at-rest-cob-action">Regard</span>
+              </button>
+              <button id="at-rest-here" type="button" data-thing="here">HERE</button>
+              <span id="at-rest-inscription" hidden></span>
+              <span id="at-rest-hover" aria-hidden="true" hidden></span>
+              <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
+              <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
+            </div>
+            <details id="at-rest-current" class="at-rest-readback" hidden>
+              <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
+              <div class="at-rest-source-detail">
+                <p id="at-rest-office"></p>
+                <p id="at-rest-source"></p>
+                <dl id="at-rest-registration"></dl>
+              </div>
+            </details>
+            <details id="at-rest-things" class="at-rest-things">
+              <summary>Regard a Thing</summary>
+              <div id="at-rest-thing-list">
+                <%= for thing <- @scene.things do %>
+                  <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
+                    {thing.label}
+                  </button>
+                <% end %>
+              </div>
+            </details>
+            <p id="at-rest-pick-status" class="sr-only" role="status"></p>
+            <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
+            <p id="at-rest-fallback" class="at-rest-fallback" hidden>
+              Spatial Viewing is unavailable. The Thing list carries the native readback.
+            </p>
           </div>
-          <details id="at-rest-current" class="at-rest-readback" hidden>
-            <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
-            <div class="at-rest-source-detail">
-              <p id="at-rest-office"></p>
-              <p id="at-rest-source"></p>
-              <dl id="at-rest-registration"></dl>
-            </div>
-          </details>
-          <details id="at-rest-things" class="at-rest-things">
-            <summary>Regard a Thing</summary>
-            <div id="at-rest-thing-list">
-              <%= for thing <- @scene.things do %>
-                <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
-                  {thing.label}
-                </button>
-              <% end %>
-            </div>
-          </details>
-          <p id="at-rest-pick-status" class="sr-only" role="status"></p>
-          <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
-          <p id="at-rest-fallback" class="at-rest-fallback" hidden>
-            Spatial Viewing is unavailable. The Thing list carries the native readback.
-          </p>
         </div>
       </div>
     </section>

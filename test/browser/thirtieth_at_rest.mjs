@@ -255,8 +255,8 @@ async function checkContext(page, at, read, initial) {
   await page.locator("#at-rest-current[data-source='here']").waitFor();
   const stableCanvas = await at("canvas").elementHandle();
   const readContext = () => page.evaluate(() => {
-    const aperture = document.querySelector("#at-rest-aperture");
-    return window.liveSocket.owner(aperture).getHook(aperture).appliance.context;
+    const hook = document.querySelector("#at-rest-hook");
+    return window.liveSocket.owner(hook).getHook(hook).appliance.context;
   });
   const stale = await readContext();
   const point = await at("canvas").evaluate(canvas => {
@@ -266,7 +266,10 @@ async function checkContext(page, at, read, initial) {
   await page.mouse.move(point.x, point.y);
   await page.mouse.down();
   await page.mouse.move(point.x + 28, point.y);
-  await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(view), initial);
+  await page.waitForFunction(view => {
+    const actual = document.querySelector("#at-rest-aperture").dataset.view;
+    return actual && actual !== JSON.stringify(view);
+  }, initial);
   const firstOrbit = await read();
 
   const patch = async mode => {
@@ -275,13 +278,16 @@ async function checkContext(page, at, read, initial) {
   };
   await patch("off");
   await page.mouse.move(point.x + 51, point.y);
-  await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(view), firstOrbit);
+  await page.waitForFunction(view => {
+    const actual = document.querySelector("#at-rest-aperture").dataset.view;
+    return actual && actual !== JSON.stringify(view);
+  }, firstOrbit);
   await patch("hover");
   const beforeChange = await read();
 
   await page.evaluate(() => {
-    const aperture = document.querySelector("#at-rest-aperture");
-    window.liveSocket.owner(aperture).getHook(aperture).appliance.select("working-seam");
+    const hook = document.querySelector("#at-rest-hook");
+    window.liveSocket.owner(hook).getHook(hook).appliance.select("working-seam");
   });
   await page.locator("#at-rest-current[data-source='working-seam']").waitFor();
   const changed = await readContext();
@@ -294,8 +300,8 @@ async function checkContext(page, at, read, initial) {
   assert.ok(await stableCanvas.evaluate(canvas => canvas === document.querySelector("#at-rest-canvas")));
 
   const refusal = await page.evaluate(() => new Promise(resolve => {
-    const aperture = document.querySelector("#at-rest-aperture");
-    window.liveSocket.owner(aperture).getHook(aperture).pushEvent("at-rest-regard", {address: "unknown"}, resolve);
+    const hook = document.querySelector("#at-rest-hook");
+    window.liveSocket.owner(hook).getHook(hook).pushEvent("at-rest-regard", {address: "unknown"}, resolve);
   }));
   assert.deepEqual(refusal, {refusal: "No registered Thing at this address."});
   assert.equal(await aperture.getAttribute("data-selected"), "working-seam");
