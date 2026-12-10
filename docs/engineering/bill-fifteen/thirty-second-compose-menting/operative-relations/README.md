@@ -7,6 +7,7 @@ The next connected work is to carry a lawful NINTH instrument movement through t
 - [Independent Inspectioning, custody and Verification](inspectioning.md)
 - [Signed registration and fitted-joint account](registration.md)
 - [One proposed Constructioning toward Gobs, with witnesses A–Q](constructioning.md)
+- [Re-Standing toward Correspondencing Mobs and EARLINE](re-standing.md)
 - [Extent and assertion continuation](evidence/crosswalk.tsv) · [Native replay](evidence/native.exs) · [Exact source inventory replay](evidence/inventory.py)
 
 The executable is [`6f4f58e541c0603d24b8876c6a07c5875802837a`](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/6f4f58e541c0603d24b8876c6a07c5875802837a). Its exact published [Inspectioning at `77dae937212ed0f42a6ac4ac589fd05e7ca69668`](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/77dae937212ed0f42a6ac4ac589fd05e7ca69668/docs/architecture/inspectioning/gobbs-recursive-framing) and [preceding Engineering Return at `9360fd15bc0135c83901158243a61214cac502fc`](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/9360fd15bc0135c83901158243a61214cac502fc/docs/engineering/bill-fifteen/thirty-second-compose-menting/first-recursive-framing) retain their evidence and requirements.
