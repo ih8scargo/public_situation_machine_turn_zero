@@ -1,0 +1,434 @@
+{
+  "pending": {
+    "historical_phase": "returning",
+    "rehearsed_index": 0,
+    "ordinary_refusal": "The Lanterning Bugs have not qualified this UN-BUTTONING."
+  },
+  "scope": "Exact source replay. Drafting and Pending are isolated rehearsal states. No owner or actual material is used.",
+  "valve": {
+    "refused": {
+      "closureExtent": 0.040000000000000036,
+      "heightFromTongue": 0.040000000000000036,
+      "independentRelief": {
+        "extent": [
+          0.3,
+          0.3
+        ],
+        "margin": 0.0423678656958586
+      },
+      "lowerReference": [
+        3.0,
+        1.0,
+        -3.0
+      ],
+      "marginAboveClosure": 0.0,
+      "nativeStation24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "projectedContinuationAvailable": false,
+      "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+      "standing": "on the closure boundary",
+      "upperReference": [
+        3,
+        1.04,
+        -3
+      ]
+    },
+    "references": {
+      "Gallery Floor (native trial)": [
+        3.85,
+        -0.32,
+        -2.6
+      ],
+      "Pan axle underside": [
+        3,
+        1.04,
+        -3
+      ],
+      "Station 24": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "Tongue return": [
+        3.0,
+        1.0,
+        -3.0
+      ],
+      "Valve site": [
+        3.18,
+        1.19,
+        -3.02
+      ]
+    },
+    "interval": 0.040000000000000036,
+    "flap": {
+      "outline": [
+        [
+          3.12,
+          1.19,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.19,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.19,
+          -3.0300000000000007
+        ],
+        [
+          3.12,
+          1.19,
+          -3.0300000000000007
+        ]
+      ],
+      "lower_edges": [
+        [
+          3.12,
+          1.0,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.0,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.0,
+          -3.0300000000000007
+        ],
+        [
+          3.12,
+          1.0,
+          -3.0300000000000007
+        ]
+      ],
+      "site": [
+        3.18,
+        1.19,
+        -3.02
+      ]
+    },
+    "route": {
+      "origin": [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      "toward": [
+        3.18,
+        1.47,
+        -3.02
+      ],
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "projected": {
+      "closureExtent": 0.040000000000000036,
+      "heightFromTongue": 0.08000000000000007,
+      "independentRelief": {
+        "extent": [
+          0.3,
+          0.3
+        ],
+        "margin": 0.0423678656958586
+      },
+      "lowerReference": [
+        3.0,
+        1.0,
+        -3.0
+      ],
+      "marginAboveClosure": 0.040000000000000036,
+      "nativeStation24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "point": [
+        3,
+        1.08,
+        -3
+      ],
+      "projectedContinuationAvailable": true,
+      "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+      "standing": "opening above the lower closure",
+      "upperReference": [
+        3,
+        1.04,
+        -3
+      ]
+    }
+  },
+  "axle": {
+    "center": [
+      3.0,
+      0.47,
+      -3.0
+    ],
+    "bounds": [
+      [
+        2.94,
+        0,
+        -3.06
+      ],
+      [
+        3.06,
+        0.94,
+        -2.94
+      ]
+    ],
+    "center_b": [
+      6.0,
+      2.0199999999999996,
+      -0.07000000000000006
+    ]
+  },
+  "drafting": [
+    {
+      "status": "STAGED",
+      "door": 0,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 1,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 2,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 3,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 4,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 5,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 6,
+      "same_context": true
+    },
+    {
+      "status": "STAGED",
+      "door": 7,
+      "same_context": true
+    }
+  ],
+  "mixing": {
+    "staged_and_prior_ids": [
+      "alongside:inherited-reference",
+      "alongside:material-1"
+    ],
+    "material_unchanged_on_refusal": true
+  },
+  "projectioning": {
+    "offset": [
+      0.6332377902572627,
+      -1,
+      -0.773957299203321
+    ],
+    "chest": [
+      3,
+      1.43,
+      -2.96
+    ],
+    "working_glass_head": [
+      3,
+      2.4,
+      -1.025
+    ],
+    "architectural_sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "chest_to_datum_comparison": [
+      0,
+      0.97,
+      1.935
+    ],
+    "correspondence_b": [
+      0.0,
+      1.9350000000000005,
+      -0.97
+    ],
+    "reciprocal_sacral_b": [
+      6.0,
+      1.8449999999999998,
+      -0.7
+    ],
+    "cube_center": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "lower_left": [
+      4.794173739062244,
+      0.6299999999999999,
+      -2.8241006138174267
+    ],
+    "lower_left_b": [
+      7.794173739062244,
+      2.195899386182573,
+      -0.22999999999999998
+    ],
+    "offset_b": [
+      0.6332377902572626,
+      -0.773957299203321,
+      1.0
+    ],
+    "actual_narrow_receiver_control": {
+      "signed": -0.24935536424190752,
+      "point": [
+        4.794173739062241,
+        0.6300000000000023,
+        -2.824100613817424
+      ],
+      "inside": false,
+      "parameter": 0.9999999999999987,
+      "uv": [
+        -2.8333333333333237,
+        -4.499999999999984
+      ]
+    }
+  },
+  "cage": {
+    "scope": "Candidate ordered unit volume anchored on Glass, no mounted passage.",
+    "corners": [
+      [
+        2.5,
+        2.4,
+        -1.025
+      ],
+      [
+        2.5,
+        2.4,
+        -0.02499999999999991
+      ],
+      [
+        2.5,
+        3.4,
+        -1.025
+      ],
+      [
+        2.5,
+        3.4,
+        -0.02499999999999991
+      ],
+      [
+        3.5,
+        2.4,
+        -1.025
+      ],
+      [
+        3.5,
+        2.4,
+        -0.02499999999999991
+      ],
+      [
+        3.5,
+        3.4,
+        -1.025
+      ],
+      [
+        3.5,
+        3.4,
+        -0.02499999999999991
+      ]
+    ],
+    "post": [
+      [
+        3,
+        2.4,
+        -1.025
+      ],
+      [
+        3,
+        3.4,
+        -1.025
+      ]
+    ],
+    "corners_b": [
+      [
+        5.5,
+        3.9949999999999997,
+        -2.0
+      ],
+      [
+        5.5,
+        4.994999999999999,
+        -2.0
+      ],
+      [
+        5.5,
+        3.9949999999999997,
+        -3.0
+      ],
+      [
+        5.5,
+        4.994999999999999,
+        -3.0
+      ],
+      [
+        6.5,
+        3.9949999999999997,
+        -2.0
+      ],
+      [
+        6.5,
+        4.994999999999999,
+        -2.0
+      ],
+      [
+        6.5,
+        3.9949999999999997,
+        -3.0
+      ],
+      [
+        6.5,
+        4.994999999999999,
+        -3.0
+      ]
+    ]
+  }
+}
