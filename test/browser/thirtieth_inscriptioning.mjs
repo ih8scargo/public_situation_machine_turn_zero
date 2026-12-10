@@ -69,10 +69,9 @@ try {
       }
       const size = await page.locator("#at-rest-canvas").boundingBox();
       for (let step = 0; step < Math.ceil(size.width / 48); step++)
-        await page.locator("#at-rest-canvas").press("ArrowLeft");
+        await moveView(page, "ArrowLeft");
       await measure(page, id, true);
-      await moveView(page, "Home");
-      assert.equal(await view(page), initial);
+      await returnView(page, initial);
       await measure(page, id);
       motions.push({id, bearings, oppositeBearing: true, exactReturn: true});
     }
@@ -88,14 +87,14 @@ try {
       await moveView(page, "Shift+ArrowRight");
     assert.equal(await page.locator("#at-rest-current").isVisible(), false);
     assert.equal(await page.locator("#at-rest-aperture").getAttribute("data-selected"), "transverse-bar");
-    await moveView(page, "Home");
+    await returnView(page, initial);
     assert.deepEqual((await measure(page, "transverse-bar")).offset, beforePan.offset);
     await page.locator("#at-rest-move-inscription").press("Home");
     assert.equal(await view(page), initial);
 
-    await page.setViewportSize({width: height, height: width});
+    await resizeView(page, {width: height, height: width});
     await measure(page, "transverse-bar");
-    await page.setViewportSize({width, height});
+    await resizeView(page, {width, height});
     await measure(page, "transverse-bar");
     assert.equal(await page.locator("#at-rest").getAttribute("data-standing"), standing);
     assert.equal(JSON.parse(standing).turn, 0);
@@ -129,9 +128,20 @@ async function isExpanded(page) {
 }
 
 async function moveView(page, key) {
-  const previous = await page.locator("#at-rest-aperture").getAttribute("data-draws");
+  const previous = await view(page);
   await page.locator("#at-rest-canvas").press(key);
-  await page.waitForFunction(previous => document.querySelector("#at-rest-aperture").dataset.draws !== previous, previous);
+  await page.waitForFunction(previous => document.querySelector("#at-rest-aperture").dataset.view !== previous, previous);
+}
+
+async function returnView(page, initial) {
+  await page.locator("#at-rest-canvas").press("Home");
+  await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, initial);
+}
+
+async function resizeView(page, viewport) {
+  const draws = await page.locator("#at-rest-aperture").getAttribute("data-draws");
+  await page.setViewportSize(viewport);
+  await page.waitForFunction(draws => document.querySelector("#at-rest-aperture").dataset.draws !== draws, draws);
 }
 
 async function measure(page, id, allowHidden = false) {
@@ -168,7 +178,8 @@ async function measure(page, id, allowHidden = false) {
   assert.ok(dimensions.visible || allowHidden, `No source attachment shown for ${id}`);
   if (dimensions.visible) {
     const [x, y, w, h] = dimensions.bounds;
-    assert.ok(x >= 0 && y >= 0 && x+w <= dimensions.viewport[0] && y+h <= dimensions.viewport[1]);
+    assert.ok(x >= 0 && y >= 0 && x+w <= dimensions.viewport[0] && y+h <= dimensions.viewport[1],
+      JSON.stringify(dimensions));
     assert.equal(dimensions.intersection, false, JSON.stringify(dimensions));
   }
   return dimensions;
@@ -201,6 +212,11 @@ async function dragSign(page) {
   await drag(moved.anchor[0]-left-width/2, moved.anchor[1]-top-height/2);
   assert.deepEqual((await measure(page, "transverse-bar")).offset, moved.offset);
   await drag(0, -12, true);
+  await page.waitForFunction(offset => {
+    const hook = document.querySelector("#at-rest-hook");
+    const placed = window.liveSocket.owner(hook).getHook(hook).appliance.placement;
+    return placed && JSON.stringify(placed.box.offset) === JSON.stringify(offset);
+  }, moved.offset);
   assert.deepEqual((await measure(page, "transverse-bar")).offset, moved.offset);
   assert.equal(await view(page), initial);
   return {from: before.offset, to: moved.offset, protectedDropRefused: true, cancelled: true, cameraHeld: true};

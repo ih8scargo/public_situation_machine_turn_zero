@@ -302,6 +302,8 @@ class Aperture {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     this.renderer.setSize(bounds.width, bounds.height, false)
     this.camera.aspect = bounds.width / bounds.height
+    this.camera.updateProjectionMatrix()
+    this.placeLabelsIfReady()
     this.invalidate()
   }
 
