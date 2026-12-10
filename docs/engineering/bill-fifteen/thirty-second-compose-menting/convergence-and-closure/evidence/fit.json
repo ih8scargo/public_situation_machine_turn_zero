@@ -1,0 +1,155 @@
+{
+  "executable": "f4371181f2b623b21535b76e65f644fde1f39716",
+  "scope": "Proposed local finite register on the native shared boundary. The two Footings retain their measured shared collision.",
+  "geometry": {
+    "originA": [
+      3,
+      6,
+      -2
+    ],
+    "originB": [
+      6,
+      3.0199999999999996,
+      -5.6
+    ],
+    "entranceNormalA": [
+      0,
+      1,
+      0
+    ],
+    "approachingNormalA": [
+      0,
+      -1,
+      0
+    ],
+    "orderedBasisA": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -0.6332377902572627,
+        0,
+        0.773957299203321
+      ],
+      [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ]
+    ],
+    "inside": [
+      0.3,
+      0.2
+    ],
+    "outer": [
+      0.38,
+      0.28
+    ],
+    "axialIntervals": [
+      [
+        -0.04,
+        0
+      ],
+      [
+        0,
+        0.04
+      ]
+    ],
+    "sharedBoundaryContactArea": 0.04640000000000001,
+    "firstClearance": [
+      0.06540667128785102,
+      0.015406671287851129
+    ],
+    "secondClearance": [
+      0.06834310678575548,
+      0.008582058108821664
+    ],
+    "offsetControl": 0.04
+  },
+  "finiteIntersections": {
+    "first": [
+      0,
+      0
+    ],
+    "second": [
+      0,
+      0
+    ],
+    "sharedOccupiedIncidence": 0.000736436854197265,
+    "offsetFirst": [
+      0.000024193272685752305,
+      0.000024193272685752312
+    ],
+    "adjoiningSections": 0
+  },
+  "namedStockOverlaps": {
+    "cb:glass": [
+      0,
+      0,
+      0
+    ],
+    "cb:monitor": [
+      0,
+      0,
+      0
+    ],
+    "cb:seat": [
+      0,
+      0,
+      0
+    ],
+    "cb:seat-back": [
+      0,
+      0,
+      0
+    ],
+    "cb:square-axle": [
+      0,
+      0,
+      0
+    ],
+    "cb:table": [
+      0,
+      0,
+      0
+    ],
+    "ninth:divider": [
+      0,
+      0,
+      0
+    ],
+    "ninth:header": [
+      0,
+      0,
+      0
+    ],
+    "ninth:left-stile": [
+      0,
+      0,
+      0
+    ],
+    "ninth:presentationing-stock": [
+      0,
+      0,
+      0
+    ],
+    "ninth:right-stile": [
+      0,
+      0,
+      0
+    ],
+    "ninth:sill": [
+      0,
+      0,
+      0
+    ]
+  },
+  "seatBack": {
+    "width": 0.7000000000000002,
+    "maxSurfaceChord": 0.95524865872714,
+    "flatSquareToCenter": 1.4142135623730951
+  },
+  "acquired": false
+}
