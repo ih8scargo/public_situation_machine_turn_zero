@@ -24,6 +24,13 @@ try {
       (value === undefined ? "" : `[data-value="${value}"]`) + ":visible")
     const press = (id,value) => button(id,value).press("Enter")
     const read = () => aperture.getAttribute("data-architecture-reading").then(JSON.parse)
+    const furnished = () => aperture.getAttribute("data-furnishing-reading").then(JSON.parse)
+    const openFurnishing = async mode => {
+      await press("furnishing-open",mode)
+      await page.waitForFunction(mode => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.furnishingReading ?? "null")?.mode === mode, mode)
+      return furnished()
+    }
     const view = () => aperture.getAttribute("data-view")
     const standing = () => root.getAttribute("data-standing").then(JSON.parse)
     const ready = () => page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
@@ -45,6 +52,41 @@ try {
     await press("framing-corner","0")
     assert.equal((await read()).corner.office,"TOWARD Folder")
     assert.deepEqual((await read()).chronology,[])
+    await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+      .dataset.view).center.join(",") === "4,3.2,-2.5")
+    const preparation = {view:await view(), reading:await read()}
+    const tables = await openFurnishing("tables")
+    assert.ok(Math.abs(tables.angle - 45) < 1e-12)
+    assert.equal(tables.tables.xt.corners.length,4)
+    assert.equal(tables.tables.yt.corners.length,4)
+    for (const i of [0,1])
+      assert.ok(tables.tables.xt.corners[i].every((value,j) => Math.abs(value - tables.tables.yt.corners[i][j]) < 1e-12))
+    await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+      .dataset.view).center.join(",") === "3,3,-1.6")
+    const tableProjection = await page.locator("#at-rest-hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return Object.values(app.furnishing.source.tables).map(table => table.corners.map(point =>
+        app.camera.position.clone().fromArray(point).project(app.camera).toArray()))
+    })
+    assert.ok(tableProjection.flat().every(point => point.every(value => Math.abs(value) < 1)))
+    await press("furnishing-pivot","xt:1")
+    assert.deepEqual((await furnished()).pivots,{xt:1,yt:0})
+    await press("furnishing-pivot","yt:-1")
+    await press("furnishing-side")
+    const reciprocal = await furnished()
+    assert.deepEqual(reciprocal.pivots,{xt:1,yt:-1})
+    assert.equal(reciprocal.side,"B")
+    for (const [id, station] of Object.entries(reciprocal.pivots)) {
+      const course = reciprocal.tables[id].pivots[station]
+      assert.ok(course.hit.parameter > 0 && course.hit.inside)
+      assert.ok(course.inverse_residual < 1e-12)
+    }
+    assert.deepEqual(reciprocal.tables,tables.tables)
+    assert.deepEqual(reciprocal.held,tables.held)
+    await press("furnishing-return")
+    await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, preparation.view)
+    assert.deepEqual(await read(),preparation.reading)
+    assert.ok(await button("furnishing-open","tables").evaluate(el => el === document.activeElement))
     await press("side")
     assert.equal((await read()).side,"B")
     await press("framing-seat")
@@ -291,6 +333,12 @@ try {
       onOn = {movement:moved, controls, audio, capturedPointer:drawn.contact, canceledSilent:true,
         exactReturn:true, standing:fixtureStanding}
 
+      await press("on-on-scan")
+      const baselineScan = await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).scan).then(handle => handle.jsonValue())
+      assert.match(baselineScan.refusal,/misses the finite Crossing/)
+      assert.equal(baselineScan.receipt,null)
+      assert.deepEqual((await read()).readback,drawn)
       await press("closure-begin")
       const waitClosure = () => page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
         .dataset.architectureReading).closure).then(handle => handle.jsonValue())
@@ -358,6 +406,62 @@ try {
       assert.match(premature.refused,/outer-stock mount/)
       assert.deepEqual(premature.closure,full)
       assert.deepEqual(await standing(),fixtureStanding)
+      const scan = await settle("on-on-scan")
+      assert.match(scan.scan.refusal,/behind its origin/)
+      assert.equal(scan.scan.receipt,null)
+      assert.deepEqual(scan.closure,full)
+      const beforeToy = await view()
+      const toy = await openFurnishing("toy")
+      assert.equal(toy.rail.station.id,"vertical-rail-3")
+      assert.equal(toy.rail.station.ordinal,"THREE")
+      assert.equal(toy.rail.seat.inscription,"Traversaling Seat")
+      assert.ok(Math.abs(Math.hypot(...toy.rail.seat.half[0].map((value,i) => value - toy.rail.seat.half[1][i])) - .5) < 1e-12)
+      assert.equal(toy.held.draft_revision,saved.draft_revision)
+      assert.equal(toy.held.on_on_station,1)
+      await press("furnishing-return")
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior,beforeToy)
+      assert.deepEqual(await read(),scan)
+
+      const heldTables = await openFurnishing("tables")
+      assert.deepEqual(heldTables.held,toy.held)
+      await press("furnishing-pivot","yt:1")
+      assert.deepEqual((await furnished()).held,toy.held)
+      await press("furnishing-return")
+      assert.deepEqual(await read(),scan)
+
+      const pedal = await openFurnishing("pedal")
+      assert.equal(pedal.pedal.opposite_support.stock,"cb:square-axle")
+      assert.equal(pedal.pedal.opposite_support.mounted_contact,null)
+      assert.equal(pedal.pedal.native_refusal.margin,-.15)
+      const pedalButton = button("furnishing-pedal")
+      await pedalButton.press("Enter")
+      assert.equal((await furnished()).pressed,false)
+      assert.match((await furnished()).status,/opposite Foot support comparison before pressing/)
+      await press("furnishing-support")
+      await pedalButton.press("Space")
+      const pressed = await furnished()
+      assert.equal(pressed.pressed,true)
+      assert.deepEqual(pressed.point,pedal.pedal.contact.toward)
+      await pedalButton.press("Space")
+      assert.deepEqual((await furnished()).point,pedal.point)
+      await pedalButton.scrollIntoViewIfNeeded()
+      const pedalBounds = await pedalButton.boundingBox()
+      await page.mouse.move(pedalBounds.x + pedalBounds.width / 2,pedalBounds.y + pedalBounds.height / 2)
+      await page.mouse.down()
+      assert.equal((await furnished()).pressed,true)
+      await pedalButton.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(document.querySelector("#at-rest-hook")).appliance
+        if (!el.hasPointerCapture(app.furnishingPress)) throw new Error("Pedal did not capture its pointer")
+        el.dispatchEvent(new PointerEvent("pointercancel", {pointerId:app.furnishingPress}))
+      })
+      await page.mouse.up()
+      assert.deepEqual((await furnished()).point,pedal.point)
+      assert.equal((await furnished()).pedal.receipt,null)
+      await press("furnishing-return")
+      assert.deepEqual(await read(),scan)
+      assert.deepEqual(await standing(),fixtureStanding)
+      onOn.bounded = {baselineScan,closureScan:scan.scan,toy,heldTableSource:heldTables.held,pedal,pressed,
+        pointerCanceled:true,exactReturn:true}
       assert.equal(await hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.onOnAudio.count),2)
       const back = await settle("on-on-return")
       assert.equal(back.closure,null)
@@ -430,7 +534,9 @@ try {
     results.push({viewport:[width,height], divisions:diorama.divisions, corners:4, twoWedgings:seat.wedgings.length,
       footings:coiling.footings, commonAperture:coiling.interference, prospectiveClosure:next.ceiling,
       prospectiveOpening:next.opening, pockets:next.pockets, seamContact:contact.point, seamMiss:missed.residual,
-      drafting, onOn, exactReturn:true, standing:before})
+      drafting, onOn, tableRegards:{angle:tables.angle, holds:reciprocal.pivots, faces:reciprocal.tables,
+        projection:tableProjection, exactReturn:true},
+      exactReturn:true, standing:before})
     await page.close()
   }
 } finally { await browser.close() }

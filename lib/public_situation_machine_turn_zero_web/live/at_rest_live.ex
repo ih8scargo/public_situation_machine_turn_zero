@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestArrangement,
+    AtRestBoundedFurnishing,
     AtRestComingAboard,
     AtRestFurnishing,
     AtRestGlass,
@@ -182,6 +183,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-bounded-furnishing", %{"mode" => mode} = params, socket)
+      when mode in ~w(toy tables pedal) do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+    %{cards: cards, sources: sources, context: context, on_on: on_on} = socket.assigns
+
+    socket =
+      if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
+
+    if current_packet?(socket, params) do
+      {:reply, %{source: AtRestBoundedFurnishing.read(mode, cards, sources, on_on)}, socket}
+    else
+      {:reply, %{refusal: "This Furnishing refers to an earlier Standing."}, socket}
+    end
+  end
+
   def handle_event("at-rest-on-on", params, socket) when is_map(params) do
     previous = socket.assigns.context
     socket = refresh_context(socket)
@@ -205,6 +222,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
+
+        params["operation"] == "scan" ->
+          AtRestOnOn.scan(state, context.receiver_revision, params)
 
         true ->
           AtRestOnOn.operate(state, context.receiver_revision, params)

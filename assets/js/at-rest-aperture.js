@@ -8,6 +8,7 @@ import {discard, GlassRegarding} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
+import {BoundedFurnishing} from "./at-rest-bounded-furnishing"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
@@ -226,6 +227,9 @@ class Aperture {
       if (!this.element("architecture").open) this.closeArchitecture()
     })
     this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
+    const pedal = this.element("furnishing-pedal")
+    for (const type of ["pointerdown", "pointerup", "pointercancel", "lostpointercapture"])
+      this.listen(pedal, type, event => this.furnishingPedal(event, pedal))
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -478,6 +482,7 @@ class Aperture {
     this.cancelRibbonPurchase()
     this.cancelNinthDrag()
     this.cancelOnOnDrag()
+    this.cancelFurnishingPedal()
     this.cancelRehearsalGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
@@ -603,15 +608,24 @@ class Aperture {
     const seated = architecture?.section === "diorama" && architecture.seat
     const seat = seated && (architecture.seatReading ?? architecture.source.seat_back)
     const onOn = architecture?.section === "on-on" && architecture.source.on_on
-    if (!seat && !onOn) {
+    const markers = this.furnishing?.marks() ?? []
+    for (let i = 0; i < 2; i++) {
+      const label = this.element(`furnishing-mark-${i + 1}`)
+      label.hidden = !markers[i]
+      if (markers[i]) {
+        label.textContent = markers[i][1]
+        this.standingMark(markers[i][0], label)
+      }
+    }
+    if (!seat && !onOn && !this.furnishing) {
       origin.hidden = near.hidden = far.hidden = true
       return
     }
 
-    const status = this.standingMark((seat || onOn).from_here)
+    const status = this.standingMark((this.furnishing?.source || seat || onOn).from_here)
     origin.hidden = false
     let offset = ""
-    if (seat) {
+    if (seat && !this.furnishing) {
       this.standingMark(seat.here_here, near)
       const regard = this.standingMark(seat.over_across, far)
       if (regard !== "visible") offset = ` · OVER ACROSS ${regard}`
@@ -933,7 +947,8 @@ class Aperture {
     const theatre = event.target.closest("button[data-theatre]")
     const ribbon = event.target.closest("button[data-ribbon]")
     const architecture = event.target.closest("button[data-architecture]")
-    if (architecture) this.architectureAction(architecture.dataset.architecture, architecture.dataset.value)
+    if (architecture && (architecture.dataset.architecture !== "furnishing-pedal" || event.detail === 0))
+      this.architectureAction(architecture.dataset.architecture, architecture.dataset.value)
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
@@ -1582,6 +1597,12 @@ class Aperture {
       return
     }
     if (!this.architecture) return
+    if (action.startsWith("furnishing-")) {
+      this.furnishingAction(action, value)
+      return
+    }
+    this.furnishingRequest = null
+    if (this.furnishing) this.closeFurnishing(false)
     if (action === "seat-receiver" || action === "seat-return") {
       this.regardSeat(action, value)
       return
@@ -1595,6 +1616,10 @@ class Aperture {
     }
     if (action === "on-on-return") {
       this.requestOnOn("return")
+      return
+    }
+    if (action === "on-on-scan") {
+      this.requestOnOn("scan")
       return
     }
     if (action.startsWith("closure-")) {
@@ -1644,6 +1669,85 @@ class Aperture {
     this.renderArchitecture()
   }
 
+  furnishingAction(action, value) {
+    if (action === "furnishing-open") {
+      if (this.onOnRequest) return
+      const request = this.furnishingRequest = Symbol()
+      const parent = this.architecture
+      const context = this.context
+      const focus = document.activeElement
+      this.sendPreference("at-rest-bounded-furnishing", {mode: value}, reply => {
+        if (request !== this.furnishingRequest || parent !== this.architecture || context !== this.context) return
+        if (!reply.source) {
+          this.element("architecture-status").textContent = reply.refusal
+          return
+        }
+        this.closeFurnishing(false)
+        this.cancelInput()
+        const view = this.model.view
+        this.furnishingPrior = {view: {...view, center: view.center.clone()}, focus}
+        this.furnishing = new BoundedFurnishing(reply.source)
+        parent.group.visible = false
+        this.scene.add(this.furnishing.group)
+        this.viewFrom(...this.furnishing.view())
+        this.renderArchitecture()
+      })
+      return
+    }
+    if (!this.furnishing) return
+    if (action === "furnishing-return") return this.closeFurnishing()
+    if (action === "furnishing-pivot") {
+      const [table, direction] = value.split(":")
+      this.furnishing.pivot(table, Number(direction))
+    }
+    if (action === "furnishing-side") this.furnishing.reciprocal()
+    if (action === "furnishing-support") this.furnishing.appointSupport()
+    if (action === "furnishing-pedal") this.furnishing.pedal(this.furnishing.pressed ? "release" : "press")
+    if (action === "furnishing-cancel") this.furnishing.pedal("cancel")
+    this.renderArchitecture()
+  }
+
+  furnishingPedal(event, button) {
+    if (this.furnishing?.source.mode !== "pedal") return
+    if (event.type === "pointerdown" && event.isPrimary && event.button === 0 && this.furnishingPress == null) {
+      this.furnishingPress = event.pointerId
+      button.setPointerCapture(event.pointerId)
+      this.furnishing.pedal("press")
+    } else if (this.furnishingPress === event.pointerId) {
+      this.furnishingPress = null
+      if (event.type === "pointerup") {
+        if (this.furnishing.pressed) this.furnishing.pedal("release")
+      } else this.furnishing.pedal("cancel")
+    } else return
+    this.renderArchitecture()
+  }
+
+  cancelFurnishingPedal() {
+    if (this.furnishing?.source.mode !== "pedal") return
+    const button = this.element("furnishing-pedal")
+    const pointer = this.furnishingPress
+    this.furnishingPress = null
+    if (pointer != null && button.hasPointerCapture(pointer)) button.releasePointerCapture(pointer)
+    if (this.furnishing.pressed) {
+      this.furnishing.pedal("cancel")
+      this.renderArchitecture()
+    }
+  }
+
+  closeFurnishing(focus = true) {
+    this.furnishingRequest = null
+    if (!this.furnishing) return
+    this.cancelFurnishingPedal()
+    const prior = this.furnishingPrior
+    this.furnishing.destroy()
+    this.furnishing = this.furnishingPrior = null
+    this.architecture.group.visible = true
+    this.model.view = prior.view
+    delete this.aperture.dataset.furnishingReading
+    this.renderArchitecture()
+    if (focus && prior.focus?.isConnected) prior.focus.focus({preventScroll: true})
+  }
+
   regardSeat(action, value) {
     const architecture = this.architecture
     if (architecture.section !== "diorama" || !architecture.seat) return
@@ -1676,7 +1780,7 @@ class Aperture {
 
   purchaseOnOn(event) {
     const architecture = this.architecture
-    if (architecture?.section !== "on-on" || architecture.closure) return false
+    if (this.furnishing || architecture?.section !== "on-on" || architecture.closure) return false
     const drag = this.onOnDrag
     if (event.type === "pointerdown") {
       if (!event.isPrimary || event.button !== 0 || event.target !== this.canvas ||
@@ -1751,6 +1855,7 @@ class Aperture {
       if (this.context !== context || this.architecture !== architecture || architecture.section !== "on-on") return
       if (reply.token) this.onOnToken = reply.token
       architecture.onOnRefusal = reply.refusal ?? null
+      architecture.scan = reply.scan ?? null
       if (reply.reading) {
         this.onOnPrior ??= view
         architecture.onOn = reply.reading
@@ -1785,16 +1890,29 @@ class Aperture {
     this.architecture.onOn = null
     this.architecture.onOnRefusal = null
     this.architecture.closure = null
+    this.architecture.scan = null
   }
 
   renderArchitecture(redraw = true) {
     const reading = this.architecture.read()
+    const furnishing = this.furnishing?.read()
     this.aperture.dataset.architectureReading = JSON.stringify(reading)
+    if (furnishing) this.aperture.dataset.furnishingReading = JSON.stringify(furnishing)
     const panel = this.element("architecture")
     for (const tools of panel.querySelectorAll("[data-architecture-tools]"))
       tools.hidden = tools.dataset.architectureTools !== reading.mode
     for (const tools of panel.querySelectorAll("[data-architecture-section]"))
-      tools.hidden = tools.dataset.architectureSection !== reading.section
+      tools.hidden = tools.dataset.architectureSection !== (furnishing ? "furnishing" : reading.section)
+    this.element("furnishing-tables").hidden = furnishing?.mode !== "tables"
+    this.element("furnishing-pedal-tools").hidden = furnishing?.mode !== "pedal"
+    if (furnishing?.mode === "tables")
+      panel.querySelector('[data-architecture="furnishing-side"]').setAttribute("aria-pressed", String(furnishing.side === "B"))
+    if (furnishing?.mode === "pedal") {
+      const pedal = this.element("furnishing-pedal")
+      pedal.setAttribute("aria-pressed", String(furnishing.pressed))
+      pedal.textContent = furnishing.pressed ? "Release PRETEND Pedal" : "Press PRETEND Pedal"
+      this.element("furnishing-foot").setAttribute("aria-pressed", String(furnishing.support))
+    }
     for (const choice of panel.querySelectorAll("[data-architecture=bellows-hold]"))
       choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.hold))
     for (const station of panel.querySelectorAll("[data-architecture=bellows-station]"))
@@ -1815,6 +1933,9 @@ class Aperture {
       }
       panel.querySelector('[data-architecture="seat-return"]').disabled = !this.architecture.seatReading
       this.element("on-on-return").disabled = !reading.readback
+      this.element("on-on-scan").disabled = !reading.readback
+      this.element("on-on-scan-reading").hidden = !reading.scan
+      this.element("on-on-scan-reading").textContent = reading.scan ? `${reading.scan.source}. ${reading.scan.refusal}` : ""
       if (reading.section === "on-on") {
         this.renderClosure(reading)
         const {bar, eye, light, half, piton} = reading.instrument
@@ -1852,8 +1973,9 @@ class Aperture {
     panel.querySelector('[data-architecture="return"]').hidden = false
     panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
     this.element("architecture-status").hidden = false
-    if (this.element("architecture-status").textContent !== reading.status)
-      this.element("architecture-status").textContent = reading.status
+    const status = furnishing?.status ?? reading.status
+    if (this.element("architecture-status").textContent !== status)
+      this.element("architecture-status").textContent = status
     if (redraw) this.invalidate()
   }
 
@@ -1888,6 +2010,7 @@ class Aperture {
   closeArchitecture(restorePresentation = true) {
     this.architectureRequest = null
     if (!this.architecture) return
+    this.closeFurnishing(false)
     if (this.architecture.section === "on-on") this.resetOnOn()
     const group = this.architecture.group
     group.removeFromParent()
@@ -2296,6 +2419,11 @@ class Aperture {
 
   key(event) {
     if (!this.renderer || this.aperture.dataset.renderer === "fallback" || event.ctrlKey || event.metaKey) return
+    if (event.key === "Escape" && this.furnishing) {
+      this.closeFurnishing()
+      event.preventDefault()
+      return
+    }
     if (event.key === "Escape" && this.restoreBearing()) {
       event.preventDefault()
       return

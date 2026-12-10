@@ -253,6 +253,7 @@ export class RecursiveRegarding {
       const reading = this.onOn
       return {mode: "framing", section: this.section, source, side: this.side,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
+        scan: this.scan ?? null,
         occupied: this.source.coiling.interference,
         status: this.onOnRefusal ?? (this.closure ? "Shared Ceiling and approaching Flooring · trial fit at the signed boundary." : reading ?
           `ON-ON station ${reading.station} · ${reading.fold}° · ${reading.reading}` :

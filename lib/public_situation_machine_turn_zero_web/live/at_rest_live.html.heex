@@ -56,6 +56,18 @@
                 aria-hidden="true"
                 hidden
               >OVER ACROSS</span>
+              <span
+                id="at-rest-furnishing-mark-1"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              ></span>
+              <span
+                id="at-rest-furnishing-mark-2"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              ></span>
             </div>
             <div id="at-rest-current" class="at-rest-readback" hidden>
               <span class="at-rest-connection" data-field="connection" aria-hidden="true" hidden></span>
@@ -419,7 +431,39 @@
           <button type="button" data-architecture="framing-panel" data-value="coiling">Coiling and Lanterning</button>
           <button type="button" data-architecture="framing-panel" data-value="successor">Ceiling and Flooring</button>
           <button type="button" data-architecture="framing-panel" data-value="stringing">Fashion Stringing</button>
+          <button type="button" data-architecture="furnishing-open" data-value="toy">Toy Box · Rail THREE</button>
+          <button type="button" data-architecture="furnishing-open" data-value="tables">Two full Table Regards</button>
+          <button type="button" data-architecture="furnishing-open" data-value="pedal">PRETEND RE-STEPPING Pedal</button>
           <button type="button" data-architecture="side">Reciprocal Regard</button>
+          <div class="at-rest-theatre-controls" data-architecture-section="furnishing" hidden>
+            <div id="at-rest-furnishing-tables" class="at-rest-theatre-controls" hidden>
+              <button type="button" data-architecture="furnishing-pivot" data-value="xt:-1">XT Table · left</button>
+              <button type="button" data-architecture="furnishing-pivot" data-value="xt:1">XT Table · right</button>
+              <button type="button" data-architecture="furnishing-pivot" data-value="yt:-1">YT Table · left</button>
+              <button type="button" data-architecture="furnishing-pivot" data-value="yt:1">YT Table · right</button>
+              <button type="button" data-architecture="furnishing-side" aria-pressed="false">Reciprocal Table read</button>
+            </div>
+            <div id="at-rest-furnishing-pedal-tools" class="at-rest-theatre-controls" hidden>
+              <button
+                type="button"
+                id="at-rest-furnishing-foot"
+                data-architecture="furnishing-support"
+                aria-pressed="false"
+              >
+                Elect opposite Foot support
+              </button>
+              <button
+                type="button"
+                id="at-rest-furnishing-pedal"
+                data-architecture="furnishing-pedal"
+                aria-pressed="false"
+              >
+                Press PRETEND Pedal
+              </button>
+              <button type="button" data-architecture="furnishing-cancel">Cancel Pedal</button>
+            </div>
+            <button type="button" data-architecture="furnishing-return">Return to held Regarding</button>
+          </div>
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <button type="button" data-architecture="framing-corner" data-value="3">Upper-left WEDGING</button>
             <button type="button" data-architecture="framing-corner" data-value="1">Lower-right WEDGING</button>
@@ -478,6 +522,10 @@
               ON-ON source and limits
             </button>
             <p id="at-rest-on-on-detail" hidden></p>
+            <button type="button" id="at-rest-on-on-scan" data-architecture="on-on-scan" disabled>
+              Check Projectioning Light Scan
+            </button>
+            <p id="at-rest-on-on-scan-reading" hidden></p>
             <button
               type="button"
               id="at-rest-open-closure"

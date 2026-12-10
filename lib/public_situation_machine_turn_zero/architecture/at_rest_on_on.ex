@@ -160,6 +160,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   def operate(_, _, _),
     do: {:error, "The ON-ON election is stale. Recover the current signed source."}
 
+  def scan(%{revision: revision, token: token, contact: [_ | _]} = state, revision, %{
+        "token" => token
+      }) do
+    ray = state.instrument.light
+
+    {origin, hit} =
+      case state.closure do
+        nil ->
+          {ray.origin, ray.hit}
+
+        closure ->
+          aim = Enum.at(closure.approach, closure.half)
+          {aim.light_origin, aim.crossing}
+      end
+
+    reason =
+      case hit do
+        %{parameter: t} when t <= 0 -> "Projectioning Light meets the plane behind its origin."
+        %{inside: false} -> "Projectioning Light misses the finite Crossing."
+        nil -> "Projectioning Light has no directed plane incidence."
+        _ -> "Actual mounted Light and receiving relation remain unqualified."
+      end
+
+    {:ok, state,
+     %{scan: %{source: ray.source, origin: origin, hit: hit, receipt: nil, refusal: reason}}}
+  end
+
+  def scan(_, _, _),
+    do: {:error, "Recover the current ON-ON source before requesting its Light Scan."}
+
   def closure(
         %{revision: revision, token: token, contact: [_ | _]} = state,
         revision,
