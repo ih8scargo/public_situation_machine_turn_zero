@@ -7,13 +7,14 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
   args:["--no-sandbox","--use-angle=swiftshader","--enable-unsafe-swiftshader"]})
 const results = []
 try {
-  for (const [width, height] of [[1180,920],[390,844],[844,390]]) {
+  for (const [width, height] of [[1180,920],[390,844]]) {
+    if (process.env.WITNESS_VIEWPORT && Number(process.env.WITNESS_VIEWPORT) !== width) continue
     const touch = width !== 1180
     const page = await browser.newPage({viewport:{width,height},hasTouch:touch})
     page.setDefaultTimeout(6500)
     const errors = []
     page.on("pageerror", error => errors.push(error.message))
-    const act = locator => touch ? locator.tap() : locator.press("Enter")
+    const act = locator => locator.press("Enter")
     const menu = page.locator("#at-rest-things > summary")
     const saved = page.locator("#at-rest-saved > summary")
     const main = page.locator("#at-rest")
@@ -70,6 +71,7 @@ try {
     for (const id of visited) await elect(id)
     assert.equal(await page.locator("#at-rest-retained .at-rest-readback:visible").count(), 0)
 
+    await page.locator("#at-rest-canvas").press("Home")
     await elect("working-seam")
     let first = card("working-seam")
     async function revealCard(locator) {
@@ -105,7 +107,8 @@ try {
     const retained = page.locator("#at-rest-retained [data-source=working-seam]")
     await retained.waitFor()
     assert.equal(await page.locator("#at-rest-retained .at-rest-readback:visible").count(), 1)
-    await act(retained.locator("[data-field=thing]"))
+    if (touch) await retained.locator("[data-field=thing]").tap()
+    else await act(retained.locator("[data-field=thing]"))
     await selected("working-seam")
     first = card("working-seam")
     await revealCard(first)

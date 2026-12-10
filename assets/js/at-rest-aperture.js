@@ -503,9 +503,9 @@ class Aperture {
     caption.style.visibility = clearsFootprint({
       left: bounds.left, top: bounds.top, width: bounds.right - bounds.left, height: bounds.bottom - bounds.top
     }, this.protectedFootprint, 1) ? "" : "hidden"
-    this.place(this.element("cob"), selected?.id === "cob" ? null : this.things.get("cob"))
+    this.place(this.element("cob"), selected?.id === "bodily-cob" ? null : this.things.get("bodily-cob"))
     this.place(this.element("here"), selected?.id === "here" ? null : this.things.get("here"))
-    this.place(hint, hovered && ![this.selected, "cob", "here"].includes(hovered.id) ? hovered : null)
+    this.place(hint, hovered && ![this.selected, "bodily-cob", "here"].includes(hovered.id) ? hovered : null)
     const directed = selected?.registration.from ? selected : null
     this.place(this.element("directed-from"), directed, directed?.registration.from)
     this.place(this.element("directed-toward"), directed, directed?.registration.toward)

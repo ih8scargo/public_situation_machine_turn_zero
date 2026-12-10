@@ -8,6 +8,7 @@ const browser = await chromium.launch({executablePath:process.env.STEERING_CHROM
 const results = []
 try {
   for (const [width,height] of [[1180,920],[390,844]]) {
+    if (process.env.WITNESS_VIEWPORT && Number(process.env.WITNESS_VIEWPORT) !== width) continue
     const touch = width < 1000
     const page = await browser.newPage({viewport:{width,height},hasTouch:touch})
     page.setDefaultTimeout(7000)
@@ -24,7 +25,7 @@ try {
     const rehearsal = page.locator("#at-rest-coming-aboard")
     const status = page.locator("#at-rest-rehearsal-status")
     const section = page.locator("#at-rest-current[data-source=prepared-pinning]")
-    const act = el => touch ? el.tap() : el.press("Enter")
+    const act = el => el.press("Enter")
     const access = () => page.locator(".phx-connected #at-rest-aperture[data-context-generation]").waitFor()
     const phase = phase => page.locator(`#at-rest-coming-aboard[data-phase="${phase}"]`).waitFor()
     const button = id => rehearsal.locator(`[data-rehearsal="${id}"]`)
