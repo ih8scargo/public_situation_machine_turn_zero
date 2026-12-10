@@ -597,3 +597,7 @@ The Human RE-APPOINTS Bill's Relationing through Correspondencing source `55871d
 ## December 10, 2026 · Inaugural winding, conjoint Purchase and retained I16 · Bill Green the Fifteenth
 
 The [bounded supplemental Return](bill-fifteen/thirty-second-compose-menting/inaugural-winding/README.md) receives the original charge, HALF and retained-I16 addenda. It reconciles Gobbs's exact Convergence and Closure successor and EARLINE's independent winding Return. In the common Glass chart I11 clears its own cage at HALF after an interfering start. I16 retains occupied overlap at HALF, and either tested pivot center is out of reach of finite Screen stock. All seven MACHINE-to-Bar structural misses are unchanged. The Return preserves the separate optical courses and exact source receipts and furnishes four prioritized fitments for conjoint Regarding. Gobbs's issued Constructioning continues through its own appointment.
+
+## December 10, 2026 · Bounded Conjoint Fitments · Bill Green the Fifteenth
+
+The [published Return](bill-fifteen/thirty-second-compose-menting/bounded-conjoint-fitments/README.md) receives the bounded Re-Commissioning and both ONE–HALF–HALF supplements. It files separate reciprocal Letter, finite Bar, NINTH Gauge and held Pedal/Axle fitments, with the exact I₁₆ hooking and native successor-Purchase refusals. The checked Convergence and Closure executable and Gobbs’s current bounded successor give the same shared measurements. EARLINE’s independent Gauge/Toy Box handoff and Gobbs’s issued Constructioning continue in their respective offices.
