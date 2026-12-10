@@ -19,7 +19,7 @@ try {
     const standing = await page.locator("#at-rest").getAttribute("data-standing");
     const scene = JSON.parse(await page.locator("#at-rest-scene-source").getAttribute("data-scene"));
     const sources = Object.fromEntries(scene.things.map(thing => [thing.id, thing]));
-    const control = id => page.locator(`#at-rest-current [data-gauge="${id}"]`);
+    const control = id => page.locator(`#at-rest-comparison-tray [data-gauge="${id}"]`);
     const text = () => page.locator("#at-rest-comparison-report").textContent();
     await page.locator("#at-rest-things summary").press("Enter");
     await page.locator("#at-rest-choice-table").press("Enter");

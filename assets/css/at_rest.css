@@ -97,6 +97,7 @@
 }
 
 #at-rest-hook { inline-size: min(100cqw, 100cqh); }
+#at-rest-hook.at-rest-has-comparison { inline-size: min(100cqw, max(9rem, 100cqh - 4.75rem)); }
 
 .at-rest-aperture canvas {
   display: block;
@@ -209,8 +210,7 @@
   background: #121f28f5;
 }
 
-.at-rest-readback:has(> details[open]),
-.at-rest-readback:has([data-field="comparison-current"]:not([hidden])) {
+.at-rest-readback:has(> details[open]) {
   inline-size: min(var(--at-rest-preferred-width, 216px), 100% - 0.9rem);
 }
 .at-rest-readback summary {
@@ -282,12 +282,13 @@
 .at-rest-station-tools {
   display: flex;
   gap: 0.3rem;
-  inline-size: min(10.75rem, 100%);
+  inline-size: 100%;
   max-inline-size: 100%;
   overflow-x: auto;
   padding: 0.15rem 0.25rem 0.25rem;
 }
 .at-rest-station-tools button { flex: none; min-block-size: 1.7rem; font-size: 0.72rem; }
+.at-rest-compact-comparison { padding-block-start: 0.25rem; }
 .at-rest-compact-comparison p { padding: 0.1rem 0.5rem; color: var(--muted); font-size: 0.74rem; }
 .at-rest-sounding [role="status"] { color: var(--muted); font-size: 0.76rem; }
 .at-rest-sounding output { min-inline-size: 2.65ch; }

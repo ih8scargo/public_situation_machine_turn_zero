@@ -170,6 +170,13 @@ class Aperture {
     this.signTemplate.removeAttribute("id")
     for (const element of this.signTemplate.querySelectorAll("[id]")) element.removeAttribute("id")
     this.registerSign(panel)
+    for (const control of this.element("comparison-tray").querySelectorAll("[data-gauge]")) {
+      this.listen(control, "click", () => {
+        this.changeComparison(control.dataset.gauge)
+        this.fillComparison(panel)
+        this.placeLabelsIfReady()
+      })
+    }
     this.sounding = new AtRestSounding(this.element("sounding"), this.abort.signal,
       changes => this.sendPreference("at-rest-sounding-preference", {changes}))
     this.listen(this.aperture, "pointerleave", () => this.hover(null))
@@ -292,13 +299,7 @@ class Aperture {
     this.listen(this.field(panel, "follow"), "click", event =>
       this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
         reply => this.acceptReply(reply)))
-    for (const control of panel.querySelectorAll("[data-gauge]")) {
-      this.listen(control, "click", () => {
-        this.changeComparison(control.dataset.gauge)
-        this.fillComparison(panel)
-        this.placeLabelsIfReady()
-      })
-    }
+
   }
 
   receiveContext(packet, snapshot = false) {
@@ -576,13 +577,6 @@ class Aperture {
       readback.style.setProperty("--at-rest-preferred-width", `${state.width ?? 216}px`)
       box = find()
     }
-    if (!box && !this.field(readback, "comparison-current").hidden) {
-      for (const width of [244, 270]) {
-        readback.style.setProperty("--at-rest-preferred-width", `${width}px`)
-        box = find()
-        if (box) break
-      }
-    }
     if (!box) {
       this.hideReadback(readback)
       return null
@@ -807,11 +801,16 @@ class Aperture {
     const gauge = id === "gauge"
     const flats = id === "paired-flats"
     this.field(panel, "comparison").hidden = !gauge && !flats
-    const current = this.field(panel, "comparison-current")
-    current.hidden = !active || (!gauge && !flats)
-    this.field(panel, "gauge-tools").hidden = !active || !gauge
-    this.field(panel, "flats-tools").hidden = !active || !flats
-    if (active) this.clearComparison()
+    const current = this.element("comparison-current")
+    if (active) {
+      const tray = this.element("comparison-tray")
+      tray.hidden = !gauge && !flats
+      this.hook.el.classList.toggle("at-rest-has-comparison", !tray.hidden)
+      current.hidden = tray.hidden
+      this.element("gauge-tools").hidden = !gauge
+      this.element("flats-tools").hidden = !flats
+      this.clearComparison()
+    }
     if (!gauge && !flats) return
 
     const report = this.field(panel, "comparison-report")
@@ -824,7 +823,7 @@ class Aperture {
       const finite = refusal ? returnInspection.raisedControl :
         (reciprocal ? returnInspection.fromTwo : returnInspection.fromThere)
       report.textContent = `A04 ${address + 1} of 25 · ${formatValue(station.angle)}° · X pivot ${pivot}°. ${readings}. ${finite.interior ? "Finite Seat-back incidence" : "Refusal outside the finite Seat-back face"} · ${!refusal && reciprocal ? "FROM TWO" : "FROM THERE"} · signed margin ${formatValue(finite.edgeMargin)}. Material receipt empty.`
-      current.textContent = `A04 ${address + 1}/25 · ${pivot}° · ${finite.interior ? (!refusal && reciprocal ? "FROM TWO" : "FROM THERE") : "Finite refusal"}`
+      if (active) current.textContent = `A04 ${address + 1}/25 · ${pivot}° · ${finite.interior ? (!refusal && reciprocal ? "FROM TWO" : "FROM THERE") : "Finite refusal"}`
       for (const {from, toward, bearing} of station.readings) readPath([from, toward], bearing === 6 ? 0x83dfd3 : accent)
       readPath([finite.from, finite.toward], finite.interior ? 0x83dfd3 : 0xf4a09b)
     } else {
@@ -832,7 +831,7 @@ class Aperture {
       const points = flats.points.map(point => this.gauge.prospect ? point.prospect : point.returned)
       const residual = Math.max(...flats.points.map(point => point.residual))
       report.textContent = `${this.gauge.prospect ? "UP OVER prospect" : "Four original points restored"} · ${points.map(formatValue).join(" / ")}. Signed A→B→A residual ${residual.toExponential(2)}. The mounted passage remains open.`
-      current.textContent = this.gauge.prospect ? "UP OVER prospect" : "Four original points"
+      if (active) current.textContent = this.gauge.prospect ? "UP OVER prospect" : "Four original points"
       readPath([...points, points[0]], accent)
     }
     if (active && this.scene) {
