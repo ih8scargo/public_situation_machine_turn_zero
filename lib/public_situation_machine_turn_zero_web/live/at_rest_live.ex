@@ -23,6 +23,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         socket
       ) do
     started = System.monotonic_time()
+    launch = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
     elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
@@ -36,6 +37,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       assign(socket,
         page_title: "The Public Situation Machine · AT REST",
         build: build,
+        launch: Keyword.take(launch, [:branch, :port, :presentation]),
         owner: owner,
         scene: scene,
         scene_json: Jason.encode!(scene),
@@ -160,6 +162,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ ->
         {:reply, %{refusal: "The arrangement does not match the current source and owner."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-ninth-arrange", %{"address" => position} = params, socket) do
+    source = socket.assigns.scene.ninth_inscription.source
+
+    with true <- current_packet?(socket, params) && socket.assigns.address == source,
+         %{source: identity} <- socket.assigns.sources[source],
+         %{"source" => ^identity} <- AtRestArrangement.read(socket.assigns.owner)[source],
+         :ok <-
+           AtRestArrangement.arrange(socket.assigns.owner, source, %{"ninth_address" => position}) do
+      {:reply, %{saved: true}, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "The Flat must keep its signed source and fit on the mounted NINTH."},
          socket}
     end
   end

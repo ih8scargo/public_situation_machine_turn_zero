@@ -51,6 +51,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestArrangement do
   defp valid?({field, value}) when field in ~w(expanded hidden retained muted),
     do: is_boolean(value)
 
+  defp valid?({"ninth_address", address}),
+    do: PublicSituationMachineTurnZero.Architecture.NinthInscription.allowed?(address)
+
   defp valid?({"offset", nil}), do: true
   defp valid?({"offset", [x, y]}), do: point?(x) and point?(y)
   defp valid?({"width", width}), do: is_integer(width) and width in 160..400

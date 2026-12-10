@@ -151,6 +151,31 @@
     </section>
 
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
+      <details id="at-rest-theatre" class="at-rest-help" phx-update="ignore">
+        <summary>Theatre Regarding</summary>
+        <div class="at-rest-theatre-controls" role="group" aria-label="Theatre Regarding">
+          <button type="button" data-theatre="empty" aria-pressed="false">Empty Theatre</button>
+          <button type="button" data-theatre="cutaway" aria-pressed="false">Cutaway</button>
+          <button type="button" data-theatre="contraption" aria-pressed="false">SIX Contraption</button>
+          <button type="button" data-theatre="gallery" aria-pressed="false">Gallery openings</button>
+          <button type="button" data-theatre="bellows" aria-pressed="false">Bellows section</button>
+          <button type="button" data-theatre="machine" aria-pressed="true">Return to Machine</button>
+        </div>
+        <p id="at-rest-theatre-status" role="status" hidden></p>
+      </details>
+      <button id="at-rest-on-ninth" type="button" hidden phx-update="ignore">
+        Furnish Waistband Flat upon NINTH
+      </button>
+      <button id="at-rest-cob-bearing" type="button" hidden phx-update="ignore">
+        Take up COB’s Regarding
+      </button>
+      <output
+        id="at-rest-on-ninth-reading"
+        class="at-rest-mounted-reading"
+        hidden
+        phx-update="ignore"
+        aria-live="polite"
+      ></output>
       <button id="at-rest-out-bearing" type="button" hidden phx-update="ignore">
         45° OUT Bearing
       </button>
@@ -286,6 +311,15 @@
           <button type="button" data-rehearsal="reset" hidden>Return AT REST</button>
         </div>
         <p id="at-rest-rehearsal-status" role="status">Read-only rehearsal · AT REST</p>
+      </details>
+      <details class="at-rest-help at-rest-build">
+        <summary>Build and entrance</summary>
+        <dl>
+          <dt>Served revision</dt><dd>{@build}</dd>
+          <dt>Source branch</dt><dd>{@launch[:branch] || "Detached witness"}</dd>
+          <dt>Launch profile</dt><dd>{@launch[:presentation] || "thirtieth-at-rest"}</dd>
+          <dt>Private port</dt><dd>{@launch[:port]}</dd>
+        </dl>
       </details>
       <details class="at-rest-help">
         <summary>Controls</summary>

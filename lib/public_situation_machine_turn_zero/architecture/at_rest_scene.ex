@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     AtRestAxleSection,
     AtRestBodilySection,
     AtRestTableGauge,
+    AtRestTheatre,
     CardThreshold,
     CardRelationings,
     CardMotor,
@@ -13,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     EmbodiedRegarding,
     FurnishingSurface,
     NinthPerch,
+    NinthInscription,
     ProjectioningManifold,
     ReciprocalRegistration,
     ResponsiveApproach,
@@ -200,8 +202,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         body(native) ++
         surfaces(native, here) ++ doors(survey) ++ table_gauge() ++ bodily_comparisons()
 
+    theatre = AtRestTheatre.read(native, survey)
+
     %{
-      geometry_revision: digest(things),
+      geometry_revision: digest({things, theatre, NinthInscription.read()}),
+      theatre: theatre,
+      ninth_inscription: NinthInscription.read(),
       frame: "Native World · A",
       native_source: @native,
       center: middle(native["eight"]),
@@ -412,7 +418,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         "seat-back",
         "Back of the Traversaling Seat",
         @world <> "#/stock/cb:seat-back",
-        "Native rear face. The adjoining supported passage remains open.",
+        "Native rear face and appointed Nodding Rail locality. Its fitted rail, exact Inscriptioning and Crossing remain open.",
         middle(back),
         [face(back)],
         %{corners: back, normal: [0, 0, -1]}

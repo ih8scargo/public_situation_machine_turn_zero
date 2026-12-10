@@ -7,6 +7,7 @@ database = System.fetch_env!("PSM_DEV_DATABASE")
 cabinet = System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT")
 {build, 0} = System.cmd("git", ["rev-parse", "HEAD"])
 {status, 0} = System.cmd("git", ["status", "--porcelain"])
+{branch, 0} = System.cmd("git", ["branch", "--show-current"])
 build = String.trim(build)
 
 unless Mix.env() == :dev and status == "" and port in 1..65_535 and
@@ -23,6 +24,7 @@ System.put_env("PSM_COMPOSITION_FIXTURE_DB", database)
 Application.put_env(app, :private_machine,
   database: database,
   build: build,
+  branch: String.trim(branch),
   port: port,
   presentation: "thirtieth-at-rest"
 )

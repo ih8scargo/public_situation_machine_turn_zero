@@ -3,6 +3,8 @@ import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
+import {NinthInscription} from "./at-rest-ninth-inscription"
+import {theatrePresentation} from "./at-rest-theatre"
 import {AtRestSounding} from "./at-rest-sounding"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
@@ -184,6 +186,7 @@ class Aperture {
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
     this.anchorSamples = new Map()
     this.mode = "orbit"
+    this.theatreMode = "machine"
     this.renderCount = 0
     this.ray = new THREE.Raycaster()
     this.ray.params.Line2 = {threshold: 4}
@@ -202,6 +205,8 @@ class Aperture {
       this.element("things").querySelector("summary").focus()
       this.sendPreference("at-rest-reopen", {address}, reply => this.acceptReply(reply))
     })
+    this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
+    this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -233,6 +238,13 @@ class Aperture {
     const key = new THREE.DirectionalLight(0xffdfb3, 3)
     key.position.set(2, 12, 7)
     this.scene.add(key)
+    this.stageLight = key
+    this.theatre = theatrePresentation(this.data.theatre, line)
+    this.scene.add(this.theatre.group)
+    const spec = this.data.ninth_inscription
+    this.ninthInscription = new NinthInscription(this.things.get("ninth-perch").registration.perch,
+      spec, this.things.get(spec.source))
+    this.scene.add(this.ninthInscription.mesh)
     this.meshes = new Map(this.data.things.map(thing => [thing.id, addThing(this.scene, thing)]))
     this.opaqueParts = [...this.meshes.values()].flatMap(group =>
       group.children.filter(part => part.isMesh && !part.material.transparent))
@@ -286,7 +298,7 @@ class Aperture {
         const state = this.offsets.get(id) ?? {}
         Object.assign(state, {known: true, preferred: stored.offset, width: stored.width,
           openPreference: stored.expanded ?? true, hidden: stored.hidden ?? false,
-          retained: stored.retained === true})
+          retained: stored.retained === true, ninthAddress: stored.ninth_address})
         this.offsets.set(id, state)
       }
     }
@@ -411,6 +423,14 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
+    this.native = packet.native_iii
+    this.renderNative()
+    const flatAddress = this.data.ninth_inscription.source
+    if (this.selected !== flatAddress && this.ninthInscription?.mesh.visible)
+      this.closeNinthInscription()
+    this.element("on-ninth").hidden = this.selected !== flatAddress
+    this.element("cob-bearing").hidden = this.selected !== "pointingable" && this.selected !== "bodily-cob"
+    this.element("cob-bearing").textContent = "Take up COB’s Regarding"
     const elected = this.things.get(this.selected)?.registration
     const bearingControl = this.element("out-bearing")
     bearingControl.hidden = !elected?.out_bearing && !elected?.perch
@@ -429,6 +449,7 @@ class Aperture {
   }
 
   cancelInput() {
+    this.cancelNinthDrag()
     this.cancelRehearsalGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
@@ -613,7 +634,7 @@ class Aperture {
     const footprints = new Map([...protectedIds].filter(id => this.meshes.get(id)?.visible)
       .map(id => [id, screenFootprint([this.things.get(id)], this.camera, viewport)]))
     this.protectedFootprint = [...footprints.values()].flat()
-    if (this.comparisonPaths?.length)
+    if (this.theatreMode === "machine" && this.comparisonPaths?.length)
       this.protectedFootprint.push(...screenFootprint([{shapes: this.comparisonPaths}], this.camera, viewport))
     for (const [id, panel] of entries) {
       panel.toggleAttribute("data-active", id === active?.id)
@@ -829,6 +850,8 @@ class Aperture {
     const rehearsal = event.target.closest("button[data-rehearsal]")
     const native = event.target.closest("button[data-native-iii]")
     const door = event.target.closest("button[data-native-door]")
+    const theatre = event.target.closest("button[data-theatre]")
+    if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
     if (door) this.select(door.dataset.nativeDoor)
     if (rehearsal) {
@@ -853,6 +876,7 @@ class Aperture {
 
   select(id, fromSign = false) {
     if (!this.things.has(id)) return
+    if (this.theatreMode !== "machine") this.showTheatre("machine")
     this.element("pick-status").textContent = ""
     this.element("hit-choices").hidden = true
     this.hook.pushEvent("at-rest-regard", {address: id}, reply => {
@@ -1111,7 +1135,7 @@ class Aperture {
   updateSelection() {
     this.element("isolate").setAttribute("aria-pressed", String(Boolean(this.isolated)))
     for (const [id, group] of this.meshes) {
-      group.visible = !this.isolated || this.selected === id
+      group.visible = this.theatreMode === "machine" && (!this.isolated || this.selected === id)
       for (const part of group.children) {
         const selected = id === this.selected
         part.material.color.copy(part.userData.color)
@@ -1184,7 +1208,7 @@ class Aperture {
   }
 
   pointer(event) {
-    if (this.rehearseGesture(event)) return
+    if (this.purchaseNinth(event) || this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
       const label = event.target.closest(".at-rest-labels [data-thing]")
@@ -1267,6 +1291,141 @@ class Aperture {
       }
       if (reply.refusal) this.element("rehearsal-status").textContent = reply.refusal
     })
+  }
+
+  toggleNinthInscription() {
+    const flat = this.ninthInscription
+    if (!flat || this.selected !== flat.spec.source) return
+    if (flat.mesh.visible) {
+      this.closeNinthInscription()
+      return
+    }
+    if (this.theatreMode !== "machine") this.showTheatre("machine")
+    if (this.bearingView) this.restoreBearing()
+    const perch = this.things.get("ninth-perch").registration.perch
+    this.ninthView = this.viewFrom(perch.groundward.eye, perch.origin)
+    flat.move(this.offsets.get(flat.spec.source)?.ninthAddress ?? flat.spec.initial)
+    flat.mesh.visible = true
+    this.aperture.dataset.ninthFlat = flat.spec.source
+    this.element("on-ninth").textContent = "Return from NINTH Flat"
+    this.showNinthReading()
+    this.invalidate()
+  }
+
+  closeNinthInscription() {
+    this.cancelNinthDrag()
+    this.ninthInscription.mesh.visible = false
+    delete this.aperture.dataset.ninthFlat
+    delete this.aperture.dataset.ninthReading
+    if (this.ninthView) this.model.view = this.ninthView
+    this.ninthView = null
+    this.element("on-ninth").textContent = "Furnish Waistband Flat upon NINTH"
+    this.element("on-ninth-reading").hidden = true
+    this.invalidate()
+  }
+
+  purchaseNinth(event) {
+    const flat = this.ninthInscription
+    if (!flat?.mesh.visible) return false
+    const drag = this.ninthDrag
+    if (event.type === "pointerdown" && event.target === this.canvas && event.button === 0 && !drag) {
+      const grip = flat.pickup(flat.point(event,this.canvas,this.camera))
+      if (!grip) return false
+      this.ninthDrag = {id:event.pointerId, grip, previous:[...flat.address]}
+      this.aperture.setPointerCapture(event.pointerId)
+    } else if (drag?.id !== event.pointerId) return false
+    else if (event.type === "pointermove") {
+      const point = flat.point(event,this.canvas,this.camera)
+      if (point) flat.move(point.map((value,i) => value-drag.grip[i]))
+    } else if (event.type === "pointerup") {
+      this.ninthDrag = null
+      const position = flat.address
+      this.sendPreference("at-rest-ninth-arrange", {address:position}, result => {
+        if (result.saved) this.offsets.get(flat.spec.source).ninthAddress = position
+        else {
+          flat.move(drag.previous)
+          this.element("pick-status").textContent = result.refusal
+          this.invalidate()
+        }
+        this.showNinthReading()
+      })
+    } else this.cancelNinthDrag()
+    this.showNinthReading()
+    this.invalidate()
+    return true
+  }
+
+  cancelNinthDrag() {
+    if (!this.ninthDrag) return
+    this.ninthInscription.move(this.ninthDrag.previous)
+    const {id} = this.ninthDrag
+    this.ninthDrag = null
+    if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    this.invalidate()
+  }
+
+  showNinthReading() {
+    const reading = this.ninthInscription.reading()
+    this.aperture.dataset.ninthReading = JSON.stringify(reading)
+    const output = this.element("on-ninth-reading")
+    output.hidden = false
+    output.textContent = `Waistband · Flat TOWARD HERE · ${reading.address.map(x => x.toFixed(3)).join(" / ")}. Head-through-XT fit remains open.`
+  }
+
+  toggleCobBearing() {
+    if (this.bearingView) {
+      this.restoreBearing()
+      return
+    }
+    const [from,toward] = this.things.get("pointingable").registration.optical_comparison
+    this.bearingView = this.viewFrom(from,toward)
+    this.aperture.dataset.outBearing = "bodily-cob"
+    this.element("cob-bearing").textContent = "Return to prior Bearing"
+    this.invalidate()
+  }
+
+  viewFrom(eye, center) {
+    const view = this.model.view
+    const original = {...view, center:view.center.clone()}
+    view.center.copy(vector(center))
+    const sight = vector(eye).sub(view.center)
+    view.range = sight.length()
+    view.zoom = 1
+    view.yaw = Math.atan2(sight.x,sight.z)
+    view.elevation = Math.asin(sight.y/view.range)
+    return original
+  }
+
+  showTheatre(mode) {
+    if (!this.theatre) return
+    if (mode !== "machine" && this.ninthInscription?.mesh.visible) this.closeNinthInscription()
+    if (mode === "machine" && this.theatreView) {
+      this.model.view = this.theatreView
+      this.theatreView = null
+    } else if (mode !== "machine" && !this.theatreView) {
+      this.theatreView = {...this.model.view, center: this.model.view.center.clone()}
+      const initial = this.model.initial
+      this.model.view = {...initial, center:initial.center.clone()}
+    }
+    this.theatreMode = mode
+    this.theatre.show(mode)
+    this.stageLight.visible = mode === "machine"
+    for (const drawing of [this.nativeCross,this.comparisonMesh]) {
+      if (drawing) drawing.visible = mode === "machine"
+    }
+    this.aperture.dataset.theatre = mode
+    for (const button of this.element("theatre").querySelectorAll("[data-theatre]"))
+      button.setAttribute("aria-pressed", String(button.dataset.theatre === mode))
+    const reading = this.element("theatre-status")
+    reading.hidden = mode === "machine"
+    reading.textContent = {
+      empty: "8 × 8 × 8 Snailhouse · FOUR FROM HERE · FOUR OVER ACROSS",
+      cutaway: this.data.theatre.cutaway.refusal,
+      contraption: "6 × 6 × 6 Contraptioning geometry within the Snailhouse",
+      gallery: "Eight opening slices and the surveyed Doors. Fitted receivers have their own qualification.",
+      bellows: "Signed Bellows section at the retained CAB. Outer-rim mounting remains open."
+    }[mode] ?? ""
+    this.updateSelection()
   }
 
   nativeAction(action, data = {}) {
@@ -1455,6 +1614,7 @@ class Aperture {
     if (!this.bearingView) return false
     this.model.view = this.bearingView
     this.bearingView = null
+    this.element("cob-bearing").textContent = "Take up COB’s Regarding"
     delete this.aperture.dataset.outBearing
     this.element("out-bearing").textContent = this.things.get(this.selected)?.registration.perch ?
       "Regard Flat from seated HERE" : "45° OUT Bearing"
@@ -1542,11 +1702,13 @@ class Aperture {
     this.observeDisclosure.disconnect()
     this.watchSize?.disconnect()
     if (this.frame) cancelAnimationFrame(this.frame)
+    this.ninthInscription?.mesh.removeFromParent()
     this.scene?.traverse(part => {
       part.geometry?.dispose()
       part.material?.map?.dispose()
       part.material?.dispose()
     })
+    this.ninthInscription?.destroy()
     this.renderer?.dispose()
   }
 }
