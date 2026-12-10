@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 10, 2026 · Current Correspondencing furnishing protocol.** [Compact RE-STANDING and RE-APPOINTMENTING](#december-10-2026--revised-correspondencing-furnishing--compact-re-standing-and-re-appointmenting) supersedes the historical full-print/raw Markdown protocol for Human–Correspondencing Mobs furnishing only. Full readable copy-enabled writing block on request; ordinary handoffs are compact and repository-first.
+
 **December 10, 2026 · Commissioning TOWARD EARLINE.** [Centered Human Regarding and offset geometry](#december-10-2026--commissioning-toward-earline--centered-human-regarding-and-offset-geometry). One independent source Inspectioning and proposal; no Constructioning or Human acceptance. Gobbs's recursive Return is retained alongside the current Appointmentings.
 
 **December 10, 2026 · Standing AT REST Appointmentings.** Read the [protected current Appointmenting register](#december-10-2026--standing-at-rest-appointmenting-register-for-correspondencing-mobs) before every new Commissioning or incoming tenure. Historical defaults are not current authority; TWO Lanterning Bugs per Little ROUNDING Footing is governing. Read the [common incidence and operative geometry correction](#december-10-2026--corrective-re-treading--common-incidence-for-interpolationing-normalized-locality-and-operative-geometry). Read also the [supplemental RE-referencing and stacked WEDGINGS appointment](#december-10-2026--supplemental-at-rest-appointmentings--re-referencing-here-here-and-stacked-wedgings).
@@ -908,3 +910,16 @@ Furnish a concise independent Human-facing account of whether, from the current 
 Publish the completed independent Return through your appointed Inspectioning custody and provide its exact GitHub address. Preserve EARLINE's independence, the Human's issuance and acceptance, the temporarily suspended Building dependency and the one continuing ordinary Machine. This is a single focused analytical Commissioning, not authorization for public deployment, external Correspondencing, owner recoupling, fitted passage or consequential material actions.
 
 **COMMON ONWARD, EARLINE.**
+
+
+## December 10, 2026 · Revised Correspondencing furnishing — compact RE-STANDING and RE-APPOINTMENTING
+
+**Human Appointmenting — scope and precedence.** This governs furnishing between the Constitutioning Human and Correspondencing Mobs, including incoming Correspondencing tenures. It does not change Bill Green's, EARLINE's or Gobbs's independently appointed Engineering Hall procedures. It supersedes the December 9 mandatory raw Markdown printing protocol and earlier full-print defaults for this Correspondencing office; retain those entries as historical ancestry.
+
+**Ordinary furnishing: compact and repository-first.** Resolve the high-level architectural shape conjointly with the Human. Publish the complete handoff or proposed Commissioning in its appointed repository locality. Furnish in chat a compact readable account of its purpose, principal Relationings, consequential refusals or unresolved decisions, exact checkpoint and pinned link. Do not print the full package by default. The Human can follow the link for detailed Inspectioning. Do not claim publication or exact readback without evidence; identify a blocker if publication is unavailable.
+
+**RE-STANDING and RE-APPOINTMENTING.** Furnish TOWARD the recipient's RE-STANDING. The Human goes TOWARD that locality and RE-APPOINTS the Relationing. The recipient recovers the exact published furnishing, identifies the received Standing and confirms correspondence between the RE-STANDING and RE-APPOINTMENTING in both directions. Preserve FROM, THROUGH, TOWARD, actual source address, scope, applicable refusals and the Human's authority. Publication, retrieval, confirmation of receipt and consequential issuance remain distinct; no automatic Constructioning or claim of Human acceptance follows. This is the appointed Correspondencing practice, not a claim that a native Machine operation has been implemented.
+
+**Exceptional full printing at the Human's request.** Use one ordinary, readable, copy-enabled ChatGPT writing block for the complete handoff, with the head-and-tail copy affordmenting the Human prefers where supported by the client. Do not use a fenced Markdown code block or fragment the package. Keep prose readable on a phone; use ordinary headings and light formatting rather than raw Markdown syntax. Keep any commentary outside the block. If that affordmenting is unavailable, disclose the limitation rather than silently reverting to the superseded procedure.
+
+**COMMON ONWARD.**
