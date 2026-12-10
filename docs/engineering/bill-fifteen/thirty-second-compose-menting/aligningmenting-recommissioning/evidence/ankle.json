@@ -1,0 +1,350 @@
+{
+  "executable": "b79d566b31e4d279fc89521ef6a9b820352ecc1d",
+  "source": "docs/architecture/inspectioning/one-working-machine/sixteenth-geometry.mjs",
+  "pickedSourceFrame": {
+    "axisA": [
+      0.9999999999999999,
+      0,
+      0
+    ],
+    "axisB": [
+      1,
+      0,
+      0
+    ],
+    "normalAgreement": -0.9999999999999999
+  },
+  "joints": [
+    {
+      "side": "L",
+      "knee": [
+        3.175,
+        0.7853753470121125,
+        -2.7513683664301434
+      ],
+      "ankle": [
+        3.175,
+        0.245,
+        -2.57
+      ],
+      "ankleB": [
+        6.175,
+        2.4499999999999997,
+        0.15499999999999992
+      ],
+      "toe": [
+        3.175,
+        0.21,
+        -2.4349999999999996
+      ],
+      "bend": [
+        0,
+        -0.5403753470121125,
+        0.18136836643014353
+      ],
+      "foot": [
+        0,
+        -0.035,
+        0.13500000000000023
+      ],
+      "relativeAngle": 123.08796114186296,
+      "bendNormal": [
+        -1,
+        0,
+        0
+      ],
+      "toeRadius": 0.13946325680981375,
+      "historicalExtremeToe": [
+        3.175,
+        0.10553674319018624,
+        -2.57
+      ],
+      "inverseToeResidual": 2.7755575615628914e-17,
+      "conservativeEnvelopeRadius": 0.20769997712959454,
+      "padDistance": 0.9286717665569468,
+      "allAnglePadGapAtLeast": 0.7209717894273523,
+      "allAngleAxleLateralMargin": 0.06499999999999977,
+      "kneeAnkleLength": 0.5699999999999998,
+      "hypotheticalConjointReachAboutKnee": [
+        0.3623000228704053,
+        0.7776999771295944
+      ]
+    },
+    {
+      "side": "R",
+      "knee": [
+        2.825,
+        0.7853753470121125,
+        -2.7513683664301434
+      ],
+      "ankle": [
+        2.825,
+        0.245,
+        -2.57
+      ],
+      "ankleB": [
+        5.825,
+        2.4499999999999997,
+        0.15499999999999992
+      ],
+      "toe": [
+        2.825,
+        0.21,
+        -2.4349999999999996
+      ],
+      "bend": [
+        0,
+        -0.5403753470121125,
+        0.18136836643014353
+      ],
+      "foot": [
+        0,
+        -0.035,
+        0.13500000000000023
+      ],
+      "relativeAngle": 123.08796114186296,
+      "bendNormal": [
+        -1,
+        0,
+        0
+      ],
+      "toeRadius": 0.13946325680981375,
+      "historicalExtremeToe": [
+        2.825,
+        0.10553674319018624,
+        -2.57
+      ],
+      "inverseToeResidual": 2.7755575615628914e-17,
+      "conservativeEnvelopeRadius": 0.20769997712959454,
+      "padDistance": 0.9759258424696008,
+      "allAnglePadGapAtLeast": 0.7682258653400063,
+      "allAngleAxleLateralMargin": 0.06499999999999977,
+      "kneeAnkleLength": 0.5699999999999998,
+      "hypotheticalConjointReachAboutKnee": [
+        0.3623000228704053,
+        0.7776999771295944
+      ]
+    }
+  ],
+  "inheritedWitness": {
+    "ankleExtremumDegrees": 75.4655449194599,
+    "ankleOnlyGroundGap": 0.10553674319018624,
+    "historicalSeparateStroke": 0.8452892652298954,
+    "groundPoint": [
+      3.175,
+      0,
+      -2.4644632568098137
+    ],
+    "mounted": false,
+    "receipt": null
+  },
+  "opticalComparison": {
+    "mode": "Fixed seated Eye; trial direction only. Light retained separately.",
+    "directions": [
+      {
+        "degrees": -5,
+        "origin": [
+          3,
+          1.63,
+          -3
+        ],
+        "direction": [
+          0,
+          0.08715574274765817,
+          0.9961946980917455
+        ],
+        "glass": {
+          "signed": 0.9961946980917455,
+          "parameter": 1.982544179148111,
+          "point": [
+            3,
+            1.8027901104636999,
+            -1.025
+          ],
+          "uv": [
+            0.5,
+            0.04060777727976913
+          ],
+          "margin": 0.04060777727976913,
+          "inside": true,
+          "forward": true
+        },
+        "crossing": {
+          "signed": 0.4362806153573324,
+          "parameter": 0.836959655681534,
+          "point": [
+            3,
+            1.7029458404407483,
+            -2.1662252284933627
+          ],
+          "uv": [
+            0.5,
+            0.4770710942079113
+          ],
+          "margin": 0.4770710942079113,
+          "inside": true,
+          "forward": true
+        },
+        "stock": {
+          "cb:glass": {
+            "entry": 1.973509800610221,
+            "exit": 1.982544179148111
+          },
+          "cb:monitor": {
+            "entry": 1.9976014767112613,
+            "exit": 2.017677873462128
+          }
+        },
+        "inverseDirectionResidual": 0
+      },
+      {
+        "degrees": 0,
+        "origin": [
+          3,
+          1.63,
+          -3
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "glass": {
+          "signed": 1,
+          "parameter": 1.975,
+          "point": [
+            3,
+            1.63,
+            -1.025
+          ],
+          "uv": [
+            0.5,
+            -0.0923076923076924
+          ],
+          "margin": -0.0923076923076924,
+          "inside": false,
+          "forward": true
+        },
+        "crossing": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            3,
+            1.63,
+            -2.2882692307692305
+          ],
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ],
+          "margin": 0.4415254948590475,
+          "inside": true,
+          "forward": true
+        },
+        "stock": {
+          "cb:monitor": {
+            "entry": 1.99,
+            "exit": 2.01
+          }
+        },
+        "inverseDirectionResidual": 0
+      },
+      {
+        "degrees": 5,
+        "origin": [
+          3,
+          1.63,
+          -3
+        ],
+        "direction": [
+          0,
+          -0.08715574274765817,
+          0.9961946980917455
+        ],
+        "glass": {
+          "signed": 0.9961946980917455,
+          "parameter": 1.982544179148111,
+          "point": [
+            3,
+            1.4572098895363,
+            -1.025
+          ],
+          "uv": [
+            0.5,
+            -0.22522316189515393
+          ],
+          "margin": -0.22522316189515393,
+          "inside": false,
+          "forward": true
+        },
+        "crossing": {
+          "signed": 0.5859030139256398,
+          "parameter": 0.6232247742906197,
+          "point": [
+            3,
+            1.5756823818979593,
+            -2.37914678413226
+          ],
+          "uv": [
+            0.5,
+            0.41505719620111353
+          ],
+          "margin": 0.41505719620111353,
+          "inside": true,
+          "forward": true
+        },
+        "stock": {},
+        "inverseDirectionResidual": 0
+      }
+    ]
+  },
+  "heldSeparately": {
+    "pedal": [
+      3.175,
+      1.11,
+      -3
+    ],
+    "squareAxle": [
+      [
+        2.94,
+        0,
+        -3.06
+      ],
+      [
+        3.06,
+        0.94,
+        -2.94
+      ]
+    ],
+    "light": {
+      "direction": [
+        -0.32103687352042604,
+        -0.2691058017993423,
+        0.9080294011088863
+      ],
+      "hit": {
+        "inside": false,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "signed": 0.6968493900160698,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      },
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+    }
+  },
+  "actualPinReceiver": null,
+  "installedOperatingInterval": null,
+  "coupledTransmission": null
+}

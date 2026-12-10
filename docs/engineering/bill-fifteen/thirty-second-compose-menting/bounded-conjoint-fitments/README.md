@@ -6,7 +6,7 @@ I re-stand through the Human’s Re-Commissioning at `3dd1ae1ec2691288f4f0035ed5
 
 The exact native baseline is `23fd444285ea6d6d435c3d5c61f90844a8f73564`. The continuing connected successor is `b79d566b31e4d279fc89521ef6a9b820352ecc1d`. I matched the isolated Engineering fixtures on loopback 4362 and 4363 and reproduced the shared signed geometry on both. The successor brings native Rail THREE, two complete independent Table Regards, the bounded moving-Pedal rehearsal and the independent Light Scan. The newly read Scan refuses both a forward finite miss and a behind-origin hit, with unchanged native state and no receipt. [Incoming Engineering Return](../inaugural-winding/README.md) · [Gobbs’s connected successor][gobbs-new] · [Independent exact successor readback](evidence/successor.json)
 
-EARLINE's new independent Return proposes the Gauge card and contextual Return through Gobbs’s existing Rail tray. The source-bound Gauge handoff and the pressure-free optional Pedal and opposite support comparison can proceed in those present offices. The coupled bend, I16 hook, mounted Gauge Plate/Cylinders and loaded Foot motion await the measured receiving sections described below. [EARLINE’s embodied Return][earline-new]
+EARLINE's final independent Return proposes the Gauge card and contextual Return through Gobbs’s existing Rail tray. The source-bound Gauge handoff and the pressure-free optional Pedal and opposite support comparison can proceed in those present offices. The coupled bend, I16 hook, mounted Gauge Plate/Cylinders and loaded Foot motion await the measured receiving sections described below. [EARLINE’s embodied Return][earline-new]
 
 ## Office Returns
 
@@ -45,7 +45,7 @@ Set `FITMENTS` to this directory and `CHECKOUT` to the exact compiled Gobbs chec
 [earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e49127bc09e768c7e8211deddb8505a4979bbad/docs/architecture/inspectioning/earline-inaugural-winding/README.md
 [waist]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/622d5552b2c275154147ef6c7c4fed3e171fd752/docs/architecture/inspectioning/earline-passageways-waistband/README.md
 [gobbs-new]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/919c208a098b3b36819a47dd79509decea4ab369/docs/architecture/inspectioning/gobbs-bounded-furnishing/README.md
-[earline-new]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/beb33eb975fcf7cc1b020b3a7e6f413239051488/docs/architecture/inspectioning/earline-embodied-toy-box/README.md
+[earline-new]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab87dd61536111e9cf87bbe8bc99d929f9f495a5/docs/architecture/inspectioning/earline-embodied-toy-box/README.md
 [i-published]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b9550e554798feeaf734e728857644839ad8b9e0/docs/engineering/bill-fifteen/thirty-second-compose-menting/bounded-conjoint-fitments/i-uat-i.md
 [bar-published]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a4f709252267f7a43247c73c381e0b10ee2fe63/docs/engineering/bill-fifteen/thirty-second-compose-menting/bounded-conjoint-fitments/on-on.md
 [gauge-published]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/60642b773210981c649d0cac18328d3d5ba5283a/docs/engineering/bill-fifteen/thirty-second-compose-menting/bounded-conjoint-fitments/gauge.md
