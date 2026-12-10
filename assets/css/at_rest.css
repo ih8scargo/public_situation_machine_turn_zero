@@ -162,7 +162,6 @@
 .at-rest button[data-view] [class^="hero-"] { inline-size: 1.05rem; block-size: 1.05rem; }
 
 .at-rest-labels button,
-#at-rest-inscription,
 #at-rest-hover {
   padding: 0.23em 0.6em;
   min-block-size: 0;
@@ -188,7 +187,6 @@
 
 .at-rest-cob-action { margin-inline-start: 0.25rem; color: #efd7b0; }
 #at-rest-here { top: 62%; left: 50%; color: #b6e6dc; }
-#at-rest-inscription { color: #ffdb9e; }
 #at-rest-hover { color: #b6e6dc; }
 
 .at-rest-end {
@@ -203,22 +201,54 @@
 .at-rest-readback {
   position: absolute;
   z-index: 1;
-  inset-inline-start: clamp(0.4rem, var(--at-rest-context-x, 0.4rem), 100% - var(--at-rest-label-width) - 0.4rem);
-  inset-block-start: clamp(2.4rem, var(--at-rest-context-y, 2.4rem), 100% - 2.65rem);
-  --at-rest-label-width: min(15rem, 100% - 0.8rem);
-  inline-size: var(--at-rest-label-width);
+  inset: var(--at-rest-context-y, 2.4rem) auto auto var(--at-rest-context-x, 0.4rem);
+  inline-size: max-content;
+  max-inline-size: calc(100% - 0.9rem);
   border: 1px solid #527079;
   border-radius: 0.4rem;
   background: #121f28f5;
 }
 
+.at-rest-readback:has(> details[open]) { inline-size: min(13.5rem, 100% - 0.9rem); }
+.at-rest-readback summary {
+  padding-inline: 0.5rem 2.45rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.at-rest-readback::after {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--accent);
+  pointer-events: none;
+  inline-size: 0.3rem;
+  block-size: 0.3rem;
+}
+.at-rest-readback[data-edge]::after { content: ""; }
+.at-rest-readback[data-edge="top"]::after { inset: 0.12rem auto auto 50%; }
+.at-rest-readback[data-edge="bottom"]::after { inset: auto auto 0.12rem 50%; }
+.at-rest-readback[data-edge="left"]::after { inset: 50% auto auto 0.12rem; }
+.at-rest-readback[data-edge="right"]::after { inset: 50% 0.12rem auto auto; }
+
+.at-rest button.at-rest-move-inscription {
+  position: absolute;
+  inset: 0.15rem 0.25rem auto auto;
+  display: grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  min-block-size: 1.75rem;
+  padding: 0;
+  cursor: grab;
+  touch-action: none;
+}
+.at-rest button.at-rest-move-inscription:active { cursor: grabbing; }
+.at-rest-move-inscription [class^="hero-"] { inline-size: 0.9rem; block-size: 0.9rem; }
+
 .at-rest-source-detail {
   padding: 0.25rem 0.6rem 0.6rem;
   max-block-size: min(38cqh, 13rem);
   overflow: auto;
-}
-.at-rest-readback[open] {
-  inset-block-start: clamp(2.4rem, var(--at-rest-context-y, 2.4rem), 100% - min(38cqh, 13rem) - 2.5rem);
 }
 #at-rest-office { color: #c5d2cf; }
 #at-rest-source { margin-block-start: 0.5rem; color: var(--muted); overflow-wrap: anywhere; }

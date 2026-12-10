@@ -38,19 +38,31 @@
                 <span></span> COB <span class="at-rest-cob-action">Regard</span>
               </button>
               <button id="at-rest-here" type="button" data-thing="here">HERE</button>
-              <span id="at-rest-inscription" hidden></span>
               <span id="at-rest-hover" aria-hidden="true" hidden></span>
               <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
               <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
             </div>
-            <details id="at-rest-current" class="at-rest-readback" hidden>
-              <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
-              <div class="at-rest-source-detail">
-                <p id="at-rest-office"></p>
-                <p id="at-rest-source"></p>
-                <dl id="at-rest-registration"></dl>
-              </div>
-            </details>
+            <div id="at-rest-current" class="at-rest-readback" hidden>
+              <details id="at-rest-readback-details">
+                <summary id="at-rest-thing" aria-live="polite">Show furnishing geometry</summary>
+                <div class="at-rest-source-detail">
+                  <p id="at-rest-office"></p>
+                  <p id="at-rest-source"></p>
+                  <dl id="at-rest-registration"></dl>
+                </div>
+              </details>
+              <button
+                id="at-rest-move-inscription"
+                type="button"
+                class="at-rest-move-inscription"
+                aria-label="Move Inscriptioning"
+                aria-describedby="at-rest-inscription-help"
+                title="Drag to move. Use arrow keys to move or Home to reset."
+              ><.icon name="hero-arrows-pointing-out" /></button>
+              <span id="at-rest-inscription-help" class="sr-only">
+                Use arrow keys to move the Inscriptioning. Home resets its position.
+              </span>
+            </div>
             <details id="at-rest-things" class="at-rest-things">
               <summary>Regard a Thing</summary>
               <div id="at-rest-thing-list">
