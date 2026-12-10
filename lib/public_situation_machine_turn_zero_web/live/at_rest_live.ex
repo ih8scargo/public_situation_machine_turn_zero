@@ -205,8 +205,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     elected =
       case Map.get(sources, address) do
-        nil -> nil
-        thing -> Map.take(thing, [:id, :source, :standing, :origin, :registration])
+        nil ->
+          nil
+
+        %{id: "ninth-perch"} = thing ->
+          thing
+          |> Map.take([:id, :source, :standing, :origin, :registration])
+          |> Map.put(:groundward, perch_groundward(owner, standing, readback.turn))
+
+        thing ->
+          Map.take(thing, [:id, :source, :standing, :origin, :registration])
       end
 
     # The read-only packet is scoped by the LiveView's signed owner session.
@@ -233,4 +241,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     assign(socket, context: context, standing: readback)
   end
+
+  defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do
+    piece = get_in(standing, ["cardMotor", "piece", "id"])
+
+    file =
+      with id when is_binary(id) <- piece,
+           {:ok, cabinet} <- Grounding.cabinet(owner, :ft),
+           %{entry: entry} <-
+             Enum.find(cabinet.files, fn file ->
+               file.status == :verified && file.entry["holding"] == folder["id"] &&
+                 file.entry["material"] == id && file.entry["turn"] == turn
+             end) do
+        Map.take(entry, ~w(reference material turn digest))
+      else
+        _ -> nil
+      end
+
+    %{folder: Map.take(folder, ~w(id label)), file: file}
+  end
+
+  defp perch_groundward(_owner, _standing, _turn), do: %{folder: nil, file: nil}
 end

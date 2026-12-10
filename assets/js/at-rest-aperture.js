@@ -12,7 +12,7 @@ const colors = {
   cob: 0xffbd72, here: 0x83dfd3, "working-seam": 0xffd7a3, "transverse-bar": 0x8eb9e9,
   "projectioning-cross": 0xd5bafd, "projectioning-crossing": 0x7e8ec8, table: 0x88d7bc,
   six: 0x567f98, eight: 0x465968, rail: 0x9aaede, "gallery-floor": 0x6da7a6,
-  "projectioning-light": 0xeab88d, "regarding-eye": 0xaadfdc
+  "projectioning-light": 0xeab88d, "regarding-eye": 0xaadfdc, "ninth-perch": 0x85c7ba
 }
 
 function line(points, color, width) {
@@ -38,6 +38,27 @@ function shapeMesh(shape, color, width) {
     const geometry = new THREE.BufferGeometry()
     geometry.setAttribute("position", new THREE.Float32BufferAttribute(shape.points.flat(), 3))
     geometry.setIndex([0, 1, 2, 0, 2, 3])
+    if (shape.inscription) {
+      const canvas = document.createElement("canvas")
+      canvas.width = 768
+      canvas.height = 334
+      const ink = canvas.getContext("2d")
+      ink.fillStyle = "#17323a"
+      ink.fillRect(0, 0, canvas.width, canvas.height)
+      ink.fillStyle = "#eef7ea"
+      ink.textAlign = "center"
+      ink.font = "600 70px system-ui"
+      const [title, ...subtitle] = shape.inscription.split(" ")
+      ink.fillText(title, canvas.width / 2, 143)
+      ink.font = "500 43px system-ui"
+      ink.fillText(subtitle.join(" "), canvas.width / 2, 224)
+      const texture = new THREE.CanvasTexture(canvas)
+      texture.colorSpace = THREE.SRGBColorSpace
+      geometry.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2))
+      const face = new THREE.Mesh(geometry,
+        new THREE.MeshBasicMaterial({map: texture, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1}))
+      return [face, line([...shape.points, shape.points[0]], color, width)]
+    }
     const fill = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({
       color, transparent: true, opacity: 0.12, side: THREE.DoubleSide, depthWrite: false
     }))
@@ -172,6 +193,7 @@ class Aperture {
     })
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
+    this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
     this.listen(this.element("saved-list"), "click", event => {
       const address = event.target.closest("button[data-reopen]")?.dataset.reopen
       if (!address) return
@@ -388,7 +410,12 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
-    this.element("out-bearing").hidden = !this.things.get(this.selected)?.registration.out_bearing
+    const elected = this.things.get(this.selected)?.registration
+    const bearingControl = this.element("out-bearing")
+    bearingControl.hidden = !elected?.out_bearing && !elected?.perch
+    this.element("ninth-measure").hidden = !elected?.perch
+    this.element("ninth-report").hidden = true
+    if (!this.bearingView) bearingControl.textContent = elected?.perch ? "Regard Flat from seated HERE" : "45° OUT Bearing"
     if (this.selected) {
       this.aperture.dataset.selected = this.selected
       this.renderReadback(packet.selected)
@@ -834,11 +861,11 @@ class Aperture {
   }
 
   renderReadback(thing) {
-    this.fillSign(this.things.get(thing.id), this.element("current"))
+    this.fillSign(this.things.get(thing.id), this.element("current"), thing.groundward)
     this.placeLabelsIfReady()
   }
 
-  fillSign(thing, panel) {
+  fillSign(thing, panel, groundward) {
     panel.dataset.source = thing.id
     const title = this.field(panel, "thing")
     title.textContent = thing.label
@@ -849,7 +876,7 @@ class Aperture {
     source.textContent = thing.source
     const details = this.field(panel, "registration")
     const {from, toward, axis, extent, basis, normal, local, pan_trial, reciprocal, relation, bounds,
-      structural_table, finished_table, invariant_camera, support, bodily, waistband, optical_comparison, pinning} = thing.registration
+      structural_table, finished_table, invariant_camera, support, bodily, waistband, optical_comparison, pinning, perch} = thing.registration
     const fields = [["World", thing.origin], ["Frame", this.data.frame]]
     if (from) fields.push(["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent])
     if (Array.isArray(basis)) fields.push(["Ordered basis", basis])
@@ -871,6 +898,17 @@ class Aperture {
       ["Appointed station extents", pinning.stations], ["Signed View B", pinning.signed],
       ["Inverse residual", pinning.inverse_residual.toExponential(3)])
     if (optical_comparison) fields.push(["Comparative optical segment", optical_comparison])
+    if (perch) {
+      fields.push(["Readable Flat", perch.readable.corners], ["Supported thickness", perch.readable.thickness],
+        ["Groundward contacts", perch.groundward.contacts], ["Finite EIGHTH receiver", perch.eighth],
+        ["Eye and Light receipt at EIGHTH", [perch.optics.eye.through, perch.optics.aimed_light.through]],
+        ["Upper and FIVE comparison through", [perch.optics.upper_inherited.through, perch.optics.five_control.through]],
+        ["Reciprocal Flat", perch.reciprocal.readable])
+      if (groundward) fields.push(["Standing-Menting Folder", groundward.folder?.label ??
+        "No signed Holding at this locality"], ["Standing-Menting File", groundward.file ?
+        [groundward.file.reference, groundward.file.material, groundward.file.turn, groundward.file.digest] :
+        "No verified current material File"])
+    }
     details.replaceChildren(...fields.flatMap(([label, value]) => {
       const term = document.createElement("dt")
       const definition = document.createElement("dd")
@@ -894,6 +932,32 @@ class Aperture {
     this.field(panel, "coupon").hidden = !coupon
     this.field(panel, "coupon-reading").hidden = !coupon || !this.couponResult
     if (coupon && this.couponResult) this.showCoupon(panel, thing.registration.coupon, this.couponResult)
+  }
+
+  async inspectPerch() {
+    const packet = this.context
+    const perch = packet?.selected?.registration.perch
+    if (!perch) return
+    const output = this.element("ninth-report")
+    const control = this.element("ninth-measure")
+    control.disabled = true
+    output.hidden = false
+    delete output.dataset.mount
+    output.textContent = "Measuring the finite NINTH mounting…"
+    try {
+      const {readNinthPerch} = await import("../manifold-service/read-axle-section")
+      const result = await readNinthPerch(perch)
+      if (this.context !== packet) return
+      output.textContent = result.qualified ?
+        `NINTH mounting measured. ${result.components} connected solid · ${formatValue(result.volume)} cubic extents · ${result.supportContacts.length} Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control.` :
+        "NINTH mounting refused the finite fit. Regard the signed source section."
+      output.dataset.mount = result.qualified ? "qualified" : "refused"
+    } catch {
+      if (this.context === packet) output.textContent =
+        "The Manifold section is unavailable. The signed NINTH surfaces remain available."
+    } finally {
+      control.disabled = false
+    }
   }
 
   async inspectCoupon(panel) {
@@ -980,6 +1044,19 @@ class Aperture {
       optical.material.opacity = 0.38
       this.comparisonMesh = new THREE.Group()
       this.comparisonMesh.add(optical)
+      this.scene.add(this.comparisonMesh)
+      this.invalidate()
+    }
+    const perch = this.things.get(id)?.registration.perch
+    if (active && perch && this.scene) {
+      const rays = [
+        {points: [perch.optics.eye.from, perch.optics.eye.toward], color: 0x9dcbef},
+        {points: [perch.optics.aimed_light.from, perch.optics.aimed_light.toward], color: accent},
+        {points: [...perch.eighth, perch.eighth[0]], color: 0x8ad5ba}
+      ]
+      this.comparisonPaths = rays.map(ray => ({kind: "line", ...ray}))
+      this.comparisonMesh = new THREE.Group()
+      this.comparisonMesh.add(...rays.map(ray => line(ray.points, ray.color, 1.5)))
       this.scene.add(this.comparisonMesh)
       this.invalidate()
     }
@@ -1253,8 +1330,23 @@ class Aperture {
       return
     }
     const thing = this.things.get(address)
-    const {pinning, out_bearing: out} = thing?.registration ?? {}
-    if (!this.camera || !pinning || !out || address !== this.context?.selected?.id) return
+    const {perch, pinning, out_bearing: out} = thing?.registration ?? {}
+    if (!this.camera || address !== this.context?.selected?.id) return
+    if (perch) {
+      const view = this.model.view
+      this.bearingView = {...view, center: view.center.clone()}
+      view.center.copy(vector(perch.origin))
+      const sight = vector(perch.groundward.eye).sub(view.center)
+      view.range = sight.length()
+      view.zoom = 1
+      view.yaw = Math.atan2(sight.x, sight.z)
+      view.elevation = Math.asin(sight.y / view.range)
+      this.aperture.dataset.outBearing = address
+      this.element("out-bearing").textContent = "Return to prior Bearing"
+      this.invalidate()
+      return
+    }
+    if (!pinning || !out) return
     const normal = vector(pinning.normal).normalize()
     const outInFace = vector(out).addScaledVector(normal, -vector(out).dot(normal))
     if (outInFace.lengthSq() < 1e-12) return
@@ -1276,7 +1368,8 @@ class Aperture {
     this.model.view = this.bearingView
     this.bearingView = null
     delete this.aperture.dataset.outBearing
-    this.element("out-bearing").textContent = "45° OUT Bearing"
+    this.element("out-bearing").textContent = this.things.get(this.selected)?.registration.perch ?
+      "Regard Flat from seated HERE" : "45° OUT Bearing"
     this.invalidate()
     return true
   }
@@ -1363,6 +1456,7 @@ class Aperture {
     if (this.frame) cancelAnimationFrame(this.frame)
     this.scene?.traverse(part => {
       part.geometry?.dispose()
+      part.material?.map?.dispose()
       part.material?.dispose()
     })
     this.renderer?.dispose()

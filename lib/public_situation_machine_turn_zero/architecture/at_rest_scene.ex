@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
+    NinthPerch,
     ProjectioningManifold,
     ReciprocalRegistration,
     ResponsiveApproach,
@@ -193,7 +194,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
                 &Map.take(&1, [:id, :point, :office])
               )
           }
-        )
+        ),
+        ninth_perch()
       ] ++
         body(native) ++
         surfaces(native, here) ++ doors(survey) ++ table_gauge() ++ bodily_comparisons()
@@ -206,6 +208,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
       world_bounds: native["eight"],
       things: things
     }
+  end
+
+  defp ninth_perch do
+    perch = NinthPerch.read()
+    shapes = Enum.map(perch.supports ++ [perch.plate], &box(&1.bounds, true))
+
+    readable =
+      Map.put(face(perch.readable.corners), :inscription, "NINTH Presentationing Surface")
+
+    thing(
+      perch.id,
+      "NINTH Presentationing Surface",
+      perch.source,
+      "Groundward-mounted section · readable Flat TOWARD HERE",
+      perch.origin,
+      [readable | shapes],
+      %{
+        perch: perch,
+        normal: perch.readable.normal,
+        basis: perch.readable.basis,
+        relation: %{
+          toward: "eight",
+          office: "Regard the finite EIGHTH section",
+          interval: [perch.groundward.eye, perch.eighth_reference],
+          refusal:
+            "The signed section affords optical Regarding. Material passage has its own qualification."
+        }
+      }
+    )
   end
 
   defp bodily_comparisons do

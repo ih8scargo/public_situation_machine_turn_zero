@@ -1,6 +1,7 @@
 import wasmPath from "manifold-3d/manifold.wasm"
 import paper from "paper"
 import {measureAxleCoupon} from "../js/at-rest-manifold-coupon"
+import {measureNinthPerch} from "../js/at-rest-manifold-ninth"
 
 let modulePromise
 
@@ -47,4 +48,8 @@ export async function readAxleSection(coupon) {
   const result = measureAxleCoupon(api, coupon)
   const displaced = result.cases.find(comparison => comparison.id === "displaced")
   return {...result, paper: paperSection(result, displaced), displaced}
+}
+
+export async function readNinthPerch(perch) {
+  return measureNinthPerch(await module(), perch)
 }
