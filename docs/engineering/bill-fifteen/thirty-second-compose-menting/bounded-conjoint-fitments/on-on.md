@@ -1,0 +1,26 @@
+# The √2 ON-ON Bar · loading and usingable bend
+
+[Bounded Conjoint Fitments](README.md) · [Finite section replay](evidence/bar.mjs) · [Measured results](evidence/bar.json)
+
+**The native straight Bar and reciprocal Regarding are available. The two finite √2 bend comparisons both refuse occupied passage.**
+
+The short Bar’s registered center is `[3,1.1,−1]`, length 2.4, along +X. The working monitor S-E-A-M is centered at `[3,2.4,−1]`; Glass at `[3,2.4,−1.025]`. Bar center is centered in X and lies below the Monitor and Glass bounds. The offsets are `[0,+1.3,0]` and `[0,+1.3,−.025]`. The existing Bar contact and R62 PITON have separate source identities and their installed coupling is unregistered. [Native Bar and PITON][bar] · [Exact center comparison](evidence/bar.json)
+
+I compared two bent centerlines, +Y ONE and then ±Z ONE, starting at the registered Bar center in its own transverse frame. Each has end-to-end √2 and developed length 2. The directed branch triads have determinants +1 and −1 respectively. Each specimen moves by a proper rotation about +X and the signed native X station translation. Occupied stock uses the inherited .12 × .02 R58 comparison profile. An appointed bend, Screen link, finite joint profile and loaded grip remain open. [Comparison section authority][r58]
+
+| Branch | Occupancy at station zero | Additional occupied integer poses | Clear samples out of 101 |
+| --- | --- | --- | ---: |
+| +Y then +Z | Monitor .001452 cubic extent | −5 and +4 NINTH stiles, −3 Monitor, −2 and −1 Monitor and Glass | 55 |
+| +Y then −Z | Monitor .001452 and Glass .0000216 cubic extent | −5 and +4 NINTH stiles, +1 and +2 Monitor and Glass, +3 Monitor | 54 |
+
+At +5 both specimens clear the sampled stock. The route from zero already overlaps occupied stock, so a continuously clear sweep from zero is refused. Results at .1-station intervals scope the sample thresholds and reciprocal pose. Exact first-contact times were outside this failed comparison. First recover the actual Screen-center contact and its support to the native Bar. Fit a bounded section at that contact before enrolling the moving envelope. Keep the actual I11 hold distinct from the I16 through-receiver and preserve both refusals as independent checks. [Signed section intersections and inverse](evidence/bar.json)
+
+## WEDGING, reciprocal Bearing and re-reference
+
+- **Initial Purchase, 135° WEDGING FOR Fashioning, native sweep.** The native range is −5…+5, signed ±45° about +X, with .4 X and 9° per step. The native witness exercises −5, −1, +1 and +5 in A and B with exact Return. +6 refuses. The trial 135° direction in the ordered XT–UP plane is `[−.7071067812,+.7071067812,0]` with the opposite reciprocal. Both are parallel to Glass from the Eye. This ordered WEDGING distinguishes the Fashioning Bearing from the initial Purchase and from the native permitted sweep. Its actual mounting and entry are open. [Signed moves and WEDGING comparison](evidence/bar.json)
+- **Maximum OUT and TOWARD HERE.** From `[5,1.1,−1]` the directed comparison back to held HERE `[3,2.4,−3]` hits the finite working Crossing forward at t=.5209580838 and UV `[.7395209581,.5132763971]`, with a separate Glass miss. It supplies an endpoint for pinpointing, with the independent Light failure and the material closure Bearing still open. For SEVEN TOWARD TWO and its reverse, keep the held directed center/receiver and measure both ray directions. Resolve FOUR TOWARD THREE and its reverse through the signed Table mark read. A subsequent THREE TOWARD TWO needs the actual receiving transform. Use the qualified bilateral closure of [I–UAT–I](i-uat-i.md) before the succeeding Purchase Angle can be set. [Reciprocal finite readback](evidence/bar.json)
+- **After a qualified fold DOWN.** The native prospective XT TOWARD YT line is `[3,2.4,−3] → [3,8.4,−3]`, length SIX, through `CollarRegistration.prospective/3`. Its end returns exactly in A/B. The detached aligned frame reads 0° at held HERE. The current held subject accepts the single centered Footing and two HALF comparison readbacks, then returns exactly. The coincident Footings, mounted entry, Ceiling and qualified `OrdinaryFraming.admit/2` separately refuse. The authored T remains without an acquired piece or material TURN. The qualifying successor witness binds its new XT TOWARD YT start to the actual prior terminal and receipt, with its Road, Stringing and Chaining. Require the same-revision Ceiling, same-Door exit and re-entry, approved finite passage and new Landing, then return to the original receipt and Bearing. [Native terminal inheritance][alignment] · [Detached closure and admission](evidence/native.json)
+
+[bar]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/23fd444285ea6d6d435c3d5c61f90844a8f73564/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex
+[r58]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/23fd444285ea6d6d435c3d5c61f90844a8f73564/docs/architecture/inspectioning/one-working-machine/fifteenth-contraption-authority.json
+[alignment]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/23fd444285ea6d6d435c3d5c61f90844a8f73564/lib/public_situation_machine_turn_zero/architecture/constitutional_alignment.ex

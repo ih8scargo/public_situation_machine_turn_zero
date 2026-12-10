@@ -1600,6 +1600,23 @@
                     0
                 ]
             }
+        },
+        "xt_toward_yt": {
+            "id": "xt-toward-yt",
+            "office": "XT TOWARD YT",
+            "points": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.0,
+                    8.4,
+                    -3.0
+                ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 xtTowardYt"
         }
     },
     "registered": {

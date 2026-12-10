@@ -194,6 +194,8 @@ IO.puts(
     },
     recursive: %{
       alignment: prospective_purchase,
+      xt_toward_yt:
+        Enum.find(Computatorium.registration().inscriptions, &(&1.id == "xt-toward-yt")),
       source:
         AtRestSuccessor.read(draft, holding)
         |> Map.take([:frame, :local_out, :local_up, :ceiling, :opening, :acquired]),
