@@ -1,0 +1,66 @@
+{
+  "build": "3ba1646e7e8c73204ba45cf7cd2f8f0a827f09d3",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "followed": "transverse-bar",
+      "elected": "seat",
+      "hit": {
+        "x": 499,
+        "y": 554,
+        "visible": [
+          "projectioning-cross"
+        ],
+        "all": [
+          "projectioning-cross",
+          "here",
+          "paired-flats",
+          "waistband",
+          "seat",
+          "seat-cushion",
+          "seat-back",
+          "six"
+        ]
+      },
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "followed": "transverse-bar",
+      "elected": "seat",
+      "hit": {
+        "x": 157,
+        "y": 362,
+        "visible": [
+          "paired-flats",
+          "mixing-down-under"
+        ],
+        "all": [
+          "paired-flats",
+          "mixing-down-under",
+          "seat",
+          "seat-axle"
+        ]
+      },
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}
