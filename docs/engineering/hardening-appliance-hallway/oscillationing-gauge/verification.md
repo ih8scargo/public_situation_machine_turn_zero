@@ -1,6 +1,6 @@
 # Exact Verification and reproduction
 
-This packet is a read-only Inspectioning. The appointed standing remains the existing Final Readiness charge at `6ccba7d0b14b3a35830acf408de7c81d756447d4`. The source register gives exact commit, blob, path and address. It distinguishes the latest Human wording, the served producer, independently derived calculations and historical consumer evidence. [Source register](sources.tsv)
+This packet is a read-only Inspectioning. The separately Human-issued Gobbs standing is the existing Final Readiness charge at `6ccba7d0b14b3a35830acf408de7c81d756447d4`. The source register gives exact commit, blob, path and address. It distinguishes the latest Human wording, the served producer, independently derived calculations and historical consumer evidence. [Source register](sources.tsv)
 
 ## Native and signed geometry
 
@@ -27,4 +27,4 @@ node served.mjs
 
 Desktop 1280 × 900 and Chromium touch-emulated 390 × 844 both recovered the existing exact A/B and Monitor/HERE WEDGE return, one canvas, the signed NINTH origin, seated native Eye and unchanged Standing, with zero mutation events or page errors. The callable fixed-seat consumer, mounted wall, measured hand gesture and physical sensing are outside this read-only witness. The browser did not use Human screenshots or owner material. [Connected evidence](served.json)
 
-The protected Hallway range runs independently of the broader suite. `MIX_ENV=test mix precommit` passed the Hallway Register and stopped at the inherited three-path Engineering succession inventory assertion. That exact assertion and its historical input were preserved. The separate contemporary authenticated acceptance, installed material and native TURN gates retain their prior scope.
+The protected Hallway range and all ten focused Gauge and Fountain geometry tests pass. The focused command is `node --test test/js/fourteenth_gauge_test.mjs test/js/fountain_geometry_test.mjs` from the repository root. `MIX_ENV=test mix precommit` passed the Hallway Register and stopped at the inherited three-path Engineering succession inventory assertion. That exact assertion and its historical input were preserved. The separate contemporary authenticated acceptance, installed material and native TURN gates retain their prior scope.
