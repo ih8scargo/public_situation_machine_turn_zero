@@ -25,3 +25,7 @@ The minimum workshop check starts with an ordinary hold or elected Thing, enters
 - **Constitutional origin and actual consumer** still requires both constituent jobs. The Hallway check validates record structure, ancestry, source and declared witness bindings. Independent execution verifies the evidence and the Human accepts actual Human Furnishing.
 
 Existing workflow trigger scopes and historic witnesses are preserved. Adopting the Hallway into Gobbs’s successor verification lane and arranging its exact hosted run are continuing integration work. See the [inaugural independent Return](standing.md) and its [recessed-aperture follow-through](recess-return.md).
+
+## Continuing bounded Inspectioning
+
+[NINTH Presentationing, Registrationing and relational PINNING](ninth-registration/README.md) measures the closed and open NINTH, the existing Gallery-centered comparison and its exact Return. It carries the bounded succeeding work for SIXTH/SEVENTH, WAISTBAND and durable Sign emplacement.

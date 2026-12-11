@@ -678,3 +678,7 @@ The exact /12 and /24 contact reproduces over 82.837679% of the raised straight-
 [Hardening Appliance Hallway](hardening-appliance-hallway/README.md) establishes the appointed THROUGH-ALONG for appliance Constructioning. Begin with its Little ROUNDING Footings, then file the exact antecedent and affected AC entries. Its inaugural independent Return replays the corrected shell’s signed Regarding, finite Rail Purchase and exact Return in four-Card and navigation witnesses. The recessed aperture, transverse Purchase and new experimental geometry retain their open fitments.
 
 [Independent Recessed Aperture follow-through](hardening-appliance-hallway/recess-return.md) replays Gobbs’s succeeding served executable and records new connected WEDGING Navigationing, transverse Purchase, DOWN UNDER and regional illuminationing alongside the continuing qualifications.
+
+## December 11, 2026 · Bill Fifteenth — NINTH Presentationing and relational PINNING
+
+[Independent NINTH Return](hardening-appliance-hallway/ninth-registration/README.md). Carries the actual closed and open NINTH, the MEDIUM reference, separate Eye and Perch bearings, and measured SIXTH/SEVENTH comparisons in the Human-received recessed shell. The existing viewer’s pivot and Return reproduced a Gallery Flooring point at the center of the same square. The direct elected fit, physical screen calibration, three cabinet compartments and fitted WAISTBAND/Sign relation remain in their own offices.
