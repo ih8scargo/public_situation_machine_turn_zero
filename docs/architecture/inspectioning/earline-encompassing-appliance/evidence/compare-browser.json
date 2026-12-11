@@ -1,0 +1,4124 @@
+{
+  "browser": "156.0.8078.4",
+  "args": [
+    "--no-sandbox",
+    "--use-angle=swiftshader",
+    "--enable-unsafe-swiftshader"
+  ],
+  "platform": "linux",
+  "cpu": "Intel(R) Core(TM) i7-14700F",
+  "methodology": "12 trusted input moves; start at shared normalized canvas band; fresh routed context per sample",
+  "samples": [
+    {
+      "port": 4390,
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "repeat": 1,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "445cb4cb1b8a4692141af82c23e5cfbfc877cfb8a62f4c57e4de330fa928227a",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-regard-6"
+          ],
+          [
+            "shell-cob",
+            "shell-cob"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 391.29999999981374,
+        "domInteractive": 410.09999999962747,
+        "transferSize": 46625,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 192,
+        "y": 306
+      },
+      "drivingMs": 420.195346,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          83.29999999999995,
+          33.399999999999864,
+          33.30000000000018,
+          16.59999999999991,
+          33.40000000000009,
+          16.699999999999818,
+          33.30000000000018,
+          16.699999999999818,
+          33.30000000000018
+        ],
+        "updates": [
+          5.2000000001862645,
+          4.3999999994412065,
+          4.2999999998137355,
+          2.7999999998137355,
+          3.6000000005587935,
+          2.400000000372529,
+          3.199999999254942,
+          2.7000000001862645,
+          2.7999999998137355,
+          2.199999999254942,
+          3,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.903995,
+          "after": 0.973213,
+          "delta": 0.069218
+        },
+        "ScriptDuration": {
+          "before": 0.480609,
+          "after": 0.515422,
+          "delta": 0.03481300000000004
+        },
+        "LayoutDuration": {
+          "before": 0.007718,
+          "after": 0.011161,
+          "delta": 0.0034430000000000007
+        },
+        "RecalcStyleDuration": {
+          "before": 0.007316,
+          "after": 0.015129,
+          "delta": 0.007813
+        },
+        "LayoutCount": {
+          "before": 14,
+          "after": 89,
+          "delta": 75
+        },
+        "RecalcStyleCount": {
+          "before": 48,
+          "after": 193,
+          "delta": 145
+        },
+        "JSHeapUsedSize": {
+          "before": 35479488,
+          "after": 33988672,
+          "delta": -1490816
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 565,
+          "delta": -830
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 256,
+          "delta": 81
+        }
+      },
+      "httpTransfers": [
+        47655,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "repeat": 1,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "c08f0bffa0eb5095a3548e64169af50cf3db28232846236e020e17b4330a1e6f",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-regard-6"
+          ],
+          [
+            "shell-cob",
+            "shell-cob"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 419.29999999981374,
+        "domInteractive": 438.29999999981374,
+        "transferSize": 46706,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 192,
+        "y": 306
+      },
+      "drivingMs": 273.27913999999964,
+      "motion": {
+        "frameGaps": [
+          16.699999999999818,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          33.399999999999864,
+          16.600000000000136,
+          33.399999999999864,
+          16.600000000000136,
+          33.399999999999864,
+          16.700000000000045
+        ],
+        "updates": [
+          5.400000000372529,
+          6.3999999994412065,
+          4,
+          2.599999999627471,
+          3.6000000005587935,
+          2.599999999627471,
+          3.3999999994412065,
+          2.5,
+          3.599999999627471,
+          3.3999999994412065,
+          2.400000000372529,
+          2.2000000001862645
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.729752,
+          "after": 0.799913,
+          "delta": 0.07016100000000003
+        },
+        "ScriptDuration": {
+          "before": 0.427537,
+          "after": 0.465498,
+          "delta": 0.03796100000000002
+        },
+        "LayoutDuration": {
+          "before": 0.005713,
+          "after": 0.009297,
+          "delta": 0.0035839999999999995
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008176,
+          "after": 0.016272,
+          "delta": 0.008095999999999999
+        },
+        "LayoutCount": {
+          "before": 14,
+          "after": 89,
+          "delta": 75
+        },
+        "RecalcStyleCount": {
+          "before": 52,
+          "after": 194,
+          "delta": 142
+        },
+        "JSHeapUsedSize": {
+          "before": 25128500,
+          "after": 35438768,
+          "delta": 10310268
+        },
+        "Nodes": {
+          "before": 440,
+          "after": 574,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 179,
+          "after": 263,
+          "delta": 84
+        }
+      },
+      "httpTransfers": [
+        47736,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "repeat": 2,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "a981a1f5e55bbef4eb98615d843470034b52adddb57e7e3cec8943cfd42b6c05",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-regard-6"
+          ],
+          [
+            "shell-cob",
+            "shell-cob"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 399.20000000018626,
+        "domInteractive": 420,
+        "transferSize": 46704,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 192,
+        "y": 306
+      },
+      "drivingMs": 290.19314400000076,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          33.40000000000009,
+          16.59999999999991,
+          33.40000000000009,
+          16.59999999999991,
+          33.40000000000009,
+          16.59999999999991,
+          33.30000000000018
+        ],
+        "updates": [
+          3.599999999627471,
+          6.5,
+          6,
+          3,
+          3.900000000372529,
+          2.7000000001862645,
+          3.199999999254942,
+          3.099999999627471,
+          2.599999999627471,
+          2.2999999998137355,
+          3.1000000005587935,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.726914,
+          "after": 0.800473,
+          "delta": 0.07355900000000004
+        },
+        "ScriptDuration": {
+          "before": 0.427893,
+          "after": 0.465516,
+          "delta": 0.03762299999999996
+        },
+        "LayoutDuration": {
+          "before": 0.006001,
+          "after": 0.009632,
+          "delta": 0.0036309999999999997
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008325,
+          "after": 0.016552,
+          "delta": 0.008227
+        },
+        "LayoutCount": {
+          "before": 14,
+          "after": 89,
+          "delta": 75
+        },
+        "RecalcStyleCount": {
+          "before": 52,
+          "after": 195,
+          "delta": 143
+        },
+        "JSHeapUsedSize": {
+          "before": 32661784,
+          "after": 34250148,
+          "delta": 1588364
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 574,
+          "delta": -857
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 263,
+          "delta": 81
+        }
+      },
+      "httpTransfers": [
+        47734,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "repeat": 2,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "57b72b278235e9722a1b44e776f8721673a8c029b5f4c05cbf56bcbb39cbe26a",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-regard-6"
+          ],
+          [
+            "shell-cob",
+            "shell-cob"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 391.5,
+        "domInteractive": 411.8999999994412,
+        "transferSize": 46631,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 192,
+        "y": 306
+      },
+      "drivingMs": 294.93209600000046,
+      "motion": {
+        "frameGaps": [
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          33.299999999999955,
+          16.700000000000045,
+          33.299999999999955,
+          16.700000000000045,
+          33.299999999999955,
+          16.59999999999991,
+          33.40000000000009
+        ],
+        "updates": [
+          5.400000000372529,
+          5,
+          6.400000000372529,
+          2.599999999627471,
+          2.7000000001862645,
+          2.6000000005587935,
+          3.3999999994412065,
+          2.7999999998137355,
+          2.6000000005587935,
+          2.300000000745058,
+          2.7999999998137355,
+          2.199999999254942
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.711126,
+          "after": 0.781763,
+          "delta": 0.07063699999999995
+        },
+        "ScriptDuration": {
+          "before": 0.421177,
+          "after": 0.458099,
+          "delta": 0.036921999999999955
+        },
+        "LayoutDuration": {
+          "before": 0.004852,
+          "after": 0.00821,
+          "delta": 0.003358
+        },
+        "RecalcStyleDuration": {
+          "before": 0.007371,
+          "after": 0.014758,
+          "delta": 0.007387
+        },
+        "LayoutCount": {
+          "before": 14,
+          "after": 89,
+          "delta": 75
+        },
+        "RecalcStyleCount": {
+          "before": 51,
+          "after": 194,
+          "delta": 143
+        },
+        "JSHeapUsedSize": {
+          "before": 32062820,
+          "after": 33998012,
+          "delta": 1935192
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 565,
+          "delta": -830
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 256,
+          "delta": 81
+        }
+      },
+      "httpTransfers": [
+        47661,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "repeat": 3,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "2d522d1c1b34828dc961eac74f6148b324e2fda86be6861e37d47ac8475ba607",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-regard-6"
+          ],
+          [
+            "shell-cob",
+            "shell-cob"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 402.70000000018626,
+        "domInteractive": 424.1000000005588,
+        "transferSize": 46637,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 192,
+        "y": 306
+      },
+      "drivingMs": 291.1757660000003,
+      "motion": {
+        "frameGaps": [
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          33.299999999999955,
+          33.299999999999955,
+          16.700000000000045,
+          33.299999999999955,
+          16.700000000000045,
+          33.299999999999955
+        ],
+        "updates": [
+          4.7999999998137355,
+          6.6000000005587935,
+          4.199999999254942,
+          2.5,
+          3,
+          2.3999999994412065,
+          2.7999999998137355,
+          2.5,
+          2.7000000001862645,
+          3.2999999998137355,
+          2.2999999998137355,
+          2.099999999627471
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.721592,
+          "after": 0.793113,
+          "delta": 0.07152099999999995
+        },
+        "ScriptDuration": {
+          "before": 0.425938,
+          "after": 0.460928,
+          "delta": 0.03499000000000002
+        },
+        "LayoutDuration": {
+          "before": 0.005467,
+          "after": 0.008986,
+          "delta": 0.0035189999999999996
+        },
+        "RecalcStyleDuration": {
+          "before": 0.007426,
+          "after": 0.014982,
+          "delta": 0.007556
+        },
+        "LayoutCount": {
+          "before": 14,
+          "after": 89,
+          "delta": 75
+        },
+        "RecalcStyleCount": {
+          "before": 51,
+          "after": 194,
+          "delta": 143
+        },
+        "JSHeapUsedSize": {
+          "before": 32026428,
+          "after": 33989784,
+          "delta": 1963356
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 565,
+          "delta": -830
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 256,
+          "delta": 81
+        }
+      },
+      "httpTransfers": [
+        47667,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "repeat": 3,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "d8fa6682139377104b49ee64376893c5d0c756adb320d2aea679f4b1d402ea00",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-regard-6"
+          ],
+          [
+            "shell-cob",
+            "shell-cob"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 398.80000000074506,
+        "domInteractive": 428.90000000037253,
+        "transferSize": 46710,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 192,
+        "y": 306
+      },
+      "drivingMs": 293.99354400000084,
+      "motion": {
+        "frameGaps": [
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          33.299999999999955,
+          16.700000000000045,
+          16.700000000000045,
+          33.299999999999955,
+          16.700000000000045,
+          33.299999999999955,
+          16.700000000000045,
+          33.299999999999955
+        ],
+        "updates": [
+          5.5,
+          3.2000000001862645,
+          3.2999999998137355,
+          2.900000000372529,
+          2.7000000001862645,
+          2.599999999627471,
+          2.400000000372529,
+          2.400000000372529,
+          3.3999999994412065,
+          2.400000000372529,
+          2.5,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.725925,
+          "after": 0.793412,
+          "delta": 0.06748699999999996
+        },
+        "ScriptDuration": {
+          "before": 0.421885,
+          "after": 0.453769,
+          "delta": 0.03188399999999997
+        },
+        "LayoutDuration": {
+          "before": 0.006396,
+          "after": 0.009543,
+          "delta": 0.0031469999999999996
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008701,
+          "after": 0.016163,
+          "delta": 0.007462
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 90,
+          "delta": 75
+        },
+        "RecalcStyleCount": {
+          "before": 53,
+          "after": 196,
+          "delta": 143
+        },
+        "JSHeapUsedSize": {
+          "before": 32160916,
+          "after": 34258948,
+          "delta": 2098032
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 574,
+          "delta": -857
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 263,
+          "delta": 81
+        }
+      },
+      "httpTransfers": [
+        47740,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "repeat": 1,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "bdf88549d9cc2203a0ca0a75cacb01b189afa07ef20c3764d5d1acbd2af72ca7",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-ninth"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-3",
+            "shell-cell"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 401.80000000074506,
+        "domInteractive": 431.90000000037253,
+        "transferSize": 46630,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 59,
+        "y": 287
+      },
+      "drivingMs": 391.1738510000014,
+      "motion": {
+        "frameGaps": [
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991
+        ],
+        "updates": [
+          6.7999999998137355,
+          3.5,
+          5.8999999994412065,
+          3.7999999998137355,
+          2.900000000372529,
+          2.400000000372529,
+          2.6000000005587935,
+          2.2999999998137355,
+          2.6000000005587935,
+          2.2999999998137355,
+          7.5,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.652265,
+          "after": 0.722108,
+          "delta": 0.06984299999999999
+        },
+        "ScriptDuration": {
+          "before": 0.417236,
+          "after": 0.458678,
+          "delta": 0.04144199999999998
+        },
+        "LayoutDuration": {
+          "before": 0.007783,
+          "after": 0.011,
+          "delta": 0.0032169999999999994
+        },
+        "RecalcStyleDuration": {
+          "before": 0.007938,
+          "after": 0.015768,
+          "delta": 0.00783
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 53,
+          "after": 194,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32123724,
+          "after": 42156088,
+          "delta": 10032364
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 1529,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 175,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47660,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "repeat": 1,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "8f86e13c5865a3be8c03baac6d3b8b36c37616723fdaa32676d37248b7dc27e5",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-ninth"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-1",
+            "shell-wedging"
+          ],
+          [
+            "shell-regard-3",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 387,
+        "domInteractive": 407.70000000018626,
+        "transferSize": 46709,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 59,
+        "y": 287
+      },
+      "drivingMs": 391.4769059999999,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045
+        ],
+        "updates": [
+          7.2000000001862645,
+          6.1000000005587935,
+          6.2000000001862645,
+          3.7000000001862645,
+          2.900000000372529,
+          2.5,
+          2.5,
+          2.599999999627471,
+          2.7999999998137355,
+          2.2999999998137355,
+          6.7000000001862645,
+          2.2000000001862645
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.634678,
+          "after": 0.70786,
+          "delta": 0.07318200000000008
+        },
+        "ScriptDuration": {
+          "before": 0.418501,
+          "after": 0.464482,
+          "delta": 0.045980999999999994
+        },
+        "LayoutDuration": {
+          "before": 0.005696,
+          "after": 0.008642,
+          "delta": 0.0029460000000000007
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008159,
+          "after": 0.015544,
+          "delta": 0.007385000000000001
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 54,
+          "after": 195,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32314036,
+          "after": 42568568,
+          "delta": 10254532
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 1565,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 182,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47739,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "repeat": 2,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "f6b5020e22ee6620074b12ba1f8919b600807a538a1e8f279726db084222426b",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-ninth"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-1",
+            "shell-wedging"
+          ],
+          [
+            "shell-regard-3",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 388.3999999994412,
+        "domInteractive": 418.09999999962747,
+        "transferSize": 46701,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 59,
+        "y": 287
+      },
+      "drivingMs": 393.1490339999982,
+      "motion": {
+        "frameGaps": [
+          16.800000000000182,
+          16.5,
+          16.799999999999955,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.800000000000182,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.5,
+          16.799999999999955,
+          16.59999999999991,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.700000000000045
+        ],
+        "updates": [
+          7.7999999998137355,
+          5.900000000372529,
+          6.1000000005587935,
+          4.1000000005587935,
+          3.2000000001862645,
+          2.400000000372529,
+          2.3999999994412065,
+          2.300000000745058,
+          2.3999999994412065,
+          2.2999999998137355,
+          6.8999999994412065,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.657138,
+          "after": 0.727473,
+          "delta": 0.07033500000000004
+        },
+        "ScriptDuration": {
+          "before": 0.418132,
+          "after": 0.462363,
+          "delta": 0.04423100000000002
+        },
+        "LayoutDuration": {
+          "before": 0.006272,
+          "after": 0.009646,
+          "delta": 0.0033740000000000003
+        },
+        "RecalcStyleDuration": {
+          "before": 0.009267,
+          "after": 0.017003,
+          "delta": 0.0077360000000000016
+        },
+        "LayoutCount": {
+          "before": 16,
+          "after": 90,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 56,
+          "after": 197,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32215704,
+          "after": 42468376,
+          "delta": 10252672
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 1565,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 182,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47731,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "repeat": 2,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "c4b558cc0c8435ee34c715e6e5479ac0d021d5dff1c34c8c69bf94ce305dd6a6",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-ninth"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-3",
+            "shell-cell"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 395.29999999981374,
+        "domInteractive": 416.79999999981374,
+        "transferSize": 46625,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 59,
+        "y": 287
+      },
+      "drivingMs": 392.18851300000097,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818
+        ],
+        "updates": [
+          8.799999999813735,
+          4.7000000001862645,
+          5.7000000001862645,
+          5.2999999998137355,
+          2.7000000001862645,
+          2.599999999627471,
+          2.2999999998137355,
+          2.2000000001862645,
+          2.400000000372529,
+          2.2000000001862645,
+          6.199999999254942,
+          2.1000000005587935
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.638853,
+          "after": 0.710408,
+          "delta": 0.07155500000000004
+        },
+        "ScriptDuration": {
+          "before": 0.416774,
+          "after": 0.460235,
+          "delta": 0.04346100000000003
+        },
+        "LayoutDuration": {
+          "before": 0.004808,
+          "after": 0.0084,
+          "delta": 0.0035919999999999997
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008117,
+          "after": 0.015691,
+          "delta": 0.007574000000000001
+        },
+        "LayoutCount": {
+          "before": 14,
+          "after": 88,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 51,
+          "after": 192,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32680764,
+          "after": 42709668,
+          "delta": 10028904
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 1529,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 175,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47655,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "repeat": 3,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "9cbdf25e61a295d58469a05312046334b2d140f230428b8ea67258e0f5b5ea37",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-ninth"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-3",
+            "shell-cell"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 391.5,
+        "domInteractive": 420.1000000005588,
+        "transferSize": 46631,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 59,
+        "y": 287
+      },
+      "drivingMs": 391.35811699999977,
+      "motion": {
+        "frameGaps": [
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045
+        ],
+        "updates": [
+          6.7999999998137355,
+          5.2999999998137355,
+          2.900000000372529,
+          2.5,
+          2.5,
+          2.400000000372529,
+          2.2000000001862645,
+          2.5,
+          2.3999999994412065,
+          2.2999999998137355,
+          6.699999999254942,
+          2
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.642596,
+          "after": 0.705756,
+          "delta": 0.0631600000000001
+        },
+        "ScriptDuration": {
+          "before": 0.419278,
+          "after": 0.457718,
+          "delta": 0.03844000000000003
+        },
+        "LayoutDuration": {
+          "before": 0.006049,
+          "after": 0.009067,
+          "delta": 0.0030180000000000007
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008037,
+          "after": 0.014851,
+          "delta": 0.006813999999999999
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 52,
+          "after": 193,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32206188,
+          "after": 42222060,
+          "delta": 10015872
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 1529,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 175,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47661,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "repeat": 3,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "1b429e7cd2fbdf7d45d9c5f86a5e62eb72161dba91aa038956406963440037ca",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-ninth"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-1",
+            "shell-wedging"
+          ],
+          [
+            "shell-regard-3",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 396.5,
+        "domInteractive": 417.8999999994412,
+        "transferSize": 46705,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 59,
+        "y": 287
+      },
+      "drivingMs": 391.01761700000134,
+      "motion": {
+        "frameGaps": [
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045
+        ],
+        "updates": [
+          5.400000000372529,
+          6,
+          6,
+          5.7999999998137355,
+          8.5,
+          2.7000000001862645,
+          2.2999999998137355,
+          4.099999999627471,
+          2.5,
+          2.400000000372529,
+          5.900000000372529,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.634188,
+          "after": 0.713654,
+          "delta": 0.07946600000000004
+        },
+        "ScriptDuration": {
+          "before": 0.413669,
+          "after": 0.46409,
+          "delta": 0.050420999999999994
+        },
+        "LayoutDuration": {
+          "before": 0.005961,
+          "after": 0.009378,
+          "delta": 0.003416999999999999
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008797,
+          "after": 0.0172,
+          "delta": 0.008403
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 53,
+          "after": 194,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32249204,
+          "after": 42501932,
+          "delta": 10252728
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 1565,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 182,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47735,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "repeat": 1,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "577268e24bfd0496feff99d02856bdb17d5a8cc5ac4d3cacf6bc0bb48f4690c4",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 399.20000000018626,
+        "domInteractive": 419.8999999994412,
+        "transferSize": 46628,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 127,
+        "y": 133
+      },
+      "drivingMs": 391.00294900000154,
+      "motion": {
+        "frameGaps": [
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.600000000000136
+        ],
+        "updates": [
+          6.599999999627471,
+          4.800000000745058,
+          5.400000000372529,
+          4.400000000372529,
+          3,
+          2.3999999994412065,
+          2.400000000372529,
+          5.199999999254942,
+          5.2000000001862645,
+          2.2999999998137355,
+          2.2999999998137355,
+          2.599999999627471
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.63217,
+          "after": 0.701411,
+          "delta": 0.069241
+        },
+        "ScriptDuration": {
+          "before": 0.417765,
+          "after": 0.459632,
+          "delta": 0.04186699999999999
+        },
+        "LayoutDuration": {
+          "before": 0.005869,
+          "after": 0.009388,
+          "delta": 0.0035190000000000004
+        },
+        "RecalcStyleDuration": {
+          "before": 0.007857,
+          "after": 0.015891,
+          "delta": 0.008034
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 51,
+          "after": 193,
+          "delta": 142
+        },
+        "JSHeapUsedSize": {
+          "before": 32067476,
+          "after": 41874544,
+          "delta": 9807068
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 1529,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 175,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47658,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "repeat": 1,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "287b319035720281dfd644dc889305c2f44d51e00e7f3ddd07f98c3c2a9f1566",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-regard-1"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-regard-1"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-6",
+            "shell-wedging"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 387.79999999981374,
+        "domInteractive": 406.6000000005588,
+        "transferSize": 46707,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 127,
+        "y": 133
+      },
+      "drivingMs": 389.6936749999986,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045
+        ],
+        "updates": [
+          5.900000000372529,
+          5.6000000005587935,
+          3,
+          5,
+          3.2000000001862645,
+          2.5,
+          2.7000000001862645,
+          2.3999999994412065,
+          2.599999999627471,
+          2.300000000745058,
+          2.5,
+          2.2000000001862645
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.629893,
+          "after": 0.693372,
+          "delta": 0.06347899999999995
+        },
+        "ScriptDuration": {
+          "before": 0.417391,
+          "after": 0.45454,
+          "delta": 0.03714899999999999
+        },
+        "LayoutDuration": {
+          "before": 0.005676,
+          "after": 0.008928,
+          "delta": 0.0032520000000000005
+        },
+        "RecalcStyleDuration": {
+          "before": 0.009235,
+          "after": 0.01666,
+          "delta": 0.007425000000000001
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 54,
+          "after": 195,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32330036,
+          "after": 42377896,
+          "delta": 10047860
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 1565,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 182,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47737,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "repeat": 2,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "6de334dab2dfd515361a16e45890f803a96b20629836f9673aa31a7b2d8c636a",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-regard-1"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-regard-1"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-6",
+            "shell-wedging"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 388.70000000018626,
+        "domInteractive": 415.79999999981374,
+        "transferSize": 46711,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 127,
+        "y": 133
+      },
+      "drivingMs": 391.4370889999991,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991
+        ],
+        "updates": [
+          5.7000000001862645,
+          5.2999999998137355,
+          3.2000000001862645,
+          4,
+          2.8999999994412065,
+          2.599999999627471,
+          2.400000000372529,
+          2.400000000372529,
+          2.7000000001862645,
+          2.5,
+          2.5,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.657253,
+          "after": 0.720259,
+          "delta": 0.063006
+        },
+        "ScriptDuration": {
+          "before": 0.423324,
+          "after": 0.459314,
+          "delta": 0.03599000000000002
+        },
+        "LayoutDuration": {
+          "before": 0.006317,
+          "after": 0.009334,
+          "delta": 0.0030170000000000006
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008548,
+          "after": 0.015905,
+          "delta": 0.007356999999999999
+        },
+        "LayoutCount": {
+          "before": 16,
+          "after": 90,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 56,
+          "after": 197,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32342652,
+          "after": 42381976,
+          "delta": 10039324
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 1565,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 182,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47741,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "repeat": 2,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "1b545112f28ea85434464c152706854c0611d99ee4472378fba87fa66397a784",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 403,
+        "domInteractive": 423,
+        "transferSize": 46631,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 127,
+        "y": 133
+      },
+      "drivingMs": 391.5961909999969,
+      "motion": {
+        "frameGaps": [
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          16.799999999999955,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045
+        ],
+        "updates": [
+          5.900000000372529,
+          6.5,
+          3.900000000372529,
+          5.2999999998137355,
+          2.599999999627471,
+          2.2999999998137355,
+          2.2999999998137355,
+          2.5,
+          2.3999999994412065,
+          2.2000000001862645,
+          3,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.631149,
+          "after": 0.695995,
+          "delta": 0.06484600000000007
+        },
+        "ScriptDuration": {
+          "before": 0.419283,
+          "after": 0.458292,
+          "delta": 0.03900899999999996
+        },
+        "LayoutDuration": {
+          "before": 0.005364,
+          "after": 0.008485,
+          "delta": 0.0031209999999999996
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008025,
+          "after": 0.015471,
+          "delta": 0.007446000000000001
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 51,
+          "after": 193,
+          "delta": 142
+        },
+        "JSHeapUsedSize": {
+          "before": 31898328,
+          "after": 41701144,
+          "delta": 9802816
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 1529,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 175,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47661,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4390,
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "repeat": 3,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "9916fd0b9e9a5a95ccc0b7877ed1e3eca5f3cd1c655cb8d7f64c91f1c11eb4cd",
+      "markupBytes": 271038,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-wedge-left"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-regard-3"
+          ],
+          [
+            "shell-regard-6",
+            "shell-ninth"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 404.6000000005588,
+        "domInteractive": 423.29999999981374,
+        "transferSize": 46630,
+        "decodedBodySize": 271038
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17990613,
+          17990313
+        ]
+      ],
+      "points": {
+        "x": 127,
+        "y": 133
+      },
+      "drivingMs": 392.65730299999996,
+      "motion": {
+        "frameGaps": [
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.799999999999955,
+          16.5,
+          16.799999999999955,
+          16.600000000000136,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.59999999999991,
+          16.700000000000273
+        ],
+        "updates": [
+          5.699999999254942,
+          4.199999999254942,
+          3.2000000001862645,
+          4.099999999627471,
+          3.3999999994412065,
+          2.7999999998137355,
+          6,
+          2.900000000372529,
+          2.400000000372529,
+          2.199999999254942,
+          2.3999999994412065,
+          2.2999999998137355
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.664726,
+          "after": 0.730886,
+          "delta": 0.06616
+        },
+        "ScriptDuration": {
+          "before": 0.42954,
+          "after": 0.467277,
+          "delta": 0.03773700000000002
+        },
+        "LayoutDuration": {
+          "before": 0.005602,
+          "after": 0.009125,
+          "delta": 0.0035229999999999992
+        },
+        "RecalcStyleDuration": {
+          "before": 0.007647,
+          "after": 0.015595,
+          "delta": 0.007948
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 53,
+          "after": 194,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 33318616,
+          "after": 43104412,
+          "delta": 9785796
+        },
+        "Nodes": {
+          "before": 1395,
+          "after": 1529,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 175,
+          "after": 175,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47660,
+        656835,
+        14646,
+        17990488
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            265851
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    },
+    {
+      "port": 4395,
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "repeat": 3,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "status": 200,
+      "markupSha256": "0c6a4d8b620eee3c83f537532b10d14392b063473d6e82073f035ef6fe4981a6",
+      "markupBytes": 271461,
+      "packetBytes": 190977,
+      "custody": "fresh",
+      "clipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 0,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "facetCount": 1490,
+      "namedApproach": [],
+      "initialCenters": [
+        [
+          "shell-wedge-up",
+          "shell-wedge-up"
+        ],
+        [
+          "shell-wedge-down",
+          "shell-wedge-down"
+        ],
+        [
+          "shell-wedge-left",
+          "shell-regard-1"
+        ],
+        [
+          "shell-wedge-right",
+          "shell-wedge-right"
+        ]
+      ],
+      "open": {
+        "expanded": true,
+        "centers": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-regard-1"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-0",
+            "shell-regard-0"
+          ],
+          [
+            "shell-regard-1",
+            "shell-regard-1"
+          ],
+          [
+            "shell-regard-3",
+            "shell-ninth"
+          ],
+          [
+            "shell-regard-6",
+            "shell-wedging"
+          ],
+          [
+            "shell-cob",
+            "shell-ninth"
+          ]
+        ]
+      },
+      "load": {
+        "responseStart": 398.30000000074506,
+        "domInteractive": 419,
+        "transferSize": 46707,
+        "decodedBodySize": 271461
+      },
+      "scripts": [
+        [
+          "/assets/js/app.js",
+          17996543,
+          17996243
+        ]
+      ],
+      "points": {
+        "x": 127,
+        "y": 133
+      },
+      "drivingMs": 389.897950999999,
+      "motion": {
+        "frameGaps": [
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045
+        ],
+        "updates": [
+          6.099999999627471,
+          3.5,
+          3.699999999254942,
+          5.7000000001862645,
+          2.699999999254942,
+          2.5,
+          2.400000000372529,
+          2.400000000372529,
+          2.6000000005587935,
+          2.400000000372529,
+          2.400000000372529,
+          2.2000000001862645
+        ],
+        "moves": 12,
+        "longTasks": []
+      },
+      "metrics": {
+        "TaskDuration": {
+          "before": 0.625446,
+          "after": 0.689045,
+          "delta": 0.06359900000000007
+        },
+        "ScriptDuration": {
+          "before": 0.416545,
+          "after": 0.452085,
+          "delta": 0.035540000000000016
+        },
+        "LayoutDuration": {
+          "before": 0.008166,
+          "after": 0.011616,
+          "delta": 0.00345
+        },
+        "RecalcStyleDuration": {
+          "before": 0.008245,
+          "after": 0.015866,
+          "delta": 0.007621000000000001
+        },
+        "LayoutCount": {
+          "before": 15,
+          "after": 89,
+          "delta": 74
+        },
+        "RecalcStyleCount": {
+          "before": 53,
+          "after": 194,
+          "delta": 141
+        },
+        "JSHeapUsedSize": {
+          "before": 32199412,
+          "after": 42228372,
+          "delta": 10028960
+        },
+        "Nodes": {
+          "before": 1431,
+          "after": 1565,
+          "delta": 134
+        },
+        "JSEventListeners": {
+          "before": 182,
+          "after": 182,
+          "delta": 0
+        }
+      },
+      "httpTransfers": [
+        47737,
+        657811,
+        14646,
+        17996418
+      ],
+      "webSocket": {
+        "incoming": [
+          [
+            "phx_reply",
+            266302
+          ],
+          [
+            "phx_reply",
+            63
+          ]
+        ],
+        "outgoing": [
+          [
+            "phx_join",
+            989
+          ],
+          [
+            "heartbeat",
+            36
+          ]
+        ]
+      },
+      "guards": {
+        "httpDenied": [],
+        "eventDenied": [],
+        "errors": []
+      },
+      "sameViewAndCOBAfterEscape": true
+    }
+  ]
+}
