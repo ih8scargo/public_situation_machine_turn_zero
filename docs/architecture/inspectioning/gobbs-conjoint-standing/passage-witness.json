@@ -1,0 +1,470 @@
+{
+  "build": "e45db0bc7cec2a9cff22ddccb3e6c1c46237e554",
+  "viewports": [
+    {
+      "dimensions": [
+        1180,
+        920
+      ],
+      "exactReturn": true,
+      "groundward": {
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true
+      }
+    },
+    {
+      "dimensions": [
+        820,
+        1180
+      ],
+      "exactReturn": true,
+      "groundward": {}
+    },
+    {
+      "dimensions": [
+        390,
+        844
+      ],
+      "exactReturn": true,
+      "groundward": {
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true
+      }
+    },
+    {
+      "dimensions": [
+        844,
+        390
+      ],
+      "exactReturn": true,
+      "groundward": {}
+    }
+  ],
+  "selected": "snail-radial-arc-v1/24",
+  "pocket": "rooming:pretend/01/pocketing/01",
+  "same_door": {
+    "floorSource": "responsive-registration.json#/floor/0",
+    "id": "ROOMING/01",
+    "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+  },
+  "trial_mouth": {
+    "a": [
+      [
+        3.017589938618257,
+        6,
+        -2.179417373906224
+      ],
+      [
+        2.8276186015410785,
+        6,
+        -1.947230184145228
+      ],
+      [
+        2.982410061381743,
+        6,
+        -1.8205826260937756
+      ],
+      [
+        3.1723813984589215,
+        6,
+        -2.052769815854772
+      ]
+    ],
+    "b": [
+      [
+        6.017589938618257,
+        2.8405826260937754,
+        -5.6
+      ],
+      [
+        5.8276186015410785,
+        3.0727698158547714,
+        -5.6
+      ],
+      [
+        5.982410061381743,
+        3.1994173739062237,
+        -5.6
+      ],
+      [
+        6.1723813984589215,
+        2.9672301841452278,
+        -5.6
+      ]
+    ],
+    "residual": 2.220446049250313e-16,
+    "returned": [
+      [
+        3.017589938618257,
+        6,
+        -2.179417373906224
+      ],
+      [
+        2.8276186015410785,
+        6,
+        -1.9472301841452282
+      ],
+      [
+        2.982410061381743,
+        6,
+        -1.8205826260937759
+      ],
+      [
+        3.1723813984589215,
+        6,
+        -2.052769815854772
+      ]
+    ]
+  },
+  "passage": {
+    "light": {
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+      "fixed": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "upper": {
+          "signed": -0.2691058017993423,
+          "parameter": -8.955585438462629,
+          "point": [
+            5.875073149709096,
+            6.04,
+            -9.131934882266684
+          ],
+          "inside": false,
+          "uv": [
+            -23.96806009240954,
+            -10.955134175721966
+          ]
+        },
+        "lower": {
+          "signed": -0.2691058017993423,
+          "parameter": -8.658304594032334,
+          "point": [
+            5.779635036855682,
+            5.96,
+            -8.861995135137498
+          ],
+          "inside": false,
+          "uv": [
+            -23.07020390132503,
+            -10.469779051173969
+          ]
+        },
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "forward_inside": false
+      },
+      "shared": {
+        "signed": -0.2691058017993423,
+        "parameter": -8.80694501624748,
+        "point": [
+          5.827354093282389,
+          6,
+          -8.996965008702091
+        ],
+        "inside": false,
+        "uv": [
+          -23.519131996867287,
+          -10.712456613447968
+        ]
+      },
+      "aimed": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "upper": {
+          "signed": 0.9213424055135496,
+          "parameter": 2.615748483493152,
+          "point": [
+            3,
+            6.04,
+            -2.0168776371308015
+          ],
+          "inside": true,
+          "uv": [
+            0.45645809849770314,
+            0.4465622117926355
+          ]
+        },
+        "lower": {
+          "signed": 0.9213424055135496,
+          "parameter": 2.528918658314956,
+          "point": [
+            3,
+            5.96,
+            -1.9831223628691983
+          ],
+          "inside": true,
+          "uv": [
+            0.5435419015022959,
+            0.5534377882073624
+          ]
+        },
+        "direction": [
+          0,
+          0.9213424055135496,
+          -0.3887520698369408
+        ],
+        "forward_inside": true
+      },
+      "installed_scan": null
+    },
+    "support": {
+      "collar_span": 0.04640000000000001,
+      "installed_face": null,
+      "stock_candidates": [
+        {
+          "id": "cb:monitor",
+          "revision": "a88eb119656f5fcb96f46c367ea7b78d5ee647c39a72c56f709ded42e622bc6a",
+          "bound_separation": 2.7648798670599537
+        },
+        {
+          "id": "cb:glass",
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+          "bound_separation": 3.000238411825422
+        },
+        {
+          "id": "cb:table",
+          "revision": "9fbdd69c6e0a11e359936e74255daa6718e92f8a2ab532a48bdaa037a831457a",
+          "bound_separation": 3.2031050556996035
+        },
+        {
+          "id": "cb:seat-back",
+          "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698",
+          "bound_separation": 4.35242082696908
+        },
+        {
+          "id": "cb:seat",
+          "revision": "78efce1f32e6dd30ec8d5f756f8d8e473a6a4e7879fccb570eb31fd6399efe9a",
+          "bound_separation": 4.877626492461577
+        },
+        {
+          "id": "cb:square-axle",
+          "revision": "8fafe992bf9f7abd76c28dc3227d74f3058b50c5cb57d2ab4bc588c503cdcc2a",
+          "bound_separation": 5.0691647435274705
+        }
+      ]
+    },
+    "survey": {
+      "face": [
+        [
+          6.294243704427226,
+          0,
+          0.23795590084880286
+        ],
+        [
+          6.826163448243326,
+          0,
+          -0.41216823048198653
+        ],
+        [
+          6.826163448243326,
+          2.05,
+          -0.41216823048198653
+        ],
+        [
+          6.294243704427226,
+          2.05,
+          0.23795590084880286
+        ]
+      ],
+      "threshold": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      "inlet_axis_incidence": null,
+      "inlet_rise": 4.37
+    }
+  },
+  "sequences": [
+    {
+      "arrangement": "alongside",
+      "standing": {
+        "address": "snail-radial-arc-v1/12",
+        "source": "coil-candidate-1:segment-0",
+        "interval": [
+          0,
+          0.11406587829513269
+        ],
+        "pose": null
+      },
+      "incoming": {
+        "address": "snail-radial-arc-v1/24",
+        "source": "coil-candidate-2:segment-0",
+        "direction": "UP FROM DOWN UNDER FROM HERE · THROUGHBY Projectioning TOWARD HERE",
+        "interval": [
+          0.22813175659026538,
+          0.11406587829513269
+        ]
+      },
+      "sweep": {
+        "bounds": [
+          [
+            2.9574588591223225,
+            3.0662606737810143
+          ],
+          [
+            5.806931300917896,
+            6.193068699082104
+          ],
+          [
+            -2.0896113633834985,
+            -1.9176497181175232
+          ]
+        ],
+        "travel": [
+          -0.19306869908210353,
+          0.04
+        ],
+        "nearest_stock": {
+          "id": "cb:monitor",
+          "bound_separation": 2.666183144182094
+        },
+        "bore_margins": [
+          0.06834310678575548,
+          0.008582058108821664
+        ],
+        "installed_standing_clear": null
+      },
+      "trial_neighbour": {
+        "offset": [
+          -1.3374253673305265,
+          0,
+          -1.0942571187249763
+        ],
+        "parent": null,
+        "contact_interval": null,
+        "incoming_pocket": "rooming:pretend/01/pocketing/02",
+        "installed_clear": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/01",
+        "translation_clear": true
+      },
+      "installed_support": null,
+      "same_door_qualified": false,
+      "receipt": null
+    },
+    {
+      "arrangement": "within",
+      "standing": {
+        "address": "snail-radial-arc-v1/12",
+        "source": "coil-candidate-1:segment-0",
+        "interval": [
+          0,
+          0.11406587829513269
+        ],
+        "pose": null
+      },
+      "incoming": {
+        "address": "snail-radial-arc-v1/24",
+        "source": "coil-candidate-2:segment-0",
+        "direction": "UP FROM DOWN UNDER FROM HERE · THROUGHBY Projectioning TOWARD HERE",
+        "interval": [
+          0.22813175659026538,
+          0.11406587829513269
+        ]
+      },
+      "sweep": {
+        "bounds": [
+          [
+            2.9574588591223225,
+            3.0662606737810143
+          ],
+          [
+            5.806931300917896,
+            6.193068699082104
+          ],
+          [
+            -2.0896113633834985,
+            -1.9176497181175232
+          ]
+        ],
+        "travel": [
+          -0.19306869908210353,
+          0.04
+        ],
+        "nearest_stock": {
+          "id": "cb:monitor",
+          "bound_separation": 2.666183144182094
+        },
+        "bore_margins": [
+          0.06834310678575548,
+          0.008582058108821664
+        ],
+        "installed_standing_clear": null
+      },
+      "trial_neighbour": {
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "rooming:pretend/01/pocketing/01",
+        "contact_interval": [
+          -0.15306870008210352,
+          0.04
+        ],
+        "incoming_pocket": null,
+        "installed_clear": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/01",
+        "translation_clear": false
+      },
+      "installed_support": null,
+      "same_door_qualified": false,
+      "receipt": null
+    }
+  ],
+  "centered": [
+    {
+      "address": "snail-radial-arc-v1/12",
+      "margins": [
+        0.06540667128785102,
+        0.015406671287851129
+      ],
+      "centered_clear": true
+    },
+    {
+      "address": "snail-radial-arc-v1/24",
+      "margins": [
+        0.06834310678575548,
+        0.008582058108821664
+      ],
+      "centered_clear": true
+    }
+  ],
+  "offset_margin": -0.024593328712148865,
+  "offset_refusal": "The first carrier shifted 0.04 along the receiving V axis interferes with both collars (margin -0.024593).",
+  "coincident_refusal": "Coincident Footings occupy the shared section at coil-candidate-1:segment-0 and coil-candidate-2:segment-0.",
+  "final_half_light": {
+    "signed": -0.9902924952170343,
+    "parameter": -1.0661350765809785,
+    "point": [
+      3,
+      2.647724543940509,
+      -0.5855377822533793
+    ],
+    "inside": true,
+    "uv": [
+      0.5,
+      0.9374499871650718
+    ]
+  },
+  "entry_refusal": "Successor entry remains held at the outer-stock mount. Same-Door support and forward Light require qualification before a separately issued RE-STEP.",
+  "exact_on_on_return": true
+}

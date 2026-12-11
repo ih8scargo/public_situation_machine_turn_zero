@@ -1,0 +1,9 @@
+M	assets/js/at-rest-aperture.js
+M	assets/js/at-rest-recursive.js
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_encompassing.ex
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex
+A	lib/public_situation_machine_turn_zero/architecture/footing_passage.ex
+A	lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex
+M	test/browser/thirty_second_recursive.mjs
+M	test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs

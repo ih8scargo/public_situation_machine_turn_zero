@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 378" role="img" aria-labelledby="title desc">
+  <title id="title">ROOMING/01 collar Light and Footing translation</title>
+  <desc id="desc">The fixed Light meets both collar planes behind its origin. A separate aimed comparison meets both forward. Alongside prepared occupancy clears the straight translation. From Within contacts across most of the same interval.</desc>
+  <rect width="760" height="378" fill="#fbfaf6"/>
+  <g fill="#23332f" font-family="system-ui,sans-serif" font-size="14">
+    <text x="28" y="36" font-size="19" font-weight="600">Independent Light · signed incidence</text>
+    <text x="28" y="74">Filed direction</text>
+    <text x="28" y="113">Aimed comparison</text>
+    <text x="187" y="78" fill="#822e26">−8.955585 → −8.658305</text>
+    <text x="525" y="119" fill="#376b5b">+2.528919 → +2.615748</text>
+    <text x="458" y="153" text-anchor="middle">origin · t=0</text>
+    <text x="28" y="208" font-size="19" font-weight="600">Prepared neighbour · axial translation</text>
+    <text x="28" y="255">ALONGSIDE WITH</text>
+    <text x="28" y="300">FROM WITHIN</text>
+    <text x="205" y="341" text-anchor="middle">−.193069</text>
+    <text x="291" y="341" text-anchor="middle">−.153069</text>
+    <text x="715" y="341" text-anchor="middle">+.040000</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path d="M182 88H722M182 128H722" stroke="#d5d7d0"/>
+    <path d="M458 60V137" stroke="#7b8983" stroke-dasharray="4 4"/>
+    <path d="M234.11 88H241.54" stroke="#a84438" stroke-width="7"/>
+    <path d="M521.22 128H523.39" stroke="#427b67" stroke-width="7"/>
+    <path d="M205 250H715M205 294H715" stroke="#d5d7d0" stroke-width="6" stroke-linecap="round"/>
+    <path d="M205 250H715" stroke="#427b67" stroke-width="6" stroke-linecap="round"/>
+    <path d="M291 294H715" stroke="#a84438" stroke-width="6" stroke-linecap="round"/>
+    <path d="M205 305V322M291 305V322M715 305V322" stroke="#7b8983"/>
+  </g>
+</svg>
