@@ -48,6 +48,12 @@ The connected record counts projected mesh vertex occurrences, including shared 
 | AC-13, AC-19, AC-22, AC-23, AC-27, AC-28, AC-29, AC-53 | Native EIGHT, TWO Squares and cited underside line-art were read in the active shell. The negative cross-stock movement probe and clear beside-Floor control distinguish collision from display. | Joining of the two computers, Seat-back HERE, WAISTBAND, Gallery Door and Flooring. Distinct receiver, Eye/Light and native ROOMING remain separately qualified. |
 | AC-15, AC-16, AC-20, AC-50, AC-54 | The exact candidate served through 4390, including after a real service stop/start. Read-only Groundward and Cabinet comparison matched across cutover and browser replay. | Authentic Human browser re-entry, an acquired Cabinet File and a candidate workstation power cycle remain unwitnessed. Consequential boundaries and inherited Refusals remain in their original scope. |
 
+### Hallway cross-reference
+
+Bill’s independently published Hallway also names AC-31 for a nominated transverse material receiver, AC-42 for the oblique Table and body comparison, and AC-49 for protected root language and source identities. This candidate changes the screen-plane Regarding offset and underside outreading. The material receiver, fitted Table/body support, and any further adjudication of source terminology remain under their existing AC offices. [Independent Hallway Standing][hallway-standing]
+
+The affected-entry audit above was composed before editing the appliance and was committed with the executable. This Return has connected served evidence. The separate machine-readable entry commit and the hosted Hallway release lane remain open for the published structural checker. Bill’s independent Verification retains its own authority. [Hallway entry and Return procedure][hallway-records]
+
 ## Startup and verification
 
 After shutdown, sign into the same Linux account. The enabled user services `psm-appliance-shell.service` and `psm-ordinary-appliance.service` start the two private listeners using the existing private environment. On this returning host 4390 had recovered the antecedent at login and 4351 was initially down. The ordinary listener was restored to `310f4240c4fb4b4e8b41c22e0843ba175f4aeb08` with the same custody and given its own login-enabled service. That same ordinary process served throughout the 4390 candidate stop/start. The new 4390 runtime is a detached checkout of the candidate. The preceding 177ce139 checkout remains in place for authorized rollback. [Service witness](evidence/service.json)
@@ -68,3 +74,5 @@ The repository ExUnit suite reported 527 tests with zero failures and one skip. 
 
 [antecedent]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/177ce13950680a8aa766a2bebfcdbe81f02cd505
 [register]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f99d1aad0be2154a1a13b295d3d1047adbadd65e/docs/engineering/bill-fifteen/thirty-second-compose-menting/constructioning-continuity/register.md
+[hallway-standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/274c1dae20c9cd103d7d7d70617a879af40d001b/docs/engineering/hardening-appliance-hallway/standing.md
+[hallway-records]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/274c1dae20c9cd103d7d7d70617a879af40d001b/docs/engineering/hardening-appliance-hallway/records.md
