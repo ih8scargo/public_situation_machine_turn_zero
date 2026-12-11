@@ -1,0 +1,146 @@
+{
+  "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "shift": [
+        42,
+        56
+      ],
+      "cobPixelDelta": [
+        42,
+        56
+      ],
+      "cameraEqual": true,
+      "inversePurchaseEqual": true,
+      "cancellationExact": true,
+      "railBack": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 0,
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0
+      },
+      "lowerHit": {
+        "clearancePx": 41.96875,
+        "heightPx": 29.6875
+      },
+      "exactReturn": true,
+      "centerIndependent": true,
+      "resized": [
+        760,
+        410
+      ],
+      "fontScale": 1.5,
+      "standingEqual": true,
+      "sourceEqual": true,
+      "writes": [],
+      "operations": [],
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "shift": [
+        42,
+        56
+      ],
+      "cobPixelDelta": [
+        42.00000000000003,
+        56
+      ],
+      "cameraEqual": true,
+      "inversePurchaseEqual": true,
+      "cancellationExact": true,
+      "railBack": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 0,
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0
+      },
+      "lowerHit": {
+        "clearancePx": 7.90625,
+        "heightPx": 44
+      },
+      "exactReturn": true,
+      "centerIndependent": true,
+      "resized": [
+        760,
+        410
+      ],
+      "fontScale": 1.5,
+      "standingEqual": true,
+      "sourceEqual": true,
+      "writes": [],
+      "operations": [],
+      "errors": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "shift": [
+        42,
+        56
+      ],
+      "cobPixelDelta": [
+        42.00000000000006,
+        56
+      ],
+      "cameraEqual": true,
+      "inversePurchaseEqual": true,
+      "cancellationExact": true,
+      "railBack": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 0,
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0
+      },
+      "lowerHit": {
+        "clearancePx": 7.8125,
+        "heightPx": 44
+      },
+      "exactReturn": true,
+      "centerIndependent": true,
+      "resized": [
+        760,
+        410
+      ],
+      "fontScale": 1.5,
+      "standingEqual": true,
+      "sourceEqual": true,
+      "writes": [],
+      "operations": [],
+      "errors": []
+    }
+  ]
+}

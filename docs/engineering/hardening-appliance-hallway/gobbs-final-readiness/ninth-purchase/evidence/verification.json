@@ -1,0 +1,55 @@
+{
+  "served_and_rendered": {
+    "http://127.0.0.1:4395/machine/at-rest": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+    "http://127.0.0.1:4390/machine/at-rest": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+    "http://127.0.0.1:4351/machine": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08"
+  },
+  "accepted_processes_unchanged": true,
+  "inherited_exact_browser_replays": {
+    "appliance_shell_navigation": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "appliance_shell": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "appliance_shell_wedging_needle": [
+      [
+        1280,
+        900
+      ],
+      [
+        390,
+        844
+      ]
+    ]
+  },
+  "exunit": {
+    "tests": 529,
+    "failures": 0,
+    "skips": 1
+  },
+  "node": {
+    "tests": 270,
+    "failures": 0
+  },
+  "precommit": {
+    "result": "failed",
+    "assertion": "Bill Fourteenth’s seated section matches its exact source inventory."
+  },
+  "hosted_exact_candidate": "unexecuted",
+  "physical_touch_and_authentic_owner": "unexecuted"
+}
