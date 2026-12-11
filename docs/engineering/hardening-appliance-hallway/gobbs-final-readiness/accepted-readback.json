@@ -1,0 +1,47 @@
+{
+  "entrances": [
+    {
+      "route": "http://127.0.0.1:4390/machine/at-rest",
+      "status": 200,
+      "rendered_build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+    },
+    {
+      "route": "http://127.0.0.1:4351/machine",
+      "status": 200,
+      "rendered_build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08"
+    }
+  ],
+  "same_managed_processes": true,
+  "shell_replay": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "mouse and keyboard",
+      "elections": 12,
+      "exact_return": true,
+      "standing_equal": true,
+      "state_changing_http_requests": 0,
+      "liveview_operations": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "elections": 12,
+      "exact_return": true,
+      "standing_equal": true,
+      "state_changing_http_requests": 0,
+      "liveview_operations": 0
+    }
+  ],
+  "hallway_scope": "entry only",
+  "closed_historical_inventory_path_counts": {
+    "seat": 20,
+    "engineering_succession": 3
+  },
+  "closed_twentieth_c_inventory_equal": true
+}
