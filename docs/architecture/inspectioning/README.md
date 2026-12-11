@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Re-Treading the refused appliance shell](gobbs-appliance-shell/retreading/README.md) records the requirement crosswalk and the recovered direct Viewing and Rail Purchase.
+
 [Gobs · Inaugural appliance shell](gobbs-appliance-shell/README.md) files the private entrance, four Card Regardings, signed NINTH correction and connected witnesses.
 
 [Bill Fourteenth’s first seated section](gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.

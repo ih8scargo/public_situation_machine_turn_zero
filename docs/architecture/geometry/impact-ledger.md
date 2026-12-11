@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Gobs · Re-Treading the refused appliance shell](../inspectioning/gobbs-appliance-shell/retreading/README.md) records the requirement crosswalk and the recovered direct Viewing and Rail Purchase.
+
 [Inaugural appliance shell](../inspectioning/gobbs-appliance-shell/README.md) records the derived EIGHT cut, native A/B, mounted NINTH origin and preserved physical qualifications.
 
 [Bill Fourteenth’s first seated section](../inspectioning/gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.
