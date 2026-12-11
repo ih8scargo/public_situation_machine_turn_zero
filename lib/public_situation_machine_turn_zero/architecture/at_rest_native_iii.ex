@@ -85,6 +85,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     end
   end
 
+  def operate(owner, cards, %{lock: nil} = local, %{"action" => "default-lock"}, selected) do
+    with %{"id" => ^selected} <- InauguralComingAboard.elected_rooming(cards),
+         {:ok, prepared} <-
+           operate(owner, cards, local, %{"action" => "pocket", "address" => [0, 0]}, selected) do
+      operate(owner, cards, prepared, %{"action" => "lock"}, selected)
+    else
+      _ -> {:error, "Touch the HERE Square of the current signed ROOMING."}
+    end
+  end
+
   def operate(
         _owner,
         cards,

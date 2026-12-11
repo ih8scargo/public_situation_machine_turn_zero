@@ -306,6 +306,7 @@ export class RecursiveRegarding {
     return {mode: "framing", section: this.section, source, side: this.side, volumes, divisions,
       corner: corner && {location: corner.location, office: corner.office, point: corner[this.side.toLowerCase()]},
       chronology, seat: this.seat ? seat : null, purchasing, table, gauge,
+      seventh: this.source.seventh[this.side],
       status: this.seat ? this.seatRefusal ?? (this.seatReading
         ? `HERE-HERE · Pocketing ${receiver.ordinal} · signed Seat depth ${receiver.signed_seat_depth.toFixed(3)}. ` +
           `Flat diagonal √2 · finite Seat chord ${seat.seat_chord.toFixed(6)}. ` +

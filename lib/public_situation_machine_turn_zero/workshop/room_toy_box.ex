@@ -16,6 +16,17 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
   @views ~w(flat left right oblique two five ground field)
   @movements ~w(room wedging pinning stands)
   def contract, do: "geometry-table-2026-11-16.v11"
+
+  def body_bearing do
+    %{
+      endpoints: [@minimum, @maximum],
+      delta: [6, 6, 6],
+      length: 6 * :math.sqrt(3),
+      elevation: 35.264389682754654,
+      flat_appearance: 45
+    }
+  end
+
   def views, do: @views
   def movements, do: @movements
   def origin, do: @minimum
@@ -660,13 +671,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
       ],
       containment: containment,
       clearance: clearance,
-      body_bearing: %{
-        endpoints: [@minimum, @maximum],
-        delta: [6, 6, 6],
-        length: 6 * :math.sqrt(3),
-        elevation: 35.264389682754654,
-        flat_appearance: 45
-      },
+      body_bearing: body_bearing(),
       foundation: %{
         reference_band_y: [-0.4, 0],
         status: :inherited_Groundward_interface_not_ROOM_enlargement

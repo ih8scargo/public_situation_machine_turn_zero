@@ -335,6 +335,31 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  defp card_evidence(_, scope, lanes, :ft, "ordinary_text", %{"draft_source" => selected} = data) do
+    lane = lanes[scope]
+    existing = get_in(lane, ["cardMotor", "furnishing_surface", "draftSource"])
+    source = selected || existing
+
+    case source do
+      nil ->
+        {:ok, data}
+
+      %{"descriptor" => %{"id" => id} = descriptor, "path" => path}
+      when is_list(path) and length(path) <= 4 ->
+        turn = get_in(TheatreStanding.current_turn(lane["cardMotor"]), ["index"]) || 0
+
+        with {:ok, %{} = folder} <- resource_path(scope, lane["folder"]["id"], path),
+             {:ok, ^descriptor} <- resource_selection(scope, folder, id, turn, []) do
+          {:ok, Map.put(data, "draft_source", source)}
+        else
+          _ -> {:error, "The selected File or its originating revision no longer agrees."}
+        end
+
+      _ ->
+        {:error, "Elect an exact originating File for this Stringing."}
+    end
+  end
+
   defp card_evidence(id, scope, lanes, :ft, operation, data)
        when operation in ["stage_seventh", "surface_open"] do
     with {:ok, data} <- ordinary_resource_evidence(scope, lanes[scope], operation, data) do
@@ -353,7 +378,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp card_evidence(_, _, _, _, _, data), do: {:ok, Map.delete(data, "ordinary_source")}
+  defp card_evidence(_, _, _, _, _, data),
+    do: {:ok, Map.drop(data, ~w(ordinary_source draft_source))}
 
   defp ordinary_resource_evidence(
          scope,

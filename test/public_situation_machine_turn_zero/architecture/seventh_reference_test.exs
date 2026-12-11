@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest do
     FiniteRibbonClosure,
     FurnishingSurface,
     ResponsiveApproach,
+    SeventhReference,
     StandingLandinging,
     TheatreStanding,
     UpstandingRegarding
@@ -17,6 +18,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest do
   alias PublicSituationMachineTurnZeroWeb.Endpoint
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, scale: 2]
+
+  test "reciprocal ZERO recovers the ordered reference and preserves the material remainder" do
+    %{"A" => a, "B" => b} = SeventhReference.registered_zero(CardMotor.initial())
+    assert a.zero.qualified && b.zero.qualified
+    assert b.zero.residual < 1.0e-12
+    assert a.cubical.up == [0, 1, 0]
+    assert b.cubical.up == [0, 0, -1]
+    assert_in_delta a.cubical.elevation, 35.264389682754654, 1.0e-12
+    assert_in_delta a.remainder["available"], 0.13896390092121758, 1.0e-12
+    assert b.remainder == a.remainder
+
+    native = a.bar.points
+    refute SeventhReference.ordered_zero(0, Enum.reverse(native), native).qualified
+    refute SeventhReference.ordered_zero(1, native, native).qualified
+    displaced = List.update_at(native, 0, fn [x, y, z] -> [x + 0.01, y, z] end)
+    refute SeventhReference.ordered_zero(0, displaced, native).qualified
+  end
 
   test "all EIGHT cells expose opposing local charts and stable reciprocal interfaces" do
     cells = CageCensus.inventory()

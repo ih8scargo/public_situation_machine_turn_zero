@@ -100,6 +100,7 @@ defmodule PublicSituationMachineTurnZeroWeb.NinthPerchGroundwardTest do
     assert found.folder == Map.take(folder, ~w(id label))
     assert found.file == Map.take(file, ~w(reference material turn digest))
     assert standing.turn == 1
+    assert found.file_status == :verified
     refute Map.has_key?(found.file, "text")
     assert has_element?(view, "#at-rest-groundward-open")
 
@@ -180,6 +181,16 @@ defmodule PublicSituationMachineTurnZeroWeb.NinthPerchGroundwardTest do
     render_hook(view, "at-rest-regard", %{"address" => "here"})
     render_hook(view, "at-rest-groundward", election)
     assert_reply view, %{refusal: "The signed NINTH Reading has changed."}
+
+    System.delete_env("PSM_GROUNDWARD_CABINET_ROOT")
+    render_hook(view, "at-rest-regard", %{"address" => "ninth-perch"})
+
+    assert_reply view, %{
+      context: %{
+        standing: %{turn: 1},
+        selected: %{groundward: %{file: nil, file_status: :unavailable}}
+      }
+    }
 
     assert {:ok, ^stored} = Grounding.read(owner)
   end

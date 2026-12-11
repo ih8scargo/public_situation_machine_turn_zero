@@ -26,6 +26,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     %{
       draft: draft,
       draft_revision: FurnishingSurface.digest(draft),
+      draft_source: get_in(FurnishingSurface.read(cards), ["draftSource", "descriptor"]),
       eligible: authorized?(cards, holding),
       turn: turn && turn["index"],
       pocket: receipt && receipt.pocket,
@@ -45,7 +46,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     }
   end
 
-  def save(owner, cards, %{"text" => text, "occasion" => occasion})
+  def save(owner, cards, %{"text" => text, "occasion" => occasion} = params)
       when is_binary(text) and byte_size(text) <= 4096 do
     with {:ok, %{"folder" => %{"id" => holding}}} <- Grounding.read(owner),
          true <- authorized?(cards, holding),
@@ -59,7 +60,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
           "turn" => to_string(SeatEqualization.read(cards)["turn"]),
           "expected_holding" => holding,
           "expected_sequence" => cards["sequence"],
-          "expected_occasion" => occasion
+          "expected_occasion" => occasion,
+          "draft_source" => params["draft_source"]
         },
         cards
       )

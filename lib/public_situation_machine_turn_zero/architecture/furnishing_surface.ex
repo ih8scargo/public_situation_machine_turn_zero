@@ -110,6 +110,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         |> Map.put("square", square)
         |> Map.put_new_lazy("workingTable", fn -> ordinary_table(cards) end)
         |> bind_ordinary_draft(cards, state["text"])
+        |> bind_draft_source(data)
 
       furnished = store(cards, next)
 
@@ -135,6 +136,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_draft(_, _),
     do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
+
+  defp bind_draft_source(%{"text" => text} = state, data) do
+    cond do
+      not semantical?(text) -> Map.delete(state, "draftSource")
+      is_map(data["draft_source"]) -> Map.put(state, "draftSource", data["draft_source"])
+      true -> state
+    end
+  end
 
   defp bind_ordinary_draft(%{"text" => text} = state, _, text), do: state
 
@@ -223,7 +232,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     value =
       {turn, cards["sequence"], get_in(cards, ["piece", "id"]), digest(surface["text"]),
        surface["prospect"], surface["regardings"], surface["clasp"], surface["draftRegion"],
-       surface["interpolation"]}
+       surface["interpolation"], surface["draftSource"]}
 
     :crypto.hash(:sha256, :erlang.term_to_binary(value)) |> Base.url_encode64(padding: false)
   end
@@ -786,6 +795,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
           "image" => nil,
           "fourElection" => nil,
           "draftRegion" => nil,
+          "draftSource" => nil,
           "prospect" => nil,
           "clasp" => nil,
           "interpolation" => nil

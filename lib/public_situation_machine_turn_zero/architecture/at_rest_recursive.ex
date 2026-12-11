@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     Computatorium,
     NinthPerch,
     ProjectioningManifold,
+    SeventhReference,
     TraversalingPurchase
   }
 
@@ -39,6 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       ninth: [perch.origin, perch.eighth_reference],
       five: sources["reciprocal-five"].registration.reciprocal_five,
       purchasing: AtRestTableGauge.flats(),
+      seventh: SeventhReference.registered_zero(cards),
       gauge: AtRestTableGauge.gauge(),
       corners: corners(reference["here"]["corners"]),
       chronology: chronology(cards),

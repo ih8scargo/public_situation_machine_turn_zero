@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
     EmbodiedRegarding,
     FurnishingSurface,
     ProjectioningManifold,
+    ResponsiveApproach,
     SheetAugmentation,
     TheatreStanding,
     TransverseRegarding,
@@ -20,10 +21,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
-  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, RoomToyBox}
 
   @source "d5b92a090f9445bc3e6ed4582a6ef26dc2ef038f"
   @appointment "twenty-sixth-seven-re-referencing.md"
+  @native_inverse_tolerance 1.0e-9
 
   @composition Path.expand(
                  "../../../docs/architecture/inspectioning/one-working-machine/composition.json",
@@ -122,7 +124,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
         "returning" => curve.returning,
         "source" => curve.source,
         "axisSource" => curve.axis_source,
-        "zeroReproducesReference" => curve.station == 0 && native_path == base_path,
+        "zeroReproducesReference" =>
+          ordered_zero(curve.station, native_path, base_path).qualified,
         "grip" => arm.grip,
         "order" => fold["order"],
         "signedNormal" => fold["signedNormal"],
@@ -150,6 +153,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
         ),
       "inscriptionAncestry" => inscription("THE PUBLIC SITUATION MACHINE"),
       "additionalU" => %{"office" => "U · ZERO WITH BEARINGING", "signedBarCorrespondence" => nil}
+    }
+  end
+
+  def registered_zero(cards) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    reference = Computatorium.reference()
+    base = Enum.map(proposal["wedgings"], & &1["center"])
+    arc = Bearingings.arc(base, "A")
+    cubical = RoomToyBox.body_bearing()
+
+    Map.new(["A", "B"], fn face ->
+      approach =
+        cards
+        |> get_in(["native", face])
+        |> ResponsiveApproach.restore()
+        |> ResponsiveApproach.command("bar-regarding", %{"station" => "0"})
+
+      curve = TransverseRegarding.locked_curve(reference, approach, proposal, face)
+      returned = Enum.map(curve.approaching, &CardRelationings.native_point(&1, face))
+      zero = ordered_zero(curve.station, returned, base)
+      point = &CardRelationings.point(&1, face)
+      up = sub(point.([0, 1, 0]), point.([0, 0, 0]))
+      endpoints = Enum.map(cubical.endpoints, point)
+
+      {face,
+       %{
+         zero: zero,
+         bar: %{source: curve.source, points: curve.approaching, inverse: returned},
+         cubical: %{
+           source: "room-from-axle-v1",
+           endpoints: endpoints,
+           up: up,
+           horizontal_run: 6 * :math.sqrt(2),
+           length: cubical.length,
+           elevation: cubical.elevation,
+           flat_appearance: cubical.flat_appearance,
+           differential: cubical.flat_appearance - cubical.elevation
+         },
+         remainder: AnchoredProjectioning.variance(arc["developed"], arc["chord"], nil)
+       }}
+    end)
+  end
+
+  def ordered_zero(station, returned, reference) do
+    residual =
+      if length(returned) == length(reference) and length(reference) > 1 do
+        returned
+        |> Enum.zip_with(reference, &norm(sub(&1, &2)))
+        |> Enum.max()
+      end
+
+    %{
+      station: station,
+      residual: residual,
+      qualified: station == 0 and is_number(residual) and residual <= @native_inverse_tolerance
     }
   end
 

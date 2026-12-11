@@ -216,19 +216,20 @@ class Aperture {
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
-    const groundward = this.element("groundward")
     this.listen(this.element("groundward-open"), "click", () => this.readGroundward("open"))
-    this.listen(this.element("groundward-return"), "click", () => this.readGroundward("return"))
+    this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
+    this.listen(this.element("groundward-use"), "click", () => this.readGroundward("use-for-stringing"))
     this.listen(this.element("groundward-entries"), "click", event => {
       const control = event.target.closest("button[data-resource]")
       if (control) this.readGroundward(control.dataset.resource, control.dataset)
     })
-    this.listen(groundward, "keydown", event => {
-      if (event.key === "Escape") {
+    this.listen(root, "keydown", event => {
+      if (event.key === "Escape" && this.groundwardBrowse) {
         event.preventDefault()
-        this.readGroundward("return")
+        event.stopPropagation()
+        this.cancelGroundward()
       }
-    })
+    }, {capture: true})
     this.listen(this.element("saved-list"), "click", event => {
       const address = event.target.closest("button[data-reopen]")?.dataset.reopen
       if (!address) return
@@ -248,6 +249,11 @@ class Aperture {
     this.listen(this.element("closure-letter"), "change", event =>
       this.requestOnOn("closure", {action: "letter", value: Number(event.target.value)}))
     const pedal = this.element("furnishing-pedal")
+    for (const type of ["keydown", "keyup"]) this.listen(pedal, type, event => {
+      if (![" ", "Enter"].includes(event.key)) return
+      event.preventDefault()
+      if (type === "keydown" && !event.repeat) this.furnishingAction("furnishing-pedal")
+    })
     for (const type of ["pointerdown", "pointerup", "pointercancel", "lostpointercapture"])
       this.listen(pedal, type, event => this.furnishingPedal(event, pedal))
     const panel = this.element("current")
@@ -320,6 +326,7 @@ class Aperture {
     const request = this.contextRequest = {}
     const params = restore && this.selected
       ? {restore: this.selected, source: this.things.get(this.selected).source} : {}
+    if (restore) params.reset_groundward = true
     this.hook.pushEvent("at-rest-context", params, reply => {
       if (this.contextRequest !== request) return
       this.contextRequest = null
@@ -363,18 +370,25 @@ class Aperture {
     const holding = context?.selected?.groundward?.folder
     if (!holding || this.groundwardRequest || (action === "open") === Boolean(this.groundward)) return
 
+    if (action === "open") {
+      const view = this.model.view
+      this.groundwardPrior = {...view, center: view.center.clone()}
+      this.groundwardBrowse = crypto.randomUUID()
+    }
     const request = this.groundwardRequest = {}
     const panel = this.element("groundward")
     const status = this.element("groundward-status")
     panel.setAttribute("aria-busy", "true")
     this.sendPreference("at-rest-groundward", {
-      action, id, revision, holding: holding.id, step: this.groundward?.step ?? null
+      action, id, revision, holding: holding.id, browse: this.groundwardBrowse,
+      step: this.groundward?.step ?? null
     }, reply => {
       if (request !== this.groundwardRequest) return
       this.groundwardRequest = null
       panel.removeAttribute("aria-busy")
       if (reply.context) this.acceptReply({context: reply.context})
       if (reply.refusal) {
+        if (!this.groundward) this.closeGroundward()
         const output = panel.hidden ? this.element("pick-status") : status
         output.textContent = reply.refusal
         return
@@ -383,8 +397,6 @@ class Aperture {
         this.closeGroundward()
         return
       }
-      const view = this.model.view
-      if (!this.groundward) this.groundwardPrior = {...view, center: view.center.clone()}
       this.groundward = reply.reading
       this.renderGroundward(holding)
       panel.hidden = false
@@ -392,6 +404,14 @@ class Aperture {
       this.element("groundward-open").setAttribute("aria-expanded", "true")
       this.element(reply.reading.file ? "groundward-title" : "groundward-folder").focus({preventScroll: true})
     })
+  }
+
+  cancelGroundward(notify = true) {
+    const browse = this.groundwardBrowse
+    if (!browse) return
+    const holding = this.context?.selected?.groundward?.folder?.id
+    this.closeGroundward()
+    if (notify && holding) this.sendPreference("at-rest-groundward", {action: "cancel", browse, holding})
   }
 
   renderGroundward(holding) {
@@ -421,11 +441,12 @@ class Aperture {
       ? `Originating File · ${file.scope} · ${file.source} · ${file.revision}` : ""
     this.element("groundward-preview").textContent = file
       ? (typeof file.preview === "string" ? file.preview : JSON.stringify(file.preview, null, 2)) : ""
+    this.element("groundward-use").hidden = !file || !this.context?.native_iii.receipt
   }
 
   closeGroundward(restore = true) {
     const prior = this.groundwardPrior
-    this.groundwardRequest = this.groundward = this.groundwardPrior = null
+    this.groundwardRequest = this.groundward = this.groundwardPrior = this.groundwardBrowse = null
     const panel = this.element("groundward")
     panel.hidden = true
     panel.removeAttribute("aria-busy")
@@ -1159,7 +1180,8 @@ class Aperture {
       if (groundward) fields.push(["Standing-Menting Folder", groundward.folder?.label ??
         "No signed Holding at this locality"], ["Standing-Menting File", groundward.file ?
         [groundward.file.reference, groundward.file.material, groundward.file.turn, groundward.file.digest] :
-        "No verified current material File"])
+        (groundward.file_status === "unavailable" ? "Expected current material File is unavailable" :
+          "No acquired material File at this Holding")])
     }
     details.replaceChildren(...fields.flatMap(([label, value]) => {
       const term = document.createElement("dt")
@@ -1681,6 +1703,7 @@ class Aperture {
       const request = this.architectureRequest = Symbol()
       this.sendPreference("at-rest-architecture", {view: value}, reply => {
         if (this.architectureRequest !== request || this.context !== context || !panel.open) return
+        if (reply.context) this.acceptReply({context: reply.context})
         if (!reply.source) {
           this.element("architecture-status").hidden = false
           this.element("architecture-status").textContent = reply.refusal
@@ -2091,6 +2114,13 @@ class Aperture {
           `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal}`
       }
       const list = this.element("framing-history")
+      const seventhReading = this.element("seventh-reading")
+      const seventh = reading.seventh
+      seventhReading.hidden = !seventh
+      seventhReading.textContent = seventh ?
+        `CUBICAL elevation ${seventh.cubical.elevation.toFixed(8)}° · View ${reading.side} · ` +
+        `ZERO ${seventh.zero.qualified ? "registered" : "refused"} · ` +
+        `SEVENTH material remainder ${seventh.remainder.available.toFixed(9)}` : ""
       this.element("coiling-alternatives").hidden = reading.condition !== "unclasped"
       panel.querySelector('[data-architecture="successor-floor"]').disabled = !reading.ceiling?.prepared || !reading.preparedCount
       for (const choice of panel.querySelectorAll("[data-architecture=successor-pocket]"))
@@ -2104,6 +2134,10 @@ class Aperture {
         draftInput.dataset.readRevision = draft.draft_revision
       }
       draftInput.disabled = !draft?.eligible
+      const sourceReading = this.element("native-string-source")
+      const source = draft?.elected_source ?? draft?.draft_source
+      sourceReading.hidden = !source
+      sourceReading.textContent = source ? `${source.label} · ${source.revision}` : ""
       panel.querySelector('[data-architecture="stringing-save"]').disabled = !draft?.eligible
       list.hidden = !reading.corner || !reading.chronology?.length
       list.replaceChildren(...(reading.chronology ?? []).slice().reverse().map(entry => {
@@ -2356,8 +2390,10 @@ class Aperture {
     const within = native.phase === "within" || rooming
     const selectedDoor = this.selected?.startsWith("ROOMING/")
     const ordinal = selectedDoor && Number(this.selected.split("/")[1])
-    const visible = {touch: native.phase === "rest", door: within && selectedDoor,
+    const visible = {touch: native.phase === "rest" && this.context?.standing.identity !== "return_required",
+      door: within && selectedDoor,
       pocket: rooming && !native.token, lock: rooming && Boolean(native.prospect) && !native.token,
+      "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
       return: native.phase !== "rest"}
     this.element("native-doors").hidden = !within
@@ -2372,14 +2408,15 @@ class Aperture {
       rest: "AT REST",
       seated: "POOF · Draw the signed SWIRL in the aperture.",
       within: "FROM WITHIN · Elect a Gallery Door.",
-      rooming: native.token ? `ROOMING ${doorOrdinal} · Cross locked for Confirmationing.` :
-        native.prospect ? `ROOMING ${doorOrdinal} · Cross prepared toward Pocketing 1.` :
+      rooming: native.token ? `ROOMING ${doorOrdinal} · HERE Square open · Cross locked for Confirmationing.` :
+        native.prospect ? `ROOMING ${doorOrdinal} · Cross unlocked toward Pocketing 1.` :
           `ROOMING ${doorOrdinal} · ${native.door?.floorSource}. The fitted passage remains open.`,
       confirmed: `ROOMING 1 · Pocketing 1 confirmed · signed occasion ${native.receipt?.sequence}.`,
       return: "Return to the signed Groundward Standing."
     }
     this.element("native-status").textContent = notes[native.phase]
     panel.dataset.phase = native.phase
+    panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
   }
 
@@ -2627,7 +2664,10 @@ export const AtRestAperture = {
     this.handleEvent("at-rest:context", packet => this.appliance.receiveContext(packet))
     this.appliance.syncContext()
   },
-  disconnected() { this.appliance.cancelInput() },
+  disconnected() {
+    this.appliance.cancelGroundward(false)
+    this.appliance.cancelInput()
+  },
   reconnected() { this.appliance.syncContext(true) },
   destroyed() { this.appliance.destroy() }
 }

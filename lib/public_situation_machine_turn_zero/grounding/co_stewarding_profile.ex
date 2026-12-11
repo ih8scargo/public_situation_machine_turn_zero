@@ -45,7 +45,9 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
 
   def active(_), do: nil
 
-  def claim(anonymous, name, password) when is_binary(name) and is_binary(password) do
+  def claim(anonymous, name, password, opts \\ [])
+
+  def claim(anonymous, name, password, opts) when is_binary(name) and is_binary(password) do
     name = canonical_name(name)
 
     with {:ok, owner_id} <- Ecto.UUID.cast(anonymous),
@@ -66,7 +68,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
                )
                |> Ecto.Changeset.unique_constraint(:name)
                |> Repo.insert(log: false) do
-          issue(profile, standing)
+          issue(profile, standing, opts)
         else
           _ -> Repo.rollback(:profile_unavailable)
         end
@@ -76,9 +78,11 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
     end
   end
 
-  def claim(_, _, _), do: {:error, :invalid_credentials}
+  def claim(_, _, _, _), do: {:error, :invalid_credentials}
 
-  def authenticate(name, password)
+  def authenticate(name, password, opts \\ [])
+
+  def authenticate(name, password, opts)
       when is_binary(name) and is_binary(password) and byte_size(name) <= 64 and
              byte_size(password) <= 256 do
     name = canonical_name(name)
@@ -91,14 +95,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
       Repo.transaction(fn ->
         standing = lock_standing(profile.owner_id)
         fresh = Repo.get!(__MODULE__, profile.owner_id, log: false)
-        issue(fresh, standing)
+        issue(fresh, standing, opts)
       end)
     else
       {:error, :invalid_credentials}
     end
   end
 
-  def authenticate(_, _), do: {:error, :invalid_credentials}
+  def authenticate(_, _, _), do: {:error, :invalid_credentials}
 
   def relinquish("steward:" <> raw) do
     key = digest(raw)
@@ -125,7 +129,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
 
   def relinquish(_), do: :ok
 
-  defp issue(profile, standing) do
+  defp issue(profile, standing, opts) do
     raw = Base.url_encode64(:crypto.strong_rand_bytes(32), padding: false)
     expires = DateTime.add(DateTime.utc_now(), @ttl, :second)
 
@@ -133,7 +137,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
     |> Ecto.Changeset.change(session_digest: digest(raw), expires_at: expires)
     |> Repo.update!(log: false)
 
-    clear_seat(standing)
+    unless opts[:preserve_standing], do: clear_seat(standing)
     "steward:" <> raw
   end
 

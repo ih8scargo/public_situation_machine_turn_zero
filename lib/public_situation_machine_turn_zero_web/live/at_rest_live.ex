@@ -29,7 +29,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           "appliance_presentation" => "thirtieth-at-rest",
           "appliance_build" => build,
           "tenth_machine_owner" => owner
-        },
+        } = session,
         socket
       ) do
     started = System.monotonic_time()
@@ -38,9 +38,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     sources = Map.new(scene.things, &{&1.id, &1})
     elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
 
-    if connected?(socket) do
-      :ok = Grounding.subscribe(owner)
-      :ok = Grounding.subscribe_cards(owner)
+    if connected?(socket) and is_binary(owner) do
+      Grounding.subscribe(owner)
+      Grounding.subscribe_cards(owner)
     end
 
     socket =
@@ -49,6 +49,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         build: build,
         launch: Keyword.take(launch, [:branch, :port, :presentation]),
         owner: owner,
+        profile_name: session["steward_profile_name"],
+        profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
         scene: scene,
         scene_json: Jason.encode!(scene),
         scene_read_us: elapsed,
@@ -61,6 +63,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         on_on: nil,
         selection_sequence: 0,
         groundward_reading: nil,
+        draft_source: nil,
         gauge_station: AtRestTableGauge.toy_station(),
         disclosure: "hover"
       )
@@ -84,6 +87,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         socket
       end
       |> refresh_context()
+
+    socket =
+      if params["reset_groundward"] == true,
+        do: assign(socket, :groundward_reading, nil),
+        else: socket
 
     {:reply,
      %{
@@ -136,8 +144,29 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       not is_binary(holding) or params["holding"] != holding ->
         {:reply, %{refusal: "This Reading requires its exact signed Groundward Holding."}, socket}
 
+      params["action"] == "cancel" ->
+        socket =
+          if reading && reading.browse == params["browse"],
+            do: assign(socket, :groundward_reading, nil),
+            else: socket
+
+        {:reply, %{reading: nil}, socket}
+
       params["step"] != (reading && reading.step) ->
         {:reply, %{refusal: "The Groundward Folder or File election has changed."}, socket}
+
+      params["action"] == "use-for-stringing" ->
+        if reading && reading.file && context.native_iii.receipt do
+          source = %{"descriptor" => Map.delete(reading.file, "preview"), "path" => reading.path}
+
+          {:reply, %{reading: nil}, assign(socket, draft_source: source, groundward_reading: nil)}
+        else
+          {:reply,
+           %{
+             refusal:
+               "Elect a current File and confirm a Pocketing before using it for Stringing."
+           }, socket}
+        end
 
       params["action"] == "return" ->
         {:reply, %{reading: nil}, assign(socket, :groundward_reading, nil)}
@@ -154,6 +183,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                  Keyword.put(options, :standing, Enum.take(context.receiver_revision, 3))
                ) do
           next = %{
+            browse: if(reading, do: reading.browse, else: params["browse"]),
             step: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
             path: path,
             folder: folder,
@@ -185,6 +215,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   def handle_event("at-rest-architecture", %{"view" => view} = params, socket)
       when view in ["glass", "harbor", "civic", "framing"] do
+    socket = refresh_context(socket)
+
     if current_packet?(socket, params) do
       source =
         case view do
@@ -198,22 +230,29 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             AtRestFurnishing.read(socket.assigns.sources, socket.assigns.cards)
 
           "framing" ->
-            AtRestRecursive.read(
-              socket.assigns.cards,
-              socket.assigns.sources,
-              socket.assigns.holding
+            socket.assigns.cards
+            |> AtRestRecursive.read(socket.assigns.sources, socket.assigns.holding)
+            |> Map.update!(
+              :material,
+              &Map.put(&1, :elected_source, draft_source_readback(socket))
             )
         end
 
       {:reply, %{source: source}, socket}
     else
-      {:reply, %{refusal: "Recover the current signed source before opening this Regarding."},
-       socket}
+      {:reply,
+       %{
+         refusal: "Recover the current signed source before opening this Regarding.",
+         context: socket.assigns.context
+       }, socket}
     end
   end
 
   def handle_event("at-rest-fashion-string", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
     with true <- current_packet?(socket, params),
+         params = Map.put(params, "draft_source", socket.assigns.draft_source),
          {:ok, _} <- AtRestStringing.save(socket.assigns.owner, socket.assigns.cards, params) do
       socket = refresh_context(socket)
       {:reply, %{saved: true, context: socket.assigns.context}, socket}
@@ -481,6 +520,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       is_integer(params["request"]) && params["request"] > 0
   end
 
+  defp draft_source_readback(socket) do
+    case socket.assigns.draft_source do
+      %{"descriptor" => descriptor} -> Map.take(descriptor, ~w(label source revision))
+      nil -> nil
+    end
+  end
+
   defp elect(socket, thing, reopen \\ false) do
     AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source, reopen)
     socket = socket |> assign(:address, thing.id) |> refresh_context()
@@ -494,7 +540,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp refresh_context(socket) do
     %{owner: owner, sources: sources, address: address, context: previous} = socket.assigns
-    {:ok, standing} = Grounding.read(owner)
+
+    {standing, identity} =
+      case Grounding.read(owner) do
+        {:ok, standing} ->
+          identity =
+            cond do
+              socket.assigns.profile_name -> :recognized
+              standing["folder"] -> :session_holding
+              true -> :fresh
+            end
+
+          {standing, identity}
+
+        {:error, _} ->
+          {%{}, :return_required}
+      end
+
     cards = standing["cardMotor"] || CardMotor.initial()
     current = TheatreStanding.current_turn(cards)
 
@@ -502,7 +564,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       revision: standing["revision"],
       holding: is_map(standing["folder"]),
       sequence: cards["sequence"],
-      turn: (current && current["index"]) || 0,
+      identity: identity,
+      turn: if(identity != :return_required, do: (current && current["index"]) || 0),
       material_present: is_map(cards["piece"])
     }
 
@@ -551,12 +614,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       if previous && previous.receiver_revision == packet.receiver_revision,
         do: socket.assigns.groundward_reading
 
+    draft_source =
+      if previous &&
+           Enum.take(previous.receiver_revision, 3) == Enum.take(packet.receiver_revision, 3) &&
+           identity != :return_required,
+         do: socket.assigns.draft_source
+
     assign(socket,
       context: context,
       standing: readback,
+      identity: identity,
+      holding_folder: standing["folder"],
       cards: cards,
       on_on: on_on,
       groundward_reading: groundward_reading,
+      draft_source: draft_source,
       holding: get_in(standing, ["folder", "id"])
     )
   end
@@ -564,21 +636,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do
     piece = get_in(standing, ["cardMotor", "piece", "id"])
 
-    file =
-      with id when is_binary(id) <- piece,
-           {:ok, cabinet} <- Grounding.cabinet(owner, :ft),
-           %{entry: entry} <-
-             Enum.find(cabinet.files, fn file ->
-               file.status == :verified && file.entry["holding"] == folder["id"] &&
-                 file.entry["material"] == id && file.entry["turn"] == turn
-             end) do
-        Map.take(entry, ~w(reference material turn digest))
-      else
-        _ -> nil
-      end
-
-    %{folder: Map.take(folder, ~w(id label)), file: file}
+    {file, file_status} = current_cabinet_file(owner, folder["id"], piece, turn)
+    %{folder: Map.take(folder, ~w(id label)), file: file, file_status: file_status}
   end
 
-  defp perch_groundward(_owner, _standing, _turn), do: %{folder: nil, file: nil}
+  defp perch_groundward(_owner, _standing, _turn),
+    do: %{folder: nil, file: nil, file_status: :no_holding}
+
+  defp current_cabinet_file(_owner, _holding, nil, _turn), do: {nil, :unacquired}
+
+  defp current_cabinet_file(owner, holding, material, turn) do
+    with {:ok, cabinet} <- Grounding.cabinet(owner, :ft),
+         %{entry: entry} <-
+           Enum.find(cabinet.files, fn file ->
+             file.status == :verified && file.entry["holding"] == holding &&
+               file.entry["material"] == material && file.entry["turn"] == turn
+           end) do
+      {Map.take(entry, ~w(reference material turn digest)), :verified}
+    else
+      _ -> {nil, :unavailable}
+    end
+  end
 end

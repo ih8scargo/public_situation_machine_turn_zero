@@ -2,18 +2,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestArrangement do
   @moduledoc "The signed session owner's presentation preferences in the AT REST appliance."
 
   alias PublicSituationMachineTurnZero.Repo
+  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
   def read(owner) do
-    case Repo.query!("SELECT arrangement FROM at_rest_arrangements WHERE owner = $1", [key(owner)]) do
-      %{rows: [[state]]} -> state
-      %{rows: []} -> %{}
+    with {:ok, id} <- CoStewardingProfile.owner(owner),
+         %{rows: [[state]]} <-
+           Repo.query!("SELECT arrangement FROM at_rest_arrangements WHERE owner = $1", [key(id)]) do
+      state
+    else
+      _ -> %{}
     end
   end
 
   def arrange(owner, address, params) when is_map(params) do
-    with true <- map_size(params) > 0,
+    with {:ok, id} <- CoStewardingProfile.owner(owner),
+         true <- map_size(params) > 0,
          true <- Enum.all?(params, &valid?/1) do
-      change(owner, address, params)
+      change(id, address, params)
       :ok
     else
       _ -> {:error, :arrangement}
@@ -22,7 +27,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestArrangement do
 
   def elect(owner, address, source, reopen) do
     patch = if reopen, do: %{"source" => source, "hidden" => false}, else: %{"source" => source}
-    change(owner, address, patch)
+    with {:ok, id} <- CoStewardingProfile.owner(owner), do: change(id, address, patch)
   end
 
   defp change(owner, address, patch) do

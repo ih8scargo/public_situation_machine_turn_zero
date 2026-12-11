@@ -7,6 +7,7 @@
     class="at-rest"
     data-build={@build}
     data-profile="thirtieth-at-rest"
+    data-identity={@identity}
     data-geometry-revision={@scene.geometry_revision}
     data-disclosure={@disclosure}
     data-standing={Jason.encode!(@standing)}
@@ -132,6 +133,7 @@
                 <h3 id="at-rest-groundward-title" tabindex="-1"></h3>
                 <p id="at-rest-groundward-source"></p>
                 <pre id="at-rest-groundward-preview"></pre>
+                <button id="at-rest-groundward-use" type="button" hidden>Use File for Stringing</button>
               </div>
               <p id="at-rest-groundward-status" role="status"></p>
             </section>
@@ -195,6 +197,13 @@
     </section>
 
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
+      <PublicSituationMachineTurnZeroWeb.GroundwardReturnView.surface
+        reference={@profile_reference}
+        name={if(@identity == :recognized, do: @profile_name)}
+        folder={@holding_folder}
+        identity={@identity}
+        error={Phoenix.Flash.get(@flash, :groundward_profile)}
+      />
       <details id="at-rest-theatre" class="at-rest-help" phx-update="ignore">
         <summary>Theatre Regarding</summary>
         <div class="at-rest-theatre-controls" role="group" aria-label="Theatre Regarding">
@@ -340,6 +349,7 @@
           </div>
           <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
           <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
+          <button type="button" data-native-iii="default-lock" hidden>Touch the HERE Square</button>
           <button type="button" data-native-iii="lock" hidden>LOCK Cross</button>
           <button type="button" data-native-iii="unlock" hidden>Release LOCK</button>
           <button type="button" data-native-iii="confirm" hidden>Confirm ROOMING</button>
@@ -535,6 +545,7 @@
             </div>
             <ol id="at-rest-framing-history" aria-label="Source TURNs, oldest beneath" hidden>
             </ol>
+            <output id="at-rest-seventh-reading" hidden></output>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="on-on" hidden>
             <button
@@ -670,6 +681,7 @@
               label="Signed Stringing draft"
               maxlength="4096"
             />
+            <p id="at-rest-native-string-source" hidden></p>
             <button type="button" data-architecture="stringing-save" disabled>Save signed draft</button>
             <button type="button" data-architecture="stringing-stop" data-value="contact">Working S-E-A-M</button>
             <button type="button" data-architecture="stringing-stop" data-value="miss">Later finite miss</button>

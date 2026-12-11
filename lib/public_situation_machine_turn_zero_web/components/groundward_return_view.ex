@@ -50,6 +50,7 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
   attr :name, :string, default: nil
   attr :folder, :map, default: nil
   attr :error, :string, default: nil
+  attr :identity, :atom, default: nil
 
   def surface(assigns) do
     assigns = assign(assigns, form: to_form(%{"name" => "", "password" => ""}, as: :profile))
@@ -58,7 +59,7 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
     <details
       id="steward-profile"
       class="groundward-return"
-      open={is_binary(@error)}
+      open={is_binary(@error) || @identity == :return_required}
       phx-hook="GroundwardReturn"
       phx-mounted={JS.ignore_attributes("open")}
       data-diorama-controls
@@ -82,6 +83,15 @@ defmodule PublicSituationMachineTurnZeroWeb.GroundwardReturnView do
           </button>
         </div>
         <p :if={@error} id="groundward-return-objection" role="alert">{@error}</p>
+        <p :if={@identity == :return_required} id="groundward-identity-expired" role="status">
+          This private session has expired or is no longer recognized. Authenticate to Return.
+        </p>
+        <p :if={@identity == :fresh} id="groundward-identity-fresh">
+          Fresh arrival · Groundward Holding awaits appointment.
+        </p>
+        <p :if={@identity == :session_holding} id="groundward-identity-held">
+          Signed Holding in this session.
+        </p>
         <div :if={@name} id="steward-authenticated">
           <p>{@name} · {if @folder, do: "Signed Holding recovered", else: "Authenticated"}</p>
           <.form id="steward-relinquish" for={@form} action="/machine/profile">

@@ -8,12 +8,17 @@ defmodule PublicSituationMachineTurnZeroWeb.CoStewardingProfileController do
       }) do
     renew(
       conn,
-      CoStewardingProfile.claim(get_session(conn, :tenth_machine_owner), name, password)
+      CoStewardingProfile.claim(
+        get_session(conn, :tenth_machine_owner),
+        name,
+        password,
+        return_options(conn)
+      )
     )
   end
 
   def update(conn, %{"profile" => %{"action" => "return", "name" => name, "password" => password}}) do
-    renew(conn, CoStewardingProfile.authenticate(name, password))
+    renew(conn, CoStewardingProfile.authenticate(name, password, return_options(conn)))
   end
 
   def update(conn, %{"profile" => %{"action" => "relinquish"}}) do
@@ -26,6 +31,9 @@ defmodule PublicSituationMachineTurnZeroWeb.CoStewardingProfileController do
   end
 
   def update(conn, _), do: renew(conn, {:error, :invalid_credentials})
+
+  defp return_options(conn),
+    do: [preserve_standing: get_session(conn, :appliance_presentation) == "thirtieth-at-rest"]
 
   defp renew(conn, {:ok, entrance}) do
     conn

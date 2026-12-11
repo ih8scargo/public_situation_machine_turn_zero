@@ -108,6 +108,8 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
        when path in [["machine", "at-rest"], ["machine", "status"]],
        do: conn
 
+  defp at_rest_route(%{method: "POST", path_info: ["machine", "profile"]} = conn), do: conn
+
   defp at_rest_route(%{method: "GET", path_info: path} = conn) when path in [[], ["machine"]] do
     conn |> Phoenix.Controller.redirect(to: "/machine/at-rest") |> Plug.Conn.halt()
   end

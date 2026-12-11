@@ -1,4 +1,6 @@
 import assert from "node:assert/strict"
+import {randomUUID} from "node:crypto"
+import {writeFile} from "node:fs/promises"
 import {join} from "node:path"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
@@ -55,9 +57,15 @@ try {
       await page.mouse.up()
       await native.and(page.locator("[data-phase=within]")).waitFor()
       await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
-      for (const action of ["door","pocket","lock","confirm"]) {
+      const course = width === 390 ? ["door","default-lock","unlock","lock","confirm"] :
+        ["door","pocket","lock","confirm"]
+      for (const action of course) {
         await nativeButton(action).waitFor()
         await nativeButton(action).press("Enter")
+        if (action === "default-lock")
+          await native.and(page.locator('[data-here-open="true"]')).waitFor()
+        if (action === "unlock")
+          await native.and(page.locator('[data-here-open="false"]')).waitFor()
       }
       await native.and(page.locator("[data-phase=confirmed]")).waitFor()
       await native.locator("summary").press("Enter")
@@ -69,6 +77,9 @@ try {
     const before = await standing()
     await architecture()
     const diorama = await read()
+    assert.equal(diorama.seventh.zero.qualified,true)
+    assert.ok(diorama.seventh.remainder.available > 0)
+    assert.ok(Math.abs(diorama.seventh.cubical.elevation - 35.264389682754654) < 1e-10)
     assert.deepEqual(diorama.divisions.map(at=>at.z),[-6.5,-4.5,-2.5,-.5,1.5])
     assert.notDeepEqual(diorama.volumes.eight[0],diorama.volumes.six[0])
     await press("framing-corner","0")
@@ -111,6 +122,8 @@ try {
     assert.ok(await button("furnishing-open","tables").evaluate(el => el === document.activeElement))
     await press("side")
     assert.equal((await read()).side,"B")
+    assert.equal((await read()).seventh.zero.qualified,true)
+    assert.deepEqual((await read()).seventh.remainder,diorama.seventh.remainder)
     await press("framing-seat")
     const seat = (await read()).seat
     assert.equal(seat.wedgings.length,2)
@@ -463,20 +476,31 @@ try {
       assert.equal(pedal.pedal.opposite_support.mounted_contact,null)
       assert.equal(pedal.pedal.native_refusal.margin,-.15)
       const pedalButton = button("furnishing-pedal")
+      const settlePedal = async (pressed, point) => {
+        await page.waitForFunction(({pressed, point}) => {
+          const reading = JSON.parse(document.querySelector("#at-rest-aperture").dataset.furnishingReading)
+          const control = document.querySelector("#at-rest-furnishing-pedal")
+          return reading.pressed === pressed && control.getAttribute("aria-pressed") === String(pressed) &&
+            reading.point.every((coordinate, index) => coordinate === point[index])
+        }, {pressed, point})
+      }
       await pedalButton.press("Enter")
       assert.equal((await furnished()).pressed,false)
       assert.match((await furnished()).status,/opposite Foot support comparison before pressing/)
       await press("furnishing-support")
+      await page.waitForFunction(() => document.querySelector("#at-rest-furnishing-foot")
+        .getAttribute("aria-pressed") === "true")
       await pedalButton.press("Space")
+      await settlePedal(true, pedal.pedal.contact.toward)
       const pressed = await furnished()
       assert.equal(pressed.pressed,true)
       assert.deepEqual(pressed.point,pedal.pedal.contact.toward)
       await pedalButton.press("Space")
+      await settlePedal(false, pedal.point)
       assert.deepEqual((await furnished()).point,pedal.point)
-      await pedalButton.scrollIntoViewIfNeeded()
-      const pedalBounds = await pedalButton.boundingBox()
-      await page.mouse.move(pedalBounds.x + pedalBounds.width / 2,pedalBounds.y + pedalBounds.height / 2)
+      await pedalButton.hover()
       await page.mouse.down()
+      await settlePedal(true, pedal.pedal.contact.toward)
       assert.equal((await furnished()).pressed,true)
       await pedalButton.evaluate(el => {
         const app = window.liveSocket.owner(el).getHook(document.querySelector("#at-rest-hook")).appliance
@@ -484,6 +508,7 @@ try {
         el.dispatchEvent(new PointerEvent("pointercancel", {pointerId:app.furnishingPress}))
       })
       await page.mouse.up()
+      await settlePedal(false, pedal.point)
       assert.deepEqual((await furnished()).point,pedal.point)
       assert.equal((await furnished()).pedal.receipt,null)
       await press("furnishing-return")
@@ -683,7 +708,101 @@ try {
       assert.equal(await aperture.getAttribute("data-selected"),"ninth-perch")
       assert.deepEqual(await standing(),heldStanding)
       assert.ok(await opener.evaluate(el => el === document.activeElement))
-      groundward = {source, exactContextualReturn:true, standingUnchanged:true}
+      await opener.press("Enter")
+      await sourcePanel.getByRole("button",{name:"Garden Situationing",exact:true}).press("Enter")
+      const hookup = page.locator("#at-rest-hook")
+      await hookup.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const original = app.hook.pushEvent.bind(app.hook)
+        app.hook.pushEvent = (event, data, reply) => original(event, data, result => {
+          if (event === "at-rest-groundward" && data.action === "file" && !app.deliverFile) {
+            app.deliverFile = () => reply(result)
+          } else reply(result)
+        })
+      })
+      await sourcePanel.getByRole("button",{name:"Garden Notes",exact:true}).press("Enter")
+      await page.waitForFunction(() => {
+        const el = document.querySelector("#at-rest-hook")
+        return !!window.liveSocket.owner(el).getHook(el).appliance.deliverFile
+      })
+      await page.keyboard.press("Escape")
+      await sourcePanel.waitFor({state:"hidden"})
+      await hookup.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.deliverFile())
+      assert.equal(await title.textContent(),"")
+      assert.ok(await opener.evaluate(el => el === document.activeElement))
+      await opener.press("Enter")
+      await sourcePanel.getByRole("button",{name:"Garden Situationing",exact:true}).press("Enter")
+      await sourcePanel.getByRole("button",{name:"Garden Notes",exact:true}).press("Enter")
+      await title.waitFor()
+      assert.equal(await title.textContent(),"Garden Notes")
+      await page.evaluate(() => window.liveSocket.disconnect())
+      await sourcePanel.waitFor({state:"hidden"})
+      await page.evaluate(() => window.liveSocket.connect())
+      await ready()
+      await page.waitForFunction(() => {
+        const el = document.querySelector("#at-rest-hook")
+        return !window.liveSocket.owner(el).getHook(el).appliance.contextRequest
+      })
+      await opener.press("Enter")
+      await sourcePanel.getByRole("button",{name:"Garden Situationing",exact:true}).press("Enter")
+      await sourcePanel.getByRole("button",{name:"Garden Notes",exact:true}).press("Enter")
+      await title.waitFor()
+      await sourcePanel.getByRole("button",{name:"Use File for Stringing",exact:true}).press("Enter")
+      await sourcePanel.waitFor({state:"hidden"})
+      assert.deepEqual(await standing(),heldStanding)
+      await architecture()
+      await press("framing-panel","stringing")
+      assert.match(await page.locator("#at-rest-native-string-source").textContent(),/Garden Notes/)
+      const draftText = "Synthetic consolidated Stringing"
+      await page.locator("#at-rest-native-string").fill(draftText)
+      await press("stringing-save")
+      await page.waitForFunction(text => {
+        const packet = JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading ?? "null")
+        return packet?.material?.draft === text && packet.material.draft_source?.id === "garden-notes"
+      }, draftText)
+      assert.equal((await standing()).turn,heldStanding.turn)
+      groundward = {source, exactContextualReturn:true, standingUnchanged:true,
+        pendingEscape:true, lateReplyDropped:true, reconnect:true, authoredDraftSource:true}
+      if (width === 1180) {
+        const profileName = "console-" + randomUUID().slice(0,8)
+        const passphrase = randomUUID()
+        const credentials = async (target, password, action) => {
+          const details = target.locator("#steward-profile")
+          if (!await details.evaluate(el => el.open)) await details.locator("summary").press("Enter")
+          await target.locator("#profile_name").fill(profileName)
+          await target.locator("#profile_password").fill(password)
+          await Promise.all([target.waitForNavigation(), details.locator(`button[value="${action}"]`).click()])
+        }
+        await credentials(page,passphrase,"appoint")
+        await page.locator('#at-rest[data-identity="recognized"]').waitFor()
+        const authenticated = await standing()
+        const fresh = await browser.newPage({viewport:{width,height}})
+        await fresh.goto(url)
+        await fresh.locator('#at-rest[data-identity="fresh"]').waitFor()
+        await credentials(fresh,"incorrect test passphrase","return")
+        await fresh.locator("#groundward-return-objection").waitFor()
+        await credentials(fresh,passphrase,"return")
+        await fresh.locator('#at-rest[data-identity="recognized"]').waitFor()
+        const recovered = JSON.parse(await fresh.locator("#at-rest").getAttribute("data-standing"))
+        assert.deepEqual(recovered,authenticated)
+        await fresh.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
+        await fresh.locator("#at-rest-architecture > summary").press("Enter")
+        await fresh.locator('[data-architecture="open"][data-value="framing"]:visible').press("Enter")
+        await fresh.locator('[data-architecture="framing-panel"][data-value="stringing"]:visible').press("Enter")
+        assert.equal(await fresh.locator("#at-rest-native-string").inputValue(),draftText)
+        assert.match(await fresh.locator("#at-rest-native-string-source").textContent(),/Garden Notes/)
+        if (process.env.PSM_CONSOLIDATED_RESTART_DIRECTORY) {
+          const directory = process.env.PSM_CONSOLIDATED_RESTART_DIRECTORY
+          const snapshot = {build, standing:recovered, draft:draftText,
+            storage:await fresh.context().storageState()}
+          await writeFile(join(directory,"restart.json"), JSON.stringify(snapshot), {mode:0o600})
+        }
+        await fresh.close()
+        await page.reload()
+        await page.locator('#at-rest[data-identity="return_required"]').waitFor()
+        assert.equal((await standing()).turn,null)
+        groundward.namedReturn = {exactStanding:true, savedDraft:true, wrongCredential:true, expiredEntrance:true}
+      }
     }
     assert.deepEqual(errors,[])
     results.push({viewport:[width,height], divisions:diorama.divisions, corners:4, twoWedgings:seat.wedgings.length,

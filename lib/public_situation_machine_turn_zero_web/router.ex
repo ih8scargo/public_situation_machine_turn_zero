@@ -133,16 +133,15 @@ defmodule PublicSituationMachineTurnZeroWeb.Router do
         prior = get_session(conn, :tenth_machine_owner)
         profiles = PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
-        {owner, profile_name} =
-          case profiles.active(entrance) do
-            %{name: name} ->
-              {entrance, name}
+        at_rest = settings[:presentation] == "thirtieth-at-rest"
 
-            nil ->
-              case profiles.owner(prior) do
-                {:ok, _} when is_binary(prior) -> {prior, nil}
-                _ -> {Ecto.UUID.generate(), nil}
-              end
+        {owner, profile_name} =
+          cond do
+            profile = profiles.active(entrance) -> {entrance, profile.name}
+            at_rest and is_binary(entrance) -> {nil, nil}
+            match?({:ok, _}, profiles.owner(prior)) -> {prior, nil}
+            at_rest and is_binary(prior) -> {nil, nil}
+            true -> {Ecto.UUID.generate(), nil}
           end
 
         conn
