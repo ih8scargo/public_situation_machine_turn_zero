@@ -225,3 +225,38 @@
 .shell-ninth[data-source-open] p { font-size: .81rem; line-height: 1.3; }
 .shell-ninth[data-source-open] .shell-inscription { font-size: .63rem; }
 .shell-ninth[data-source-open] { max-height: min(400px, 58svh); }
+
+#shell-presentation-actions {
+  position: absolute;
+  z-index: 5;
+  inset: 4px auto auto 50%;
+  display: flex;
+  gap: .3rem;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+#shell-presentation-actions button {
+  min-height: 44px;
+  padding: 0 .72rem;
+  border: 1px solid #9bb9a578;
+  border-radius: 4px;
+  background: #192a23;
+  color: #f2e7d3;
+  font: 600 .75rem/1.2 system-ui, sans-serif;
+}
+#shell-presentation-actions button:focus-visible {
+  outline: 2px solid #ffd589;
+  outline-offset: 2px;
+}
+#shell-presentation-grip { touch-action: none; cursor: grab; }
+#shell-presentation-grip:active { cursor: grabbing; }
+#shell-four-reading { display: grid; gap: .35rem; }
+#shell-four-reading select { color: #f2e7d3; background: #192a23; }
+#shell-four-advance {
+  min-height: 36px;
+  border: 1px solid #9bb9a578;
+  border-radius: 4px;
+}
+@media (max-height: 810px) and (min-aspect-ratio: 1/1) {
+  #shell-aperture { --principal-side: min(92cqw, 88cqh, max(120px, calc(100cqh - 104px))); }
+}

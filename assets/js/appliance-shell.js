@@ -5,6 +5,8 @@ import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {ShellNavigation, eyeFrom, focusFrom, initialView, railPoint} from "./appliance-shell-navigation"
 import {reviewLocality, shellSourceReadings} from "./appliance-shell-sources"
+import {PresentationPurchase, shiftPresentation} from "./appliance-presentation"
+import fourSquares from "./appliance-four-squares.json"
 
 const v = point => new THREE.Vector3(...point)
 const clamp = THREE.MathUtils.clamp
@@ -34,6 +36,9 @@ const views = {
 
 const round = values => values.map(value => +value.toFixed(7))
 const same = (a, b) => a.distanceToSquared(b) < 1e-14
+
+const fourSquare = review => review?.office === "four-squares" ?
+  fourSquares.find(square => square.id === review.locality) : null
 
 function signed(point, chart) {
   const delta = point.clone().sub(v(chart.native))
@@ -304,31 +309,58 @@ function buildTheatre(packet, canvas, recess) {
   const sweepRay = new THREE.Raycaster()
   let currentPurchase
 
-  function render(state) {
+  const fourOutlines = new Map(fourSquares.map(square => {
+    const points = square.corners
+    const group = new THREE.Group()
+    const face = outline(points, 0xf7ce83, 1)
+    const crossed = [stroke([points[0], points[2]], 0xf7ce83, .82),
+      stroke([points[3], points[1]], 0x92ded0, .9)]
+    for (const object of [face, ...crossed]) {
+      object.material.depthTest = false
+      object.renderOrder = 9
+      group.add(object)
+    }
+    theatre.add(group)
+    return [square.id, group]
+  }))
+  const squareCorner = new THREE.Mesh(new THREE.OctahedronGeometry(.055),
+    new THREE.MeshBasicMaterial({color: 0xffd37f, depthTest: false}))
+  squareCorner.renderOrder = 10
+  theatre.add(squareCorner)
+
+  function render(state, presentation) {
     const bounds = canvas.getBoundingClientRect()
     if (!bounds.width || !bounds.height) return
     const width = Math.round(bounds.width), height = Math.round(bounds.height)
     const aspect = width / height
     renderer.setSize(width, height, false)
-    const nativeEye = v(eyeFrom(state.view))
+    const comparison = fourSquare(state.sourceReview)
+    const stage = state.sourceReview?.stage
+    const from = comparison && comparison.pose[state.side === "A" ? "from" : "toward"]
+    const target = comparison && comparison.pose[stage].focus
+    for (const [id, group] of fourOutlines) group.visible = comparison?.id === id
+    squareCorner.visible = Boolean(comparison)
+    if (comparison) squareCorner.position.copy(v(comparison.readback.a))
+    const nativeEye = v(from?.eye ?? eyeFrom(state.view))
     let eye = nativeEye
-    const nativeFocus = v(focusFrom(state.view))
+    const nativeFocus = v(target ?? focusFrom(state.view))
     let focus = nativeFocus
-    const up = new THREE.Vector3(0, 1, 0)
+    const up = comparison ? v(comparison.basis[1]) : new THREE.Vector3(0, 1, 0)
     if (state.side === "B") {
       eye = signed(nativeEye, packet.chart)
       focus = signed(focus, packet.chart)
-      up.copy(v(packet.chart.basis[1]))
+      up.copy(comparison ? v(signed(up, packet.chart)).sub(v(signed(v([0, 0, 0]), packet.chart))) : v(packet.chart.basis[1]))
     }
     // Expand the viewing window about the principal square without moving the Eye or the scene.
     const principal = recess.getBoundingClientRect().width || Math.min(width, height)
     camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(height / principal * Math.tan(THREE.MathUtils.degToRad(43 / 2))))
-    camera.zoom = state.view.zoom
+    camera.zoom = comparison ? 1 : state.view.zoom
     camera.position.copy(eye)
     camera.up.copy(up)
     camera.aspect = aspect
     camera.lookAt(focus)
     camera.updateProjectionMatrix()
+    shiftPresentation(camera, presentation, width, height)
     theatre.matrix.copy(state.side === "B" ? b : a)
     theatre.matrixWorldNeedsUpdate = true
     const card = packet.cards[state.card]
@@ -396,9 +428,12 @@ function buildTheatre(packet, canvas, recess) {
     cage.mesh.material[0].opacity = state.card === "0" ? .75 : .48
     cage.mesh.material[1].opacity = state.card === "0" ? .35 : .24
     cage.grid.material.opacity = state.card === "0" ? .23 : .14
-    readSource(state.sourceReview, camera, width, height)
+    readSource(comparison ? null : state.sourceReview, camera, width, height)
     renderer.render(scene, camera)
     return {local, offering, phase, cut: cage.datum, visibleFacets: cage.triangles.length,
+      camera: {aspect, zoom: camera.zoom, fov: camera.fov, eye: eye.toArray(),
+        direction: camera.getWorldDirection(new THREE.Vector3()).toArray(), up: camera.up.toArray()},
+      renderedCOB: project(local),
       sectionFacets: cage.triangles.filter(facet => facet.section).length, eye: round(eye.toArray()),
       flooring: {bounds: floorBounds, fromUnder, opacity: floor.material.opacity, paths: fromUnder ? Object.keys(nativeLines) : []},
       illumination: {primary: card.primary, secondary: card.secondary, dim: card.dim, values: illumination},
@@ -591,12 +626,26 @@ export const ShellAperture = {
       console.warn("Bug-Eyed Aperture", error)
     }
 
+    this.presentation = new PresentationPurchase(
+      this.el.querySelector("#shell-presentation-grip"), this.el.querySelector("#shell-presentation-center"),
+      this.recess, () => this.show(), () => !this.navigation?.gesture, this.abort.signal
+    )
+    listen(this.note.querySelector("#shell-four-approach"), "change", event => {
+      const choice = event.currentTarget.value
+      if (fourSquares.some(square => square.id === choice)) this.changeView(() => {
+        this.state.sourceReview = {...this.state.sourceReview, locality: choice, stage: "from"}
+      })
+    })
+    listen(this.note.querySelector("#shell-four-advance"), "click", () => this.advanceFour())
     for (const button of this.readings) listen(button, "click", () => this.regard(button.dataset.regard))
     const takeOrRelease = () => this.tapPurchase(this.state.purchase ||
       railPoint(this.packet.line, this.packet.line.rail.length - 1, 1))
     listen(this.cob, "click", takeOrRelease)
     listen(this.el.querySelector("[data-through]"), "click", () => this.regard(next[this.state.card]))
-    listen(this.el.querySelector("[data-sign]"), "click", () => this.changeView(() => this.reciprocate()))
+    listen(this.el.querySelector("[data-sign]"), "click", () => this.changeView(() => {
+      if (fourSquare(this.state.sourceReview)) this.state.side = this.state.side === "A" ? "B" : "A"
+      else this.reciprocate()
+    }))
     listen(this.el.querySelector("[data-return]"), "click", () => this.return())
     listen(this.el.querySelector("[data-fold]"), "click", () => this.foldNote())
     for (const button of this.note.querySelectorAll("[data-site-open]")) {
@@ -617,7 +666,7 @@ export const ShellAperture = {
         restore: previous => this.restore(previous),
         commit: previous => this.commit(previous),
         hover: value => { this.canvas.dataset.purchase = String(value) },
-        hit: event => this.theatre.purchaseAt(event),
+        hit: event => fourSquare(this.state.sourceReview) || this.presentation?.active ? null : this.theatre.purchaseAt(event),
         take: purchase => this.take(purchase),
         tap: (event, purchase) => this.tapGeometry(event, purchase),
         drag: (dx, dy, pan) => this.drag(dx, dy, pan),
@@ -645,7 +694,7 @@ export const ShellAperture = {
     listen(this.el, "keydown", event => {
       if (event.key === "Escape") {
         event.preventDefault()
-        if (!this.navigation?.cancel()) this.return()
+        if (!this.presentation.cancel() && !this.navigation?.cancel()) this.return()
       } else if ((event.target === this.canvas || event.target.dataset.wedge) && !event.ctrlKey && !event.metaKey && !event.altKey) {
         if (!(event.target.dataset.wedge && [" ", "Enter"].includes(event.key))) this.keyView(event, takeOrRelease)
       }
@@ -663,9 +712,21 @@ export const ShellAperture = {
     if (!this.theatre || this.state.sourceReview || this.navigation?.gesture) return
     if (office === "needle" && this.state.card !== "1") return
     const entry = {...this.snapshot(), focus}
-    this.state.sourceReview = {office, locality: "center", entry}
+    this.state.sourceReview = office === "four-squares" ?
+      {office, locality: fourSquares[0].id, stage: "from", entry} : {office, locality: "center", entry}
     this.commit(entry)
-    this.note.querySelector("[data-site=center]").focus({preventScroll: true})
+    this.note.querySelector(office === "four-squares" ? "#shell-four-approach" : "[data-site=center]").focus({preventScroll: true})
+  },
+
+  advanceFour() {
+    const review = this.state.sourceReview
+    if (!fourSquare(review)) return
+    if (review.stage === "toward") return this.closeSource()
+    this.changeView(() => {
+      const stage = review.stage === "from" ? "through" : "toward"
+      this.state.sourceReview = {...review, stage}
+      if (stage === "toward") this.state.side = this.state.side === "A" ? "B" : "A"
+    })
   },
 
   closeSource() {
@@ -701,6 +762,25 @@ export const ShellAperture = {
     opener.hidden = Boolean(review)
     opener.querySelector("[data-site-open=needle]").hidden = this.state.card !== "1"
     if (!review) return
+    const comparison = fourSquare(review)
+    this.note.querySelector("[data-site-localities]").hidden = Boolean(comparison)
+    const four = this.note.querySelector("#shell-four-reading")
+    four.hidden = !comparison
+    if (comparison) {
+      four.querySelector("select").value = comparison.id
+      four.querySelector("button").textContent = {
+        from: "Approach upper-right", through: "Regard FROM the reciprocal side", toward: "Return exactly"
+      }[review.stage]
+      section.querySelector("[data-site-heading]").textContent = comparison.label
+      section.querySelector("[data-site-address]").textContent =
+        review.stage.toUpperCase() + " · " + this.state.side + " · " + round(comparison.readback[this.state.side.toLowerCase()]).join(", ")
+      section.querySelector("[data-site-read]").textContent = this.state.side === "A" ?
+        "FIVE–SIX–NINE UP THROUGH TENTH" : "SIX–FIVE–NINE OUT FROM TENTH"
+      section.querySelector("[data-site-refusal]").textContent =
+        `Upper-right ${comparison.angle.toFixed(4)}° · finite edge · TENTH mount unregistered`
+      section.querySelector("[data-site-optics]").textContent = ""
+      return
+    }
 
     const needle = review.office === "needle"
     const side = this.state.side.toLowerCase()
@@ -751,13 +831,14 @@ export const ShellAperture = {
   },
 
   changeView(change) {
-    if (!this.theatre || this.navigation?.gesture) return
+    if (!this.theatre || this.navigation?.gesture || this.presentation?.active) return
     const previous = this.snapshot()
     change()
     this.commit(previous)
   },
 
   moveView(change) {
+    if (fourSquare(this.state.sourceReview) || this.presentation?.active) return
     const previous = this.state.view
     const proposed = {...previous, center: [...previous.center], transverse: [...previous.transverse]}
     change(proposed)
@@ -822,6 +903,7 @@ export const ShellAperture = {
   },
 
   electWedge(wedge) {
+    if (fourSquare(this.state.sourceReview)) return
     if (wedge === "left" || wedge === "right") {
       this.drag(wedge === "left" ? -52 : 52, 0, true)
       return
@@ -868,6 +950,7 @@ export const ShellAperture = {
   },
 
   tapPurchase(purchase) {
+    if (fourSquare(this.state.sourceReview)) return
     this.changeView(() => {
       const previous = this.state.purchase
       if (previous && v(previous.point).distanceTo(v(purchase.point)) < 1e-6) this.state.purchase = null
@@ -876,6 +959,7 @@ export const ShellAperture = {
   },
 
   tapGeometry(event, purchase) {
+    if (fourSquare(this.state.sourceReview) || this.presentation?.active) return
     if (purchase) {
       this.tapPurchase(purchase)
       return
@@ -888,7 +972,7 @@ export const ShellAperture = {
   },
 
   regard(card) {
-    if (!Object.hasOwn(views, card) || this.navigation?.gesture) return
+    if (!Object.hasOwn(views, card) || this.navigation?.gesture || fourSquare(this.state.sourceReview)) return
     if (this.state.card === card) {
       this.toggleNote()
       return
@@ -922,7 +1006,7 @@ export const ShellAperture = {
     const card = this.packet.cards[state.card]
     const standing = JSON.parse(this.el.closest("main").dataset.standing)
     const authorized = ["recognized", "session_holding"].includes(standing.identity)
-    if (authorized && !this.navigation?.gesture) {
+    if (authorized && !state.sourceReview && !this.navigation?.gesture && !this.presentation?.active) {
       try { localStorage.setItem(this.key, JSON.stringify(state)) } catch { /* Require only an available browser store. */ }
     }
     this.el.dataset.card = state.card
@@ -930,7 +1014,7 @@ export const ShellAperture = {
     this.el.querySelector("[data-address]").textContent = `${card.number} · ${card.title}`
     this.el.querySelector("[data-signed]").textContent = state.side === "A" ? "A · FROM HERE" : "B · FROM OVER ACROSS THERE"
     this.el.dataset.held = String(Boolean(state.purchase))
-    this.el.querySelector("[data-cob-action]").textContent = state.purchase ? "Release COB" : "Take up COB"
+    this.el.querySelector("[data-cob-action]").textContent = state.purchase ? "Release COB hold" : "Take up COB"
     const stopped = state.railRefusal || state.blocked
     this.el.querySelector("[data-purchase-status]").textContent = stopped ?
       `Regard stopped at ${stopped}` : state.purchase ?
@@ -957,7 +1041,8 @@ export const ShellAperture = {
       `Groundward · TURN ${standing.turn} · Holding ${standing.holding ? "verified" : "available"}` :
       "Groundward · return through the ordinary entrance"
     for (const button of this.readings) button.setAttribute("aria-pressed", String(button.dataset.regard === state.card))
-    const witness = this.theatre?.render(state)
+    const offset = this.presentation.fit()
+    const witness = this.theatre?.render(state, offset)
     if (!witness) return
     const clippedEdges = Object.entries(witness.clipping.viewport).filter(([, count]) => count > 0).map(([edge]) => edge)
     const viewportRead = this.el.querySelector("[data-viewport-status]")
@@ -990,13 +1075,16 @@ export const ShellAperture = {
       projectionPitch: this.packet.theatre.cutaway.pitch, cut: witness.cut, eye: witness.eye,
       cells: this.packet.addresses, visibleFacets: witness.visibleFacets, sectionFacets: witness.sectionFacets, cob: round(witness.local.toArray()),
       leg: leg && {...leg, points: report.map(round), chord: extent},
+      presentation: {offset, camera: witness.camera, cobPixel: witness.renderedCOB},
       view: state.view, nativeEye: eyeFrom(state.view), purchase: state.purchase, blocked: state.blocked,
       aperture: [witness.principal, witness.principal], viewport: [this.canvas.clientWidth, this.canvas.clientHeight],
       flooring: witness.flooring, illumination: witness.illumination,
       clipping: {...witness.clipping, stockStop: state.blocked || null}, railRefusal: state.railRefusal,
       sourceReview: state.sourceReview ? {
         office: state.sourceReview.office, locality: state.sourceReview.locality,
-        signedPoint: reviewLocality(this.packet.wedging_needle, state.sourceReview).point[state.side.toLowerCase()]
+        stage: state.sourceReview.stage,
+        signedPoint: (fourSquare(state.sourceReview)?.readback ??
+          reviewLocality(this.packet.wedging_needle, state.sourceReview).point)[state.side.toLowerCase()]
       } : null,
       reciprocal: this.packet.reciprocal, selectedCell: state.cell, selectedFacet: state.facet
     })

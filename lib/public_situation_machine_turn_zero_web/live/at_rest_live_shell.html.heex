@@ -16,6 +16,16 @@
         aria-label="Bug-Eyed Aperture"
         aria-describedby="shell-regarding-help shell-keys"
       ></canvas>
+      <div id="shell-presentation-actions" aria-label="NINTH Presentationing">
+        <button
+          id="shell-presentation-grip"
+          type="button"
+          aria-label="Drag Diorama. Arrow keys also move the Presentationing."
+        >
+          Drag Diorama
+        </button>
+        <button id="shell-presentation-center" type="button">Return to CENTER</button>
+      </div>
       <div id="shell-recess">
         <span class="shell-recess-edge" aria-hidden="true"></span>
         <span id="shell-wedge-line" aria-hidden="true" hidden></span>
@@ -87,6 +97,9 @@
           <button type="button" data-fold>Fold</button>
         </div>
         <div id="shell-source-regarding" class="shell-note-actions">
+          <button id="shell-four-squares" type="button" data-site-open="four-squares">
+            Regard FROM the FOUR Squares
+          </button>
           <button id="shell-wedging" type="button" data-site-open="wedging">
             Regard the Monitor and HERE WEDGE
           </button>
@@ -98,6 +111,16 @@
             <button type="button" data-site="center" aria-pressed="true">CENTER</button>
             <button type="button" data-site="finite" aria-pressed="false">Finite receiver lower-left XT</button>
             <button type="button" data-site="two" aria-pressed="false">Full TWO lower-left XT</button>
+          </div>
+          <div id="shell-four-reading" hidden>
+            <label for="shell-four-approach">Approach FROM</label>
+            <select id="shell-four-approach">
+              <option value="two">TWO Cross</option>
+              <option value="monitor">Monitor-centered FOUR</option>
+              <option value="flat">NINTH rectangular Flat</option>
+              <option value="inscribed">NINTH inscribed square</option>
+            </select>
+            <button id="shell-four-advance" type="button"></button>
           </div>
           <p data-site-address aria-live="polite"></p>
           <p data-site-read></p>
