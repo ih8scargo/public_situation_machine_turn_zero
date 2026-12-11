@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Inaugural appliance shell](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce53e1b4ec921368a767d0746a805c7188a749a6/docs/architecture/inspectioning/gobbs-appliance-shell/README.md) files the fixed private entrance, the four Card Regardings, the signed NINTH correction and connected Verification.
+
 These repository copies capture the architectural findings at the **27 November 2026** development standing. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
 
 | Record | Use |
