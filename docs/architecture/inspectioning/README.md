@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Final Readiness RE-COMMISSIONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa915b6ad5734e298efedba9051a225a3befd167/docs/engineering/hardening-appliance-hallway/final-readiness/README.md) files the single Constructioning TOWARD Gobbs, with exact SHAKING OFF, reciprocal Inscriptioning WEDGING, receding Signs, bounded Opening Slice evidence and startup/reconnection Verification. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · ON-ON, FOUR Regards, terminal Tunnel and urgent NINTH Purchase](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/23671b73d10a92a0fa33e101d34fa2db9ce00a7d/docs/engineering/hardening-appliance-hallway/terminal-tunnel/README.md) files the first-priority exterior Presentationing and CENTER rehearsal, four signed Approaches THROUGH SIXTEEN, the finite Wall tests and the single retread Constructioning FOR conjoint Regarding. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Encompassing closure and Human Furnishing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d0df255af498656b08a7106575b64363478d72e1/docs/engineering/hardening-appliance-hallway/encompassing-closure/README.md) files the six constitutional Appointmentings, FOUR Regarding Standings THROUGH SIXTEEN, the closure and Verification crosswalks, and one prioritized Constructioning FOR conjoint Regarding. Gobbs remains HELD.
