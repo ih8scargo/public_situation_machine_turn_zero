@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Encompassing closure and Human Furnishing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d0df255af498656b08a7106575b64363478d72e1/docs/engineering/hardening-appliance-hallway/encompassing-closure/README.md) files the six constitutional Appointmentings, FOUR Regarding Standings THROUGH SIXTEEN, the closure and Verification crosswalks, and one prioritized Constructioning FOR conjoint Regarding. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · View B and the other end of the Bar](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/11643b9aa1a506ec9bdd71df797140e2bce7ad56/docs/engineering/hardening-appliance-hallway/view-b-remainders/README.md) files the reciprocal FIVE–SIX–NINE and SIX–FIVE–NINE Standings, measured hinge displacement, eleven paused STAGING elections, and the retained TENTH and mounted Cage refusals.
 
 [Gobs · Reciprocal WEDGING and PRETEND Needle](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/80a1d7be634001dc912a9ce969c219788117b716/docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/README.md) files the signed CENTER-first elections, read-only Station 24 refusal and served Hallway witnesses.
