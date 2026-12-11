@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Reciprocal WEDGING and PRETEND Needle](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/80a1d7be634001dc912a9ce969c219788117b716/docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/README.md) files the signed CENTER-first elections, read-only Station 24 refusal and served Hallway witnesses.
+
 [Gobs · Recessed Bug-Eyed Aperture](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b0ea8e12dc9d9e01077d9306ed88dd022d03c778/docs/architecture/inspectioning/gobbs-appliance-shell/recess/README.md) records the served experimental WEDGINGS, transverse Purchase, DOWN UNDER outreading and connected AC dispositions for the Hardening Appliance Hallway.
 
 [Gobs · Re-Treading the refused appliance shell](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e35bbfe6582ae5dfdcf288a8db9e69bc5f79d98/docs/architecture/inspectioning/gobbs-appliance-shell/retreading/README.md) files the 69-row audit and the connected Rail Purchase, Viewing and exact Return recovery. The corrected private entrance on 4390 has been restored at the Human’s request.
