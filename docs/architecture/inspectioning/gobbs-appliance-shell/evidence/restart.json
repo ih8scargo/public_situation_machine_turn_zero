@@ -1,0 +1,14 @@
+{
+  "shellBuild": "5919dbfb1cc3eff2567f0bd7c05877880bd34c69",
+  "ordinaryBuild": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "stopRefusedConnection": true,
+  "sameShellAddressAndBuild": true,
+  "newMainPid": true,
+  "ordinaryServedDuringStop": true,
+  "unitEnabledForLogin": true,
+  "existingPostgresqlGroundwardRowsMatched": true,
+  "existingCabinetFilesPresent": false,
+  "existingCabinetByteManifestMatched": true,
+  "workstationPowerCyclePerformed": false,
+  "humanBrowserReidentificationExercised": false
+}
