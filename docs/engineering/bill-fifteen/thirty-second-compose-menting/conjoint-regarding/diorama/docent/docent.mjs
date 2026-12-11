@@ -380,9 +380,10 @@ undersideButton.addEventListener("pointermove",event=>{
   }
 })
 for(const kind of ["pointerup","pointercancel","pointerleave"]) undersideButton.addEventListener(kind,stopPress)
-undersideButton.addEventListener("click",()=>{
-  if (consumedPress) consumedPress = false
-  else underside()
+undersideButton.addEventListener("click",event=>{
+  const pointerAlreadyHandled = consumedPress && event.detail > 0
+  consumedPress = false
+  if (!pointerAlreadyHandled) underside()
 })
 byId("tunnel").addEventListener("click",()=>{
   if (!state.underside || story || releasing) return

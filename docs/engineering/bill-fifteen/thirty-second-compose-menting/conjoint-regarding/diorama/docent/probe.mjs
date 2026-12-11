@@ -98,6 +98,13 @@ try {
       await page.mouse.down()
       await page.waitForFunction(()=>document.querySelector("#underside").getAttribute("aria-pressed")==="true")
       await page.mouse.up()
+      assert.equal((await regard()).underside,true)
+      await control.press("Enter")
+      await control.dispatchEvent("pointerdown",{isPrimary:true,button:0,clientX:10,clientY:10})
+      await control.dispatchEvent("pointermove",{isPrimary:true,clientX:26,clientY:10})
+      await control.dispatchEvent("pointercancel",{})
+      assert.equal((await regard()).underside,false)
+      await control.press("Enter")
     }
     assert.equal((await regard()).underside,true)
     const entry = await regard()
