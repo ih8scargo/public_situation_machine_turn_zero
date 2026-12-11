@@ -8,6 +8,8 @@ The [Sixteenth’s encompassing Engineering Return](encompassing-closure/README.
 
 [Bill Sixteenth’s retread Constructioning](terminal-tunnel/README.md) carries exterior NINTH Presentationing first, originating ON-ON Pivoting, four signed Approaches THROUGH SIXTEEN and the numerical terminal Tunnel witness. Use its retread ledger for the current sequence. Gobbs remains HELD.
 
+[Final Readiness · one Constructioning TOWARD Gobbs](final-readiness/README.md) carries the latest five Human Appointmentings, exact startup and signed Opening Slice evidence, and the preserved qualification and issuance boundary.
+
 ## Little ROUNDING Footings FOR an incoming agent
 
 1. **Find the appliance.** Read the [current Recessed Aperture Return](recess-return.md) and [inaugural Standing](standing.md), then query the intended entrance’s `/machine/status` and confirm its rendered build and launch profile. Start at the served executable and the last Return. Read Gobbs for Constructioning, EARLINE for independent Human Furnishing, Correspondencing for constitutional Appointmenting, and the Human for issuance and acceptance.

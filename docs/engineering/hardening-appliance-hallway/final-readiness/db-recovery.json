@@ -1,0 +1,260 @@
+{
+  "scope": "One pinned Postgrex client, read-only SELECT 1, artificial loopback relay",
+  "initialRelayOpenedMs": 1401,
+  "firstReadyMs": 2288,
+  "outageStartedMs": 6402,
+  "activeAtOutage": 1,
+  "firstUnavailableAfterOutageMs": 6580,
+  "relayReopenedMs": 8204,
+  "firstReadyAfterOutageMs": 8842,
+  "relayedConnectionsMs": [
+    2014,
+    8728
+  ],
+  "samples": [
+    {
+      "ms": 25,
+      "status": "unavailable"
+    },
+    {
+      "ms": 276,
+      "status": "unavailable"
+    },
+    {
+      "ms": 527,
+      "status": "unavailable"
+    },
+    {
+      "ms": 778,
+      "status": "unavailable"
+    },
+    {
+      "ms": 1029,
+      "status": "unavailable"
+    },
+    {
+      "ms": 1280,
+      "status": "unavailable"
+    },
+    {
+      "ms": 1531,
+      "status": "unavailable"
+    },
+    {
+      "ms": 1782,
+      "status": "unavailable"
+    },
+    {
+      "ms": 2035,
+      "status": "unavailable"
+    },
+    {
+      "ms": 2288,
+      "status": "ready"
+    },
+    {
+      "ms": 2541,
+      "status": "ready"
+    },
+    {
+      "ms": 2794,
+      "status": "ready"
+    },
+    {
+      "ms": 3047,
+      "status": "ready"
+    },
+    {
+      "ms": 3299,
+      "status": "ready"
+    },
+    {
+      "ms": 3552,
+      "status": "ready"
+    },
+    {
+      "ms": 3804,
+      "status": "ready"
+    },
+    {
+      "ms": 4056,
+      "status": "ready"
+    },
+    {
+      "ms": 4309,
+      "status": "ready"
+    },
+    {
+      "ms": 4562,
+      "status": "ready"
+    },
+    {
+      "ms": 4813,
+      "status": "ready"
+    },
+    {
+      "ms": 5065,
+      "status": "ready"
+    },
+    {
+      "ms": 5317,
+      "status": "ready"
+    },
+    {
+      "ms": 5569,
+      "status": "ready"
+    },
+    {
+      "ms": 5823,
+      "status": "ready"
+    },
+    {
+      "ms": 6076,
+      "status": "ready"
+    },
+    {
+      "ms": 6329,
+      "status": "ready"
+    },
+    {
+      "ms": 6580,
+      "status": "unavailable"
+    },
+    {
+      "ms": 6831,
+      "status": "unavailable"
+    },
+    {
+      "ms": 7082,
+      "status": "unavailable"
+    },
+    {
+      "ms": 7333,
+      "status": "unavailable"
+    },
+    {
+      "ms": 7584,
+      "status": "unavailable"
+    },
+    {
+      "ms": 7835,
+      "status": "unavailable"
+    },
+    {
+      "ms": 8086,
+      "status": "unavailable"
+    },
+    {
+      "ms": 8337,
+      "status": "unavailable"
+    },
+    {
+      "ms": 8588,
+      "status": "unavailable"
+    },
+    {
+      "ms": 8842,
+      "status": "ready"
+    },
+    {
+      "ms": 9095,
+      "status": "ready"
+    },
+    {
+      "ms": 9348,
+      "status": "ready"
+    },
+    {
+      "ms": 9601,
+      "status": "ready"
+    },
+    {
+      "ms": 9853,
+      "status": "ready"
+    },
+    {
+      "ms": 10106,
+      "status": "ready"
+    },
+    {
+      "ms": 10359,
+      "status": "ready"
+    },
+    {
+      "ms": 10612,
+      "status": "ready"
+    },
+    {
+      "ms": 10865,
+      "status": "ready"
+    },
+    {
+      "ms": 11117,
+      "status": "ready"
+    },
+    {
+      "ms": 11370,
+      "status": "ready"
+    },
+    {
+      "ms": 11623,
+      "status": "ready"
+    },
+    {
+      "ms": 11876,
+      "status": "ready"
+    },
+    {
+      "ms": 12128,
+      "status": "ready"
+    },
+    {
+      "ms": 12382,
+      "status": "ready"
+    },
+    {
+      "ms": 12635,
+      "status": "ready"
+    },
+    {
+      "ms": 12889,
+      "status": "ready"
+    },
+    {
+      "ms": 13142,
+      "status": "ready"
+    },
+    {
+      "ms": 13394,
+      "status": "ready"
+    },
+    {
+      "ms": 13647,
+      "status": "ready"
+    },
+    {
+      "ms": 13900,
+      "status": "ready"
+    },
+    {
+      "ms": 14152,
+      "status": "ready"
+    },
+    {
+      "ms": 14405,
+      "status": "ready"
+    },
+    {
+      "ms": 14658,
+      "status": "ready"
+    },
+    {
+      "ms": 14910,
+      "status": "ready"
+    },
+    {
+      "ms": 15164,
+      "status": "ready"
+    }
+  ]
+}

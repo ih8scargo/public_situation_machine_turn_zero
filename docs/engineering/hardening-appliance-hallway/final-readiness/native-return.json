@@ -1,0 +1,88 @@
+{
+  "starting": {
+    "return_to": null,
+    "selected": null,
+    "lock": null,
+    "yaw": 23.0,
+    "distance": 1.25,
+    "human_pivot": 30,
+    "bar_scan": -3,
+    "table_tilt": 18,
+    "road_aperture": "footing",
+    "apron": true,
+    "phase": "regarding",
+    "pointer": null,
+    "surface_address": null,
+    "seated_plane": "monitorPlane",
+    "locality": null,
+    "inscription_scale": "closed",
+    "inscription_index": 0,
+    "curvature_lock": "from",
+    "consoles": false
+  },
+  "old_native_reseating": {
+    "return_to": {
+      "yaw": 23.0,
+      "distance": 1.25
+    },
+    "selected": "ROOMING/01",
+    "lock": {
+      "id": "ROOMING/01",
+      "bearing": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "locality": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ]
+    },
+    "yaw": 0,
+    "distance": 1,
+    "human_pivot": 30,
+    "bar_scan": -3,
+    "table_tilt": 18,
+    "road_aperture": "footing",
+    "apron": true,
+    "phase": "re-seated",
+    "pointer": null,
+    "surface_address": null,
+    "seated_plane": "monitorPlane",
+    "locality": "ROOMING/01",
+    "inscription_scale": "closed",
+    "inscription_index": 0,
+    "curvature_lock": "from",
+    "consoles": false
+  },
+  "old_native_return": {
+    "return_to": null,
+    "selected": null,
+    "lock": null,
+    "yaw": 23.0,
+    "distance": 1.25,
+    "human_pivot": 0,
+    "bar_scan": 0,
+    "table_tilt": 0,
+    "road_aperture": "whole",
+    "apron": false,
+    "phase": "regarding",
+    "pointer": null,
+    "surface_address": null,
+    "seated_plane": "monitorPlane",
+    "locality": null,
+    "inscription_scale": "closed",
+    "inscription_index": 0,
+    "curvature_lock": "from",
+    "consoles": false
+  },
+  "differing_return_fields": [
+    "apron",
+    "bar_scan",
+    "human_pivot",
+    "road_aperture",
+    "table_tilt"
+  ],
+  "native_iii_shake_off_dispatch_exists": false
+}

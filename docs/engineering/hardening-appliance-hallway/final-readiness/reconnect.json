@@ -1,0 +1,19 @@
+{
+  "build": "e4689bf194f2a41eee4b5bca82de1af5f89198d4",
+  "clients": 2,
+  "startToBrowserReadyMs": [
+    2849,
+    2272
+  ],
+  "injectedBrowserTransportOutageMs": 904,
+  "failedHandshakeAttempts": 12,
+  "reconnectedAfterRestoringTransportMs": [
+    410,
+    394
+  ],
+  "activeSocketsAfter": 2,
+  "exactLocalRegardHoldOffsetAndStanding": true,
+  "writes": [],
+  "events": [],
+  "pageErrors": []
+}
