@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 680" role="img" aria-labelledby="title desc">
+<title id="title">Encompassing Regard before and after a projected fit</title>
+<desc id="desc">The measured refused portrait contour protrudes below the square with the NINTH panel over the Table. The calculated common fit keeps the same geometry within an inset box, with the proposed Sign outside.</desc>
+<style>svg{background:#142b28;fill:#edf2e9;font:17px system-ui,sans-serif}
+text{paint-order:stroke;stroke:#142b28;stroke-width:3px;stroke-linejoin:round}
+.title{font-size:30px;font-weight:700}.head{font-size:21px;font-weight:650}
+.muted{fill:#b3ccc3}.gold{fill:#f3c682}.mint{fill:#88ddc1}.rose{fill:#ffada8}</style>
+<text x="36" y="49" class="title">THREE · Table and SEAM · encompassing Regard</text>
+<text x="36" y="80" class="muted">390 × 844 Chromium portrait · same entered native data and camera</text>
+<text x="36" y="124" class="head">4395 · refused, after +48 px DOWN</text>
+<polygon points="62.00,161.00 366.98,161.00 366.98,465.98 62.00,465.98" stroke="#91a79e" fill="#1c3531" stroke-width="2" />
+<polygon points="68.58,200.52 225.60,176.64 423.91,197.94 387.78,431.14 222.71,533.99 91.99,416.97" stroke="#87d4c2" fill="#183e38" stroke-width="2" />
+<polygon points="114.54,262.37 241.63,255.26 368.08,264.52 348.39,429.25 226.75,496.20 126.67,418.63" stroke="#aacbad" fill="#26463d" stroke-width="2" />
+<polygon points="199.68,357.36 271.06,339.48 350.95,362.18 278.08,389.05" stroke="#f3c682" fill="#4d4636" stroke-width="2" />
+<polygon points="82.74,162.78 371.74,162.78 371.74,421.86 82.74,421.86" stroke="#ffada8" fill="#50413e" stroke-width="2" />
+<text x="100" y="383" class="rose">NINTH panel</text>
+<text x="36" y="570" class="rose">19 / 19 sampled Table and SEAM points intercepted</text>
+<text x="36" y="598" class="muted">Source contour extends 87.0 px below the square.</text>
+<text x="686" y="124" class="head">Projection-only fit · calculated</text>
+<polygon points="712.00,161.00 1016.98,161.00 1016.98,465.98 712.00,465.98" stroke="#91a79e" fill="#1c3531" stroke-width="2" />
+<polygon points="722.20,171.20 1006.78,171.20 1006.78,455.78 722.20,455.78" stroke="#658783" fill="none" stroke-width="2" stroke-dasharray="4 5"/>
+<polygon points="725.30,189.91 848.31,171.20 1003.67,187.89 975.37,370.57 846.05,451.15 743.64,359.47" stroke="#87d4c2" fill="#183e38" stroke-width="2" />
+<polygon points="761.31,238.36 860.87,232.79 959.93,240.04 944.51,369.10 849.22,421.55 770.82,360.78" stroke="#aacbad" fill="#26463d" stroke-width="2" />
+<polygon points="828.01,312.78 883.93,298.77 946.52,316.55 889.43,337.60" stroke="#f3c682" fill="#4d4636" stroke-width="2" />
+<circle cx="823.4716827967014" cy="309.5066695498116" r="5" fill="#f3c682"/>
+<path d="M823.4716827967014 309.5066695498116L1074 285L1097 285" fill="none" stroke="#f3c682" stroke-width="2"/>
+<text x="1102" y="291" class="gold">THREE · source</text>
+<text x="686" y="570" class="mint">12 px inner margin with the same source identity.</text>
+<text x="686" y="598" class="muted">Illustrated OUTSIDE Sign and String stand FOR fitting.</text>
+<text x="36" y="650" class="muted">EIGHT outline · mint   /   SIX bound · pale green   /   reliable HERE FOUR · gold</text>
+</svg>

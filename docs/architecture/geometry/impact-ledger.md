@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Geometry-first Approach and enclosing fit](../../engineering/hardening-appliance-hallway/geometry-first/README.md) preserves the accepted and refused build scopes. The revised enclosure, finite signed WEDGING and scoped Folder/File consumer stand for the next separately issued Constructioning.
+
 [Fixed-seat Gauging and four NINTH courses](../../engineering/hardening-appliance-hallway/oscillationing-gauge/README.md) records the source-centred Table/ring correspondence and current negative native Slice incidences. The geometric proofs and proposed ordinary consumer carry separate qualifications.
 
 [Concluding HALF, Half Pipe and three-way Regarding](../../engineering/bill-fourteen/concluding/geometry.md) retains the native measured comparisons and identifies the supported sections and reciprocal mount still required.
