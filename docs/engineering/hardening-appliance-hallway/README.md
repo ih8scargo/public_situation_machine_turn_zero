@@ -12,6 +12,10 @@ This is the THROUGH-ALONG in the Engineering Hallway FOR all Constructioning TOW
 4. **Fashion and witness THROUGH the appliance.** Use the existing apparatus. Run the affected checks plus an encompassing connected pass through the intended entrance. Use a fixture when appropriate and label its custody. Keep identity and return across peripheral changes. Independently inspect the authored source, actual route, errors and intended Refusals.
 5. **Furnish the Return.** Link the exact entry, executable candidate and published evidence. Each affected entry records its continuing, restored, displaced or unresolved Standing. A held candidate can be published as a held finding. Qualifying it on a verification lane requires the declared consumer’s applicable connected results. Publish the exact Return for Correspondencing and successor Engineering.
 
+## Reciprocal Correspondencing
+
+The Human’s reciprocal protocol is **RECEIVED** at exact checkpoint [cb3f0aca on Correspondencing RE-TREADING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb3f0aca7cf7c0be676445d00cba0102ea4243a1/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--reciprocal-correspondencing-between-the-hallways). Incoming Engineering uses the same five offices in its existing records. **PREPARED** records preparation, **PUBLISHED** follows exact repository readback, **ISSUED** records the Human’s appointment, **RECEIVED** acknowledges the actual pinned source and scope, and **RETURNED** records the verified independent Return. Do not infer publication from a missing receipt or issuance from a link. Preserve chat authority and reconcile its later repository source at the original addresses.
+
 ## Workshops already stand THROUGH the one appliance
 
 A workshop may add an elected geometry, comparison, instrument or source view. It enters and exits on the existing Bug-Eyed Aperture, through the same COB, native Thing registration and camera lifecycle. Reuse the appointed interaction paths including direct election, full supported Purchase, Navigationing, signed reciprocal Regarding, regional illuminationing, phase and material boundaries. Preserve the exact entering source, view, held state, custody and focus on exit or cancellation. A bounded experiment may defer a geometrical decision while still demonstrating this inheritance. A separately launched sanctioned historical witness keeps its historical scope.
@@ -29,3 +33,5 @@ Existing workflow trigger scopes and historic witnesses are preserved. Adopting 
 ## Continuing bounded Inspectioning
 
 [NINTH Presentationing, Registrationing and relational PINNING](ninth-registration/README.md) measures the closed and open NINTH, the existing Gallery-centered comparison and its exact Return. It carries the bounded succeeding work for SIXTH/SEVENTH, WAISTBAND and durable Sign emplacement.
+
+[Groundward, Manifold Registrationing and the EIGHT–NINE Bend](eight-nine/README.md) confirms the published lower-left supplement, preserves fixed source addresses through the existing shell, compares the signed Rail, Wheel and NINTH antecedents, and measures reciprocal Projectioning refusals.
