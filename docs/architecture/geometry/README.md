@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Gobbs · Conjoint Standing · Footing passage and terminal Bearinging](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8ca13b4ffdcf8a9879efd89d2f646ad9059a600d/docs/architecture/inspectioning/gobbs-conjoint-standing/README.md) continues R12–R14 through measured collar and neighbour trials, and keeps same-Door mount and consequential receipt under their actual qualification.
+
 [Gobbs · Closure Conditioning and reciprocal Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e2d344b6550fd56fc9dcaeef27718d0f4674f62e/docs/architecture/inspectioning/gobbs-closure-conditioning/README.md) records four directed framing offices, exact optical Return, finite sequential Footing trials and the held installed and consequential registers.
 
 [Thirty-First · The issued NINTH Perch mounting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c09b8522593a971d3447b611a4523314fbf72cbb/docs/engineering/bill-fifteen/thirty-first-cabinet-work/ninth-mounting/README.md) registers the finite Groundward-mounted NINTH, its distinct readable Flat and seated optical passage to EIGHTH. The historical upper Perch and its refusal retain their own scope.
