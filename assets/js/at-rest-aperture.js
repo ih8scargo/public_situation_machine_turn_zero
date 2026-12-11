@@ -10,6 +10,7 @@ import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
 import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
 import {RibbonPreview} from "./at-rest-ribbon"
+import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
 import {AtRestSounding} from "./at-rest-sounding"
@@ -306,7 +307,7 @@ class Aperture {
     this.listen(this.canvas, "wheel", event => {
       if (event.ctrlKey) return
       event.preventDefault()
-      this.moveRange(Math.exp(Math.max(-1, Math.min(1, event.deltaY * 0.0015))))
+      this.moveRange(wheelOrbitFactor(event.deltaY))
       this.invalidate()
     }, {passive: false})
     this.listen(this.canvas, "webglcontextlost", event => {
@@ -2684,24 +2685,19 @@ class Aperture {
   }
 
   orbit(dx, dy) {
-    const view = this.model.view
-    view.yaw -= dx / this.canvas.clientWidth * Math.PI * 2
-    view.elevation = THREE.MathUtils.clamp(view.elevation + dy / this.canvas.clientHeight * Math.PI,
-      -Math.PI / 2 + 0.03, Math.PI / 2 - 0.03)
+    pivotOrbit(this.model.view, dx, dy, this.canvas.clientWidth, this.canvas.clientHeight)
   }
 
   pan(dx, dy) {
     const view = this.model.view
-    const scale = 2 * view.range * Math.tan(this.camera.getEffectiveFOV() * Math.PI / 360) /
-      this.canvas.clientHeight
+    const scale = orbitPanScale(view, this.camera.getEffectiveFOV(), this.canvas.clientHeight)
     const across = new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld, 0)
     const up = new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld, 1)
     view.center.addScaledVector(across, -dx * scale).addScaledVector(up, dy * scale)
   }
 
   moveRange(factor) {
-    const model = this.model
-    model.view.range = THREE.MathUtils.clamp(model.view.range * factor, model.span * 0.03, model.span * 5)
+    rangeOrbit(this.model.view, factor, this.model.span)
   }
 
   act(action) {

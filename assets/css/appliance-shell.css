@@ -15,9 +15,31 @@
 }
 #shell-theatre {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  top: 50%;
+  left: 50%;
+  width: min(100%, max(100svh, 570px));
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  touch-action: none;
+  cursor: grab;
+}
+#shell-theatre[data-purchase="true"] { cursor: pointer; }
+#shell-theatre:active { cursor: grabbing; }
+#shell-regarding-help {
+  position: absolute;
+  right: clamp(18px, 4vw, 56px);
+  bottom: clamp(20px, 5vw, 54px);
+  max-width: 34ch;
+  margin: 0;
+  color: #ceddcf;
+  font: 500 .75rem/1.45 system-ui, sans-serif;
+  pointer-events: none;
+}
+[data-purchase-status]:empty { display: none; }
+#shell-cob strong { font-weight: 600; }
+#shell-cob[aria-pressed="true"] { background: #473820; }
+@media (max-width: 620px) {
+  #shell-regarding-help { top: 88px; left: 21px; right: 21px; bottom: auto; }
 }
 #shell-aperture [hidden] { display: none; }
 .shell-name {

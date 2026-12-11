@@ -1,4 +1,9 @@
 import * as THREE from "three"
+import {Line2} from "three/addons/lines/Line2.js"
+import {LineGeometry} from "three/addons/lines/LineGeometry.js"
+import {LineMaterial} from "three/addons/lines/LineMaterial.js"
+import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
+import {ShellNavigation, eyeFrom, initialView, railPoint} from "./appliance-shell-navigation"
 
 const v = point => new THREE.Vector3(...point)
 const clamp = THREE.MathUtils.clamp
@@ -243,8 +248,10 @@ function buildTheatre(packet, canvas) {
   sign.add(stroke(prospect, 0xffd999, .92))
   cob.add(sign)
   const chain = thing("line")
-  const route = packet.line.rail.map(station => station.point)
-  chain.add(stroke([...route, packet.line.original], 0xad986a, .76))
+  const route = [...packet.line.rail.map(station => station.point), packet.line.original]
+  const rail = new Line2(new LineGeometry().setPositions(route.flat()),
+    new LineMaterial({color: 0xe2b16c, linewidth: 2.7, transparent: true, opacity: 0.86}))
+  chain.add(rail)
 
   const floorBounds = packet.theatre.bounds.map(p => [...p])
   floorBounds[0][1] = -.18
@@ -260,12 +267,18 @@ function buildTheatre(packet, canvas) {
   const marker = new THREE.Mesh(new THREE.OctahedronGeometry(.09),
     new THREE.MeshBasicMaterial({color: 0xffd291, depthTest: false}))
   theatre.add(marker)
+  const opaqueStock = []
+  for (const object of things.values()) object.traverse(part => {
+    if (part.isMesh && !part.material.transparent && part !== globe && !part.isLine2) opaqueStock.push(part)
+  })
   const a = new THREE.Matrix4()
   const b = new THREE.Matrix4().makeBasis(...packet.chart.basis.map(v))
   b.setPosition(v(packet.chart.table).sub(v(packet.chart.native).applyMatrix4(b)))
   theatre.matrixAutoUpdate = false
   const shelf = new THREE.Color(), base = new THREE.Color()
   const ray = new THREE.Raycaster()
+  const sweepRay = new THREE.Raycaster()
+  let currentPurchase
 
   function render(state) {
     const bounds = canvas.getBoundingClientRect()
@@ -273,20 +286,16 @@ function buildTheatre(packet, canvas) {
     const width = Math.round(bounds.width), height = Math.round(bounds.height)
     const aspect = width / height
     renderer.setSize(width, height, false)
-    const pose = views[state.card]
-    let eye = v(pose.eye)
-    let focus = v(pose.focus)
+    const nativeEye = v(eyeFrom(state.view))
+    let eye = nativeEye
+    let focus = v(state.view.center)
     const up = new THREE.Vector3(0, 1, 0)
     if (state.side === "B") {
-      // The B reading uses the proper, signed world transform and a view from NINTH.
-      const from = v(packet.reciprocal.from)
-      focus = v(packet.cards[state.card].origin).lerp(v(packet.theatre.bounds[1]).lerp(v(packet.theatre.bounds[0]), .5), .55)
-      eye = from.clone().addScaledVector(direction, -7).add(v([1.9, 4.4, -7.3]))
-      eye = signed(eye, packet.chart)
+      eye = signed(nativeEye, packet.chart)
       focus = signed(focus, packet.chart)
       up.copy(v(packet.chart.basis[1]))
     }
-    if (aspect < 1.05) eye.sub(focus).multiplyScalar(clamp(1.05 / aspect, 1, 2.1)).add(focus)
+    camera.zoom = state.view.zoom
     camera.position.copy(eye)
     camera.up.copy(up)
     camera.aspect = aspect
@@ -307,10 +316,13 @@ function buildTheatre(packet, canvas) {
       })
     }
     reciprocal.visible = state.side === "B" || state.card === "6"
-    const local = state.hailed ? v(card.origin) : v(packet.line.original)
-    if (state.hailed) local.z -= packet.line.extent / 2
+    currentPurchase = state.purchase
+    const local = v(state.purchase?.point || packet.line.original)
     cob.position.copy(local)
-    sign.visible = state.hailed
+    globe.material.emissiveIntensity = state.purchase ? .88 : .48
+    rail.material.linewidth = state.purchase ? 3.6 : 2.7
+    rail.material.resolution.set(width, height)
+    sign.visible = Boolean(state.purchase)
     marker.position.copy(v(card.origin))
     const offering = v(packet.perch.origin).addScaledVector(v(packet.perch.readable.normal), .5)
     tether.visible = state.note
@@ -323,10 +335,7 @@ function buildTheatre(packet, canvas) {
     const cell = packet.cells.find(cell => cell.id === state.cell)
     if (cell) marker.position.copy(v(cell.center))
 
-    const view = eye.clone().sub(focus).normalize()
-    if (state.side === "B") {
-      view.copy(new THREE.Vector3(...packet.chart.basis.map(axis => v(axis).dot(view))))
-    }
+    const view = nativeEye.clone().sub(v(state.view.center)).normalize()
     const sourcePhase = packet.seam_curve.map(v)
     const curvature = sourcePhase.slice(1).reduce((sum, point, i) => sum + point.distanceTo(sourcePhase[i]), 0)
     const phase = (Math.atan2(view.y, -view.z) / (2 * Math.PI)) + curvature / 8 + (state.side === "B" ? .5 : 0)
@@ -347,22 +356,106 @@ function buildTheatre(packet, canvas) {
     return {local, offering, phase, cut: cage.datum, visibleFacets: cage.triangles.length, sectionFacets: cage.triangles.filter(facet => facet.section).length, eye: round(eye.toArray())}
   }
 
-  function project(point, width, height) {
-    const p = point.clone().applyMatrix4(theatre.matrix).project(camera)
-    return [(p.x + 1) * width / 2, (1 - p.y) * height / 2]
+  function project(point) {
+    const p = v(point).applyMatrix4(theatre.matrix).project(camera)
+    const aperture = canvas.parentElement.getBoundingClientRect()
+    const rect = canvas.getBoundingClientRect()
+    return [rect.left - aperture.left + (p.x + 1) * rect.width / 2,
+      rect.top - aperture.top + (1 - p.y) * rect.height / 2, p.z]
   }
 
-  function pick(event) {
+  function setRay(event) {
     const rect = canvas.getBoundingClientRect()
     ray.setFromCamera(new THREE.Vector2(
       (event.clientX - rect.left) / rect.width * 2 - 1,
       1 - (event.clientY - rect.top) / rect.height * 2
     ), camera)
-    const [hit] = ray.intersectObject(cage.mesh)
-    return hit && cage.triangles[hit.faceIndex]
   }
 
-  return {render, project, pick, dispose() {
+  function clearSweep(previous, proposed) {
+    const travel = 8 * Math.hypot(proposed.yaw - previous.yaw, proposed.elevation - previous.elevation)
+    const samples = Math.max(1, Math.ceil(travel / .45))
+    const admitted = [floor, ...opaqueStock]
+    const point = view => v(eyeFrom(view)).applyMatrix4(theatre.matrix)
+    let eye = point(previous)
+    let view = previous
+    for (let step = 1; step <= samples; step++) {
+      const ratio = step / samples
+      const next = {
+        center: v(previous.center).lerp(v(proposed.center), ratio).toArray(),
+        yaw: THREE.MathUtils.lerp(previous.yaw, proposed.yaw, ratio),
+        elevation: THREE.MathUtils.lerp(previous.elevation, proposed.elevation, ratio),
+        range: THREE.MathUtils.lerp(previous.range, proposed.range, ratio),
+        zoom: proposed.zoom
+      }
+      const toward = point(next)
+      const delta = toward.clone().sub(eye)
+      const length = delta.length()
+      if (length > 1e-9) {
+        sweepRay.set(eye, delta.normalize())
+        sweepRay.far = length + camera.near
+        const [hit] = sweepRay.intersectObjects(admitted, false)
+        if (hit) return {view, blocked: hit.object.parent.name || "Groundward stock"}
+      }
+      eye = toward
+      view = next
+    }
+    return {view: proposed, blocked: null}
+  }
+
+  function purchaseAt(event) {
+    setRay(event)
+    const [obstruction] = ray.intersectObjects(opaqueStock, false)
+    const [globeHit] = ray.intersectObject(globe, false)
+    if (globeHit && (!obstruction || globeHit.distance < obstruction.distance)) {
+      return currentPurchase || railPoint(packet.line, route.length - 2, 1)
+    }
+    const aperture = canvas.parentElement.getBoundingClientRect()
+    const pointer = new THREE.Vector2(event.clientX - aperture.left, event.clientY - aperture.top)
+    let nearest
+    for (let index = 0; index < route.length - 1; index++) {
+      const [x1, y1, z1] = project(route[index])
+      const [x2, y2, z2] = project(route[index + 1])
+      if (Math.abs(z1) >= 1 || Math.abs(z2) >= 1) continue
+      const start = new THREE.Vector2(x1, y1)
+      const chord = new THREE.Vector2(x2 - x1, y2 - y1)
+      if (chord.lengthSq() < 1) continue
+      const fraction = clamp(pointer.clone().sub(start).dot(chord) / chord.lengthSq(), 0, 1)
+      const pixels = start.addScaledVector(chord, fraction).distanceTo(pointer)
+      if (pixels > (event.pointerType === "touch" ? 13 : 8)) continue
+      const a = v(route[index]).applyMatrix4(theatre.matrix)
+      const b = v(route[index + 1]).applyMatrix4(theatre.matrix)
+      const depthA = -a.clone().applyMatrix4(camera.matrixWorldInverse).z
+      const depthB = -b.clone().applyMatrix4(camera.matrixWorldInverse).z
+      const t = (fraction / depthB) / ((1 - fraction) / depthA + fraction / depthB)
+      const distance = a.lerp(b, t).distanceTo(ray.ray.origin)
+      if (obstruction && distance > obstruction.distance + 1e-7) continue
+      if (!nearest || pixels < nearest.pixels || (pixels === nearest.pixels && distance < nearest.distance)) {
+        nearest = {index, t, distance, pixels}
+      }
+    }
+    return nearest && railPoint(packet.line, nearest.index, nearest.t)
+  }
+
+  function pick(event) {
+    setRay(event)
+    const [stockHit] = ray.intersectObjects(opaqueStock, false)
+    const [face] = ray.intersectObject(cage.mesh)
+    if (stockHit) {
+      return {thing: stockHit.object.parent.name}
+    }
+    return face && cage.triangles[face.faceIndex]
+  }
+
+  function pan(view, dx, dy) {
+    const scale = orbitPanScale(view, camera.getEffectiveFOV(), canvas.clientHeight)
+    // Evaluate the screen basis in native A before any chart mapping.
+    const across = v([Math.cos(view.yaw), 0, -Math.sin(view.yaw)])
+    const up = v(eyeFrom(view)).sub(v(view.center)).normalize().cross(across)
+    view.center = v(view.center).addScaledVector(across, -dx * scale).addScaledVector(up, dy * scale).toArray()
+  }
+
+  return {render, project, pick, purchaseAt, clearSweep, pan, dispose() {
     scene.traverse(object => {
       object.geometry?.dispose()
       for (const material of [object.material].flat()) material?.dispose()
@@ -373,11 +466,16 @@ function buildTheatre(packet, canvas) {
 }
 
 function initialState(key, authorized) {
-  const initial = {card: "0", side: "A", hailed: false, note: false, cell: null, history: []}
+  const initial = {card: "0", side: "A", purchase: null, note: false, cell: null, history: [],
+    view: initialView(views["0"], "A")}
   if (!authorized) return initial
   try {
     const held = JSON.parse(localStorage.getItem(key))
-    if (held && Object.hasOwn(views, held.card) && ["A", "B"].includes(held.side) && Array.isArray(held.history)) return held
+    if (held && Object.hasOwn(views, held.card) && ["A", "B"].includes(held.side) && Array.isArray(held.history)) {
+      const restore = state => ({...state, purchase: state.purchase || null,
+        view: state.view || initialView(views[state.card], state.side)})
+      return {...restore(held), history: held.history.map(restore)}
+    }
   } catch {
     return initial
   }
@@ -387,6 +485,8 @@ function initialState(key, authorized) {
 export const ShellAperture = {
   mounted() {
     this.packet = JSON.parse(this.el.dataset.source)
+    const [low, high] = this.packet.theatre.bounds
+    this.span = v(low).distanceTo(v(high))
     const main = this.el.closest("main")
     const {regardScope, custody} = main.dataset
     this.key = `psm:appliance-shell:${regardScope}`
@@ -406,29 +506,45 @@ export const ShellAperture = {
     }
 
     for (const button of this.readings) listen(button, "click", () => this.regard(button.dataset.regard))
-    listen(this.cob, "click", () => {
-      this.state.hailed = true
-      this.state.note = !this.state.note
-      this.show()
-    })
+    const takeOrRelease = () => this.tapPurchase(this.state.purchase ||
+      railPoint(this.packet.line, this.packet.line.rail.length - 1, 1))
+    listen(this.cob, "click", takeOrRelease)
     listen(this.el.querySelector("[data-through]"), "click", () => this.regard(next[this.state.card]))
-    listen(this.el.querySelector("[data-sign]"), "click", () => {
-      this.remember()
-      this.state.side = this.state.side === "A" ? "B" : "A"
-      this.show()
-    })
+    listen(this.el.querySelector("[data-sign]"), "click", () => this.changeView(() => this.reciprocate()))
     listen(this.el.querySelector("[data-return]"), "click", () => this.return())
     listen(this.el.querySelector("[data-fold]"), "click", () => {
       this.state.note = false
       this.show()
       this.cob.focus()
     })
+    if (this.theatre) {
+      this.navigation = new ShellNavigation(this.canvas, {
+        snapshot: () => this.snapshot(),
+        restore: previous => this.restore(previous),
+        commit: previous => this.commit(previous),
+        hover: value => { this.canvas.dataset.purchase = String(value) },
+        hit: event => this.theatre.purchaseAt(event),
+        take: purchase => this.take(purchase),
+        tap: (event, purchase) => this.tapGeometry(event, purchase),
+        drag: (dx, dy, pan) => this.drag(dx, dy, pan),
+        pinch: (factor, dx, dy) => {
+          this.moveView(view => {
+            rangeOrbit(view, factor, this.span)
+            if (!this.state.purchase) this.theatre.pan(view, dx, dy)
+          })
+          this.show()
+        },
+        wheel: delta => this.changeView(() => this.range(wheelOrbitFactor(delta))),
+        return: () => this.return()
+      }, this.abort.signal)
+    }
     listen(this.el, "keydown", event => {
-      if (event.key === "Escape") this.return()
-    })
-    listen(this.canvas, "click", event => {
-      const facet = this.theatre?.pick(event)
-      if (facet) this.inspect(facet.cell, facet.face)
+      if (event.key === "Escape") {
+        event.preventDefault()
+        if (!this.navigation?.cancel()) this.return()
+      } else if (event.target === this.canvas && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        this.keyView(event, takeOrRelease)
+      }
     })
     listen(this.el.querySelector("form"), "submit", event => {
       event.preventDefault()
@@ -439,33 +555,142 @@ export const ShellAperture = {
     this.show()
   },
 
-  remember() {
-    const {history, ...previous} = this.state
-    this.state.history = [...history, previous].slice(-64)
+  snapshot() {
+    const {history, ...current} = this.state
+    const focus = this.el.contains(document.activeElement) ? document.activeElement.id : null
+    return {...current, focus, view: {...current.view, center: [...current.view.center]}}
+  },
+
+  restore(previous) {
+    const {focus, ...state} = previous
+    this.state = {...state, history: this.state.history}
+    this.show()
+    if (focus) this.el.querySelector(`#${CSS.escape(focus)}`)?.focus({preventScroll: true})
+  },
+
+  commit(previous) {
+    this.state.history = [...this.state.history, previous].slice(-64)
+    this.show()
+  },
+
+  changeView(change) {
+    if (!this.theatre || this.navigation?.gesture) return
+    const previous = this.snapshot()
+    change()
+    this.commit(previous)
+  },
+
+  moveView(change) {
+    const previous = this.state.view
+    const proposed = {...previous, center: [...previous.center]}
+    change(proposed)
+    const {view, blocked} = this.theatre.clearSweep(previous, proposed)
+    this.state.view = view
+    this.state.blocked = blocked
+    const hemisphere = Math.cos(view.yaw)
+    if (Math.abs(hemisphere) > 1e-7) this.state.side = hemisphere < 0 ? "A" : "B"
+  },
+
+  range(factor) {
+    this.moveView(view => rangeOrbit(view, factor, this.span))
+  },
+
+  drag(dx, dy, pan) {
+    if (pan && this.state.purchase) return
+    this.moveView(view => {
+      if (pan) this.theatre.pan(view, dx, dy)
+      else pivotOrbit(view, dx, dy, this.canvas.clientWidth, this.canvas.clientHeight)
+    })
+    this.show()
+  },
+
+  reciprocate() {
+    const offset = this.state.side === "A" ? Math.PI : -Math.PI
+    this.moveView(view => { view.yaw += offset })
+  },
+
+  keyView(event, takeOrRelease) {
+    const keys = {ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, 24], ArrowDown: [0, -24]}
+    const direction = keys[event.key]
+    if (direction) this.changeView(() => this.drag(...direction, event.shiftKey))
+    else if (event.key === "PageUp") this.changeView(() => this.range(0.84))
+    else if (event.key === "PageDown") this.changeView(() => this.range(1 / 0.84))
+    else if (event.key === "+" || event.key === "=") this.changeView(() => {
+      this.state.view.zoom = Math.min(4, this.state.view.zoom * 1.2)
+    })
+    else if (event.key === "-") this.changeView(() => {
+      this.state.view.zoom = Math.max(0.4, this.state.view.zoom / 1.2)
+    })
+    else if (event.key.toLowerCase() === "r") this.changeView(() => this.reciprocate())
+    else if (event.key.toLowerCase() === "i") this.changeView(() => { this.state.note = !this.state.note })
+    else if (event.key === " " || event.key === "Enter") takeOrRelease()
+    else if (event.key === "Home") this.return()
+    else return
+    event.preventDefault()
+  },
+
+  take(purchase) {
+    this.state.purchase = purchase
+    const view = this.state.view
+    const eye = v(eyeFrom(view))
+    const relative = eye.sub(v(purchase.point))
+    if (relative.lengthSq() > 1e-12) {
+      view.center = [...purchase.point]
+      view.range = relative.length()
+      const baseYaw = Math.atan2(relative.x, relative.z)
+      view.yaw = baseYaw + Math.round((view.yaw - baseYaw) / (2 * Math.PI)) * 2 * Math.PI
+      view.elevation = Math.asin(relative.y / view.range)
+      this.state.side = Math.cos(view.yaw) <= 0 ? "A" : "B"
+    }
+  },
+
+  tapPurchase(purchase) {
+    this.changeView(() => {
+      const previous = this.state.purchase
+      if (previous && v(previous.point).distanceTo(v(purchase.point)) < 1e-6) this.state.purchase = null
+      else this.take(purchase)
+    })
+  },
+
+  tapGeometry(event, purchase) {
+    if (purchase) {
+      this.tapPurchase(purchase)
+      return
+    }
+    const hit = this.theatre.pick(event)
+    const cards = {"seat": "1", "table": "3", "six": "6"}
+    if (hit?.thing === "ninth-perch") this.changeView(() => { this.state.note = !this.state.note })
+    else if (cards[hit?.thing]) this.regard(cards[hit.thing])
+    else if (hit?.cell) this.inspect(hit.cell, hit.face)
   },
 
   regard(card) {
-    if (!Object.hasOwn(views, card) || this.state.card === card) return
-    this.remember()
-    this.state.leg = {from: this.state.card, toward: card}
-    this.state.card = card
-    this.state.cell = null
-    this.state.facet = null
-    this.show()
+    if (!Object.hasOwn(views, card) || this.navigation?.gesture) return
+    const previous = this.snapshot()
+    if (this.state.card === card) {
+      this.state.note = !this.state.note
+    } else {
+      this.state.leg = {from: this.state.card, toward: card}
+      this.state.card = card
+      this.state.cell = null
+      this.state.facet = null
+      if (!this.state.purchase) this.state.view = initialView(views[card], this.state.side)
+      this.state.blocked = null
+    }
+    this.commit(previous)
   },
 
   return() {
     const previous = this.state.history.pop()
-    if (previous) this.state = {...previous, history: this.state.history}
-    else this.state = {...this.state, hailed: false, note: false, cell: null, facet: null}
-    this.show()
+    if (previous) this.restore(previous)
+    else this.show()
   },
 
   inspect(id, facet = null) {
     if (!this.packet.cells.some(cell => cell.id === id)) return
-    this.remember()
-    Object.assign(this.state, {cell: id, facet, note: true, hailed: true})
-    this.show()
+    const previous = this.snapshot()
+    Object.assign(this.state, {cell: id, facet, note: true})
+    this.commit(previous)
   },
 
   show() {
@@ -473,13 +698,18 @@ export const ShellAperture = {
     const card = this.packet.cards[state.card]
     const standing = JSON.parse(this.el.closest("main").dataset.standing)
     const authorized = ["recognized", "session_holding"].includes(standing.identity)
-    if (authorized) {
+    if (authorized && !this.navigation?.gesture) {
       try { localStorage.setItem(this.key, JSON.stringify(state)) } catch { /* Require only an available browser store. */ }
     }
     this.el.dataset.card = state.card
     this.el.dataset.side = state.side
     this.el.querySelector("[data-address]").textContent = `${card.number} · ${card.title}`
-    this.el.querySelector("[data-signed]").textContent = state.side === "A" ? "A · Native World" : "B · FROM NINTH"
+    this.el.querySelector("[data-signed]").textContent = state.side === "A" ? "A · FROM HERE" : "B · FROM OVER ACROSS THERE"
+    this.el.dataset.held = String(Boolean(state.purchase))
+    this.el.querySelector("[data-cob-action]").textContent = state.purchase ? "Release COB" : "Take up COB"
+    this.el.querySelector("[data-purchase-status]").textContent = state.blocked ?
+      `Regard stopped at ${state.blocked}` : state.purchase ?
+        `Held at ${state.purchase.from} → ${state.purchase.toward}` : ""
     this.el.querySelector("[data-note-title]").textContent = card.title
     this.el.querySelector("[data-note]").textContent = readings[state.card]
     this.el.querySelector("[data-sign]").textContent = state.side === "A" ? "Regard B" : "Regard A"
@@ -487,7 +717,7 @@ export const ShellAperture = {
     through.hidden = !next[state.card]
     if (!through.hidden) through.textContent = `TOWARD ${this.packet.cards[next[state.card]].number}`
     this.note.hidden = !state.note
-    this.cob.setAttribute("aria-expanded", String(state.note))
+    this.cob.setAttribute("aria-pressed", String(Boolean(state.purchase)))
     const cell = this.packet.cells.find(cell => cell.id === state.cell)
     const leg = state.leg
     const points = leg ? [this.packet.cards[leg.from].origin, this.packet.cards[leg.toward].origin] :
@@ -505,14 +735,14 @@ export const ShellAperture = {
     if (!witness) return
     const {width, height} = this.el.getBoundingClientRect()
     const place = (element, point, offset, inset = 36) => {
-      const [x, y] = this.theatre.project(point, width, height)
+      const [x, y] = this.theatre.project(point)
       element.style.left = `${clamp(x + offset[0], inset, width - inset)}px`
       element.style.top = `${clamp(y + offset[1], 100, height - 50)}px`
     }
     const offsets = {"0": [-110, 38], "1": [-76, -21], "3": [32, -18], "6": [71, 12]}
     for (const button of this.readings) place(button, v(this.packet.cards[button.dataset.regard].origin), offsets[button.dataset.regard], width < 520 ? 97 : 109)
-    place(this.cob, witness.local, [20, -20], 51)
-    const [noteX, noteY] = this.theatre.project(witness.offering, width, height)
+    place(this.cob, witness.local, [44, -22], 71)
+    const [noteX, noteY] = this.theatre.project(witness.offering)
     const halfWidth = Math.min(170, width / 2 - 16)
     const halfHeight = this.note.offsetHeight / 2
     this.note.style.left = `${clamp(noteX + (width < 660 ? 0 : 150), halfWidth + 10, width - halfWidth - 10)}px`
@@ -522,6 +752,8 @@ export const ShellAperture = {
       projectionPitch: this.packet.theatre.cutaway.pitch, cut: witness.cut, eye: witness.eye,
       cells: this.packet.addresses, visibleFacets: witness.visibleFacets, sectionFacets: witness.sectionFacets, cob: round(witness.local.toArray()),
       leg: leg && {...leg, points: report.map(round), chord: extent},
+      view: state.view, nativeEye: eyeFrom(state.view), purchase: state.purchase, blocked: state.blocked,
+      aperture: [this.canvas.clientWidth, this.canvas.clientHeight],
       reciprocal: this.packet.reciprocal, selectedCell: state.cell, selectedFacet: state.facet
     })
   },
