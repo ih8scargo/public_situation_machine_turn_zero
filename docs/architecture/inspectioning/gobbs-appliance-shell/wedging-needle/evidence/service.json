@@ -1,0 +1,27 @@
+{
+  "shellBuild": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+  "antecedent": "ce88844b1c263b0fd66aff36642e287187888b82",
+  "ordinaryBuild": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "entranceHttpStatus": 200,
+  "renderedBuildMatched": true,
+  "serviceStopStartPassed": true,
+  "ordinaryServedAcrossStop": true,
+  "sameOrdinaryProcessDuringCutover": true,
+  "bothServicesEnabledAtLogin": true,
+  "existingGroundwardRowsMatched": true,
+  "existingCabinetByteManifestMatched": true,
+  "existingCabinetFilesPresent": false,
+  "authenticatedHumanReentryExercised": false,
+  "successorWorkstationPowerCycleExercised": false,
+  "connectedWitnessesInServedEntrance": [
+    [
+      1280,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "custodyAlsoMatchedAfterBrowserReplay": true
+}
