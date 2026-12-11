@@ -35,3 +35,5 @@ Existing workflow trigger scopes and historic witnesses are preserved. Adopting 
 [NINTH Presentationing, Registrationing and relational PINNING](ninth-registration/README.md) measures the closed and open NINTH, the existing Gallery-centered comparison and its exact Return. It carries the bounded succeeding work for SIXTH/SEVENTH, WAISTBAND and durable Sign emplacement.
 
 [Groundward, Manifold Registrationing and the EIGHT–NINE Bend](eight-nine/README.md) confirms the published lower-left supplement, preserves fixed source addresses through the existing shell, compares the signed Rail, Wheel and NINTH antecedents, and measures reciprocal Projectioning refusals.
+
+[WEDGING and Needle Footholding-ing](wedging-needle/README.md) retreads the two existing Squares, the distinct CENTER and lower-left XT elections, and the in-aperture PRETEND Seat comparison with its protected native refusal.
