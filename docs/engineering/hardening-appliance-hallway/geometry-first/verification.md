@@ -26,6 +26,8 @@ Build the accepted executable in a separate checkout to obtain its application B
 elixir -pa '/absolute/accepted/_build/dev/lib/*/ebin' native.exs > /tmp/geometry-first-native.json
 python3 geometry.py < /tmp/geometry-first-native.json > /tmp/geometry-first-geometry.json
 cmp geometry.json /tmp/geometry-first-geometry.json
+PYTHONDONTWRITEBYTECODE=1 python3 advancing.py < /tmp/geometry-first-native.json > /tmp/geometry-first-advancing.json
+cmp advancing.json /tmp/geometry-first-advancing.json
 python3 plate.py
 ```
 
@@ -34,6 +36,7 @@ python3 plate.py
 | Scope | Required positive | Required contrary |
 | --- | --- | --- |
 | Encompassing Regard and Signs | ZERO without selection/hold, explicit frame APPROACH/WITHDRAW, then THREE while the whole enclosing contour and actionable COB/WEDGINGS remain available. Try enlarged type, desktop and physical touch in both orientations. Compare CENTER, same-point inverse and retained +42/+56 qualification in its measured fixture. | Deliberately clipped deep Approach reads its own state. An inset that would intersect material or a protected hit is moved exterior. All 19 prior obstructed sample points qualify as an early regression test, followed by checking continuous finite bounds and real hit regions. |
+| ADVANCING and EIGHT entrances | Four exact EIGHT source elections in A/B establish their individually directed Advance, allow the qualified APPROACH and restore the captured entering EIGHT. Exact outward Flat, distinct Eye/Light and measured forward/reverse optical controls stay readable. | No ADVANCE or stale/wrong source leaves no eligible APPROACH. All four exterior routes refuse from SIX and FOUR through UI and directly invoked events. Lawful Thing election and APPROACH/WITHDRAW remain available. Literal full-vertex rays and the four finite prepared-SEVENTH misses must remain refusals. The detached model is not the actual UI witness. |
 | Movement and rendering | Exact authoritative input pose survives coalesced motion, last delta, queued cancel, resize, release and live hit testing. Test shared path against acceptance baseline, exterior grip against refused predecessor, and real device against the Human’s report. | Stopped view has no accidental geometry work from readout-only changes, focus events or duplicate subscription. A stale render cannot restore a canceled displacement. Distinguish material effect from display updates. |
 | ZERO → THREE → ZERO | Off-CENTER entry, election, two qualified HALFs or actual finite stop, reciprocal read, move full Sign from small WEDGING, then exact one-act SHAKING OFF including entry holds and focus. | Wrong authority, unavailable receiver, unmounted √2 branch, mismatched chart, unqualified SEVENTH, occluded native Light, unsupported contact and browser refresh leave native Standing unchanged. |
 | EIGHT/SIX/FOUR and Folder | Read both signs of all named frames, shared EIGHT/SIX base, actual FOUR intersection, authenticated native Folder and exact matching File/receipt, earlier authorized draft, ROOMING/Pocketing and Return. | Keep actual overhang, wrong Folder/owner/receipt, stale revision and inherited protected and irreversible operations refused. |

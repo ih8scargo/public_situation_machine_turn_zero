@@ -30,6 +30,9 @@ IO.puts(Jason.encode!(%{
   reference: Computatorium.reference(),
   pocket: Map.take(pocket, ~w(center basis footprint key)),
   axes: Computatorium.axes(),
+  half: Computatorium.measures().cob_ahead,
+  cards: Map.new(shell.cards, fn {id, card} -> {id, Map.take(card, [:origin, :title])} end),
+  advance_sources: Map.new(~w(seat table six), &{&1, Map.take(things[&1], [:id, :origin, :source])}),
   addresses: Enum.map(census, &Map.take(&1, ~w(id indices center frameB))),
   census: CageCensus.summary()
 }))
