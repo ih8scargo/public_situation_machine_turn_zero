@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEncompassing do
     InscriptionResolution,
     OrdinaryFraming,
     SeatEqualization,
+    TerminalBearinging,
     TheatreStanding,
     TraversalingPurchase
   }
@@ -44,7 +45,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEncompassing do
             ~w(identity registration interval receivingAddress fromFrame receivingFrame)
           ),
         developed_excess: road["developed"] - road["chord"],
-        acquired_terminal_transport: nil
+        acquired_terminal_transport: TerminalBearinging.read(cards)
       },
       body: %{
         sacral: seat["sacral"],

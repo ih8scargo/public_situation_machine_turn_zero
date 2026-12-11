@@ -324,12 +324,15 @@ export class RecursiveRegarding {
     }
     if (this.section === "stringing") {
       const material = this.source.material
+      const transfer = material.terminal_transport
       const native = material.acquired ? `TURN ${material.acquired.turn}` : "Prepared material account"
       return {mode: "framing", section: this.section, source, side: this.side,
         material, seam: this.seamReading(), snapshot: this.snapshot, occasion: this.source.draft_occasion,
         status: `${native} · ${material.pocket ?? "available before confirmed Pocketing"} · ` +
           (this.segment === "contact" ? "Working S-E-A-M contact." : "Subsequent finite working-line miss.") +
           (this.snapshot ? ` Snapshot ${this.snapshot.source} elected.` : "") +
+          (transfer ? ` Terminal Bearinging · TURN ${transfer.terminal.turn} → ${transfer.head.turn} · ` +
+            `${transfer.charts[this.side].signed_degrees.toFixed(6)}° · computational receipt.` : "") +
           " Installed Valve and receiving fit remain open."}
     }
     const corner = this.source.corners[this.corner]

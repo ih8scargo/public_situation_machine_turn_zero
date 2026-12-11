@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest do
     ResponsiveApproach,
     SeventhReference,
     StandingLandinging,
+    TerminalBearinging,
     TheatreStanding,
     UpstandingRegarding
   }
@@ -156,6 +157,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest do
     assert {:ok, returned} = SteeringAccount.restore(Endpoint, identity, documents, "primary")
     assert get_in(returned, ["operation", "seventh", "reference", "acquired", "turn"]) == 2
     assert get_in(returned, ["operation", "seventh", "reference", "preceding", "turn"]) == 1
+  end
+
+  test "terminal Bearinging follows exact consecutive receipts and inverts in both charts" do
+    first =
+      CardMotor.initial()
+      |> command("ordinary_aboard")
+      |> draft("FIRST · synthetic String", 0)
+      |> acquire()
+
+    next = draft(first, "SECOND · synthetic String", 1)
+    stable = acquire(next) |> TerminalBearinging.read()
+    assert %{terminal: %{"turn" => 1}, head: %{"turn" => 2}} = stable
+
+    bearing = TheatreStanding.current_turn(first)["bearing"] - 1.25
+    proposal = FurnishingSurface.ordinary_proposal(next, bearing)
+
+    current =
+      command(next, "surface_open", %{
+        "token" => FurnishingSurface.token(next, proposal),
+        "bearing" => bearing
+      })
+
+    assert %{terminal: terminal, head: head, charts: %{"A" => a, "B" => b}} =
+             TerminalBearinging.read(current)
+
+    assert terminal["turn"] == 1 && head["turn"] == 2
+    assert_in_delta stable.charts["A"].signed_degrees, 0, 1.0e-9
+    assert_in_delta abs(a.signed_degrees), 1.25, 1.0e-9
+    assert_in_delta a.signed_degrees, b.signed_degrees, 1.0e-9
+    assert a.return_residual < 1.0e-12 && b.return_residual < 1.0e-12
+    assert TerminalBearinging.read(first) == nil
+
+    [prior_turn, current_turn] = current["traversaling_purchase"]["turns"]
+
+    forged =
+      put_in(current_turn, ["reciprocalSuccession", "needles", "from", "address"], [
+        0,
+        "other",
+        [0, 0]
+      ])
+
+    assert TerminalBearinging.between("test", prior_turn, forged) == nil
+
+    stale = put_in(current_turn, ["reciprocalSuccession", "revision"], "older draft")
+    assert TerminalBearinging.between("test", prior_turn, stale) == nil
+    assert TerminalBearinging.between("other", prior_turn, current_turn) == nil
   end
 
   defp draft(cards, text, turn) do

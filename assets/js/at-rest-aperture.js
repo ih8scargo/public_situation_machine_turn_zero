@@ -2271,6 +2271,7 @@ class Aperture {
     tools.querySelector('[data-architecture="closure-body"]').setAttribute("aria-pressed", String(closure.body_regard))
     const sequence = closure.sequence
     const body = closure.encompassing.body
+    const neighbour = sequence?.trial_neighbour
     this.element("closure-sequence").textContent = closure.body_regard ?
       `Seat Cushion and Windbag · issued extent FOR OUT-Reading ${formatValue(body.issued_extent)} · ` +
         `retained Road ${formatValue(body.remaining_road)}. Mounted pressure transfer remains open.` :
@@ -2279,7 +2280,9 @@ class Aperture {
       sequence ? `Standing ${sequence.standing.address} · HALF ${formatValue(sequence.standing.interval)}. ` +
         `THROUGHBY ${sequence.incoming.address} · HALF ${formatValue(sequence.incoming.interval)}. ` +
         `Trial swept bounds separate from ${sequence.sweep.nearest_stock.id} by ${formatValue(sequence.sweep.nearest_stock.bound_separation)}. ` +
-        "The Standing pose and installed support remain open." : ""
+        (neighbour.translation_clear ? "Prepared neighbour clear of this translation. " :
+          `Prepared neighbour contacts over ${formatValue(neighbour.contact_interval)}. `) +
+        "The installed Standing pose remains open." : ""
     const carrier = closure.fit.carriers[closure.selected]
     const letterControl = this.element("closure-letter")
     const {letters, road, inscriptions, inherited_entry: entry} = closure.encompassing
@@ -2303,6 +2306,8 @@ class Aperture {
     const light = closure.light.crossing
     const boundary = closure.receiving_boundary
     const fixedLight = boundary.light.incidence
+    const passage = boundary.passage
+    const stock = passage.support.stock_candidates[0]
     const mouthReading = !fixedLight ? "parallel to the trial mouth" :
       fixedLight.parameter <= 0 ? "meets the trial mouth plane behind its origin" :
         !fixedLight.inside ? "passes outside the finite trial mouth" :
@@ -2315,7 +2320,9 @@ class Aperture {
       `${boundary.door.id} · Acquired Ceiling and Approaching Flooring separation ${formatValue(boundary.shared.separation)}. ` +
       `Independent Light ${mouthReading}. ` +
       `Nearest named stock ${closure.fit.nearest_stock.id} · bounds separation ${formatValue(closure.fit.nearest_stock.bound_separation)}. ` +
-      "Actual outer-stock mount and successor receipt remain open."
+      `Surveyed threshold to inlet rise ${formatValue(passage.survey.inlet_rise)}. ` +
+      `Collar support candidate ${stock.id} · bound separation ${formatValue(stock.bound_separation)}. ` +
+      "Same-Door mount and successor receipt remain open."
   }
 
   closeArchitecture(restorePresentation = true) {

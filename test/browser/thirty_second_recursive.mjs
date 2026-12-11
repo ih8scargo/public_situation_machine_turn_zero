@@ -474,6 +474,12 @@ try {
       assert.equal(boundary.support.installed,null)
       assert.equal(boundary.support.receipt,null)
       assert.ok(boundary.light.incidence.parameter < 0)
+      assert.equal(boundary.passage.survey.inlet_axis_incidence,null)
+      assert.ok(boundary.passage.survey.inlet_rise > 4)
+      assert.equal(boundary.passage.support.installed_face,null)
+      assert.ok(boundary.passage.support.stock_candidates.every(stock => stock.bound_separation > 0))
+      assert.equal(boundary.passage.light.fixed.forward_inside,false)
+      assert.equal(boundary.passage.light.installed_scan,null)
       assert.deepEqual(full.six,starting.six)
       const encompassing = full.encompassing
       assert.equal(encompassing.road.identity,saved.section.road)
@@ -517,6 +523,15 @@ try {
         assert.equal(sequence.sweep.installed_standing_clear,null)
         sequences.push(sequence)
       }
+      const [alongside, within] = sequences.map(sequence => sequence.trial_neighbour)
+      assert.notEqual(alongside.standing_pocket,alongside.incoming_pocket)
+      assert.equal(alongside.translation_clear,true)
+      assert.equal(alongside.contact_interval,null)
+      assert.equal(within.parent,within.standing_pocket)
+      assert.equal(within.translation_clear,false)
+      assert.ok(within.contact_interval[0] < 0 && within.contact_interval[1] > 0)
+      assert.equal(alongside.installed_clear,null)
+      assert.equal(within.installed_clear,null)
       const forward = (await settle("closure-facet","toward135")).closure
       await page.waitForFunction(expected => JSON.parse(document.querySelector("#at-rest-aperture")
         .dataset.view).eye.every((value,i) => Math.abs(value - expected[i]) < 1e-10), forward.facets.toward135.origin)

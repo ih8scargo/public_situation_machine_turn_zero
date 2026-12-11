@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     RibbonSection,
     SeamContacts,
     SeatEqualization,
+    TerminalBearinging,
     TheatreStanding
   }
 
@@ -33,6 +34,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
       pocket: receipt && receipt.pocket,
       section: section(cards, draft, seam),
       acquired: acquired(cards, turn),
+      terminal_transport: TerminalBearinging.read(cards),
       table: FurnishingSurface.ordinary_table(cards),
       mixing: sources["mixing-down-under"].shapes,
       floor: sources["gallery-floor"].shapes,

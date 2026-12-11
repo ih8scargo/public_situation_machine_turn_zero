@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     CardRelationings,
     CardThreshold,
     Computatorium,
+    FootingPassage,
     InauguralComingAboard,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -39,6 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       fit = fit(successor, footings, pocket)
       encompassing = AtRestEncompassing.read(cards, election)
       pockets = InauguralComingAboard.pockets(receipt["door"])
+      adjacent = Enum.find(pockets, &(&1["key"] != pocket["key"]))
 
       {:ok,
        %{
@@ -55,6 +57,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
          selected: nil,
          half: 0,
          arrangement: nil,
+         pocket_pair: [pocket, adjacent],
          reservation: reserve(encompassing.road),
          facets: reciprocal_facets(pockets, pocket, encompassing.road),
          facet_direction: nil,
@@ -183,7 +186,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
 
   def read(state) do
     state
-    |> Map.drop([:native, :approach])
+    |> Map.drop([:native, :approach, :pocket_pair])
     |> Map.put(:relations, Enum.map(state.relations, &Enum.at(state.native, &1)))
     |> Map.put(:light, Enum.at(state.approach, state.half))
     |> Map.put(:sequence, sequence(state))
@@ -215,6 +218,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     other = Enum.find(@footings, &(&1 != selected))
     standing = state.fit.carriers[other]
     incoming = state.fit.carriers[selected]
+    [pocket, adjacent] = state.pocket_pair
+    sweep = sweep(incoming, state.fit)
 
     %{
       arrangement: arrangement,
@@ -232,7 +237,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
         interval: state.reservation.projection_toward_here,
         direction: "UP FROM DOWN UNDER FROM HERE · THROUGHBY Projectioning TOWARD HERE"
       },
-      sweep: sweep(incoming, state.fit),
+      sweep: sweep,
+      trial_neighbour:
+        FootingPassage.neighbour(
+          arrangement,
+          standing,
+          incoming,
+          state.fit,
+          sweep.travel,
+          pocket,
+          adjacent
+        ),
       occupied_preceding: state.fit.interference,
       installed_support: nil,
       same_door_qualified: false,
@@ -321,6 +336,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     %{
       door: Map.take(survey, ~w(id floorSource thresholdSource)),
       pocket: pocket["key"],
+      passage: FootingPassage.boundary(survey, fit, light),
       shared: %{
         ceiling:
           successor.ceiling
