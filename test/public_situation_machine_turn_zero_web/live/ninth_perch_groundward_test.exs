@@ -90,12 +90,97 @@ defmodule PublicSituationMachineTurnZeroWeb.NinthPerchGroundwardTest do
 
     assert {:ok, view, _html} = live_isolated(conn, AtRestLive, session: session)
     render_hook(view, "at-rest-regard", %{"address" => "ninth-perch"})
-    assert_reply view, %{context: %{selected: %{groundward: found}, standing: standing}}
+
+    assert_reply view,
+                 %{
+                   context:
+                     %{selected: %{groundward: found}, standing: standing, scope: _} = context
+                 }
 
     assert found.folder == Map.take(folder, ~w(id label))
     assert found.file == Map.take(file, ~w(reference material turn digest))
     assert standing.turn == 1
     refute Map.has_key?(found.file, "text")
+    assert has_element?(view, "#at-rest-groundward-open")
+
+    packet =
+      context
+      |> Map.take([:scope, :geometry_revision, :receiver_revision])
+      |> Map.put(:holding, folder["id"])
+
+    render_hook(view, "at-rest-groundward", Map.merge(packet, %{action: "open", holding: "work"}))
+    assert_reply view, %{refusal: "This Reading requires its exact signed Groundward Holding."}
+
+    render_hook(view, "at-rest-groundward", Map.put(packet, :action, "open"))
+    assert_reply view, %{reading: %{step: root, folder: %{"id" => "personal"}, file: nil}}
+
+    render_hook(
+      view,
+      "at-rest-groundward",
+      Map.merge(packet, %{action: "folder", id: "garden", step: root})
+    )
+
+    assert_reply view, %{reading: %{step: garden, folder: %{"children" => children}, file: nil}}
+    %{"revision" => revision} = Enum.find(children, &(&1["id"] == "garden-notes"))
+
+    election =
+      Map.merge(packet, %{action: "file", id: "garden-notes", revision: revision, step: garden})
+
+    render_hook(view, "at-rest-groundward", %{election | step: root})
+    assert_reply view, %{refusal: "The Groundward Folder or File election has changed."}
+
+    render_hook(view, "at-rest-groundward", %{election | revision: "stale"})
+
+    assert_reply view, %{
+      refusal: "Elect a readable File in this Folder at its exact source revision."
+    }
+
+    render_hook(view, "at-rest-groundward", %{election | id: "work-instructions"})
+
+    assert_reply view, %{
+      refusal: "Elect a readable File in this Folder at its exact source revision."
+    }
+
+    render_hook(view, "at-rest-groundward", election)
+
+    assert_reply view,
+                 %{
+                   reading: %{
+                     step: issued,
+                     file: %{
+                       "scope" => "personal",
+                       "source" => "priv/grounding/garden-notes.txt",
+                       "revision" => ^revision,
+                       "preview" => preview
+                     }
+                   }
+                 }
+
+    assert preview == File.read!("priv/grounding/garden-notes.txt")
+
+    assert {:ok, other, _html} =
+             live_isolated(conn, AtRestLive,
+               session: %{session | "tenth_machine_owner" => Ecto.UUID.generate()}
+             )
+
+    render_hook(other, "at-rest-regard", %{"address" => "ninth-perch"})
+    assert_reply other, %{context: %{selected: %{groundward: %{folder: nil, file: nil}}}}
+    render_hook(other, "at-rest-groundward", election)
+    assert_reply other, %{refusal: "The signed NINTH Reading has changed."}
+
+    render_hook(
+      view,
+      "at-rest-groundward",
+      Map.merge(packet, %{action: "folder", id: "personal", step: issued})
+    )
+
+    assert_reply view, %{reading: %{step: parent, folder: %{"id" => "personal"}, file: nil}}
+    render_hook(view, "at-rest-groundward", Map.merge(packet, %{action: "return", step: parent}))
+    assert_reply view, %{reading: nil}
+    render_hook(view, "at-rest-regard", %{"address" => "here"})
+    render_hook(view, "at-rest-groundward", election)
+    assert_reply view, %{refusal: "The signed NINTH Reading has changed."}
+
     assert {:ok, ^stored} = Grounding.read(owner)
   end
 end

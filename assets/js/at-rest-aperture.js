@@ -216,6 +216,19 @@ class Aperture {
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
+    const groundward = this.element("groundward")
+    this.listen(this.element("groundward-open"), "click", () => this.readGroundward("open"))
+    this.listen(this.element("groundward-return"), "click", () => this.readGroundward("return"))
+    this.listen(this.element("groundward-entries"), "click", event => {
+      const control = event.target.closest("button[data-resource]")
+      if (control) this.readGroundward(control.dataset.resource, control.dataset)
+    })
+    this.listen(groundward, "keydown", event => {
+      if (event.key === "Escape") {
+        event.preventDefault()
+        this.readGroundward("return")
+      }
+    })
     this.listen(this.element("saved-list"), "click", event => {
       const address = event.target.closest("button[data-reopen]")?.dataset.reopen
       if (!address) return
@@ -345,6 +358,94 @@ class Aperture {
       geometry_revision: this.context.geometry_revision, receiver_revision: this.context.receiver_revision}, reply)
   }
 
+  readGroundward(action, {id, revision} = {}) {
+    const context = this.context
+    const holding = context?.selected?.groundward?.folder
+    if (!holding || this.groundwardRequest || (action === "open") === Boolean(this.groundward)) return
+
+    const request = this.groundwardRequest = {}
+    const panel = this.element("groundward")
+    const status = this.element("groundward-status")
+    panel.setAttribute("aria-busy", "true")
+    this.sendPreference("at-rest-groundward", {
+      action, id, revision, holding: holding.id, step: this.groundward?.step ?? null
+    }, reply => {
+      if (request !== this.groundwardRequest) return
+      this.groundwardRequest = null
+      panel.removeAttribute("aria-busy")
+      if (reply.context) this.acceptReply({context: reply.context})
+      if (reply.refusal) {
+        const output = panel.hidden ? this.element("pick-status") : status
+        output.textContent = reply.refusal
+        return
+      }
+      if (!reply.reading) {
+        this.closeGroundward()
+        return
+      }
+      const view = this.model.view
+      if (!this.groundward) this.groundwardPrior = {...view, center: view.center.clone()}
+      this.groundward = reply.reading
+      this.renderGroundward(holding)
+      panel.hidden = false
+      status.textContent = ""
+      this.element("groundward-open").setAttribute("aria-expanded", "true")
+      this.element(reply.reading.file ? "groundward-title" : "groundward-folder").focus({preventScroll: true})
+    })
+  }
+
+  renderGroundward(holding) {
+    const {folder, file} = this.groundward
+    this.element("groundward-folder").textContent = folder.label
+    this.element("groundward-origin").textContent = `FROM ${holding.label}`
+    const entries = this.element("groundward-entries")
+    entries.replaceChildren()
+    const children = folder.children.filter(child =>
+      ["folder", "text", "structured", "record"].includes(child.kind))
+    const parent = folder.parent ? [{id: folder.parent, kind: "folder", label: "Parent Folder"}] : []
+    for (const child of [...parent, ...children]) {
+      const item = document.createElement("li")
+      const button = document.createElement("button")
+      button.type = "button"
+      button.textContent = child.label
+      button.dataset.id = child.id
+      button.dataset.resource = child.kind === "folder" ? "folder" : "file"
+      if (child.revision) button.dataset.revision = child.revision
+      if (child.kind !== "folder") button.setAttribute("aria-pressed", String(file?.id === child.id))
+      item.append(button)
+      entries.append(item)
+    }
+    this.element("groundward-file").hidden = !file
+    this.element("groundward-title").textContent = file?.label ?? ""
+    this.element("groundward-source").textContent = file
+      ? `Originating File · ${file.scope} · ${file.source} · ${file.revision}` : ""
+    this.element("groundward-preview").textContent = file
+      ? (typeof file.preview === "string" ? file.preview : JSON.stringify(file.preview, null, 2)) : ""
+  }
+
+  closeGroundward(restore = true) {
+    const prior = this.groundwardPrior
+    this.groundwardRequest = this.groundward = this.groundwardPrior = null
+    const panel = this.element("groundward")
+    panel.hidden = true
+    panel.removeAttribute("aria-busy")
+    this.element("groundward-entries").replaceChildren()
+    this.element("groundward-source").textContent = ""
+    this.element("groundward-preview").textContent = ""
+    this.element("groundward-title").textContent = ""
+    this.element("groundward-origin").textContent = ""
+    this.element("groundward-folder").textContent = "Groundward Folder"
+    this.element("groundward-status").textContent = ""
+    const opener = this.element("groundward-open")
+    opener.setAttribute("aria-expanded", "false")
+    if (restore && prior) {
+      this.cancelInput()
+      this.model.view = prior
+      this.invalidate()
+      opener.focus({preventScroll: true})
+    }
+  }
+
   saveSign(address, changes) {
     this.sendPreference("at-rest-arrange", {address, changes})
   }
@@ -447,6 +548,7 @@ class Aperture {
     if (current && (current.scope !== packet.scope ||
         current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
       const restoring = this.furnishing || this.furnishingRequest
+      this.closeGroundward(false)
       this.closeArchitecture(false)
       this.closeRibbon(false)
       this.cancelInput()
@@ -479,6 +581,7 @@ class Aperture {
     const bearingControl = this.element("out-bearing")
     bearingControl.hidden = !elected?.out_bearing && !elected?.perch
     this.element("ninth-measure").hidden = !elected?.perch
+    this.element("groundward-open").hidden = !packet.selected?.groundward?.folder
     this.element("ninth-report").hidden = true
     if (!this.bearingView) bearingControl.textContent = elected?.perch ? "Regard Flat from seated HERE" : "45° OUT Bearing"
     if (this.selected) {

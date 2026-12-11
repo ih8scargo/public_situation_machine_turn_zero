@@ -116,6 +116,25 @@
                 Use arrow keys to move the Inscriptioning. Home resets its position.
               </span>
             </div>
+            <section
+              id="at-rest-groundward"
+              class="at-rest-groundward"
+              aria-labelledby="at-rest-groundward-folder"
+              hidden
+            >
+              <header>
+                <h2 id="at-rest-groundward-folder" tabindex="-1">Groundward Folder</h2>
+                <button id="at-rest-groundward-return" type="button">Return</button>
+              </header>
+              <p id="at-rest-groundward-origin"></p>
+              <ul id="at-rest-groundward-entries"></ul>
+              <div id="at-rest-groundward-file" hidden>
+                <h3 id="at-rest-groundward-title" tabindex="-1"></h3>
+                <p id="at-rest-groundward-source"></p>
+                <pre id="at-rest-groundward-preview"></pre>
+              </div>
+              <p id="at-rest-groundward-status" role="status"></p>
+            </section>
             <div id="at-rest-retained"></div>
             <details id="at-rest-things" class="at-rest-things">
               <summary>Regard a Thing</summary>
@@ -208,6 +227,14 @@
       <button id="at-rest-ninth-measure" type="button" hidden phx-update="ignore">
         Measure NINTH mounting
       </button>
+      <button
+        id="at-rest-groundward-open"
+        type="button"
+        aria-controls="at-rest-groundward"
+        aria-expanded="false"
+        hidden
+        phx-update="ignore"
+      >Groundward Folder</button>
       <output id="at-rest-ninth-report" aria-live="polite" hidden phx-update="ignore"></output>
       <div class="at-rest-tools">
         <button

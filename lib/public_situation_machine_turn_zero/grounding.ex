@@ -81,14 +81,22 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  def ordinary_resources(owner, root, path, selected, turn) do
-    with {:ok, %{"folder" => %{"id" => ^root}, "scope" => scope}} <- read(owner),
-         {:ok, folder} <- resource_path(scope, root, path),
-         {:ok, descriptor} <- resource_selection(scope, folder, selected, turn) do
+  def ordinary_resources(owner, root, path, selected, turn, opts \\ []) do
+    with {:ok, %{"folder" => %{"id" => ^root}, "scope" => scope} = standing} <- read(owner),
+         true <- resource_standing?(standing, opts[:standing]),
+         {:ok, %{} = folder} <- resource_path(scope, root, path),
+         {:ok, descriptor} <- resource_selection(scope, folder, selected, turn, opts) do
       {:ok, folder, descriptor}
     else
       _ -> {:error, :resource}
     end
+  end
+
+  defp resource_standing?(_, nil), do: true
+
+  defp resource_standing?(standing, [scope, revision, sequence]) do
+    standing["scope"] == scope and standing["revision"] == revision and
+      (get_in(standing, ["cardMotor", "sequence"]) || CardMotor.initial()["sequence"]) == sequence
   end
 
   defp resource_path(scope, root, path) do
@@ -100,13 +108,15 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end)
   end
 
-  defp resource_selection(_, _, nil, _), do: {:ok, nil}
+  defp resource_selection(_, _, nil, _, _), do: {:ok, nil}
 
-  defp resource_selection(scope, folder, selected, turn) do
+  defp resource_selection(scope, folder, selected, turn, opts) do
     with {:ok, descriptor} <- Resources.select(scope, folder["id"], selected),
          false <- descriptor["kind"] in ["callable", "folder"],
-         {:ok, _} <- Resources.read(descriptor, turn) do
-      {:ok, Map.put(descriptor, "folder", folder["id"])}
+         true <- is_nil(opts[:revision]) || descriptor["revision"] == opts[:revision],
+         {:ok, %{"output" => output}} <- Resources.read(descriptor, turn) do
+      descriptor = Map.put(descriptor, "folder", folder["id"])
+      {:ok, if(opts[:preview], do: Map.put(descriptor, "preview", output), else: descriptor)}
     else
       _ -> {:error, :resource}
     end
@@ -357,7 +367,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     turn = get_in(TheatreStanding.current_turn(lane["cardMotor"]), ["index"]) || 0
 
     with {:ok, folder} <- resource_path(scope, lane["folder"]["id"], path),
-         {:ok, ^selected} <- resource_selection(scope, folder, id, turn) do
+         {:ok, ^selected} <- resource_selection(scope, folder, id, turn, []) do
       {:ok, Map.put(data, "ordinary_source", selected)}
     else
       _ ->

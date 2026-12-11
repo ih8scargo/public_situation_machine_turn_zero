@@ -60,6 +60,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         native_iii: AtRestNativeIII.initial(),
         on_on: nil,
         selection_sequence: 0,
+        groundward_reading: nil,
         gauge_station: AtRestTableGauge.toy_station(),
         disclosure: "hover"
       )
@@ -121,6 +122,64 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
     else
       {:reply, %{refusal: "Recover the present signed Pocketing before preparing the T."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-groundward", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{context: context, groundward_reading: reading, holding: holding} = socket.assigns
+
+    cond do
+      not current_packet?(socket, params) or socket.assigns.address != "ninth-perch" ->
+        {:reply, %{refusal: "The signed NINTH Reading has changed.", context: context}, socket}
+
+      not is_binary(holding) or params["holding"] != holding ->
+        {:reply, %{refusal: "This Reading requires its exact signed Groundward Holding."}, socket}
+
+      params["step"] != (reading && reading.step) ->
+        {:reply, %{refusal: "The Groundward Folder or File election has changed."}, socket}
+
+      params["action"] == "return" ->
+        {:reply, %{reading: nil}, assign(socket, :groundward_reading, nil)}
+
+      true ->
+        with {:ok, path, file, options} <- groundward_action(params, reading),
+             {:ok, folder, resource} <-
+               Grounding.ordinary_resources(
+                 socket.assigns.owner,
+                 holding,
+                 path,
+                 file,
+                 context.standing.turn,
+                 Keyword.put(options, :standing, Enum.take(context.receiver_revision, 3))
+               ) do
+          next = %{
+            step: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
+            path: path,
+            folder: folder,
+            file: resource
+          }
+
+          {:reply, %{reading: next}, assign(socket, :groundward_reading, next)}
+        else
+          {:error, :folder} ->
+            {:reply, %{refusal: "Elect a Folder adjoining the current authorized Folder."},
+             socket}
+
+          {:error, :file} ->
+            {:reply,
+             %{refusal: "Elect a readable File in this Folder at its exact source revision."},
+             socket}
+
+          {:error, :resource} ->
+            socket = refresh_context(socket)
+
+            {:reply,
+             %{
+               refusal: "The Groundward source or its authorized origin is unavailable.",
+               context: socket.assigns.context
+             }, socket}
+        end
     end
   end
 
@@ -379,6 +438,41 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       params["receiver_revision"] == socket.assigns.context.receiver_revision
   end
 
+  defp groundward_action(%{"action" => "open"}, nil), do: {:ok, [], nil, []}
+
+  defp groundward_action(%{"action" => "folder", "id" => id}, %{path: path, folder: folder})
+       when is_binary(id) do
+    cond do
+      id == folder["parent"] ->
+        {:ok, Enum.drop(path, -1), nil, []}
+
+      length(path) < 4 and
+          Enum.any?(folder["children"], &(&1["id"] == id and &1["kind"] == "folder")) ->
+        {:ok, path ++ [id], nil, []}
+
+      true ->
+        {:error, :folder}
+    end
+  end
+
+  defp groundward_action(
+         %{"action" => "file", "id" => id, "revision" => revision},
+         %{path: path, folder: folder}
+       )
+       when is_binary(id) and is_binary(revision) do
+    if Enum.any?(folder["children"], fn child ->
+         child["id"] == id and child["revision"] == revision and
+           child["kind"] in ~w(text structured record)
+       end) do
+      {:ok, path, id, [preview: true, revision: revision]}
+    else
+      {:error, :file}
+    end
+  end
+
+  defp groundward_action(%{"action" => "file"}, _reading), do: {:error, :file}
+  defp groundward_action(_params, _reading), do: {:error, :folder}
+
   defp gauge_station?(params, socket) do
     %{gauge_station: gauge, sources: sources, holding: holding} = socket.assigns
 
@@ -453,11 +547,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     on_on = socket.assigns.on_on
     on_on = if on_on && on_on.revision == packet.receiver_revision, do: on_on
 
+    groundward_reading =
+      if previous && previous.receiver_revision == packet.receiver_revision,
+        do: socket.assigns.groundward_reading
+
     assign(socket,
       context: context,
       standing: readback,
       cards: cards,
       on_on: on_on,
+      groundward_reading: groundward_reading,
       holding: get_in(standing, ["folder", "id"])
     )
   end

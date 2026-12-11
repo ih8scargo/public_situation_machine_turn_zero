@@ -40,6 +40,28 @@ try {
       await press("open","framing")
       await opened()
     }
+    const confirmNative = async () => {
+      await native.locator("summary").press("Enter")
+      const nativeButton = action => native.locator(`[data-native-iii="${action}"]`)
+      await nativeButton("touch").press("Enter")
+      await native.and(page.locator("[data-phase=seated]")).waitFor()
+      await canvas.scrollIntoViewIfNeeded()
+      const box = await canvas.boundingBox()
+      for (let i = 0; i <= 25; i++) {
+        const angle = i*Math.PI*1.75/25
+        await page.mouse.move(box.x+box.width*(.5+.18*Math.cos(angle)),box.y+box.height*(.5+.18*Math.sin(angle)))
+        if (i === 0) await page.mouse.down()
+      }
+      await page.mouse.up()
+      await native.and(page.locator("[data-phase=within]")).waitFor()
+      await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
+      for (const action of ["door","pocket","lock","confirm"]) {
+        await nativeButton(action).waitFor()
+        await nativeButton(action).press("Enter")
+      }
+      await native.and(page.locator("[data-phase=confirmed]")).waitFor()
+      await native.locator("summary").press("Enter")
+    }
     assert.equal((await page.goto(url)).status(),200)
     await ready()
     assert.equal(await root.getAttribute("data-build"),build)
@@ -175,26 +197,7 @@ try {
     let onOn
     if (width === 1180) {
       await panel.locator("summary").press("Enter")
-      await native.locator("summary").press("Enter")
-      const nativeButton = action => native.locator(`[data-native-iii="${action}"]`)
-      await nativeButton("touch").press("Enter")
-      await native.and(page.locator("[data-phase=seated]")).waitFor()
-      await canvas.scrollIntoViewIfNeeded()
-      const box = await canvas.boundingBox()
-      for (let i = 0; i <= 25; i++) {
-        const angle = i*Math.PI*1.75/25
-        await page.mouse.move(box.x+box.width*(.5+.18*Math.cos(angle)),box.y+box.height*(.5+.18*Math.sin(angle)))
-        if (i === 0) await page.mouse.down()
-      }
-      await page.mouse.up()
-      await native.and(page.locator("[data-phase=within]")).waitFor()
-      await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
-      for (const action of ["door","pocket","lock","confirm"]) {
-        await nativeButton(action).waitFor()
-        await nativeButton(action).press("Enter")
-      }
-      await native.and(page.locator("[data-phase=confirmed]")).waitFor()
-      await native.locator("summary").press("Enter")
+      await confirmNative()
       await architecture()
       await press("framing-panel","stringing")
       const earlierOccasion = (await read()).occasion
@@ -649,11 +652,44 @@ try {
       onOn.seat = {receivers:seatReceivers,fromHere:secondSeat.from_here,seatChord:secondSeat.seat_chord,
         badSeat,exactReturn:true}
     }
+    let groundward
+    if ([1180,390].includes(width)) {
+      if (await panel.evaluate(el => el.open)) await panel.locator("summary").press("Enter")
+      if (width === 390) await confirmNative()
+      const things = page.locator("#at-rest-things")
+      await things.locator("summary").first().press("Enter")
+      await things.locator('button[data-thing="ninth-perch"]').press("Enter")
+      const opener = page.locator("#at-rest-groundward-open")
+      await opener.waitFor()
+      const heldView = await view()
+      const heldStanding = await standing()
+      const sourcePanel = page.locator("#at-rest-groundward")
+      const title = sourcePanel.locator("#at-rest-groundward-title")
+      await opener.press("Enter")
+      await sourcePanel.getByRole("button",{name:"Garden Situationing",exact:true}).click()
+      await title.waitFor({state:"hidden"})
+      await sourcePanel.getByRole("button",{name:"Garden Notes",exact:true}).click()
+      await title.waitFor()
+      assert.equal(await title.textContent(),"Garden Notes")
+      const source = await sourcePanel.locator("#at-rest-groundward-source").textContent()
+      assert.match(source,/Originating File · personal · priv\/grounding\/garden-notes\.txt · sha256:[0-9a-f]{64}/)
+      assert.ok((await sourcePanel.locator("#at-rest-groundward-preview").textContent()).length > 0)
+      await sourcePanel.getByRole("button",{name:"Parent Folder",exact:true}).press("Enter")
+      await sourcePanel.getByRole("heading",{name:"My personal Folder",exact:true}).waitFor()
+      assert.equal(await sourcePanel.locator("#at-rest-groundward-preview").textContent(),"")
+      await sourcePanel.getByRole("button",{name:"Return",exact:true}).press("Enter")
+      await sourcePanel.waitFor({state:"hidden"})
+      await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, heldView)
+      assert.equal(await aperture.getAttribute("data-selected"),"ninth-perch")
+      assert.deepEqual(await standing(),heldStanding)
+      assert.ok(await opener.evaluate(el => el === document.activeElement))
+      groundward = {source, exactContextualReturn:true, standingUnchanged:true}
+    }
     assert.deepEqual(errors,[])
     results.push({viewport:[width,height], divisions:diorama.divisions, corners:4, twoWedgings:seat.wedgings.length,
       footings:coiling.footings, commonAperture:coiling.interference, prospectiveClosure:next.ceiling,
       prospectiveOpening:next.opening, pockets:next.pockets, seamContact:contact.point, seamMiss:missed.residual,
-      drafting, onOn, tableRegards:{angle:tables.angle, holds:reciprocal.pivots, faces:reciprocal.tables,
+      drafting, onOn, groundward, tableRegards:{angle:tables.angle, holds:reciprocal.pivots, faces:reciprocal.tables,
         projection:tableProjection, exactReturn:true},
       exactReturn:true, standing:before})
     await page.close()

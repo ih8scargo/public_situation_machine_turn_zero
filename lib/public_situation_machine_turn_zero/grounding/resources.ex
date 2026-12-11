@@ -122,7 +122,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Resources do
     %{"id" => id, "label" => label, "kind" => "folder"}
   end
 
-  defp resource_link(id), do: Map.take(identity(id), ~w(id label kind))
+  defp resource_link(id), do: Map.take(identity(id), ~w(id label kind revision))
 
   defp evaluate("callable", input, turn) when is_integer(turn) do
     if turn in Program.turns() do
