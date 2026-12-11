@@ -1,0 +1,1605 @@
+{
+  "build": "ce88844b1c263b0fd66aff36642e287187888b82",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "mouse and keyboard",
+      "zero": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "0",
+        "side": "A",
+        "phase": 0.393820150770146,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          14.5,
+          12.5,
+          -19
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "view": {
+          "center": [
+            4.25,
+            3.25,
+            -2.5
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.585721844435635,
+          "elevation": 0.4444285330305075,
+          "range": 21.514529973950165,
+          "zoom": 1
+        },
+        "nativeEye": [
+          14.500000000000005,
+          12.5,
+          -19
+        ],
+        "purchase": null,
+        "aperture": [
+          792,
+          792
+        ],
+        "viewport": [
+          1280,
+          900
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "rail"
+          ],
+          "secondary": [
+            "seat"
+          ],
+          "dim": [
+            "eight"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 0,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null
+      },
+      "one": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "1",
+        "side": "A",
+        "phase": 0.364853171012012,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          10,
+          6.2,
+          -13.1
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "0",
+          "toward": "1",
+          "points": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "chord": 1
+        },
+        "view": {
+          "center": [
+            3.8,
+            2.65,
+            -2.7
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.604006006931047,
+          "elevation": 0.285205030928598,
+          "range": 12.617547305241219,
+          "zoom": 1
+        },
+        "nativeEye": [
+          9.999999999999996,
+          6.2,
+          -13.099999999999998
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          792,
+          792
+        ],
+        "viewport": [
+          1280,
+          900
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "seat",
+            "seated-human"
+          ],
+          "secondary": [
+            "table"
+          ],
+          "dim": [
+            "here",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 90,
+            "bottom": 18
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 940,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "three": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "3",
+        "side": "A",
+        "phase": 0.3755501602965209,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          13.5,
+          7.1,
+          -12.3
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "1",
+          "toward": "3",
+          "points": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              6,
+              3.02,
+              -2
+            ]
+          ],
+          "chord": 3.752385907659286
+        },
+        "view": {
+          "center": [
+            5,
+            2.75,
+            -1.9
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.456386977103901,
+          "elevation": 0.31320157113399544,
+          "range": 14.118516210990444,
+          "zoom": 1
+        },
+        "nativeEye": [
+          13.5,
+          7.1,
+          -12.299999999999999
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          792,
+          792
+        ],
+        "viewport": [
+          1280,
+          900
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "table",
+            "working-seam"
+          ],
+          "secondary": [
+            "transverse-bar",
+            "apron"
+          ],
+          "dim": [
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 6
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 268,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "six": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "6",
+        "side": "A",
+        "phase": 0.4116534101648796,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          11.5,
+          10.6,
+          -12.8
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "3",
+          "toward": "6",
+          "points": [
+            [
+              6,
+              3.02,
+              -2
+            ],
+            [
+              4.5,
+              0,
+              -2.5
+            ]
+          ],
+          "chord": 3.408870780771838
+        },
+        "view": {
+          "center": [
+            4.55,
+            3.2,
+            -2.5
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.548009750823111,
+          "elevation": 0.5371414124962933,
+          "range": 14.462105655816513,
+          "zoom": 1
+        },
+        "nativeEye": [
+          11.499999999999998,
+          10.6,
+          -12.799999999999999
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          792,
+          792
+        ],
+        "viewport": [
+          1280,
+          900
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 6
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 168,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "reciprocalSix": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "6",
+        "side": "B",
+        "phase": 1.2133465898351203,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          0.6,
+          12.82,
+          -10.2
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "3",
+          "toward": "6",
+          "points": [
+            [
+              9,
+              3.02,
+              -2.62
+            ],
+            [
+              7.5,
+              2.52,
+              0.4
+            ]
+          ],
+          "chord": 3.408870780771838
+        },
+        "view": {
+          "center": [
+            4.55,
+            3.2,
+            -2.5
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 5.689602404412904,
+          "elevation": 0.5371414124962933,
+          "range": 14.462105655816513,
+          "zoom": 1
+        },
+        "nativeEye": [
+          -2.4000000000000057,
+          10.6,
+          7.799999999999997
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          792,
+          792
+        ],
+        "viewport": [
+          1280,
+          900
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 14
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 170,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "zeroCanvasSha256": "2d2a2cfa90b973ca4e40b4fc0af2b9387ce62309206f3f8c1770d779f6609dbe",
+      "sixCanvasSha256": "750c183ae047426afdc40c1457bf2638c7a3da7e118e6c2052425e8a727a9d21",
+      "exactReturn": true,
+      "standingEqual": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "zero": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "0",
+        "side": "A",
+        "phase": 0.393820150770146,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          14.5,
+          12.5,
+          -19
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "view": {
+          "center": [
+            4.25,
+            3.25,
+            -2.5
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.585721844435635,
+          "elevation": 0.4444285330305075,
+          "range": 21.514529973950165,
+          "zoom": 1
+        },
+        "nativeEye": [
+          14.500000000000005,
+          12.5,
+          -19
+        ],
+        "purchase": null,
+        "aperture": [
+          359,
+          359
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "rail"
+          ],
+          "secondary": [
+            "seat"
+          ],
+          "dim": [
+            "eight"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 0,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null
+      },
+      "one": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "1",
+        "side": "A",
+        "phase": 0.364853171012012,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          10,
+          6.2,
+          -13.1
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "0",
+          "toward": "1",
+          "points": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "chord": 1
+        },
+        "view": {
+          "center": [
+            3.8,
+            2.65,
+            -2.7
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.604006006931047,
+          "elevation": 0.285205030928598,
+          "range": 12.617547305241219,
+          "zoom": 1
+        },
+        "nativeEye": [
+          9.999999999999996,
+          6.2,
+          -13.099999999999998
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          359,
+          359
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "seat",
+            "seated-human"
+          ],
+          "secondary": [
+            "table"
+          ],
+          "dim": [
+            "here",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 328,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 720,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "three": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "3",
+        "side": "A",
+        "phase": 0.3755501602965209,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          13.5,
+          7.1,
+          -12.3
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "1",
+          "toward": "3",
+          "points": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              6,
+              3.02,
+              -2
+            ]
+          ],
+          "chord": 3.752385907659286
+        },
+        "view": {
+          "center": [
+            5,
+            2.75,
+            -1.9
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.456386977103901,
+          "elevation": 0.31320157113399544,
+          "range": 14.118516210990444,
+          "zoom": 1
+        },
+        "nativeEye": [
+          13.5,
+          7.1,
+          -12.299999999999999
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          359,
+          359
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "table",
+            "working-seam"
+          ],
+          "secondary": [
+            "transverse-bar",
+            "apron"
+          ],
+          "dim": [
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 69,
+            "top": 0,
+            "bottom": 0
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 205,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "six": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "6",
+        "side": "A",
+        "phase": 0.4116534101648796,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          11.5,
+          10.6,
+          -12.8
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "3",
+          "toward": "6",
+          "points": [
+            [
+              6,
+              3.02,
+              -2
+            ],
+            [
+              4.5,
+              0,
+              -2.5
+            ]
+          ],
+          "chord": 3.408870780771838
+        },
+        "view": {
+          "center": [
+            4.55,
+            3.2,
+            -2.5
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 2.548009750823111,
+          "elevation": 0.5371414124962933,
+          "range": 14.462105655816513,
+          "zoom": 1
+        },
+        "nativeEye": [
+          11.499999999999998,
+          10.6,
+          -12.799999999999999
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          359,
+          359
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 174,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "reciprocalSix": {
+        "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "address": "6",
+        "side": "B",
+        "phase": 1.2133465898351203,
+        "projectionPitch": 45,
+        "cut": 8.84314575050762,
+        "eye": [
+          0.6,
+          12.82,
+          -10.2
+        ],
+        "cells": 512,
+        "visibleFacets": 1490,
+        "sectionFacets": 352,
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "leg": {
+          "from": "3",
+          "toward": "6",
+          "points": [
+            [
+              9,
+              3.02,
+              -2.62
+            ],
+            [
+              7.5,
+              2.52,
+              0.4
+            ]
+          ],
+          "chord": 3.408870780771838
+        },
+        "view": {
+          "center": [
+            4.55,
+            3.2,
+            -2.5
+          ],
+          "transverse": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 5.689602404412904,
+          "elevation": 0.5371414124962933,
+          "range": 14.462105655816513,
+          "zoom": 1
+        },
+        "nativeEye": [
+          -2.4000000000000057,
+          10.6,
+          7.799999999999997
+        ],
+        "purchase": null,
+        "blocked": null,
+        "aperture": [
+          359,
+          359
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "flooring": {
+          "bounds": [
+            [
+              0.5,
+              -0.18,
+              -6.5
+            ],
+            [
+              8.5,
+              -0.035,
+              1.5
+            ]
+          ],
+          "fromUnder": false,
+          "opacity": 1,
+          "paths": []
+        },
+        "illumination": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "clipping": {
+          "viewport": {
+            "left": 0,
+            "right": 54,
+            "top": 0,
+            "bottom": 0
+          },
+          "projection": {
+            "near": 0,
+            "far": 0
+          },
+          "drawnBeyondSquare": 130,
+          "samples": 4470,
+          "stockStop": null
+        },
+        "reciprocal": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "from": [
+            1.97,
+            3.91,
+            -1
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 2.220446049250313e-16,
+          "away": [
+            3,
+            1.63,
+            -3
+          ],
+          "directionB": [
+            0,
+            0,
+            1
+          ],
+          "fromB": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "towardB": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "selectedCell": null,
+        "selectedFacet": null
+      },
+      "zeroCanvasSha256": "254c04c510607a4bb59b62c33101eb74b707fb4f734a3f8b6c73f475ab14048e",
+      "sixCanvasSha256": "4be1c873780d902a1239ebf4b66b025e74f59b9ca19693e46e218bea641b0145",
+      "exactReturn": true,
+      "standingEqual": true,
+      "errors": []
+    }
+  ]
+}

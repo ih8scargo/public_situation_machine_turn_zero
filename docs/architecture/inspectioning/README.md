@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Recessed Bug-Eyed Aperture](gobbs-appliance-shell/recess/README.md) records the experimental WEDGINGS, transverse Purchase, DOWN UNDER outreading and connected AC Register witness.
+
 [Gobs · Re-Treading the refused appliance shell](gobbs-appliance-shell/retreading/README.md) records the requirement crosswalk and the recovered direct Viewing and Rail Purchase.
 
 [Gobs · Inaugural appliance shell](gobbs-appliance-shell/README.md) files the private entrance, four Card Regardings, signed NINTH correction and connected witnesses.

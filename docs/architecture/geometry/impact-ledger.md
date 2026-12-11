@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Gobs · Recessed Bug-Eyed Aperture](../inspectioning/gobbs-appliance-shell/recess/README.md) records the experimental WEDGINGS, transverse Purchase, DOWN UNDER outreading and connected AC Register witness.
+
 [Gobs · Re-Treading the refused appliance shell](../inspectioning/gobbs-appliance-shell/retreading/README.md) records the requirement crosswalk and the recovered direct Viewing and Rail Purchase.
 
 [Inaugural appliance shell](../inspectioning/gobbs-appliance-shell/README.md) records the derived EIGHT cut, native A/B, mounted NINTH origin and preserved physical qualifications.
