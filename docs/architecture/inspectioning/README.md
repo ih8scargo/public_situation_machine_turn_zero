@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Oscillationing Airiness Gauge and FOUR Square Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e9c17c814b545384e4ae55fbd54d45a620de0997/docs/engineering/hardening-appliance-hallway/oscillationing-gauge/README.md) registers the held Table center, signed Needle and Circle separation, four reciprocal NINTH optical courses and the remaining material Slice correspondence THROUGH SEVENTH. The read-only Return stands alongside the separately Human-issued Gobbs Constructioning.
+
 [Gobbs · Inaugural Standing for ONE Final Readiness Constructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9b91a20ff4b840252b53bedd5c8ad93d1e9b2db8/docs/engineering/hardening-appliance-hallway/gobbs-final-readiness/README.md) records the express Human issuance, accepted build readback and prior Hallway entry. Verification, Human Furnishing and material and ordinary release retain their separate gates.
 
 [Bill Green the Sixteenth · Terminal elevation and HALF Approaching](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6ccba7d0b14b3a35830acf408de7c81d756447d4/docs/engineering/hardening-appliance-hallway/final-readiness/README.md) extends the single Final Readiness charge with the signed 35.264390° A/B elevation, the qualified R80 straight sweep and its material limits, and the reversible Seat and Table HALF Approaching rehearsal. That checkpoint preceded Human issuance.
