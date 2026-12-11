@@ -301,6 +301,10 @@ function buildTheatre(packet, canvas, recess) {
     if (part.isMesh && !part.material.transparent && part !== globe && !part.isLine2) opaqueStock.push(part)
   })
   const readSource = shellSourceReadings(theatre, packet.wedging_needle)
+  const approachString = stroke([packet.perch.origin, packet.perch.origin], 0xf9d187)
+  approachString.material.depthTest = false
+  approachString.renderOrder = 9
+  theatre.add(approachString)
   const a = new THREE.Matrix4()
   const b = new THREE.Matrix4().makeBasis(...packet.chart.basis.map(v))
   b.setPosition(v(packet.chart.table).sub(v(packet.chart.native).applyMatrix4(b)))
@@ -329,7 +333,7 @@ function buildTheatre(packet, canvas, recess) {
   squareCorner.renderOrder = 10
   theatre.add(squareCorner)
 
-  function render(state, presentation) {
+  function render(state, presentation, approach) {
     const bounds = canvas.getBoundingClientRect()
     if (!bounds.width || !bounds.height) return
     const width = Math.round(bounds.width), height = Math.round(bounds.height)
@@ -430,6 +434,13 @@ function buildTheatre(packet, canvas, recess) {
     cage.mesh.material[1].opacity = state.card === "0" ? .35 : .24
     cage.grid.material.opacity = state.card === "0" ? .23 : .14
     readSource(isFourReview(state.sourceReview) ? null : state.sourceReview, camera, width, height)
+    approachString.visible = Boolean(approach)
+    if (approach) {
+      const line = approachString.geometry.attributes.position
+      line.setXYZ(1, ...approach.target)
+      line.needsUpdate = true
+      approachString.geometry.computeBoundingSphere()
+    }
     renderer.render(scene, camera)
     return {local, offering, phase, cut: cage.datum, visibleFacets: cage.triangles.length,
       camera: {aspect, zoom: camera.zoom, fov: camera.fov, eye: eye.toArray(),
@@ -638,6 +649,12 @@ export const ShellAperture = {
       })
     })
     listen(this.note.querySelector("#shell-four-advance"), "click", () => this.advanceFour())
+    listen(this.note.querySelector("#shell-approach-things"), "click", () => this.openApproaching())
+    for (const sign of this.note.querySelectorAll("[data-elect-thing]")) {
+      listen(sign, "click", () => this.electApproaching(sign.dataset.electThing))
+    }
+    listen(this.note.querySelector("#shell-approach-half"), "click", () => this.approachHalf())
+    listen(this.note.querySelector("#shell-shake-off"), "click", () => this.shakeOff())
     for (const button of this.readings) listen(button, "click", () => this.regard(button.dataset.regard))
     const takeOrRelease = () => this.tapPurchase(this.state.purchase ||
       railPoint(this.packet.line, this.packet.line.rail.length - 1, 1))
@@ -709,6 +726,59 @@ export const ShellAperture = {
     this.show()
   },
 
+  openApproaching() {
+    if (!this.theatre || this.state.sourceReview || this.navigation?.gesture || this.approach) return
+    this.approach = {
+      entry: this.snapshot(), history: [...this.state.history],
+      offset: [...this.presentation.offset], election: null, legs: []
+    }
+    this.show()
+    this.note.querySelector("#shell-elect-seat").focus()
+  },
+
+  electApproaching(id) {
+    if (!this.approach) return
+    const source = this.packet.things[id]
+    if (!source || !this.note.querySelector(`[data-elect-thing="${id}"]`)) return
+    this.approach.election = {id, source: source.source, target: source.origin}
+    this.approach.refusal = null
+    this.show()
+  },
+
+  approachHalf() {
+    const election = this.approach?.election
+    if (!election || this.navigation?.gesture || this.presentation.active) return
+    const from = eyeFrom(this.state.view)
+    const delta = v(election.target).sub(v(from))
+    if (delta.length() <= .5) {
+      this.approach.refusal = "The elected Thing is within HALF."
+      this.show()
+      return
+    }
+    // Re-aim about the entering Eye, then advance HALF along the elected signed ray.
+    const aimed = initialView({eye: from, focus: election.target}, "A")
+    aimed.zoom = this.state.view.zoom
+    const proposed = {...aimed, range: aimed.range - .5}
+    const {view, blocked} = this.theatre.clearSweep(aimed, proposed)
+    if (blocked) {
+      this.approach.refusal = "Approach stopped at " + blocked
+    } else {
+      this.state.view = view
+      this.approach.legs.push({...election, side: this.state.side, from, here: eyeFrom(view)})
+      this.approach.refusal = null
+    }
+    this.show()
+  },
+
+  shakeOff() {
+    if (!this.approach || this.navigation?.gesture || this.presentation.active) return
+    const {entry, history, offset} = this.approach
+    this.approach = null
+    this.state.history = history
+    this.presentation.fit(offset)
+    this.restore(entry)
+  },
+
   openSource(office, focus) {
     if (!this.theatre || this.state.sourceReview || this.navigation?.gesture) return
     if (office === "needle" && this.state.card !== "1") return
@@ -740,6 +810,7 @@ export const ShellAperture = {
   },
 
   foldNote() {
+    if (this.approach) return this.shakeOff()
     if (this.state.sourceReview) this.closeSource()
     this.state.note = false
     this.show()
@@ -999,6 +1070,7 @@ export const ShellAperture = {
   },
 
   return() {
+    if (this.approach) return this.shakeOff()
     const previous = this.state.history.pop()
     if (previous) this.restore(previous)
     else this.show()
@@ -1016,7 +1088,7 @@ export const ShellAperture = {
     const card = this.packet.cards[state.card]
     const standing = JSON.parse(this.el.closest("main").dataset.standing)
     const authorized = ["recognized", "session_holding"].includes(standing.identity)
-    if (authorized && !state.sourceReview && !this.navigation?.gesture && !this.presentation?.active) {
+    if (authorized && !state.sourceReview && !this.approach && !this.navigation?.gesture && !this.presentation?.active) {
       try { localStorage.setItem(this.key, JSON.stringify(state)) } catch { /* Require only an available browser store. */ }
     }
     this.el.dataset.card = state.card
@@ -1038,6 +1110,17 @@ export const ShellAperture = {
     this.note.hidden = !state.note
     this.cob.setAttribute("aria-pressed", String(Boolean(state.purchase)))
     this.updateSourceReading()
+    const approach = this.approach
+    const halfSection = this.note.querySelector("#shell-half-approach")
+    halfSection.hidden = !approach
+    this.note.querySelector("#shell-source-regarding").hidden = Boolean(approach || state.sourceReview)
+    for (const sign of halfSection.querySelectorAll("[data-elect-thing]")) {
+      sign.setAttribute("aria-pressed", String(sign.dataset.electThing === approach?.election?.id))
+    }
+    halfSection.querySelector("#shell-approach-half").hidden = !approach?.election
+    halfSection.querySelector("#shell-shake-off").hidden = !approach
+    halfSection.querySelector("#shell-half-read").textContent = approach?.refusal ??
+      (approach?.legs.length ? "THERE becomes HERE · the elected Thing remains TOWARD" : "")
     const cell = this.packet.cells.find(cell => cell.id === state.cell)
     const leg = state.leg
     const points = leg ? [this.packet.cards[leg.from].origin, this.packet.cards[leg.toward].origin] :
@@ -1052,7 +1135,7 @@ export const ShellAperture = {
       "Groundward · return through the ordinary entrance"
     for (const button of this.readings) button.setAttribute("aria-pressed", String(button.dataset.regard === state.card))
     const offset = this.presentation.fit()
-    const witness = this.theatre?.render(state, offset)
+    const witness = this.theatre?.render(state, offset, approach?.election)
     if (!witness) return
     const clippedEdges = Object.entries(witness.clipping.viewport).filter(([, count]) => count > 0).map(([edge]) => edge)
     const viewportRead = this.el.querySelector("[data-viewport-status]")
@@ -1082,6 +1165,8 @@ export const ShellAperture = {
     this.note.style.top = `${clamp(noteTop, halfHeight + 98, height - halfHeight - 85)}px`
     this.el.dataset.witness = JSON.stringify({
       revision: this.packet.revision, address: state.card, side: state.side, phase: witness.phase,
+      halfApproaching: approach ? {election: approach.election, legs: approach.legs,
+        refusal: approach.refusal} : null,
       projectionPitch: this.packet.theatre.cutaway.pitch, cut: witness.cut, eye: witness.eye,
       cells: this.packet.addresses, visibleFacets: witness.visibleFacets, sectionFacets: witness.sectionFacets, cob: round(witness.local.toArray()),
       leg: leg && {...leg, points: report.map(round), chord: extent},
