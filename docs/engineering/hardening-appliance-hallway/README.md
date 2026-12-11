@@ -37,3 +37,5 @@ Existing workflow trigger scopes and historic witnesses are preserved. Adopting 
 [Groundward, Manifold Registrationing and the EIGHT–NINE Bend](eight-nine/README.md) confirms the published lower-left supplement, preserves fixed source addresses through the existing shell, compares the signed Rail, Wheel and NINTH antecedents, and measures reciprocal Projectioning refusals.
 
 [WEDGING and Needle Footholding-ing](wedging-needle/README.md) retreads the two existing Squares, the distinct CENTER and lower-left XT elections, and the in-aperture PRETEND Seat comparison with its protected native refusal.
+
+[View B and the other end of the Bar](view-b-remainders/README.md) files Bill Sixteenth’s paused reciprocal STAGING replay, the original hinge and quarter derivations, the ordered source triangles, and the retained TENTH and Cage refusals FOR conjoint Regarding.

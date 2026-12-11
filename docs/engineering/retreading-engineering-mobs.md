@@ -692,3 +692,7 @@ The exact /12 and /24 contact reproduces over 82.837679% of the raised straight-
 ## December 11, 2026 · Bill Fifteenth — WEDGING and Needle Footholding-ing
 
 **RECEIVED** [the exact published Re-Commissioning at fd354ca3](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd354ca308f8b96fb22ca5e78f24032360ac832b/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--bill-fifteenth--wedging-and-needle-footholding-ing-re-commissioning). The [independent Return](hardening-appliance-hallway/wedging-needle/README.md) records the shared-edge WEDGING, held CENTER and separate lower-left trial, registered Needle and PRETEND through-Seat readback. The protected Station 24 refusal remains visible. The smallest succeeding proposal stands FOR conjoint Appointmenting.
+
+## December 11, 2026 · Bill Sixteenth — View B and the other end of the Bar
+
+The [independent Engineering Return](hardening-appliance-hallway/view-b-remainders/README.md) receives the View B charge and supplemental FIVE–SIX–NINE / SIX–FIVE–NINE appointment. It recovers the tiny and medium quarter sources, derives the historical hinge separation, and replays eleven signed stages and their exact Return in a synthetic native Holding. The paired plates show the same Bar, reciprocal order, the held NINTH and measured Tail miss. The TENTH corner, directed mounted SIXTH/SEVENTH and Cage point remain open. Gobbs’s exact connected shell replay retains the read-only Station 24 refusal.
