@@ -1527,3 +1527,30 @@ The REAL REAL terrestrial furnishings stand through the Groundward Cylinder FROM
 ### Incoming receipt of Bill's WEDGING and Needle Return
 
 CM read the maintained Engineering [WEDGING and Needle Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/codex/engineering-retreading/docs/engineering/hardening-appliance-hallway/wedging-needle/README.md). Bill received fd354ca3 and reports existing addresses suffice for CENTER-first and elected lower-left XT without new transformation. Shared-edge reliable hinge at Y=2.4 resolves +90 degrees; seated WAISTBAND hinge Y=1.10 and +45-degree lower WEDGE retain separate scope and .733052389 lip discrepancy. The registered prepared Needle shaft is not the ground-to-Seat line. PRETEND ONWARD/Valve/UPSTANDING comparison retains Station 24 intact Pan refusal and independent Groundward comparative tie; no actual passage inferred. Read-only A/B desktop and portrait Return is reported, not independently replayed by CM. Common target does not require coincident rays; finite forward fit and complementary WEDGE remain open. Proposed smallest successor awaits conjoint Human issuance. Engineering precommit remains stopped by inherited Eighteenth exact-inventory assertion. No new Gobbs charge issued.
+
+
+## December 11, 2026 — Gobbs — Reciprocal WEDGING and PRETEND Needle Constructioning
+
+**TOWARD Gobbs, FOR Human issuance.** The Constitutioning Human approves preparation of this bounded succeeding Constructioning following conjoint Regarding of [Bill Fifteenth's WEDGING and Needle Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/codex/engineering-retreading/docs/engineering/hardening-appliance-hallway/wedging-needle/README.md) (readback blob eaf1879762a3302068122631f73b3571d4e86dc8). Inherit the already issued appliance Hardening, the Hardening Appliance Hallway and its affected AC entries. Bill's measured served antecedent is ce88844b1c263b0fd66aff36642e287187888b82 at port 4390, with Gobbs's b5671b5e filing. Recover and pin the actual latest served successor and exact Engineering Return before modifying; preserve intervening acquired recoveries. ONE ordinary appliance, ONE COB, ONE Bug-Eyed Aperture, existing Sign, Purchase, source-bound election and exact Return. No separate workshop.
+
+### ONE — CENTER first, lower-left XT elected
+
+Begin ordinary Regarding at held CENTER. Furnish subsequent independently elected native finite receiver lower-left and full TWO lower-left XT through their existing distinct addresses. Preserve both directions, actual preceding view and exact Return. No new transformation, forced origin transfer or conflation of finite footprint with full TWO. Definitive origin appointment remains separately guarded.
+
+### TWO — Existing reciprocal WEDGING
+
+Furnish Regarding of the existing Monitor FOUR and HERE Square WEDGE, as though standing OVER ACROSS THERE and Regarding HERE while the REAL REAL GROUNDWARD reference remains held. Reuse the registered reliable shared FOUR edge at Y=2.4, +90-degree XT relation and inverse; distinguish the seated WAISTBAND hinge at Y=1.10 and +45-degree lower WEDGE. Preserve .733052389 lip discrepancy, unappointed PINNING and actual mounted clearance refusal. No additional intervening Squares or invented material Tunneling envelope. Preserve independent SIXTH **Standinging Landinging** (correct erroneous caption at source and consumer) and prospective SEVENTH. A reversible Regard does not acquire material or change held Standing.
+
+### THREE — PRETEND Needle Footholding-ing THROUGH the Seat
+
+Through Seat ONE and the existing apparatus, furnish the registered Needle, elected locality and separately identified Groundward comparative tie to the native ONWARD / Valve / UPSTANDING course. Use Bill's source-addressed /15 /16 /17 points and Station 24 Pan refusal: Y=1.04 to 1.10 remains intact; distinguish prospective continuation and reverse stop. Keep the prepared shaft distinct from the Groundward-to-Seat comparative path. This is a PRETEND passaging way FOR feeling TOWARD Footholding-ing, not a literal penetrating Needle, manufactured bore, physical clearance or supported Landing. Common appointed target can relate the independent Regarding ray and Projectioning Light without coincidence. Existing authorized Needle FROM guard remains; do not bypass stale TURN, wrong Holding or missing open Pocketing refusal.
+
+### FOUR — Acceptance and Return
+
+Replay the actual candidate on desktop and touch portrait, including each election, reciprocal A/B, dismissal/cancellation and exact contextual Return; verify held source IDs, ordered endpoints, packet, Standing, one canvas/aperture/COB, no material or TURN advancement for reversible Regarding, and preserved ordinary acquired affordmentings. Preserve named negative controls and distinguish read-only annotation witness from installed feature. File exact antecedent, affected AC entries, executable commit, served entrance and visual/measurement witnesses through the Hallway. Run applicable native and browser tests and named hosted Verification; report exact inherited Eighteenth inventory obstruction without weakening historic assertion or protected checks. Bill retains independent replay, EARLINE Human Furnishing, Human actual acceptance. Actual Rooming-to-Table mount, definitive Projectioning origin, complementary WEDGE, finite optical and supported material passage remain open, not universal reversible-course blockers. Consequential RE-STEP stays guarded. [Conjoint HERE/THERE drafts](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d1b17bcc10819199dd6c1603e149a0c41c8dc556/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--conjoint-square-inscriptionings--retained-drafting-for-bill-and-earline) are FOR later Fashioning, not final inscriptions or this round's implementation mandate. Publish and verify exact Return before reporting.
+
+**THIS ONE MACHINE FOR EVERY ONE**
+
+**THIS ONE MACHINE FOUR EVERY ONE**
+
+**COMMON ONWARD, GOBBS.**
