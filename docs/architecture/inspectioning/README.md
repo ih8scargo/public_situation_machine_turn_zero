@@ -1,6 +1,6 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
-[Bill Green the Sixteenth · Terminal elevation and HALF Approaching](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0c463085da0bb6729d456c8500d330c076dc9ad/docs/engineering/hardening-appliance-hallway/final-readiness/README.md) extends the single Final Readiness charge with the signed 35.264390° A/B elevation, the qualified R80 straight sweep and its material limits, and the reversible Seat and Table HALF Approaching rehearsal. Gobbs remains HELD.
+[Bill Green the Sixteenth · Terminal elevation and HALF Approaching](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6ccba7d0b14b3a35830acf408de7c81d756447d4/docs/engineering/hardening-appliance-hallway/final-readiness/README.md) extends the single Final Readiness charge with the signed 35.264390° A/B elevation, the qualified R80 straight sweep and its material limits, and the reversible Seat and Table HALF Approaching rehearsal. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Final Readiness RE-COMMISSIONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa915b6ad5734e298efedba9051a225a3befd167/docs/engineering/hardening-appliance-hallway/final-readiness/README.md) files the single Constructioning TOWARD Gobbs, with exact SHAKING OFF, reciprocal Inscriptioning WEDGING, receding Signs, bounded Opening Slice evidence and startup/reconnection Verification. Gobbs remains HELD.
 
