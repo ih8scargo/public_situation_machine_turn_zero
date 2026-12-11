@@ -1,0 +1,795 @@
+<Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <style :type={PublicSituationMachineTurnZeroWeb.AtRestCSS}>
+    /* Scoped AT REST stylesheet. */
+  </style>
+  <main
+    id="at-rest"
+    class="at-rest"
+    data-build={@build}
+    data-profile="thirtieth-at-rest"
+    data-identity={@identity}
+    data-geometry-revision={@scene.geometry_revision}
+    data-disclosure={@disclosure}
+    data-standing={Jason.encode!(@standing)}
+    data-scene-read-us={@scene_read_us}
+  >
+    <header class="at-rest-header">
+      <div class="at-rest-title">
+        <p>-THE-PUBLIC-SITUATION-MACHINE-</p>
+        <h1>Situationing Dollhouse Theatre</h1>
+      </div>
+      <p class="at-rest-state"><span></span> AT REST</p>
+    </header>
+
+    <section id="at-rest-staging" class="at-rest-staging" aria-label="STAGING">
+      <div class="at-rest-square-space">
+        <div id="at-rest-hook" phx-hook=".AtRestAperture" phx-update="ignore">
+          <div id="at-rest-aperture" class="at-rest-aperture">
+            <canvas
+              id="at-rest-canvas"
+              tabindex="0"
+              aria-label="Bug-Eyed aperture"
+              aria-describedby="at-rest-input-help"
+            >
+              Use the Thing list to Regard the registered Machine.
+            </canvas>
+            <div id="at-rest-caption" class="at-rest-aperture-caption" aria-hidden="true">
+              BUG-EYED APERTURE
+            </div>
+            <div class="at-rest-labels">
+              <button id="at-rest-cob" type="button" data-thing="bodily-cob">
+                <span></span> COB <span class="at-rest-cob-action">Regard</span>
+              </button>
+              <button id="at-rest-here" type="button" data-thing="here">HERE</button>
+              <span id="at-rest-hover" aria-hidden="true" hidden></span>
+              <span id="at-rest-directed-from" class="at-rest-end" aria-hidden="true" hidden>FROM</span>
+              <span id="at-rest-directed-toward" class="at-rest-end" aria-hidden="true" hidden>TOWARD</span>
+              <span id="at-rest-standing-origin" class="at-rest-standing-origin" hidden></span>
+              <span
+                id="at-rest-standing-near"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              >HERE-HERE</span>
+              <span
+                id="at-rest-standing-far"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              >OVER ACROSS</span>
+              <span
+                id="at-rest-furnishing-mark-1"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              ></span>
+              <span
+                id="at-rest-furnishing-mark-2"
+                class="at-rest-standing-mark"
+                aria-hidden="true"
+                hidden
+              ></span>
+            </div>
+            <div id="at-rest-current" class="at-rest-readback" hidden>
+              <span class="at-rest-connection" data-field="connection" aria-hidden="true" hidden></span>
+              <button id="at-rest-thing" type="button" class="at-rest-sign-title"></button>
+              <details id="at-rest-readback-details">
+                <summary id="at-rest-details-toggle">Source details</summary>
+                <div class="at-rest-source-detail">
+                  <p id="at-rest-office"></p>
+                  <dl id="at-rest-registration"></dl>
+                  <p id="at-rest-relation-note" hidden></p>
+                  <div id="at-rest-comparison" hidden>
+                    <p id="at-rest-comparison-report" aria-live="polite"></p>
+                  </div>
+                  <div id="at-rest-coupon-reading" hidden>
+                    <p id="at-rest-coupon-report" aria-live="polite"></p>
+                    <img
+                      id="at-rest-coupon-paper"
+                      class="at-rest-coupon-paper"
+                      alt="Paper section of the native bore, shifted shaft and finite interference"
+                      hidden
+                    />
+                  </div>
+                  <details class="at-rest-provenance">
+                    <summary>Source and frame</summary>
+                    <p id="at-rest-source"></p>
+                  </details>
+                  <div class="at-rest-sign-tools" aria-label="Arrange this Inscriptioning">
+                    <button type="button" data-sign-width="-24">Narrower</button>
+                    <button type="button" data-sign-width="24">Wider</button>
+                    <button type="button" data-sign-retain aria-pressed="false">Retain</button>
+                    <button type="button" data-sign-hide>Hide</button>
+                  </div>
+                </div>
+              </details>
+              <button id="at-rest-coupon" type="button" class="at-rest-follow" hidden>Measure axle and bore</button>
+              <button id="at-rest-follow" type="button" class="at-rest-follow" hidden></button>
+              <button
+                id="at-rest-move-inscription"
+                type="button"
+                class="at-rest-move-inscription"
+                aria-label="Move Inscriptioning"
+                aria-describedby="at-rest-inscription-help"
+                title="Drag to move. Use arrow keys to move or Home to reset."
+              ><.icon name="hero-arrows-pointing-out" /></button>
+              <span id="at-rest-inscription-help" class="sr-only">
+                Use arrow keys to move the Inscriptioning. Home resets its position.
+              </span>
+            </div>
+            <section
+              id="at-rest-groundward"
+              class="at-rest-groundward"
+              aria-labelledby="at-rest-groundward-folder"
+              hidden
+            >
+              <header>
+                <h2 id="at-rest-groundward-folder" tabindex="-1">Groundward Folder</h2>
+                <button id="at-rest-groundward-return" type="button">Return</button>
+              </header>
+              <p id="at-rest-groundward-origin"></p>
+              <ul id="at-rest-groundward-entries"></ul>
+              <div id="at-rest-groundward-file" hidden>
+                <h3 id="at-rest-groundward-title" tabindex="-1"></h3>
+                <p id="at-rest-groundward-source"></p>
+                <pre id="at-rest-groundward-preview"></pre>
+                <button id="at-rest-groundward-use" type="button" hidden>Use File for Stringing</button>
+              </div>
+              <p id="at-rest-groundward-status" role="status"></p>
+            </section>
+            <div id="at-rest-retained"></div>
+            <details id="at-rest-things" class="at-rest-things">
+              <summary>Regard a Thing</summary>
+              <div class="at-rest-thing-menu">
+                <details id="at-rest-saved">
+                  <summary>Saved signs</summary>
+                  <button type="button" id="at-rest-reopen-retained" aria-pressed="false" hidden>
+                    Show retained signs
+                  </button>
+                  <div id="at-rest-saved-list" class="at-rest-saved-list"></div>
+                </details>
+                <section id="at-rest-placement-reading" hidden>
+                  <p id="at-rest-placement-status" role="status"></p>
+                  <details>
+                    <summary>Read selected Thing</summary>
+                    <p id="at-rest-placement-office"></p>
+                    <p id="at-rest-placement-source"></p>
+                  </details>
+                </section>
+                <div id="at-rest-thing-list">
+                  <%= for thing <- @scene.things do %>
+                    <button type="button" id={"at-rest-choice-#{thing.id}"} data-thing={thing.id}>
+                      {thing.label}
+                    </button>
+                  <% end %>
+                </div>
+              </div>
+            </details>
+            <p id="at-rest-pick-status" class="sr-only" role="status"></p>
+            <div id="at-rest-hit-choices" class="at-rest-hit-choices" hidden></div>
+            <p id="at-rest-fallback" class="at-rest-fallback" hidden>
+              Spatial Viewing is unavailable. The Thing list carries the native readback.
+            </p>
+          </div>
+          <div
+            id="at-rest-comparison-tray"
+            class="at-rest-compact-comparison"
+            aria-label="Comparison controls"
+            hidden
+          >
+            <p id="at-rest-comparison-current" aria-live="polite" hidden></p>
+            <div class="at-rest-station-tools" id="at-rest-gauge-tools" hidden>
+              <button type="button" data-gauge="down">DOWNSHIFT</button>
+              <button type="button" data-gauge="up">UPSHIFT</button>
+              <button type="button" data-gauge="pivot-back">Reverse pivot</button>
+              <button type="button" data-gauge="pivot">Pivot</button>
+              <button type="button" data-gauge="bearing">Reverse section</button>
+              <button type="button" data-gauge="refusal">Seat-back refusal</button>
+              <button type="button" data-gauge="return">Return</button>
+            </div>
+            <div class="at-rest-station-tools" id="at-rest-flats-tools" hidden>
+              <button type="button" data-gauge="prospect">Regard signed prospect</button>
+              <button type="button" data-gauge="inverse">Restore the four points</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
+      <PublicSituationMachineTurnZeroWeb.GroundwardReturnView.surface
+        reference={@profile_reference}
+        name={if(@identity == :recognized, do: @profile_name)}
+        folder={@holding_folder}
+        identity={@identity}
+        error={Phoenix.Flash.get(@flash, :groundward_profile)}
+      />
+      <details id="at-rest-theatre" class="at-rest-help" phx-update="ignore">
+        <summary>Theatre Regarding</summary>
+        <div class="at-rest-theatre-controls" role="group" aria-label="Theatre Regarding">
+          <button type="button" data-theatre="empty" aria-pressed="false">Empty Theatre</button>
+          <button type="button" data-theatre="through-ninth" aria-pressed="false">Through NINTH</button>
+          <button type="button" data-theatre="cutaway" aria-pressed="false">Cutaway</button>
+          <button type="button" data-theatre="contraption" aria-pressed="false">SIX Contraption</button>
+          <button type="button" data-theatre="gallery" aria-pressed="false">Gallery openings</button>
+          <button type="button" data-theatre="bellows" aria-pressed="false">Bellows section</button>
+          <button type="button" data-theatre="machine" aria-pressed="true">Return to Machine</button>
+        </div>
+        <p id="at-rest-theatre-status" role="status" hidden></p>
+      </details>
+      <button id="at-rest-on-ninth" type="button" hidden phx-update="ignore">
+        Furnish Waistband Flat upon NINTH
+      </button>
+      <button id="at-rest-cob-bearing" type="button" hidden phx-update="ignore">
+        Take up COB’s Regarding
+      </button>
+      <output
+        id="at-rest-on-ninth-reading"
+        class="at-rest-mounted-reading"
+        hidden
+        phx-update="ignore"
+        aria-live="polite"
+      ></output>
+      <button id="at-rest-out-bearing" type="button" hidden phx-update="ignore">
+        45° OUT Bearing
+      </button>
+      <button id="at-rest-ninth-measure" type="button" hidden phx-update="ignore">
+        Measure NINTH mounting
+      </button>
+      <button
+        id="at-rest-groundward-open"
+        type="button"
+        aria-controls="at-rest-groundward"
+        aria-expanded="false"
+        hidden
+        phx-update="ignore"
+      >Groundward Folder</button>
+      <output id="at-rest-ninth-report" aria-live="polite" hidden phx-update="ignore"></output>
+      <div class="at-rest-tools">
+        <button
+          id="at-rest-orbit"
+          type="button"
+          data-view="orbit"
+          aria-pressed="true"
+          title="Orbit · arrow keys"
+        >
+          <.icon name="hero-arrow-path" /> <span>Orbit</span>
+        </button>
+        <button
+          id="at-rest-pan"
+          type="button"
+          data-view="pan"
+          aria-pressed="false"
+          title="Pan · Shift and arrow keys"
+        >
+          <.icon name="hero-arrows-pointing-out" /> <span>Pan</span>
+        </button>
+        <button id="at-rest-toward" type="button" data-view="toward" title="Approach · Page Up">
+          <.icon name="hero-arrow-up" /> <span>Approach</span>
+        </button>
+        <button id="at-rest-away" type="button" data-view="away" title="Withdraw · Page Down">
+          <.icon name="hero-arrow-down" /> <span>Withdraw</span>
+        </button>
+        <button
+          id="at-rest-magnify"
+          type="button"
+          data-view="magnify"
+          aria-label="Magnify"
+          title="Magnify · plus"
+        >
+          <.icon name="hero-magnifying-glass-plus" />
+        </button>
+        <button
+          id="at-rest-reduce"
+          type="button"
+          data-view="reduce"
+          aria-label="Reduce"
+          title="Reduce · minus"
+        >
+          <.icon name="hero-magnifying-glass-minus" />
+        </button>
+        <button
+          id="at-rest-return"
+          type="button"
+          data-view="return"
+          title="Return to the complete Machine · Home"
+        >
+          <.icon name="hero-arrow-uturn-left" /> <span>Return</span>
+        </button>
+      </div>
+      <div class="at-rest-tools at-rest-particular">
+        <button id="at-rest-center" type="button" data-view="center" disabled>Center on Thing</button>
+        <button
+          id="at-rest-isolate"
+          type="button"
+          data-view="isolate"
+          aria-pressed="false"
+          disabled
+        >Isolate</button>
+      </div>
+      <div
+        id="at-rest-disclosure"
+        class="at-rest-tools"
+        role="group"
+        aria-label="Furnishing geometry"
+      >
+        <%= for {mode, label} <- [{"off", "Off"}, {"hover", "Hover"}, {"all", "All"}] do %>
+          <button
+            id={"at-rest-disclosure-#{mode}"}
+            type="button"
+            phx-click="at-rest-disclosure"
+            phx-value-mode={mode}
+            aria-pressed={to_string(@disclosure == mode)}
+          >{label}</button>
+        <% end %>
+      </div>
+      <div
+        id="at-rest-sounding"
+        class="at-rest-tools at-rest-sounding"
+        phx-update="ignore"
+        role="group"
+        aria-label="SOUNDING"
+      >
+        <button type="button" data-sound="enable">Enable SOUNDING</button>
+        <button type="button" data-sound="test" disabled>Test SOUNDING</button>
+        <button type="button" data-sound="less" aria-label="Lower SOUNDING level">−</button>
+        <output aria-label="SOUNDING level">25%</output>
+        <button type="button" data-sound="more" aria-label="Raise SOUNDING level">+</button>
+        <button type="button" data-sound="mute" aria-pressed="false">Mute</button>
+        <span role="status">SOUNDING off</span>
+      </div>
+      <details id="at-rest-native-iii" class="at-rest-help at-rest-rehearsal" phx-update="ignore">
+        <summary>Come Aboard</summary>
+        <div class="at-rest-rehearsal-instrument">
+          <button type="button" data-native-iii="touch">TOUCH · Come Aboard</button>
+          <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
+            <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
+              <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
+            <% end %>
+          </div>
+          <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
+          <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
+          <button type="button" data-native-iii="default-lock" hidden>Touch the HERE Square</button>
+          <button type="button" data-native-iii="lock" hidden>LOCK Cross</button>
+          <button type="button" data-native-iii="unlock" hidden>Release LOCK</button>
+          <button type="button" data-native-iii="confirm" hidden>Confirm ROOMING</button>
+          <button type="button" data-native-iii="close" hidden>Withdraw from ROOMING</button>
+          <button type="button" data-native-iii="return" hidden>Return to prior view</button>
+        </div>
+        <p id="at-rest-native-status" role="status">AT REST</p>
+      </details>
+      <details
+        id="at-rest-coming-aboard"
+        class="at-rest-help at-rest-rehearsal"
+        phx-update="ignore"
+      >
+        <summary>Rehearse Coming-Aboard</summary>
+        <div class="at-rest-rehearsal-instrument">
+          <button type="button" data-rehearsal="touch">Rehearse TOUCH</button>
+          <button type="button" data-rehearsal="swirl" hidden>Replay signed SWIRL</button>
+          <button type="button" data-rehearsal="door" data-door="ROOMING/01" hidden>Regard Door 1</button>
+          <button type="button" data-rehearsal="door" data-door="ROOMING/02" hidden>Regard Door 2</button>
+          <button type="button" data-rehearsal="lock" hidden>LOCK Pocketing 1</button>
+          <button type="button" data-rehearsal="confirm" hidden>Check Confirmationing</button>
+          <button type="button" data-rehearsal="reset" hidden>Return AT REST</button>
+        </div>
+        <p id="at-rest-rehearsal-status" role="status">Read-only rehearsal · AT REST</p>
+      </details>
+      <details id="at-rest-ribbon" class="at-rest-help" phx-update="ignore">
+        <summary>RIBBON and prepared T</summary>
+        <div class="at-rest-theatre-controls">
+          <button type="button" data-ribbon="prepare" disabled>Prepare T in Pocketing 1</button>
+        </div>
+        <div id="at-rest-ribbon-controls" class="at-rest-ribbon-controls" hidden>
+          <div
+            class="at-rest-theatre-controls"
+            role="group"
+            aria-label="RIBBON Purchase and Return"
+          >
+            <button type="button" data-ribbon="draw">Draw toward HERE</button>
+            <button type="button" data-ribbon="push">Push over across</button>
+            <button type="button" data-ribbon="reverse">Reverse Regarding</button>
+            <button type="button" data-ribbon="cob">Regard through the COB</button>
+            <button type="button" data-ribbon="raised" aria-pressed="false">Raised control</button>
+            <button type="button" data-ribbon="optics" aria-pressed="false">ONE / TWO and the rays</button>
+            <button type="button" data-ribbon="cancel">Cancel preview</button>
+            <button type="button" data-ribbon="return">Return to Machine</button>
+          </div>
+          <output id="at-rest-ribbon-reading" aria-live="off"></output>
+        </div>
+        <p id="at-rest-ribbon-status" role="status">
+          Confirm ROOMING 1 · Pocketing 1 to prepare the T.
+        </p>
+      </details>
+      <details id="at-rest-architecture" class="at-rest-help" phx-update="ignore">
+        <summary>Registered architecture</summary>
+        <div class="at-rest-theatre-controls">
+          <button type="button" data-architecture="open" data-value="glass">Glass and Letter Cage</button>
+          <button type="button" data-architecture="open" data-value="harbor">Harbor and Bellows</button>
+          <button type="button" data-architecture="open" data-value="civic">COB, Lettering and Gallery</button>
+          <button type="button" data-architecture="open" data-value="framing">Recursive framing</button>
+          <button type="button" data-architecture="return" hidden>Return to prior Bearing</button>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="glass" hidden>
+          <button type="button" data-architecture="address" data-value="0">Center</button>
+          <button type="button" data-architecture="address" data-value="1">Interior</button>
+          <button type="button" data-architecture="address" data-value="2">Receiver refusal</button>
+          <button type="button" data-architecture="address" data-value="3">Lower-left XT</button>
+          <button type="button" data-architecture="side">Reciprocal A / B</button>
+          <button type="button" data-architecture="profile" aria-pressed="false">.02 comparison</button>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="harbor" hidden>
+          <button type="button" data-architecture="harbor-panel" data-value="five">Harbor / FIVE</button>
+          <button type="button" data-architecture="harbor-panel" data-value="bellows">Bellows</button>
+          <button type="button" data-architecture="harbor-panel" data-value="rail">KNOTTING RAIL</button>
+          <button type="button" data-architecture="side">Reciprocal Regard</button>
+          <div class="at-rest-theatre-controls" data-architecture-section="bellows" hidden>
+            <button type="button" data-architecture="bellows-hold" data-value="from">Hold FROM</button>
+            <button type="button" data-architecture="bellows-hold" data-value="through">Hold THROUGH</button>
+            <button type="button" data-architecture="bellows-hold" data-value="toward">Hold TOWARD</button>
+            <button type="button" data-architecture="bellows-station" data-value="clear">0° clear sample</button>
+            <button type="button" data-architecture="bellows-station" data-value="blocked">12° Monitor refusal</button>
+            <button type="button" data-architecture="bellows-receiver" data-value="both">EIGHT with SIX</button>
+            <button type="button" data-architecture="bellows-receiver" data-value="six">SIX</button>
+            <button type="button" data-architecture="bellows-receiver" data-value="six-four">SIX / FOUR inquiry</button>
+          </div>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="civic" hidden>
+          <button type="button" data-architecture="civic-panel" data-value="cob">COB</button>
+          <button type="button" data-architecture="civic-panel" data-value="letters">Native Letters</button>
+          <button type="button" data-architecture="civic-panel" data-value="gallery">Gallery drafts</button>
+          <div class="at-rest-theatre-controls" data-architecture-section="cob" hidden>
+            <button type="button" data-architecture="civic-ribbon">Take Purchase on prepared RIBBON</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="letters" hidden>
+            <button type="button" data-architecture="letter-step" data-value="-1">Previous Letter</button>
+            <button type="button" data-architecture="letter-step" data-value="1">Next Letter</button>
+            <button type="button" data-architecture="letter-view" data-value="all">All 25 Letters</button>
+            <button type="button" data-architecture="letter-view" data-value="face">Magnify face</button>
+            <button type="button" data-architecture="letter-view" data-value="edge">Edge-on Regard</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="gallery" hidden>
+            <button type="button" data-architecture="door-step" data-value="-1">Previous Door</button>
+            <button type="button" data-architecture="door-step" data-value="1">Next Door</button>
+            <.input
+              id="at-rest-gallery-draft"
+              type="text"
+              name="local-draft"
+              value=""
+              label="Door draft"
+              maxlength="36"
+            />
+            <button type="button" data-architecture="elect-draft">Elect draft for Pocketing</button>
+          </div>
+        </div>
+        <div class="at-rest-theatre-controls" data-architecture-tools="framing" hidden>
+          <button type="button" data-architecture="framing-panel" data-value="diorama">Common Diorama</button>
+          <button type="button" data-architecture="framing-panel" data-value="on-on">NINTH · ON-ON</button>
+          <button type="button" data-architecture="framing-panel" data-value="coiling">Coiling and Lanterning</button>
+          <button type="button" data-architecture="framing-panel" data-value="successor">Ceiling and Flooring</button>
+          <button type="button" data-architecture="framing-panel" data-value="stringing">Fashion Stringing</button>
+          <button type="button" data-architecture="furnishing-open" data-value="toy">Toy Box · Rail THREE</button>
+          <button
+            type="button"
+            id="at-rest-toy-gauge"
+            data-architecture="furnishing-open"
+            data-value="gauge"
+            data-station={@gauge_station.station}
+            data-thing-id={@gauge_station.thing}
+            data-source={@gauge_station.source}
+            data-purpose={@gauge_station.purpose}
+          >Open Gauge Reading</button>
+          <button type="button" data-architecture="furnishing-open" data-value="tables">Two full Table Regards</button>
+          <button type="button" data-architecture="furnishing-open" data-value="pedal">PRETEND RE-STEPPING Pedal</button>
+          <button type="button" data-architecture="side">Reciprocal Regard</button>
+          <div class="at-rest-theatre-controls" data-architecture-section="furnishing" hidden>
+            <div id="at-rest-furnishing-gauge" class="at-rest-theatre-controls" hidden>
+              <button type="button" data-architecture="furnishing-gauge" data-value="down">DOWNSHIFT</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="up">UPSHIFT</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="pivot-back">Reverse pivot</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="pivot">Pivot</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="bearing">Reverse section</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="refusal">Seat-back refusal</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="half">Read HALF</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="full">Read full prospective extent</button>
+              <button type="button" data-architecture="furnishing-gauge" data-value="return">Reset Gauge</button>
+            </div>
+            <div id="at-rest-furnishing-tables" class="at-rest-theatre-controls" hidden>
+              <button type="button" data-architecture="furnishing-pivot" data-value="xt:-1">XT Table · left</button>
+              <button type="button" data-architecture="furnishing-pivot" data-value="xt:1">XT Table · right</button>
+              <button type="button" data-architecture="furnishing-pivot" data-value="yt:-1">YT Table · left</button>
+              <button type="button" data-architecture="furnishing-pivot" data-value="yt:1">YT Table · right</button>
+              <button type="button" data-architecture="furnishing-side" aria-pressed="false">Reciprocal Table read</button>
+              <button type="button" data-architecture="furnishing-table-course" data-value="door">Toward the Door</button>
+              <button type="button" data-architecture="furnishing-table-course" data-value="four">FROM SIX TOWARD FOUR</button>
+              <button
+                type="button"
+                data-architecture="furnishing-table-course"
+                data-value="within"
+              >FROM WITHIN</button>
+              <button type="button" data-architecture="furnishing-table-course" data-value="table">TWO over the Table</button>
+              <button type="button" data-architecture="furnishing-upbearing" disabled>45° UP TOWARD right</button>
+              <output id="at-rest-table-course-reading" aria-live="polite"></output>
+            </div>
+            <div id="at-rest-furnishing-pedal-tools" class="at-rest-theatre-controls" hidden>
+              <button
+                type="button"
+                id="at-rest-furnishing-foot"
+                data-architecture="furnishing-support"
+                aria-pressed="false"
+              >
+                Elect opposite Foot support
+              </button>
+              <button
+                type="button"
+                id="at-rest-furnishing-pedal"
+                data-architecture="furnishing-pedal"
+                aria-pressed="false"
+              >
+                Press PRETEND Pedal
+              </button>
+              <button type="button" data-architecture="furnishing-cancel">Cancel Pedal</button>
+            </div>
+            <button type="button" id="at-rest-toy-return" data-architecture="furnishing-return">Return to held Regarding</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
+            <button type="button" data-architecture="framing-corner" data-value="3">Upper-left WEDGING</button>
+            <button type="button" data-architecture="framing-corner" data-value="1">Lower-right WEDGING</button>
+            <button type="button" data-architecture="framing-corner" data-value="0">Lower-left WEDGING</button>
+            <button type="button" data-architecture="framing-corner" data-value="2">Upper-right WEDGING</button>
+            <button type="button" data-architecture="framing-seat">Seat-back WEDGINGS</button>
+            <div class="at-rest-theatre-controls" id="at-rest-seat-receivers" hidden>
+              <button
+                type="button"
+                data-architecture="seat-receiver"
+                data-value="0"
+                aria-pressed="false"
+              >Regard Pocketing 1</button>
+              <button
+                type="button"
+                data-architecture="seat-receiver"
+                data-value="1"
+                aria-pressed="false"
+              >Regard Pocketing 2</button>
+              <button type="button" data-architecture="seat-return">Return to original HERE-HERE</button>
+            </div>
+            <ol id="at-rest-framing-history" aria-label="Source TURNs, oldest beneath" hidden>
+            </ol>
+            <output id="at-rest-seventh-reading" hidden></output>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="on-on" hidden>
+            <button
+              type="button"
+              id="at-rest-on-on-back"
+              data-architecture="on-on-step"
+              data-value="-1"
+            >
+              Draw −1 station
+            </button>
+            <button
+              type="button"
+              id="at-rest-on-on-ahead"
+              data-architecture="on-on-step"
+              data-value="1"
+            >
+              Draw +1 station
+            </button>
+            <button
+              type="button"
+              id="at-rest-on-on-return"
+              data-architecture="on-on-return"
+              disabled
+            >
+              Return ON-ON
+            </button>
+            <button
+              type="button"
+              data-architecture="on-on-source"
+              aria-expanded="false"
+              aria-controls="at-rest-on-on-detail"
+            >
+              ON-ON source and limits
+            </button>
+            <p id="at-rest-on-on-detail" hidden></p>
+            <button type="button" id="at-rest-on-on-scan" data-architecture="on-on-scan" disabled>
+              Check Projectioning Light Scan
+            </button>
+            <p id="at-rest-on-on-scan-reading" hidden></p>
+            <button
+              type="button"
+              id="at-rest-open-closure"
+              data-architecture="closure-begin"
+              disabled
+            >
+              Regard the adjoining Footing fit
+            </button>
+            <div class="at-rest-theatre-controls" id="at-rest-closure-tools" hidden>
+              <fieldset>
+                <legend>Hold one native relation</legend>
+                <%= for relation <- ~w(from through toward) do %>
+                  <button
+                    type="button"
+                    data-architecture="closure-hold"
+                    data-value={relation}
+                    aria-pressed="false"
+                  >Hold {String.upcase(relation)}</button>
+                <% end %>
+              </fieldset>
+              <fieldset>
+                <legend>Vary the remaining relations</legend>
+                <%= for relation <- ~w(from through toward), delta <- [-1, 1] do %>
+                  <button
+                    type="button"
+                    data-architecture="closure-shift"
+                    data-value={"#{relation}:#{delta}"}
+                  >{String.upcase(relation)} {if(delta > 0, do: "+1", else: "−1")}</button>
+                <% end %>
+              </fieldset>
+              <button type="button" data-architecture="closure-reclasp">Prepare RE-CLASPING</button>
+              <button
+                type="button"
+                data-architecture="closure-arrange"
+                data-value="alongside"
+                aria-pressed="false"
+              >ALONGSIDE WITH</button>
+              <button
+                type="button"
+                data-architecture="closure-arrange"
+                data-value="within"
+                aria-pressed="false"
+              >FROM WITHIN</button>
+              <button type="button" data-architecture="closure-fit" data-value="first">Regard centered /12</button>
+              <button type="button" data-architecture="closure-fit" data-value="second">Regard centered /24</button>
+              <button type="button" data-architecture="closure-fit" data-value="coincident">Check both together</button>
+              <button type="button" data-architecture="closure-fit" data-value="offset">Check offset</button>
+              <button type="button" data-architecture="closure-half">Prepare next HALF</button>
+              <button
+                type="button"
+                data-architecture="closure-facet"
+                data-value="toward135"
+                disabled
+              >45° TOWARD 135°</button>
+              <button
+                type="button"
+                data-architecture="closure-facet"
+                data-value="toward45"
+                disabled
+              >135° TOWARD 45°</button>
+              <button type="button" data-architecture="closure-body" aria-pressed="false">Seat Cushion and Windbag</button>
+              <button
+                type="button"
+                data-architecture="closure-head"
+                data-value="0"
+                aria-pressed="false"
+                hidden
+              >Head FROM HERE</button>
+              <button
+                type="button"
+                data-architecture="closure-head"
+                data-value="25"
+                aria-pressed="false"
+                hidden
+              >Head 25° TOWARD</button>
+              <button type="button" data-architecture="closure-entry">Check successor eligibility</button>
+              <p id="at-rest-closure-reading"></p>
+              <output id="at-rest-closure-sequence" aria-live="polite"></output>
+              <.input
+                id="at-rest-closure-letter"
+                type="select"
+                name="closure-letter"
+                label="Native Letter address"
+                value="1"
+                options={[]}
+              />
+              <p id="at-rest-closure-letter-reading"></p>
+            </div>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="coiling" hidden>
+            <button type="button" data-architecture="coiling-footing" data-value="0">First Footing</button>
+            <button type="button" data-architecture="coiling-footing" data-value="1">Second Footing</button>
+            <button type="button" data-architecture="coiling-source">Native arc / finite trials</button>
+            <button type="button" data-architecture="coiling-unclasp">UN-CLASP</button>
+            <div class="at-rest-theatre-controls" id="at-rest-coiling-alternatives" hidden>
+              <button type="button" data-architecture="coiling-count" data-value="1">ONE · snug</button>
+              <button type="button" data-architecture="coiling-count" data-value="2">TWO · medium</button>
+              <button type="button" data-architecture="coiling-count" data-value="3">THREE · loose</button>
+              <%= for relation <- ~w(from through toward) do %>
+                <button type="button" data-architecture="coiling-hold" data-value={relation}>Hold {String.upcase(
+                  relation
+                )}</button>
+                <button
+                  type="button"
+                  data-architecture="coiling-shift"
+                  data-value={"#{relation}:-1"}
+                >{String.upcase(relation)} earlier</button>
+                <button
+                  type="button"
+                  data-architecture="coiling-shift"
+                  data-value={"#{relation}:1"}
+                >{String.upcase(relation)} later</button>
+              <% end %>
+              <%= for extent <- [3, 6, 12] do %>
+                <button type="button" data-architecture="coiling-extent" data-value={extent}>Extent {extent}</button>
+              <% end %>
+              <button type="button" data-architecture="coiling-reclasp">Prepare RE-CLASPING</button>
+            </div>
+            <button type="button" data-architecture="coiling-cancel">Cancel re-reference</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="successor" hidden>
+            <fieldset id="at-rest-successor-framings">
+              <legend>Framing FOR Regarding</legend>
+              <%= for {key, label} <- [
+                {"floor", "Grounding Flooring FROM HERE"},
+                {"acquiredCeiling", "Acquired Ceiling FROM HERE"},
+                {"approachingFloor", "Approaching Flooring FROM HERE"},
+                {"nextApproachingCeiling", "THIS NEXT APPROACHING CEILING FROM HERE"}
+              ] do %>
+                <button
+                  type="button"
+                  data-architecture="successor-office"
+                  data-value={key}
+                  aria-pressed="false"
+                >{label}</button>
+              <% end %>
+            </fieldset>
+            <div id="at-rest-ceiling-fashioning" class="at-rest-theatre-controls" hidden>
+              <.input
+                id="at-rest-ceiling-string"
+                name="ceiling-string"
+                type="text"
+                value=""
+                label="Prospective Stringing"
+                maxlength="4096"
+              />
+              <button type="button" data-architecture="successor-fashion">Fashion toward Ceiling</button>
+              <button type="button" data-architecture="successor-release">Release draft</button>
+              <output id="at-rest-ceiling-reading" aria-live="polite"></output>
+            </div>
+            <button type="button" data-architecture="successor-pocket" data-value="0">Elect Pocketing 1</button>
+            <button type="button" data-architecture="successor-pocket" data-value="1">Elect Pocketing 2</button>
+            <button type="button" data-architecture="successor-ceiling">Prepare preceding Ceiling</button>
+            <button type="button" data-architecture="successor-floor" disabled>Prepare succeeding Flooring</button>
+            <button type="button" data-architecture="successor-cancel">Cancel prepared successor</button>
+          </div>
+          <div class="at-rest-theatre-controls" data-architecture-section="stringing" hidden>
+            <.input
+              id="at-rest-native-string"
+              name="native-string"
+              type="text"
+              value=""
+              label="Signed Stringing draft"
+              maxlength="4096"
+            />
+            <p id="at-rest-native-string-source" hidden></p>
+            <button type="button" data-architecture="stringing-save" disabled>Save signed draft</button>
+            <button type="button" data-architecture="stringing-stop" data-value="contact">Working S-E-A-M</button>
+            <button type="button" data-architecture="stringing-stop" data-value="miss">Later finite miss</button>
+            <button type="button" data-architecture="stringing-snapshot">Elect source Snapshot</button>
+          </div>
+        </div>
+        <p id="at-rest-architecture-status" role="status" hidden></p>
+      </details>
+      <details class="at-rest-help at-rest-build">
+        <summary>Build and entrance</summary>
+        <dl>
+          <dt>Served revision</dt><dd>{@build}</dd>
+          <dt>Source branch</dt><dd>{@launch[:branch] || "Detached witness"}</dd>
+          <dt>Launch profile</dt><dd>{@launch[:presentation] || "thirtieth-at-rest"}</dd>
+          <dt>Private port</dt><dd>{@launch[:port]}</dd>
+        </dl>
+      </details>
+      <details class="at-rest-help">
+        <summary>Controls</summary>
+        <p id="at-rest-input-help">
+          Drag or use arrow keys to orbit. Pan with Shift and arrows, or with two fingers.
+          Pinch, scroll, or use Page Up and Page Down to move closer or farther.
+          Use + and − to change magnification. Select a Thing to Regard it. Home restores the complete view.
+        </p>
+      </details>
+    </footer>
+    <div id="at-rest-scene-source" hidden data-scene={@scene_json}></div>
+    <script :type={Phoenix.LiveView.ColocatedHook} name=".AtRestAperture">
+      export {AtRestAperture as default} from "@/js/at-rest-aperture"
+    </script>
+  </main>
+</Layouts.app>

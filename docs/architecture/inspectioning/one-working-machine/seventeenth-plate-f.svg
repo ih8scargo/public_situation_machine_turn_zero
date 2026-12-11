@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 774" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">Plate F · The consequent Standing</title>
+<desc id="desc">UP ONE, THROUGHBY, OUT BY ONE along the inherited signed legs. Signed World displacement 0, +1, +1. The reciprocal readback returns the exact starting locality. RE-STEP, COB RE-ZIPPERING and access to the acquired consequence retain their separate offices. Physical receipt and the ensuing loaded material support remain HELD or YELLOW within their offices.</desc>
+<style>
+  .paper { fill:#101e30; } .field { fill:#152b40; stroke:#406077; }
+  text { fill:#e3eff5; font:14px system-ui,sans-serif; }
+  .title { font-size:29px; font-weight:700; } .panel { font-size:18px; font-weight:600; }
+  .native,.derived,.trial,.refusal { stroke-width:2.3; stroke-linejoin:round; stroke-linecap:round; fill:none; }
+  .native { stroke:#92e0d5; } .derived { stroke:#a5c9ff; } .trial { stroke:#fbd78d; stroke-dasharray:6 5; }
+  .refusal { stroke:#ffad9d; stroke-dasharray:3 4; }
+  .ref { fill:#a5c9ff; text-decoration:underline; font-size:12px; }
+</style>
+<rect width="908" height="774" class="paper"/>
+<text class="title" x="42" y="59">Plate F · The consequent Standing</text>
+<text x="42" y="90">UP ONE, THROUGHBY, OUT BY ONE along the inherited signed legs.</text>
+<g aria-label="Geometry legend">
+<line class="native" x1="43" x2="69" y1="123" y2="123"/><text x="76" y="128">Native</text>
+<line class="derived" x1="159" x2="185" y1="123" y2="123"/><text x="192" y="128">Derived</text>
+<line class="trial" x1="287" x2="312" y1="123" y2="123"/><text x="319" y="128">Comparison</text>
+<line class="refusal" x1="486" x2="511" y1="123" y2="123"/><text x="518" y="128">Refusal or unresolved joint</text>
+</g>
+<g role="group" aria-label="Signed section and reciprocal Regarding"><rect x="42" y="161" width="823" height="398" rx="12" class="field"/><text class="panel" x="62" y="193">Signed section and reciprocal Regarding</text><polyline class="derived" data-constituent="Prior and consequent Standing" points="297.50,529.00 297.50,217.00 609.50,217.00"><title>Prior and consequent Standing · 3.0000, 0.0000, −3.0000 · 3.0000, 1.0000, −3.0000 · 3.0000, 1.0000, −2.0000</title></polyline>
+<circle class="native" data-constituent="Antecedent FROM" cx="297.50" cy="529.00" r="4"><title>Antecedent FROM · 3.0000, 0.0000, −3.0000</title></circle>
+<circle class="native" data-constituent="The upper intermediary" cx="297.50" cy="217.00" r="4"><title>The upper intermediary · 3.0000, 1.0000, −3.0000</title></circle>
+<circle class="native" data-constituent="Consequent TOWARD" cx="609.50" cy="217.00" r="4"><title>Consequent TOWARD · 3.0000, 1.0000, −2.0000</title></circle></g>
+<text x="42" y="592">Signed World displacement 0, +1, +1. The reciprocal readback returns the exact starting locality.</text>
+<text x="42" y="615">RE-STEP, COB RE-ZIPPERING and access to the acquired consequence retain their separate offices.</text>
+<text x="42" y="638">Physical receipt and the ensuing loaded material support remain HELD or YELLOW within their offices.</text>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/constitutional-operationings/prepositioning-register.md" ><text x="42" y="701" class="ref">docs/architecture/constitutional-operationings/prepositioning-register.md</text></a>
+<a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c59efae0b1d03854ef98fb531097f2e4571cab32/docs/architecture/inspectioning/one-working-machine/sixteenth-geometry.mjs" ><text x="42" y="720" class="ref">docs/architecture/inspectioning/one-working-machine/sixteenth-geometry.mjs</text></a>
+</svg>

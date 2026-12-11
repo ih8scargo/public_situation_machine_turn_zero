@@ -34,6 +34,7 @@ public_situation_machine_turn_zero-*.tar
 # In case you use Node.js/npm, you want to ignore these.
 npm-debug.log
 /assets/node_modules/
+/assets/manifold-service/node_modules/
 
 # Local worktrees and environment settings
 /.worktrees/

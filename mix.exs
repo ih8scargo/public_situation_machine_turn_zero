@@ -85,7 +85,12 @@ defmodule PublicSituationMachineTurnZero.MixProject do
   defp aliases do
     [
       setup: ["deps.get", "assets.setup", "assets.build"],
-      "assets.setup": ["tailwind.install --if-missing", "esbuild.install --if-missing"],
+      "assets.setup": [
+        "cmd --cd assets npm ci --ignore-scripts",
+        "cmd --cd assets/manifold-service npm ci --ignore-scripts",
+        "tailwind.install --if-missing",
+        "esbuild.install --if-missing"
+      ],
       "assets.build": [
         "compile",
         "tailwind public_situation_machine_turn_zero",
@@ -101,7 +106,7 @@ defmodule PublicSituationMachineTurnZero.MixProject do
         "compile --warnings-as-errors",
         "deps.unlock --unused",
         "format",
-        "cmd node docs/architecture/constitutional-invariants/constructioning-gate.mjs local",
+        "cmd node docs/architecture/constitutional-invariants/eighteenth-conformity.mjs local",
         "test"
       ]
     ]

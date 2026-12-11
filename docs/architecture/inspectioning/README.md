@@ -1,5 +1,69 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Recessed Bug-Eyed Aperture](gobbs-appliance-shell/recess/README.md) records the experimental WEDGINGS, transverse Purchase, DOWN UNDER outreading and connected AC Register witness.
+
+[Gobs · Re-Treading the refused appliance shell](gobbs-appliance-shell/retreading/README.md) records the requirement crosswalk and the recovered direct Viewing and Rail Purchase.
+
+[Gobs · Inaugural appliance shell](gobbs-appliance-shell/README.md) files the private entrance, four Card Regardings, signed NINTH correction and connected witnesses.
+
+[Bill Fourteenth’s first seated section](gobs-bill-fourteen-seat/README.md) files the finite stock comparison, both signed WEDGINGS and the open bearing coupling.
+
+[Regional custody and responsive IN-VOLUMING](gobs-twenty-eighth-re-standing.md) records the corrective RE-STEP witness, signed planar incidences and remaining registrations.
+
+[Gobs · Reciprocal SEVENTH in the elected Pocketing](gobs-twenty-eighth-regional.md) records the first commissioned regional checkpoint, signed variance and continuing finite qualifications.
+
+[Gobs · Never-Ending Stringing and UN-VANISHING](gobs-twenty-eighth-stringing.md) records the inherited COB identity, Human chest and signed axial OUT-Reading.
+
+[Gobs · Twenty-Eighth supplemental Constructioning](gobs-twenty-eighth-supplemental.md) records SIX within SIX, the appointed Crossing midpoint, signed local comparisons and the continuing joint dispositions.
+
+[Gobs · Twenty-Eighth Originating Standing](gobs-twenty-eighth-originating-standing.md) records the signed Human and Square comparisons, ordinary ROOMING controls, protected Table order and exact Groundward formats.
+
+[Gobs · Two Arrows Every TURN](gobs-two-arrows.md) records the signed Eye and Projectioning meeting, held Tail and computational consequence, and the mounted closure refusals.
+
+[Gobs · Twenty-Seventh RE-STANDING](gobs-twenty-seventh-re-standing.md) records the signed native Head–Tail comparison, exact computational succession and the historical Sounding acknowledgement.
+
+[Gobs · Illuminationing Embroiderizing 27th Round](gobs-round27-illuminationing-embroiderizing.md) records the prepared ordinary context, the three STAGING layers, the scoped resource receipt and the directed Groundward Return.
+
+[Gobs · Third bounded inaugural correction](gobs-third-inaugural-correction.md) records Coming Aboard through the square aperture, native Pocketing Confirmationing and the held material distinctions.
+
+[Gobs · Second bounded Waistband correction](gobs-second-waistband-correction.md) records the operative SEVENTH Bar, HERE WEDGING, Projectioning Crossing and live prospective reciprocal Regarding.
+
+[Gobs · First bounded aperture correction](gobs-first-aperture-correction.md) records the continuing square aperture, the retained geometry and interim ordinary stations, and the connected desktop and portrait witness.
+
+[Twenty-Sixth ordinary Computatorium](../constitutional-invariants/twenty-sixth-computatorium.md) records the source-addressed World EIGHT, the one-touch inaugural synthetic course and the remaining joints.
+
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
+[Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
+[Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
+
+[Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
+[Eighteenth inaugural Theatre](../constitutional-invariants/round-eighteen.md) provides the continuing read-only private entrance, Groundward filing, source custody and actual browser witness.
+
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers the particular Resolutioning boundary and restores the inherited Regarding inside the same ribbon Atlas.
+
+[Seventeenth E](../constitutional-invariants/round-seventeen-e.md) · private conjoint RAIL LINE ribbon Atlas, nine plate families and the morphology readback.
+
+[Seventeenth D Inspectioning](../constitutional-invariants/round-seventeen-d.md) furnishes the shared frozen TURN, eight plate families and the particular HERE Square folding investigation.
+
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) appoints the intentional offsets, investigates particular material THROUGHING and furnishes seven conjoint plates and the corrected ordinary Gallery.
+
+[Seventeenth B Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen-b.md) furnishes the common AT REST survey and the existing reciprocal Phoenix Regardings.
+
+[Seventeenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen.md) furnishes the particular WEDGING, source-bound Holding and pinned Wall through the ordinary private Machine.
+
+[Sixteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-sixteen.md) furnishes the conjoint opening, signed walking comparison and actual Observationing through the ordinary Machine.
+
+[Thirteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-thirteen.md) brings actual bounded local computation through the private Phoenix Machine. [Ordinary Human Using and refusal witnesses](../constitutional-invariants/round-thirteen-verification.md)
+
+[Twelfth Constitutional COMPOSEMENTING](../constitutional-invariants/round-twelve.md) continues the ordinary Phoenix Machine with directional A-to-B material and the signed COB passage. [Human Using and Engineering flares](../constitutional-invariants/round-twelve-verification.md)
+
+[Eleventh Constitutional COMPOSEMENTING](../constitutional-invariants/round-eleven.md) is the current STAGING, same-aperture historical/current comparison and actual protected Human Using gate.
+
+[Tenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-ten.md) is the current private Human entrance, continuing AT REST Storybooking and Engineering Gallery. [Start and verify](../constitutional-invariants/round-ten-verification.md)
+
 This index retains the **27 November 2026** development standing and subsequent isolated Inspectionings at their named checkpoints. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
 
 | Record | Use |
@@ -72,3 +136,25 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective Engineering COMPOSEMENTING · ordinary Coming Aboard](../constitutional-invariants/round-four.md)
+
+[Fifth Constitutional COMPOSEMENTING · continuing ordinary Diorama and PRETEND assembly](../constitutional-invariants/round-five.md)
+
+[Sixth Constitutional COMPOSEMENTING · retained ROOMING, TWO/FIVE and disposable Return](../constitutional-invariants/round-six.md)
+
+[Seventh Constitutional COMPOSEMENTING · embodied Standing and the Machine through EIGHTH](../constitutional-invariants/round-seven.md)
+
+[Eighth constitutional Observationary Netting and continuing Fieldside Standing](../constitutional-invariants/round-eight.md)
+
+[Ninth Constitutional COMPOSEMENTING · conjoint Standing and indexed measured TERM](../constitutional-invariants/round-nine.md)
+
+- [Fourth Gobs correction · registered Ribbonating section](gobs-fourth-ribbonating-correction.md) · all eight ROOMINGS, signed first material handoff, five joint dispositions and scoped OUTING AMONG WITH Projectioning.
+
+- [Fifth Gobs correction · reciprocal taking-hold and Groundward Return](gobs-fifth-corrective-course.md) · held Table, signed SEVEN input, exact alternate Return and measured Crossing refusals.
+
+- [Sixth Gobs correction · finite Ribbon passageway and RE-CLASPING](gobs-sixth-finite-closure-correction.md) · eight source-addressed handoffs, directed native Crossing comparison, named open conditions and signed Return.
+
+- [Seventh Gobs correction · prepared EIGHT and the signed ordinary reference](gobs-seventh-constituted-reference.md) · directed local cage charts, THREE and FOUR, unchanged-Bearing material succession and open mounted qualification.
+
+- [Sounding alongside with Envisionizing-Menting](gobs-sounding-alongside.md) · signed native SEVEN, bounded Table-plane proposals, quiet Undulationing, Lanterning and exact Jacket Return.

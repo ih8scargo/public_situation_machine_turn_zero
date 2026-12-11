@@ -27,6 +27,16 @@ defmodule PublicSituationMachineTurnZero.Workshop.CoBuilding do
   def one, do: @one
   def three, do: @three
 
+  def seat_bearing do
+    %{
+      from: [3, 0.94, -3],
+      toward: [3, 1.04, -3],
+      outer_radius: 0.22,
+      inner_radius: 0.10,
+      sides: 16
+    }
+  end
+
   def new do
     %{
       revision: 0,
@@ -238,7 +248,16 @@ defmodule PublicSituationMachineTurnZero.Workshop.CoBuilding do
 
     leverage = G.sweep([@zero, @one], 0.1, 0.08)
     axle = G.box([2.94, 0, -3.06], [3.06, 0.94, -2.94])
-    pivot_one = tube.([3, 0.94, -3], [3, 1.04, -3], 0.22, 0.10)
+    seat_bearing = seat_bearing()
+
+    pivot_one =
+      G.pipe(
+        [seat_bearing.from, seat_bearing.toward],
+        seat_bearing.outer_radius,
+        seat_bearing.inner_radius,
+        seat_bearing.sides
+      )
+
     pivot_three = tube.([6, 2.94, -2], [6, 3.06, -2], 0.32, 0.18)
     table = tube.([6, 2.98, -2], [6, 3.02, -2], 1.5, 0.32)
     globe = G.sphere_belt([6, 2.6, -2], 0.32, 0.28)
@@ -562,8 +581,8 @@ defmodule PublicSituationMachineTurnZero.Workshop.CoBuilding do
         "pivot at inherited seated locality",
         %{
           pivot: %{origin: @one, axis: axis},
-          inner_radius: 0.10,
-          outer_radius: 0.22,
+          inner_radius: seat_bearing.inner_radius,
+          outer_radius: seat_bearing.outer_radius,
           yellow: [:keyed_coupling]
         }
       ),

@@ -1,0 +1,30 @@
+{
+  "comparison": "ca2a4206822bf51a0c72dfc3dbf5e303155ab3df",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-alignment-changed-sources.json",
+    "A\tdocs/architecture/constitutional-invariants/twenty-fifth-alignment.md",
+    "A\tlib/public_situation_machine_turn_zero/architecture/constitutional_alignment.ex",
+    "A\ttest/js/constitutional_alignment_geometry_test.mjs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tassets/css/toy_box_opening.css",
+    "M\tassets/js/workshop/civic-gesture.js",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/constitutional-operationings/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/bearingings.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+    "M\tlib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/responsive_approach_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/theatre_standing_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\ttest/browser/twenty_fifth_ordinary_operationing.mjs",
+    "M\ttest/public_situation_machine_turn_zero/architecture/card_motor_test.exs"
+  ]
+}

@@ -1,0 +1,690 @@
+defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
+  use PublicSituationMachineTurnZeroWeb, :live_view
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    ApplianceShell,
+    AtRestArrangement,
+    AtRestBoundedFurnishing,
+    AtRestComingAboard,
+    AtRestFurnishing,
+    AtRestGlass,
+    AtRestHarbor,
+    AtRestNativeIII,
+    AtRestOnOn,
+    AtRestRecursive,
+    AtRestRibbon,
+    AtRestSeatBack,
+    AtRestScene,
+    AtRestStringing,
+    AtRestTableGauge,
+    CardMotor,
+    TheatreStanding
+  }
+
+  alias PublicSituationMachineTurnZero.Grounding
+  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
+
+  embed_templates "at_rest_live*.html"
+
+  @impl true
+  def render(%{shell: shell} = assigns) when is_binary(shell), do: at_rest_live_shell(assigns)
+  def render(assigns), do: at_rest_live_ordinary(assigns)
+
+  @impl true
+  def mount(
+        _params,
+        %{
+          "appliance_presentation" => "thirtieth-at-rest",
+          "appliance_build" => build,
+          "tenth_machine_owner" => owner
+        } = session,
+        socket
+      ) do
+    started = System.monotonic_time()
+    launch = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+    scene = AtRestScene.read()
+    sources = Map.new(scene.things, &{&1.id, &1})
+    elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
+
+    if connected?(socket) and is_binary(owner) do
+      Grounding.subscribe(owner)
+      Grounding.subscribe_cards(owner)
+    end
+
+    socket =
+      assign(socket,
+        page_title: "The Public Situation Machine · AT REST",
+        build: build,
+        launch: Keyword.take(launch, [:branch, :port, :presentation]),
+        owner: owner,
+        profile_name: session["steward_profile_name"],
+        profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
+        scene: scene,
+        scene_json: if(!launch[:constitutional_shell], do: Jason.encode!(scene)),
+        shell: if(launch[:constitutional_shell], do: Jason.encode!(ApplianceShell.read(scene))),
+        regard_scope: if(launch[:constitutional_shell], do: regard_scope(owner)),
+        scene_read_us: elapsed,
+        sources: sources,
+        scope: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
+        address: nil,
+        context: nil,
+        rehearsal: AtRestComingAboard.initial(),
+        native_iii: AtRestNativeIII.initial(),
+        on_on: nil,
+        selection_sequence: 0,
+        groundward_reading: nil,
+        draft_source: nil,
+        gauge_station: AtRestTableGauge.toy_station(),
+        disclosure: "hover"
+      )
+      |> refresh_context()
+
+    {:ok, socket}
+  end
+
+  def mount(_params, _session, socket), do: {:ok, redirect(socket, to: "/machine")}
+
+  defp regard_scope(owner) do
+    with {:ok, id} <- CoStewardingProfile.owner(owner) do
+      :sha256 |> :crypto.hash(id) |> Base.url_encode64(padding: false)
+    end
+  end
+
+  @impl true
+  def handle_event("at-rest-context", params, socket) when is_map(params) do
+    address = params["restore"]
+    source = params["source"]
+
+    socket =
+      if is_nil(socket.assigns.address) and is_binary(source) and
+           match?(%{source: ^source}, socket.assigns.sources[address]) do
+        assign(socket, :address, address)
+      else
+        socket
+      end
+      |> refresh_context()
+
+    socket =
+      if params["reset_groundward"] == true,
+        do: assign(socket, :groundward_reading, nil),
+        else: socket
+
+    {:reply,
+     %{
+       context: socket.assigns.context,
+       arrangements: AtRestArrangement.read(socket.assigns.owner)
+     }, socket}
+  end
+
+  def handle_event("at-rest-native-iii", params, socket) when is_map(params) do
+    if current_packet?(socket, params) do
+      %{owner: owner, cards: cards, native_iii: local, address: selected} = socket.assigns
+
+      case AtRestNativeIII.operate(owner, cards, local, params, selected) do
+        {:ok, next} ->
+          socket = socket |> assign(:native_iii, next) |> refresh_context()
+          {:reply, %{context: socket.assigns.context}, socket}
+
+        {:error, reason} ->
+          socket = refresh_context(socket)
+          {:reply, %{refusal: reason, context: socket.assigns.context}, socket}
+      end
+    else
+      {:reply, %{refusal: "The signed native context has changed. Recover the current occasion."},
+       socket}
+    end
+  end
+
+  def handle_event("at-rest-prepare-ribbon", params, socket) when is_map(params) do
+    if current_packet?(socket, params) do
+      case AtRestRibbon.prepare(socket.assigns.cards) do
+        {:ok, prepared} ->
+          {:reply, %{prepared: prepared, comparison: AtRestRibbon.comparison()}, socket}
+
+        {:error, reason} ->
+          {:reply, %{refusal: reason}, socket}
+      end
+    else
+      {:reply, %{refusal: "Recover the present signed Pocketing before preparing the T."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-groundward", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{context: context, groundward_reading: reading, holding: holding} = socket.assigns
+
+    cond do
+      not current_packet?(socket, params) or socket.assigns.address != "ninth-perch" ->
+        {:reply, %{refusal: "The signed NINTH Reading has changed.", context: context}, socket}
+
+      not is_binary(holding) or params["holding"] != holding ->
+        {:reply, %{refusal: "This Reading requires its exact signed Groundward Holding."}, socket}
+
+      params["action"] == "cancel" ->
+        socket =
+          if reading && reading.browse == params["browse"],
+            do: assign(socket, :groundward_reading, nil),
+            else: socket
+
+        {:reply, %{reading: nil}, socket}
+
+      params["step"] != (reading && reading.step) ->
+        {:reply, %{refusal: "The Groundward Folder or File election has changed."}, socket}
+
+      params["action"] == "use-for-stringing" ->
+        if reading && reading.file && context.native_iii.receipt do
+          source = %{"descriptor" => Map.delete(reading.file, "preview"), "path" => reading.path}
+
+          {:reply, %{reading: nil}, assign(socket, draft_source: source, groundward_reading: nil)}
+        else
+          {:reply,
+           %{
+             refusal:
+               "Elect a current File and confirm a Pocketing before using it for Stringing."
+           }, socket}
+        end
+
+      params["action"] == "return" ->
+        {:reply, %{reading: nil}, assign(socket, :groundward_reading, nil)}
+
+      true ->
+        with {:ok, path, file, options} <- groundward_action(params, reading),
+             {:ok, folder, resource} <-
+               Grounding.ordinary_resources(
+                 socket.assigns.owner,
+                 holding,
+                 path,
+                 file,
+                 context.standing.turn,
+                 Keyword.put(options, :standing, Enum.take(context.receiver_revision, 3))
+               ) do
+          next = %{
+            browse: if(reading, do: reading.browse, else: params["browse"]),
+            step: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
+            path: path,
+            folder: folder,
+            file: resource
+          }
+
+          {:reply, %{reading: next}, assign(socket, :groundward_reading, next)}
+        else
+          {:error, :folder} ->
+            {:reply, %{refusal: "Elect a Folder adjoining the current authorized Folder."},
+             socket}
+
+          {:error, :file} ->
+            {:reply,
+             %{refusal: "Elect a readable File in this Folder at its exact source revision."},
+             socket}
+
+          {:error, :resource} ->
+            socket = refresh_context(socket)
+
+            {:reply,
+             %{
+               refusal: "The Groundward source or its authorized origin is unavailable.",
+               context: socket.assigns.context
+             }, socket}
+        end
+    end
+  end
+
+  def handle_event("at-rest-architecture", %{"view" => view} = params, socket)
+      when view in ["glass", "harbor", "civic", "framing"] do
+    socket = refresh_context(socket)
+
+    if current_packet?(socket, params) do
+      source =
+        case view do
+          "glass" ->
+            AtRestGlass.read(socket.assigns.cards)
+
+          "harbor" ->
+            AtRestHarbor.read(socket.assigns.sources)
+
+          "civic" ->
+            AtRestFurnishing.read(socket.assigns.sources, socket.assigns.cards)
+
+          "framing" ->
+            socket.assigns.cards
+            |> AtRestRecursive.read(socket.assigns.sources, socket.assigns.holding)
+            |> Map.update!(
+              :material,
+              &Map.put(&1, :elected_source, draft_source_readback(socket))
+            )
+        end
+
+      {:reply, %{source: source}, socket}
+    else
+      {:reply,
+       %{
+         refusal: "Recover the current signed source before opening this Regarding.",
+         context: socket.assigns.context
+       }, socket}
+    end
+  end
+
+  def handle_event("at-rest-fashion-string", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
+    with true <- current_packet?(socket, params),
+         params = Map.put(params, "draft_source", socket.assigns.draft_source),
+         {:ok, _} <- AtRestStringing.save(socket.assigns.owner, socket.assigns.cards, params) do
+      socket = refresh_context(socket)
+      {:reply, %{saved: true, context: socket.assigns.context}, socket}
+    else
+      {:error, reason} ->
+        {:reply, %{refusal: reason}, socket}
+
+      _ ->
+        {:reply, %{refusal: "The signed draft context is stale. Recover its current Standing."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-ceiling-prospect", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{cards: cards, sources: sources, holding: holding} = socket.assigns
+
+    if current_packet?(socket, params) do
+      case AtRestStringing.ceiling_prospect(cards, sources, holding, params) do
+        {:ok, prospect} -> {:reply, %{prospect: prospect}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      {:reply, %{refusal: "The Ceiling election is stale. Recover its current Standing."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-seat-back", %{"address" => address} = params, socket) do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+    %{cards: cards, sources: sources, holding: holding, context: context} = socket.assigns
+
+    socket =
+      if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
+
+    if current_packet?(socket, params) do
+      case AtRestSeatBack.elect(cards, sources, holding, address) do
+        {:ok, source} -> {:reply, %{source: source}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      {:reply, %{refusal: "The Seat-back receiver revision is stale."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-bounded-furnishing", %{"mode" => mode} = params, socket)
+      when mode in ~w(toy tables pedal gauge) do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+    %{cards: cards, sources: sources, context: context, on_on: on_on} = socket.assigns
+
+    socket =
+      if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
+
+    result =
+      cond do
+        !current_packet?(socket, params) ->
+          %{refusal: "This Furnishing refers to an earlier Standing."}
+
+        mode == "gauge" && !gauge_station?(params, socket) ->
+          %{
+            refusal: "Elect the registered Gauge station and Thing in the current signed Holding."
+          }
+
+        true ->
+          %{source: AtRestBoundedFurnishing.read(mode, cards, sources, on_on)}
+      end
+
+    {:reply, Map.merge(result, %{scope: context.scope, request: params["request"]}), socket}
+  end
+
+  def handle_event("at-rest-on-on", params, socket) when is_map(params) do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+
+    %{cards: cards, sources: sources, holding: holding, context: context, on_on: state} =
+      socket.assigns
+
+    socket =
+      if previous == context, do: socket, else: push_event(socket, "at-rest:context", context)
+
+    result =
+      cond do
+        !current_packet?(socket, params) ->
+          {:error, "The signed ON-ON context has changed. Recover the current occasion."}
+
+        params["operation"] == "begin" ->
+          case AtRestOnOn.begin(cards, sources, holding, context.receiver_revision) do
+            {:ok, next} -> {:ok, next, %{token: next.token}}
+            error -> error
+          end
+
+        params["operation"] == "closure" ->
+          AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
+
+        params["operation"] == "scan" ->
+          AtRestOnOn.scan(state, context.receiver_revision, params)
+
+        true ->
+          AtRestOnOn.operate(state, context.receiver_revision, params)
+      end
+
+    case result do
+      {:ok, next, %{selectioning: event} = reply} ->
+        sequence = socket.assigns.selection_sequence + 1
+        event = Map.merge(event, %{scope: context.scope, sequence: sequence})
+
+        {:reply, %{reply | selectioning: event},
+         assign(socket, on_on: next, selection_sequence: sequence)}
+
+      {:ok, next, reply} ->
+        {:reply, reply, assign(socket, :on_on, next)}
+
+      {:error, reason} ->
+        {:reply, %{refusal: reason}, socket}
+    end
+  end
+
+  def handle_event("at-rest-rehearsal", params, socket) when is_map(params) do
+    rehearsal = socket.assigns.rehearsal
+
+    if current_packet?(socket, params) do
+      case AtRestComingAboard.step(rehearsal, params) do
+        {:ok, next} ->
+          {:reply, %{rehearsal: AtRestComingAboard.read(next)}, assign(socket, :rehearsal, next)}
+
+        {:error, reason} ->
+          {:reply, %{rehearsal: AtRestComingAboard.read(rehearsal), refusal: reason}, socket}
+      end
+    else
+      {:reply, %{refusal: "The signed rehearsal context has changed."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-regard", %{"address" => address}, socket) when is_binary(address) do
+    if thing = socket.assigns.sources[address] do
+      elect(socket, thing)
+    else
+      {:reply, %{refusal: "No registered Thing at this address."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-reopen", %{"address" => address} = params, socket) do
+    with true <- current_packet?(socket, params),
+         %{source: source} = thing <- socket.assigns.sources[address],
+         %{"source" => ^source} <- AtRestArrangement.read(socket.assigns.owner)[address] do
+      elect(socket, thing, true)
+    else
+      _ ->
+        {:reply, %{refusal: "This owner has no saved arrangement for the current source."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-follow", params, socket) do
+    with true <- current_packet?(socket, params),
+         %{registration: %{relation: %{toward: toward}}} <-
+           socket.assigns.sources[socket.assigns.address],
+         true <- params["address"] == toward,
+         %{id: _} = destination <- socket.assigns.sources[toward] do
+      elect(socket, destination)
+    else
+      _ -> {:reply, %{refusal: "The directed reference is unavailable in this context."}, socket}
+    end
+  end
+
+  def handle_event(
+        "at-rest-arrange",
+        %{"address" => address, "changes" => changes} = params,
+        socket
+      ) do
+    with true <- current_packet?(socket, params),
+         %{source: source} <- socket.assigns.sources[address],
+         true <-
+           get_in(AtRestArrangement.read(socket.assigns.owner), [address, "source"]) == source,
+         true <-
+           is_map(changes) and
+             Enum.all?(Map.keys(changes), &(&1 in ~w(offset width expanded hidden retained))),
+         :ok <- AtRestArrangement.arrange(socket.assigns.owner, address, changes) do
+      {:reply, %{saved: true}, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "The arrangement does not match the current source and owner."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-ninth-arrange", %{"address" => position} = params, socket) do
+    source = socket.assigns.scene.ninth_inscription.source
+
+    with true <- current_packet?(socket, params) && socket.assigns.address == source,
+         %{source: identity} <- socket.assigns.sources[source],
+         %{"source" => ^identity} <- AtRestArrangement.read(socket.assigns.owner)[source],
+         :ok <-
+           AtRestArrangement.arrange(socket.assigns.owner, source, %{"ninth_address" => position}) do
+      {:reply, %{saved: true}, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "The Flat must keep its signed source and fit on the mounted NINTH."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-sounding-preference", %{"changes" => changes} = params, socket) do
+    with true <- current_packet?(socket, params),
+         true <- is_map(changes) and Enum.all?(Map.keys(changes), &(&1 in ~w(muted level))),
+         :ok <- AtRestArrangement.arrange(socket.assigns.owner, "_sound", changes) do
+      {:reply, %{saved: true}, socket}
+    else
+      _ -> {:reply, %{refusal: "The SOUNDING preference is outside this session."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-disclosure", %{"mode" => mode}, socket)
+      when mode in ~w(off hover all) do
+    {:noreply, assign(socket, :disclosure, mode)}
+  end
+
+  def handle_event(_event, _params, socket), do: {:noreply, socket}
+
+  @impl true
+  def handle_info(change, socket) when change in [:grounding_changed, :card_motor_changed] do
+    previous = socket.assigns.context
+    socket = refresh_context(socket)
+
+    if previous == socket.assigns.context do
+      {:noreply, socket}
+    else
+      {:noreply, push_event(socket, "at-rest:context", socket.assigns.context)}
+    end
+  end
+
+  defp current_packet?(socket, params) do
+    params["scope"] == socket.assigns.scope &&
+      params["geometry_revision"] == socket.assigns.scene.geometry_revision &&
+      params["receiver_revision"] == socket.assigns.context.receiver_revision
+  end
+
+  defp groundward_action(%{"action" => "open"}, nil), do: {:ok, [], nil, []}
+
+  defp groundward_action(%{"action" => "folder", "id" => id}, %{path: path, folder: folder})
+       when is_binary(id) do
+    cond do
+      id == folder["parent"] ->
+        {:ok, Enum.drop(path, -1), nil, []}
+
+      length(path) < 4 and
+          Enum.any?(folder["children"], &(&1["id"] == id and &1["kind"] == "folder")) ->
+        {:ok, path ++ [id], nil, []}
+
+      true ->
+        {:error, :folder}
+    end
+  end
+
+  defp groundward_action(
+         %{"action" => "file", "id" => id, "revision" => revision},
+         %{path: path, folder: folder}
+       )
+       when is_binary(id) and is_binary(revision) do
+    if Enum.any?(folder["children"], fn child ->
+         child["id"] == id and child["revision"] == revision and
+           child["kind"] in ~w(text structured record)
+       end) do
+      {:ok, path, id, [preview: true, revision: revision]}
+    else
+      {:error, :file}
+    end
+  end
+
+  defp groundward_action(%{"action" => "file"}, _reading), do: {:error, :file}
+  defp groundward_action(_params, _reading), do: {:error, :folder}
+
+  defp gauge_station?(params, socket) do
+    %{gauge_station: gauge, sources: sources, holding: holding} = socket.assigns
+
+    is_binary(holding) && sources[gauge.thing].source == gauge.source &&
+      Enum.all?(gauge, fn {key, expected} -> params[Atom.to_string(key)] == expected end) &&
+      is_integer(params["request"]) && params["request"] > 0
+  end
+
+  defp draft_source_readback(socket) do
+    case socket.assigns.draft_source do
+      %{"descriptor" => descriptor} -> Map.take(descriptor, ~w(label source revision))
+      nil -> nil
+    end
+  end
+
+  defp elect(socket, thing, reopen \\ false) do
+    AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source, reopen)
+    socket = socket |> assign(:address, thing.id) |> refresh_context()
+
+    {:reply,
+     %{
+       context: socket.assigns.context,
+       arrangements: AtRestArrangement.read(socket.assigns.owner)
+     }, socket}
+  end
+
+  defp refresh_context(socket) do
+    %{owner: owner, sources: sources, address: address, context: previous} = socket.assigns
+
+    {standing, identity} =
+      case Grounding.read(owner) do
+        {:ok, standing} ->
+          identity =
+            cond do
+              socket.assigns.profile_name -> :recognized
+              standing["folder"] -> :session_holding
+              true -> :fresh
+            end
+
+          {standing, identity}
+
+        {:error, _} ->
+          {%{}, :return_required}
+      end
+
+    cards = standing["cardMotor"] || CardMotor.initial()
+    current = TheatreStanding.current_turn(cards)
+
+    readback = %{
+      revision: standing["revision"],
+      holding: is_map(standing["folder"]),
+      sequence: cards["sequence"],
+      identity: identity,
+      turn: if(identity != :return_required, do: (current && current["index"]) || 0),
+      material_present: is_map(cards["piece"])
+    }
+
+    elected =
+      case Map.get(sources, address) do
+        nil ->
+          nil
+
+        %{id: "ninth-perch"} = thing ->
+          thing
+          |> Map.take([:id, :source, :standing, :origin, :registration])
+          |> Map.put(:groundward, perch_groundward(owner, standing, readback.turn))
+
+        thing ->
+          Map.take(thing, [:id, :source, :standing, :origin, :registration])
+      end
+
+    # LiveView scope and receiver revision identify the existing owner context.
+    # Each native operation also checks its own phase, Holding and sequence.
+    packet = %{
+      scope: socket.assigns.scope,
+      geometry_revision: socket.assigns.scene.geometry_revision,
+      receiver_revision: [standing["scope"], readback.revision, readback.sequence, address],
+      frame: socket.assigns.scene.frame,
+      selected: elected,
+      native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),
+      ribbon_available: AtRestRibbon.available?(cards),
+      standing: readback
+    }
+
+    context =
+      case previous do
+        %{generation: generation} ->
+          if Map.delete(previous, :generation) == packet,
+            do: previous,
+            else: Map.put(packet, :generation, generation + 1)
+
+        nil ->
+          Map.put(packet, :generation, 0)
+      end
+
+    on_on = socket.assigns.on_on
+    on_on = if on_on && on_on.revision == packet.receiver_revision, do: on_on
+
+    groundward_reading =
+      if previous && previous.receiver_revision == packet.receiver_revision,
+        do: socket.assigns.groundward_reading
+
+    draft_source =
+      if previous &&
+           Enum.take(previous.receiver_revision, 3) == Enum.take(packet.receiver_revision, 3) &&
+           identity != :return_required,
+         do: socket.assigns.draft_source
+
+    assign(socket,
+      context: context,
+      standing: readback,
+      identity: identity,
+      holding_folder: standing["folder"],
+      cards: cards,
+      on_on: on_on,
+      groundward_reading: groundward_reading,
+      draft_source: draft_source,
+      holding: get_in(standing, ["folder", "id"])
+    )
+  end
+
+  defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do
+    piece = get_in(standing, ["cardMotor", "piece", "id"])
+
+    {file, file_status} = current_cabinet_file(owner, folder["id"], piece, turn)
+    %{folder: Map.take(folder, ~w(id label)), file: file, file_status: file_status}
+  end
+
+  defp perch_groundward(_owner, _standing, _turn),
+    do: %{folder: nil, file: nil, file_status: :no_holding}
+
+  defp current_cabinet_file(_owner, _holding, nil, _turn), do: {nil, :unacquired}
+
+  defp current_cabinet_file(owner, holding, material, turn) do
+    with {:ok, cabinet} <- Grounding.cabinet(owner, :ft),
+         %{entry: entry} <-
+           Enum.find(cabinet.files, fn file ->
+             file.status == :verified && file.entry["holding"] == holding &&
+               file.entry["material"] == material && file.entry["turn"] == turn
+           end) do
+      {Map.take(entry, ~w(reference material turn digest)), :verified}
+    else
+      _ -> {nil, :unavailable}
+    end
+  end
+end

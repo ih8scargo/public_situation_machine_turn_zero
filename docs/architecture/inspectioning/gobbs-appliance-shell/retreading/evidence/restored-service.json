@@ -1,0 +1,41 @@
+{
+  "shellBuild": "177ce13950680a8aa766a2bebfcdbe81f02cd505",
+  "ordinaryBuild": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "stopRefusedConnection": true,
+  "sameShellAddressAndBuild": true,
+  "newMainPid": true,
+  "ordinaryServedDuringStop": true,
+  "unitEnabledForLogin": true,
+  "existingPostgresqlGroundwardRowsMatched": true,
+  "existingCabinetFilesPresent": false,
+  "existingCabinetByteManifestMatched": true,
+  "workstationPowerCyclePerformed": false,
+  "humanBrowserReidentificationExercised": false,
+  "entranceHttpStatus": 200,
+  "renderedBuildMatched": true,
+  "groundwardMatchedBeforeRestorationAndAfterBrowserVerification": true,
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "pointer and keyboard",
+      "exactReturn": true,
+      "materialReadbackEqual": true,
+      "writes": [],
+      "serverOperations": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "exactReturn": true,
+      "materialReadbackEqual": true,
+      "writes": [],
+      "serverOperations": []
+    }
+  ]
+}

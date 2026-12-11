@@ -1,0 +1,103 @@
+{
+  "material": {
+    "material": "room-string/1",
+    "revision": 1,
+    "source": "rooming:pretend/01/pocketing/01/term/1/authored-string",
+    "term": "rooming:pretend/01/pocketing/01/term/1",
+    "text": "UP OVER",
+    "turn": "rooming:pretend/01/TURN/pocket/2"
+  },
+  "physicalPassage": {
+    "margin": -0.15,
+    "obstacle": "cb:seat",
+    "sourceMargin": -0.1499999999999999,
+    "station": 24
+  },
+  "physicalReceipt": null,
+  "placement": {
+    "developed": 0.38287657001954345,
+    "head": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "path": [
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      [
+        4.189523259673828,
+        1.660313041483086,
+        -2.0267536966305046
+      ],
+      [
+        4.222138287369891,
+        1.6828376633463777,
+        -2.000068673970089
+      ],
+      [
+        4.25752765466953,
+        1.6967082570036223,
+        -1.971113737088566
+      ],
+      [
+        4.294331368034006,
+        1.7013917833192902,
+        -1.9410016079721768
+      ],
+      [
+        4.3311350813984815,
+        1.6967082570036223,
+        -1.9108894788557875
+      ],
+      [
+        4.3665244486981205,
+        1.6828376633463777,
+        -1.8819345419742646
+      ],
+      [
+        4.399139476394184,
+        1.660313041483086,
+        -1.8552495193138492
+      ],
+      [
+        4.42772678726303,
+        1.63,
+        -1.831859901330248
+      ]
+    ],
+    "projected": 0.3447100230628637,
+    "tail": [
+      4.42772678726303,
+      1.63,
+      -1.831859901330248
+    ]
+  },
+  "predecessor": "5d34439084a15e2b5db13210a8967f3d01388377",
+  "prospectiveTableB": [
+    6.795,
+    3.02,
+    -1.975
+  ],
+  "qualifiedTableB": [
+    6.795,
+    3.02,
+    -1.975
+  ],
+  "reference": {
+    "address": [
+      0.18,
+      -0.1
+    ],
+    "anchor": [
+      3.18,
+      2.3,
+      -1
+    ],
+    "segmentation": "rooming:pretend/01/pocketing/01/HERE-HERE",
+    "sourceRevision": "originating-relationings/1"
+  },
+  "source": "test/public_situation_machine_turn_zero/architecture/seventeenth_c_passage_test.exs"
+}

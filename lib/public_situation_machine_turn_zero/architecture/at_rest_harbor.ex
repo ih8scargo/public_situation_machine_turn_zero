@@ -1,0 +1,148 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
+  @moduledoc "Signed Harbor, Bellows and Knotting Rail comparisons for the ordinary aperture."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
+    CardRelationings,
+    CardThreshold,
+    Computatorium,
+    EmbodiedRegarding,
+    NinthPerch,
+    ProjectioningManifold
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.RailRecovery
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  def read(sources) do
+    world = Computatorium.native_world()
+    perch = NinthPerch.read()
+    body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+    gauge = AtRestTableGauge.gauge()
+    r59 = sources["reciprocal-five"].registration.reciprocal_five
+    seat = sources["seat-back"]
+    tongue = CardThreshold.source()["tongue"]
+    seam = ProjectioningManifold.reliable()["seam"]
+    [pocket | _] = CardThreshold.source()["pockets"]
+    two = ProjectioningManifold.square(pocket["center"], pocket["basis"], 2)
+
+    %{
+      source: "af3e49c5d8dace7fe781a0bd90dc013ab8966f00",
+      harbor: harbor(r59, world, gauge, perch, body),
+      bellows: bellows(world),
+      rail: %{
+        title: "KNOTTING RAIL",
+        seat_back: seat.registration.corners,
+        source: seat.source,
+        stitching: "Inherited Stitching beyond present Regard",
+        inscription_source: "c26e03c · TurnZeroLive · position TWO Knotting Rail",
+        cross: seam,
+        working_seam: Computatorium.reference().seam,
+        tongue: Map.take(tongue, ~w(footing needle)),
+        prepared_front: two["corners"],
+        prepared_back: Enum.map(two["corners"], &sub(&1, scale(List.last(two["basis"]), 2))),
+        gate: "PENDING UN-BUTTONING",
+        acquired_exchange: nil,
+        mounted_route: nil
+      }
+    }
+  end
+
+  defp harbor([from, four, three] = r59, world, gauge, perch, body) do
+    wall = Enum.find(RailRecovery.apparatus(), &(&1.id == "RE-STEP-Wall-FOUR"))
+    [width, height, depth] = wall.half
+    basis = ProjectioningManifold.chord_basis(unit(sub(from, three)))
+    original = add(wall.center, [0, 0, depth])
+
+    local = for {u, v} <- [{-1, -1}, {1, -1}, {1, 1}, {-1, 1}], do: [u * width, v * height, 0]
+    face = Enum.map(local, &CardThreshold.resolve(&1, four, basis))
+
+    returned =
+      Enum.map(face, fn point ->
+        point
+        |> reciprocal()
+        |> CardRelationings.native_point("B")
+        |> CardThreshold.chart(four, basis)
+        |> add(original)
+      end)
+
+    source_face = Enum.map(local, &add(&1, original))
+    off = add(four, scale(hd(basis), width + 0.1))
+    [g0, g1] = gauge.section
+    axle = world["stock"]["cb:square-axle"]["bounds"]
+
+    %{
+      r59: r59,
+      b: Enum.map(r59, &reciprocal/1),
+      reverse: Enum.reverse(r59),
+      four: %{
+        source_id: wall.id,
+        source_face: source_face,
+        face: face,
+        basis: basis,
+        center: ProjectioningManifold.incidence(face, from, sub(four, from)),
+        off_face: ProjectioningManifold.incidence(face, from, sub(off, from)),
+        inverse_residual: Enum.zip_with(returned, source_face, &norm(sub(&1, &2))) |> Enum.max()
+      },
+      axle: axle,
+      axle_top: axle |> List.last() |> Enum.at(1),
+      screen_mount: nil,
+      gauge: %{
+        source: gauge.source,
+        section: gauge.section,
+        bounds: gauge.stock["bounds"],
+        seat_back: segment_interval(g0, g1, gauge.stock["bounds"])
+      },
+      ninth: %{
+        from: perch.origin,
+        eye: perch.optics.eye,
+        light: perch.optics.aimed_light,
+        direct_five: perch.optics.five_control
+      },
+      sacrum: body["sacral"],
+      hips: [body["hips"]["left"], body["hips"]["right"]]
+    }
+  end
+
+  defp segment_interval(from, to, [low, high]) do
+    intervals =
+      Enum.zip([from, sub(to, from), low, high])
+      |> Enum.map(fn {origin, direction, lo, hi} ->
+        Enum.sort([(lo - origin) / direction, (hi - origin) / direction])
+      end)
+
+    [
+      Enum.max([0 | Enum.map(intervals, &hd/1)]),
+      Enum.min([1 | Enum.map(intervals, &List.last/1)])
+    ]
+  end
+
+  defp bellows(world) do
+    [clear, stopped | _] = CardThreshold.source()["bellows"]
+    [_, _, z] = clear["reference"]
+    sections = for id <- ["eight", "six"], into: %{}, do: {id, slice(world[id], z)}
+    edge = [hd(sections["eight"]), List.last(sections["eight"])]
+
+    %{
+      source: "twentieth-c-relationings.json#/bellows",
+      clear: clear,
+      blocked: stopped,
+      sections: sections,
+      outer_rim: %{
+        source: "source-world.json#/eight",
+        endpoints: edge,
+        reciprocal: Enum.map(edge, &reciprocal/1),
+        mounted_wedging: nil
+      },
+      four_join: nil
+    }
+  end
+
+  defp slice([[left, bottom, _], [right, top, _]], z) do
+    [[left, bottom, z], [right, bottom, z], [right, top, z], [left, top, z]]
+  end
+
+  defp reciprocal(point), do: CardRelationings.point(point, "B")
+end

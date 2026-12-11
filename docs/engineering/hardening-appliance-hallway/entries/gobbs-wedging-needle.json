@@ -1,0 +1,250 @@
+{
+  "office": "Reciprocal WEDGING and PRETEND Needle Footholding-ing through the existing shell",
+  "authority": {
+    "commit": "bd5fc3399ba506a3f4053ecf97ee544329d51d96",
+    "path": "docs/correspondencing/retreading-correspondencing-mobs.md"
+  },
+  "antecedent": "ce88844b1c263b0fd66aff36642e287187888b82",
+  "entrance": {
+    "kind": "shell-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-shell"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "One existing recessed aperture and ONE COB.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "assets/js/at-rest-orbit.js"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "assets/js/appliance-shell-navigation.js"
+      ],
+      "affordmenting": "A/B and exact contextual Return with the actual preceding Regard held.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-03",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Direct source election with two separately identified lower-left XT addresses.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Mounted NINTH held CENTER precedes corner election.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Read-only references preserve the native open-Pocketing, exact TURN and signed Holding guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-16",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/grounding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Existing Groundward Standing and authorized custody across reversible comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-22",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep independently registered Groundward FOUR and the native Groundward root.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep reliable Monitor and HERE and the full TWO distinct from the finite receiving footprint.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-24",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Read native finite lower-left XT and full TWO lower-left XT without origin transfer.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-27",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Existing shared 90-degree Monitor/HERE hinge and different 45-degree seated WEDGE, with signed inverse and clearance refusal.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-28",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+        "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Independent viewing Eye and Main Projectioning Light retain finite forward misses.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-29",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Held Groundward, mounted NINTH and comparative Seat-back remain distinct.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-30",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Intact native Seat Pan and separate PRETEND through-Seat comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-33",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Separate prepared shaft and ordered ONWARD / Valve / UPSTANDING with Station 24 refusal.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-43",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Four existing inaugurally elected shell Regardings and their identities.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-49",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Correct SIXTH to the Human-appointed Standinging Landinging.",
+      "plan": "replace",
+      "reappointing": {
+        "commit": "bd5fc3399ba506a3f4053ecf97ee544329d51d96",
+        "path": "docs/correspondencing/retreading-correspondencing-mobs.md"
+      },
+      "successor": "Canonically named Standinging Landinging at the packet source and shell's visible consumers. Preserve separate prospective SEVENTH."
+    },
+    {
+      "id": "AC-50",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Verify the exact build and active native read-only consumer on desktop and touch.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep explicit native, optical and material refusals with their operands.",
+      "plan": "carry"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "comparison": "38bd0b490124a7bf8c1ddbbd245690b9004c46b5",
+  "sources": [
+    "A\tdocs/architecture/constitutional-invariants/gobs-sixth-changed-sources.json",
+    "A\tdocs/architecture/inspectioning/gobs-sixth-finite-closure-correction.md",
+    "A\tdocs/visual-witnesses/gobs-sixth/1180x920-reclasp-refusal.png",
+    "A\tdocs/visual-witnesses/gobs-sixth/1180x920-upstanding.png",
+    "A\tdocs/visual-witnesses/gobs-sixth/390x844-reclasp-refusal.png",
+    "A\tdocs/visual-witnesses/gobs-sixth/390x844-upstanding.png",
+    "A\tdocs/visual-witnesses/gobs-sixth/SHA256SUMS",
+    "A\tdocs/visual-witnesses/gobs-sixth/outgoing-cap-and-g.png",
+    "A\tdocs/visual-witnesses/gobs-sixth/restart-verification.json",
+    "A\tdocs/visual-witnesses/gobs-sixth/verification.json",
+    "A\tlib/public_situation_machine_turn_zero/architecture/finite_ribbon_closure.ex",
+    "A\tlib/public_situation_machine_turn_zero_web/components/finite_closure_view.ex",
+    "A\ttest/public_situation_machine_turn_zero/architecture/finite_ribbon_closure_test.exs",
+    "M\t.github/workflows/constitutional-gate.yml",
+    "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "M\tdocs/architecture/geometry/README.md",
+    "M\tdocs/architecture/geometry/impact-ledger.md",
+    "M\tdocs/architecture/inspectioning/README.md",
+    "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding.ex",
+    "M\tlib/public_situation_machine_turn_zero/grounding/steering_account.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "M\tlib/public_situation_machine_turn_zero_web/router.ex",
+    "M\tscripts/eighteenth-responsive-private.exs",
+    "M\ttest/browser/gobs_inaugural.mjs"
+  ]
+}

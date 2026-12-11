@@ -12,8 +12,8 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
   ]
 
   socket "/live", Phoenix.LiveView.Socket,
-    websocket: [connect_info: [session: @session_options]],
-    longpoll: [connect_info: [session: @session_options]]
+    websocket: [connect_info: [session: {__MODULE__, :session_options, []}]],
+    longpoll: [connect_info: [session: {__MODULE__, :session_options, []}]]
 
   # Serve at "/" the static files from "priv/static" directory.
   #
@@ -49,6 +49,111 @@ defmodule PublicSituationMachineTurnZeroWeb.Endpoint do
 
   plug Plug.MethodOverride
   plug Plug.Head
-  plug Plug.Session, @session_options
+  plug :private_session
+  plug :private_appliance_route
   plug PublicSituationMachineTurnZeroWeb.Router
+
+  def session_options do
+    settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+
+    cond do
+      settings[:presentation] == "thirtieth-at-rest" ->
+        Keyword.put(@session_options, :key, "_psm_thirtieth_at_rest")
+
+      settings[:standing_entrance] ->
+        @session_options
+
+      settings[:responsive] ->
+        Keyword.put(@session_options, :key, "_psm_responsive_appliance")
+
+      settings[:civic_instrument] ->
+        Keyword.put(@session_options, :key, "_psm_civic_instrument")
+
+      settings[:direct_arrival] ->
+        Keyword.put(@session_options, :key, "_psm_direct_arrival")
+
+      true ->
+        @session_options
+    end
+  end
+
+  defp private_session(conn, _opts),
+    do: Plug.Session.call(conn, Plug.Session.init(session_options()))
+
+  defp private_appliance_route(conn, _opts) do
+    settings = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
+
+    cond do
+      conn.host != "127.0.0.1" or conn.port != settings[:port] ->
+        conn
+
+      settings[:presentation] == "thirtieth-at-rest" ->
+        at_rest_route(conn)
+
+      settings[:presentation] == "eighteenth" ->
+        current =
+          settings[:responsive] && (settings[:standing_entrance] || settings[:diorama_course])
+
+        eighteenth_route(conn, settings[:civic_instrument], current)
+
+      conn.method == "GET" and conn.path_info in [["machine"], ["machine", "tf"]] ->
+        engineering_redirect(conn, "/machine/engineering/history")
+
+      true ->
+        conn
+    end
+  end
+
+  defp at_rest_route(%{method: "GET", path_info: path} = conn)
+       when path in [["machine", "at-rest"], ["machine", "status"]],
+       do: conn
+
+  defp at_rest_route(%{method: "POST", path_info: ["machine", "profile"]} = conn), do: conn
+
+  defp at_rest_route(%{method: "GET", path_info: path} = conn) when path in [[], ["machine"]] do
+    conn |> Phoenix.Controller.redirect(to: "/machine/at-rest") |> Plug.Conn.halt()
+  end
+
+  defp at_rest_route(conn) do
+    conn
+    |> Plug.Conn.send_resp(:not_found, "The AT REST entrance is /machine.")
+    |> Plug.Conn.halt()
+  end
+
+  defp eighteenth_route(%{method: "POST", path_info: ["machine", "profile"]} = conn, _, _),
+    do: conn
+
+  defp eighteenth_route(%{method: "GET", path_info: ["machine", "status"]} = conn, _, _), do: conn
+
+  defp eighteenth_route(%{method: "GET", path_info: ["machine" | face]} = conn, civic, current)
+       when face in [[], ["tf"]] do
+    if current || (civic && Plug.Conn.fetch_query_params(conn).query_params["toy_box"] != "1"),
+      do: conn,
+      else: engineering_redirect(conn, "/machine/engineering/eighteenth")
+  end
+
+  defp eighteenth_route(%{method: "GET", path_info: path} = conn, _, current)
+       when path in [
+              ["machine", "engineering", "eighteenth"],
+              ["machine", "engineering", "eighteenth", "tf"]
+            ] and current != true,
+       do: conn
+
+  defp eighteenth_route(%{method: "GET", path_info: path} = conn, _, _)
+       when path in [[], ["machine", "inspectioning"], ["machine", "tf", "inspectioning"]] do
+    to = if path == ["machine", "tf", "inspectioning"], do: "/machine/tf", else: "/machine"
+    conn |> Phoenix.Controller.redirect(to: to) |> Plug.Conn.halt()
+  end
+
+  defp eighteenth_route(conn, _, _) do
+    conn
+    |> Plug.Conn.send_resp(:not_found, "The private Machine entrance is /machine.")
+    |> Plug.Conn.halt()
+  end
+
+  defp engineering_redirect(conn, base) do
+    face = if conn.path_info == ["machine", "tf"], do: "/tf", else: ""
+    query = if conn.query_string == "", do: "", else: "?" <> conn.query_string
+    conn |> Phoenix.Controller.redirect(to: base <> face <> query) |> Plug.Conn.halt()
+  end
 end

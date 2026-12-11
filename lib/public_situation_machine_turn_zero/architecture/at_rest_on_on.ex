@@ -1,0 +1,344 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
+  @moduledoc "The session-local NINTH Bar election and the signed prospective section it moves."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
+    AtRestClosure,
+    AtRestStringing,
+    AtRestTableGauge,
+    Bearingings,
+    CardRelationings,
+    ClaspedPassage,
+    Computatorium,
+    FurnishingSurface,
+    HeadTailRegistration,
+    NinthPerch,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    RibbonSection,
+    SeventhStaging,
+    TheatreStanding,
+    TransverseRegarding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+
+  @bar "transverse-bar"
+  @position_tolerance 1.0e-6
+
+  def initial_station(cards), do: approach(cards).bar_scan
+
+  def instrument(sources) do
+    bar = sources[@bar]
+    crossing = sources["projectioning-crossing"]
+    light = sources["projectioning-light"]
+    eye = sources["regarding-eye"]
+    [left, right] = Computatorium.reference().bar
+    corners = crossing.registration["corners"]
+
+    %{
+      bar: %{
+        id: bar.id,
+        source: bar.source,
+        endpoints: [left, right],
+        center: midpoint(left, right)
+      },
+      from_here: NinthPerch.read().groundward.here["center"],
+      crossing: %{source: crossing.source, corners: corners},
+      eye: ray(eye, corners),
+      light: ray(light, corners),
+      half: AtRestTableGauge.signed_half(),
+      six: Computatorium.native_world()["six"],
+      limit: TransverseRegarding.limit(),
+      piton: %{
+        source: "R62 · tuple:gimbalizing-piton · SIX Return",
+        mount: nil,
+        refusal:
+          "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered."
+      }
+    }
+  end
+
+  def begin(cards, sources, holding, receiver_revision) do
+    instrument = instrument(sources)
+
+    with :ok <- eligible(cards, holding),
+         proposal = FurnishingSurface.ordinary_proposal(cards),
+         %{"region" => %{"holding" => ^holding}} <- proposal["authoringFrame"],
+         %{inside: true, parameter: t} when t > 0 <- instrument.eye.hit,
+         %{} = subject <- subject(cards, proposal) do
+      approach = approach(cards)
+
+      {:ok,
+       %{
+         revision: receiver_revision,
+         instrument: instrument,
+         subject: subject,
+         token: token(),
+         approach: approach,
+         prior: approach,
+         closure: nil,
+         contact: nil,
+         side: nil
+       }}
+    else
+      {:error, _} = error ->
+        error
+
+      %{inside: _} ->
+        {:error, "The Eye does not receive within the forward finite Projectioning Thing."}
+
+      _ ->
+        {:error,
+         "Fashion a signed String with a finite section and directed Tail in this Holding and Pocketing."}
+    end
+  end
+
+  defp eligible(cards, holding) do
+    cond do
+      !AtRestStringing.authorized?(cards, holding) ->
+        {:error,
+         "Recover the signed Holding and confirmed Pocketing before taking ON-ON Purchase."}
+
+      ClaspedPassage.active(cards) || SeventhStaging.current(cards) ||
+          FurnishingSurface.read(cards)["clasp"] ->
+        {:error, "ON-ON requires stopped, UN-CLASPED material with no active STAGING."}
+
+      true ->
+        :ok
+    end
+  end
+
+  def operate(%{revision: revision, token: token} = state, revision, %{
+        "token" => token,
+        "operation" => "return"
+      }) do
+    next = %{state | token: token(), approach: state.prior, contact: nil, side: nil, closure: nil}
+    {:ok, next, %{token: next.token, returned: true, station: state.prior.bar_scan}}
+  end
+
+  def operate(%{revision: revision, token: token, closure: nil} = state, revision, %{
+        "token" => token,
+        "operation" => "move",
+        "station" => station,
+        "source" => source,
+        "point" => point,
+        "side" => side
+      })
+      when is_integer(station) and side in ["A", "B"] do
+    with %{source: ^source, endpoints: [left, right]} <- state.instrument.bar,
+         {:ok, contact} <- contact(point, left, right),
+         true <-
+           is_nil(state.contact) ||
+             (norm(sub(state.contact, contact)) <= @position_tolerance && state.side == side),
+         true <- abs(station) <= state.instrument.limit,
+         true <- station != state.approach.bar_scan do
+      approach =
+        ResponsiveApproach.command(state.approach, "bar-regarding", %{
+          "station" => Integer.to_string(station)
+        })
+
+      reading = reading(state, approach, contact, side)
+      next = %{state | token: token(), approach: approach, contact: contact, side: side}
+      event = %{kind: "Selectioning", sound: "THUMP/CLUNK", id: next.token}
+      {:ok, next, %{token: next.token, reading: reading, selectioning: event}}
+    else
+      false when abs(station) > state.instrument.limit ->
+        {:error,
+         "ON-ON stops at the signed Bar limits. The held section remains at its last station."}
+
+      false when station == state.approach.bar_scan ->
+        {:error, "The held section is already at that station."}
+
+      _ ->
+        {:error,
+         "Recover the same finite Bar contact and elected A/B face before drawing TOWARD HERE."}
+    end
+  end
+
+  def operate(_, _, _),
+    do: {:error, "The ON-ON election is stale. Recover the current signed source."}
+
+  def scan(%{revision: revision, token: token, contact: [_ | _]} = state, revision, %{
+        "token" => token
+      }) do
+    ray = state.instrument.light
+
+    {origin, hit} =
+      case state.closure do
+        nil ->
+          {ray.origin, ray.hit}
+
+        closure ->
+          aim = Enum.at(closure.approach, closure.half)
+          {aim.light_origin, aim.crossing}
+      end
+
+    reason =
+      case hit do
+        %{parameter: t} when t <= 0 -> "Projectioning Light meets the plane behind its origin."
+        %{inside: false} -> "Projectioning Light misses the finite Crossing."
+        nil -> "Projectioning Light has no directed plane incidence."
+        _ -> "Actual mounted Light and receiving relation remain unqualified."
+      end
+
+    {:ok, state,
+     %{scan: %{source: ray.source, origin: origin, hit: hit, receipt: nil, refusal: reason}}}
+  end
+
+  def scan(_, _, _),
+    do: {:error, "Recover the current ON-ON source before requesting its Light Scan."}
+
+  def closure(
+        %{revision: revision, token: token, contact: [_ | _]} = state,
+        revision,
+        cards,
+        holding,
+        %{"token" => token} = params
+      ) do
+    with :ok <- eligible(cards, holding),
+         {:ok, closure} <- closure_step(state, cards, holding, params) do
+      next = %{state | closure: closure, token: token()}
+      {:ok, next, %{token: next.token, closure: AtRestClosure.read(closure)}}
+    end
+  end
+
+  def closure(_, _, _, _, _),
+    do: {:error, "Take the current signed ON-ON Purchase before re-referencing the Footings."}
+
+  defp closure_step(%{closure: nil} = state, cards, holding, %{"action" => "begin"}),
+    do: AtRestClosure.begin(cards, holding, state)
+
+  defp closure_step(%{closure: %{} = closure}, _cards, _holding, params),
+    do: AtRestClosure.operate(closure, params)
+
+  defp closure_step(_, _, _, _), do: {:error, "Open the held Footing fitting first."}
+
+  defp subject(cards, proposal) do
+    road = FurnishingSurface.road_registration(proposal)
+
+    case road do
+      %{"path" => [_, _ | _]} ->
+        cage = RibbonSection.section(road)
+
+        registration =
+          HeadTailRegistration.read(proposal, road, TheatreStanding.current_turn(cards))
+
+        tail = registration["tail"]
+
+        if tail["direction"] do
+          %{
+            source: RibbonSection.identity(road),
+            revision: proposal["draftDigest"],
+            section: hd(cage["native"]["faces"]),
+            tail: tail,
+            pocket: proposal["pocket"],
+            address: proposal["address"],
+            receiver: proposal["plane"],
+            course: Enum.map(proposal["wedgings"], & &1["center"]),
+            turn: proposal["from"]
+          }
+        end
+
+      _ ->
+        nil
+    end
+  end
+
+  defp reading(state, approach, contact, side) do
+    %{subject: subject, instrument: instrument} = state
+    reference = Computatorium.reference()
+    moved = TransverseRegarding.move_section(reference, approach, subject.section)
+    sign = &CardRelationings.point(&1, side)
+
+    curve =
+      Bearingings.arc(
+        TransverseRegarding.move_section(reference, approach, subject.course).points,
+        side
+      )
+
+    from = instrument.eye.hit.point
+    toward = subject.tail["point"]
+
+    %{
+      station: approach.bar_scan,
+      fold: moved.fold,
+      grip: moved.grip,
+      contact: contact,
+      side: side,
+      subject: Map.take(subject, [:source, :revision, :pocket, :address, :turn]),
+      original: subject.section,
+      section: moved.points,
+      chart_section: Enum.map(moved.points, sign),
+      restored: moved.inverse,
+      return_residual:
+        Enum.zip_with(moved.inverse, subject.section, &norm(sub(&1, &2))) |> Enum.max(),
+      tail: subject.tail,
+      draw: [from, toward],
+      receivers: [
+        receiver(
+          "TWO–THREE",
+          instrument.crossing.source,
+          instrument.crossing.corners,
+          instrument.eye.origin,
+          from,
+          side
+        ),
+        receiver("THREE–FOUR", subject.pocket, subject.receiver["corners"], from, toward, side)
+      ],
+      seven:
+        AnchoredProjectioning.variance(
+          curve["developed"],
+          curve["chord"],
+          abs(approach.bar_scan) / instrument.limit
+        ),
+      reading: "Prospective signed section. Occupied Footing and installed receipt remain held."
+    }
+  end
+
+  defp receiver(office, source, corners, from, toward, side) do
+    chart = &CardRelationings.point(&1, side)
+    return = &CardRelationings.native_point(&1, side)
+    hit = ProjectioningManifold.incidence(corners, from, sub(toward, from))
+
+    %{
+      office: office,
+      source: source,
+      signed_endpoints: Enum.map([from, toward], chart),
+      returned: Enum.map([from, toward], &return.(chart.(&1))),
+      corners: corners,
+      hit: hit,
+      mounted: false,
+      finite:
+        match?(%{inside: true, parameter: t} when t > 0 and t <= 1 + @position_tolerance, hit)
+    }
+  end
+
+  defp ray(thing, corners) do
+    %{"origin" => origin, "direction" => direction} = thing.registration
+
+    %{
+      source: thing.source,
+      origin: origin,
+      direction: direction,
+      hit: ProjectioningManifold.incidence(corners, origin, direction)
+    }
+  end
+
+  defp contact([x, y, z] = point, left, right)
+       when is_number(x) and is_number(y) and is_number(z) do
+    edge = sub(right, left)
+    t = dot(sub(point, left), edge) / dot(edge, edge)
+    resolved = add(left, scale(edge, t))
+
+    if t >= 0 && t <= 1 && norm(sub(resolved, point)) <= @position_tolerance do
+      {:ok, resolved}
+    end
+  end
+
+  defp contact(_, _, _), do: nil
+  defp approach(cards), do: ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+  defp midpoint(left, right), do: scale(add(left, right), 0.5)
+  defp token, do: Base.url_encode64(:crypto.strong_rand_bytes(15), padding: false)
+end

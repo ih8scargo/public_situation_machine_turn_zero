@@ -1,0 +1,51 @@
+# Start from a clean experimental checkout with a separate migrated database.
+app = :public_situation_machine_turn_zero
+endpoint = PublicSituationMachineTurnZeroWeb.Endpoint
+port = String.to_integer(System.get_env("PSM_THIRTIETH_PORT", "4350"))
+address = "http://127.0.0.1:#{port}"
+constitutional_shell = System.get_env("PSM_CONSTITUTIONAL_SHELL") == "1"
+database = System.fetch_env!("PSM_DEV_DATABASE")
+cabinet = System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT")
+{build, 0} = System.cmd("git", ["rev-parse", "HEAD"])
+{status, 0} = System.cmd("git", ["status", "--porcelain"])
+{branch, 0} = System.cmd("git", ["branch", "--show-current"])
+build = String.trim(build)
+
+unless Mix.env() == :dev and status == "" and port in 1..65_535 and
+         String.starts_with?(database, "psm_thirtieth_") and
+         database != System.get_env("PSM_TEST_DATABASE") and
+         database != System.get_env("PSM_MACHINE_DB") and Path.type(cabinet) == :absolute and
+         File.dir?(cabinet) do
+  raise "Use a clean experimental checkout, its separate psm_thirtieth_ database and private Cabinet."
+end
+
+# The existing Grounding boundary keys its private access to the appointed database.
+System.put_env("PSM_COMPOSITION_FIXTURE_DB", database)
+
+Application.put_env(app, :private_machine,
+  database: database,
+  build: build,
+  branch: String.trim(branch),
+  port: port,
+  constitutional_shell: constitutional_shell,
+  presentation: "thirtieth-at-rest"
+)
+
+Application.put_env(
+  app,
+  endpoint,
+  Keyword.merge(Application.fetch_env!(app, endpoint),
+    server: true,
+    code_reloader: false,
+    debug_errors: false,
+    watchers: [],
+    http: [ip: {127, 0, 0, 1}, port: port],
+    url: [host: "127.0.0.1", port: port],
+    check_origin: [address],
+    secret_key_base: System.fetch_env!("PSM_APPLIANCE_SECRET")
+  )
+)
+
+if constitutional_shell, do: Logger.configure(level: :warning)
+
+{:ok, _} = Application.ensure_all_started(app)

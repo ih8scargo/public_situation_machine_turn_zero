@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 505" role="img" aria-labelledby="title description">
+  <title id="title">Native Seat section and ONE bearing clearance</title>
+  <desc id="description">World A side section shows the Pan, back, Cushion, bearing, axle and the offset to ZERO. A separately scaled plan section shows the square shaft fitting inside the bearing bore with no material overlap at their common plane.</desc>
+  <style>
+    svg { color:#172c3a; font:16px system-ui,sans-serif }
+    text { fill:currentColor }
+    .title { font-size:26px;font-weight:650 }
+    .heading { font-size:18px;font-weight:650 }
+    .small { font-size:14px }
+    .stock { fill:#a7bbca;stroke:#29475a;stroke-width:1.6 }
+    .trial { fill:#dceae1;stroke:#35644d;stroke-width:1.5;stroke-dasharray:4 3 }
+    .bearing { fill:#e4be82;stroke:#80531c;stroke-width:1.6 }
+    .datum { stroke:#925c22;stroke-width:1.7;fill:none }
+    .guide { stroke:#536e7c;stroke-width:1;fill:none }
+  </style>
+  <rect x="0" y="0" width="960" height="505" fill="#f6f9fb"/>
+  <text x="30" y="43" class="title">Native Seat section and ONE bearing clearance</text>
+  <text x="30" y="80" class="heading">World A · YZ through the axle center</text>
+  <text x="545" y="80" class="heading">World A · XZ at Y 0.94</text>
+  <g transform="translate(112 435) scale(175 -175)">
+    <path class="guide" vector-effect="non-scaling-stroke" d="M0 0H1.74M0 0V1.8"/>
+    <rect class="stock" vector-effect="non-scaling-stroke" x=".34" y="0" width=".12" height=".94"/>
+    <rect class="bearing" vector-effect="non-scaling-stroke" x=".18" y=".94" width=".12" height=".10"/>
+    <rect class="bearing" vector-effect="non-scaling-stroke" x=".50" y=".94" width=".12" height=".10"/>
+    <rect class="stock" vector-effect="non-scaling-stroke" x=".05" y="1.04" width=".70" height=".06"/>
+    <rect class="stock" vector-effect="non-scaling-stroke" x="0" y="1.10" width=".06" height=".65"/>
+    <rect class="trial" vector-effect="non-scaling-stroke" x=".06" y="1.10" width=".68" height=".18"/>
+    <circle cx=".225" cy="1.10" r=".013" fill="#19374e"/>
+    <circle cx="1.40" cy="0" r=".015" fill="#925c22"/>
+    <path class="datum" vector-effect="non-scaling-stroke" d="M.40 -.045H1.40m-1 -.025v.05m1 -.05v.05"/>
+  </g>
+  <path class="guide" d="M112 143H75m72 100 135-87m-29 92 56-16m-84 30 67 31m-103 64 110 1"/>
+  <text x="31" y="135" class="small">Back</text>
+  <text x="286" y="155" class="small">Sacral PINNING</text>
+  <text x="312" y="231" class="small">Pan top Y 1.10</text>
+  <text x="297" y="299" class="small">ONE bearing Y 0.94–1.04</text>
+  <text x="305" y="363" class="small">Square axle</text>
+  <text x="373" y="435" class="small">ZERO</text>
+  <text x="210" y="475" class="small">Axle base to ZERO · 1.00 in +Z</text>
+  <g transform="translate(730 256) scale(535 -535)">
+    <circle class="bearing" vector-effect="non-scaling-stroke" cx="0" cy="0" r=".22"/>
+    <path class="datum" vector-effect="non-scaling-stroke" fill="#f6f9fb"
+      d="M.1 0A.1 .1 0 1 1 -.1 0A.1 .1 0 1 1 .1 0" style="fill:#f6f9fb"/>
+    <rect class="stock" vector-effect="non-scaling-stroke" x="-.06" y="-.06" width=".12" height=".12"/>
+    <path class="guide" vector-effect="non-scaling-stroke" d="M.060 .060L.174 .174"/>
+  </g>
+  <text x="548" y="402" class="small">Conservative faceted-bore clearance · 0.0132257143</text>
+  <text x="548" y="427" class="small">Axle-to-bearing face overlap · 0.000</text>
+  <text x="548" y="454" class="small">Keyed coupling and operative load path remain open.</text>
+</svg>

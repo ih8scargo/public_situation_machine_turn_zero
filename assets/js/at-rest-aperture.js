@@ -1,0 +1,2792 @@
+import * as THREE from "three"
+import {Line2} from "three/addons/lines/Line2.js"
+import {LineGeometry} from "three/addons/lines/LineGeometry.js"
+import {LineMaterial} from "three/addons/lines/LineMaterial.js"
+import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
+import {NinthInscription} from "./at-rest-ninth-inscription"
+import {discard, GlassRegarding} from "./at-rest-architecture"
+import {HarborRegarding} from "./at-rest-harbor"
+import {CivicRegarding} from "./at-rest-civic"
+import {RecursiveRegarding} from "./at-rest-recursive"
+import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
+import {RibbonPreview} from "./at-rest-ribbon"
+import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
+import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
+import {theatrePresentation} from "./at-rest-theatre"
+import {AtRestSounding} from "./at-rest-sounding"
+import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
+
+const vector = values => new THREE.Vector3(...values)
+const accent = 0xffcf89
+const colors = {
+  cob: 0xffbd72, here: 0x83dfd3, "working-seam": 0xffd7a3, "transverse-bar": 0x8eb9e9,
+  "projectioning-cross": 0xd5bafd, "projectioning-crossing": 0x7e8ec8, table: 0x88d7bc,
+  six: 0x567f98, eight: 0x465968, rail: 0x9aaede, "gallery-floor": 0x6da7a6,
+  "projectioning-light": 0xeab88d, "regarding-eye": 0xaadfdc, "ninth-perch": 0x85c7ba
+}
+
+function line(points, color, width) {
+  const geometry = new LineGeometry().setPositions(points.flat())
+  const material = new LineMaterial({color, linewidth: width})
+  return new Line2(geometry, material)
+}
+
+function shapeMesh(shape, color, width) {
+  if (shape.kind === "line") return [line(shape.points, color, width)]
+  if (shape.kind === "globe") {
+    const globe = new THREE.Mesh(
+      new THREE.SphereGeometry(shape.radius, 32, 24),
+      new THREE.MeshStandardMaterial({
+        color: 0xcf742e, emissive: 0x9f491c, roughness: 0.32, metalness: 0.25,
+        polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1
+      })
+    )
+    globe.position.copy(vector(shape.center))
+    return [globe]
+  }
+  if (shape.kind === "face") {
+    const geometry = new THREE.BufferGeometry()
+    geometry.setAttribute("position", new THREE.Float32BufferAttribute(shape.points.flat(), 3))
+    geometry.setIndex([0, 1, 2, 0, 2, 3])
+    if (shape.inscription) {
+      const canvas = document.createElement("canvas")
+      canvas.width = 768
+      canvas.height = 334
+      const ink = canvas.getContext("2d")
+      ink.fillStyle = "#17323a"
+      ink.fillRect(0, 0, canvas.width, canvas.height)
+      ink.fillStyle = "#eef7ea"
+      ink.textAlign = "center"
+      ink.font = "600 70px system-ui"
+      const [title, ...subtitle] = shape.inscription.split(" ")
+      ink.fillText(title, canvas.width / 2, 143)
+      ink.font = "500 43px system-ui"
+      ink.fillText(subtitle.join(" "), canvas.width / 2, 224)
+      const texture = new THREE.CanvasTexture(canvas)
+      texture.colorSpace = THREE.SRGBColorSpace
+      geometry.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2))
+      const face = new THREE.Mesh(geometry,
+        new THREE.MeshBasicMaterial({map: texture, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1}))
+      return [face, line([...shape.points, shape.points[0]], color, width)]
+    }
+    const fill = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({
+      color, transparent: true, opacity: 0.12, side: THREE.DoubleSide, depthWrite: false
+    }))
+    return [fill, line([...shape.points, shape.points[0]], color, width)]
+  }
+
+  const [low, high] = shape.points.map(vector)
+  const size = high.clone().sub(low)
+  const center = high.clone().add(low).multiplyScalar(0.5)
+  const geometry = new THREE.BoxGeometry(...size.toArray())
+  const edges = new THREE.EdgesGeometry(geometry)
+  const position = edges.getAttribute("position")
+  const parts = []
+  for (let i = 0; i < position.count; i += 2) {
+    const points = [i, i + 1].map(index =>
+      new THREE.Vector3().fromBufferAttribute(position, index).add(center).toArray())
+    parts.push(line(points, color, width))
+  }
+  edges.dispose()
+  if (shape.solid) {
+    const solid = new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({
+      color: 0x294052, roughness: 0.65, polygonOffset: true, polygonOffsetFactor: 1,
+      polygonOffsetUnits: 1
+    }))
+    solid.position.copy(center)
+    parts.push(solid)
+  } else geometry.dispose()
+  return parts
+}
+
+function addThing(scene, thing) {
+  const group = new THREE.Group()
+  const color = colors[thing.id] ?? (thing.id.startsWith("ROOMING/") ? 0x7eafaa : 0x83a1b7)
+  const width = ["cob", "working-seam"].includes(thing.id) ? 3 : 1.3
+  for (const shape of thing.shapes) {
+    for (const part of shapeMesh(shape, color, width)) {
+      part.userData = {id: thing.id, color: part.material.color.clone(), width}
+      group.add(part)
+    }
+  }
+  group.visible = !thing.registration.elective
+  scene.add(group)
+  return group
+}
+
+const fieldOfView = 44
+const relatedFootprints = {
+  cob: ["projectioning-crossing"],
+  gauge: ["seat-back"],
+  pointingable: ["bodily-cob"],
+  "transverse-bar": ["working-seam"],
+  "working-seam": ["transverse-bar"]
+}
+
+function screenBox(rect, viewport) {
+  const left = rect.left - viewport.left
+  const right = rect.right - viewport.left
+  const top = rect.top - viewport.top
+  const bottom = rect.bottom - viewport.top
+  return {bounds: {left, right, top, bottom}, points: [[left, top], [right, top], [right, bottom], [left, bottom]]}
+}
+
+function viewModel(data) {
+  const span = vector(data.world_bounds[1]).sub(vector(data.world_bounds[0])).length()
+  const center = vector(data.center)
+  const cob = vector(data.things.find(thing => thing.id === "cob").origin).sub(center)
+  const yaw = Math.atan2(cob.x, cob.z)
+  const elevation = 0.48
+  const outward = new THREE.Vector3(
+    Math.cos(elevation) * Math.sin(yaw), Math.sin(elevation), Math.cos(elevation) * Math.cos(yaw))
+  const right = new THREE.Vector3(0, 1, 0).cross(outward).normalize()
+  const up = outward.clone().cross(right)
+  const limit = Math.tan(fieldOfView * Math.PI / 360) * 0.91
+  const points = data.things.flatMap(thing => thing.shapes.flatMap(shape => {
+    if (shape.kind === "globe") {
+      return shape.center.map((coordinate, axis) => {
+        const points = [shape.center.slice(), shape.center.slice()]
+        points[0][axis] = coordinate - shape.radius
+        points[1][axis] = coordinate + shape.radius
+        return points
+      }).flat()
+    }
+    if (shape.kind !== "box") return shape.points
+    const [low, high] = shape.points
+    return [low[0], high[0]].flatMap(x =>
+      [low[1], high[1]].flatMap(y => [low[2], high[2]].map(z => [x, y, z])))
+  }))
+  const range = Math.max(...points.map(coordinates => {
+    const p = vector(coordinates).sub(center)
+    return p.dot(outward) + Math.max(Math.abs(p.dot(right)), Math.abs(p.dot(up))) / limit
+  }))
+  const initial = {center, yaw, elevation, range, zoom: 1}
+  return {initial, span, view: {...initial, center: center.clone()}}
+}
+
+function snapshot(model, camera) {
+  const {center, yaw, elevation, range, zoom} = model.view
+  return {center: center.toArray(), yaw, elevation, range, zoom, eye: camera.position.toArray()}
+}
+
+function formatValue(value) {
+  if (Array.isArray(value)) return value.map(formatValue).join(" · ")
+  if (typeof value === "number") return String(Math.round(value * 1e6) / 1e6)
+  return String(value)
+}
+
+class Aperture {
+  constructor(root, hook) {
+    this.root = root
+    this.hook = hook
+    this.canvas = this.element("canvas")
+    this.aperture = this.element("aperture")
+    this.data = JSON.parse(this.element("scene-source").dataset.scene)
+    this.things = new Map(this.data.things.map(thing => [thing.id, thing]))
+    this.model = viewModel(this.data)
+    this.abort = new AbortController()
+    this.contacts = new Map()
+    this.offsets = new Map()
+    this.placements = new Map()
+    this.retained = new Map()
+    this.openRetained = new Set()
+    this.rehearsal = {phase: "rest", step: 0}
+    this.native = {phase: "rest"}
+    this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
+    this.furnishingHistory = []
+    this.furnishingSequence = 0
+    this.anchorSamples = new Map()
+    this.mode = "orbit"
+    this.theatreMode = "machine"
+    this.renderCount = 0
+    this.ray = new THREE.Raycaster()
+    this.ray.params.Line2 = {threshold: 4}
+    const chooser = this.element("hit-choices")
+    this.listen(chooser, "pointerdown", event => {
+      this.overlapPress = event.target.closest("button[data-thing]")
+    })
+    this.listen(chooser, "pointercancel", () => { this.overlapPress = null })
+    this.listen(root, "click", event => this.click(event))
+    this.listen(this.canvas, "keydown", event => this.key(event))
+    this.listen(this.element("architecture"), "keydown", event => {
+      if (event.key === "Escape" && this.escapeFurnishing()) event.preventDefault()
+    })
+    for (const id of ["coming-aboard", "native-iii"]) this.listen(this.element(id), "toggle", event => {
+      if (!event.currentTarget.open) this.cancelRehearsalGesture()
+    })
+    this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
+    this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
+    this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
+    this.listen(this.element("groundward-open"), "click", () => this.readGroundward("open"))
+    this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
+    this.listen(this.element("groundward-use"), "click", () => this.readGroundward("use-for-stringing"))
+    this.listen(this.element("groundward-entries"), "click", event => {
+      const control = event.target.closest("button[data-resource]")
+      if (control) this.readGroundward(control.dataset.resource, control.dataset)
+    })
+    this.listen(root, "keydown", event => {
+      if (event.key === "Escape" && this.groundwardBrowse) {
+        event.preventDefault()
+        event.stopPropagation()
+        this.cancelGroundward()
+      }
+    }, {capture: true})
+    this.listen(this.element("saved-list"), "click", event => {
+      const address = event.target.closest("button[data-reopen]")?.dataset.reopen
+      if (!address) return
+      this.element("things").open = false
+      this.element("things").querySelector("summary").focus()
+      this.sendPreference("at-rest-reopen", {address}, reply => this.acceptReply(reply))
+    })
+    this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
+    this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
+    this.listen(this.element("ribbon"), "toggle", () => {
+      if (!this.element("ribbon").open) this.closeRibbon()
+    })
+    this.listen(this.element("architecture"), "toggle", () => {
+      if (!this.element("architecture").open) this.closeArchitecture()
+    })
+    this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
+    this.listen(this.element("closure-letter"), "change", event =>
+      this.requestOnOn("closure", {action: "letter", value: Number(event.target.value)}))
+    const pedal = this.element("furnishing-pedal")
+    for (const type of ["keydown", "keyup"]) this.listen(pedal, type, event => {
+      if (![" ", "Enter"].includes(event.key)) return
+      event.preventDefault()
+      if (type === "keydown" && !event.repeat) this.furnishingAction("furnishing-pedal")
+    })
+    for (const type of ["pointerdown", "pointerup", "pointercancel", "lostpointercapture"])
+      this.listen(pedal, type, event => this.furnishingPedal(event, pedal))
+    const panel = this.element("current")
+    for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
+    this.signTemplate = panel.cloneNode(true)
+    this.signTemplate.removeAttribute("id")
+    for (const element of this.signTemplate.querySelectorAll("[id]")) element.removeAttribute("id")
+    this.registerSign(panel)
+    for (const control of this.element("comparison-tray").querySelectorAll("[data-gauge]")) {
+      this.listen(control, "click", () => {
+        this.changeComparison(control.dataset.gauge)
+        this.fillComparison(panel)
+        this.placeLabelsIfReady()
+      })
+    }
+    this.sounding = new AtRestSounding(this.element("sounding"), this.abort.signal,
+      changes => this.sendPreference("at-rest-sounding-preference", {changes}))
+    this.listen(this.aperture, "pointerleave", () => this.hover(null))
+    this.disclosure = root.dataset.disclosure
+    this.observeDisclosure = new MutationObserver(() => this.updateDisclosure())
+    this.observeDisclosure.observe(root, {attributes: true, attributeFilter: ["data-disclosure"]})
+    try {
+      this.renderer = new THREE.WebGLRenderer({canvas: this.canvas, alpha: true, antialias: true})
+    } catch {
+      this.fallback()
+      return
+    }
+    this.scene = new THREE.Scene()
+    this.camera = new THREE.PerspectiveCamera(fieldOfView, 1, 0.025, this.model.span * 10)
+    this.scene.add(new THREE.HemisphereLight(0xfff0d9, 0x344f75, 3))
+    const key = new THREE.DirectionalLight(0xffdfb3, 3)
+    key.position.set(2, 12, 7)
+    this.scene.add(key)
+    this.stageLight = key
+    this.theatre = theatrePresentation(this.data.theatre, line)
+    this.scene.add(this.theatre.group)
+    const spec = this.data.ninth_inscription
+    this.ninthInscription = new NinthInscription(this.things.get("ninth-perch").registration.perch,
+      spec, this.things.get(spec.source))
+    this.scene.add(this.ninthInscription.mesh)
+    this.meshes = new Map(this.data.things.map(thing => [thing.id, addThing(this.scene, thing)]))
+    this.opaqueParts = [...this.meshes.values()].flatMap(group =>
+      group.children.filter(part => part.isMesh && !part.material.transparent))
+    this.watchSize = new ResizeObserver(() => this.resize())
+    this.watchSize.observe(this.canvas)
+    this.watchSize.observe(this.element("current"))
+    for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"]) {
+      this.listen(this.aperture, type, event => this.pointer(event))
+    }
+    this.listen(this.canvas, "wheel", event => {
+      if (event.ctrlKey) return
+      event.preventDefault()
+      this.moveRange(wheelOrbitFactor(event.deltaY))
+      this.invalidate()
+    }, {passive: false})
+    this.listen(this.canvas, "webglcontextlost", event => {
+      event.preventDefault()
+      this.fallback()
+    })
+    this.listen(this.canvas, "webglcontextrestored", () => {
+      this.clearFallback()
+      this.invalidate()
+    })
+    this.resize()
+  }
+
+  element(id) { return this.root.querySelector("#at-rest-" + id) }
+
+  syncContext(restore = false) {
+    const request = this.contextRequest = {}
+    const params = restore && this.selected
+      ? {restore: this.selected, source: this.things.get(this.selected).source} : {}
+    if (restore) params.reset_groundward = true
+    this.hook.pushEvent("at-rest-context", params, reply => {
+      if (this.contextRequest !== request) return
+      this.contextRequest = null
+      this.acceptReply(reply, true)
+    })
+  }
+
+  acceptReply({context, arrangements, refusal}, snapshot = false) {
+    if (refusal) {
+      this.element("pick-status").textContent = refusal
+      return
+    }
+    if (arrangements && context?.geometry_revision === this.data.geometry_revision &&
+        (snapshot || !this.context || (this.context.scope === context.scope &&
+          this.context.generation <= context.generation))) {
+      for (const [id, stored] of Object.entries(arrangements)) {
+        if (id === "_sound") this.sounding.apply(stored)
+        if (typeof stored?.source !== "string" || this.things.get(id)?.source !== stored.source) continue
+        const state = this.offsets.get(id) ?? {}
+        Object.assign(state, {known: true, preferred: stored.offset, width: stored.width,
+          openPreference: stored.expanded ?? true, hidden: stored.hidden ?? false,
+          retained: stored.retained === true, ninthAddress: stored.ninth_address})
+        this.offsets.set(id, state)
+      }
+    }
+    this.receiveContext(context, snapshot)
+    this.updateSavedSigns()
+    this.placeLabelsIfReady()
+  }
+
+  sendPreference(event, data, reply = result => {
+    if (result.refusal) this.element("pick-status").textContent = result.refusal
+  }) {
+    if (!this.context) return
+    this.hook.pushEvent(event, {...data, scope: this.context.scope,
+      geometry_revision: this.context.geometry_revision, receiver_revision: this.context.receiver_revision}, reply)
+  }
+
+  readGroundward(action, {id, revision} = {}) {
+    const context = this.context
+    const holding = context?.selected?.groundward?.folder
+    if (!holding || this.groundwardRequest || (action === "open") === Boolean(this.groundward)) return
+
+    if (action === "open") {
+      const view = this.model.view
+      this.groundwardPrior = {...view, center: view.center.clone()}
+      this.groundwardBrowse = crypto.randomUUID()
+    }
+    const request = this.groundwardRequest = {}
+    const panel = this.element("groundward")
+    const status = this.element("groundward-status")
+    panel.setAttribute("aria-busy", "true")
+    this.sendPreference("at-rest-groundward", {
+      action, id, revision, holding: holding.id, browse: this.groundwardBrowse,
+      step: this.groundward?.step ?? null
+    }, reply => {
+      if (request !== this.groundwardRequest) return
+      this.groundwardRequest = null
+      panel.removeAttribute("aria-busy")
+      if (reply.context) this.acceptReply({context: reply.context})
+      if (reply.refusal) {
+        if (!this.groundward) this.closeGroundward()
+        const output = panel.hidden ? this.element("pick-status") : status
+        output.textContent = reply.refusal
+        return
+      }
+      if (!reply.reading) {
+        this.closeGroundward()
+        return
+      }
+      this.groundward = reply.reading
+      this.renderGroundward(holding)
+      panel.hidden = false
+      status.textContent = ""
+      this.element("groundward-open").setAttribute("aria-expanded", "true")
+      this.element(reply.reading.file ? "groundward-title" : "groundward-folder").focus({preventScroll: true})
+    })
+  }
+
+  cancelGroundward(notify = true) {
+    const browse = this.groundwardBrowse
+    if (!browse) return
+    const holding = this.context?.selected?.groundward?.folder?.id
+    this.closeGroundward()
+    if (notify && holding) this.sendPreference("at-rest-groundward", {action: "cancel", browse, holding})
+  }
+
+  renderGroundward(holding) {
+    const {folder, file} = this.groundward
+    this.element("groundward-folder").textContent = folder.label
+    this.element("groundward-origin").textContent = `FROM ${holding.label}`
+    const entries = this.element("groundward-entries")
+    entries.replaceChildren()
+    const children = folder.children.filter(child =>
+      ["folder", "text", "structured", "record"].includes(child.kind))
+    const parent = folder.parent ? [{id: folder.parent, kind: "folder", label: "Parent Folder"}] : []
+    for (const child of [...parent, ...children]) {
+      const item = document.createElement("li")
+      const button = document.createElement("button")
+      button.type = "button"
+      button.textContent = child.label
+      button.dataset.id = child.id
+      button.dataset.resource = child.kind === "folder" ? "folder" : "file"
+      if (child.revision) button.dataset.revision = child.revision
+      if (child.kind !== "folder") button.setAttribute("aria-pressed", String(file?.id === child.id))
+      item.append(button)
+      entries.append(item)
+    }
+    this.element("groundward-file").hidden = !file
+    this.element("groundward-title").textContent = file?.label ?? ""
+    this.element("groundward-source").textContent = file
+      ? `Originating File · ${file.scope} · ${file.source} · ${file.revision}` : ""
+    this.element("groundward-preview").textContent = file
+      ? (typeof file.preview === "string" ? file.preview : JSON.stringify(file.preview, null, 2)) : ""
+    this.element("groundward-use").hidden = !file || !this.context?.native_iii.receipt
+  }
+
+  closeGroundward(restore = true) {
+    const prior = this.groundwardPrior
+    this.groundwardRequest = this.groundward = this.groundwardPrior = this.groundwardBrowse = null
+    const panel = this.element("groundward")
+    panel.hidden = true
+    panel.removeAttribute("aria-busy")
+    this.element("groundward-entries").replaceChildren()
+    this.element("groundward-source").textContent = ""
+    this.element("groundward-preview").textContent = ""
+    this.element("groundward-title").textContent = ""
+    this.element("groundward-origin").textContent = ""
+    this.element("groundward-folder").textContent = "Groundward Folder"
+    this.element("groundward-status").textContent = ""
+    const opener = this.element("groundward-open")
+    opener.setAttribute("aria-expanded", "false")
+    if (restore && prior) {
+      this.cancelInput()
+      this.model.view = prior
+      this.invalidate()
+      opener.focus({preventScroll: true})
+    }
+  }
+
+  saveSign(address, changes) {
+    this.sendPreference("at-rest-arrange", {address, changes})
+  }
+
+  field(panel, name) { return panel.querySelector(`[data-field="${name}"]`) }
+
+  registerSign(panel) {
+    this.listen(this.field(panel, "thing"), "click", () => this.select(panel.dataset.source, true))
+    this.listen(this.field(panel, "details-toggle"), "click", event => {
+      event.preventDefault()
+      const id = panel.dataset.source
+      const open = !this.field(panel, "readback-details").open
+      this.offsets.get(id).openPreference = open
+      this.saveSign(id, {expanded: open})
+      this.placeLabelsIfReady()
+    })
+    const grip = this.field(panel, "move-inscription")
+    for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"]) {
+      this.listen(grip, type, event => this.moveInscription(event, panel.dataset.source))
+    }
+    this.listen(grip, "keydown", event => this.keyInscription(event, panel.dataset.source))
+    this.listen(panel, "click", event => {
+      const control = event.target.closest("button[data-sign-width],button[data-sign-hide],button[data-sign-retain]")
+      if (!control) return
+      const id = panel.dataset.source
+      const state = this.offsets.get(id)
+      if (control.hasAttribute("data-sign-hide")) {
+        state.hidden = true
+        this.saveSign(id, {hidden: true})
+      } else if (control.hasAttribute("data-sign-retain")) {
+        state.retained = !state.retained
+        if (state.retained) this.openRetained.add(id)
+        else this.openRetained.delete(id)
+        this.saveSign(id, {retained: state.retained})
+      } else {
+        state.width = Math.min(400, Math.max(160, (state.width ?? 216) + Number(control.dataset.signWidth)))
+        this.saveSign(id, {width: state.width})
+      }
+      this.updateSavedSigns()
+      this.placeLabelsIfReady()
+    })
+    this.listen(this.field(panel, "follow"), "click", event =>
+      this.sendPreference("at-rest-follow", {address: event.currentTarget.dataset.toward},
+        reply => this.acceptReply(reply)))
+    this.listen(this.field(panel, "coupon"), "click", () => this.inspectCoupon(panel))
+  }
+
+  updateSavedSigns() {
+    const list = this.element("saved-list")
+    const retained = []
+    for (const [address, state] of this.offsets) {
+      if (!state.known) continue
+      let button = list.querySelector(`[data-reopen="${CSS.escape(address)}"]`)
+      if (!button) {
+        button = document.createElement("button")
+        button.type = "button"
+        button.dataset.reopen = address
+        list.append(button)
+      }
+      button.textContent = `${state.hidden ? "Reveal" : "Reopen"} ${this.things.get(address).label}`
+      if (state.retained && !state.hidden) retained.push(address)
+    }
+    const control = this.element("reopen-retained")
+    control.hidden = retained.length === 0
+    const opened = retained.length > 0 && retained.every(id => this.openRetained.has(id))
+    control.setAttribute("aria-pressed", String(opened))
+    control.textContent = opened ? "Close retained signs" : "Show retained signs"
+  }
+
+  toggleRetained() {
+    const close = this.element("reopen-retained").getAttribute("aria-pressed") === "true"
+    this.openRetained.clear()
+    if (!close) {
+      for (const [id, state] of this.offsets) {
+        if (state.retained && !state.hidden) this.openRetained.add(id)
+      }
+    }
+    this.updateSavedSigns()
+    this.placeLabelsIfReady()
+  }
+
+  receiveContext(packet, snapshot = false) {
+    const current = this.context
+    if (!packet || !Array.isArray(packet.receiver_revision) ||
+        !Number.isSafeInteger(packet.generation)) return
+    if (current?.scope === packet.scope && packet.generation <= current.generation) return
+    if (packet.geometry_revision !== this.data.geometry_revision ||
+        (packet.selected && this.things.get(packet.selected.id)?.source !== packet.selected.source)) {
+      this.cancelInput()
+      this.element("pick-status").textContent = "The registered geometry has changed. Open the current Machine."
+      return
+    }
+    if (!snapshot && (!current || packet.scope !== current.scope ||
+        packet.generation !== current.generation + 1)) {
+      this.cancelInput()
+      if (!this.contextRequest) this.syncContext()
+      return
+    }
+
+    if (current && (current.scope !== packet.scope ||
+        current.receiver_revision.some((value, index) => value !== packet.receiver_revision[index]))) {
+      const restoring = this.furnishing || this.furnishingRequest
+      this.closeGroundward(false)
+      this.closeArchitecture(false)
+      this.closeRibbon(false)
+      this.cancelInput()
+      this.restoreBearing()
+      if (restoring) {
+        const status = this.element("architecture-status")
+        status.hidden = false
+        status.textContent = "The source Standing changed. Open the current Reading to continue."
+      }
+    }
+    this.context = packet
+    this.sounding.receiveScope(packet.scope)
+    this.aperture.dataset.contextGeneration = String(packet.generation)
+    this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
+    this.selected = packet.selected?.id
+    this.native = packet.native_iii
+    this.renderNative()
+    const ribbonPrepare = this.element("ribbon").querySelector('[data-ribbon="prepare"]')
+    ribbonPrepare.disabled = !packet.ribbon_available || Boolean(this.ribbonPreview)
+    if (!this.ribbonPreview) this.element("ribbon-status").textContent = packet.ribbon_available
+      ? "Prepare the T from the signed center of Pocketing 1."
+      : "Confirm ROOMING 1 · Pocketing 1 at its center and recover the empty TURN 0."
+    const flatAddress = this.data.ninth_inscription.source
+    if (this.selected !== flatAddress && this.ninthInscription?.mesh.visible)
+      this.closeNinthInscription()
+    this.element("on-ninth").hidden = this.selected !== flatAddress
+    this.element("cob-bearing").hidden = this.selected !== "pointingable" && this.selected !== "bodily-cob"
+    this.element("cob-bearing").textContent = "Take up COB’s Regarding"
+    const elected = this.things.get(this.selected)?.registration
+    const bearingControl = this.element("out-bearing")
+    bearingControl.hidden = !elected?.out_bearing && !elected?.perch
+    this.element("ninth-measure").hidden = !elected?.perch
+    this.element("groundward-open").hidden = !packet.selected?.groundward?.folder
+    this.element("ninth-report").hidden = true
+    if (!this.bearingView) bearingControl.textContent = elected?.perch ? "Regard Flat from seated HERE" : "45° OUT Bearing"
+    if (this.selected) {
+      this.aperture.dataset.selected = this.selected
+      this.renderReadback(packet.selected)
+    } else delete this.aperture.dataset.selected
+    if (this.meshes && this.aperture.dataset.renderer === "three") {
+      this.element("center").disabled = !this.selected
+      this.element("isolate").disabled = !this.selected
+      this.updateSelection()
+    }
+  }
+
+  cancelInput({pedal = true} = {}) {
+    this.cancelRibbonPurchase()
+    this.cancelNinthDrag()
+    this.cancelOnOnDrag()
+    if (pedal) this.cancelFurnishingPedal()
+    this.cancelRehearsalGesture()
+    this.cancelInscription()
+    const ids = [...this.contacts.keys()]
+    for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
+    this.contacts.clear()
+    for (const id of ids) {
+      if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    }
+    this.overlapPress = null
+    this.element("hit-choices").hidden = true
+  }
+
+  updateDisclosure() {
+    const mode = this.root.dataset.disclosure
+    if (mode === this.disclosure) return
+    this.disclosure = mode
+    this.hover(null)
+    const state = this.offsets.get(this.selected)
+    if (state) state.openPreference = mode === "all"
+    this.placeLabelsIfReady()
+  }
+
+  listen(target, name, handler, options = {}) {
+    target.addEventListener(name, handler, {...options, signal: this.abort.signal})
+  }
+
+  fallback() {
+    this.closeArchitecture()
+    this.aperture.dataset.renderer = "fallback"
+    this.element("fallback").hidden = false
+    this.canvas.hidden = true
+    this.placeReadback()
+    for (const control of this.root.querySelectorAll("[data-view]")) control.disabled = true
+  }
+
+  clearFallback() {
+    this.aperture.dataset.renderer = "three"
+    this.element("fallback").hidden = true
+    this.canvas.hidden = false
+    for (const control of this.root.querySelectorAll("[data-view]")) control.disabled = false
+    this.element("center").disabled = !this.selected
+    this.element("isolate").disabled = !this.selected
+  }
+
+  resize() {
+    if (this.aperture.dataset.renderer === "fallback") return
+    const bounds = this.canvas.getBoundingClientRect()
+    if (!bounds.width || !bounds.height) return
+    const changed = !this.bounds || this.bounds.width !== bounds.width || this.bounds.height !== bounds.height ||
+      this.bounds.x !== bounds.x || this.bounds.y !== bounds.y
+    if (!changed) {
+      this.placeLabelsIfReady()
+      return
+    }
+    if (this.bounds) this.cancelInput({pedal: false})
+    this.bounds = bounds
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
+    this.renderer.setSize(bounds.width, bounds.height, false)
+    this.camera.aspect = bounds.width / bounds.height
+    this.camera.updateProjectionMatrix()
+    this.placeLabelsIfReady()
+    this.invalidate()
+  }
+
+  invalidate() {
+    if (!this.renderer || this.frame || this.aperture.dataset.renderer === "fallback") return
+    this.frame = requestAnimationFrame(() => {
+      this.frame = null
+      this.draw()
+    })
+  }
+
+  draw() {
+    const {center, yaw, elevation, range, zoom} = this.model.view
+    const horizontal = range * Math.cos(elevation)
+    this.camera.position.set(horizontal * Math.sin(yaw), range * Math.sin(elevation),
+      horizontal * Math.cos(yaw)).add(center)
+    this.camera.lookAt(center)
+    this.camera.zoom = zoom
+    this.camera.updateMatrixWorld()
+    this.camera.updateProjectionMatrix()
+    if (this.architecture?.updateEye) {
+      this.architecture.updateEye(this.camera.position.toArray())
+      this.renderArchitecture(false)
+    }
+    this.renderer.render(this.scene, this.camera)
+    this.placeLabels()
+    this.aperture.dataset.renderer = "three"
+    this.aperture.dataset.view = JSON.stringify(snapshot(this.model, this.camera))
+    this.aperture.dataset.draws = String(++this.renderCount)
+    this.aperture.dataset.firstFrameMs ??= String(Math.round(performance.now()))
+    if (this.pointerTime !== undefined) {
+      this.aperture.dataset.pointerFrameMs = (performance.now() - this.pointerTime).toFixed(2)
+      this.pointerTime = undefined
+    }
+  }
+
+  placeLabels() {
+    const selected = this.things.get(this.selected)
+    const hovered = this.things.get(this.hovered)
+    const hint = this.element("hover")
+    hint.textContent = hovered?.label ?? ""
+    this.placeReadback()
+    const caption = this.element("caption")
+    const {bounds} = screenBox(caption.getBoundingClientRect(), this.canvas.getBoundingClientRect())
+    caption.style.visibility = clearsFootprint({
+      left: bounds.left, top: bounds.top, width: bounds.right - bounds.left, height: bounds.bottom - bounds.top
+    }, this.protectedFootprint, 1) ? "" : "hidden"
+    this.place(this.element("cob"), selected?.id === "bodily-cob" ? null : this.things.get("bodily-cob"))
+    this.place(this.element("here"), selected?.id === "here" ? null : this.things.get("here"))
+    this.place(hint, hovered && ![this.selected, "bodily-cob", "here"].includes(hovered.id) ? hovered : null)
+    const directed = selected?.registration.from ? selected : null
+    this.place(this.element("directed-from"), directed, directed?.registration.from)
+    this.place(this.element("directed-toward"), directed, directed?.registration.toward)
+    this.placeStanding()
+  }
+
+  placeStanding() {
+    const architecture = this.architecture
+    const origin = this.element("standing-origin")
+    const near = this.element("standing-near")
+    const far = this.element("standing-far")
+    const seated = architecture?.section === "diorama" && architecture.seat
+    const seat = seated && (architecture.seatReading ?? architecture.source.seat_back)
+    const onOn = architecture?.section === "on-on" && architecture.source.on_on
+    const markers = this.furnishing?.marks() ?? []
+    let gaugeVisibility = ""
+    for (let i = 0; i < 2; i++) {
+      const label = this.element(`furnishing-mark-${i + 1}`)
+      label.hidden = !markers[i]
+      if (markers[i]) {
+        label.textContent = markers[i][1]
+        const visibility = this.standingMark(markers[i][0], label)
+        if (i === 0 && this.furnishing.gauge && visibility !== "visible") gaugeVisibility = ` · Gauge ${visibility}`
+      }
+    }
+    if (!seat && !onOn && !this.furnishing) {
+      origin.hidden = near.hidden = far.hidden = true
+      return
+    }
+
+    const status = this.standingMark((this.furnishing?.source || seat || onOn).from_here)
+    origin.hidden = false
+    let offset = ""
+    if (seat && !this.furnishing) {
+      this.standingMark(seat.here_here, near)
+      const regard = this.standingMark(seat.over_across, far)
+      if (regard !== "visible") offset = ` · OVER ACROSS ${regard}`
+    } else near.hidden = far.hidden = true
+    origin.textContent = `FROM HERE · ${status}${offset}${gaugeVisibility}`
+  }
+
+  standingMark(point, label) {
+    const world = vector(point)
+    const projected = world.clone().project(this.camera)
+    const within = Math.max(Math.abs(projected.x), Math.abs(projected.y), Math.abs(projected.z)) < .98
+    let status = "outside the aperture"
+    if (within) {
+      const direction = world.sub(this.camera.position)
+      const distance = direction.length()
+      this.ray.set(this.camera.position, direction.normalize())
+      const solid = this.opaqueParts.filter(part => part.parent.visible)
+      const occluded = this.ray.intersectObjects(solid, false).some(hit => hit.distance < distance - .01)
+      status = occluded ? "occluded" : "visible"
+    }
+    if (label) {
+      label.hidden = status !== "visible"
+      label.style.left = `${50 + projected.x * 50}%`
+      label.style.top = `${50 - projected.y * 50}%`
+    }
+    return status
+  }
+
+  placeLabelsIfReady() {
+    if (this.camera && this.aperture.dataset.renderer === "three") this.placeLabels()
+    else this.placeReadback()
+  }
+
+  sourcePoint(thing, endpoint) {
+    const point = vector(endpoint ?? thing.origin)
+    if (!endpoint && thing.registration.toward) point.lerp(vector(thing.registration.toward), 0.5)
+    return point
+  }
+
+  project(thing, endpoint = null) {
+    const projected = thing && this.sourcePoint(thing, endpoint).project(this.camera)
+    return projected && this.meshes.get(thing.id).visible &&
+      Math.abs(projected.x) < 0.96 && Math.abs(projected.y) < 0.96 && Math.abs(projected.z) < 1
+      ? projected : null
+  }
+
+  place(label, thing, endpoint = null) {
+    const projected = this.project(thing, endpoint)
+    label.hidden = !projected
+    if (!projected) return
+    label.style.left = `${50 + projected.x * 50}%`
+    label.style.top = `${50 - projected.y * 50}%`
+    label.dataset.source = thing.id
+    if (this.protectedFootprint?.length) {
+      const box = label.getBoundingClientRect()
+      const {x, y} = this.canvas.getBoundingClientRect()
+      const rect = {left: box.left - x, top: box.top - y, width: box.width, height: box.height}
+      const placed = this.placement?.box
+      if (!clearsFootprint(rect, this.protectedFootprint, 1) ||
+          (placed && rect.left < placed.left + placed.width && rect.left + rect.width > placed.left &&
+            rect.top < placed.top + placed.height && rect.top + rect.height > placed.top)) label.hidden = true
+    }
+  }
+
+  placeReadback() {
+    const active = this.context?.selected
+    const primary = this.element("current")
+    const fallback = this.aperture.dataset.renderer === "fallback"
+    this.placement = null
+    this.placements.clear()
+    this.protectedFootprint = []
+    const entries = []
+    if (active?.id === this.selected && active) entries.push([active.id, primary])
+    else primary.hidden = true
+    for (const [id, state] of this.offsets) {
+      const existing = this.retained.get(id)
+      if (!state.retained || !this.openRetained.has(id) || state.hidden || fallback || id === active?.id) {
+        if (existing) existing.hidden = true
+        continue
+      }
+      const panel = existing ?? this.makeRetained(id)
+      entries.push([id, panel])
+    }
+    if (fallback && active) {
+      primary.hidden = Boolean(this.offsets.get(active.id)?.hidden)
+      this.field(primary, "readback-details").open = this.offsets.get(active.id)?.openPreference ?? true
+      this.field(primary, "move-inscription").hidden = true
+      primary.style.removeProperty("--at-rest-context-x")
+      primary.style.removeProperty("--at-rest-context-y")
+      primary.toggleAttribute("data-active", true)
+      this.field(primary, "connection").hidden = true
+      return
+    }
+    if (!this.camera) return
+    const viewport = this.canvas.getBoundingClientRect()
+    const obstacles = [this.element("things").querySelector("summary"), this.element("caption")]
+      .map(control => screenBox(control.getBoundingClientRect(), viewport))
+    const protectedIds = new Set(entries.filter(([id]) => !this.offsets.get(id)?.hidden)
+      .flatMap(([id]) => [id, ...(relatedFootprints[id] ?? [])]))
+    const footprints = new Map([...protectedIds].filter(id => this.meshes.get(id)?.visible)
+      .map(id => [id, screenFootprint([this.things.get(id)], this.camera, viewport)]))
+    this.protectedFootprint = [...footprints.values()].flat()
+    if (this.theatreMode === "machine" && this.comparisonPaths?.length)
+      this.protectedFootprint.push(...screenFootprint([{shapes: this.comparisonPaths}], this.camera, viewport))
+    for (const [id, panel] of entries) {
+      panel.toggleAttribute("data-active", id === active?.id)
+      const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles, footprints.get(id))
+      if (placement) {
+        this.placements.set(id, placement)
+        placement.obstacle = screenBox(panel.getBoundingClientRect(), viewport)
+        obstacles.push(placement.obstacle)
+        if (id === active?.id) this.placement = placement
+      }
+    }
+    if (this.placement) {
+      const otherSources = [...footprints].filter(([id]) => id !== active.id).flatMap(([, parts]) => parts)
+      this.lightConnection(primary, this.things.get(active.id), this.placement,
+        [...otherSources, ...obstacles.filter(p => p !== this.placement.obstacle)])
+    }
+    const status = this.element("placement-status")
+    const reading = this.element("placement-reading")
+    reading.hidden = !active || Boolean(this.placement)
+    if (!reading.hidden) {
+      const thing = this.things.get(active.id)
+      const hidden = this.offsets.get(active.id)?.hidden
+      const notice = hidden ? `${thing.label} · sign hidden.` :
+        `${thing.label} has no clear visible attachment in this view.`
+      if (status.textContent !== notice) status.textContent = notice
+      this.element("placement-office").textContent = thing.standing
+      this.element("placement-source").textContent = thing.source
+    }
+  }
+
+  makeRetained(id) {
+    const panel = this.signTemplate.cloneNode(true)
+    this.registerSign(panel)
+    this.fillSign(this.things.get(id), panel)
+    this.retained.set(id, panel)
+    this.element("retained").append(panel)
+    return panel
+  }
+
+  placeSign(thing, readback, viewport, obstacles, subject) {
+    const details = this.field(readback, "readback-details")
+    const state = this.offsets.get(thing.id) ?? {}
+    this.field(readback, "move-inscription").hidden = false
+    this.field(readback, "connection").hidden = true
+    const retain = readback.querySelector("[data-sign-retain]")
+    retain.setAttribute("aria-pressed", String(Boolean(state.retained)))
+    retain.textContent = state.retained ? "Release" : "Retain"
+    const attachment = !state.hidden && this.attachment(thing, state.point)
+    if (!attachment) {
+      this.hideReadback(readback)
+      return null
+    }
+    const {projected, point} = attachment
+    const anchor = [(1 + projected.x) * viewport.width / 2, (1 - projected.y) * viewport.height / 2]
+    const footprint = [...this.protectedFootprint, ...obstacles]
+    readback.hidden = false
+    readback.style.setProperty("--at-rest-preferred-width", `${state.width ?? 216}px`)
+    const find = () => placeInscription(anchor, readback.getBoundingClientRect(), viewport, footprint,
+      state.preferred, details.open ? state.expanded : state.compact, subject)
+
+    details.open = state.openPreference ?? true
+    readback.style.removeProperty("--at-rest-detail-limit")
+    let box = find()
+    if (!box && details.open) {
+      readback.style.setProperty("--at-rest-detail-limit", `${Math.max(48, viewport.height * 0.28)}px`)
+      box = find()
+    }
+    if (!box && details.open) {
+      readback.style.setProperty("--at-rest-preferred-width", `${Math.min(state.width ?? 216, 178)}px`)
+      box = find()
+    }
+    if (!box && details.open) {
+      details.open = false
+      readback.style.setProperty("--at-rest-preferred-width", `${state.width ?? 216}px`)
+      box = find()
+    }
+    if (!box) {
+      this.hideReadback(readback)
+      return null
+    }
+
+    const {left, top, offset} = box
+    state[details.open ? "expanded" : "compact"] = offset
+    state.point = point
+    this.offsets.set(thing.id, state)
+    readback.style.setProperty("--at-rest-context-x", `${left}px`)
+    readback.style.setProperty("--at-rest-context-y", `${top}px`)
+    return {anchor, point, viewport, footprint, box}
+  }
+
+  lightConnection(panel, thing, {anchor, point, box, viewport}, obstacles) {
+    const connection = this.field(panel, "connection")
+    const {left, top, width, height} = box
+    const visible = candidate => {
+      const projected = this.project(thing, candidate)
+      if (!projected || !this.visibleAttachment(thing, candidate, projected)) return null
+      return [(1 + projected.x) * viewport.width / 2, (1 - projected.y) * viewport.height / 2]
+    }
+    for (const candidate of [point, ...this.sampleAttachments(thing)]) {
+      const target = candidate === point ? anchor : visible(candidate)
+      if (!target) continue
+      const dx = target[0] - left - width / 2
+      const dy = target[1] - top - height / 2
+      const edge = Math.min(Math.abs(width / (2 * dx)), Math.abs(height / (2 * dy)), 1)
+      const x = width / 2 + dx * edge
+      const y = height / 2 + dy * edge
+      if (!clearsConnection([left + x, top + y], target, obstacles)) continue
+      Object.assign(connection.style, {left: `${x}px`, top: `${y}px`,
+        width: `${Math.hypot(dx, dy) * (1 - edge)}px`,
+        transform: `rotate(${Math.atan2(dy, dx)}rad)`})
+      connection.dataset.source = thing.id
+      connection.dataset.anchor = JSON.stringify(candidate)
+      connection.hidden = false
+      return
+    }
+  }
+
+  hideReadback(readback) {
+    if (readback.contains(document.activeElement)) this.canvas.focus({preventScroll: true})
+    readback.hidden = true
+  }
+
+  attachment(thing, previous) {
+    const test = point => {
+      if (!point) return null
+      const projected = this.project(thing, point)
+      return projected && this.visibleAttachment(thing, point, projected) ? {point, projected} : null
+    }
+    const registered = this.sourcePoint(thing).toArray()
+    const retained = test(previous) ?? test(registered)
+    if (retained) return retained
+    for (const point of this.sampleAttachments(thing)) {
+      const visible = test(point)
+      if (visible) return visible
+    }
+    return null
+  }
+
+  sampleAttachments(thing) {
+    if (!this.anchorSamples.has(thing.id)) this.anchorSamples.set(thing.id, attachmentPoints(thing))
+    return this.anchorSamples.get(thing.id)
+  }
+
+  visibleAttachment(thing, point, projected) {
+    if (thing.registration.normal &&
+        vector(thing.registration.normal).dot(this.camera.position.clone().sub(vector(point))) <= 0) return false
+    this.ray.setFromCamera(projected, this.camera)
+    const depth = vector(point).sub(this.ray.ray.origin).dot(this.ray.ray.direction)
+    return !this.ray.intersectObjects(this.opaqueParts, false).some(hit =>
+      hit.object.parent.visible && hit.object.userData.id !== thing.id && hit.distance < depth - 0.001)
+  }
+
+  preferInscription(address, offset) {
+    const {anchor, box, viewport, footprint} = this.placements.get(address)
+    if (!inscriptionBox(offset, anchor, box, viewport, footprint)) return
+    this.offsets.get(address).preferred = offset
+    this.placeLabels()
+  }
+
+  moveInscription(event, address) {
+    const grip = event.currentTarget
+    const placement = this.placements.get(address)
+    if (event.type === "pointerdown") {
+      if (event.button !== 0 || !placement || this.inscriptionDrag) return
+      const state = this.offsets.get(address)
+      this.inscriptionDrag = {id: event.pointerId, address, grip, state, previous: {...state},
+        start: [event.clientX, event.clientY], offset: placement.box.offset}
+      grip.setPointerCapture(event.pointerId)
+      return
+    }
+    const drag = this.inscriptionDrag
+    if (drag?.id !== event.pointerId || drag.address !== address) return
+    if (event.type === "pointerup") {
+      this.inscriptionDrag = null
+      if (drag.state.preferred !== drag.previous.preferred)
+        this.saveSign(address, {offset: drag.state.preferred})
+    } else if (event.type === "pointermove" && placement) {
+      this.preferInscription(address, [drag.offset[0] + event.clientX - drag.start[0],
+        drag.offset[1] + event.clientY - drag.start[1]])
+    } else this.cancelInscription()
+  }
+
+  cancelInscription() {
+    const drag = this.inscriptionDrag
+    if (!drag) return
+    this.inscriptionDrag = null
+    Object.assign(drag.state, drag.previous, {preferred: drag.previous.preferred})
+    const grip = drag.grip
+    if (grip.hasPointerCapture(drag.id)) grip.releasePointerCapture(drag.id)
+    this.invalidate()
+  }
+
+  keyInscription(event, address) {
+    const placement = this.placements.get(address)
+    if (!placement) return
+    const state = this.offsets.get(address)
+    const steps = {ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -12], ArrowDown: [0, 12]}
+    if (event.key === "Home") {
+      Object.assign(state, {preferred: null, compact: null, expanded: null})
+      this.saveSign(address, {offset: null})
+      this.placeLabels()
+    } else if (steps[event.key]) {
+      const before = state.preferred
+      this.preferInscription(address, placement.box.offset.map((value, i) => value + steps[event.key][i]))
+      if (before !== state.preferred) this.saveSign(address, {offset: state.preferred})
+    } else return
+    event.preventDefault()
+  }
+
+  click(event) {
+    const choice = event.target.closest("button[data-thing]")
+    const view = event.target.closest("button[data-view]")
+    const rehearsal = event.target.closest("button[data-rehearsal]")
+    const native = event.target.closest("button[data-native-iii]")
+    const door = event.target.closest("button[data-native-door]")
+    const theatre = event.target.closest("button[data-theatre]")
+    const ribbon = event.target.closest("button[data-ribbon]")
+    const architecture = event.target.closest("button[data-architecture]")
+    if (architecture && (architecture.dataset.architecture !== "furnishing-pedal" || event.detail === 0))
+      this.architectureAction(architecture.dataset.architecture, architecture.dataset.value)
+    if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
+    if (theatre) this.showTheatre(theatre.dataset.theatre)
+    if (native) this.nativeAction(native.dataset.nativeIii)
+    if (door) this.select(door.dataset.nativeDoor)
+    if (rehearsal) {
+      const action = rehearsal.dataset.rehearsal
+      const samples = action === "swirl" ? Array.from({length: 25}, (_, i) => {
+        const angle = Math.PI * i / 14
+        return [275 + 100 * Math.cos(angle), 272 + 100 * Math.sin(angle)]
+      }) : undefined
+      this.rehearse(action, {door: rehearsal.dataset.door, address: action === "lock" ? [0, 0] : undefined, samples})
+    }
+    if (choice) {
+      const fromList = choice.closest("#at-rest-thing-list")
+      const fromOverlap = choice.closest("#at-rest-hit-choices")
+      // A touch that opened the menu may dispatch its compatibility click
+      // onto a new button. Require a fresh press on the offered choice.
+      if (fromOverlap && event.detail > 0 && this.overlapPress !== choice) return
+      this.overlapPress = null
+      if (event.detail > 0 && !fromList && !fromOverlap && this.aperture.dataset.renderer === "three") return
+      if (fromList) this.element("things").open = false
+      this.select(choice.dataset.thing)
+      if (fromList) this.element("things").querySelector("summary").focus()
+      if (fromOverlap) this.canvas.focus({preventScroll: true})
+    }
+    if (view) this.act(view.dataset.view)
+  }
+
+  select(id, fromSign = false) {
+    if (!this.things.has(id)) return
+    this.closeArchitecture(false)
+    if (this.theatreMode !== "machine") this.showTheatre("machine")
+    this.element("pick-status").textContent = ""
+    this.element("hit-choices").hidden = true
+    this.hook.pushEvent("at-rest-regard", {address: id}, reply => {
+      this.acceptReply(reply)
+      if (fromSign && this.selected === id) {
+        const panel = this.element("current")
+        const target = panel.hidden ? this.element("things").querySelector("summary") : this.field(panel, "thing")
+        target.focus({preventScroll: true})
+      }
+    })
+  }
+
+  renderReadback(thing) {
+    this.fillSign(this.things.get(thing.id), this.element("current"), thing.groundward)
+    this.placeLabelsIfReady()
+  }
+
+  fillSign(thing, panel, groundward) {
+    panel.dataset.source = thing.id
+    const title = this.field(panel, "thing")
+    title.textContent = thing.label
+    title.setAttribute("aria-label", `Regard ${thing.label}`)
+    this.field(panel, "details-toggle").setAttribute("aria-label", `Show furnishing geometry · ${thing.label}`)
+    this.field(panel, "office").textContent = thing.standing
+    const source = this.field(panel, "source")
+    source.textContent = thing.source
+    const details = this.field(panel, "registration")
+    const {from, toward, axis, extent, basis, normal, local, pan_trial, reciprocal, relation, bounds,
+      structural_table, finished_table, invariant_camera, support, bodily, waistband, optical_comparison, pinning, perch} = thing.registration
+    const fields = [["World", thing.origin], ["Frame", this.data.frame]]
+    if (from) fields.push(["FROM", from], ["TOWARD", toward], ["Axis", axis], ["Extent", extent])
+    if (Array.isArray(basis)) fields.push(["Ordered basis", basis])
+    if (normal) fields.push(["Outward normal", normal])
+    if (local) fields.push(["FOUR HERE", local], ["View B", reciprocal], ["Pan comparison", pan_trial])
+    if (bounds) fields.push(["Finite bounds", bounds])
+    if (structural_table) fields.push(["Structural Table", structural_table], ["Finished Table", finished_table],
+      ["Invariant Camera", invariant_camera], ["Support reference", support.points])
+    if (relation) fields.push(["Common interval", relation.interval])
+    if (bodily) fields.push(["World A section", bodily.a], ["DOWN UNDER counterpart", bodily.down],
+      ["Signed View B", bodily.b], ["Inverse residual", bodily.inverse_residual.toExponential(3)],
+      ["Roller Feet", bodily.feet.map(foot => `${foot.obligation} · contact open`)])
+    if (waistband) fields.push(["Full S-E-A-M", waistband.seam], ["Short Bar", waistband.bar],
+      ["HERE direction", waistband.here_direction], ["Receiving prospect", Object.values(waistband.comparison)])
+    if (pinning) fields.push(["Seat-local HALF", pinning.half], ["Translated HALF", pinning.translated],
+      ["Lower-left TWO purchase", pinning.purchase], ["Radial extent", pinning.radial_extent],
+      ["Independent finite receiver", pinning.receiver_extent], ["Face normal", pinning.normal],
+      ["Prepared YT", pinning.there], ["Earlier XT", pinning.earlier], ["Tail chord", pinning.chord.toFixed(9)],
+      ["Appointed station extents", pinning.stations], ["Signed View B", pinning.signed],
+      ["Inverse residual", pinning.inverse_residual.toExponential(3)])
+    if (optical_comparison) fields.push(["Comparative optical segment", optical_comparison])
+    if (perch) {
+      fields.push(["Readable Flat", perch.readable.corners], ["Supported thickness", perch.readable.thickness],
+        ["Groundward contacts", perch.groundward.contacts], ["Finite EIGHTH receiver", perch.eighth],
+        ["Eye and Light receipt at EIGHTH", [perch.optics.eye.through, perch.optics.aimed_light.through]],
+        ["Upper and FIVE comparison through", [perch.optics.upper_inherited.through, perch.optics.five_control.through]],
+        ["Reciprocal Flat", perch.reciprocal.readable])
+      if (groundward) fields.push(["Standing-Menting Folder", groundward.folder?.label ??
+        "No signed Holding at this locality"], ["Standing-Menting File", groundward.file ?
+        [groundward.file.reference, groundward.file.material, groundward.file.turn, groundward.file.digest] :
+        (groundward.file_status === "unavailable" ? "Expected current material File is unavailable" :
+          "No acquired material File at this Holding")])
+    }
+    details.replaceChildren(...fields.flatMap(([label, value]) => {
+      const term = document.createElement("dt")
+      const definition = document.createElement("dd")
+      term.textContent = label
+      definition.textContent = formatValue(value)
+      return [term, definition]
+    }))
+    const follow = this.field(panel, "follow")
+    const note = this.field(panel, "relation-note")
+    follow.hidden = !relation || panel !== this.element("current")
+    note.hidden = !relation
+    if (relation) {
+      follow.dataset.toward = relation.toward
+      follow.textContent = "Follow relation"
+      follow.setAttribute("aria-label", relation.office)
+      follow.title = relation.office
+      note.textContent = relation.refusal
+    }
+    this.fillComparison(panel)
+    const coupon = thing.registration.coupon && panel === this.element("current")
+    this.field(panel, "coupon").hidden = !coupon
+    this.field(panel, "coupon-reading").hidden = !coupon || !this.couponResult
+    if (coupon && this.couponResult) this.showCoupon(panel, thing.registration.coupon, this.couponResult)
+  }
+
+  async inspectPerch() {
+    const packet = this.context
+    const perch = packet?.selected?.registration.perch
+    if (!perch) return
+    const output = this.element("ninth-report")
+    const control = this.element("ninth-measure")
+    control.disabled = true
+    output.hidden = false
+    delete output.dataset.mount
+    output.textContent = "Measuring the finite NINTH mounting…"
+    try {
+      const {readNinthPerch} = await import("../manifold-service/read-axle-section")
+      const result = await readNinthPerch(perch)
+      if (this.context !== packet) return
+      output.textContent = result.qualified ?
+        `NINTH mounting measured. ${result.components} connected solid · ${formatValue(result.volume)} cubic extents · ${result.supportContacts.length} Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control.` :
+        "NINTH mounting refused the finite fit. Regard the signed source section."
+      output.dataset.mount = result.qualified ? "qualified" : "refused"
+    } catch {
+      if (this.context === packet) output.textContent =
+        "The Manifold section is unavailable. The signed NINTH surfaces remain available."
+    } finally {
+      control.disabled = false
+    }
+  }
+
+  async inspectCoupon(panel) {
+    const address = panel.dataset.source
+    const coupon = this.things.get(address)?.registration.coupon
+    if (!coupon || this.selected !== address) return
+    const request = {}
+    this.couponRequest = request
+    const packet = this.context
+    const output = this.field(panel, "coupon-report")
+    this.field(panel, "readback-details").open = true
+    this.offsets.get(address).openPreference = true
+    this.field(panel, "coupon-reading").hidden = false
+    output.textContent = "Calculating the finite Manifold section…"
+    this.placeLabelsIfReady()
+    try {
+      const {readAxleSection} = await import("../manifold-service/read-axle-section")
+      const result = await readAxleSection(coupon)
+      if (this.selected !== address || this.context !== packet || this.couponRequest !== request) return
+      this.couponResult = result
+      this.showCoupon(panel, coupon, result)
+    } catch {
+      if (this.selected !== address || this.couponRequest !== request) return
+      output.textContent = "The Manifold section is unavailable. The signed native axle and bore readings remain available."
+    }
+    this.placeLabelsIfReady()
+  }
+
+  showCoupon(panel, coupon, result) {
+    const measured = result.cases.map(row =>
+      `${row.id}: ${row.disposition}, margin ${formatValue(row.margin)}, volume ${row.volume.toExponential(3)}`)
+    this.field(panel, "coupon-report").textContent =
+      `v13 floor section · ${coupon.axial_interval.join("–")}. ${measured.join(". ")}. Open mesh refused. Mounted load path remains open.`
+    const image = this.field(panel, "coupon-paper")
+    image.src = result.paper
+    image.hidden = false
+    if (!this.scene) return
+    this.clearComparison()
+    const section = result.floor.map(points => ({points, color: 0x8bb5b6}))
+      .concat(result.displaced.shaft.map(points => ({points, color: accent})),
+        result.displaced.contact.map(points => ({points, color: 0xe87670})))
+    const resolve = ([x, y]) => [coupon.origin[0] + x, coupon.origin[1] + result.height / 2, coupon.origin[2] - y]
+    this.comparisonPaths = section.map(({points, color}) => ({
+      kind: "line", color, points: [...points, points[0]].map(resolve)
+    }))
+    this.comparisonMesh = new THREE.Group()
+    this.comparisonMesh.add(...this.comparisonPaths.map(path => line(path.points, path.color, 2)))
+    this.scene.add(this.comparisonMesh)
+    this.invalidate()
+  }
+
+  changeComparison(action) {
+    if (action === "prospect" || action === "inverse") this.gauge.prospect = action === "prospect"
+    else changeGauge(this.gauge, action)
+  }
+
+  fillComparison(panel) {
+    const active = panel === this.element("current")
+    const id = panel.dataset.source
+    const gauge = id === "gauge"
+    const flats = id === "paired-flats"
+    this.field(panel, "comparison").hidden = !gauge && !flats
+    const current = this.element("comparison-current")
+    if (active) {
+      const tray = this.element("comparison-tray")
+      tray.hidden = !gauge && !flats
+      this.hook.el.classList.toggle("at-rest-has-comparison", !tray.hidden)
+      current.hidden = tray.hidden
+      this.element("gauge-tools").hidden = !gauge
+      this.element("flats-tools").hidden = !flats
+      this.clearComparison()
+    }
+    if (active && id === "pointingable" && this.scene) {
+      const points = this.things.get(id).registration.optical_comparison
+      const optical = line(points, 0xa6d3d4, 1)
+      optical.material.transparent = true
+      optical.material.opacity = 0.38
+      this.comparisonMesh = new THREE.Group()
+      this.comparisonMesh.add(optical)
+      this.scene.add(this.comparisonMesh)
+      this.invalidate()
+    }
+    const perch = this.things.get(id)?.registration.perch
+    if (active && perch && this.scene) {
+      const rays = [
+        {points: [perch.optics.eye.from, perch.optics.eye.toward], color: 0x9dcbef},
+        {points: [perch.optics.aimed_light.from, perch.optics.aimed_light.toward], color: accent},
+        {points: [...perch.eighth, perch.eighth[0]], color: 0x8ad5ba}
+      ]
+      this.comparisonPaths = rays.map(ray => ({kind: "line", ...ray}))
+      this.comparisonMesh = new THREE.Group()
+      this.comparisonMesh.add(...rays.map(ray => line(ray.points, ray.color, 1.5)))
+      this.scene.add(this.comparisonMesh)
+      this.invalidate()
+    }
+    if (!gauge && !flats) return
+
+    const report = this.field(panel, "comparison-report")
+    const paths = []
+    const readPath = (points, color) => paths.push({kind: "line", points, color})
+    if (gauge) {
+      const {pivot, address, refusal, reciprocal} = this.gauge
+      const {station, returnInspection} = fountainGaugeGeometry(pivot, address)
+      const readings = station.readings.map(({bearing, delta}) => `${bearing}: ${formatValue(delta)}`).join(" · ")
+      const finite = refusal ? returnInspection.raisedControl :
+        (reciprocal ? returnInspection.fromTwo : returnInspection.fromThere)
+      report.textContent = `A04 ${address + 1} of 25 · ${formatValue(station.angle)}° · X pivot ${pivot}°. ${readings}. ${finite.interior ? "Finite Seat-back incidence" : "Refusal outside the finite Seat-back face"} · ${!refusal && reciprocal ? "FROM TWO" : "FROM THERE"} · signed margin ${formatValue(finite.edgeMargin)}. Material receipt empty.`
+      if (active) current.textContent = `A04 ${address + 1}/25 · ${pivot}° · ${finite.interior ? (!refusal && reciprocal ? "FROM TWO" : "FROM THERE") : "Finite refusal"}`
+      for (const {from, toward, bearing} of station.readings) readPath([from, toward], bearing === 6 ? 0x83dfd3 : accent)
+      readPath([finite.from, finite.toward], finite.interior ? 0x83dfd3 : 0xf4a09b)
+    } else {
+      const {flats} = this.things.get(id).registration
+      const points = flats.points.map(point => this.gauge.prospect ? point.prospect : point.returned)
+      const residual = Math.max(...flats.points.map(point => point.residual))
+      report.textContent = `${this.gauge.prospect ? "UP OVER prospect" : "Four original points restored"} · ${points.map(formatValue).join(" / ")}. Signed A→B→A residual ${residual.toExponential(2)}. The mounted passage remains open.`
+      if (active) current.textContent = this.gauge.prospect ? "UP OVER prospect" : "Four original points"
+      readPath([...points, points[0]], accent)
+    }
+    if (active && this.scene) {
+      this.comparisonMesh = new THREE.Group()
+      this.comparisonPaths = paths
+      this.comparisonMesh.add(...paths.map(path => line(path.points, path.color, 2)))
+      this.scene.add(this.comparisonMesh)
+      this.invalidate()
+    }
+  }
+
+  clearComparison() {
+    if (!this.comparisonMesh) return
+    this.comparisonMesh.removeFromParent()
+    for (const part of this.comparisonMesh.children) {
+      part.geometry.dispose()
+      part.material.dispose()
+    }
+    this.comparisonMesh = null
+    this.comparisonPaths = null
+  }
+
+  updateSelection() {
+    this.element("isolate").setAttribute("aria-pressed", String(Boolean(this.isolated)))
+    for (const [id, group] of this.meshes) {
+      group.visible = this.theatreMode === "machine" &&
+        (this.selected === id || (!this.isolated && !this.things.get(id).registration.elective))
+      for (const part of group.children) {
+        const selected = id === this.selected
+        part.material.color.copy(part.userData.color)
+        if (selected) part.material.color.setHex(accent)
+        if (part.material.isLineMaterial) part.material.linewidth = part.userData.width + (selected ? 2 : 0)
+        if (part.material.transparent) part.material.opacity = selected ? 0.24 : 0.12
+      }
+    }
+    this.invalidate()
+  }
+
+  hitIds(event, includeOccluded = false) {
+    const bounds = this.canvas.getBoundingClientRect()
+    const point = new THREE.Vector2(
+      ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
+      1 - ((event.clientY - bounds.top) / bounds.height) * 2
+    )
+    this.ray.setFromCamera(point, this.camera)
+    const active = [...this.meshes.values()].filter(group => group.visible)
+    const hits = this.ray.intersectObjects(active, true).filter(hit => this.withinSource(hit, point))
+    const front = hits.find(hit => hit.object.isMesh && !hit.object.material.transparent)
+    const visible = front && !includeOccluded ? hits.filter(hit => hit.distance <= front.distance + 0.01) : hits
+    return [...new Set(visible.map(hit => hit.object.userData.id))]
+  }
+
+  hover(event) {
+    const next = event && this.disclosure === "hover" && event.pointerType === "mouse" &&
+      event.target === this.canvas && this.aperture.dataset.renderer === "three"
+      ? this.hitIds(event)[0] : null
+    if (next === this.hovered) return
+    this.hovered = next
+    if (this.camera) this.placeLabels()
+  }
+
+  pick(event) {
+    const visible = new Set(this.hitIds(event))
+    const ids = this.hitIds(event, true)
+    const choices = this.element("hit-choices")
+    if (!ids.length) {
+      choices.hidden = true
+      this.element("pick-status").textContent = "No registered Thing at this point."
+      return
+    }
+    if (ids.length === 1) {
+      this.select(ids[0])
+      return
+    }
+    this.overlapPress = null
+    choices.hidden = false
+    choices.replaceChildren(...ids.map(id => {
+      const button = document.createElement("button")
+      button.type = "button"
+      button.dataset.thing = id
+      button.textContent = this.things.get(id).label
+      if (!visible.has(id)) button.textContent += " · behind foreground"
+      return button
+    }))
+    this.element("pick-status").textContent = "Several Things meet here. Choose which to Regard."
+  }
+
+  withinSource(hit, point) {
+    const thing = this.things.get(hit.object.userData.id)
+    const {from, toward} = thing.registration
+    if (!from) return true
+    const a = vector(from).project(this.camera)
+    const b = vector(toward).project(this.camera)
+    const dx = b.x - a.x
+    const dy = b.y - a.y
+    const parameter = ((point.x - a.x) * dx + (point.y - a.y) * dy) / (dx * dx + dy * dy)
+    return parameter >= 0 && parameter <= 1
+  }
+
+  pointer(event) {
+    if (this.purchaseOnOn(event)) return
+    const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
+    if (purchased || this.rehearseGesture(event)) return
+    const {pointerId: id, clientX: x, clientY: y} = event
+    if (event.type === "pointerdown") {
+      const label = event.target.closest(".at-rest-labels [data-thing]")
+      if (event.button !== 0 || (event.target !== this.canvas && !label)) return
+      this.contacts.set(id, {x, y, originX: x, originY: y, moved: false, thing: label?.dataset.thing})
+      if (this.contacts.size > 1) {
+        for (const contact of this.contacts.values()) {
+          contact.moved = true
+          clearTimeout(contact.disclosure)
+        }
+      } else if (!this.architecture && this.selected && (label ? label.dataset.thing === this.selected :
+        this.hitIds(event).includes(this.selected))) {
+        const contact = this.contacts.get(id)
+        const address = this.selected
+        contact.pressSource = address
+        contact.disclosure = setTimeout(() => {
+          if (this.contacts.get(id) !== contact || contact.moved || address !== this.selected) return
+          contact.disclosed = true
+          if (this.things.get(address).registration.out_bearing) {
+            this.toggleBearing(address)
+            return
+          }
+          this.offsets.get(address).openPreference = true
+          this.saveSign(address, {expanded: true})
+          this.placeLabelsIfReady()
+        }, 450)
+      }
+      this.element("hit-choices").hidden = true
+      if (!label) this.canvas.focus({preventScroll: true})
+      this.aperture.setPointerCapture(id)
+      return
+    }
+
+    const contact = this.contacts.get(id)
+    if (!contact) {
+      if (event.type === "pointermove") this.hover(event)
+      return
+    }
+    if (event.type === "pointermove") {
+      const dx = x - contact.x
+      const dy = y - contact.y
+      if (Math.hypot(x - contact.originX, y - contact.originY) > 5) contact.moved = true
+      if (!contact.disclosed && contact.pressSource &&
+          (contact.thing ? document.elementFromPoint(x, y)?.closest("[data-thing]")?.dataset.thing !== contact.thing :
+            !this.hitIds(event).includes(contact.pressSource))) {
+        clearTimeout(contact.disclosure)
+        contact.pressSource = null
+      }
+      if (!contact.moved || contact.disclosed) return
+      clearTimeout(contact.disclosure)
+      if (this.contacts.size > 1) {
+        const peer = [...this.contacts].find(([other]) => other !== id)[1]
+        const before = Math.hypot(contact.x - peer.x, contact.y - peer.y)
+        const after = Math.hypot(x - peer.x, y - peer.y)
+        if (before > 4 && after > 4) this.moveRange(before / after)
+        this.pan(dx / 2, dy / 2)
+      } else if (this.mode === "pan" || event.shiftKey) this.pan(dx, dy)
+      else this.orbit(dx, dy)
+      contact.x = x
+      contact.y = y
+      this.pointerTime = event.timeStamp
+      this.invalidate()
+      return
+    }
+
+    this.contacts.delete(id)
+    clearTimeout(contact.disclosure)
+    if (event.type === "pointerup" && !contact.moved && !contact.disclosed &&
+        Math.hypot(x - contact.originX, y - contact.originY) <= 5) {
+      if (this.architecture) {
+        if (this.architecture.pick?.(event, this.canvas, this.camera)) this.renderArchitecture()
+      } else if (contact.thing) this.select(contact.thing)
+      else this.pick(event)
+    }
+  }
+
+  rehearse(action, data = {}) {
+    this.sendPreference("at-rest-rehearsal", {step: this.rehearsal.step, action, ...data}, reply => {
+      if (reply.rehearsal && reply.rehearsal.step >= this.rehearsal.step) {
+        this.rehearsal = reply.rehearsal
+        this.renderRehearsal()
+      }
+      if (reply.refusal) this.element("rehearsal-status").textContent = reply.refusal
+    })
+  }
+
+  toggleNinthInscription() {
+    const flat = this.ninthInscription
+    if (!flat || this.selected !== flat.spec.source) return
+    this.closeArchitecture()
+    this.closeRibbon()
+    if (flat.mesh.visible) {
+      this.closeNinthInscription()
+      return
+    }
+    if (this.theatreMode !== "machine") this.showTheatre("machine")
+    if (this.bearingView) this.restoreBearing()
+    const perch = this.things.get("ninth-perch").registration.perch
+    this.ninthView = this.viewFrom(perch.groundward.eye, perch.origin)
+    flat.move(this.offsets.get(flat.spec.source)?.ninthAddress ?? flat.spec.initial)
+    flat.mesh.visible = true
+    this.aperture.dataset.ninthFlat = flat.spec.source
+    this.element("on-ninth").textContent = "Return from NINTH Flat"
+    this.showNinthReading()
+    this.invalidate()
+  }
+
+  closeNinthInscription() {
+    this.cancelNinthDrag()
+    this.ninthInscription.mesh.visible = false
+    delete this.aperture.dataset.ninthFlat
+    delete this.aperture.dataset.ninthReading
+    if (this.ninthView) this.model.view = this.ninthView
+    this.ninthView = null
+    this.element("on-ninth").textContent = "Furnish Waistband Flat upon NINTH"
+    this.element("on-ninth-reading").hidden = true
+    this.invalidate()
+  }
+
+  purchaseNinth(event) {
+    const flat = this.ninthInscription
+    if (!flat?.mesh.visible) return false
+    const drag = this.ninthDrag
+    if (event.type === "pointerdown" && event.target === this.canvas && event.button === 0 && !drag) {
+      const point = flat.point(event,this.canvas,this.camera)
+      if (!flat.pickup(point)) return false
+      this.ninthDrag = {id:event.pointerId, ...takeSurfacePurchase(point, flat.address)}
+      this.aperture.setPointerCapture(event.pointerId)
+    } else if (drag?.id !== event.pointerId) return false
+    else if (event.type === "pointermove") {
+      const point = flat.point(event,this.canvas,this.camera)
+      if (point) flat.move(purchasedPosition(drag, point))
+    } else if (event.type === "pointerup") {
+      this.ninthDrag = null
+      const position = flat.address
+      this.sendPreference("at-rest-ninth-arrange", {address:position}, result => {
+        if (result.saved) this.offsets.get(flat.spec.source).ninthAddress = position
+        else {
+          flat.move(drag.previous)
+          this.element("pick-status").textContent = result.refusal
+          this.invalidate()
+        }
+        this.showNinthReading()
+      })
+    } else this.cancelNinthDrag()
+    this.showNinthReading()
+    this.invalidate()
+    return true
+  }
+
+  cancelNinthDrag() {
+    if (!this.ninthDrag) return
+    this.ninthInscription.move(this.ninthDrag.previous)
+    const {id} = this.ninthDrag
+    this.ninthDrag = null
+    if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    this.invalidate()
+  }
+
+  showNinthReading() {
+    const reading = this.ninthInscription.reading()
+    this.aperture.dataset.ninthReading = JSON.stringify(reading)
+    const output = this.element("on-ninth-reading")
+    output.hidden = false
+    output.textContent = `Waistband · Flat TOWARD HERE · ${reading.address.map(x => x.toFixed(3)).join(" / ")}. Head-through-XT fit remains open.`
+  }
+
+  ribbonAction(action) {
+    this.closeArchitecture()
+    if (action === "prepare") {
+      if (this.aperture.dataset.renderer !== "three") {
+        this.element("ribbon-status").textContent = "Direct RIBBON Purchase needs the live WebGL aperture."
+        return
+      }
+      const context = this.context
+      this.sendPreference("at-rest-prepare-ribbon", {}, reply => {
+        if (this.context !== context || !this.element("ribbon").open || this.ribbonPreview) return
+        if (!reply.prepared) {
+          this.element("ribbon-status").textContent = reply.refusal
+          return
+        }
+        const prior = {
+          view: {...this.model.view, center: this.model.view.center.clone()},
+          theatre: this.theatreMode,
+          ninth: this.ninthInscription.mesh.visible
+        }
+        if (this.theatreMode !== "machine") this.showTheatre("machine")
+        this.cancelInput()
+        if (prior.ninth) this.ninthInscription.mesh.visible = false
+        this.ribbonPreview = new RibbonPreview(reply.prepared, reply.comparison)
+        this.scene.add(this.ribbonPreview.group)
+        this.ribbonReverse = false
+        this.ribbonPrior = prior
+        this.viewFrom([4.65, 2.7, 0.5], reply.comparison.coupon.origin)
+        this.aperture.dataset.ribbonPreview = reply.prepared.source
+        this.element("ribbon-controls").hidden = false
+        this.element("ribbon").querySelector('[data-ribbon="prepare"]').disabled = true
+        this.renderRibbon()
+      })
+      return
+    }
+    const preview = this.ribbonPreview
+    if (!preview) return
+    if (action === "return") return this.closeRibbon()
+    this.cancelRibbonPurchase()
+    switch (action) {
+      case "push": preview.step(1); break
+      case "draw": preview.step(-1); break
+      case "reverse":
+        this.ribbonReverse = !this.ribbonReverse
+        this.viewFrom(this.ribbonReverse ? [4.65, 2.7, -2.5] : [4.65, 2.7, 0.5],
+          preview.source.coupon.origin)
+        break
+      case "cob": {
+        const [from, toward] = this.things.get("pointingable").registration.optical_comparison
+        this.viewFrom(from, toward)
+        break
+      }
+      case "raised":
+        if (preview.raised) preview.move(this.ribbonBeforeRaised)
+        else {
+          this.ribbonBeforeRaised = preview.translation
+          preview.move(preview.stations[3].translation, true)
+        }
+        break
+      case "optics":
+        if (preview.optics.visible) {
+          preview.optics.visible = false
+          this.model.view = this.ribbonOpticalView
+          this.ribbonOpticalView = null
+        } else {
+          preview.optics.visible = true
+          this.ribbonOpticalView = this.viewFrom([8, 4.4, 2], preview.source.two.centerOfFront)
+        }
+        break
+      case "cancel":
+        this.lastRibbonPurchase = null
+        preview.move(preview.start)
+        break
+    }
+    this.renderRibbon()
+  }
+
+  architectureAction(action, value, initialSection) {
+    if (action === "return") return this.closeArchitecture()
+    if (action === "open") {
+      if (this.aperture.dataset.renderer !== "three") return
+      const context = this.context
+      const panel = this.element("architecture")
+      const request = this.architectureRequest = Symbol()
+      this.sendPreference("at-rest-architecture", {view: value}, reply => {
+        if (this.architectureRequest !== request || this.context !== context || !panel.open) return
+        if (reply.context) this.acceptReply({context: reply.context})
+        if (!reply.source) {
+          this.element("architecture-status").hidden = false
+          this.element("architecture-status").textContent = reply.refusal
+          return
+        }
+        this.closeArchitecture()
+        const prior = {
+          view: {...this.model.view, center: this.model.view.center.clone()},
+          theatre: this.theatreMode,
+          ninth: this.ninthInscription.mesh.visible,
+          ribbon: this.ribbonPreview?.group.visible
+        }
+        if (this.theatreMode !== "machine") this.showTheatre("machine")
+        this.cancelInput()
+        if (prior.ninth) this.ninthInscription.mesh.visible = false
+        if (prior.ribbon) this.ribbonPreview.group.visible = false
+        this.architecturePrior = prior
+        const Regarding = {glass: GlassRegarding, harbor: HarborRegarding, civic: CivicRegarding, framing: RecursiveRegarding}[value]
+        this.architecture = new Regarding(reply.source,
+          () => this.opaqueParts.filter(part => part.parent.visible && !part.isLineSegments2))
+        if (initialSection) this.architecture.control("framing-panel", initialSection)
+        this.scene.add(this.architecture.group)
+        this.viewFrom(...this.architecture.view())
+        this.renderArchitecture()
+      })
+      return
+    }
+    if (!this.architecture) return
+    if (action.startsWith("furnishing-")) {
+      this.furnishingAction(action, value)
+      return
+    }
+    this.furnishingRequest = null
+    if (this.furnishing) this.closeFurnishing(false, true)
+    if (action === "seat-receiver" || action === "seat-return") {
+      this.regardSeat(action, value)
+      return
+    }
+    if (["successor-office", "successor-fashion", "successor-release"].includes(action)) {
+      this.ceilingAction(action, value)
+      return
+    }
+    if (action === "framing-seat") this.seatRequest = null
+    if (action === "on-on-step") {
+      const reading = this.architecture.onOn
+      const contact = reading?.contact ?? this.architecture.source.on_on.bar.center
+      this.moveOnOn((reading?.station ?? this.architecture.source.on_on.station) + Number(value), contact)
+      return
+    }
+    if (action === "on-on-return") {
+      this.requestOnOn("return")
+      return
+    }
+    if (action === "on-on-scan") {
+      this.requestOnOn("scan")
+      return
+    }
+    if (action.startsWith("closure-")) {
+      const command = action.slice("closure-".length)
+      const data = {action: command, value}
+      if (command === "shift") {
+        const [relation, delta] = value.split(":")
+        Object.assign(data, {relation, delta: Number(delta)})
+      }
+      this.requestOnOn("closure", data)
+      return
+    }
+    if (action === "on-on-source") {
+      const detail = this.element("on-on-detail")
+      detail.hidden = !detail.hidden
+      this.element("architecture").querySelector('[data-architecture="on-on-source"]')
+        .setAttribute("aria-expanded", String(!detail.hidden))
+      return
+    }
+    if (this.architecture.section === "on-on" && ["side", "framing-panel"].includes(action)) {
+      this.cancelOnOnDrag()
+      if (action === "side" && (this.architecture.onOn || this.onOnRequest)) return
+      if (action === "framing-panel" && value !== "on-on") this.resetOnOn()
+    }
+    if (action === "stringing-save") {
+      const reading = this.architecture.read()
+      if (!reading.material?.eligible) return
+      const text = this.element("native-string").value
+      this.sendPreference("at-rest-fashion-string", {text, occasion: reading.occasion}, reply => {
+        if (reply.saved) {
+          this.acceptReply({context: reply.context})
+          this.closeArchitecture()
+          this.architectureAction("open", "framing", "stringing")
+        } else this.element("architecture-status").textContent = reply.refusal
+      })
+      return
+    }
+    if (action === "civic-ribbon") {
+      this.closeArchitecture()
+      this.element("ribbon").open = true
+      this.ribbonAction("prepare")
+      return
+    }
+    this.architecture.control(action, value)
+    if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step", "framing-seat", "framing-panel", "coiling-source"].includes(action))
+      this.viewFrom(...this.architecture.view())
+    this.renderArchitecture()
+  }
+
+  ceilingAction(action, value) {
+    const architecture = this.architecture
+    if (architecture.section !== "successor") return
+    const input = this.element("ceiling-string")
+    const context = this.context
+    const request = this.ceilingRequest = Symbol()
+    architecture.ceilingProspect = architecture.ceilingRefusal = null
+
+    if (action === "successor-office") {
+      input.value = ""
+      architecture.control(action, value)
+    } else if (action === "successor-release") {
+      input.value = ""
+    } else {
+      const text = input.value
+      this.sendPreference("at-rest-ceiling-prospect", {
+        text, target: architecture.framingOffice, occasion: architecture.source.draft_occasion
+      }, reply => {
+        if (this.ceilingRequest !== request || this.architecture !== architecture ||
+            this.context !== context || architecture.section !== "successor" || input.value !== text) return
+        architecture.ceilingProspect = reply.prospect ?? null
+        architecture.ceilingRefusal = reply.refusal ?? null
+        architecture.draw()
+        this.renderArchitecture()
+      })
+    }
+    architecture.draw()
+    this.renderArchitecture()
+  }
+
+  furnishingAction(action, value) {
+    if (action === "furnishing-open") {
+      if (this.onOnRequest) return
+      const request = this.furnishingRequest = ++this.furnishingSequence
+      const parent = this.architecture
+      const context = this.context
+      const focus = document.activeElement
+      const {station, thingId, source, purpose} = this.element("toy-gauge").dataset
+      const election = value === "gauge" ? {station, thing: thingId, source, purpose} : {}
+      this.sendPreference("at-rest-bounded-furnishing", {mode: value, request, ...election}, reply => {
+        if (request !== this.furnishingRequest || parent !== this.architecture || context !== this.context ||
+            reply.request !== request || reply.scope !== context.scope) return
+        this.furnishingRequest = null
+        if (!reply.source) {
+          this.element("architecture-status").textContent = reply.refusal
+          return
+        }
+        if (value !== "gauge") this.closeFurnishing(false, true)
+        this.cancelInput()
+        const view = this.model.view
+        const previous = this.furnishing
+        this.furnishingHistory.push({view: {...view, center: view.center.clone()}, focus, previous, context})
+        if (previous) previous.group.visible = false
+        this.furnishing = new BoundedFurnishing(reply.source, previous?.gauge)
+        parent.group.visible = false
+        this.scene.add(this.furnishing.group)
+        this.viewFrom(...this.furnishing.view())
+        this.renderArchitecture()
+      })
+      return
+    }
+    if (!this.furnishing) return
+    if (action === "furnishing-return") return this.closeFurnishing()
+    if (action === "furnishing-table-course") {
+      const previous = this.furnishing.tableStation
+      const stations = ["door", "four", "within", "table"]
+      if (value !== stations[stations.indexOf(previous) + 1] || this.furnishing.tableUp) return
+      this.viewFrom(...this.furnishing.tableRegard(value))
+    }
+    if (action === "furnishing-upbearing" && this.furnishing.tableStation === "table") {
+      if (this.furnishing.tableUp) {
+        this.furnishing.tableRegard("table")
+        this.model.view = this.furnishing.tablePrior
+        this.furnishing.tablePrior = null
+      } else {
+        const view = this.model.view
+        this.furnishing.tablePrior = {...view, center: view.center.clone()}
+        this.viewFrom(...this.furnishing.tableRegard("table", true))
+      }
+    }
+    if (action === "furnishing-gauge" && this.furnishing.gauge) this.furnishing.gaugeAction(value)
+    if (action === "furnishing-pivot") {
+      const [table, direction] = value.split(":")
+      this.furnishing.pivot(table, Number(direction))
+    }
+    if (action === "furnishing-side") this.furnishing.reciprocal()
+    if (action === "furnishing-support") this.furnishing.appointSupport()
+    if (action === "furnishing-pedal") this.furnishing.pedal(this.furnishing.pressed ? "release" : "press")
+    if (action === "furnishing-cancel") this.furnishing.pedal("cancel")
+    this.renderArchitecture()
+  }
+
+  furnishingPedal(event, button) {
+    if (this.furnishing?.source.mode !== "pedal") return
+    if (event.type === "pointerdown" && event.isPrimary && event.button === 0 && this.furnishingPress == null) {
+      this.furnishingPress = event.pointerId
+      button.setPointerCapture(event.pointerId)
+      this.furnishing.pedal("press")
+    } else if (this.furnishingPress === event.pointerId) {
+      this.furnishingPress = null
+      if (event.type === "pointerup") {
+        if (this.furnishing.pressed) this.furnishing.pedal("release")
+      } else this.furnishing.pedal("cancel")
+    } else return
+    this.renderArchitecture()
+  }
+
+  cancelFurnishingPedal() {
+    if (this.furnishing?.source.mode !== "pedal") return
+    const button = this.element("furnishing-pedal")
+    const pointer = this.furnishingPress
+    this.furnishingPress = null
+    if (pointer != null && button.hasPointerCapture(pointer)) button.releasePointerCapture(pointer)
+    if (this.furnishing.pressed) {
+      this.furnishing.pedal("cancel")
+      this.renderArchitecture()
+    }
+  }
+
+  closeFurnishing(focus = true, all = false) {
+    this.furnishingRequest = null
+    if (!this.furnishing) return
+    this.cancelFurnishingPedal()
+    let prior
+    do {
+      prior = this.furnishingHistory.pop()
+      this.furnishing.destroy()
+      this.furnishing = prior.previous
+    } while (all && this.furnishing)
+    if (this.furnishing) this.furnishing.group.visible = true
+    else this.architecture.group.visible = true
+    this.model.view = prior.view
+    delete this.aperture.dataset.furnishingReading
+    this.renderArchitecture()
+    if (focus && prior.context === this.context && prior.focus?.isConnected) prior.focus.focus({preventScroll: true})
+  }
+
+  escapeFurnishing() {
+    if (this.furnishingRequest) {
+      this.furnishingRequest = null
+      return true
+    }
+    if (this.furnishingPress != null) {
+      this.cancelFurnishingPedal()
+      return true
+    }
+    if (!this.furnishing) return false
+    this.closeFurnishing()
+    return true
+  }
+
+  regardSeat(action, value) {
+    const architecture = this.architecture
+    if (architecture.section !== "diorama" || !architecture.seat) return
+    if (action === "seat-return") {
+      architecture.seatReading = architecture.seatRefusal = null
+      if (architecture.seatPrior) this.model.view = architecture.seatPrior
+      architecture.seatPrior = null
+      this.seatRequest = null
+      architecture.draw()
+      this.renderArchitecture()
+      return
+    }
+
+    const receiver = architecture.source.seat_back.receivers[Number(value)]
+    const request = this.seatRequest = Symbol()
+    const context = this.context
+    const view = {...this.model.view, center: this.model.view.center.clone()}
+    this.sendPreference("at-rest-seat-back", {address: receiver.key}, reply => {
+      if (this.seatRequest !== request || this.context !== context || this.architecture !== architecture ||
+          architecture.section !== "diorama" || !architecture.seat) return
+      architecture.seatRefusal = reply.refusal ?? null
+      if (reply.source) {
+        architecture.seatPrior ??= view
+        architecture.seatReading = reply.source
+      }
+      architecture.draw()
+      this.renderArchitecture()
+    })
+  }
+
+  purchaseOnOn(event) {
+    const architecture = this.architecture
+    if (this.furnishing || architecture?.section !== "on-on" || architecture.closure) return false
+    const drag = this.onOnDrag
+    if (event.type === "pointerdown") {
+      if (!event.isPrimary || event.button !== 0 || event.target !== this.canvas ||
+          drag || this.onOnRequest) return false
+      const [from, toward] = architecture.source.on_on.bar.endpoints.map(vector)
+      const bounds = this.canvas.getBoundingClientRect()
+      const ndc = new THREE.Vector2(2 * (event.clientX - bounds.left) / bounds.width - 1,
+        1 - 2 * (event.clientY - bounds.top) / bounds.height)
+      this.ray.setFromCamera(ndc, this.camera)
+      const contact = new THREE.Vector3()
+      this.ray.ray.distanceSqToSegment(from, toward, undefined, contact)
+      const hit = contact.clone().project(this.camera)
+      if (Math.hypot((hit.x - ndc.x) * bounds.width / 2, (hit.y - ndc.y) * bounds.height / 2) > 12)
+        return false
+      from.project(this.camera)
+      toward.project(this.camera)
+      const axis = new THREE.Vector2((toward.x - from.x) * bounds.width / 2,
+        (from.y - toward.y) * bounds.height / 2)
+      const span = axis.length()
+      if (span < 16) return false
+      const station = architecture.onOn?.station ?? architecture.source.on_on.station
+      this.onOnDrag = {id: event.pointerId, start: [event.clientX, event.clientY],
+        axis: axis.normalize(), span, point: architecture.onOn?.contact ?? contact.toArray(),
+        station, current: station}
+      this.aperture.setPointerCapture(event.pointerId)
+      return true
+    }
+    if (drag?.id !== event.pointerId) return false
+    if (event.type === "pointermove") {
+      const displacement = new THREE.Vector2(event.clientX - drag.start[0], event.clientY - drag.start[1])
+      drag.current = drag.station + Math.round(displacement.dot(drag.axis) * 6 / drag.span)
+      const [left, right] = architecture.source.on_on.bar.endpoints.map(vector)
+      const fraction = Math.min(1, Math.max(0, .5 + drag.current / 6))
+      architecture.onOnPreview = left.lerp(right, fraction).toArray()
+      architecture.draw()
+      this.invalidate()
+    } else {
+      this.cancelOnOnDrag()
+      if (event.type === "pointerup" && drag.current !== drag.station) this.moveOnOn(drag.current, drag.point)
+    }
+    return true
+  }
+
+  cancelOnOnDrag() {
+    const drag = this.onOnDrag
+    if (!drag) return
+    this.onOnDrag = null
+    if (this.aperture.hasPointerCapture(drag.id)) this.aperture.releasePointerCapture(drag.id)
+    this.architecture.onOnPreview = null
+    this.architecture.draw()
+    this.invalidate()
+  }
+
+  moveOnOn(station, point) {
+    if (this.onOnRequest || this.architecture?.section !== "on-on") return
+    const {bar} = this.architecture.source.on_on
+    const input = {station, point, source: bar.source, side: this.architecture.side}
+    if (this.onOnToken) this.requestOnOn("move", input)
+    else this.requestOnOn("begin", {}, () => this.requestOnOn("move", input))
+  }
+
+  requestOnOn(operation, data = {}, then) {
+    if (this.onOnRequest) return
+    const architecture = this.architecture
+    const request = this.onOnRequest = Symbol()
+    const context = this.context
+    const view = operation === "move" && !architecture.onOn ?
+      {...this.model.view, center: this.model.view.center.clone()} : null
+    this.sendPreference("at-rest-on-on", {operation, token: this.onOnToken, ...data}, reply => {
+      if (this.onOnRequest !== request) return
+      this.onOnRequest = null
+      if (this.context !== context || this.architecture !== architecture || architecture.section !== "on-on") return
+      if (reply.token) this.onOnToken = reply.token
+      architecture.onOnRefusal = reply.refusal ?? null
+      architecture.scan = reply.scan ?? null
+      if (reply.reading) {
+        this.onOnPrior ??= view
+        architecture.onOn = reply.reading
+      }
+      if (reply.closure) {
+        const opening = !architecture.closure
+        const priorClosure = architecture.closure
+        architecture.closure = reply.closure
+        if (opening) {
+          const [x, y, z] = reply.closure.fit.a
+          this.viewFrom([x + .55, y + .4, z + .65], [x, y, z])
+        }
+        this.regardClosure(priorClosure, reply.closure)
+      }
+      if (reply.returned) {
+        this.model.view = this.onOnPrior ?? this.model.view
+        this.onOnPrior = null
+        this.closureViewPrior = null
+        architecture.onOn = null
+        architecture.closure = null
+      }
+      if (reply.selectioning) this.sounding.selection(reply.selectioning)
+      architecture.draw()
+      this.renderArchitecture()
+      if (reply.token) then?.()
+    })
+  }
+
+  regardClosure(previous, closure) {
+    if (previous?.facet_direction === closure.facet_direction && previous?.body_regard === closure.body_regard) return
+    if (closure.facet_direction) {
+      const {origin, hit} = closure.facets[closure.facet_direction]
+      const prior = this.viewFrom(origin, hit.point)
+      this.closureViewPrior ??= prior
+    } else if (closure.body_regard) {
+      const center = closure.encompassing.body.sacral
+      const eye = vector(center).add(new THREE.Vector3(1.7, 1.15, 2.1)).toArray()
+      const prior = this.viewFrom(eye, center)
+      this.closureViewPrior ??= prior
+    } else if (this.closureViewPrior) {
+      this.model.view = this.closureViewPrior
+      this.closureViewPrior = null
+    }
+  }
+
+  resetOnOn() {
+    this.cancelOnOnDrag()
+    if (this.onOnToken) this.sendPreference("at-rest-on-on", {operation: "return", token: this.onOnToken}, () => {})
+    this.onOnRequest = null
+    this.onOnToken = null
+    this.onOnPrior = null
+    this.closureViewPrior = null
+    this.architecture.onOn = null
+    this.architecture.onOnRefusal = null
+    this.architecture.closure = null
+    this.architecture.scan = null
+  }
+
+  renderArchitecture(redraw = true) {
+    const reading = this.architecture.read()
+    const furnishing = this.furnishing?.read()
+    this.aperture.dataset.architectureReading = JSON.stringify(reading)
+    if (furnishing) this.aperture.dataset.furnishingReading = JSON.stringify(furnishing)
+    const panel = this.element("architecture")
+    for (const tools of panel.querySelectorAll("[data-architecture-tools]"))
+      tools.hidden = tools.dataset.architectureTools !== reading.mode
+    for (const tools of panel.querySelectorAll("[data-architecture-section]"))
+      tools.hidden = tools.dataset.architectureSection !== (furnishing ? "furnishing" : reading.section)
+    this.element("furnishing-tables").hidden = furnishing?.mode !== "tables"
+    this.element("furnishing-pedal-tools").hidden = furnishing?.mode !== "pedal"
+    this.element("furnishing-gauge").hidden = furnishing?.mode !== "gauge"
+    const previous = this.furnishingHistory.at(-1)?.previous?.source.mode
+    const priorLabel = {toy: "Rail THREE", tables: "Table Regards", pedal: "PRETEND Pedal", gauge: "prior Gauge"}[previous]
+    const returnLabel = priorLabel ?? (reading.seat ? "Seat-back" : "held Regarding")
+    this.element("toy-return").textContent = `Return to ${returnLabel}`
+    if (furnishing?.mode === "tables") {
+      panel.querySelector('[data-architecture="furnishing-side"]').setAttribute("aria-pressed", String(furnishing.side === "B"))
+      const stages = ["door", "four", "within", "table"]
+      for (const choice of panel.querySelectorAll('[data-architecture="furnishing-table-course"]')) {
+        choice.disabled = choice.dataset.value !== stages[stages.indexOf(furnishing.tableStation) + 1]
+        choice.setAttribute("aria-pressed", String(choice.dataset.value === furnishing.tableStation))
+      }
+      const up = panel.querySelector('[data-architecture="furnishing-upbearing"]')
+      up.disabled = furnishing.tableStation !== "table"
+      up.textContent = furnishing.tableUp ? "Return to preceding Table Regard" : "45° UP TOWARD right"
+      this.element("table-course-reading").textContent = furnishing.tableUp ?
+        "Four underside support marks and XT WEDGING. Named contact and load path remain open." : ""
+    }
+    if (furnishing?.mode === "pedal") {
+      const pedal = this.element("furnishing-pedal")
+      pedal.setAttribute("aria-pressed", String(furnishing.pressed))
+      pedal.textContent = furnishing.pressed ? "Release PRETEND Pedal" : "Press PRETEND Pedal"
+      this.element("furnishing-foot").setAttribute("aria-pressed", String(furnishing.support))
+    }
+    for (const choice of panel.querySelectorAll("[data-architecture=bellows-hold]"))
+      choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.hold))
+    for (const station of panel.querySelectorAll("[data-architecture=bellows-station]"))
+      station.disabled = reading.hold === "through"
+    for (const receiver of panel.querySelectorAll("[data-architecture=bellows-receiver]"))
+      receiver.disabled = reading.hold === "toward"
+    if (reading.mode === "civic") {
+      panel.querySelector('[data-architecture="civic-ribbon"]').disabled = !reading.cob?.ribbon_ready
+      panel.querySelector('[data-architecture="elect-draft"]').disabled = !reading.eligible || !reading.draft?.trim()
+      if (reading.section === "gallery" && this.element("gallery-draft").value !== reading.draft)
+        this.element("gallery-draft").value = reading.draft
+    }
+    if (reading.mode === "framing") {
+      this.element("seat-receivers").hidden = !reading.seat || !this.context?.native_iii.receipt
+      for (const choice of panel.querySelectorAll('[data-architecture="seat-receiver"]')) {
+        const receiver = reading.seat?.receivers[Number(choice.dataset.value)]
+        choice.setAttribute("aria-pressed", String(Boolean(receiver && reading.seat.pocket === receiver.key)))
+      }
+      panel.querySelector('[data-architecture="seat-return"]').disabled = !this.architecture.seatReading
+      this.element("on-on-return").disabled = !reading.readback
+      this.element("on-on-scan").disabled = !reading.readback
+      this.element("on-on-scan-reading").hidden = !reading.scan
+      this.element("on-on-scan-reading").textContent = reading.scan ? `${reading.scan.source}. ${reading.scan.refusal}` : ""
+      if (reading.section === "on-on") {
+        this.renderClosure(reading)
+        const {bar, eye, light, half, piton} = reading.instrument
+        const hit = sight => sight.hit ? `${sight.hit.inside ? "within face" : "outside face"} ` +
+          `at ${formatValue(sight.hit.point)} · t ${formatValue(sight.hit.parameter)}` : "parallel"
+        const receivers = reading.readback?.receivers.map(receiver =>
+          `${receiver.office} ${receiver.finite ? "finite hit" : "finite refusal"} at ${receiver.source}`)
+        this.element("on-on-detail").textContent = `${bar.source}. Eye ${hit(eye)}. ` +
+          `Projectioning Light ${hit(light)}. Table HALF ${half.extent}. ` +
+          (receivers ? `${receivers.join(". ")}. Mounted passage held. ` : "") +
+          `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal}`
+      }
+      const list = this.element("framing-history")
+      const seventhReading = this.element("seventh-reading")
+      const seventh = reading.seventh
+      seventhReading.hidden = !seventh
+      seventhReading.textContent = seventh ?
+        `CUBICAL elevation ${seventh.cubical.elevation.toFixed(8)}° · View ${reading.side} · ` +
+        `ZERO ${seventh.zero.qualified ? "registered" : "refused"} · ` +
+        `SEVENTH material remainder ${seventh.remainder.available.toFixed(9)}` : ""
+      this.element("coiling-alternatives").hidden = reading.condition !== "unclasped"
+      panel.querySelector('[data-architecture="successor-floor"]').disabled = !reading.ceiling?.prepared || !reading.preparedCount
+      for (const choice of panel.querySelectorAll("[data-architecture=successor-pocket]"))
+        choice.setAttribute("aria-pressed", String(Boolean(reading.pockets?.[Number(choice.dataset.value)]?.elected)))
+      for (const choice of panel.querySelectorAll("[data-architecture=successor-office]"))
+        choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.electedOffice))
+      this.element("ceiling-fashioning").hidden = reading.electedOffice !== "nextApproachingCeiling"
+      this.element("ceiling-reading").textContent = this.architecture.ceilingRefusal ??
+        (reading.prospect ? `Held Stringing · ${reading.prospect.section.road}. Mounted Closure and same-Door entry remain open.` : "")
+      for (const control of panel.querySelectorAll("[data-architecture=coiling-shift]"))
+        control.disabled = control.dataset.value.startsWith(`${reading.hold}:`)
+      const draftInput = this.element("native-string")
+      const draft = reading.material
+      if (draft && draftInput.dataset.readRevision !== draft.draft_revision) {
+        draftInput.value = draft.draft
+        draftInput.dataset.readRevision = draft.draft_revision
+      }
+      draftInput.disabled = !draft?.eligible
+      const sourceReading = this.element("native-string-source")
+      const source = draft?.elected_source ?? draft?.draft_source
+      sourceReading.hidden = !source
+      sourceReading.textContent = source ? `${source.label} · ${source.revision}` : ""
+      panel.querySelector('[data-architecture="stringing-save"]').disabled = !draft?.eligible
+      list.hidden = !reading.corner || !reading.chronology?.length
+      list.replaceChildren(...(reading.chronology ?? []).slice().reverse().map(entry => {
+        const row = document.createElement("li")
+        row.textContent = `TURN ${entry.turn} · ${entry.source ?? "signed source"}`
+        return row
+      }))
+    }
+    panel.querySelector('[data-architecture="return"]').hidden = false
+    panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
+    this.element("architecture-status").hidden = false
+    const status = furnishing?.status ?? reading.status
+    if (this.element("architecture-status").textContent !== status)
+      this.element("architecture-status").textContent = status
+    if (redraw) this.invalidate()
+  }
+
+  renderClosure(reading) {
+    const closure = reading.closure
+    const tools = this.element("closure-tools")
+    tools.hidden = !closure
+    this.element("open-closure").disabled = !reading.readback || Boolean(closure)
+    this.element("on-on-back").disabled = Boolean(closure)
+    this.element("on-on-ahead").disabled = Boolean(closure)
+    if (!closure) return
+
+    for (const button of tools.querySelectorAll('[data-architecture="closure-hold"]')) {
+      button.disabled = closure.reclasp
+      button.setAttribute("aria-pressed", String(button.dataset.value === closure.hold))
+    }
+    for (const button of tools.querySelectorAll('[data-architecture="closure-shift"]'))
+      button.disabled = closure.reclasp || button.dataset.value.startsWith(`${closure.hold}:`)
+    tools.querySelector('[data-architecture="closure-reclasp"]').disabled = closure.reclasp
+    tools.querySelector('[data-architecture="closure-half"]').disabled = !closure.selected || closure.half === 2
+    for (const button of tools.querySelectorAll('[data-architecture="closure-arrange"]'))
+      button.setAttribute("aria-pressed", String(button.dataset.value === closure.arrangement))
+    for (const button of tools.querySelectorAll('[data-architecture="closure-facet"]'))
+      button.disabled = !closure.sequence
+    for (const button of tools.querySelectorAll('[data-architecture="closure-head"]')) {
+      button.hidden = !closure.body_regard
+      button.setAttribute("aria-pressed", String(Number(button.dataset.value) === closure.head_turn))
+    }
+    tools.querySelector('[data-architecture="closure-body"]').setAttribute("aria-pressed", String(closure.body_regard))
+    const sequence = closure.sequence
+    const body = closure.encompassing.body
+    const neighbour = sequence?.trial_neighbour
+    this.element("closure-sequence").textContent = closure.body_regard ?
+      `Seat Cushion and Windbag · issued extent FOR OUT-Reading ${formatValue(body.issued_extent)} · ` +
+        `retained Road ${formatValue(body.remaining_road)}. Mounted pressure transfer remains open.` :
+      closure.facet_direction ?
+      "Reciprocal finite facet comparison. Displaced incidence refuses. Occupied passage remains open." :
+      sequence ? `Standing ${sequence.standing.address} · HALF ${formatValue(sequence.standing.interval)}. ` +
+        `THROUGHBY ${sequence.incoming.address} · HALF ${formatValue(sequence.incoming.interval)}. ` +
+        `Trial swept bounds separate from ${sequence.sweep.nearest_stock.id} by ${formatValue(sequence.sweep.nearest_stock.bound_separation)}. ` +
+        (neighbour.translation_clear ? "Prepared neighbour clear of this translation. " :
+          `Prepared neighbour contacts over ${formatValue(neighbour.contact_interval)}. `) +
+        "The installed Standing pose remains open." : ""
+    const carrier = closure.fit.carriers[closure.selected]
+    const letterControl = this.element("closure-letter")
+    const {letters, road, inscriptions, inherited_entry: entry} = closure.encompassing
+    if (letterControl.dataset.registration !== road.registration) {
+      letterControl.dataset.registration = road.registration
+      letterControl.replaceChildren(...letters.map(letter => {
+        const option = document.createElement("option")
+        option.value = letter.index
+        option.textContent = `${letter.word} · ${letter.letter}${letter.index}`
+        return option
+      }))
+    }
+    letterControl.value = closure.letter
+    const letter = letters.find(item => item.index === closure.letter)
+    const side = closure.side.toLowerCase()
+    this.element("closure-letter-reading").textContent = `${letter.id} · ${road.identity} · ${closure.side} ` +
+      `Toes ${formatValue(letter.toes[side])} · glyph ${formatValue(letter.glyph[side])}. ` +
+      `Projected glyph ${formatValue(letter.projected_glyph)}. ${inscriptions.join(" · ")}. ` +
+      (entry.prepared ? `Native entry prepared · ${entry.stage}.` : entry.refusal)
+    const stations = closure.relations.map(at => at.index).join(" → ")
+    const light = closure.light.crossing
+    const boundary = closure.receiving_boundary
+    const fixedLight = boundary.light.incidence
+    const passage = boundary.passage
+    const stock = passage.support.stock_candidates[0]
+    const mouthReading = !fixedLight ? "parallel to the trial mouth" :
+      fixedLight.parameter <= 0 ? "meets the trial mouth plane behind its origin" :
+        !fixedLight.inside ? "passes outside the finite trial mouth" :
+          "reaches the finite trial mouth"
+    this.element("closure-reading").textContent = `FROM HERE ${formatValue(closure.from_here)}. ` +
+      `Native relations ${stations}. ${closure.reclasp ? "RE-CLASPING prepared." : `Holding ${closure.hold.toUpperCase()}.`} ` +
+      (carrier ? `Centered trial ${carrier.address} clears with margins ${formatValue(carrier.margins)}. ` : "Both occupied trial sections share this inlet. ") +
+      `HALF ${closure.half} · local ${formatValue(closure.light.local_height)}. ` +
+      `Light ${light?.parameter < 0 ? "reaches the Crossing plane behind its origin" : "awaits a qualified forward receiver"}. ` +
+      `${boundary.door.id} · Acquired Ceiling and Approaching Flooring separation ${formatValue(boundary.shared.separation)}. ` +
+      `Independent Light ${mouthReading}. ` +
+      `Nearest named stock ${closure.fit.nearest_stock.id} · bounds separation ${formatValue(closure.fit.nearest_stock.bound_separation)}. ` +
+      `Surveyed threshold to inlet rise ${formatValue(passage.survey.inlet_rise)}. ` +
+      `Collar support candidate ${stock.id} · bound separation ${formatValue(stock.bound_separation)}. ` +
+      "Same-Door mount and successor receipt remain open."
+  }
+
+  closeArchitecture(restorePresentation = true) {
+    this.architectureRequest = null
+    if (!this.architecture) return
+    this.closeFurnishing(false, true)
+    if (this.architecture.section === "on-on") this.resetOnOn()
+    const group = this.architecture.group
+    group.removeFromParent()
+    discard(group)
+    this.architecture = null
+    const prior = this.architecturePrior
+    this.architecturePrior = null
+    if (restorePresentation && prior.theatre !== "machine") this.showTheatre(prior.theatre)
+    if (prior.ninth) this.ninthInscription.mesh.visible = true
+    if (prior.ribbon && this.ribbonPreview) this.ribbonPreview.group.visible = true
+    this.model.view = prior.view
+    const panel = this.element("architecture")
+    for (const tools of panel.querySelectorAll("[data-architecture-tools]")) tools.hidden = true
+    panel.querySelector('[data-architecture="return"]').hidden = true
+    this.element("architecture-status").hidden = true
+    delete this.aperture.dataset.architectureReading
+    this.invalidate()
+  }
+
+  closeRibbon(restorePresentation = true) {
+    if (!this.ribbonPreview) return
+    this.cancelRibbonPurchase()
+    this.ribbonPreview.destroy()
+    this.ribbonPreview = null
+    this.lastRibbonPurchase = null
+    this.ribbonOpticalView = null
+    const prior = this.ribbonPrior
+    this.ribbonPrior = null
+    if (restorePresentation && prior.theatre !== "machine") this.showTheatre(prior.theatre)
+    if (prior.ninth) this.ninthInscription.mesh.visible = true
+    this.model.view = prior.view
+    const panel = this.element("ribbon")
+    panel.querySelector('[data-ribbon="prepare"]').disabled = !this.context?.ribbon_available
+    this.element("ribbon-controls").hidden = true
+    this.element("ribbon-status").textContent = "Returned to the prior Bearing and exact native Standing."
+    delete this.aperture.dataset.ribbonPreview
+    delete this.aperture.dataset.ribbonReading
+    this.invalidate()
+  }
+
+  purchaseRibbon(event) {
+    const preview = this.ribbonPreview
+    if (!preview) return false
+    const drag = this.ribbonDrag
+    if (event.type === "pointerdown" && event.target === this.canvas && event.isPrimary && event.button === 0 && !drag) {
+      const purchase = preview.purchase(event, this.canvas, this.camera)
+      if (!purchase) return false
+      this.ribbonDrag = {id: event.pointerId, ...purchase}
+      this.lastRibbonPurchase = this.ribbonDrag
+      this.aperture.setPointerCapture(event.pointerId)
+    } else if (drag?.id !== event.pointerId) return false
+    else if (event.type === "pointermove") preview.drag(drag, event, this.canvas, this.camera)
+    else if (event.type === "pointerup") this.ribbonDrag = null
+    else this.cancelRibbonPurchase()
+    this.renderRibbon()
+    return true
+  }
+
+  cancelRibbonPurchase() {
+    if (!this.ribbonDrag) return
+    const {id, previous} = this.ribbonDrag
+    this.ribbonDrag = null
+    this.lastRibbonPurchase = null
+    this.ribbonPreview.move(previous[0])
+    if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    this.renderRibbon()
+  }
+
+  renderRibbon() {
+    const preview = this.ribbonPreview
+    const reading = preview.reading(this.lastRibbonPurchase)
+    const panel = this.element("ribbon")
+    panel.querySelector('[data-ribbon="optics"]').setAttribute("aria-pressed", String(preview.optics.visible))
+    panel.querySelector('[data-ribbon="raised"]').setAttribute("aria-pressed", String(reading.raised))
+    for (const direction of ["draw", "push"])
+      panel.querySelector(`[data-ribbon="${direction}"]`).disabled = reading.raised
+    this.aperture.dataset.ribbonReading = JSON.stringify(reading)
+    this.element("ribbon-reading").textContent =
+      `${reading.phase} · signed bounds ${reading.limits.map(x => x.toFixed(3)).join(" / ")} · ` +
+      `developed ${reading.developed.toFixed(6)} · chord ${reading.chord.toFixed(6)} · ` +
+      `axial ${reading.axial.toFixed(6)} · projected ${reading.projected.toFixed(6)}.`
+    this.element("ribbon-status").textContent = reading.raised
+      ? `Raised RIBBON refused · Monitor ${reading.stock["cb:monitor"].toFixed(9)} · Glass ${reading.stock["cb:glass"].toFixed(9)}.`
+      : preview.optics.visible
+        ? `Neutral Eye hits ONE and misses TWO. Aimed Eye hits TWO and misses ONE. The independent Light goes to the Slate. ` +
+          `Trial lip margin ${Math.min(...preview.source.lip.comparisonMargins.flat()).toFixed(6)}. Mounted lip remains open.`
+        : "Detached RIBBON and prepared T · width .36 · comparison thickness .02 · TURN 0. Drag the ribbon or T to take Purchase."
+    this.invalidate()
+  }
+
+  toggleCobBearing() {
+    if (this.bearingView) {
+      this.restoreBearing()
+      return
+    }
+    const [from,toward] = this.things.get("pointingable").registration.optical_comparison
+    this.bearingView = this.viewFrom(from,toward)
+    this.aperture.dataset.outBearing = "bodily-cob"
+    this.element("cob-bearing").textContent = "Return to prior Bearing"
+    this.invalidate()
+  }
+
+  viewFrom(eye, center) {
+    const view = this.model.view
+    const original = {...view, center:view.center.clone()}
+    view.center.copy(vector(center))
+    const sight = vector(eye).sub(view.center)
+    view.range = sight.length()
+    view.zoom = 1
+    view.yaw = Math.atan2(sight.x,sight.z)
+    view.elevation = Math.asin(sight.y/view.range)
+    return original
+  }
+
+  showTheatre(mode) {
+    if (!this.theatre) return
+    if (mode !== "machine") this.closeArchitecture(false)
+    if (mode !== "machine") this.closeRibbon(false)
+    if (mode !== "machine" && this.ninthInscription?.mesh.visible) this.closeNinthInscription()
+    if (mode === "machine" && this.theatreView) {
+      this.model.view = this.theatreView
+      this.theatreView = null
+    } else if (mode !== "machine" && !this.theatreView) {
+      this.theatreView = {...this.model.view, center: this.model.view.center.clone()}
+      const initial = this.model.initial
+      this.model.view = {...initial, center:initial.center.clone()}
+    }
+    if (mode === "through-ninth") {
+      const perch = this.things.get("ninth-perch").registration.perch
+      this.viewFrom(perch.optics.eye.from, perch.optics.eye.toward)
+    } else if (mode !== "machine" && this.theatreMode === "through-ninth") {
+      const initial = this.model.initial
+      this.model.view = {...initial,center:initial.center.clone()}
+    }
+    this.theatreMode = mode
+    this.theatre.show(mode)
+    this.stageLight.visible = mode === "machine"
+    for (const drawing of [this.nativeCross,this.comparisonMesh]) {
+      if (drawing) drawing.visible = mode === "machine"
+    }
+    this.aperture.dataset.theatre = mode
+    for (const button of this.element("theatre").querySelectorAll("[data-theatre]"))
+      button.setAttribute("aria-pressed", String(button.dataset.theatre === mode))
+    const reading = this.element("theatre-status")
+    reading.hidden = mode === "machine"
+    reading.textContent = {
+      empty: "8 × 8 × 8 Snailhouse · FOUR FROM HERE · FOUR OVER ACROSS",
+      cutaway: this.data.theatre.cutaway.refusal,
+      "through-ninth": "Seated Eye through the mounted NINTH to the signed EIGHTH target.",
+      contraption: "6 × 6 × 6 Contraptioning geometry within the Snailhouse",
+      gallery: "Eight opening slices and the surveyed Doors. Fitted receivers have their own qualification.",
+      bellows: "Signed Bellows section at the retained CAB. Outer-rim mounting remains open."
+    }[mode] ?? ""
+    this.updateSelection()
+  }
+
+  nativeAction(action, data = {}) {
+    this.closeArchitecture()
+    if (action === "return") {
+      if (this.nativeView) {
+        this.model.view = this.nativeView
+        this.nativeView = null
+        this.invalidate()
+      } else this.act("return")
+      return
+    }
+    const params = {action, ...data}
+    if (action === "touch" && !this.nativeView)
+      this.nativeView = {...this.model.view, center: this.model.view.center.clone()}
+    if (action === "pocket") params.address = [0, 0]
+    if (action === "confirm") Object.assign(params, {token: this.native.token, face: "A"})
+    this.sendPreference("at-rest-native-iii", params, reply => {
+      if (reply.context) this.acceptReply({context:reply.context})
+      if (reply.refusal) this.element("native-status").textContent = reply.refusal
+    })
+  }
+
+  renderNative() {
+    const native = this.native
+    const panel = this.element("native-iii")
+    const rooming = native.phase === "rooming"
+    const within = native.phase === "within" || rooming
+    const selectedDoor = this.selected?.startsWith("ROOMING/")
+    const ordinal = selectedDoor && Number(this.selected.split("/")[1])
+    const visible = {touch: native.phase === "rest" && this.context?.standing.identity !== "return_required",
+      door: within && selectedDoor,
+      pocket: rooming && !native.token, lock: rooming && Boolean(native.prospect) && !native.token,
+      "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
+      unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
+      return: native.phase !== "rest"}
+    this.element("native-doors").hidden = !within
+    for (const button of panel.querySelectorAll("[data-native-door]"))
+      button.setAttribute("aria-pressed", String(button.dataset.nativeDoor === this.selected))
+    for (const button of panel.querySelectorAll("[data-native-iii]")) {
+      button.hidden = !visible[button.dataset.nativeIii]
+      if (button.dataset.nativeIii === "door" && ordinal) button.textContent = `Open ROOMING ${ordinal}`
+    }
+    const doorOrdinal = Number(native.door?.id.split("/")[1])
+    const notes = {
+      rest: "AT REST",
+      seated: "POOF · Draw the signed SWIRL in the aperture.",
+      within: "FROM WITHIN · Elect a Gallery Door.",
+      rooming: native.token ? `ROOMING ${doorOrdinal} · HERE Square open · Cross locked for Confirmationing.` :
+        native.prospect ? `ROOMING ${doorOrdinal} · Cross unlocked toward Pocketing 1.` :
+          `ROOMING ${doorOrdinal} · ${native.door?.floorSource}. The fitted passage remains open.`,
+      confirmed: `ROOMING 1 · Pocketing 1 confirmed · signed occasion ${native.receipt?.sequence}.`,
+      return: "Return to the signed Groundward Standing."
+    }
+    this.element("native-status").textContent = notes[native.phase]
+    panel.dataset.phase = native.phase
+    panel.dataset.hereOpen = String(Boolean(native.token))
+    this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
+  }
+
+  renderNativeCross(table) {
+    if (!this.scene) return
+    const key = table ? JSON.stringify(table.table) : null
+    if (key === this.nativeCrossKey) return
+    this.nativeCrossKey = key
+    if (this.nativeCross) {
+      this.scene.remove(this.nativeCross)
+      for (const part of this.nativeCross.children) {
+        part.geometry.dispose()
+        part.material.dispose()
+      }
+      this.nativeCross = null
+    }
+    if (table) {
+      const [x, y, z] = table.table
+      const mark = 0.09
+      this.nativeCross = new THREE.Group()
+      this.nativeCross.add(line(table.tablePath, 0x93c9ba, 1.2),
+        line([[x - mark, y, z], [x + mark, y, z]], accent, 3),
+        line([[x, y, z - mark], [x, y, z + mark]], accent, 3))
+      this.scene.add(this.nativeCross)
+    }
+    this.invalidate()
+  }
+
+  renderRehearsal() {
+    const {phase, door, lock, reading} = this.rehearsal
+    for (const button of this.element("coming-aboard").querySelectorAll("[data-rehearsal]")) {
+      const visible = {touch: phase === "rest", swirl: phase === "seated", door: phase === "within",
+        lock: phase === "within" && Boolean(door), confirm: Boolean(lock), reset: phase !== "rest"}
+      button.hidden = !visible[button.dataset.rehearsal]
+    }
+    const status = {
+      rest: "Read-only rehearsal · AT REST",
+      seated: "Rehearsal POOF · Draw the signed SWIRL in the aperture, or replay it.",
+      within: lock ? "Rehearsal LOCK · ROOMING 1 · Pocketing 1" :
+        door ? `Surveyed Door 1 · ${door.floorSource}. Mounted passage remains open.` :
+          "Rehearsal FROM WITHIN · Regard a Gallery Door.",
+      confirmed: `Rehearsal Confirmationing · ROOMING 1 · Pocketing 1 · ${reading?.pocket ?? ""}`
+    }
+    this.element("coming-aboard").dataset.phase = phase
+    this.element("rehearsal-status").textContent = status[phase]
+  }
+
+  rehearseGesture(event) {
+    const {pointerId: id, type} = event
+    const contact = this.rehearsalContact
+    const native = this.native.phase === "seated" && this.element("native-iii").open
+    const rehearsal = this.rehearsal.phase === "seated" && this.element("coming-aboard").open
+    if (!contact && !(type === "pointerdown" && event.isPrimary && event.button === 0 &&
+        event.target === this.canvas && (native || rehearsal))) return false
+    if (contact && id !== contact.id) return true
+    const rect = this.canvas.getBoundingClientRect()
+    const sample = [550 * (event.clientX - rect.left) / rect.width, 544 * (event.clientY - rect.top) / rect.height]
+    if (type === "pointerdown") {
+      this.rehearsalContact = {id, native, samples: [sample], yaw: this.model.view.yaw, radians: 0}
+      this.aperture.setPointerCapture(id)
+      this.canvas.focus({preventScroll:true})
+    } else if (type === "pointermove") {
+      if (contact.samples.length < 95) {
+        const [x, y] = contact.samples.at(-1)
+        const from = [x - 275, y - 272]
+        const to = [sample[0] - 275, sample[1] - 272]
+        contact.radians += Math.atan2(from[0] * to[1] - from[1] * to[0],
+          from[0] * to[0] + from[1] * to[1])
+        contact.samples.push(sample)
+        this.model.view.yaw = contact.yaw + THREE.MathUtils.clamp(contact.radians / 8, -0.6, 0.6)
+        this.invalidate()
+      }
+    } else {
+      if (type === "pointerup") {
+        contact.samples.push(sample)
+        if (contact.native) this.nativeAction("swirl", {samples: contact.samples})
+        else this.rehearse("swirl", {samples: contact.samples})
+      }
+      this.cancelRehearsalGesture()
+    }
+    return true
+  }
+
+  cancelRehearsalGesture() {
+    const contact = this.rehearsalContact
+    if (!contact) return
+    this.rehearsalContact = null
+    this.model.view.yaw = contact.yaw
+    if (this.aperture.hasPointerCapture(contact.id)) this.aperture.releasePointerCapture(contact.id)
+    this.invalidate()
+  }
+
+  toggleBearing(address) {
+    if (this.bearingView) {
+      this.restoreBearing()
+      return
+    }
+    const thing = this.things.get(address)
+    const {perch, pinning, out_bearing: out} = thing?.registration ?? {}
+    if (!this.camera || address !== this.context?.selected?.id) return
+    if (perch) {
+      const view = this.model.view
+      this.bearingView = {...view, center: view.center.clone()}
+      view.center.copy(vector(perch.origin))
+      const sight = vector(perch.groundward.eye).sub(view.center)
+      view.range = sight.length()
+      view.zoom = 1
+      view.yaw = Math.atan2(sight.x, sight.z)
+      view.elevation = Math.asin(sight.y / view.range)
+      this.aperture.dataset.outBearing = address
+      this.element("out-bearing").textContent = "Return to prior Bearing"
+      this.invalidate()
+      return
+    }
+    if (!pinning || !out) return
+    const normal = vector(pinning.normal).normalize()
+    const outInFace = vector(out).addScaledVector(normal, -vector(out).dot(normal))
+    if (outInFace.lengthSq() < 1e-12) return
+    const sight = normal.clone().add(outInFace.normalize()).normalize()
+    const view = this.model.view
+    this.bearingView = {...view, center: view.center.clone()}
+    const corners = thing.shapes.find(shape => shape.kind === "face").points
+    view.center = corners.reduce((center, p) => center.add(vector(p)), new THREE.Vector3())
+      .divideScalar(corners.length)
+    view.yaw = Math.atan2(sight.x, sight.z)
+    view.elevation = Math.asin(sight.y)
+    this.aperture.dataset.outBearing = address
+    this.element("out-bearing").textContent = "Return from OUT Bearing"
+    this.invalidate()
+  }
+
+  restoreBearing() {
+    if (!this.bearingView) return false
+    this.model.view = this.bearingView
+    this.bearingView = null
+    this.element("cob-bearing").textContent = "Take up COB’s Regarding"
+    delete this.aperture.dataset.outBearing
+    this.element("out-bearing").textContent = this.things.get(this.selected)?.registration.perch ?
+      "Regard Flat from seated HERE" : "45° OUT Bearing"
+    this.invalidate()
+    return true
+  }
+
+  orbit(dx, dy) {
+    pivotOrbit(this.model.view, dx, dy, this.canvas.clientWidth, this.canvas.clientHeight)
+  }
+
+  pan(dx, dy) {
+    const view = this.model.view
+    const scale = orbitPanScale(view, this.camera.getEffectiveFOV(), this.canvas.clientHeight)
+    const across = new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld, 0)
+    const up = new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld, 1)
+    view.center.addScaledVector(across, -dx * scale).addScaledVector(up, dy * scale)
+  }
+
+  moveRange(factor) {
+    rangeOrbit(this.model.view, factor, this.model.span)
+  }
+
+  act(action) {
+    if (!this.renderer || this.aperture.dataset.renderer === "fallback") return
+    const model = this.model
+    switch (action) {
+      case "orbit":
+      case "pan":
+        this.mode = action
+        this.element("orbit").setAttribute("aria-pressed", String(action === "orbit"))
+        this.element("pan").setAttribute("aria-pressed", String(action === "pan"))
+        break
+      case "toward": this.moveRange(0.84); break
+      case "away": this.moveRange(1 / 0.84); break
+      case "magnify": model.view.zoom = Math.min(4, model.view.zoom * 1.2); break
+      case "reduce": model.view.zoom = Math.max(0.4, model.view.zoom / 1.2); break
+      case "center": {
+        const thing = this.things.get(this.selected)
+        model.view.center.copy(vector(thing.origin))
+        if (thing.registration.toward) model.view.center.lerp(vector(thing.registration.toward), 0.5)
+        break
+      }
+      case "isolate":
+        this.isolated = !this.isolated
+        this.updateSelection()
+        break
+      case "return":
+        if (this.restoreBearing()) break
+        model.view = {...model.initial, center: model.initial.center.clone()}
+        this.isolated = false
+        this.updateSelection()
+        break
+    }
+    this.invalidate()
+  }
+
+  key(event) {
+    if (!this.renderer || this.aperture.dataset.renderer === "fallback" || event.ctrlKey || event.metaKey) return
+    if (event.key === "Escape" && this.escapeFurnishing()) {
+      event.preventDefault()
+      return
+    }
+    if (event.key === "Escape" && this.restoreBearing()) {
+      event.preventDefault()
+      return
+    }
+    const arrows = {ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, 24], ArrowDown: [0, -24]}
+    const actions = {PageUp: "toward", PageDown: "away", "+": "magnify", "=": "magnify", "-": "reduce", Home: "return"}
+    if (arrows[event.key]) {
+      const delta = arrows[event.key]
+      if (event.shiftKey || this.mode === "pan") this.pan(delta[0], -delta[1])
+      else this.orbit(...delta)
+      this.invalidate()
+    } else if (actions[event.key]) this.act(actions[event.key])
+    else return
+    event.preventDefault()
+  }
+
+  destroy() {
+    for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
+    this.sounding.destroy()
+    this.abort.abort()
+    this.observeDisclosure.disconnect()
+    this.watchSize?.disconnect()
+    if (this.frame) cancelAnimationFrame(this.frame)
+    this.ninthInscription?.mesh.removeFromParent()
+    this.architecture?.group.removeFromParent()
+    if (this.architecture) discard(this.architecture.group)
+    this.ribbonPreview?.destroy()
+    this.scene?.traverse(part => {
+      part.geometry?.dispose()
+      part.material?.map?.dispose()
+      part.material?.dispose()
+    })
+    this.ninthInscription?.destroy()
+    this.renderer?.dispose()
+  }
+}
+
+export const AtRestAperture = {
+  mounted() {
+    this.appliance = new Aperture(this.el.closest("#at-rest"), this)
+    this.handleEvent("at-rest:context", packet => this.appliance.receiveContext(packet))
+    this.appliance.syncContext()
+  },
+  disconnected() {
+    this.appliance.cancelGroundward(false)
+    this.appliance.cancelInput()
+  },
+  reconnected() { this.appliance.syncContext(true) },
+  destroyed() { this.appliance.destroy() }
+}

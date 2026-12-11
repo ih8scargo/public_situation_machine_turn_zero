@@ -1,0 +1,329 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
+  @moduledoc "Source-backed finite tests and reciprocal readings for the CLASPED passage."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
+    CardRelationings,
+    ClaspedPassage,
+    InscriptionResolution,
+    ProjectioningManifold
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.{RailRecovery, Steeling}
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @inspection Path.expand("../../../docs/architecture/inspectioning/one-working-machine", __DIR__)
+  @operating Path.join(@inspection, "operating-witness.json")
+  @bridge_source Path.join(@inspection, "seventeenth-f-ledger.json")
+  @external_resource @operating
+  @external_resource @bridge_source
+  @route File.read!(@operating) |> Jason.decode!() |> Map.fetch!("route")
+  @bridge File.read!(@bridge_source) |> Jason.decode!() |> Map.fetch!("bridge")
+
+  def references do
+    %{
+      "Tongue return" => [3.0, 1.0, -3.0],
+      "Pan axle underside" => @bridge["mount"]["support"]["pivot"],
+      "Station 24" => [3.18, 1.04, -3.02],
+      "Valve site" => @route["valve"],
+      "Gallery Floor (native trial)" => @route["floor"]
+    }
+  end
+
+  def valve do
+    refs = references()
+    [_, lower, _] = refs["Tongue return"]
+    [_, upper, _] = refs["Pan axle underside"]
+
+    [onward, valve, upstanding] =
+      Enum.filter(
+        @route["ribbon"],
+        &(&1["id"] in ["Mixing · ONWARD", "Groundward Selectioning Valve", "Mixing · UPSTANDING"])
+      )
+
+    %{
+      references: refs,
+      lower: lower,
+      upper: upper,
+      interval: upper - lower,
+      lead_intersection: swept_section(onward, valve, lower),
+      station_section: swept_section(onward, valve, upper),
+      native_pan: @route["stock"]["cb:seat"]["bounds"],
+      relieved_pan: @route["panRelief"],
+      native_margin: @route["native"]["minimumSeparatingMargin"],
+      relieved_margin: @route["installed"]["minimumSeparatingMargin"],
+      relief: [0.30, 0.30],
+      gallery_open: true,
+      flap: %{
+        site: valve["point"],
+        lower_edges: swept_section(onward, valve, lower),
+        outline: swept_section(onward, valve, Enum.at(valve["point"], 1))
+      },
+      route: %{
+        origin: onward["point"],
+        toward: upstanding["point"],
+        direction: unit(sub(upstanding["point"], onward["point"])),
+        addresses: Enum.map([onward, valve, upstanding], &ribbon_address(&1["id"]))
+      },
+      installed_actuation: nil
+    }
+  end
+
+  @doc "Read the appointed lower closure in the native PAN chart and retain the measured occupied refusal."
+  def seat_pan([_, y, _] = point, face) do
+    valve = valve()
+    height = y - valve.lower
+    beyond = y - valve.upper
+
+    disposition =
+      cond do
+        beyond > 1.0e-10 -> "opening above the lower closure"
+        beyond < -1.0e-10 -> "appointed lower closure"
+        true -> "on the closure boundary"
+      end
+
+    %{
+      "point" => CardRelationings.point(point, face),
+      "source" => "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+      "lowerReference" => CardRelationings.point(valve.references["Tongue return"], face),
+      "upperReference" => CardRelationings.point(valve.references["Pan axle underside"], face),
+      "heightFromTongue" => height,
+      "closureExtent" => valve.interval,
+      "marginAboveClosure" => beyond,
+      "standing" => disposition,
+      "projectedContinuationAvailable" => beyond > 1.0e-10 && valve.gallery_open,
+      "nativeStation24" => %{
+        "point" => CardRelationings.point(valve.references["Station 24"], face),
+        "margin" => valve.native_margin,
+        "occupiedPassageAvailable" => false,
+        "source" => "operating-witness.json#/route/native/refusals/0"
+      },
+      "independentRelief" => %{"margin" => valve.relieved_margin, "extent" => valve.relief}
+    }
+  end
+
+  defp ribbon_address(id) do
+    index = Enum.find_index(@route["ribbon"], &(&1["id"] == id))
+    "/route/ribbon/#{index}"
+  end
+
+  def incidence([a, b, _, d], from, toward, face) do
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    incidence = dot(toward, normal)
+    parameter = if abs(incidence) > 1.0e-10, do: dot(sub(a, from), normal) / incidence
+    hit = if parameter, do: add(from, scale(toward, parameter))
+    chart = &CardRelationings.point(&1, face)
+
+    within =
+      if hit do
+        Enum.all?([sub(b, a), sub(d, a)], fn edge ->
+          coordinate = dot(sub(hit, a), edge) / dot(edge, edge)
+          coordinate >= 0 and coordinate <= 1
+        end)
+      else
+        false
+      end
+
+    %{
+      "origin" => chart.(from),
+      "direction" => vector(toward, face),
+      "signedIncidence" => incidence,
+      "parameter" => parameter,
+      "intersection" => hit && chart.(hit),
+      "forwardInsideSection" => within && parameter >= 0
+    }
+  end
+
+  defp swept_section(from, toward, y) do
+    Enum.zip_with(from["vertices"], toward["vertices"], fn a, b ->
+      ay = Enum.at(a, 1)
+      by = Enum.at(b, 1)
+      add(a, scale(sub(b, a), (y - ay) / (by - ay)))
+    end)
+  end
+
+  def gallery_passage do
+    @route["nativeRoute"]
+    |> Enum.drop_while(&(&1 != @route["floor"]))
+    |> Enum.take_while(&(&1 != @route["longhouse"]))
+  end
+
+  def course(side) do
+    %{
+      profile: @route["profile"],
+      sections: Enum.map(@route["ribbon"], &section(&1, side)),
+      bridge: Enum.map(@bridge["sections"], fn points -> Enum.map(points, &point(&1, side)) end),
+      bridge_receiver_difference: @bridge["receiver"]["difference"],
+      bridge_supported: @bridge["supports"]["clear"],
+      leading_toe: @route["securing"]["leadingToe"]["id"],
+      trailing_toe: @route["securing"]["trailingToe"]["id"],
+      qualification: "Historical comparison · fitted transitions YELLOW"
+    }
+  end
+
+  defp section(section, side) do
+    %{
+      id: section["id"],
+      center: point(section["point"], side),
+      vertices: Enum.map(section["vertices"], &point(&1, side)),
+      up: vector(section["up"], side),
+      onward: vector(section["normal"], side)
+    }
+  end
+
+  def footing do
+    trial = ProjectioningManifold.one_tenth()
+    [a, b] = trial["groundward"]
+    [c, d] = trial["mapped"]
+
+    %{
+      here: trial["groundward"],
+      projection: trial["projected"],
+      mapped: trial["mapped"],
+      residual: max(norm(sub(a, c)), norm(sub(b, d))),
+      native: ProjectioningManifold.projected_footing(ProjectioningManifold.reliable()["here"]),
+      native_separation: trial["historicalSeparation"],
+      edge: 0.064597105,
+      loaded: [-0.008828349, 0.008828349]
+    }
+  end
+
+  def table(side) do
+    measure = @route["support"]
+    final_sections = Enum.take(@route["ribbon"], -3)
+
+    %{
+      center: point(@route["table"]["center"], side),
+      top: @route["table"]["top"],
+      underside: 2.98,
+      bore: @route["table"]["boreRadius"],
+      radius: @route["table"]["radius"],
+      contact: measure["lowest"] - measure["top"],
+      rim_margin: measure["marginAtRim"],
+      bore_exclusion: measure["marginFromBore"],
+      levels: @route["level"],
+      sections: Enum.map(final_sections, &section(&1, side)),
+      cob: point(@route["cobAtTable"], side),
+      cob_up: norm(sub(@route["cobAtTable"], @route["tableRim"])),
+      upright: 0.008,
+      twisted: -0.016,
+      raised_twist: 0.007573593
+    }
+  end
+
+  def receiving_purchase(prior) do
+    %{"leadingToe" => first, "trailingToe" => last} = @route["securing"]
+    up = first["up"]
+    previous = hd(prior["plane"]["basis"])
+    inherited = unit(sub(previous, scale(up, dot(previous, up))))
+    onward = unit(sub(last["point"], first["point"]))
+    origin = [hd(first["point"]), @route["table"]["top"], List.last(first["point"])]
+
+    %{
+      "preceding" => prior["index"],
+      "precedingAnchor" => get_in(prior, ["anchored", "index"]),
+      "precedingBearing" => prior["bearing"],
+      "contact" => first["id"],
+      "departure" => last["id"],
+      "throughFit" => nil,
+      "charts" =>
+        Map.new(["A", "B"], fn side ->
+          from = vector(inherited, side)
+          toward = vector(onward, side)
+          axis = vector(up, side)
+          guide = Bearingings.zeroeth(side)
+
+          {side,
+           %{
+             "fromHERE" => point(origin, side),
+             "toward" => point(add(origin, onward), side),
+             "inherited" => from,
+             "direction" => toward,
+             "axis" => axis,
+             "signedDegrees" => Bearingings.signed_angle(from, toward, axis),
+             "bearingFromZeroeth" => Bearingings.signed_angle(guide["axis"], toward, axis),
+             "zeroeth" => guide
+           }}
+        end)
+    }
+  end
+
+  def return_reading(turn, side) do
+    square = Steeling.model(Steeling.defaults())
+    inscription = InscriptionResolution.model()
+    u = square["u_return"]["point"]
+    n = RailRecovery.source_sample(inscription, 17.5)
+    m = RailRecovery.source_sample(inscription, 18.5)
+    zero = Bearingings.zeroeth(side)
+    frame = ClaspedPassage.frame(turn)
+    reference = frame["center"]
+
+    %{
+      letters: Enum.map_join(inscription["letters"], & &1["letter"]),
+      u: u,
+      n: n.point,
+      m: m.point,
+      displacement: sub(m.point, n.point),
+      zero: zero,
+      opposite: scale(zero["axis"], -1),
+      frame: Map.new(Map.take(frame, ~w(xt center yt)), fn {k, v} -> {k, point(v, side)} end),
+      one_center: point(reference, side),
+      exact_return: point(reference, side),
+      arc: get_in(turn || %{}, ["anchored", "seven"]),
+      projection: get_in(turn || %{}, ["anchored", "wordStanding", side]),
+      rest: [6, 8],
+      reserved: "U toward the particular opening · Projectioning OVER ACROSS MACHINE"
+    }
+  end
+
+  def orientation(side) do
+    source = InscriptionResolution.model()
+
+    for hand <- [1, -1] do
+      candidate = RailRecovery.ribbon(source, hand)
+      [first | _] = candidate.twist
+      middle = Enum.find(candidate.twist, &(&1.purchase == 18.0))
+      last = List.last(candidate.twist)
+
+      %{
+        hand: hand,
+        frames: Enum.map([first, middle, last], &marker(&1, side)),
+        margin: candidate.clearance.minimum_identity_overlay_gallery_margin
+      }
+    end
+  end
+
+  defp marker(frame, side) do
+    up = unit(cross(frame.tangent, frame.across))
+
+    %{
+      purchase: frame.purchase,
+      center: point(frame.point, side),
+      leading_toe: point(add(frame.point, scale(frame.tangent, 0.06)), side),
+      trailing_toe: point(add(frame.point, scale(frame.tangent, -0.06)), side),
+      stationary_up: vector(unit(cross(frame.tangent, frame.base)), side),
+      up: vector(up, side),
+      down: vector(scale(up, -1), side),
+      roll: frame.roll * 180 / :math.pi()
+    }
+  end
+
+  def point(p, side), do: CardRelationings.point(p, side)
+  def vector(v, side), do: sub(point(v, side), point([0, 0, 0], side))
+
+  def footprint(view, side, vertices) do
+    # Common signed orthographic charts for each locality. Inputs stay in native World.
+    Enum.map(vertices, fn p ->
+      [x, y, z] = sub(point(p, side), point(references()["Station 24"], side))
+
+      case view do
+        "above" -> [x, z]
+        "side" -> [z, -y]
+        "below" -> [x, -z]
+        "station" -> [x, -y]
+      end
+    end)
+  end
+end

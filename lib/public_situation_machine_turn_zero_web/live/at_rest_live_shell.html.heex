@@ -1,0 +1,137 @@
+<Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+  <style :type={PublicSituationMachineTurnZeroWeb.ApplianceShellCSS}>
+    /* Scoped appliance shell stylesheet. */
+  </style>
+  <main
+    id="appliance-shell"
+    data-build={@build}
+    data-custody={@identity}
+    data-regard-scope={@regard_scope}
+    data-standing={Jason.encode!(@standing)}
+  >
+    <div id="shell-aperture" phx-hook=".ShellAperture" phx-update="ignore" data-source={@shell}>
+      <canvas
+        id="shell-theatre"
+        tabindex="0"
+        aria-label="Bug-Eyed Aperture"
+        aria-describedby="shell-regarding-help shell-keys"
+      ></canvas>
+      <div id="shell-recess">
+        <span class="shell-recess-edge" aria-hidden="true"></span>
+        <span id="shell-wedge-line" aria-hidden="true" hidden></span>
+        <button
+          id="shell-wedge-up"
+          type="button"
+          data-wedge="up"
+          aria-label="Upper WEDGING. Along the Rail. Drag to reposition the Regard."
+        ><span aria-hidden="true">↑</span></button>
+        <button
+          id="shell-wedge-down"
+          type="button"
+          data-wedge="down"
+          aria-label="Lower WEDGING. Back along the Rail. Drag to reposition the Regard."
+        ><span aria-hidden="true">↓</span></button>
+        <button
+          id="shell-wedge-left"
+          type="button"
+          data-wedge="left"
+          aria-label="Left WEDGING. Shift Regard left. Drag to reposition the Regard."
+        ><span aria-hidden="true">←</span></button>
+        <button
+          id="shell-wedge-right"
+          type="button"
+          data-wedge="right"
+          aria-label="Right WEDGING. Shift Regard right. Drag to reposition the Regard."
+        ><span aria-hidden="true">→</span></button>
+      </div>
+      <header class="shell-name">
+        <span>THE PUBLIC SITUATION MACHINE</span>
+        <h1>Situationing Dollhouse Theatre</h1>
+      </header>
+      <div class="shell-address" aria-live="polite">
+        <span data-address>ZERO · Groundward</span>
+        <small data-signed>A · FROM HERE</small>
+        <small data-purchase-status></small>
+        <small data-viewport-status></small>
+      </div>
+      <div class="shell-localities" aria-label="Appointed Things">
+        <button
+          :for={
+            {id, label, short} <- [
+              {"0", "Groundward", "ZERO"},
+              {"1", "Traversaling Seat", "ONE"},
+              {"3", "Table and SEAM", "THREE"},
+              {"6", "Standinging Landinging", "SIX"}
+            ]
+          }
+          id={"shell-regard-" <> id}
+          type="button"
+          data-regard={id}
+          aria-pressed="false"
+        >
+          <span>{short}</span> {label}
+        </button>
+        <button id="shell-cob" type="button" aria-pressed="false">
+          <span></span><strong data-cob-action>Take up COB</strong>
+        </button>
+      </div>
+      <section id="shell-ninth" class="shell-ninth" aria-label="NINTH Presentationing" hidden>
+        <p class="shell-inscription">NINTH · FROM THE LINE</p>
+        <h2 data-note-title></h2>
+        <p data-note></p>
+        <div class="shell-note-actions">
+          <button type="button" data-through></button>
+          <button type="button" data-sign>Regard B</button>
+          <button type="button" data-return>Return</button>
+          <button type="button" data-site-return hidden>Return from source</button>
+          <button type="button" data-fold>Fold</button>
+        </div>
+        <div id="shell-source-regarding" class="shell-note-actions">
+          <button id="shell-wedging" type="button" data-site-open="wedging">
+            Regard the Monitor and HERE WEDGE
+          </button>
+          <button id="shell-needle" type="button" data-site-open="needle" hidden>PRETEND Needle</button>
+        </div>
+        <section id="shell-site-reading" hidden aria-label="Source Regarding">
+          <h3 data-site-heading></h3>
+          <div class="shell-note-actions" data-site-localities>
+            <button type="button" data-site="center" aria-pressed="true">CENTER</button>
+            <button type="button" data-site="finite" aria-pressed="false">Finite receiver lower-left XT</button>
+            <button type="button" data-site="two" aria-pressed="false">Full TWO lower-left XT</button>
+          </div>
+          <p data-site-address aria-live="polite"></p>
+          <p data-site-read></p>
+          <p data-site-refusal></p>
+          <p data-site-optics></p>
+        </section>
+        <form id="shell-cell-address">
+          <label for="shell-cell">EIGHT address</label>
+          <input
+            id="shell-cell"
+            type="text"
+            pattern="EIGHT/[0-7]/[0-7]/[0-7]"
+            placeholder="EIGHT/0/0/0"
+            required
+          />
+          <button type="submit">Read</button>
+        </form>
+        <output data-census aria-live="polite"></output>
+        <p class="shell-custody" data-underside-read hidden></p>
+        <p class="shell-custody" data-custody-read></p>
+      </section>
+      <p id="shell-regarding-help">
+        Drag the Diorama to pivot. Drag a WEDGING to reposition. Scroll or pinch to approach. Esc or two-finger tap to Return.
+      </p>
+      <p id="shell-keys" class="sr-only">
+        Arrow keys pivot. Shift and arrow keys reposition. Page Up and Page Down approach and withdraw. Plus and minus magnify and reduce.
+        Enter takes up or releases the COB. R regards from the opposite bearing. I opens the NINTH reading.
+      </p>
+      <p class="shell-fallback" role="status" hidden>
+        The Bug-Eyed Aperture requires WebGL. The signed addresses remain readable from the Line.
+      </p>
+    </div>
+  </main>
+  <script :type={Phoenix.LiveView.ColocatedHook} name=".ShellAperture">
+    export {ShellAperture as default} from "@/js/appliance-shell"
+  </script>
+</Layouts.app>

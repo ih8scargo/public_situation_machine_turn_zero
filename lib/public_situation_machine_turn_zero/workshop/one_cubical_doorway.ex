@@ -88,7 +88,13 @@ defmodule PublicSituationMachineTurnZero.Workshop.OneCubicalDoorway do
     end
   end
 
-  def unit_box(center), do: G.box(M.sub(center, [0.5, 0.5, 0.5]), M.add(center, [0.5, 0.5, 0.5]))
+  def unit_half_extent, do: 0.5
+
+  def unit_box(center) do
+    half = List.duplicate(unit_half_extent(), 3)
+    G.box(M.sub(center, half), M.add(center, half))
+  end
+
   defp box(a, b), do: G.box(a, b)
 
   defp join(meshes),

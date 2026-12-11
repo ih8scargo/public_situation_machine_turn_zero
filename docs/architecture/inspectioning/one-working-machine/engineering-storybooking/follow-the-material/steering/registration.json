@@ -8,7 +8,9 @@
     "joints": "2e59f95a3e14e5d41a6437b3e285215db905781ecfce00f0bfa36f4c7301866e",
     "mixing": "64ec2cdd9bb94b1b9f0d6b7a15ac6fc752d5ea9a3e4153f62e678c4ff4bee9f1",
     "atlas": "7318d72b180ce53b513543024ffdc42f11b03a3c563cd22c166d5f97fe54bacd",
-    "room": "1d0adce64a5e14872bc11e427bd36b254526d15b9c9ef7d53d1190409371fc83"
+    "room": "1d0adce64a5e14872bc11e427bd36b254526d15b9c9ef7d53d1190409371fc83",
+    "cubical": "0c2c7a924de3efbe1fac4a3b7c3884916af873aeb8fe1596dc277b47f5f56b6f",
+    "perch": "bc791c1b21fbe5a3fb1ae9b0ca0834e852b54695844b3e1b4bd0197bb699d31d"
   },
   "recovery": {
     "revision": "1c41a8ef36b46e9f143dfa8f657fc866fb7dc2ac",

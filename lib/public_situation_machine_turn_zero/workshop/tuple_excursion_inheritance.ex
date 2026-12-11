@@ -47,14 +47,14 @@ defmodule PublicSituationMachineTurnZero.Workshop.TupleExcursionInheritance do
           "canonical_position_five/1",
           %{
             material_transform: nil,
-            distinct_from: ["toybox:regarding-five", "FIVE camera eye"]
+            distinct_from: ["toybox:regarding-five", "NINTH reciprocal Regarding origin"]
           }
         ),
         entry(
           "toybox:regarding-five",
-          "FIVE reciprocal Regarding Stand",
+          "Structural FIVE · historical Regarding comparison",
           "Toy Box FIVE",
-          "Reciprocal Regarding THROUGH FOUR TOWARD THREE; correspondence with Tuple FIVE",
+          "Historical FIVE–FOUR–THREE comparison; current Regard originates at NINTH",
           "canonical_position_five/1",
           %{
             toybox_source: "RoomToyBox.model/1 / stands FIVE",
@@ -87,7 +87,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.TupleExcursionInheritance do
         correspondence(
           stand.("FIVE"),
           "tuple:purchase-surface-five",
-          "FIVE Regarding Stand corresponds with FIVE; it is not the material Purchase Surface"
+          "Structural comparison corresponds with FIVE. The material Purchase Surface has its own office."
         ),
         correspondence(
           stand.("SIX"),
