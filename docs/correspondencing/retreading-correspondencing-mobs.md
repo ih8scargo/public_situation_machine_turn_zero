@@ -1444,3 +1444,18 @@ Human Appointmenting: retain the held NINTH CENTER and separately investigate th
 **THIS ONE MACHINE FOR EVERY ONE**
 
 **THIS ONE MACHINE FOUR EVERY ONE**
+
+
+## December 11, 2026 — Reciprocal Correspondencing between the Hallways
+
+Authority: the Constitutioning Human expressly appoints this protocol following the unconfirmed NINTH supplemental publication. Applies reciprocally to Correspondencing and Engineering, including Bill, Gobbs and EARLINE in their appointed offices. Retain the Human's issuance authority and the Hardening Appliance Hallway's independent entry and Return requirements.
+
+- **PREPARED:** compose the bounded charge or Return; preparation is not publication.
+- **PUBLISHED:** commit to the appointed locality and read back the exact pinned commit/path, verifying content before furnishing the link. If the write receipt is missing, inspect the branch and content before retrying; do not infer success or fabricate a receipt. Report actual refusal or unresolved publication explicitly.
+- **ISSUED:** the Constitutioning Human forwards and RE-APPOINTS the Relationing toward the receiving office. Publication alone is not issuance.
+- **RECEIVED:** receiver reads the exact pinned source, acknowledges commit/path and scope, records any discrepancy or missing source in its own maintained Hallway. An intention to check is not receipt. Preserve separately authorized chat instructions with their actual provenance; reconcile subsequently published source without rewriting history.
+- **RETURNED:** receiver commits and verifies its exact Return, links originating source and any supplements, records qualifications, refusals and unresolved decisions. Correspondencing reads that exact Return and furnishes conjoint review. Neither publication nor technical witness implies Human acceptance.
+
+The existing registers and exact GitHub links furnish the reciprocal address structure; no new administrative interface or duplicate register is appointed. Each office shall carry these distinctions into incoming Little ROUNDING Footings. The Human carries authority, not troubleshooting. No agent is presumed to run or receive messages asynchronously merely because a file is published.
+
+First reconciliation: [NINTH lower-left supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e50cc790d419dee8a41b71f7f91a86104d996aa4/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--ninth-registrationing-and-lower-left-xt-supplement-toward-bill-fifteenth) now published; [Bill's earlier supplemental intake](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32f92667b4d4dbb96d740e95884533a83136995f/docs/engineering/hardening-appliance-hallway/ninth-registration/supplemental-intake.md) correctly records the earlier unconfirmed source and received chat authority. Bill's acknowledgment of the later exact publication remains open.
