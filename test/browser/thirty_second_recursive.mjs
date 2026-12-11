@@ -518,7 +518,11 @@ try {
         sequences.push(sequence)
       }
       const forward = (await settle("closure-facet","toward135")).closure
+      await page.waitForFunction(expected => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.view).eye.every((value,i) => Math.abs(value - expected[i]) < 1e-10), forward.facets.toward135.origin)
       const reverse = (await settle("closure-facet","toward45")).closure
+      await page.waitForFunction(expected => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.view).eye.every((value,i) => Math.abs(value - expected[i]) < 1e-10), reverse.facets.toward45.origin)
       assert.equal(forward.facet_direction,"toward135")
       assert.equal(reverse.facet_direction,"toward45")
       assert.deepEqual(forward.facets,reverse.facets)
@@ -533,6 +537,14 @@ try {
       assert.ok(bodily.encompassing.body.issued_extent > 0)
       assert.ok(bodily.encompassing.body.remaining_road > 0)
       assert.equal(bodily.encompassing.body.pressure_transfer,null)
+      const turned = (await settle("closure-head","25")).closure
+      const body = turned.encompassing.body
+      assert.equal(turned.head_turn,25)
+      assert.notDeepEqual(body.regards[0].eye.origin,body.regards[25].eye.origin)
+      assert.deepEqual(body.regards[0].sacral,body.regards[25].sacral)
+      assert.deepEqual(body.retained_tail,bodily.encompassing.body.retained_tail)
+      assert.equal(body.issued_extent,bodily.encompassing.body.issued_extent)
+      assert.deepEqual((await settle("closure-head","0")).closure,bodily)
       await settle("closure-body")
       await settle("closure-fit","second")
       await settle("closure-half")

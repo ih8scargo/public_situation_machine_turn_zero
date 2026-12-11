@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEncompassing do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     Computatorium,
+    EmbodiedRegarding,
     FurnishingSurface,
     HeadTailRegistration,
     InscriptionResolution,
@@ -51,6 +52,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEncompassing do
         windbag: Computatorium.windbag(),
         head: head_tail["head"],
         retained_tail: head_tail["tail"],
+        regards:
+          Map.new([0, 25], fn yaw ->
+            pose = EmbodiedRegarding.read(yaw, "monitorPlane", nil, "A")
+            {yaw, Map.take(pose, ~w(eye hips sacral seat axis))}
+          end),
         issued_extent: toward - from,
         remaining_road: road["developed"] - (toward - from),
         pressure_transfer: seat["physicalTransmission"]

@@ -185,20 +185,24 @@ export class RecursiveRegarding {
   }
 
   drawClosure() {
-    const {fit, selected, light, encompassing, letter: address, facets, facet_direction, body_regard} = this.closure
+    const {fit, selected, light, encompassing, letter: address, facets, facet_direction, body_regard, head_turn} = this.closure
     if (body_regard) {
       const body = encompassing.body
+      const pose = body.regards[head_turn]
       this.group.add(envelope(body.air_course.cushionTrial, color.four), marker(body.sacral, color.active, .045),
         marker(body.head.projected.point, color.four, .045), stroke(encompassing.road.path, color.six),
+        stroke([pose.hips.left, pose.sacral, pose.hips.right], color.active),
+        stroke([pose.sacral, pose.eye.origin], color.active), marker(pose.eye.origin, color.four, .04),
         stroke([body.retained_tail.from, body.retained_tail.point], color.six, comparison))
       for (const path of body.windbag.paths) this.group.add(stroke(path, color.outer))
       for (const port of body.air_course.windbagPorts) this.group.add(marker(port, color.four, .025))
       return
     }
     if (facet_direction) {
-      const {from, toward, hit} = facets[facet_direction]
+      const {from, toward, origin, hit} = facets[facet_direction]
       this.group.add(stroke(from.corners, color.six, outlined), stroke(toward.corners, color.active, outlined),
-        stroke(facets.line, color.four), marker(hit.point, color.active, .035))
+        stroke(facets.line, color.four), stroke([origin, hit.point], color.six, comparison),
+        marker(hit.point, color.active, .035))
       return
     }
     for (const {opening, outside} of fit.interfaces)

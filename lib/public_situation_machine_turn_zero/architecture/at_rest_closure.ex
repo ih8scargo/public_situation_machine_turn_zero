@@ -59,6 +59,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
          facets: reciprocal_facets(pockets, pocket, encompassing.road),
          facet_direction: nil,
          body_regard: false,
+         head_turn: 0,
          preceding: preceding(TheatreStanding.current_turn(cards)),
          receiving_boundary:
            receiving_boundary(receipt["door"], pocket, successor, fit, election.instrument.light),
@@ -129,12 +130,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
              body_regard: false
          }}
 
-  def operate(%{selected: selected} = state, %{"action" => "facet", "value" => direction})
-      when selected in @footings and direction in ~w(toward135 toward45),
+  def operate(%{arrangement: relation, selected: selected} = state, %{
+        "action" => "facet",
+        "value" => direction
+      })
+      when relation in @arrangements and selected in @footings and
+             direction in ~w(toward135 toward45),
       do: {:ok, %{state | facet_direction: direction, body_regard: false}}
 
   def operate(state, %{"action" => "body"}),
-    do: {:ok, %{state | body_regard: !state.body_regard, facet_direction: nil}}
+    do: {:ok, %{state | body_regard: !state.body_regard, facet_direction: nil, head_turn: 0}}
+
+  def operate(%{body_regard: true} = state, %{"action" => "head", "value" => turn})
+      when turn in ["0", "25"],
+      do: {:ok, %{state | head_turn: String.to_integer(turn)}}
 
   def operate(state, %{"action" => "fit", "value" => which}) when which in @footings do
     if state.fit.carriers[which].centered_clear,
@@ -276,11 +285,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       toward135: %{
         from: a,
         toward: b,
+        origin: sub(pivot, left),
         hit: ProjectioningManifold.incidence(b.corners, sub(pivot, left), left)
       },
       toward45: %{
         from: b,
         toward: a,
+        origin: sub(pivot, right),
         hit: ProjectioningManifold.incidence(a.corners, sub(pivot, right), right)
       },
       displaced_control: ProjectioningManifold.incidence(b.corners, displaced, left),

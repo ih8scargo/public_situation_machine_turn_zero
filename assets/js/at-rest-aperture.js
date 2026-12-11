@@ -2073,15 +2073,18 @@ class Aperture {
       }
       if (reply.closure) {
         const opening = !architecture.closure
+        const priorClosure = architecture.closure
         architecture.closure = reply.closure
         if (opening) {
           const [x, y, z] = reply.closure.fit.a
           this.viewFrom([x + .55, y + .4, z + .65], [x, y, z])
         }
+        this.regardClosure(priorClosure, reply.closure)
       }
       if (reply.returned) {
         this.model.view = this.onOnPrior ?? this.model.view
         this.onOnPrior = null
+        this.closureViewPrior = null
         architecture.onOn = null
         architecture.closure = null
       }
@@ -2092,12 +2095,30 @@ class Aperture {
     })
   }
 
+  regardClosure(previous, closure) {
+    if (previous?.facet_direction === closure.facet_direction && previous?.body_regard === closure.body_regard) return
+    if (closure.facet_direction) {
+      const {origin, hit} = closure.facets[closure.facet_direction]
+      const prior = this.viewFrom(origin, hit.point)
+      this.closureViewPrior ??= prior
+    } else if (closure.body_regard) {
+      const center = closure.encompassing.body.sacral
+      const eye = vector(center).add(new THREE.Vector3(1.7, 1.15, 2.1)).toArray()
+      const prior = this.viewFrom(eye, center)
+      this.closureViewPrior ??= prior
+    } else if (this.closureViewPrior) {
+      this.model.view = this.closureViewPrior
+      this.closureViewPrior = null
+    }
+  }
+
   resetOnOn() {
     this.cancelOnOnDrag()
     if (this.onOnToken) this.sendPreference("at-rest-on-on", {operation: "return", token: this.onOnToken}, () => {})
     this.onOnRequest = null
     this.onOnToken = null
     this.onOnPrior = null
+    this.closureViewPrior = null
     this.architecture.onOn = null
     this.architecture.onOnRefusal = null
     this.architecture.closure = null
@@ -2242,7 +2263,11 @@ class Aperture {
     for (const button of tools.querySelectorAll('[data-architecture="closure-arrange"]'))
       button.setAttribute("aria-pressed", String(button.dataset.value === closure.arrangement))
     for (const button of tools.querySelectorAll('[data-architecture="closure-facet"]'))
-      button.disabled = !closure.selected
+      button.disabled = !closure.sequence
+    for (const button of tools.querySelectorAll('[data-architecture="closure-head"]')) {
+      button.hidden = !closure.body_regard
+      button.setAttribute("aria-pressed", String(Number(button.dataset.value) === closure.head_turn))
+    }
     tools.querySelector('[data-architecture="closure-body"]').setAttribute("aria-pressed", String(closure.body_regard))
     const sequence = closure.sequence
     const body = closure.encompassing.body
