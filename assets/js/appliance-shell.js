@@ -37,7 +37,8 @@ const views = {
 const round = values => values.map(value => +value.toFixed(7))
 const same = (a, b) => a.distanceToSquared(b) < 1e-14
 
-const fourSquare = review => review?.office === "four-squares" ?
+const isFourReview = review => review?.office === "four-squares"
+const fourSquare = review => isFourReview(review) ?
   fourSquares.find(square => square.id === review.locality) : null
 
 function signed(point, chart) {
@@ -349,7 +350,7 @@ function buildTheatre(packet, canvas, recess) {
     if (state.side === "B") {
       eye = signed(nativeEye, packet.chart)
       focus = signed(focus, packet.chart)
-      up.copy(comparison ? v(signed(up, packet.chart)).sub(v(signed(v([0, 0, 0]), packet.chart))) : v(packet.chart.basis[1]))
+      up.copy(comparison ? signed(up, packet.chart).sub(signed(v([0, 0, 0]), packet.chart)) : v(packet.chart.basis[1]))
     }
     // Expand the viewing window about the principal square without moving the Eye or the scene.
     const principal = recess.getBoundingClientRect().width || Math.min(width, height)
@@ -428,7 +429,7 @@ function buildTheatre(packet, canvas, recess) {
     cage.mesh.material[0].opacity = state.card === "0" ? .75 : .48
     cage.mesh.material[1].opacity = state.card === "0" ? .35 : .24
     cage.grid.material.opacity = state.card === "0" ? .23 : .14
-    readSource(comparison ? null : state.sourceReview, camera, width, height)
+    readSource(isFourReview(state.sourceReview) ? null : state.sourceReview, camera, width, height)
     renderer.render(scene, camera)
     return {local, offering, phase, cut: cage.datum, visibleFacets: cage.triangles.length,
       camera: {aspect, zoom: camera.zoom, fov: camera.fov, eye: eye.toArray(),
@@ -666,7 +667,7 @@ export const ShellAperture = {
         restore: previous => this.restore(previous),
         commit: previous => this.commit(previous),
         hover: value => { this.canvas.dataset.purchase = String(value) },
-        hit: event => fourSquare(this.state.sourceReview) || this.presentation?.active ? null : this.theatre.purchaseAt(event),
+        hit: event => isFourReview(this.state.sourceReview) || this.presentation?.active ? null : this.theatre.purchaseAt(event),
         take: purchase => this.take(purchase),
         tap: (event, purchase) => this.tapGeometry(event, purchase),
         drag: (dx, dy, pan) => this.drag(dx, dy, pan),
@@ -713,7 +714,7 @@ export const ShellAperture = {
     if (office === "needle" && this.state.card !== "1") return
     const entry = {...this.snapshot(), focus}
     this.state.sourceReview = office === "four-squares" ?
-      {office, locality: fourSquares[0].id, stage: "from", entry} : {office, locality: "center", entry}
+      {office, locality: null, stage: "elect", entry} : {office, locality: "center", entry}
     this.commit(entry)
     this.note.querySelector(office === "four-squares" ? "#shell-four-approach" : "[data-site=center]").focus({preventScroll: true})
   },
@@ -763,11 +764,20 @@ export const ShellAperture = {
     opener.querySelector("[data-site-open=needle]").hidden = this.state.card !== "1"
     if (!review) return
     const comparison = fourSquare(review)
-    this.note.querySelector("[data-site-localities]").hidden = Boolean(comparison)
+    const fourActive = isFourReview(review)
+    this.note.querySelector("[data-site-localities]").hidden = fourActive
     const four = this.note.querySelector("#shell-four-reading")
-    four.hidden = !comparison
-    if (comparison) {
-      four.querySelector("select").value = comparison.id
+    four.hidden = !fourActive
+    if (fourActive) {
+      four.querySelector("select").value = comparison?.id ?? ""
+      four.querySelector("button").hidden = !comparison
+      if (!comparison) {
+        section.querySelector("[data-site-heading]").textContent = "FOUR Regarding Standings"
+        for (const selector of ["[data-site-address]", "[data-site-read]", "[data-site-refusal]", "[data-site-optics]"]) {
+          section.querySelector(selector).textContent = ""
+        }
+        return
+      }
       four.querySelector("button").textContent = {
         from: "Approach upper-right", through: "Regard FROM the reciprocal side", toward: "Return exactly"
       }[review.stage]
@@ -838,7 +848,7 @@ export const ShellAperture = {
   },
 
   moveView(change) {
-    if (fourSquare(this.state.sourceReview) || this.presentation?.active) return
+    if (isFourReview(this.state.sourceReview) || this.presentation?.active) return
     const previous = this.state.view
     const proposed = {...previous, center: [...previous.center], transverse: [...previous.transverse]}
     change(proposed)
@@ -903,7 +913,7 @@ export const ShellAperture = {
   },
 
   electWedge(wedge) {
-    if (fourSquare(this.state.sourceReview)) return
+    if (isFourReview(this.state.sourceReview)) return
     if (wedge === "left" || wedge === "right") {
       this.drag(wedge === "left" ? -52 : 52, 0, true)
       return
@@ -950,7 +960,7 @@ export const ShellAperture = {
   },
 
   tapPurchase(purchase) {
-    if (fourSquare(this.state.sourceReview)) return
+    if (isFourReview(this.state.sourceReview)) return
     this.changeView(() => {
       const previous = this.state.purchase
       if (previous && v(previous.point).distanceTo(v(purchase.point)) < 1e-6) this.state.purchase = null
@@ -959,7 +969,7 @@ export const ShellAperture = {
   },
 
   tapGeometry(event, purchase) {
-    if (fourSquare(this.state.sourceReview) || this.presentation?.active) return
+    if (isFourReview(this.state.sourceReview) || this.presentation?.active) return
     if (purchase) {
       this.tapPurchase(purchase)
       return
@@ -972,7 +982,7 @@ export const ShellAperture = {
   },
 
   regard(card) {
-    if (!Object.hasOwn(views, card) || this.navigation?.gesture || fourSquare(this.state.sourceReview)) return
+    if (!Object.hasOwn(views, card) || this.navigation?.gesture || isFourReview(this.state.sourceReview)) return
     if (this.state.card === card) {
       this.toggleNote()
       return
@@ -1083,8 +1093,8 @@ export const ShellAperture = {
       sourceReview: state.sourceReview ? {
         office: state.sourceReview.office, locality: state.sourceReview.locality,
         stage: state.sourceReview.stage,
-        signedPoint: (fourSquare(state.sourceReview)?.readback ??
-          reviewLocality(this.packet.wedging_needle, state.sourceReview).point)[state.side.toLowerCase()]
+        signedPoint: (isFourReview(state.sourceReview) ? fourSquare(state.sourceReview)?.readback :
+          reviewLocality(this.packet.wedging_needle, state.sourceReview).point)?.[state.side.toLowerCase()]
       } : null,
       reciprocal: this.packet.reciprocal, selectedCell: state.cell, selectedFacet: state.facet
     })
