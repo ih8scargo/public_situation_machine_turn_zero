@@ -616,11 +616,11 @@ class Aperture {
     }
   }
 
-  cancelInput() {
+  cancelInput({pedal = true} = {}) {
     this.cancelRibbonPurchase()
     this.cancelNinthDrag()
     this.cancelOnOnDrag()
-    this.cancelFurnishingPedal()
+    if (pedal) this.cancelFurnishingPedal()
     this.cancelRehearsalGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
@@ -675,7 +675,7 @@ class Aperture {
       this.placeLabelsIfReady()
       return
     }
-    if (this.bounds) this.cancelInput()
+    if (this.bounds) this.cancelInput({pedal: false})
     this.bounds = bounds
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     this.renderer.setSize(bounds.width, bounds.height, false)

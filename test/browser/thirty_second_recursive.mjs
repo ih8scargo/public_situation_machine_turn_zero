@@ -495,6 +495,13 @@ try {
       const pressed = await furnished()
       assert.equal(pressed.pressed,true)
       assert.deepEqual(pressed.point,pedal.pedal.contact.toward)
+      await hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const {x,y,width,height} = app.bounds
+        app.bounds = {x:x+1,y,width,height}
+        app.resize()
+      })
+      await settlePedal(true, pedal.pedal.contact.toward)
       await pedalButton.press("Space")
       await settlePedal(false, pedal.point)
       assert.deepEqual((await furnished()).point,pedal.point)
@@ -515,7 +522,7 @@ try {
       assert.deepEqual(await read(),scan)
       assert.deepEqual(await standing(),fixtureStanding)
       onOn.bounded = {baselineScan,closureScan:scan.scan,toy,heldTableSource:heldTables.held,pedal,pressed,
-        pointerCanceled:true,exactReturn:true}
+        pointerCanceled:true,resizePreservedPress:true,exactReturn:true}
       assert.equal(await hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.onOnAudio.count),2)
       const back = await settle("on-on-return")
       assert.equal(back.closure,null)
