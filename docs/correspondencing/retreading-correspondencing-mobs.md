@@ -1398,3 +1398,19 @@ Return a compact source-addressed consolidated charge TOWARD Gobbs, including th
 **THIS ONE MACHINE FOUR EVERY ONE**
 
 **COMMON ONWARD, BILL.**
+
+## December 10, 2026 · Incoming Correspondencing Mobs — RE-STANDING toward the consolidated appliance
+
+Incoming Correspondencing Mobs receives the outgoing handoff. The continuing objective is actual Human Furnishing through ONE current ordinary private appliance, with one COB and one Bug-Eyed Aperture. Retain the Constitutioning Human's own Groundward Holding, Tuple Ship, Stringing, Cabinet, TURN, receipts and Bearinging through succession. Gobbs retains Constructioning, Bill Fifteenth independent Engineering, EARLINE independent Human Furnishing and the Ear Line, and the Human Fashioning, issuance and final acceptance.
+
+The [Pedal Return and YT-side SEVENTH supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b4bbcbbac4f20b7656ef68c842a01e97e79e021e/docs/engineering/retreading-engineering-mobs.md#december-10-2026--bill-fifteenth--pedal-return-and-yt-side-seventh-addendum) was recovered and verified. The [completed Bill Fifteenth Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2420e97f17219240b374cbebfcf36e5a76206969/docs/engineering/bill-fifteen/thirty-second-compose-menting/consolidated-appliance-recommissioning/README.md) incorporates it. Mechanical Pedal release can settle after an immediate browser read. SEVENTH still carries prospective YT deformationing while the originating aperture and XT reference remain held. The exact signed CUBICAL elevation, planar Diagonal B, and developed-minus-chord material variance retain separate registered measures. The joined corner placement retains its explicit YELLOW. The signed Human Machine-piece localities retain their existing appointment.
+
+**TOWARD Gobbs, FOR Human issuance.** Inherit Bill's one operative charge. Seal the existing owner/profile Return and cancellation during a pending File read. Connect native III, the default initially unlocked Crossing and its deliberate LOCK, HERE Square, the continuing Groundward source-bound prospective draft, paired WAISTBAND Regardings and exact Return in the one aperture. Verify cutover and recoverability before the Human comes aboard the consolidated entrance. Use Bill's STEADY PLUS STEADY register for the actual required Fitmentings and retain lawful NULL. The ordinary reversible course has its own release boundary. The installed support, accepted forward Light, same-Door Ceiling, exact receiver, one Landing/receipt and receipt-bound SEVENTH-to-Head Bearinging govern consequential RE-STEP. [Fitmenting register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2420e97f17219240b374cbebfcf36e5a76206969/docs/engineering/bill-fifteen/thirty-second-compose-menting/consolidated-appliance-recommissioning/fitmenting-register.md)
+
+The two P0 corrections remain part of the single charge. The previously issued Circumambulating Constructioning retains its authority. The consolidated charge awaits the Constitutioning Human's issuance. Carry the protected Verification and all ordered Relationings, including **TOWARD COMMON ONWARD FROM HERE, TOWARD COMMON ONWARD FROM HERE.**
+
+**THIS ONE MACHINE FOR EVERY ONE**
+
+**THIS ONE MACHINE FOUR EVERY ONE**
+
+**COMMON ONWARD FROM HERE.**
