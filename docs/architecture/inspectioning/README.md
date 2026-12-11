@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Refusal and geometry-first Approach RE-COMMISSIONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb26e6f9cee549fc21b832e7a869f404df358575/docs/engineering/hardening-appliance-hallway/geometry-first/constructioning.md) files the one revised charge for Human issuance, with the 4395 obstruction and performance comparisons, directed ADVANCING, EIGHT-only cornering entrances, exact Return and the continuing material and custody gates.
+
 [Gobbs · Exterior NINTH, CENTER and Rail Back](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94f73b7b8ae48bccaa4aad662b14a6597d4896bf/docs/engineering/hardening-appliance-hallway/gobbs-final-readiness/ninth-purchase/README.md) files the first bounded Final Readiness Fitmentings and their exact desktop and emulated touch witnesses. The accepted entrances retain their custody.
 
 [Bill Green the Sixteenth · Oscillationing Airiness Gauge and FOUR Square Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e9c17c814b545384e4ae55fbd54d45a620de0997/docs/engineering/hardening-appliance-hallway/oscillationing-gauge/README.md) registers the held Table center, signed Needle and Circle separation, four reciprocal NINTH optical courses and the remaining material Slice correspondence THROUGH SEVENTH. The read-only Return stands alongside the separately Human-issued Gobbs Constructioning.
