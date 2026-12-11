@@ -44,6 +44,8 @@ The existing native correspondence producer resolves a common appointed referenc
 
 A/B reproduces those parameters and memberships. Reversing each segment independently gives **1−t** and its opposite signed direction. The common receiving point leaves the rays noncoincident, with included angles **84.7244273°** and **43.4794227°** respectively. Being on an infinite pane or aimed through an upper comparison is insufficient for finite forward passage. The Table trial and actual ROOMING-to-Table fit keep their open identifications in the preceding Return. A definitive Projectioning origin and fitted complementary WEDGE still require an appointed mount, ordered edges and accepted forward incidence. [Exact reciprocal controls](native.json) · [Table, Rooming and seated returns](../eight-nine/README.md#4--common-target-and-reciprocal-projectioning)
 
+EARLINE’s independent Square Storybooking preserves Groundward, HERE and NINTH Inscriptionings and the ordered four panels and three WEDGINGS of the signed Sheet. Its Groundward-SEAM `[NUMBER]` awaits an appointed SEAM, ordered endpoints and chart. The reliable Monitor–HERE hinge and the seated WAISTBAND measurements above each keep their own operands. Her proposed wording and emplacement remain FOR Human Appointmenting. [EARLINE’s exact Return][earline]
+
 ## Smallest succeeding Re-Commissioning TOWARD Gobbs
 
 1. **One source-bound Regard election.** Begin at the held CENTER if the Human accepts that order. Offer the native lower-left receiver and corresponding full TWO reference by their own addresses. Use the existing Sign, Purchase and Return. Keep origin appointment separately guarded.
@@ -74,3 +76,4 @@ The Hallway structural check passed. Engineering `mix precommit` stopped at the 
 [lanterning]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd354ca308f8b96fb22ca5e78f24032360ac832b/docs/architecture/constitutional-invariants/round-seven-lanterning.md
 [rail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce88844b1c263b0fd66aff36642e287187888b82/lib/public_situation_machine_turn_zero/architecture/rail_continuity.ex
 [regarding]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd354ca308f8b96fb22ca5e78f24032360ac832b/docs/architecture/constitutional-operationings/eighth-constitutional-succession.md#common-onward-and-appointed-reach
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/831663d3f6abe2a593be106467b4836fc0253778/docs/architecture/inspectioning/earline-square-inscriptionings/README.md
