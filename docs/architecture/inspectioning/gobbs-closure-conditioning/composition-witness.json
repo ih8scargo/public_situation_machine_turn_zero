@@ -1,0 +1,220 @@
+{
+  "sha": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+  "initialRefusal": "The ceiling occasion requires at least TWO locally acquired PRETEND Footings.",
+  "arrangements": [
+    {
+      "relation": "adjacent",
+      "footings": [
+        {
+          "id": "restep-frame/1/footing/1",
+          "road": "rooming:pretend/01/road/1",
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "parent": null,
+          "sourceInterval": [
+            0,
+            5.721096079278529
+          ],
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "station": 12,
+          "receipt": null
+        },
+        {
+          "id": "restep-frame/1/footing/2",
+          "road": "rooming:pretend/01/road/1",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "parent": null,
+          "sourceInterval": [
+            5.721096079278529,
+            12.45030923913494
+          ],
+          "head": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "station": 24,
+          "receipt": null
+        }
+      ],
+      "profile": {
+        "width": 0.16,
+        "thickness": 0.04
+      },
+      "foldedBands": [
+        [
+          0.1,
+          1.55
+        ],
+        [
+          1.55,
+          2.275
+        ]
+      ],
+      "localCeiling": {
+        "id": "restep-frame/1/ceiling-reference",
+        "corners": [
+          [
+            2.5,
+            5.1,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            5.1,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            5.1,
+            1.9099999999999997
+          ],
+          [
+            2.5,
+            5.1,
+            1.9099999999999997
+          ]
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "height": 5.1,
+        "arrived": false
+      },
+      "wholeClosure": 6,
+      "actualEntry": null,
+      "third": {
+        "id": "restep-frame/1/footing/3",
+        "road": "rooming:pretend/01/road/1",
+        "pocket": "rooming:pretend/01/pocketing/02/within/1",
+        "parent": "rooming:pretend/01/pocketing/02",
+        "sourceInterval": [
+          12.45030923913494,
+          19.74676597428758
+        ],
+        "head": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "station": null,
+        "receipt": null
+      },
+      "priorReferenceHeld": true,
+      "staleEntryRefused": true,
+      "receipt": null
+    },
+    {
+      "relation": "within",
+      "footings": [
+        {
+          "id": "restep-frame/1/footing/1",
+          "road": "rooming:pretend/01/road/1",
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "parent": null,
+          "sourceInterval": [
+            0,
+            5.721096079278529
+          ],
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "station": 12,
+          "receipt": null
+        },
+        {
+          "id": "restep-frame/1/footing/2",
+          "road": "rooming:pretend/01/road/1",
+          "pocket": "rooming:pretend/01/pocketing/01/within/1",
+          "parent": "rooming:pretend/01/pocketing/01",
+          "sourceInterval": [
+            5.721096079278529,
+            12.45030923913494
+          ],
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "station": 24,
+          "receipt": null
+        }
+      ],
+      "profile": {
+        "width": 0.16,
+        "thickness": 0.04
+      },
+      "foldedBands": [
+        [
+          0.1,
+          1.55
+        ],
+        [
+          1.55,
+          2.275
+        ]
+      ],
+      "localCeiling": {
+        "id": "restep-frame/1/ceiling-reference",
+        "corners": [
+          [
+            2.5,
+            5.1,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            5.1,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            5.1,
+            1.9099999999999997
+          ],
+          [
+            2.5,
+            5.1,
+            1.9099999999999997
+          ]
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "height": 5.1,
+        "arrived": false
+      },
+      "wholeClosure": 6,
+      "actualEntry": null,
+      "third": {
+        "id": "restep-frame/1/footing/3",
+        "road": "rooming:pretend/01/road/1",
+        "pocket": "rooming:pretend/01/pocketing/01/within/1/within/1",
+        "parent": "rooming:pretend/01/pocketing/01/within/1",
+        "sourceInterval": [
+          12.45030923913494,
+          19.74676597428758
+        ],
+        "head": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "station": null,
+        "receipt": null
+      },
+      "priorReferenceHeld": true,
+      "staleEntryRefused": true,
+      "receipt": null
+    }
+  ]
+}

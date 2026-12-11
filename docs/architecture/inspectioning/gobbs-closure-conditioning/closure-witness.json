@@ -1,0 +1,51 @@
+{
+  "zero": [
+    3,
+    0,
+    -2
+  ],
+  "build": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+  "source": "six-frame",
+  "ordered_zero": {
+    "A": {
+      "qualified": true,
+      "residual": 0.0,
+      "station": 0
+    },
+    "B": {
+      "qualified": true,
+      "residual": 4.440892098500626e-16,
+      "station": 0
+    }
+  },
+  "raw_inverse_residual": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "displaced_residual": [
+    0,
+    0.009999999999999787,
+    0
+  ],
+  "prepared_refused": true,
+  "displaced_refused": true,
+  "authored_seventh": {
+    "nonzero_excess": 0.13896390092121758,
+    "chord": 1.6860901518009055,
+    "developed": 1.825054052722123,
+    "identity": "ribbon-source-25"
+  },
+  "historical_helix": {
+    "version": "snail-radial-arc-v1",
+    "developed": 8.150282364316192,
+    "boundaries": [
+      1.3583803940526986,
+      2.7167607881053972
+    ],
+    "remainder": 5.433521576210795
+  },
+  "mounted_closure": null,
+  "terminal_transport": null,
+  "receipt": null
+}

@@ -1,0 +1,14 @@
+M	assets/js/at-rest-aperture.js
+M	assets/js/at-rest-bounded-furnishing.js
+M	assets/js/at-rest-recursive.js
+A	docs/architecture/inspectioning/gobbs-closure-conditioning/compositioning.mjs
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_encompassing.ex
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex
+M	lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex
+M	lib/public_situation_machine_turn_zero/architecture/closing_framing.ex
+M	lib/public_situation_machine_turn_zero/architecture/computatorium.ex
+M	lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex
+M	lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex
+M	test/browser/thirty_second_recursive.mjs

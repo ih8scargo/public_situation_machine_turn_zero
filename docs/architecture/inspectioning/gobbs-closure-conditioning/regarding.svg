@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 405" role="img" aria-labelledby="title description">
+  <title id="title">Four directed framing offices and Table Upbearing</title>
+  <desc id="description">An A-chart elevation of the three framing heights with opposing normals at the shared boundary, and a radial section of the reversible 45 degree Table Upbearing.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#aa7130"/>
+    </marker>
+  </defs>
+  <rect width="820" height="405" fill="#fbfaf6"/>
+  <path d="M411 49V355" stroke="#d4d2ca"/>
+  <g fill="#1f302d" font-family="system-ui,sans-serif" font-size="14">
+    <text x="34" y="43" font-size="18" font-weight="600">AT REST · native A elevation</text>
+    <text x="435" y="43" font-size="18" font-weight="600">Table · radial plane at 45° right</text>
+    <text x="34" y="103">Y = 12</text>
+    <text x="34" y="208">Y = 6</text>
+    <text x="34" y="313">Y = 0</text>
+    <text x="131" y="87">THIS NEXT APPROACHING CEILING</text>
+    <text x="154" y="191">Approaching Flooring FROM HERE</text>
+    <text x="131" y="235">Acquired Ceiling FROM HERE</text>
+    <text x="154" y="296">Grounding Flooring FROM HERE</text>
+    <text x="448" y="293">Table pivot</text>
+    <text x="617" y="293">Preceding Regard</text>
+    <text x="603" y="135">45° UP TOWARD right</text>
+    <text x="448" y="87">Invariant camera</text>
+    <text x="562" y="203">45°</text>
+    <text x="34" y="369" fill="#4e625c">Shared boundary has one location and two directed offices.</text>
+    <text x="435" y="369" fill="#4e625c">Radius THREE · optical Return restores the preceding Regard.</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path d="M92 99H385M92 204H385M92 309H385" stroke="#4a7165"/>
+    <path d="M115 99V125M115 204V229M141 204V178M141 309V283" stroke="#aa7130" marker-end="url(#arrow)"/>
+    <path d="M501 258V90" stroke="#91aaa1" stroke-dasharray="5 5"/>
+    <path d="M501 258H669M501 258L619.8 139.2" stroke="#4a7165"/>
+    <path d="M669 258A168 168 0 0 0 619.8 139.2" stroke="#aa7130" marker-end="url(#arrow)"/>
+    <path d="M553 258A52 52 0 0 0 537.8 221.2" stroke="#aa7130"/>
+  </g>
+  <g fill="#4a7165">
+    <circle cx="501" cy="258" r="4"/>
+    <circle cx="501" cy="90" r="4"/>
+    <circle cx="669" cy="258" r="4"/>
+  </g>
+</svg>
