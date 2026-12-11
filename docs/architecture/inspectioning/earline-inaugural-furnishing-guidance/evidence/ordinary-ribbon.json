@@ -1,0 +1,50 @@
+{
+  "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "profile": "thirtieth-at-rest",
+  "results": [
+    {
+      "viewport": {
+        "width": 1180,
+        "height": 920
+      },
+      "stages": [
+        "HERE",
+        "first incidence",
+        "partial passage",
+        "through",
+        "trailing contact",
+        "OVER ACROSS"
+      ],
+      "exactReturn": true,
+      "ownerStanding": {
+        "revision": 1,
+        "holding": true,
+        "material_present": false,
+        "sequence": 4,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stages": [
+        "HERE",
+        "first incidence",
+        "partial passage",
+        "through",
+        "trailing contact",
+        "OVER ACROSS"
+      ],
+      "exactReturn": true,
+      "ownerStanding": {
+        "revision": 1,
+        "holding": true,
+        "material_present": false,
+        "sequence": 4,
+        "turn": 0
+      }
+    }
+  ]
+}
