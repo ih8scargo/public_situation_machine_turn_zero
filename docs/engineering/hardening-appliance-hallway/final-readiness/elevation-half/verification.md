@@ -16,7 +16,7 @@ cmp elevation-half/elevation.json /tmp/elevation-half.json
 python3 elevation-half/plate.py
 ```
 
-For the socket witness, use the earlier private launch method with the exact source above and a separate migrated `psm_thirtieth_` database, isolated Cabinet, ephemeral session secret, and `PSM_THIRTIETH_PORT=4394`. Set local `STEERING_PLAYWRIGHT` and `STEERING_CHROMIUM` when required. The test reads back the rendered build and targets port 4394 unless explicitly overridden.
+For the socket witness, check out the HALF rehearsal at `b48bbc3acb1a2d02fbf57236c908b5d3b2e8e0cb`. Follow the private launch method with a separate migrated `psm_thirtieth_` database, isolated Cabinet, ephemeral session secret, and `PSM_THIRTIETH_PORT=4394`. Run the witness below from the Final Readiness directory. Set local `STEERING_PLAYWRIGHT` and `STEERING_CHROMIUM` when required. The test reads back the rendered build and targets port 4394 unless explicitly overridden. [Private launch method](../../terminal-tunnel/verification.md#reproduce)
 
 ```sh
 PSM_HALF_BUILD=b48bbc3acb1a2d02fbf57236c908b5d3b2e8e0cb node elevation-half/browser.mjs
