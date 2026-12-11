@@ -229,7 +229,7 @@
 #shell-presentation-actions {
   position: absolute;
   z-index: 5;
-  inset: 4px auto auto 50%;
+  inset: max(4px, calc((100% - var(--principal-side)) / 2 - 50px)) auto auto 50%;
   display: flex;
   gap: .3rem;
   transform: translateX(-50%);
