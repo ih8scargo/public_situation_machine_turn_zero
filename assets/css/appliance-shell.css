@@ -8,7 +8,8 @@
   width: 100%;
   height: 100svh;
   container-type: size;
-  --principal-side: min(92cqw, 88cqh);
+  --presentation-height: max(44px, 2.75rem);
+  --principal-side: min(92cqw, 88cqh, max(0px, calc(100cqh - 2 * (var(--presentation-height) + 10px))));
   --wedge-depth: clamp(18px, 3.3vmin, 36px);
   overflow: hidden;
   isolation: isolate;
@@ -24,6 +25,29 @@
   touch-action: none;
   cursor: grab;
 }
+#shell-presentation-actions {
+  position: absolute;
+  z-index: 5;
+  top: calc((100% - var(--principal-side)) / 2 - var(--presentation-height) - 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: .3rem;
+  width: max-content;
+  max-width: calc(100% - 1rem);
+}
+#shell-presentation-actions button {
+  min-height: var(--presentation-height);
+  padding: 0 .7rem;
+  border: 1px solid #9bb9a578;
+  border-radius: 4px;
+  background: #192a23;
+  color: #f2e7d3;
+  font: 600 .75rem/1.2 system-ui, sans-serif;
+}
+#shell-presentation-actions button:hover { background: #303f33; }
+#shell-presentation-grip { touch-action: none; cursor: grab; }
+#shell-presentation-grip:active { cursor: grabbing; }
 #shell-recess {
   position: absolute;
   inset: 50% auto auto 50%;
@@ -67,6 +91,9 @@
   bottom: 0;
   clip-path: polygon(var(--wedge-depth) 0, calc(100% - var(--wedge-depth)) 0, 100% 100%, 0 100%);
   background: linear-gradient(#34493d, #172620);
+}
+@media (any-pointer: coarse) {
+  #shell-wedge-down { height: max(44px, var(--wedge-depth)); }
 }
 #shell-wedge-left, #shell-wedge-right {
   top: 0;
@@ -178,7 +205,7 @@
 .shell-ninth {
   z-index: 3;
   width: min(340px, calc(100% - 2rem));
-  max-height: min(370px, 58svh);
+  max-height: min(370px, 58svh, var(--note-available-height, 100%));
   overflow: auto;
   padding: 1rem 1.1rem .9rem;
   color: #362d20;
@@ -224,4 +251,4 @@
 .shell-ninth[data-source-open] [data-through] { display: none; }
 .shell-ninth[data-source-open] p { font-size: .81rem; line-height: 1.3; }
 .shell-ninth[data-source-open] .shell-inscription { font-size: .63rem; }
-.shell-ninth[data-source-open] { max-height: min(400px, 58svh); }
+.shell-ninth[data-source-open] { max-height: min(400px, 58svh, var(--note-available-height, 100%)); }

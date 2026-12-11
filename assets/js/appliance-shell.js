@@ -5,6 +5,7 @@ import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {ShellNavigation, eyeFrom, focusFrom, initialView, railPoint} from "./appliance-shell-navigation"
 import {reviewLocality, shellSourceReadings} from "./appliance-shell-sources"
+import {PresentationPurchase, shiftPresentation} from "./appliance-presentation"
 
 const v = point => new THREE.Vector3(...point)
 const clamp = THREE.MathUtils.clamp
@@ -304,7 +305,7 @@ function buildTheatre(packet, canvas, recess) {
   const sweepRay = new THREE.Raycaster()
   let currentPurchase
 
-  function render(state) {
+  function render(state, presentation) {
     const bounds = canvas.getBoundingClientRect()
     if (!bounds.width || !bounds.height) return
     const width = Math.round(bounds.width), height = Math.round(bounds.height)
@@ -329,6 +330,7 @@ function buildTheatre(packet, canvas, recess) {
     camera.aspect = aspect
     camera.lookAt(focus)
     camera.updateProjectionMatrix()
+    shiftPresentation(camera, presentation, width, height)
     theatre.matrix.copy(state.side === "B" ? b : a)
     theatre.matrixWorldNeedsUpdate = true
     const card = packet.cards[state.card]
@@ -399,6 +401,9 @@ function buildTheatre(packet, canvas, recess) {
     readSource(state.sourceReview, camera, width, height)
     renderer.render(scene, camera)
     return {local, offering, phase, cut: cage.datum, visibleFacets: cage.triangles.length,
+      camera: {aspect, zoom: camera.zoom, fov: camera.fov, eye: eye.toArray(),
+        direction: camera.getWorldDirection(new THREE.Vector3()).toArray(), up: camera.up.toArray()},
+      renderedCOB: project(local),
       sectionFacets: cage.triangles.filter(facet => facet.section).length, eye: round(eye.toArray()),
       flooring: {bounds: floorBounds, fromUnder, opacity: floor.material.opacity, paths: fromUnder ? Object.keys(nativeLines) : []},
       illumination: {primary: card.primary, secondary: card.secondary, dim: card.dim, values: illumination},
@@ -580,6 +585,8 @@ export const ShellAperture = {
     this.canvas = this.el.querySelector("canvas")
     this.recess = this.el.querySelector("#shell-recess")
     this.wedges = [...this.recess.querySelectorAll("[data-wedge]")]
+    this.railBack = this.recess.querySelector("#shell-wedge-down")
+    this.presentationControls = this.el.querySelector("#shell-presentation-actions")
     this.cob = this.el.querySelector("#shell-cob")
     this.note = this.el.querySelector("#shell-ninth")
     this.readings = [...this.el.querySelectorAll("[data-regard]")]
@@ -590,6 +597,12 @@ export const ShellAperture = {
       this.el.querySelector(".shell-fallback").hidden = false
       console.warn("Bug-Eyed Aperture", error)
     }
+
+    const grip = this.presentationControls.querySelector("#shell-presentation-grip")
+    const center = this.presentationControls.querySelector("#shell-presentation-center")
+    grip.disabled = center.disabled = !this.theatre
+    this.presentation = new PresentationPurchase(grip, center, this.recess, () => this.show(),
+      () => !this.navigation?.gesture, this.abort.signal)
 
     for (const button of this.readings) listen(button, "click", () => this.regard(button.dataset.regard))
     const takeOrRelease = () => this.tapPurchase(this.state.purchase ||
@@ -613,6 +626,7 @@ export const ShellAperture = {
     listen(this.note.querySelector("[data-site-return]"), "click", () => this.closeSource())
     if (this.theatre) {
       this.navigation = new ShellNavigation(this.canvas, this.wedges, {
+        available: () => !this.presentation.active,
         snapshot: () => this.snapshot(),
         restore: previous => this.restore(previous),
         commit: previous => this.commit(previous),
@@ -645,7 +659,7 @@ export const ShellAperture = {
     listen(this.el, "keydown", event => {
       if (event.key === "Escape") {
         event.preventDefault()
-        if (!this.navigation?.cancel()) this.return()
+        if (!this.presentation.cancel() && !this.navigation?.cancel()) this.return()
       } else if ((event.target === this.canvas || event.target.dataset.wedge) && !event.ctrlKey && !event.metaKey && !event.altKey) {
         if (!(event.target.dataset.wedge && [" ", "Enter"].includes(event.key))) this.keyView(event, takeOrRelease)
       }
@@ -656,11 +670,13 @@ export const ShellAperture = {
     })
     this.observer = new ResizeObserver(() => this.show())
     this.observer.observe(this.el)
+    this.observer.observe(this.recess)
+    this.observer.observe(this.presentationControls)
     this.show()
   },
 
   openSource(office, focus) {
-    if (!this.theatre || this.state.sourceReview || this.navigation?.gesture) return
+    if (!this.theatre || this.state.sourceReview || this.navigation?.gesture || this.presentation.active) return
     if (office === "needle" && this.state.card !== "1") return
     const entry = {...this.snapshot(), focus}
     this.state.sourceReview = {office, locality: "center", entry}
@@ -669,6 +685,7 @@ export const ShellAperture = {
   },
 
   closeSource() {
+    if (this.presentation.active) return
     const review = this.state.sourceReview
     if (!review) return
     const start = this.state.history.findLastIndex(item => !item.sourceReview)
@@ -678,6 +695,7 @@ export const ShellAperture = {
   },
 
   foldNote() {
+    if (this.presentation.active) return
     if (this.state.sourceReview) this.closeSource()
     this.state.note = false
     this.show()
@@ -751,7 +769,7 @@ export const ShellAperture = {
   },
 
   changeView(change) {
-    if (!this.theatre || this.navigation?.gesture) return
+    if (!this.theatre || this.navigation?.gesture || this.presentation.active) return
     const previous = this.snapshot()
     change()
     this.commit(previous)
@@ -888,7 +906,7 @@ export const ShellAperture = {
   },
 
   regard(card) {
-    if (!Object.hasOwn(views, card) || this.navigation?.gesture) return
+    if (!Object.hasOwn(views, card) || this.navigation?.gesture || this.presentation.active) return
     if (this.state.card === card) {
       this.toggleNote()
       return
@@ -905,13 +923,14 @@ export const ShellAperture = {
   },
 
   return() {
+    if (this.presentation.active) return
     const previous = this.state.history.pop()
     if (previous) this.restore(previous)
     else this.show()
   },
 
   inspect(id, facet = null) {
-    if (!this.packet.cells.some(cell => cell.id === id)) return
+    if (this.presentation.active || !this.packet.cells.some(cell => cell.id === id)) return
     const previous = this.snapshot()
     Object.assign(this.state, {cell: id, facet, note: true})
     this.commit(previous)
@@ -922,7 +941,7 @@ export const ShellAperture = {
     const card = this.packet.cards[state.card]
     const standing = JSON.parse(this.el.closest("main").dataset.standing)
     const authorized = ["recognized", "session_holding"].includes(standing.identity)
-    if (authorized && !this.navigation?.gesture) {
+    if (authorized && !this.navigation?.gesture && !this.presentation.active) {
       try { localStorage.setItem(this.key, JSON.stringify(state)) } catch { /* Require only an available browser store. */ }
     }
     this.el.dataset.card = state.card
@@ -930,7 +949,7 @@ export const ShellAperture = {
     this.el.querySelector("[data-address]").textContent = `${card.number} · ${card.title}`
     this.el.querySelector("[data-signed]").textContent = state.side === "A" ? "A · FROM HERE" : "B · FROM OVER ACROSS THERE"
     this.el.dataset.held = String(Boolean(state.purchase))
-    this.el.querySelector("[data-cob-action]").textContent = state.purchase ? "Release COB" : "Take up COB"
+    this.el.querySelector("[data-cob-action]").textContent = state.purchase ? "Release COB hold" : "Take up COB"
     const stopped = state.railRefusal || state.blocked
     this.el.querySelector("[data-purchase-status]").textContent = stopped ?
       `Regard stopped at ${stopped}` : state.purchase ?
@@ -957,7 +976,8 @@ export const ShellAperture = {
       `Groundward · TURN ${standing.turn} · Holding ${standing.holding ? "verified" : "available"}` :
       "Groundward · return through the ordinary entrance"
     for (const button of this.readings) button.setAttribute("aria-pressed", String(button.dataset.regard === state.card))
-    const witness = this.theatre?.render(state)
+    const presentation = this.presentation.fit()
+    const witness = this.theatre?.render(state, presentation)
     if (!witness) return
     const clippedEdges = Object.entries(witness.clipping.viewport).filter(([, count]) => count > 0).map(([edge]) => edge)
     const viewportRead = this.el.querySelector("[data-viewport-status]")
@@ -967,29 +987,50 @@ export const ShellAperture = {
     underReading.textContent = witness.flooring.fromUnder ?
       "DOWN UNDER · two Squares, Seat back, WAISTBAND, Gallery and terrestrial Projectioning. Fitted joins remain open." : ""
     this.connectWedge()
-    const {width, height} = this.el.getBoundingClientRect()
+    const {width, height, top} = this.el.getBoundingClientRect()
+    const railLimit = this.railBack.getBoundingClientRect().top - top - 8
+    const controlsBottom = this.presentationControls.getBoundingClientRect().bottom - top + 8
+    const labels = []
     const place = (element, point, offset, inset = 36) => {
-      const [x, y] = this.theatre.project(point)
-      element.style.left = `${clamp(x + offset[0], inset, width - inset)}px`
-      element.style.top = `${clamp(y + offset[1], 100, height - 50)}px`
+      const [targetX, targetY] = this.theatre.project(point)
+      const halfWidth = element.offsetWidth / 2
+      const halfHeight = element.offsetHeight / 2
+      const margin = Math.max(inset, halfWidth + 8)
+      const x = clamp(targetX + offset[0], margin, width - margin)
+      const low = Math.max(100, controlsBottom + halfHeight)
+      const high = Math.min(height - 50, railLimit - halfHeight)
+      const preferred = clamp(targetY + offset[1], low, high)
+      const neighbours = labels.filter(label => Math.abs(label.x - x) < label.halfWidth + halfWidth + 4)
+      const gap = label => label.halfHeight + halfHeight + 4
+      const alternatives = [preferred, ...neighbours.flatMap(label => [label.y - gap(label), label.y + gap(label)])]
+      const y = alternatives.sort((a, b) => Math.abs(a - preferred) - Math.abs(b - preferred))
+        .find(candidate => candidate >= low && candidate <= high &&
+          neighbours.every(label => Math.abs(candidate - label.y) >= gap(label))) ?? preferred
+      labels.push({x, y, halfWidth, halfHeight})
+      element.style.left = `${x}px`
+      element.style.top = `${y}px`
     }
     const offsets = {"0": [-110, 38], "1": [-76, -21], "3": [32, -18], "6": [71, 12]}
-    for (const button of this.readings) place(button, v(this.packet.cards[button.dataset.regard].origin), offsets[button.dataset.regard], width < 520 ? 97 : 109)
     place(this.cob, witness.local, [44, -22], 71)
+    for (const button of this.readings) place(button, v(this.packet.cards[button.dataset.regard].origin), offsets[button.dataset.regard], width < 520 ? 97 : 109)
     const [noteX, noteY] = this.theatre.project(witness.offering)
     const halfWidth = Math.min(170, width / 2 - 16)
+    const noteStart = Math.max(Math.min(98, .16 * height), controlsBottom)
+    const noteEnd = Math.min(height - 55, railLimit)
+    this.note.style.setProperty("--note-available-height", `${Math.max(0, noteEnd - noteStart)}px`)
     const halfHeight = this.note.offsetHeight / 2
     const aside = state.sourceReview && width >= 1000
     const above = state.sourceReview && !aside
     const noteLeft = aside ? Math.max(noteX + 150, width - halfWidth - 22) : noteX + (width < 660 ? 0 : 150)
     const noteTop = above ? noteY - halfHeight - 22 : noteY - 50
     this.note.style.left = `${clamp(noteLeft, halfWidth + 10, width - halfWidth - 10)}px`
-    this.note.style.top = `${clamp(noteTop, halfHeight + 98, height - halfHeight - 85)}px`
+    this.note.style.top = `${clamp(noteTop, noteStart + halfHeight, noteEnd - halfHeight)}px`
     this.el.dataset.witness = JSON.stringify({
       revision: this.packet.revision, address: state.card, side: state.side, phase: witness.phase,
       projectionPitch: this.packet.theatre.cutaway.pitch, cut: witness.cut, eye: witness.eye,
       cells: this.packet.addresses, visibleFacets: witness.visibleFacets, sectionFacets: witness.sectionFacets, cob: round(witness.local.toArray()),
       leg: leg && {...leg, points: report.map(round), chord: extent},
+      presentation: {offset: presentation, camera: witness.camera, cobPixel: witness.renderedCOB},
       view: state.view, nativeEye: eyeFrom(state.view), purchase: state.purchase, blocked: state.blocked,
       aperture: [witness.principal, witness.principal], viewport: [this.canvas.clientWidth, this.canvas.clientHeight],
       flooring: witness.flooring, illumination: witness.illumination,
