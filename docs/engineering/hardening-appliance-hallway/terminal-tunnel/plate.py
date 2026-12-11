@@ -67,7 +67,7 @@ for row, item in enumerate(standings):
         ]
 
 svg.append('''<path class="rule" d="M44 814h992"/>
-<text x="44" y="849" class="caption">◆ Local upper-right · gold A diagonal from lower-left · dashed B diagonal from upper-left</text>
+<text x="44" y="849" class="caption">● Local upper-right · gold A diagonal from lower-left · dashed B diagonal from upper-left</text>
 <text x="44" y="875" class="caption">Scales are equal across source faces. Outlines show finite geometry and comparisons. The mounted TENTH binding is absent.</text>
 </svg>''')
 (root / "four-squares.svg").write_text("\n".join(svg) + "\n")

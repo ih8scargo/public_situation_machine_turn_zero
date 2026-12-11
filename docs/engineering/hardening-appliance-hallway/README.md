@@ -6,6 +6,8 @@ This is the THROUGH-ALONG in the Engineering Hallway FOR all Constructioning TOW
 
 The [Sixteenth’s encompassing Engineering Return](encompassing-closure/README.md) recovers the six constitutional Appointmentings and FOUR Regarding Standings THROUGH SIXTEEN, reconciles the open rows, and prepares one succeeding Constructioning FOR conjoint Regarding. Gobbs remains HELD.
 
+[Bill Sixteenth’s retread Constructioning](terminal-tunnel/README.md) carries exterior NINTH Presentationing first, originating ON-ON Pivoting, four signed Approaches THROUGH SIXTEEN and the numerical terminal Tunnel witness. Use its retread ledger for the current sequence. Gobbs remains HELD.
+
 ## Little ROUNDING Footings FOR an incoming agent
 
 1. **Find the appliance.** Read the [current Recessed Aperture Return](recess-return.md) and [inaugural Standing](standing.md), then query the intended entrance’s `/machine/status` and confirm its rendered build and launch profile. Start at the served executable and the last Return. Read Gobbs for Constructioning, EARLINE for independent Human Furnishing, Correspondencing for constitutional Appointmenting, and the Human for issuance and acceptance.

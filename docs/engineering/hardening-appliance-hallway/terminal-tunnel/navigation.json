@@ -1,0 +1,31 @@
+{
+  "build": "e4689bf194f2a41eee4b5bca82de1af5f89198d4",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "pointer and keyboard",
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": []
+    }
+  ]
+}

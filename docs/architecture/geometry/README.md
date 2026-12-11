@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Sixteenth · Terminal Tunnel and FOUR reciprocal Approaches](../../engineering/hardening-appliance-hallway/terminal-tunnel/README.md) registers the pinned FOUR Wall, bounded Harbor placement, signed circuit and diagonal accounting, and four source-local orders. The installed Wall joint retains its finite qualification.
+
 [Concluding circles, squares and finite Axle](../../engineering/bill-fourteen/concluding/geometry.md) keeps native rest geometry, signed HALF comparisons and the open seat-side Half Pipe evidence together.
 
 [Re-commissioned SIX-platform and Seat inspection](../../engineering/bill-fourteen/recommissioned/geometry.md) carries the signed readback and scope of the next fitted witness.

@@ -13,6 +13,12 @@ const candidates = {
 }
 const reports = []
 
+function near(actual, expected) {
+  assert.equal(actual.length, expected.length)
+  assert.ok(actual.every((value, i) => Math.abs(value - expected[i]) < 1e-12),
+    `Expected ${actual} at ${expected}`)
+}
+
 function retained(state) {
   return [state.address, state.side, state.revision, state.view, state.cob, state.purchase,
     state.sourceReview, state.selectedCell, state.selectedFacet, state.presentation.camera]
@@ -41,15 +47,14 @@ try {
     const main = page.locator("#appliance-shell")
     assert.equal(await main.getAttribute("data-build"), build)
     const standing = await main.getAttribute("data-standing")
+    const monotonicStart = await page.evaluate(() => performance.now())
     const canvas = page.locator("#shell-theatre")
     const shell = page.locator("#shell-aperture")
     const state = async () => JSON.parse(await shell.getAttribute("data-witness"))
     const press = selector => page.locator(selector).press("Enter")
     const tap = selector => touch ? page.locator(selector).tap() : page.locator(selector).click()
     const grip = page.locator("#shell-presentation-grip")
-    const pixelHash = async () => createHash("sha256").update(await canvas.screenshot({
-      style: "#shell-aperture > :not(canvas) {visibility:hidden !important}"
-    })).digest("hex")
+    const pixelHash = async () => createHash("sha256").update(await canvas.evaluate(el => el.toDataURL())).digest("hex")
 
     const outer = await grip.evaluate(el => {
       const grip = el.getBoundingClientRect(), aperture = document.querySelector("#shell-recess").getBoundingClientRect()
@@ -100,6 +105,9 @@ try {
     assert.deepEqual(await state(), initial)
     assert.equal(await pixelHash(), initiallyRendered)
     await drag(-20,20)
+    const down = await state()
+    assert.deepEqual(retained(down), retained(initial))
+    assert.deepEqual(moved(initial,down), [-20,20])
     await page.setViewportSize({width: width+12, height: height+12})
     await page.waitForFunction(([w,h]) =>
       JSON.parse(document.querySelector("#shell-aperture").dataset.witness).viewport.join() === [w,h].join(),
@@ -120,12 +128,12 @@ try {
       await tap("#shell-four-advance")
       const through = await state()
       assert.equal(through.sourceReview.stage, "through")
-      assert.deepEqual(through.sourceReview.signedPoint, from.side === "A" ? a : b)
+      near(through.sourceReview.signedPoint, from.side === "A" ? a : b)
       await tap("#shell-four-advance")
       const toward = await state()
       assert.equal(toward.sourceReview.stage, "toward")
       assert.notEqual(toward.side, from.side)
-      assert.deepEqual(toward.sourceReview.signedPoint, from.side === "A" ? b : a)
+      near(toward.sourceReview.signedPoint, from.side === "A" ? b : a)
       assert.deepEqual(toward.purchase, before.purchase)
       await tap("#shell-four-advance")
       assert.deepEqual(await state(), before)
@@ -133,17 +141,22 @@ try {
       assert.equal(await page.locator(":focus").getAttribute("id"), "shell-four-squares")
       squares.push({choice, through: through.sourceReview.signedPoint, reciprocal: toward.sourceReview.signedPoint})
     }
+    await drag(18,16)
     await press("#shell-cob")
     assert.equal((await state()).purchase, null)
+    assert.deepEqual((await state()).presentation.offset, [18,16])
     await press("#shell-cob")
     assert.ok((await state()).purchase)
-    assert.equal(await page.locator("canvas").count(), 1)
+    assert.deepEqual((await state()).presentation.offset, [18,16])
+    await tap("#shell-presentation-center")
+    assert.equal(await shell.locator("canvas").count(), 1)
     assert.equal(await main.getAttribute("data-standing"), standing)
+    assert.ok(await page.evaluate(() => performance.now()) > monotonicStart)
     assert.deepEqual([errors,writes,serverOperations], [[],[],[]])
     reports.push({viewport: [width,height], input: touch ? "emulated touch" : "desktop pointer and keyboard",
-      exteriorHit: outer, pixelOffsets: [moved(initial,up),moved(initial,across)], canceledExactly: true,
+      exteriorHit: outer, pixelOffsets: [moved(initial,up),moved(initial,across),moved(initial,down)], canceledExactly: true,
       centerAndCanvasReturnedExactly: true, resizeRetainedViewAndOffset: true, sameNativeStanding: true,
-      cobReacquired: true, squares, errors,writes,serverOperations})
+      cobReacquiredWhileOffset: true, browserElapsedClockAdvanced: true, squares, errors,writes,serverOperations})
     await context.close()
   }
   console.log(JSON.stringify({build,reports},null,2))

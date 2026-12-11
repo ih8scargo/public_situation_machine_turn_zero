@@ -1,0 +1,260 @@
+{
+  "build": "e4689bf194f2a41eee4b5bca82de1af5f89198d4",
+  "reports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "input": "desktop pointer and keyboard",
+      "exteriorHit": true,
+      "pixelOffsets": [
+        [
+          0,
+          -20
+        ],
+        [
+          28,
+          -20
+        ],
+        [
+          -20,
+          20
+        ]
+      ],
+      "canceledExactly": true,
+      "centerAndCanvasReturnedExactly": true,
+      "resizeRetainedViewAndOffset": true,
+      "sameNativeStanding": true,
+      "cobReacquiredWhileOffset": true,
+      "browserElapsedClockAdvanced": true,
+      "squares": [
+        {
+          "choice": "two",
+          "through": [
+            4,
+            3.4,
+            -1
+          ],
+          "reciprocal": [
+            7,
+            4.02,
+            -3
+          ]
+        },
+        {
+          "choice": "monitor",
+          "through": [
+            5,
+            4.4,
+            -1
+          ],
+          "reciprocal": [
+            8,
+            4.02,
+            -4
+          ]
+        },
+        {
+          "choice": "flat",
+          "through": [
+            1.12,
+            4.28,
+            -1
+          ],
+          "reciprocal": [
+            4.12,
+            4.02,
+            -3.8800000000000003
+          ]
+        },
+        {
+          "choice": "inscribed",
+          "through": [
+            1.6,
+            4.28,
+            -1
+          ],
+          "reciprocal": [
+            4.6,
+            4.02,
+            -3.8800000000000003
+          ]
+        }
+      ],
+      "errors": [],
+      "writes": [],
+      "serverOperations": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "emulated touch",
+      "exteriorHit": true,
+      "pixelOffsets": [
+        [
+          0,
+          -20
+        ],
+        [
+          28,
+          -20
+        ],
+        [
+          -20,
+          20
+        ]
+      ],
+      "canceledExactly": true,
+      "centerAndCanvasReturnedExactly": true,
+      "resizeRetainedViewAndOffset": true,
+      "sameNativeStanding": true,
+      "cobReacquiredWhileOffset": true,
+      "browserElapsedClockAdvanced": true,
+      "squares": [
+        {
+          "choice": "two",
+          "through": [
+            4,
+            3.4,
+            -1
+          ],
+          "reciprocal": [
+            7,
+            4.02,
+            -3
+          ]
+        },
+        {
+          "choice": "monitor",
+          "through": [
+            5,
+            4.4,
+            -1
+          ],
+          "reciprocal": [
+            8,
+            4.02,
+            -4
+          ]
+        },
+        {
+          "choice": "flat",
+          "through": [
+            1.12,
+            4.28,
+            -1
+          ],
+          "reciprocal": [
+            4.12,
+            4.02,
+            -3.8800000000000003
+          ]
+        },
+        {
+          "choice": "inscribed",
+          "through": [
+            1.6,
+            4.28,
+            -1
+          ],
+          "reciprocal": [
+            4.6,
+            4.02,
+            -3.8800000000000003
+          ]
+        }
+      ],
+      "errors": [],
+      "writes": [],
+      "serverOperations": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "emulated touch",
+      "exteriorHit": true,
+      "pixelOffsets": [
+        [
+          0,
+          -20
+        ],
+        [
+          28,
+          -20
+        ],
+        [
+          -20,
+          20
+        ]
+      ],
+      "canceledExactly": true,
+      "centerAndCanvasReturnedExactly": true,
+      "resizeRetainedViewAndOffset": true,
+      "sameNativeStanding": true,
+      "cobReacquiredWhileOffset": true,
+      "browserElapsedClockAdvanced": true,
+      "squares": [
+        {
+          "choice": "two",
+          "through": [
+            4,
+            3.4,
+            -1
+          ],
+          "reciprocal": [
+            7,
+            4.02,
+            -3
+          ]
+        },
+        {
+          "choice": "monitor",
+          "through": [
+            5,
+            4.4,
+            -1
+          ],
+          "reciprocal": [
+            8,
+            4.02,
+            -4
+          ]
+        },
+        {
+          "choice": "flat",
+          "through": [
+            1.12,
+            4.28,
+            -1
+          ],
+          "reciprocal": [
+            4.12,
+            4.02,
+            -3.8800000000000003
+          ]
+        },
+        {
+          "choice": "inscribed",
+          "through": [
+            1.6,
+            4.28,
+            -1
+          ],
+          "reciprocal": [
+            4.6,
+            4.02,
+            -3.8800000000000003
+          ]
+        }
+      ],
+      "errors": [],
+      "writes": [],
+      "serverOperations": []
+    }
+  ]
+}
