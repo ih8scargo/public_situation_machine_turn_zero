@@ -11,10 +11,11 @@ require ExUnit.Assertions
 import ExUnit.Assertions
 
 rev = "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
-read = fn path ->
-  {bytes, 0} = System.cmd("git", ["show", "#{rev}:#{path}"])
+read_at = fn ref, path ->
+  {bytes, 0} = System.cmd("git", ["show", "#{ref}:#{path}"])
   Jason.decode!(bytes)
 end
+read = &read_at.(rev, &1)
 p = &CardRelationings.point(&1, "B")
 q = &CardRelationings.native_point(&1, "B")
 v = &sub(p.(&1), p.([0, 0, 0]))
@@ -180,7 +181,12 @@ r58_points = [hd(r58_legs)["from"] | Enum.map(r58_legs, & &1["toward"])]
 r58_bends = for [a, b, c] <- Enum.chunk_every(r58_points, 3, 1, :discard) do
   turn.(sub(b, a), sub(c, b), List.last(wall["basis"]))
 end
-quarter_points = [[3, 2.75, -1.0875], guide, [3, 1.1, -3.175]]
+quarter_source = read_at.(
+  "11643b9aa1a506ec9bdd71df797140e2bce7ad56",
+  "docs/engineering/hardening-appliance-hallway/view-b-remainders/geometry.json"
+)
+quarter_points = quarter_source["join"]["ordered"]
+[tiny_tangent, medium_tangent] = quarter_source["join"]["tangentsA"]
 quarters =
   for [from, toward] <- Enum.chunk_every(quarter_points, 2, 1, :discard) do
     chord = norm(sub(toward, from))
@@ -229,6 +235,15 @@ result = %{
       reverse_a: path_metrics.([ur, ll]), chord: 6 * :math.sqrt(2)},
     circle_controls: %{wider_seam_radius: norm(sub(s1, s0)) / 2,
       wider_seam_circumference: :math.pi() * norm(sub(s1, s0)),
+      wider_seam_circle_center: pair.(scale(add(s1, s0), 0.5)),
+      chart_sampling_degrees: Enum.to_list(0..360//45),
+      wider_seam_circle_in_wall_chart:
+        for(degrees <- 0..360//45 do
+          angle = degrees * :math.pi() / 180
+          point = add(scale(add(s1, s0), 0.5),
+            scale([:math.cos(angle), :math.sin(angle), 0], norm(sub(s1, s0)) / 2))
+          %{a_b: pair.(point), local: CardThreshold.chart(point, wall["center"], wall["basis"])}
+        end),
       radius_if_tail_distance_were_radius: radial, hypothetical_circumference: 2 * :math.pi() * radial},
     proposed_offset: %{
       tail: pair.(zero), closest: pair.(near), radial: radial, doubled: 2 * radial, bar: norm(sub(r, l)),
@@ -236,6 +251,7 @@ result = %{
       endpoint: pair.(add(zero, delta)), vector: %{a: delta, b: v.(delta)},
       along_pinned_wall: CardThreshold.chart(delta, [0, 0, 0], wall["basis"]),
       along_rooming_axis: dot(delta, ray),
+      end_signed_wall_depth: dot(sub(add(zero, delta), wall["center"]), List.last(wall["basis"])),
       actual_terminal_incidence: nil
     },
     bend_comparisons: %{
@@ -244,8 +260,7 @@ result = %{
       harbor_four: axis_read.(Enum.at(harbor.r59, 1)),
       tiny_medium: quarters,
       tiny_medium_join: axis_read.(guide),
-      tiny_medium_tangent_change: turn.([0, -0.857492926, -0.514495755],
-        [0, -0.969730730, -0.244176803], [1, 0, 0]),
+      tiny_medium_tangent_change: turn.(tiny_tangent, medium_tangent, [1, 0, 0]),
       r58: %{course: path_metrics.(r58_points), tangent_changes: r58_bends,
         aligned_comparisons: Enum.map(r58_points, axis_read)},
       bellows: %{radius: 0.90, section_side: 0.62, analytic_developed: bellows_length, chord: bellows_chord,
