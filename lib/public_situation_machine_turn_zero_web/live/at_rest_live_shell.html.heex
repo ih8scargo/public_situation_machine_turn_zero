@@ -16,6 +16,34 @@
         aria-label="Bug-Eyed Aperture"
         aria-describedby="shell-regarding-help shell-keys"
       ></canvas>
+      <div id="shell-recess">
+        <span class="shell-recess-edge" aria-hidden="true"></span>
+        <span id="shell-wedge-line" aria-hidden="true" hidden></span>
+        <button
+          id="shell-wedge-up"
+          type="button"
+          data-wedge="up"
+          aria-label="Upper WEDGING. Along the Rail. Drag to reposition the Regard."
+        ><span aria-hidden="true">↑</span></button>
+        <button
+          id="shell-wedge-down"
+          type="button"
+          data-wedge="down"
+          aria-label="Lower WEDGING. Back along the Rail. Drag to reposition the Regard."
+        ><span aria-hidden="true">↓</span></button>
+        <button
+          id="shell-wedge-left"
+          type="button"
+          data-wedge="left"
+          aria-label="Left WEDGING. Shift Regard left. Drag to reposition the Regard."
+        ><span aria-hidden="true">←</span></button>
+        <button
+          id="shell-wedge-right"
+          type="button"
+          data-wedge="right"
+          aria-label="Right WEDGING. Shift Regard right. Drag to reposition the Regard."
+        ><span aria-hidden="true">→</span></button>
+      </div>
       <header class="shell-name">
         <span>THE PUBLIC SITUATION MACHINE</span>
         <h1>Situationing Dollhouse Theatre</h1>
@@ -24,6 +52,7 @@
         <span data-address>ZERO · Groundward</span>
         <small data-signed>A · FROM HERE</small>
         <small data-purchase-status></small>
+        <small data-viewport-status></small>
       </div>
       <div class="shell-localities" aria-label="Appointed Things">
         <button
@@ -68,13 +97,14 @@
           <button type="submit">Read</button>
         </form>
         <output data-census aria-live="polite"></output>
+        <p class="shell-custody" data-underside-read hidden></p>
         <p class="shell-custody" data-custody-read></p>
       </section>
       <p id="shell-regarding-help">
-        Take up the COB on its Line. Drag to pivot. Scroll or pinch to approach. Esc or two-finger tap to Return.
+        Drag the Diorama to pivot. Drag a WEDGING to reposition. Scroll or pinch to approach. Esc or two-finger tap to Return.
       </p>
       <p id="shell-keys" class="sr-only">
-        Arrow keys pivot. Page Up and Page Down approach and withdraw. Plus and minus magnify and reduce.
+        Arrow keys pivot. Shift and arrow keys reposition. Page Up and Page Down approach and withdraw. Plus and minus magnify and reduce.
         Enter takes up or releases the COB. R regards from the opposite bearing. I opens the NINTH reading.
       </p>
       <p class="shell-fallback" role="status" hidden>

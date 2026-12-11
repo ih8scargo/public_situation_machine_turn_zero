@@ -78,14 +78,18 @@ try {
     const material = await standing()
     const beforePixels = await pixels()
     const rect = await canvas.boundingBox()
-    close(rect.width, rect.height, 1)
+    const recess = await page.locator("#shell-recess").boundingBox()
+    close(recess.width, recess.height, 1)
+    assert.equal(await root.locator("[data-wedge]").count(), 4)
+    assert.equal(before.aperture[0], before.aperture[1])
+    assert.ok(before.viewport[0] > before.aperture[0] || before.viewport[1] > before.aperture[1])
     const screen = (x, y) => ({x: rect.x + x * rect.width, y: rect.y + y * rect.height})
 
-    await drag(screen(.12, .3), screen(.70, .3))
+    await drag(screen(.12, .18), screen(.70, .18))
     const opposite = await current()
     assert.equal(opposite.side, "B")
     assert.equal(opposite.address, before.address)
-    await drag(screen(.12, .3), screen(.70, .3))
+    await drag(screen(.12, .18), screen(.70, .18))
     const circuit = await current()
     assert.ok(Math.abs(circuit.view.yaw - before.view.yaw) > 2 * Math.PI)
     assert.deepEqual(circuit.view.center, before.view.center)
@@ -97,7 +101,34 @@ try {
 
     await drag(screen(.15, .58), screen(.15, .26))
     const down = await current()
-    assert.ok(down.nativeEye[1] < down.view.center[1])
+    assert.ok(down.nativeEye[1] < 0)
+    assert.ok(down.flooring.fromUnder)
+    assert.ok(down.flooring.opacity < before.flooring.opacity)
+    assert.deepEqual(down.flooring.bounds, before.flooring.bounds)
+    assert.ok(down.clipping.samples > 0)
+    assert.deepEqual(down.clipping.projection, {near: 0, far: 0})
+    for (const source of ["here-approaching", "next-approaching", "seat-back", "waistband", "gallery-floor", "pp-computer", "rp-computer", "main-projection"]) {
+      assert.ok(down.flooring.paths.includes(source), source)
+    }
+    const floorProbe = await root.evaluate(element => {
+      const hook = window.liveSocket.owner(element).getHook(element)
+      const {view} = hook.state
+      const nativeEye = JSON.parse(element.dataset.witness).nativeEye
+      const [minimum, maximum] = hook.packet.theatre.bounds
+      const z = (minimum[2] + maximum[2]) / 2
+      const ground = minimum[1]
+      const through = x => {
+        const from = [x, ground - .5, z]
+        const toward = [x, ground + .5, z]
+        const position = point => ({...view, transverse: point.map((value, i) => value - nativeEye[i] + view.transverse[i])})
+        const {blocked} = hook.theatre.clearSweep(position(from), position(toward))
+        return {from, toward, blocked}
+      }
+      return {inside: through((minimum[0] + maximum[0]) / 2), outside: through(maximum[0] + .5)}
+    })
+    assert.equal(floorProbe.inside.blocked, "Groundward stock")
+    assert.equal(floorProbe.outside.blocked, null)
+    await shot("down-under")
     await drag(screen(.15, .35), screen(.15, .74))
     const up = await current()
     assert.ok(up.nativeEye[1] > up.view.center[1])
@@ -134,6 +165,38 @@ try {
     const heldPixels = await pixels()
     await shot("held-rail")
 
+    await tapLocal(page.locator("#shell-wedge-up"))
+    const stepped = await current()
+    assert.equal(stepped.purchase.point[1], 8)
+    assert.equal(stepped.address, held.address)
+    await back()
+    assert.deepEqual(await current(), held)
+
+    const right = await page.locator("#shell-wedge-right").boundingBox()
+    const wedgeStart = {x: right.x + right.width / 2, y: right.y + right.height * .38}
+    await drag(wedgeStart, {x: wedgeStart.x - 42, y: wedgeStart.y + 53})
+    const transverse = await current()
+    assert.deepEqual(transverse.purchase, held.purchase)
+    assert.deepEqual(transverse.view.center, held.view.center)
+    assert.notDeepEqual(transverse.view.transverse, held.view.transverse)
+    for (const key of ["yaw", "elevation", "range", "zoom"]) assert.equal(transverse.view[key], held.view[key])
+    assert.notDeepEqual(transverse.nativeEye, held.nativeEye)
+    assert.ok(transverse.clipping.drawnBeyondSquare > 0)
+    assert.deepEqual(transverse.clipping.projection, {near: 0, far: 0})
+    await shot("transverse-held")
+
+    await page.evaluate(() => { document.documentElement.style.fontSize = "125%" })
+    await page.setViewportSize({width: width + 50, height: height - 21})
+    await page.waitForFunction(target => JSON.parse(document.querySelector("#shell-aperture").dataset.witness).viewport[0] === target, width + 50)
+    assert.deepEqual((await current()).view, transverse.view)
+    assert.deepEqual((await current()).purchase, transverse.purchase)
+    await page.setViewportSize({width, height})
+    await page.evaluate(() => { document.documentElement.style.fontSize = "" })
+    await page.waitForFunction(target => JSON.parse(document.querySelector("#shell-aperture").dataset.witness).viewport[0] === target, width)
+    await back()
+    assert.deepEqual(await current(), held)
+    assert.equal(await pixels(), heldPixels)
+
     const pinch = async (apart, spread) => {
       const pair = fraction => [screen(.47 - fraction, .20), screen(.47 + fraction, .20)]
       await fingers("touchStart", pair(apart))
@@ -165,7 +228,7 @@ try {
     assert.deepEqual(await current(), held)
     assert.equal(await pixels(), heldPixels)
 
-    await drag(screen(.12, .27), screen(.70, .27))
+    await drag(screen(.12, .18), screen(.70, .18))
     const heldOpposite = await current()
     assert.notEqual(heldOpposite.side, held.side)
     assert.deepEqual(heldOpposite.purchase, held.purchase)
@@ -194,7 +257,8 @@ try {
       assert.ok((await current()).view.zoom > before.view.zoom)
       await back()
       await canvas.press("Shift+ArrowRight")
-      assert.notDeepEqual((await current()).view.center, before.view.center)
+      assert.notDeepEqual((await current()).view.transverse, before.view.transverse)
+      assert.deepEqual((await current()).view.center, before.view.center)
       await back()
       assert.deepEqual(await current(), before)
     }
@@ -204,7 +268,7 @@ try {
     assert.deepEqual(serverOperations, [])
     assert.equal(await standing(), material)
     report.push({viewport: [width, height], mode: touch ? "touch" : "pointer and keyboard", before,
-      circuit, down, up, held, approach, withdraw, heldOpposite, released,
+      circuit, down, up, held, stepped, transverse, approach, withdraw, heldOpposite, released, floorProbe,
       exactReturn: true, identicalCanvas: true, materialReadbackEqual: true, canceledExactly: true,
       writes, serverOperations})
     await cdp?.detach()

@@ -97,6 +97,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     }
   end
 
+  def underside_lines do
+    for id <-
+          ~w(here-approaching next-approaching pp-computer rp-computer main-projection lower-door),
+        datum = Map.fetch!(@things, id),
+        into: %{} do
+      {id, Map.take(datum, ~w(name office paths filing))}
+    end
+  end
+
   def five_reference, do: hd(@things["five"]["paths"])
   def groundward_landing, do: @things["landinging"]
   def bar_reference, do: hd(@things["bar"]["paths"])

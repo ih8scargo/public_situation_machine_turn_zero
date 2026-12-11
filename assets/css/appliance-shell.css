@@ -6,7 +6,10 @@
 #shell-aperture {
   position: relative;
   width: 100%;
-  height: max(100svh, 570px);
+  height: 100svh;
+  container-type: size;
+  --principal-side: min(92cqw, 88cqh);
+  --wedge-depth: clamp(18px, 3.3vmin, 36px);
   overflow: hidden;
   isolation: isolate;
   background:
@@ -15,13 +18,80 @@
 }
 #shell-theatre {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: min(100%, max(100svh, 570px));
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
   touch-action: none;
   cursor: grab;
+}
+#shell-recess {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: var(--principal-side);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.shell-recess-edge {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #91a69755;
+  box-shadow: inset 0 0 24px #07100db0, 0 0 32px #09141177;
+}
+#shell-recess > button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  touch-action: none;
+  pointer-events: auto;
+  cursor: grab;
+  color: #e7c78e;
+
+  font: 500 .9rem/1 system-ui, sans-serif;
+}
+#shell-recess button:hover, #shell-recess button:focus-visible, #shell-recess button:active {
+  color: #ffe3aa;
+  background: #355149;
+}
+#shell-wedge-up, #shell-wedge-down {
+  left: 0;
+  width: 100%;
+  height: var(--wedge-depth);
+}
+#shell-wedge-up {
+  top: 0;
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--wedge-depth)) 100%, var(--wedge-depth) 100%);
+  background: linear-gradient(#121f1b, #2b4137);
+}
+#shell-wedge-down {
+  bottom: 0;
+  clip-path: polygon(var(--wedge-depth) 0, calc(100% - var(--wedge-depth)) 0, 100% 100%, 0 100%);
+  background: linear-gradient(#34493d, #172620);
+}
+#shell-wedge-left, #shell-wedge-right {
+  top: 0;
+  height: 100%;
+  width: var(--wedge-depth);
+}
+#shell-wedge-left {
+  left: 0;
+  clip-path: polygon(0 0, 100% var(--wedge-depth), 100% calc(100% - var(--wedge-depth)), 0 100%);
+  background: linear-gradient(90deg, #12221c, #2e4539);
+}
+#shell-wedge-right {
+  right: 0;
+  clip-path: polygon(0 var(--wedge-depth), 100% 0, 100% 100%, 0 calc(100% - var(--wedge-depth)));
+  background: linear-gradient(90deg, #243a31, #111f1a);
+}
+#shell-recess button:is(:hover, :focus-visible, :active) { filter: brightness(1.4); }
+#shell-wedge-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, #e0b776 0 5px, transparent 5px 9px);
+  transform-origin: 0 50%;
+  pointer-events: none;
 }
 #shell-theatre[data-purchase="true"] { cursor: pointer; }
 #shell-theatre:active { cursor: grabbing; }
@@ -35,11 +105,11 @@
   font: 500 .75rem/1.45 system-ui, sans-serif;
   pointer-events: none;
 }
-[data-purchase-status]:empty { display: none; }
+[data-purchase-status]:empty, [data-viewport-status]:empty { display: none; }
 #shell-cob strong { font-weight: 600; }
 #shell-cob[aria-pressed="true"] { background: #473820; }
 @media (max-width: 620px) {
-  #shell-regarding-help { top: 88px; left: 21px; right: 21px; bottom: auto; }
+  #shell-regarding-help { top: 86px; left: 21px; right: 21px; bottom: auto; }
 }
 #shell-aperture [hidden] { display: none; }
 .shell-name {

@@ -17,7 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ApplianceShell do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @things ~w(cob rail seat seated-human table working-seam transverse-bar projectioning-cross
-             projectioning-crossing ninth-perch reciprocal-five six here)
+             projectioning-crossing ninth-perch reciprocal-five six here seat-back waistband gallery-floor)
 
   def read(scene) do
     census = CageCensus.summary()
@@ -44,6 +44,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ApplianceShell do
       seat: Map.take(seat, ~w(cushionTrial seatPan)),
       reciprocal: NinthPerch.reciprocal_regard(),
       apron: TheatreStanding.stage_apron(),
+      underside: TheatreStanding.underside_lines(),
       perch: perch,
       seam_curve: Enum.flat_map(half_sections, & &1["path"]),
       land: Map.take(land, ~w(bounds base top height diameter ringsA inverseResidual)),
