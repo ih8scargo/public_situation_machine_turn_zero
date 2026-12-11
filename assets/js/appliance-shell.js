@@ -1,4 +1,5 @@
 import * as THREE from "three"
+import {fromWithinGroups, withinStages} from "./appliance-from-within"
 
 const v = point => new THREE.Vector3(...point)
 const clamp = THREE.MathUtils.clamp
@@ -266,18 +267,28 @@ function buildTheatre(packet, canvas) {
   theatre.matrixAutoUpdate = false
   const shelf = new THREE.Color(), base = new THREE.Color()
   const ray = new THREE.Raycaster()
+  let withinGroups = []
 
-  function render(state) {
+  function render(state, within) {
     const bounds = canvas.getBoundingClientRect()
     if (!bounds.width || !bounds.height) return
     const width = Math.round(bounds.width), height = Math.round(bounds.height)
     const aspect = width / height
     renderer.setSize(width, height, false)
-    const pose = views[state.card]
+    if (within && !withinGroups.length) {
+      withinGroups = fromWithinGroups(stroke)
+      theatre.add(...withinGroups)
+    }
+    withinGroups.forEach((group, index) => group.visible = within?.stage === index)
+    const pose = within ? withinStages[within.stage] : views[state.card]
     let eye = v(pose.eye)
     let focus = v(pose.focus)
     const up = new THREE.Vector3(0, 1, 0)
-    if (state.side === "B") {
+    if (within && state.side === "B") {
+      eye = signed(eye, packet.chart)
+      focus = signed(focus, packet.chart)
+      up.copy(v(packet.chart.basis[1]))
+    } else if (state.side === "B") {
       // The B reading uses the proper, signed world transform and a view from NINTH.
       const from = v(packet.reciprocal.from)
       focus = v(packet.cards[state.card].origin).lerp(v(packet.theatre.bounds[1]).lerp(v(packet.theatre.bounds[0]), .5), .55)
@@ -291,6 +302,9 @@ function buildTheatre(packet, canvas) {
     camera.up.copy(up)
     camera.aspect = aspect
     camera.lookAt(focus)
+    if (within) camera.setViewOffset(width, height, aspect < 1.05 ? 0 : width * .12,
+      aspect < 1.05 ? -height * .14 : 0, width, height)
+    else camera.clearViewOffset()
     camera.updateProjectionMatrix()
     theatre.matrix.copy(state.side === "B" ? b : a)
     theatre.matrixWorldNeedsUpdate = true
@@ -407,18 +421,35 @@ export const ShellAperture = {
 
     for (const button of this.readings) listen(button, "click", () => this.regard(button.dataset.regard))
     listen(this.cob, "click", () => {
+      if (this.within) return this.returnWithin()
       this.state.hailed = true
       this.state.note = !this.state.note
       this.show()
     })
-    listen(this.el.querySelector("[data-through]"), "click", () => this.regard(next[this.state.card]))
+    listen(this.el.querySelector("[data-within]"), "click", event => {
+      this.within = {stage: 0, side: this.state.side, focus: event.currentTarget}
+      this.show()
+      this.el.querySelector("[data-through]").focus({preventScroll: true})
+    })
+    listen(this.el.querySelector("[data-through]"), "click", () => {
+      if (!this.within) return this.regard(next[this.state.card])
+      if (withinStages[this.within.stage].next) this.within.stage++
+      this.show()
+      if (!withinStages[this.within.stage].next)
+        this.el.querySelector("[data-return]").focus({preventScroll: true})
+    })
     listen(this.el.querySelector("[data-sign]"), "click", () => {
+      if (this.within) {
+        this.within.side = this.within.side === "A" ? "B" : "A"
+        return this.show()
+      }
       this.remember()
       this.state.side = this.state.side === "A" ? "B" : "A"
       this.show()
     })
     listen(this.el.querySelector("[data-return]"), "click", () => this.return())
     listen(this.el.querySelector("[data-fold]"), "click", () => {
+      if (this.within) return this.returnWithin()
       this.state.note = false
       this.show()
       this.cob.focus()
@@ -427,6 +458,7 @@ export const ShellAperture = {
       if (event.key === "Escape") this.return()
     })
     listen(this.canvas, "click", event => {
+      if (this.within) return
       const facet = this.theatre?.pick(event)
       if (facet) this.inspect(facet.cell, facet.face)
     })
@@ -445,7 +477,7 @@ export const ShellAperture = {
   },
 
   regard(card) {
-    if (!Object.hasOwn(views, card) || this.state.card === card) return
+    if (this.within || !Object.hasOwn(views, card) || this.state.card === card) return
     this.remember()
     this.state.leg = {from: this.state.card, toward: card}
     this.state.card = card
@@ -454,7 +486,15 @@ export const ShellAperture = {
     this.show()
   },
 
+  returnWithin() {
+    const focus = this.within.focus
+    this.within = null
+    this.show()
+    focus.focus({preventScroll: true})
+  },
+
   return() {
+    if (this.within) return this.returnWithin()
     const previous = this.state.history.pop()
     if (previous) this.state = {...previous, history: this.state.history}
     else this.state = {...this.state, hailed: false, note: false, cell: null, facet: null}
@@ -469,23 +509,29 @@ export const ShellAperture = {
   },
 
   show() {
-    const state = this.state
+    const within = this.within
+    const stage = within && withinStages[within.stage]
+    const state = within ? {...this.state, side: within.side} : this.state
     const card = this.packet.cards[state.card]
     const standing = JSON.parse(this.el.closest("main").dataset.standing)
     const authorized = ["recognized", "session_holding"].includes(standing.identity)
-    if (authorized) {
+    if (authorized && !within) {
       try { localStorage.setItem(this.key, JSON.stringify(state)) } catch { /* Require only an available browser store. */ }
     }
     this.el.dataset.card = state.card
     this.el.dataset.side = state.side
     this.el.querySelector("[data-address]").textContent = `${card.number} · ${card.title}`
-    this.el.querySelector("[data-signed]").textContent = state.side === "A" ? "A · Native World" : "B · FROM NINTH"
-    this.el.querySelector("[data-note-title]").textContent = card.title
-    this.el.querySelector("[data-note]").textContent = readings[state.card]
+    this.el.querySelector("[data-signed]").textContent = state.side === "A" ? "A · Native World" :
+      within ? "B · Signed comparison" : "B · FROM NINTH"
+    this.el.querySelector("[data-note-title]").textContent = stage?.title ?? card.title
+    this.el.querySelector("[data-note]").textContent = stage?.reading ?? readings[state.card]
     this.el.querySelector("[data-sign]").textContent = state.side === "A" ? "Regard B" : "Regard A"
     const through = this.el.querySelector("[data-through]")
-    through.hidden = !next[state.card]
-    if (!through.hidden) through.textContent = `TOWARD ${this.packet.cards[next[state.card]].number}`
+    through.hidden = within ? !stage.next : !next[state.card]
+    if (!through.hidden) through.textContent = stage?.next ?? `TOWARD ${this.packet.cards[next[state.card]].number}`
+    this.el.querySelector("[data-within]").hidden = Boolean(within) || state.card !== "3" || Boolean(state.cell)
+    this.el.querySelector("form").hidden = Boolean(within)
+    this.el.querySelector("[data-fold]").hidden = Boolean(within)
     this.note.hidden = !state.note
     this.cob.setAttribute("aria-expanded", String(state.note))
     const cell = this.packet.cells.find(cell => cell.id === state.cell)
@@ -494,14 +540,20 @@ export const ShellAperture = {
       this.packet.line.chain[0].A
     const report = state.side === "A" ? points : points.map(point => signed(v(point), this.packet.chart).toArray())
     const extent = v(points[0]).distanceTo(v(points[1]))
-    this.el.querySelector("[data-census]").textContent = cell ?
+    this.el.querySelector("[data-census]").textContent = stage ? stage.measure : cell ?
       `${state.facet || cell.id} · ${state.side} [${round(state.side === "A" ? cell.center : cell.frameB).join(", ")}]` :
       `512 addresses · EQUALIZING ${state.side} · ${round(report[0])} → ${round(report[1])} · extent ${extent.toFixed(4)}`
-    this.el.querySelector("[data-custody-read]").textContent = authorized ?
+    const custodyRead = this.el.querySelector("[data-custody-read]")
+    custodyRead.hidden = Boolean(within)
+    custodyRead.textContent = authorized ?
       `Groundward · TURN ${standing.turn} · Holding ${standing.holding ? "verified" : "available"}` :
       "Groundward · return through the ordinary entrance"
-    for (const button of this.readings) button.setAttribute("aria-pressed", String(button.dataset.regard === state.card))
-    const witness = this.theatre?.render(state)
+    for (const button of this.readings) {
+      button.hidden = Boolean(within)
+      button.setAttribute("aria-pressed", String(button.dataset.regard === state.card))
+    }
+    this.el.dataset.within = stage?.id ?? ""
+    const witness = this.theatre?.render(state, within)
     if (!witness) return
     const {width, height} = this.el.getBoundingClientRect()
     const place = (element, point, offset, inset = 36) => {
@@ -516,7 +568,8 @@ export const ShellAperture = {
     const halfWidth = Math.min(170, width / 2 - 16)
     const halfHeight = this.note.offsetHeight / 2
     this.note.style.left = `${clamp(noteX + (width < 660 ? 0 : 150), halfWidth + 10, width - halfWidth - 10)}px`
-    this.note.style.top = `${clamp(noteY - 50, halfHeight + 98, height - halfHeight - 85)}px`
+    const preferredY = within && width < 660 ? halfHeight + 108 : noteY - 50
+    this.note.style.top = `${clamp(preferredY, halfHeight + 98, height - halfHeight - 85)}px`
     this.el.dataset.witness = JSON.stringify({
       revision: this.packet.revision, address: state.card, side: state.side, phase: witness.phase,
       projectionPitch: this.packet.theatre.cutaway.pitch, cut: witness.cut, eye: witness.eye,
