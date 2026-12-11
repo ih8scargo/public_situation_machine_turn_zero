@@ -29,10 +29,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.EighteenthFilingTest do
     assert held.recovered["term"] == book["term"]
     assert held.recovered["hereHere"] == book["address"]
     assert held.recovered["receipt"] == nil
-    {:ok, from_five} = inspect_operation(context, :five, %{}, held)
-    assert from_five.configuration == 5
-    assert from_five.recovered == held.recovered
-    assert {:ok, ^elected} = inspect_operation(context, :return, %{}, from_five)
+    assert {:error, _} = inspect_operation(context, :five, %{}, held)
+    {:ok, from_ninth} = inspect_operation(context, :ninth, %{}, held)
+    assert from_ninth.configuration == 9
+    assert from_ninth.subject == "ninth"
+    assert from_ninth.recovered == held.recovered
+    assert {:ok, ^elected} = inspect_operation(context, :return, %{}, from_ninth)
     {:ok, gardening} = inspect_operation(context, :point, %{"id" => garden["id"]}, held)
     assert gardening.recovered == nil
     assert {:ok, second} = inspect_operation(context, :hold, cross, gardening)

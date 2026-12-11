@@ -449,9 +449,11 @@ defmodule PublicSituationMachineTurnZeroWeb.TheatreStandingView do
         </dl>
       </details>
       <details id="theatre-footing" phx-mounted={JS.ignore_attributes("open")}>
-        <summary>FROM FIVE · Footings through the fold · receiving purchase</summary>
+        <summary>FROM NINTH · Footings through the fold · receiving purchase</summary>
         <p id="theatre-five">
-          Signed FROM FIVE {vector(@model.correspondence.five)} · THREE {@model.correspondence.three} · FOUR {@model.correspondence.four}.
+          Signed FROM NINTH {vector(@model.correspondence.ninth)} · AWAY FROM TWO TOWARD ZERO · structural FIVE {vector(
+            @model.correspondence.five
+          )} · THREE {@model.correspondence.three} · FOUR {@model.correspondence.four}.
           SEVEN {metric(@model.correspondence.seven["particular"] || 0)} · reciprocal residual {metric(
             @model.correspondence.seven["reciprocalResidual"]
           )}. SIX and EIGHT AT REST.

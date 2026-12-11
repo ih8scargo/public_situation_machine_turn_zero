@@ -10,7 +10,7 @@ const selectors={
 const lighting=new Set(["point","approach","return"])
 const operations={
   puff:["puff","PRETEND PUFFING"],door:["door","Open / close little Door"],
-  cabinet:["cabinet","Open / close cabinet"],"regard-five":["five","Confirm from FIVE"],
+  cabinet:["cabinet","Open / close cabinet"],"regard-ninth":["ninth","Regard FROM NINTH"],
   unfold:["fold","Fold DOWN",{direction:"down"}],
 }
 const svgNS="http://www.w3.org/2000/svg"

@@ -101,7 +101,7 @@ try {
       assert.deepEqual(pivoted.target, first.target);
 
       await open("ordinary-staging-regardings");
-      await click("ordinary-freeze-five");
+      await click("ordinary-freeze-ninth");
       await id("ordinary-frozen-five").waitFor();
       const frozen = await read("ordinary-frozen-five", "registration");
 

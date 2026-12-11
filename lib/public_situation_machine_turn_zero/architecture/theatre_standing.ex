@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     FurnishingSurface,
     ConjointDiorama,
     ConstitutionalAlignment,
+    NinthPerch,
     ProjectioningManifold,
     RailContinuity,
     ResponsiveApproach,
@@ -85,6 +86,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
   def referent("crossing"), do: @things["main-projection"]["point"]
   def referent("projectioning-cross"), do: @things["cross"]["point"]
   def here_square, do: @things["here-square"]
+
+  def stage_apron do
+    %{
+      source:
+        "eighteenth/configurationings.json#/folding/down · ProjectioningManifold.reliable/0",
+      corners: @source["folding"]["down"],
+      pivot: @things["apron"]["point"],
+      passage: ProjectioningManifold.reliable()["seam"]
+    }
+  end
+
   def five_reference, do: hd(@things["five"]["paths"])
   def groundward_landing, do: @things["landinging"]
   def bar_reference, do: hd(@things["bar"]["paths"])
@@ -284,6 +296,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreStanding do
     [from_side, toward_side] = if along >= 0, do: ["left", "right"], else: ["right", "left"]
 
     %{
+      ninth: point(NinthPerch.origin(), face),
       five: point(from, face),
       origin: point(toward, face),
       three: toward_side,

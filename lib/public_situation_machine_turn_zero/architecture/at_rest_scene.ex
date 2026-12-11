@@ -255,9 +255,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     [
       thing(
         "reciprocal-five",
-        "Reciprocal FIVE · FROM seated HERE",
+        "Structural FIVE · finite miss comparison",
         "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
-        "Signed FIVE THROUGH FOUR TOWARD THREE. The direct NINTH cast misses its finite opening. The ordinary seated receiver remains open; the Seat back keeps its stock and its separate Gauge refusal.",
+        "Structural FIVE, FOUR and THREE. The legacy cast to NINTH misses its finite opening. The ordinary seated receiver remains open; the Seat back keeps its stock and its separate Gauge refusal.",
         five,
         lines([[five, four, table], [five, perch.eighth_reference]]),
         %{

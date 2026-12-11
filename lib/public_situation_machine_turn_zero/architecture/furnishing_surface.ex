@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     EmbodiedRegarding,
     InscriptionResolution,
     InauguralComingAboard,
+    NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
     SeatEqualization,
@@ -42,7 +43,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     {"FOUR", "Reciprocal Bearing", "#36A77B"}
   ]
   @occasions %{
-    "five" => "FROM FIVE TOWARD FOUR AT THREE",
+    "ninth" => "FROM NINTH AWAY FROM TWO TOWARD ZERO",
     "two" => "FROM TWO TOWARD THREE AT FOUR"
   }
 
@@ -285,9 +286,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   defp regard(cards, surface, proposal, "freeze", %{"slot" => slot} = data)
        when is_map_key(@occasions, slot) do
-    [from, toward, at] = if slot == "five", do: [5, 4, 3], else: [2, 3, 4]
     rail = Computatorium.vertical_rail().stations
-    [origin, target, station] = Enum.map([from, toward, at], &Enum.at(rail, &1))
+
+    {origin, target, station, direction} =
+      case slot do
+        "ninth" ->
+          regard = NinthPerch.reciprocal_regard()
+
+          origin = %{
+            id: "ninth-perch",
+            ordinal: "NINTH",
+            point: regard.from,
+            source: regard.source
+          }
+
+          {origin, Enum.at(rail, 0), Enum.at(rail, 2), regard.direction}
+
+        "two" ->
+          [origin, target, station] = Enum.map(2..4, &Enum.at(rail, &1))
+          {origin, target, station, unit(sub(target.point, origin.point))}
+      end
 
     registration = %{
       "office" => @occasions[slot],
@@ -301,7 +319,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       "address" => proposal["address"],
       "bearing" => proposal["bearing"],
       "regarding" => data["view"],
-      "directedStationing" => unit(sub(target.point, origin.point)),
+      "directedStationing" => direction,
       "plane" => proposal["plane"],
       "optical" => proposal["opticalPurchase"]
     }
@@ -311,13 +329,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   end
 
   defp regard(cards, surface, proposal, "clasp", _) do
-    with %{"five" => five, "two" => two} <- surface["regardings"],
+    with %{"ninth" => ninth, "two" => two} <- surface["regardings"],
          true <- is_binary(proposal["draftDigest"]),
          true <-
-           Enum.all?([five, two], fn frozen ->
+           Enum.all?([ninth, two], fn frozen ->
              frozen["turn"] == proposal["from"] && frozen["revision"] == proposal["draftDigest"]
            end) do
-      {:ok, store(cards, Map.put(surface, "clasp", [five, two]))}
+      {:ok, store(cards, Map.put(surface, "clasp", [ninth, two]))}
     else
       _ -> {:error, "Freeze both Regardings on the same held TURN and authored revision."}
     end
@@ -525,8 +543,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   defp monitor_datum(_), do: "monitorPlane"
 
-  defp matching_clasp([%{"turn" => from, "revision" => draft} | _] = clasp, from, draft),
-    do: clasp
+  defp matching_clasp(
+         [%{"from" => %{"id" => "ninth-perch"}, "turn" => from, "revision" => draft} | _] = clasp,
+         from,
+         draft
+       ),
+       do: clasp
 
   defp matching_clasp(_, _, _), do: nil
 
@@ -938,7 +960,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         paths ++
           [
             line("four-bearing", displayed["line"], "#36A77B"),
-            line("five-regarding", [displayed["five"], displayed["four"]], "#95d7b7")
+            line("ninth-regarding", [NinthPerch.origin(), displayed["four"]], "#95d7b7")
           ]
       else
         paths
@@ -951,7 +973,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         {"bar", geometry.seam_center},
         {"camera", geometry.camera},
         {"aperture", geometry.aperture},
-        {"fifth", geometry.fifth}
+        {"ninth", geometry.ninth_origin}
       ] ++
         if(displayed, do: [{"four", displayed["four"]}, {"five", displayed["five"]}], else: [])
 
@@ -1090,7 +1112,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     span = norm(sub(aperture, seam))
     [from, toward] = TheatreStanding.five_reference()
     fifth = add(aperture, scale(ninth, norm(sub(from, toward))))
-    ninth_from = add(aperture, scale(ninth, span))
+    ninth_from = NinthPerch.origin()
     difference = sub(seam, historic_seam)
 
     %{
@@ -1110,7 +1132,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       camera: camera,
       ground: ground,
       eighth: [add(aperture, scale(outward, span)), aperture, atlas["zero"]],
-      ninth: [ninth_from, fifth, aperture],
+      ninth: [ninth_from, aperture],
+      ninth_origin: ninth_from,
       fifth: fifth,
       aperture: aperture,
       old_ninth: TheatreStanding.ninth_reference()

@@ -59,7 +59,8 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
         <p>
           <%= cond do %>
             <% @model.state["square"] == 3 && @prospective? -> %>
-              <strong>FOUR · PRETENDING.</strong> Reciprocal Bearing Regarded FROM FIVE.
+              <strong>FOUR · PRETENDING.</strong>
+              Reciprocal Bearing Regarded FROM NINTH, AWAY FROM TWO TOWARD ZERO.
             <% @model.state["square"] == 2 -> %>
               <strong>THREE · RE-STEPPING.</strong> Prospective Table and Wall relation.
             <% @model.state["square"] == 1 -> %>
@@ -95,7 +96,9 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
             points={points(path.points, @model.face)}
             stroke={path.color}
             data-office={path.office}
-            stroke-dasharray={if path.office in ["five-regarding", "receiving", "pinning"], do: "6 4"}
+            stroke-dasharray={
+              if path.office in ["ninth-regarding", "receiving", "pinning"], do: "6 4"
+            }
           />
           <g
             :for={{id, at} <- @model.marks}
@@ -172,7 +175,7 @@ defmodule PublicSituationMachineTurnZeroWeb.FurnishingSurfaceView do
         <summary>Crossings, receiving address and BOTH sides of the SEAM</summary>
         <dl class="theatre-readings">
           <%= for {key, label} <- [{"crossing", "Crossing"}, {"projectioning-cross", "Projectioning Cross"},
-             {"bar", "SEAM"}, {"camera", "Invariant camera"}, {"aperture", "Aperture"}, {"fifth", "FIFTH"}, {"four", "FOUR"}, {"five", "FIVE"}],
+             {"bar", "SEAM"}, {"camera", "Invariant camera"}, {"aperture", "Aperture"}, {"ninth", "NINTH"}, {"four", "FOUR"}, {"five", "Structural FIVE"}],
              at = @model.marks[key] do %>
             <dt data-breakpoint={key}>{label}</dt><dd>{vector(at)}</dd>
           <% end %>

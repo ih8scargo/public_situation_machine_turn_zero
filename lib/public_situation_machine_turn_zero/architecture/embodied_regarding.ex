@@ -193,7 +193,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
       "rayParameters" => parameters,
       "residual" => residual,
       "cross" => locality && chart.(locality),
-      "fourTowardFive" => locality && Enum.map([locality, eye.origin], chart),
+      "seatedEyeComparison" => locality && Enum.map([locality, eye.origin], chart),
       "prospectiveReturn" =>
         locality &&
           %{

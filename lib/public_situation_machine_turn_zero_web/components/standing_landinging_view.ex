@@ -623,7 +623,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
     assigns =
       assign(assigns,
         occasion: FurnishingSurface.ordinary_occasion(assigns.cards),
-        frozen: surface["regardings"] || %{},
+        frozen: Map.take(surface["regardings"] || %{}, ~w(ninth two)),
         clasp: assigns.proposal["regardingClasp"],
         inscription: assigns.model.evidence.inscription,
         resolution: assigns.model.regional_resolution,
@@ -732,7 +732,7 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
           <button
             :for={
               {slot, label} <- [
-                {"five", "FROM FIVE TOWARD FOUR AT THREE"},
+                {"ninth", "FROM NINTH AWAY FROM TWO TOWARD ZERO"},
                 {"two", "FROM TWO TOWARD THREE AT FOUR"}
               ]
             }

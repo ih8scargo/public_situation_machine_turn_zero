@@ -174,7 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
           "door" => id,
           "field" => CardRelationings.point(target, face),
           "gearing" => gearing(Enum.map(squares, & &1["center"]), "A", face),
-          "fourTowardFive" => embodied["fourTowardFive"],
+          "seatedEyeComparison" => embodied["seatedEyeComparison"],
           "bearing" => door["bearing"],
           "yaw" => state.yaw,
           "fieldImage" => field,

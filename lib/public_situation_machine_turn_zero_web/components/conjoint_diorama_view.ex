@@ -177,7 +177,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ConjointDioramaView do
               ]["needle"]["square"] + 1}.
             </p>
             <p :if={held["surface"]} data-surface={Jason.encode!(held["surface"])}>
-              FOUR {vector(held["surface"]["four"])} · Regarded FROM FIVE {vector(
+              FOUR {vector(held["surface"]["four"])} · structural FIVE {vector(
                 held["surface"]["five"]
               )} · {String.upcase(held["surface"]["order"])} · locked {String.upcase(
                 held["surface"]["pair"]

@@ -225,7 +225,9 @@ defmodule PublicSituationMachineTurnZeroWeb.ShellhouseView do
           <p>Interpretationing Interpolationing Layering FROM HERE</p>
           <p>standing standing TOWARD Regarding</p>
           <p>Regarding Standing FROM this Standing FOR RE-REGARDING</p>
-          <p>FROM FIVE · {Enum.join(@transverse["order"], " TOWARD ")}</p>
+          <p>
+            FROM NINTH · AWAY FROM TWO TOWARD ZERO · {Enum.join(@transverse["order"], " TOWARD ")}
+          </p>
           <p id="seam-contact-reading">
             Reliable SEAM · {@transverse["seamContacts"]["distinctContacts"]} distinct native contact
             · signed normal {Float.round(@transverse["signedNormal"], 9)}

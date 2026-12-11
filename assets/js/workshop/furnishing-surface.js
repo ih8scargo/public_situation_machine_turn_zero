@@ -61,7 +61,7 @@ export const FurnishingSurface = {
 
     for (const path of paths) {
       const geometry = new THREE.BufferGeometry().setFromPoints(path.points.map(p => new THREE.Vector3(...p)))
-      const prospective = ["five-regarding", "receiving", "pinning", "from-mark"].includes(path.office)
+      const prospective = ["ninth-regarding", "receiving", "pinning", "from-mark"].includes(path.office)
       const color = path.color
       const material = prospective
         ? new THREE.LineDashedMaterial({color, dashSize: .12, gapSize: .08})

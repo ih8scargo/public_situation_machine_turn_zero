@@ -13,7 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     ProjectioningManifold,
     ResponsiveApproach,
     SeamContacts,
-    TheatreStanding,
+    NinthPerch,
     TraversalingPurchase
   }
 
@@ -93,9 +93,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
     [_, _, normal] = receiving["basis"]
     normal_depth = dot(offset, normal)
     order = FurnishingSurface.normal_order(normal_depth)
-    [five, here] = TheatreStanding.five_reference()
-    from_five = CardThreshold.chart(sub(five, here), [0, 0, 0], reliable["here"]["basis"])
-    from_five = CardThreshold.resolve(from_five, receiving["center"], receiving["basis"])
+    regarded = NinthPerch.reciprocal_regard()
     arc = Bearingings.arc(path, face)
 
     plot = fn point ->
@@ -114,7 +112,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseRegarding do
       "grip" => chart.(grip),
       "lockings" => %{"OUT" => "held", "UP" => "held", "ACROSS" => "free"},
       "perch" => Enum.map(reference.perch, chart),
-      "fromFive" => Enum.map([from_five, receiving["center"]], chart),
+      "fromNinth" => Enum.map([regarded.from, receiving["center"]], chart),
+      "awayFromTwoTowardZero" => Enum.map([regarded.away, regarded.toward], chart),
       "monitor" => Enum.map(monitor["corners"], &chart.(add(&1, monitor_offset))),
       "foldDegrees" => fold,
       "nativeNormal" => normal,

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   use PublicSituationMachineTurnZeroWeb, :live_view
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    ApplianceShell,
     AtRestArrangement,
     AtRestBoundedFurnishing,
     AtRestComingAboard,
@@ -21,6 +22,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   }
 
   alias PublicSituationMachineTurnZero.Grounding
+  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
+
+  embed_templates "at_rest_live*.html"
+
+  @impl true
+  def render(%{shell: shell} = assigns) when is_binary(shell), do: at_rest_live_shell(assigns)
+  def render(assigns), do: at_rest_live_ordinary(assigns)
 
   @impl true
   def mount(
@@ -52,7 +60,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         profile_name: session["steward_profile_name"],
         profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
         scene: scene,
-        scene_json: Jason.encode!(scene),
+        scene_json: if(!launch[:constitutional_shell], do: Jason.encode!(scene)),
+        shell: if(launch[:constitutional_shell], do: Jason.encode!(ApplianceShell.read(scene))),
+        regard_scope: if(launch[:constitutional_shell], do: regard_scope(owner)),
         scene_read_us: elapsed,
         sources: sources,
         scope: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
@@ -73,6 +83,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def mount(_params, _session, socket), do: {:ok, redirect(socket, to: "/machine")}
+
+  defp regard_scope(owner) do
+    with {:ok, id} <- CoStewardingProfile.owner(owner) do
+      :sha256 |> :crypto.hash(id) |> Base.url_encode64(padding: false)
+    end
+  end
 
   @impl true
   def handle_event("at-rest-context", params, socket) when is_map(params) do

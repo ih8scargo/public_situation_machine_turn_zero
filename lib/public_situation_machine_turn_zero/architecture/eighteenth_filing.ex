@@ -19,7 +19,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.EighteenthFiling do
          {:ok, source} <- source_files(record["sourceFiles"]),
          true <- valid?(record),
          {:ok, materials} <- material_readbacks(record["materials"], source) do
-      {:ok, Map.put(record, "materials", materials)}
+      {:ok,
+       record
+       |> Map.put("materials", materials)
+       |> update_in(["things", "cross", "affordments"], fn affordments ->
+         Enum.map(affordments, fn
+           "regard-five" -> "regard-ninth"
+           retained -> retained
+         end)
+       end)}
     else
       _ -> {:error, :filing_unavailable}
     end
@@ -118,8 +126,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EighteenthFiling do
   defp transition("poof", _, _, _record),
     do: {:error, "Stand WITHIN and elect a registered ROOMING before PRETEND POOFING."}
 
-  defp transition("five", _, state, _record),
-    do: {:ok, %{state | subject: "five", configuration: 5}}
+  defp transition("ninth", _, state, _record),
+    do: {:ok, %{state | subject: "ninth", configuration: 9}}
 
   defp transition("hold", %{"id" => id, "locus" => locus}, state, record) do
     case Enum.find(record["materials"], &(&1["id"] == id && id == state.file)) do

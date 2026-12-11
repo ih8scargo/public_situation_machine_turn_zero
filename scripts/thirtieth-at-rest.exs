@@ -3,6 +3,7 @@ app = :public_situation_machine_turn_zero
 endpoint = PublicSituationMachineTurnZeroWeb.Endpoint
 port = String.to_integer(System.get_env("PSM_THIRTIETH_PORT", "4350"))
 address = "http://127.0.0.1:#{port}"
+constitutional_shell = System.get_env("PSM_CONSTITUTIONAL_SHELL") == "1"
 database = System.fetch_env!("PSM_DEV_DATABASE")
 cabinet = System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT")
 {build, 0} = System.cmd("git", ["rev-parse", "HEAD"])
@@ -26,6 +27,7 @@ Application.put_env(app, :private_machine,
   build: build,
   branch: String.trim(branch),
   port: port,
+  constitutional_shell: constitutional_shell,
   presentation: "thirtieth-at-rest"
 )
 
@@ -43,5 +45,7 @@ Application.put_env(
     secret_key_base: System.fetch_env!("PSM_APPLIANCE_SECRET")
   )
 )
+
+if constitutional_shell, do: Logger.configure(level: :warning)
 
 {:ok, _} = Application.ensure_all_started(app)

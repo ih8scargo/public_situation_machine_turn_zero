@@ -450,7 +450,7 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel do
           <p>
             The RE-STEP Wall at FOUR–FIVE remains a material purchase and calibration reference.
             COB takes purchase THROUGH its Gimbalizing PITON and pushes off FROM the Wall
-            TOWARD the Purchase Surface at FIVE. The FIVE Regarding Stand is separately registered.
+            TOWARD the Purchase Surface at FIVE. The historical FIVE comparison remains registered. Reciprocal Regard originates at NINTH.
             SIX retains its return and inherited calibrated-reference offices.
           </p>
           <p class="rtb-yellow" id="rtb-tuple-material-status">

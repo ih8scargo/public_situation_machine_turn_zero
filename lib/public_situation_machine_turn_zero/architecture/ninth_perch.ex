@@ -6,7 +6,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.NinthPerch do
     CivicInstrument,
     Computatorium,
     EmbodiedRegarding,
-    ProjectioningManifold
+    ProjectioningManifold,
+    ResponsiveApproach
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -15,10 +16,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.NinthPerch do
   @id "ninth-perch"
   @source "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
 
-  def read do
+  defp mounting do
     world = Computatorium.native_world()
     stock = world["stock"]
-    [[left, _, front], _, [right, crown, _], _] = Computatorium.reference().perch
+    [[left, _, front], _, [right, crown, _], _] = ResponsiveApproach.source()["screens"]["perch"]
     [[axle_left, ground, _], [axle_right, _, _]] = stock["cb:square-axle"]["bounds"]
     [[_, _, monitor_front], [_, monitor_top, monitor_back]] = stock["cb:monitor"]["bounds"]
     stile = clean(axle_right - axle_left)
@@ -67,6 +68,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.NinthPerch do
       rectangle(axle_left, right_inside, read_bottom, read_top, back)
     ]
 
+    %{
+      supports: supports,
+      plate: plate,
+      readable: readable,
+      aperture: aperture,
+      origin: middle(readable.corners)
+    }
+  end
+
+  def origin, do: mounting().origin
+
+  def read do
+    world = Computatorium.native_world()
+    stock = world["stock"]
+
+    %{supports: supports, plate: plate, readable: readable, aperture: aperture, origin: origin} =
+      mounting()
+
     [_low, [_, _, eight_front]] = world["eight"]
     body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
     eye = body["eye"]["origin"]
@@ -92,7 +111,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NinthPerch do
     %{
       id: @id,
       source: @source,
-      origin: middle(readable.corners),
+      origin: origin,
       readable: readable,
       plate: plate,
       supports: supports,
@@ -130,6 +149,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.NinthPerch do
         folder: "Grounding.read/1 · signed Holding",
         file: "Grounding.Cabinet · verified current material"
       }
+    }
+  end
+
+  def reciprocal_regard do
+    from = origin()
+    [two, zero] = Enum.map([2, 0], &Enum.at(Computatorium.vertical_rail().stations, &1).point)
+    direction = unit(sub(zero, two))
+    signed_from = CardRelationings.point(from, "B")
+    origin_b = CardRelationings.point([0, 0, 0], "B")
+
+    %{
+      from: from,
+      away: two,
+      toward: zero,
+      direction: direction,
+      fromB: signed_from,
+      towardB: CardRelationings.point(zero, "B"),
+      directionB: sub(CardRelationings.point(direction, "B"), origin_b),
+      residual: norm(sub(from, CardRelationings.native_point(signed_from, "B"))),
+      source: "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2"
     }
   end
 

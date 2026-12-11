@@ -131,15 +131,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
              })
 
     assert {:ok, first_region} = regard(local, %{move | "along" => -1})
-    assert {:ok, first} = regard(first_region, %{"action" => "freeze", "slot" => "five"})
+    assert {:error, _} = regard(first_region, %{"action" => "freeze", "slot" => "five"})
+    assert {:ok, first} = regard(first_region, %{"action" => "freeze", "slot" => "ninth"})
     assert {:ok, second_region} = regard(first, %{move | "along" => 1})
     assert {:ok, second} = regard(second_region, %{"action" => "freeze", "slot" => "two"})
     assert {:ok, together} = regard(second, %{"action" => "clasp"})
     proposal = FurnishingSurface.ordinary_proposal(together)
-    assert [five, two] = proposal["regardingClasp"]
-    assert five["office"] == "FROM FIVE TOWARD FOUR AT THREE"
+    assert [ninth, two] = proposal["regardingClasp"]
+    assert ninth["office"] == "FROM NINTH AWAY FROM TWO TOWARD ZERO"
+    assert ninth["from"]["id"] == "ninth-perch"
     assert two["office"] == "FROM TWO TOWARD THREE AT FOUR"
-    refute five["pocket"] == two["pocket"]
+    refute ninth["pocket"] == two["pocket"]
 
     assert {:ok, returned} = regard(together, %{"action" => "return"})
     refute FurnishingSurface.ordinary_proposal(returned)["opticalPurchase"]
@@ -168,7 +170,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     assert fitment["collar"]["inverseResidual"] < 1.0e-9
     assert fitment["acquiredAt"]["occasion"] == hd(acquired["events"])["occasion"]
     assert fitment["acquiredAt"]["material"] == acquired["piece"]["id"]
-    assert receipt["regardingClasp"] == [five, two]
+    assert receipt["regardingClasp"] == [ninth, two]
     assert receipt["fashioningInterval"]["fraction"] == 0.125
     assert receipt["road"] == FurnishingSurface.road_registration(final)
     assert receipt["road"]["identity"] == InscriptionResolution.road_identity()
