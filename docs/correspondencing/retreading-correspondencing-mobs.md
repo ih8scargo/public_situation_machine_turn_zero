@@ -1489,3 +1489,8 @@ Retain Human custody of ten primary Card compositions, Chaining across A/B indep
 **THIS ONE MACHINE FOUR EVERY ONE**
 
 **COMMON ONWARD, BILL.**
+
+
+## December 11, 2026 — Compact Correspondencing furnishing protocol
+
+Human Retreading: when furnishing a published compact Commissioning or RE-COMMISSIONING toward Bill, EARLINE or Gobbs, print one copyable Markdown block containing only a brief summary of the main points and the exact verified GitHub link. Do not reproduce the entire charge unless requested. Preserve publication, readback, Human issuance and receipt as separate offices. Applies to subsequent Correspondencing handoffs.
