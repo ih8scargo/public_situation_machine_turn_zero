@@ -810,7 +810,6 @@ export const ShellAperture = {
   },
 
   foldNote() {
-    if (this.approach) return this.shakeOff()
     if (this.state.sourceReview) this.closeSource()
     this.state.note = false
     this.show()
