@@ -1,0 +1,19 @@
+{
+  "refusedRevision": "64d66540a41e1fb9f41ded568e3c82527a000c39",
+  "priorDocentResponse": 200,
+  "formerDocentPaths": {
+    "docent": 404,
+    "docent/": 404,
+    "docent/index.html": 404,
+    "docent/docent.css": 404,
+    "docent/docent.mjs": 404,
+    "docent/registration.js": 404,
+    "docent/model.mjs": 404,
+    "docent/probe.mjs": 404,
+    "docent/verification.json": 404
+  },
+  "parentFourFraming": {
+    "status": 200,
+    "sha256BeforeAndAfter": "3d3db94dae1520f80b8ef30a6ef0a6d4529cb661f582cd77997836c14959bb97"
+  }
+}

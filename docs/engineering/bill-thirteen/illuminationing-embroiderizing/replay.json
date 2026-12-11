@@ -1,0 +1,51 @@
+{
+  "build": "c785cd4f95f10d829dca9dc2e544bdff63ffaa86",
+  "viewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "cages": 512,
+      "material_only_bearing": [
+        50.71059313749963,
+        50.71059313749963
+      ],
+      "elected_third_bearing": 50.71059313749963,
+      "sound_fixture": {
+        "hz": 220,
+        "level": 0
+      },
+      "unchanged_second_road": true,
+      "third_tonal_signature_changed": true,
+      "lantern_count": 3,
+      "paper_stale_refusal": true,
+      "quiet_when_audio_unavailable": true,
+      "optional_withholding_and_alteration_returned": true,
+      "authenticated_restart_exact_cabinet_and_turn": 3
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "cages": 512,
+      "material_only_bearing": [
+        49.53928869768182,
+        49.53928869768182
+      ],
+      "elected_third_bearing": 49.53928869768182,
+      "sound_fixture": {
+        "hz": 220,
+        "level": 0
+      },
+      "unchanged_second_road": true,
+      "third_tonal_signature_changed": true,
+      "lantern_count": 3,
+      "paper_stale_refusal": true,
+      "quiet_when_audio_unavailable": true,
+      "optional_withholding_and_alteration_returned": true,
+      "authenticated_restart_exact_cabinet_and_turn": 3
+    }
+  ]
+}

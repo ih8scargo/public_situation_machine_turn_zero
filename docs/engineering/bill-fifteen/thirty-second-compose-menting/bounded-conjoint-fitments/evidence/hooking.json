@@ -1,0 +1,89 @@
+{
+  "executable": "23fd444285ea6d6d435c3d5c61f90844a8f73564",
+  "office": {
+    "inheritedOneAtI11": 1,
+    "reciprocalHalfAtI16": 0.5,
+    "complementaryHookingHalfAtI16": 0.5,
+    "appointmentCreatesExtraMaterial": false
+  },
+  "fixedTrial": {
+    "heldExistingProfileRadius": 0.18027756377319953,
+    "envelope": 0.6802775637731995,
+    "receiving": [
+      {
+        "source": "Glass",
+        "fromI16Start": 2.1465280346448736,
+        "fromRetainedTerminal": 2.5847720824548728
+      },
+      {
+        "source": "Monitor",
+        "fromI16Start": 1.9184109029029737,
+        "fromRetainedTerminal": 2.3460103382335546
+      },
+      {
+        "source": "native Bar",
+        "fromI16Start": 3.932631757626089,
+        "fromRetainedTerminal": 4.414641169541527
+      },
+      {
+        "source": "ninth:divider",
+        "fromI16Start": 1.4376926807278763,
+        "fromRetainedTerminal": 1.7059965881971217
+      },
+      {
+        "source": "ninth:header",
+        "fromI16Start": 1.0951387385556661,
+        "fromRetainedTerminal": 1.3866481065529956
+      },
+      {
+        "source": "ninth:left-stile",
+        "fromI16Start": 2.8951215616421524,
+        "fromRetainedTerminal": 3.0174812296693756
+      },
+      {
+        "source": "ninth:presentationing-stock",
+        "fromI16Start": 1.5796394156850235,
+        "fromRetainedTerminal": 1.8272177752822558
+      },
+      {
+        "source": "ninth:right-stile",
+        "fromI16Start": 1.3801916014399216,
+        "fromRetainedTerminal": 1.6212319301713152
+      },
+      {
+        "source": "ninth:sill",
+        "fromI16Start": 1.6593032073755063,
+        "fromRetainedTerminal": 2.0824867943707006
+      }
+    ],
+    "fixedPoseXGapBetweenI11AndI16Profiles": 0.41551235768727723,
+    "screenNormalDot": [
+      0,
+      0
+    ],
+    "cage": {
+      "minimumSignedLipSlope": -0.4225930464683916,
+      "maximumSignedLipSlope": 0.9015930071421058,
+      "terminalOccupiedArea": 0.0010936864444439642,
+      "supportedHookFace": null,
+      "supportedContactInterval": null
+    }
+  },
+  "succession": {
+    "point": [
+      3,
+      8.4,
+      -3
+    ],
+    "b": [
+      6,
+      2.0199999999999996,
+      -8
+    ],
+    "inverseResidual": 0,
+    "priorTurn": null,
+    "refusedPurchase": "Recover the same finite Bar contact and elected A/B face before drawing TOWARD HERE.",
+    "refusedAdmission": "Inspect this revision's ceiling, complete its Gallery exit and return for entry.",
+    "exactNativeReturn": true
+  }
+}

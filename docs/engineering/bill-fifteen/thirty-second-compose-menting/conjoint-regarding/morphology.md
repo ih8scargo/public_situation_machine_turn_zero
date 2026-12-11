@@ -1,0 +1,18 @@
+# Morphological questions TOWARD the Constitutioning Human
+
+The rejected `followingCeiling` root is removed in the [isolated executable change](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/71b4158cdd0c607ee14aefaf58183d73656f5a49). ClosingFraming emits `nextApproachingCeiling`. The native AT REST successor and recursive renderer use `next_approaching_ceiling`. The earlier spelling has no operative alias. Sealed historical sources retain their bytes. The ordinary cutover has its own unchanged executable scope.
+
+Only the following relations warrant a second Human Regarding after a pass through the current native source, packets, controls and corresponding Outreadingmentings.
+
+| Questionable term | Source locality and actual work | FOR second Regarding |
+| --- | --- | --- |
+| `opening` | The AT REST successor groups the **Approaching Flooring**, its opposite receiving normal, the next **Approaching Ceiling**, native eligibility and absent mounted entry under one packet field. The field can stand before a fitted material passage. [Native packet][successor] | Does **Approaching Framing** name the packet's current office more accurately while reserving Opening for a particular directed passage? |
+| `ordinary_resources` / “Resource” | The Groundward producer checks Holding, authorized path, revision and selected descriptor. The ordinary NINTH affords explicit reading of an originating Folder/File that can precede tuple-ship material and acquisition. [Groundward producer][ground] · [Ordinary native event][live] | Can ordinary readback name the originating **Groundward Folder / File File** and its Standing consistently, with the generic “resource” retained only where the code really dispatches different admitted source shapes? |
+| `material_present` | The AT REST status boolean observes a present Card Motor `piece` map. Verified Cabinet readback, actual acquired material and receipt require additional independent identity checks. [Standing resolution][live] | Should the ordinary status furnish the exact sought Standing by its source office, such as authored Stringing, acquired material, or expected verified File, when the available boolean only reports the presence of a Piece? |
+| `actualAcquired` in the closure proof versus **Acquired Ceiling FROM HERE** | The sealed Study record has `actualAcquired: false` and a nil receipt. The historical witness uses an internal acquired-labeled framing record to qualify its exact geometry and successive frame. [Sealed witness][sealed] · [Native reader][framing] | Should ordinary OUT-Reading retain **Acquired Ceiling FROM HERE** as the role and explicitly keep **Storybook PRETEND** adjacent whenever the signed actual receipt is absent? The new diorama carries both scopes. |
+
+[successor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/71b4158cdd0c607ee14aefaf58183d73656f5a49/lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex#L41-L62
+[ground]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab/lib/public_situation_machine_turn_zero/grounding.ex#L84-L117
+[live]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex
+[sealed]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab/priv/grounding/twenty-fifth/closing-framing.json
+[framing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/71b4158cdd0c607ee14aefaf58183d73656f5a49/lib/public_situation_machine_turn_zero/architecture/closing_framing.ex

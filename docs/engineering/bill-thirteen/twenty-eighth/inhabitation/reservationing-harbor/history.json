@@ -1,0 +1,512 @@
+{
+  "baseline": "d4c065464fc494e1a7265e148e2301e5892a4ec0",
+  "material": {
+    "head": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "tail": [
+      4.39632587178722,
+      1.63,
+      -1.8575515594468197
+    ],
+    "term": "rooming:pretend/01/pocketing/01/term/2"
+  },
+  "native_vector_normal_dots": {
+    "monitor": -0.192591755167286,
+    "net": 0.3041381265149112,
+    "table": 0
+  },
+  "net_plane": {
+    "center": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "halfSpans": [
+      0.15,
+      0.1
+    ],
+    "id": "rooming:pretend/01/pocketing/01/registered-plane",
+    "normal": [
+      0.773957299203321,
+      0,
+      0.6332377902572627
+    ],
+    "right": [
+      -0.6332377902572627,
+      0,
+      0.773957299203321
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ]
+  },
+  "offices": {
+    "binding": "Storybooking comparison; exact historical A/B office assignment YELLOW",
+    "furnishing": {
+      "bearing": "FROM HERE TOWARD THERE",
+      "office": "FURNISHING TRAVERSALING",
+      "stage": "offered passage"
+    },
+    "traversaling": {
+      "bearing": "FROM OVER ACROSS THERE TOWARD HERE",
+      "office": "TRAVERSALING FURNISHING",
+      "stage": "reciprocal received evidence"
+    }
+  },
+  "outward": {
+    "actualAcquired": false,
+    "actualAcquisitionDelta": 0,
+    "bodily": {
+      "bearingOffice": "FROM the Sounding Cup TOWARD the JANUSITE Collar",
+      "collar": [
+        2.25,
+        1.275,
+        -1.425
+      ],
+      "cup": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "wheel": [
+        4.5,
+        -1,
+        -3.0000000000000004
+      ]
+    },
+    "degrees": 30,
+    "engagement": null,
+    "fit": null,
+    "id": "outward-rehearsal/1",
+    "payout": null,
+    "pocket": "rooming:pretend/01/pocketing/01",
+    "previous": null,
+    "publication": null,
+    "receipt": null,
+    "reference": "FROM FOUR–FIVE purchase toward prospective OUT AMONG WITH",
+    "revision": 2,
+    "term": "rooming:pretend/01/pocketing/01/term/2"
+  },
+  "previous_reference": {
+    "corner": 0,
+    "id": "rooming:pretend/01/pocketing/01/here-here/1",
+    "orientation": [
+      0.7739572992033208,
+      0,
+      0.6332377902572626
+    ],
+    "plane": {
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "halfSpans": [
+        0.15,
+        0.1
+      ],
+      "normal": [
+        0.7739572992033208,
+        0,
+        0.6332377902572626
+      ],
+      "right": [
+        -0.6332377902572627,
+        0,
+        0.773957299203321
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "planeName": "transverse",
+    "pocket": "rooming:pretend/01/pocketing/01",
+    "point": [
+      4.255921617343571,
+      1.5299999999999998,
+      -2.1662369094946037
+    ],
+    "previous": null,
+    "revision": 2,
+    "signedBearing": [
+      -1,
+      -1
+    ],
+    "term": "rooming:pretend/01/pocketing/01/term/2",
+    "wedging": "ROOMING/01"
+  },
+  "purchase": {
+    "calibrated": {
+      "extent": 6,
+      "station": "SIX"
+    },
+    "readings": [
+      "YT TOWARD YT",
+      "FROM XT TOWARD YT",
+      "FROM HERE",
+      "Backside ZERO TOWARD ONE through XT TO XT"
+    ],
+    "stand": {
+      "office": "reciprocal Regarding",
+      "station": "FIVE"
+    },
+    "surface": {
+      "mount": null,
+      "station": "FIVE"
+    },
+    "wall": {
+      "course": [
+        [
+          2.55,
+          3.3,
+          -1
+        ],
+        [
+          3.45,
+          3.3,
+          -1
+        ],
+        [
+          3.45,
+          3.936396103067893,
+          -0.3636038969321072
+        ],
+        [
+          2.55,
+          3.936396103067893,
+          -0.3636038969321072
+        ],
+        [
+          2.55,
+          3.3,
+          -1
+        ]
+      ],
+      "id": "longhouse-wall",
+      "seam": "FOUR–FIVE"
+    }
+  },
+  "records": [
+    {
+      "bell": {
+        "appointment": "rooming:pretend/01/pocketing/01/bell/1",
+        "sounded": false
+      },
+      "bugs": [
+        {
+          "awake": false,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/1",
+          "rule": "presence"
+        },
+        {
+          "awake": false,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/2",
+          "rule": "ground"
+        }
+      ],
+      "ground": null,
+      "id": "restep-frame/1/evaluated-term/1",
+      "material_receipt": null,
+      "material_revision": 2,
+      "measure": {
+        "after": 0.30310889132455343,
+        "before": -0.30310889132455343,
+        "fraction": 0.5,
+        "point": [
+          4.1609359488049815,
+          1.77,
+          -2.0501433146141057
+        ],
+        "status": "non-encounter",
+        "uv": [
+          0,
+          0.14000000000000012
+        ]
+      },
+      "payout": null,
+      "result": {
+        "subsequent": "withheld before presence",
+        "value": false
+      },
+      "turn": "restep-frame/1/traversaling-turn/1",
+      "visited": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ]
+    },
+    {
+      "bell": {
+        "appointment": "rooming:pretend/01/pocketing/01/bell/1",
+        "sounded": false
+      },
+      "bugs": [
+        {
+          "awake": false,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/1",
+          "rule": "presence"
+        },
+        {
+          "awake": false,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/2",
+          "rule": "ground"
+        }
+      ],
+      "ground": null,
+      "id": "restep-frame/1/evaluated-term/2",
+      "material_receipt": null,
+      "material_revision": 2,
+      "measure": {
+        "refusal": {
+          "hit": [
+            3.18,
+            1.04,
+            -3.02
+          ],
+          "interval": [
+            "Mixing · ONWARD",
+            "Groundward Selectioning Valve"
+          ],
+          "margin": -0.1499999999999999,
+          "solid": "cb:seat"
+        },
+        "status": "native refusal"
+      },
+      "payout": null,
+      "result": null,
+      "turn": "restep-frame/1/traversaling-turn/2",
+      "visited": [
+        0,
+        24
+      ]
+    },
+    {
+      "bell": {
+        "appointment": "rooming:pretend/01/pocketing/01/bell/1",
+        "sounded": false
+      },
+      "bugs": [
+        {
+          "awake": true,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/1",
+          "rule": "presence"
+        },
+        {
+          "awake": false,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/2",
+          "rule": "ground"
+        }
+      ],
+      "ground": {
+        "advanced": false,
+        "antecedent": {
+          "id": "rooming:pretend/01/pocketing/01/term/2/authored-string",
+          "origin": "Human-authored within this TERM",
+          "revision": 2,
+          "title": "Fresh Stringing"
+        },
+        "baseline": 1,
+        "evaluated": 1,
+        "scope": "bounded enrolled revision comparison"
+      },
+      "id": "restep-frame/1/evaluated-term/3",
+      "material_receipt": null,
+      "material_revision": 2,
+      "measure": {
+        "after": 0.30310889132455343,
+        "before": -0.30310889132455343,
+        "fraction": 0.5,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "status": "encounter",
+        "uv": [
+          0,
+          0
+        ]
+      },
+      "payout": null,
+      "result": {
+        "subsequent": "evaluated THROUGHBY presence",
+        "value": false
+      },
+      "turn": "restep-frame/1/traversaling-turn/3",
+      "visited": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ]
+    },
+    {
+      "bell": {
+        "appointment": "rooming:pretend/01/pocketing/01/bell/1",
+        "sounded": true
+      },
+      "bugs": [
+        {
+          "awake": true,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/1",
+          "rule": "presence"
+        },
+        {
+          "awake": true,
+          "id": "rooming:pretend/01/pocketing/01/conditioning/1/bug/2",
+          "rule": "ground"
+        }
+      ],
+      "ground": {
+        "advanced": true,
+        "antecedent": {
+          "id": "rooming:pretend/01/pocketing/01/term/2/authored-string",
+          "origin": "Human-authored within this TERM",
+          "revision": 2,
+          "title": "Fresh Stringing"
+        },
+        "baseline": 1,
+        "evaluated": 2,
+        "scope": "bounded enrolled revision comparison"
+      },
+      "id": "restep-frame/1/evaluated-term/4",
+      "material_receipt": null,
+      "material_revision": 2,
+      "measure": {
+        "after": 0.30310889132455343,
+        "before": -0.30310889132455343,
+        "fraction": 0.5,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "status": "encounter",
+        "uv": [
+          0,
+          0
+        ]
+      },
+      "payout": null,
+      "result": {
+        "subsequent": "evaluated THROUGHBY presence",
+        "value": true
+      },
+      "turn": "restep-frame/1/traversaling-turn/4",
+      "visited": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ]
+    }
+  ],
+  "reference": {
+    "corner": 2,
+    "id": "rooming:pretend/01/pocketing/01/here-here/2",
+    "orientation": [
+      -0.6332377902572627,
+      0,
+      0.773957299203321
+    ],
+    "plane": {
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "halfSpans": [
+        0.15,
+        0.1
+      ],
+      "normal": [
+        -0.6332377902572627,
+        0,
+        0.773957299203321
+      ],
+      "right": [
+        -0.7739572992033208,
+        0,
+        -0.6332377902572626
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ]
+    },
+    "planeName": "longitudinal",
+    "pocket": "rooming:pretend/01/pocketing/01",
+    "point": [
+      4.0448423539244835,
+      1.73,
+      -2.145128983152695
+    ],
+    "previous": "rooming:pretend/01/pocketing/01/here-here/1",
+    "revision": 2,
+    "signedBearing": [
+      1,
+      1
+    ],
+    "term": "rooming:pretend/01/pocketing/01/term/2",
+    "wedging": "ROOMING/01"
+  },
+  "sectional": {
+    "fitted": null,
+    "monitor": {
+      "comparisonExtent": 0.3041381265149112,
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "table": {
+      "comparisonExtent": 0.3041381265149112,
+      "origin": [
+        6,
+        3.02,
+        -2
+      ],
+      "outward": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "trial_course": [
+    [
+      4.037159223205938,
+      1.63,
+      -2.377525846524376
+    ],
+    [
+      4.284712674404025,
+      1.63,
+      -1.7227607827038356
+    ]
+  ]
+}

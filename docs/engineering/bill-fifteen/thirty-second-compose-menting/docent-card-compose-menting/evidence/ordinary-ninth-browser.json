@@ -1,0 +1,49 @@
+{
+  "build": "e45db0bc7cec2a9cff22ddccb3e6c1c46237e554",
+  "disposableStanding": true,
+  "source": "test/browser/thirty_first_theatre.mjs",
+  "viewports": [
+    {
+      "dimensions": [
+        1180,
+        920
+      ],
+      "source": "TransverseRegarding.waistband/3 · inaugural proposal at zero station",
+      "initialAddress": [
+        0.22,
+        0.26
+      ],
+      "movedAddress": [
+        0.3399999437484822,
+        0.3199999975538953
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "exactReturn": true
+    },
+    {
+      "dimensions": [
+        390,
+        844
+      ],
+      "source": "TransverseRegarding.waistband/3 · inaugural proposal at zero station",
+      "initialAddress": [
+        0.22,
+        0.26
+      ],
+      "movedAddress": [
+        0.3400000658998207,
+        0.32000013495162766
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "exactReturn": true
+    }
+  ]
+}

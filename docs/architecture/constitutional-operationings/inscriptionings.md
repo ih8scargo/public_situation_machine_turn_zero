@@ -21,6 +21,10 @@ This index gathers the Inscriptionings by locality and office. Use the [one stan
 
 The sources describe the **nozzle** as a mounting-able passage and give a signed cousin of **Regard ALONG THROUGH the SEAM**. The examined sources do not settle a longer formal nozzle title, a formal full-width cursor inscription, exact labels for each inaugural PUFFING and RE-STEP confirmation, a verbatim Groundward sweep instruction, or a single final inscription for the HERE/THERE mating of Coming Aboard. Retain those gaps until their authoritative labels can be recovered or appointed. [Nozzle source](../../machine-instructionings/paired-aperture-geometry-source.txt#L219) · [Located Regards and switch](../../paired-aperture-geometry.md#slices-seam-and-indexed-references)
 
+## Twenty-Eighth forward-standing Inscriptionings
+
+**-THE-PUBLIC-SITUATION-MACHINE-** retains article THE with both terminal Strings and intervening dashes. **UP BY ONE THROUGH BY OUT BY ONE** is protected in its geometrical office. Historical forms remain in their source custody. [Twenty-Eighth authority and letter offices](twenty-eighth-toybox.md#inscriptioning)
+
 ## Continuing Inscriptionings
 
 | Inscriptioning | Locality and office |
@@ -31,3 +35,7 @@ The sources describe the **nozzle** as a mounting-able passage and give a signed
 | **THIS ONE RAY FOR THIS ONE CONSTITUTIONING HUMAN'S REGARDING FROM HERE** | Retain the preferred formal Inscriptioning and its distinction from the accompanying Ray of Light and its WEDGING. The present Human confirms the preferred wording. A longer authoritative variant was not recovered. [Ray/WEDGING evidence](../inspectioning/one-working-machine/composition-return.md) |
 | **RESETTING THE LINE FROM HERE** | Contemporary inquiry address for material reversal of unfinished active Fashioning. Earlier exact formal Inscriptioning remains to be recovered. [Needle withdrawal and gathering](../../workshop-snail-body-quilling.md) · [Reversal Specificationing](../inspectioning/one-working-machine/engineering-storybooking/follow-the-material/specificationings.md#withhold-reverse-and-come-back) |
 | **THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE** · **THIS HERE HERE** · **THIS ONE INSCRIPTIONING STANDING ALONG THROUGH** | Exact contemporary Human-authored developmental texts FOR optional Regarding. Keep the source, AT REST coordinates and Inscriptioning extent together FOR THIS ONE DISCRETE TERM. [Human texts](developmental-inscriptionings.md) |
+
+## RESETTING THE LINE · fourth Human Appointmenting
+
+Only explicit withdrawal from STAGING FOR STANDING at the particular prospective WEDGING affords its release and restoration of the originating XT TOWARD YT Line. Dismissing Consoling keeps held material and Time. Qualified material RE-STEP has its own securing and relinquishment. The exact earlier formal Inscriptioning and lawful disposition of a still-held uncommitted TERM remain outstanding. [Fourth Human Appointmenting §TEN](round-four-appointmenting.txt)

@@ -1,0 +1,39 @@
+# Hardening Appliance Hallway
+
+Thirty-Second Compose-Menting · December 11, 2026 · Bill Green the Fifteenth
+
+This is the THROUGH-ALONG in the Engineering Hallway FOR all Constructioning TOWARD the appliance. Begin here, then follow the same Machine into the work. The maintained [Register of Acquired Recoveries](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/register.md) holds the obligations. Its [source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/sources.md) binds the original 69 requirements, sixteen discriminating witnesses and 145 protected invariants. A YELLOW Fitmenting leaves the obligation in force. Preserve prior measurements, rediscoveries, intended Refusals, displaced affordmentings and exact supersession receipts. Resolve a conflict by explicit authority at its locality.
+
+## Little ROUNDING Footings FOR an incoming agent
+
+1. **Find the appliance.** Read the [current Recessed Aperture Return](recess-return.md) and [inaugural Standing](standing.md), then query the intended entrance’s `/machine/status` and confirm its rendered build and launch profile. Start at the served executable and the last Return. Read Gobbs for Constructioning, EARLINE for independent Human Furnishing, Correspondencing for constitutional Appointmenting, and the Human for issuance and acceptance.
+2. **Recover the Standing.** Read the Register rows for the intended operation and their native producers and actual consuming hooks, templates and routes. The same executable can select a different surface. Retread displaced and unresolved rows alongside the incoming change. Retain source address, physical limitations and lawful NULL. Read the [record instructions](records.md) before editing.
+3. **Enter the work.** File the exact antecedent, office, authority and affected AC entries before changing the appliance. Preserve the three offices of Authority, Fitment and Witness. Disclose a displacement or replacement with the Human’s exact Appointmenting and successor protection. Keep the entry commit as a candidate ancestor.
+4. **Fashion and witness THROUGH the appliance.** Use the existing apparatus. Run the affected checks plus an encompassing connected pass through the intended entrance. Use a fixture when appropriate and label its custody. Keep identity and return across peripheral changes. Independently inspect the authored source, actual route, errors and intended Refusals.
+5. **Furnish the Return.** Link the exact entry, executable candidate and published evidence. Each affected entry records its continuing, restored, displaced or unresolved Standing. A held candidate can be published as a held finding. Qualifying it on a verification lane requires the declared consumer’s applicable connected results. Publish the exact Return for Correspondencing and successor Engineering.
+
+## Reciprocal Correspondencing
+
+The Human’s reciprocal protocol is **RECEIVED** at exact checkpoint [cb3f0aca on Correspondencing RE-TREADING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb3f0aca7cf7c0be676445d00cba0102ea4243a1/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--reciprocal-correspondencing-between-the-hallways). Incoming Engineering uses the same five offices in its existing records. **PREPARED** records preparation, **PUBLISHED** follows exact repository readback, **ISSUED** records the Human’s appointment, **RECEIVED** acknowledges the actual pinned source and scope, and **RETURNED** records the verified independent Return. Do not infer publication from a missing receipt or issuance from a link. Preserve chat authority and reconcile its later repository source at the original addresses.
+
+## Workshops already stand THROUGH the one appliance
+
+A workshop may add an elected geometry, comparison, instrument or source view. It enters and exits on the existing Bug-Eyed Aperture, through the same COB, native Thing registration and camera lifecycle. Reuse the appointed interaction paths including direct election, full supported Purchase, Navigationing, signed reciprocal Regarding, regional illuminationing, phase and material boundaries. Preserve the exact entering source, view, held state, custody and focus on exit or cancellation. A bounded experiment may defer a geometrical decision while still demonstrating this inheritance. A separately launched sanctioned historical witness keeps its historical scope.
+
+The minimum workshop check starts with an ordinary hold or elected Thing, enters the workshop, takes direct Purchase, regards DOWN UNDER and across the reciprocal side, exercises the finite refusal, cancels, then Returns exactly to the original Thing and camera. Check live input with pointer, touch and keyboard as applicable. Preserve one canvas and one COB. Compare no material change for reversible Regarding. A real consequential operation has its own issuance and gate.
+
+## Three connected offices of Verification
+
+- **Constitutional origin and independent technical evidence** now runs the Hallway range check before the existing conformity witnesses on a checkout adopting this change. `mix precommit` runs the structural Register check before the inherited exact-inventory assertion on the Hallway branch.
+- **Eighteenth connected ordinary Phoenix witness** retains its named, separately executed actual consumer office. A ready Return binds the separate affected and encompassing evidence to the candidate’s declared served entrance and profile. For ordinary release the recorded checks must run through that ordinary consumer.
+- **Constitutional origin and actual consumer** still requires both constituent jobs. The Hallway check validates record structure, ancestry, source and declared witness bindings. Independent execution verifies the evidence and the Human accepts actual Human Furnishing.
+
+Existing workflow trigger scopes and historic witnesses are preserved. Adopting the Hallway into Gobbs’s successor verification lane and arranging its exact hosted run are continuing integration work. See the [inaugural independent Return](standing.md) and its [recessed-aperture follow-through](recess-return.md).
+
+## Continuing bounded Inspectioning
+
+[NINTH Presentationing, Registrationing and relational PINNING](ninth-registration/README.md) measures the closed and open NINTH, the existing Gallery-centered comparison and its exact Return. It carries the bounded succeeding work for SIXTH/SEVENTH, WAISTBAND and durable Sign emplacement.
+
+[Groundward, Manifold Registrationing and the EIGHT–NINE Bend](eight-nine/README.md) confirms the published lower-left supplement, preserves fixed source addresses through the existing shell, compares the signed Rail, Wheel and NINTH antecedents, and measures reciprocal Projectioning refusals.
+
+[WEDGING and Needle Footholding-ing](wedging-needle/README.md) retreads the two existing Squares, the distinct CENTER and lower-left XT elections, and the in-aperture PRETEND Seat comparison with its protected native refusal.

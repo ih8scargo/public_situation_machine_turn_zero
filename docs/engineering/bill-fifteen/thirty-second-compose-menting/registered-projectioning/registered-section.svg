@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 595" role="img"
+  aria-labelledby="title description">
+  <title id="title">Registered Projectioning and Reciprocal FIVE</title>
+  <desc id="description">Two World A projections. Solid cyan marks native Eye to ONE.
+  Amber dashes mark the proposed computational segment from Glass to TWO.
+  The screen blocks the direct continuation. The right section shows the R59 points
+  FIVE, FOUR, and THREE and the failed direct FIVE cast toward the EIGHT reference.</desc>
+  <style>
+    text { fill:#ecf1ef; font: 16px system-ui,sans-serif }
+    .heading {font-size: 25px;font-weight: 650}
+    .muted {fill:#bac8d1;font-size:14px}
+    .axis {stroke:#788c9d;stroke-width:1}
+  </style>
+  <rect width="1100" height="595" rx="15" fill="#11232e"/>
+  <path class="axis" d="M575 68v433"/>
+  <text class="heading" x="25" y="39">Glass and the registered bend</text>
+  <text class="muted" x="25" y="65">Side section · World A · Z horizontally, Y vertically</text>
+  <text class="heading" x="595" y="39">Reciprocal FIVE</text>
+  <text class="muted" x="595" y="65">R59 plan · World A · X horizontally, Z vertically</text>
+<line x1="277.17" y1="456.15" x2="277.17" y2="311.15" stroke="#557b86" stroke-width="4"/>
+<line x1="513.65" y1="402.50" x2="513.65" y2="141.50" stroke="#cbd6e1" stroke-width="4"/>
+<line x1="145.50" y1="383.65" x2="277.17" y2="383.65" stroke="#7ce2dc" stroke-width="2.5"/>
+<line x1="277.17" y1="383.65" x2="513.65" y2="383.65" stroke="#7ce2dc" stroke-width="2.5" stroke-dasharray="3 7"/>
+<line x1="510.88" y1="272.00" x2="321.22" y2="383.65" stroke="#ffd186" stroke-width="2.5" stroke-dasharray="9 5"/>
+<line x1="510.88" y1="272.00" x2="510.88" y2="127.00" stroke="#ffd186" stroke-width="1.6"/>
+<circle cx="145.50" cy="383.65" r="4" fill="#7ce2dc"/>
+<text x="112.50" y="409.65">Seated Eye</text>
+<circle cx="277.17" cy="383.65" r="4" fill="#7ce2dc"/>
+<text x="232.17" y="410.65">Aperture ONE</text>
+<circle cx="321.22" cy="383.65" r="4" fill="#ffd186"/>
+<text x="291.22" y="436.65">TWO receiver</text>
+<circle cx="513.65" cy="383.65" r="4" fill="#ea9f8f"/>
+<text x="467.65" y="412.65">Physical stop</text>
+<circle cx="510.88" cy="272.00" r="4" fill="#ffd186"/>
+<text x="409.88" y="262.00">Head (0,0)</text>
+<circle cx="510.88" cy="127.00" r="4" fill="#ffd186"/>
+<text x="446.88" y="116.00">UP ONE</text>
+<line x1="1011.21" y1="302.58" x2="972.47" y2="311.72" stroke="#7ce2dc" stroke-width="2.5"/>
+<line x1="972.47" y1="311.72" x2="895.00" y2="330.00" stroke="#7ce2dc" stroke-width="2.5"/>
+<line x1="1011.21" y1="302.58" x2="761.50" y2="109.50" stroke="#ea9f8f" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="596.85" y1="418.20" x2="659.15" y2="418.20" stroke="#cbd6e1" stroke-width="4"/>
+<circle cx="1011.21" cy="302.58" r="4" fill="#7ce2dc"/>
+<text x="1020.21" y="306.58">FIVE</text>
+<circle cx="972.47" cy="311.72" r="4" fill="#7ce2dc"/>
+<text x="936.47" y="296.72">FOUR</text>
+<circle cx="895.00" cy="330.00" r="4" fill="#7ce2dc"/>
+<text x="899.00" y="356.00">THREE</text>
+<circle cx="761.50" cy="109.50" r="4" fill="#ea9f8f"/>
+<text x="770.50" y="113.50">EIGHT</text>
+<text class="muted" x="600" y="447">Cyan preserves the ordered R59 course and its reverse.</text>
+<text class="muted" x="600" y="470">The direct FIVE cast misses both finite NINTH panes.</text>
+<text class="muted" x="25" y="527">Amber dashes show the signed address relay, one geometric comparison of the outgoing segment.</text>
+<text class="muted" x="25" y="554">ONE transfers its address at the screen. The Eye segment and the outgoing segment have distinct origins.</text>
+<text class="muted" x="25" y="580">The independent Projectioning Light, Bellows sections, and exact NINTH channel are recorded in the signed register.</text>
+</svg>

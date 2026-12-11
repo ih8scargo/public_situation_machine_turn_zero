@@ -101,7 +101,8 @@ defmodule PublicSituationMachineTurnZero.MixProject do
         "compile --warnings-as-errors",
         "deps.unlock --unused",
         "format",
-        "cmd node docs/architecture/constitutional-invariants/constructioning-gate.mjs local",
+        "cmd node docs/engineering/hardening-appliance-hallway/check.mjs",
+        "cmd node docs/architecture/constitutional-invariants/eighteenth-conformity.mjs local",
         "test"
       ]
     ]

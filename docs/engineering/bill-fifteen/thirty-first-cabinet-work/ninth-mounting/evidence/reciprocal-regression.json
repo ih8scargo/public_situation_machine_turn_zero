@@ -1,0 +1,71 @@
+{
+  "build": "43154fc113b062e0dcaadbbd5cb883493f8f7f95",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "geometryPick": "working-seam",
+      "pickedFromCanvas": true,
+      "reverseElection": "working-seam",
+      "visited": [
+        "table",
+        "left-xt-hip",
+        "seat-back",
+        "waistband"
+      ],
+      "retainedAndRecovered": "working-seam",
+      "link": {
+        "source": "working-seam",
+        "anchor": [
+          5,
+          1.0999999999999999,
+          -1
+        ],
+        "width": 145.309
+      },
+      "sceneBytes": 53346,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "geometryPick": "working-seam",
+      "pickedFromCanvas": true,
+      "reverseElection": "working-seam",
+      "visited": [
+        "table",
+        "left-xt-hip",
+        "seat-back",
+        "waistband"
+      ],
+      "retainedAndRecovered": "working-seam",
+      "link": {
+        "source": "working-seam",
+        "anchor": [
+          5,
+          1.0999999999999999,
+          -1
+        ],
+        "width": 30.1149
+      },
+      "sceneBytes": 53346,
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      }
+    }
+  ]
+}

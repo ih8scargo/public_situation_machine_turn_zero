@@ -1,0 +1,39 @@
+{
+  "build": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+  "math": {
+    "radius": 0.5,
+    "threeCards": 3,
+    "oppositeChord": 1,
+    "seatEyeComparison": -0.06,
+    "seatAxleComparison": -0.19,
+    "roundTripDeveloped": 3.141592653589793
+  },
+  "results": [
+    {
+      "viewport": {
+        "width": 1200,
+        "height": 900
+      },
+      "threeCards": true,
+      "bothLateralDirections": true,
+      "a_b_inverse": true,
+      "globular_return": true,
+      "prior_card_and_bearing": true,
+      "exact_tunnel_and_focus_return": true,
+      "no_network_writes": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "threeCards": true,
+      "bothLateralDirections": true,
+      "a_b_inverse": true,
+      "globular_return": true,
+      "prior_card_and_bearing": true,
+      "exact_tunnel_and_focus_return": true,
+      "no_network_writes": true
+    }
+  ]
+}

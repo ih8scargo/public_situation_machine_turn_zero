@@ -1,5 +1,71 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Concluding circles, squares and finite Axle](../../engineering/bill-fourteen/concluding/geometry.md) keeps native rest geometry, signed HALF comparisons and the open seat-side Half Pipe evidence together.
+
+[Re-commissioned SIX-platform and Seat inspection](../../engineering/bill-fourteen/recommissioned/geometry.md) carries the signed readback and scope of the next fitted witness.
+
+[Full PITTONING and Common Registrationing](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) recovers the FOUR HERE hip-corner frame, native Pan PINNING, Cushion Interpolationing and the signed Seat, Cage and helix evidence.
+
+[Twenty-Eighth Geometrical Closure](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) files the signed front section, reciprocal cage interfaces, configuration distinction and Wheel trial.
+
+[SWEEP, Wall and Observationing Harbor](../../engineering/bill-thirteen/twenty-eighth/harbor-traversaling/README.md) files the two acquired Road terminals, first developed eighth, folded planes and distinct screened receiving references.
+
+[Ray FOR Regarding and reciprocal SEVENTH](../../engineering/bill-thirteen/twenty-eighth/regarding-sweep/README.md) records the seated projection, two separate native receivers and invariant local +.15 comparison.
+
+[Identical AT REST and THERE FROM HERE](../../engineering/bill-thirteen/twenty-eighth/zeroeth-bearing/README.md) records the common cylindrical reference, seated PINNING, two signed receiving frames and the finite mounting still to qualify.
+
+[Operative SEVENTH](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md#2-screen-correspondence-and-two-down-tests) records the equal AT REST measures, signed seated chart, separate globe center, two DOWN tests and finite mounting questions.
+
+[SIX within SIX · cylindrical STANDINGING LANDINGING and SEVENTH](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) records the signed geometry, Axle/bore and curved Collar/Netting scopes.
+
+[ZERO Reservationing, signed Table section and Observationing Harbor](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) retains the directed Cage/Crossing separation, surveyed inlet, exact Table inverse and mounted refusals.
+
+[Continuing Center-to-Corner and directed Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/README.md) recovers the ordered mouth, Gauge, exact signed scopes and independent material interval comparisons.
+
+[Successive YT, RE-SOUNDING and the Crossing OAG](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/README.md) carries the current Stringing allowance, native connector geometry, measured Mixing stations and scoped orientation through the continuing Twenty-Eighth.
+
+[Taking Hold of the Seat and Conjoint Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) adds the signed FIFTH comparison, Pan and Mixing references, return comparator and retained native refusals.
+
+[Twenty-Eighth signed BEFORE/AFTER](../../engineering/bill-thirteen/twenty-eighth/inhabitation/before-after.svg) plots the native section alongside the unqualified Table continuation and seated fold.
+
+[Twenty-Eighth originating Standing](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) compares the Human/Seat and the FOUR-square/EIGHT-door references and binds the distinct TENTH and NINTH inquiries.
+
+[Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) traces the mounted claims through the current native geometry, cursor terminal and Gallery/Cage source offices.
+
+[Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) measures the existing Tail-chord and aperture line, and traces the held Tail and directed Cage joining through the native Projectioning.
+
+[Twenty-Seventh RE-STANDING geometry](../../engineering/bill-thirteen/re-standing/geometry.md) recovers the native circle, signed purchase and the Cross-quarter/Cage contrast, with precise occupied and source prerequisites.
+
+[Twenty-Seventh whole-Diorama order and Stationings](../../engineering/bill-thirteen/illuminationing-embroiderizing/order.md) binds the inherited circular, seated and Groundward sources to the ordinary Three Layers and NINTH Return.
+
+[Sounding, Table and Lanterning](../constitutional-operationings/twenty-sixth-sounding-alongside.md) carries the native Seventh reference into proposed tonal and vector consumers without changing its occupied qualification.
+
+The [final AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) gives the 512-address EIGHT census, signed THREE/FOUR controls, and source obligations for face offices and the two Cage S-E-A-Ms.
+
+The [Seventh Supplemental Addendum](../constitutional-operationings/twenty-sixth-seven-re-referencing.md#supplemental-addendum--seated-reference-conjoint-bar-and-table) applies the reliable seated reference, existing Transverse Bar and developed Table antecedent to the same finite Ribbon course.
+
+[Successive RE-REFERENCING through SEVEN](../constitutional-operationings/twenty-sixth-seven-re-referencing.md) governs the native reference, prospective Tail, signed variance and occasion-specific [P1–P8 ledger](../../engineering/bill-thirteen/seventh-round/ledger.md).
+
+[December 7 finite Ribbon closure](../constitutional-operationings/twenty-sixth-finite-ribbon-closure.md) governs the directed passageway and its necessary occupied sections, supports, clearances and RE-CLASPING. See the [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md).
+
+[December 7 bodily origin, reciprocal UPSTANDING Regarding, orientation and Groundward custody](../constitutional-operationings/twenty-sixth-groundward-re-readable.md) govern the new cross-references for the Fifth corrective round.
+
+[Twenty-Sixth Addendum One](../constitutional-operationings/twenty-sixth-outing-among-with.md) appoints the transverse Presentationing FOR another Tuple Ship and keeps the physical half-twist in historical custody.
+
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
+[Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers signed Cup/Needle, finite Bridge, HERE hinge and reciprocal Resolutioning boundary comparisons.
+
+[Seventeenth E](../constitutional-invariants/round-seventeen-e.md) connects equal cages, two finite fold comparisons, carried ZERO and the revised signed obstructions.
+
+[Seventeenth D](../constitutional-invariants/round-seventeen-d.md) compares developed half intervals, the retained HERE Square and its folded Projectioning, and the arc toward the Table-side COB.
+
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) registers the intentional Reliable Points displacement, differentiated framing, three Squares, finite quarter-turn comparisons and particular material limits.
+
+[Tenth conjoint geometry](../constitutional-invariants/round-ten.md) registers the receiving platform as a Little ROUNDING Footing, preserves the signed Ninth trial as a comparison and brings the CUBICAL HALVES and World section into the ordinary Phoenix Machine. [Open geometrical scopes](../constitutional-invariants/round-ten-gallery.md)
+
 Maintained current architectural locality for the PUBLIC-SITUATION-MACHINE-. Principal operator and architectural author: **Richard Songbird**. Geometry contract: **`geometry-table-2026-11-16.v11`**, retaining the 13 November source commissions and addenda and incorporating the 14 November JANUSITE and 15 November inscribed CUBICAL / Projectioning Crossing commissions. Engineering implementation evidence is recorded separately; this is not a declaration of completed constitutional operation.
 
 **STANDING AHEAD OF OPERATIONING. BODY AHEAD OF THEORY.**
@@ -158,3 +224,15 @@ The [authoritative Registrationing and directed attachments](../inspectioning/on
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective round · ordinary Stage, HERE and conjoint SEAM reconciliation](../constitutional-invariants/round-four.md#geometry-reconciliation)
+
+[Fifth assembly · A/B, coiling, Cloth and finite SEAM](../constitutional-invariants/round-five.md#bounded-pretend-assembly-inspectioning). The appointed local quarter-circle and historical helix retain separate metrics.
+
+[Sixth signed geometry and occupied comparisons](../constitutional-invariants/round-six-geometry.md) · [Current Sixth Constitutional Operationings](../constitutional-operationings/sixth-constitutional-succession.md)
+
+[Seventh signed embodiment, Collar, aperture-relative illumination and HERE reach](../constitutional-invariants/round-seven-embodiment.md) · [Seventh maintained Operationings](../constitutional-operationings/seventh-constitutional-succession.md)
+
+[Eighth signed frame, source, Floor, WEDGING and Projectioning correspondence](../constitutional-invariants/round-eight-geometry.md)
+
+[Ninth signed Table, platform, Tube, Gauge and Camera correspondence](../constitutional-invariants/round-nine-geometry.md)

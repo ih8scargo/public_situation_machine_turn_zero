@@ -1,0 +1,75 @@
+{
+  "bearings": [
+    {
+      "result": {
+        "bearing": 0,
+        "bearingSource": "signed inaugural Pocketing Confirmationing",
+        "turn": 1
+      },
+      "fixtureBearing": 0,
+      "explicitOpticalElection": false
+    },
+    {
+      "result": {
+        "bearing": -35,
+        "bearingSource": "signed inaugural Pocketing Confirmationing",
+        "turn": 1
+      },
+      "fixtureBearing": -35,
+      "explicitOpticalElection": false
+    },
+    {
+      "result": {
+        "bearing": 50.71059313749963,
+        "bearingSource": "signed inaugural Pocketing Confirmationing",
+        "turn": 1
+      },
+      "fixtureBearing": 50.71059313749963,
+      "explicitOpticalElection": false
+    },
+    {
+      "result": {
+        "bearing": 49.04278946673565,
+        "bearingSource": "directed optical election",
+        "turn": 1
+      },
+      "fixtureBearing": -35,
+      "explicitOpticalElection": true
+    }
+  ],
+  "situatedCamera": [
+    {
+      "available": false,
+      "material": "joints-witness.json#/seam/string/4",
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "aperture_parameter": 1.0465116279069768,
+      "tamping_parameter": 0.996203549544693
+    },
+    {
+      "available": true,
+      "material": "joints-witness.json#/seam/string/4",
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "aperture_parameter": 0.9608393130796666,
+      "tamping_parameter": 0.996203549544693
+    },
+    {
+      "available": false,
+      "material": "joints-witness.json#/seam/string/4",
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "aperture_parameter": 1.0465116279069768,
+      "tamping_parameter": 0.996203549544693
+    }
+  ]
+}

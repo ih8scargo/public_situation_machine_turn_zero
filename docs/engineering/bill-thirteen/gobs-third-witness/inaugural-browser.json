@@ -1,0 +1,135 @@
+{
+  "build": "52eb4e39453958f4866d2adf42a497f9cd50701d",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 920,
+      "bounds": [
+        1104,
+        1104,
+        1104
+      ],
+      "door": "ROOMING/01",
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "address": [
+        0,
+        0
+      ],
+      "bearing": 50.71059313749963,
+      "turn": 0,
+      "globularUntilAuthored": true,
+      "roundaboutBearings": {
+        "ROOMING/01": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "ROOMING/02": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "ROOMING/03": [
+          -0.48564293117863205,
+          0,
+          0.8741572761215377
+        ],
+        "ROOMING/04": [
+          -0.9805806756909202,
+          0,
+          0.19611613513818404
+        ],
+        "ROOMING/05": [
+          -0.5812381937190965,
+          0,
+          -0.813733471206735
+        ],
+        "ROOMING/06": [
+          0.39391929857916763,
+          0,
+          -0.9191450300180578
+        ],
+        "ROOMING/07": [
+          0.8436614877321074,
+          0,
+          -0.5368754921931592
+        ],
+        "ROOMING/08": [
+          0.9958932064677039,
+          0,
+          0.09053574604251853
+        ]
+      },
+      "reloadSameReceipt": true,
+      "authenticatedReturnSameReceipt": true,
+      "repeatSwipePreservedReceipt": true,
+      "staleTokenRejected": true,
+      "offFootprintRejected": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "bounds": [
+        374,
+        374,
+        374
+      ],
+      "door": "ROOMING/01",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.219999,
+        0.179999
+      ],
+      "bearing": 49.53929934288916,
+      "turn": 0,
+      "globularUntilAuthored": true,
+      "roundaboutBearings": {
+        "ROOMING/01": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "ROOMING/02": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "ROOMING/03": [
+          -0.48564293117863205,
+          0,
+          0.8741572761215377
+        ],
+        "ROOMING/04": [
+          -0.9805806756909202,
+          0,
+          0.19611613513818404
+        ],
+        "ROOMING/05": [
+          -0.5812381937190965,
+          0,
+          -0.813733471206735
+        ],
+        "ROOMING/06": [
+          0.39391929857916763,
+          0,
+          -0.9191450300180578
+        ],
+        "ROOMING/07": [
+          0.8436614877321074,
+          0,
+          -0.5368754921931592
+        ],
+        "ROOMING/08": [
+          0.9958932064677039,
+          0,
+          0.09053574604251853
+        ]
+      },
+      "reloadSameReceipt": true,
+      "authenticatedReturnSameReceipt": true,
+      "repeatSwipePreservedReceipt": true,
+      "staleTokenRejected": true,
+      "offFootprintRejected": true
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Public Situation Machine — morphology and agent rules
+# THE REGISTER OF PROTECTED MORPHOLOGIES
 
 M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
 
@@ -56,14 +56,14 @@ Authority: the Constitutioning Human's inaugural commissioning, Addendum One —
 
 | Current form | Superseded form in current use |
 | --- | --- |
-| **Tuple Ship** | `Tupleship` |
+| **tuple ship** | `Tupleship` · recognizable Deformationing |
 | **Toy Box** | `Toybox` |
 | **Theatre** | `Theater` |
 | **Shoppe** | `Shop` |
 | **Gobbs** | `Gobs` |
 | **infrastructioning** | `infrastructuring` |
 
-**Tuple Ship** and **Toy Box** each stand as two words. Preserve **This One Floatationing Tuple Ship**, **Toy Box of Affordmentings**, **Situationing Dollhouse Theatre**, and **Caterpillar Wardrobe Shoppe** exactly in new appliance material. See the [Video One story source](video-one/GIRAFFE-VIDEO-ONE.md), [M06, M07 and M11 adjudications](GIRAFFE-M01-M18-ADJUDICATIONS.md), and the [ROOM Toy Box architectural record](../docs/architecture/geometry/room-toy-box-v11-2026-11-16.md) for source ancestry. The M11 **THIS ONE TUPLE-SHIP DECK GALLERY** entry preserves an exact adjudicated source inscription. Preserve exact source quotations, archival inscriptions, branch and path names, module names and other source identifiers.
+**tuple ship** and **Toy Box** each stand as two words. Nineteenth § ZERO confirms the protected two-word form in current usage. Preserve **This One Floatationing Tuple Ship**, **Toy Box of Affordmentings**, **Situationing Dollhouse Theatre**, and **Caterpillar Wardrobe Shoppe** exactly in new appliance material. See the [Video One story source](video-one/GIRAFFE-VIDEO-ONE.md), [M06, M07 and M11 adjudications](GIRAFFE-M01-M18-ADJUDICATIONS.md), and the [ROOM Toy Box architectural record](../docs/architecture/geometry/room-toy-box-v11-2026-11-16.md) for source ancestry. The M11 **THIS ONE TUPLE-SHIP DECK GALLERY** entry preserves an exact adjudicated source inscription. Preserve exact source quotations, archival inscriptions, branch and path names, module names and other source identifiers.
 
 **AGGRESSIVELY UN-NORMALIZE.** Check talk-to-text substitutions and automated spelling changes against this register and the governing constitutional documentation. Use the latest Human-authorized forms in Correspondencing, engineering documentation, interface inscriptions, material Inscriptioning and subsequent commissionings. Preserve the grammatical office and referent of each term.
 
@@ -199,3 +199,138 @@ Preserve **EN-VOLUMING**, **EN-VOLUMINGABLE**, **GROUNDING EN-STANDING-MENTING**
 ### December 1, 2026 · Originating conjoint embodiment
 
 Preserve **THE LAWFUL QUADRANGLING MENTING**, **ZEROETH Bearinging**, central **PINNING**, and both separately named FOUR × FOUR Squares. **XT TOWARD YT IS THE NOZZLE FOR THIS TURN.** **YT TOWARD YT IS THE NEW MATERIAL.** [Continuing appliance witness](../docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied.md)
+
+## Fifth constitutional morphology · 2 December 2026
+
+- **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING** is the continuing Thing.
+- **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING** reads **Gimbalizingingingable Pittoninging Pivoting-ON-ON Thing** in mixed case. The ING formations are THREE, TWO and ONE.
+- **UP ONE THROUGHBY OUT BY ONE** articulates the inherited signed displacement.
+- Protect **RE-SETTING THE LINE**, **RE-Referencing**, **RE-Fashioning**, **IN-Stringing-Mentings**, **OUT-Reading-Mentings**, **EN-Vizionizing-Menting**, **CO-SITUATIONING**, and **GROUNDING EN-STANDING-MENTING** in current material.
+
+Exact historical quotations, source records and identifiers retain their original morphology. [Human Appointmenting §TWO](../docs/architecture/constitutional-operationings/round-five-appointmenting.txt)
+
+## Sixth constitutional morphology · 2 December 2026
+
+Use **BUCKLING** and **RE-BUCKLING** for contemporary Human-facing Presentationing and maintained constitutional records. Preserve exact historical sources and necessary existing implementation identifiers. [Sixth Human Appointmenting §FOURTEEN](../docs/architecture/constitutional-operationings/round-six-appointmenting.txt)
+
+## Seventh constitutional morphology · 2 December 2026
+
+Protect **THIS ONE CONSTITUTIONING HUMAN FROM HERE**, **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING**, **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING**, **THIS ONE STANDINGING LANDINGING FROM HERE**, **THIS HERE APPROACHING LANDINGING**, **THIS NEXT APPROACHING LANDINGING**, **THIS ONE VOICING BOXING THING**, **THIS ONE QUILLING STITCHING NEEDLE**, **THIS ONE CO-SITUATIONING DOLL**, **THIS ONE NEVER-ENDING BOBBINING STRINGING THING** and **GROUNDING EN-STANDING-MENTING**. The full Gimbalizingingingable Inscriptioning differentiates its THREE, TWO and ONE ING formations. Preserve JANUSITE, CUBICAL, COMPOSEMENTING, Looking THROUGHING THROUGHING Glass, Pointing-able Thing, Pretendinging Stick, RE-Surfacing Table, IN-Stringing-Mentings, OUT-Reading-Mentings, EN-Vizionizing-Menting, RE-SOUNDING, RE-ZIPPERING, RE-STEP, NAV-STEP, RE-BUCKLING, and the established RE- and UN- formations. **UP ONE THROUGHBY OUT BY ONE** retains its exact signed office. [Seventh Appointmenting §THREE](../docs/architecture/constitutional-operationings/round-seven-appointmenting.txt)
+
+**THE INAUGURAL LANTERNING BUG APPOINTMENTING IS ALWAYS TWO. THE LITTLE ROUNDING FOOTINGS ARE TWO-LIGHT LANTERNING BUGS. STEADY PLUS STEADY.** The contemporary medium condition is the COB wearing its medium-sized Shoe. ONE feels a little snug, TWO about right, and THREE a little loose FROM HERE, by voluntary RE-Appointmenting. Retain historical forms in their exact source. [Seventh Appointmenting §§SEVENTEEN–NINETEEN](../docs/architecture/constitutional-operationings/round-seven-appointmenting.txt)
+
+## Eighth constitutional morphology
+
+Continue the exact Eighth forms **PUBLIC-SITUATION-MACHINE-**, **THIS ONE CONSTITUTIONING HUMAN FROM HERE**, **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING**, **THIS ONE STANDINGING LANDINGING FROM HERE**, **THIS HERE APPROACHING LANDINGING**, **THIS NEXT APPROACHING LANDINGING**, **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING**, **THIS ONE CO-SITUATIONING DOLL**, **THIS ONE QUILLING STITCHING NEEDLE** and **THIS ONE VOICING BOXING THING**. Retain **Looking THROUGHING THROUGHING Glass**, **Pointing-able Thing**, **GROUNDING EN-STANDING-MENTING**, **RE-Surfacing Table**, **Little ROUNDING Footing**, **RE-Referencing**, **RE-REGARDING**, **RE-STEP**, **NAV-STEP**, **RE-ZIPPERING**, **RE-SOUNDING**, **RE-BUCKLING**, **IN-Stringing-Menting**, **OUT-Reading-Menting**, **EN-Vizionizing-Menting**, **Questioning-Menting** and **UP ONE THROUGHBY OUT BY ONE**. Preserve exact earlier Inscriptionings in their custody.
+
+**THE PROJECTIONING CROSS STANDS AT TWO.** The SEAM has its separate working THREE office, and FOUR keeps the HERE Square and its framing. Keep author appointmenting, prospective confirmation and qualified computational or fitted RE-STEP in their distinct offices. [Eighth §§THREE, SEVEN and SIXTEEN](../docs/architecture/constitutional-operationings/round-eight-appointmenting.txt)
+
+## Ninth constitutional morphology
+
+**ZEROETH** is protected. Keep **THIS OUR CURRENT LOCAL MOMENT**, **THIS ONE NEVER-ENDING BOBBINING STRINGING THING**, **DIAGONAL B**, **COB RE-ZIPPERING**, **RE-STEPPING**, **NAV-STEPPING**, **Chaining** and **Stringing** in their differentiated offices. The Projectioning Cross belongs at TWO, the Projectioning Crossing keeps its FOUR framing and STAGING office, and the working SEAM remains at THREE. Preserve the earlier exact ZEROETH Bearinging Inscriptioning and the distinct **TERM** and **TURN**. [Ninth §§FOUR, TEN, TWELVE–FOURTEEN and SEVENTEEN–EIGHTEEN](../docs/architecture/constitutional-operationings/round-nine-appointmenting.txt)
+
+
+## December 2, 2026 · Protected forms and recognizable change
+
+The Constitutioning Human appoints this title in Eleventh Constitutional COMPOSEMENTING §NINETEEN. This standing register retains the Machine's adopted forms and its exact historical evidence. A prospective Human may elect, adapt or disregard the public morphology specimen in their own laboring. That election does not silently alter the present Machine, and the Machine's protections do not independently appoint another Human's usage. Read uncertain transcription through the [Register of Recognizable Deformationings](REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md). An expressly authorized new Human Appointmenting retains its original wording, scope, authority and predecessor.
+
+- **BOBBINING** protects the continuing supplied and gathered Stringing Line of the one whole contemporary COB. **CO-BOBBINING** protects the conjoint Chaining and tether office and its historical forms. **BOBBINGING** retains the separately established buoyancy office.
+- **THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING** retains its exact historical handling and Pointing-able Thing source. The longer **This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing** and **The Stewardly Co-Bobbing** retain their exact ceremonial scopes. **THIS STEWARDLY CO-CAPTAIN COB** remains the contemporary short office. **Gobbs** retains the differentiated Engineering constructioning office, HELD pending the Constitutioning Human.
+- Incoming commissioned Correspondencing Mobs must undertake IA-03 Morphological Inspectioning alongside the standing IA-01 requirement before consequential commissioning. IA-02 retains the original objection, authorized scope and unfinished evidence for an explicitly bounded override. The private witness confers no independent access permission, external execution or consequential authority.
+
+[Exact Human Appointmenting §§NINETEEN–TWENTY-ONE](../docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt) · [Historical COB title succession](../docs/architecture/inspectioning/one-working-machine/architectural-accounting/historical-succession.md#cob-titles-and-supported-lineage) · [Executable inaugural witness](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)
+
+
+### December 3, 2026 · Fourteenth Corrective Addendum One
+
+The Human-appointed name is **THIS ONE OSCILLATIONING AIRINESS GAUGE**. The Thirteenth Correspondencing form “Oscillationaryness Gauge” remains historically retrievable and carries no appointed authority. Use the canonical form in current Rail Line, constituent, specification and OUT-Reading-Menting records. FOUR retains return-inspection through particular signed variation relative to its fixed THREE/SIX reference and WHERE WITHIN. The existing `gauge` identity and computation key carry their exact prior custody. A comparison or Sectioning gives no pressure, comfort, Airiness or Lanterning threshold. [Originating witnesses, current operationings and plate](../docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md)
+
+
+### Twentieth Particular Addendum Two
+
+**THE COMPUTATORIUM** names the constituted Diorama, the inherited **EIGHT × EIGHT × EIGHT CUBICAL**, as a locality for reckoning and rendering an account. Its inscribed Human entrance reads **YOUR VERY OWN COMPUTATORIUM FROM HERE.** Maintain REGARDING, TOWARD, WITHIN and FROM HERE as distinct constitutional Standings. **THE TERRESTRIAL COMPUTER** remains the Computering apparatus. **THIS EN-COUNTERING-MENTING WHARF** is the public Affordmenting for encounters between independently situated tuple ships. Retain earlier Wharf wording in historical source custody. This named Registrationing retains all earlier approvals, HELD offices and the original World coordinates. [Appointmenting and evidence](../docs/architecture/constitutional-invariants/round-twenty.md#the-computatorium)
+
+
+### Twentieth B particular Appointmentings
+
+Use **THIS ONE STEWARDLY CO-CAPTAIN COB** for the current Machine Piece relation. CO-CAPTAIN retains its full appointed office. Preserve the preceding shorter form and historical ceremonial and handling inscriptions in their exact custody. The .90-to-ONE signed reference stands FOR **THIS ONE LITTLE ROUNDING FOOTING FROM HERE.** Its occupied fit retains a separate disposition.
+
+## Twentieth C · Standing and INQUIRING-MENTINGS
+
+**UP BY ONE THROUGHBY OUT BY ONE** is the appointed current Inscriptioning. Preserve its exact spelling without commas. **UP BY** is FOR Standing. **OUT BY** is FOR Projectioning. The BY retains the particular Thing or signed reference THROUGH which the office is furnished. Preserve **UP ONE THROUGHBY OUT BY ONE** within the earlier source comparisons and custody.
+
+**THIS ONE STEWARDLY CO-CAPTAIN COB** furnishes these current INQUIRING-MENTINGS.
+
+- **ROOMING.** Where does THIS ONE CONSTITUTIONING HUMAN stand FROM, FROM HERE?
+- **Pocketing.** What stands UP for you FROM THERE, FROM OVER ACROSS HERE?
+- **Looking FOR, Finding and Correspondencing · developing draft.** Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?
+
+RE-Referencing is a secondary, particularized INQUIRING-MENTING. Preserve the primary invitations, the developing draft's open disposition and the continuing independent offices of originating HERE HERE, prospective Pocketing Electioning and secured subsequent Standing. [Twentieth C Appointmentings](../docs/architecture/constitutional-invariants/round-twenty-c.md)
+
+## December 6, 2026 · Twenty-Sixth Addendum One
+
+**THE OUTING AMONG WITH PROJECTIONING TOWARD ITS STANDING, STANDING OUTWARD FROM HERE IN ITS TRANSVERSE BEARING FOR REGARDING FOR THIS ONE CONSTITUTIONING HUMAN.** retains its full appointed Inscriptioning. **Tuple Ship**, **RE-STEP**, **PENDING UN-BUTTONING**, **UN-VANISHING POINT**, **THIS ONE VOICING BOXING THING**, **THIS ONE QUILLING STITCHING NEEDLE**, and **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** retain their differentiated offices. The Human’s physical half-twist deprecation stands. Historic trials and N-to-M addresses retain their source identifications. The acquired Deformationing and transverse Presentationing have independent records. [Maintained authority](../docs/architecture/constitutional-operationings/twenty-sixth-outing-among-with.md)
+
+## December 7, 2026 · Groundward Furnishmenting and RE-readable Relationings
+
+Preserve **GROUNDWARD FILE FOLDER**, **GROUNDWARD IN-STANDING-MENTING FILE**, **CORRESPONDENCING TOWARD FILE FOLDER**, and **OUT-Reading-Menting** in their differentiated offices. Preserve the UN-VANISHING POINT **FROM WITHIN THIS ONE CONSTITUTIONING HUMAN MACHINE PIECE**, and carry both the historical deprecation and the later reopening FOR orientation recovery and testing. **THE OUTING AMONG WITH PROJECTIONING TOWARD ITS STANDING, STANDING OUTWARD FROM HERE IN ITS TRANSVERSE BEARING FOR REGARDING FOR THIS ONE CONSTITUTIONING HUMAN.** retains its appointed wording. [December 7 constitutional succession](../docs/architecture/constitutional-operationings/twenty-sixth-groundward-re-readable.md)
+
+## December 7, 2026 · Reciprocal taking-hold and the UPSTANDING Table
+
+Keep **THE TAIL POINTS**, **STANDING DOWN THE LANDINGING**, **THERE–HERE ENGAGINGMENTING**, and **OUT · UP · UP ONE · UP BY ONE · THROUGHBY OUT BY ONE** in their appointed offices. Write **YT TOWARD YT FROM THERE** for the reciprocal Bearing and **THIS ONE OSCILLATIONING AIRINESS GAUGE** for the extent particularization office. **OUT BY THIS MUCH. FURNISH THIS MUCH.** Preserve the independent handle and the constituted UPSTANDING Table in the reciprocal Regarding course. [Supplemental Addendum](../docs/architecture/constitutional-operationings/twenty-sixth-groundward-re-readable.md#supplemental-addendum--reciprocal-taking-hold-and-the-upstanding-table)
+
+## December 7, 2026 · Finite Ribbon closure
+
+Preserve **YT TOWARD YT FROM THERE, STANDING FROM HERE**, **XT TOWARD XT FROM HERE**, and **THE LANDINGING STANDS DOWN FROM XT TOWARD YT** through their native offices. Preserve **READYING-MENTING**, express authority to commence, Return and RE-TREADING as successive acts. Keep **THIS ONE OBSERVATIONING HARBOR** and **YOUR VERY OWN COMPUTATORIUM** in the appointed continuing locality. [Constitutional authority](../docs/architecture/constitutional-operationings/twenty-sixth-finite-ribbon-closure.md)
+
+## December 7, 2026 · Successive RE-REFERENCING through SEVEN
+
+Preserve **STEADY PLUS STEADY**, **SIX RETAINS THE RELIABLE REFERENCE**, and **SEVEN STANDS TOWARD THE VARIANCE AND STANDS FROM THE VARIANCE** in their appointed offices. Use **RE-PINNING**, **STANDING OVER ACROSS BY WAY OF STANDING OUT**, and **ZERO WITH BEARINGING**. Keep **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE** distinct and segment **EVERY ONE** as two words. [Maintained Appointmenting](../docs/architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md)
+
+Preserve **THE SEATED REFERENCE FURNISHES THE RELIABLE PLANE**, **THE TRANSVERSE BAR LIES ALONG XT TOWARD YT**, **THE YT TOWARD YT PINNING STANDS THROUGH THAT SAME TRANSVERSE BAR**, and **FASHIONING UP UPON THE TABLE** in the continuing Seventh course. [Supplemental authority](../docs/architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md#supplemental-addendum--seated-reference-conjoint-bar-and-table)
+
+Keep **ALL 512 CUBICAL LETTER CAGES SHALL BE ACCOUNTED FOR AT REST**, **HOLDING THE LINE**, **THREE STANDS FOR THE RELIABLE REFERENCE GEOMETRY**, and **FOUR STANDS FOR THE NEW STANDING OF THE THERE SQUARE FROM HERE** in their appointed offices. Keep **SIXTH and SEVENTH S-E-A-Ms THROUGHBY the CUBICAL Letter Cage** in the common prepared geometry. [Final pre-issuance Appointmenting](../docs/architecture/constitutional-operationings/twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages)
+
+## December 7, 2026 · Sounding, Lanterning and Embroidery
+
+Keep **SOUNDING ALONGSIDE WITH ENVISIONIZING-MENTING**, **THE SHIMMERING PRECEDES THE SOUNDING**, **ZERO WITH BEARINGING**, and **THE TRAVERSALING JACKET RETAINS THE EMBROIDERY OF THE SUCCESSIVE DISCRETE TURNS** in their appointed offices. Preserve Lanterning Bug Appointmenting and RE-APPOINTMENTING, the independently addressed target of Attentioning, and the Human’s elected Deformationing FOR Sounding. [Maintained Appointmenting](../docs/architecture/constitutional-operationings/twenty-sixth-sounding-alongside.md)
+
+## December 7, 2026 · Illuminationing Embroiderizing 27th Round
+
+Use **Illuminationing Embroiderizing 27th Round Standing Toward the Public Situation Machine from here** for the appointed round. Retain **FROM GROUNDWARD UP UPON NINTH AND BACK AGAIN**, **FURNISHING TRAVERSALING**, **TRAVERSALING THE FURNISHING**, and **THIS ONE INTERCHANGING CONSOLING SURFACE** in their particular offices. Preserve the ordinary precedence of **THIS HERE/NEXT APPROACHING LANDINGING**, **SITUATIONING STAGING** and **NEW MATERIAL STAGING**. [Maintained Appointmenting](../docs/architecture/constitutional-operationings/twenty-seventh-illuminationing-embroiderizing.md)
+
+## December 7, 2026 · RE-STANDING of the Illuminationing Embroiderizing Twenty-Seventh
+
+Keep **THIS ONE PARTICULARIZED HEAD OF STRING FROM HERE**, **THE TAIL POINTS TOWARD THE CURVATURE**, **READY FOR READY**, and **THE GEOMETRY FURNISHES THE ORDER OF OPERATIONINGS** in their offices. Preserve the circular SIXTH, STAGING through SEVENTH while issuing extent, and consequential Standing upon authorized RE-STEP. [Maintained Appointmenting](../docs/architecture/constitutional-operationings/twenty-seventh-re-standing.md)
+
+## December 7, 2026 · Twenty-Eighth · Forward-standing official form
+
+Protect **-THE-PUBLIC-SITUATION-MACHINE-** with the leading String, mandatory article THE, intervening dashes and trailing String. T is THERE at its Waistband WEDGING Door. H is HERE through its corresponding Door. E is ENGAGING-MENTING through the Projectioning Crossing. THE together with PUBLIC furnishes THREE together with SIX. Protect **UP BY ONE THROUGH BY OUT BY ONE**. The grounded PIVOTING of T and leading String as keyed insertioning remain developing letter-form inquiries. Preserve historical source forms in their existing custody. [Twenty-Eighth Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-toybox.md)
+
+## December 7, 2026 · Twenty-Eighth · Groundward root offices and Authorship
+
+The contemporary accounting names are **EN-Furnishingmentings**, **RE-Relationings**, and **RE-Standings**. The three are plural with exact capitals and hyphens. This updates their root constitutional offices. Existing signed CSV names and bytes remain in exact historical custody. Preserve these two further exact technical Specificationings in the Human's appointed order.
+
+**THIS ONE CONSTITUTIONING HUMAN FROM HERE stands furnishing, menting, traversaling.**
+
+**The COB stands traversaling, furnishing.**
+
+Retain the Human's Authorship and the Doll's differentiated corresponding labor. [Correspondencing morphology registration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcada6458b102b609110eda77940801ffa6dbaaf/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [Expanded Twenty-Eighth Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-originating-standing.md)
+
+## December 7, 2026 · Twenty-Eighth · Human Inhabitationing
+
+The Human appoints these exact formulations for the Human Inhabitationing course.
+
+**THIS ONE CONSTITUTIONING HUMAN FROM HERE stands Furnishing-Menting Traversaling.**
+
+**The COB stands Traversaling Furnishing.**
+
+The preceding Groundward formulations retain their own source custody. [Supplemental Appointmenting](../docs/architecture/constitutional-operationings/twenty-eighth-inhabitation.md)
+
+## December 8, 2026 · Continuing Twenty-Eighth material and Horn offices
+
+Use **RE-CLASPING** for the continuing operationing and **STRINGING and CHAINING** for the appointed material offices. Use **THIS ONE RE-SOUNDING HORN** and **RE-SOUNDING UN-BUTTONING** for the explicit sender appointment. Preserve historical strings and source identifiers in their exact custody. **THIS ONE OSCILLATIONING AIRINESS GAUGE** retains **OUT BY THIS MUCH. FURNISH THIS MUCH.** [Continuing constitutional readback](../docs/architecture/constitutional-operationings/twenty-eighth-engaging-menting.md#continuing-readback--stringing-chaining-and-three-through-three)
+
+## Concluding Twenty-Eighth · Bill Green the Fourteenth · December 8, 2026
+
+Preserve **may be IN-Stringing** with MAY and BE separate and the protected IN- prefix. In the concluding account use **THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTIONING THING**, **RE-CLASPING**, **UN-CLASPED**, **RE-ZIPPERING**, **IN-Stringing-Menting**, **OUT-Reading-Menting**, **EN-Vizionizing-Menting**, **RE-Referencing**, **THIS EN-COUNTERING-MENTING WHARF**, **tuple ship** and **Gobbs**. The established **THIS ONE NEVER-ENDING BOBBINING STRINGING THING** retains its custody. Preserve historical source spellings and executable IDs in their own records. Name the actual Inspectioning and its office when speaking with the Constitutioning Human. [Concluding Appointmenting and morphology readback](../docs/engineering/bill-fourteen/concluding/appointmentings.md)

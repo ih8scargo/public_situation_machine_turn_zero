@@ -1,0 +1,126 @@
+{
+  "medium": {
+    "groundward": [
+      3,
+      0,
+      -3
+    ],
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "standing": [
+      "MEDIUM CASE",
+      "MEDIUM SHOE",
+      "STEADY PLUS STEADY"
+    ],
+    "zero": [
+      3,
+      0,
+      -2
+    ]
+  },
+  "locked_curve": [
+    {
+      "lock": "from",
+      "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      "station": 0,
+      "held": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "degrees": 0.0,
+      "maximum_displacement": 0.0
+    },
+    {
+      "lock": "from",
+      "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      "station": 1,
+      "held": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "degrees": 9.0,
+      "maximum_displacement": 0.19187237054635875
+    },
+    {
+      "lock": "from",
+      "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      "station": -1,
+      "held": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "degrees": -9.0,
+      "maximum_displacement": 0.19187237054635897
+    },
+    {
+      "lock": "toward",
+      "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      "station": 0,
+      "held": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "degrees": 0.0,
+      "maximum_displacement": 0.0
+    },
+    {
+      "lock": "toward",
+      "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      "station": 1,
+      "held": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "degrees": 9.0,
+      "maximum_displacement": 0.19187237054635875
+    },
+    {
+      "lock": "toward",
+      "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+      "station": -1,
+      "held": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "degrees": -9.0,
+      "maximum_displacement": 0.1918723705463591
+    }
+  ],
+  "tail_comparator": {
+    "actualPinning": null,
+    "center": [
+      3,
+      2.4,
+      -1
+    ],
+    "edge": [
+      [
+        2.94,
+        2.4,
+        -1.0
+      ],
+      [
+        3.06,
+        2.4,
+        -1.0
+      ]
+    ],
+    "material": null,
+    "source": "room-ribbon:1",
+    "width": 0.12
+  }
+}

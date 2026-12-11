@@ -1,0 +1,98 @@
+World A Table Z and signed offset: [{-6.5, -4.5}, {-4.5, -2.5}, {-2.5, -0.5}, {-0.5, 1.5}, {1.5, 3.5}]
+finite trial contrary: %{
+  reason: :occupied_common_aperture_contact,
+  material_a: "coil-candidate-1",
+  material_b: "coil-candidate-2",
+  segment_a: "coil-candidate-1:segment-0",
+  segment_b: "coil-candidate-2:segment-0"
+}
+two ordered trial sections: [
+  [
+    [3.0, 2.957573593128807, -0.07071067811865475],
+    [3.0, 3.0707106781186546, 0.04242640687119284],
+    [3.0, 3.042426406871193, 0.07071067811865475],
+    [3.0, 2.9292893218813454, -0.04242640687119284]
+  ],
+  [
+    [3.0, 2.9722649901887386, -0.07765802747153208],
+    [3.0, 3.0610170215847754, 0.05547001962252291],
+    [3.0, 3.0277350098112614, 0.07765802747153208],
+    [3.0, 2.9389829784152246, -0.05547001962252291]
+  ]
+]
+Lanterning source: [
+  {1,
+   %{
+     "count" => 1,
+     "inscription" => "The particular Footholding feels a little snug FROM HERE.",
+     "label" => "ONE"
+   }},
+  {2,
+   %{
+     "count" => 2,
+     "inscription" => "STEADY PLUS STEADY. The particular Footholding feels about right FROM HERE.",
+     "label" => "TWO",
+     "shoe" => "The COB wears its medium-sized Shoe."
+   }},
+  {3,
+   %{
+     "count" => 3,
+     "inscription" => "The particular Footholding feels a little loose FROM HERE.",
+     "label" => "THREE"
+   }}
+]
+Ceiling and native initial refusal: %{
+  normal: [0, 1, 0],
+  a: [3, 6, -2],
+  b: [6.0, 3.0199999999999996, -5.6],
+  qualification: %{
+    refusal: "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+    qualified: false
+  }
+}
+distinct successor opening: %{
+  normal: [0, -1, 0],
+  a: [3, 6, -2],
+  b: [6.0, 3.0199999999999996, -5.6],
+  mounted_entry: nil,
+  eligible_native: false,
+  next_ceiling: [3, 12, -2]
+}
+native seam witnesses: %{
+  "bar" => [[1.0, 1.0999999999999999, -1.0], [5.0, 1.0999999999999999, -1.0]],
+  "bellowsSegmentCount" => 8,
+  "closestSubsequentQuarterSegment" => %{
+    address: "/seam/halfSections/0/path/1→2",
+    residual: 0.0879427313805128,
+    point: [3.0, 1.015271903766348, -1.0235600023617584],
+    from: [3.0, 1.015271903766348, -1.0235600023617584],
+    toward: [3.0, 0.9318019007583025, -1.0512490363012406],
+    closest: [3.0, 1.0999999999999999, -1.0],
+    parameter: 0
+  },
+  "contacts" => [
+    %{
+      address: "/seam/halfSections/0/path/0→1",
+      residual: 0.0,
+      point: [3.0, 1.0999999999999999, -1.0],
+      from: [3.0, 1.0999999999999999, -1.0],
+      toward: [3.0, 1.015271903766348, -1.0235600023617584],
+      closest: [3.0, 1.0999999999999999, -1.0],
+      parameter: 0
+    },
+    %{
+      address: "/bellows/0/comparator",
+      residual: 0.0,
+      point: [3.0, 1.0999999999999999, -1.0],
+      from: [3.0, 1.0999999999999999, -1.1849999999999998],
+      toward: [3.0, 1.0999999999999999, -0.8849999999999999],
+      closest: [3.0, 1.0999999999999999, -1.0],
+      parameter: 0.6166666666666663
+    }
+  ],
+  "distinctContacts" => 1,
+  "quarterSegmentCount" => 33
+}
+bar scan signed limit: 5
+cage sample transported degrees, installed turn absent: 0.0
+directed archived axial alternatives: [180.0, -180.0]

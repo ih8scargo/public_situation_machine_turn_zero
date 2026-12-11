@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="440" viewBox="0 0 1020 440" role="img" aria-labelledby="title desc">
+  <title id="title">Signed HERE, THERE and COB transition through one aperture</title>
+  <desc id="desc">View A signed side section on native positive Z and positive Y. Before and after show the same crossing and inherited HERE frame. Red THERE is registered to the blue operative HERE in the proposed transition. A dashed proposed COB path shows a positive OUT displacement of unresolved extent toward the Table. A small native inset gives the measured signed faces.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0,0 10,5 0,10 z" fill="#242b33"/>
+    </marker>
+    <marker id="blueArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,0 10,5 0,10 z" fill="#215487"/>
+    </marker>
+    <style>
+    text{font-family:system-ui,sans-serif;fill:#202932;font-size:14px}
+    .title{font-size:22px;font-weight:650}.heading{font-size:17px;font-weight:650}
+    .sign{font-size:12px}.panel{fill:#f6f8fa;stroke:#b6c2ce}.blue{stroke:#215487;fill:none;stroke-width:4}
+    .red{stroke:#a13b36;fill:none;stroke-width:4}.dashed{stroke-dasharray:8 5}
+    .reference{stroke:#596673;fill:none;stroke-width:2}.ink{stroke:#242b33;fill:none;stroke-width:1.5}
+    .cob{fill:#24644d;stroke:white;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1020" height="440" fill="white"/>
+  <text x="28" y="36" class="title">One centered aperture · signed BEFORE and AFTER</text>
+  <text x="28" y="60">View A side section · screen right = native +Z · up = native +Y · +X normal to the section</text>
+  <rect x="28" y="82" width="466" height="267" rx="8" class="panel"/>
+  <rect x="526" y="82" width="466" height="267" rx="8" class="panel"/>
+  <text x="48" y="110" class="heading">BEFORE · UP FOR STAGING</text>
+  <text x="546" y="110" class="heading">AFTER · UPSTANDING OUT UPON the Table</text>
+  <g class="ink" marker-end="url(#arrow)">
+    <path d="M58 318h44"/><path d="M58 318v-40"/>
+  </g>
+  <text x="105" y="323" class="sign">+Z</text><text x="47" y="270" class="sign">+Y</text>
+  <path d="M92 207 H292" class="blue"/>
+  <path d="M92 272 H292" class="red"/>
+  <path d="M292 207 V272" class="reference"/>
+  <circle cx="292" cy="207" r="5" fill="#242b33"/>
+  <text x="96" y="193">HERE · blue prepared WEDGING</text>
+  <text x="96" y="296">THERE · signed folded-under comparison</text>
+  <text x="306" y="228">Crossing / Stage edge</text>
+  <path d="M170 206v-42h122" class="blue dashed" marker-end="url(#blueArrow)"/>
+  <circle cx="170" cy="160" r="10" class="cob"/>
+  <text x="184" y="156">COB · same identity</text>
+  <path d="M590 207 H790" class="blue"/>
+  <path d="M590 272 H790" class="red dashed" opacity=".6"/>
+  <path d="M790 207 V272" class="reference"/>
+  <circle cx="790" cy="207" r="5" fill="#242b33"/>
+  <path d="M659 255 Q714 222 746 210" class="red dashed" marker-end="url(#arrow)"/>
+  <path d="M795 178 H912" class="blue dashed" marker-end="url(#blueArrow)"/>
+  <circle cx="924" cy="178" r="10" class="cob"/>
+  <path d="M883 197 H965" class="ink"/>
+  <text x="838" y="154">OUT by prepared extent</text>
+  <text x="815" y="226">Table · proposed occupancy</text>
+  <text x="549" y="296">Red THERE → operative HERE</text>
+  <text x="549" y="319">THERE withdraws for next Pocketing</text>
+  <text x="28" y="378">Native solid section · HERE at Y = 2.4, folded THERE at Y = 1.1, both Z = −5…−1. Crossing [3, 2.4, −1].</text>
+  <text x="28" y="402">Dashed vectors and Table pose show the appointed succession schematically. Mount, finite fit and released extent remain to measure.</text>
+  <text x="28" y="426" class="sign">A/B use the same signed source. The inverse of the existing +90° comparison is −90° about the native Bar axis.</text>
+</svg>

@@ -1,0 +1,79 @@
+{
+  "build": "213dce21ad50375ac3c0e76a51026cda9eb1469a",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "signedBearing": 45,
+      "returned": true,
+      "canceled": true,
+      "foreclosed": true,
+      "mountedPassage": "open",
+      "wrongDoor": true,
+      "offFootprint": "LOCK needs an elected Door and a point inside the directed first Pocketing.",
+      "replay": "Confirmationing needs an unused rehearsal LOCK.",
+      "confirmation": "Rehearsal Confirmationing · ROOMING 1 · Pocketing 1 · rooming:pretend/01/pocketing/01",
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-context"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "signedBearing": 45,
+      "returned": true,
+      "canceled": true,
+      "foreclosed": true,
+      "mountedPassage": "open",
+      "wrongDoor": true,
+      "offFootprint": "LOCK needs an elected Door and a point inside the directed first Pocketing.",
+      "replay": "Confirmationing needs an unused rehearsal LOCK.",
+      "confirmation": "Rehearsal Confirmationing · ROOMING 1 · Pocketing 1 · rooming:pretend/01/pocketing/01",
+      "standing": {
+        "revision": 0,
+        "holding": false,
+        "material_present": false,
+        "sequence": 0,
+        "turn": 0
+      },
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-rehearsal",
+        "at-rest-context"
+      ]
+    }
+  ]
+}

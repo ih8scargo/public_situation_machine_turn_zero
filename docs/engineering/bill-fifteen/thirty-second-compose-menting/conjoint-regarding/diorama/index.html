@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conjoint Four-Framing Diorama</title>
+  <link rel="stylesheet" href="regarding.css">
+  <script defer src="registration.js"></script>
+  <script defer src="preintegration.js"></script>
+  <script defer src="regarding.js"></script>
+</head>
+<body>
+  <header>
+    <p>THE PUBLIC-SITUATION-MACHINE-</p>
+    <h1>Conjoint Four-Framing Diorama</h1>
+    <p>Resolutioning FOR Regarding</p>
+  </header>
+  <main>
+    <section class="view" aria-label="Diorama">
+      <nav aria-label="Bearinging">
+        <button type="button" data-view="perch" aria-pressed="true">NINTH Perch</button>
+        <button type="button" data-view="section" aria-pressed="false">Four Framings</button>
+        <button type="button" data-view="table" aria-pressed="false">Toward the Table</button>
+        <button type="button" data-view="facets" aria-pressed="false">Interfacing Facets</button>
+        <button type="button" data-view="body" aria-pressed="false">Bodily Deformationing</button>
+        <button type="button" data-view="footings" aria-pressed="false">Little ROUNDING Footings</button>
+      </nav>
+      <canvas id="regarding" aria-label="Signed geometrical readback" tabindex="0"></canvas>
+      <div class="movement" aria-label="Camera movement">
+        <button type="button" id="left" aria-label="Pivot left">←</button>
+        <button type="button" id="right" aria-label="Pivot right">→</button>
+        <button type="button" id="away" aria-label="Withdraw">−</button>
+        <button type="button" id="near" aria-label="Approach">+</button>
+        <button type="button" id="return">Return</button>
+      </div>
+    </section>
+    <aside aria-labelledby="read-title">
+      <h2 id="read-title">Registered Regarding</h2>
+      <label class="field" for="office">Framing
+        <select id="office"></select>
+      </label>
+      <label class="field" for="bearing">Signed chart
+        <select id="bearing"><option value="a">A · Native</option><option value="b">B · Reciprocal read</option></select>
+      </label>
+      <div id="framing-tools">
+        <label class="field" for="cob-reference">COB comparison
+          <select id="cob-reference"><option value="cob">Measured reference</option><option value="bodily_cob">Bodily Table reference</option></select>
+        </label>
+        <label><input id="light" type="checkbox" checked> Projectioning Light</label>
+        <label><input id="eye" type="checkbox" checked> Seated Eye</label>
+        <label><input id="perch-line" type="checkbox" checked> NINTH toward EIGHTH</label>
+        <label class="field" for="carrier">Prepared Footing
+          <select id="carrier"><option value="0">Standing /24 · Projectioning /12</option><option value="1" selected>Standing /12 · Projectioning /24</option></select>
+        </label>
+      </div>
+      <div id="ceiling-tools" hidden>
+        <form id="ceiling-prospect">
+          <label class="field" for="ceiling-string">Fashion prospectively toward this Ceiling
+            <input id="ceiling-string" maxlength="48" autocomplete="off" required>
+          </label>
+          <button type="submit">Regard authored prospect</button>
+          <button type="button" id="ceiling-cancel">Release preview</button>
+        </form>
+      </div>
+      <div id="table-tools" hidden>
+        <label class="field" for="table-standing">Successive Regarding
+          <select id="table-standing"><option value="1">TOWARD the Door</option><option value="2">FROM SIX TOWARD FOUR</option><option value="3">FROM WITHIN</option><option value="4">TWO over the Table</option></select>
+        </label>
+        <button type="button" id="table-lift" aria-pressed="false">45° UP TOWARD right</button>
+      </div>
+      <div id="facet-tools" hidden>
+        <label class="field" for="facet-order">Directed Resolutioning
+          <select id="facet-order"><option value="native">Registered Pocketings</option><option value="45">45° TOWARD 135°</option><option value="135">135° TOWARD 45°</option></select>
+        </label>
+      </div>
+      <div id="body-tools" hidden>
+        <label class="field" for="pose">Head and following body
+          <select id="pose"><option value="0">−25° / +10°</option><option value="1" selected>AT REST</option><option value="2">+25° / −10°</option></select>
+        </label>
+        <label class="field" for="extent">Furnished Road extent
+          <select id="extent"><option value="0">ZERO</option><option value="1">EIGHTH</option><option value="2" selected>HALF</option><option value="3">ONE</option></select>
+        </label>
+      </div>
+      <div id="footing-tools" hidden>
+        <label class="field" for="coiling">Registration
+          <select id="coiling"><option value="coil">Two finite coils</option><option value="helix">Native helical reference</option></select>
+        </label>
+      </div>
+      <dl id="reading" aria-live="polite"></dl>
+    </aside>
+  </main>
+</body>
+</html>

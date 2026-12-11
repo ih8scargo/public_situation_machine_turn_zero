@@ -1,0 +1,14 @@
+# Twenty-Sixth COMPOSEMENTING · Addendum One
+
+[December 7 continuing Appointmentings](twenty-sixth-groundward-re-readable.md) reopen historical 180° recovery and testing. The original deprecation and express transverse Projectioning Appointmenting are retained below in their issued custody.
+
+Richard Hines, THIS ONE CONSTITUTIONING HUMAN CO-BUILDING-ING-ER, expressly reaffirmed the physical half-twist’s deprecation and appointed the differentiated Projectioning office in Addendum One §§ ONE–FIVE. This maintained entry records the Human’s direct issuance and governs the preceding Supplemental Engineering Commissioning wherever their scopes intersect. Its private supplemental source is identified by SHA-256 `4ae58900b76deaaaca8202cba14e24ac7a8678554d1d96b49f3ba2bad0b16dfd`. The Addendum was furnished directly in the Engineering chat.
+
+> THE OUTING AMONG WITH PROJECTIONING TOWARD ITS STANDING, STANDING OUTWARD FROM HERE IN ITS TRANSVERSE BEARING FOR REGARDING FOR THIS ONE CONSTITUTIONING HUMAN.
+
+- **DEPRECATED · Physical half-twist.** Its prior trials and objections remain in historical custody. Remove it from current Engineering objectives, YELLOW joints, HELD operationings and Ribbonating prerequisites. Preserve N18→M19 addresses, the originating registration, Bearings, directed Relationings and successive Deformationings.
+- **APPOINTED · OUTING AMONG WITH Projectioning.** Material furnished FROM HERE is computationingably Projectioning-able TOWARD its transverse Presentationing FOR another Tuple Ship. The regarding Tuple Ship uses its own Bearing FOR Regarding from its own Standing. The acquired Deformationing retains its originating material registration and exact TURN. The Projectioning re-relates in its differentiated presentation office.
+- **AUTHORIZED FOR INTEGRATION · Exact computational transform.** Recover the source material frame, signed transverse correspondence and receiver’s independent Regarding. The established local reciprocal chart supplies a numerical antecedent. An ordinary integration retaining both Standing and Bearing is an Engineering deliverable and retains its own Verification.
+- **HELD · Contemporary PENDING UN-BUTTONING.** The separate Discussioning office retains its Standing. Respect scoped access, Human election and applicable permissions for any consequential disclosure or transfer. The present Appointmenting authorizes the affordmenting FOR Correspondencing.
+
+[Earlier Twenty-Fifth aligning disposition](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/52eb4e39453958f4866d2adf42a497f9cd50701d/docs/architecture/constitutional-invariants/twenty-fifth-alignment.md) · [Historical Correspondencing recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e6ec9138169432543d7b881b8f09126b19378008/docs/correspondencing/retreading-correspondencing-mobs.md#L611) · [Proposed Fourth-round Commissioning](../../engineering/bill-thirteen/fourth-round/README.md)

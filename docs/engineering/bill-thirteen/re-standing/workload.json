@@ -1,0 +1,180 @@
+{
+  "sounding": {
+    "build": "c785cd4f95f10d829dca9dc2e544bdff63ffaa86",
+    "native": {
+      "Elixir.PublicSituationMachineTurnZero.Architecture.FiniteRibbonClosure.read/5": 266,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.FurnishingSurface.ordinary_proposal/2": 917,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.SensoryRegarding.read/6": 260,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.SeventhReference.read/6": 266,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.StandingLandinging.read/5": 268,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.UpstandingRegarding.source/2": 290
+    },
+    "native_total": 2267,
+    "events": {
+      "cage-address": {
+        "count": 2,
+        "median_reply_bytes": 226934.0,
+        "median_rtt_ms": 37.85
+      },
+      "ordinary-text": {
+        "count": 6,
+        "median_reply_bytes": 435663.5,
+        "median_rtt_ms": 68.55
+      },
+      "sounding-affordance": {
+        "count": 20,
+        "median_reply_bytes": 364812.0,
+        "median_rtt_ms": 53.7
+      },
+      "finite-closure": {
+        "count": 6,
+        "median_reply_bytes": 493637.5,
+        "median_rtt_ms": 76.65
+      },
+      "upstanding": {
+        "count": 14,
+        "median_reply_bytes": 492297.0,
+        "median_rtt_ms": 68.2
+      },
+      "steering-snapshot": {
+        "count": 6,
+        "median_reply_bytes": 795954.5,
+        "median_rtt_ms": 94.8
+      },
+      "steering-restore": {
+        "count": 12,
+        "median_reply_bytes": 525437.0,
+        "median_rtt_ms": 82.2
+      }
+    }
+  },
+  "round27": {
+    "build": "fb962df8822b5d4834be3fea166047ef3c51cdb7",
+    "native": {
+      "Elixir.PublicSituationMachineTurnZero.Architecture.FiniteRibbonClosure.read/5": 174,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.FurnishingSurface.ordinary_proposal/2": 600,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.SensoryRegarding.read/6": 194,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.SeventhReference.read/6": 174,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.StandingLandinging.read/5": 176,
+      "Elixir.PublicSituationMachineTurnZero.Architecture.UpstandingRegarding.source/2": 174
+    },
+    "native_total": 1492,
+    "events": {
+      "cage-address": {
+        "count": 2,
+        "median_reply_bytes": 222144.0,
+        "median_rtt_ms": 31.0
+      },
+      "ordinary-text": {
+        "count": 6,
+        "median_reply_bytes": 430929.5,
+        "median_rtt_ms": 74.15
+      },
+      "sounding-affordance": {
+        "count": 20,
+        "median_reply_bytes": 360059.0,
+        "median_rtt_ms": 55.45
+      },
+      "finite-closure": {
+        "count": 6,
+        "median_reply_bytes": 488503.5,
+        "median_rtt_ms": 65.35
+      },
+      "upstanding": {
+        "count": 14,
+        "median_reply_bytes": 487228.0,
+        "median_rtt_ms": 62.65
+      },
+      "steering-snapshot": {
+        "count": 8,
+        "median_reply_bytes": 889878.5,
+        "median_rtt_ms": 101.4
+      },
+      "steering-restore": {
+        "count": 14,
+        "median_reply_bytes": 541329.0,
+        "median_rtt_ms": 87.85
+      }
+    }
+  },
+  "decoded_dom_attribute_bytes": [
+    {
+      "name": "1180x920-rest.png",
+      "sizes": {
+        "native_configuration": 46796,
+        "ribbon_evidence": 35143,
+        "finite_ledger": 49176,
+        "seventh_reference": 7887,
+        "census_summary": 1184,
+        "selected_cell": 3006,
+        "audio_reading": 807,
+        "vector_reading": 1762
+      }
+    },
+    {
+      "name": "1180x920-ribbon-acquired.png",
+      "sizes": {
+        "native_configuration": 51872,
+        "ribbon_evidence": 35784,
+        "finite_ledger": 59871,
+        "seventh_reference": 9981,
+        "census_summary": 1184,
+        "selected_cell": 3248,
+        "audio_reading": 1174,
+        "vector_reading": 3461
+      }
+    },
+    {
+      "name": "1180x920-sounding-jacket.png",
+      "sizes": {
+        "native_configuration": 52026,
+        "ribbon_evidence": 37550,
+        "finite_ledger": 64577,
+        "seventh_reference": 12366,
+        "census_summary": 1184,
+        "selected_cell": 3248,
+        "audio_reading": 1441,
+        "vector_reading": 7043
+      }
+    },
+    {
+      "name": "390x844-rest.png",
+      "sizes": {
+        "native_configuration": 46796,
+        "ribbon_evidence": 35143,
+        "finite_ledger": 49176,
+        "seventh_reference": 7887,
+        "census_summary": 1184,
+        "selected_cell": 3006,
+        "audio_reading": 807,
+        "vector_reading": 1762
+      }
+    },
+    {
+      "name": "390x844-ribbon-acquired.png",
+      "sizes": {
+        "native_configuration": 52275,
+        "ribbon_evidence": 35874,
+        "finite_ledger": 60180,
+        "seventh_reference": 9998,
+        "census_summary": 1184,
+        "selected_cell": 3248,
+        "audio_reading": 1174,
+        "vector_reading": 3479
+      }
+    },
+    {
+      "name": "390x844-sounding-jacket.png",
+      "sizes": {
+        "native_configuration": 52391,
+        "ribbon_evidence": 37584,
+        "finite_ledger": 64893,
+        "seventh_reference": 12407,
+        "census_summary": 1184,
+        "selected_cell": 3248,
+        "audio_reading": 1442,
+        "vector_reading": 7076
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 465" role="img" aria-labelledby="title desc">
+<title id="title">Signed Seat section and EIGHT reciprocal Bearing comparison</title>
+<desc id="desc">A sagittal comparison shows the Pan, back, upper annular contact and open bore. A transverse comparison groups sixteen native facets into eight example geometric intervals and places the directed inscription on a reciprocal sector line.</desc>
+<style>
+text{font:15px system-ui;fill:#e5edf6}.title{font-weight:700;font-size:21px}.muted{fill:#b2c0cc}.small{font-size:13px}.edge{stroke:#f3bc83;stroke-width:3}.guide{stroke:#859caf;stroke-dasharray:5 4}.axis{stroke:#92a9bd;stroke-width:1.4}.cyan{stroke:#66dec9;stroke-width:2.5;fill:none}.plate{fill:#192d3e;stroke:#9eb9ce}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#66dec9"/></marker></defs>
+<rect width="960" height="465" fill="#101c27"/>
+<text x="34" y="39" class="title">Seat support and the open axial Relationing</text>
+<text x="34" y="64" class="muted">Native d6e37b6 · source comparison in World A</text>
+<path d="M468 90V402" stroke="#415565"/>
+<text x="34" y="105" class="title">Sagittal section</text>
+<!-- x=245+330(z+3), y=621−330Y. Section is cropped at Y .68. -->
+<rect x="129.5" y="258" width="231" height="19.8" class="plate"/>
+<rect x="113" y="131" width="19.8" height="127" class="plate"/>
+<path class="edge" d="M129.5 258H132.8"/>
+<path d="M129.5 277.8H123" class="cyan"/>
+<rect x="172.4" y="277.8" width="39.6" height="33" fill="#5d6b82" stroke="#b3c3d1"/>
+<rect x="278" y="277.8" width="39.6" height="33" fill="#5d6b82" stroke="#b3c3d1"/>
+<rect x="225.2" y="310.8" width="39.6" height="76" class="plate"/>
+<path d="M212 310.8H278M245 305V385" class="guide" fill="none"/>
+<path d="M239 258h12M245 252v12" stroke="#f3bc83"/>
+<text x="257" y="248">S · Y 1.10</text>
+<text x="37" y="303" class="small">ONE/TWO edge trial</text>
+<text x="317" y="292" class="small">Bearing · .10 high</text>
+<text x="278" y="338" class="small">ZERO lower face overlap</text>
+<text x="274" y="385" class="small">Square Axle · .12 across</text>
+<path d="M45 385V356M45 385H74" class="axis"/>
+<text x="39" y="350" class="small">+Y</text><text x="76" y="390" class="small">+Z</text>
+<text x="494" y="105" class="title">EIGHT axial intervals</text>
+<!-- Transverse: 445 px per extent. Radii .22 and .10, World A +X right, +Z down. -->
+<g transform="translate(715 253)">
+<polygon points="97.900,0.000 90.448,37.465 69.226,69.226 37.465,90.448 0.000,97.900 -37.465,90.448 -69.226,69.226 -90.448,37.465 -97.900,0.000 -90.448,-37.465 -69.226,-69.226 -37.465,-90.448 -0.000,-97.900 37.465,-90.448 69.226,-69.226 90.448,-37.465" fill="#21384a" stroke="#aec8da"/>
+<polygon points="44.500,0.000 41.113,17.029 31.466,31.466 17.029,41.113 0.000,44.500 -17.029,41.113 -31.466,31.466 -41.113,17.029 -44.500,0.000 -41.113,-17.029 -31.466,-31.466 -17.029,-41.113 -0.000,-44.500 17.029,-41.113 31.466,-31.466 41.113,-17.029" fill="#101c27" stroke="#aec8da"/>
+<path d="M44.5 0H97.9M31.47 31.47L69.23 69.23M0 44.5V97.9M-31.47 31.47L-69.23 69.23M-44.5 0H-97.9M-31.47-31.47L-69.23-69.23M0-44.5V-97.9M31.47-31.47L69.23-69.23" stroke="#88adbf"/>
+<path d="M41.11 17.03L90.45 37.47M17.03 41.11L37.47 90.45M-17.03 41.11L-37.47 90.45M-41.11 17.03L-90.45 37.47M-41.11-17.03L-90.45-37.47M-17.03-41.11L-37.47-90.45M17.03-41.11L37.47-90.45M41.11-17.03L90.45-37.47" stroke="#69899b" stroke-dasharray="4 4"/>
+<rect x="-26.7" y="-26.7" width="53.4" height="53.4" fill="#335067" stroke="#c5daeb"/>
+<text x="58" y="27">0</text><text x="25" y="65">1</text><text x="-32" y="65">2</text><text x="-66" y="29">3</text>
+<text x="-67" y="-19">4</text><text x="-33" y="-55">5</text><text x="23" y="-53">6</text><text x="55" y="-18">7</text>
+</g>
+<path id="reciprocal" d="M520 270Q598 75 770 136" class="cyan" marker-end="url(#arrow)"/>
+<text class="small"><textPath href="#reciprocal" startOffset="18%">YT TOWARD YT FROM THERE</textPath></text>
+<path d="M804 306L854 337M785 184L844 162" class="guide"/>
+<text x="849" y="157" class="small">TOWARD example</text>
+<text x="854" y="354" class="small">FROM example</text>
+<text x="34" y="425" class="muted">Finite trial edge and bore clearance remain visible. The actual key, Wharf phase and directed material pair require a mounted witness.</text>
+</svg>

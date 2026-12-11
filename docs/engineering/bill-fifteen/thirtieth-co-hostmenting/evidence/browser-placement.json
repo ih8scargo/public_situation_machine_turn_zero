@@ -1,0 +1,1492 @@
+{
+  "build": "7affbf9745fe16618d524d1e2e9134bbb36dea6b",
+  "rawResultSHA256": "67e0699609391194c4dbb9f03379e3fc2ad8e624cd521fe4dbd4d793ec89b11f",
+  "scope": "Independent execution of Gobbs's placement witness with fresh connected browser contexts and without the optional antecedent route.",
+  "results": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "sources": [
+        {
+          "id": "transverse-bar",
+          "compact": {
+            "source": "transverse-bar",
+            "visible": true,
+            "anchor": [
+              277.6360300827671,
+              573.6867097886974
+            ],
+            "offset": [
+              -142.375,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              135.25,
+              524.078125,
+              130.375,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "transverse-bar",
+            "visible": true,
+            "anchor": [
+              277.6360300827671,
+              573.6867097886974
+            ],
+            "offset": [
+              -228,
+              -199.296875
+            ],
+            "expanded": true,
+            "bounds": [
+              49.625,
+              374.375,
+              216,
+              187.296875
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "cob",
+          "compact": {
+            "source": "cob",
+            "visible": true,
+            "anchor": [
+              382.32031249999994,
+              387.9324496797847
+            ],
+            "offset": [
+              -28.4140625,
+              -380.9324496797847
+            ],
+            "expanded": false,
+            "bounds": [
+              353.90625,
+              7,
+              56.828125,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "cob",
+            "visible": true,
+            "anchor": [
+              382.32031249999994,
+              387.9324496797847
+            ],
+            "offset": [
+              -108,
+              -380.9324496797847
+            ],
+            "expanded": true,
+            "bounds": [
+              274.3125,
+              7,
+              216,
+              206.890625
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "working-seam",
+          "compact": {
+            "source": "working-seam",
+            "visible": true,
+            "anchor": [
+              337.33545693048205,
+              559.8423771711882
+            ],
+            "offset": [
+              -213.75,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              123.578125,
+              510.234375,
+              201.75,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "working-seam",
+            "visible": true,
+            "anchor": [
+              337.33545693048205,
+              559.8423771711882
+            ],
+            "offset": [
+              -228,
+              -257.59375
+            ],
+            "expanded": true,
+            "bounds": [
+              109.328125,
+              302.234375,
+              216,
+              245.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "here",
+          "compact": {
+            "source": "here",
+            "visible": true,
+            "anchor": [
+              305.74635789974394,
+              452.40800104990575
+            ],
+            "offset": [
+              -32.1875,
+              -445.40800104990575
+            ],
+            "expanded": false,
+            "bounds": [
+              273.546875,
+              7,
+              64.375,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "here",
+            "visible": true,
+            "anchor": [
+              305.74635789974394,
+              452.40800104990575
+            ],
+            "offset": [
+              -108,
+              -445.40800104990575
+            ],
+            "expanded": true,
+            "bounds": [
+              197.734375,
+              7,
+              216,
+              245.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "seat",
+          "compact": {
+            "source": "seat",
+            "visible": true,
+            "anchor": [
+              292.1959974393049,
+              509.0512853215092
+            ],
+            "offset": [
+              -159.34375,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              132.84375,
+              459.453125,
+              147.34375,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "seat",
+            "visible": true,
+            "anchor": [
+              292.1959974393049,
+              509.0512853215092
+            ],
+            "offset": [
+              -228,
+              -218.890625
+            ],
+            "expanded": true,
+            "bounds": [
+              64.1875,
+              290.15625,
+              216,
+              206.890625
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "ROOMING/01",
+          "compact": {
+            "source": "ROOMING/01",
+            "visible": true,
+            "anchor": [
+              521.6864753583906,
+              550.3901664596616
+            ],
+            "offset": [
+              -130.25,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              391.421875,
+              500.78125,
+              118.25,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "ROOMING/01",
+            "visible": true,
+            "anchor": [
+              521.6864753583906,
+              550.3901664596616
+            ],
+            "offset": [
+              -228,
+              -238.484375
+            ],
+            "expanded": true,
+            "bounds": [
+              293.671875,
+              311.890625,
+              216,
+              226.484375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "projectioning-crossing",
+          "compact": {
+            "source": "projectioning-crossing",
+            "visible": true,
+            "anchor": [
+              319.8085552111088,
+              502.2817567592612
+            ],
+            "offset": [
+              -237.28125,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              82.515625,
+              452.6875,
+              225.28125,
+              37.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "projectioning-crossing",
+            "visible": true,
+            "anchor": [
+              319.8085552111088,
+              502.2817567592612
+            ],
+            "offset": [
+              -228,
+              -257.59375
+            ],
+            "expanded": true,
+            "bounds": [
+              91.796875,
+              244.6875,
+              216,
+              245.59375
+            ],
+            "viewport": [
+              764.640625,
+              764.640625
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        }
+      ],
+      "motions": [
+        {
+          "id": "transverse-bar",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                302.40475733532895,
+                585.5045826820635
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                382.0614283621264,
+                564.2009426886646
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                382.0105311199869,
+                599.959110613633
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                382.0614283621264,
+                564.2009426886646
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        },
+        {
+          "id": "cob",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                438.31299232099286,
+                385.3466539980746
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                470.2747416050538,
+                385.3466539980745
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                494.10478478821227,
+                386.16659961445686
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                470.2747416050538,
+                385.3466539980745
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        },
+        {
+          "id": "ROOMING/01",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                530.0996628772674,
+                533.0300630469419
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                553.4438650508853,
+                533.0300630469418
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                585.0015719342875,
+                560.8231637705653
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                553.4438650508853,
+                533.0300630469418
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        }
+      ],
+      "drag": {
+        "from": [
+          -228,
+          -199.296875
+        ],
+        "to": [
+          -200,
+          -199.296875
+        ],
+        "expanded": true,
+        "protectedDropRefused": true,
+        "cancelled": true,
+        "cameraHeld": true
+      },
+      "offscreenSelectionRetained": true,
+      "rotated": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "sources": [
+        {
+          "id": "transverse-bar",
+          "compact": {
+            "source": "transverse-bar",
+            "visible": true,
+            "anchor": [
+              132.89221588284397,
+              274.5987185583597
+            ],
+            "offset": [
+              -125.89221588284397,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              7,
+              225,
+              130.375,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "transverse-bar",
+            "visible": true,
+            "anchor": [
+              132.89221588284397,
+              274.5987185583597
+            ],
+            "offset": [
+              -107.89221588284397,
+              -213.59871855835968
+            ],
+            "expanded": true,
+            "bounds": [
+              25,
+              61,
+              216,
+              187.296875
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "cob",
+          "compact": {
+            "source": "cob",
+            "visible": true,
+            "anchor": [
+              182.99999999999997,
+              185.6862844330318
+            ],
+            "offset": [
+              12,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              195,
+              136.078125,
+              56.828125,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "cob",
+            "visible": true,
+            "anchor": [
+              182.99999999999997,
+              185.6862844330318
+            ],
+            "offset": [
+              12,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              195,
+              136.078125,
+              56.828125,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "working-seam",
+          "compact": {
+            "source": "working-seam",
+            "visible": true,
+            "anchor": [
+              161.46771855936433,
+              267.9720424802892
+            ],
+            "offset": [
+              -4.217718559364329,
+              12
+            ],
+            "expanded": false,
+            "bounds": [
+              157.25,
+              279.96875,
+              201.75,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "working-seam",
+            "visible": true,
+            "anchor": [
+              161.46771855936433,
+              267.9720424802892
+            ],
+            "offset": [
+              -100.46771855936433,
+              -170.9720424802892
+            ],
+            "expanded": true,
+            "bounds": [
+              61,
+              97,
+              216,
+              140.0625
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "here",
+          "compact": {
+            "source": "here",
+            "visible": true,
+            "anchor": [
+              146.34739946142187,
+              216.5479088745324
+            ],
+            "offset": [
+              -32.1875,
+              47.67967413925416
+            ],
+            "expanded": false,
+            "bounds": [
+              114.15625,
+              264.21875,
+              64.375,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "here",
+            "visible": true,
+            "anchor": [
+              146.34739946142187,
+              216.5479088745324
+            ],
+            "offset": [
+              -139.34739946142187,
+              -173.5479088745324
+            ],
+            "expanded": true,
+            "bounds": [
+              7,
+              43,
+              216,
+              140.0625
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "seat",
+          "compact": {
+            "source": "seat",
+            "visible": true,
+            "anchor": [
+              147.44065667282143,
+              241.49776596902805
+            ],
+            "offset": [
+              12,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              159.4375,
+              191.890625,
+              147.34375,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "seat",
+            "visible": true,
+            "anchor": [
+              147.44065667282143,
+              241.49776596902805
+            ],
+            "offset": [
+              -104.44065667282143,
+              -180.49776596902805
+            ],
+            "expanded": true,
+            "bounds": [
+              43,
+              61,
+              216,
+              140.0625
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "ROOMING/01",
+          "compact": {
+            "source": "ROOMING/01",
+            "visible": true,
+            "anchor": [
+              249.7084823098053,
+              263.44768292194277
+            ],
+            "offset": [
+              -130.25,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              119.453125,
+              213.84375,
+              118.25,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "ROOMING/01",
+            "visible": true,
+            "anchor": [
+              249.7084823098053,
+              263.44768292194277
+            ],
+            "offset": [
+              -228,
+              -130.93205792194277
+            ],
+            "expanded": true,
+            "bounds": [
+              21.703125,
+              132.515625,
+              216,
+              226.484375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "projectioning-crossing",
+          "compact": {
+            "source": "projectioning-crossing",
+            "visible": true,
+            "anchor": [
+              153.07835783282613,
+              240.42029283219108
+            ],
+            "offset": [
+              -112.640625,
+              25.036151506296164
+            ],
+            "expanded": false,
+            "bounds": [
+              40.4375,
+              265.453125,
+              225.28125,
+              37.59375
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "projectioning-crossing",
+            "visible": true,
+            "anchor": [
+              153.07835783282613,
+              240.42029283219108
+            ],
+            "offset": [
+              -110.07835783282613,
+              -161.42029283219108
+            ],
+            "expanded": true,
+            "bounds": [
+              43,
+              79,
+              216,
+              140.0625
+            ],
+            "viewport": [
+              366,
+              366
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        }
+      ],
+      "motions": [
+        {
+          "id": "transverse-bar",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                159.98947575129935,
+                284.60041768860714
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                185.74459229782573,
+                284.60041768860714
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                186.31352755325352,
+                305.66149099812276
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                185.74459229782573,
+                284.60041768860714
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        },
+        {
+          "id": "cob",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                236.8731022286658,
+                180.42840025481738
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                268.3080404876662,
+                180.42840025481738
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                290.92560544608585,
+                179.74659671143235
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                268.3080404876662,
+                180.42840025481738
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        },
+        {
+          "id": "ROOMING/01",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                254.71902736071476,
+                246.00851021008776
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                277.3817878426441,
+                246.00851021008776
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                294.17932373889363,
+                257.22240789326924
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                277.3817878426441,
+                246.00851021008776
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        }
+      ],
+      "drag": {
+        "from": [
+          -107.89221588284397,
+          -213.59871855835968
+        ],
+        "to": [
+          -79.89221588284397,
+          -213.59871855835968
+        ],
+        "expanded": true,
+        "protectedDropRefused": true,
+        "cancelled": true,
+        "cameraHeld": true
+      },
+      "offscreenSelectionRetained": true,
+      "rotated": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "sources": [
+        {
+          "id": "transverse-bar",
+          "compact": {
+            "source": "transverse-bar",
+            "visible": true,
+            "anchor": [
+              82.183941226045,
+              169.81886257839815
+            ],
+            "offset": [
+              6.784808773955007,
+              11.931137421601846
+            ],
+            "expanded": false,
+            "bounds": [
+              88.96875,
+              181.75,
+              130.375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "transverse-bar",
+            "visible": true,
+            "anchor": [
+              82.183941226045,
+              169.81886257839815
+            ],
+            "offset": [
+              6.784808773955007,
+              11.931137421601846
+            ],
+            "expanded": false,
+            "bounds": [
+              88.96875,
+              181.75,
+              130.375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "cob",
+          "compact": {
+            "source": "cob",
+            "visible": true,
+            "anchor": [
+              113.17187499999999,
+              114.83314191841268
+            ],
+            "offset": [
+              12,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              125.171875,
+              65.234375,
+              56.828125,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "cob",
+            "visible": true,
+            "anchor": [
+              113.17187499999999,
+              114.83314191841268
+            ],
+            "offset": [
+              12,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              125.171875,
+              65.234375,
+              56.828125,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "working-seam",
+          "compact": {
+            "source": "working-seam",
+            "visible": true,
+            "anchor": [
+              127.77099231917971,
+              159.24719829768992
+            ],
+            "offset": [
+              -110.17724231917971,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              17.59375,
+              109.640625,
+              201.75,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "working-seam",
+            "visible": true,
+            "anchor": [
+              127.77099231917971,
+              159.24719829768992
+            ],
+            "offset": [
+              -110.17724231917971,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              17.59375,
+              109.640625,
+              201.75,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "here",
+          "compact": {
+            "source": "here",
+            "visible": true,
+            "anchor": [
+              90.50497048318637,
+              133.91875887792335
+            ],
+            "offset": [
+              -32.1875,
+              34.06522197665794
+            ],
+            "expanded": false,
+            "bounds": [
+              58.3125,
+              167.96875,
+              64.375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "here",
+            "visible": true,
+            "anchor": [
+              90.50497048318637,
+              133.91875887792335
+            ],
+            "offset": [
+              -32.1875,
+              34.06522197665794
+            ],
+            "expanded": false,
+            "bounds": [
+              58.3125,
+              167.96875,
+              64.375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "seat",
+          "compact": {
+            "source": "seat",
+            "visible": true,
+            "anchor": [
+              91.23140946344881,
+              150.49724430334004
+            ],
+            "offset": [
+              -73.671875,
+              23.853289185328265
+            ],
+            "expanded": false,
+            "bounds": [
+              17.546875,
+              174.34375,
+              147.34375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "seat",
+            "visible": true,
+            "anchor": [
+              91.23140946344881,
+              150.49724430334004
+            ],
+            "offset": [
+              -73.671875,
+              23.853289185328265
+            ],
+            "expanded": false,
+            "bounds": [
+              17.546875,
+              174.34375,
+              147.34375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": true
+        },
+        {
+          "id": "ROOMING/01",
+          "compact": {
+            "source": "ROOMING/01",
+            "visible": true,
+            "anchor": [
+              154.42610462516393,
+              162.92277727148493
+            ],
+            "offset": [
+              -130.25,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              24.171875,
+              113.328125,
+              118.25,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "ROOMING/01",
+            "visible": true,
+            "anchor": [
+              154.42610462516393,
+              162.92277727148493
+            ],
+            "offset": [
+              -130.25,
+              -49.59375
+            ],
+            "expanded": false,
+            "bounds": [
+              24.171875,
+              113.328125,
+              118.25,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        },
+        {
+          "id": "projectioning-crossing",
+          "compact": {
+            "source": "projectioning-crossing",
+            "visible": true,
+            "anchor": [
+              61.74659185880334,
+              153.22958251996027
+            ],
+            "offset": [
+              -54.34034185880334,
+              12
+            ],
+            "expanded": false,
+            "bounds": [
+              7.40625,
+              165.21875,
+              211.9375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "expanded": {
+            "source": "projectioning-crossing",
+            "visible": true,
+            "anchor": [
+              61.74659185880334,
+              153.22958251996027
+            ],
+            "offset": [
+              -54.34034185880334,
+              12
+            ],
+            "expanded": false,
+            "bounds": [
+              7.40625,
+              165.21875,
+              211.9375,
+              37.59375
+            ],
+            "viewport": [
+              226.34375,
+              226.34375
+            ],
+            "intersection": false
+          },
+          "isolated": false
+        }
+      ],
+      "motions": [
+        {
+          "id": "transverse-bar",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                111.30279233781285,
+                177.37702963871263
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                137.26679364491613,
+                177.37702963871263
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                142.30123432958592,
+                190.79218357395337
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                137.26679364491613,
+                177.37702963871263
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        },
+        {
+          "id": "cob",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                162.94101855455128,
+                106.77729155554114
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                193.37515145191614,
+                106.77729155554111
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                213.7511032672307,
+                105.15272296049858
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                193.37515145191614,
+                106.77729155554111
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        },
+        {
+          "id": "ROOMING/01",
+          "bearings": [
+            {
+              "key": "ArrowRight",
+              "anchor": [
+                155.61279097734558,
+                145.7364835013563
+              ]
+            },
+            {
+              "key": "Shift+ArrowRight",
+              "anchor": [
+                179.03442835482755,
+                160.25899393961996
+              ]
+            },
+            {
+              "key": "PageUp",
+              "anchor": [
+                188.51226354819983,
+                151.2970981437414
+              ]
+            },
+            {
+              "key": "PageDown",
+              "anchor": [
+                179.03442835482755,
+                160.25899393961996
+              ]
+            }
+          ],
+          "oppositeBearing": true,
+          "exactReturn": true
+        }
+      ],
+      "drag": {
+        "from": [
+          6.784808773955007,
+          11.931137421601846
+        ],
+        "to": [
+          6.784808773954978,
+          9.931137421601875
+        ],
+        "expanded": false,
+        "protectedDropRefused": true,
+        "cancelled": true,
+        "cameraHeld": true
+      },
+      "offscreenSelectionRetained": true,
+      "rotated": true
+    }
+  ]
+}

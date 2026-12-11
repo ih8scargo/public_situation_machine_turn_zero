@@ -1,0 +1,71 @@
+{
+    "fresh_text_in_new_region": {
+        "acquired": {
+            "aperture": "rooming:pretend/01/pocketing/02",
+            "material": "card-pretend/6",
+            "revision": "3ed0f46ad0ed8ad9bc7eabc7df87d3dd7445bcf72ad511ce5858de44cd65ac49",
+            "status": "acquired",
+            "text": "GS",
+            "turn": 1
+        },
+        "authoring_frame_present": true,
+        "native_ready": true,
+        "pocket": "rooming:pretend/01/pocketing/02"
+    },
+    "old_text_in_new_region": {
+        "acquired": {
+            "aperture": "rooming:pretend/01/pocketing/02",
+            "material": "card-pretend/6",
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "status": "acquired",
+            "text": "G",
+            "turn": 1
+        },
+        "authoring_frame_present": false,
+        "native_ready": true,
+        "pocket": "rooming:pretend/01/pocketing/02"
+    },
+    "one_differentiated": true,
+    "one_reciprocal": {
+        "coincident": true,
+        "deltaA": [
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    "resent_text_in_new_region": {
+        "acquired": {
+            "aperture": "rooming:pretend/01/pocketing/02",
+            "material": "card-pretend/6",
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "status": "acquired",
+            "text": "G",
+            "turn": 1
+        },
+        "authoring_frame_present": false,
+        "native_ready": true,
+        "pocket": "rooming:pretend/01/pocketing/02"
+    },
+    "two_prepared": {
+        "coincident": true,
+        "deltaA": [
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    "whitespace_edit_in_new_region": {
+        "acquired": {
+            "aperture": "rooming:pretend/01/pocketing/02",
+            "material": "card-pretend/6",
+            "revision": "6c536b09bebf007de8bd0adecc9bf3b58ecc5c2326187e4e778aac49bdab9e18",
+            "status": "acquired",
+            "text": "G ",
+            "turn": 1
+        },
+        "authoring_frame_present": false,
+        "native_ready": true,
+        "pocket": "rooming:pretend/01/pocketing/02"
+    }
+}

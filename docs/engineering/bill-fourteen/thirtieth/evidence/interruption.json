@@ -1,0 +1,21 @@
+{
+  "retry": {
+    "committed_bytes_match_aborted_bytes": true,
+    "committed_count_for_turn_two": 1,
+    "exact_staged_token_reused": true,
+    "identical_words_distinct_addresses": true,
+    "material_replay_refused": true,
+    "preceding_bytes_and_entry_exact": true,
+    "total_disk_objects": 2,
+    "unregistered_bytes_still_on_disk": true
+  },
+  "revision": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "rollback": {
+    "owner_listing_hides_unregistered_object": true,
+    "prior_row_receipt_and_listing_exact": true,
+    "unregistered_bytes": 5197,
+    "unregistered_name_matches_digest": true,
+    "unregistered_objects": 1,
+    "unregistered_turn": 2
+  }
+}

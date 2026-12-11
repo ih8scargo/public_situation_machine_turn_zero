@@ -1,0 +1,2414 @@
+{
+  "acquisition": {
+    "material": "card-pretend/6",
+    "original_receipt": {
+      "material": "card-pretend/6",
+      "registeredPinning": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "revision": "a0f949497a74dde0c63a35cd9ab147012ffa007b019557ea5cecb9a243d0c5de",
+      "turn": 1
+    },
+    "preserved_during_next_draft": true,
+    "turn": 1
+  },
+  "authored": [
+    {
+      "arrows_occasion": "prepared",
+      "authored": null,
+      "authored_reservation": null,
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": null,
+      "first_head": null,
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "AT REST",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": null,
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 0,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": "",
+      "turn": 0
+    },
+    {
+      "arrows_occasion": "prepared",
+      "authored": null,
+      "authored_reservation": null,
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": null,
+      "first_head": null,
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "RE-CLASPED and inaugural LOCK confirmed",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": null,
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              -0.19801980198019764,
+              0.0,
+              -0.9801980198019802
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9801980198019802,
+              0.0,
+              -0.19801980198019764
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 0,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": "",
+      "turn": 0
+    },
+    {
+      "arrows_occasion": "STAGING",
+      "authored": null,
+      "authored_reservation": null,
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "first_head": null,
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "whitespace contrary",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": " ",
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              -0.19801980198019764,
+              0.0,
+              -0.9801980198019802
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9801980198019802,
+              0.0,
+              -0.19801980198019764
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 1,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": " ",
+      "turn": 0
+    },
+    {
+      "arrows_occasion": "STAGING",
+      "authored": true,
+      "authored_reservation": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+      "first_head": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "FIRST",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": "G",
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              -0.19801980198019764,
+              0.0,
+              -0.9801980198019802
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9801980198019802,
+              0.0,
+              -0.19801980198019764
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 1,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": "G",
+      "turn": 0
+    },
+    {
+      "arrows_occasion": "STAGING",
+      "authored": true,
+      "authored_reservation": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": "a0f949497a74dde0c63a35cd9ab147012ffa007b019557ea5cecb9a243d0c5de",
+      "first_head": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "CONTINUING",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": "G",
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              -0.19801980198019764,
+              0.0,
+              -0.9801980198019802
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9801980198019802,
+              0.0,
+              -0.19801980198019764
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 1,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": "GO",
+      "turn": 0
+    },
+    {
+      "arrows_occasion": "STAGING",
+      "authored": true,
+      "authored_reservation": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": "8de0b3c47f112c59745f717a626932264c422a7563954872e237b223af4ad643",
+      "first_head": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "replacement",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": "S",
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              -0.19801980198019764,
+              0.0,
+              -0.9801980198019802
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9801980198019802,
+              0.0,
+              -0.19801980198019764
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 1,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": "S",
+      "turn": 0
+    },
+    {
+      "arrows_occasion": "prepared",
+      "authored": true,
+      "authored_reservation": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "bar_variance": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      },
+      "draft_revision": null,
+      "first_head": {
+        "character": "G",
+        "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+      },
+      "fixed_screen": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "head": {
+        "office": "Head Regarding",
+        "precedingPinning": {
+          "crossing": [
+            3,
+            2.4,
+            -1
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE"
+        },
+        "prospectivePinning": {
+          "refusal": "Elect a native directed Pocketing for a new PINNING.",
+          "standing": "prepared"
+        }
+      },
+      "label": "cancelled",
+      "occupied_debit": null,
+      "projected_yt_on_reliable_minus_v": 0.9498566853858943,
+      "proposed_draft_head": null,
+      "road": {
+        "chord": 1.6860901518009055,
+        "developed": 1.825054052722123,
+        "fromFrame": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receivingFrame": {
+          "basis": [
+            [
+              -0.19801980198019764,
+              0.0,
+              -0.9801980198019802
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9801980198019802,
+              0.0,
+              -0.19801980198019764
+            ]
+          ],
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      },
+      "square": 1,
+      "tail": {
+        "closure": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "held": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "office": "Tail POINTING"
+      },
+      "text": "",
+      "turn": 0
+    }
+  ],
+  "bar": {
+    "native_quarter": [
+      {
+        "a": [
+          3,
+          2.4,
+          -1
+        ],
+        "b": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      {
+        "a": [
+          3,
+          2.315271903766348,
+          -1.0235600023617584
+        ],
+        "b": [
+          6.0,
+          3.996439997638241,
+          -1.9152719037663481
+        ]
+      },
+      {
+        "a": [
+          3,
+          2.2318019007583025,
+          -1.0512490363012406
+        ],
+        "b": [
+          6.0,
+          3.968750963698759,
+          -1.8318019007583026
+        ]
+      },
+      {
+        "a": [
+          3,
+          2.1497910775242173,
+          -1.0830003965104138
+        ],
+        "b": [
+          6.0,
+          3.9369996034895856,
+          -1.7497910775242174
+        ]
+      },
+      {
+        "a": [
+          3,
+          2.0694370053205637,
+          -1.1187375911814432
+        ],
+        "b": [
+          6.0,
+          3.9012624088185563,
+          -1.6694370053205638
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.990933264145466,
+          -1.1583745262821576
+        ],
+        "b": [
+          6.0,
+          3.861625473717842,
+          -1.590933264145466
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        "b": [
+          6.0,
+          3.8318457495296463,
+          -1.5385156030822627
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.9144689763875302,
+          -1.2018157129641143
+        ],
+        "b": [
+          6.0,
+          3.8181842870358853,
+          -1.5144689763875303
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.840228351213446,
+          -1.2489564976035976
+        ],
+        "b": [
+          6.0,
+          3.771043502396402,
+          -1.4402283512134462
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.7683902407919687,
+          -1.299683313921366
+        ],
+        "b": [
+          6.0,
+          3.7203166860786334,
+          -1.3683902407919688
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.6991277094233785,
+          -1.3538739565737656
+        ],
+        "b": [
+          6.0,
+          3.666126043426234,
+          -1.2991277094233786
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.632607616612424,
+          -1.4113978755561072
+        ],
+        "b": [
+          6.0,
+          3.6086021244438924,
+          -1.232607616612424
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.5689902150891584,
+          -1.4721164907090616
+        ],
+        "b": [
+          6.0,
+          3.547883509290938,
+          -1.1689902150891585
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ],
+        "b": [
+          6.0,
+          3.5242236179786195,
+          -1.1465197123293955
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.5084287647460777,
+          -1.5358835255704035
+        ],
+        "b": [
+          6.0,
+          3.4841164744295963,
+          -1.1084287647460778
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.4510691634216148,
+          -1.602545359767819
+        ],
+        "b": [
+          6.0,
+          3.4174546402321804,
+          -1.051069163421615
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.3970495954194686,
+          -1.6719413991038392
+        ],
+        "b": [
+          6.0,
+          3.3480586008961604,
+          -0.9970495954194687
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.346500198610511,
+          -1.743904462441329
+        ],
+        "b": [
+          6.0,
+          3.2760955375586707,
+          -0.946500198610511
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.2995427509192592,
+          -1.818261184457488
+        ],
+        "b": [
+          6.0,
+          3.2017388155425115,
+          -0.8995427509192593
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.2562903769501883,
+          -1.8948324332960997
+        ],
+        "b": [
+          6.0,
+          3.1251675667039,
+          -0.8562903769501884
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.2540596878826673,
+          -1.8992776993539597
+        ],
+        "b": [
+          6.0,
+          3.12072230064604,
+          -0.8540596878826674
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.2168472754606496,
+          -1.973433742111863
+        ],
+        "b": [
+          6.0,
+          3.0465662578881365,
+          -0.8168472754606497
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.1813084683369401,
+          -2.053875753467179
+        ],
+        "b": [
+          6.0,
+          2.9661242465328206,
+          -0.7813084683369402
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.1497595716782518,
+          -2.135964675510804
+        ],
+        "b": [
+          6.0,
+          2.8840353244891954,
+          -0.7497595716782519
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.122276589539993,
+          -2.219502748839396
+        ],
+        "b": [
+          6.0,
+          2.8004972511606034,
+          -0.7222765895399932
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0989257308333593,
+          -2.3042887229172337
+        ],
+        "b": [
+          6.0,
+          2.715711277082766,
+          -0.6989257308333594
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0847057747390347,
+          -2.36798054855777
+        ],
+        "b": [
+          6.0,
+          2.6520194514422295,
+          -0.6847057747390348
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.079763249822269,
+          -2.390118340906391
+        ],
+        "b": [
+          6.0,
+          2.6298816590936087,
+          -0.679763249822269
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0648353106019126,
+          -2.4767848317393444
+        ],
+        "b": [
+          6.0,
+          2.543215168260655,
+          -0.6648353106019127
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0541778758854052,
+          -2.564079408248589
+        ],
+        "b": [
+          6.0,
+          2.4559205917514104,
+          -0.6541778758854053
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0478166203664598,
+          -2.6517917701532125
+        ],
+        "b": [
+          6.0,
+          2.368208229846787,
+          -0.6478166203664599
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.045766868866802,
+          -2.7397106106906914
+        ],
+        "b": [
+          6.0,
+          2.280289389309308,
+          -0.6457668688668021
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0480335594173311,
+          -2.82762412567339
+        ],
+        "b": [
+          6.0,
+          2.1923758743266095,
+          -0.6480335594173312
+        ]
+      },
+      {
+        "a": [
+          3,
+          1.0508461128085234,
+          -2.8651223171099667
+        ],
+        "b": [
+          6.0,
+          2.154877682890033,
+          -0.6508461128085234
+        ]
+      }
+    ],
+    "reference": [
+      {
+        "a": [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "b": [
+          4.0,
+          4.02,
+          -0.7
+        ]
+      },
+      {
+        "a": [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "b": [
+          8.0,
+          4.02,
+          -0.7
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "actual_road_approaching": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.6154242175876306,
+            -2.7966517582988795
+          ],
+          [
+            3.454866056623527,
+            2.7419213121413586,
+            -2.5540573327949323
+          ],
+          [
+            3.7061958922045974,
+            2.769798351711313,
+            -2.290816274432596
+          ],
+          [
+            3.9477805441948335,
+            2.696104719128304,
+            -2.027273378902056
+          ],
+          [
+            4.1609359488049815,
+            2.527177881878101,
+            -1.7838776750946155
+          ]
+        ],
+        "ahead_a": [
+          1.0,
+          1.8071067811865473,
+          -0.2928932188134524
+        ],
+        "ahead_dy": 0.7071067811865475,
+        "axis_a": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "axis_b": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "behind_a": [
+          1.0,
+          0.3928932188134524,
+          -1.7071067811865475
+        ],
+        "behind_dy": -0.7071067811865475,
+        "degrees": -45.0,
+        "grip": {
+          "a": [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "b": [
+            4.0,
+            4.02,
+            -0.7
+          ]
+        },
+        "station": -5
+      },
+      {
+        "actual_road_approaching": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "ahead_a": [
+          3.0,
+          1.0999999999999999,
+          0.0
+        ],
+        "ahead_dy": 0.0,
+        "axis_a": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "axis_b": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "behind_a": [
+          3.0,
+          1.0999999999999999,
+          -2.0
+        ],
+        "behind_dy": 0.0,
+        "degrees": 0.0,
+        "grip": {
+          "a": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "b": [
+            6.0,
+            4.02,
+            -0.7
+          ]
+        },
+        "station": 0
+      },
+      {
+        "actual_road_approaching": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.1966517582988794,
+            -2.7845757824123694
+          ],
+          [
+            3.454866056623527,
+            1.9540573327949322,
+            -2.6580786878586413
+          ],
+          [
+            3.7061958922045974,
+            1.690816274432596,
+            -2.630201648288687
+          ],
+          [
+            3.9477805441948335,
+            1.427273378902056,
+            -2.703895280871696
+          ],
+          [
+            4.1609359488049815,
+            1.1838776750946156,
+            -2.8728221181218987
+          ]
+        ],
+        "ahead_a": [
+          5.0,
+          0.3928932188134524,
+          -0.2928932188134524
+        ],
+        "ahead_dy": -0.7071067811865475,
+        "axis_a": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "axis_b": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "behind_a": [
+          5.0,
+          1.8071067811865473,
+          -1.7071067811865475
+        ],
+        "behind_dy": 0.7071067811865475,
+        "degrees": 45.0,
+        "grip": {
+          "a": [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "b": [
+            8.0,
+            4.02,
+            -0.7
+          ]
+        },
+        "station": 5
+      }
+    ]
+  },
+  "baseline": "ffc7b8de71f55165f14a887bb7c3415dbc220e52",
+  "confirmation": {
+    "address": [
+      0.0,
+      0.0
+    ],
+    "bearing": 50.71059313749963,
+    "pocket": "rooming:pretend/01/pocketing/01"
+  },
+  "explicit_pocketing_election": {
+    "inverseResidual": 4.440892098500626e-16,
+    "point": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "refusal": null,
+    "signedBearing": {
+      "A": 51.9583119192956,
+      "B": -51.9583119192956
+    },
+    "source": {
+      "address": [
+        0,
+        0
+      ],
+      "bearing": 51.9583119192956,
+      "monitorDatum": "monitorPlane",
+      "pivot": 25,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration"
+    },
+    "standing": "prospective PINNING"
+  },
+  "pan": {
+    "closure": 0.040000000000000036,
+    "native_route_direction": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "obstruction_margin": -0.1499999999999999,
+    "ordinary_mounted_reference": {
+      "appointedExtent": 0.15,
+      "mountedDatum": null,
+      "signedDirection": null,
+      "source": "twenty-sixth-seven-re-referencing.md"
+    },
+    "positive_top_alternative": {
+      "a": [
+        3.18,
+        1.25,
+        -3.02
+      ],
+      "b": [
+        6.18,
+        1.9999999999999996,
+        -0.8500000000000001
+      ]
+    },
+    "positive_under_to_valve": [
+      {
+        "a": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "b": [
+          6.18,
+          1.9999999999999996,
+          -0.6400000000000001
+        ]
+      },
+      {
+        "a": [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        "b": [
+          6.18,
+          1.9999999999999996,
+          -0.79
+        ]
+      }
+    ],
+    "relieved_margin": 0.0423678656958586,
+    "top_reference": {
+      "a": [
+        3.18,
+        1.1,
+        -3.02
+      ],
+      "b": [
+        6.18,
+        1.9999999999999996,
+        -0.7000000000000002
+      ]
+    },
+    "valve_minus_top": [
+      0.0,
+      0.08999999999999986,
+      0.0
+    ]
+  },
+  "points": {
+    "center_at_native_face": {
+      "a": [
+        3.0035,
+        1.0968999999999998,
+        -1.01
+      ],
+      "b": [
+        6.0035,
+        4.01,
+        -0.6968999999999999
+      ]
+    },
+    "chest": {
+      "a": [
+        3,
+        1.43,
+        -2.96
+      ],
+      "b": [
+        6.0,
+        2.0599999999999996,
+        -1.03
+      ]
+    },
+    "eye": {
+      "a": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "b": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ]
+    },
+    "eye_to_globe": [
+      0.0,
+      4.5,
+      4.5
+    ],
+    "globe": {
+      "a": [
+        3,
+        6.13,
+        1.5
+      ],
+      "b": [
+        6.0,
+        6.52,
+        -5.73
+      ]
+    },
+    "globe_address": "eighteenth:configuration/here/9",
+    "globe_to_screen_a": [
+      0.0,
+      -5.03,
+      -2.5
+    ],
+    "globe_to_screen_b": [
+      0.0,
+      -2.5,
+      5.029999999999999
+    ],
+    "native_eye_sacral_meeting": [
+      3.0,
+      1.63,
+      -2.288269230769231
+    ],
+    "native_eye_sacral_residual": 4.440892098500626e-16,
+    "native_monitor_face": {
+      "a": [
+        3,
+        2.4,
+        -1.01
+      ],
+      "b": [
+        6.0,
+        4.01,
+        -2.0
+      ]
+    },
+    "sacral": {
+      "a": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "b": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ]
+    },
+    "screen_center_candidate": {
+      "a": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "b": [
+        6.0,
+        4.02,
+        -0.7
+      ]
+    },
+    "screen_null_direction_a": [
+      -0.35,
+      0.31,
+      1
+    ],
+    "seat": {
+      "a": [
+        3,
+        1,
+        -3
+      ],
+      "b": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    },
+    "table_comparison": {
+      "a": [
+        6,
+        4,
+        -2
+      ],
+      "b": [
+        9.0,
+        3.0199999999999996,
+        -3.6
+      ]
+    }
+  },
+  "rest": {
+    "crossings": {
+      "encompassingXZ": [
+        4.5,
+        -2.5
+      ],
+      "localA": [
+        3,
+        2.4,
+        -1
+      ],
+      "localB": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "localToEncompassing": null
+    },
+    "native_seventh": null,
+    "seventh_appointed_diameter": 6,
+    "seventh_appointed_height": 6,
+    "sixth": {
+      "axisA": [
+        0,
+        1,
+        0
+      ],
+      "axisB": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axisEndpointsB": [
+        [
+          7.5,
+          2.5199999999999996,
+          0.3999999999999999
+        ],
+        [
+          7.5,
+          2.5199999999999996,
+          -5.6
+        ]
+      ],
+      "base": [
+        4.5,
+        0,
+        -2.5
+      ],
+      "diameter": 6.0,
+      "height": 6,
+      "top": [
+        4.5,
+        6,
+        -2.5
+      ]
+    }
+  }
+}

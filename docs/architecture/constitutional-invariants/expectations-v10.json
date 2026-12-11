@@ -1,0 +1,59 @@
+{
+  "revision": "originating-relationings/10",
+  "inheritedNinthCandidate": "b60ecd085ee24e704ce25ad5482bafcc2cb7a4f3",
+  "records": 145,
+  "appointment": "../constitutional-operationings/tenth-constitutional-succession.md",
+  "protectionRegister": "tenth-protection-register.json",
+  "requirements": [
+    "one-standing-entrance",
+    "at-rest-registered-storybooking",
+    "native-authored-one-authority",
+    "registered-footing-and-cubical-halves",
+    "reciprocal-return-and-continuing-fashioning",
+    "engineering-localities-and-sectional-regarding",
+    "inaugural-inspectioning-and-bounded-override"
+  ],
+  "mandatoryWitnesses": [
+    "tenth-appliance-protection",
+    "tenth-connected-human-using",
+    "tenth-material-authority",
+    "tenth-inaugural-inspectioning"
+  ],
+  "verbatim": [
+    "THE CONSTITUTIONING HUMAN SHALL COME ABOARD ONE MACHINE FROM HERE.",
+    "THE PUBLIC-SITUATION-MACHINE- SHALL BE FURNISHED THROUGHBY PHOENIX LIVEVIEW, STANDING FROM HERE BY WAY OF ELIXIR UPON THE BEAM.",
+    "THE ORDINARY HUMAN USING ENTRANCE SHALL RETAIN ITS APPOINTED LOCALITY THROUGH EVERY CONTINUING COMPOSEMENTING.",
+    "THE MACHINE AT REST AND ITS CONTINUING STORYBOOKING SHALL BE THE PRIORITY OF THIS COMPOSEMENTING.",
+    "THE CONSTITUTIONINGABLY COMPUTATIONINGABLE EN-FRANCHISINGMENTINGABLE RAIL LINE FROM HERE",
+    "THE LITTLE RECEIVING PLATFORM IS A Little ROUNDING Footing.",
+    "THE POCKETING IS THE TUBE.",
+    "THE TUBE IS THE POCKETING.",
+    "THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION."
+  ],
+  "authorizedAdditionalPaths": [
+    "README.md",
+    "assets/css/app.css",
+    "assets/css/human_machine.css",
+    "assets/js/workshop/human_machine.js",
+    "config/runtime.exs",
+    "docs/architecture/inspectioning/one-working-machine/registered-section.mjs",
+    "docs/architecture/inspectioning/one-working-machine/roundabout.mjs",
+    "docs/architecture/inspectioning/one-working-machine/serve.py",
+    "lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex",
+    "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex",
+    "lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex",
+    "lib/public_situation_machine_turn_zero_web/components/human_appliance_gallery.ex",
+    "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex",
+    "lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex",
+    "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.html.heex",
+    "lib/public_situation_machine_turn_zero_web/live/tenth_inspectioning_live.ex",
+    "scripts/psm-machine",
+    "test/browser/tenth_inspectioning.mjs",
+    "test/browser/tenth_machine.mjs",
+    "test/browser/tenth_material.mjs",
+    "test/js/registered_section_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/inaugural_inspectioning_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/tenth_material_test.exs"
+  ]
+}

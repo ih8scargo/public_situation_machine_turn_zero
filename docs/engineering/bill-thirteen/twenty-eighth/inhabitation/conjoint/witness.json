@@ -1,0 +1,428 @@
+{
+  "acquired": {
+    "consequence": {
+      "material": "card-pretend/3",
+      "registeredPinning": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "revision": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+      "turn": 1
+    },
+    "first_comparator_midpoint_to_held_line": 5.551115123125783e-17,
+    "preceding": 0,
+    "tail": {
+      "chart": "native A",
+      "direction": [
+        -0.6885372929584999,
+        0.45667783491740727,
+        -0.5633486942387728
+      ],
+      "mountedSource": null,
+      "origin": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "predecessor": {
+        "aperture": "rooming:pretend/01/pocketing/01",
+        "material": "card-pretend/3",
+        "revision": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+        "turn": 1
+      },
+      "reference": [
+        1,
+        "rooming:pretend/01/pocketing/01",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "refusal": "The acquired YT chart requires exact Tail-to-line mounting and closure-side registration.",
+      "source": "AnchoredProjectioning.append/1 · acquired YT line from THERE toward HERE"
+    },
+    "turn": 1
+  },
+  "button_fixture": {
+    "encounter_from": "ZERO",
+    "encounter_turn": 0,
+    "with_next_eligible": true,
+    "without_next_eligible": false
+  },
+  "halfway_comparator": {
+    "a": {
+      "extent": 1.0,
+      "points": [
+        [
+          3.0,
+          2.4,
+          -2.5
+        ],
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.0,
+          2.4,
+          -3.5
+        ]
+      ],
+      "source": "Atlas II L13 detached comparison · signed originating frame"
+    },
+    "b": [
+      [
+        6.0,
+        2.5199999999999996,
+        -2.0
+      ],
+      [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      [
+        6.0,
+        1.5199999999999996,
+        -2.0
+      ]
+    ]
+  },
+  "mixing": {
+    "native_pan": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        3.35,
+        1.1,
+        -2.65
+      ]
+    ],
+    "pan": {
+      "closureExtent": 0.040000000000000036,
+      "heightFromTongue": 0.040000000000000036,
+      "independentRelief": {
+        "extent": [
+          0.3,
+          0.3
+        ],
+        "margin": 0.0423678656958586
+      },
+      "lowerReference": [
+        3.0,
+        1.0,
+        -3.0
+      ],
+      "marginAboveClosure": 0.0,
+      "nativeStation24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "projectedContinuationAvailable": false,
+      "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+      "standing": "on the closure boundary",
+      "upperReference": [
+        3,
+        1.04,
+        -3
+      ]
+    },
+    "route": {
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "origin": [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      "toward": [
+        3.18,
+        1.47,
+        -3.02
+      ]
+    }
+  },
+  "reciprocal": {
+    "cage": [
+      {
+        "end_point": [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ],
+        "face": "A",
+        "hit": {
+          "inside": false,
+          "parameter": -2.0246862307417617,
+          "point": [
+            3.0,
+            1.684165318233735,
+            -1.7158346817662657
+          ],
+          "signed": 0.16850663100508897,
+          "uv": [
+            0.008638166260287352,
+            7.596868721436078
+          ]
+        },
+        "office": "outComparison",
+        "origin": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      {
+        "end_point": [
+          3.0,
+          2.0464466094067264,
+          -1.353553390593274
+        ],
+        "face": "A",
+        "hit": {
+          "inside": false,
+          "parameter": 2.0246862307417612,
+          "point": [
+            3.0,
+            1.6841653182337353,
+            -1.7158346817662655
+          ],
+          "signed": -0.168506631005089,
+          "uv": [
+            0.008638166260286734,
+            7.596868721436079
+          ]
+        },
+        "office": "reciprocalComparison",
+        "origin": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      {
+        "end_point": [
+          6.0,
+          4.3735533905932735,
+          -2.3535533905932735
+        ],
+        "face": "B",
+        "hit": {
+          "inside": false,
+          "parameter": -2.024686230741757,
+          "point": [
+            6.0,
+            3.3041653182337356,
+            -1.284165318233737
+          ],
+          "signed": 0.1685066310050889,
+          "uv": [
+            0.008638166260282416,
+            7.596868721436082
+          ]
+        },
+        "office": "outComparison",
+        "origin": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      {
+        "end_point": [
+          6.0,
+          3.6664466094067256,
+          -1.6464466094067265
+        ],
+        "face": "B",
+        "hit": {
+          "inside": false,
+          "parameter": 2.024686230741757,
+          "point": [
+            6.0,
+            3.3041653182337356,
+            -1.284165318233737
+          ],
+          "signed": -0.1685066310050889,
+          "uv": [
+            0.008638166260282416,
+            7.596868721436082
+          ]
+        },
+        "office": "reciprocalComparison",
+        "origin": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      }
+    ],
+    "chart": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "native": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "seventeenth-c-quarter.mjs · proper −90° X image and ONE UP",
+      "table": [
+        6,
+        4.02,
+        -2
+      ]
+    },
+    "fifth": [
+      {
+        "a": [
+          [
+            3.6886088239338513,
+            -0.08672449630208279,
+            0.14752911113713219
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "b": [
+          [
+            6.688608823933851,
+            5.1675291111371315,
+            0.4867244963020827
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "fold": -45.0,
+        "scan": -5
+      },
+      {
+        "a": [
+          [
+            3.6886088239338513,
+            -0.08672449630208279,
+            0.14752911113713219
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "b": [
+          [
+            6.688608823933851,
+            5.1675291111371315,
+            0.4867244963020827
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "fold": 0.0,
+        "scan": 0
+      },
+      {
+        "a": [
+          [
+            3.6886088239338513,
+            -0.08672449630208279,
+            0.14752911113713219
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "b": [
+          [
+            6.688608823933851,
+            5.1675291111371315,
+            0.4867244963020827
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "fold": 45.0,
+        "scan": 5
+      }
+    ],
+    "native_fifth": [
+      [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        3,
+        1.75,
+        -2.0875
+      ]
+    ]
+  },
+  "seating": {
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "taken": true,
+    "turn": 0
+  },
+  "source": "d4c065464fc494e1a7265e148e2301e5892a4ec0"
+}

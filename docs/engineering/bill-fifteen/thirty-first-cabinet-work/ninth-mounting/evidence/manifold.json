@@ -1,0 +1,35 @@
+{
+  "components": 1,
+  "detachedComponents": 2,
+  "volume": 0.26391200000000015,
+  "flatStockVolume": 0.025160000000000002,
+  "triangles": 80,
+  "supportContacts": [
+    {
+      "area": 0.014400000000000012,
+      "penetration": 0,
+      "lowered": 0.0008640000000000008
+    },
+    {
+      "area": 0.014400000000000012,
+      "penetration": 0,
+      "lowered": 0.0008639999999999991
+    }
+  ],
+  "interference": {
+    "cb:glass": 0,
+    "cb:monitor": 0,
+    "cb:seat": 0,
+    "cb:seat-back": 0,
+    "cb:square-axle": 0,
+    "table-envelope": 0
+  },
+  "rayHits": {
+    "eye": 0,
+    "aimedLight": 0,
+    "reverse": 0,
+    "blocked": 2
+  },
+  "tolerance": 1e-9,
+  "qualified": true
+}

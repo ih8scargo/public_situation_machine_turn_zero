@@ -1,0 +1,668 @@
+{
+  "profiles": {
+    "desktop": [
+      {
+        "browser_ms": 735,
+        "diff_wire_bytes": 0,
+        "height": 920,
+        "name": "cold browser navigation",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 0,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 5.388,
+        "width": 1180
+      },
+      {
+        "browser_ms": 94.6,
+        "diff_wire_bytes": 246808,
+        "height": 920,
+        "name": "first pointer down to seated",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 22.152,
+        "server_render_ms": 6.395,
+        "width": 1180
+      },
+      {
+        "browser_ms": 67.1,
+        "diff_wire_bytes": 168155,
+        "height": 920,
+        "name": "close geometrical disclosure",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "originating-regard"
+        ],
+        "server_handler_ms": 0.185,
+        "server_render_ms": 2.849,
+        "width": 1180
+      },
+      {
+        "browser_ms": 36.7,
+        "diff_wire_bytes": 171308,
+        "height": 920,
+        "name": "Door election 02",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 5.973,
+        "server_render_ms": 2.814,
+        "width": 1180
+      },
+      {
+        "browser_ms": 37.7,
+        "diff_wire_bytes": 171300,
+        "height": 920,
+        "name": "Door election 01",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 7.575,
+        "server_render_ms": 3.328,
+        "width": 1180
+      },
+      {
+        "browser_ms": 70.4,
+        "diff_wire_bytes": 170511,
+        "height": 920,
+        "name": "prospective Crossing LOCK",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 5.864,
+        "server_render_ms": 3.309,
+        "width": 1180
+      },
+      {
+        "browser_ms": 211,
+        "diff_wire_bytes": 322771,
+        "height": 920,
+        "name": "first writing",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "ordinary-text"
+        ],
+        "server_handler_ms": 12.305,
+        "server_render_ms": 4.582,
+        "snapshot_bytes": {
+          "ordinary-reciprocal": 409,
+          "ordinary-ribbon-section": 35611,
+          "seventh-reference": null
+        },
+        "width": 1180
+      },
+      {
+        "browser_ms": 604.5,
+        "diff_wire_bytes": 0,
+        "height": 920,
+        "name": "unchanged text observed for 600 ms",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 0,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "ordinary-text"
+        ],
+        "server_handler_ms": 6.448,
+        "server_render_ms": 0,
+        "width": 1180
+      },
+      {
+        "browser_ms": 137.7,
+        "diff_wire_bytes": 892526,
+        "height": 920,
+        "name": "first material RE-STEP",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 11,
+          "OrdinaryContext/prepare/3": 2,
+          "OrdinarySurfacing/read/6": 2,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 2,
+          "SeatedSection/read/5": 2
+        },
+        "server_event_names": [
+          "originating-stage-sweep"
+        ],
+        "server_handler_ms": 15.599,
+        "server_render_ms": 11.954,
+        "snapshot_bytes": {
+          "ordinary-reciprocal": 18146,
+          "ordinary-ribbon-section": 35784
+        },
+        "width": 1180
+      },
+      {
+        "browser_ms": 94.4,
+        "diff_wire_bytes": 344706,
+        "height": 920,
+        "name": "verified File listing TURN 1",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "diorama-reading"
+        ],
+        "server_handler_ms": 3.375,
+        "server_render_ms": 4.725,
+        "width": 1180
+      },
+      {
+        "browser_ms": 32,
+        "diff_wire_bytes": 0,
+        "height": 920,
+        "name": "expand addressed File TURN 1",
+        "sampled_owner_calls": null,
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 0,
+        "width": 1180
+      },
+      {
+        "browser_ms": 83.6,
+        "diff_wire_bytes": 356786,
+        "height": 920,
+        "name": "verified File listing TURN 2",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "diorama-reading"
+        ],
+        "server_handler_ms": 7.02,
+        "server_render_ms": 6.669,
+        "width": 1180
+      },
+      {
+        "browser_ms": 34.7,
+        "diff_wire_bytes": 0,
+        "height": 920,
+        "name": "expand addressed File TURN 2",
+        "sampled_owner_calls": null,
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 0,
+        "width": 1180
+      },
+      {
+        "browser_ms": 87.2,
+        "diff_wire_bytes": 395954,
+        "height": 920,
+        "name": "verified File listing TURN 3",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "diorama-reading"
+        ],
+        "server_handler_ms": 10.141,
+        "server_render_ms": 6.164,
+        "width": 1180
+      },
+      {
+        "browser_ms": 28.9,
+        "diff_wire_bytes": 0,
+        "height": 920,
+        "name": "expand addressed File TURN 3",
+        "sampled_owner_calls": null,
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 0,
+        "width": 1180
+      },
+      {
+        "browser_ms": 376.7,
+        "csv_bytes": {
+          "EN-Furnishingmentings": 51670,
+          "RE-Relationings": 26363,
+          "RE-Standings": 236884
+        },
+        "diff_wire_bytes": 1237301,
+        "height": 920,
+        "name": "signed contemporary CSV export",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 4,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 1,
+          "OriginatingStanding/table/2": 1,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "steering-snapshot"
+        ],
+        "server_handler_ms": 254.521,
+        "server_render_ms": 7.731,
+        "width": 1180
+      }
+    ],
+    "touch": [
+      {
+        "browser_ms": 724.7,
+        "diff_wire_bytes": 0,
+        "height": 844,
+        "name": "cold browser navigation",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 0,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 5.804,
+        "width": 390
+      },
+      {
+        "browser_ms": 90.4,
+        "diff_wire_bytes": 246808,
+        "height": 844,
+        "name": "first touch to seated",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 2,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural",
+          "inaugural"
+        ],
+        "server_handler_ms": 21.644,
+        "server_render_ms": 6.486,
+        "width": 390
+      },
+      {
+        "browser_ms": 79.2,
+        "diff_wire_bytes": 168155,
+        "height": 844,
+        "name": "close geometrical disclosure",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "originating-regard"
+        ],
+        "server_handler_ms": 0.2,
+        "server_render_ms": 2.881,
+        "width": 390
+      },
+      {
+        "browser_ms": 52.2,
+        "diff_wire_bytes": 171336,
+        "height": 844,
+        "name": "Door election 02",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 5.782,
+        "server_render_ms": 2.776,
+        "width": 390
+      },
+      {
+        "browser_ms": 61.9,
+        "diff_wire_bytes": 171300,
+        "height": 844,
+        "name": "Door election 01",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 8.836,
+        "server_render_ms": 2.75,
+        "width": 390
+      },
+      {
+        "browser_ms": 87.4,
+        "diff_wire_bytes": 171523,
+        "height": 844,
+        "name": "changed elected region",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 7.61,
+        "server_render_ms": 2.823,
+        "width": 390
+      },
+      {
+        "browser_ms": 93.8,
+        "diff_wire_bytes": 170518,
+        "height": 844,
+        "name": "prospective Crossing LOCK",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 1,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "inaugural"
+        ],
+        "server_handler_ms": 9.912,
+        "server_render_ms": 2.819,
+        "width": 390
+      },
+      {
+        "browser_ms": 213.8,
+        "diff_wire_bytes": 323640,
+        "height": 844,
+        "name": "first writing",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 1,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 1,
+          "SeatedSection/read/5": 1
+        },
+        "server_event_names": [
+          "ordinary-text"
+        ],
+        "server_handler_ms": 12.088,
+        "server_render_ms": 4.389,
+        "snapshot_bytes": {
+          "ordinary-reciprocal": 409,
+          "ordinary-ribbon-section": 35695,
+          "seventh-reference": null
+        },
+        "width": 390
+      },
+      {
+        "browser_ms": 604.5,
+        "diff_wire_bytes": 0,
+        "height": 844,
+        "name": "unchanged text observed for 600 ms",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 0,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "ordinary-text"
+        ],
+        "server_handler_ms": 7.15,
+        "server_render_ms": 0,
+        "width": 390
+      },
+      {
+        "browser_ms": 182.4,
+        "diff_wire_bytes": 895193,
+        "height": 844,
+        "name": "first material RE-STEP",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 11,
+          "OrdinaryContext/prepare/3": 2,
+          "OrdinarySurfacing/read/6": 2,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 2,
+          "SeatedSection/read/5": 2
+        },
+        "server_event_names": [
+          "originating-stage-sweep"
+        ],
+        "server_handler_ms": 19.984,
+        "server_render_ms": 12.707,
+        "snapshot_bytes": {
+          "ordinary-reciprocal": 18295,
+          "ordinary-ribbon-section": 35874
+        },
+        "width": 390
+      },
+      {
+        "browser_ms": 89,
+        "diff_wire_bytes": 345724,
+        "height": 844,
+        "name": "verified File listing TURN 1",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "diorama-reading"
+        ],
+        "server_handler_ms": 3.235,
+        "server_render_ms": 5.016,
+        "width": 390
+      },
+      {
+        "browser_ms": 34,
+        "diff_wire_bytes": 0,
+        "height": 844,
+        "name": "expand addressed File TURN 1",
+        "sampled_owner_calls": null,
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 0,
+        "width": 390
+      },
+      {
+        "browser_ms": 72.9,
+        "diff_wire_bytes": 357992,
+        "height": 844,
+        "name": "verified File listing TURN 2",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "diorama-reading"
+        ],
+        "server_handler_ms": 6.67,
+        "server_render_ms": 5.4,
+        "width": 390
+      },
+      {
+        "browser_ms": 40.8,
+        "diff_wire_bytes": 0,
+        "height": 844,
+        "name": "expand addressed File TURN 2",
+        "sampled_owner_calls": null,
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 0,
+        "width": 390
+      },
+      {
+        "browser_ms": 983.7,
+        "diff_wire_bytes": 398236,
+        "height": 844,
+        "name": "verified File listing TURN 3",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 2,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 0,
+          "OriginatingStanding/table/2": 0,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "diorama-reading"
+        ],
+        "server_handler_ms": 11.352,
+        "server_render_ms": 6.387,
+        "width": 390
+      },
+      {
+        "browser_ms": 43.6,
+        "diff_wire_bytes": 0,
+        "height": 844,
+        "name": "expand addressed File TURN 3",
+        "sampled_owner_calls": null,
+        "server_event_names": [],
+        "server_handler_ms": 0,
+        "server_render_ms": 0,
+        "width": 390
+      },
+      {
+        "browser_ms": 392,
+        "csv_bytes": {
+          "EN-Furnishingmentings": 51670,
+          "RE-Relationings": 26398,
+          "RE-Standings": 236930
+        },
+        "diff_wire_bytes": 1240232,
+        "height": 844,
+        "name": "signed contemporary CSV export",
+        "sampled_owner_calls": {
+          "FurnishingSurface/ordinary_proposal/2": 4,
+          "OrdinaryContext/prepare/3": 1,
+          "OrdinarySurfacing/read/6": 0,
+          "OriginatingStanding/read/0": 1,
+          "OriginatingStanding/table/2": 1,
+          "RibbonSection/read/8": 0,
+          "SeatedSection/read/5": 0
+        },
+        "server_event_names": [
+          "steering-snapshot"
+        ],
+        "server_handler_ms": 256.39,
+        "server_render_ms": 7.84,
+        "width": 390
+      }
+    ]
+  },
+  "revision": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+  "scope": "Isolated responsive integrated candidate, synthetic authenticated workflow."
+}

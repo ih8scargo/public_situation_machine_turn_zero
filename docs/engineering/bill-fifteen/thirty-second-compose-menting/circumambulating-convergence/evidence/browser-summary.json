@@ -1,0 +1,58 @@
+{
+  "executable": "a230c5ff83eacaf7cd250ec9197ea73d895ed85e",
+  "profile": "eighteenth/integration/originating",
+  "viewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "native_iii_authenticated_return": true,
+      "stale_native_iii_token_refused": true,
+      "exact_resource": {
+        "id": "garden-notes",
+        "folder": "garden",
+        "source": "priv/grounding/garden-notes.txt",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "scope": "personal"
+      },
+      "resource_filed_at_turn": 3,
+      "preceding_turn": 2,
+      "verified_cabinet_file": true,
+      "contemporary_return_offices": [
+        "EN-Furnishingmentings",
+        "RE-Relationings",
+        "RE-Standings"
+      ],
+      "seam_common_point": null,
+      "table_mount": null,
+      "seated_support_mount": null
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "native_iii_authenticated_return": true,
+      "stale_native_iii_token_refused": true,
+      "exact_resource": {
+        "id": "garden-notes",
+        "folder": "garden",
+        "source": "priv/grounding/garden-notes.txt",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "scope": "personal"
+      },
+      "resource_filed_at_turn": 3,
+      "preceding_turn": 2,
+      "verified_cabinet_file": true,
+      "contemporary_return_offices": [
+        "EN-Furnishingmentings",
+        "RE-Relationings",
+        "RE-Standings"
+      ],
+      "seam_common_point": null,
+      "table_mount": null,
+      "seated_support_mount": null
+    }
+  ]
+}

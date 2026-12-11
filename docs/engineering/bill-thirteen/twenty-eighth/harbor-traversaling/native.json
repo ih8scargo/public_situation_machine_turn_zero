@@ -1,0 +1,1890 @@
+{
+    "aperture_aspect": {
+        "elongated": [
+            [
+                7.800000000000001,
+                3.33
+            ],
+            [
+                9.067739112872307,
+                3.246742782260251
+            ],
+            [
+                10.399409773921976,
+                3.08374356608721
+            ],
+            [
+                11.692921329889929,
+                2.853502082187843
+            ],
+            [
+                12.847201119577727,
+                2.5734242989125695
+            ],
+            [
+                13.773543154760178,
+                2.2655444275303727
+            ]
+        ],
+        "square": [
+            [
+                1.9500000000000002,
+                3.33
+            ],
+            [
+                2.2669347782180767,
+                3.246742782260251
+            ],
+            [
+                2.599852443480494,
+                3.08374356608721
+            ],
+            [
+                2.923230332472482,
+                2.853502082187843
+            ],
+            [
+                3.211800279894432,
+                2.5734242989125695
+            ],
+            [
+                3.4433857886900445,
+                2.2655444275303727
+            ]
+        ]
+    },
+    "axes": {
+        "across": [
+            1,
+            0,
+            0
+        ],
+        "out": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+        ],
+        "up": [
+            0,
+            1,
+            0
+        ]
+    },
+    "baseline": "ffc7b8de71f55165f14a887bb7c3415dbc220e52",
+    "cages": {
+        "addresses": 512,
+        "boundaryFaces": 384,
+        "bounds": [
+            [
+                0.5,
+                0,
+                -6.5
+            ],
+            [
+                8.5,
+                8,
+                1.5
+            ]
+        ],
+        "curvedInscriptionPositions": 25,
+        "geometrySource": "source-world.json#/eight \u00b7 Floatationing.Diorama.address/1",
+        "interiorInterfaces": 1344,
+        "localFaces": 3072,
+        "missing": [
+            "signedFaceOfficeAssignment",
+            "remainingFaceOfficeAppointments",
+            "interfaceSeamAndStitchRegistration"
+        ],
+        "officeAppointments": [
+            {
+                "office": "First Projectioning \u00b7 FROM HERE",
+                "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+            },
+            {
+                "office": "Second Projectioning \u00b7 THROUGH Regarding",
+                "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+            },
+            {
+                "office": "Third Projectioning \u00b7 THROUGH Appointmenting TOWARD the LONGHOUSE Gallery Road",
+                "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+            },
+            {
+                "office": "HOLDING THE LINE",
+                "source": "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+            },
+            {
+                "office": null,
+                "source": null
+            },
+            {
+                "office": null,
+                "source": null
+            }
+        ],
+        "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+    },
+    "embodiment": {
+        "eye": {
+            "direction": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "origin": [
+                3.0,
+                1.63,
+                -3.0
+            ]
+        },
+        "light": {
+            "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+            ],
+            "origin": [
+                3,
+                3.63,
+                -1
+            ]
+        },
+        "pivoted_eye": {
+            "direction": [
+                -0.4226182617406994,
+                0.0,
+                0.9063077870366498
+            ],
+            "origin": [
+                2.9260418041953775,
+                1.63,
+                -3.016396137268586
+            ]
+        },
+        "quadrangular": {
+            "resolution": [
+                3.0,
+                1.63,
+                -2.288269230769231
+            ],
+            "sharedEdge": [
+                [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                [
+                    5.0,
+                    1.0999999999999999,
+                    -1.0
+                ]
+            ],
+            "squares": [
+                [
+                    [
+                        1.0,
+                        1.0999999999999996,
+                        -1.0
+                    ],
+                    [
+                        5.0,
+                        1.0999999999999996,
+                        -1.0
+                    ],
+                    [
+                        5.0,
+                        5.1,
+                        -1.0
+                    ],
+                    [
+                        1.0,
+                        5.1,
+                        -1.0
+                    ]
+                ],
+                [
+                    [
+                        1.0,
+                        -2.9000000000000004,
+                        -1.0
+                    ],
+                    [
+                        5.0,
+                        -2.9000000000000004,
+                        -1.0
+                    ],
+                    [
+                        5.0,
+                        1.0999999999999999,
+                        -1.0
+                    ],
+                    [
+                        1.0,
+                        1.0999999999999999,
+                        -1.0
+                    ]
+                ]
+            ]
+        },
+        "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+        ],
+        "seat": [
+            3,
+            1,
+            -3
+        ]
+    },
+    "framing": {
+        "ceiling": [
+            3,
+            6,
+            -2
+        ],
+        "floor": [
+            3,
+            0,
+            -2
+        ],
+        "footings": [
+            {
+                "point": [
+                    4.9716893431938,
+                    -0.3299999999999992,
+                    -3.041064129978217
+                ],
+                "turn": 1
+            },
+            {
+                "point": [
+                    4.9716893431938,
+                    -0.3299999999999992,
+                    -3.041064129978217
+                ],
+                "turn": 2
+            }
+        ]
+    },
+    "gauge": {
+        "identity": {
+            "address": [
+                0.0,
+                0.0
+            ],
+            "door": "ROOMING/01",
+            "holding": "harbor-course-synthetic",
+            "material": "card-pretend/3",
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "road": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+            "turn": 1
+        },
+        "particular": {
+            "available": 0.13896390092121758,
+            "axis": [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+            ],
+            "cobPath": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.2132938822100416,
+                    2.4085390044387966,
+                    -2.7038831542627566
+                ],
+                [
+                    3.454866056623527,
+                    2.326445794446238,
+                    -2.442896037551524
+                ],
+                [
+                    3.7061958922045974,
+                    2.1600183007108265,
+                    -2.237044456377472
+                ],
+                [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                ],
+                [
+                    4.120357532624496,
+                    1.68550355788428,
+                    -2.060167716954405
+                ]
+            ],
+            "enVizionizing": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                ],
+                [
+                    6.213293882210042,
+                    2.316116845737243,
+                    -2.0085390044387967
+                ],
+                [
+                    6.454866056623527,
+                    2.5771039624484757,
+                    -1.9264457944462379
+                ],
+                [
+                    6.706195892204597,
+                    2.7829555436225277,
+                    -1.7600183007108265
+                ],
+                [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                ],
+                [
+                    7.120357532624496,
+                    2.9598322830455945,
+                    -1.2855035578842802
+                ]
+            ],
+            "entered": 0.06948195046060879,
+            "particular": {
+                "available": 0.13896390092121758,
+                "four": {
+                    "developed": 1.825054052722123,
+                    "return": 1.7555721022615143
+                },
+                "humanFraction": 0.5,
+                "particular": 0.06948195046060879,
+                "reciprocalResidual": 0.0,
+                "remaining": 0.06948195046060879,
+                "three": {
+                    "projected": 1.7555721022615143,
+                    "reliable": 1.6860901518009055
+                }
+            },
+            "source": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+            "standing": "reversible computational Traversaling",
+            "units": "native extent",
+            "wedging": "SEVEN"
+        },
+        "prepared": {
+            "available": 0.13896390092121758,
+            "axis": [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+            ],
+            "cobPath": null,
+            "enVizionizing": null,
+            "entered": null,
+            "particular": {
+                "available": 0.13896390092121758,
+                "four": {
+                    "developed": 1.825054052722123,
+                    "return": 1.6860901518009055
+                },
+                "humanFraction": null,
+                "particular": null,
+                "reciprocalResidual": 0.0,
+                "remaining": 0.13896390092121758,
+                "three": {
+                    "projected": 1.6860901518009055,
+                    "reliable": 1.6860901518009055
+                }
+            },
+            "source": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+            "standing": "prospective",
+            "units": "native extent",
+            "wedging": "SEVEN"
+        },
+        "signed_residual": 9.485749680535094e-16
+    },
+    "harbour": {
+        "crossing": {
+            "a": [
+                3,
+                2.4,
+                -1
+            ],
+            "b": [
+                6.0,
+                4.02,
+                -2.0
+            ]
+        },
+        "direct_cage_to_crossing_parameter": -0.3109139894524914,
+        "inlet": {
+            "a": [
+                3.42,
+                1.55,
+                -2.18
+            ],
+            "b": [
+                6.42,
+                2.8399999999999994,
+                -1.1500000000000001
+            ]
+        },
+        "normal": [
+            0.8047784749745635,
+            0.12876455599593026,
+            0.5794405019816847
+        ],
+        "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+        "station_24": {
+            "closureExtent": 0.040000000000000036,
+            "heightFromTongue": 0.18999999999999995,
+            "independentRelief": {
+                "extent": [
+                    0.3,
+                    0.3
+                ],
+                "margin": 0.0423678656958586
+            },
+            "lowerReference": [
+                3.0,
+                1.0,
+                -3.0
+            ],
+            "marginAboveClosure": 0.1499999999999999,
+            "nativeStation24": {
+                "margin": -0.1499999999999999,
+                "occupiedPassageAvailable": false,
+                "point": [
+                    3.18,
+                    1.04,
+                    -3.02
+                ],
+                "source": "operating-witness.json#/route/native/refusals/0"
+            },
+            "point": [
+                3.18,
+                1.19,
+                -3.02
+            ],
+            "projectedContinuationAvailable": true,
+            "source": "ClaspedSections.references/0 \u00b7 Tongue return and Pan axle underside",
+            "standing": "opening above the lower closure",
+            "upperReference": [
+                3,
+                1.04,
+                -3
+            ]
+        },
+        "wheel": [
+            3,
+            1.5,
+            -2.48
+        ],
+        "wheel_chord_normal": [
+            0.8099419424670812,
+            0.09642165981750976,
+            0.5785299589050578
+        ],
+        "wheel_chord_plane_parameter": -0.5307942855622673
+    },
+    "measures": {
+        "cob_ahead": 0.5,
+        "cob_up": 1,
+        "contiguous_square": 4,
+        "cubical": 6,
+        "footing": 3,
+        "footing_here": 1.5,
+        "footing_there": 1.5,
+        "footing_turn": 0.125,
+        "opening": 0.25,
+        "re_step": 1,
+        "re_step_here": 0.5,
+        "re_step_over_across": 0.5,
+        "working_card": 0.1
+    },
+    "native_turns": [
+        {
+            "address": [
+                1,
+                "rooming:pretend/01/pocketing/01",
+                [
+                    0.0,
+                    0.0
+                ]
+            ],
+            "addresses": [
+                "inscription-letter-1",
+                "inscription-letter-2",
+                "inscription-letter-3",
+                "inscription-letter-4",
+                "inscription-letter-5",
+                "inscription-letter-6",
+                "inscription-letter-7",
+                "inscription-letter-8",
+                "inscription-letter-9",
+                "inscription-letter-10",
+                "inscription-letter-11",
+                "inscription-letter-12",
+                "inscription-letter-13",
+                "inscription-letter-14",
+                "inscription-letter-15",
+                "inscription-letter-16",
+                "inscription-letter-17",
+                "inscription-letter-18",
+                "inscription-letter-19",
+                "inscription-letter-20",
+                "inscription-letter-21",
+                "inscription-letter-22",
+                "inscription-letter-23",
+                "inscription-letter-24",
+                "inscription-letter-25"
+            ],
+            "angular_eighth_degrees_unsigned": 45,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "first_eighth": 0.22813175659026538,
+            "first_eighth_endpoint": {
+                "a": [
+                    3.133298927257901,
+                    2.4053364874779724,
+                    -2.8149405061655837
+                ],
+                "b": [
+                    6.133298927257901,
+                    2.205059493834416,
+                    -2.0053364874779724
+                ]
+            },
+            "gauge": {
+                "carried_developed": 2.6425187019185366,
+                "carried_remainder": 0.20120757877179596,
+                "horn_chord": 1.6860901518009055,
+                "horn_developed": 1.825054052722123,
+                "mouth": [
+                    3.42,
+                    1.55,
+                    -2.18
+                ],
+                "operative_coupling": null,
+                "ratio": 1.4479125689330354,
+                "station_residual": 8.308148362110449e-16,
+                "tongue_chord": 2.4413111231467406
+            },
+            "local_first_segment_fraction": 0.6249542925316283,
+            "material": "card-pretend/3",
+            "pathA": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.2132938822100416,
+                    2.4085390044387966,
+                    -2.7038831542627566
+                ],
+                [
+                    3.454866056623527,
+                    2.326445794446238,
+                    -2.442896037551524
+                ],
+                [
+                    3.7061958922045974,
+                    2.1600183007108265,
+                    -2.237044456377472
+                ],
+                [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                ],
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ]
+            ],
+            "pathB": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                ],
+                [
+                    6.213293882210042,
+                    2.316116845737243,
+                    -2.0085390044387967
+                ],
+                [
+                    6.454866056623527,
+                    2.5771039624484757,
+                    -1.9264457944462379
+                ],
+                [
+                    6.706195892204597,
+                    2.7829555436225277,
+                    -1.7600183007108265
+                ],
+                [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                ],
+                [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            ],
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "road_registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+            "terminal": {
+                "a": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                "b": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            },
+            "turn": 1
+        },
+        {
+            "address": [
+                2,
+                "rooming:pretend/01/pocketing/01",
+                [
+                    0.0,
+                    0.0
+                ]
+            ],
+            "addresses": [
+                "inscription-letter-1",
+                "inscription-letter-2",
+                "inscription-letter-3",
+                "inscription-letter-4",
+                "inscription-letter-5",
+                "inscription-letter-6",
+                "inscription-letter-7",
+                "inscription-letter-8",
+                "inscription-letter-9",
+                "inscription-letter-10",
+                "inscription-letter-11",
+                "inscription-letter-12",
+                "inscription-letter-13",
+                "inscription-letter-14",
+                "inscription-letter-15",
+                "inscription-letter-16",
+                "inscription-letter-17",
+                "inscription-letter-18",
+                "inscription-letter-19",
+                "inscription-letter-20",
+                "inscription-letter-21",
+                "inscription-letter-22",
+                "inscription-letter-23",
+                "inscription-letter-24",
+                "inscription-letter-25"
+            ],
+            "angular_eighth_degrees_unsigned": 45,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "first_eighth": 0.22813175659026538,
+            "first_eighth_endpoint": {
+                "a": [
+                    3.133298927257901,
+                    2.4053364874779724,
+                    -2.8149405061655837
+                ],
+                "b": [
+                    6.133298927257901,
+                    2.205059493834416,
+                    -2.0053364874779724
+                ]
+            },
+            "gauge": {
+                "carried_developed": 2.6425187019185366,
+                "carried_remainder": 0.20120757877179596,
+                "horn_chord": 1.6860901518009055,
+                "horn_developed": 1.825054052722123,
+                "mouth": [
+                    3.42,
+                    1.55,
+                    -2.18
+                ],
+                "operative_coupling": null,
+                "ratio": 1.4479125689330354,
+                "station_residual": 8.308148362110449e-16,
+                "tongue_chord": 2.4413111231467406
+            },
+            "local_first_segment_fraction": 0.6249542925316283,
+            "material": "card-pretend/5",
+            "pathA": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.2132938822100416,
+                    2.4085390044387966,
+                    -2.7038831542627566
+                ],
+                [
+                    3.454866056623527,
+                    2.326445794446238,
+                    -2.442896037551524
+                ],
+                [
+                    3.7061958922045974,
+                    2.1600183007108265,
+                    -2.237044456377472
+                ],
+                [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                ],
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ]
+            ],
+            "pathB": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                ],
+                [
+                    6.213293882210042,
+                    2.316116845737243,
+                    -2.0085390044387967
+                ],
+                [
+                    6.454866056623527,
+                    2.5771039624484757,
+                    -1.9264457944462379
+                ],
+                [
+                    6.706195892204597,
+                    2.7829555436225277,
+                    -1.7600183007108265
+                ],
+                [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                ],
+                [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            ],
+            "revision": "a0f949497a74dde0c63a35cd9ab147012ffa007b019557ea5cecb9a243d0c5de",
+            "road_registration": "e0e88dabcd363a3537cbb782b13492181a4e9d88b19a762986a873e0745c83c9",
+            "terminal": {
+                "a": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                "b": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            },
+            "turn": 2
+        }
+    ],
+    "shoe": {
+        "1": {
+            "count": 1,
+            "inscription": "The particular Footholding feels a little snug FROM HERE.",
+            "label": "ONE"
+        },
+        "2": {
+            "count": 2,
+            "inscription": "STEADY PLUS STEADY. The particular Footholding feels about right FROM HERE.",
+            "label": "TWO",
+            "shoe": "The COB wears its medium-sized Shoe."
+        },
+        "3": {
+            "count": 3,
+            "inscription": "The particular Footholding feels a little loose FROM HERE.",
+            "label": "THREE"
+        }
+    },
+    "table": {
+        "cob": {
+            "prospective": [
+                [
+                    6,
+                    4,
+                    -2
+                ],
+                [
+                    5.50018575063699,
+                    4.0,
+                    -2.013627770679405
+                ]
+            ],
+            "rise": [
+                [
+                    6,
+                    3,
+                    -2
+                ],
+                [
+                    6,
+                    4,
+                    -2
+                ]
+            ],
+            "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+        },
+        "re_step": {
+            "extent": 1.0,
+            "points": [
+                [
+                    3.0,
+                    2.4,
+                    -2.5
+                ],
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.0,
+                    2.4,
+                    -3.5
+                ]
+            ],
+            "source": "Atlas II L13 detached comparison \u00b7 signed originating frame"
+        }
+    },
+    "tamping": [
+        {
+            "reading": [
+                -0.3090169943749474,
+                0,
+                0.9510565162951535
+            ],
+            "transverse": [
+                0.9510565162951535,
+                0,
+                0.3090169943749474
+            ],
+            "yaw": -18
+        },
+        {
+            "reading": [
+                0.0,
+                0,
+                1.0
+            ],
+            "transverse": [
+                1.0,
+                0,
+                -0.0
+            ],
+            "yaw": 0
+        },
+        {
+            "reading": [
+                0.3090169943749474,
+                0,
+                0.9510565162951535
+            ],
+            "transverse": [
+                0.9510565162951535,
+                0,
+                -0.3090169943749474
+            ],
+            "yaw": 18
+        }
+    ],
+    "transverse": [
+        {
+            "approaching": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.2132938822100416,
+                    2.6154242175876306,
+                    -2.7966517582988795
+                ],
+                [
+                    3.454866056623527,
+                    2.7419213121413586,
+                    -2.5540573327949323
+                ],
+                [
+                    3.7061958922045974,
+                    2.769798351711313,
+                    -2.290816274432596
+                ],
+                [
+                    3.9477805441948335,
+                    2.696104719128304,
+                    -2.027273378902056
+                ],
+                [
+                    4.1609359488049815,
+                    2.527177881878101,
+                    -1.7838776750946155
+                ]
+            ],
+            "developed": 1.825054052722123,
+            "fold": -45.0,
+            "grip": {
+                "a": [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "b": [
+                    4.0,
+                    4.02,
+                    -0.7
+                ]
+            },
+            "held": {
+                "out": -1.0,
+                "up": 1.0999999999999999
+            },
+            "planes": [
+                {
+                    "corners": [
+                        [
+                            -1.0,
+                            2.019238815542512,
+                            -1.9192388155425117
+                        ],
+                        [
+                            3.0,
+                            2.019238815542512,
+                            -1.9192388155425117
+                        ],
+                        [
+                            3.0,
+                            -0.8091883092036782,
+                            -4.747665940288702
+                        ],
+                        [
+                            -1.0,
+                            -0.8091883092036782,
+                            -4.747665940288702
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": false,
+                            "parameter": 1.1487807276337523,
+                            "point": [
+                                3.8307785331865056,
+                                1.63,
+                                -2.3084776310850232
+                            ],
+                            "signed": -0.435743710012376,
+                            "uv": [
+                                1.2076946332966263,
+                                0.13761670298556491
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 1.8490442524887603,
+                            "point": [
+                                3.8451940064516377,
+                                2.1739437768782257,
+                                -1.7645338542067979
+                            ],
+                            "signed": -0.26445021840002586,
+                            "uv": [
+                                1.2112985016129094,
+                                -0.054696463621842974
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.0,
+                        0.7071067811865476,
+                        -0.7071067811865476
+                    ],
+                    "origin": [
+                        -1.0,
+                        2.019238815542512,
+                        -1.9192388155425117
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            0.029368251342999585,
+                            -0.6863306585705944,
+                            -1.8423299552652876
+                        ],
+                        [
+                            2.3972195130770837,
+                            -0.9201583657795969,
+                            -4.078277674467493
+                        ],
+                        [
+                            2.3972195130770837,
+                            2.3272296000846895,
+                            -4.4178783171636855
+                        ],
+                        [
+                            0.029368251342999585,
+                            2.5610573072936926,
+                            -2.1819305979614794
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": true,
+                            "parameter": -1.3401424128708646,
+                            "point": [
+                                1.8705957701201794,
+                                1.63,
+                                -3.8422383473367554
+                            ],
+                            "signed": 0.9867363601534147,
+                            "uv": [
+                                0.7775942469582173,
+                                0.7692809620333939
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 69.43876672773034,
+                            "point": [
+                                34.740305498192946,
+                                -51.05054552168029,
+                                -29.71120465952242
+                            ],
+                            "signed": -0.042894007110868604,
+                            "uv": [
+                                14.65925575976827,
+                                -14.453608621081605
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.6885372929584999,
+                        0.07542768798113375,
+                        0.7212676757565125
+                    ],
+                    "origin": [
+                        0.029368251342999585,
+                        -0.6863306585705944,
+                        -1.8423299552652876
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            1.6814773103350622,
+                            0.5622063011700551,
+                            -2.071063619326188
+                        ],
+                        [
+                            2.214083778054605,
+                            0.5096108737442879,
+                            -2.574000706623521
+                        ],
+                        [
+                            2.214083778054605,
+                            1.2400536434253868,
+                            -2.6503878943091372
+                        ],
+                        [
+                            1.6814773103350622,
+                            1.292649070851154,
+                            -2.147450807011805
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": false,
+                            "parameter": -0.2590686831336615,
+                            "point": [
+                                2.722009000263177,
+                                1.63,
+                                -3.1760432402807415
+                            ],
+                            "signed": 0.9867363601534146,
+                            "uv": [
+                                1.9536595084610053,
+                                1.6025174104097308
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 44.56968060152199,
+                            "point": [
+                                23.372701660962104,
+                                -31.46702956813923,
+                                -19.4284554818975
+                            ],
+                            "signed": -0.0428940071108691,
+                            "uv": [
+                                40.726550774913,
+                                -40.91656015265077
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.6885372929584995,
+                        0.07542768798113413,
+                        0.7212676757565128
+                    ],
+                    "origin": [
+                        1.6814773103350622,
+                        0.5622063011700551,
+                        -2.071063619326188
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            0.8944603682904564,
+                            0.41253048190541075,
+                            0.39142441859386046
+                        ],
+                        [
+                            3.4274115293195067,
+                            -1.776551336556565,
+                            -1.7976573998681156
+                        ],
+                        [
+                            3.4274115293195067,
+                            1.0518757881896255,
+                            -4.626084524614305
+                        ],
+                        [
+                            0.8944603682904564,
+                            3.240957606651601,
+                            -2.437002706152329
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": true,
+                            "parameter": -0.6681101342802136,
+                            "point": [
+                                2.399863254229996,
+                                1.63,
+                                -3.4281087616612
+                            ],
+                            "signed": 0.8854692017126764,
+                            "uv": [
+                                0.5943276400670697,
+                                0.890424691214494
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 13.302635536847678,
+                            "point": [
+                                9.080605053459943,
+                                -6.845349755030088,
+                                -6.5003092567446785
+                            ],
+                            "signed": -0.18396655408595536,
+                            "uv": [
+                                3.2318604523917234,
+                                -0.06472617915333691
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.7739572992033212,
+                        0.4477667355944951,
+                        0.4477667355944951
+                    ],
+                    "origin": [
+                        0.8944603682904564,
+                        0.41253048190541075,
+                        0.39142441859386046
+                    ]
+                }
+            ],
+            "station": -5,
+            "target": {
+                "a": [
+                    2.1609359488049815,
+                    0.732203135047518,
+                    -2.1173300530102224
+                ],
+                "b": [
+                    5.1609359488049815,
+                    2.902669946989777,
+                    -0.3322031350475181
+                ]
+            }
+        },
+        {
+            "approaching": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.2132938822100416,
+                    2.4085390044387966,
+                    -2.7038831542627566
+                ],
+                [
+                    3.454866056623527,
+                    2.326445794446238,
+                    -2.442896037551524
+                ],
+                [
+                    3.7061958922045974,
+                    2.1600183007108265,
+                    -2.237044456377472
+                ],
+                [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                ],
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ]
+            ],
+            "developed": 1.825054052722123,
+            "fold": 0.0,
+            "grip": {
+                "a": [
+                    3.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "b": [
+                    6.0,
+                    4.02,
+                    -0.7
+                ]
+            },
+            "held": {
+                "out": -1.0,
+                "up": 1.0999999999999999
+            },
+            "planes": [
+                {
+                    "corners": [
+                        [
+                            1.0,
+                            2.4,
+                            -1.0
+                        ],
+                        [
+                            5.0,
+                            2.4,
+                            -1.0
+                        ],
+                        [
+                            5.0,
+                            2.4,
+                            -5.0
+                        ],
+                        [
+                            1.0,
+                            2.4,
+                            -5.0
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": null,
+                        "projection": {
+                            "inside": true,
+                            "parameter": 1.5619756946507461,
+                            "point": [
+                                3.7139756085150637,
+                                2.4,
+                                -1.645838138487675
+                            ],
+                            "signed": -0.787464237895856,
+                            "uv": [
+                                0.6784939021287659,
+                                0.16145953462191875
+                            ]
+                        }
+                    },
+                    "normal": [
+                        -0.0,
+                        1.0,
+                        0.0
+                    ],
+                    "origin": [
+                        1.0,
+                        2.4,
+                        -1.0
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            2.0293682513429996,
+                            0.4324907012479473,
+                            -2.8587437454813447
+                        ],
+                        [
+                            4.397219513077084,
+                            1.848203338477633,
+                            -4.605138697504607
+                        ],
+                        [
+                            4.397219513077084,
+                            4.384587307629646,
+                            -2.5490225630441685
+                        ],
+                        [
+                            2.0293682513429996,
+                            2.9688746703999604,
+                            -0.8026276110209059
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": true,
+                            "parameter": 0.02057072842331696,
+                            "point": [
+                                2.9422425404185657,
+                                1.63,
+                                -3.003719741341804
+                            ],
+                            "signed": 0.8894212095725551,
+                            "uv": [
+                                0.38552856077920505,
+                                0.2569451830520145
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": -0.578152138294064,
+                            "point": [
+                                2.735727946237289,
+                                4.0852741329695945,
+                                -0.7609484564726234
+                            ],
+                            "signed": 0.4414156379183001,
+                            "uv": [
+                                0.2983125276107888,
+                                1.273647308857247
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.6885372929584999,
+                        -0.4566778349174071,
+                        0.5633486942387728
+                    ],
+                    "origin": [
+                        2.0293682513429996,
+                        0.4324907012479473,
+                        -2.8587437454813447
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            3.681477310335062,
+                            1.4770787769857046,
+                            -2.1376339196298044
+                        ],
+                        [
+                            4.214083778054605,
+                            1.7955184185316941,
+                            -2.530454727960124
+                        ],
+                        [
+                            4.214083778054605,
+                            2.3660333526501516,
+                            -2.0679675906582045
+                        ],
+                        [
+                            3.681477310335062,
+                            2.047593711104162,
+                            -1.675146782327885
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": true,
+                            "parameter": 1.2199290815381743,
+                            "point": [
+                                3.886812315296674,
+                                1.63,
+                                -2.2646335490928196
+                            ],
+                            "signed": 0.8894212095725552,
+                            "uv": [
+                                0.38552856077920516,
+                                0.052853386494810424
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 1.8384698965958781,
+                            "point": [
+                                3.840360491942333,
+                                2.1822707039826534,
+                                -1.760161620791801
+                            ],
+                            "signed": 0.4414156379182999,
+                            "uv": [
+                                0.2983125276107887,
+                                1.0695555123000413
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.6885372929584996,
+                        -0.4566778349174073,
+                        0.5633486942387731
+                    ],
+                    "origin": [
+                        3.681477310335062,
+                        1.4770787769857046,
+                        -2.1376339196298044
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            2.8944603682904564,
+                            -0.3700000000000001,
+                            -0.5022287162074637
+                        ],
+                        [
+                            5.427411529319507,
+                            -0.3700000000000001,
+                            -3.5980579130207477
+                        ],
+                        [
+                            5.427411529319507,
+                            3.63,
+                            -3.5980579130207477
+                        ],
+                        [
+                            2.8944603682904564,
+                            3.63,
+                            -0.5022287162074637
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": true,
+                            "parameter": 1.5679949188944573,
+                            "point": [
+                                4.1609359488049815,
+                                1.63,
+                                -2.0501433146141057
+                            ],
+                            "signed": 0.9997628948420898,
+                            "uv": [
+                                0.5,
+                                0.5
+                            ]
+                        },
+                        "projection": {
+                            "inside": true,
+                            "parameter": 2.5397978774808863,
+                            "point": [
+                                4.160935948804981,
+                                1.6300000000000012,
+                                -2.050143314614105
+                            ],
+                            "signed": 0.0919460645101009,
+                            "uv": [
+                                0.4999999999999997,
+                                0.5000000000000003
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.7739572992033212,
+                        -0.0,
+                        0.6332377902572627
+                    ],
+                    "origin": [
+                        2.8944603682904564,
+                        -0.3700000000000001,
+                        -0.5022287162074637
+                    ]
+                }
+            ],
+            "station": 0,
+            "target": {
+                "a": [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                ]
+            }
+        },
+        {
+            "approaching": [
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                [
+                    3.2132938822100416,
+                    2.1966517582988794,
+                    -2.7845757824123694
+                ],
+                [
+                    3.454866056623527,
+                    1.9540573327949322,
+                    -2.6580786878586413
+                ],
+                [
+                    3.7061958922045974,
+                    1.690816274432596,
+                    -2.630201648288687
+                ],
+                [
+                    3.9477805441948335,
+                    1.427273378902056,
+                    -2.703895280871696
+                ],
+                [
+                    4.1609359488049815,
+                    1.1838776750946156,
+                    -2.8728221181218987
+                ]
+            ],
+            "developed": 1.8250540527221228,
+            "fold": 45.0,
+            "grip": {
+                "a": [
+                    5.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "b": [
+                    8.0,
+                    4.02,
+                    -0.7
+                ]
+            },
+            "held": {
+                "out": -1.0,
+                "up": 1.0999999999999999
+            },
+            "planes": [
+                {
+                    "corners": [
+                        [
+                            3.0,
+                            2.019238815542512,
+                            -0.08076118445748826
+                        ],
+                        [
+                            7.0,
+                            2.019238815542512,
+                            -0.08076118445748826
+                        ],
+                        [
+                            7.0,
+                            4.847665940288701,
+                            -2.9091883092036785
+                        ],
+                        [
+                            3.0,
+                            4.847665940288701,
+                            -2.9091883092036785
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": false,
+                            "parameter": 5.395466954933977,
+                            "point": [
+                                7.175309751300923,
+                                1.63,
+                                0.3084776310850246
+                            ],
+                            "signed": 0.43574371001237594,
+                            "uv": [
+                                1.0438274378252308,
+                                -0.13761670298556514
+                            ]
+                        },
+                        "projection": {
+                            "inside": true,
+                            "parameter": 0.5758178759620083,
+                            "point": [
+                                3.2632050676535984,
+                                3.1765640151387666,
+                                -1.2380863840537435
+                            ],
+                            "signed": -0.8491923867160871,
+                            "uv": [
+                                0.0658012669133996,
+                                0.40917624833629324
+                            ]
+                        }
+                    },
+                    "normal": [
+                        -0.0,
+                        0.7071067811865477,
+                        0.7071067811865475
+                    ],
+                    "origin": [
+                        3.0,
+                        2.019238815542512,
+                        -0.08076118445748826
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            4.029368251343,
+                            1.9423299552652873,
+                            -2.7863306585705945
+                        ],
+                        [
+                            6.397219513077084,
+                            4.178277674467493,
+                            -3.020158365779597
+                        ],
+                        [
+                            6.397219513077084,
+                            4.517878317163685,
+                            0.22722960008468918
+                        ],
+                        [
+                            4.029368251343,
+                            2.2819305979614795,
+                            0.46105730729369254
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": false,
+                            "parameter": 0.9371782153621238,
+                            "point": [
+                                3.6641283098725457,
+                                1.63,
+                                -2.4388744342247937
+                            ],
+                            "signed": 0.5887473720187538,
+                            "uv": [
+                                -0.15424952883356882,
+                                0.09588888483723346
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 2.10364330410655,
+                            "point": [
+                                3.96157066546669,
+                                1.9734561287270151,
+                                -1.8698042358911473
+                            ],
+                            "signed": 0.8515138877414477,
+                            "uv": [
+                                -0.028632535739030514,
+                                0.2801732814372427
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.6885372929584999,
+                        -0.7212676757565124,
+                        0.07542768798113383
+                    ],
+                    "origin": [
+                        4.029368251343,
+                        1.9423299552652873,
+                        -2.7863306585705945
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            5.681477310335062,
+                            2.171063619326188,
+                            -1.537793698829945
+                        ],
+                        [
+                            6.214083778054605,
+                            2.6740007066235205,
+                            -1.5903891262557122
+                        ],
+                        [
+                            6.214083778054605,
+                            2.750387894309137,
+                            -0.8599463565746135
+                        ],
+                        [
+                            5.681477310335062,
+                            2.2474508070118047,
+                            -0.8073509291488461
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": false,
+                            "parameter": 2.749050009338273,
+                            "point": [
+                                5.091090758667987,
+                                1.63,
+                                -1.3223362272949706
+                            ],
+                            "signed": 0.5887473720187536,
+                            "uv": [
+                                -1.108485509376045,
+                                0.21515197206029435
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 3.356394166418104,
+                            "point": [
+                                4.534200292355126,
+                                0.986959625663471,
+                                -2.387785589682335
+                            ],
+                            "signed": 0.8515138877414478,
+                            "uv": [
+                                -2.154080146439494,
+                                -1.3187708836987904
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.6885372929584993,
+                        -0.7212676757565131,
+                        0.07542768798113417
+                    ],
+                    "origin": [
+                        5.681477310335062,
+                        2.171063619326188,
+                        -1.537793698829945
+                    ]
+                },
+                {
+                    "corners": [
+                        [
+                            4.894460368290456,
+                            -0.2914244185938608,
+                            -1.687469518094589
+                        ],
+                        [
+                            7.427411529319507,
+                            1.897657399868115,
+                            -3.876551336556565
+                        ],
+                        [
+                            7.427411529319507,
+                            4.726084524614305,
+                            -1.048124211810375
+                        ],
+                        [
+                            4.894460368290456,
+                            2.5370027061523297,
+                            1.1409576066516012
+                        ]
+                    ],
+                    "incidence": {
+                        "eye": {
+                            "inside": true,
+                            "parameter": 3.364172332052274,
+                            "point": [
+                                5.575538090342861,
+                                1.63,
+                                -0.9432765291811203
+                            ],
+                            "signed": 0.8854692017126764,
+                            "uv": [
+                                0.2688870328536877,
+                                0.47121903622433436
+                            ]
+                        },
+                        "projection": {
+                            "inside": false,
+                            "parameter": 5.591133158309344,
+                            "point": [
+                                5.555694504507159,
+                                -0.7728174114823183,
+                                -3.3117946350673693
+                            ],
+                            "signed": 0.5212340283141133,
+                            "uv": [
+                                0.26105285660070354,
+                                -0.3722418886875502
+                            ]
+                        }
+                    },
+                    "normal": [
+                        0.7739572992033212,
+                        -0.4477667355944951,
+                        0.44776673559449526
+                    ],
+                    "origin": [
+                        4.894460368290456,
+                        -0.2914244185938608,
+                        -1.687469518094589
+                    ]
+                }
+            ],
+            "station": 5,
+            "target": {
+                "a": [
+                    6.1609359488049815,
+                    2.2173300530102225,
+                    -1.367796864952482
+                ],
+                "b": [
+                    9.160935948804982,
+                    3.6522031350475173,
+                    -1.8173300530102225
+                ]
+            }
+        }
+    ],
+    "wrong_face": {
+        "eye": null,
+        "projection": {
+            "inside": false,
+            "parameter": 1.5619756946507461,
+            "point": [
+                3.7139756085150637,
+                2.4,
+                -1.645838138487675
+            ],
+            "signed": -0.787464237895856,
+            "uv": [
+                -2.321506097871234,
+                0.16145953462191875
+            ]
+        }
+    }
+}

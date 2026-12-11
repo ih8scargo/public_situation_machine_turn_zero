@@ -1,0 +1,257 @@
+path	blob	office	proposed_disposition	workflow_literal_references
+.github/workflows/constitutional-gate.yml	5bf103256d8c14ebb142aac03ec020dafa00702c	Hosted trigger and dependency gate	RE-FURNISH	0
+assets/manifold-service/package-lock.json	32f493dcad5e563236f0630d45f236635562826a	Execution, library or protected morphology input	RETAIN	0
+assets/manifold-service/package.json	ea66daecbed13b2384b2d48704439f51388a5fed	Execution, library or protected morphology input	RETAIN	0
+assets/manifold-service/read-axle-section.js	557cf9998dfe3699bd7221f1073638ef09979051	Execution, library or protected morphology input	RETAIN	0
+assets/package-lock.json	7bbfb6b83e4baf082f972df69c16f55be9168647	Execution, library or protected morphology input	RETAIN	0
+assets/package.json	425bc4b698b2222a6780cc17b1db2aae177ebb49	Execution, library or protected morphology input	RETAIN	0
+config/test.exs	9244a07cb284556ec9fece70997bb6dbd7591424	Execution, library or protected morphology input	RETAIN	0
+docs/architecture/constitutional-invariants/constructioning-gate.mjs	ba7405c9c3a07ea2ef47a4f6d564f1fafa276703	Conformity and deliberate refusal	RETAIN	1
+docs/architecture/constitutional-invariants/continuing-twenty-first-changed-sources.json	0c423dfd872a344bc5238603479924e1800aefce	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/cross-reference.json	dc8926108c39621479487dfb33bfffc5a3304073	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighteenth-changed-sources.json	5dd8c59f856b237d5301435aacfcc7cdd9acc00b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighteenth-conformity.mjs	75b99732d0a64baa70819bf41069cb7a8cd9ea2b	Conformity and deliberate refusal	RETAIN	5
+docs/architecture/constitutional-invariants/eighteenth-protection-register.json	d38c7d806f21bbb61695770a9af6eb18a3910570	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighth-changed-sources.json	02293a4e63abfe13ac6683991836bfb038fed82e	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighth-geometry-expectations.json	e7c843168b5e33cadb81024c32fc7cecf55dd8ac	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighth-glass-expectations.json	7451966f797ae150ec3a2784039cbd00bc48119f	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighth-ordinary-expectations.json	298632363c73e9e394d33b8318a0af30d2a1d1d0	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eighth-protection-register.json	5b4165be12a675806575853ffdc29ea32d5d6708	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eleventh-changed-sources.json	09b5f8667251e68b7956686e60cdc704b461a6f6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/eleventh-protection-register.json	584957abbed105a58c7bc540adeb3f4fd2548edc	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v10.json	2c71c45bf78c9fca073eea24f7df64cf64cce024	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v11.json	de0b175cad41c3cbb6c7dafad54b5f9149121e48	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v12.json	12ef250ddde2c3455b00462602d992410358b969	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v13.json	6595310a8eea099fb0887ba7f4b0f28846394d18	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v2.json	c76da7b2a385205cc20d0f2db1a563370bb39cb1	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v3.json	e3283a13d00d47b6f0de5b88b062c334b0ee0c56	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v4.json	b9b05d471d3bd34fdce04ce54083d9b0a7dd733e	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v5.json	446747bc7796a995b3fbe7d379720a139fa0724d	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v6.json	eba98dd0fee140318b9ed170e96a2e90eef183db	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v7.json	d2d42b9c1464253a3aed126554d34bf600897ab6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v8.json	2df212aeb61938cc8f04b718738b4948e2c963af	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations-v9.json	99f6cf2858a5475db6b6a0986b846f6abd47cb64	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/expectations.json	db5bf166a77a1934da2525e4df24764fb3352de0	Named exact source/protection inventory	RETAIN	1
+docs/architecture/constitutional-invariants/fifteenth-changed-sources.json	6ddd52340cdc44574634c959895d231b200b21f6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/fifteenth-conformity.mjs	ad64005b1521c6bad7922837cdffb2088a9231f6	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/fifteenth-protection-register.json	4bdb161a67e809c08992cd4c25dc19a457c1da36	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/fifth-assembly-witness.json	f38456176bb2834b352bc8365f00c3b80119680f	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/constitutional-invariants/fourteenth-conformity.mjs	d44667786e47aadcfae1550fb1df96e3c7d3ca88	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/fourteenth-protection-register.json	97997a762175be293ac49e22a873b26b972dbcc8	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-aperture-changed-sources.json	f34e93169a0bfefdd16cece6d86c132c8b91aa13	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-bill-fourteen-seat-sources.json	42eb42862960f12d71c0fe8b8cb102816a71246d	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-fifth-changed-sources.json	59ede97549969971d40af062ac5bd9a085641528	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-inaugural-changed-sources.json	841384533493a1e5cda7b519e9e3caeab75325d6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-re-standing-changed-sources.json	db7150451a469040c62fc3965f154de6224b893a	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-ribbon-changed-sources.json	d56540254192d8e07789cfd8e5bf141224450488	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-round27-changed-sources.json	7c55547c39dc8099206e728f455ea2b1895900df	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-seventh-changed-sources.json	28a3e9831b7dc9b48d52d6c5ae3bec51d8c81022	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-sixth-changed-sources.json	07fceb2cbb101d2f40a00f9e738aa3f523f31a51	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-sounding-changed-sources.json	d29b8fbc6e477584cd0e16cf43c6614db1f33c87	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-twenty-eighth-changed-sources.json	709112e8b765d8719b27bbc3a7358e5fa92ac917	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-twenty-eighth-re-standing-sources.json	d3f5eeae34674c4e9dc17df3a667427e22686ff6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-twenty-eighth-regional-sources.json	ef5020f12cb475f81c583371ce1b253fb0fa703a	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-twenty-eighth-stringing-sources.json	fb0358ce3da1e04c76fa30015bfd76a5253ba80d	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-twenty-eighth-supplemental-sources.json	49d94cbb5304a16cbfa963b5760b299d2d101495	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-two-arrows-changed-sources.json	3e3d54aa3507c2da5f1c6ad25b999827af7908cb	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/gobs-waistband-changed-sources.json	a405343928fc66b0adcefeb5e0aab142e648be33	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/nineteenth-changed-sources.json	5b02e1d981e0884e65b53027f73083fad7948541	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/ninth-changed-sources.json	0d894e035e2c53450d763bab50b1d7bb778ef518	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/ninth-geometry-expectations.json	661b473f3e4e777b81be7adaf2bf304f21c5610f	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/ninth-geometry-witness.json	2dddfff795352b62e91a907b6aa27a944d2d295d	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/constitutional-invariants/ninth-material-expectations.json	3ebf74c85015127d2d83e5ca459e2156a3d3cd32	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/ninth-protection-register.json	2d7f33070856d2286b94d7416ee99c66a3bd1456	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/pre-commissioning-morphology.json	774d83e56c50cbaf1b6f26e21800b19cc1281578	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-b-changed-sources.json	eb9996b7cd124c654de527ee940c941df5ee11ce	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-b-conformity.mjs	a90334804ff45df5d34a24f4e05a82efbd018cfb	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-b-protection-register.json	c87cc21e5b2acd94d0b2060013d3b00b17e7c0d7	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-c-changed-sources.json	44b2299b71c024018951c84f469b87a77a7752d0	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-c-conformity.mjs	3d7d720f1ce71a252993e834e87f048fdef5ddce	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-c-protection-register.json	cd0927721f757dd065adc1699ac0be5d01590d01	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-changed-sources.json	31f80cad402ab9bfdaa3e8afefe109630e770124	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-conformity.mjs	2d36a6cbe8e723b6c3ab5174cdebfae38d569899	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-d-changed-sources.json	c94037e6acc97d902cdda3caab5e742f7004ac1b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-d-conformity.mjs	b278554de02bbc8e13cc4b698f0190303d73f239	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-d-protection-register.json	d503466e828c6f6688a950adccdfa4c889bc0467	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-e-changed-sources.json	ed21f3f2243558c0b6c5d60d9aa4d91ef765e1ed	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-e-conformity.mjs	78a4b8473a1c54aecb50bc36dbce49dfa834435d	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-e-protection-register.json	089e450d6cb79c77214a79a32f0d97b4e882a9fd	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-f-changed-sources.json	9659ef27465846870daf706b3390e51d562d0162	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-f-conformity.mjs	bd5561101b42294995a1f88527a592caba771602	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-f-morphology.json	61f3a07ca1c5a55609e3a33f524b388b1991f332	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-f-protection-register.json	e4e77235a245cd27dddf63d9187247e89238c26c	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventeenth-protection-register.json	044cd0b936b8ff79191af202c43da1bc4211016b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventh-embodiment-expectations.json	ba3e9c16882efdaffe82294181ff53e5630405c2	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventh-lanterning-expectations.json	84b54f316f63c9e7bf0ced91253322596dd474ee	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventh-ordinary-expectations.json	c1f16dfa5a92f2514e9d4f9338acde42d4064f3c	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/seventh-protection-register.json	53feb1682d886d6b5a50835089685c0d05ea7176	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/sixteenth-changed-sources.json	6e87439621d840e972266860d7950571c0f2f375	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/sixteenth-conformity.mjs	731bedb8c370ca1f657a1036ac3a4d19f2d54cf6	Conformity and deliberate refusal	RETAIN	0
+docs/architecture/constitutional-invariants/sixteenth-protection-register.json	1cb77deb8d13a4463abccea049472614bec55cd6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/tenth-changed-sources.json	226deae55920d2c8ff05f5a6b5591025d6e1635b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/tenth-protection-register.json	a1a99e468a52c4cf0f6d210da813b9a53572c02c	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/thirteenth-changed-sources.json	509ed3486fd1a6f1fa309eb9e932fb30b197810c	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/thirteenth-protection-register.json	776c1bb68da9a1601ea750309d78c9be3310a45b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twelfth-changed-sources.json	17cf1879b88c0295033c9c1b0e8ee7eb69834e26	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twelfth-protection-register.json	f9ccba74d76657f6f3c3db9959ac6637fec71aab	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twentieth-b-changed-sources.json	f42c9e625ebe481f15efdd40a9226ca456e7ba33	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twentieth-b-continuing-changed-sources.json	25b9c8e802e7ec63fa062bb5427c8a61a53f4587	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twentieth-c-changed-sources.json	79e67af8f3276e58d28a90fc84d3f49a5fff7637	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twentieth-changed-sources.json	13c969823fd32c7d6b91e9abc8b4759c67cf0a17	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-alignment-changed-sources.json	c65d1c65e8ebb2f5cea028d8b509214f33d711f6	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-at-rest-changed-sources.json	d3490bba387af3f8be30f775df0806ab9074b14a	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-closing-changed-sources.json	71fa1e0efbece5dea25f551bc29fc1893b27e534	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-collar-changed-sources.json	c001beb2e2a38b765bd011c078d7aa0d58b913fb	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-groundward-return-changed-sources.json	6821d70110150e6269e5555bb14a268a1ae65913	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-harbor-gauge-changed-sources.json	39f036aed6fbae6b5227c26c4c6d0bfdf6e72314	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-harbor-mouthing-changed-sources.json	5abbf0c44e463cbe54631d6399767f9339049f6b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-horn-tail-changed-sources.json	b3fed8943c9304e4d40bf75eebf9f4ddc43f860c	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-illustrious-changed-sources.json	d11f951960b4a00f6f53522c7beafbe0edbd68eb	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-instrumented-surfacings-changed-sources.json	f63338d85aa20ef77e4e56df5b60bc884176d615	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-ordinary-operationing-changed-sources.json	ef13aa41f544d1374aae3b014f342ea82d18edfa	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-seven-at-rest-changed-sources.json	01251a567cc715c06dafccb439d46d765adefa0e	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-shellhouse-correction-changed-sources.json	a19ca10d00606b1a40e4fb8a5058dd27edadc270	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fifth-three-joints-changed-sources.json	24a257eaadeaae44822384232489a87b56234a95	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-first-changed-sources.json	dabf16d8d3fe628938557287aee6bc0de98129ac	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-first-manifold-changed-sources.json	4e52332bc3b700179062e5f2ee4ecfee40b66d5b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fourth-changed-sources.json	88618c733de83412442cd350a0a1527288686132	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fourth-conjoint-changed-sources.json	25b6860fdb0de334953e5fc2c7555724a913fe35	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-fourth-reliable-surfacings-changed-sources.json	bb32b054ce3d18317f16a16ea214786420ae1b14	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-second-changed-sources.json	6660352d0c00a05e3930ee7888beda5516e78ff3	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-sixth-aligning-changed-sources.json	d49ca87b787c74f527f1c03114ee28b5e2fc339a	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-sixth-changed-sources.json	30eb3f446407d13201727c4a430d5d3d7a949731	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-sixth-corrective-changed-sources.json	3da6fc9094aaf10ff74389aa17dcecd19b1f9a03	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-sixth-fitmenting-changed-sources.json	113468e4e71f23ea04fcb316529c7880661e5200	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-sixth-road-changed-sources.json	d941b8595d8897a0237c161e8051f3cfbd6ca39b	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-sixth-supplemental-changed-sources.json	ff998c2aad56f4b8f0f913a30c7b7970e25c97d9	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-third-changed-sources.json	a65767e47c14fae2f66aba1133e95202f7cf0dcc	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/twenty-third-clasped-changed-sources.json	78e9959809cd8ffb6ba509fa2f20f86c40bc6d98	Named exact source/protection inventory	RETAIN	0
+docs/architecture/constitutional-invariants/verify-constitution.mjs	1e4ac1675f6e26d3ad086e55ec6ed1c42d1f5f76	Conformity and deliberate refusal	RETAIN	1
+docs/architecture/geometry/co-building-verification-2026-11-15.json	49a5ae612945c45434538998097162e96230bc6b	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/co-building-v7-witness.json	352cbaa2ae30ce5c86d7b0174548cc46844ef2a6	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/co-building-witness.json	352cbaa2ae30ce5c86d7b0174548cc46844ef2a6	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/cubical-witness.json	301835a6c9a001f42b4b02379ae89029a2a736a3	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/double-passage-v10-witness.json	d4c77da416cc025d67007f875c4e220adeafdc59	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/gallery-course-v8-witness.json	56163e710a16c688363e0ee2600bc05b522461d3	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/geometry-witness.json	bf56c47383cc8c9a028577468b9aee8b502ded3d	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/here-wedging-witness.json	3be362ef6abfd28c42323f2057a357bcdf2f6be6	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/history/geometry-table-2026-11-13.v1-geometry-witness.json	1d66eb719eb4d48aa354afbaa5fe4a4b8cc6b4f4	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/history/geometry-table-2026-11-13.v2-geometry-witness.json	4fbc5b5ed444125b6ee09d389144caf4a36f515d	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/history/geometry-table-2026-11-13.v3-geometry-witness.json	bf56c47383cc8c9a028577468b9aee8b502ded3d	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/janusite-witness.json	45ccef566959770c90973b25b0c424e2cba6f2d3	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/one-cubical-doorway-v13-witness.json	c16020f0e4d44da31f08059e91e71c7cafbea4cb	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/opening-slice-projection-v15-witness.json	4eaad5e05bfcfd94b294eb6180d5c9faa1ac4e02	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/room-from-here-v12-witness.json	ddd815a4b9b8e9cf83f15e42b86bb6600bb22535	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/room-toy-box-v11-witness.json	a4dafd5a0b92216228c0c8bd3dbf298e3769bc81	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/same-letter-transformations-v14-witness.json	9b1b60c868ccea9d8b6c25d0900b59ba411a3853	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/staging-witness.json	9ae273b30d5ef9c9c8cb9a5befb15659b9aabe76	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/diagrams/three-four-v9-witness.json	257ee8e6db22276ae45ba0126ea223d1435a88ec	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/double-passage-v10-verification.json	6f5d7b7b9dc0e73f106f074df500aca88ef849e5	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/gallery-course-v8-verification.json	a91b6cd82be81e8244f1baebfcce533fd13f815a	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/one-cubical-doorway-v13-verification.json	8c5d741d632a43ff382da7b34b3642dfd1f630fc	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/opening-slice-projection-v15-verification.json	662a90c693658bbb209af216fed1299d8778c232	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/room-from-here-v12-verification.json	cb4bd2b7c81f5501695cf4eb4343882904ef7c7f	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/room-toy-box-v11-verification.json	9fd328f151421260338ccf78c95816a7d68a2da5	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/same-letter-transformations-v14-verification.json	2de254883f2de615c4960dc9c18f3853314da062	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/segmentation-wedging-verification-2026-11-15.json	2adbeced59e94e623d3bebc63b3985b91bf869b1	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/geometry/three-four-v9-verification.json	bc47a1d822a5fe5bd9c73f659e1b3d436235b663	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/convergence/witness.json	07369bbd8e944f92ce8f8e839b9fd65f619635a5	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/gobbs-commissioning/round-one-through-geometry-witness.json	11e84dc74a12b26c96bade89caac2855dd35a5f8	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/gobs-bill-fourteen-seat/witness.exs	2bfdd9edfafbc01684d1e9612565d427b3b1829e	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/gobs-bill-fourteen-seat/witness.json	90b4f31a167b007a9b8ae29ef548868f370ca6a2	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json	e9e8e9e24aa0cda27cd2ef91c0837f94087c4a24	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/machine-atlas/third/joints-witness.json	6baa465e12789fd1fbbb944a546cd12532b3e3c0	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/machine-atlas/third/standing-witness.json	b3a208c3de60e7f644fd052f13676f526f74933e	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/mixing-chamber-witness.json	ba72f8690f4eb132eb006a8fc846f86bf4b21ff6	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/one-working-machine/motor-witness.json	90796c812f3979e11e4c0553b0b89830b9152527	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/one-working-machine/operating-witness.json	1196d15d06b3f5737da3b34137fed6743d51021d	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/one-working-machine/seventeenth-c-authored-witness.json	8709e394cb5a40b0f30e5901072944b639c937cb	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/stage-apron-rooming-witness.json	e8a504a455d2a955d44a93c42b9f7c3af8796800	Filed native, browser or archive evidence	RETAIN	0
+docs/architecture/inspectioning/stage-apron-rooming-witness.mjs	053c185faed5f388f9e91f490c5967db21b5e6e7	Filed native, browser or archive evidence	RETAIN	0
+docs/machine-instructionings/SHA256SUMS	ef6599ea67bd46f26be8cc862fc7e5e9f5912198	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/alongside-staging/verification.json	9680f51fde1e3b7e24be83f80ae6b3090180061f	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/co-building/verification.json	748c75ac94a8af4f6c8d02311a097e388600d8be	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/cob-alongside/course-contract.json	222c619b397a4927da674092fa6c15baff7b49e8	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/cubical-construction/verification.json	10b9f7cee7a493af174499f070847246661c0d1c	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/diagonal-b-v3/verification.json	a891267c2e47a6f2398b14bd5b9f80bb5f36fa51	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/diagonal-b/verification.json	476bc451f07ecc392586a949578200e8106580e2	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/double-passage-v10/verification.json	567d7e4be96c53289cf2b27eeb0cedbd19ac2419	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gallery-course-v8/verification.json	59d11c89cb9007a129c879ecb0aa7c1f8306cd71	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/geometry-table-v2/verification.json	e9de99195e7ee2a80761a7eca99bc55b83d7c0fa	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/geometry-table-v3/verification.json	3f0277e3ee4ee01581a24ec52c0aedb898b954a7	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/geometry-table/verification.json	66686ae060e0c80e5c247b592fe3d5093d888a3d	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-fifth/SHA256SUMS	c4c36f53e600860f75083cf7237eb927aed171da	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/gobs-fifth/verification.json	a1493c10b303072db2ebe5408ecc958509b95405	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-inaugural/SHA256SUMS	ce20c95bfb3a00fccb3de6eab3f75f6d037af89f	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/gobs-inaugural/verification.json	1eaf7048f0e9ceff4c16c6b2190b9c906d049d1e	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-ribbonating/SHA256SUMS	a3e3d7a8af0742c5b4f8d41bedc94d4137fb162b	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/gobs-ribbonating/verification.json	64caaa6edd70a5d71474b59de4a2db5afed403ab	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-seventh/SHA256SUMS	fd7949bcca40b39bd6ebb3f519314104b41c351c	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/gobs-seventh/restart-verification.json	251d9254300fe8b1fed10d265fcc72c2d814b0ca	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-seventh/verification.json	c85e00a55a8c0526ed79fc61d9d3eb33adb7cb33	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-sixth/SHA256SUMS	d736e585f1457832a452a8aa2599af8e9a082989	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/gobs-sixth/restart-verification.json	578e678b2a9d33263a62607d5bdae890d02b30ff	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-sixth/verification.json	aa86b5181d835d54615477b8748b493d5e9ff7a9	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-sounding/SHA256SUMS	6073bc5397b84a9164483d9178ab00d6533e248c	Frozen fixture or collection seal	RETAIN	0
+docs/visual-witnesses/gobs-sounding/restart-verification.json	119f5681c64a4b3448ce308e9fc0756f96569340	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-sounding/verification.json	44e8f1d0fa6c799cb83a81f4e92cac10fb5d2e4d	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-square-aperture/verification.json	39226481974e0d2f34c9c4be5b2e557757d5528e	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/gobs-waistband/verification.json	11e60bd7bfa63ab26e7c882e523a91ff2b27e7d0	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/here-wedging/verification.json	aa834a0f1fefe922835de3821a4d74cadf3ab9b6	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/janusite-inheritance/verification.json	d34e98d4613c22c8dc3b10292780c14794595156	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/material-ribbon/verification.json	17078e9efd5b12b929bbe91dc0c0c2bc1b8e1071	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/one-cubical-doorway-v13/verification.json	efb45e4b0ae4e849b6c1bd35e894be69632ab063	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/opening-slice-projection-v15/verification.json	e777f7e7234d4d2e210f2078a306fa1082563a9f	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/paired-apertures/appointed-contract.json	ea5331e80324cf61a78c80734bbb153c4484b29d	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/room-from-here-v12/verification.json	b22ca5b4276c2e35633fdbde7b7a0c13517a3f3f	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/room-toy-box-v11/verification.json	898bb6c18f3ec0411b3d04c758be06da952b5dfb	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/same-letter-transformations-v14/verification.json	5e6b958cf49f7e47ab2b622b92cb5f6f95def4b7	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/segmentation-inspection/verification.json	f904ca49909763d8f9d9d986ce049450e9b40e0b	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/snail-gallery-registration/protected-files-sha256.json	cdd18d1eee7e3a78cb9e6f3afc2f5386c9e9d896	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/snail-near-monitor/protected-files-sha256.json	1644fde795fa29aec38e41d2f0ac8a741fb774c8	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/snail-recovered-dimensions/protected-files-sha256.json	cdd18d1eee7e3a78cb9e6f3afc2f5386c9e9d896	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/snail-three-extent-table/protected-files-sha256.json	cdd18d1eee7e3a78cb9e6f3afc2f5386c9e9d896	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/three-four-v9/verification.json	e32c57b018a6cd4d20eecfbbae98e16ff4e4dfcd	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/tuple-excursion-inheritance/verification.json	d94b60f9abcb91448dac929dede736b66d166e96	Published historical witness metadata	RETAIN	0
+docs/visual-witnesses/twenty-sixth-road/verification.json	a454269bf5dd6bd4787d42007f4ef4e437d3875a	Published historical witness metadata	RETAIN	0
+giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md	c67b293d28cc90cc26312a797f4680005351d3a3	Execution, library or protected morphology input	RETAIN	0
+giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md	1c32df20cd2feafdc262dd8e62c370e0a4553f56	Execution, library or protected morphology input	RETAIN	0
+mix.exs	0602d7d1134ed2486264f5e200ae5ddf393cd394	Execution, library or protected morphology input	RETAIN	0
+scripts/build-eleventh-gallery.py	dfbe1f26246b4a3ec928ddd86a14b2cd8c0fa5ef	Exact launch or historical replay recipe	RETAIN	0
+scripts/eighteenth-arrival-private.exs	e68f06d3ccac57560098a50976aac06733a5e8e0	Exact launch or historical replay recipe	RETAIN	1
+scripts/eighteenth-civic-private.exs	6c8cf5e75fefdb0deabcf06212ef5b9d3993ea60	Exact launch or historical replay recipe	RETAIN	1
+scripts/eighteenth-opening-private.exs	e62dde0dbe0b6db99f59e91eb0cd086a2db99a8b	Exact launch or historical replay recipe	RETAIN	1
+scripts/eighteenth-private-witness.exs	a6e32b253c92ccb1cbba1772407186ea96bfc067	Exact launch or historical replay recipe	RETAIN	1
+scripts/eighteenth-responsive-private.exs	1feee700bc13b00fe1db2ca851d563ed2d106134	Exact launch or historical replay recipe	RETAIN	6
+scripts/fifteenth-private-witness.exs	30ed1111ed1d365685530bba36abc0054f274299	Exact launch or historical replay recipe	RETAIN	0
+scripts/fourteenth-private-witness.exs	9ca7eaae3d2390d2d2a175c3e61c445a2a96a0b8	Exact launch or historical replay recipe	RETAIN	0
+scripts/gobs-ribbon-outing-fixture.exs	bc86d412d9560a02462451e5566aaaea48a74f1b	Exact launch or historical replay recipe	RETAIN	12
+scripts/serve-eleventh-historical.py	0db9080b4526a327c5b9ba27902eaec2ede9caa4	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-b-private-witness.exs	6aae5b1d98aa68df49fa604c4ca52ce7a44d7839	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-c-private-witness.exs	19691cd9466b105c5a7a5b6cabddcc902f5a1be7	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-d-capture.exs	9aa967c0e260cc6a21486d3f26498ae246fced74	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-d-private-witness.exs	9c229a829c047b0db27bed90e1170792d8ec0560	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-e-private-witness.exs	014534399accb6fa30654a26cc2abe568a91bb1b	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-f-private-witness.exs	1b8db52eebecc7c34f2a25aa602c4ab063f88c90	Exact launch or historical replay recipe	RETAIN	0
+scripts/seventeenth-private-witness.exs	5fb44d90cfed3a6706a7e0c661138caee5b35c82	Exact launch or historical replay recipe	RETAIN	0
+scripts/sixteenth-private-witness.exs	ad533f9485b687009b9ebba63cb14d9d59e9f22a	Exact launch or historical replay recipe	RETAIN	0
+scripts/standing-appliance.exs	48b9ab8c23689ed78505bdebf9c7ef14e6a95345	Exact launch or historical replay recipe	RETAIN	1
+scripts/thirtieth-at-rest.exs	6cc5e7fd66f8a9d0eff2be8f0d710731b1646ee5	Exact launch or historical replay recipe	RETAIN	0
+test/fixtures/common_material_contract.json	3d05eefb5b2f28e31c980f11802a737b8a2ad8d0	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/floatationing/bill-nine-archive-sha256.txt	79e5dcb34d08e66d3fed6a47a54f326147c38439	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/floatationing/bill-ten-sha256.txt	81cb52ef628f8bb577dae0b955d8c7b1f618bd33	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/floatationing/native-baseline-sha256.txt	c366c6725c3a55809760e700548e0740cc6cd8bc	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/snail_body_contract.json	aad1086ca94339808c223ac717b42e697abb7357	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/snail_emergence_contract.json	e37ea9540e31afc191305034fc5b263cc899317e	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/snail_gallery_contract.json	cae848519a50515b16e673829dbd245de148575d	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/snail_weave_contract.json	2c0b4ac9860935129c6ad15113a3c85a6e671ba7	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/wedging_round_two_contract.json	1f82e588425df338a515526786f72b115fe7e31d	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_assignment_two.json	01dc7fae13cec4299a03174962680c341b95c717	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_calibration_contract.json	12a4bf3829e3282b9b02e3a1db8f5d55155bc70a	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_groundside_contract.json	a0f4475f2c2b0b4807bfd207a981255f1b385b46	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_initial.json	1ccba026666f1c74df3f0f67e3626ad685eae55b	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_inspection_contract.json	9e8267a10ec17e59a189ff3f5a2f3c524bf234c4	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_milestone_one.json	6e79b48fab7a03f4c073e392d27791589805e4fb	Frozen fixture or collection seal	RETAIN	0
+test/fixtures/workshop_projection_contract.json	f699f25f9df002b508c2c815cdc6cd04c9d9a9ef	Frozen fixture or collection seal	RETAIN	0
+test/support/conn_case.ex	d1b712dffccbd7bb77d5b6fabfbbce16edb5e465	Execution, library or protected morphology input	RETAIN	0
+test/test_helper.exs	fcbf13645bfd117de84311d27dff1c0ed5a658a7	Execution, library or protected morphology input	RETAIN	0

@@ -1,0 +1,140 @@
+{
+  "executable": "23fd444285ea6d6d435c3d5c61f90844a8f73564",
+  "I11": {
+    "role": "UP by ONE, inherited Purchase antecedent PRETEND",
+    "start": [
+      3.024307595180467,
+      3.7657264617064428,
+      0.09541817422651544
+    ],
+    "end": [
+      3.024307595180467,
+      4.765726461706443,
+      0.09541817422651544
+    ],
+    "startArea": 0.0017698590165678985,
+    "terminalArea": 0,
+    "signedMargin": 0.6419444202002289,
+    "occupiedSweep": 0.0008599522026647322
+  },
+  "U13": {
+    "held": [
+      3.2143593539448982,
+      4.287858311356761,
+      0.10111397508619824
+    ],
+    "address": "inscription-letter-13"
+  },
+  "I16": {
+    "role": "THROUGH by HALF, optical comparisons",
+    "half": [
+      {
+        "office": "throughHeldU",
+        "start": [
+          3.8,
+          4.873464114721713,
+          0.10750219683607809
+        ],
+        "direction": [
+          -0.7071067811865474,
+          -0.7070647118687069,
+          -0.007713185465338119
+        ],
+        "endpoint": [
+          3.4464466094067263,
+          4.51993175878736,
+          0.10364560410340903
+        ],
+        "endpointB": [
+          6.446446609406726,
+          5.123645604103409,
+          -4.119931758787359
+        ],
+        "returnResidual": 5.095246377785861e-16,
+        "distanceStillToHeldU": 0.32822094432806637,
+        "halfStock": {},
+        "glassContinuing": {
+          "signed": -0.007713185465338119,
+          "parameter": 146.8267814802808,
+          "point": [
+            -100.02221284450192,
+            -98.94257182724262,
+            -1.025
+          ],
+          "uv": [
+            -63.888883027813726,
+            -77.45582448249434
+          ],
+          "margin": -77.45582448249434,
+          "inside": false,
+          "forward": true
+        }
+      },
+      {
+        "office": "aimAtGlassCenter",
+        "start": [
+          3.8,
+          4.873464114721713,
+          0.10750219683607809
+        ],
+        "direction": [
+          -0.2821279658323306,
+          -0.8722917490571293,
+          -0.39938817636751045
+        ],
+        "endpoint": [
+          3.6589360170838345,
+          4.437318240193148,
+          -0.09219189134767714
+        ],
+        "endpointB": [
+          6.6589360170838345,
+          4.927808108652322,
+          -4.037318240193148
+        ],
+        "returnResidual": 0,
+        "distanceStillToHeldU": 0.5073005398511622,
+        "halfStock": {},
+        "glassContinuing": {
+          "signed": -0.39938817636751045,
+          "parameter": 2.835592698653072,
+          "point": [
+            3,
+            2.4,
+            -1.025
+          ],
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "margin": 0.5,
+          "inside": true,
+          "forward": true
+        }
+      }
+    ],
+    "separateOccupiedUpControl": {
+      "startArea": 0.0014873435016158343,
+      "terminalArea": 0.0010936864444439642,
+      "signedMargin": -0.0857856571898239
+    }
+  },
+  "terminus": {
+    "a": [
+      3,
+      8.4,
+      -3
+    ],
+    "b": [
+      6,
+      2.0199999999999996,
+      -8
+    ],
+    "returnResidual": 0,
+    "currentBarDistance": 7.569015788066506,
+    "guard": "Recover the same finite Bar contact and elected A/B face before drawing TOWARD HERE.",
+    "prior": null,
+    "nativeAdmission": "Inspect this revision's ceiling, complete its Gallery exit and return for entry.",
+    "exactReturn": true
+  }
+}

@@ -1,0 +1,30 @@
+change	path	sealed_d6_blob	integrated_c509_blob	review_office
+A	assets/css/at_rest.css	-	bee7501d8052fa3d3038eb22236748f19d1716bf	Profile, build or presentation integration
+A	assets/js/at-rest-aperture.js	-	9d9f430da4d9102edde9cfc57191617cc0bd2a29	Runtime consumer, source, presentation or sensory service
+A	assets/js/at-rest-inscriptioning.js	-	52e7f941e1bb04c0450dd8b05e5efd7657466365	Runtime consumer, source, presentation or sensory service
+A	assets/js/at-rest-manifold-coupon.js	-	8de61c11eef4343ea5520d70423f29d91e4e6162	Runtime consumer, source, presentation or sensory service
+A	assets/js/at-rest-sounding.js	-	7d26fb2523a4a0a253aa5379fc9422eb292a4597	Runtime consumer, source, presentation or sensory service
+A	assets/manifold-service/package-lock.json	-	32f493dcad5e563236f0630d45f236635562826a	Manifold dependency or solid/slice service
+A	assets/manifold-service/package.json	-	ea66daecbed13b2384b2d48704439f51388a5fed	Manifold dependency or solid/slice service
+A	assets/manifold-service/read-axle-section.js	-	557cf9998dfe3699bd7221f1073638ef09979051	Manifold dependency or solid/slice service
+A	lib/public_situation_machine_turn_zero/architecture/at_rest_arrangement.ex	-	ee390ce03d1c772a83d12c25d8292b3bbde2b361	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero/architecture/at_rest_axle_section.ex	-	d44298884b17b0362a2121df87691f2d9d442b97	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex	-	c27f75cc958b442602d8793967fe219e858b97dd	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex	-	0ff54aa6d6f89bbbc43b4a1013920131b6873af7	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex	-	1fd5653d9e64cd04c4291143771a74c6943ee59c	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero_web/components/at_rest_css.ex	-	6aef4649d74a0cb9505347eaa3450f8212be1b50	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex	-	71a90f6adcd9d4024ba75e6e804bebac920e3ff5	Runtime consumer, source, presentation or sensory service
+A	lib/public_situation_machine_turn_zero_web/live/at_rest_live.html.heex	-	f6eaaf538a252802172c81044a197032b04ae875	Runtime consumer, source, presentation or sensory service
+A	priv/repo/migrations/20261209000000_create_at_rest_arrangements.exs	-	908038b368a9f4e4b0283f06422d0f17804ca227	Durable presentation preference schema
+A	scripts/thirtieth-at-rest.exs	-	6cc5e7fd66f8a9d0eff2be8f0d710731b1646ee5	Runtime consumer, source, presentation or sensory service
+A	test/browser/thirtieth_at_rest.mjs	-	df35c0d6b3810712ec3c9fcfd9313029e76f415f	Connected consumer witness
+A	test/browser/thirtieth_co_hostmenting.mjs	-	7d6ca93b4f37de668b0af237135e7007c0c851cf	Connected consumer witness
+A	test/browser/thirtieth_inscriptioning.mjs	-	44c923bc6152c8589c39d78841bbf00033355ac3	Connected consumer witness
+A	test/browser/thirtieth_table_gauge.mjs	-	d26b2ca124d1d7cd9fcc7e33f1eeaba0a5918f1d	Connected consumer witness
+A	test/public_situation_machine_turn_zero/architecture/at_rest_scene_test.exs	-	18b6e9583171b803595fbf45f83a5f4761040b8d	Connected consumer witness
+M	.gitignore	225e297854e22cac6628bc2e780f766b0b4514d0	db141918c3061d5f339579c7f9acab0ed8f2f275	Profile, build or presentation integration
+M	config/config.exs	e24b81b17c5b761f9b23770305812711b67f83dd	eba36c612b4c4d2e4c278fbec444947af592d6d2	Profile, build or presentation integration
+M	lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex	3dfe1b063f27d72bb4df4c1839c6f3077c678b78	7025c4471e2a00694a263e7ee6e4b2089c26eff7	Runtime consumer, source, presentation or sensory service
+M	lib/public_situation_machine_turn_zero_web/endpoint.ex	549e87b7b0db513f07c0cadb37d813494ea02eb5	a5168163b6306d843d34b8384b5e8bdc7d3ff89a	Runtime consumer, source, presentation or sensory service
+M	lib/public_situation_machine_turn_zero_web/router.ex	41be9500137d365c11a0c487efa4d8c7d9845c59	f8894822c486c4cf57e2463f3327721cf3e16ea5	Runtime consumer, source, presentation or sensory service
+M	mix.exs	417f2c1efa0c279666efd0e104dd33ddf69ca4b8	0602d7d1134ed2486264f5e200ae5ddf393cd394	Profile, build or presentation integration

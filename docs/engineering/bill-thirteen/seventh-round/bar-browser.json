@@ -1,0 +1,61 @@
+{
+  "build": "c4d15c5e528ae13aa258f1a447caeb2fb0679df6",
+  "viewports": [
+    {
+      "width": 1180,
+      "height": 920,
+      "bounds": {
+        "width": 1104,
+        "height": 1104,
+        "available": 1104
+      },
+      "source": {
+        "fold": "continuing-relationings.json#/pivot/upper/step",
+        "seam": "twentieth-c-relationings.json#/seam/halfSections",
+        "sections": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings"
+      },
+      "stationLimit": 5,
+      "foldA": 45,
+      "oppositeFoldA": -45,
+      "foldB": -45,
+      "held": {
+        "out": -1,
+        "up": 1.0999999999999999
+      },
+      "developed": 1.8250540527221228,
+      "wide": 517.2936096191406,
+      "narrow": 287.66693115234375,
+      "turn": 1,
+      "priorRoadPreserved": true,
+      "referenceRecovered": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "bounds": {
+        "width": 374,
+        "height": 374,
+        "available": 374
+      },
+      "source": {
+        "fold": "continuing-relationings.json#/pivot/upper/step",
+        "seam": "twentieth-c-relationings.json#/seam/halfSections",
+        "sections": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings"
+      },
+      "stationLimit": 5,
+      "foldA": 45,
+      "oppositeFoldA": -45,
+      "foldB": -45,
+      "held": {
+        "out": -1,
+        "up": 1.0999999999999999
+      },
+      "developed": 1.8250540527221228,
+      "wide": 175.24259185791016,
+      "narrow": 97.45236206054688,
+      "turn": 1,
+      "priorRoadPreserved": true,
+      "referenceRecovered": true
+    }
+  ]
+}

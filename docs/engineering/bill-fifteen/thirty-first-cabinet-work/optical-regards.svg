@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="525" viewBox="0 0 1100 525" role="img" aria-labelledby="title desc">
+<title id="title">Cabinet Work · optical passages and reciprocal FIVE</title>
+<desc id="desc">Signed projections compare independent Eye and Light to the elected Pocketing and the separate FIVE and Gauge orientations.</desc>
+<style>
+text{font-family:system-ui,sans-serif;fill:#26364a;font-size:12px}.title{font-size:25px;font-weight:650}.panel{font-size:16px;font-weight:650}
+.label{font-size:12px;font-weight:620;paint-order:stroke;stroke:#fff;stroke-width:3px}
+</style>
+<defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0 L10 5 L0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="1100" height="525" fill="#eff3f7"/>
+<text x="26" y="37" class="title">Cabinet Work · directed optics and reciprocal FIVE</text>
+<text x="26" y="61">Exact native comparison · 213dce21 · one extent per grid interval</text>
+<rect x="25" y="82" width="510" height="396" rx="12" fill="white" stroke="#cbd7e6"/>
+<text x="42.0" y="111.0" class="panel">Elected optical comparison · World A</text>
+<text x="42.0" y="134.0" class="">Right +Z, up +Y · projection across X</text>
+<path d="M110.0 445 V173" stroke="#e0e8f0"/>
+<text x="105.0" y="463.0" class="">-4</text>
+<path d="M178.0 445 V173" stroke="#e0e8f0"/>
+<text x="173.0" y="463.0" class="">-3</text>
+<path d="M246.0 445 V173" stroke="#e0e8f0"/>
+<text x="241.0" y="463.0" class="">-2</text>
+<path d="M314.0 445 V173" stroke="#e0e8f0"/>
+<text x="309.0" y="463.0" class="">-1</text>
+<path d="M382.0 445 V173" stroke="#e0e8f0"/>
+<text x="377.0" y="463.0" class="">0</text>
+<path d="M450.0 445 V173" stroke="#e0e8f0"/>
+<text x="445.0" y="463.0" class="">1</text>
+<path d="M110.0 445 H450.0" stroke="#e0e8f0"/>
+<text x="89.0" y="449.0" class="">0</text>
+<path d="M110.0 377 H450.0" stroke="#e0e8f0"/>
+<text x="89.0" y="381.0" class="">1</text>
+<path d="M110.0 309 H450.0" stroke="#e0e8f0"/>
+<text x="89.0" y="313.0" class="">2</text>
+<path d="M110.0 241 H450.0" stroke="#e0e8f0"/>
+<text x="89.0" y="245.0" class="">3</text>
+<path d="M110.0 173 H450.0" stroke="#e0e8f0"/>
+<text x="89.0" y="177.0" class="">4</text>
+<path d="M178.00 334.16 L242.59 334.16" stroke="#205b9a" stroke-width="2.5" marker-end="url(#end)"/>
+<path d="M314.00 198.16 L242.59 334.16" stroke="#9a6115" stroke-width="2.5" marker-end="url(#end)"/>
+<path d="M242.59 334.16 L314.00 334.16" stroke="#205b9a" stroke-width="2.5" marker-end="url(#end)" stroke-dasharray="5 4"/>
+<circle cx="178.00" cy="334.16" r="4" fill="#205b9a" stroke="white"/>
+<text x="158.0" y="358.2" class="label">Seated Eye</text>
+<circle cx="314.00" cy="198.16" r="4" fill="#9a6115" stroke="white"/>
+<text x="322.0" y="190.2" class="label">Projectioning Light</text>
+<circle cx="242.59" cy="334.16" r="4" fill="#157062" stroke="white"/>
+<text x="222.6" y="315.2" class="label">First Pocketing</text>
+<circle cx="314.00" cy="334.16" r="4" fill="#205b9a" stroke="white"/>
+<text x="278.0" y="361.2" class="label">Monitor extension</text>
+<rect x="565" y="82" width="510" height="396" rx="12" fill="white" stroke="#cbd7e6"/>
+<text x="582.0" y="111.0" class="panel">R59 and the retained Gauge · World A</text>
+<text x="582.0" y="134.0" class="">Right +X, up +Z · elevation omitted</text>
+<path d="M622.0 445 V181" stroke="#e0e8f0"/>
+<text x="617.0" y="463.0" class="">2</text>
+<path d="M688.0 445 V181" stroke="#e0e8f0"/>
+<text x="683.0" y="463.0" class="">3</text>
+<path d="M754.0 445 V181" stroke="#e0e8f0"/>
+<text x="749.0" y="463.0" class="">4</text>
+<path d="M820.0 445 V181" stroke="#e0e8f0"/>
+<text x="815.0" y="463.0" class="">5</text>
+<path d="M886.0 445 V181" stroke="#e0e8f0"/>
+<text x="881.0" y="463.0" class="">6</text>
+<path d="M952.0 445 V181" stroke="#e0e8f0"/>
+<text x="947.0" y="463.0" class="">7</text>
+<path d="M1018.0 445 V181" stroke="#e0e8f0"/>
+<text x="1013.0" y="463.0" class="">8</text>
+<path d="M622.0 445 H1018.0" stroke="#e0e8f0"/>
+<text x="601.0" y="449.0" class="">-4</text>
+<path d="M622.0 379 H1018.0" stroke="#e0e8f0"/>
+<text x="601.0" y="383.0" class="">-3</text>
+<path d="M622.0 313 H1018.0" stroke="#e0e8f0"/>
+<text x="601.0" y="317.0" class="">-2</text>
+<path d="M622.0 247 H1018.0" stroke="#e0e8f0"/>
+<text x="601.0" y="251.0" class="">-1</text>
+<path d="M622.0 181 H1018.0" stroke="#e0e8f0"/>
+<text x="601.0" y="185.0" class="">0</text>
+<rect x="664.9" y="401.44" width="46.200000000000045" height="3.9599999999999795" fill="#a34554" fill-opacity=".32" stroke="#a34554"/>
+<path d="M688.00 379.00 L886.00 313.00" stroke="#205b9a" stroke-width="2.5" marker-end="url(#end)"/>
+<path d="M972.18 284.27 L943.45 293.85" stroke="#157062" stroke-width="2.5" marker-end="url(#end)"/>
+<path d="M943.45 293.85 L886.00 313.00" stroke="#157062" stroke-width="2.5" marker-end="url(#end)"/>
+<path d="M702.52 411.34 L688.00 379.00" stroke="#a34554" stroke-width="2.5" marker-end="url(#end)"/>
+<circle cx="688.00" cy="379.00" r="4" fill="#205b9a" stroke="white"/>
+<text x="648.0" y="369.0" class="label">TWO · Eye</text>
+<circle cx="886.00" cy="313.00" r="4" fill="#157062" stroke="white"/>
+<text x="840.0" y="335.0" class="label">THREE · Table</text>
+<circle cx="943.45" cy="293.85" r="4" fill="#157062" stroke="white"/>
+<text x="935.5" y="280.8" class="label">FOUR</text>
+<circle cx="972.18" cy="284.27" r="4" fill="#157062" stroke="white"/>
+<text x="980.2" y="289.3" class="label">FIVE</text>
+<circle cx="699.85" cy="405.40" r="4" fill="#a34554" stroke="white"/>
+<text x="708.9" y="422.4" class="label">Gauge enters Seat back</text>
+<text x="26.0" y="506.0" class="">These are source comparisons. Fitted COB optics, seated reciprocal receiver and Nodding Rail remain open.</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 994 933" width="994" height="933" role="img" aria-labelledby="title description">
+<title id="title">Mixing Region, Tail PINNING and Valve sections</title>
+<desc id="description">The seated Eye to the finite axle fails at the Pan. The nearest SIX point clears the Axle. The archived Valve ring passes only in the detached relief.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#172e46}.heading{font-weight:700;font-size:17px}.caption{font-size:12px}</style>
+<rect width="994" height="933" fill="#f1f6fa"/>
+<text x="17" y="35" font-size="24" font-weight="700">Mixing Region and the Tail PINNING inquiry</text>
+<text x="18" y="56" fill="#172e46" class="caption">Measured source sections · exact executable a230c5f</text>
+<rect x="14" y="74" width="476" height="267" rx="9" fill="white" stroke="#b4c6d6"/>
+  <text x="30" y="101" class="heading">A · Seated Regard in YZ</text>
+  <text x="30" y="121" fill="#172e46" class="caption">World A · X=3 · Y up, +Z OUT to the right</text>
+<rect x="100" y="278" width="308" height="12" fill="#384e68" fill-opacity=".24" stroke="#384e68"/>
+<rect x="227.6" y="310" width="52.8" height="14" fill="#a05019" fill-opacity=".24" stroke="#a05019"/>
+<polyline points="254,172 280.4,310" fill="none" stroke="#b02c33" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="435.294,296.31 394.486,298.283 353.515,299.344 312.478,299.49 271.476,298.72 254,298" fill="none" stroke="#087565" stroke-width="3" stroke-dasharray=""/>
+<circle cx="254" cy="172" r="3.8" fill="#046189" stroke="white"/>
+<circle cx="274.278" cy="278" r="3.8" fill="#b02c33" stroke="white"/>
+<circle cx="254" cy="298" r="3.8" fill="#087565" stroke="white"/>
+<text x="118" y="160" fill="#172e46" class="caption">Seated Eye</text>
+<text x="313" y="278" fill="#087565" class="caption">SIX trace</text>
+<text x="318" y="227" fill="#b02c33" class="caption">Intact Pan · first obstruction</text>
+<text x="270" y="319" fill="#a05019" class="caption">Square Axle stock</text>
+<rect x="504" y="74" width="476" height="267" rx="9" fill="white" stroke="#b4c6d6"/>
+  <text x="520" y="101" class="heading">B · Transverse center section in XY</text>
+  <text x="520" y="121" fill="#172e46" class="caption">World A · Z=−3 · Y up, +X to the right</text>
+<rect x="556" y="278" width="308" height="12" fill="#384e68" fill-opacity=".24" stroke="#384e68"/>
+<rect x="683.6" y="310" width="52.8" height="14" fill="#a05019" fill-opacity=".24" stroke="#a05019"/>
+<polyline points="710,172 710,310" fill="none" stroke="#b02c33" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="789.2,314 789.2,260 789.2,204" fill="none" stroke="#046189" stroke-width="2.7" stroke-dasharray=""/>
+<circle cx="789.2" cy="290" r="3.8" fill="#b02c33" stroke="white"/>
+<circle cx="789.2" cy="260" r="3.8" fill="#046189" stroke="white"/>
+<circle cx="710" cy="298" r="3.8" fill="#087565" stroke="white"/>
+<text x="723" y="186" fill="#046189" class="caption">Valve path on projected Z=−3.02</text>
+<text x="741" y="249" fill="#b02c33" class="caption">Station 24</text>
+<text x="565" y="289" fill="#172e46" class="caption">Pan</text>
+<text x="572" y="313" fill="#172e46" class="caption">Axle</text>
+<rect x="14" y="351" width="476" height="267" rx="9" fill="white" stroke="#b4c6d6"/>
+  <text x="30" y="378" class="heading">C · Axle edge and Mixing detail</text>
+  <text x="30" y="398" fill="#172e46" class="caption">World A · X=3 · in B the same UP is −Z and OUT is +Y</text>
+<rect x="133.04" y="589.75" width="158.4" height="29.25" fill="#a05019" fill-opacity=".24" stroke="#a05019"/>
+<polyline points="126.44,492.25 445.88,492.25" fill="none" stroke="#384e68" stroke-width="2.5" stroke-dasharray=""/>
+<polyline points="387.675,538.512 264.667,534.759 212.24,531.25" fill="none" stroke="#087565" stroke-width="3" stroke-dasharray=""/>
+<polyline points="294.464,535.668 291.44,589.75" fill="none" stroke="#b02c33" stroke-width="1.7" stroke-dasharray="4 3"/>
+<polyline points="212.24,531.25 436.64,531.25" fill="none" stroke="#046189" stroke-width="1.5" stroke-dasharray="6 3"/>
+<circle cx="294.464" cy="535.668" r="3.8" fill="#087565" stroke="white"/>
+<circle cx="291.44" cy="589.75" r="3.8" fill="#a05019" stroke="white"/>
+<text x="116" y="482" fill="#172e46" class="caption">Native Pan underside · Y=1.04</text>
+<text x="205" y="523" fill="#046189" class="caption">Seat ONE → HALF</text>
+<text x="307" y="554" fill="#b02c33" class="caption">.055515732 diagonal</text>
+<text x="84" y="600" fill="#a05019" class="caption">Axle top · Y=.94</text>
+<rect x="504" y="351" width="476" height="267" rx="9" fill="white" stroke="#b4c6d6"/>
+  <text x="520" y="378" class="heading">D · Finite Valve section at Station 24</text>
+  <text x="520" y="398" fill="#172e46" class="caption">World A · XZ at Y=1.04 · detached relief and fitted-section trial</text>
+<rect x="600.2" y="472.85" width="282" height="139.5" fill="#384e68" fill-opacity=".24" stroke="#384e68"/>
+<rect x="664.887" y="528.099" width="152.626" height="29.001" fill="#046189" fill-opacity=".24" stroke="#046189"/>
+<rect x="684.8" y="537.95" width="112.8" height="9.3" fill="#087565" fill-opacity=".24" stroke="#087565"/>
+<polyline points="724.626,537.95 837.426,537.95 837.426,547.25 724.626,547.25 724.626,537.95" fill="none" stroke="#b02c33" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="607" y="454" fill="#172e46" class="caption">Detached .30 × .30 relief</text>
+<text x="752" y="508" fill="#087565" class="caption">.12 × .02 profile</text>
+<text x="754" y="568" fill="#b02c33" class="caption">Offset control</text>
+<rect x="14" y="629" width="476" height="267" rx="9" fill="white" stroke="#b4c6d6"/>
+  <text x="30" y="656" class="heading">E · Reciprocal Regard in B YZ</text>
+  <text x="30" y="676" fill="#172e46" class="caption">World B · X=6 · −Z UP, +Y OUT to the right</text>
+<rect x="100" y="832" width="308" height="12" fill="#384e68" fill-opacity=".24" stroke="#384e68"/>
+<rect x="227.6" y="864" width="52.8" height="14" fill="#a05019" fill-opacity=".24" stroke="#a05019"/>
+<polyline points="280.4,864 254,726" fill="none" stroke="#b02c33" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="254,852 271.476,852.72 312.478,853.49 353.515,853.344 394.486,852.283 435.294,850.31" fill="none" stroke="#087565" stroke-width="3" stroke-dasharray=""/>
+<circle cx="254" cy="726" r="3.8" fill="#046189" stroke="white"/>
+<circle cx="274.278" cy="832" r="3.8" fill="#b02c33" stroke="white"/>
+<circle cx="254" cy="852" r="3.8" fill="#087565" stroke="white"/>
+<text x="115" y="722" fill="#172e46" class="caption">Same seated Eye in B</text>
+<text x="313" y="829" fill="#087565" class="caption">SIX · reciprocal reading</text>
+<text x="316" y="796" fill="#b02c33" class="caption">Occupied Pan persists</text>
+<text x="270" y="870" fill="#a05019" class="caption">Same Axle</text>
+<rect x="504" y="629" width="476" height="267" rx="9" fill="white" stroke="#b4c6d6"/>
+  <text x="520" y="656" class="heading">F · Reciprocal transverse section</text>
+  <text x="520" y="676" fill="#172e46" class="caption">World B · Y=2.02 · −Z UP, +X to the right</text>
+<rect x="556" y="832" width="308" height="12" fill="#384e68" fill-opacity=".24" stroke="#384e68"/>
+<rect x="683.6" y="864" width="52.8" height="14" fill="#a05019" fill-opacity=".24" stroke="#a05019"/>
+<polyline points="710,864 710,726" fill="none" stroke="#b02c33" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="789.2,758 789.2,814 789.2,868" fill="none" stroke="#046189" stroke-width="2.7" stroke-dasharray=""/>
+<circle cx="789.2" cy="832" r="3.8" fill="#b02c33" stroke="white"/>
+<circle cx="789.2" cy="814" r="3.8" fill="#046189" stroke="white"/>
+<circle cx="710" cy="852" r="3.8" fill="#087565" stroke="white"/>
+<text x="735" y="766" fill="#046189" class="caption">Valve reverse on projected Y=2</text>
+<text x="724" y="835" fill="#b02c33" class="caption">First hit at Pan top</text>
+<text x="17" y="919" fill="#172e46" class="caption">The paired Regardings preserve the same points, stock and proper orientation through A/B.</text>
+</svg>

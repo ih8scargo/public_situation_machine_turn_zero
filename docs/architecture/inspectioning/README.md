@@ -1,5 +1,105 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Fifteenth · First recursive RE-STEPPING framing](../../engineering/bill-fifteen/thirty-second-compose-menting/first-recursive-framing/README.md) files the independently verified tranches, the current entrance and custody dependency, the signed framing and Lanterning evidence and the succeeding proposal.
+
+[Bill Green the Fifteenth · Thirty-Second Registered Projectioning and Cabinet Work](../../engineering/bill-fifteen/thirty-second-compose-menting/registered-projectioning/README.md) files the Glass datum, lawful Projectioning, signed Recursioning, source recovery of the Knotting Rail, and the succeeding proposal for Human issuance.
+
+[Bill Green the Fourteenth · Concluding Engineering for EARLINE](../../engineering/bill-fourteen/concluding/README.md) files the native geometric witness, ordinary affordment inventory and commissioned succession.
+
+[Bill Green the Fourteenth · Re-commissioning FROM WITHIN](../../engineering/bill-fourteen/recommissioned/README.md) files the generated SIX-platform comparison, owner-file Return and bounded next Commissioning.
+
+[Bill Green the Fourteenth · Continuing Inspectioning](../../engineering/bill-fourteen/continuing/README.md) records first seated-section verification, the open axial Relationing and the next fitted witness.
+
+[Bill Green the Fourteenth · inaugural Inspectioning](../../engineering/bill-fourteen/inaugural/README.md) registers the equalized Table, the paired Seat WEDGING Out-Readings, and the first bounded fitted witness for Human review.
+
+[Full PITTONING and Common Registrationing Inspectioning](../../engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md) files the signed seated plan, elevation and sections, the exact native witnesses and the bounded proposal for review.
+
+[Independent Geometrical Closure Inspectioning](../../engineering/bill-thirteen/twenty-eighth/geometrical-closure/README.md) qualifies the exact corrective checkpoint and furnishes the continuing closure register and bounded first course.
+
+[Independent regional checkpoint Inspectioning](../../engineering/bill-thirteen/twenty-eighth/regional-checkpoint/README.md) qualifies reciprocal SEVENTH and reproduces an open consequential regional custody gate.
+
+[Harbor and interpretation of Traversaling](../../engineering/bill-thirteen/twenty-eighth/harbor-traversaling/README.md) consolidates the Swept TAMPING, authored SEVENTH, native Road terminal, prospective Netting and evaluated encounter evidence.
+
+[Regarding sweep and reciprocal SEVENTH](../../engineering/bill-thirteen/twenty-eighth/regarding-sweep/README.md) files six native samples, the regional interpolation defect and the exact same-revision geometry return.
+
+[ZEROETH Bearing and the prospective YT Axle](../../engineering/bill-thirteen/twenty-eighth/zeroeth-bearing/README.md) tests two elected Pocketings, a first-revision signed Road change and the local +.15 span. Five Engineering plates accompany the proposed native integration.
+
+[Operative SEVENTH · continuing Twenty-Eighth](../../engineering/bill-thirteen/twenty-eighth/operative-seventh/README.md) furnishes the exact first-character witness, seated Two Arrows reference and five plates for conjoint review.
+
+[Concluding Twenty-Eighth Engineering reconciliation](../../engineering/bill-thirteen/twenty-eighth/concluding/README.md) furnishes the single source-pinned handoff, independent dispositions and [five cylindrical review plates](../../engineering/bill-thirteen/twenty-eighth/concluding/plates.html).
+
+[Reservationing, the Observationing Harbor and Fashioning OVER ACROSS](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/README.md) recovers Confirmationing, surveyed Harbor and historical Net, reciprocal Table relations and the native Mouth/Gauge offices. [Six review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/reservationing-harbor/plates.html).
+
+[Center-to-Corner PINNING · Directed Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/README.md) records the reciprocal corner comparison, distinct next Pocketing and return, angular material address inquiry and directed Horn controls with [five review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/center-to-corner/plates.html).
+
+[Stringing, Chaining, RE-SOUNDING and THREE THROUGH THREE](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/README.md) traces material and source geometry through current consumers and furnishes [Plates A–H](../../engineering/bill-thirteen/twenty-eighth/inhabitation/stringing/plates.html).
+
+[Taking Hold of the Seat · Conjoint Resolutioning](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/README.md) reads native FIFTH, finite Handle refusal, Mixing and two Prepositionings through the continuing Twenty-Eighth, with [seven review plates](../../engineering/bill-thirteen/twenty-eighth/inhabitation/conjoint/plates.html).
+
+[THERE–HERE, Chair and embodied RE-PINNING](../../engineering/bill-thirteen/twenty-eighth/inhabitation/engaging/README.md) pins the ordinary image, native guards and historical condition contract separately.
+
+[Human Inhabitationing · appliance crosswalk](../../engineering/bill-thirteen/twenty-eighth/inhabitation/inspectioning.md) compares exact Gobs and the centered ordinary course with current desktop and portrait evidence.
+
+[Independent Originating Human and Theatre Inspectioning](../../engineering/bill-thirteen/twenty-eighth/originating-standing/inspectioning.md) reads exact Gobs and tests the amended Twenty-Eighth Appointmentings.
+
+[Independent Twenty-Eighth Toybox Inspectioning](../../engineering/bill-thirteen/twenty-eighth/inspectioning.md) verifies completed Two Arrows, recovers the inherited affordmentings and bounds the proposed constructioning.
+
+[Supplemental Twenty-Seventh Inspectioning · Two Arrows Every TURN](../../engineering/bill-thirteen/re-standing/two-arrows/inspectioning.md) verifies the completed RE-STANDING source and measures its ZERO-extent and explicit Tail comparator.
+
+[Independent 27th RE-STANDING Inspectioning](../../engineering/bill-thirteen/re-standing/inspectioning.md) reconciles exact hosted and local verification, source geometry and computational workload FOR the bounded succeeding course.
+
+[Illuminationing Embroiderizing 27th Round](../../engineering/bill-thirteen/illuminationing-embroiderizing/README.md) furnishes the inspected Sounding antecedent, native directed order and whole-Diorama commissioning FOR Human issuance.
+
+[Independent Seventh Inspectioning for Sounding and Fashioning](../../engineering/bill-thirteen/sounding/inspectioning.md) verifies two computational TURNS and exact Return, with a bounded source-addressed Tone.js and Paper.js Commissioning.
+
+[Final pre-issuance AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) compares exact Sixth and installed Fifth readbacks with the 512-address native census.
+
+[Seventh Supplemental Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) verifies the ordinary Transverse Bar on the exact Sixth checkpoint and recovers seated, Valve and Table antecedents for the same Commissioning.
+
+[Independent Sixth Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) verifies the native reference and authenticated restart, with the [Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md) directed toward two successive qualified TURNS.
+
+[Independent Fifth Inspectioning](../../engineering/bill-thirteen/sixth-round/inspectioning.md) reconciles the actual Crossing objections and the held Table, SEVEN Gauge, Groundward Steering and scoped OUTING controls. The [finite closure ledger](../../engineering/bill-thirteen/sixth-round/ledger.md) and [Sixth Commissioning](../../engineering/bill-thirteen/sixth-round/README.md) carry the finite route FOR Human issuance.
+
+[Independent Fourth Inspectioning](../../engineering/bill-thirteen/fifth-round/inspectioning.md) and the [re-furnished Fifth bounded corrective round](../../engineering/bill-thirteen/fifth-round/README.md) carry signed orientation, fitmenting, reciprocal UPSTANDING Regarding and Groundward Relationing evidence.
+
+[Proposed Fourth bounded corrective building round](../../engineering/bill-thirteen/fourth-round/README.md) furnishes the registered material witness, all eight Door elections and the appointed OUTING AMONG WITH Projectioning.
+
+[Independent Inspectioning of Gobs’ third corrective checkpoint](../../engineering/bill-thirteen/gobs-third-checkpoint.md) compares the rebuilt inaugural course with the frozen poses and their remaining qualifications.
+
+[Bill Green the Thirteenth · Computational Anatomy](../../engineering/bill-thirteen/README.md) records the four independently verified Engineering Inspectionings and their outstanding qualifications.
+
+[Twentieth C](../constitutional-invariants/round-twenty-c.md) composes originating HERE HERE, embodied Interpolationing, invariant Slate and the signed Tongue at the Threshold through the operative Cards.
+
+[Continuing Twentieth B](../constitutional-invariants/round-twenty-b-continuing.md) carries the appointed 25° Regarding, one body, sacral datum, WEDGING purchase and particular joint accounting through the active Cards.
+
+[Twentieth Cards and Build Eleven Human Furnishing](../constitutional-invariants/round-twenty.md) keeps the lived aperture, Card inheritance, event records and open acceptance dispositions together.
+
+[Nineteenth Registrationing and continuing Appliance acceptance](../constitutional-invariants/round-nineteen.md) carries the universal Pointing-able Thing law, the two originating Landingings and the inherited Human Using gates.
+
+[Eighteenth inaugural Theatre](../constitutional-invariants/round-eighteen.md) provides the continuing read-only private entrance, Groundward filing, source custody and actual browser witness.
+
+[Seventeenth F](../constitutional-invariants/round-seventeen-f.md) registers the particular Resolutioning boundary and restores the inherited Regarding inside the same ribbon Atlas.
+
+[Seventeenth E](../constitutional-invariants/round-seventeen-e.md) · private conjoint RAIL LINE ribbon Atlas, nine plate families and the morphology readback.
+
+[Seventeenth D Inspectioning](../constitutional-invariants/round-seventeen-d.md) furnishes the shared frozen TURN, eight plate families and the particular HERE Square folding investigation.
+
+[Seventeenth C](../constitutional-invariants/round-seventeen-c.md) appoints the intentional offsets, investigates particular material THROUGHING and furnishes seven conjoint plates and the corrected ordinary Gallery.
+
+[Seventeenth B Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen-b.md) furnishes the common AT REST survey and the existing reciprocal Phoenix Regardings.
+
+[Seventeenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-seventeen.md) furnishes the particular WEDGING, source-bound Holding and pinned Wall through the ordinary private Machine.
+
+[Sixteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-sixteen.md) furnishes the conjoint opening, signed walking comparison and actual Observationing through the ordinary Machine.
+
+[Thirteenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-thirteen.md) brings actual bounded local computation through the private Phoenix Machine. [Ordinary Human Using and refusal witnesses](../constitutional-invariants/round-thirteen-verification.md)
+
+[Twelfth Constitutional COMPOSEMENTING](../constitutional-invariants/round-twelve.md) continues the ordinary Phoenix Machine with directional A-to-B material and the signed COB passage. [Human Using and Engineering flares](../constitutional-invariants/round-twelve-verification.md)
+
+[Eleventh Constitutional COMPOSEMENTING](../constitutional-invariants/round-eleven.md) is the current STAGING, same-aperture historical/current comparison and actual protected Human Using gate.
+
+[Tenth Constitutional COMPOSEMENTING](../constitutional-invariants/round-ten.md) is the current private Human entrance, continuing AT REST Storybooking and Engineering Gallery. [Start and verify](../constitutional-invariants/round-ten-verification.md)
+
 This index retains the **27 November 2026** development standing and subsequent isolated Inspectionings at their named checkpoints. The earlier executable Diorama was furnished at isolated checkpoint `12a501aa75978992882826bef7c1510ca105e9c5` and incorporated into `development`. The original checkpoint and private archive packages retain source custody.
 
 | Record | Use |
@@ -72,3 +172,17 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 The Constitutioning Human accepted the [Constitutional Invariant Register](../constitutional-invariants/README.md) as the governing architectural correspondence. Subsequent rounds inherit originating-relationings/2 and declare their scope through the [executable Constructioning gate](../constitutional-invariants/gate.md). Existing domain authorities, fitments, historical comparisons and Human Using refusals retain their recorded scope. General appliance Constructioning and Gobbs remain HELD.
 
 [Third corrective round · governing Operationings and ordinary Regarding](../constitutional-invariants/round-three.md)
+
+[Fourth corrective Engineering COMPOSEMENTING · ordinary Coming Aboard](../constitutional-invariants/round-four.md)
+
+[Fifth Constitutional COMPOSEMENTING · continuing ordinary Diorama and PRETEND assembly](../constitutional-invariants/round-five.md)
+
+[Sixth Constitutional COMPOSEMENTING · retained ROOMING, TWO/FIVE and disposable Return](../constitutional-invariants/round-six.md)
+
+[Seventh Constitutional COMPOSEMENTING · embodied Standing and the Machine through EIGHTH](../constitutional-invariants/round-seven.md)
+
+[Eighth constitutional Observationary Netting and continuing Fieldside Standing](../constitutional-invariants/round-eight.md)
+
+[Ninth Constitutional COMPOSEMENTING · conjoint Standing and indexed measured TERM](../constitutional-invariants/round-nine.md)
+
+[Thirty-Second · Operationing through the first recursive framing](../../engineering/bill-fifteen/thirty-second-compose-menting/operative-relations/README.md) carries Gobs's exact two-commit recursive return, independent Verification, native Table HALF/common-incidence/orientation replay, and one proposed connected Constructioning through NINTH.

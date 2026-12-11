@@ -1,0 +1,76 @@
+{
+  "build": "f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab",
+  "browser": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exact_return": true,
+      "groundward": {
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true,
+        "namedReturn": {
+          "exactStanding": true,
+          "savedDraft": true,
+          "wrongCredential": true,
+          "expiredEntrance": true
+        }
+      },
+      "pedal": {
+        "pointerCanceled": true,
+        "resizePreservedPress": true,
+        "exactReturn": true
+      }
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "exact_return": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exact_return": true,
+      "groundward": {
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exact_return": true
+    }
+  ],
+  "restore": [
+    {
+      "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+      "exactStanding": true,
+      "fixtureTurn": 0,
+      "sourceBoundDraftRecovered": false,
+      "profileRecognized": false
+    },
+    {
+      "build": "f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab",
+      "exactStanding": true,
+      "fixtureTurn": 0,
+      "sourceBoundDraftRecovered": true,
+      "profileRecognized": true
+    }
+  ]
+}

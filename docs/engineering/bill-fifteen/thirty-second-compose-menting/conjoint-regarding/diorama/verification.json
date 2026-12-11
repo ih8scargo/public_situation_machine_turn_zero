@@ -1,0 +1,67 @@
+{
+  "consolidated_exact_exunit": {
+    "tests": 525,
+    "failures": 0,
+    "skips": 1
+  },
+  "acquired_fixture_tests": {
+    "tests": 4,
+    "failures": 0
+  },
+  "morphology_build": "71b4158cdd0c607ee14aefaf58183d73656f5a49",
+  "morphology_recursive": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exact_return": true
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "exact_return": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exact_return": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exact_return": true
+    }
+  ],
+  "diorama": [
+    {
+      "viewport": {
+        "width": 1200,
+        "height": 860
+      },
+      "framing": true,
+      "reciprocal": true,
+      "body_and_extent": true,
+      "footing_and_helix": true,
+      "exact_return": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "framing": true,
+      "reciprocal": true,
+      "body_and_extent": true,
+      "footing_and_helix": true,
+      "exact_return": true
+    }
+  ],
+  "protected_precommit_refusal": "Bill Fourteenth\u2019s seated section matches its exact source inventory."
+}

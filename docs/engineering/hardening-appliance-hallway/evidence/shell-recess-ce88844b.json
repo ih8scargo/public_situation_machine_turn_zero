@@ -1,0 +1,326 @@
+{
+  "build": "ce88844b1c263b0fd66aff36642e287187888b82",
+  "profile": "constitutional-shell",
+  "path": "/machine/at-rest",
+  "scope": "fresh read-only Chromium on the served candidate, desktop and emulated touch",
+  "replays": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "square": [
+        792,
+        792
+      ],
+      "railPurchase": {
+        "from": "vertical-rail-8",
+        "toward": "vertical-rail-9",
+        "fraction": 0.30000008547988805,
+        "point": [
+          3,
+          7.5333333903199255,
+          -3
+        ],
+        "segment": 8,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0.20000005698659212
+      },
+      "nextRailY": 8,
+      "transverseOffset": [
+        -0.8421843404399043,
+        1.0388047969316034,
+        -0.28285767601020106
+      ],
+      "yawDegrees": -417.59999656677246,
+      "downUnderEyeY": -8.194278183556998,
+      "floorOpacity": 0.09,
+      "floorSweep": {
+        "inside": {
+          "from": [
+            4.5,
+            -0.5,
+            -2.5
+          ],
+          "toward": [
+            4.5,
+            0.5,
+            -2.5
+          ],
+          "blocked": "Groundward stock"
+        },
+        "outside": {
+          "from": [
+            9,
+            -0.5,
+            -2.5
+          ],
+          "toward": [
+            9,
+            0.5,
+            -2.5
+          ],
+          "blocked": null
+        }
+      },
+      "transverseClipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 401
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 397,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "reciprocalClipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 6
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 112,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "illumination": {
+        "one": {
+          "primary": [
+            "seat",
+            "seated-human"
+          ],
+          "secondary": [
+            "table"
+          ],
+          "dim": [
+            "here",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "six": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "reciprocalSix": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        }
+      },
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "square": [
+        359,
+        359
+      ],
+      "railPurchase": {
+        "from": "vertical-rail-8",
+        "toward": "vertical-rail-9",
+        "fraction": 0.3000004135616392,
+        "point": [
+          3,
+          7.533333609041093,
+          -3
+        ],
+        "segment": 8,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0.20000027570775955
+      },
+      "nextRailY": 8,
+      "transverseOffset": [
+        -1.8590183954693764,
+        2.2930339044057453,
+        -0.624373570097284
+      ],
+      "yawDegrees": -417.6000014085036,
+      "downUnderEyeY": -8.194277272981228,
+      "floorOpacity": 0.09,
+      "floorSweep": {
+        "inside": {
+          "from": [
+            4.5,
+            -0.5,
+            -2.5
+          ],
+          "toward": [
+            4.5,
+            0.5,
+            -2.5
+          ],
+          "blocked": "Groundward stock"
+        },
+        "outside": {
+          "from": [
+            9,
+            -0.5,
+            -2.5
+          ],
+          "toward": [
+            9,
+            0.5,
+            -2.5
+          ],
+          "blocked": null
+        }
+      },
+      "transverseClipping": {
+        "viewport": {
+          "left": 14,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 1567,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "reciprocalClipping": {
+        "viewport": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        },
+        "projection": {
+          "near": 0,
+          "far": 0
+        },
+        "drawnBeyondSquare": 118,
+        "samples": 4470,
+        "stockStop": null
+      },
+      "illumination": {
+        "one": {
+          "primary": [
+            "seat",
+            "seated-human"
+          ],
+          "secondary": [
+            "table"
+          ],
+          "dim": [
+            "here",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "six": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        },
+        "reciprocalSix": {
+          "primary": [
+            "six",
+            "here",
+            "there"
+          ],
+          "secondary": [
+            "reciprocal-five",
+            "seam-curve"
+          ],
+          "dim": [
+            "eight",
+            "projectioning-crossing"
+          ],
+          "values": {
+            "primary": 1,
+            "secondary": 0.68,
+            "dim": 0.32,
+            "surround": 0.48
+          }
+        }
+      },
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": []
+    }
+  ]
+}

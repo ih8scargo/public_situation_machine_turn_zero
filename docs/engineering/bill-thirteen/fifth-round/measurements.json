@@ -1,0 +1,217 @@
+{
+  "build": "921496425d6c570571f5559290456a8c2b869aec",
+  "archived_orientation": [
+    {
+      "case": "human",
+      "hand": 1,
+      "ordered_toe_boundary": {
+        "purchase": 18.0,
+        "origin": [
+          1.6,
+          1.5999999999999999,
+          3.2
+        ]
+      },
+      "from": {
+        "purchase": 17.5,
+        "tangent": [
+          0.0,
+          0.9961946980917455,
+          0.08715574274765836
+        ],
+        "transverse": [
+          -6.679677073966076e-19,
+          0.08715574274765862,
+          -0.9961946980917457
+        ],
+        "normal": [
+          -1.0,
+          -5.821722166960185e-20,
+          6.654258886049987e-19
+        ]
+      },
+      "toward": {
+        "purchase": 18.5,
+        "tangent": [
+          0.11196447610330786,
+          0.9937122098932426,
+          0.0
+        ],
+        "transverse": [
+          -9.051853705766785e-17,
+          2.767708108720119e-16,
+          1.0
+        ],
+        "normal": [
+          0.9937122098932426,
+          -0.11196447610330786,
+          1.2093787433585101e-16
+        ]
+      },
+      "end_dot_unrolled_transverse": -1.0,
+      "end_roll_degrees": 180.0,
+      "G_first_mark": [
+        1.4950686024310416,
+        1.7678829836454952,
+        3.2708922484948664
+      ]
+    },
+    {
+      "case": "machine",
+      "hand": -1,
+      "ordered_toe_boundary": {
+        "purchase": 18.0,
+        "origin": [
+          1.6,
+          1.5999999999999999,
+          3.2
+        ]
+      },
+      "from": {
+        "purchase": 17.5,
+        "tangent": [
+          0.0,
+          0.9961946980917455,
+          0.08715574274765836
+        ],
+        "transverse": [
+          -6.679677073966076e-19,
+          0.08715574274765862,
+          -0.9961946980917457
+        ],
+        "normal": [
+          -1.0,
+          -5.821722166960185e-20,
+          6.654258886049987e-19
+        ]
+      },
+      "toward": {
+        "purchase": 18.5,
+        "tangent": [
+          0.11196447610330786,
+          0.9937122098932426,
+          0.0
+        ],
+        "transverse": [
+          1.5287075836621263e-16,
+          2.4934742341638665e-16,
+          1.0
+        ],
+        "normal": [
+          0.9937122098932426,
+          -0.11196447610330786,
+          -1.2399148549361965e-16
+        ]
+      },
+      "end_dot_unrolled_transverse": -1.0,
+      "end_roll_degrees": -180.0,
+      "G_first_mark": [
+        1.7129212946493975,
+        1.7617706267692188,
+        3.2708922484948664
+      ]
+    }
+  ],
+  "reference_G_first_mark": [
+    1.6039949485402196,
+    1.764826805207357,
+    3.0700000000000003
+  ],
+  "reciprocal_G_material_geometry": "The archived readback alternative changes view without any Thing override.",
+  "views": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "bearing_degrees": 50.71059313749963,
+      "head": {
+        "character": "Ω",
+        "revision": "0bd9ade01a9635a9b3e056ab6a39923c1ca40c7c6267f197100f3bc8666e3c02"
+      },
+      "section_id": "inscription-letter-1",
+      "developed_interval": [
+        0,
+        0.07300216210888492
+      ],
+      "toe_depth_and_offset": [
+        0,
+        0
+      ],
+      "cap_rim_margins": [
+        -0.301612285030534,
+        -0.48176941128167156
+      ],
+      "cap_centered_half_turn_margins": [
+        -0.301612285030534,
+        -0.48176941128167194
+      ],
+      "cap_toe_pivot_half_turn_margins": [
+        -0.3016122850305339,
+        -0.48176941128167194
+      ],
+      "foot_probe_local": [
+        -0.8107533943888185,
+        -1.959999999999999,
+        0.9909208153641108
+      ],
+      "foot_probe_half_spans": [
+        0.15,
+        0.1
+      ],
+      "foot_probe_margins": [
+        -0.6607533943888185,
+        -1.859999999999999
+      ],
+      "max_section_inverse_residual": 1.6011864169946884e-15,
+      "authenticated_return": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "bearing_degrees": 49.53928869768182,
+      "head": {
+        "character": "Ω",
+        "revision": "0bd9ade01a9635a9b3e056ab6a39923c1ca40c7c6267f197100f3bc8666e3c02"
+      },
+      "section_id": "inscription-letter-1",
+      "developed_interval": [
+        0,
+        0.1433593512123784
+      ],
+      "toe_depth_and_offset": [
+        0,
+        0
+      ],
+      "cap_rim_margins": [
+        -0.08340273630417366,
+        -0.8162798978208299
+      ],
+      "cap_centered_half_turn_margins": [
+        -0.083402736304173,
+        -0.81627989782083
+      ],
+      "cap_toe_pivot_half_turn_margins": [
+        -0.08340273630417266,
+        -0.8162798978208298
+      ],
+      "foot_probe_local": [
+        -0.7648397859959885,
+        -1.923999999999999,
+        0.9741405855096292
+      ],
+      "foot_probe_half_spans": [
+        0.15,
+        0.1
+      ],
+      "foot_probe_margins": [
+        -0.6148397859959884,
+        -1.823999999999999
+      ],
+      "max_section_inverse_residual": 2.589462819655575e-15,
+      "authenticated_return": true
+    }
+  ]
+}

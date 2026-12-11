@@ -1,0 +1,799 @@
+{
+  "executable": "b79d566b31e4d279fc89521ef6a9b820352ecc1d",
+  "reciprocalDeterminant": 1,
+  "groundward": {
+    "six": [
+      {
+        "consumer": "CardMotor.threshold_yes",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          3,
+          1.0000000000000002,
+          -3
+        ],
+        "developed": 2.6513702592001986,
+        "minimumYAt": [
+          3,
+          0.992551560385283,
+          -2.8670943665070956
+        ],
+        "verticalSeparationBound": 0.05255156038528308,
+        "closest": {
+          "point": [
+            3,
+            0.995468430488955,
+            -2.9377087646302873
+          ],
+          "clearance": 0.05551573236864894
+        },
+        "stockIntersection": [],
+        "aBInverseMax": 2.220446049250313e-16
+      },
+      {
+        "consumer": "HarborGauge.read",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          3,
+          1.0000000000000002,
+          -3
+        ],
+        "developed": 2.6513702592001986,
+        "minimumYAt": [
+          3,
+          0.992551560385283,
+          -2.8670943665070956
+        ],
+        "verticalSeparationBound": 0.05255156038528308,
+        "closest": {
+          "point": [
+            3,
+            0.995468430488955,
+            -2.9377087646302873
+          ],
+          "clearance": 0.05551573236864894
+        },
+        "stockIntersection": [],
+        "aBInverseMax": 2.220446049250313e-16
+      }
+    ],
+    "xtAxleIncidence": [
+      {
+        "i": 0,
+        "entry": 0.94,
+        "exit": 1,
+        "at": [
+          3,
+          0,
+          -2.94
+        ]
+      }
+    ],
+    "xtInB": [
+      [
+        6,
+        3.0199999999999996,
+        0.3999999999999999
+      ],
+      [
+        6,
+        2.0199999999999996,
+        0.3999999999999999
+      ]
+    ],
+    "pointers": [
+      {
+        "office": "outComparison",
+        "line": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            2.7535533905932734,
+            -0.6464466094067259
+          ]
+        ],
+        "ontoAxle": []
+      },
+      {
+        "office": "reciprocalComparison",
+        "line": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            2.0464466094067264,
+            -1.353553390593274
+          ]
+        ],
+        "ontoAxle": []
+      }
+    ],
+    "half": [
+      [
+        3,
+        1,
+        -3
+      ],
+      [
+        3,
+        1,
+        -2.5
+      ]
+    ],
+    "translatedHalf": [
+      [
+        3,
+        1.0999999999999999,
+        -1.5
+      ],
+      [
+        3,
+        1.0999999999999999,
+        -1
+      ]
+    ],
+    "halfInverse": 8.881784197001252e-16,
+    "projectionVariance": [
+      {
+        "factor": 0,
+        "weight": 0,
+        "sum": 1.6860901518009055,
+        "remainder": 0.13896390092121758
+      },
+      {
+        "factor": 0.5,
+        "weight": 0.7008673604491378,
+        "sum": 1.7555721022615622,
+        "remainder": 0.06948195046060879
+      },
+      {
+        "factor": 1,
+        "weight": 1,
+        "sum": 1.825054052722123,
+        "remainder": 0
+      }
+    ]
+  },
+  "conjointOpening": {
+    "relation": {
+      "bearing": "XT toward XT",
+      "id": "the-public-bend",
+      "through": null,
+      "words": [
+        "THE",
+        "PUBLIC"
+      ]
+    },
+    "first": [
+      0,
+      0,
+      0
+    ],
+    "shared3": [
+      0.7999999999999999,
+      0,
+      0.21435935394489808
+    ],
+    "end9": [
+      1.6,
+      0,
+      1.5999999999999999
+    ],
+    "nativeE3Entrance": [
+      0.54723222932107,
+      0,
+      0.09649180674254652
+    ],
+    "nativeE3Exit": [
+      0.7999999999999999,
+      0,
+      0.21435935394489808
+    ],
+    "end3Direction": [
+      0.8660254037844387,
+      0,
+      0.49999999999999994
+    ],
+    "end9Direction": [
+      6.123233995736766e-17,
+      0,
+      1
+    ],
+    "sampledLengths": [
+      0.8377414267532062,
+      1.6754828535064126,
+      2.51322428025962
+    ],
+    "maxTrialToCanonicalDistance": 0,
+    "orderedCages": [
+      "inscription-letter-1",
+      "inscription-letter-2",
+      "inscription-letter-3",
+      "inscription-letter-4",
+      "inscription-letter-5",
+      "inscription-letter-6",
+      "inscription-letter-7",
+      "inscription-letter-8",
+      "inscription-letter-9",
+      "inscription-letter-10",
+      "inscription-letter-11",
+      "inscription-letter-12",
+      "inscription-letter-13",
+      "inscription-letter-14",
+      "inscription-letter-15",
+      "inscription-letter-16",
+      "inscription-letter-17",
+      "inscription-letter-18",
+      "inscription-letter-19",
+      "inscription-letter-20",
+      "inscription-letter-21",
+      "inscription-letter-22",
+      "inscription-letter-23",
+      "inscription-letter-24",
+      "inscription-letter-25"
+    ],
+    "mountedOpeningMap": null
+  },
+  "engagingmenting": {
+    "elections": [
+      {
+        "modes": [
+          false,
+          false
+        ],
+        "directionCount": 0,
+        "independentlyMutual": false,
+        "parts": [
+          {
+            "chart": "A",
+            "elected": false,
+            "endpoint": [
+              [
+                0.11196447610330786,
+                0.9937122098932426,
+                0
+              ],
+              [
+                2.814169996253145e-17,
+                2.63401013117702e-16,
+                -1
+              ],
+              [
+                -0.9937122098932426,
+                0.11196447610330786,
+                1.5268055788843124e-18
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 0
+          },
+          {
+            "chart": "B",
+            "elected": false,
+            "endpoint": [
+              [
+                0.11196447610330784,
+                0,
+                -0.9937122098932426
+              ],
+              [
+                0,
+                -1,
+                -2.7755575615628914e-16
+              ],
+              [
+                -0.9937122098932427,
+                0,
+                -0.11196447610330784
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 1.1189671922711918e-16
+          }
+        ],
+        "receipt": null
+      },
+      {
+        "modes": [
+          false,
+          true
+        ],
+        "directionCount": 1,
+        "independentlyMutual": false,
+        "parts": [
+          {
+            "chart": "A",
+            "elected": false,
+            "endpoint": [
+              [
+                0.11196447610330786,
+                0.9937122098932426,
+                0
+              ],
+              [
+                2.814169996253145e-17,
+                2.63401013117702e-16,
+                -1
+              ],
+              [
+                -0.9937122098932426,
+                0.11196447610330786,
+                1.5268055788843124e-18
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 0
+          },
+          {
+            "chart": "B",
+            "elected": true,
+            "endpoint": [
+              [
+                0.11196447610330784,
+                0,
+                -0.9937122098932426
+              ],
+              [
+                0,
+                1,
+                2.7755575615628914e-16
+              ],
+              [
+                0.9937122098932427,
+                0,
+                0.11196447610330784
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 1.1189671922711918e-16
+          }
+        ],
+        "receipt": null
+      },
+      {
+        "modes": [
+          true,
+          false
+        ],
+        "directionCount": 1,
+        "independentlyMutual": false,
+        "parts": [
+          {
+            "chart": "A",
+            "elected": true,
+            "endpoint": [
+              [
+                0.11196447610330786,
+                0.9937122098932426,
+                0
+              ],
+              [
+                -2.814169996253145e-17,
+                -2.63401013117702e-16,
+                1
+              ],
+              [
+                0.9937122098932426,
+                -0.11196447610330786,
+                -1.5268055788843124e-18
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 0
+          },
+          {
+            "chart": "B",
+            "elected": false,
+            "endpoint": [
+              [
+                0.11196447610330784,
+                0,
+                -0.9937122098932426
+              ],
+              [
+                0,
+                -1,
+                -2.7755575615628914e-16
+              ],
+              [
+                -0.9937122098932427,
+                0,
+                -0.11196447610330784
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 1.1189671922711918e-16
+          }
+        ],
+        "receipt": null
+      },
+      {
+        "modes": [
+          true,
+          true
+        ],
+        "directionCount": 2,
+        "independentlyMutual": true,
+        "parts": [
+          {
+            "chart": "A",
+            "elected": true,
+            "endpoint": [
+              [
+                0.11196447610330786,
+                0.9937122098932426,
+                0
+              ],
+              [
+                -2.814169996253145e-17,
+                -2.63401013117702e-16,
+                1
+              ],
+              [
+                0.9937122098932426,
+                -0.11196447610330786,
+                -1.5268055788843124e-18
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 0
+          },
+          {
+            "chart": "B",
+            "elected": true,
+            "endpoint": [
+              [
+                0.11196447610330784,
+                0,
+                -0.9937122098932426
+              ],
+              [
+                0,
+                1,
+                2.7755575615628914e-16
+              ],
+              [
+                0.9937122098932427,
+                0,
+                0.11196447610330784
+              ]
+            ],
+            "order": "Head towards Tail in its originating chart",
+            "inverseResidual": 1.1189671922711918e-16
+          }
+        ],
+        "receipt": null
+      }
+    ],
+    "historyMarkerDistanceAtSignedMid": 0.43750134987661277,
+    "n18ClaspedTransportedAngle": 0,
+    "installedAxialTurn": null,
+    "profiles": [
+      {
+        "width": 0.12,
+        "thickness": 0.02,
+        "rows": [
+          {
+            "degrees": 0,
+            "halfMargins": [
+              0.08999999999999986,
+              0.0900000000000001
+            ]
+          },
+          {
+            "degrees": 45,
+            "halfMargins": [
+              0.10050252531694152,
+              0.050502525316941764
+            ]
+          },
+          {
+            "degrees": 90,
+            "halfMargins": [
+              0.13999999999999985,
+              0.04000000000000009
+            ]
+          },
+          {
+            "degrees": 135,
+            "halfMargins": [
+              0.10050252531694154,
+              0.05050252531694176
+            ]
+          },
+          {
+            "degrees": 180,
+            "halfMargins": [
+              0.08999999999999986,
+              0.09000000000000008
+            ]
+          }
+        ],
+        "continuousMinimumMarginBound": 0.039172374697017905
+      },
+      {
+        "width": 0.36,
+        "thickness": 0.02,
+        "rows": [
+          {
+            "degrees": 0,
+            "halfMargins": [
+              -0.030000000000000138,
+              0.0900000000000001
+            ]
+          },
+          {
+            "degrees": 45,
+            "halfMargins": [
+              0.01564971157455583,
+              -0.03435028842544394
+            ]
+          },
+          {
+            "degrees": 90,
+            "halfMargins": [
+              0.13999999999999985,
+              -0.0799999999999999
+            ]
+          },
+          {
+            "degrees": 135,
+            "halfMargins": [
+              0.01564971157455583,
+              -0.03435028842544394
+            ]
+          },
+          {
+            "degrees": 180,
+            "halfMargins": [
+              -0.030000000000000138,
+              0.09000000000000007
+            ]
+          }
+        ],
+        "continuousMinimumMarginBound": -0.08027756377319936
+      }
+    ],
+    "appointedMaterialMount": null
+  },
+  "cartridge": {
+    "key": [
+      [
+        7.61,
+        3.96,
+        -2.058
+      ],
+      [
+        7.75,
+        4.034,
+        -1.942
+      ]
+    ],
+    "guideClearance": [
+      0.016000000000000014,
+      0.016000000000000014
+    ],
+    "floorClearance": 0.0009999999999998899,
+    "terminalContact": 0,
+    "occupied": {
+      "cartridge-floor": 0,
+      "cartridge-left": 0,
+      "cartridge-right": 0,
+      "cartridge-stop": 0
+    },
+    "shiftedAcrossOverlap": 0.000041439999999999854
+  },
+  "receiving": {
+    "exactReturn": true,
+    "visible": 6,
+    "pivotChangesProjection": true,
+    "inverseResidual": 4.440892098500626e-16,
+    "refused": {
+      "wrongAudience": "The receiver has no scoped appointment for this Presentationing.",
+      "missingFrame": "The addressed Tuple Ships lack a registered common receiver correspondence.",
+      "staleGrant": "The scoped reference no longer addresses the exact acquired material revision.",
+      "noHorn": "A verified, consented incoming Horn pathway is required for TUNNELING."
+    },
+    "receipt": null
+  },
+  "opticalLayers": {
+    "eye": [
+      -0.55,
+      -0.65,
+      -0.25
+    ],
+    "nearCenter": [
+      -0.55,
+      -0.65,
+      0.75
+    ],
+    "farCenter": [
+      -0.5499999999999999,
+      -0.65,
+      1.4
+    ],
+    "between": [
+      -0.55,
+      -0.65,
+      1.075
+    ],
+    "depth": 1.325,
+    "recomputedInverseResidual": 0,
+    "optics": [
+      {
+        "name": "between near and far",
+        "target": [
+          -0.55,
+          -0.65,
+          1.075
+        ],
+        "near": {
+          "signed": 1.325,
+          "parameter": 0.7547169811320755,
+          "point": [
+            -0.55,
+            -0.65,
+            0.75
+          ],
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "margin": 0.4999999999999999,
+          "inside": true,
+          "forward": true
+        },
+        "far": {
+          "signed": 1.325,
+          "parameter": 1.2452830188679245,
+          "point": [
+            -0.55,
+            -0.65,
+            1.4
+          ],
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "margin": 0.4999999999999999,
+          "inside": true,
+          "forward": true
+        }
+      },
+      {
+        "name": "beyond both boundaries",
+        "target": [
+          -0.5499999999999999,
+          -0.65,
+          1.5999999999999999
+        ],
+        "near": {
+          "signed": 1.8499999999999999,
+          "parameter": 0.5405405405405406,
+          "point": [
+            -0.5499999999999999,
+            -0.65,
+            0.75
+          ],
+          "uv": [
+            0.49999999999999983,
+            0.5
+          ],
+          "margin": 0.49999999999999983,
+          "inside": true,
+          "forward": true
+        },
+        "far": {
+          "signed": 1.8499999999999999,
+          "parameter": 0.8918918918918919,
+          "point": [
+            -0.5499999999999999,
+            -0.65,
+            1.4
+          ],
+          "uv": [
+            0.49999999999999994,
+            0.5
+          ],
+          "margin": 0.49999999999999994,
+          "inside": true,
+          "forward": true
+        }
+      },
+      {
+        "name": "outside finite near opening",
+        "target": [
+          -0.22000000000000003,
+          -0.65,
+          1.075
+        ],
+        "near": {
+          "signed": 1.325,
+          "parameter": 0.7547169811320755,
+          "point": [
+            -0.3009433962264151,
+            -0.65,
+            0.75
+          ],
+          "uv": [
+            -0.12264150943396238,
+            0.5
+          ],
+          "margin": -0.12264150943396238,
+          "inside": false,
+          "forward": true
+        },
+        "far": {
+          "signed": 1.325,
+          "parameter": 1.2452830188679245,
+          "point": [
+            -0.13905660377358497,
+            -0.65,
+            1.4
+          ],
+          "uv": [
+            -0.12264150943396224,
+            0.5
+          ],
+          "margin": -0.12264150943396224,
+          "inside": false,
+          "forward": true
+        }
+      },
+      {
+        "name": "behind the Eye",
+        "target": [
+          -0.55,
+          -0.65,
+          -0.45
+        ],
+        "near": {
+          "signed": -0.2,
+          "parameter": -5,
+          "point": [
+            -0.55,
+            -0.65,
+            0.75
+          ],
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "margin": 0.4999999999999999,
+          "inside": true,
+          "forward": false
+        },
+        "far": {
+          "signed": -0.2,
+          "parameter": -8.249999999999998,
+          "point": [
+            -0.55,
+            -0.65,
+            1.3999999999999997
+          ],
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "margin": 0.4999999999999999,
+          "inside": true,
+          "forward": false
+        }
+      }
+    ]
+  }
+}

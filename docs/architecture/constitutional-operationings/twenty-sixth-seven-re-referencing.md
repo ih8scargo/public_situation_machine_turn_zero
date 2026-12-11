@@ -1,0 +1,31 @@
+# Twenty-Sixth COMPOSEMENTING · Re-Referencing through SEVEN
+
+**December 7, 2026 · Continuing Appointmenting FOR Bill Green the Thirteenth**
+
+The Human continues the express suspension of intermediate Human Furnishing acceptance for finite Engineering closure. The one private ordinary aperture, the Human’s consequential authority, custody, and later acceptance remain appointed. Private supplied Correspondencing SHA-256 `3509824a279286873f72d9498abffb43589fbc84e45dd59b13f862e33fc5110a`.
+
+- **THE WHOLE MACHINE IS RE-REFERENCING OVER DISCRETE TURNS.** One particularized coordinate furnishes its dependent relations in constituted geometry. STEADY PLUS STEADY is the inherited reference particularizationing. ZERO variance reproduces that reference. **SIX RETAINS THE RELIABLE REFERENCE. SEVEN ACCOMMODATES THE VARIANCE. SEVEN STANDS TOWARD THE VARIANCE AND STANDS FROM THE VARIANCE.** Retain the sliding/curving Bar, locked endpoint, both directed vectors and actual native variance.
+- The Human’s heart, chest and Voice Box stand OVER the Seat Pan in the embodied issuing locality. The UN-VANISHING POINT issues FROM WITHIN. The Waistband resolves **YT TOWARD YT FROM THERE, STANDING FROM HERE** through the bodily center. Retain each differentiated source and recover its actual mounted correspondence.
+- The Tail points and is RE-REFERENCED. Its receiving locality is prepared at the registered center. The MOUseTRAP comparison appoints consequential securing through the elected qualified RE-STEP. The **0.15 extent FOR Regarding** stands OVER the Seat Pan in its appointed receiving office. Preserve separate Station 24, lower closure and actual clearance evidence.
+- READYING-MENTING preserves the prior Holding and awaits the Human’s election. Through SEVEN, the FROM-STANDING and TOWARD-STANDING vectors resolve at the Crossing, and YT TOWARD YT stands along through the Human’s XT TOWARD YT. What stood OUT is stood DOWN FROM XT TOWARD YT and becomes **STANDING OVER ACROSS BY WAY OF STANDING OUT** through the elected RE-STEP. The Footing stands DOWN THROUGH its actual region at the applicable occasion. Actual signed material transport and reciprocal Presentationing retain their own evidence. Consequential Holding persists alongside further prospective Holding.
+- Upon **THIS ONE POINTING-ABLE THING** appoint **THIS ONE MACHINE FOR EVERY ONE** and **THIS ONE MACHINE FOUR EVERY ONE**. Keep EVERY and ONE separate with **7 + 7 + 3 + 8 = 25** and **7 + 7 + 4 + 8 = 26**. The first two SEVENS and EVERY ONE’s EIGHT retain their registrations. Preserve the 25-letter counterpart **THE PUBLIC SITUATION MACHINE**. **U IS ZERO WITH BEARINGING.** Its exact computational consequence for the SEVENTH Bar is an inherited Engineering inquiry.
+
+[Independent Inspectioning](../../engineering/bill-thirteen/seventh-round/inspectioning.md) · [Occasion-specific ledger](../../engineering/bill-thirteen/seventh-round/ledger.md) · [Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)
+
+## Supplemental Addendum · Seated reference, conjoint Bar and Table
+
+The December 7 Supplemental Addendum governs the existing Seventh Commissioning. **THE SEATED REFERENCE FURNISHES THE RELIABLE PLANE. IT IS THROUGHBY THIS RELIABLE REFERENCE THAT WE FURNISH UPSTANDING.** Expressioning stands OVER the Seat Pan. The Voice Box, under-Seat Windbag and CUBICAL Letter Cage retain their Expressioning, Airiness and Projectioning offices. Recover their conjoint UN-FOLDING and RE-FOLDING through the existing seated reference with mounting, material passage and reciprocal Presentationing independently readable.
+
+**THE TRANSVERSE BAR LIES ALONG XT TOWARD YT. THE YT TOWARD YT PINNING STANDS THROUGH THAT SAME TRANSVERSE BAR.** It reaches the appointed middle and returns TOWARD HERE. Inherit the signed SEVENTH fold, FROM/TOWARD locks, retained OUT and UP and native prospective Valve alignment. Resolve the reliable Tail/Crossing reference, actual mounted common-middle receiving purchase and the +.15 FOR Regarding over the Seat Pan in their applicable frames.
+
+**THE HUMAN FASHIONS UP UPON THE TABLE.** Recover the inherited Waistband-to-Table transform into the one ordinary aperture and existing two-TURN course. The acquired Holding remains alongside further prospective Holding. Re-STEP secures and re-references the Tail through the elected purchase. The three Groundward CSVs carry source, frame, forward and inverse, occasion, receipt and successor. Human Furnishing stays suspended as an intermediate gate.
+
+[Supplemental Inspectioning](../../engineering/bill-thirteen/seventh-round/seated.md) · [Amended Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)
+
+## Final pre-issuance Appointmenting · AT REST, THREE–FOUR and 512 cages
+
+**ALL 512 CUBICAL LETTER CAGES SHALL BE ACCOUNTED FOR AT REST.** Keep the inherited EIGHT × EIGHT × EIGHT Computatorium before the Human’s election. Each cage retains six local face offices, including three differentiated Projectioning offices and HOLDING THE LINE. Recover the exact remaining face offices, signed directions, common faces, reciprocal Relationings, applicable S-E-A-Ms and stitch registrations. Occupancy is the particular Human material record in this constituted geometry.
+
+**THREE STANDS FOR THE RELIABLE REFERENCE GEOMETRY. FOUR STANDS FOR THE NEW STANDING OF THE THERE SQUARE FROM HERE.** Preserve each Ribbon width’s ordered edge, middle and edge and the existing signed order. The SIXTH and SEVENTH S-E-A-Ms stand THROUGHBY the CUBICAL Letter Cage at their appointed common point and furnish the triangle for particular Deformationing. Keep the distinct mounted and reliable references. ZERO, the prepared custody of the full address census, and the Human’s unelected prospective Standing remain reliable through the ordinary aperture. The Motor takes the Human’s Expressioning without anticipating their semantical meaning as a geometry election. STEADY PLUS STEADY remains available during material-only operationing. The Human Furnishing suspension continues.
+
+[AT REST Inspectioning](../../engineering/bill-thirteen/seventh-round/at-rest.md) · [Amended Seventh Commissioning](../../engineering/bill-thirteen/seventh-round/README.md)

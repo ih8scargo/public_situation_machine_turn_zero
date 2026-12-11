@@ -1,0 +1,121 @@
+{
+  "build": "177ce13950680a8aa766a2bebfcdbe81f02cd505",
+  "path": "/machine/at-rest",
+  "scope": "fresh headless desktop and emulated touch at the restored shell",
+  "navigation": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "pointer and keyboard",
+      "unwrappedYawDegrees": -417.59999999999997,
+      "above": true,
+      "below": true,
+      "purchase": {
+        "from": "vertical-rail-8",
+        "toward": "vertical-rail-9",
+        "fraction": 0.29999986213902835,
+        "point": [
+          3,
+          7.533333241426019,
+          -3
+        ],
+        "segment": 8,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0.19999990809268567
+      },
+      "reciprocal": [
+        "A",
+        "B"
+      ],
+      "range": [
+        20.320378409141988,
+        12.763943029519707,
+        20.320378409141984
+      ],
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "unwrappedYawDegrees": -417.6000014085036,
+      "above": true,
+      "below": true,
+      "purchase": {
+        "from": "vertical-rail-8",
+        "toward": "vertical-rail-9",
+        "fraction": 0.29999941012991316,
+        "point": [
+          3,
+          7.533332940086608,
+          -3
+        ],
+        "segment": 8,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0.19999960675327552
+      },
+      "reciprocal": [
+        "A",
+        "B"
+      ],
+      "range": [
+        20.320378482794773,
+        10.160189241397386,
+        20.320378482794776
+      ],
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": []
+    }
+  ],
+  "cards": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "mouse and keyboard",
+      "elected": [
+        "0",
+        "1",
+        "3",
+        "6"
+      ],
+      "electedReciprocal": "B",
+      "eightAddressCount": 512,
+      "exactReturn": true,
+      "standingEqual": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "elected": [
+        "0",
+        "1",
+        "3",
+        "6"
+      ],
+      "electedReciprocal": "B",
+      "eightAddressCount": 512,
+      "exactReturn": true,
+      "standingEqual": true,
+      "errors": []
+    }
+  ]
+}

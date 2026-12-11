@@ -1,0 +1,1787 @@
+{
+    "acquisition": {
+        "material": "card-pretend/8",
+        "preserved_in_following_draft": true,
+        "revision": "a0f949497a74dde0c63a35cd9ab147012ffa007b019557ea5cecb9a243d0c5de",
+        "turn": 1
+    },
+    "baseline": "ffc7b8de71f55165f14a887bb7c3415dbc220e52",
+    "controls": {
+        "meeting": {
+            "charts": {
+                "A": {
+                    "parameters": [
+                        1.567994918894458,
+                        2.539797877480888
+                    ],
+                    "point": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "refusal": null,
+                    "residual": 0.0
+                },
+                "B": {
+                    "parameters": [
+                        1.567994918894457,
+                        2.539797877480888
+                    ],
+                    "point": [
+                        7.1609359488049815,
+                        2.9698566853858934,
+                        -1.23
+                    ],
+                    "refusal": null,
+                    "residual": 4.965068306494546e-16
+                }
+            },
+            "crossing": {
+                "eye": {
+                    "inside": false,
+                    "parameter": 3.272123841283864,
+                    "point": [
+                        5.503044142243715,
+                        1.63,
+                        -1.0
+                    ],
+                    "signed": 0.6162346644182711,
+                    "uv": [
+                        1.7515220711218573,
+                        0.11499999999999999
+                    ]
+                },
+                "projection": {
+                    "inside": false,
+                    "parameter": -0.0,
+                    "point": [
+                        3.0,
+                        3.63,
+                        -1.0
+                    ],
+                    "signed": -0.41347515246201244,
+                    "uv": [
+                        0.5,
+                        1.115
+                    ]
+                }
+            },
+            "inverseResidual": 4.440892098500626e-16,
+            "obstruction": {
+                "datum": "monitorPlane",
+                "eyeBetween": false,
+                "eyeSignedDepth": 2.016396137268586,
+                "geometricThrough": false,
+                "office": "Appointed obstruction",
+                "projectionBetween": false,
+                "projectionSignedDepth": 0.0,
+                "separatedOrigins": true,
+                "source": "ProjectioningManifold.reliable/0 \u00b7 monitor \u00b7 CardThreshold.source/0 \u00b7 slate",
+                "throughAvailable": false,
+                "verified": true
+            },
+            "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+            ],
+            "rays": {
+                "eye": {
+                    "aperture": {
+                        "inside": false,
+                        "parameter": 2.086820436631856,
+                        "point": [
+                            5.503044142243714,
+                            1.63,
+                            -1.0
+                        ],
+                        "signed": -0.9662528226544804,
+                        "uv": [
+                            1.1257610355609284,
+                            0.1925
+                        ]
+                    },
+                    "direction": [
+                        0.7875625933024629,
+                        0.0,
+                        0.6162346644182711
+                    ],
+                    "origin": [
+                        2.9260418041953775,
+                        1.63,
+                        -3.016396137268586
+                    ],
+                    "receiving": {
+                        "inside": true,
+                        "parameter": 1.0,
+                        "point": [
+                            4.1609359488049815,
+                            1.63,
+                            -2.0501433146141057
+                        ],
+                        "signed": -1.5676231392116105,
+                        "uv": [
+                            0.49999999999999967,
+                            0.5
+                        ]
+                    }
+                },
+                "projection": {
+                    "aperture": {
+                        "inside": false,
+                        "parameter": 0.0,
+                        "point": [
+                            3.0,
+                            3.63,
+                            -1.0
+                        ],
+                        "signed": 1.0501433146141057,
+                        "uv": [
+                            0.5,
+                            -0.3075
+                        ]
+                    },
+                    "direction": [
+                        0.4570977710858086,
+                        -0.787464237895856,
+                        -0.41347515246201244
+                    ],
+                    "origin": [
+                        3,
+                        3.63,
+                        -1
+                    ],
+                    "receiving": {
+                        "inside": true,
+                        "parameter": 1.0,
+                        "point": [
+                            4.1609359488049815,
+                            1.63,
+                            -2.0501433146141057
+                        ],
+                        "signed": -0.23352441948547564,
+                        "uv": [
+                            0.49999999999999967,
+                            0.5
+                        ]
+                    }
+                }
+            },
+            "refusal": null,
+            "signedBearing": {
+                "A": 51.9583119192956,
+                "B": -51.9583119192956
+            },
+            "source": {
+                "address": [
+                    0,
+                    0
+                ],
+                "bearing": 51.9583119192956,
+                "monitorDatum": "monitorPlane",
+                "pivot": 25,
+                "pocket": "rooming:pretend/01/pocketing/01",
+                "source": "twentieth-c-relationings.json#/pockets \u00b7 civic-registration.json#/registration"
+            },
+            "standing": "prospective PINNING"
+        },
+        "replay": "Recover the current FOUR prospect, its prepared Seat and its exact signed references.",
+        "reversed": {
+            "parameters": [
+                1.567994918894458,
+                -2.539797877480888
+            ],
+            "point": null,
+            "refusal": "The meeting lies behind a directed origin.",
+            "residual": 0.0
+        },
+        "stale": "Recover the exact ordinary TURN and current signed Regarding occasion.",
+        "unauthorized": "This Card affords Regarding. The requested operation has no registered passage or authority here.",
+        "wrong_depth": {
+            "parameters": [
+                1.5805596009849612,
+                2.6592392597247057
+            ],
+            "point": null,
+            "refusal": "Skew directions have no common point.",
+            "residual": 0.09160582647256477
+        }
+    },
+    "frames": [
+        {
+            "address": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                    0.0,
+                    0.0
+                ]
+            ],
+            "along_A": [
+                0.7135747803696645,
+                0.3872324843550917,
+                0.5838339112115439
+            ],
+            "along_B": [
+                0.7135747803696644,
+                0.5838339112115438,
+                -0.3872324843550916
+            ],
+            "basisA": [
+                [
+                    -0.19801980198019764,
+                    0.0,
+                    -0.9801980198019802
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.9801980198019802,
+                    0.0,
+                    -0.19801980198019764
+                ]
+            ],
+            "basisB": [
+                [
+                    -0.19801980198019775,
+                    -0.9801980198019802,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    -1.0
+                ],
+                [
+                    0.9801980198019802,
+                    -0.1980198019801973,
+                    0.0
+                ]
+            ],
+            "bearing": 50.71059313749963,
+            "candidate_line_A": [
+                [
+                    3,
+                    1,
+                    -3
+                ],
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ]
+            ],
+            "candidate_line_B": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            ],
+            "finite_extent": 1.62692962355475,
+            "label": "ZERO",
+            "native_closing_line": [
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ]
+            ],
+            "native_seat_gap": 1.4,
+            "pan": {
+                "actual_receiving_read": null,
+                "comparison_from": {
+                    "a": [
+                        4.223312186428744,
+                        1.65,
+                        -2.246380938376482
+                    ],
+                    "b": [
+                        7.223312186428744,
+                        2.7736190616235175,
+                        -1.25
+                    ]
+                },
+                "comparison_to": {
+                    "a": [
+                        4.370341889399041,
+                        1.65,
+                        -2.276083908673512
+                    ],
+                    "b": [
+                        7.370341889399041,
+                        2.7439160913264877,
+                        -1.25
+                    ]
+                },
+                "spanA": [
+                    0.14702970297029694,
+                    0.0,
+                    -0.02970297029702973
+                ],
+                "spanB": [
+                    0.14702970297029694,
+                    -0.02970297029702973,
+                    0.0
+                ]
+            },
+            "revision": null,
+            "seat": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ]
+            },
+            "seat_local_in_there": [
+                1.1609359488049813,
+                -0.6299999999999999,
+                -0.9498566853858943
+            ],
+            "signed_YT_A": 0.9498566853858943,
+            "signed_guide_azimuth_A": 42.131425539244084,
+            "there": {
+                "a": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                "b": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            },
+            "there_local_over_zeroeth": [
+                1.1609359488049815,
+                -0.9498566853858943,
+                0.6299999999999999
+            ]
+        },
+        {
+            "address": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                    0,
+                    0
+                ]
+            ],
+            "along_A": [
+                0.7135747803696645,
+                0.3872324843550917,
+                0.5838339112115439
+            ],
+            "along_B": [
+                0.7135747803696644,
+                0.5838339112115438,
+                -0.3872324843550916
+            ],
+            "basisA": [
+                [
+                    -0.21931674048978572,
+                    0.0,
+                    -0.975653712820761
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.975653712820761,
+                    0.0,
+                    -0.21931674048978572
+                ]
+            ],
+            "basisB": [
+                [
+                    -0.21931674048978556,
+                    -0.975653712820761,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    -1.0
+                ],
+                [
+                    0.975653712820761,
+                    -0.219316740489786,
+                    0.0
+                ]
+            ],
+            "bearing": 51.9583119192956,
+            "candidate_line_A": [
+                [
+                    3,
+                    1,
+                    -3
+                ],
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ]
+            ],
+            "candidate_line_B": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            ],
+            "finite_extent": 1.62692962355475,
+            "label": "First elected THERE",
+            "native_closing_line": [
+                [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ]
+            ],
+            "native_seat_gap": 1.4,
+            "pan": {
+                "actual_receiving_read": {
+                    "closureExtent": 0.040000000000000036,
+                    "heightFromTongue": 0.6299999999999999,
+                    "independentRelief": {
+                        "extent": [
+                            0.3,
+                            0.3
+                        ],
+                        "margin": 0.0423678656958586
+                    },
+                    "lowerReference": [
+                        3.0,
+                        1.0,
+                        -3.0
+                    ],
+                    "marginAboveClosure": 0.5899999999999999,
+                    "nativeStation24": {
+                        "margin": -0.1499999999999999,
+                        "occupiedPassageAvailable": false,
+                        "point": [
+                            3.18,
+                            1.04,
+                            -3.02
+                        ],
+                        "source": "operating-witness.json#/route/native/refusals/0"
+                    },
+                    "point": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "projectedContinuationAvailable": true,
+                    "source": "ClaspedSections.references/0 \u00b7 Tongue return and Pan axle underside",
+                    "standing": "opening above the lower closure",
+                    "upperReference": [
+                        3,
+                        1.04,
+                        -3
+                    ]
+                },
+                "comparison_from": {
+                    "a": [
+                        4.219024306798897,
+                        1.65,
+                        -2.2476926569708215
+                    ],
+                    "b": [
+                        7.219024306798897,
+                        2.772307343029178,
+                        -1.25
+                    ]
+                },
+                "comparison_to": {
+                    "a": [
+                        4.3653723637220105,
+                        1.65,
+                        -2.2805901680442893
+                    ],
+                    "b": [
+                        7.3653723637220105,
+                        2.7394098319557103,
+                        -1.25
+                    ]
+                },
+                "spanA": [
+                    0.14634805692311392,
+                    0.0,
+                    -0.03289751107346772
+                ],
+                "spanB": [
+                    0.14634805692311392,
+                    -0.032897511073468166,
+                    0.0
+                ]
+            },
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "seat": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ]
+            },
+            "seat_local_in_there": [
+                1.1813438899536945,
+                -0.6299999999999999,
+                -0.924351996627407
+            ],
+            "signed_YT_A": 0.9498566853858943,
+            "signed_guide_azimuth_A": 42.131425539244084,
+            "there": {
+                "a": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                "b": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ]
+            },
+            "there_local_over_zeroeth": [
+                1.1609359488049815,
+                -0.9498566853858943,
+                0.6299999999999999
+            ]
+        },
+        {
+            "address": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                    0.15,
+                    0
+                ]
+            ],
+            "along_A": [
+                0.7508912505441084,
+                0.19153329025670954,
+                0.632042188923923
+            ],
+            "along_B": [
+                0.7508912505441083,
+                0.6320421889239229,
+                -0.1915332902567095
+            ],
+            "basisA": [
+                [
+                    -0.19627095040824505,
+                    0.0,
+                    -0.9805496999264465
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.9805496999264465,
+                    0.0,
+                    -0.19627095040824505
+                ]
+            ],
+            "basisB": [
+                [
+                    -0.19627095040824516,
+                    -0.9805496999264465,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    -1.0
+                ],
+                [
+                    0.9805496999264465,
+                    -0.19627095040824472,
+                    0.0
+                ]
+            ],
+            "bearing": 50.60838540675694,
+            "candidate_line_A": [
+                [
+                    3,
+                    1,
+                    -3
+                ],
+                [
+                    5.469865615573931,
+                    1.63,
+                    -0.9210581174249799
+                ]
+            ],
+            "candidate_line_B": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                [
+                    8.46986561557393,
+                    4.098941882575019,
+                    -1.23
+                ]
+            ],
+            "finite_extent": 3.289245431724267,
+            "label": "Second elected THERE",
+            "native_closing_line": [
+                [
+                    5.469865615573931,
+                    1.63,
+                    -0.9210581174249799
+                ],
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ]
+            ],
+            "native_seat_gap": 1.4,
+            "pan": {
+                "actual_receiving_read": {
+                    "closureExtent": 0.040000000000000036,
+                    "heightFromTongue": 0.6299999999999999,
+                    "independentRelief": {
+                        "extent": [
+                            0.3,
+                            0.3
+                        ],
+                        "margin": 0.0423678656958586
+                    },
+                    "lowerReference": [
+                        3.0,
+                        1.0,
+                        -3.0
+                    ],
+                    "marginAboveClosure": 0.5899999999999999,
+                    "nativeStation24": {
+                        "margin": -0.1499999999999999,
+                        "occupiedPassageAvailable": false,
+                        "point": [
+                            3.18,
+                            1.04,
+                            -3.02
+                        ],
+                        "source": "operating-witness.json#/route/native/refusals/0"
+                    },
+                    "point": [
+                        5.469865615573931,
+                        1.63,
+                        -0.9210581174249799
+                    ],
+                    "projectedContinuationAvailable": true,
+                    "source": "ClaspedSections.references/0 \u00b7 Tongue return and Pan axle underside",
+                    "standing": "opening above the lower closure",
+                    "upperReference": [
+                        3,
+                        1.04,
+                        -3
+                    ]
+                },
+                "comparison_from": {
+                    "a": [
+                        5.532591814493092,
+                        1.65,
+                        -1.117184158452565
+                    ],
+                    "b": [
+                        8.532591814493092,
+                        3.9028158415474348,
+                        -1.25
+                    ]
+                },
+                "comparison_to": {
+                    "a": [
+                        5.679674269482058,
+                        1.65,
+                        -1.1466248010138016
+                    ],
+                    "b": [
+                        8.679674269482058,
+                        3.873375198986198,
+                        -1.25
+                    ]
+                },
+                "spanA": [
+                    0.14708245498896666,
+                    0.0,
+                    -0.029440642561236574
+                ],
+                "spanB": [
+                    0.14708245498896666,
+                    -0.029440642561236352,
+                    0.0
+                ]
+            },
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "seat": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ]
+            },
+            "seat_local_in_there": [
+                2.5232687108727982,
+                -0.6299999999999999,
+                -2.0137900890731606
+            ],
+            "signed_YT_A": 2.07894188257502,
+            "signed_guide_azimuth_A": -1.8306653661850645,
+            "there": {
+                "a": [
+                    5.469865615573931,
+                    1.63,
+                    -0.9210581174249799
+                ],
+                "b": [
+                    8.46986561557393,
+                    4.098941882575019,
+                    -1.23
+                ]
+            },
+            "there_local_over_zeroeth": [
+                2.469865615573931,
+                -2.07894188257502,
+                0.6299999999999999
+            ]
+        },
+        {
+            "address": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                    0.15,
+                    0
+                ]
+            ],
+            "along_A": [
+                0.7508912505441084,
+                0.19153329025670954,
+                0.632042188923923
+            ],
+            "along_B": [
+                0.7508912505441083,
+                0.6320421889239229,
+                -0.1915332902567095
+            ],
+            "basisA": [
+                [
+                    -0.19627095040824505,
+                    0.0,
+                    -0.9805496999264465
+                ],
+                [
+                    0.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0.9805496999264465,
+                    0.0,
+                    -0.19627095040824505
+                ]
+            ],
+            "basisB": [
+                [
+                    -0.19627095040824516,
+                    -0.9805496999264465,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    -1.0
+                ],
+                [
+                    0.9805496999264465,
+                    -0.19627095040824472,
+                    0.0
+                ]
+            ],
+            "bearing": 50.60838540675694,
+            "candidate_line_A": [
+                [
+                    3,
+                    1,
+                    -3
+                ],
+                [
+                    5.469865615573931,
+                    1.63,
+                    -0.9210581174249799
+                ]
+            ],
+            "candidate_line_B": [
+                [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                [
+                    8.46986561557393,
+                    4.098941882575019,
+                    -1.23
+                ]
+            ],
+            "finite_extent": 3.289245431724267,
+            "label": "Continuing revision",
+            "native_closing_line": [
+                [
+                    5.469865615573931,
+                    1.63,
+                    -0.9210581174249799
+                ],
+                [
+                    3.0,
+                    2.4,
+                    -3.0
+                ]
+            ],
+            "native_seat_gap": 1.4,
+            "pan": {
+                "actual_receiving_read": {
+                    "closureExtent": 0.040000000000000036,
+                    "heightFromTongue": 0.6299999999999999,
+                    "independentRelief": {
+                        "extent": [
+                            0.3,
+                            0.3
+                        ],
+                        "margin": 0.0423678656958586
+                    },
+                    "lowerReference": [
+                        3.0,
+                        1.0,
+                        -3.0
+                    ],
+                    "marginAboveClosure": 0.5899999999999999,
+                    "nativeStation24": {
+                        "margin": -0.1499999999999999,
+                        "occupiedPassageAvailable": false,
+                        "point": [
+                            3.18,
+                            1.04,
+                            -3.02
+                        ],
+                        "source": "operating-witness.json#/route/native/refusals/0"
+                    },
+                    "point": [
+                        5.469865615573931,
+                        1.63,
+                        -0.9210581174249799
+                    ],
+                    "projectedContinuationAvailable": true,
+                    "source": "ClaspedSections.references/0 \u00b7 Tongue return and Pan axle underside",
+                    "standing": "opening above the lower closure",
+                    "upperReference": [
+                        3,
+                        1.04,
+                        -3
+                    ]
+                },
+                "comparison_from": {
+                    "a": [
+                        5.532591814493092,
+                        1.65,
+                        -1.117184158452565
+                    ],
+                    "b": [
+                        8.532591814493092,
+                        3.9028158415474348,
+                        -1.25
+                    ]
+                },
+                "comparison_to": {
+                    "a": [
+                        5.679674269482058,
+                        1.65,
+                        -1.1466248010138016
+                    ],
+                    "b": [
+                        8.679674269482058,
+                        3.873375198986198,
+                        -1.25
+                    ]
+                },
+                "spanA": [
+                    0.14708245498896666,
+                    0.0,
+                    -0.029440642561236574
+                ],
+                "spanB": [
+                    0.14708245498896666,
+                    -0.029440642561236352,
+                    0.0
+                ]
+            },
+            "revision": "a0f949497a74dde0c63a35cd9ab147012ffa007b019557ea5cecb9a243d0c5de",
+            "seat": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ]
+            },
+            "seat_local_in_there": [
+                2.5232687108727982,
+                -0.6299999999999999,
+                -2.0137900890731606
+            ],
+            "signed_YT_A": 2.07894188257502,
+            "signed_guide_azimuth_A": -1.8306653661850645,
+            "there": {
+                "a": [
+                    5.469865615573931,
+                    1.63,
+                    -0.9210581174249799
+                ],
+                "b": [
+                    8.46986561557393,
+                    4.098941882575019,
+                    -1.23
+                ]
+            },
+            "there_local_over_zeroeth": [
+                2.469865615573931,
+                -2.07894188257502,
+                0.6299999999999999
+            ]
+        }
+    ],
+    "native_ordinary": {
+        "native_seventh_cylinder": null,
+        "pan": {
+            "appointedExtent": 0.15,
+            "mountedDatum": null,
+            "signedDirection": null,
+            "source": "twenty-sixth-seven-re-referencing.md"
+        },
+        "same_road_as_signed_witness": true,
+        "seams": {
+            "commonPoint": null,
+            "seventh": null,
+            "sixth": null
+        }
+    },
+    "pan_source": {
+        "local_from_seat": [
+            0.18000000000000016,
+            0.020000000000000018,
+            0.10000000000000009
+        ],
+        "local_span": [
+            0.0,
+            0.0,
+            0.15
+        ],
+        "native_comparison": {
+            "closureExtent": 0.040000000000000036,
+            "heightFromTongue": 0.18999999999999995,
+            "independentRelief": {
+                "extent": [
+                    0.3,
+                    0.3
+                ],
+                "margin": 0.0423678656958586
+            },
+            "lowerReference": [
+                3.0,
+                1.0,
+                -3.0
+            ],
+            "marginAboveClosure": 0.1499999999999999,
+            "nativeStation24": {
+                "margin": -0.1499999999999999,
+                "occupiedPassageAvailable": false,
+                "point": [
+                    3.18,
+                    1.04,
+                    -3.02
+                ],
+                "source": "operating-witness.json#/route/native/refusals/0"
+            },
+            "point": [
+                3.18,
+                1.19,
+                -3.02
+            ],
+            "projectedContinuationAvailable": true,
+            "source": "ClaspedSections.references/0 \u00b7 Tongue return and Pan axle underside",
+            "standing": "opening above the lower closure",
+            "upperReference": [
+                3,
+                1.04,
+                -3
+            ]
+        },
+        "station": {
+            "a": [
+                3.18,
+                1.04,
+                -3.02
+            ],
+            "b": [
+                6.18,
+                1.9999999999999996,
+                -0.6400000000000001
+            ]
+        },
+        "top": {
+            "a": [
+                3.18,
+                1.1,
+                -3.02
+            ],
+            "b": [
+                6.18,
+                1.9999999999999996,
+                -0.7000000000000002
+            ]
+        },
+        "valve": {
+            "a": [
+                3.18,
+                1.19,
+                -3.02
+            ],
+            "b": [
+                6.18,
+                1.9999999999999996,
+                -0.79
+            ]
+        }
+    },
+    "rest_comparison": {
+        "here": {
+            "basis": [
+                [
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    -1
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ]
+            ],
+            "center": [
+                3.0,
+                2.4,
+                -3.0
+            ],
+            "corners": [
+                [
+                    1.0,
+                    2.4,
+                    -1.0
+                ],
+                [
+                    5.0,
+                    2.4,
+                    -1.0
+                ],
+                [
+                    5.0,
+                    2.4,
+                    -5.0
+                ],
+                [
+                    1.0,
+                    2.4,
+                    -5.0
+                ]
+            ],
+            "extent": 4
+        },
+        "particularized_yt_axle": null,
+        "sacral": {
+            "a": [
+                3,
+                1.0999999999999999,
+                -3.175
+            ],
+            "b": [
+                6.0,
+                1.8449999999999998,
+                -0.7
+            ]
+        },
+        "seat": {
+            "a": [
+                3,
+                1,
+                -3
+            ],
+            "b": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+            ]
+        },
+        "seventh_inherits_this_geometry": true,
+        "sixth": {
+            "axisA": [
+                0,
+                1,
+                0
+            ],
+            "axisB": [
+                0.0,
+                0.0,
+                -1.0
+            ],
+            "axisEndpointsB": [
+                [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                ],
+                [
+                    7.5,
+                    2.5199999999999996,
+                    -5.6
+                ]
+            ],
+            "base": [
+                4.5,
+                0,
+                -2.5
+            ],
+            "bounds": [
+                [
+                    1.5,
+                    0,
+                    -5.5
+                ],
+                [
+                    7.5,
+                    6,
+                    0.5
+                ]
+            ],
+            "diameter": 6.0,
+            "doors": [
+                {
+                    "id": "ROOMING/01",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        5.321871897609963,
+                        1.63,
+                        -1.1002866292282119
+                    ]
+                },
+                {
+                    "id": "ROOMING/02",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        3.948683298050514,
+                        1.63,
+                        -0.15395010584845892
+                    ]
+                },
+                {
+                    "id": "ROOMING/03",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        1.543071206464104,
+                        1.63,
+                        -0.37752817163538666
+                    ]
+                },
+                {
+                    "id": "ROOMING/04",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        0.05825797292723944,
+                        1.63,
+                        -2.411651594585448
+                    ]
+                },
+                {
+                    "id": "ROOMING/05",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        1.2562854188427106,
+                        1.63,
+                        -5.441200413620205
+                    ]
+                },
+                {
+                    "id": "ROOMING/06",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        4.181757895737503,
+                        1.63,
+                        -5.757435090054173
+                    ]
+                },
+                {
+                    "id": "ROOMING/07",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        5.530984463196322,
+                        1.63,
+                        -4.610626476579478
+                    ]
+                },
+                {
+                    "id": "ROOMING/08",
+                    "source": "measurements.json#/reinspection/roomings",
+                    "threshold": [
+                        5.987679619403112,
+                        1.63,
+                        -2.7283927618724446
+                    ]
+                }
+            ],
+            "height": 6,
+            "inverseResidual": 9.930136612989092e-16,
+            "lowerThreshold": {
+                "height": 0.2919999999999999,
+                "id": "lower-door",
+                "installed": null,
+                "source": {
+                    "entry": "lower-door",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                    "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+                },
+                "threshold": [
+                    3,
+                    0.5215,
+                    -2.6087876341103406
+                ],
+                "width": 0.16676791987687967
+            },
+            "mountedGroundwardBinding": null,
+            "post": [
+                [
+                    3,
+                    0,
+                    -3
+                ],
+                [
+                    3,
+                    6,
+                    -3
+                ]
+            ],
+            "postCenteredOverrunXZ": [
+                1.5,
+                0.5
+            ],
+            "postOffset": 1.5811388300841898,
+            "source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "tangencies": [
+                [
+                    1.5,
+                    0,
+                    -2.5
+                ],
+                [
+                    7.5,
+                    0,
+                    -2.5
+                ],
+                [
+                    4.5,
+                    0,
+                    -5.5
+                ],
+                [
+                    4.5,
+                    0,
+                    0.5
+                ]
+            ],
+            "top": [
+                4.5,
+                6,
+                -2.5
+            ]
+        },
+        "zeroethA": {
+            "axis": [
+                1,
+                0.0,
+                0
+            ],
+            "degrees": 0,
+            "face": "A",
+            "from": [
+                3,
+                2.4,
+                -1
+            ],
+            "toward": [
+                4,
+                2.4,
+                -1
+            ],
+            "width": 0
+        },
+        "zeroethB": {
+            "axis": [
+                1.0,
+                0.0,
+                0.0
+            ],
+            "degrees": 0,
+            "face": "B",
+            "from": [
+                6.0,
+                4.02,
+                -2.0
+            ],
+            "toward": [
+                7.0,
+                4.02,
+                -2.0
+            ],
+            "width": 0
+        }
+    },
+    "road": {
+        "at_rest": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "endpoint_YT": 0.9498566853858943,
+            "interpolation": null,
+            "presented": 1.825054052722123,
+            "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "unsigned_difference": 0.13896390092121758
+        },
+        "elected_before_stringing": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "endpoint_YT": 0.9498566853858943,
+            "interpolation": null,
+            "presented": 1.825054052722123,
+            "registration": "9f84ffd5f013e41f7fdb8863c501d93392055e70a74a7b5745b20f934f42a604",
+            "unsigned_difference": 0.13896390092121758
+        },
+        "first_elected": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "endpoint_YT": 0.9498566853858943,
+            "interpolation": null,
+            "presented": 1.825054052722123,
+            "registration": "9f84ffd5f013e41f7fdb8863c501d93392055e70a74a7b5745b20f934f42a604",
+            "unsigned_difference": 0.13896390092121758
+        },
+        "first_held": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "endpoint_YT": 0.9498566853858943,
+            "interpolation": null,
+            "presented": 1.825054052722123,
+            "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "unsigned_difference": 0.13896390092121758
+        },
+        "first_with_elected_interpolation": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "endpoint_YT": 0.9498566853858943,
+            "interpolation": 0.5,
+            "presented": 1.7555721022615622,
+            "registration": "abcde00fe9460cc4f7ae4f0b2348f9db931f3f7b2b0167c8545b7aee3cc53375",
+            "unsigned_difference": 0.13896390092121758
+        },
+        "peak_signed_addressed_offset": {
+            "at": 0.6000030473033442,
+            "current": {
+                "a": [
+                    3.7033150100074894,
+                    2.0936046784987226,
+                    -2.2947886136646725
+                ],
+                "b": [
+                    6.70331501000749,
+                    2.725211386335327,
+                    -1.6936046784987226
+                ]
+            },
+            "deltaA": [
+                -0.0028808821971080256,
+                -0.0664136222121039,
+                -0.057744157287200615
+            ],
+            "deltaB": [
+                -0.0028808821971080256,
+                -0.057744157287200615,
+                0.0664136222121039
+            ],
+            "source": {
+                "a": [
+                    3.7061958922045974,
+                    2.1600183007108265,
+                    -2.237044456377472
+                ],
+                "b": [
+                    6.706195892204597,
+                    2.7829555436225277,
+                    -1.7600183007108265
+                ]
+            }
+        },
+        "signed_offsets": [
+            {
+                "at": 0.0,
+                "current": {
+                    "a": [
+                        3.0,
+                        2.4,
+                        -3.0
+                    ],
+                    "b": [
+                        6.0,
+                        2.0199999999999996,
+                        -2.0
+                    ]
+                },
+                "deltaA": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "deltaB": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "source": {
+                    "a": [
+                        3.0,
+                        2.4,
+                        -3.0
+                    ],
+                    "b": [
+                        6.0,
+                        2.0199999999999996,
+                        -2.0
+                    ]
+                }
+            },
+            {
+                "at": 0.2000146274596136,
+                "current": {
+                    "a": [
+                        3.218950566901597,
+                        2.359914913837085,
+                        -2.735630584298717
+                    ],
+                    "b": [
+                        6.218950566901597,
+                        2.2843694157012826,
+                        -1.959914913837085
+                    ]
+                },
+                "deltaA": [
+                    0.005656684691555558,
+                    -0.04862409060171169,
+                    -0.03174743003596037
+                ],
+                "deltaB": [
+                    0.005656684691555558,
+                    -0.03174743003595992,
+                    0.04862409060171169
+                ],
+                "source": {
+                    "a": [
+                        3.2132938822100416,
+                        2.4085390044387966,
+                        -2.7038831542627566
+                    ],
+                    "b": [
+                        6.213293882210042,
+                        2.316116845737243,
+                        -2.0085390044387967
+                    ]
+                }
+            },
+            {
+                "at": 0.3999979595990185,
+                "current": {
+                    "a": [
+                        3.457709597771974,
+                        2.256315875091845,
+                        -2.4958913410907075
+                    ],
+                    "b": [
+                        6.457709597771974,
+                        2.524108658909292,
+                        -1.8563158750918451
+                    ]
+                },
+                "deltaA": [
+                    0.002843541148446871,
+                    -0.07012991935439272,
+                    -0.05299530353918369
+                ],
+                "deltaB": [
+                    0.002843541148446871,
+                    -0.052995303539184135,
+                    0.07012991935439272
+                ],
+                "source": {
+                    "a": [
+                        3.454866056623527,
+                        2.326445794446238,
+                        -2.442896037551524
+                    ],
+                    "b": [
+                        6.454866056623527,
+                        2.5771039624484757,
+                        -1.9264457944462379
+                    ]
+                }
+            },
+            {
+                "at": 0.6000030473033442,
+                "current": {
+                    "a": [
+                        3.7033150100074894,
+                        2.0936046784987226,
+                        -2.2947886136646725
+                    ],
+                    "b": [
+                        6.70331501000749,
+                        2.725211386335327,
+                        -1.6936046784987226
+                    ]
+                },
+                "deltaA": [
+                    -0.0028808821971080256,
+                    -0.0664136222121039,
+                    -0.057744157287200615
+                ],
+                "deltaB": [
+                    -0.0028808821971080256,
+                    -0.057744157287200615,
+                    0.0664136222121039
+                ],
+                "source": {
+                    "a": [
+                        3.7061958922045974,
+                        2.1600183007108265,
+                        -2.237044456377472
+                    ],
+                    "b": [
+                        6.706195892204597,
+                        2.7829555436225277,
+                        -1.7600183007108265
+                    ]
+                }
+            },
+            {
+                "at": 0.8000149520654304,
+                "current": {
+                    "a": [
+                        3.9420927085283943,
+                        1.8804051121215966,
+                        -2.143871575087944
+                    ],
+                    "b": [
+                        6.942092708528394,
+                        2.876128424912056,
+                        -1.4804051121215966
+                    ]
+                },
+                "deltaA": [
+                    -0.005687835666439156,
+                    -0.04115095269633162,
+                    -0.04107081994393935
+                ],
+                "deltaB": [
+                    -0.005687835666439156,
+                    -0.041070819943939796,
+                    0.04115095269633162
+                ],
+                "source": {
+                    "a": [
+                        3.9477805441948335,
+                        1.9215560648179282,
+                        -2.1028007551440044
+                    ],
+                    "b": [
+                        6.947780544194833,
+                        2.917199244855995,
+                        -1.5215560648179283
+                    ]
+                }
+            },
+            {
+                "at": 1.0,
+                "current": {
+                    "a": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "b": [
+                        7.1609359488049815,
+                        2.969856685385894,
+                        -1.23
+                    ]
+                },
+                "deltaA": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "deltaB": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "source": {
+                    "a": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "b": [
+                        7.1609359488049815,
+                        2.969856685385894,
+                        -1.23
+                    ]
+                }
+            }
+        ]
+    },
+    "stringing": [
+        {
+            "historical_first_head": null,
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": null,
+            "source": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "square": 0,
+            "text": ""
+        },
+        {
+            "historical_first_head": null,
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+            "source": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "square": 1,
+            "text": " "
+        },
+        {
+            "historical_first_head": {
+                "character": "G",
+                "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+            },
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "source": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "square": 1,
+            "text": "G"
+        },
+        {
+            "historical_first_head": {
+                "character": "G",
+                "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+            },
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "source": "9f84ffd5f013e41f7fdb8863c501d93392055e70a74a7b5745b20f934f42a604",
+            "square": 1,
+            "text": "G"
+        },
+        {
+            "historical_first_head": {
+                "character": "G",
+                "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+            },
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+            "source": "abcde00fe9460cc4f7ae4f0b2348f9db931f3f7b2b0167c8545b7aee3cc53375",
+            "square": 1,
+            "text": "G"
+        },
+        {
+            "historical_first_head": {
+                "character": "G",
+                "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+            },
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": "a0f949497a74dde0c63a35cd9ab147012ffa007b019557ea5cecb9a243d0c5de",
+            "source": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "square": 1,
+            "text": "GO"
+        },
+        {
+            "historical_first_head": {
+                "character": "G",
+                "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+            },
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": "8de0b3c47f112c59745f717a626932264c422a7563954872e237b223af4ad643",
+            "source": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "square": 1,
+            "text": "S"
+        },
+        {
+            "historical_first_head": {
+                "character": "G",
+                "revision": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3"
+            },
+            "holding": "zeroeth-seventh-synthetic",
+            "revision": null,
+            "source": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "square": 1,
+            "text": ""
+        }
+    ]
+}

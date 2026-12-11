@@ -1,0 +1,82 @@
+{
+  "build": "b2c15cd1c944dd6f62987b4560dd42e24c111635",
+  "recursive_wall_seconds": 21.452,
+  "recursive": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "view_exact_return": true,
+      "paired_table_exact_return": true,
+      "groundward": {
+        "exact_return": true,
+        "standing_unchanged": true
+      },
+      "prospective_draft_recovered": true
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "view_exact_return": true,
+      "paired_table_exact_return": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "view_exact_return": true,
+      "paired_table_exact_return": true,
+      "groundward": {
+        "exact_return": true,
+        "standing_unchanged": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "view_exact_return": true,
+      "paired_table_exact_return": true
+    }
+  ],
+  "architecture_wall_seconds": 9.276,
+  "architecture": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exact_return": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exact_return": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exact_return": true
+    }
+  ],
+  "closure": {
+    "exact_return": true,
+    "offset_comparison": "The first carrier shifted 0.04 along the receiving V axis interferes with both collars (margin -0.024593).",
+    "coincident_comparison": "Coincident Footings occupy the shared section at coil-candidate-1:segment-0 and coil-candidate-2:segment-0.",
+    "entry_refusal": "Successor entry remains held at the outer-stock mount. The native Ceiling and same-Door entry, and separately issued RE-STEP are required.",
+    "independent_light": {
+      "plane_parameter": -1.0661350765809785,
+      "inside_extended_receiver": true,
+      "qualified": false
+    }
+  }
+}

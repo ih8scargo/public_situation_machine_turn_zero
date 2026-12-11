@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+<title id="title">HERE and the complementary HERE-HERE</title>
+<desc id="description">A section relates the original FOUR square and knee plane to the separate TWO Projectioning Cross. A face readback shows the finite elected POINTING footprint and a different tilted FOUR Crossing reference.</desc>
+<style>
+  .paper{fill:#f3f6f2}.panel{fill:#fff;stroke:#c3d0c9}.axis{stroke:#a1b4ac;stroke-width:1}
+  .shape{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.dot{stroke-width:2;fill:white}
+  .blue{stroke:#1a5778}.green{stroke:#27735b}.red{stroke:#aa492c}.violet{stroke:#6c587c}.gray{stroke:#80958b}
+  .dash{stroke-dasharray:6 5}.leader{fill:none;stroke:#75877e;stroke-width:1}
+  text{fill:#233a33;font-family:system-ui,sans-serif}.title{font-size:28px;font-weight:740}.head{font-size:17px;font-weight:670}
+  .label{font-size:13px;font-weight:620}.small{font-size:12px}.mono{font-size:12px;font-family:ui-monospace,monospace}
+</style>
+<rect class="paper" width="960" height="668"/>
+<text x="34" y="48" class="title">HERE and the complementary HERE-HERE</text>
+<text x="35" y="75" class="mono">SEVENTEENTH CONSTITUTIONAL COMPOSEMENTING · PLATE C</text>
+<rect x="28" y="96" width="471" height="462" rx="12" class="panel"/>
+<rect x="520" y="96" width="412" height="462" rx="12" class="panel"/>
+<text x="46" y="127" class="head">Signed side section · +Z toward the center</text>
+<text x="539" y="127" class="head">TWO Cross · appointed monitor chart</text>
+<line x1="80.00" y1="494.00" x2="461.00" y2="494.00" class="axis"/>
+<text x="453" y="514" class="mono">+Z</text>
+<polyline points="426.00,494.00 426.00,494.00 106.00,494.00 106.00,494.00 426.00,494.00" class="shape green"/>
+<polyline points="426.00,382.00 426.00,382.00 426.00,222.00 426.00,222.00 426.00,382.00" class="shape blue"/>
+<polyline points="201.66,436.09 201.66,436.09 476.34,271.91 476.34,271.91 201.66,436.09" class="shape violet dash"/>
+<polyline points="266.00,494.00 426.00,302.00" class="shape gray dash"/>
+<polyline points="258.80,399.60 284.24,431.17 300.40,474.40 311.20,477.20" class="shape blue"/>
+<circle cx="308.84" cy="494.00" r="4" class="dot green"/>
+<circle cx="426.00" cy="302.00" r="4" class="dot blue"/>
+<line x1="266.00" y1="494.00" x2="183.00" y2="516.00" class="leader"/>
+<text x="66" y="531" class="label">Grounded FOUR HERE</text>
+<line x1="426.00" y1="302.00" x2="426.00" y2="273.00" class="leader"/>
+<text x="379" y="261" class="label">HERE-HERE</text>
+<line x1="284.24" y1="431.17" x2="325.00" y2="406.00" class="leader"/>
+<text x="327" y="403" class="label">Knee plane</text>
+<polyline points="609.00,423.00 795.00,423.00 795.00,237.00 609.00,237.00 609.00,423.00" class="shape blue"/>
+<polyline points="609.00,330.00 795.00,330.00" class="shape gray dash"/>
+<polyline points="702.00,423.00 702.00,237.00" class="shape gray dash"/>
+<polyline points="655.50,376.50 748.50,376.50 748.50,283.50 655.50,283.50 655.50,376.50" class="shape green dash"/>
+<polyline points="725.25,353.25 730.83,353.25 730.83,347.67 725.25,347.67 725.25,353.25" class="shape green"/>
+<circle cx="728.04" cy="350.46" r="1.4" class="dot green"/>
+<line x1="728.04" y1="350.46" x2="790.00" y2="414.00" class="leader"/>
+<text x="788" y="438" class="label">Finite reservation</text>
+<text x="539" y="500" class="small">Violet in section marks the distinct FOUR CROSSING.</text>
+<text x="539" y="526" class="small">Dashed green encloses the inherited WEDGING span.</text>
+<text x="35" y="593" class="small">The original FOUR by FOUR HERE Square stands DOWN UNDER the knees. Its receiving transform retains exact Return.</text>
+<text x="35" y="616" class="small">HERE-HERE is the TWO Projectioning CROSS. The anatomical foot, floor contact and consequential CROSSING have separate offices.</text>
+<text x="35" y="639" class="small">A finite 0.06 × 0.06 POINTING reservation is shown. Installed JANUSITE occupancy and passage remain separately qualified.</text>
+</svg>

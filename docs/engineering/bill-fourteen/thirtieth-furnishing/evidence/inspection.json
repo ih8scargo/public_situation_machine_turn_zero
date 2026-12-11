@@ -1,0 +1,862 @@
+{
+  "installed_read_only": {
+    "isolated": false,
+    "results": [
+      {
+        "atRest": {
+          "aperture": {
+            "h": 752,
+            "w": 752,
+            "x": 214,
+            "y": 70.375
+          },
+          "cob": {
+            "bobbing": null,
+            "morphology": null,
+            "rect": {
+              "h": 197.08413696289062,
+              "w": 198.21304321289062,
+              "x": 490.8934631347656,
+              "y": 382.7570495605469
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 752,
+            "w": 752,
+            "x": 214,
+            "y": 70.375
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": null,
+          "stagingWidth": null,
+          "turn": null,
+          "view": {
+            "height": 920,
+            "width": 1180
+          }
+        },
+        "name": "desktop",
+        "seated": null,
+        "url": "/machine"
+      },
+      {
+        "atRest": {
+          "aperture": {
+            "h": 374,
+            "w": 374,
+            "x": 8,
+            "y": 48.21875
+          },
+          "cob": {
+            "bobbing": null,
+            "morphology": null,
+            "rect": {
+              "h": 98.01791381835938,
+              "w": 98.57936096191406,
+              "x": 145.71031188964844,
+              "y": 203.58932495117188
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 374,
+            "w": 374,
+            "x": 8,
+            "y": 48.21875
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": null,
+          "stagingWidth": null,
+          "turn": null,
+          "view": {
+            "height": 844,
+            "width": 390
+          }
+        },
+        "name": "portrait",
+        "seated": null,
+        "url": "/machine"
+      },
+      {
+        "atRest": {
+          "aperture": {
+            "h": 347.09375,
+            "w": 347.09375,
+            "x": 248.453125,
+            "y": 75.125
+          },
+          "cob": {
+            "bobbing": null,
+            "morphology": null,
+            "rect": {
+              "h": 90.96633911132812,
+              "w": 91.48736572265625,
+              "x": 376.2563171386719,
+              "y": 219.31796264648438
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 347.09375,
+            "w": 347.09375,
+            "x": 248.453125,
+            "y": 75.125
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": null,
+          "stagingWidth": null,
+          "turn": null,
+          "view": {
+            "height": 390,
+            "width": 844
+          }
+        },
+        "name": "landscape",
+        "seated": null,
+        "url": "/machine"
+      },
+      {
+        "atRest": {
+          "aperture": {
+            "h": 604,
+            "w": 604,
+            "x": 8,
+            "y": 35.359375
+          },
+          "cob": {
+            "bobbing": null,
+            "morphology": null,
+            "rect": {
+              "h": 158.29629516601562,
+              "w": 159.20301818847656,
+              "x": 230.3984832763672,
+              "y": 286.39788818359375
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 604,
+            "w": 604,
+            "x": 8,
+            "y": 35.359375
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": null,
+          "stagingWidth": null,
+          "turn": null,
+          "view": {
+            "height": 730,
+            "width": 620
+          }
+        },
+        "name": "reduced-motion",
+        "seated": null,
+        "url": "/machine"
+      }
+    ],
+    "revision": "9004965a38256989fd43fe004f97ba5542e96166"
+  },
+  "isolated": {
+    "isolated": true,
+    "results": [
+      {
+        "atRest": {
+          "aperture": {
+            "h": 1104,
+            "w": 1104,
+            "x": 38,
+            "y": 102.65625
+          },
+          "cob": {
+            "bobbing": "true",
+            "morphology": "globular",
+            "rect": {
+              "h": 84.63998413085938,
+              "w": 84.63995361328125,
+              "x": 578.9600219726562,
+              "y": 183.31320190429688
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 1104,
+            "w": 1104,
+            "x": 38,
+            "y": 102.65625
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": "rest",
+          "stagingWidth": 1104,
+          "turn": "0",
+          "view": {
+            "height": 920,
+            "width": 1180
+          }
+        },
+        "name": "desktop",
+        "seated": {
+          "aperture": {
+            "h": 1104,
+            "w": 1104,
+            "x": 38,
+            "y": 102.65625
+          },
+          "cob": {
+            "bobbing": "false",
+            "morphology": "globular",
+            "rect": {
+              "h": 84.6400146484375,
+              "w": 84.63995361328125,
+              "x": 578.9600219726562,
+              "y": 185.0146484375
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 1104,
+            "w": 1104,
+            "x": 38,
+            "y": 102.65625
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": true,
+          "phase": "seated",
+          "stagingWidth": 1104,
+          "turn": "0",
+          "view": {
+            "height": 920,
+            "width": 1180
+          }
+        },
+        "url": "/machine"
+      },
+      {
+        "atRest": {
+          "aperture": {
+            "h": 374,
+            "w": 374,
+            "x": 8,
+            "y": 80.5
+          },
+          "cob": {
+            "bobbing": "true",
+            "morphology": "globular",
+            "rect": {
+              "h": 28.67333221435547,
+              "w": 28.67333984375,
+              "x": 191.25999450683594,
+              "y": 107.86702728271484
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 374,
+            "w": 374,
+            "x": 8,
+            "y": 80.5
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": "rest",
+          "stagingWidth": 374,
+          "turn": "0",
+          "view": {
+            "height": 844,
+            "width": 390
+          }
+        },
+        "name": "portrait",
+        "seated": {
+          "aperture": {
+            "h": 374,
+            "w": 374,
+            "x": 8,
+            "y": 80.5
+          },
+          "cob": {
+            "bobbing": "false",
+            "morphology": "globular",
+            "rect": {
+              "h": 28.673324584960938,
+              "w": 28.67333984375,
+              "x": 191.25999450683594,
+              "y": 108.40040588378906
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 374,
+            "w": 374,
+            "x": 8,
+            "y": 80.5
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": true,
+          "phase": "seated",
+          "stagingWidth": 374,
+          "turn": "0",
+          "view": {
+            "height": 844,
+            "width": 390
+          }
+        },
+        "url": "/machine"
+      },
+      {
+        "atRest": {
+          "aperture": {
+            "h": 828,
+            "w": 828,
+            "x": 8,
+            "y": 95.21875
+          },
+          "cob": {
+            "bobbing": "true",
+            "morphology": "globular",
+            "rect": {
+              "h": 63.480010986328125,
+              "w": 63.480010986328125,
+              "x": 413.7200012207031,
+              "y": 155.80661010742188
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 828,
+            "w": 828,
+            "x": 8,
+            "y": 95.21875
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": "rest",
+          "stagingWidth": 828,
+          "turn": "0",
+          "view": {
+            "height": 390,
+            "width": 844
+          }
+        },
+        "name": "landscape",
+        "seated": null,
+        "url": "/machine"
+      },
+      {
+        "atRest": {
+          "aperture": {
+            "h": 604,
+            "w": 604,
+            "x": 8,
+            "y": 67.640625
+          },
+          "cob": {
+            "bobbing": "true",
+            "morphology": "globular",
+            "rect": {
+              "h": 46.306663513183594,
+              "w": 46.306671142578125,
+              "x": 303.9599914550781,
+              "y": 112.69902801513672
+            }
+          },
+          "counts": {
+            "civic-aperture": 1,
+            "civic-glass": 1,
+            "constitutional-flat": 0,
+            "ordinary-seat": 0,
+            "ordinary-string": 0
+          },
+          "door_faces": 0,
+          "flat": null,
+          "glass": {
+            "h": 604,
+            "w": 604,
+            "x": 8,
+            "y": 67.640625
+          },
+          "glass_viewbox": "0 0 600 600",
+          "holding": false,
+          "phase": "rest",
+          "stagingWidth": 604,
+          "turn": "0",
+          "view": {
+            "height": 730,
+            "width": 620
+          }
+        },
+        "name": "reduced-motion",
+        "seated": null,
+        "url": "/machine"
+      }
+    ],
+    "revision": "d6e37b6b165f369da9bcdaa40cbe79e14483495f"
+  },
+  "native_replays": {
+    "connected-1180-1": [
+      {
+        "exactLocalAddress": [
+          0,
+          0
+        ],
+        "flat": null,
+        "glass": [
+          38,
+          -931.34375,
+          1104,
+          1104
+        ],
+        "name": "explicit-door-and-pocket-election",
+        "ready": "true",
+        "staging": [
+          38,
+          -931.34375,
+          1104,
+          1527.84375
+        ],
+        "width": 1180
+      },
+      {
+        "flat": [
+          238,
+          1138.65625,
+          704,
+          423.015625
+        ],
+        "glass": [
+          38,
+          34.65625,
+          1104,
+          1104
+        ],
+        "name": "inaugural-confirmed",
+        "ready": "true",
+        "staging": [
+          38,
+          34.65625,
+          1104,
+          2279.578125
+        ],
+        "width": 1180
+      },
+      {
+        "afterProfile": true,
+        "click": "ordinary-seat",
+        "down": "ordinary-seat",
+        "flat": [
+          238,
+          102.65625,
+          704,
+          423.015625
+        ],
+        "glass": [
+          38,
+          -1001.34375,
+          1104,
+          1104
+        ],
+        "name": "post-profile-seat-qualified",
+        "ready": "true",
+        "rendered": true,
+        "seat": true,
+        "staging": [
+          38,
+          -1001.34375,
+          1104,
+          2279.578125
+        ],
+        "viewportIntersect": false,
+        "width": 1180
+      },
+      {
+        "flat": [
+          238,
+          1178.65625,
+          704,
+          496.109375
+        ],
+        "glass": [
+          38,
+          74.65625,
+          1104,
+          1104
+        ],
+        "name": "first-acquired-turn",
+        "ready": "true",
+        "staging": [
+          38,
+          74.65625,
+          1104,
+          3294.1875
+        ],
+        "turn": 1,
+        "width": 1180
+      }
+    ],
+    "connected-390-1": [
+      {
+        "exactLocalAddress": [
+          0.220001,
+          0.18
+        ],
+        "flat": null,
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "explicit-door-and-pocket-election",
+        "ready": "true",
+        "staging": [
+          8,
+          80.5,
+          374,
+          821.84375
+        ],
+        "width": 390
+      },
+      {
+        "flat": [
+          8,
+          454.5,
+          374,
+          409.21875
+        ],
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "inaugural-confirmed",
+        "ready": "true",
+        "staging": [
+          8,
+          80.5,
+          374,
+          1650.96875
+        ],
+        "width": 390
+      },
+      {
+        "afterProfile": true,
+        "click": "ordinary-seat",
+        "down": "ordinary-seat",
+        "flat": [
+          8,
+          454.5,
+          374,
+          409.21875
+        ],
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "post-profile-seat-qualified",
+        "ready": "true",
+        "rendered": true,
+        "seat": true,
+        "staging": [
+          8,
+          80.5,
+          374,
+          1650.96875
+        ],
+        "viewportIntersect": true,
+        "width": 390
+      },
+      {
+        "flat": [
+          8,
+          274.5,
+          374,
+          482.3125
+        ],
+        "glass": [
+          8,
+          -99.5,
+          374,
+          374
+        ],
+        "name": "first-acquired-turn",
+        "ready": "true",
+        "staging": [
+          8,
+          -99.5,
+          374,
+          3157.328125
+        ],
+        "turn": 1,
+        "width": 390
+      }
+    ],
+    "connected-390-2": [
+      {
+        "exactLocalAddress": [
+          0.220001,
+          0.18
+        ],
+        "flat": null,
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "explicit-door-and-pocket-election",
+        "ready": "true",
+        "staging": [
+          8,
+          80.5,
+          374,
+          821.84375
+        ],
+        "width": 390
+      },
+      {
+        "flat": [
+          8,
+          454.5,
+          374,
+          409.21875
+        ],
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "inaugural-confirmed",
+        "ready": "true",
+        "staging": [
+          8,
+          80.5,
+          374,
+          1650.96875
+        ],
+        "width": 390
+      },
+      {
+        "afterProfile": true,
+        "click": null,
+        "down": "ordinary-seat",
+        "flat": [
+          8,
+          454.5,
+          374,
+          409.21875
+        ],
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "post-profile-seat-stalled",
+        "ready": "false",
+        "rendered": true,
+        "seat": true,
+        "staging": [
+          8,
+          80.5,
+          374,
+          1560.375
+        ],
+        "viewportIntersect": true,
+        "width": 390
+      }
+    ],
+    "connected-390-3": [
+      {
+        "exactLocalAddress": [
+          0.220001,
+          0.18
+        ],
+        "flat": null,
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "explicit-door-and-pocket-election",
+        "ready": "true",
+        "staging": [
+          8,
+          80.5,
+          374,
+          821.84375
+        ],
+        "width": 390
+      },
+      {
+        "flat": [
+          8,
+          454.5,
+          374,
+          409.21875
+        ],
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "inaugural-confirmed",
+        "ready": "true",
+        "staging": [
+          8,
+          80.5,
+          374,
+          1650.96875
+        ],
+        "width": 390
+      },
+      {
+        "afterProfile": true,
+        "click": "ordinary-seat",
+        "down": "ordinary-seat",
+        "flat": [
+          8,
+          454.5,
+          374,
+          409.21875
+        ],
+        "glass": [
+          8,
+          80.5,
+          374,
+          374
+        ],
+        "name": "post-profile-seat-qualified",
+        "ready": "true",
+        "rendered": true,
+        "seat": true,
+        "staging": [
+          8,
+          80.5,
+          374,
+          1650.96875
+        ],
+        "viewportIntersect": true,
+        "width": 390
+      },
+      {
+        "flat": [
+          8,
+          274.5,
+          374,
+          482.3125
+        ],
+        "glass": [
+          8,
+          -99.5,
+          374,
+          374
+        ],
+        "name": "first-acquired-turn",
+        "ready": "true",
+        "staging": [
+          8,
+          -99.5,
+          374,
+          3157.328125
+        ],
+        "turn": 1,
+        "width": 390
+      }
+    ],
+    "restarted-1180": [
+      {
+        "name": "authenticated-restart-exact",
+        "width": 1180
+      }
+    ],
+    "restarted-390": [
+      {
+        "name": "authenticated-restart-exact",
+        "width": 390
+      }
+    ]
+  }
+}
