@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Paired reciprocal terminal elevation</title>
+<desc id="desc">At equal run, the SIX by SIX by SIX body diagonal rises SIX while the matched 45 degree reference rises 6 square root 2. View B has the exact signed transport and the same physical elevation.</desc>
+<style>
+  svg{font:18px system-ui,sans-serif;fill:#ebf5ef} .title{font-size:23px;font-weight:700}
+  .muted{fill:#b2cbc2}.actual{stroke:#84dac4;stroke-width:4;fill:none}.mint{fill:#84dac4}
+  .reference{stroke:#f0bd70;stroke-width:2;stroke-dasharray:7 6;fill:none}.gold{fill:#f0bd70}
+  .baseline{stroke:#678682;stroke-width:1;fill:none}
+</style>
+<rect width="1200" height="630" fill="#162b28"/>
+<text x="66" y="57" font-size="28" font-weight="700">Terminal elevation · the signed SIX body diagonal</text>
+<path d="M600 93V490M66 513H1134" class="baseline"/>
+
+      <text x="66" y="105" class="title">VIEW A</text>
+      <text x="66" y="130" class="muted">Held UP [0, 1, 0] · run 8.485281</text>
+      <path d="M96 383H325.1025971044414V153.89740289555863" class="baseline"/>
+      <path d="M96 383L325.1025971044414 153.89740289555863" class="reference"/>
+      <path d="M96 383L325.1025971044414 221.0" class="actual"/>
+      <circle cx="96" cy="383" r="4" fill="#84dac4"/>
+      <circle cx="325.1025971044414" cy="221.0" r="4" fill="#84dac4"/>
+      <text x="337.1025971044414" y="159.89740289555863" text-anchor="start" class="gold">45° reference</text>
+      <text x="337.1025971044414" y="227.0" text-anchor="start" class="mint">35.264390° resolved</text>
+      <text x="66" y="422">FROM [1.5, 0, -5.5]</text>
+      <text x="66" y="450">TOWARD [7.5, 6, 0.5]</text>
+      <text x="66" y="478" class="muted">Signed body displacement [6, 6, 6]</text>
+
+      <text x="672" y="105" class="title">VIEW B</text>
+      <text x="672" y="130" class="muted">Held UP [0, 0, -1] · run 8.485281</text>
+      <path d="M1104 383H874.8974028955586V153.89740289555863" class="baseline"/>
+      <path d="M1104 383L874.8974028955586 153.89740289555863" class="reference"/>
+      <path d="M1104 383L874.8974028955586 221.0" class="actual"/>
+      <circle cx="1104" cy="383" r="4" fill="#84dac4"/>
+      <circle cx="874.8974028955586" cy="221.0" r="4" fill="#84dac4"/>
+      <text x="862.8974028955586" y="159.89740289555863" text-anchor="end" class="gold">45° reference</text>
+      <text x="862.8974028955586" y="227.0" text-anchor="end" class="mint">35.264390° resolved</text>
+      <text x="672" y="422">FROM [4.5, -0.48, 0.4]</text>
+      <text x="672" y="450">TOWARD [10.5, 5.52, -5.6]</text>
+      <text x="672" y="478" class="muted">Signed body displacement [6, 6, -6]</text>
+<text x="66" y="549" class="mint">−9.735610° from the matched 45° reference · −2.485281 extents of rise at the held horizontal run</text>
+<text x="66" y="580" class="muted">135° transverse is perpendicular to the resolved tangent. The 180° Opening Slice roll keeps that tangent.</text>
+<text x="66" y="608" class="muted">Body-scale comparison. The SEVENTH prepared receiver and installed terminal throat keep separate source addresses.</text>
+</svg>

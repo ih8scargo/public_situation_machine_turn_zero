@@ -1,0 +1,461 @@
+{
+  "body": {
+    "length": 10.392304845413264,
+    "endpoints": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ],
+    "elevation": 35.264389682754654,
+    "flat_appearance": 45,
+    "delta": [
+      6,
+      6,
+      6
+    ]
+  },
+  "seventh": {
+    "A": {
+      "zero": {
+        "qualified": true,
+        "residual": 0.0,
+        "station": 0
+      },
+      "bar": {
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "inverse": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "points": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ]
+      },
+      "cubical": {
+        "length": 10.392304845413264,
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "source": "room-from-axle-v1",
+        "endpoints": [
+          [
+            1.5,
+            0,
+            -5.5
+          ],
+          [
+            7.5,
+            6,
+            0.5
+          ]
+        ],
+        "elevation": 35.264389682754654,
+        "flat_appearance": 45,
+        "differential": 9.735610317245346,
+        "horizontal_run": 8.485281374238571
+      },
+      "remainder": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      }
+    },
+    "B": {
+      "zero": {
+        "qualified": true,
+        "residual": 4.440892098500626e-16,
+        "station": 0
+      },
+      "bar": {
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "inverse": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.213293882210042,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.947780544194833,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.213293882210042,
+            2.316116845737243,
+            -2.0085390044387967
+          ],
+          [
+            6.454866056623527,
+            2.5771039624484757,
+            -1.9264457944462379
+          ],
+          [
+            6.706195892204597,
+            2.7829555436225277,
+            -1.7600183007108265
+          ],
+          [
+            6.947780544194833,
+            2.917199244855995,
+            -1.5215560648179283
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ]
+      },
+      "cubical": {
+        "length": 10.392304845413264,
+        "up": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "source": "room-from-axle-v1",
+        "endpoints": [
+          [
+            4.5,
+            -0.4800000000000004,
+            0.3999999999999999
+          ],
+          [
+            10.5,
+            5.52,
+            -5.6
+          ]
+        ],
+        "elevation": 35.264389682754654,
+        "flat_appearance": 45,
+        "differential": 9.735610317245346,
+        "horizontal_run": 8.485281374238571
+      },
+      "remainder": {
+        "available": 0.13896390092121758,
+        "four": {
+          "developed": 1.825054052722123,
+          "return": 1.6860901518009055
+        },
+        "humanFraction": null,
+        "particular": null,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.13896390092121758,
+        "three": {
+          "projected": 1.6860901518009055,
+          "reliable": 1.6860901518009055
+        }
+      }
+    }
+  },
+  "carrier": {
+    "chartInverseResidual": 4.440892098500626e-16,
+    "identity": {
+      "cage": "inscription-letter-1",
+      "developedInterval": [
+        0,
+        0.07300216210888492
+      ],
+      "road": "ribbon-source-25",
+      "roadRegistration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+      "sourceInterval": [
+        0,
+        0.04
+      ],
+      "sourcePurchase": [
+        0,
+        1
+      ]
+    },
+    "nativeToes": [
+      [
+        3.0,
+        2.8997922421184876,
+        -3.0144123113404784
+      ],
+      [
+        3.0426556567225282,
+        2.9014999181114387,
+        -2.955193273313465
+      ]
+    ],
+    "projectedToes": [
+      [
+        3.0,
+        2.8997922421184876,
+        -3.0144123113404784
+      ],
+      [
+        3.0426556567225282,
+        2.9014999181114387,
+        -2.955193273313465
+      ]
+    ],
+    "thickness": null,
+    "widthRegistrations": [
+      0.12,
+      0.36
+    ]
+  },
+  "eligible": [
+    {
+      "id": "table",
+      "origin": [
+        6,
+        3.02,
+        -2
+      ],
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+      "cards": {
+        "A": {
+          "id": "eighteenth:configuration/here/3",
+          "object": "seam",
+          "bearing_target": [
+            4.188728819690226,
+            2.175455818158211,
+            -2.2024036929807234
+          ],
+          "half": {
+            "toward": [
+              4.458174018820014,
+              2.4192258036074037,
+              -1.9819485300563549
+            ],
+            "upon": [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ]
+          }
+        },
+        "B": {
+          "id": "eighteenth:configuration/across/3",
+          "object": "seam",
+          "bearing_target": [
+            4.188728819690226,
+            2.175455818158211,
+            -2.2024036929807234
+          ],
+          "half": {
+            "toward": [
+              4.458174018820014,
+              2.4192258036074037,
+              -1.9819485300563549
+            ],
+            "upon": [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "seat",
+      "origin": [
+        3,
+        1,
+        -3
+      ],
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+      "cards": {
+        "A": {
+          "id": "eighteenth:configuration/here/1",
+          "object": "seat",
+          "bearing_target": [
+            3.4279423750884814,
+            1.487164094536956,
+            -2.8248653294730603
+          ],
+          "half": {
+            "toward": [
+              3.6973875742182676,
+              1.7309340799861506,
+              -2.6044101665486927
+            ],
+            "upon": [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ]
+          }
+        },
+        "B": {
+          "id": "eighteenth:configuration/across/1",
+          "object": "seat",
+          "bearing_target": [
+            3.4279423750884814,
+            1.487164094536956,
+            -2.8248653294730603
+          ],
+          "half": {
+            "toward": [
+              3.6973875742182676,
+              1.7309340799861506,
+              -2.6044101665486927
+            ],
+            "upon": [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "r80_sweep": {
+    "reservation_sweep_intersections": [],
+    "resolved_unit_would_hit_compact_insert": true,
+    "acquired_delta": 0,
+    "insert_closed_leaf_interference": false,
+    "insert_frame_attachment": true,
+    "insert_leaf_swing_envelope_interference": false,
+    "intrinsic_unit_lengths": [
+      1,
+      1,
+      1
+    ],
+    "purchase_unintended_intersections": [],
+    "purchase_wall_incidence": true,
+    "resolved_allocations": [
+      {
+        "letter": "R",
+        "ordinal": 0,
+        "intersections": [],
+        "chord_error_bound": 8.835016423853642e-4,
+        "envelope_count": 16,
+        "inside_ROOM": true
+      },
+      {
+        "letter": "O1",
+        "ordinal": 1,
+        "intersections": [],
+        "chord_error_bound": 8.835016423853642e-4,
+        "envelope_count": 16,
+        "inside_ROOM": true
+      },
+      {
+        "letter": "O2",
+        "ordinal": 2,
+        "intersections": [],
+        "chord_error_bound": 8.835016423853642e-4,
+        "envelope_count": 16,
+        "inside_ROOM": true
+      },
+      {
+        "letter": "M",
+        "ordinal": 3,
+        "intersections": [],
+        "chord_error_bound": 8.835016423853642e-4,
+        "envelope_count": 16,
+        "inside_ROOM": true
+      }
+    ],
+    "source_law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d"
+  }
+}
