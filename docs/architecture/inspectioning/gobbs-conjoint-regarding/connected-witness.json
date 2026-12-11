@@ -1,0 +1,269 @@
+{
+  "executable": "f04d1012ec2abf51ed56e91e8b205d55ba45f9ab",
+  "morphology": "71b4158cdd0c607ee14aefaf58183d73656f5a49",
+  "scope": "Separate synthetic Engineering fixture",
+  "connectedViewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exactContextualReturn": true,
+      "groundward": {
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true,
+        "namedReturn": {
+          "exactStanding": true,
+          "savedDraft": true,
+          "wrongCredential": true,
+          "expiredEntrance": true
+        }
+      }
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "exactContextualReturn": true,
+      "groundward": {}
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactContextualReturn": true,
+      "groundward": {
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactContextualReturn": true,
+      "groundward": {}
+    }
+  ],
+  "firstFitment": {
+    "heldNativeMouth": {
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "incidence": {
+          "signed": -0.2691058017993423,
+          "parameter": -8.80694501624748,
+          "point": [
+            5.827354093282389,
+            6,
+            -8.996965008702091
+          ],
+          "inside": false,
+          "uv": [
+            -23.519131996867287,
+            -10.712456613447968
+          ]
+        }
+      },
+      "shared": {
+        "ceiling": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "qualification": {
+            "refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+            "qualified": false
+          },
+          "receiving_normal": {
+            "a": [
+              0,
+              -1,
+              0
+            ],
+            "b": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "separation": 0,
+        "flooring": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "mounted_entry": null,
+          "receiving_normal": {
+            "a": [
+              0,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              0,
+              -1
+            ]
+          }
+        },
+        "trial_mouth": {
+          "a": [
+            [
+              3.017589938618257,
+              6,
+              -2.179417373906224
+            ],
+            [
+              2.8276186015410785,
+              6,
+              -1.947230184145228
+            ],
+            [
+              2.982410061381743,
+              6,
+              -1.8205826260937756
+            ],
+            [
+              3.1723813984589215,
+              6,
+              -2.052769815854772
+            ]
+          ],
+          "b": [
+            [
+              6.017589938618257,
+              2.8405826260937754,
+              -5.6
+            ],
+            [
+              5.8276186015410785,
+              3.0727698158547714,
+              -5.6
+            ],
+            [
+              5.982410061381743,
+              3.1994173739062237,
+              -5.6
+            ],
+            [
+              6.1723813984589215,
+              2.9672301841452278,
+              -5.6
+            ]
+          ],
+          "residual": 2.220446049250313e-16,
+          "returned": [
+            [
+              3.017589938618257,
+              6,
+              -2.179417373906224
+            ],
+            [
+              2.8276186015410785,
+              6,
+              -1.9472301841452282
+            ],
+            [
+              2.982410061381743,
+              6,
+              -1.8205826260937759
+            ],
+            [
+              3.1723813984589215,
+              6,
+              -2.052769815854772
+            ]
+          ]
+        }
+      },
+      "door": {
+        "floorSource": "responsive-registration.json#/floor/0",
+        "id": "ROOMING/01",
+        "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+      },
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "support": {
+        "installed": null,
+        "receipt": null,
+        "stock": {
+          "id": "cb:monitor",
+          "bound_separation": 2.7648798670599537
+        }
+      },
+      "carrier": "snail-radial-arc-v1/24"
+    },
+    "centredCarrierMargins": {
+      "first": [
+        0.06540667128785102,
+        0.015406671287851129
+      ],
+      "second": [
+        0.06834310678575548,
+        0.008582058108821664
+      ]
+    },
+    "offset": "The first carrier shifted 0.04 along the receiving V axis interferes with both collars (margin -0.024593).",
+    "coincident": "Coincident Footings occupy the shared section at coil-candidate-1:segment-0 and coil-candidate-2:segment-0.",
+    "entryRefusal": "Successor entry remains held at the outer-stock mount. The native Ceiling and same-Door entry, and separately issued RE-STEP are required.",
+    "finalHALFLight": {
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+      "refusal": "Projectioning Light meets the plane behind its origin.",
+      "receipt": null,
+      "hit": {
+        "signed": -0.9902924952170343,
+        "parameter": -1.0661350765809785,
+        "point": [
+          3,
+          2.647724543940509,
+          -0.5855377822533793
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.9374499871650718
+        ]
+      }
+    },
+    "landingReceipt": null,
+    "exactReturn": true
+  }
+}
