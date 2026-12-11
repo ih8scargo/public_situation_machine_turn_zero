@@ -238,7 +238,7 @@ result = %{
       wider_seam_circle_center: pair.(scale(add(s1, s0), 0.5)),
       chart_sampling_degrees: Enum.to_list(0..360//45),
       wider_seam_circle_in_wall_chart:
-        for(degrees <- 0..360//45 do
+        (for degrees <- 0..360//45 do
           angle = degrees * :math.pi() / 180
           point = add(scale(add(s1, s0), 0.5),
             scale([:math.cos(angle), :math.sin(angle), 0], norm(sub(s1, s0)) / 2))
