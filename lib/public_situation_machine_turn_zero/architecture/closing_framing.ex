@@ -27,7 +27,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClosingFraming do
       "floor" => CardRelationings.point(floor, face),
       "acquiredCeiling" => boundary.point,
       "approachingFloor" => successor.floor,
-      "followingCeiling" => successor.ceiling,
+      "nextApproachingCeiling" => successor.ceiling,
       "residual" => norm(sub(successor.floor, boundary.point))
     }
   end

@@ -225,7 +225,7 @@ export class RecursiveRegarding {
       [right,height,far],[left,height,far]], ink, outlined)
     this.group.add(boundary(successor.ceiling.a[1], this.ceiling ? color.active : color.outer),
       boundary(successor.frame.floor[1], color.six))
-    if (this.flooring) this.group.add(boundary(successor.opening.next_ceiling[1], color.six))
+    if (this.flooring) this.group.add(boundary(successor.opening.next_approaching_ceiling[1], color.six))
     for (const pocket of successor.pockets)
       this.group.add(marker(pocket.center, this.electedPockets.has(pocket.key) ? color.active : color.outer, .075))
   }

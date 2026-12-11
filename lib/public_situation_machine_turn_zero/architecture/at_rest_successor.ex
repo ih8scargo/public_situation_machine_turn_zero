@@ -52,7 +52,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
         a: comparison_a["approachingFloor"],
         b: comparison_b["approachingFloor"],
         normal: [0, -1, 0],
-        next_ceiling: comparison_a["followingCeiling"],
+        next_approaching_ceiling: comparison_a["nextApproachingCeiling"],
         eligible_native: OrdinaryFraming.available?(cards),
         mounted_entry: nil
       },
