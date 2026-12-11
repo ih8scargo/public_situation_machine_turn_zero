@@ -9,7 +9,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     CardThreshold,
     Computatorium,
     InauguralComingAboard,
-    ProjectioningManifold
+    ProjectioningManifold,
+    ResponsiveApproach
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -47,6 +48,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
          reclasp: false,
          selected: nil,
          half: 0,
+         receiving_boundary:
+           receiving_boundary(receipt["door"], pocket, successor, fit, election.instrument.light),
          approach: light_approach(fit, pocket, election.instrument),
          opening: successor.opening,
          ceiling: successor.ceiling,
@@ -134,6 +137,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     |> Map.drop([:native, :approach])
     |> Map.put(:relations, Enum.map(state.relations, &Enum.at(state.native, &1)))
     |> Map.put(:light, Enum.at(state.approach, state.half))
+    |> Map.update!(:receiving_boundary, fn boundary ->
+      Map.put(boundary, :carrier, get_in(state.fit, [:carriers, state.selected, :address]))
+    end)
+  end
+
+  defp receiving_boundary(door, pocket, successor, fit, light) do
+    survey = ResponsiveApproach.rooming(door)
+    [_, %{opening: mouth}, _] = fit.interfaces
+    [floor_a, ceiling_a] = fit.normals.a
+    [floor_b, ceiling_b] = fit.normals.b
+    reciprocal = Enum.map(mouth, &CardRelationings.point(&1, "B"))
+    returned = Enum.map(reciprocal, &CardRelationings.native_point(&1, "B"))
+
+    %{
+      door: Map.take(survey, ~w(id floorSource thresholdSource)),
+      pocket: pocket["key"],
+      shared: %{
+        ceiling:
+          successor.ceiling
+          |> Map.take([:a, :b, :qualification])
+          |> Map.put(:receiving_normal, %{a: ceiling_a, b: ceiling_b}),
+        flooring:
+          successor.opening
+          |> Map.take([:a, :b, :mounted_entry])
+          |> Map.put(:receiving_normal, %{a: floor_a, b: floor_b}),
+        separation: norm(sub(successor.ceiling.a, successor.opening.a)),
+        trial_mouth: %{
+          a: mouth,
+          b: reciprocal,
+          returned: returned,
+          residual: mouth |> Enum.zip_with(returned, &norm(sub(&1, &2))) |> Enum.max()
+        }
+      },
+      support: %{stock: fit.nearest_stock, installed: fit.mounted, receipt: fit.receipt},
+      light: %{
+        source: light.source,
+        origin: light.origin,
+        direction: light.direction,
+        incidence: ProjectioningManifold.incidence(mouth, light.origin, light.direction)
+      }
+    }
   end
 
   defp fit(successor, footings, pocket) do

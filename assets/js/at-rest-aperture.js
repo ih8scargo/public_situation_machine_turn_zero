@@ -2193,11 +2193,19 @@ class Aperture {
       (entry.prepared ? `Native entry prepared · ${entry.stage}.` : entry.refusal)
     const stations = closure.relations.map(at => at.index).join(" → ")
     const light = closure.light.crossing
+    const boundary = closure.receiving_boundary
+    const fixedLight = boundary.light.incidence
+    const mouthReading = !fixedLight ? "parallel to the trial mouth" :
+      fixedLight.parameter <= 0 ? "meets the trial mouth plane behind its origin" :
+        !fixedLight.inside ? "passes outside the finite trial mouth" :
+          "reaches the finite trial mouth"
     this.element("closure-reading").textContent = `FROM HERE ${formatValue(closure.from_here)}. ` +
       `Native relations ${stations}. ${closure.reclasp ? "RE-CLASPING prepared." : `Holding ${closure.hold.toUpperCase()}.`} ` +
       (carrier ? `Centered trial ${carrier.address} clears with margins ${formatValue(carrier.margins)}. ` : "Both occupied trial sections share this inlet. ") +
       `HALF ${closure.half} · local ${formatValue(closure.light.local_height)}. ` +
       `Light ${light?.parameter < 0 ? "reaches the Crossing plane behind its origin" : "awaits a qualified forward receiver"}. ` +
+      `${boundary.door.id} · Acquired Ceiling and Approaching Flooring separation ${formatValue(boundary.shared.separation)}. ` +
+      `Independent Light ${mouthReading}. ` +
       `Nearest named stock ${closure.fit.nearest_stock.id} · bounds separation ${formatValue(closure.fit.nearest_stock.bound_separation)}. ` +
       "Actual outer-stock mount and successor receipt remain open."
   }
