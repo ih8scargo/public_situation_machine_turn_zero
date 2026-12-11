@@ -269,3 +269,12 @@ The exact Human-appointed technical Specificationings are:
 **The COB stands traversaling, furnishing.**
 
 Preserve the words, their order and separation without grammatical normalization. This clarifies and supersedes the abbreviated authorship readback in the preceding Groundward entry.
+
+
+## December 11, 2026 — SIXTH · protected double-gerund morphology
+
+Authority: the Constitutioning Human's explicit correction during Human Furnishing of Gobbs's recessed appliance shell `ce88844b1c263b0fd66aff36642e287187888b82`, followed by the express instruction to RE-TREAD this Register.
+
+**Standinging Landinging** is the exact short title of SIXTH. Both words carry the double gerund: STANDINGING and LANDINGING. There is no intervening AND. The already protected full Inscriptioning **THIS ONE STANDINGING LANDINGING FROM HERE** (Seventh and Eighth constitutional morphology above) retains its exact scope. The displayed `Standing and Landinging` is an unauthorized speech-to-text deformationing, not an alternative title or a new office.
+
+AGGRESSIVELY UN-NORMALIZE at Correspondencing intake. For SIXTH's named office, correct the operative source FROM ROOT, including Card identities/labels, Storybooking, Specificationings, producers, consumers, and affected verification expectations, through AC-49 of the Hardening Appliance Hallway. Preserve ordinary grammatical uses of standing and landing, other appointed Landinging titles, exact historical quotations and signed source ancestry. Do not silently rewrite existing acquired addresses or material identities. Inspect actual rendered SIXTH in the continuing appliance as well as the root source; a cosmetic label-only repair does not qualify the recovery. Preserve the erroneous specimen as historical evidence only. Engineering implementation and independent Verification remain outstanding.
