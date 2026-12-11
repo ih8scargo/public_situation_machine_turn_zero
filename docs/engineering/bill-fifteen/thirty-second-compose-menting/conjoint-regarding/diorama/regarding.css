@@ -26,7 +26,7 @@ main {
 aside, .view { border: 1px solid var(--line); background: var(--panel); border-radius: .9rem; }
 aside { min-width: 0; padding: 1rem; align-self: start; }
 nav, .movement { display: flex; flex-wrap: wrap; gap: .4rem; padding: .65rem; }
-button, select {
+button, select, input:not([type=checkbox]) {
   border: 1px solid var(--line);
   background: #192c32;
   color: inherit;
@@ -63,3 +63,6 @@ dd { margin: .12rem 0 0; font-size: .82rem; overflow-wrap: anywhere; }
   nav { padding: .5rem; }
   canvas { height: 27rem; }
 }
+#ceiling-tools { margin-block: .85rem; }
+#ceiling-tools button { margin-bottom: .25rem; }
+#ceiling-string { width: 100%; min-width: 0; }

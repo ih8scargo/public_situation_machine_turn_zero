@@ -1,4 +1,5 @@
 const data = window.conjoint
+const pre = window.preintegration
 const byId = id => document.getElementById(id)
 const canvas = byId("regarding")
 const pen = canvas.getContext("2d")
@@ -9,6 +10,8 @@ const palette = ["#c9a978", "#67ccbc", "#adb7ee", "#d290cd"]
 const ordinary = () => ({view:"perch", yaw:0, pitch:0, scale:1})
 let gaze = ordinary()
 let drag = null
+let tablePrior = null
+let ceilingProspect = ""
 
 const add = (a,b) => a.map((x,i) => x+b[i])
 const minus = (a,b) => a.map((x,i) => x-b[i])
@@ -32,6 +35,10 @@ function camera() {
     perch:[data.perch.camera,[4.5,4.3,-2.2]],
     section:[[16,9,6],[4.5,5.8,-2.5]],
     body:[[5.9,2.6,-.9],[3.05,1.22,-2.75]],
+    table:tablePrior ? [pre.table.camera.up_right,pre.table.camera.pivot] :
+      Number(byId("table-standing").value) === 4 ? [pre.table.camera.start,pre.table.camera.pivot] :
+        [[9.7,5.3,4.8],[5.15,2.15,-1.1]],
+    facets:[[4.9,3.2,.65],[4.7,1.57,-1.55]],
     coil:[[6.3,5.2,5.0],[3,1.5,.73]],
     helix:[[3,1.7,4.1],[0,-1.26,0]]
   }
@@ -52,6 +59,7 @@ function draw() {
   canvas.height = Math.round(height*density)
   pen.setTransform(density,0,0,density,0,0)
   const {at,forward,across,up} = camera()
+  canvas.dataset.camera = JSON.stringify({at,forward,scale:gaze.scale})
   const focal = Math.min(width*.89,height*.76)*gaze.scale
 
   function project(point) {
@@ -112,7 +120,77 @@ function draw() {
     for (const [i,corner] of base.entries()) line([corner,lid[i]],color)
   }
 
-  if (gaze.view === "body") {
+  function arrow(from,toward,ink) {
+    line([from,toward],ink,2.6)
+    const a = project(from)
+    const b = project(toward)
+    if (!a || !b) return
+    const angle = Math.atan2(b[1]-a[1],b[0]-a[0])
+    pen.beginPath()
+    pen.moveTo(b[0]+10*Math.cos(angle+2.6),b[1]+10*Math.sin(angle+2.6))
+    pen.lineTo(b[0],b[1])
+    pen.lineTo(b[0]+10*Math.cos(angle-2.6),b[1]+10*Math.sin(angle-2.6))
+    pen.strokeStyle = ink
+    pen.stroke()
+  }
+
+  if (gaze.view === "table") {
+    const t = pre.table
+    const stage = Number(byId("table-standing").value)
+    t.table.paths.slice(0,2).forEach(path => line(path,"#79cebf",2))
+    line(t.door.points,"#d5aa7c",2,false,true)
+    label(t.door.threshold,"ROOMING Door","#d5aa7c")
+    if (stage === 1) {
+      box(t.eight,"#46626a")
+      label(t.zero,"EIGHT / World ZERO","#d5aa7c")
+      line([t.groundward,t.seated], "#aac5c6",1.4,true)
+      label(t.eye,"Seated Eye","#aac5c6")
+    }
+    if (stage === 2 || tablePrior) {
+      line(t.four.corners,"#acbaf1",1.7,true,true)
+      arrow(t.entrance_arrow.from,t.entrance_arrow.toward,"#eeb977")
+      label(t.entrance_arrow.toward,"XT · Regarding THROUGH FOUR","#eeb977")
+    }
+    if (stage >= 3) {
+      line(t.door.floor,"#5f8890",1,true)
+      line(t.door.tablePath,"#758ba5",1.2,true)
+      line(t.pocket.footprint,"#e0a9dd",1.7,false,true)
+      label(t.pocket.center,"Elected Pocketing","#e0a9dd")
+    }
+    if (stage === 4 || tablePrior) {
+      line(t.table_two.corners,"#dcc583",2,false,true,"#dcc58312")
+      line(t.pocket_two.face,"#e0a9dd",1.45,true,true)
+      line([t.stringing.head.point,t.stringing.head.toward],"#e6a2db",2)
+      line(t.stringing.toward_center,"#a9d4cb",1,true)
+      label(t.stringing.head.point,"Prepared Head","#e6a2db")
+      label(t.stringing.tail.from,"Tail toward CENTER","#a9d4cb")
+      label(t.table_two.corners[0],"TWO on Table","#dcc583")
+      arrow(t.pocket_two.purchase,t.pocket_two.center,"#dba3cb")
+      label(t.pocket_two.purchase,"XT WEDGING","#dba3cb")
+    }
+    if (tablePrior) {
+      for (const [index,mark] of t.supports.entries()) {
+        const shadow = [mark[0],0,mark[2]]
+        line([shadow,mark],"#d7b79b",1.2,true)
+        label(mark,String(index+1),"#d7b79b")
+      }
+    }
+  } else if (gaze.view === "facets") {
+    const f = pre.facets
+    line(f.first.footprint,"#567887",1,true,true)
+    line(f.second.footprint,"#567887",1,true,true)
+    if (byId("facet-order").value !== "native") {
+      const directions = byId("facet-order").value === "45" ? f.toward_135 : f.toward_45
+      line(f.first_preview,"#70d3bf",2,false,true,"#70d3bf1e")
+      line(f.second_preview,"#e7b881",2,false,true,"#e7b8811e")
+      line(f.coincident_incidence,"#f6f2db",2.8)
+      arrow(add(f.pivot,scale(directions[0],.28)),add(f.pivot,scale(directions[1],.28)),"#f6f2db")
+      label(f.pivot,"Elected common line","#f6f2db")
+    } else {
+      label(f.first.center,"Pocketing 1","#a8c9cf")
+      label(f.second.center,"Pocketing 2","#a8c9cf")
+    }
+  } else if (gaze.view === "body") {
     const body = data.body
     const pose = body.poses[Number(byId("pose").value)]
     const issued = body.stringing.succession[Number(byId("extent").value)]
@@ -171,12 +249,17 @@ function draw() {
       line([ray.origin,add(ray.origin,scale(ray.direction,6.5))],ink,1.8,ray === data.light)
       label(ray.origin,ray === data.eye ? "Living Eye" : "Projectioning Light",ink)
     }
-    const prepared = data.prepared_footings.carriers[Number(byId("carrier").value)]
+    const choice = Number(byId("carrier").value)
+    const prepared = pre.closure.carriers[choice === 0 ? "first" : "second"]
+    const mouth = pre.closure.boundary.shared.trial_mouth.a
+    line(mouth,"#7bd9c9",1.4,false,true)
+    label(add(mouth[2],[0,.22,.10]),"Shared mouth · entry held","#7bd9c9")
+    if (selected === 3 && ceilingProspect) label(pre.closure.surveyed_next_ceiling,ceilingProspect,"#f3dfae")
     const [first,second] = prepared.section
     line(first,"#eaac82",1.6,true,true)
     line(second,"#eaac82",1.6,true,true)
     for (const [i,vertex] of first.entries()) line([vertex,second[i]],"#a66f58",1,true)
-    label(first[0], "Prepared /"+prepared.address.split("/").at(-1),"#eaac82")
+    label(first[0], "Projectioning /"+prepared.address.split("/").at(-1),"#eaac82")
     const cob = data[byId("cob-reference").value]
     label(cob.origin,"COB reference","#f1e5a1")
     label(data.closure.zero,"Groundward ZERO","#e0c599")
@@ -187,7 +270,30 @@ function showReading() {
   const fields = []
   const framing = data.framing[Number(office.value)]
   const material = data.closure.material
-  if (gaze.view === "body") {
+  if (gaze.view === "table") {
+    const stage = Number(byId("table-standing").value)
+    const available = ["Door and distinct World ZERO","Lower-left XT arrow THROUGH FOUR",
+      "Surveyed working Table and elected Pocketing","TWO at its retained Table reference"][stage-1]
+    fields.push(["Available FOR Regarding",available],
+      ["Table center",pointText(pre.table.table_two.center)],
+      ["Seat and World ZERO",pointText(pre.table.seated)+" · "+pointText(pre.table.zero)])
+    if (stage === 2) fields.push(["XT arrow",display(pre.table.entrance_arrow.extent)+" extent · Regarding sign"])
+    if (stage === 4 || tablePrior) fields.push(["Pocketing TWO diagonal",
+      display(Math.hypot(...minus(pre.table.pocket_two.center,pre.table.pocket_two.purchase)))+" extent"])
+    if (tablePrior) fields.push(["Four supports", "Four native underside markers and their inspection guides."],
+      ["Held fitment","Mounted contact and load path remain open. The Table, body and Stringing retain their positions."],
+      ["Upbearing","45° · "+pointText(pre.table.camera.up_right)])
+    else if (stage === 4) fields.push(["Held camera","45° right plan reference. Select Upbearing to see the four underside marks and XT WEDGING."])
+    else fields.push(["Seated approach","Distinct Door, Working Table and optical localities. No camera travel is appointed."])
+  } else if (gaze.view === "facets") {
+    const order = byId("facet-order").value
+    fields.push(["Available FOR Regarding",order === "native" ? "Two separately registered Pocketings" :
+        (order === "45" ? "45° TOWARD 135°" : "135° TOWARD 45°")+" at the elected preview pivot"],
+      ["Native separation",display(pre.facets.native_separation)+" extents"],
+      ["Finite facet",pre.facets.native_extent.join(" × ")+" extents"],
+      ["Directed consequence","Consequential RE-STEP stays FROM SIXTH TOWARD SEVENTH. Projectioning returns TOWARD HERE."],
+      ["Held fitment","The elected facet intersection furnishes a Regarding aperture. Occupied stock requires its own tested passage."])
+  } else if (gaze.view === "body") {
     const pose = data.body.poses[Number(byId("pose").value)]
     const extent = data.body.stringing.succession[Number(byId("extent").value)]
     fields.push(["Head / body",pose.yaw+"° body yaw · "+pose.head_pitch+"° head pitch"],
@@ -197,7 +303,8 @@ function showReading() {
       ["Tail",pointText(data.body.stringing.tail.point)],
       ["Seat Cushion / Windbag","Registered section and ports. No measured displacement or transmission."])
   } else if (gaze.view === "footings") {
-    fields.push(["Groundward ZERO",pointText(data.closure.zero)],
+    fields.push(["Available FOR Regarding","One selected finite Footing comparison or the native helical reference"],
+      ["Groundward ZERO",pointText(data.closure.zero)],
       ["Native helical developed extent",display(data.closure.helical_reference.developed)],
       ["Woven boundaries",data.closure.woven_turns.intervals.map(t=>display(t.addresses[1])).join(" → ")],
       ["Trial depth",data.closure.trial_coils.map(x=>display(x.depth)).join(" / ")],
@@ -205,7 +312,7 @@ function showReading() {
       ["THIS ONE TURN","Prepared and displaced closures refuse. No receipt."])
   } else {
     const b = byId("bearing").value === "b"
-    fields.push(["Framing",framing.label],
+    fields.push(["Available FOR Regarding",framing.label],
       ["Finite Square",framing.extent.join(" × ")+" extents"],
       ["Registration / normal",pointText(b ? framing.datum_b : framing.datum)+" · "+pointText(b ? framing.normal_b : framing.normal)],
       ["Intervening extents", [data.closure.current_extent,data.closure.acquired_to_approaching,data.closure.ensuing_extent].join(" → ")],
@@ -215,7 +322,13 @@ function showReading() {
       ]),
       ["COB source",data[byId("cob-reference").value].source],
       ["SEVENTH remainder",display(material.remaining)+" extent"],
-      ["Mounted receiving authority","Held. Prepared Square incidence only."])
+      ["ONE Standing / ONE Projectioning",byId("carrier").value === "0" ?
+        "Standing /24 · Projectioning /12" : "Standing /12 · Projectioning /24"],
+      ["Reserved HALF and HALF",pre.closure.reservation.here.map(display).join(" → ")+" FOR HERE · "+
+        pre.closure.reservation.projection_toward_here.map(display).join(" → ")+" TOWARD HERE"],
+      ["Shared mouth","The centered section can be Regarded. Mounted entry is held. Independent Light meets the plane behind its origin."])
+    if (Number(office.value) === 3 && ceilingProspect) fields.push(["Prospective Stringing",ceilingProspect],
+      ["Closure","Prepared at the registered Ceiling address. Actual extent and TURN remain held."])
   }
   readback.replaceChildren(...fields.flatMap(([title,value])=>{
     const head = document.createElement("dt")
@@ -228,6 +341,12 @@ function showReading() {
 
 function update() {
   const structural = ["perch","section"].includes(gaze.view)
+  byId("table-tools").hidden = gaze.view !== "table"
+  byId("facet-tools").hidden = gaze.view !== "facets"
+  byId("ceiling-tools").hidden = !(structural && Number(office.value) === 3)
+  byId("table-lift").hidden = Number(byId("table-standing").value) !== 4 && !tablePrior
+  byId("table-lift").setAttribute("aria-pressed",String(tablePrior !== null))
+  byId("table-lift").textContent = tablePrior ? "Return from 45° Upbearing" : "45° UP TOWARD right"
   byId("body-tools").hidden = gaze.view !== "body"
   byId("footing-tools").hidden = gaze.view !== "footings"
   byId("framing-tools").hidden = !structural
@@ -240,10 +359,32 @@ function update() {
 }
 
 for (const button of views) button.addEventListener("click",()=>{
+  tablePrior = null
   gaze = {...ordinary(),view:button.dataset.view}
   update()
 })
 for (const field of document.querySelectorAll("input, select")) field.addEventListener("change",update)
+
+byId("table-lift").addEventListener("click",()=>{
+  if (tablePrior) {
+    gaze = tablePrior
+    tablePrior = null
+  } else {
+    tablePrior = {...gaze}
+    gaze = {...ordinary(),view:"table"}
+  }
+  update()
+})
+byId("ceiling-prospect").addEventListener("submit",event=>{
+  event.preventDefault()
+  ceilingProspect = byId("ceiling-string").value.trim()
+  update()
+})
+byId("ceiling-cancel").addEventListener("click",()=>{
+  ceilingProspect = ""
+  byId("ceiling-string").value = ""
+  update()
+})
 
 const pivot = amount => { gaze.yaw += amount; draw() }
 const magnify = factor => { gaze.scale = Math.max(.45,Math.min(2.8,gaze.scale*factor)); draw() }
@@ -253,12 +394,17 @@ byId("near").addEventListener("click",()=>magnify(1.18))
 byId("away").addEventListener("click",()=>magnify(1/1.18))
 function restore() {
   gaze = ordinary()
+  tablePrior = null
+  ceilingProspect = ""
+  byId("ceiling-string").value = ""
+  byId("table-standing").value = 1
+  byId("facet-order").value = "native"
   office.value = 0
   byId("bearing").value = "a"
   byId("cob-reference").value = "cob"
   byId("pose").value = 1
   byId("extent").value = 2
-  byId("carrier").value = 0
+  byId("carrier").value = 1
   byId("coiling").value = "coil"
   for (const key of ["eye","light","perch-line"]) byId(key).checked = true
   update()

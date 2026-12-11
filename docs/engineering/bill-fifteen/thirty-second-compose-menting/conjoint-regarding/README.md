@@ -6,6 +6,8 @@ December 10, 2026 · Bill Green the Fifteenth · Thirty-Second Compose-Menting R
 
 ## Open the Diorama
 
+The continuing viewer also carries the successive Table Regardings, optical Upbearing, reciprocal facet comparison, prospective next Ceiling and the selected Footing roles. [Published Pre-Integrationing witness and charge](../pre-integrationing/README.md)
+
 Open the [private Engineering Diorama](http://127.0.0.1:4382/) on this workstation. Use **NINTH Perch** to begin at the historical registered Perch reference, **Four Framings** to get a clear oblique Regard, and **Bodily Deformationing** or **Little ROUNDING Footings** to inspect their respective Relations. Select the four framing offices individually. The two paired offices at Y=6 stand in opposite directions upon the same ordered boundary. **Return** restores the initial NINTH view and readback. This static Engineering viewer communicates with no ordinary Machine or Groundward store. [Diorama and source files](diorama/) · [Native measurements](diorama/registration.js)
 
 The selected Reading stands FOR the Constitutioning Human's Evaluationing. It carries actual source comparisons, ordered A/B charts, and the measured stops. The framed, folded and bodily offices below withhold the corresponding actual mounting and consequential receipts.
@@ -53,7 +55,7 @@ The view carries the native Seat Pan and Seat Cushion, the source Windbag envelo
 
 ## Reproduction
 
-For the downloadable version, keep the four runtime files together and open `diorama/index.html`. Or run `python3 -m http.server 4382 --bind 127.0.0.1` from the diorama directory. For exact native regeneration use the [isolated morphology commit][patch], the exact consolidated private connected browser record at `PSM_FOUR_FRAMING_CONNECTED`, and `mix run --no-start --no-compile /absolute/path/to/diorama/registration.exs > /absolute/path/to/diorama/registration.js`. The generator extracts only section coordinates and immutable witness relationships, without private identities or Standing records. Run `node diorama/probe.mjs` against the local viewer with the existing Playwright/Chromium settings. [Reduced verification](diorama/verification.json)
+For the downloadable version, keep the HTML, CSS and three runtime JavaScript files together and open `diorama/index.html`. Or run `python3 -m http.server 4382 --bind 127.0.0.1` from the diorama directory. For exact native regeneration use the [isolated morphology commit][patch], the exact consolidated private connected browser record at `PSM_FOUR_FRAMING_CONNECTED`, and `mix run --no-start --no-compile /absolute/path/to/diorama/registration.exs > /absolute/path/to/diorama/registration.js`. The generator extracts only section coordinates and immutable witness relationships, without private identities or Standing records. Run `node diorama/probe.mjs` against the local viewer with the existing Playwright/Chromium settings. [Reduced verification](diorama/verification.json)
 
 The exact consolidated ExUnit run finished with **525 tests, zero failures and one skip**. The separately replayed named acquired-owner and steering account checks finished with **four tests, zero failures**. The isolated morphology build passed assets and the same four-viewport recursive browser course. The standalone Diorama passed desktop and touch-portrait browser checks. The inherited Bill Fourteenth Seat inventory still refuses appliance `mix precommit` at its original scope.
 

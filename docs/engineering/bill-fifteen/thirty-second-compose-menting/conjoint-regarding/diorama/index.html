@@ -6,6 +6,7 @@
   <title>Conjoint Four-Framing Diorama</title>
   <link rel="stylesheet" href="regarding.css">
   <script defer src="registration.js"></script>
+  <script defer src="preintegration.js"></script>
   <script defer src="regarding.js"></script>
 </head>
 <body>
@@ -19,6 +20,8 @@
       <nav aria-label="Bearinging">
         <button type="button" data-view="perch" aria-pressed="true">NINTH Perch</button>
         <button type="button" data-view="section" aria-pressed="false">Four Framings</button>
+        <button type="button" data-view="table" aria-pressed="false">Toward the Table</button>
+        <button type="button" data-view="facets" aria-pressed="false">Interfacing Facets</button>
         <button type="button" data-view="body" aria-pressed="false">Bodily Deformationing</button>
         <button type="button" data-view="footings" aria-pressed="false">Little ROUNDING Footings</button>
       </nav>
@@ -47,7 +50,27 @@
         <label><input id="eye" type="checkbox" checked> Seated Eye</label>
         <label><input id="perch-line" type="checkbox" checked> NINTH toward EIGHTH</label>
         <label class="field" for="carrier">Prepared Footing
-          <select id="carrier"><option value="0">Station /12</option><option value="1">Station /24</option></select>
+          <select id="carrier"><option value="0">Standing /24 · Projectioning /12</option><option value="1" selected>Standing /12 · Projectioning /24</option></select>
+        </label>
+      </div>
+      <div id="ceiling-tools" hidden>
+        <form id="ceiling-prospect">
+          <label class="field" for="ceiling-string">Fashion prospectively toward this Ceiling
+            <input id="ceiling-string" maxlength="48" autocomplete="off" required>
+          </label>
+          <button type="submit">Regard authored prospect</button>
+          <button type="button" id="ceiling-cancel">Release preview</button>
+        </form>
+      </div>
+      <div id="table-tools" hidden>
+        <label class="field" for="table-standing">Successive Regarding
+          <select id="table-standing"><option value="1">TOWARD the Door</option><option value="2">FROM SIX TOWARD FOUR</option><option value="3">FROM WITHIN</option><option value="4">TWO over the Table</option></select>
+        </label>
+        <button type="button" id="table-lift" aria-pressed="false">45° UP TOWARD right</button>
+      </div>
+      <div id="facet-tools" hidden>
+        <label class="field" for="facet-order">Directed Resolutioning
+          <select id="facet-order"><option value="native">Registered Pocketings</option><option value="45">45° TOWARD 135°</option><option value="135">135° TOWARD 45°</option></select>
         </label>
       </div>
       <div id="body-tools" hidden>
