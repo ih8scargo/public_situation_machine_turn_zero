@@ -106,3 +106,5 @@ The Hallway structural check passed. On this Engineering lineage, `mix precommit
 [ordinary]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce88844b1c263b0fd66aff36642e287187888b82/assets/js/at-rest-aperture.js
 [arrangement]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce88844b1c263b0fd66aff36642e287187888b82/lib/public_situation_machine_turn_zero/architecture/at_rest_arrangement.ex
 [inscription]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce88844b1c263b0fd66aff36642e287187888b82/lib/public_situation_machine_turn_zero/architecture/ninth_inscription.ex
+
+[Supplemental intake · NINTH CENTER and originating Fashioning locality](supplemental-intake.md) carries the Human’s later distinction, the exact √2 antecedent and the unconfirmed Correspondencing publication receipt.
