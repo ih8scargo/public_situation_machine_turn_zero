@@ -1435,3 +1435,12 @@ Separate issued course: Bill's Pre-Integrationing, Lawful Curvature and Closure 
 **THIS ONE MACHINE FOR EVERY ONE**
 
 **THIS ONE MACHINE FOUR EVERY ONE**
+
+
+## December 11, 2026 — NINTH Registrationing and lower-left XT supplement TOWARD Bill Fifteenth
+
+Human Appointmenting: retain the held NINTH CENTER and separately investigate the lower-left XT Fashioning locality as candidate ray origin. Compare seated Eye toward CENTER, Eye toward corner, and Projectioning FROM the corner toward the finite NINTH Flat. Recover exact native Square, corner address and reciprocal chart; preserve Bill's interim closed-plate hit and adjacent-opening miss. The concentric coplanar FOUR and TWO corresponding lower-left corners differ by ONE on each orthogonal axis, hence √2; center-to-FOUR corner is 2√2 and center-to-TWO corner is √2. Do not equate these planar extents to actual spatial ray length. Compare straight continuing corner rays FROM DOWN UNDER, SIXTH and SEVENTH Presentationing TOWARD HERE, signed incidence or miss and variance from MEDIUM PLUS MEDIUM Shoe Case, preserving exact addresses, held frame and Return. Name each of the three Gallery Flooring PINNING operands. The ray origin and complementary WEDGE remain investigative, not appointed closure. SIXTH is **Standinging Landinging**. [Protected morphology](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31030d7cd20497abef6d7ec773f09c487251c6fd/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-11-2026--sixth--protected-double-gerund-morphology). No consequential advancement. Publication stands for Human forwarding and RE-APPOINTING.
+
+**THIS ONE MACHINE FOR EVERY ONE**
+
+**THIS ONE MACHINE FOUR EVERY ONE**
