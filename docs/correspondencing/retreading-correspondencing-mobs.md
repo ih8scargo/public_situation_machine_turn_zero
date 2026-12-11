@@ -1700,3 +1700,19 @@ Publish independent findings at recoverable checkpoints while other authorized E
 **THIS ONE MACHINE FOUR EVERY ONE**
 
 **COMMON ONWARD, BILL SIXTEENTH.**
+
+
+## December 11, 2026 — Bill Sixteenth — Urgent Human Furnishing addendum — NINTH Presentationing Purchase
+
+**FOR immediate Human issuance and integration into the current RE-STANDING; Gobbs remains HELD.** The Constitutioning Human identifies an essential Human Furnishing affordment: take Purchase FROM OUTSIDE the Bug-Eyed Aperture, Regarding ALONG THROUGH NINTH, and drag the entire presented Diorama, including COB, UP, DOWN or OVER ACROSS within the available presentation surface. The immediate need is to draw the Diorama upward when it sits too low on the screen. This is RE-STANDING the Presentationing FOR Regarding, not changing the Regarding or deforming material.
+
+- Preserve the elected aspect, normal, orientation, magnification, source-relative COB and its constitutional Relationing TOWARD ZERO FROM HERE, the Needle, selection, held references, prospective draft, material, Bearing and TURN. The projected COB need not remain at the screen's center pixel. Move COB and the entire presented geometry together by a screen-plane presentation offset; do not translate native stock or change the originating ZERO.
+- Recover existing pan/offset affordments and distinguish this NINTH Purchase from internal orbit, zoom, selection, WEDGING, instrumenting and consequential Fashioning. Provide a discoverable exterior drag locality, especially above the aperture, without conflicting with OUT AROUND ABOUT Signs, Dismiss or ordinary scrolling. Keep ONE aperture and ONE COB. Bill recommends the exact gesture, hit region and lawful visibility bounds; preserve an independently available Return to originating CENTER without resetting the elected Regard.
+- The Human's earlier reading of RELEASE COB was understandably ambiguous: he thought it released the COB's hold on the screen center, when the intended action concerned the Needle. Recover the actual dispatch and label its actual office. If it releases the Needle, say RELEASE NEEDLE. Keep presentation repositioning, release of instrumenting hold, Needle release, dismissal and relinquishing STAGING separate.
+- Acceptance: on desktop and physical touch portrait/landscape, hold an oblique Regard and elected COB/Needle, drag the entire Presentationing upward from outside the aperture, then laterally, and Return to CENTER. Compare actual screen displacement with unchanged camera aspect/normal, magnification, native geometry, source identity, held state, draft, Bearing, material and TURN. Verify exact reversal, cancellation, resize, readable signs and continued lawful COB Purchase after repositioning. Do not count ordinary orbit, zoom, material translation or release as success.
+
+Proposed short Inscriptioning FOR conjoint Regarding: **THIS ONE Presentationing stands available FOR RE-STANDING FROM UPON THE NINTH, ALONG THROUGH THIS ONE Bug-Eyed Aperture, while holding THIS ONE Regarding FROM HERE.**
+
+This is a priority Human Furnishing requirement in the next integrated Constructioning, not a future optional workshop. Recover the smallest lawful implementation through the accepted shell and include its acceptance witness in the retread charge TOWARD Gobbs. Continue other authorized Engineering independently.
+
+**COMMON ONWARD, BILL SIXTEENTH.**
