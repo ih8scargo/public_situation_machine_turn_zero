@@ -31,6 +31,9 @@ export class RecursiveRegarding {
     this.electedPockets = new Set()
     this.ceiling = false
     this.flooring = false
+    this.framingOffice = null
+    this.ceilingProspect = null
+    this.ceilingRefusal = null
     this.segment = "contact"
     this.snapshot = null
     this.onOn = null
@@ -59,6 +62,7 @@ export class RecursiveRegarding {
     }
     if (action === "successor-ceiling") this.ceiling = true
     if (action === "successor-floor" && this.ceiling && this.electedPockets.size) this.flooring = true
+    if (action === "successor-office") this.framingOffice = value
     if (action === "successor-cancel") {
       this.electedPockets.clear()
       this.ceiling = false
@@ -181,10 +185,26 @@ export class RecursiveRegarding {
   }
 
   drawClosure() {
-    const {fit, selected, light, encompassing, letter: address} = this.closure
+    const {fit, selected, light, encompassing, letter: address, facets, facet_direction, body_regard} = this.closure
+    if (body_regard) {
+      const body = encompassing.body
+      this.group.add(envelope(body.air_course.cushionTrial, color.four), marker(body.sacral, color.active, .045),
+        marker(body.head.projected.point, color.four, .045), stroke(encompassing.road.path, color.six),
+        stroke([body.retained_tail.from, body.retained_tail.point], color.six, comparison))
+      for (const path of body.windbag.paths) this.group.add(stroke(path, color.outer))
+      for (const port of body.air_course.windbagPorts) this.group.add(marker(port, color.four, .025))
+      return
+    }
+    if (facet_direction) {
+      const {from, toward, hit} = facets[facet_direction]
+      this.group.add(stroke(from.corners, color.six, outlined), stroke(toward.corners, color.active, outlined),
+        stroke(facets.line, color.four), marker(hit.point, color.active, .035))
+      return
+    }
     for (const {opening, outside} of fit.interfaces)
       this.group.add(stroke(opening, color.four, outlined), stroke(outside, color.outer, outlined))
     for (const [key, carrier] of Object.entries(fit.carriers)) {
+      if (selected && key !== selected && this.closure.sequence) continue
       const ink = key === selected ? color.active : color.blocked
       for (const section of carrier.section) this.group.add(stroke(section, ink, outlined))
       const [near, far] = carrier.section
@@ -220,12 +240,18 @@ export class RecursiveRegarding {
 
   drawSuccessor() {
     const {successor, volumes} = this.source
+    const office = successor.offices.find(office => office.key === this.framingOffice)
     const [[left,,near],[right,,far]] = volumes.six
     const boundary = (height, ink) => stroke([[left,height,near],[right,height,near],
       [right,height,far],[left,height,far]], ink, outlined)
     this.group.add(boundary(successor.ceiling.a[1], this.ceiling ? color.active : color.outer),
       boundary(successor.frame.floor[1], color.six))
     if (this.flooring) this.group.add(boundary(successor.opening.next_approaching_ceiling[1], color.six))
+    if (office) this.group.add(stroke(office[this.side.toLowerCase()].corners, color.active, outlined))
+    if (this.ceilingProspect) {
+      const section = this.ceilingProspect.section
+      this.group.add(stroke(this.side === "A" ? section.path : section.path_b, color.four, comparison))
+    }
     for (const pocket of successor.pockets)
       this.group.add(marker(pocket.center, this.electedPockets.has(pocket.key) ? color.active : color.outer, .075))
   }
@@ -282,6 +308,7 @@ export class RecursiveRegarding {
       const successor = this.source.successor
       return {mode: "framing", section: this.section, source, side: this.side,
         inherited: successor.inherited_room, priorTurn: successor.prior_turn,
+        offices: successor.offices, electedOffice: this.framingOffice, prospect: this.ceilingProspect,
         ceiling: {...successor.ceiling, prepared: this.ceiling},
         opening: {...successor.opening, prepared: this.flooring}, acquired: successor.acquired,
         localOut: successor.local_out, localUp: successor.local_up,

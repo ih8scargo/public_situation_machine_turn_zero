@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClosingFraming do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     ConjointDiorama,
+    ProjectioningManifold,
     TraversalingPurchase
   }
 
@@ -12,6 +13,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClosingFraming do
   @path Path.expand("../../../priv/grounding/twenty-fifth/closing-framing.json", __DIR__)
   @external_resource @path
   @record File.read!(@path) |> Jason.decode!()
+
+  def offices do
+    a = read("A")
+    b = read("B")
+    basis = [[1, 0, 0], [0, 0, -1], [0, 1, 0]]
+
+    for {key, label, normal} <- [
+          {"floor", "Grounding Flooring FROM HERE", [0, 1, 0]},
+          {"acquiredCeiling", "Acquired Ceiling FROM HERE", [0, -1, 0]},
+          {"approachingFloor", "Approaching Flooring FROM HERE", [0, 1, 0]},
+          {"nextApproachingCeiling", "THIS NEXT APPROACHING CEILING FROM HERE", [0, -1, 0]}
+        ] do
+      corners = ProjectioningManifold.square(a[key], basis, 6)["corners"]
+      corners = if normal == [0, 1, 0], do: corners, else: Enum.reverse(corners)
+
+      %{
+        key: key,
+        label: label,
+        source: @record["closure"]["source"],
+        a: %{center: a[key], normal: normal, corners: corners},
+        b: %{
+          center: b[key],
+          normal: sub(CardRelationings.point(add(a[key], normal), "B"), b[key]),
+          corners: Enum.map(corners, &CardRelationings.point(&1, "B"))
+        }
+      }
+    end
+  end
 
   def read(face) do
     closure = @record["closure"]

@@ -1742,6 +1742,10 @@ class Aperture {
       this.regardSeat(action, value)
       return
     }
+    if (["successor-office", "successor-fashion", "successor-release"].includes(action)) {
+      this.ceilingAction(action, value)
+      return
+    }
     if (action === "framing-seat") this.seatRequest = null
     if (action === "on-on-step") {
       const reading = this.architecture.onOn
@@ -1804,6 +1808,36 @@ class Aperture {
     this.renderArchitecture()
   }
 
+  ceilingAction(action, value) {
+    const architecture = this.architecture
+    if (architecture.section !== "successor") return
+    const input = this.element("ceiling-string")
+    const context = this.context
+    const request = this.ceilingRequest = Symbol()
+    architecture.ceilingProspect = architecture.ceilingRefusal = null
+
+    if (action === "successor-office") {
+      input.value = ""
+      architecture.control(action, value)
+    } else if (action === "successor-release") {
+      input.value = ""
+    } else {
+      const text = input.value
+      this.sendPreference("at-rest-ceiling-prospect", {
+        text, target: architecture.framingOffice, occasion: architecture.source.draft_occasion
+      }, reply => {
+        if (this.ceilingRequest !== request || this.architecture !== architecture ||
+            this.context !== context || architecture.section !== "successor" || input.value !== text) return
+        architecture.ceilingProspect = reply.prospect ?? null
+        architecture.ceilingRefusal = reply.refusal ?? null
+        architecture.draw()
+        this.renderArchitecture()
+      })
+    }
+    architecture.draw()
+    this.renderArchitecture()
+  }
+
   furnishingAction(action, value) {
     if (action === "furnishing-open") {
       if (this.onOnRequest) return
@@ -1837,6 +1871,23 @@ class Aperture {
     }
     if (!this.furnishing) return
     if (action === "furnishing-return") return this.closeFurnishing()
+    if (action === "furnishing-table-course") {
+      const previous = this.furnishing.tableStation
+      const stations = ["door", "four", "within", "table"]
+      if (value !== stations[stations.indexOf(previous) + 1] || this.furnishing.tableUp) return
+      this.viewFrom(...this.furnishing.tableRegard(value))
+    }
+    if (action === "furnishing-upbearing" && this.furnishing.tableStation === "table") {
+      if (this.furnishing.tableUp) {
+        this.furnishing.tableRegard("table")
+        this.model.view = this.furnishing.tablePrior
+        this.furnishing.tablePrior = null
+      } else {
+        const view = this.model.view
+        this.furnishing.tablePrior = {...view, center: view.center.clone()}
+        this.viewFrom(...this.furnishing.tableRegard("table", true))
+      }
+    }
     if (action === "furnishing-gauge" && this.furnishing.gauge) this.furnishing.gaugeAction(value)
     if (action === "furnishing-pivot") {
       const [table, direction] = value.split(":")
@@ -2070,8 +2121,19 @@ class Aperture {
     const priorLabel = {toy: "Rail THREE", tables: "Table Regards", pedal: "PRETEND Pedal", gauge: "prior Gauge"}[previous]
     const returnLabel = priorLabel ?? (reading.seat ? "Seat-back" : "held Regarding")
     this.element("toy-return").textContent = `Return to ${returnLabel}`
-    if (furnishing?.mode === "tables")
+    if (furnishing?.mode === "tables") {
       panel.querySelector('[data-architecture="furnishing-side"]').setAttribute("aria-pressed", String(furnishing.side === "B"))
+      const stages = ["door", "four", "within", "table"]
+      for (const choice of panel.querySelectorAll('[data-architecture="furnishing-table-course"]')) {
+        choice.disabled = choice.dataset.value !== stages[stages.indexOf(furnishing.tableStation) + 1]
+        choice.setAttribute("aria-pressed", String(choice.dataset.value === furnishing.tableStation))
+      }
+      const up = panel.querySelector('[data-architecture="furnishing-upbearing"]')
+      up.disabled = furnishing.tableStation !== "table"
+      up.textContent = furnishing.tableUp ? "Return to preceding Table Regard" : "45° UP TOWARD right"
+      this.element("table-course-reading").textContent = furnishing.tableUp ?
+        "Four underside support marks and XT WEDGING. Named contact and load path remain open." : ""
+    }
     if (furnishing?.mode === "pedal") {
       const pedal = this.element("furnishing-pedal")
       pedal.setAttribute("aria-pressed", String(furnishing.pressed))
@@ -2125,6 +2187,11 @@ class Aperture {
       panel.querySelector('[data-architecture="successor-floor"]').disabled = !reading.ceiling?.prepared || !reading.preparedCount
       for (const choice of panel.querySelectorAll("[data-architecture=successor-pocket]"))
         choice.setAttribute("aria-pressed", String(Boolean(reading.pockets?.[Number(choice.dataset.value)]?.elected)))
+      for (const choice of panel.querySelectorAll("[data-architecture=successor-office]"))
+        choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.electedOffice))
+      this.element("ceiling-fashioning").hidden = reading.electedOffice !== "nextApproachingCeiling"
+      this.element("ceiling-reading").textContent = this.architecture.ceilingRefusal ??
+        (reading.prospect ? `Held Stringing · ${reading.prospect.section.road}. Mounted Closure and same-Door entry remain open.` : "")
       for (const control of panel.querySelectorAll("[data-architecture=coiling-shift]"))
         control.disabled = control.dataset.value.startsWith(`${reading.hold}:`)
       const draftInput = this.element("native-string")
@@ -2172,6 +2239,22 @@ class Aperture {
       button.disabled = closure.reclasp || button.dataset.value.startsWith(`${closure.hold}:`)
     tools.querySelector('[data-architecture="closure-reclasp"]').disabled = closure.reclasp
     tools.querySelector('[data-architecture="closure-half"]').disabled = !closure.selected || closure.half === 2
+    for (const button of tools.querySelectorAll('[data-architecture="closure-arrange"]'))
+      button.setAttribute("aria-pressed", String(button.dataset.value === closure.arrangement))
+    for (const button of tools.querySelectorAll('[data-architecture="closure-facet"]'))
+      button.disabled = !closure.selected
+    tools.querySelector('[data-architecture="closure-body"]').setAttribute("aria-pressed", String(closure.body_regard))
+    const sequence = closure.sequence
+    const body = closure.encompassing.body
+    this.element("closure-sequence").textContent = closure.body_regard ?
+      `Seat Cushion and Windbag · issued extent FOR OUT-Reading ${formatValue(body.issued_extent)} · ` +
+        `retained Road ${formatValue(body.remaining_road)}. Mounted pressure transfer remains open.` :
+      closure.facet_direction ?
+      "Reciprocal finite facet comparison. Displaced incidence refuses. Occupied passage remains open." :
+      sequence ? `Standing ${sequence.standing.address} · HALF ${formatValue(sequence.standing.interval)}. ` +
+        `THROUGHBY ${sequence.incoming.address} · HALF ${formatValue(sequence.incoming.interval)}. ` +
+        `Trial swept bounds separate from ${sequence.sweep.nearest_stock.id} by ${formatValue(sequence.sweep.nearest_stock.bound_separation)}. ` +
+        "The Standing pose and installed support remain open." : ""
     const carrier = closure.fit.carriers[closure.selected]
     const letterControl = this.element("closure-letter")
     const {letters, road, inscriptions, inherited_entry: entry} = closure.encompassing

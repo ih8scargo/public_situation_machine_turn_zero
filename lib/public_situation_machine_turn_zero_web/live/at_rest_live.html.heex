@@ -500,6 +500,16 @@
               <button type="button" data-architecture="furnishing-pivot" data-value="yt:-1">YT Table · left</button>
               <button type="button" data-architecture="furnishing-pivot" data-value="yt:1">YT Table · right</button>
               <button type="button" data-architecture="furnishing-side" aria-pressed="false">Reciprocal Table read</button>
+              <button type="button" data-architecture="furnishing-table-course" data-value="door">Toward the Door</button>
+              <button type="button" data-architecture="furnishing-table-course" data-value="four">FROM SIX TOWARD FOUR</button>
+              <button
+                type="button"
+                data-architecture="furnishing-table-course"
+                data-value="within"
+              >FROM WITHIN</button>
+              <button type="button" data-architecture="furnishing-table-course" data-value="table">TWO over the Table</button>
+              <button type="button" data-architecture="furnishing-upbearing" disabled>45° UP TOWARD right</button>
+              <output id="at-rest-table-course-reading" aria-live="polite"></output>
             </div>
             <div id="at-rest-furnishing-pedal-tools" class="at-rest-theatre-controls" hidden>
               <button
@@ -616,13 +626,39 @@
                 <% end %>
               </fieldset>
               <button type="button" data-architecture="closure-reclasp">Prepare RE-CLASPING</button>
-              <button type="button" data-architecture="closure-fit" data-value="first">Fit Footing /12</button>
-              <button type="button" data-architecture="closure-fit" data-value="second">Fit Footing /24</button>
+              <button
+                type="button"
+                data-architecture="closure-arrange"
+                data-value="alongside"
+                aria-pressed="false"
+              >ALONGSIDE WITH</button>
+              <button
+                type="button"
+                data-architecture="closure-arrange"
+                data-value="within"
+                aria-pressed="false"
+              >FROM WITHIN</button>
+              <button type="button" data-architecture="closure-fit" data-value="first">Regard centered /12</button>
+              <button type="button" data-architecture="closure-fit" data-value="second">Regard centered /24</button>
               <button type="button" data-architecture="closure-fit" data-value="coincident">Check both together</button>
               <button type="button" data-architecture="closure-fit" data-value="offset">Check offset</button>
               <button type="button" data-architecture="closure-half">Prepare next HALF</button>
+              <button
+                type="button"
+                data-architecture="closure-facet"
+                data-value="toward135"
+                disabled
+              >45° TOWARD 135°</button>
+              <button
+                type="button"
+                data-architecture="closure-facet"
+                data-value="toward45"
+                disabled
+              >135° TOWARD 45°</button>
+              <button type="button" data-architecture="closure-body" aria-pressed="false">Seat Cushion and Windbag</button>
               <button type="button" data-architecture="closure-entry">Check successor eligibility</button>
               <p id="at-rest-closure-reading"></p>
+              <output id="at-rest-closure-sequence" aria-live="polite"></output>
               <.input
                 id="at-rest-closure-letter"
                 type="select"
@@ -666,6 +702,35 @@
             <button type="button" data-architecture="coiling-cancel">Cancel re-reference</button>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="successor" hidden>
+            <fieldset id="at-rest-successor-framings">
+              <legend>Framing FOR Regarding</legend>
+              <%= for {key, label} <- [
+                {"floor", "Grounding Flooring FROM HERE"},
+                {"acquiredCeiling", "Acquired Ceiling FROM HERE"},
+                {"approachingFloor", "Approaching Flooring FROM HERE"},
+                {"nextApproachingCeiling", "THIS NEXT APPROACHING CEILING FROM HERE"}
+              ] do %>
+                <button
+                  type="button"
+                  data-architecture="successor-office"
+                  data-value={key}
+                  aria-pressed="false"
+                >{label}</button>
+              <% end %>
+            </fieldset>
+            <div id="at-rest-ceiling-fashioning" class="at-rest-theatre-controls" hidden>
+              <.input
+                id="at-rest-ceiling-string"
+                name="ceiling-string"
+                type="text"
+                value=""
+                label="Prospective Stringing"
+                maxlength="4096"
+              />
+              <button type="button" data-architecture="successor-fashion">Fashion toward Ceiling</button>
+              <button type="button" data-architecture="successor-release">Release draft</button>
+              <output id="at-rest-ceiling-reading" aria-live="polite"></output>
+            </div>
             <button type="button" data-architecture="successor-pocket" data-value="0">Elect Pocketing 1</button>
             <button type="button" data-architecture="successor-pocket" data-value="1">Elect Pocketing 2</button>
             <button type="button" data-architecture="successor-ceiling">Prepare preceding Ceiling</button>

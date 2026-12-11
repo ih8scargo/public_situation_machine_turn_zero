@@ -28,6 +28,8 @@ export class BoundedFurnishing {
     this.pivots = {xt: 0, yt: 0}
     this.table = "xt"
     this.side = "A"
+    this.tableStation = null
+    this.tableUp = false
     this.support = false
     this.pressed = false
     this.pedalStatus = null
@@ -52,6 +54,16 @@ export class BoundedFurnishing {
 
   reciprocal() {
     this.side = this.side === "A" ? "B" : "A"
+  }
+
+  tableRegard(station, up = false) {
+    this.tableStation = station
+    this.tableUp = up
+    this.draw()
+    const course = this.source.course
+    if (station === "table") return [up ? course.camera.up_right : course.camera.start, course.camera.pivot]
+    const target = {door: course.door.threshold, four: course.xt[1], within: course.pocket.center}[station]
+    return target && [vector(target).add(new THREE.Vector3(2, 1.3, 3)).toArray(), target]
   }
 
   gaugeAction(action) {
@@ -121,6 +133,22 @@ export class BoundedFurnishing {
           stroke([optical.eye, stop ?? optical.target], ink, comparison), marker(optical.target, ink, .055))
         if (stop) this.group.add(marker(stop, blocked, .04))
       }
+      const {course} = this.source
+      if (this.tableStation === "door")
+        this.group.add(stroke(course.door.points, mint, outlined), marker(course.door.threshold, gold, .045))
+      if (this.tableStation === "four")
+        this.group.add(stroke(course.four, mint, outlined), stroke(course.xt, gold))
+      if (this.tableStation === "within")
+        this.group.add(stroke(course.pocket.corners, mint, outlined), stroke(course.door.tablePath, gold))
+      if (this.tableStation === "table") {
+        this.group.add(stroke(course.table.corners, mint, outlined), marker(course.table.center, mint, .045),
+          marker(course.head.point, gold, .045), stroke([course.tail.from, course.pocket.center], gold, comparison))
+        if (this.tableUp) {
+          for (const support of course.supports)
+            this.group.add(marker(support, gold, .045), stroke([support, [support[0], support[1] - .36, support[2]]], gold, comparison))
+          this.group.add(stroke(course.xt, mint))
+        }
+      }
     } else {
       const {from, toward, point} = pedal.contact
       this.group.add(stroke([from, toward], gold, comparison), marker(point, blocked, .025),
@@ -171,7 +199,7 @@ export class BoundedFurnishing {
       const displayed = this.side === "A" ? regard.target : regard.reciprocal
       const monitorStop = this.monitorStop(regard)
       return {mode, held, tables, angle, pivots: {...this.pivots}, selected: this.table, side: this.side,
-        monitorStop,
+        monitorStop, tableStation: this.tableStation, tableUp: this.tableUp, course: this.source.course,
         status: `${table.label} · ${regard.hit?.inside && regard.hit.parameter > 0 ? "finite Eye aim" : "Eye aim refuses"} ` +
           `${this.side} ${coordinates(displayed)}.${this.side === "B" ? " Reciprocal reading of the displayed A geometry." : ""} ` +
           `Independent Light ${table.light?.inside && table.light.parameter > 0 ?

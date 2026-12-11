@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     AtRestNativeIII,
     CardRelationings,
     ClaspedSections,
+    ClosingFraming,
     Computatorium,
     FurnishingSurface,
     HeadTailRegistration,
@@ -74,6 +75,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
 
   def save(_, _, _),
     do: {:error, "Recover an appointed local text draft and its current revision."}
+
+  def ceiling_prospect(cards, sources, holding, %{
+        "text" => text,
+        "target" => "nextApproachingCeiling",
+        "occasion" => occasion
+      })
+      when is_binary(text) and byte_size(text) <= 4096 do
+    with true <- authorized?(cards, holding),
+         true <- FurnishingSurface.ordinary_occasion(cards) == occasion,
+         true <- String.trim(text) != "",
+         {:ok, prospective} <-
+           FurnishingSurface.ordinary_draft(cards, %{
+             "text" => text,
+             "turn" => to_string(SeatEqualization.read(cards)["turn"]),
+             "expected_occasion" => occasion
+           }),
+         %{section: %{} = section, draft_revision: revision, turn: turn} <-
+           read(prospective, sources, holding) do
+      {:ok,
+       %{
+         target: List.last(ClosingFraming.offices()),
+         occasion: occasion,
+         revision: revision,
+         turn: turn,
+         section:
+           section
+           |> Map.take([:road, :registration, :interval, :path, :head, :tail])
+           |> Map.put(:path_b, Enum.map(section.path, &CardRelationings.point(&1, "B"))),
+         closure: nil,
+         receipt: nil
+       }}
+    else
+      _ -> {:error, "Fashion a String at this signed Table and current material revision."}
+    end
+  end
+
+  def ceiling_prospect(_, _, _, _),
+    do: {:error, "Elect THIS NEXT APPROACHING CEILING FROM HERE and recover its current draft."}
 
   def authorized?(cards, holding) do
     case receipt(cards) do

@@ -6,15 +6,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
     AtRestOnOn,
     AtRestTableGauge,
     CardRelationings,
+    CardThreshold,
     Computatorium,
     FifteenthContraption,
     FurnishingSurface,
+    HeadTailRegistration,
     NinthPerch,
-    ProjectioningManifold
+    ProjectioningManifold,
+    ResponsiveApproach,
+    TheatreStanding
   }
 
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @return "622d5552b2c275154147ef6c7e8211deddb8505a4979bbad"
   @charts [{"xt", "here", "Reliable FOUR"}, {"yt", "staging", "Stage · OUT 45°"}]
@@ -39,9 +45,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
       perch: NinthPerch.read().origin
     }
 
-    if mode == "gauge",
-      do: Map.put(context, :gauge, AtRestTableGauge.toy_read(from)),
-      else: fill(mode, context, instrument, sources)
+    case mode do
+      "gauge" ->
+        Map.put(context, :gauge, AtRestTableGauge.toy_read(from))
+
+      "tables" ->
+        fill(
+          mode,
+          Map.put(context, :course, table_course(cards, from, sources)),
+          instrument,
+          sources
+        )
+
+      _ ->
+        fill(mode, context, instrument, sources)
+    end
   end
 
   defp fill("toy", context, _instrument, sources) do
@@ -102,6 +120,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
       native_refusal: authority["nativeRefusal"],
       receipt: nil
     })
+  end
+
+  defp table_course(cards, proposal, sources) do
+    optics = Computatorium.registration().optics
+    table = FifteenthContraption.authority()["table"]
+    [xt, _, up] = table["basis"]
+    pivot = optics.structural_table
+    radius = norm(sub(optics.invariant_camera, pivot))
+    angle = :math.pi() / 4
+    baseline = scale(RoomRibbon.rotate(xt, scale(up, -1), angle), radius)
+    axis = unit(cross(baseline, up))
+    raised = RoomRibbon.rotate(baseline, axis, angle)
+    crossing = sources["projectioning-crossing"]
+    four = crossing.registration
+    door = ResponsiveApproach.rooming(proposal["workingTable"]["door"])
+    door = door || ResponsiveApproach.rooming("ROOMING/01")
+    road = FurnishingSurface.road_registration(proposal)
+    material = HeadTailRegistration.read(proposal, road, TheatreStanding.current_turn(cards))
+
+    %{
+      door:
+        Map.take(
+          door,
+          ~w(id points threshold thresholdSource floor floorSource table tablePath tableSource)
+        ),
+      four: four["corners"],
+      xt: [
+        CardThreshold.resolve([-3, -3, 0], crossing.origin, four["basis"]),
+        hd(four["corners"])
+      ],
+      pocket: Map.take(proposal["plane"], ~w(center corners pocket)),
+      table: ProjectioningManifold.square(table["surface"], table["basis"], 2),
+      seat: NinthPerch.read().groundward.seat,
+      head: material["head"]["projected"],
+      tail: Map.take(material["tail"], ~w(from point direction)),
+      supports: Computatorium.table_support_marks(),
+      mounted_support: nil,
+      camera: %{
+        pivot: pivot,
+        invariant: optics.invariant_camera,
+        start: add(pivot, baseline),
+        up_right: add(pivot, raised),
+        returned: add(pivot, RoomRibbon.rotate(raised, axis, -angle)),
+        axis: axis
+      }
+    }
   end
 
   defp table_read(plane, key, label, instrument) do

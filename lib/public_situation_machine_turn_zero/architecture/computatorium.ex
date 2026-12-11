@@ -168,6 +168,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
     }
   end
 
+  def table_support_marks do
+    support = Enum.find(@composition_record["things"], &(&1["id"] == "table-supports"))
+    Enum.map(support["paths"], &hd/1)
+  end
+
+  def windbag do
+    @composition_record["things"]
+    |> Enum.find(&(&1["id"] == "wind-bag"))
+    |> Map.take(~w(id anchor paths source))
+  end
+
   def world_paths, do: CardMotor.source()["computatorium"]["paths"]
 
   def body_paths do

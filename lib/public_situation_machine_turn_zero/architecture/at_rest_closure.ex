@@ -10,14 +10,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     Computatorium,
     InauguralComingAboard,
     ProjectioningManifold,
-    ResponsiveApproach
+    ResponsiveApproach,
+    TheatreStanding
   }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @relations ~w(from through toward)
   @footings ~w(first second)
+  @arrangements ~w(alongside within)
   @epsilon 1.0e-9
 
   def begin(cards, holding, election) do
@@ -33,6 +37,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       footings = AtRestFootings.read(cards)
       successor = AtRestSuccessor.read(cards, holding)
       fit = fit(successor, footings, pocket)
+      encompassing = AtRestEncompassing.read(cards, election)
+      pockets = InauguralComingAboard.pockets(receipt["door"])
 
       {:ok,
        %{
@@ -48,12 +54,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
          reclasp: false,
          selected: nil,
          half: 0,
+         arrangement: nil,
+         reservation: reserve(encompassing.road),
+         facets: reciprocal_facets(pockets, pocket, encompassing.road),
+         facet_direction: nil,
+         body_regard: false,
+         preceding: preceding(TheatreStanding.current_turn(cards)),
          receiving_boundary:
            receiving_boundary(receipt["door"], pocket, successor, fit, election.instrument.light),
          approach: light_approach(fit, pocket, election.instrument),
          opening: successor.opening,
          ceiling: successor.ceiling,
-         encompassing: AtRestEncompassing.read(cards, election),
+         encompassing: encompassing,
          letter: 1
        }}
     else
@@ -83,7 +95,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
         {:error, "The relative movement would leave the ordered native interval."}
 
       true ->
-        {:ok, %{state | relations: stations, selected: nil, half: 0}}
+        {:ok,
+         %{
+           state
+           | relations: stations,
+             selected: nil,
+             half: 0,
+             facet_direction: nil,
+             body_regard: false
+         }}
     end
   end
 
@@ -96,9 +116,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       else: {:error, "Elect a native inscription-letter address from this held Road."}
   end
 
+  def operate(state, %{"action" => "arrange", "value" => relation})
+      when relation in @arrangements,
+      do:
+        {:ok,
+         %{
+           state
+           | arrangement: relation,
+             selected: nil,
+             half: 0,
+             facet_direction: nil,
+             body_regard: false
+         }}
+
+  def operate(%{selected: selected} = state, %{"action" => "facet", "value" => direction})
+      when selected in @footings and direction in ~w(toward135 toward45),
+      do: {:ok, %{state | facet_direction: direction, body_regard: false}}
+
+  def operate(state, %{"action" => "body"}),
+    do: {:ok, %{state | body_regard: !state.body_regard, facet_direction: nil}}
+
   def operate(state, %{"action" => "fit", "value" => which}) when which in @footings do
     if state.fit.carriers[which].centered_clear,
-      do: {:ok, %{state | selected: which, half: 0}},
+      do: {:ok, %{state | selected: which, half: 0, facet_direction: nil, body_regard: false}},
       else: {:error, "This centered source section leaves the finite collar bore."}
   end
 
@@ -121,7 +161,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
   def operate(_state, %{"action" => "entry"}),
     do:
       {:error,
-       "Successor entry remains held at the outer-stock mount. The native Ceiling and same-Door entry, and separately issued RE-STEP are required."}
+       "Successor entry remains held at the outer-stock mount. Same-Door support and forward Light require qualification before a separately issued RE-STEP."}
 
   def operate(%{reclasp: true}, %{"action" => action})
       when action in ["hold", "shift", "reclasp"],
@@ -137,10 +177,127 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     |> Map.drop([:native, :approach])
     |> Map.put(:relations, Enum.map(state.relations, &Enum.at(state.native, &1)))
     |> Map.put(:light, Enum.at(state.approach, state.half))
+    |> Map.put(:sequence, sequence(state))
     |> Map.update!(:receiving_boundary, fn boundary ->
       Map.put(boundary, :carrier, get_in(state.fit, [:carriers, state.selected, :address]))
     end)
   end
+
+  defp preceding(nil), do: nil
+
+  defp preceding(turn), do: Map.take(turn, ~w(index revision material pocket succession))
+
+  defp reserve(%{"interval" => [from, toward]} = road) do
+    mid = (from + toward) / 2
+
+    %{
+      source: road["identity"],
+      registration: road["registration"],
+      interval: [from, toward],
+      here: [from, mid],
+      projection_toward_here: [toward, mid],
+      developed: road["developed"],
+      remainder: road["developed"] - (toward - from)
+    }
+  end
+
+  defp sequence(%{arrangement: arrangement, selected: selected} = state)
+       when arrangement in @arrangements and selected in @footings do
+    other = Enum.find(@footings, &(&1 != selected))
+    standing = state.fit.carriers[other]
+    incoming = state.fit.carriers[selected]
+
+    %{
+      arrangement: arrangement,
+      held: state.held,
+      preceding: state.preceding,
+      standing: %{
+        address: standing.address,
+        source: standing.source,
+        interval: state.reservation.here,
+        pose: nil
+      },
+      incoming: %{
+        address: incoming.address,
+        source: incoming.source,
+        interval: state.reservation.projection_toward_here,
+        direction: "UP FROM DOWN UNDER FROM HERE · THROUGHBY Projectioning TOWARD HERE"
+      },
+      sweep: sweep(incoming, state.fit),
+      occupied_preceding: state.fit.interference,
+      installed_support: nil,
+      same_door_qualified: false,
+      receipt: nil
+    }
+  end
+
+  defp sequence(_), do: nil
+
+  # A continuous straight translation of the two inlet sections. Swept bounds are
+  # conservative against named stationary stock and carry no installed Standing pose.
+  defp sweep(incoming, fit) do
+    [up | _] = fit.basis
+    corners = Enum.concat(incoming.section)
+    axial = Enum.map(corners, &dot(sub(&1, fit.a), up))
+    {low, high} = Enum.min_max(axial)
+    travel = [-fit.thickness - high, fit.thickness - low]
+
+    swept =
+      for displacement <- travel, corner <- corners, do: add(corner, scale(up, displacement))
+
+    %{
+      travel: travel,
+      bounds: Enum.map(bounds(swept), &Tuple.to_list/1),
+      bore_margins: incoming.margins,
+      nearest_stock: nearest_stock(swept),
+      installed_standing_clear: nil
+    }
+  end
+
+  defp reciprocal_facets(pockets, pocket, road) do
+    other = Enum.find(pockets, &(&1["key"] != pocket["key"]))
+    [_, v, _] = pocket["basis"]
+    [u_span, v_span] = pocket["halfSpans"]
+    pivot = pocket["center"]
+    axis = [0, -1, 0]
+    left = RoomRibbon.rotate([1, 0, 0], axis, :math.pi() / 4)
+    right = RoomRibbon.rotate(left, axis, :math.pi() / 2)
+    a = facet(pivot, [left, v, cross(left, v)], u_span, v_span)
+    b = facet(pivot, [right, v, cross(right, v)], u_span, v_span)
+    displaced = add(sub(pivot, left), scale(v, 2 * v_span))
+
+    %{
+      source: reserve(road),
+      axis: axis,
+      originals:
+        Enum.map([pocket, other], &Map.take(&1, ~w(key center footprint basis halfSpans))),
+      native_separation: norm(sub(other["center"], pivot)),
+      line: [sub(pivot, scale(v, v_span)), add(pivot, scale(v, v_span))],
+      toward135: %{
+        from: a,
+        toward: b,
+        hit: ProjectioningManifold.incidence(b.corners, sub(pivot, left), left)
+      },
+      toward45: %{
+        from: b,
+        toward: a,
+        hit: ProjectioningManifold.incidence(a.corners, sub(pivot, right), right)
+      },
+      displaced_control: ProjectioningManifold.incidence(b.corners, displaced, left),
+      inverse_residual: norm(sub(left, RoomRibbon.rotate(right, axis, -:math.pi() / 2))),
+      occupied_passage: nil
+    }
+  end
+
+  defp facet(pivot, basis, u, v),
+    do: %{
+      basis: basis,
+      corners:
+        Enum.map(
+          [[-u, -v, 0], [u, -v, 0], [u, v, 0], [-u, v, 0]],
+          &CardThreshold.resolve(&1, pivot, basis)
+        )
+    }
 
   defp receiving_boundary(door, pocket, successor, fit, light) do
     survey = ResponsiveApproach.rooming(door)
@@ -240,7 +397,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       normals: %{a: [up, scale(up, -1)], b: [vector(up, "B"), vector(scale(up, -1), "B")]},
       axial_intervals: [[-stock, 0], [0, stock]],
       interfaces: interfaces,
-      nearest_stock: nearest_stock(interfaces),
+      nearest_stock: nearest_stock(Enum.flat_map(interfaces, & &1.outside)),
       carriers: carriers,
       offset_margin: v - max_abs(first_vertices, 2, stock),
       interference: footings.interference,
@@ -252,8 +409,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
   defp frame_edges(w, u, v, place),
     do: Enum.map([[w, -u, -v], [w, u, -v], [w, u, v], [w, -u, v]], place)
 
-  defp nearest_stock(interfaces) do
-    axes = interfaces |> Enum.flat_map(& &1.outside) |> Enum.zip_with(&Enum.min_max/1)
+  defp bounds(points), do: Enum.zip_with(points, &Enum.min_max/1)
+
+  defp nearest_stock(points) do
+    axes = bounds(points)
 
     Computatorium.native_world()["stock"]
     |> Enum.map(fn {id, %{"bounds" => [low, high]}} ->

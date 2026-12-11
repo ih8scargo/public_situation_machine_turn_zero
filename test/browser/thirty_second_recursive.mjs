@@ -102,6 +102,26 @@ try {
         app.camera.position.clone().fromArray(point).project(app.camera).toArray()))
     })
     assert.ok(tableProjection.flat().every(point => point.every(value => Math.abs(value) < 1)))
+    assert.ok(await button("furnishing-upbearing").isDisabled())
+    for (const station of ["door", "four", "within", "table"]) {
+      await press("furnishing-table-course",station)
+      assert.equal((await furnished()).tableStation,station)
+    }
+    await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+      .dataset.view).center.join(",") === "6,3,-2")
+    const flatTableView = await view()
+    await press("furnishing-upbearing")
+    await page.waitForFunction(() => Math.abs(JSON.parse(document.querySelector("#at-rest-aperture")
+      .dataset.view).elevation - Math.PI / 4) < 1e-10)
+    const upbearing = await furnished()
+    assert.equal(upbearing.tableUp,true)
+    assert.equal(upbearing.course.supports.length,4)
+    assert.deepEqual(upbearing.course.camera.invariant,[6,6,-2])
+    assert.equal(upbearing.course.mounted_support,null)
+    assert.ok(upbearing.course.camera.start.every((v,i) => Math.abs(v - upbearing.course.camera.returned[i]) < 1e-12))
+    await press("furnishing-upbearing")
+    await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior,flatTableView)
+    assert.deepEqual(await standing(),before)
     await press("furnishing-pivot","xt:1")
     assert.deepEqual((await furnished()).pivots,{xt:1,yt:0})
     await press("furnishing-pivot","yt:-1")
@@ -240,6 +260,30 @@ try {
       drafting = {revision:saved.draft_revision, road:saved.section.road, pocket:saved.pocket, recovered:true}
 
       const fixtureStanding = await standing()
+      await press("framing-panel","successor")
+      for (const key of ["floor","acquiredCeiling","approachingFloor","nextApproachingCeiling"]) {
+        await press("successor-office",key)
+        assert.equal((await read()).electedOffice,key)
+      }
+      const ceilingBefore = await read()
+      const ceilingInput = page.locator("#at-rest-ceiling-string")
+      await ceilingInput.fill("NEXT STRING")
+      await press("successor-fashion")
+      const prospect = await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).prospect).then(handle => handle.jsonValue())
+      assert.deepEqual(prospect.target.a.center,[3,12,-2])
+      assert.equal(prospect.target.key,"nextApproachingCeiling")
+      assert.equal(prospect.section.road,saved.section.road)
+      assert.notEqual(prospect.revision,saved.draft_revision)
+      assert.ok(prospect.section.head.source)
+      assert.ok(prospect.section.tail.direction)
+      assert.equal(prospect.closure,null)
+      assert.equal(prospect.receipt,null)
+      await press("successor-release")
+      assert.deepEqual(await read(),ceilingBefore)
+      assert.equal(await ceilingInput.inputValue(),"")
+      assert.deepEqual(await standing(),fixtureStanding)
+      drafting.ceiling = {offices:ceilingBefore.offices,prospect,exactRelease:true}
       await press("framing-panel","on-on")
       await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
         .dataset.view).center.join(",") === "3,2,-1.05")
@@ -460,6 +504,40 @@ try {
       assert.match(scan.scan.refusal,/behind its origin/)
       assert.equal(scan.scan.receipt,null)
       assert.deepEqual(scan.closure,full)
+      const sequences = []
+      for (const relation of ["alongside","within"]) {
+        assert.equal((await settle("closure-arrange",relation)).closure.sequence,null)
+        const reading = (await settle("closure-fit","second")).closure
+        const sequence = reading.sequence
+        assert.equal(sequence.arrangement,relation)
+        assert.notEqual(sequence.standing.address,sequence.incoming.address)
+        assert.equal(sequence.standing.interval[1],sequence.incoming.interval[1])
+        assert.equal(sequence.same_door_qualified,false)
+        assert.ok(sequence.sweep.nearest_stock.bound_separation > 0)
+        assert.equal(sequence.sweep.installed_standing_clear,null)
+        sequences.push(sequence)
+      }
+      const forward = (await settle("closure-facet","toward135")).closure
+      const reverse = (await settle("closure-facet","toward45")).closure
+      assert.equal(forward.facet_direction,"toward135")
+      assert.equal(reverse.facet_direction,"toward45")
+      assert.deepEqual(forward.facets,reverse.facets)
+      for (const key of ["toward135","toward45"]) {
+        assert.ok(forward.facets[key].hit.inside)
+        assert.ok(forward.facets[key].hit.parameter > 0)
+      }
+      assert.equal(forward.facets.displaced_control.inside,false)
+      const bodily = (await settle("closure-body")).closure
+      assert.equal(bodily.body_regard,true)
+      assert.deepEqual(bodily.encompassing.body.retained_tail,saved.section.tail)
+      assert.ok(bodily.encompassing.body.issued_extent > 0)
+      assert.ok(bodily.encompassing.body.remaining_road > 0)
+      assert.equal(bodily.encompassing.body.pressure_transfer,null)
+      await settle("closure-body")
+      await settle("closure-fit","second")
+      await settle("closure-half")
+      await settle("closure-half")
+      const selectedScan = await settle("on-on-scan")
       const beforeToy = await view()
       const toy = await openFurnishing("toy")
       assert.equal(toy.rail.station.id,"vertical-rail-3")
@@ -470,7 +548,7 @@ try {
       assert.equal(toy.held.on_on_station,1)
       await press("furnishing-return")
       await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior,beforeToy)
-      assert.deepEqual(await read(),scan)
+      assert.deepEqual(await read(),selectedScan)
 
       const heldTables = await openFurnishing("tables")
       assert.deepEqual(heldTables.held,toy.held)
@@ -482,7 +560,7 @@ try {
       await press("furnishing-return")
       assert.deepEqual(await furnished(),priorTables)
       await press("furnishing-return")
-      assert.deepEqual(await read(),scan)
+      assert.deepEqual(await read(),selectedScan)
 
       const pedal = await openFurnishing("pedal")
       assert.equal(pedal.pedal.opposite_support.stock,"cb:square-axle")
@@ -532,7 +610,7 @@ try {
       assert.deepEqual((await furnished()).point,pedal.point)
       assert.equal((await furnished()).pedal.receipt,null)
       await press("furnishing-return")
-      assert.deepEqual(await read(),scan)
+      assert.deepEqual(await read(),selectedScan)
       assert.deepEqual(await standing(),fixtureStanding)
       onOn.bounded = {baselineScan,closureScan:scan.scan,toy,heldTableSource:heldTables.held,pedal,pressed,
         pointerCanceled:true,resizePreservedPress:true,exactReturn:true}
@@ -543,7 +621,8 @@ try {
       await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, fixtureView)
       assert.deepEqual(await standing(),fixtureStanding)
       onOn.closure = {starting,holds,nativeRefusal,offset:offset.refused,coincident:coincident.refused,
-        half:half.light,full,premature:premature.refused,exactReturn:true,standing:fixtureStanding}
+        half:half.light,full,premature:premature.refused,sequences,facets:forward.facets,
+        body:bodily.encompassing.body,exactReturn:true,standing:fixtureStanding}
 
       await press("framing-panel","diorama")
       await press("framing-seat")
@@ -829,7 +908,7 @@ try {
       footings:coiling.footings, commonAperture:coiling.interference, prospectiveClosure:next.ceiling,
       prospectiveOpening:next.opening, pockets:next.pockets, seamContact:contact.point, seamMiss:missed.residual,
       drafting, onOn, groundward, tableRegards:{angle:tables.angle, holds:reciprocal.pivots, faces:reciprocal.tables,
-        projection:tableProjection, exactReturn:true},
+        projection:tableProjection, upbearing:upbearing.course.camera, exactReturn:true},
       exactReturn:true, standing:before})
     await page.close()
   }

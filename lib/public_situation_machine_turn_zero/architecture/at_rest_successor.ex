@@ -40,6 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
 
     %{
       frame: Map.take(frame, [:floor, :ceiling, :approaching_floor, :completed]),
+      offices: ClosingFraming.offices(),
       local_out: Enum.at(staircase.references, 2),
       local_up: %{extent: 1, mounted: nil},
       ceiling: %{

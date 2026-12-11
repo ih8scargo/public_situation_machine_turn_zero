@@ -266,6 +266,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-ceiling-prospect", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{cards: cards, sources: sources, holding: holding} = socket.assigns
+
+    if current_packet?(socket, params) do
+      case AtRestStringing.ceiling_prospect(cards, sources, holding, params) do
+        {:ok, prospect} -> {:reply, %{prospect: prospect}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      {:reply, %{refusal: "The Ceiling election is stale. Recover its current Standing."}, socket}
+    end
+  end
+
   def handle_event("at-rest-seat-back", %{"address" => address} = params, socket) do
     previous = socket.assigns.context
     socket = refresh_context(socket)
