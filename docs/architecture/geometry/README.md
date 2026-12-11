@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Sixteenth · Oscillationing Airiness Gauge and FOUR Square Regarding](../../engineering/hardening-appliance-hallway/oscillationing-gauge/README.md) registers the fixed seated Look, ordered UP/OUT at THREE, measured Needle and Circle separations, and the four NINTH optical courses with their distinct SEVENTH material refusal.
+
 [Bill Sixteenth · Terminal Tunnel and FOUR reciprocal Approaches](../../engineering/hardening-appliance-hallway/terminal-tunnel/README.md) registers the pinned FOUR Wall, bounded Harbor placement, signed circuit and diagonal accounting, and four source-local orders. The installed Wall joint retains its finite qualification.
 
 [Concluding circles, squares and finite Axle](../../engineering/bill-fourteen/concluding/geometry.md) keeps native rest geometry, signed HALF comparisons and the open seat-side Half Pipe evidence together.

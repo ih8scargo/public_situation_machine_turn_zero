@@ -1,0 +1,202 @@
+[
+  {
+    "viewport": [
+      1280,
+      900
+    ],
+    "touch_emulated": false,
+    "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+    "source_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "single_canvas": true,
+    "controls": [
+      {
+        "direction": "up",
+        "label": "↑",
+        "shape": "polygon(0px 0px, 100% 0px, calc(100% - 29.7px) 100%, 29.7px 100%)"
+      },
+      {
+        "direction": "down",
+        "label": "↓",
+        "shape": "polygon(29.7px 0px, calc(100% - 29.7px) 0px, 100% 100%, 0px 100%)"
+      },
+      {
+        "direction": "left",
+        "label": "←",
+        "shape": "polygon(0px 0px, 100% 29.7px, 100% calc(100% - 29.7px), 0px 100%)"
+      },
+      {
+        "direction": "right",
+        "label": "→",
+        "shape": "polygon(0px 29.7px, 100% 0px, 100% 100%, 0px calc(100% - 29.7px))"
+      }
+    ],
+    "title": "NINTH · FROM THE LINE",
+    "from": {
+      "side": "A",
+      "presentation_eye": [
+        11.499999999999998,
+        10.6,
+        -12.799999999999999
+      ],
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ]
+    },
+    "reciprocal": {
+      "side": "B",
+      "presentation_eye": [
+        -2.4000000000000057,
+        10.6,
+        7.799999999999997
+      ],
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ]
+    },
+    "native_seated_eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "note_source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+    "table": [
+      6,
+      3.02,
+      -2
+    ],
+    "rail_level": [
+      3,
+      3,
+      -3
+    ],
+    "rings": [
+      [
+        4.5,
+        0,
+        -2.5
+      ],
+      [
+        4.5,
+        6,
+        -2.5
+      ]
+    ],
+    "wedging": {
+      "office": "wedging",
+      "locality": "center",
+      "signedPoint": [
+        1.97,
+        3.91,
+        -1
+      ]
+    },
+    "exact_return": true,
+    "equal_standing": true,
+    "mutation_count": 0,
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "touch_emulated": true,
+    "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+    "source_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "single_canvas": true,
+    "controls": [
+      {
+        "direction": "up",
+        "label": "↑",
+        "shape": "polygon(0px 0px, 100% 0px, calc(100% - 18px) 100%, 18px 100%)"
+      },
+      {
+        "direction": "down",
+        "label": "↓",
+        "shape": "polygon(18px 0px, calc(100% - 18px) 0px, 100% 100%, 0px 100%)"
+      },
+      {
+        "direction": "left",
+        "label": "←",
+        "shape": "polygon(0px 0px, 100% 18px, 100% calc(100% - 18px), 0px 100%)"
+      },
+      {
+        "direction": "right",
+        "label": "→",
+        "shape": "polygon(0px 18px, 100% 0px, 100% 100%, 0px calc(100% - 18px))"
+      }
+    ],
+    "title": "NINTH · FROM THE LINE",
+    "from": {
+      "side": "A",
+      "presentation_eye": [
+        11.499999999999998,
+        10.6,
+        -12.799999999999999
+      ],
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ]
+    },
+    "reciprocal": {
+      "side": "B",
+      "presentation_eye": [
+        -2.4000000000000057,
+        10.6,
+        7.799999999999997
+      ],
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ]
+    },
+    "native_seated_eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "note_source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+    "table": [
+      6,
+      3.02,
+      -2
+    ],
+    "rail_level": [
+      3,
+      3,
+      -3
+    ],
+    "rings": [
+      [
+        4.5,
+        0,
+        -2.5
+      ],
+      [
+        4.5,
+        6,
+        -2.5
+      ]
+    ],
+    "wedging": {
+      "office": "wedging",
+      "locality": "center",
+      "signedPoint": [
+        1.97,
+        3.91,
+        -1
+      ]
+    },
+    "exact_return": true,
+    "equal_standing": true,
+    "mutation_count": 0,
+    "errors": []
+  }
+]

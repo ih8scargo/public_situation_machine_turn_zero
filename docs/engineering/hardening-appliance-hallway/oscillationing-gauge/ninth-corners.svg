@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 690" role="img" aria-labelledby="t d">
+<title id="t">Paired NINTH cornering WEDGINGS</title><desc id="d">Four signed corner diagonals in A and the mirrored aspect of the same addressed corners viewed from the opposite side in B.</desc>
+<style>svg{background:#132927;color:#edf2e9;font:17px system-ui,sans-serif;fill:#edf2e9}
+text{paint-order:stroke;stroke:#132927;stroke-width:3px;stroke-linejoin:round}
+.title{font-size:29px;font-weight:700}.head{font-size:21px;font-weight:650}
+.muted{fill:#b4cbc4}.gold{fill:#f2bf76}.mint{fill:#8ee1c9}.rose{fill:#efaaaa}
+.line{fill:none;stroke:#84c8b8;stroke-width:1.4}.thin{fill:none;stroke:#65827c;stroke-width:1}
+.dashed{stroke-dasharray:6 5}.datum{fill:#b48849;fill-opacity:.22;stroke:#f2bf76}
+.iris{fill:#143f3a;fill-opacity:.58;stroke:#8ee1c9;stroke-width:2}</style>
+<text class="title" x="36" y="49" text-anchor="start">NINTH · four 45° cornering WEDGINGS</text>
+<text class="muted" x="36" y="78" text-anchor="start">Gold points outward FROM WITHIN. Mint reads inward in the Flat. The signed Eye ray has independent depth.</text>
+<polyline points="660.000,108.000 660.000,595.000" class="thin" />
+<defs><marker id="ar" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#f2bf76"/></marker><marker id="rt" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8ee1c9"/></marker></defs>
+<text class="head" x="36" y="121" text-anchor="start">VIEW A · held reader</text>
+<polyline points="439.650,370.730 220.350,370.730 220.350,275.270 439.650,275.270 439.650,370.730" class="iris" />
+<polyline points="377.730,370.730 282.270,370.730 282.270,275.270 377.730,275.270 377.730,370.730" class="line dashed" />
+<circle cx="330.000" cy="323.000" r="4.000" fill="#8ee1c9" />
+<polyline points="306.135,346.865 256.135,396.865" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="288.135,377.865 324.135,341.865" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="179" y="426" text-anchor="middle">lower-left A</text>
+<text class="gold" x="179" y="450" text-anchor="middle">45° OUT · 225° A compass</text>
+<text class="mint" x="179" y="472" text-anchor="middle">IN · reversible optical quadrant</text>
+<polyline points="353.865,346.865 403.865,396.865" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="371.865,377.865 335.865,341.865" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="481" y="426" text-anchor="middle">lower-right A</text>
+<text class="gold" x="481" y="450" text-anchor="middle">45° OUT · 315° A compass</text>
+<text class="mint" x="481" y="472" text-anchor="middle">IN · reversible optical quadrant</text>
+<polyline points="353.865,299.135 403.865,249.135" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="371.865,268.135 335.865,304.135" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="481" y="197" text-anchor="middle">upper-right A</text>
+<text class="gold" x="481" y="221" text-anchor="middle">45° OUT · 45° A compass</text>
+<text class="mint" x="481" y="243" text-anchor="middle">IN · reversible optical quadrant</text>
+<polyline points="306.135,299.135 256.135,249.135" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="288.135,268.135 324.135,304.135" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="179" y="197" text-anchor="middle">upper-left A</text>
+<text class="gold" x="179" y="221" text-anchor="middle">45° OUT · 135° A compass</text>
+<text class="mint" x="179" y="243" text-anchor="middle">IN · reversible optical quadrant</text>
+<text class="muted" x="36" y="530" text-anchor="start">Native front and back 1.70 × .74 · depth .12</text>
+<text class="muted" x="36" y="558" text-anchor="start">Dashed .74 square is inscribed within the opening for comparison.</text>
+<text class="mint" x="36" y="586" text-anchor="start">Front center</text>
+<text class="muted" x="165" y="586" text-anchor="start">[3.79, 3.91, -1]</text>
+<text class="head" x="696" y="121" text-anchor="start">VIEW B · opposite-side read</text>
+<polyline points="880.350,370.730 1099.650,370.730 1099.650,275.270 880.350,275.270 880.350,370.730" class="iris" />
+<polyline points="942.270,370.730 1037.730,370.730 1037.730,275.270 942.270,275.270 942.270,370.730" class="line dashed" />
+<circle cx="990.000" cy="323.000" r="4.000" fill="#8ee1c9" />
+<polyline points="1013.865,346.865 1063.865,396.865" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="1031.865,377.865 995.865,341.865" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="1141" y="426" text-anchor="middle">lower-left A</text>
+<text class="gold" x="1141" y="450" text-anchor="middle">45° OUT · 225° A compass</text>
+<text class="mint" x="1141" y="472" text-anchor="middle">IN · reversible optical quadrant</text>
+<polyline points="966.135,346.865 916.135,396.865" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="948.135,377.865 984.135,341.865" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="839" y="426" text-anchor="middle">lower-right A</text>
+<text class="gold" x="839" y="450" text-anchor="middle">45° OUT · 315° A compass</text>
+<text class="mint" x="839" y="472" text-anchor="middle">IN · reversible optical quadrant</text>
+<polyline points="966.135,299.135 916.135,249.135" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="948.135,268.135 984.135,304.135" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="839" y="197" text-anchor="middle">upper-right A</text>
+<text class="gold" x="839" y="221" text-anchor="middle">45° OUT · 45° A compass</text>
+<text class="mint" x="839" y="243" text-anchor="middle">IN · reversible optical quadrant</text>
+<polyline points="1013.865,299.135 1063.865,249.135" class="" fill="none" stroke="#f2bf76" stroke-width="2" marker-end="url(#ar)"/>
+<polyline points="1031.865,268.135 995.865,304.135" class="" fill="none" stroke="#8ee1c9" stroke-width="2" marker-end="url(#rt)"/>
+<text class="head" x="1141" y="197" text-anchor="middle">upper-left A</text>
+<text class="gold" x="1141" y="221" text-anchor="middle">45° OUT · 135° A compass</text>
+<text class="mint" x="1141" y="243" text-anchor="middle">IN · reversible optical quadrant</text>
+<text class="muted" x="696" y="530" text-anchor="start">Native front and back 1.70 × .74 · depth .12</text>
+<text class="muted" x="696" y="558" text-anchor="start">Dashed .74 square is inscribed within the opening for comparison.</text>
+<text class="mint" x="696" y="586" text-anchor="start">Front center</text>
+<text class="muted" x="825" y="586" text-anchor="start">[6.79, 4.02, -3.51]</text>
+<text class="muted" x="36" y="635" text-anchor="start">Four interior controls pass the two NINTH sections and projected EIGHT. All four exact front corners refuse finite entry.</text>
+<text class="muted" x="36" y="662" text-anchor="start">No native Gallery principal Slice intersects any of the four forward rays. Material Slice registration THROUGH SEVENTH remains open.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 690" role="img" aria-labelledby="t d">
+<title id="t">Paired A and B Gauging plan</title><desc id="d">Signed horizontal projections compare the held Table, Pillar, COB, Needle and two SIX rings.</desc>
+<style>svg{background:#132927;color:#edf2e9;font:17px system-ui,sans-serif;fill:#edf2e9}
+text{paint-order:stroke;stroke:#132927;stroke-width:3px;stroke-linejoin:round}
+.title{font-size:29px;font-weight:700}.head{font-size:21px;font-weight:650}
+.muted{fill:#b4cbc4}.gold{fill:#f2bf76}.mint{fill:#8ee1c9}.rose{fill:#efaaaa}
+.line{fill:none;stroke:#84c8b8;stroke-width:1.4}.thin{fill:none;stroke:#65827c;stroke-width:1}
+.dashed{stroke-dasharray:6 5}.datum{fill:#b48849;fill-opacity:.22;stroke:#f2bf76}
+.iris{fill:#143f3a;fill-opacity:.58;stroke:#8ee1c9;stroke-width:2}</style>
+<text class="title" x="36" y="49" text-anchor="start">Oscillationing Airiness Gauge · the held plan</text>
+<text class="muted" x="36" y="78" text-anchor="start">Equal-scale horizontal sections. Native elevations stay in each signed point address.</text>
+<polyline points="660.000,102.000 660.000,605.000" class="thin" />
+<text class="head" x="36" y="122" text-anchor="start">VIEW A · +X right, +Z up the plate</text>
+<circle cx="295.000" cy="329.000" r="144.000" fill="none" stroke="#8ee1c9" stroke-width="2"/>
+<circle cx="367.000" cy="305.000" r="72.000" fill="#725837" fill-opacity=".43" stroke="#f2bf76" stroke-width="2"/>
+<circle cx="367.000" cy="305.000" r="48.000" fill="none" stroke="#bc9b68" stroke-dasharray="5 6"/>
+<circle cx="367.000" cy="305.000" r="96.000" fill="none" stroke="#bc9b68" stroke-dasharray="5 6"/>
+<polyline points="223.000,353.000 367.000,305.000" class="thin dashed" />
+<polyline points="189.400,276.200 166.202,264.601" class="line dashed" />
+<circle cx="223.000" cy="353.000" r="5.000" fill="#85debe" />
+<circle cx="367.000" cy="305.000" r="5.000" fill="#f2bf76" />
+<circle cx="189.400" cy="276.200" r="5.000" fill="#efaaaa" />
+<circle cx="223.000" cy="137.000" r="5.000" fill="#efaaaa" />
+<circle cx="295.000" cy="329.000" r="4.000" fill="#85debe" />
+<text class="gold" x="377" y="295.0" text-anchor="start">THREE · Table</text>
+<text class="mint" x="213" y="380.0" text-anchor="end">Rail / projected Eye</text>
+<text class="rose" x="177.39999999999998" y="258.20000000000005" text-anchor="end">Needle shaft</text>
+<text class="rose" x="235" y="130.0" text-anchor="start">COB AT REST</text>
+<text class="mint" x="301.0" y="350.0" text-anchor="start">SIX axis</text>
+<text class="gold" x="38" y="489" text-anchor="start">Finished Table</text>
+<text class="muted" x="241" y="489" text-anchor="start">[6, 3.02, -2]</text>
+<text class="mint" x="38" y="518" text-anchor="start">Held seated Eye</text>
+<text class="muted" x="241" y="518" text-anchor="start">[3, 1.63, -3]</text>
+<text class="" x="38" y="547" text-anchor="start">S-E-A-M center</text>
+<text class="muted" x="241" y="547" text-anchor="start">[3, 2.4, -1]</text>
+<text class="" x="38" y="576" text-anchor="start">SIX roof center</text>
+<text class="muted" x="241" y="576" text-anchor="start">[4.5, 6, -2.5]</text>
+<text class="head" x="696" y="122" text-anchor="start">VIEW B · +X right, +Y up the plate</text>
+<circle cx="955.000" cy="329.000" r="144.000" fill="none" stroke="#8ee1c9" stroke-width="2"/>
+<circle cx="1027.000" cy="305.000" r="72.000" fill="#725837" fill-opacity=".43" stroke="#f2bf76" stroke-width="2"/>
+<circle cx="1027.000" cy="305.000" r="48.000" fill="none" stroke="#bc9b68" stroke-dasharray="5 6"/>
+<circle cx="1027.000" cy="305.000" r="96.000" fill="none" stroke="#bc9b68" stroke-dasharray="5 6"/>
+<polyline points="883.000,353.000 1027.000,305.000" class="thin dashed" />
+<polyline points="849.400,276.200 826.202,264.601" class="line dashed" />
+<circle cx="883.000" cy="353.000" r="5.000" fill="#85debe" />
+<circle cx="1027.000" cy="305.000" r="5.000" fill="#f2bf76" />
+<circle cx="849.400" cy="276.200" r="5.000" fill="#efaaaa" />
+<circle cx="883.000" cy="137.000" r="5.000" fill="#efaaaa" />
+<circle cx="955.000" cy="329.000" r="4.000" fill="#85debe" />
+<text class="gold" x="1037" y="295.0" text-anchor="start">THREE · Table</text>
+<text class="mint" x="873" y="380.0" text-anchor="end">Rail / projected Eye</text>
+<text class="rose" x="837.4" y="258.20000000000005" text-anchor="end">Needle shaft</text>
+<text class="rose" x="895" y="130.0" text-anchor="start">COB AT REST</text>
+<text class="mint" x="961.0" y="350.0" text-anchor="start">SIX axis</text>
+<text class="gold" x="698" y="489" text-anchor="start">Finished Table</text>
+<text class="muted" x="901" y="489" text-anchor="start">[9, 3.02, -2.62]</text>
+<text class="mint" x="698" y="518" text-anchor="start">Held seated Eye</text>
+<text class="muted" x="901" y="518" text-anchor="start">[6, 2.02, -1.23]</text>
+<text class="" x="698" y="547" text-anchor="start">S-E-A-M center</text>
+<text class="muted" x="901" y="547" text-anchor="start">[6, 4.02, -2]</text>
+<text class="" x="698" y="576" text-anchor="start">SIX roof center</text>
+<text class="muted" x="901" y="576" text-anchor="start">[7.5, 2.52, -5.6]</text>
+<text class="muted" x="36" y="633" text-anchor="start">The two SIX rings have the same projected circle, separated by 6 extents. The rail shares the roof elevation but misses its rim by 1.418861.</text>
+<text class="muted" x="36" y="660" text-anchor="start">Dashed Needle line is a plan comparison. The actual finite shaft-to-base-rim separation is 1.316036.</text>
+</svg>
