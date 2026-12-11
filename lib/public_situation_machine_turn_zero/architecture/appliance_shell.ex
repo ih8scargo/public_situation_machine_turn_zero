@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ApplianceShell do
   @moduledoc "The first four constitutional Regardings of the registered AT REST Theatre."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestWedgingNeedle,
     CageCensus,
     CardRelationings,
     CardThreshold,
@@ -46,6 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ApplianceShell do
       apron: TheatreStanding.stage_apron(),
       underside: TheatreStanding.underside_lines(),
       perch: perch,
+      wedging_needle: AtRestWedgingNeedle.read(scene, perch),
       seam_curve: Enum.flat_map(half_sections, & &1["path"]),
       land: Map.take(land, ~w(bounds base top height diameter ringsA inverseResidual)),
       line: cob_line(things["cob"], TheatreStanding.stations()),
@@ -72,7 +74,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ApplianceShell do
         "6" =>
           card(
             "SIX",
-            "Standing and Landinging",
+            "Standinging Landinging",
             land["base"],
             ~w(six here there),
             ~w(reciprocal-five seam-curve),

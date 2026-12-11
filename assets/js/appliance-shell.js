@@ -4,10 +4,13 @@ import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {ShellNavigation, eyeFrom, focusFrom, initialView, railPoint} from "./appliance-shell-navigation"
+import {reviewLocality, shellSourceReadings} from "./appliance-shell-sources"
 
 const v = point => new THREE.Vector3(...point)
 const clamp = THREE.MathUtils.clamp
 const bronze = 0xd79b58
+const finiteIncidence = result => result ?
+  `${result.inside ? "inside" : "outside"} (t=${result.parameter.toFixed(3)})` : "parallel"
 const lineColors = {
   cob: bronze, rail: 0xb89c76, seat: 0xf2b471, "seated-human": 0xdab383,
   table: 0xf2ca8f, "working-seam": 0xffd497, "transverse-bar": 0xb29d79,
@@ -19,7 +22,7 @@ const readings = {
   "0": "The fixed Groundward CENTER originates this Regard. Follow the support UP TOWARD the Traversaling Seat.",
   "1": "Seat, Pan, Cushion and seated Eye share the originating support. ONE and THREE stand illuminated. FOUR is dim.",
   "3": "Regard the Table edge, working SEAM and the receiving Purchasing Surface. Here the aperture outreads Fashioning THROUGH the SEAM.",
-  "6": "The two circles frame the reliable SIX. The HERE and THERE Squares meet THROUGH the SEAM. SIXTH and SEVENTH remain distinct."
+  "6": "The two circles frame the reliable SIX. The HERE and THERE Squares meet THROUGH the SEAM. SIXTH Standinging Landinging and prospective SEVENTH remain distinct."
 }
 const next = {"0": "1", "1": "3", "3": "6"}
 const views = {
@@ -291,6 +294,7 @@ function buildTheatre(packet, canvas, recess) {
   for (const object of things.values()) object.traverse(part => {
     if (part.isMesh && !part.material.transparent && part !== globe && !part.isLine2) opaqueStock.push(part)
   })
+  const readSource = shellSourceReadings(theatre, packet.wedging_needle)
   const a = new THREE.Matrix4()
   const b = new THREE.Matrix4().makeBasis(...packet.chart.basis.map(v))
   b.setPosition(v(packet.chart.table).sub(v(packet.chart.native).applyMatrix4(b)))
@@ -329,7 +333,8 @@ function buildTheatre(packet, canvas, recess) {
     theatre.matrixWorldNeedsUpdate = true
     const card = packet.cards[state.card]
     const illumination = {primary: 1, secondary: .68, dim: .32, surround: .48}
-    const illuminate = id => card.primary.includes(id) ? illumination.primary :
+    const illuminate = id => state.sourceReview?.office === "wedging" && ["monitor", "here"].includes(id) ?
+      illumination.primary : card.primary.includes(id) ? illumination.primary :
       card.secondary.includes(id) ? illumination.secondary : card.dim.includes(id) ? illumination.dim : illumination.surround
     for (const [id, object] of things) {
       if (["cob", "lid", "line", "ninth-direction"].includes(id)) continue
@@ -391,6 +396,7 @@ function buildTheatre(packet, canvas, recess) {
     cage.mesh.material[0].opacity = state.card === "0" ? .75 : .48
     cage.mesh.material[1].opacity = state.card === "0" ? .35 : .24
     cage.grid.material.opacity = state.card === "0" ? .23 : .14
+    readSource(state.sourceReview, camera, width, height)
     renderer.render(scene, camera)
     return {local, offering, phase, cut: cage.datum, visibleFacets: cage.triangles.length,
       sectionFacets: cage.triangles.filter(facet => facet.section).length, eye: round(eye.toArray()),
@@ -592,11 +598,19 @@ export const ShellAperture = {
     listen(this.el.querySelector("[data-through]"), "click", () => this.regard(next[this.state.card]))
     listen(this.el.querySelector("[data-sign]"), "click", () => this.changeView(() => this.reciprocate()))
     listen(this.el.querySelector("[data-return]"), "click", () => this.return())
-    listen(this.el.querySelector("[data-fold]"), "click", () => {
-      this.state.note = false
-      this.show()
-      this.cob.focus()
-    })
+    listen(this.el.querySelector("[data-fold]"), "click", () => this.foldNote())
+    for (const button of this.note.querySelectorAll("[data-site-open]")) {
+      listen(button, "click", () => this.openSource(button.dataset.siteOpen, button.id))
+    }
+    for (const button of this.note.querySelectorAll("[data-site]")) {
+      listen(button, "click", () => {
+        const review = this.state.sourceReview
+        if (review && review.locality !== button.dataset.site) {
+          this.changeView(() => { this.state.sourceReview = {...review, locality: button.dataset.site} })
+        }
+      })
+    }
+    listen(this.note.querySelector("[data-site-return]"), "click", () => this.closeSource())
     if (this.theatre) {
       this.navigation = new ShellNavigation(this.canvas, this.wedges, {
         snapshot: () => this.snapshot(),
@@ -643,6 +657,78 @@ export const ShellAperture = {
     this.observer = new ResizeObserver(() => this.show())
     this.observer.observe(this.el)
     this.show()
+  },
+
+  openSource(office, focus) {
+    if (!this.theatre || this.state.sourceReview || this.navigation?.gesture) return
+    if (office === "needle" && this.state.card !== "1") return
+    const entry = {...this.snapshot(), focus}
+    this.state.sourceReview = {office, locality: "center", entry}
+    this.commit(entry)
+    this.note.querySelector("[data-site=center]").focus({preventScroll: true})
+  },
+
+  closeSource() {
+    const review = this.state.sourceReview
+    if (!review) return
+    const start = this.state.history.findLastIndex(item => !item.sourceReview)
+    if (start >= 0) this.state.history.splice(start)
+    else this.state.history = []
+    this.restore(review.entry)
+  },
+
+  foldNote() {
+    if (this.state.sourceReview) this.closeSource()
+    this.state.note = false
+    this.show()
+    this.cob.focus()
+  },
+
+  toggleNote() {
+    if (this.state.sourceReview) this.foldNote()
+    else this.changeView(() => { this.state.note = !this.state.note })
+  },
+
+  updateSourceReading() {
+    const review = this.state.sourceReview
+    const source = this.packet.wedging_needle
+    const section = this.note.querySelector("#shell-site-reading")
+    this.note.toggleAttribute("data-source-open", Boolean(review))
+    section.hidden = !review
+    this.note.querySelector("[data-site-return]").hidden = !review
+    this.note.querySelector("[data-return]").textContent = review ? "Previous Regard" : "Return"
+    const opener = this.note.querySelector("#shell-source-regarding")
+    opener.hidden = Boolean(review)
+    opener.querySelector("[data-site-open=needle]").hidden = this.state.card !== "1"
+    if (!review) return
+
+    const needle = review.office === "needle"
+    const side = this.state.side.toLowerCase()
+    const locality = reviewLocality(source, review)
+    const [x, y, z] = round(locality.point[side])
+    const station = source.needle.station
+    const [forward, reverse] = source.needle.blocked
+    const course = source.needle.addresses.map(address => address.slice(address.lastIndexOf("/"))).join(" → ")
+    const axis = source.wedging.seam[0][1]
+    const lower = source.wedging.waist_seam[0][1]
+    const {a, b} = source.localities.center.point
+
+    for (const control of section.querySelectorAll("[data-site]")) {
+      control.setAttribute("aria-pressed", String(control.dataset.site === review.locality))
+    }
+    section.querySelector("[data-site-heading]").textContent = needle ?
+      "PRETEND Needle · TOWARD Footholding-ing" : "Monitor FOUR and HERE Square WEDGE"
+    section.querySelector("[data-site-address]").textContent =
+      `${locality.label} · ${this.state.side} [${x}, ${y}, ${z}]` +
+      (locality.address ? ` · [${locality.address.join(", ")}]` : "")
+    section.querySelector("[data-site-read]").textContent = needle ?
+      `Shaft and Groundward tie are separate. ONWARD → Valve → UPSTANDING at ${course}. Dashed continuation is prospective.` :
+      `Held NINTH CENTER [${round(side === "a" ? a : b)}]. Reliable hinge Y=${axis}, +${source.wedging.degrees}° along XT. Seated WEDGE Y=${lower.toFixed(2)}, +${source.wedging.waist_degrees}°.`
+    section.querySelector("[data-site-refusal]").textContent = needle ?
+      `Station 24 · forward stop Y=${forward[1]} · reverse stop Y=${reverse[1].toFixed(2)} · intact Pan, margin ${station.margin.toFixed(2)}.` :
+      `Lip discrepancy ${source.wedging.lip_discrepancy.toFixed(9)}. PINNING and mounted clearance remain open.`
+    section.querySelector("[data-site-optics]").textContent =
+      `Finite Monitor · Eye ${finiteIncidence(locality.eye.monitor)} · Light ${finiteIncidence(locality.light.monitor)}.`
   },
 
   snapshot() {
@@ -796,24 +882,25 @@ export const ShellAperture = {
     }
     const hit = this.theatre.pick(event)
     const cards = {"seat": "1", "table": "3", "six": "6"}
-    if (hit?.thing === "ninth-perch") this.changeView(() => { this.state.note = !this.state.note })
+    if (hit?.thing === "ninth-perch") this.toggleNote()
     else if (cards[hit?.thing]) this.regard(cards[hit.thing])
     else if (hit?.cell) this.inspect(hit.cell, hit.face)
   },
 
   regard(card) {
     if (!Object.hasOwn(views, card) || this.navigation?.gesture) return
-    const previous = this.snapshot()
     if (this.state.card === card) {
-      this.state.note = !this.state.note
-    } else {
-      this.state.leg = {from: this.state.card, toward: card}
-      this.state.card = card
-      this.state.cell = null
-      this.state.facet = null
-      if (!this.state.purchase) this.state.view = initialView(views[card], this.state.side)
-      this.state.blocked = null
+      this.toggleNote()
+      return
     }
+    const previous = this.snapshot()
+    this.state.leg = {from: this.state.card, toward: card}
+    this.state.card = card
+    delete this.state.sourceReview
+    this.state.cell = null
+    this.state.facet = null
+    if (!this.state.purchase) this.state.view = initialView(views[card], this.state.side)
+    this.state.blocked = null
     this.commit(previous)
   },
 
@@ -856,6 +943,7 @@ export const ShellAperture = {
     if (!through.hidden) through.textContent = `TOWARD ${this.packet.cards[next[state.card]].number}`
     this.note.hidden = !state.note
     this.cob.setAttribute("aria-pressed", String(Boolean(state.purchase)))
+    this.updateSourceReading()
     const cell = this.packet.cells.find(cell => cell.id === state.cell)
     const leg = state.leg
     const points = leg ? [this.packet.cards[leg.from].origin, this.packet.cards[leg.toward].origin] :
@@ -891,8 +979,12 @@ export const ShellAperture = {
     const [noteX, noteY] = this.theatre.project(witness.offering)
     const halfWidth = Math.min(170, width / 2 - 16)
     const halfHeight = this.note.offsetHeight / 2
-    this.note.style.left = `${clamp(noteX + (width < 660 ? 0 : 150), halfWidth + 10, width - halfWidth - 10)}px`
-    this.note.style.top = `${clamp(noteY - 50, halfHeight + 98, height - halfHeight - 85)}px`
+    const aside = state.sourceReview && width >= 1000
+    const above = state.sourceReview && !aside
+    const noteLeft = aside ? Math.max(noteX + 150, width - halfWidth - 22) : noteX + (width < 660 ? 0 : 150)
+    const noteTop = above ? noteY - halfHeight - 22 : noteY - 50
+    this.note.style.left = `${clamp(noteLeft, halfWidth + 10, width - halfWidth - 10)}px`
+    this.note.style.top = `${clamp(noteTop, halfHeight + 98, height - halfHeight - 85)}px`
     this.el.dataset.witness = JSON.stringify({
       revision: this.packet.revision, address: state.card, side: state.side, phase: witness.phase,
       projectionPitch: this.packet.theatre.cutaway.pitch, cut: witness.cut, eye: witness.eye,
@@ -902,6 +994,10 @@ export const ShellAperture = {
       aperture: [witness.principal, witness.principal], viewport: [this.canvas.clientWidth, this.canvas.clientHeight],
       flooring: witness.flooring, illumination: witness.illumination,
       clipping: {...witness.clipping, stockStop: state.blocked || null}, railRefusal: state.railRefusal,
+      sourceReview: state.sourceReview ? {
+        office: state.sourceReview.office, locality: state.sourceReview.locality,
+        signedPoint: reviewLocality(this.packet.wedging_needle, state.sourceReview).point[state.side.toLowerCase()]
+      } : null,
       reciprocal: this.packet.reciprocal, selectedCell: state.cell, selectedFacet: state.facet
     })
   },

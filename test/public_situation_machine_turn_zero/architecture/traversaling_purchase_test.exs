@@ -168,8 +168,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchaseTest d
 
     {:ok, state} = CardMotor.command(state, :ft, "elect_pocket", %{"id" => a["key"]})
     data = %{"id" => a["key"], "preceding" => 0, "holding" => "this Holding"}
+    assert {:error, _} = CardMotor.command(state, :ft, "appoint_needle_from", data)
     {:ok, state} = CardMotor.command(state, :ft, "open_pocket", data)
+    assert {:error, _} = CardMotor.command(state, :ft, "appoint_needle_from", data)
     data = %{data | "preceding" => 1}
+
+    assert {:error, _} =
+             CardMotor.command(state, :ft, "appoint_needle_from", %{data | "holding" => "other"})
+
     assert {:error, _} = CardMotor.command(state, :tf, "appoint_needle_from", data)
     {:ok, held} = CardMotor.command(state, :ft, "appoint_needle_from", data)
     needle = held["needle_from"]
