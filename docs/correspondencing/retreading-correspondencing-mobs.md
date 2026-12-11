@@ -1494,3 +1494,36 @@ Retain Human custody of ten primary Card compositions, Chaining across A/B indep
 ## December 11, 2026 — Compact Correspondencing furnishing protocol
 
 Human Retreading: when furnishing a published compact Commissioning or RE-COMMISSIONING toward Bill, EARLINE or Gobbs, print one copyable Markdown block containing only a brief summary of the main points and the exact verified GitHub link. Do not reproduce the entire charge unless requested. Preserve publication, readback, Human issuance and receipt as separate offices. Applies to subsequent Correspondencing handoffs.
+
+
+## December 11, 2026 — Conjoint Square Inscriptionings · retained drafting FOR Bill and EARLINE
+
+Human Fashioning following EARLINE's first [Square Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/831663d3f6abe2a593be106467b4836fc0253778/docs/architecture/inspectioning/earline-square-inscriptionings/README.md). Drafting only; no final emplacement or executable Constructioning appointed. The THERE compositions are held for now; HERE ONE and TWO accepted for drafting, THREE selected in its second Aligningmenting with the duplicate PRETEND PRETEND TERRESTRIAL COMPUTER removed. Preserve repeated prepositions where intentional. Groundward and THERE compositions do not require TOWARD; HERE affords its Fashioning. Three independently identifiable Relationings per Square; when one is LOCKED, the other two remain independently re-relationingable within lawful encompassing geometry. Exact computational axes and constraints await inspection, not assumed.
+
+### THERE — retained drafting sequence
+
+Earlier reciprocal opening: THIS ONE THERE SQUARE FROM HERE stands OVER ACROSS FROM HERE, FROM THERE.
+
+THIS ONE THERE SQUARE stands UP OVER ACROSS THERE FROM HERE.
+
+Enriched first Relationing: THIS ONE THERE SQUARE FROM HERE stands UP FROM HERE OVER ACROSS FROM HERE FROM THERE BY ONE SQUARE FROM THIS HERE SQUARE.
+
+Enriched reciprocal continuation: THIS ONE SQUARE standing UP OVER THERE stands UP OVER ACROSS FROM THERE BY WAY OF standing UP OVER ACROSS HERE FROM THERE THROUGHBY THIS ONE THERE SQUARE OVER THERE standing OUT FROM HERE BY THIS ONE SQUARE standing UP OVER THERE OVER THERE FROM HERE.
+
+Retain the earlier working composition as antecedent, not additional adopted inscription: THIS ONE THERE SQUARE stands UP OVER ACROSS FROM THERE FROM HERE BY WAY OF standing UP OVER ACROSS HERE FROM THERE BY THIS ONE HERE SQUARE standing OUT FROM THIS ONE SQUARE OVER ACROSS THERE FROM HERE. Exact partition into three final Relationings remains FOR Human Fashioning. THERE is the Bridge itself.
+
+### HERE — three selected drafts
+
+ONE: THIS ONE HERE SQUARE stands FROM HERE FOR THIS ONE Constitutioning Human.
+
+TWO: THIS ONE HERE SQUARE stands FROM HERE FOR sitting DOWN UPON FROM THIS ONE Regarding Standing, standing UP FROM Groundward BY ONE extent.
+
+THREE: THIS ONE HERE SQUARE stands UP FROM HERE BY WAY OF standing THROUGH FROM HERE, THROUGHBY THIS ONE Projectioning Framing, standing UP OVER ACROSS FROM HERE, FROM THERE.
+
+THROUGHBY THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER standing UP FROM THERE OVER ACROSS FROM HERE, standing in cahoots ALONGSIDE WITH THIS ONE REAL REAL TERRESTRIAL COMPUTER and its Projectioning Thing, standing UP FROM HERE, FROM DOWN UNDER, FROM HERE FOR THIS ONE Constitutioning Human seated-ingly Regarding FROM HERE.
+
+The REAL REAL terrestrial furnishings stand through the Groundward Cylinder FROM UNDER the Traversaling Seat; exact native relation and naming remain FOR inspection. Preserve distinction from the PRETEND PRETEND computer. Retain these drafts FOR Bill's next round, not as a new charge.
+
+### Incoming receipt of Bill's WEDGING and Needle Return
+
+CM read the maintained Engineering [WEDGING and Needle Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/codex/engineering-retreading/docs/engineering/hardening-appliance-hallway/wedging-needle/README.md). Bill received fd354ca3 and reports existing addresses suffice for CENTER-first and elected lower-left XT without new transformation. Shared-edge reliable hinge at Y=2.4 resolves +90 degrees; seated WAISTBAND hinge Y=1.10 and +45-degree lower WEDGE retain separate scope and .733052389 lip discrepancy. The registered prepared Needle shaft is not the ground-to-Seat line. PRETEND ONWARD/Valve/UPSTANDING comparison retains Station 24 intact Pan refusal and independent Groundward comparative tie; no actual passage inferred. Read-only A/B desktop and portrait Return is reported, not independently replayed by CM. Common target does not require coincident rays; finite forward fit and complementary WEDGE remain open. Proposed smallest successor awaits conjoint Human issuance. Engineering precommit remains stopped by inherited Eighteenth exact-inventory assertion. No new Gobbs charge issued.
