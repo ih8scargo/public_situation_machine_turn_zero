@@ -1,0 +1,79 @@
+{
+  "build": "b2c15cd1c944dd6f62987b4560dd42e24c111635",
+  "profile": "thirtieth-at-rest",
+  "fixture": "Isolated signed synthetic owner sessions",
+  "viewports": [
+    {
+      "size": [
+        1180,
+        920
+      ],
+      "groundward": {
+        "source": "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "exactContextualReturn": true,
+        "standingUnchanged": true
+      },
+      "exactContextualReturn": true,
+      "successorCeilingQualified": false
+    },
+    {
+      "size": [
+        820,
+        1180
+      ],
+      "groundward": null,
+      "exactContextualReturn": true,
+      "successorCeilingQualified": false
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "groundward": {
+        "source": "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "exactContextualReturn": true,
+        "standingUnchanged": true
+      },
+      "exactContextualReturn": true,
+      "successorCeilingQualified": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "groundward": null,
+      "exactContextualReturn": true,
+      "successorCeilingQualified": false
+    }
+  ],
+  "desktop": {
+    "seatBackReceiverRefusals": {
+      "unrelated": {
+        "refusal": "Recover a directed Pocketing in the signed ROOMING for Seat-back Regarding."
+      },
+      "stale": {
+        "refusal": "The Seat-back receiver revision is stale."
+      }
+    },
+    "seatBackExactReturn": true,
+    "gaugeExactReturn": true,
+    "offsetCourse": "The first carrier shifted 0.04 along the receiving V axis interferes with both collars (margin -0.024593).",
+    "coincidentCourse": "Coincident Footings occupy the shared section at coil-candidate-1:segment-0 and coil-candidate-2:segment-0.",
+    "fitAuthority": "cd17d508f7e84965afe9a6ce66a3fb50ead3b183 \u00b7 Footing inlet trial",
+    "mountedSupport": null,
+    "fittedReceivingReceipt": null,
+    "forwardLight": {
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "parameter": -1.0661350765809785,
+      "refusal": "Projectioning Light meets the plane behind its origin.",
+      "receipt": null
+    },
+    "prematureSuccessorEntry": "Successor entry remains held at the outer-stock mount. The native Ceiling and same-Door entry, and separately issued RE-STEP are required."
+  }
+}
