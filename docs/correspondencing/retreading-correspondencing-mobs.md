@@ -1575,3 +1575,27 @@ Replay the actual candidate on desktop and touch portrait, including each electi
 **THIS ONE MACHINE FOUR EVERY ONE**
 
 **COMMON ONWARD, BILL.**
+
+
+## December 11, 2026 — Bill Sixteenth — Other end of the Bar and reciprocal Pivoting Appointmenting
+
+**Supplemental Appointmenting FOR Human issuance to Bill Green the Sixteenth.** Bill Sixteenth succeeds Bill Fifteenth in independent Engineering custody; retain Fifteenth's published Returns and the outstanding [View B charge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c2838bd784edafc44c623f128366da75c10fe0c9/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--bill-fifteenth--view-b-projectioning-resolutioning-and-reciprocal-remainders). This supplement clarifies the Investigationing already underway, not a replacement Commissioning or new Gobbs construction charge.
+
+### Human Appointmenting — reciprocal Regarding Standings
+
+- **VIEW A — FIVE–SIX–NINE — standing UP.** THIS ONE VIEW A stands Regarding TOWARD THIS ONE Purchasing Surfacing BY WAY OF THIS ONE RE-STEPPING Framing, Regarding THROUGH the TENTH Segmentationing BY WAY OF THIS ONE Perch standing UP UPON the NINTH FROM HERE.
+- **VIEW B — SIX–FIVE–NINE — standing OUT.** THIS ONE VIEW B stands FROM THIS ONE RE-STEPPING Framing FROM HERE Regarding TOWARD THIS ONE Purchasing Surfacing FROM HERE, Regarding FROM the TENTH Segmentationing TOWARD it, standing OUT FROM HERE UP UPON the NINTH Perch FROM HERE.
+
+The Human officially appoints the FIVE–SIX–NINE and SIX–FIVE–NINE identifiers FOR their respective Regarding Standings. Their initiating decimal observation was the interchange of the two component endings in A and B while the magnitude ending remained NINE. Retain the Appointmenting as an identifier; do not promote decimal rounding to a universal geometric invariant. The UP/OUT and THROUGH/FROM distinctions are intentional; the fuller inscription wording remains subject to conjoint Fashioning. Hold the NINTH CENTER and distinguish the independently elected lower-left XT.
+
+### Pivoting — furnishing the other end of the Bar
+
+The Human identifies this as what happens when operating the existing Bar: the reciprocal Pivoting at its other end is to be made Regardingable. Regard YT TOWARD YT THROUGH the Purchasing Surfacing, standing THROUGH SIX TOWARD FOUR, TOWARD THREE, Regarding THROUGH the SEVENTH FROM HERE. Recover the approaching and receiving offices of the same Bar before proposing another physical Bar or fitting a material passage.
+
+Bill's interim report traces the approximately .73305 extent separation to two parallel hinge lines and identifies a native STAGING record for testing A/B while holding preceding TURN and material fixed. Reconcile the dictated interim number .7330502389 with the registered norm .7330523886126938 (delta A = [0,.37608820468630233,.6292244963020828], delta B = [0,.6292244963020828,-.37608820468630233] under the proper quarter-turn; reversing the directed relation reverses signs). Preserve distinct reliable and seated WEDGING hinge scopes. Do not assume that line separation is a developed remainder or a material gap requiring closure.
+
+- Operate the existing native Bar across its lawful signed Pivoting range, including reference ZERO, both endpoints and intermediate elected STAGING positions. Retain preceding TURN, material, elected prospect and held reference; show both ends in A and B at each same paused STAGING. Record actual native axis, signed angle, approaching and returning curves, receiving THREE–FOUR SEVENTH Bar, Tail, and the measured components/remainders. Compare the native THREE projected and FOUR return extents using AnchoredProjectioning.variance/3, with actual spatial incidence separately qualified. Do not confuse camera Regard with reversing a physical trajectory or with consequential RE-STEP.
+- Determine whether the other end is already furnished in source and merely not Regardingable, or whether an independent receiving appointment remains absent. Inspect the directed SIXTH leg, directed SEVENTH leg and mounted Cage common point still unassigned in SeventhReference; preserve any actual refusal, including Station 24, and distinguish PRETEND correspondence from actual travel and material mounting.
+- Return paired native-source plates or directly Regardingable witnesses of the same held STAGING, both ends and exact Return. Keep one COB and one aperture; no forced material closure, no invented geometry, no weakening protected Verification. Report the inherited Eighteenth inventory blocker if still present. Publish each completed Return and verify its exact GitHub readback.
+
+**COMMON ONWARD, BILL SIXTEENTH.**
