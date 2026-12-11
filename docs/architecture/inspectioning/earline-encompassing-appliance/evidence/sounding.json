@@ -1,0 +1,251 @@
+[
+  {
+    "port": "4351",
+    "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+    "soundingConsumers": 1,
+    "start": {
+      "status": "SOUNDING off",
+      "testDisabled": true
+    },
+    "enabled": {
+      "status": "SOUNDING enabled",
+      "testDisabled": false
+    },
+    "trustedTestGraph": [
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ConstantSource"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ConstantSource"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Oscillator"
+      ],
+      [
+        "created",
+        "AudioBufferSource"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ]
+    ],
+    "browserAudioGraph": [
+      [
+        "created",
+        "AudioDestination"
+      ],
+      [
+        "context",
+        "running"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ConstantSource"
+      ],
+      [
+        "created",
+        "Oscillator"
+      ],
+      [
+        "created",
+        "Oscillator"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ChannelSplitter"
+      ],
+      [
+        "created",
+        "Analyser"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ChannelSplitter"
+      ],
+      [
+        "created",
+        "Analyser"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ConstantSource"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "ConstantSource"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "created",
+        "Oscillator"
+      ],
+      [
+        "created",
+        "AudioBufferSource"
+      ],
+      [
+        "created",
+        "Gain"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ],
+      [
+        "disposed"
+      ]
+    ],
+    "guards": {
+      "deniedHttp": [],
+      "deniedEvents": [
+        "at-rest-context"
+      ]
+    }
+  },
+  {
+    "port": "4390",
+    "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+    "soundingConsumers": 0,
+    "guards": {
+      "deniedHttp": [],
+      "deniedEvents": []
+    }
+  },
+  {
+    "port": "4395",
+    "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+    "soundingConsumers": 0,
+    "guards": {
+      "deniedHttp": [],
+      "deniedEvents": []
+    }
+  }
+]
