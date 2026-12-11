@@ -1,0 +1,440 @@
+{
+  "build": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+  "seat": {
+    "id": "seat",
+    "origin": [
+      3,
+      1,
+      -3
+    ],
+    "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+  },
+  "card_pairs_alongside_height_references": [
+    {
+      "position": 0,
+      "a": {
+        "id": "eighteenth:configuration/here/0",
+        "object": "sacral",
+        "source": {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/0",
+        "object": "sacral",
+        "source": {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-0",
+        "index": 0,
+        "source": "source-world.json#/fixed/post/0",
+        "point": [
+          3,
+          0,
+          -3
+        ],
+        "office": "Post foot",
+        "elevation": 0,
+        "ordinal": "ZERO",
+        "predecessor": null
+      }
+    },
+    {
+      "position": 1,
+      "a": {
+        "id": "eighteenth:configuration/here/1",
+        "object": "seat",
+        "source": {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/1",
+        "object": "seat",
+        "source": {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-1",
+        "index": 1,
+        "source": "source-world.json#/fixed/zero_one/2",
+        "point": [
+          3,
+          1,
+          -3
+        ],
+        "office": "Seated locality",
+        "elevation": 1,
+        "ordinal": "ONE",
+        "predecessor": "vertical-rail-0"
+      }
+    },
+    {
+      "position": 2,
+      "a": {
+        "id": "eighteenth:configuration/here/2",
+        "object": "cross",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/2",
+        "object": "cross",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-2",
+        "index": 2,
+        "source": "civic-registration.json#/registration/eye",
+        "point": [
+          3,
+          1.63,
+          -3
+        ],
+        "office": "Eye reference",
+        "elevation": 1.63,
+        "ordinal": "TWO",
+        "predecessor": "vertical-rail-1"
+      }
+    },
+    {
+      "position": 3,
+      "a": {
+        "id": "eighteenth:configuration/here/3",
+        "object": "seam",
+        "source": {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/3",
+        "object": "seam",
+        "source": {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-3",
+        "index": 3,
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+        "point": [
+          3,
+          3,
+          -3
+        ],
+        "office": "Structural Table level",
+        "elevation": 3,
+        "ordinal": "THREE",
+        "predecessor": "vertical-rail-2"
+      }
+    },
+    {
+      "position": 4,
+      "a": {
+        "id": "eighteenth:configuration/here/4",
+        "object": "here-square",
+        "source": {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/4",
+        "object": "here-square",
+        "source": {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-4",
+        "index": 4,
+        "source": "source-world.json#/eight",
+        "point": [
+          3,
+          4.0,
+          -3
+        ],
+        "office": "World mid-height",
+        "elevation": 4.0,
+        "ordinal": "FOUR",
+        "predecessor": "vertical-rail-3"
+      }
+    },
+    {
+      "position": 5,
+      "a": {
+        "id": "eighteenth:configuration/here/5",
+        "object": "five",
+        "source": {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/5",
+        "object": "five",
+        "source": {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-5",
+        "index": 5,
+        "source": "source-world.json#/fixed/post/1",
+        "point": [
+          3,
+          5,
+          -3
+        ],
+        "office": "ONE below the roof",
+        "elevation": 5,
+        "ordinal": "FIVE",
+        "predecessor": "vertical-rail-4"
+      }
+    },
+    {
+      "position": 6,
+      "a": {
+        "id": "eighteenth:configuration/here/6",
+        "object": "six",
+        "source": {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/6",
+        "object": "six",
+        "source": {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-6",
+        "index": 6,
+        "source": "source-world.json#/six/1",
+        "point": [
+          3,
+          6,
+          -3
+        ],
+        "office": "Snail House roof · SIX",
+        "elevation": 6,
+        "ordinal": "SIX",
+        "predecessor": "vertical-rail-5"
+      }
+    },
+    {
+      "position": 7,
+      "a": {
+        "id": "eighteenth:configuration/here/7",
+        "object": "seven",
+        "source": {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/7",
+        "object": "seven",
+        "source": {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-7",
+        "index": 7,
+        "source": "source-world.json#/six/1 → /eight/1",
+        "point": [
+          3,
+          6.666666666666667,
+          -3
+        ],
+        "office": "First division beyond the roof",
+        "elevation": 6.666666666666667,
+        "ordinal": "SEVEN",
+        "predecessor": "vertical-rail-6"
+      }
+    },
+    {
+      "position": 8,
+      "a": {
+        "id": "eighteenth:configuration/here/8",
+        "object": "ninth",
+        "source": {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/8",
+        "object": "ninth",
+        "source": {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-8",
+        "index": 8,
+        "source": "source-world.json#/six/1 → /eight/1",
+        "point": [
+          3,
+          7.333333333333333,
+          -3
+        ],
+        "office": "Second division beyond the roof",
+        "elevation": 7.333333333333333,
+        "ordinal": "EIGHT",
+        "predecessor": "vertical-rail-7"
+      }
+    },
+    {
+      "position": 9,
+      "a": {
+        "id": "eighteenth:configuration/here/9",
+        "object": "ninth",
+        "source": {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "b": {
+        "id": "eighteenth:configuration/across/9",
+        "object": "ninth",
+        "source": {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "height_reference": {
+        "id": "vertical-rail-9",
+        "index": 9,
+        "source": "source-world.json#/eight/1",
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "office": "EIGHT roof contact · toward NINTH Perch",
+        "elevation": 8,
+        "ordinal": "NINE",
+        "predecessor": "vertical-rail-8"
+      }
+    }
+  ],
+  "seated_eye": [
+    3.0,
+    1.63,
+    -3.0
+  ],
+  "ninth": {
+    "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+    "receiving_face": {
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "id": "ninth-flat",
+      "corners": [
+        [
+          2.82,
+          3.54,
+          -1
+        ],
+        [
+          1.12,
+          3.54,
+          -1
+        ],
+        [
+          1.12,
+          4.28,
+          -1
+        ],
+        [
+          2.82,
+          4.28,
+          -1
+        ]
+      ],
+      "thickness": 0.02,
+      "basis": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "face_span": [
+      1.6999999999999997,
+      0.7400000000000002
+    ],
+    "inward_reading_offset": 2.0,
+    "reciprocal_inverse_residual": 4.440892098500626e-16,
+    "seated_axis_direct_incidence": null,
+    "eye_to_plate_center_parameter": 1.0,
+    "mounted_seat_presentationing": null
+  },
+  "native_waistband_antecedent": {
+    "initial": [
+      0.22,
+      0.26
+    ],
+    "source": "waistband",
+    "extent": [
+      0.56,
+      0.48
+    ]
+  }
+}
