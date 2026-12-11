@@ -672,3 +672,7 @@ The exact /12 and /24 contact reproduces over 82.837679% of the raised straight-
 ## December 10, 2026 · Bill Fifteenth — Register of Acquired Recoveries FOR the Continuity of Constructioning
 
 [Independent Engineering Return and proposed Register](bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md). The Return links the original 69 requirements and sixteen witnesses to standing obligations, displaced route capabilities, explicit supersessions and continuing fitments. The corrected private shell’s direct Regarding and exact Return carry with their connected evidence. Ordinary Groundward access, native III and reversible Fashioning retain their separate route witnesses and the authentic continuity gate. The proposed release procedure awaits conjoint Regarding.
+
+## December 11, 2026 · Bill Fifteenth — Hardening Appliance Hallway
+
+[Hardening Appliance Hallway](hardening-appliance-hallway/README.md) establishes the appointed THROUGH-ALONG for appliance Constructioning. Begin with its Little ROUNDING Footings, then file the exact antecedent and affected AC entries. Its inaugural independent Return replays the corrected shell’s signed Regarding, finite Rail Purchase and exact Return in four-Card and navigation witnesses. The recessed aperture, transverse Purchase and new experimental geometry retain their open fitments.

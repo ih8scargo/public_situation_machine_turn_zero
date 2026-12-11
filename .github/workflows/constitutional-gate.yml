@@ -21,6 +21,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check the Hardening Appliance Hallway entry and Return
+        env:
+          PUSH_BASE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          base="$PUSH_BASE"
+          if [ -n "$PR_BASE" ]; then base="$(git merge-base "$PR_BASE" HEAD)"; fi
+          node docs/engineering/hardening-appliance-hallway/check.mjs range "$base" "$(git rev-parse HEAD)"
+          node --test docs/engineering/hardening-appliance-hallway/check.test.mjs
       - name: Check the declared governing checkpoint
         env:
           PUSH_BASE: ${{ github.event.before }}

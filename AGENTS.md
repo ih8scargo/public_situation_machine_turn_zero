@@ -596,3 +596,7 @@ Use the Human-appointed **tuple ship** in current wording. Preserve exact histor
 ## One continuing local Appliance
 
 The ordinary Human entrance is [the private Appliance](http://127.0.0.1:4310/machine), with [its status](http://127.0.0.1:4310/machine/standing) and the existing Public Situation Machine desktop shortcut. Temporary checkouts and alternate ports are Engineering evidence. Appoint an exact prepared candidate at the standing entrance, retain the preceding qualified release and keep Human acceptance explicit. Preserve the standing database, Groundward Holdings, private settings and session signing across appointment, stop, restart and return. Before each Human return, verify the actual permanent address from the workstation, the exact checkpoint and designation, the available predecessor, live browser operation, and restart and lawful return. [Standing Appliance gate and operations](docs/development.md#standing-appliance)
+
+## Hardening Appliance Hallway
+
+All Constructioning toward the appliance proceeds through the [Hardening Appliance Hallway](docs/engineering/hardening-appliance-hallway/README.md). File the exact antecedent, affected AC identifiers, native producers and consumers, and any appointed displacement before changing the appliance. Carry the original obligations through the actual intended entrance. File the connected Return and independent refusals with the exact candidate. Workshops use the continuing appliance and its Capture, Regarding, Purchase, Navigationing, regional illuminationing, custody and Return.

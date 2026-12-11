@@ -1,0 +1,26 @@
+{
+  "office": "Example only · inherit corrected shell Regarding through one appliance",
+  "authority": {
+    "commit": "1e35bbfe6582ae5dfdcf288a8db9e69bc5f79d98",
+    "path": "docs/architecture/inspectioning/gobbs-appliance-shell/retreading/README.md"
+  },
+  "antecedent": "177ce13950680a8aa766a2bebfcdbe81f02cd505",
+  "entrance": {
+    "kind": "shell-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-shell"
+  },
+  "fitments": [{
+    "id": "AC-02",
+    "producers": [
+      "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+      "assets/js/at-rest-orbit.js"
+    ],
+    "consumers": [
+      "assets/js/appliance-shell-navigation.js",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+    ],
+    "affordmenting": "Hold an elected native point, approach and Regard reciprocally, then Return exactly on the existing aperture.",
+    "plan": "carry"
+  }]
+}
