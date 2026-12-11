@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobs · Recessed Bug-Eyed Aperture](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b0ea8e12dc9d9e01077d9306ed88dd022d03c778/docs/architecture/inspectioning/gobbs-appliance-shell/recess/README.md) records the served experimental WEDGINGS, transverse Purchase, DOWN UNDER outreading and connected AC dispositions for the Hardening Appliance Hallway.
+
 [Gobs · Re-Treading the refused appliance shell](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e35bbfe6582ae5dfdcf288a8db9e69bc5f79d98/docs/architecture/inspectioning/gobbs-appliance-shell/retreading/README.md) files the 69-row audit and the connected Rail Purchase, Viewing and exact Return recovery. The corrected private entrance on 4390 has been restored at the Human’s request.
 
 [Gobs · Inaugural appliance shell](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce53e1b4ec921368a767d0746a805c7188a749a6/docs/architecture/inspectioning/gobbs-appliance-shell/README.md) retains the historical four Card Regardings, the signed NINTH correction and the initial comparison evidence.
