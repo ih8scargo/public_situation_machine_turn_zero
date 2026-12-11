@@ -1,0 +1,327 @@
+{
+  "acceptedBuild": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+  "exactReadOnlySourceReturns": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "mouse and keyboard",
+      "exactReturn": true,
+      "unchangedSource": true,
+      "heldStandingEqual": true,
+      "writes": [],
+      "operations": [],
+      "errors": [],
+      "signedLocalityCount": 12
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "exactReturn": true,
+      "unchangedSource": true,
+      "heldStandingEqual": true,
+      "writes": [],
+      "operations": [],
+      "errors": [],
+      "signedLocalityCount": 12
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "mode": "touch",
+      "exactReturn": true,
+      "unchangedSource": true,
+      "heldStandingEqual": true,
+      "writes": [],
+      "operations": [],
+      "errors": [],
+      "signedLocalityCount": 12
+    }
+  ],
+  "navigation": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "pointer and keyboard",
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": [],
+      "heldSegment": [
+        "vertical-rail-8",
+        "vertical-rail-9"
+      ],
+      "steppedPoint": [
+        3,
+        8,
+        -3
+      ],
+      "cardHeldAtStep": true,
+      "groundwardStockStop": "Groundward stock"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": [],
+      "heldSegment": [
+        "vertical-rail-8",
+        "vertical-rail-9"
+      ],
+      "steppedPoint": [
+        3,
+        8,
+        -3
+      ],
+      "cardHeldAtStep": true,
+      "groundwardStockStop": "Groundward stock"
+    }
+  ],
+  "discovery": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touchEmulated": false,
+      "coveredWedgeCenters": {
+        "initial": [],
+        "expanded": [
+          {
+            "target": "shell-wedge-right",
+            "hitOwner": "shell-ninth"
+          }
+        ],
+        "seatExpanded": []
+      },
+      "focusedBackTo": [
+        3,
+        8,
+        -3
+      ],
+      "exactLocalReturn": true,
+      "returnFocus": "shell-wedge-down",
+      "stationary750msHold": {
+        "eligibleThing": "table",
+        "sameMeaningAsOrdinaryTap": true,
+        "resultingCard": "3",
+        "sourceReview": null
+      },
+      "writes": [],
+      "events": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchEmulated": true,
+      "coveredWedgeCenters": {
+        "initial": [],
+        "expanded": [
+          {
+            "target": "shell-wedge-up",
+            "hitOwner": "shell-ninth"
+          },
+          {
+            "target": "shell-wedge-right",
+            "hitOwner": "shell-ninth"
+          }
+        ],
+        "seatExpanded": [
+          {
+            "target": "shell-wedge-up",
+            "hitOwner": "shell-ninth"
+          },
+          {
+            "target": "shell-wedge-right",
+            "hitOwner": "shell-ninth"
+          }
+        ]
+      },
+      "focusedBackTo": [
+        3,
+        8,
+        -3
+      ],
+      "exactLocalReturn": true,
+      "returnFocus": "shell-wedge-down",
+      "stationary750msHold": {
+        "eligibleThing": "table",
+        "sameMeaningAsOrdinaryTap": true,
+        "resultingCard": "3",
+        "sourceReview": null
+      },
+      "writes": [],
+      "events": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touchEmulated": true,
+      "coveredWedgeCenters": {
+        "initial": [],
+        "expanded": [
+          {
+            "target": "shell-wedge-right",
+            "hitOwner": "shell-ninth"
+          }
+        ],
+        "seatExpanded": [
+          {
+            "target": "shell-wedge-right",
+            "hitOwner": "shell-ninth"
+          }
+        ]
+      },
+      "focusedBackTo": [
+        3,
+        8,
+        -3
+      ],
+      "exactLocalReturn": true,
+      "returnFocus": "shell-wedge-down",
+      "stationary750msHold": {
+        "eligibleThing": "seat",
+        "sameMeaningAsOrdinaryTap": true,
+        "resultingCard": "1",
+        "sourceReview": null
+      },
+      "writes": [],
+      "events": []
+    }
+  ],
+  "halfRehearsal": {
+    "build": "b48bbc3acb1a2d02fbf57236c908b5d3b2e8e0cb",
+    "viewports": [
+      {
+        "viewport": [
+          1280,
+          900
+        ],
+        "touchEmulated": false,
+        "standingUnchanged": true,
+        "writes": [],
+        "events": [],
+        "errors": [],
+        "things": [
+          {
+            "id": "seat",
+            "side": "A",
+            "signedLegExtents": [
+              0.4999999999999977,
+              0.49999999999999684
+            ],
+            "exactOriginAndPixels": true,
+            "restoredEntryOffsetCssPx": [
+              0,
+              -24
+            ]
+          },
+          {
+            "id": "table",
+            "side": "B",
+            "signedLegExtents": [
+              0.4999999999999991,
+              0.4999999999999991
+            ],
+            "exactOriginAndPixels": true,
+            "restoredEntryOffsetCssPx": [
+              0,
+              -24
+            ]
+          }
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touchEmulated": true,
+        "standingUnchanged": true,
+        "writes": [],
+        "events": [],
+        "errors": [],
+        "things": [
+          {
+            "id": "seat",
+            "side": "A",
+            "signedLegExtents": [
+              0.4999999999999977,
+              0.49999999999999684
+            ],
+            "exactOriginAndPixels": true,
+            "restoredEntryOffsetCssPx": [
+              0,
+              -24
+            ]
+          },
+          {
+            "id": "table",
+            "side": "B",
+            "signedLegExtents": [
+              0.4999999999999991,
+              0.4999999999999991
+            ],
+            "exactOriginAndPixels": true,
+            "restoredEntryOffsetCssPx": [
+              0,
+              -24
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "finiteNeedleCenterlineComparison": {
+    "shaftA": [
+      [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      [
+        2.3,
+        1.55,
+        -1.4
+      ]
+    ],
+    "circleCentersA": [
+      [
+        4.5,
+        0,
+        -2.5
+      ],
+      [
+        4.5,
+        6,
+        -2.5
+      ]
+    ],
+    "circleRadius": 3,
+    "radialFromAxis": 2.459674775249769,
+    "radialSeparation": 0.540325224750231,
+    "lowerCircleSeparation": 1.316036226135659,
+    "upperCircleSeparation": 4.482683498586688
+  }
+}
