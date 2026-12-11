@@ -1,0 +1,618 @@
+{
+  "untouched_full_browser": {
+    "predecessor_this_run": "all four viewports passed",
+    "successor_this_run": "desktop stopped at keyboard release",
+    "successor_expected_released": [
+      3.175,
+      1.2348528137423858,
+      -3.1248528137423857
+    ],
+    "successor_actual_immediate": [
+      3.175,
+      1.11,
+      -3
+    ],
+    "earlier_successor_run": "all four viewports passed"
+  },
+  "same_successor_acknowledgement_trace": [
+    {
+      "label": "toward",
+      "immediate": {
+        "pressed": true,
+        "point": [
+          3.175,
+          1.11,
+          -3
+        ]
+      },
+      "acknowledged": {
+        "pressed": true,
+        "point": [
+          3.175,
+          1.11,
+          -3
+        ]
+      },
+      "clicks": [
+        {
+          "detail": 0,
+          "pressed": false,
+          "point": [
+            3.175,
+            1.2348528137423858,
+            -3.1248528137423857
+          ]
+        },
+        {
+          "detail": 0,
+          "pressed": true,
+          "point": [
+            3.175,
+            1.11,
+            -3
+          ]
+        }
+      ]
+    },
+    {
+      "label": "from",
+      "immediate": {
+        "pressed": true,
+        "point": [
+          3.175,
+          1.11,
+          -3
+        ]
+      },
+      "acknowledged": {
+        "pressed": false,
+        "point": [
+          3.175,
+          1.2348528137423858,
+          -3.1248528137423857
+        ]
+      },
+      "clicks": [
+        {
+          "detail": 0,
+          "pressed": false,
+          "point": [
+            3.175,
+            1.2348528137423858,
+            -3.1248528137423857
+          ]
+        },
+        {
+          "detail": 0,
+          "pressed": true,
+          "point": [
+            3.175,
+            1.11,
+            -3
+          ]
+        },
+        {
+          "detail": 0,
+          "pressed": true,
+          "point": [
+            3.175,
+            1.11,
+            -3
+          ]
+        }
+      ]
+    }
+  ],
+  "focused": [
+    {
+      "build": "a230c5ff83eacaf7cd250ec9197ea73d895ed85e",
+      "results": [
+        {
+          "viewport": {
+            "width": 1180,
+            "height": 920
+          },
+          "transitions": [
+            {
+              "label": "toward",
+              "immediate_pressed": true,
+              "settled_pressed": true
+            },
+            {
+              "label": "from",
+              "immediate_pressed": false,
+              "settled_pressed": false
+            }
+          ],
+          "from": [
+            3.175,
+            1.2348528137423858,
+            -3.1248528137423857
+          ],
+          "toward": [
+            3.175,
+            1.11,
+            -3
+          ],
+          "travel": 0.17656854249492387,
+          "support_mounted": false,
+          "standing_held": true,
+          "exact_return": true,
+          "input_events": [
+            {
+              "type": "keydown",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "mouse",
+              "detail": 1,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "touch",
+              "detail": 1,
+              "pressed": false
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "transitions": [
+            {
+              "label": "toward",
+              "immediate_pressed": true,
+              "settled_pressed": true
+            },
+            {
+              "label": "from",
+              "immediate_pressed": false,
+              "settled_pressed": false
+            }
+          ],
+          "from": [
+            3.175,
+            1.2348528137423858,
+            -3.1248528137423857
+          ],
+          "toward": [
+            3.175,
+            1.11,
+            -3
+          ],
+          "travel": 0.17656854249492387,
+          "support_mounted": false,
+          "standing_held": true,
+          "exact_return": true,
+          "input_events": [
+            {
+              "type": "keydown",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "mouse",
+              "detail": 1,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "touch",
+              "detail": 1,
+              "pressed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "b2c15cd1c944dd6f62987b4560dd42e24c111635",
+      "results": [
+        {
+          "viewport": {
+            "width": 1180,
+            "height": 920
+          },
+          "transitions": [
+            {
+              "label": "toward",
+              "immediate_pressed": true,
+              "settled_pressed": true
+            },
+            {
+              "label": "from",
+              "immediate_pressed": false,
+              "settled_pressed": false
+            }
+          ],
+          "from": [
+            3.175,
+            1.2348528137423858,
+            -3.1248528137423857
+          ],
+          "toward": [
+            3.175,
+            1.11,
+            -3
+          ],
+          "travel": 0.17656854249492387,
+          "support_mounted": false,
+          "standing_held": true,
+          "exact_return": true,
+          "input_events": [
+            {
+              "type": "keydown",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "mouse",
+              "detail": 1,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "touch",
+              "detail": 1,
+              "pressed": false
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "transitions": [
+            {
+              "label": "toward",
+              "immediate_pressed": true,
+              "settled_pressed": true
+            },
+            {
+              "label": "from",
+              "immediate_pressed": false,
+              "settled_pressed": false
+            }
+          ],
+          "from": [
+            3.175,
+            1.2348528137423858,
+            -3.1248528137423857
+          ],
+          "toward": [
+            3.175,
+            1.11,
+            -3
+          ],
+          "travel": 0.17656854249492387,
+          "support_mounted": false,
+          "standing_held": true,
+          "exact_return": true,
+          "input_events": [
+            {
+              "type": "keydown",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": "Enter",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keydown",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "keyup",
+              "key": " ",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "click",
+              "pointerType": "",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "mouse",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "mouse",
+              "detail": 1,
+              "pressed": false
+            },
+            {
+              "type": "pointerdown",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": true
+            },
+            {
+              "type": "pointerup",
+              "pointerType": "touch",
+              "detail": 0,
+              "pressed": false
+            },
+            {
+              "type": "click",
+              "pointerType": "touch",
+              "detail": 1,
+              "pressed": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "selected_exunit": {
+    "tests": 15,
+    "failures": 0
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "cubical": {
+    "length": 10.392304845413264,
+    "return_error": 0.0,
+    "elevation": 35.264389682754654,
+    "endpoints": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ],
+    "flat_appearance": 45,
+    "chart_b": [
+      [
+        4.5,
+        -0.4800000000000004,
+        0.3999999999999999
+      ],
+      [
+        10.5,
+        5.52,
+        -5.6
+      ]
+    ],
+    "delta": [
+      6,
+      6,
+      6
+    ]
+  },
+  "flats": {
+    "from": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "extent": 4
+    },
+    "points": [
+      {
+        "original": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "reciprocal": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "prospect": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "residual": 0.0,
+        "returned": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "toward": [
+          1.0,
+          2.4,
+          -1.0
+        ]
+      },
+      {
+        "original": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "reciprocal": [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        "prospect": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "residual": 0.0,
+        "returned": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "toward": [
+          5.0,
+          2.4,
+          -1.0
+        ]
+      },
+      {
+        "original": [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        "reciprocal": [
+          8.0,
+          0.019999999999999574,
+          -3.0
+        ],
+        "prospect": [
+          5.0,
+          3.4,
+          -5.0
+        ],
+        "residual": 0.0,
+        "returned": [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        "toward": [
+          5.0,
+          -1.6,
+          -1.0000000000000002
+        ]
+      },
+      {
+        "original": [
+          1.0,
+          2.4,
+          -5.0
+        ],
+        "reciprocal": [
+          4.0,
+          0.019999999999999574,
+          -3.0
+        ],
+        "prospect": [
+          1.0,
+          3.4,
+          -5.0
+        ],
+        "residual": 0.0,
+        "returned": [
+          1.0,
+          2.4,
+          -5.0
+        ],
+        "toward": [
+          1.0,
+          -1.6,
+          -1.0000000000000002
+        ]
+      }
+    ],
+    "toward": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "center": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.6,
+          -1.0
+        ]
+      ],
+      "extent": 4
+    },
+    "common_edge": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ]
+    ],
+    "rise": 0.5
+  },
+  "reciprocal_error": 0.0,
+  "flat_return_error": 0.0,
+  "planar": {
+    "actual_length": 8.48528137423857,
+    "points": [
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ]
+    ],
+    "frame": "exploration-six-v1",
+    "turn_id": "current-turn-preview",
+    "center": [
+      3.0,
+      3.0,
+      0.0
+    ]
+  },
+  "differential_degrees": 9.735610317245346,
+  "seventh": [
+    {
+      "acquired": null,
+      "face": "A",
+      "zero_residual": 0.0,
+      "native_zero_reproduces_reference_flag": true,
+      "arc_angle_from_zeroeth_degrees": 46.48556582617262,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "material_variance": 0.13896390092121758,
+      "half_particular": 0.06948195046060879,
+      "half_remaining": 0.06948195046060879,
+      "inverse_residual": 4.440892098500626e-16
+    },
+    {
+      "acquired": null,
+      "face": "B",
+      "zero_residual": 4.440892098500626e-16,
+      "native_zero_reproduces_reference_flag": false,
+      "arc_angle_from_zeroeth_degrees": 46.48556582617262,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "material_variance": 0.13896390092121758,
+      "half_particular": 0.06948195046060879,
+      "half_remaining": 0.06948195046060879,
+      "inverse_residual": 0.0
+    }
+  ]
+}
