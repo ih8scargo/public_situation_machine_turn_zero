@@ -659,3 +659,8 @@ The exact `f04d1012ec2abf51ed56e91e8b205d55ba45f9ab` witness keeps paired Cards 
 ## December 10, 2026 · Bill Fifteenth — Independent Gobbs Closure replay
 
 Exact successor `960e15b3e513412ed6fda22582fd0255df8bbc55` passed an independent four-viewport replay of held Ceiling Fashioning, sequential Roles, reciprocal optical facets and Table Upbearing. Installed same-Door support and forward Light retain their precise Refusals. The preliminary Rail Line composition stands independently. [Connected replay](bill-fifteen/thirty-second-compose-menting/pre-integrationing/gobbs-closure-replay.md)
+
+
+## December 10, 2026 · Bill Fifteenth — COB as Docent and Conjoint ONE, THREE and SIX
+
+The comparative Diorama recovers CENTER → taken UP → signed 45° → opposite ROUNDABOUT → release → exact local CENTER. It retains one COB, separate signed A/B, face and UNDERSIDE elections, preceding Chaining, and exact contextual Tunnel Return. The ONE trial shows the registered Eye and Axle fitment questions without displacing them. EARLINE’s Card drafts accompany the native source comparisons. Gobbs’s issued passage and Landing remain independently inspected. [Engineering Return](bill-fifteen/thirty-second-compose-menting/docent-card-compose-menting/README.md) · [Manipulable Diorama](bill-fifteen/thirty-second-compose-menting/conjoint-regarding/diorama/docent/)

@@ -1,0 +1,133 @@
+{
+  "exact_published_executable": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+  "browser_in_disposable_custody": {
+    "viewports": [
+      [
+        1180,
+        920
+      ],
+      [
+        820,
+        1180
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "table_exact_return": true,
+    "ceiling_exact_release": true,
+    "closure_exact_return": true
+  },
+  "native_closure": {
+    "zero": [
+      3,
+      0,
+      -2
+    ],
+    "build": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+    "source": "six-frame",
+    "ordered_zero": {
+      "A": {
+        "qualified": true,
+        "residual": 0.0,
+        "station": 0
+      },
+      "B": {
+        "qualified": true,
+        "residual": 4.440892098500626e-16,
+        "station": 0
+      }
+    },
+    "raw_inverse_residual": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "displaced_residual": [
+      0,
+      0.009999999999999787,
+      0
+    ],
+    "prepared_refused": true,
+    "displaced_refused": true,
+    "authored_seventh": {
+      "nonzero_excess": 0.13896390092121758,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "identity": "ribbon-source-25"
+    },
+    "historical_helix": {
+      "version": "snail-radial-arc-v1",
+      "developed": 8.150282364316192,
+      "boundaries": [
+        1.3583803940526986,
+        2.7167607881053972
+      ],
+      "remainder": 5.433521576210795
+    },
+    "mounted_closure": null,
+    "terminal_transport": null,
+    "receipt": null
+  },
+  "third_footing_retained_and_stale_entry_refused": [
+    {
+      "arrangement": "adjacent",
+      "prior_reference_held": true,
+      "stale_entry_refused": true,
+      "receipt": null
+    },
+    {
+      "arrangement": "within",
+      "prior_reference_held": true,
+      "stale_entry_refused": true,
+      "receipt": null
+    }
+  ],
+  "shared_mouth_light_parameter": -8.80694501624748,
+  "final_half_light_parameter": -1.0661350765809785,
+  "continuing_local_successor": {
+    "served_port": 4388,
+    "terminal_reference_exunit": {
+      "tests": 4,
+      "failures": 0
+    },
+    "build": "e45db0bc7cec2a9cff22ddccb3e6c1c46237e554",
+    "prior_sections": "7e7f5057fac36bf552afa6a3144451fc51fb55e6",
+    "trial_neighbours": {
+      "alongside": {
+        "offset": [
+          -1.3374253673305265,
+          0.0,
+          -1.0942571187249763
+        ],
+        "parent": null,
+        "translation_clear": true,
+        "installed_clear": null,
+        "contact_interval": null,
+        "incoming_pocket": "rooming:pretend/01/pocketing/02",
+        "standing_pocket": "rooming:pretend/01/pocketing/01"
+      },
+      "within": {
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "rooming:pretend/01/pocketing/01",
+        "translation_clear": false,
+        "installed_clear": null,
+        "contact_interval": [
+          -0.15306870008210352,
+          0.04
+        ],
+        "incoming_pocket": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/01"
+      }
+    }
+  }
+}
