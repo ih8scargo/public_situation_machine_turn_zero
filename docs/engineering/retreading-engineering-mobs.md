@@ -640,3 +640,7 @@ One ordinary private appliance, succession of the recognized Groundward Holding,
 ## December 10, 2026 · Bill Fifteenth — Independent Consolidated Appliance continuity
 
 Verified exact `f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab` against its served private candidate, four viewport readbacks, Pedal resize and isolated old/new restore. Authentic Groundward custody comparison and the one ordinary listener switch stand separately from the ensuing Conjoint Regarding. [Continuity and cutover qualification](bill-fifteen/thirty-second-compose-menting/conjoint-regarding/continuity/README.md)
+
+## December 10, 2026 · Bill Fifteenth — Conjoint Regarding and Morphological Aligningmenting
+
+The independently qualified ordinary cutover retains its separate scope. The isolated morphology change removes the superseded native ceiling key at producer and consumer. The Conjoint Four-Framing Diorama pairs the two opposite receiving offices at Y=6, reports finite optical refusals, and joins the native reference, discrete closure, bodily and material extent comparisons FOR Regarding. The operative Return identifies the next smallest fitments TOWARD Gobbs. [Conjoint Return](bill-fifteen/thirty-second-compose-menting/conjoint-regarding/README.md) · [Selected morphological questions](bill-fifteen/thirty-second-compose-menting/conjoint-regarding/morphology.md) · [Exact executable morphology change](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/71b4158cdd0c607ee14aefaf58183d73656f5a49)

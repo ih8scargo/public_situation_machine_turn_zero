@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #e7eff1;
+  background: #0b1519;
+  --line: #2e4248;
+  --muted: #acc0c3;
+  --panel: #132227;
+  --focus: #9ee7da;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+header { max-width: 90rem; margin: auto; padding: 2.1rem 2rem 1.1rem; }
+header p { margin: .1rem 0; color: var(--muted); }
+header p:first-child { font: .75rem ui-monospace, monospace; letter-spacing: .12em; }
+h1 { margin: .35rem 0; font-size: clamp(1.6rem, 4vw, 2.8rem); font-weight: 560; }
+h2 { margin: 0 0 1rem; font-size: 1.02rem; }
+main {
+  max-width: 90rem;
+  margin: auto;
+  padding: 0 2rem 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17.5rem, 22rem);
+  gap: .85rem;
+}
+aside, .view { border: 1px solid var(--line); background: var(--panel); border-radius: .9rem; }
+aside { min-width: 0; padding: 1rem; align-self: start; }
+nav, .movement { display: flex; flex-wrap: wrap; gap: .4rem; padding: .65rem; }
+button, select {
+  border: 1px solid var(--line);
+  background: #192c32;
+  color: inherit;
+  border-radius: .43rem;
+  padding: .5rem .65rem;
+  font: inherit;
+  font-size: .85rem;
+}
+select { width: 100%; min-width: 0; }
+button { cursor: pointer; }
+button:hover, button[aria-pressed=true] { background: #23454a; border-color: #62a89e; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+canvas {
+  display: block;
+  width: 100%;
+  height: clamp(25rem, 62vh, 46rem);
+  background: #101e23;
+  touch-action: none;
+  cursor: grab;
+  border-block: 1px solid var(--line);
+}
+canvas:active { cursor: grabbing; }
+label { color: var(--muted); font-size: .85rem; }
+.field { display: grid; grid-template-columns: minmax(0,1fr); gap: .35rem; margin-bottom: .65rem; }
+#framing-tools > label:not(.field) { display: block; margin: .22rem 0; }
+#framing-tools > .field { margin: .8rem 0; }
+dl { border-top: 1px solid var(--line); padding-top: .8rem; margin-bottom: 0; }
+dt { font-size: .72rem; color: var(--muted); margin-top: .6rem; }
+dd { margin: .12rem 0 0; font-size: .82rem; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+@media (max-width: 900px) { header, main { padding-inline: 1rem; } }
+@media (max-width: 680px) {
+  main { grid-template-columns: 1fr; }
+  nav { padding: .5rem; }
+  canvas { height: 27rem; }
+}
