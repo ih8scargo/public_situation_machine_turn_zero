@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Exterior NINTH, CENTER and Rail Back](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94f73b7b8ae48bccaa4aad662b14a6597d4896bf/docs/engineering/hardening-appliance-hallway/gobbs-final-readiness/ninth-purchase/README.md) files the first bounded Final Readiness Fitmentings and their exact desktop and emulated touch witnesses. The accepted entrances retain their custody.
+
 [Bill Green the Sixteenth · Oscillationing Airiness Gauge and FOUR Square Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e9c17c814b545384e4ae55fbd54d45a620de0997/docs/engineering/hardening-appliance-hallway/oscillationing-gauge/README.md) registers the held Table center, signed Needle and Circle separation, four reciprocal NINTH optical courses and the remaining material Slice correspondence THROUGH SEVENTH. The read-only Return stands alongside the separately Human-issued Gobbs Constructioning.
 
 [EARLINE · Conjoint Rail Line and Bug-Eyed Aperture Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ea59371216988ed045f29152abe30d849c1e0b2b/docs/architecture/inspectioning/earline-conjoint-rail-aperture/README.md) records the exact accepted shell, directed Rail and separate HALF rehearsal, reachable frame controls, two sixteen ledgers and the proposed Gauge OUT-Reading-Menting, with independent desktop and emulated touch evidence.
