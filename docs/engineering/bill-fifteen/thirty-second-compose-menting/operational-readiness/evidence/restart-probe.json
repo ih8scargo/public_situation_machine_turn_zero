@@ -1,0 +1,10 @@
+{
+  "build": "b2c15cd1c944dd6f62987b4560dd42e24c111635",
+  "exact_synthetic_cookie_return_after_restart": true,
+  "authenticated_profile_return": false,
+  "profile_return_status": 404,
+  "phase": "confirmed",
+  "turn": 0,
+  "same_native_iii_receipt": true,
+  "ordinary_profile_form_count": 0
+}

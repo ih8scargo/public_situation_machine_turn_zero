@@ -1,0 +1,32 @@
+{
+  "build": "b2c15cd1c944dd6f62987b4560dd42e24c111635",
+  "htmlDecodedBytes": 146773,
+  "sceneJsonBytes": 62583,
+  "sceneBuildMicros": 252711,
+  "initialWireBytes": 140558,
+  "ordinaryProfileFormCount": 0,
+  "ordinaryProfileAppointmentStatus": 404,
+  "nativeIII": {
+    "initiallyUnlocked": true,
+    "releaseRequiresRelock": true,
+    "persistedTurn": 0
+  },
+  "optical": {
+    "label": "browser-local approach and magnify",
+    "wall_ms": 55,
+    "frames": 0,
+    "send_bytes": 0,
+    "receive_bytes": 0,
+    "largest_receive": 0
+  },
+  "groundward": {
+    "label": "NINTH open, folder, file and Return",
+    "wall_ms": 231,
+    "frames": 16,
+    "send_bytes": 1417,
+    "receive_bytes": 5183,
+    "largest_receive": 912
+  },
+  "pendingEscapeLeavesDrawerBusy": true,
+  "returnedAfterPendingResponse": true
+}
