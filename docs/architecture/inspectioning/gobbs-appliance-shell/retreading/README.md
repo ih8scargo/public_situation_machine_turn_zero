@@ -2,7 +2,21 @@
 
 Thirty-Second Compose-Menting · December 10, 2026
 
-The Constitutioning Human refused the inaugural shell on 4390. The shell used a fixed camera for each Card, and its visual Rail had no operative Purchase. A/B chose another preset. The replay could Return to a previous Card or sign, but a freely elected Regard could never enter that history. The original build remains exact in Git. Its user service is stopped and disabled. The independent ordinary entrance still answers at 4351 on `310f4240c4fb4b4e8b41c22e0843ba175f4aeb08`. [Refused executable][refused] · [Inaugural evidence](../README.md)
+The Constitutioning Human refused the inaugural shell on 4390. The shell used a fixed camera for each Card, and its visual Rail had no operative Purchase. A/B chose another preset. The replay could Return to a previous Card or sign, but a freely elected Regard could never enter that history. The original build remains exact in Git. Its user service was stopped and disabled at that refusal. The independent ordinary entrance still answers at 4351 on `310f4240c4fb4b4e8b41c22e0843ba175f4aeb08`. [Refused executable][refused] · [Inaugural evidence](../README.md)
+
+## Private entrance restored
+
+On December 10, 2026, the Human requested restoration of the corrected executable. The [private entrance](http://127.0.0.1:4390/machine/at-rest) again serves [`177ce13950680a8aa766a2bebfcdbe81f02cd505`][build]. Both the HTTP status endpoint and the rendered page identified that build. The connected gesture suite passed on the restored listener. The ordinary entrance on 4351 responded throughout and the existing Groundward rows and Cabinet manifest matched before restoration and after browser verification. [Service and browser witness](evidence/restored-service.json)
+
+After a workstation shutdown, sign in to the same Linux account. The enabled `psm-appliance-shell.service` starts at login from the detached runtime checkout, using the existing private service environment and the system PostgreSQL service. It does not require a running Gobbs terminal. The service stop and start was exercised. A workstation power cycle and authenticated Human browser re-identification remain unobserved.
+
+```sh
+systemctl --user is-enabled psm-appliance-shell.service
+systemctl --user status psm-appliance-shell.service
+# If the service is stopped, start it explicitly.
+systemctl --user start psm-appliance-shell.service
+curl -fsS http://127.0.0.1:4390/machine/status
+```
 
 ## Requirement and native-source reconciliation
 
@@ -50,7 +64,7 @@ For the connected witness use a clean checkout at the executable above, `mix ass
 
 ## Held at this stop
 
-The fundamental Viewing recovery is an Engineering witness. Earlier ordinary capabilities disconnected from the shell remain open against the 69-row crosswalk. Authentic Human and material re-entry, mounted bodily Viewing, physical passage, full Docent and further Cards remain held. The 4390 Human entrance remains withdrawn. No Human Furnishing pass is requested.
+The fundamental Viewing recovery is an Engineering witness. Earlier ordinary capabilities disconnected from the shell remain open against the 69-row crosswalk. Authentic Human and material re-entry, mounted bodily Viewing, physical passage, full Docent and further Cards remain held. The connected Engineering stop originally held the 4390 Human entrance. The later restoration serves the corrected executable at the Human’s request.
 
 [refused]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/5919dbfb1cc3eff2567f0bd7c05877880bd34c69
 [build]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/177ce13950680a8aa766a2bebfcdbe81f02cd505
