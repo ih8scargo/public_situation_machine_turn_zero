@@ -32,11 +32,11 @@ text {font-family:system-ui,sans-serif;fill:#e4ecf4;font-size:15px}
 <polygon points="718.884,290.008 672.025,347.281 672.025,347.281 718.884,290.008" fill="none" stroke="#df9ce0" stroke-width="2" stroke-dasharray="7 5"/>
 <circle cx="578.5" cy="357.5" r="4.5" fill="#f0b671"/>
 <circle cx="578.5" cy="209.5" r="4.5" fill="#f0b671"/>
-<path d="M873 437h28 l-6 -4 m6 4 -6 4 M873 437v24 l-4 -6 m4 6 4 -6" fill="none" stroke="#98a7c7"/>
-<text x="907" y="442" class="small">+X</text><text x="865" y="476" class="small">+Z</text>
+<path d="M873 419h28 l-6 -4 m6 4 -6 4 M873 419v24 l-4 -6 m4 6 4 -6" fill="none" stroke="#98a7c7"/>
+<text x="907" y="424" class="small">+X</text><text x="865" y="458" class="small">+Z</text>
 <text x="871" y="168" fill="#98a7c7">EIGHT · bounds</text>
 <text x="871" y="195" style="fill:#73cfae">SIX · cylinder</text>
 <text x="871" y="222" style="fill:#f0b671">FOUR · reliable</text>
-<text x="871" y="249" style="fill:#df9ce0">TWO · prepared</text>
+<text x="871" y="249" style="fill:#df9ce0">TWO · edge-on</text>
 <text x="560" y="482" class="label">● Two FOUR corners stand outside the native SIX circle in plan.</text>
 </svg>
