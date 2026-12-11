@@ -1,0 +1,267 @@
+{
+  "shell": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+  "ordinary": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+  "ordinaryReadScope": "status only",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900,
+      "touch": false,
+      "controls": [
+        "TOWARD ONE",
+        "Regard B",
+        "Return",
+        "Fold",
+        "Regard the Monitor and HERE WEDGE",
+        "Read"
+      ],
+      "downLabel": "Lower WEDGING. Back along the Rail. Drag to reposition the Regard.",
+      "heldBefore": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 1,
+        "point": [
+          3,
+          6.13,
+          1.5
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 4.873079108736078
+      },
+      "heldAfter": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 0,
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0
+      },
+      "noteOffsetBefore": [
+        723.890625,
+        351.328125
+      ],
+      "noteOffsetAfter": [
+        618.28125,
+        390.265625
+      ],
+      "occluder": null,
+      "foldedTouchBack": null,
+      "tether": {
+        "shown": false,
+        "length": 381.156
+      },
+      "exactReturn": true,
+      "foldPreservesHold": true,
+      "writes": [],
+      "operations": [],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "controls": [
+        "TOWARD ONE",
+        "Regard B",
+        "Return",
+        "Fold",
+        "Regard the Monitor and HERE WEDGE",
+        "Read"
+      ],
+      "downLabel": "Lower WEDGING. Back along the Rail. Drag to reposition the Regard.",
+      "heldBefore": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 1,
+        "point": [
+          3,
+          6.13,
+          1.5
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 4.873079108736078
+      },
+      "heldAfter": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 0,
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0
+      },
+      "noteOffsetBefore": [
+        40,
+        258.59375
+      ],
+      "noteOffsetAfter": [
+        24.21875,
+        276.234375
+      ],
+      "occluder": "shell-ninth",
+      "foldedTouchBack": {
+        "from": "vertical-rail-9",
+        "toward": "cob",
+        "fraction": 0,
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "segment": 9,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0
+      },
+      "tether": {
+        "shown": true,
+        "length": 170.398
+      },
+      "exactReturn": true,
+      "foldPreservesHold": true,
+      "writes": [],
+      "operations": [],
+      "errors": []
+    }
+  ],
+  "things": {
+    "cob": {
+      "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+      "origin": [
+        3,
+        6.13,
+        1.5
+      ]
+    },
+    "gallery-floor": {
+      "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+      "origin": [
+        3.8343878669267446,
+        0,
+        -2.375260705857884
+      ]
+    },
+    "here": {
+      "source": "ProjectioningManifold.reliable/0 · here",
+      "origin": [
+        3,
+        2.4,
+        -3
+      ]
+    },
+    "ninth-perch": {
+      "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+      "origin": [
+        1.97,
+        3.91,
+        -1
+      ]
+    },
+    "projectioning-cross": {
+      "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+      "origin": [
+        3,
+        2.4,
+        -1
+      ]
+    },
+    "projectioning-crossing": {
+      "source": "CardThreshold.source/0 · historical HERE frame",
+      "origin": [
+        3,
+        1.75,
+        -2.0875
+      ]
+    },
+    "rail": {
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+      "origin": [
+        3,
+        0,
+        -3
+      ]
+    },
+    "reciprocal-five": {
+      "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+      "origin": [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ]
+    },
+    "seat": {
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+      "origin": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "seat-back": {
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat-back",
+      "origin": [
+        3,
+        1.425,
+        -3.4
+      ]
+    },
+    "seated-human": {
+      "source": "EmbodiedRegarding.read/4 · seated landmarks",
+      "origin": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ]
+    },
+    "six": {
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six · VolumetricStanding.registration/0",
+      "origin": [
+        4.5,
+        0,
+        -2.5
+      ]
+    },
+    "table": {
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+      "origin": [
+        6,
+        3.02,
+        -2
+      ]
+    },
+    "transverse-bar": {
+      "source": "Computatorium.reference/0 · bar",
+      "origin": [
+        1.8,
+        1.0999999999999999,
+        -1
+      ]
+    },
+    "waistband": {
+      "source": "TransverseRegarding.waistband/3 · inaugural proposal at zero station",
+      "origin": [
+        3,
+        1.0999999999999999,
+        -1
+      ]
+    },
+    "working-seam": {
+      "source": "Computatorium.reference/0 · seam",
+      "origin": [
+        1,
+        1.0999999999999999,
+        -1
+      ]
+    }
+  }
+}
