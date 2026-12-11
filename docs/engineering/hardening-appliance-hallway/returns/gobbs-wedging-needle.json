@@ -1,0 +1,221 @@
+{
+  "entry": {
+    "commit": "f7f993354b5060888c75cf2225ab8b76f417599e",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-wedging-needle.json"
+  },
+  "candidate": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Desktop and touch replays used the same single canvas, Bug-Eyed Aperture and COB throughout."
+    },
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "The existing A/B election, stepwise cancellation and contextual Return restored the previous view, native purchase and pixels."
+    },
+    {
+      "id": "AC-03",
+      "disposition": "restored",
+      "account": "The centered read precedes independent election of the finite receiver and full TWO XT addresses."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The mounted closed NINTH remains centered at its native A/B coordinates and anchors the existing note."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Native positive synthetic PRETEND FROM and the wrong Holding, wrong motor, missing open Pocketing and stale TURN controls passed."
+    },
+    {
+      "id": "AC-16",
+      "disposition": "continuing",
+      "account": "The private shell remained read-only through the ordinary service, database readback and Cabinet manifest checks. Authentic Human re-entry remains pending."
+    },
+    {
+      "id": "AC-22",
+      "disposition": "continuing",
+      "account": "The independently registered Groundward boundary and native foot are carried in the packet and visible comparison."
+    },
+    {
+      "id": "AC-23",
+      "disposition": "continuing",
+      "account": "The reliable Monitor and HERE chart, independent native receiving footprint and full TWO reading retain their original dimensions."
+    },
+    {
+      "id": "AC-24",
+      "disposition": "restored",
+      "account": "Both lower-left addresses kept the camera and source origin fixed, with A/B using the existing chart."
+    },
+    {
+      "id": "AC-27",
+      "disposition": "continuing",
+      "account": "The reliable +90 degree relation and seated +45 degree comparison retain separate hinges, lip discrepancy and unappointed PINNING. Complementary material fit remains open."
+    },
+    {
+      "id": "AC-28",
+      "disposition": "continuing",
+      "account": "Separate seated Eye and independent Main Light retain the finite Monitor and raised Slate misses. Closed NINTH CENTER hits for the seated Eye."
+    },
+    {
+      "id": "AC-29",
+      "disposition": "continuing",
+      "account": "Groundward reference, mounted NINTH and comparative Seat-back remain distinct. The completed material joint remains open."
+    },
+    {
+      "id": "AC-30",
+      "disposition": "continuing",
+      "account": "The intact Seat Pan remains between the forward and reverse stops. The Seat ONE PRETEND reading changes no material."
+    },
+    {
+      "id": "AC-33",
+      "disposition": "continuing",
+      "account": "Prepared shaft, comparative Groundward tie and native ordered /15 /16 /17 course remain separately identified. Station 24 refuses occupied passage."
+    },
+    {
+      "id": "AC-43",
+      "disposition": "continuing",
+      "account": "The inherited four inaugural Card localities replayed with the same appointed regional memberships."
+    },
+    {
+      "id": "AC-49",
+      "disposition": "restored",
+      "account": "SIXTH reads Standinging Landinging at source and its shell consumers, with prospective SEVENTH still distinct."
+    },
+    {
+      "id": "AC-50",
+      "disposition": "continuing",
+      "account": "The pinned executable served the private 4390 entrance after restarting its login-enabled service. Three browser replays used that executable."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "The finite optical, actual mounted clearance, intact Pan and consequential RE-STEP refusals retain their respective boundaries."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "shell-connected",
+      "result": "passed",
+      "served": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-shell",
+      "check": "test/browser/appliance_shell_wedging_needle.mjs",
+      "encompassing": true,
+      "covers": [
+        "AC-01",
+        "AC-02",
+        "AC-03",
+        "AC-06",
+        "AC-16",
+        "AC-22",
+        "AC-23",
+        "AC-24",
+        "AC-27",
+        "AC-28",
+        "AC-29",
+        "AC-30",
+        "AC-33",
+        "AC-43",
+        "AC-49",
+        "AC-50",
+        "AC-54"
+      ],
+      "account": "Exact connected desktop and emulated touch elected all signed localities, canceled, dismissed and returned without state-changing HTTP or LiveView events.",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/evidence/wedging-needle.json"
+      }
+    },
+    {
+      "kind": "shell-connected",
+      "result": "passed",
+      "served": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-shell",
+      "check": "test/browser/appliance_shell_navigation.mjs",
+      "encompassing": false,
+      "covers": [
+        "AC-01",
+        "AC-02",
+        "AC-16",
+        "AC-22",
+        "AC-29",
+        "AC-50"
+      ],
+      "account": "Exact inherited Rail Purchase, free and held motion, reciprocal Regard, approach, withdrawal, DOWN UNDER, cancellation and Return.",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/evidence/navigation.json"
+      }
+    },
+    {
+      "kind": "shell-connected",
+      "result": "passed",
+      "served": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-shell",
+      "check": "test/browser/appliance_shell.mjs",
+      "encompassing": false,
+      "covers": [
+        "AC-01",
+        "AC-02",
+        "AC-06",
+        "AC-43",
+        "AC-49",
+        "AC-50"
+      ],
+      "account": "Four inaugural Card Regardings and A/B, NINTH census and exact contextual Return through the same candidate.",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/evidence/browser.json"
+      }
+    },
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Bill's exact native replay was numerically identical, the served native packet matched the independent candidate producer, ExUnit reported 529 tests with zero failures and one skip, and Node passed all 270 tests.",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/README.md"
+      }
+    },
+    {
+      "kind": "service",
+      "result": "passed",
+      "account": "Exact 4390 stop/start, separate ordinary process continuity, and read-only Groundward and Cabinet comparison before cutover and after replay.",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/evidence/service.json"
+      }
+    },
+    {
+      "kind": "verification",
+      "result": "failed",
+      "account": "mix precommit and the isolated Constitutional preflight reached the inherited Eighteenth inventory assertion, Bill Fourteenth’s seated section matches its exact source inventory.",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/README.md"
+      }
+    },
+    {
+      "kind": "hosted",
+      "result": "failed",
+      "account": "The named Constitutional Constructioning gate ran on the pinned candidate in Verification-only draft #34. Both the declared checkpoint and the exact private ordinary route reached Bill Fourteenth’s seated-section exact-source inventory assertion. The hosted read-only boundary and inherited custody step passed 60 tests. The final required gate reported failure.",
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/48854838367",
+      "evidence": {
+        "commit": "80a1d7be634001dc912a9ce969c219788117b716",
+        "path": "docs/architecture/inspectioning/gobbs-appliance-shell/wedging-needle/README.md"
+      }
+    },
+    {
+      "kind": "human-furnishing",
+      "result": "unexecuted",
+      "account": "Authentic Human re-entry, actual acceptance and Bill’s independent replay remain in their separate offices."
+    }
+  ]
+}
