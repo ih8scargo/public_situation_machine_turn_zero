@@ -1459,3 +1459,16 @@ Authority: the Constitutioning Human expressly appoints this protocol following 
 The existing registers and exact GitHub links furnish the reciprocal address structure; no new administrative interface or duplicate register is appointed. Each office shall carry these distinctions into incoming Little ROUNDING Footings. The Human carries authority, not troubleshooting. No agent is presumed to run or receive messages asynchronously merely because a file is published.
 
 First reconciliation: [NINTH lower-left supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e50cc790d419dee8a41b71f7f91a86104d996aa4/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--ninth-registrationing-and-lower-left-xt-supplement-toward-bill-fifteenth) now published; [Bill's earlier supplemental intake](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32f92667b4d4dbb96d740e95884533a83136995f/docs/engineering/hardening-appliance-hallway/ninth-registration/supplemental-intake.md) correctly records the earlier unconfirmed source and received chat authority. Bill's acknowledgment of the later exact publication remains open.
+
+
+## December 11, 2026 — Incoming Correspondencing Mobs — Inaugural RE-STANDING
+
+Human appoints incoming CM following unstable outgoing thread. RECEIVED the maintained Correspondencing register, reciprocal Hallway protocol and published lower-left XT supplement, and Bill Fifteenth's Groundward, Manifold Registrationing and EIGHT–NINE Bend Return at the Engineering Hallway. Bill has now acknowledged both exact publications; the earlier unconfirmed receipt remains historical. The operative Engineering Return was read directly, not independently executed by CM.
+
+Retain ONE ordinary aperture and COB, held Groundward FOUR and independently registered NINTH Flat, reciprocal A/B address and exact Return. Bill reports 512 cells, 3072 directed faces and zero measured reciprocal round-trip residual; retain the historical 90-degree roof turn separately from the unfitted mounted passage. Preserve SIXTH **Standinging Landinging**, prospective SEVENTH, the distinct Eye and Projectioning origins, and finite misses. No complementary WEDGE or actual Rooming/Table fit is inferred. The proposed succeeding Constructioning awaits conjoint Human Appointmenting; consequential advancement remains held. Engineering reports inherited Eighteenth exact-inventory assertion stops precommit; no hosted release inferred.
+
+Retain Human custody of ten primary Card compositions, Chaining across A/B independent of IN-STRINGING, and the refused standalone Docent workshop. PREPARED / PUBLISHED / ISSUED / RECEIVED / RETURNED remain distinct. Incoming CM has not accessed the private running appliance or completed independent executable qualification. No new Constructioning issued. Resume conjoint Fashioning from the Human's next Appointmenting.
+
+**THIS ONE MACHINE FOR EVERY ONE**
+
+**THIS ONE MACHINE FOUR EVERY ONE**
