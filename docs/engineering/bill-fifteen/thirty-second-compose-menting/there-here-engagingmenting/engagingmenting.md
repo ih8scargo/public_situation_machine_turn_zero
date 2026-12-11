@@ -1,0 +1,42 @@
+# THREE and the Supplemental Appointmenting · one registered Opening
+
+## THE, PUBLIC and THE PUBLIC
+
+The recovered source is `inscription-resolution-v1`, relation `the-public-bend`, bearing **XT toward XT** in that source. Its XZ chart supplies one continuous curve. The outgoing point and directed tangent of **THE** are the entering point and tangent of **PUBLIC**. The native `CivicInstrument` centerline agrees at all recovered sampled stations. Use the same ordered geometry to read E's particular span and the complete bend through the Opening. [Native `InscriptionResolution`][letters] · [Native civic registration][civic] · [Qualified measurement](evidence/measure.json) · [XZ plate](registered-regards.svg)
+
+| Conjoint Relationing | Source addresses | Ordered source limits | Sampled developed extent |
+| --- | --- | --- | --- |
+| **THE · THREE** | 01–03 | `[0,0,0] → [.8,0,.214359354]` | **.837741427** |
+| **PUBLIC · SIX** | 04–09 | `[.8,0,.214359354] → [1.6,0,1.6]` | **1.675482854** |
+| **THE PUBLIC · THREE AND SIX together, through NINE** | 01–09 | Start of THE through end of PUBLIC in the same frame | **2.513224280** |
+
+The directed tangent at the shared 03/04 boundary is `[.866025404,0,.5]`. At C₉ it is `[0,0,1]`. Within THE the source addresses are T₁, H₂, E₃. Native E₃ spans `[.547232229,0,.096491807] → [.8,0,.214359354]`. Zero separation of the sampled archived and native centerlines qualifies this source read. The drawing parameter `1.6` belongs to the single recovered quarter bend. **THREE, SIX and NINE count conjoint ordered Letters.** The nine addresses of **SITUATION** are 10–18, with the distinct N₁₈→M₁₉ Return recorded by the Opening and all **25** addresses retained through the MACHINE. The JANUSITE commission places the Letter-bearing String and Traversaling COB in Relationing toward the same appointed source curvature. Carry its named YT framing alongside the lettering chart's XT label until their particular transform is warranted. [Native Opening ancestry][opening] · [JANUSITE curvature authority][janusite]
+
+## E as a constitutional office and as receiving geometry
+
+The Twenty-Eighth appoints **T THERE**, **H HERE**, and **E ENGAGINGMENTING** through the depth and opposed faces of the Projectioning Crossing. That source establishes the ordinary T/H/E offices. This Commissioning appoints E standing OUT and UP FOR Interpolationing and the **ENCOUNTERINGMENTING Wharf** standing THROUGH E. The Human's Supplement appoints the recovered THE–PUBLIC curvature FOR the Living Eye's E passage. E₃ supplies a source-addressed span within THE. Carry the E office, E₃ Letter and its physical mating receiver as individually addressable fields in the one proposed packet. Their common mounted frame still requires fitting. [Twenty-Eighth governing text][historical] · [Two faces, FOUR centers and measured diagonal](../../../bill-thirteen/twenty-eighth/inhabitation/engaging/README.md)
+
+The existing one-appliance datum is Glass local `(0,0)`, at `[3,2.4,−1.025]` in A and `[6,3.995,−2]` in B. The finite receiving rectangle from the public native packet is **.30×.20**, with ordered points shared in the native fixture. The `(0,0)` and `(.10,−.05)` computational rays receive and invert within **2.23×10⁻¹⁶**. Both physical paths first encounter finite stock. The `(.20,0)` comparison refuses at receiver UV `(1.166667,.5)`; the prior Toe-to-center Monitor refusal remains. For two independent tuple ships, keep each ship's own ZERO,ZERO and nominate a source-bound common receiver with both signed inverses, finite support and aperture relation. The earlier appointment for their first contact supplies corresponding zeros. This evidence supplies one local A/B chart pair. The appointed three inaugural points, both unilateral straight lines, exactly three mutual straight lines and Projectioning Cross THROUGH remain governing for a qualified cross-tuple fitting. The actual shared mount and exact three-line registration are YELLOW. [Native Opening relay][glass] · [Paired zeros and earlier orientation floor](../operative-relations/registration.md) · [Three points and lines custody](../../thirty-first-cabinet-work/signed-geometry.md)
+
+## Independent ±180° elections, finite section and Return
+
+The comparison reuses the archived transported section basis. For one chart let `(t,u,n)` be its positive oriented tangent, transverse and normal at the terminal. An elected half turn about `t` changes the terminal to `(t,−u,−n)`. In A the fixed tangent is `[.111964476,.993712210,0]`, and B transports it to `[.111964476,0,−.993712210]`. The determinant is +1 in each chart. The sign of the intermediate motion is still discriminating. The inherited + and − histories have the same end Toes and transverse negation, while their corresponding midpoint markers differ by **.437501350 extent**. The reverse applies the opposite signed transport for that chart and restores the same attachment order, source and Bearing. The maximum computational A/B inverse residue here is **1.12×10⁻¹⁶**. [Orientation source][orientation] · [All four signed election comparisons](evidence/measure.json)
+
+| First ship | Second ship | Terminating PRETEND comparison |
+| --- | --- | --- |
+| Unturned | Unturned | Both source bases held. |
+| Elected | Unturned | First transverse/normal pair changes sign in its own chart. The recipient retains its source Bearing. |
+| Unturned | Elected | Second transverse/normal pair changes sign in its own chart. The first remains held. |
+| Elected | Elected | Two separate local half turns with both directed elections. Each carries its own predecessor and inverse. |
+
+The existing N₁₈ CLASPING records **0° transported section angle** and `installedAxialTurn=nil` in the native read. Thus the E half turns above furnish a reproducible signed preview while the present native course holds its existing CLASPING. Authorization, the independently supplied receiving face, exact E attachment and CLASPING of the actual TURN are required for a consequential course. An elected turn on one side is enough to inspect its one directed offer subject to consent. Two local half turns retain two directions and two scopes. [Native N₁₈ and historic transport](evidence/native.json)
+
+For a centered, perpendicular plane through the native .30×.20 receiver, the comparative **.12×.02** RIBBON section has minimum half-margin **at least .039172375** through the entire 180° orientation sweep. The bound uses the section's half diagonal across all angles. A **.36×.02** comparison refuses with half-margin **−.030000000** at 0° along wide receiver axis, **−.034350288** at 45° along short axis and **−.080000000** at 90° along short axis. These are finite cross-sectional occupied bounds at one station. A whole longitudinal sweep with the actual appointed thickness, changes in center and tilt, axial extent, load, Stock and CLASPING has yet to be qualified. First register one E's initiating and receiving planes and use this same positive and too-wide negative in the actual finite stock. Preserve the source order and offered/open/closed/returned state separately from any receipt. [Finite sweep arithmetic](evidence/measure.mjs)
+
+[letters]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b79d566b31e4d279fc89521ef6a9b820352ecc1d/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex
+[civic]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b79d566b31e4d279fc89521ef6a9b820352ecc1d/lib/public_situation_machine_turn_zero/architecture/civic_instrument.ex
+[opening]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b79d566b31e4d279fc89521ef6a9b820352ecc1d/lib/public_situation_machine_turn_zero/workshop/layering_zero_opening.ex
+[janusite]: ../../../../architecture/geometry/janusite-commission-2026-11-14.txt
+[historical]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/14f51ff8b4b1d33c10b7a5a7d7bad2fa220d4b68/docs/architecture/constitutional-operationings/twenty-eighth-engaging-menting.md
+[glass]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b79d566b31e4d279fc89521ef6a9b820352ecc1d/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex
+[orientation]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b79d566b31e4d279fc89521ef6a9b820352ecc1d/lib/public_situation_machine_turn_zero/architecture/ribbon_orientation.ex
