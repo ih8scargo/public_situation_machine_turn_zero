@@ -1,0 +1,220 @@
+{
+  "scope": "Detached Seventeenth E analytic and source registration, not installed Card behavior",
+  "cards": [
+    {
+      "id": "rail-line/0",
+      "span": [
+        0,
+        1
+      ],
+      "viewA": "eighteenth:configuration/here/0",
+      "viewB": "eighteenth:configuration/across/0",
+      "aWorldAnchor": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "bWorldAnchor": [
+        6,
+        1.8449999999999998,
+        -0.7
+      ],
+      "maxInverseResidual": 4.965068306494546e-16
+    },
+    {
+      "id": "rail-line/1",
+      "span": [
+        1,
+        2
+      ],
+      "viewA": "eighteenth:configuration/here/1",
+      "viewB": "eighteenth:configuration/across/1",
+      "aWorldAnchor": [
+        3,
+        1,
+        -3
+      ],
+      "bWorldAnchor": [
+        6,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "maxInverseResidual": 4.965068306494546e-16
+    },
+    {
+      "id": "rail-line/2",
+      "span": [
+        2,
+        3
+      ],
+      "viewA": "eighteenth:configuration/here/2",
+      "viewB": "eighteenth:configuration/across/2",
+      "aWorldAnchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "bWorldAnchor": [
+        6,
+        4.02,
+        -2
+      ],
+      "maxInverseResidual": 4.965068306494546e-16
+    },
+    {
+      "id": "rail-line/3",
+      "span": [
+        3,
+        4
+      ],
+      "viewA": "eighteenth:configuration/here/3",
+      "viewB": "eighteenth:configuration/across/3",
+      "aWorldAnchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "bWorldAnchor": [
+        6,
+        4.02,
+        -2
+      ],
+      "maxInverseResidual": 4.965068306494546e-16
+    },
+    {
+      "id": "rail-line/4",
+      "span": [
+        4,
+        5
+      ],
+      "viewA": "eighteenth:configuration/here/4",
+      "viewB": "eighteenth:configuration/across/4",
+      "aWorldAnchor": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "bWorldAnchor": [
+        6,
+        2.9324999999999997,
+        -1.35
+      ],
+      "maxInverseResidual": 8.881784197001252e-16
+    },
+    {
+      "id": "rail-line/5",
+      "span": [
+        5,
+        6
+      ],
+      "viewA": "eighteenth:configuration/here/5",
+      "viewB": "eighteenth:configuration/across/5",
+      "aWorldAnchor": [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      "bWorldAnchor": [
+        4,
+        4.649224496302082,
+        -2.3760882046863023
+      ],
+      "maxInverseResidual": 9.155133597044475e-16
+    },
+    {
+      "id": "rail-line/6",
+      "span": [
+        6,
+        7
+      ],
+      "viewA": "eighteenth:configuration/here/6",
+      "viewB": "eighteenth:configuration/across/6",
+      "aWorldAnchor": [
+        6,
+        3,
+        -1
+      ],
+      "bWorldAnchor": [
+        9,
+        4.02,
+        -2.6
+      ],
+      "maxInverseResidual": 9.930136612989092e-16
+    },
+    {
+      "id": "rail-line/7",
+      "span": [
+        7,
+        8
+      ],
+      "viewA": "eighteenth:configuration/here/7",
+      "viewB": "eighteenth:configuration/across/7",
+      "aWorldAnchor": [
+        4.5,
+        1.0999999999999996,
+        -2.0900000000000003
+      ],
+      "bWorldAnchor": [
+        7.5,
+        2.9299999999999993,
+        -0.6999999999999997
+      ],
+      "maxInverseResidual": 1.047382306668854e-15
+    },
+    {
+      "id": "rail-line/8",
+      "span": [
+        8,
+        9
+      ],
+      "viewA": "eighteenth:configuration/here/8",
+      "viewB": "eighteenth:configuration/across/8",
+      "aWorldAnchor": [
+        3.18,
+        1.63,
+        -2.2199999999999998
+      ],
+      "bWorldAnchor": [
+        6.18,
+        2.8,
+        -1.23
+      ],
+      "maxInverseResidual": 1.047382306668854e-15
+    },
+    {
+      "id": "rail-line/9",
+      "span": [
+        9,
+        10
+      ],
+      "viewA": "eighteenth:configuration/here/9",
+      "viewB": "eighteenth:configuration/across/9",
+      "aWorldAnchor": [
+        3,
+        2.4,
+        -1
+      ],
+      "bWorldAnchor": [
+        6,
+        4.02,
+        -2
+      ],
+      "maxInverseResidual": 1.047382306668854e-15
+    }
+  ],
+  "bow": {
+    "developed": 0.7969971277010066,
+    "chord": 0.7496665925596523,
+    "loaded": null
+  },
+  "historicalReturn": {
+    "entered": 5,
+    "returned": 0,
+    "retainedGathered": 5,
+    "exactEntrant": false
+  },
+  "navigationReturn": {
+    "capturedLocalContextExactly": true,
+    "persistedAcrossReentry": false
+  }
+}
