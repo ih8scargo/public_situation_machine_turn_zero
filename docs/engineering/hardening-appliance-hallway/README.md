@@ -4,6 +4,8 @@ Thirty-Second Compose-Menting · December 11, 2026 · Bill Green the Fifteenth
 
 This is the THROUGH-ALONG in the Engineering Hallway FOR all Constructioning TOWARD the appliance. Begin here, then follow the same Machine into the work. The maintained [Register of Acquired Recoveries](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/register.md) holds the obligations. Its [source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/sources.md) binds the original 69 requirements, sixteen discriminating witnesses and 145 protected invariants. A YELLOW Fitmenting leaves the obligation in force. Preserve prior measurements, rediscoveries, intended Refusals, displaced affordmentings and exact supersession receipts. Resolve a conflict by explicit authority at its locality.
 
+The [Sixteenth’s encompassing Engineering Return](encompassing-closure/README.md) recovers the six constitutional Appointmentings and FOUR Regarding Standings THROUGH SIXTEEN, reconciles the open rows, and prepares one succeeding Constructioning FOR conjoint Regarding. Gobbs remains HELD.
+
 ## Little ROUNDING Footings FOR an incoming agent
 
 1. **Find the appliance.** Read the [current Recessed Aperture Return](recess-return.md) and [inaugural Standing](standing.md), then query the intended entrance’s `/machine/status` and confirm its rendered build and launch profile. Start at the served executable and the last Return. Read Gobbs for Constructioning, EARLINE for independent Human Furnishing, Correspondencing for constitutional Appointmenting, and the Human for issuance and acceptance.

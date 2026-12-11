@@ -187,6 +187,28 @@ def main():
     write("verification-inventory.tsv",("path","closed historical status","active gate diff status","successor-only status","historical blob","served blob","disposition"),rows,check)
     assert diff(SOURCE,"ce05c47e877bddf340469f5889c296aa0aae0d07") and all(
         p.startswith("docs/") for p in diff(SOURCE,"ce05c47e877bddf340469f5889c296aa0aae0d07"))
+    catalog_path = "docs/engineering/bill-fifteen/thirty-second-compose-menting/convergence-and-closure/evidence/yellow-at-convergence.tsv"
+    catalog = list(csv.DictReader(io.StringIO(source(VIEW_B,catalog_path)),delimiter="\t"))
+    assert len(catalog) == 162
+    catalog_rows = []
+    catalog_status = Counter()
+    for entry in catalog:
+        path = entry["path"]
+        active_blob = sha(SOURCE,path)
+        status = "source preserved" if active_blob == entry["historical_blob"] else "source changed; review exact successor"
+        catalog_status[status] += 1
+        if path.startswith("test/browser/"):
+            scope = "Earlier browser route or fixture; carry named assertion at the applicable actual successor consumer."
+        elif path.startswith("test/js/"):
+            scope = "Exact shell Node suite exercised the current JS tests; UI and constituted authority require separate witnesses."
+        elif path.startswith("test/"):
+            scope = "Exact shell ExUnit suite exercised current standard tests; mode-specific assertion and actual consumer stay separate."
+        else:
+            scope = "Pinned verification/helper custody; match the original value and refusal before changing scope."
+        catalog_rows.append((path,entry["historical_blob"],active_blob,status,entry["inherited_assertion_line_dispositions"],scope))
+    write("historical-test-catalog.tsv",("path","historical blob","current shell blob","source disposition",
+        "prior exact adjudications","scope and remaining verification"),catalog_rows,check)
+    print(f"Historical 162-source review {dict(catalog_status)}.")
     print(f"54 AC, 69 requirements, 16 witnesses, 22 EARLINE, 145 invariants. Seat historical {len(historical)}, "
           f"active gate {len(current)}, successor {len(successor)}, {dict(counts)}.")
 

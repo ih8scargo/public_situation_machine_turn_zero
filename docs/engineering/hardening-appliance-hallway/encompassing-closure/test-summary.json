@@ -1,0 +1,34 @@
+{
+  "servedExecutable": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+  "sameSourceReportCheckout": "ce05c47e877bddf340469f5889c296aa0aae0d07",
+  "nativeExUnit": {
+    "command": "mix test",
+    "database": "fresh isolated disposable test database",
+    "seed": 771576,
+    "tests": 529,
+    "failures": 0,
+    "skipped": 1
+  },
+  "javascript": {
+    "command": "node --test test/js/*.mjs",
+    "tests": 270,
+    "failures": 0,
+    "skipped": 0
+  },
+  "precommit": {
+    "command": "mix precommit",
+    "result": "stopped",
+    "precedingWitness": "TOWARD NEXT passed",
+    "assertion": "Bill Fourteenth’s seated section matches its exact source inventory."
+  },
+  "hosted": {
+    "run": 48854838367,
+    "originJob": 150229675443,
+    "connectedJob": 150229674956,
+    "aggregateJob": 150232000662,
+    "originResult": "failure",
+    "connectedReadOnlyBoundaryAndCustodyStep": "success",
+    "connectedExactPrivateRouteStep": "failure",
+    "aggregateResult": "failure"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "mode": "pointer and keyboard",
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": [],
+      "unwrappedYawDegrees": 417.59999656677246,
+      "heldRail": {
+        "from": "vertical-rail-8",
+        "toward": "vertical-rail-9",
+        "fraction": 0.30000008547988805,
+        "point": [
+          3,
+          7.5333333903199255,
+          -3
+        ],
+        "segment": 8,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0.20000005698659212
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "touch",
+      "exactReturn": true,
+      "identicalCanvas": true,
+      "materialReadbackEqual": true,
+      "canceledExactly": true,
+      "writes": [],
+      "serverOperations": [],
+      "unwrappedYawDegrees": 417.6000014085036,
+      "heldRail": {
+        "from": "vertical-rail-8",
+        "toward": "vertical-rail-9",
+        "fraction": 0.3000004135616392,
+        "point": [
+          3,
+          7.533333609041093,
+          -3
+        ],
+        "segment": 8,
+        "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+        "extent": 0.20000027570775955
+      }
+    }
+  ]
+}
