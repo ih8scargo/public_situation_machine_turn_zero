@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[FROM WITHIN ordered HALF comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c96de27071f2c54bcd24fe04a95596469ada1739/docs/engineering/bill-fifteen/thirty-second-compose-menting/from-within-passage/README.md) carries the exact native inlet contact through the existing NINTH, recovers the distinct Gallery Door and FOUR optical receiver, and preserves the original R12 feed chart. R12’s mounted feed and swept material passage remain open.
+
 [Gobbs · Conjoint Standing · Footing passage and terminal Bearinging](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8ca13b4ffdcf8a9879efd89d2f646ad9059a600d/docs/architecture/inspectioning/gobbs-conjoint-standing/README.md) continues R12–R14 through measured collar and neighbour trials, and keeps same-Door mount and consequential receipt under their actual qualification.
 
 [Gobbs · Closure Conditioning and reciprocal Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e2d344b6550fd56fc9dcaeef27718d0f4674f62e/docs/architecture/inspectioning/gobbs-closure-conditioning/README.md) records four directed framing offices, exact optical Return, finite sequential Footing trials and the held installed and consequential registers.
