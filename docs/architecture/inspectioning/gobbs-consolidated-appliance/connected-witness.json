@@ -1,0 +1,271 @@
+{
+  "executable": "f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab",
+  "fixtures": "Disposable synthetic owner sessions",
+  "viewports": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "groundward": {
+        "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true,
+        "namedReturn": {
+          "exactStanding": true,
+          "savedDraft": true,
+          "wrongCredential": true,
+          "expiredEntrance": true
+        }
+      },
+      "contextualReturn": true,
+      "footingDefault": [
+        2,
+        2
+      ],
+      "ceilingQualified": false
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "groundward": null,
+      "contextualReturn": true,
+      "footingDefault": [
+        2,
+        2
+      ],
+      "ceilingQualified": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "groundward": {
+        "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "exactContextualReturn": true,
+        "standingUnchanged": true,
+        "pendingEscape": true,
+        "lateReplyDropped": true,
+        "reconnect": true,
+        "authoredDraftSource": true
+      },
+      "contextualReturn": true,
+      "footingDefault": [
+        2,
+        2
+      ],
+      "ceilingQualified": false
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "groundward": null,
+      "contextualReturn": true,
+      "footingDefault": [
+        2,
+        2
+      ],
+      "ceilingQualified": false
+    }
+  ],
+  "rollbackPredecessor": {
+    "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+    "heldFields": [
+      "holding",
+      "revision",
+      "sequence",
+      "turn",
+      "material_present"
+    ],
+    "exactStanding": true
+  },
+  "restartCandidate": {
+    "build": "f6f75dd0b7822203a30d9d77e1c99fbf81b0d0ab",
+    "heldFields": [
+      "holding",
+      "revision",
+      "sequence",
+      "turn",
+      "material_present"
+    ],
+    "exactStanding": true,
+    "authoredDraftAndFileRecovered": true
+  },
+  "namedAcquiredReturn": {
+    "turn": 1,
+    "verifiedCabinetFile": true,
+    "exactReceiptIdentity": true
+  },
+  "pedalConnectedDesktop": {
+    "from": [
+      3.175,
+      1.2348528137423858,
+      -3.1248528137423857
+    ],
+    "toward": [
+      3.175,
+      1.11,
+      -3
+    ],
+    "resizePreservedPress": true,
+    "capturedCancel": true,
+    "exactReturn": true
+  },
+  "pedalFocusedTouch": [
+    {
+      "viewport": {
+        "width": 1180,
+        "height": 920
+      },
+      "transitions": [
+        {
+          "label": "toward",
+          "immediate_pressed": true,
+          "settled_pressed": true
+        },
+        {
+          "label": "from",
+          "immediate_pressed": false,
+          "settled_pressed": false
+        }
+      ],
+      "from": [
+        3.175,
+        1.2348528137423858,
+        -3.1248528137423857
+      ],
+      "toward": [
+        3.175,
+        1.11,
+        -3
+      ],
+      "travel": 0.17656854249492387,
+      "standingHeld": true,
+      "exactReturn": true,
+      "touchEvents": [
+        "pointerdown",
+        "pointerup",
+        "click",
+        "pointerdown",
+        "pointercancel"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "transitions": [
+        {
+          "label": "toward",
+          "immediate_pressed": true,
+          "settled_pressed": true
+        },
+        {
+          "label": "from",
+          "immediate_pressed": false,
+          "settled_pressed": false
+        }
+      ],
+      "from": [
+        3.175,
+        1.2348528137423858,
+        -3.1248528137423857
+      ],
+      "toward": [
+        3.175,
+        1.11,
+        -3
+      ],
+      "travel": 0.17656854249492387,
+      "standingHeld": true,
+      "exactReturn": true,
+      "touchEvents": [
+        "pointerdown",
+        "pointerup",
+        "click",
+        "pointerdown",
+        "pointercancel"
+      ]
+    }
+  ],
+  "seventh": [
+    {
+      "acquired": null,
+      "face": "A",
+      "zero_residual": 0.0,
+      "native_zero_reproduces_reference_flag": true,
+      "arc_angle_from_zeroeth_degrees": 46.48556582617262,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "material_variance": 0.13896390092121758,
+      "half_particular": 0.06948195046060879,
+      "half_remaining": 0.06948195046060879,
+      "inverse_residual": 4.440892098500626e-16
+    },
+    {
+      "acquired": null,
+      "face": "B",
+      "zero_residual": 4.440892098500626e-16,
+      "native_zero_reproduces_reference_flag": true,
+      "arc_angle_from_zeroeth_degrees": 46.48556582617262,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "material_variance": 0.13896390092121758,
+      "half_particular": 0.06948195046060879,
+      "half_remaining": 0.06948195046060879,
+      "inverse_residual": 0.0
+    }
+  ],
+  "cubical": {
+    "length": 10.392304845413264,
+    "return_error": 0.0,
+    "elevation": 35.264389682754654,
+    "endpoints": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ],
+    "flat_appearance": 45,
+    "chart_b": [
+      [
+        4.5,
+        -0.4800000000000004,
+        0.3999999999999999
+      ],
+      [
+        10.5,
+        5.52,
+        -5.6
+      ]
+    ],
+    "delta": [
+      6,
+      6,
+      6
+    ]
+  },
+  "negativeConsequentialWitness": {
+    "mount": null,
+    "fitReceipt": null,
+    "lightParameter": -1.0661350765809785,
+    "lightReceipt": null,
+    "lightRefusal": "Projectioning Light meets the plane behind its origin."
+  }
+}
