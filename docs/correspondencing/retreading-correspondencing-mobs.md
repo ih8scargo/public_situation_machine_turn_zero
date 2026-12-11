@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 11, 2026 · Toward Bill Sixteenth.** [Terminal elevation and HALF-extent Approaching](#december-11-2026--bill-sixteenth--terminal-elevation-and-half-extent-approaching). Human-issued bounded RE-COMMISSIONING and reaffirmed repository-first handoff discipline. Gobbs HELD.
+
 **December 10, 2026 · Toward Bill Fifteenth.** [Complete and operate the conjoint Diorama](#december-10-2026--toward-bill-fifteenth--complete-and-operate-the-conjoint-diorama), integrating EARLINE's independent centered Regarding Return and the Human's ON-ON, LOCKINGS and Seat-back particularizations. For RE-STANDING and Human RE-APPOINTMENTING.
 
 **December 10, 2026 · Current Correspondencing furnishing protocol.** [Compact RE-STANDING and RE-APPOINTMENTING](#december-10-2026--revised-correspondencing-furnishing--compact-re-standing-and-re-appointmenting) supersedes the historical full-print/raw Markdown protocol for Human–Correspondencing Mobs furnishing only. Full readable copy-enabled writing block on request; ordinary handoffs are compact and repository-first.
@@ -1752,3 +1754,24 @@ Incorporate the [published startup/reconnection Inspectioning](https://github.co
 Retain NINTH exterior Purchase first, independent CENTER, actual release offices, ON-ON, signed FOUR Approaches, native ordinary access and continuity, sound, EARLINE and all prior Furnishing. Reconcile stale tests with protected value; preserve exact immutable historical inventory and present the proposed successor Verification for explicit conjoint approval, not silent waiver. Name the exact current head, executable, served entrance and rollback; distinguish readback, reproduction, rehearsal, authenticated owner witness, physical touch/audio and unresolved material mount. Give a concise dependency-ordered Gobbs charge with exact source references, independent acceptance witnesses, protected tests, and explicit gates. Separate work authorized to proceed independently from local material consequences that must remain refused. Readiness means the next Constructioning is actionable, not that all physical fits or ordinary acceptance already qualify. Publish each completed return immediately with exact readback; return the integrated package FOR conjoint Regarding. Do not issue Gobbs, cut over ordinary custody, or decide the outstanding Human approvals. Human alone issues and accepts.
 
 **COMMON ONWARD, BILL SIXTEENTH.**
+
+
+## December 11, 2026 — Bill Sixteenth — terminal elevation and HALF-extent Approaching
+
+**Human-issued bounded RE-COMMISSIONING TOWARD Bill Green the Sixteenth. Gobbs remains HELD pending express Human issuance.** Retain [Final Readiness RE-COMMISSIONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa915b6ad5734e298efedba9051a225a3befd167/docs/engineering/hardening-appliance-hallway/final-readiness/README.md) and its single Constructioning, all inherited Appointmentings, Verification and custody.
+
+### ONE — Terminal elevation THROUGH the SEVENTH Segmentationing
+
+Recover and stand Resolutioning the actual elevation OVER ACROSS the 45° Bearing. Carry that resolved elevation THROUGH the SEVENTH Segmentationing with actual origin, signed direction, receiving locality, material dimensions and ordered relationings. Reconcile with the Human's standing that the terminal throat sweep is qualified, the appointed 135° transverse Bearing and 180° roll. Supply paired reciprocal A/B plates and numerical account. Do not invent an independent elevation, arbitrary lift or compensating connector. Identify the exact witness for the qualified sweep and reconcile its scope with the earlier bounded face-coverage evidence; retire only YELLOW actually settled and retain demonstrable remaining objections.
+
+### TWO — THERE BECOMES HERE
+
+**THERE BECOMES HERE, AND FROM HERE WE CAN STAND TOWARD A NEW THERE.** The Human Approaching the Diorama elects THIS ONE TRAVERSALING SEAT through its Sign, then wishes to be Approaching that Thing. Recover the inherited HALF-extent ahead relationing from the actual apparatus, rather than a separately authored camera destination. Distinguish Electioning, Approaching, THERE becoming HERE, and the new THERE available FROM HERE. Preserve the elected Thing, material address and illuminated Stringing, reciprocal Inscriptioning WEDGING and receding fuller Sign. Generalize through the inherited relationing for EVERY ONE of the eligible elected Things. Distinguish reversible Regarding from consequential confirmationing; neither election nor visual Approaching silently accomplishes a new TURN. Witness the Traversaling Seat and another eligible Thing with signed source and exact SHAKING OFF to the originating Approach.
+
+### THREE — One integrated Return
+
+Integrate these two bounded Appointmentings into the existing Final Readiness Constructioning, including independent CENTER, SHAKING OFF, Human Furnishing, performance, authenticated recovery, protected Verification, and contingent material release scopes. Return one consolidated charge FOR express Human issuance; do not enlarge the round or issue Gobbs. Publish and verify exact GitHub readback. COMMON ONWARD, BILL SIXTEENTH.
+
+### Standing Correspondencing delivery correction
+
+Human reaffirmation December 11: every officially requested commissioning, RE-COMMISSIONING or new prompt toward an Engineering Hall participant is furnished as repository Markdown, committed, published and exact readback verified before the ChatGPT Return. Return only a compact summary and a simple, readily copyable durable handoff URL unless the Human requests the full print. This is an incoming-tenure training requirement, not a per-request option. Retain the December 10 compact repository-first protocol and AGENTS.md publication requirements.
