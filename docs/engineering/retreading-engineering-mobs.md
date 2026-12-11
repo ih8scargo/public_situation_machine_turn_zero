@@ -654,3 +654,8 @@ The independent replay of exact Gobbs `f04d1012ec2abf51ed56e91e8b205d55ba45f9ab`
 ## December 10, 2026 · Bill Fifteenth — Rail Line Pre-Integrationing FOR rested Fashioning
 
 The exact `f04d1012ec2abf51ed56e91e8b205d55ba45f9ab` witness keeps paired Cards and the vertical Rail's height references distinct, verifies signed HALF and A/B chords, recovers the existing ordinary Rail THREE/Gauge Return and shows the separate EIGHT, SIX, FOUR and TWO sources. It carries the open regional membership, durable contextual Chaining, Operator Clock and UNDERSIDE appointments. The ten compositions remain in Human and Correspondencing custody. [Engineering antecedents](bill-fifteen/thirty-second-compose-menting/rail-line-pre-integrationing/README.md) · [Registered comparison plate](bill-fifteen/thirty-second-compose-menting/rail-line-pre-integrationing/registered-comparisons.svg) · [Exact native witness](bill-fifteen/thirty-second-compose-menting/rail-line-pre-integrationing/witness.json)
+
+
+## December 10, 2026 · Bill Fifteenth — Independent Gobbs Closure replay
+
+Exact successor `960e15b3e513412ed6fda22582fd0255df8bbc55` passed an independent four-viewport replay of held Ceiling Fashioning, sequential Roles, reciprocal optical facets and Table Upbearing. Installed same-Door support and forward Light retain their precise Refusals. The preliminary Rail Line composition stands independently. [Connected replay](bill-fifteen/thirty-second-compose-menting/pre-integrationing/gobbs-closure-replay.md)

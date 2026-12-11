@@ -1,0 +1,147 @@
+{
+  "exact_build": "960e15b3e513412ed6fda22582fd0255df8bbc55",
+  "prior_served_build": "f04d1012ec2abf51ed56e91e8b205d55ba45f9ab",
+  "gobbs_served_port": 4386,
+  "replay_separate_disposable_fixture": true,
+  "viewports": [
+    {
+      "size": [
+        1180,
+        920
+      ],
+      "exact_optical_return": true,
+      "table_upbearing": true
+    },
+    {
+      "size": [
+        820,
+        1180
+      ],
+      "exact_optical_return": true,
+      "table_upbearing": true
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "exact_optical_return": true,
+      "table_upbearing": true
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "exact_optical_return": true,
+      "table_upbearing": true
+    }
+  ],
+  "desktop": {
+    "ceiling_target": [
+      3,
+      12,
+      -2
+    ],
+    "ceiling_exact_release": true,
+    "ceiling_receipt": null,
+    "sequences": [
+      {
+        "arrangement": "alongside",
+        "standing": "snail-radial-arc-v1/12",
+        "incoming": "snail-radial-arc-v1/24",
+        "held_half": [
+          0,
+          0.11406587829513269
+        ],
+        "projection_half": [
+          0.22813175659026538,
+          0.11406587829513269
+        ],
+        "sweep": {
+          "bounds": [
+            [
+              2.9574588591223225,
+              3.0662606737810143
+            ],
+            [
+              5.806931300917896,
+              6.193068699082104
+            ],
+            [
+              -2.0896113633834985,
+              -1.9176497181175232
+            ]
+          ],
+          "travel": [
+            -0.19306869908210353,
+            0.04
+          ],
+          "nearest_stock": {
+            "id": "cb:monitor",
+            "bound_separation": 2.666183144182094
+          },
+          "bore_margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "installed_standing_clear": null
+        },
+        "installed_support": null,
+        "same_door_qualified": false,
+        "receipt": null
+      },
+      {
+        "arrangement": "within",
+        "standing": "snail-radial-arc-v1/12",
+        "incoming": "snail-radial-arc-v1/24",
+        "held_half": [
+          0,
+          0.11406587829513269
+        ],
+        "projection_half": [
+          0.22813175659026538,
+          0.11406587829513269
+        ],
+        "sweep": {
+          "bounds": [
+            [
+              2.9574588591223225,
+              3.0662606737810143
+            ],
+            [
+              5.806931300917896,
+              6.193068699082104
+            ],
+            [
+              -2.0896113633834985,
+              -1.9176497181175232
+            ]
+          ],
+          "travel": [
+            -0.19306869908210353,
+            0.04
+          ],
+          "nearest_stock": {
+            "id": "cb:monitor",
+            "bound_separation": 2.666183144182094
+          },
+          "bore_margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "installed_standing_clear": null
+        },
+        "installed_support": null,
+        "same_door_qualified": false,
+        "receipt": null
+      }
+    ],
+    "displaced_facet_inside": false,
+    "pressure_transfer": null,
+    "mouth_light_parameter": -8.80694501624748,
+    "final_half_light_parameter": -1.0661350765809785,
+    "gauge_exact_return": true,
+    "canceled_late_gauge_reply": true
+  }
+}

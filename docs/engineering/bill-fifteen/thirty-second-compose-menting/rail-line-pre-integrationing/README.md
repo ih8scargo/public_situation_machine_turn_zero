@@ -6,6 +6,8 @@ December 10, 2026 · Thirty-Second Compose-Menting · Bill Green the Fifteenth
 
 **Independent Constructioning.** The served Engineering appliance still identifies itself as `f04d1012ec2abf51ed56e91e8b205d55ba45f9ab` on 4385. I reproduced the Rail evidence from a clean checkout of that exact revision. Gobbs's active Closure Conditioning checkout showed work in progress over the same base. That observation gives no succeeding executable or receipt. The published Pre-Integrationing charge remains the continuing Constructioning reference. The ordinary predecessor and consolidated candidate were separately read back on 4351 and 4375, with no cutover performed in this inspection. [Gobbs’s exact Return][gobbs] · [Existing charge][pre]
 
+The subsequently served Gobbs successor also passed an independent four-viewport replay. Its connected work continues on its own charge. [Separate Closure replay](../pre-integrationing/gobbs-closure-replay.md)
+
 ## What the ten positions already furnish
 
 **TEN primary Cards, ZERO THROUGH NINE**, are ten elected addresses in one Bug-Eyed Aperture. Each native `CardMotor.face/2` pairs two stable signed face IDs at one ordinal, with `returnTo` pointing to the other. `Computatorium.vertical_rail/0` supplies a different series, `vertical-rail-0` through `vertical-rail-9`, with measured points and ordered predecessor IDs. The Seventeenth E registration chiefly supplies historical constitutional offices, prepared complementary faces and ten equal normalized cages. The 11 cage boundaries include the last end of the course. They add no Card. Keep all three registries addressable and bind their offices only through demonstrated relations. [Seventeenth E][e] · [Native Cards][cards] · [Native Rail][rail]
