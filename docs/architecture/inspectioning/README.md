@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Reciprocal ON-ON and Tunneling](../../engineering/hardening-appliance-hallway/gobbs-tunneling-pivoting/README.md) records the signed off-center successor, retained issuing Head, reciprocal Bar, finite contrary controls and exact 4402 Return.
+
 [Gobbs · Helical NEXT and Standing THROUGH Standing](../../engineering/hardening-appliance-hallway/gobbs-helical-next/README.md) files the connected second ROOMING/01 Pocketing, fixed-Eye Helical NEXT, continued draft and exact 4402 evidence.
 
 [Gobbs · ONE Operative Machine AT REST](../../engineering/hardening-appliance-hallway/gobbs-operative-at-rest/README.md) files the first connected HEEx and native-basis checkpoint through the persistent 4402 Appliance.

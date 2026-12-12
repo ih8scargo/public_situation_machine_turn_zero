@@ -1,0 +1,471 @@
+{
+  "executable": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+  "baseline": "8b7fae43f2e8dffb5a5169516180e5e1461ad6ff",
+  "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "published_source_blob": "df5499b0fb0ace7aeff57e10fde8fc6d041d1f35",
+  "governing_register": {
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "identities": 145,
+    "adopted_offices": 14,
+    "affected": 90,
+    "dependency_closure": 138
+  },
+  "independent_antecedents": {
+    "bill": "12d24f5b8158d5db958646b3a5babfec7ba190e6",
+    "earline_catchup": "a095c093aec1b79e2355c843ceb9c5106fefff6c",
+    "earline_emergent": "beeefce7ab155582b98df10d5813cbe88c1c664f",
+    "candidate_overlay": "2026-12-12.3-candidate-standing-build-catchup",
+    "overlay_disposition": "Advisory. Its three executable discrepancies reconciled with governing bytes unchanged."
+  },
+  "ordinary_4402": {
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "build": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+    "views": [
+      {
+        "width": 1280,
+        "height": 920,
+        "hasTouch": false,
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "websocketEvents": [
+          "at-rest-context"
+        ]
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "hasTouch": true,
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "websocketEvents": [
+          "at-rest-context"
+        ]
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "hasTouch": true,
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "websocketEvents": [
+          "at-rest-context"
+        ]
+      }
+    ],
+    "stopStart": true,
+    "persistentUnit": "psm-two-zero-localities.service",
+    "databaseProcessPreserved": true
+  },
+  "signed_disposable": {
+    "source": "test/browser/appliance_tunneling_pivoting.mjs",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "exact_return": true,
+        "room": "ROOMING/01",
+        "first": "rooming:pretend/01/pocketing/01",
+        "successor": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0.03,
+          -0.02
+        ],
+        "material_receipt": null,
+        "turn": 0,
+        "file": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "holding_receipt_preserved": true,
+        "head_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "pivot_stations": [
+          1,
+          1,
+          2
+        ],
+        "chart_succession": [
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "fold_degrees": [
+          9,
+          9,
+          18
+        ],
+        "inverse_residual": 6.661338147750939e-16,
+        "tail_to_successor": {
+          "signed": -1.728035085019827,
+          "parameter": 1,
+          "point": [
+            5.492662176023193,
+            1.626,
+            -0.9489205801962994
+          ],
+          "inside": true,
+          "uv": [
+            0.5300000000000004,
+            0.48
+          ]
+        },
+        "refusals": [
+          "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+          "Confirmationing needs the current unused LOCK on the originating Face.",
+          "Confirmationing needs the current unused LOCK on the originating Face.",
+          "The ON-ON election is stale. Recover the current signed source."
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "exact_return": true,
+        "room": "ROOMING/01",
+        "first": "rooming:pretend/01/pocketing/01",
+        "successor": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0.03,
+          -0.02
+        ],
+        "material_receipt": null,
+        "turn": 0,
+        "file": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "holding_receipt_preserved": true,
+        "head_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "pivot_stations": [
+          1,
+          1,
+          2
+        ],
+        "chart_succession": [
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "fold_degrees": [
+          9,
+          9,
+          18
+        ],
+        "inverse_residual": 6.661338147750939e-16,
+        "tail_to_successor": {
+          "signed": -1.728035085019827,
+          "parameter": 1,
+          "point": [
+            5.492662176023193,
+            1.626,
+            -0.9489205801962994
+          ],
+          "inside": true,
+          "uv": [
+            0.5300000000000004,
+            0.48
+          ]
+        },
+        "refusals": [
+          "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+          "Confirmationing needs the current unused LOCK on the originating Face.",
+          "Confirmationing needs the current unused LOCK on the originating Face.",
+          "The ON-ON election is stale. Recover the current signed source."
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "exact_return": true,
+        "room": "ROOMING/01",
+        "first": "rooming:pretend/01/pocketing/01",
+        "successor": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0.03,
+          -0.02
+        ],
+        "material_receipt": null,
+        "turn": 0,
+        "file": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "holding_receipt_preserved": true,
+        "head_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "pivot_stations": [
+          1,
+          1,
+          2
+        ],
+        "chart_succession": [
+          "A",
+          "B",
+          "B",
+          "A"
+        ],
+        "fold_degrees": [
+          9,
+          9,
+          18
+        ],
+        "inverse_residual": 6.661338147750939e-16,
+        "tail_to_successor": {
+          "signed": -1.728035085019827,
+          "parameter": 1,
+          "point": [
+            5.492662176023193,
+            1.626,
+            -0.9489205801962994
+          ],
+          "inside": true,
+          "uv": [
+            0.5300000000000004,
+            0.48
+          ]
+        },
+        "refusals": [
+          "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+          "Confirmationing needs the current unused LOCK on the originating Face.",
+          "Confirmationing needs the current unused LOCK on the originating Face.",
+          "The ON-ON election is stale. Recover the current signed source."
+        ]
+      }
+    ],
+    "positions_a": [
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      [
+        5.492662176023193,
+        1.626,
+        -0.9489205801962994
+      ]
+    ],
+    "measured_entry": {
+      "source": "rooming:pretend/01/pocketing/01",
+      "center_forward": {
+        "signed": -1,
+        "parameter": 1.5,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "inside": true,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      },
+      "center_reverse": {
+        "signed": 1,
+        "parameter": -1.5,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "inside": true,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      },
+      "elected_point": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "elected_ray": {
+        "signed": -1.5,
+        "parameter": 1,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "inside": true,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      },
+      "exterior": {
+        "signed": -1,
+        "parameter": 1.5000000000000004,
+        "point": [
+          4.05961790236382,
+          1.63,
+          -1.9263101467415744
+        ],
+        "inside": false,
+        "uv": [
+          1.0333333333333314,
+          0.5
+        ]
+      },
+      "lateral_offset": 0.16
+    },
+    "measured_exit": {
+      "source": "rooming:pretend/01/pocketing/02",
+      "center_forward": {
+        "signed": -1,
+        "parameter": 3.2280350850198274,
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "center_reverse": {
+        "signed": 1,
+        "parameter": -3.2280350850198274,
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "elected_point": [
+        5.492662176023193,
+        1.626,
+        -0.9489205801962994
+      ],
+      "elected_ray": {
+        "signed": -3.228035085019828,
+        "parameter": 0.9999999999999999,
+        "point": [
+          5.492662176023192,
+          1.626,
+          -0.9489205801962997
+        ],
+        "inside": true,
+        "uv": [
+          0.5300000000000017,
+          0.48
+        ]
+      },
+      "exterior": {
+        "signed": -1,
+        "parameter": 3.228035085019828,
+        "point": [
+          5.397043269694347,
+          1.63,
+          -0.8320530280165981
+        ],
+        "inside": false,
+        "uv": [
+          1.0333333333333314,
+          0.5
+        ]
+      },
+      "lateral_offset": 0.16
+    },
+    "contrary": {
+      "room": "ROOMING/02",
+      "directed_receivers": []
+    },
+    "optics": {
+      "light": {
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+        "from": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.3210368735204261,
+          -0.2691058017993422,
+          0.9080294011088863
+        ],
+        "incidence": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            2.513602075535627,
+            3.222282026605916,
+            0.37574108297528297
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      },
+      "eye": {
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "incidence": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            3,
+            1.63,
+            -2.2882692307692305
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        }
+      }
+    }
+  },
+  "test_lanes": {
+    "exact_precommit": {
+      "result": "passed",
+      "exunit": 551,
+      "failed": 0,
+      "inherited_skip": 1
+    },
+    "javascript": {
+      "result": "passed",
+      "tests": 273
+    },
+    "diorama_aperture": {
+      "result": "passed",
+      "read_only": true,
+      "route": "/workshop/diorama-at-rest"
+    },
+    "diorama_quarry": {
+      "result": "passed",
+      "read_only": true,
+      "route": "/workshop/engineering-quarry/diorama-at-rest"
+    },
+    "IA_01": {
+      "unit": "passed",
+      "browser": "passed focused constitutional operations in three viewports",
+      "archive_script": "Legacy Gallery preamble expects eight workshop links on /machine. That historical Presentationing is no longer available there. A temporary witness entered /machine/inaugural-inspectioning directly and checked the current redirected Return."
+    },
+    "IA_03": {
+      "unit": "passed",
+      "browser": "passed in three viewports with current historical Gallery Return URL",
+      "archive_script": "The unmodified archived browser witness expects /machine#machine-gallery. The current link resolves to /machine/engineering/history#machine-gallery."
+    },
+    "independent_successor_execution": "appointed"
+  }
+}
