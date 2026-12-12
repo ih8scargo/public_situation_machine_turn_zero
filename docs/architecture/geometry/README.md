@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Sixteenth · ONE Appliance and primitive Geometry inheritance](../../engineering/hardening-appliance-hallway/one-appliance/README.md) registers the accepted native EIGHT/SIX census and the ordered 25 Letter Cages. The signed installed letter join, Cylinder mount and four material receivers retain separate holds.
+
 [Bill Sixteenth · Geometry-first Approach and the 4395 Refusal](../../engineering/hardening-appliance-hallway/geometry-first/README.md) registers the finite EIGHT/SIX/FOUR relation, signed √2 comparators, actual THREE receiver refusals and separately reversible encompassing fit.
 
 [Bill Sixteenth · Oscillationing Airiness Gauge and FOUR Square Regarding](../../engineering/hardening-appliance-hallway/oscillationing-gauge/README.md) registers the fixed seated Look, ordered UP/OUT at THREE, measured Needle and Circle separations, and the four NINTH optical courses with their distinct SEVENTH material refusal.

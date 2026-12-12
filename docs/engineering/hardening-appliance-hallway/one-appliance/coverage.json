@@ -1,0 +1,404 @@
+{
+  "atlas_named_source_register": {
+    "ACCEPT": {
+      "blob": "9cb6424f5d4cd9350bebbc2a083c6bc2b1576933",
+      "file": "docs/architecture/inspectioning/furnishmenting-and-recovery-register.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "57087d353c5784c2dd65ead5319c4e414e978e59",
+      "scope": "Earlier acceptance, superseded Human controls and subsumed receiver preference, with retained evidence."
+    },
+    "ACQ": {
+      "blob": "910eed50c77fa56297293ccc84a2682a80b9f9d2",
+      "file": "docs/architecture/geometry/lawful-acquisition.md",
+      "repositoryDate": "2026-11-14",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Authority, actual occupied route, limits of PRETEND and qualified consequence."
+    },
+    "APP": {
+      "blob": "19b3ad45c9baac837e877b1e5610152e32ff79b6",
+      "file": "docs/architecture/inspectioning/recovering-the-furnished-appliance.md",
+      "repositoryDate": "2026-11-27",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Earlier appliance and comparison witnesses; issued one-aperture operationing has its own evidence."
+    },
+    "ATLAS": {
+      "blob": "327cb949e26bc18187b5b95cf3e93407e2ff1ceb",
+      "file": "docs/architecture/inspectioning/one-working-machine/composition.json",
+      "repositoryDate": "2026-11-30",
+      "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+      "scope": "Current generated snapshot inspected directly; paired rendering exercised locally."
+    },
+    "CAB": {
+      "blob": "e4b943a735631fdc29bcf05f18535b8a1e2d5cdd",
+      "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Earlier Toy Box office and cabinet family. Standings in source are scoped observations."
+    },
+    "COB-SRC": {
+      "blob": "840eefe21941744ec10b1484f6ad056b0cb41067",
+      "file": "docs/machine-instructionings/cob-alongside-source.txt",
+      "repositoryDate": "2026-11-01",
+      "revision": "91d5f5db2c156bfc16cf97ce3e0949b4cc0094a9",
+      "scope": "Exact historical handling Inscriptioning and ALONGSIDE material responsibilities."
+    },
+    "COIL": {
+      "blob": "3ea9fc693f8633dd01e5e91671e7b40bb0933ad9",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/coiling-inheritance.md",
+      "repositoryDate": "2026-11-29",
+      "revision": "5cea1475f45f5bbdd44b309486f4cbd02ebf8d1e",
+      "scope": "Directed RE-STEP, Footing/Framing, material succession and detached coiling."
+    },
+    "CONV": {
+      "blob": "2c489c70b756a1e54d4185281c8aa0fb8a6bb265",
+      "file": "docs/architecture/inspectioning/convergence/reconciliation.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "d9dbbb1586930b9374e0f993394fc8800f4dc286",
+      "scope": "Retained centerward and fieldward relationships, sections, Cloth, older integrated witnesses and present limits."
+    },
+    "CONV-PROV": {
+      "blob": "bf969add1fbb4a6afd4c8d3e375e7b877be3f80a",
+      "file": "docs/architecture/inspectioning/convergence/sources.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "d9dbbb1586930b9374e0f993394fc8800f4dc286",
+      "scope": "Source-lock and actual inputs to earlier centerward Convergence."
+    },
+    "FIRST": {
+      "blob": "985264a6da148610ba42004661c61434ae4663e9",
+      "file": "docs/architecture/inspectioning/one-working-machine/bill-eleven-inheritance.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "9def6572819dc09de94ccf3198619375f41871a7",
+      "scope": "Immediately preceding Bill Eleven source and refusal accounting."
+    },
+    "GEOM": {
+      "blob": "72824bbad2db8e3ca6359b69ea5a183528cc98f8",
+      "file": "docs/architecture/geometry/impact-ledger.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "d09cdf125a4b31c9cee9ea741eef91fe06a0d491",
+      "scope": "Impact authority and prior version custody for geometry recovery."
+    },
+    "GND": {
+      "blob": "ddd815a4b9b8e9cf83f15e42b86bb6600bb22535",
+      "file": "docs/architecture/geometry/diagrams/room-from-here-v12-witness.json",
+      "repositoryDate": "2026-11-17",
+      "revision": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "scope": "Signed v12 Groundward lines, Seat, Wheel gap and material; native specimen."
+    },
+    "HALF": {
+      "blob": "4e761037bf0e695bf001b034e6b8bf0e229e5257",
+      "file": "docs/workshop-rail-recovery-half-twist.md",
+      "repositoryDate": "2026-11-10",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Detached orientation and signed half-twist comparator for retained N18\u2013M19 interval."
+    },
+    "HERE": {
+      "blob": "c444a9546d08ae2cd38050f8c770d50b4d40f654",
+      "file": "docs/architecture/inspectioning/constitutional-recovery-working-machine.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "a1161f28f08f1c32a276c425a73d72dbc1a93121",
+      "scope": "Current constitutional appointment, prior engineering report, chart comparisons and operational limits."
+    },
+    "HUMAN": {
+      "addendumSHA256": "c6fa8507d51aaff0f638be22746f7e9a41f70d1c1ac1022bee818d7cfbe44c62",
+      "blob": "48b810056a9e9d645f2047ef569ba44e262391d0",
+      "commissionSHA256": "08a67488d0f64c92cf60e3a0f589c2809bc01c454c4c2579d840f70076ed7edd",
+      "evidence": "pinned public record of private-custody authority; no private bytes read",
+      "occasion": "30 November 2026 intake in ChatGPT, priority extent and office commission with read-only addendum",
+      "scope": "Human authority for current diameter 8/radius 4, single place with reciprocal bearings, support directions, title and architecture. The addendum limits the work to accounting."
+    },
+    "IR": {
+      "blob": "d620e9dce736d1702c5e7335365a35045be3d25b",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/inherited-relationings.md",
+      "repositoryDate": "2026-11-29",
+      "revision": "e7d499909a4aff5dd7c97af2712546fafd21ab33",
+      "scope": "Prior inheritance Inspectioning and source-linked plates distinguishing enclosure, staging, R58, Coil, Cloth and presentation."
+    },
+    "MIX": {
+      "blob": "fcb90c3c7fee46515bb6a31f098634444ee52af0",
+      "file": "docs/architecture/inspectioning/mixing-chamber.md",
+      "repositoryDate": "2026-11-27",
+      "revision": "e8a7afeb5cb48b0079e15a6548f9fd2ab045748b",
+      "scope": "Mixing, finite stock and candidate occupies; warrant is restricted to measured witness."
+    },
+    "MOR": {
+      "blob": "ff3651aae67c1b0dd697d78352be321e9c763c2d",
+      "file": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Authoritative protected morphology, exact ceremonial COB wording and historical names."
+    },
+    "MOTOR": {
+      "blob": "90796c812f3979e11e4c0553b0b89830b9152527",
+      "file": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+      "repositoryDate": "2026-11-30",
+      "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+      "scope": "Native Motor tracks and finite tests in their own frame."
+    },
+    "NINE": {
+      "blob": "7738d0c95033d9dbb988a6a49f2733b7af56abd2",
+      "file": "docs/architecture/inspectioning/nine-tunneling-spiraling.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "7598a618671b688f605b8ddb76b2115d5257cc23",
+      "scope": "NINE comparator, independent RAIL/COB native pilots, specific non-fit and held mounting."
+    },
+    "OCT": {
+      "blob": "2cf0be67e60eaf137ae786ae45ca4307c4dde2f1",
+      "file": "docs/architecture/constitutional-operationings/aperture-and-seam.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "FOUR apertures, SEAM, the five Relationings and separate originating widths."
+    },
+    "OLD": {
+      "blob": "f7f067009e6e5e1d078234876061b80a95ef144d",
+      "file": "docs/architecture/inspectioning/one-working-machine/architectural-inheritance.json",
+      "repositoryDate": "2026-11-30",
+      "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+      "scope": "Inherited Thing and Relationing IDs, source revisions, stops and focused checks."
+    },
+    "PAIR": {
+      "blob": "1895ee5d8de71ab166a9397426c90ce6870130b9",
+      "file": "docs/architecture/inspectioning/one-working-machine/composition-return.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "First actual paired shell return and gates; published intake checkpoint."
+    },
+    "PERCH": {
+      "blob": "78b58b220e4c1c7d61ba6ae2a572c5b3672a6f73",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/measurements.json",
+      "repositoryDate": "2026-11-29",
+      "revision": "db940619107af36f2ab5c95e1f781c4a27e85f2a",
+      "scope": "Native Table/perch dimensions and fixed datum; optical operating law unresolved."
+    },
+    "R01": {
+      "blob": "984730d707c33bc2bf0a99ae12ad56c6a11d93be",
+      "file": "docs/architecture/geometry/human-here-landingings.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Original approach chart retained beside corrected FOUR aperture metric."
+    },
+    "R62": {
+      "blob": "bfd452046f3b3a2fb036615a4d3f171f9ac84861",
+      "file": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+      "repositoryDate": "2026-11-17",
+      "revision": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "scope": "Five separately registered material and Regarding offices from the Human's 16 November addendum."
+    },
+    "RECIP": {
+      "blob": "4c170124643dbef9987998d8761d7a3a2842dea4",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/reciprocal-offices/README.md",
+      "repositoryDate": "2026-11-29",
+      "revision": "f7f92af14503f040576e502c0723b0310730b49e",
+      "scope": "Reciprocal offices under one Groundward, with detached geometry and separately qualified acquisition."
+    },
+    "REF": {
+      "blob": "ac01c9cb1ee93ae79bda78f423d2801061a6512f",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/reliable-reference-geometry.md",
+      "repositoryDate": "2026-11-29",
+      "revision": "31b0997a8c1027afc20b8cc1480ec4297c3c73a8",
+      "scope": "29 November report: one PRETEND subject through three charts, cameras and independent material accounts."
+    },
+    "ROOM": {
+      "blob": "ead1f708dfcb089a16d033b9375a19e963e25b47",
+      "file": "docs/architecture/geometry/room-from-here-v12-2026-11-17.md",
+      "repositoryDate": "2026-11-17",
+      "revision": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "scope": "November 17 Floor and eight seats of the segmented comparison, sector and Wheel distinctions."
+    },
+    "RUG": {
+      "blob": "8d7d0ca61fe0e1281f092ed8e4b9d0c2db447a38",
+      "file": "docs/experimental-rugging-geometry.md",
+      "repositoryDate": "2026-11-01",
+      "revision": "91d5f5db2c156bfc16cf97ce3e0949b4cc0094a9",
+      "scope": "Earlier planar opening circle carried to hinge and FLOOR; local units only."
+    },
+    "RUG2": {
+      "blob": "ef87936d825a3f49bbb9ba061b1fa7b4af488853",
+      "file": "docs/workshop-cubical-gallery-resurfacing-registration.md",
+      "repositoryDate": "2026-11-10",
+      "revision": "4b30976ed29e6a439f74ae3355d5b7345db33a71",
+      "scope": "Detached gallery and Floor specimen in another construction."
+    },
+    "SECOND": {
+      "blob": "3d3352774844a90fa4646415507564b813ed3e4e",
+      "file": "docs/architecture/inspectioning/one-working-machine/second-composition-return.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+      "scope": "Local Second COMPOSEMENTING, verified bounded recovery and remaining stops."
+    },
+    "STAGE": {
+      "blob": "4e1f376268467af81eaf26d2a4a034120a06a2b2",
+      "file": "docs/architecture/inspectioning/stage-apron-rooming.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "79cbe4ad5a653babd4a7674e35d29c19385166c3",
+      "scope": "NINTH, lower Stage Apron, ROOMING and distinct PUFFING/POOFING offices."
+    },
+    "STORY": {
+      "blob": "19c314e0afe3565b37ca25ed57de5609db86aa2b",
+      "file": "docs/architecture/floatationing/storybooking-operationing.md",
+      "repositoryDate": "2026-11-27",
+      "revision": "b5e99618147c71a437fce2957f662bbf31bdd34d",
+      "scope": "Settlement, exact held material, unchanged existing one-aperture Storybooking and qualified further consequences."
+    },
+    "TABLE": {
+      "blob": "baf68826266cf9884431d0991f710d0b9d463b81",
+      "file": "docs/workshop-three-extent-resurfacing-table.md",
+      "repositoryDate": "2026-11-09",
+      "revision": "890e6eea78fca975dcd6e6cf7fecf78e79719efd",
+      "scope": "Earlier annular sample and centered THREE-in-SIX plan, two dimension systems kept separate."
+    },
+    "THEATRE": {
+      "blob": "13c5cfe2135e53a9ba2c8003deb3d537d04614dc",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/commissioning.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "c1c745c81953b912f3b8ec1e218be31b771bb17b",
+      "scope": "Authority for Theatre, commissioned architecture and distinction of Doll and COB offices."
+    },
+    "THEATRE-DATA": {
+      "blob": "746ab61814c2c887ac7dcb58503c2736375340db",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/reinspection.py",
+      "repositoryDate": "2026-11-28",
+      "revision": "c1c745c81953b912f3b8ec1e218be31b771bb17b",
+      "scope": "Eight ROOMING rays start from the seated Eye and aim at EIGHT corners/midpoints with nonuniform gaps."
+    },
+    "THEATRE-JS": {
+      "blob": "daf4891986f05fc9851425910a2c261f757e219a",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/reinspection.js",
+      "repositoryDate": "2026-11-28",
+      "revision": "c1c745c81953b912f3b8ec1e218be31b771bb17b",
+      "scope": "Rendered former eight ROOMING/WEDGING comparison, separate from measured current World mounting."
+    },
+    "TOY": {
+      "blob": "c795a3e823fb0d9aa069bed6af67f36e574d0de6",
+      "file": "docs/architecture/inspectioning/one-working-machine/toy-box.json",
+      "repositoryDate": "2026-11-30",
+      "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+      "scope": "All inherited Toy Box entries, their recorded antecedents and declared current address."
+    },
+    "TURN": {
+      "blob": "811061388a1b8f3d44b68969476b794cc4ce11f0",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/registering-from-here/README.md",
+      "repositoryDate": "2026-11-30",
+      "revision": "57087d353c5784c2dd65ead5319c4e414e978e59",
+      "scope": "Fourfold directions, separate five-step succession, THREE stack and corner study."
+    },
+    "UNSEAL": {
+      "blob": "efc7714a7bb76c1a62c719870819e443eeb198d2",
+      "file": "docs/architecture/inspectioning/machine-atlas/third/localities.md",
+      "repositoryDate": "2026-11-28",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "Inkwell, Cage, opening and Scene localities with identified proxies."
+    },
+    "V13": {
+      "blob": "c16020f0e4d44da31f08059e91e71c7cafbea4cb",
+      "file": "docs/architecture/geometry/diagrams/one-cubical-doorway-v13-witness.json",
+      "repositoryDate": "2026-11-17",
+      "revision": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "scope": "Doorway, under-Seat Real Pretend, axle and rear trial stock. No later appointment inferred."
+    },
+    "WEDGE": {
+      "blob": "c42c37c6a37896612156ee61cc0aece1da82abad",
+      "file": "docs/architecture/geometry/here-wedging-snail-six.md",
+      "repositoryDate": "2026-11-17",
+      "revision": "45ec3ee77e012920340d0e932bc8697dc528e154",
+      "scope": "R25/R26 signed requirement and limited installed-trial evidence."
+    }
+  },
+  "atlas_register_id_counts": {
+    "directedRelationRecords": 57,
+    "relations": 23,
+    "thingRecords": 207,
+    "things": 175,
+    "toyBoxOfficeRecords": 86
+  },
+  "audit_AC_rows": 54,
+  "audit_finding_ids": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16"
+  ],
+  "audited_workshop_HTTP": {
+    "rows": 30,
+    "status_404_per_profile": {
+      "4351": 15,
+      "4390": 15
+    }
+  },
+  "closure_crosswalk_rows": 306,
+  "closures": {
+    "closure-ac": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 54,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-ac.tsv",
+      "sha256": "9a2b4e4d33d13b41ccad961fb26a2aec1aa7b72f2385e9d99fe38ec208ea11f7"
+    },
+    "closure-earline": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 22,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-earline.tsv",
+      "sha256": "5dcfd184b234df79cefa4313f674fa5a7735a13cee58b6a66214470e89c712e6"
+    },
+    "closure-invariants": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 145,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-invariants.tsv",
+      "sha256": "95440350d3a740fdf7c6daa965a0e7014dab97c24d9826b278527f5220d125ba"
+    },
+    "closure-requirements": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 69,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-requirements.tsv",
+      "sha256": "987a979e6e76d6d5c9aa08d503f1436b021792e7c480d5efe7164ec5f9f4ad59"
+    },
+    "closure-witnesses": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 16,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-witnesses.tsv",
+      "sha256": "17a9e964d39c2bd539a14799ab87d08f24f27671303a6bea70c0f5dc906d2df9"
+    },
+    "historical-test-catalog": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 162,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/historical-test-catalog.tsv",
+      "sha256": "000972c8acf21e5283b5e808b080055e009fd70ad2b4c898036b20ea90c76033"
+    },
+    "verification-inventory": {
+      "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+      "count": 160,
+      "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/verification-inventory.tsv",
+      "sha256": "ad0d7fc23d3f4fdb17a3764b72fc8cfa801c8a38ac81318f8e8edb072990e361"
+    }
+  },
+  "historical_resolution_queue": [],
+  "independent_workshop_categories": {
+    "storybooking-station": 12,
+    "workshop-browser": 55,
+    "workshop-producer": 53,
+    "workshop-register": 22,
+    "workshop-test": 36
+  },
+  "native_scene_things": 43,
+  "primary_registration_carry_blockers": [
+    "No calibrated World placement/cell-face and installed source-carrier join for all 25 native Letter Cages",
+    "Native EIGHT cell and face census complete in its source scope; specific named face office, seam and stitch inputs unassigned",
+    "ROUNDABOUT Groundworked exact earlier inscription, cylinder/axle mounting and finite conjoint receiver still open",
+    "No registered actual four EIGHT corners' complete DOWN TOWARD / UP FROM assignment or material Slice THROUGH SEVENTH",
+    "One HERE draft consumer and reciprocal readback are proposed; no verified new Shell authorization of both readings",
+    "All inherited records retain their original held, contrary, survey and historical scopes"
+  ],
+  "shell_things": 16,
+  "source_addressed_primitive_families": 29,
+  "workshop_route_pairs": 15
+}
