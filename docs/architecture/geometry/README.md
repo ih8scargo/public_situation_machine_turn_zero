@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Sixteenth · Appointed transverse WEDGE and reciprocal Projectioning Crossing](../../engineering/hardening-appliance-hallway/one-appliance/conjoint-surfacing/README.md) registers the native 180°/135° references, exact A/B X and Pointing-able tests, and the bounded draft Surfacing proposal through the existing Bar and aperture. The angular office exchange and fitted receiving join retain their exact holds.
+
 [Bill Sixteenth · THREE Rail Line Cards](../../engineering/hardening-appliance-hallway/one-appliance/rail-line-cards/README.md) registers ZERO–ONE, THREE and SIX against their distinct Rail and Card sources, with the exact paired Ceiling/Flooring comparison and the open consequential successor.
 
 [Bill Sixteenth · UP OVER through the OAG](../../engineering/hardening-appliance-hallway/one-appliance/roundabout-relief/README.md) registers the four signed roof offsets FOR reciprocal Regarding, the held FROM through the existing Bar and Gauge, the upper-right finite negatives and the independently replayed Seat relief. The EIGHTH–SIXTH–FOURTH receiving binding is a bounded follow-on.

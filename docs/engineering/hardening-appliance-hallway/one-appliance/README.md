@@ -1,8 +1,10 @@
 # ONE Appliance and primitive Geometry inheritance
 
+**Current ONE prospective successor.** [Conjoint ROUNDABOUT, THREE Cards and Draft Surfacing](conjoint-surfacing/README.md) integrates the appointed transverse WEDGE, tested SIXTH/SEVENTH Crossing and Pointing-able PIVOTING, and GREEN draft furnishing. It stands FOR conjoint Regarding, EARLINE enrichment and express Human issuance.
+
 **THREE Rail Line Cards.** The [independent Inspectioning](rail-line-cards/README.md) binds the native ZERO–ONE, THREE and SIX readings, retained File/Storybooking ancestry, reciprocal closing clauses and the prepared Ceiling/Flooring comparison. One bounded furnishing recommendation stands FOR conjoint Regarding.
 
-**Prospective OAG Regarding and ROUNDABOUT Relief.** The [independent Inspectioning](roundabout-relief/README.md) applies the governing UP OVER correction to the four signed offsets and binds the exact 4398 Return. The [ONE bounded follow-on](roundabout-relief/constructioning.md) awaits conjoint Regarding and Human issuance.
+**Prospective OAG Regarding and ROUNDABOUT Relief.** The [independent Inspectioning](roundabout-relief/README.md) applies the governing UP OVER correction to the four signed offsets and binds the exact 4398 Return. Its [earlier bounded follow-on](roundabout-relief/constructioning.md) is carried in the integrated successor above.
 
 **Human-issued transverse round.** The [single final integrationing charge](transverse/constructioning.md) binds the [actual Stage ONE Return and independent exact replay](transverse/stage-one.md), the [signed circuit](transverse/circuit.md) and [Glass Inscriptionings and weaving](transverse/glass-and-weaving.md). [WHAT FOR UPON WHAT FOR](transverse/what-for.md) records the final clarified signed succession, two LOCKINGS and turnable Glass reads while physical passage remains held. Gobbs's exact technical Return is recorded at [4398 with release held](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f8519a63d65acb0397e4c2f89c155f67ccea68c/docs/engineering/hardening-appliance-hallway/returns/gobbs-transverse-glass.json).
 
