@@ -1,0 +1,13 @@
+# EARLINE · Corrected startup asset attribution
+
+December 12, 2026 · Independent interim evidence. The persistent entrance reported exact `4d1c591cc39bedbd4766af5552883ed8771bec23`. I read the current served bundle and the identified `4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd` rollback artifact, whose size matches my earlier browser capture. The ordinary JavaScript response fell from **18,074,254** to **7,549,094 bytes**, a reduction of **10,525,160 bytes (58.23%)**. The successor’s external map is 26,061,687 bytes on disk and is a distinct artifact. [Exact asset evidence](assets.json) · [Reproduction](assets.mjs) · [Gobbs’s connected checkpoint][gobbs]
+
+**Correction to my earlier Return.** The marker at byte 1,956,580 belongs to a JavaScript expression that generates a source map dynamically inside embedded dependency code. The bytes from that point through the end of the response were program text and trailing notices. Both bundles contain the embedded marker, and neither has a terminal inline source map. The prior 89.17% attribution was wrong. The verified bundle reduction is real. Independent matched timing and source inspection follow. [Earlier attribution][prior]
+
+I checked the [published Engineering index][index] and GitHub branch heads at entry and again before filing this interim. `codex/bill-sixteen-operative-at-rest` remained at completed `cf91842d60c1f38d18bbf320ca2aa844332ac624` (December 12, 10:57 a.m. Pacific). The newer helical-NEXT document is the Human’s charge to Bill. No successor Bill witness had appeared in the published index or branch results at those checks. [Bill’s completed antecedent][bill] · [Human’s current charge for Bill][charge]
+
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2819cbee452b78bfdfc374dff3bc002dbb09fb46/docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/README.md
+[prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9943c3a6cbd812f43d2f413f1107aa006e3ec534/docs/architecture/inspectioning/earline-responsive-4402/architecture.md#2-two-measured-startup-roots
+[index]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/docs/architecture/inspectioning/README.md
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf91842d60c1f38d18bbf320ca2aa844332ac624/docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md
+[charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f2622a589a46f949cfd800ef1a151e66e1d6a2b3/docs/correspondencing/bill-sixteenth-helical-next-operative-recommissioning.md

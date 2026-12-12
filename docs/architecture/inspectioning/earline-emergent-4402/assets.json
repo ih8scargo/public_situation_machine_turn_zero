@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "role": "4dde predecessor app.js",
+      "bytes": 18074254,
+      "sha256": "f78c671552f21bc630be3c936e5fc43f2946c03b7d06feafe3b40729716c6e71",
+      "markers": [
+        {
+          "byteOffset": 1956580,
+          "excerpt": "//# sourceMappingURL=data:application/json;base64,\" + self2.btoa(unescape(encodeURIComponent("
+        }
+      ],
+      "terminalSourceMapReference": null,
+      "terminalInlineBytes": 0,
+      "hasReportedMarker": true
+    },
+    {
+      "role": "4d1c served app.js",
+      "bytes": 7549094,
+      "sha256": "07f389ddf4a44e09b1e22a82cbc5882fc7d71ad895e99974144890c257283a9b",
+      "markers": [
+        {
+          "byteOffset": 630951,
+          "excerpt": "//# sourceMappingURL=data:application/json;base64,`+i.btoa(unescape(encodeURIComponent(JSON.stri"
+        }
+      ],
+      "terminalSourceMapReference": null,
+      "terminalInlineBytes": 0,
+      "hasReportedMarker": true
+    }
+  ],
+  "externalMap": {
+    "bytes": 26061687,
+    "sources": 1142,
+    "version": 3
+  },
+  "servedReductionBytes": 10525160,
+  "servedReductionPercent": 58.232887509492784
+}
