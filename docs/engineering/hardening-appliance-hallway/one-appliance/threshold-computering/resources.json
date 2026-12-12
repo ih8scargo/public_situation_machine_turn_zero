@@ -1,0 +1,367 @@
+{
+    "refusals": [
+        "cross-scope folder",
+        "non-member selection",
+        "stale source identity"
+    ],
+    "responsive_approach": {
+        "cylinder": {
+            "id": "lower-door",
+            "threshold": [
+                3,
+                0.5215,
+                -2.6087876341103406
+            ]
+        },
+        "rooming_doors": [
+            {
+                "id": "ROOMING/01",
+                "threshold": [
+                    5.321871897609963,
+                    1.63,
+                    -1.1002866292282119
+                ]
+            },
+            {
+                "id": "ROOMING/02",
+                "threshold": [
+                    3.948683298050514,
+                    1.63,
+                    -0.15395010584845892
+                ]
+            },
+            {
+                "id": "ROOMING/03",
+                "threshold": [
+                    1.543071206464104,
+                    1.63,
+                    -0.37752817163538666
+                ]
+            },
+            {
+                "id": "ROOMING/04",
+                "threshold": [
+                    0.05825797292723944,
+                    1.63,
+                    -2.411651594585448
+                ]
+            },
+            {
+                "id": "ROOMING/05",
+                "threshold": [
+                    1.2562854188427106,
+                    1.63,
+                    -5.441200413620205
+                ]
+            },
+            {
+                "id": "ROOMING/06",
+                "threshold": [
+                    4.181757895737503,
+                    1.63,
+                    -5.757435090054173
+                ]
+            },
+            {
+                "id": "ROOMING/07",
+                "threshold": [
+                    5.530984463196322,
+                    1.63,
+                    -4.610626476579478
+                ]
+            },
+            {
+                "id": "ROOMING/08",
+                "threshold": [
+                    5.987679619403112,
+                    1.63,
+                    -2.7283927618724446
+                ]
+            }
+        ]
+    },
+    "roots": [
+        {
+            "children": [
+                {
+                    "children": [
+                        {
+                            "children": [
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Personal originating Standing",
+                                    "id": "garden-log",
+                                    "kind": "structured",
+                                    "label": "Garden observations File",
+                                    "observation": {
+                                        "input": null,
+                                        "value": null
+                                    },
+                                    "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+                                    "scope": "personal",
+                                    "source": "priv/grounding/garden-log.json"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Personal originating Standing",
+                                    "id": "garden-bed-a",
+                                    "kind": "record",
+                                    "label": "North bed",
+                                    "observation": {
+                                        "input": {
+                                            "record": "garden-bed-a"
+                                        },
+                                        "value": 7
+                                    },
+                                    "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+                                    "scope": "personal",
+                                    "source": "priv/grounding/garden-log.json#/records/id=garden-bed-a"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Personal originating Standing",
+                                    "id": "garden-bed-b",
+                                    "kind": "record",
+                                    "label": "South bed",
+                                    "observation": {
+                                        "input": {
+                                            "record": "garden-bed-b"
+                                        },
+                                        "value": 4
+                                    },
+                                    "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+                                    "scope": "personal",
+                                    "source": "priv/grounding/garden-log.json#/records/id=garden-bed-b"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Personal originating Standing",
+                                    "id": "garden-meter",
+                                    "kind": "callable",
+                                    "label": "Garden Meter",
+                                    "observation": {
+                                        "input": {
+                                            "increment": 2,
+                                            "start": 3,
+                                            "turn": 1,
+                                            "unit": "marks"
+                                        },
+                                        "value": 3
+                                    },
+                                    "revision": "sha256:8e7846bb85b77f072c04adead41a45dd85c6b2e98cbeb3bb6edd7bfe5aa17428",
+                                    "scope": "personal",
+                                    "source": "lib/public_situation_machine_turn_zero/grounding/program.ex \u00b7 priv/grounding/garden-log.json#/programInput"
+                                }
+                            ],
+                            "folder": {
+                                "id": "plans",
+                                "label": "Garden observations",
+                                "parent": "garden"
+                            },
+                            "manifest": {
+                                "audience": "Only this signed private Human session",
+                                "authority": "Personal originating Standing",
+                                "id": "plans",
+                                "kind": "folder",
+                                "label": "Garden observations",
+                                "revision": "sha256:2e789e88df20328d748597218465caff2a2e8d98adcfb04f096d2ded99f39b40",
+                                "scope": "personal",
+                                "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/plans"
+                            }
+                        },
+                        {
+                            "audience": "Only this signed private Human session",
+                            "authority": "Personal originating Standing",
+                            "id": "garden-notes",
+                            "kind": "text",
+                            "label": "Garden Notes",
+                            "observation": {
+                                "input": null,
+                                "value": null
+                            },
+                            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                            "scope": "personal",
+                            "source": "priv/grounding/garden-notes.txt"
+                        }
+                    ],
+                    "folder": {
+                        "id": "garden",
+                        "label": "Garden Situationing",
+                        "parent": "personal"
+                    },
+                    "manifest": {
+                        "audience": "Only this signed private Human session",
+                        "authority": "Personal originating Standing",
+                        "id": "garden",
+                        "kind": "folder",
+                        "label": "Garden Situationing",
+                        "revision": "sha256:bb6bfe3fbaf06b1855f2280c7a167c25e20bdf7bb4a5259af5df5f4048352641",
+                        "scope": "personal",
+                        "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/garden"
+                    }
+                }
+            ],
+            "folder": {
+                "id": "personal",
+                "label": "My personal Folder",
+                "parent": null
+            },
+            "manifest": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "id": "personal",
+                "kind": "folder",
+                "label": "My personal Folder",
+                "revision": "sha256:6ddba3e39726ae47706fdd4b1883f1cbca891c5ea29da2d476ff47f4440eff29",
+                "scope": "personal",
+                "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/personal"
+            }
+        },
+        {
+            "children": [
+                {
+                    "children": [
+                        {
+                            "children": [
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Furnished work fixture authority",
+                                    "id": "work-ledger",
+                                    "kind": "structured",
+                                    "label": "Furnished Ledger File",
+                                    "observation": {
+                                        "input": null,
+                                        "value": null
+                                    },
+                                    "revision": "sha256:25494c49f6ae5aec0d45fa5902d0784ba64a7d426fadff493ed73b90c71a4b7f",
+                                    "scope": "work",
+                                    "source": "priv/grounding/work-ledger.json"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Furnished work fixture authority",
+                                    "id": "work-line-1",
+                                    "kind": "record",
+                                    "label": "Posted work line",
+                                    "observation": {
+                                        "input": {
+                                            "record": "work-line-1"
+                                        },
+                                        "value": 8
+                                    },
+                                    "revision": "sha256:25494c49f6ae5aec0d45fa5902d0784ba64a7d426fadff493ed73b90c71a4b7f",
+                                    "scope": "work",
+                                    "source": "priv/grounding/work-ledger.json#/records/id=work-line-1"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Furnished work fixture authority",
+                                    "id": "work-check",
+                                    "kind": "callable",
+                                    "label": "Posted-entry comparison",
+                                    "observation": {
+                                        "input": {
+                                            "increment": 3,
+                                            "start": 4,
+                                            "turn": 1,
+                                            "unit": "marks"
+                                        },
+                                        "value": 4
+                                    },
+                                    "revision": "sha256:34da1ea777922f743c7bedff112cb78f4113e1b2746ec9e10e735fdf94f27f19",
+                                    "scope": "work",
+                                    "source": "lib/public_situation_machine_turn_zero/grounding/program.ex \u00b7 priv/grounding/work-ledger.json#/programInput"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Furnished work fixture authority",
+                                    "id": "hall-a-printer",
+                                    "kind": "held-reference",
+                                    "label": "Printer in Hall A",
+                                    "observation": {
+                                        "result": "held_capability"
+                                    },
+                                    "revision": "sha256:a961f11e3bd37289477d6f4c71438a7b66b205d526a93fbf0c9ba99691f0c48a",
+                                    "scope": "work",
+                                    "source": "furnished-work-reference/hall-a-printer"
+                                },
+                                {
+                                    "audience": "Only this signed private Human session",
+                                    "authority": "Furnished work fixture authority",
+                                    "id": "hall-c-printer",
+                                    "kind": "held-reference",
+                                    "label": "Printer in Hall C",
+                                    "observation": {
+                                        "result": "held_capability"
+                                    },
+                                    "revision": "sha256:0bbd0466d530f5d548622290839cf3684d3e7b6f9770b3f6bfe61fdf9de4cdcb",
+                                    "scope": "work",
+                                    "source": "furnished-work-reference/hall-c-printer"
+                                }
+                            ],
+                            "folder": {
+                                "id": "records",
+                                "label": "Ledger and receiving localities",
+                                "parent": "accounting"
+                            },
+                            "manifest": {
+                                "audience": "Only this signed private Human session",
+                                "authority": "Furnished work fixture authority",
+                                "id": "records",
+                                "kind": "folder",
+                                "label": "Ledger and receiving localities",
+                                "revision": "sha256:9a077c860c2ea908e1ba57c640e9614043d7106fd57556ee759ffe5fb65f03eb",
+                                "scope": "work",
+                                "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/records"
+                            }
+                        },
+                        {
+                            "audience": "Only this signed private Human session",
+                            "authority": "Furnished work fixture authority",
+                            "id": "work-instructions",
+                            "kind": "text",
+                            "label": "Accounting Instructions",
+                            "observation": {
+                                "input": null,
+                                "value": null
+                            },
+                            "revision": "sha256:18ab1ab7f617a433b77a6b37a842d5be25ddb35d4641a40b0b359bf82d36f306",
+                            "scope": "work",
+                            "source": "priv/grounding/work-instructions.txt"
+                        }
+                    ],
+                    "folder": {
+                        "id": "accounting",
+                        "label": "Accounting Laboring-ings",
+                        "parent": "work"
+                    },
+                    "manifest": {
+                        "audience": "Only this signed private Human session",
+                        "authority": "Furnished work fixture authority",
+                        "id": "accounting",
+                        "kind": "folder",
+                        "label": "Accounting Laboring-ings",
+                        "revision": "sha256:3877043bcbfe8ca05d71aa5153ea3585a85e24bd23eef6d91a979c257da7a5ad",
+                        "scope": "work",
+                        "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/accounting"
+                    }
+                }
+            ],
+            "folder": {
+                "id": "work",
+                "label": "Furnished work Folder",
+                "parent": null
+            },
+            "manifest": {
+                "audience": "Only this signed private Human session",
+                "authority": "Furnished work fixture authority",
+                "id": "work",
+                "kind": "folder",
+                "label": "Furnished work Folder",
+                "revision": "sha256:2a04e4a32a0663b819ee40ee2a01bf2a954554e2d2025d34a34c51601d1b95ee",
+                "scope": "work",
+                "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/work"
+            }
+        }
+    ]
+}
