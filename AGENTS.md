@@ -17,6 +17,17 @@ Before returning an inaugural readiness statement, EVERY incoming Correspondenci
 3. Inspect the current Engineering Hallway: Bill, EARLINE and Gobbs, their latest published Returns, branch/checkpoint identities, current charges, holds, outstanding findings and available witnesses. Do not interfere with active constructioning.
 4. Return a compact source-addressed readiness accounting, distinguishing verified readings from inaccessible or unfinished work. The Human's opening quiz verifies completed training; it does not initiate it. Prefer prepared Correspondencing over a premature greeting. Do not claim executable gate passage from documentary reading.
 
+## Working with Richard — Correspondencing and Compact Handoffs (Human appointment, 2026-12-12)
+
+**IF** Richard (the Constitutioning Human) requests a "compact handoff" toward a named agent, **THEN**:
+
+1. Compose the complete, self-contained Handoff in Markdown, addressed to that agent (e.g. Bill, EARLINE or Gobbs), preserving the Human's actual issuance, scope, inherited obligations, source addresses, holds and unresolved matters. Do not silently promote a proposal to an authorized Constructioning charge.
+2. Publish the Handoff to the appropriate GitHub Correspondencing room, index it in the standing Retreading register, and obtain its exact commit-addressed URL. Verify the published content by GitHub readback before Confirmationing.
+3. Return through ChatGPT with the full copyable URL ready for Richard to repaste toward the receiving agent, accompanied by a brief bullet accounting of the principal points. Include all material points (two or three for a short turn; ten or more when the turn warrants them). Do not substitute a long chat-only commissioning for the published Handoff.
+4. IF publication, indexing or readback fails, THEN report the precise obstruction and the unfinished Standing; do not invent a link or claim Confirmationing. Preserve Richard's custody of the actual furnishing toward the receiving agent.
+
+This is a standing natural-language IF–THEN Specificationing FOR the RE-STEPPING Room and future implementationing examples of working with agents. It is a documentary appointment, not evidence of an executable implementation. Preserve the antecedent and distinguish requested, published, verified and Human-furnished Standings.
+
 ## Development standing
 
 `development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**
