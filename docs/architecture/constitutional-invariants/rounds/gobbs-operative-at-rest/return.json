@@ -1,0 +1,572 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-operative-at-rest/entry.json",
+    "commit": "b3d04a6f20c52a504e540be861257fe35c2259f0"
+  },
+  "candidate": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+  "changedPaths": [
+    "assets/css/at_rest.css",
+    "assets/js/at-rest-aperture.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-operative-at-rest/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-operative-at-rest.json",
+    "lib/public_situation_machine_turn_zero/architecture/operative_at_rest.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "scripts/thirtieth-at-rest.exs",
+    "test/browser/appliance_operative_at_rest.mjs",
+    "test/public_situation_machine_turn_zero/architecture/operative_at_rest_test.exs"
+  ],
+  "executable": {
+    "commit": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "supplementalAuthority": {
+    "commit": "1f15c46307f4246bef8f5d2053e07661fe0df6bb",
+    "path": "docs/correspondencing/gobbs-operative-at-rest-pittoning-on-on-addendum.md",
+    "section": "Gobbs — Addendum · native PITTONING, Gimbalizing-ing-able Relationing and PIVOTING ON-ON Bar",
+    "sha256": "a959ea061ffdc9990376eeb61e2a975fc395938a570d146aa3ad8dd85bb6b894"
+  },
+  "seatedAuthority": {
+    "commit": "8420f5f524d7922768cf259d8ded48befa5196dc",
+    "path": "docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md",
+    "sha256": "1db21013df4b7a39e78d1bb63540f710a9f2cbb3a950b5a4fc54895caed9517f",
+    "section": "Gobbs — Supplemental Appointmenting · TAKING THE SEAT, PITTONING and UN-CLASPING"
+  },
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "Preserve the actual successive Landing receipt gate and the existing computational disclosure. Full supported Groundward and Copper Tunnel passage awaits measured finite installation."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-005": {
+      "standing": "integrated",
+      "account": "Native CENTER and authored View A are deferred to the Human. Reversible A/B readback requires a current source."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-013": {
+      "standing": "integrated",
+      "account": "The embodied pivot and its registered shaft are read alongside the R62 PITON and the native ON-ON Bar. The mounted attachment requires separate finite proof."
+    },
+    "CI-014": {
+      "standing": "integrated",
+      "account": "Native Traversaling Seat TOUCH, signed SWIRL, elected Door and first Pocketing remain reachable directly. The connected source read discloses separate Seat and PUFFING, Pan, axle and Groundward Valve. Physical Needle engagement remains held."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-016": {
+      "standing": "integrated",
+      "account": "Signed FROM, THROUGH and TOWARD Bar endpoints, finite extent and held reference are furnished as the existing Needle Ruler’s contextual readback."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-026": {
+      "standing": "integrated",
+      "account": "The ordinary mounted NINTH readback shares its native source with the new elective HEEx section."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The first TURN remains the Human’s. Mounted passage, succeeding acquisition and consequential RE-STEP remain held."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-100": {
+      "standing": "integrated",
+      "account": "The operative course and editor entry share the first aperture. The separate rehearsal leaves this issued ordinary profile."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "One immutable initial scene, one aperture, one authorized editor, electively read native source families and a built ordinary bundle."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-138": {
+      "standing": "integrated",
+      "account": "Contextual Native Basis renders on an actual elected Thing, requires A before B and carries exact optical Return."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR retains the previously registered source, scope and adverse controls. See the held and changed operands in the checkpoint."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "The stable canvas and elected HEEx section carry source boundaries across both charts. Letter-local and Snail-local geometry remain independent."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The prior Human and Nozzle registered references retain their distinct sources. The actual internal issue and installed optical operands are still held."
+    }
+  },
+  "witnesses": {
+    "protected-archive": {
+      "result": "passed",
+      "account": "The exact restored precommit Gate preserves the historical numerical and local witness lanes.",
+      "evidence": {
+        "commit": "c1a4b984b4108e97cf12549e4e05ceaeb16bcabd",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The native geometry and complete exact-build precommit pass.",
+      "evidence": {
+        "commit": "c1a4b984b4108e97cf12549e4e05ceaeb16bcabd",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected native source election and both chart readbacks use the one existing private 4402. The signed File and draft course survives the same receiver and writer.",
+      "evidence": {
+        "commit": "c1a4b984b4108e97cf12549e4e05ceaeb16bcabd",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Await the hosted Git-range check of this filed Return. Other release lanes remain separate."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s and Bill’s independent successor review remains appointed."
+    }
+  },
+  "holds": [
+    "Human Furnishing suspended",
+    "ordinary cutover held",
+    "consequential material passage held"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-operative-at-rest.json",
+  "inauguralStringAuthority": {
+    "commit": "1805ad3256e68b12e079c398c0d7383739afda73",
+    "path": "docs/correspondencing/gobbs-inaugural-string-what-for-bar-addendum.md",
+    "section": "Gobbs — Addendum · inaugural String, WHAT FOR UPON WHAT FOR and PITTONING Bar",
+    "sha256": "8ea69e7a1df092f532fe5f033917cadc8fcf7ba4aad7073af9175783bfcf2e17"
+  }
+}
