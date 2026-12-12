@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Reciprocal ON-ON and Tunneling](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d90d27a9cff7e50c7de2f1f71a8db3950d051fe/docs/engineering/hardening-appliance-hallway/gobbs-tunneling-pivoting/README.md) files the off-center Pocketing, held Head and File, reciprocal Bar, finite controls and exact 4402 Return.
+
 [EARLINE · Standing-build Constitutional Invariants catch-up](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a095c093aec1b79e2355c843ceb9c5106fefff6c/docs/architecture/inspectioning/earline-registry-catchup/README.md) files the candidate overlay, exact build deltas, current receipt and reciprocal readback findings, and historical witness custody. Human review remains appointed.
 
 [Bill Green the Sixteenth · Tunneling and Attentioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d24f5b8158d5db958646b3a5babfec7ba190e6/docs/engineering/hardening-appliance-hallway/one-appliance/tunneling-attentioning/README.md) files the completed read-only 4402 Inspectioning and recommendations for Gobbs’s next Recommissioning.
