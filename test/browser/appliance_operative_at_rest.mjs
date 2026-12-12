@@ -45,7 +45,7 @@ try {
       assert.equal(await $("coming-aboard").count(), 0)
       assert.ok(editBox.y >= 0 && editBox.y + editBox.height <= height)
       assert.deepEqual(palette, {foreground: "rgb(48, 42, 32)", surface: "rgb(255, 248, 234)", caret: "rgb(48, 42, 32)", size: "16px"})
-      await $("things").locator("summary").press("Enter")
+      await $("things").locator(":scope > summary").press("Enter")
       await $("thing-list").locator('[data-thing="transverse-bar"]').press("Enter")
       await page.locator('#at-rest-aperture[data-selected="transverse-bar"]').waitFor()
       const basis = $("native-basis")
