@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Helical NEXT and operative Pocketing](../../engineering/hardening-appliance-hallway/one-appliance/helical-next/README.md) files the signed Geometry, verified 4402 readback and one bounded charge toward Gobbs.
+
 [Gobbs · ONE Operative Machine AT REST](../../engineering/hardening-appliance-hallway/gobbs-operative-at-rest/README.md) files the first connected HEEx and native-basis checkpoint through the persistent 4402 Appliance.
 
 [Gobbs · Two ZERO,ZERO Constitutional Constructioning](../../engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the NINTH comparisons, reciprocal Return, File offices and receipt-bound Head readback.
