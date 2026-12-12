@@ -1,6 +1,5 @@
 import assert from "node:assert/strict"
 import {writeFile} from "node:fs/promises"
-import {PerspectiveCamera, Vector3} from "../../assets/node_modules/three/build/three.module.js"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4401/machine/at-rest"
@@ -17,7 +16,7 @@ try {
     page.setDefaultTimeout(15000)
     const errors = [], events = [], documents = []
     page.on("pageerror", error => errors.push(error.message))
-    page.on("framenavigated", frame => { if (frame === page.mainFrame()) documents.push(frame.url()) })
+    page.on("domcontentloaded", () => documents.push(page.url()))
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
       const frame = JSON.parse(payload.toString())
       if (frame[3] === "event") events.push(frame[4].event)
@@ -30,8 +29,15 @@ try {
     const native = $("native-iii"), nativeAct = name => native.locator(`[data-native-iii="${name}"]`)
     const phase = name => native.and(page.locator(`[data-phase="${name}"]`)).waitFor()
     const picked = id => aperture.and(page.locator(`[data-selected="${id}"]`)).waitFor()
-    const state = () => aperture.getAttribute("data-view")
-    const awaitView = view => page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, view)
+    const painted = () => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    const state = async () => {
+      await painted()
+      return aperture.getAttribute("data-view")
+    }
+    const awaitView = async view => {
+      await painted()
+      assert.equal(await state(), view)
+    }
     const joined = () => page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
     const field = $("native-string")
     const reading = async () => JSON.parse(await aperture.getAttribute("data-architecture-reading"))
@@ -42,9 +48,9 @@ try {
     })
     const sameDocument = async () => {
       assert.equal(page.url(), entrance)
-      assert.equal(documents.length, 1)
+      assert.equal(documents.length, 1, JSON.stringify(documents))
       assert.equal(await page.locator("main[data-constitutional-succession]").count(), 1)
-      assert.equal(await page.locator("canvas").count(), 1)
+      assert.equal(await root.locator("canvas").count(), 1)
       assert.equal(await page.locator("#at-rest-cob").count(), 1)
       assert.equal(await field.count(), 1)
       assert.equal(await page.locator("#shell-aperture").count(), 0)
@@ -57,22 +63,31 @@ try {
 
     // Select the structural SEAM through the live canvas's native finite hit.
     await canvas.scrollIntoViewIfNeeded()
-    const box = await canvas.boundingBox()
     const scene = JSON.parse(await $("scene-source").getAttribute("data-scene"))
     const seam = scene.things.find(thing => thing.id === "working-seam")
-    const view = JSON.parse(await state())
-    const camera = new PerspectiveCamera(44, box.width / box.height, .025, 250)
-    camera.position.fromArray(view.eye)
-    camera.lookAt(new Vector3(...view.center))
-    camera.zoom = view.zoom
-    camera.updateMatrixWorld()
-    camera.updateProjectionMatrix()
-    const sample = new Vector3(...seam.registration.from).lerp(new Vector3(...seam.registration.toward), .28).project(camera)
-    const p = {x: box.x + box.width * (1 + sample.x) / 2, y: box.y + box.height * (1 - sample.y) / 2}
-    assert.equal(await page.evaluate(p => document.elementFromPoint(p.x, p.y)?.id, p), "at-rest-canvas")
-    if (touch) await page.touchscreen.tap(p.x, p.y)
-    else await page.mouse.click(p.x, p.y)
-    if (await $("hit-choices").isVisible()) await activate($("hit-choices").locator('[data-thing="working-seam"]'))
+    await painted()
+    const point = await $("hook").evaluate((el, seam) => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const box = app.canvas.getBoundingClientRect()
+      const from = app.camera.position.clone().fromArray(seam.registration.from)
+      const toward = app.camera.position.clone().fromArray(seam.registration.toward)
+      for (const fraction of [.55, .7, .4, .8, .28, .16]) {
+        const sample = from.clone().lerp(toward, fraction).project(app.camera)
+        const x = Math.round(box.x + box.width * (1 + sample.x) / 2)
+        const y = Math.round(box.y + box.height * (1 - sample.y) / 2)
+        const clear = [[0, 0], [-8, 0], [8, 0], [0, -8], [0, 8]].every(([dx, dy]) =>
+          document.elementFromPoint(x + dx, y + dy) === app.canvas)
+        if (clear &&
+            app.hitIds({clientX: x, clientY: y}, true).includes(seam.id)) return {x, y}
+      }
+      return null
+    }, seam)
+    assert.ok(point, "Working S-E-A-M is reachable through the live ray")
+    if (touch) await page.touchscreen.tap(point.x, point.y)
+    else await page.mouse.click(point.x, point.y)
+    const choice = $("hit-choices").locator('[data-thing="working-seam"]')
+    await choice.or(aperture.and(page.locator('[data-selected="working-seam"]'))).first().waitFor()
+    if (await choice.isVisible()) await activate(choice)
     await picked("working-seam")
     await canvas.press("ArrowLeft")
     const entryPose = await state()
@@ -160,8 +175,10 @@ try {
     await archAction("return").press("Enter")
 
     // Two Regardings share one canvas, draft, source and ordinary receiver.
+    const heldA = await state()
     await apply("draft-bearing")
     await page.locator('#at-rest-aperture[data-regard-chart="B"]').waitFor()
+    await page.waitForFunction(before => document.querySelector("#at-rest-aperture").dataset.view !== before, heldA)
     const heldB = await state()
     const held = await appData()
     const draft = await field.evaluate(el => [el.value, el.selectionStart, el.selectionEnd, el.selectionDirection])
@@ -176,6 +193,7 @@ try {
     assert.deepEqual(await field.evaluate(el => [el.value, el.selectionStart, el.selectionEnd, el.selectionDirection]), draft)
     await apply("draft-bearing")
     await page.locator('#at-rest-aperture:not([data-regard-chart])').waitFor()
+    await awaitView(heldA)
     await sameDocument()
     const preReconnect = await state()
     await page.evaluate(() => window.liveSocket.disconnect())

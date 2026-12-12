@@ -51,6 +51,6 @@ Application.put_env(
   )
 )
 
-if constitutional_shell, do: Logger.configure(level: :warning)
+if constitutional_shell or constitutional_succession, do: Logger.configure(level: :warning)
 
 {:ok, _} = Application.ensure_all_started(app)

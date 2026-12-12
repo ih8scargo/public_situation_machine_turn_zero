@@ -24,6 +24,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotorTest do
     end
   end
 
+  test "the EIGHT subject resolves at the Bow while NINE retains the mounted Perch" do
+    for chart <- ["A", "B"] do
+      eight = Motor.face(8, chart)
+      nine = Motor.face(9, chart)
+      assert eight["object"] == nine["object"]
+      assert %{"id" => "bow-string", "paths" => [points]} = Motor.native_subject(eight)
+      assert points == Motor.source()["bow"]["points"]
+      assert %{"id" => "ninth-perch", "point" => point} = Motor.native_subject(nine)
+      assert point == PublicSituationMachineTurnZero.Architecture.NinthPerch.origin()
+    end
+  end
+
   test "a signed half extent and the two held references survive a prospective TURN" do
     {:ok, state} = Motor.command(Motor.initial(), :ft, "card", %{"ordinal" => 2})
     {:ok, tunneled} = Motor.command(state, :ft, "tunnel", %{})
