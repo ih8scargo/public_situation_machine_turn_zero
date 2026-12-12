@@ -1,0 +1,2165 @@
+{
+  "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+  "entrance": "http://127.0.0.1:4402/machine/at-rest",
+  "cases": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "comparisons": [
+        {
+          "origin": {
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "basis": null,
+              "aperture": null,
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0
+              }
+            },
+            "transverse": {
+              "monitor": {
+                "offset": {
+                  "native": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "signed": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "extent": 1.5
+                },
+                "center": {
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "signed": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                },
+                "chart_corner": [
+                  -1,
+                  -1
+                ],
+                "lower_left": {
+                  "native": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "signed": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                }
+              },
+              "pocket": {
+                "center": {
+                  "native": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "signed": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+                  "inverse_residual": 0
+                },
+                "finite_offset": {
+                  "native": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "signed": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "extent": 0.1802775637731993
+                },
+                "full_two_offset": {
+                  "native": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "signed": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "extent": 1.4142135623730951
+                }
+              },
+              "cage": {
+                "center": {
+                  "native": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signed": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "source": "CardThreshold.source/0#/paths/c-cage/0",
+                  "inverse_residual": 0
+                },
+                "basis": [
+                  [
+                    -0.6323764899122614,
+                    0,
+                    -0.7746612001425189
+                  ],
+                  [
+                    -0.6426993894445757,
+                    0.5582805595240422,
+                    0.5246525628118974
+                  ],
+                  [
+                    0.4324782882571315,
+                    0.8296522264524591,
+                    -0.3530435006180671
+                  ]
+                ]
+              },
+              "chest_to_cage": {
+                "native": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "signed": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "extent": 1.5809214708963768
+              },
+              "chest_to_monitor": {
+                "native": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "signed": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "extent": 2.1868927728629037
+              },
+              "chest_to_table": {
+                "native": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "signed": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "extent": 3.528413241104279
+              },
+              "issue_monitor": {
+                "native": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "signed": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "source": "VolumetricStanding.registration/0#/crossing/localA",
+                "inverse_residual": 0
+              },
+              "ninth_flat": {
+                "native": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "signed": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "source": "NinthPerch.origin/0",
+                "inverse_residual": 0
+              },
+              "reliable_monitor": {
+                "native": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "signed": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "source": "ProjectioningManifold.reliable/0#/monitor/center",
+                "inverse_residual": 0
+              }
+            },
+            "chart": "A",
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0
+              }
+            }
+          },
+          "before": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": 0.020114875891010853,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              4.836096578128128,
+              12.699398604151499,
+              14.206603092098831
+            ]
+          },
+          "center": {
+            "center": [
+              3,
+              2.4,
+              -1
+            ],
+            "yaw": 0.020114875891010853,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              3.336096578128128,
+              11.0993986041515,
+              15.706603092098831
+            ]
+          },
+          "lower": {
+            "center": [
+              1.8,
+              1.5,
+              -1
+            ],
+            "yaw": 0.020114875891010853,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              2.136096578128128,
+              10.199398604151499,
+              15.706603092098831
+            ]
+          },
+          "exactReturn": true
+        },
+        {
+          "origin": {
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "basis": null,
+              "aperture": null,
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  9,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0
+              }
+            },
+            "transverse": {
+              "monitor": {
+                "offset": {
+                  "native": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "signed": [
+                    -1.2000000000000002,
+                    0,
+                    0.8999999999999999
+                  ],
+                  "extent": 1.5
+                },
+                "center": {
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "signed": [
+                    6,
+                    4.02,
+                    -2
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                },
+                "chart_corner": [
+                  -1,
+                  -1
+                ],
+                "lower_left": {
+                  "native": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "signed": [
+                    4.8,
+                    4.02,
+                    -1.1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 2.220446049250313e-16
+                }
+              },
+              "pocket": {
+                "center": {
+                  "native": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "signed": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ],
+                  "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+                  "inverse_residual": 0
+                },
+                "finite_offset": {
+                  "native": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "signed": [
+                    0.09498566853858925,
+                    -0.11609359488049797,
+                    0.10000000000000009
+                  ],
+                  "extent": 0.1802775637731993
+                },
+                "full_two_offset": {
+                  "native": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "signed": [
+                    0.6332377902572626,
+                    -0.773957299203321,
+                    1
+                  ],
+                  "extent": 1.4142135623730951
+                }
+              },
+              "cage": {
+                "center": {
+                  "native": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signed": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "source": "CardThreshold.source/0#/paths/c-cage/0",
+                  "inverse_residual": 0
+                },
+                "basis": [
+                  [
+                    -0.6323764899122613,
+                    -0.7746612001425186,
+                    0
+                  ],
+                  [
+                    -0.6426993894445756,
+                    0.5246525628118972,
+                    -0.5582805595240421
+                  ],
+                  [
+                    0.43247828825713164,
+                    -0.35304350061806744,
+                    -0.8296522264524591
+                  ]
+                ]
+              },
+              "chest_to_cage": {
+                "native": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "signed": [
+                  1.2751282567614304,
+                  0.012956525092709725,
+                  0.9344478339678686
+                ],
+                "extent": 1.5809214708963768
+              },
+              "chest_to_monitor": {
+                "native": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "signed": [
+                  0,
+                  1.96,
+                  -0.97
+                ],
+                "extent": 2.1868927728629037
+              },
+              "chest_to_table": {
+                "native": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "signed": [
+                  3,
+                  0.96,
+                  -1.59
+                ],
+                "extent": 3.528413241104279
+              },
+              "issue_monitor": {
+                "native": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "signed": [
+                  6,
+                  4.02,
+                  -2
+                ],
+                "source": "VolumetricStanding.registration/0#/crossing/localA",
+                "inverse_residual": 0
+              },
+              "ninth_flat": {
+                "native": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "signed": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ],
+                "source": "NinthPerch.origin/0",
+                "inverse_residual": 2.220446049250313e-16
+              },
+              "reliable_monitor": {
+                "native": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "signed": [
+                  6,
+                  4.02,
+                  0
+                ],
+                "source": "ProjectioningManifold.reliable/0#/monitor/center",
+                "inverse_residual": 0
+              }
+            },
+            "chart": "B",
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  6,
+                  2.0599999999999996,
+                  -1.03
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0
+              }
+            }
+          },
+          "before": {
+            "center": [
+              3,
+              1.63,
+              -3
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              6.5,
+              1.5
+            ]
+          },
+          "center": {
+            "center": [
+              3,
+              2.4,
+              -1
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              7.27,
+              3.5
+            ]
+          },
+          "lower": {
+            "center": [
+              1.8,
+              1.5,
+              -1
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              3.3,
+              6.37,
+              3.5
+            ]
+          },
+          "exactReturn": true
+        }
+      ],
+      "computering": {
+        "chart": "A",
+        "door_assignment": {
+          "required": "Signed Door-to-computer face identification.",
+          "standing": "held"
+        },
+        "pretend_pretend": {
+          "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+          "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+          "point": {
+            "native": [
+              6,
+              1.5,
+              -2
+            ],
+            "signed": [
+              6,
+              1.5,
+              -2
+            ],
+            "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+            "inverse_residual": 0
+          }
+        },
+        "real_pretend": {
+          "standing": "Source Filing apparatus through its little lateral Door.",
+          "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+          "point": {
+            "native": [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            "signed": [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+            "inverse_residual": 0
+          }
+        },
+        "real_real": {
+          "source": "Grounding.ordinary_resources/6",
+          "standing": "Elect a current File through the authorized Groundward Folder.",
+          "office": "REAL REAL TERRESTRIAL COMPUTER",
+          "point": null
+        }
+      },
+      "refusals": [
+        {
+          "refusal": "Recover the signed NINTH source and both current revisions."
+        },
+        {
+          "refusal": "Recover the signed NINTH source and both current revisions."
+        },
+        {
+          "refusal": "Elect a registered office and signed chart A or B."
+        },
+        {
+          "refusal": "Elect a registered office and signed chart A or B."
+        }
+      ],
+      "documents": [
+        "http://127.0.0.1:4402/machine/at-rest"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "comparisons": [
+        {
+          "origin": {
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "basis": null,
+              "aperture": null,
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0
+              }
+            },
+            "transverse": {
+              "monitor": {
+                "offset": {
+                  "native": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "signed": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "extent": 1.5
+                },
+                "center": {
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "signed": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                },
+                "chart_corner": [
+                  -1,
+                  -1
+                ],
+                "lower_left": {
+                  "native": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "signed": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                }
+              },
+              "pocket": {
+                "center": {
+                  "native": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "signed": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+                  "inverse_residual": 0
+                },
+                "finite_offset": {
+                  "native": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "signed": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "extent": 0.1802775637731993
+                },
+                "full_two_offset": {
+                  "native": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "signed": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "extent": 1.4142135623730951
+                }
+              },
+              "cage": {
+                "center": {
+                  "native": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signed": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "source": "CardThreshold.source/0#/paths/c-cage/0",
+                  "inverse_residual": 0
+                },
+                "basis": [
+                  [
+                    -0.6323764899122614,
+                    0,
+                    -0.7746612001425189
+                  ],
+                  [
+                    -0.6426993894445757,
+                    0.5582805595240422,
+                    0.5246525628118974
+                  ],
+                  [
+                    0.4324782882571315,
+                    0.8296522264524591,
+                    -0.3530435006180671
+                  ]
+                ]
+              },
+              "chest_to_cage": {
+                "native": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "signed": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "extent": 1.5809214708963768
+              },
+              "chest_to_monitor": {
+                "native": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "signed": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "extent": 2.1868927728629037
+              },
+              "chest_to_table": {
+                "native": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "signed": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "extent": 3.528413241104279
+              },
+              "issue_monitor": {
+                "native": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "signed": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "source": "VolumetricStanding.registration/0#/crossing/localA",
+                "inverse_residual": 0
+              },
+              "ninth_flat": {
+                "native": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "signed": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "source": "NinthPerch.origin/0",
+                "inverse_residual": 0
+              },
+              "reliable_monitor": {
+                "native": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "signed": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "source": "ProjectioningManifold.reliable/0#/monitor/center",
+                "inverse_residual": 0
+              }
+            },
+            "chart": "A",
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0
+              }
+            }
+          },
+          "before": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": 0.053241481019892456,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              5.38924401242252,
+              12.699398604151499,
+              14.186305548956195
+            ]
+          },
+          "center": {
+            "center": [
+              3,
+              2.4,
+              -1
+            ],
+            "yaw": 0.053241481019892456,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              3.889244012422519,
+              11.0993986041515,
+              15.686305548956195
+            ]
+          },
+          "lower": {
+            "center": [
+              1.8,
+              1.5,
+              -1
+            ],
+            "yaw": 0.053241481019892456,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              2.6892440124225194,
+              10.199398604151499,
+              15.686305548956195
+            ]
+          },
+          "exactReturn": true
+        },
+        {
+          "origin": {
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "basis": null,
+              "aperture": null,
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  9,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0
+              }
+            },
+            "transverse": {
+              "monitor": {
+                "offset": {
+                  "native": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "signed": [
+                    -1.2000000000000002,
+                    0,
+                    0.8999999999999999
+                  ],
+                  "extent": 1.5
+                },
+                "center": {
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "signed": [
+                    6,
+                    4.02,
+                    -2
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                },
+                "chart_corner": [
+                  -1,
+                  -1
+                ],
+                "lower_left": {
+                  "native": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "signed": [
+                    4.8,
+                    4.02,
+                    -1.1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 2.220446049250313e-16
+                }
+              },
+              "pocket": {
+                "center": {
+                  "native": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "signed": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ],
+                  "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+                  "inverse_residual": 0
+                },
+                "finite_offset": {
+                  "native": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "signed": [
+                    0.09498566853858925,
+                    -0.11609359488049797,
+                    0.10000000000000009
+                  ],
+                  "extent": 0.1802775637731993
+                },
+                "full_two_offset": {
+                  "native": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "signed": [
+                    0.6332377902572626,
+                    -0.773957299203321,
+                    1
+                  ],
+                  "extent": 1.4142135623730951
+                }
+              },
+              "cage": {
+                "center": {
+                  "native": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signed": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "source": "CardThreshold.source/0#/paths/c-cage/0",
+                  "inverse_residual": 0
+                },
+                "basis": [
+                  [
+                    -0.6323764899122613,
+                    -0.7746612001425186,
+                    0
+                  ],
+                  [
+                    -0.6426993894445756,
+                    0.5246525628118972,
+                    -0.5582805595240421
+                  ],
+                  [
+                    0.43247828825713164,
+                    -0.35304350061806744,
+                    -0.8296522264524591
+                  ]
+                ]
+              },
+              "chest_to_cage": {
+                "native": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "signed": [
+                  1.2751282567614304,
+                  0.012956525092709725,
+                  0.9344478339678686
+                ],
+                "extent": 1.5809214708963768
+              },
+              "chest_to_monitor": {
+                "native": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "signed": [
+                  0,
+                  1.96,
+                  -0.97
+                ],
+                "extent": 2.1868927728629037
+              },
+              "chest_to_table": {
+                "native": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "signed": [
+                  3,
+                  0.96,
+                  -1.59
+                ],
+                "extent": 3.528413241104279
+              },
+              "issue_monitor": {
+                "native": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "signed": [
+                  6,
+                  4.02,
+                  -2
+                ],
+                "source": "VolumetricStanding.registration/0#/crossing/localA",
+                "inverse_residual": 0
+              },
+              "ninth_flat": {
+                "native": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "signed": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ],
+                "source": "NinthPerch.origin/0",
+                "inverse_residual": 2.220446049250313e-16
+              },
+              "reliable_monitor": {
+                "native": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "signed": [
+                  6,
+                  4.02,
+                  0
+                ],
+                "source": "ProjectioningManifold.reliable/0#/monitor/center",
+                "inverse_residual": 0
+              }
+            },
+            "chart": "B",
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  6,
+                  2.0599999999999996,
+                  -1.03
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0
+              }
+            }
+          },
+          "before": {
+            "center": [
+              3,
+              1.63,
+              -3
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              6.5,
+              1.5
+            ]
+          },
+          "center": {
+            "center": [
+              3,
+              2.4,
+              -1
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              7.27,
+              3.5
+            ]
+          },
+          "lower": {
+            "center": [
+              1.8,
+              1.5,
+              -1
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              3.3,
+              6.37,
+              3.5
+            ]
+          },
+          "exactReturn": true
+        }
+      ],
+      "computering": {
+        "chart": "A",
+        "door_assignment": {
+          "required": "Signed Door-to-computer face identification.",
+          "standing": "held"
+        },
+        "pretend_pretend": {
+          "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+          "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+          "point": {
+            "native": [
+              6,
+              1.5,
+              -2
+            ],
+            "signed": [
+              6,
+              1.5,
+              -2
+            ],
+            "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+            "inverse_residual": 0
+          }
+        },
+        "real_pretend": {
+          "standing": "Source Filing apparatus through its little lateral Door.",
+          "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+          "point": {
+            "native": [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            "signed": [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+            "inverse_residual": 0
+          }
+        },
+        "real_real": {
+          "source": "Grounding.ordinary_resources/6",
+          "standing": "Elect a current File through the authorized Groundward Folder.",
+          "office": "REAL REAL TERRESTRIAL COMPUTER",
+          "point": null
+        }
+      },
+      "refusals": [
+        {
+          "refusal": "Recover the signed NINTH source and both current revisions."
+        },
+        {
+          "refusal": "Recover the signed NINTH source and both current revisions."
+        },
+        {
+          "refusal": "Elect a registered office and signed chart A or B."
+        },
+        {
+          "refusal": "Elect a registered office and signed chart A or B."
+        }
+      ],
+      "documents": [
+        "http://127.0.0.1:4402/machine/at-rest"
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "comparisons": [
+        {
+          "origin": {
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "basis": null,
+              "aperture": null,
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0
+              }
+            },
+            "transverse": {
+              "monitor": {
+                "offset": {
+                  "native": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "signed": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "extent": 1.5
+                },
+                "center": {
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "signed": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                },
+                "chart_corner": [
+                  -1,
+                  -1
+                ],
+                "lower_left": {
+                  "native": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "signed": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                }
+              },
+              "pocket": {
+                "center": {
+                  "native": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "signed": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+                  "inverse_residual": 0
+                },
+                "finite_offset": {
+                  "native": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "signed": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "extent": 0.1802775637731993
+                },
+                "full_two_offset": {
+                  "native": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "signed": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "extent": 1.4142135623730951
+                }
+              },
+              "cage": {
+                "center": {
+                  "native": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signed": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "source": "CardThreshold.source/0#/paths/c-cage/0",
+                  "inverse_residual": 0
+                },
+                "basis": [
+                  [
+                    -0.6323764899122614,
+                    0,
+                    -0.7746612001425189
+                  ],
+                  [
+                    -0.6426993894445757,
+                    0.5582805595240422,
+                    0.5246525628118974
+                  ],
+                  [
+                    0.4324782882571315,
+                    0.8296522264524591,
+                    -0.3530435006180671
+                  ]
+                ]
+              },
+              "chest_to_cage": {
+                "native": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "signed": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "extent": 1.5809214708963768
+              },
+              "chest_to_monitor": {
+                "native": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "signed": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "extent": 2.1868927728629037
+              },
+              "chest_to_table": {
+                "native": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "signed": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "extent": 3.528413241104279
+              },
+              "issue_monitor": {
+                "native": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "signed": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "source": "VolumetricStanding.registration/0#/crossing/localA",
+                "inverse_residual": 0
+              },
+              "ninth_flat": {
+                "native": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "signed": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "source": "NinthPerch.origin/0",
+                "inverse_residual": 0
+              },
+              "reliable_monitor": {
+                "native": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "signed": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "source": "ProjectioningManifold.reliable/0#/monitor/center",
+                "inverse_residual": 0
+              }
+            },
+            "chart": "A",
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0
+              }
+            }
+          },
+          "before": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": 0.11246822776789672,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              6.375382734001847,
+              12.699398604151499,
+              14.104411684482027
+            ]
+          },
+          "center": {
+            "center": [
+              3,
+              2.4,
+              -1
+            ],
+            "yaw": 0.11246822776789672,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              4.875382734001847,
+              11.0993986041515,
+              15.604411684482027
+            ]
+          },
+          "lower": {
+            "center": [
+              1.8,
+              1.5,
+              -1
+            ],
+            "yaw": 0.11246822776789672,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              3.675382734001847,
+              10.199398604151499,
+              15.604411684482027
+            ]
+          },
+          "exactReturn": true
+        },
+        {
+          "origin": {
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "basis": null,
+              "aperture": null,
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  9,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0
+              }
+            },
+            "transverse": {
+              "monitor": {
+                "offset": {
+                  "native": [
+                    -1.2,
+                    -0.8999999999999999,
+                    0
+                  ],
+                  "signed": [
+                    -1.2000000000000002,
+                    0,
+                    0.8999999999999999
+                  ],
+                  "extent": 1.5
+                },
+                "center": {
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "signed": [
+                    6,
+                    4.02,
+                    -2
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 0
+                },
+                "chart_corner": [
+                  -1,
+                  -1
+                ],
+                "lower_left": {
+                  "native": [
+                    1.8,
+                    1.5,
+                    -1
+                  ],
+                  "signed": [
+                    4.8,
+                    4.02,
+                    -1.1
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "inverse_residual": 2.220446049250313e-16
+                }
+              },
+              "pocket": {
+                "center": {
+                  "native": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ],
+                  "signed": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ],
+                  "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+                  "inverse_residual": 0
+                },
+                "finite_offset": {
+                  "native": [
+                    0.09498566853858925,
+                    -0.10000000000000009,
+                    -0.11609359488049797
+                  ],
+                  "signed": [
+                    0.09498566853858925,
+                    -0.11609359488049797,
+                    0.10000000000000009
+                  ],
+                  "extent": 0.1802775637731993
+                },
+                "full_two_offset": {
+                  "native": [
+                    0.6332377902572626,
+                    -1,
+                    -0.773957299203321
+                  ],
+                  "signed": [
+                    0.6332377902572626,
+                    -0.773957299203321,
+                    1
+                  ],
+                  "extent": 1.4142135623730951
+                }
+              },
+              "cage": {
+                "center": {
+                  "native": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signed": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "source": "CardThreshold.source/0#/paths/c-cage/0",
+                  "inverse_residual": 0
+                },
+                "basis": [
+                  [
+                    -0.6323764899122613,
+                    -0.7746612001425186,
+                    0
+                  ],
+                  [
+                    -0.6426993894445756,
+                    0.5246525628118972,
+                    -0.5582805595240421
+                  ],
+                  [
+                    0.43247828825713164,
+                    -0.35304350061806744,
+                    -0.8296522264524591
+                  ]
+                ]
+              },
+              "chest_to_cage": {
+                "native": [
+                  1.2751282567614304,
+                  -0.9344478339678686,
+                  0.012956525092709725
+                ],
+                "signed": [
+                  1.2751282567614304,
+                  0.012956525092709725,
+                  0.9344478339678686
+                ],
+                "extent": 1.5809214708963768
+              },
+              "chest_to_monitor": {
+                "native": [
+                  0,
+                  0.97,
+                  1.96
+                ],
+                "signed": [
+                  0,
+                  1.96,
+                  -0.97
+                ],
+                "extent": 2.1868927728629037
+              },
+              "chest_to_table": {
+                "native": [
+                  3,
+                  1.59,
+                  0.96
+                ],
+                "signed": [
+                  3,
+                  0.96,
+                  -1.59
+                ],
+                "extent": 3.528413241104279
+              },
+              "issue_monitor": {
+                "native": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "signed": [
+                  6,
+                  4.02,
+                  -2
+                ],
+                "source": "VolumetricStanding.registration/0#/crossing/localA",
+                "inverse_residual": 0
+              },
+              "ninth_flat": {
+                "native": [
+                  1.97,
+                  3.91,
+                  -1
+                ],
+                "signed": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ],
+                "source": "NinthPerch.origin/0",
+                "inverse_residual": 2.220446049250313e-16
+              },
+              "reliable_monitor": {
+                "native": [
+                  3,
+                  0.3999999999999999,
+                  -1
+                ],
+                "signed": [
+                  6,
+                  4.02,
+                  0
+                ],
+                "source": "ProjectioningManifold.reliable/0#/monitor/center",
+                "inverse_residual": 0
+              }
+            },
+            "chart": "B",
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  6,
+                  2.0599999999999996,
+                  -1.03
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0
+              }
+            }
+          },
+          "before": {
+            "center": [
+              3,
+              1.63,
+              -3
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              6.5,
+              1.5
+            ]
+          },
+          "center": {
+            "center": [
+              3,
+              2.4,
+              -1
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              7.27,
+              3.5
+            ]
+          },
+          "lower": {
+            "center": [
+              1.8,
+              1.5,
+              -1
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              3.3,
+              6.37,
+              3.5
+            ]
+          },
+          "exactReturn": true
+        }
+      ],
+      "computering": {
+        "chart": "A",
+        "door_assignment": {
+          "required": "Signed Door-to-computer face identification.",
+          "standing": "held"
+        },
+        "pretend_pretend": {
+          "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+          "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+          "point": {
+            "native": [
+              6,
+              1.5,
+              -2
+            ],
+            "signed": [
+              6,
+              1.5,
+              -2
+            ],
+            "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+            "inverse_residual": 0
+          }
+        },
+        "real_pretend": {
+          "standing": "Source Filing apparatus through its little lateral Door.",
+          "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+          "point": {
+            "native": [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            "signed": [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+            "inverse_residual": 0
+          }
+        },
+        "real_real": {
+          "source": "Grounding.ordinary_resources/6",
+          "standing": "Elect a current File through the authorized Groundward Folder.",
+          "office": "REAL REAL TERRESTRIAL COMPUTER",
+          "point": null
+        }
+      },
+      "refusals": [
+        {
+          "refusal": "Recover the signed NINTH source and both current revisions."
+        },
+        {
+          "refusal": "Recover the signed NINTH source and both current revisions."
+        },
+        {
+          "refusal": "Elect a registered office and signed chart A or B."
+        },
+        {
+          "refusal": "Elect a registered office and signed chart A or B."
+        }
+      ],
+      "documents": [
+        "http://127.0.0.1:4402/machine/at-rest"
+      ]
+    }
+  ],
+  "inheritedOrdinary": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ]
+}

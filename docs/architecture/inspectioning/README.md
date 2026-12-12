@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Two ZERO,ZERO Constitutional Constructioning](../../engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the NINTH comparisons, reciprocal Return, File offices and receipt-bound Head readback.
+
 [Gobbs · Constitutional Invariants inheritance and Gate restoration](../constitutional-invariants/restoration-2026-12-12/README.md) carries the adopted crosswalk and the required Engineering round receipts.
 
 [Gobs · Reciprocal WEDGING and PRETEND Needle](gobbs-appliance-shell/wedging-needle/README.md) files CENTER-first signed elections, the read-only Station 24 refusal and the served Hallway witnesses.
