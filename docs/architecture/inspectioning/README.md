@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · ONE Operative Machine AT REST](../../engineering/hardening-appliance-hallway/gobbs-operative-at-rest/README.md) files the first connected HEEx and native-basis checkpoint through the persistent 4402 Appliance.
+
 [Gobbs · Two ZERO,ZERO Constitutional Constructioning](../../engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the NINTH comparisons, reciprocal Return, File offices and receipt-bound Head readback.
 
 [Gobbs · Constitutional Invariants inheritance and Gate restoration](../constitutional-invariants/restoration-2026-12-12/README.md) carries the adopted crosswalk and the required Engineering round receipts.

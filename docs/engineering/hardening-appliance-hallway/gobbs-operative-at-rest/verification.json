@@ -1,0 +1,1629 @@
+{
+  "executable": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+  "inheritedExecutable": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "entrance": "http://127.0.0.1:4402/machine/at-rest",
+  "gate": {
+    "register": "constitutional-invariants/2026-12-12.1",
+    "identities": 145,
+    "adopted": 14,
+    "affected": 86,
+    "closure": 137,
+    "preflight": "passed"
+  },
+  "nativeAssets": {
+    "baseline": {
+      "bytes": 18074254,
+      "offlineGzipBytes": 2346806,
+      "sha256": "f78c671552f21bc630be3c936e5fc43f2946c03b7d06feafe3b40729716c6e71",
+      "appendedInlineMap": false
+    },
+    "candidate": {
+      "bytes": 7549094,
+      "offlineGzipBytes": 1671474,
+      "sha256": "07f389ddf4a44e09b1e22a82cbc5882fc7d71ad895e99974144890c257283a9b",
+      "appendedInlineMap": false
+    },
+    "serviceResponseUsesGzip": false,
+    "earlineMarkerOffset": 1956584,
+    "markerOffice": "Bundled runtime string constructs source-map comments. It is not a payload for the initial asset."
+  },
+  "coldAndWarm": {
+    "device": "Local Chromium on x86, desktop and touch viewport emulation. One cold and one warm sample each. Do not extrapolate to a physical phone.",
+    "baseline": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "coldMs": 1804.135091,
+        "warmMs": 1399.0891929999998,
+        "immutableReadUs": 335279,
+        "buttons": 289,
+        "disclosures": 20,
+        "editY": 552.296875,
+        "palette": {
+          "foreground": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "size": "12px"
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "coldMs": 1662.655036,
+        "warmMs": 1401.2022420000003,
+        "immutableReadUs": 341203,
+        "buttons": 289,
+        "disclosures": 20,
+        "editY": 517.765625,
+        "palette": {
+          "foreground": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "size": "12px"
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "coldMs": 1679.1902440000003,
+        "warmMs": 1359.53492,
+        "immutableReadUs": 319049,
+        "buttons": 289,
+        "disclosures": 20,
+        "editY": 445.5625,
+        "palette": {
+          "foreground": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "size": "12px"
+        }
+      }
+    ],
+    "candidate": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "coldMs": 999.6319440000001,
+        "warmMs": 416.29689800000006,
+        "immutableReadUs": 190,
+        "buttons": 282,
+        "disclosures": 20,
+        "editY": 89.375,
+        "palette": {
+          "foreground": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "size": "16px"
+        },
+        "charts": {
+          "A": {
+            "source": "Computatorium.reference/0 · bar",
+            "from": {
+              "a": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "toward": {
+              "a": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "extent": 2.4000000000000004,
+            "through": {
+              "a": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "axis": [
+              2.4000000000000004,
+              0,
+              0
+            ],
+            "finite_eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "held_reference": {
+              "a": [
+                3,
+                2.4,
+                -3
+              ],
+              "inverse": [
+                3,
+                2.4,
+                -3
+              ],
+              "regarded": [
+                3,
+                2.4,
+                -3
+              ]
+            },
+            "independent_light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "station_limit": 5
+          },
+          "B": {
+            "source": "Computatorium.reference/0 · bar",
+            "from": {
+              "a": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                1.7999999999999998,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                4.8,
+                4.02,
+                -0.7
+              ]
+            },
+            "toward": {
+              "a": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            },
+            "extent": 2.4000000000000004,
+            "through": {
+              "a": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                6,
+                4.02,
+                -0.7
+              ]
+            },
+            "axis": [
+              2.4000000000000004,
+              0,
+              0
+            ],
+            "finite_eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "held_reference": {
+              "a": [
+                3,
+                2.4,
+                -3
+              ],
+              "inverse": [
+                3,
+                2.4,
+                -3
+              ],
+              "regarded": [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            },
+            "independent_light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "station_limit": 5
+          },
+          "letter": [
+            0.68,
+            0.72
+          ],
+          "coil": {
+            "id": "snail-radial-arc-v1",
+            "source": "SnailBody.reference_arc/0",
+            "frame": "Snail-local",
+            "station": 96,
+            "samples": 145,
+            "point": [
+              0.85,
+              -1.55,
+              -2.0818995585505003e-16
+            ],
+            "tangent": [
+              2.407455373800229e-16,
+              -0.1840427034242819,
+              0.9829182485416993
+            ],
+            "developed_extent": 8.150282364316192
+          },
+          "rejected": {
+            "refusal": "Regard this exact signed source through View A first."
+          },
+          "exactReturn": true
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "coldMs": 646.6786590000002,
+        "warmMs": 517.0724070000001,
+        "immutableReadUs": 215,
+        "buttons": 282,
+        "disclosures": 20,
+        "editY": 93.375,
+        "palette": {
+          "foreground": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "size": "16px"
+        },
+        "charts": {
+          "A": {
+            "source": "Computatorium.reference/0 · bar",
+            "from": {
+              "a": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "toward": {
+              "a": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "extent": 2.4000000000000004,
+            "through": {
+              "a": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "axis": [
+              2.4000000000000004,
+              0,
+              0
+            ],
+            "finite_eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "held_reference": {
+              "a": [
+                3,
+                2.4,
+                -3
+              ],
+              "inverse": [
+                3,
+                2.4,
+                -3
+              ],
+              "regarded": [
+                3,
+                2.4,
+                -3
+              ]
+            },
+            "independent_light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "station_limit": 5
+          },
+          "B": {
+            "source": "Computatorium.reference/0 · bar",
+            "from": {
+              "a": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                1.7999999999999998,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                4.8,
+                4.02,
+                -0.7
+              ]
+            },
+            "toward": {
+              "a": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            },
+            "extent": 2.4000000000000004,
+            "through": {
+              "a": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                6,
+                4.02,
+                -0.7
+              ]
+            },
+            "axis": [
+              2.4000000000000004,
+              0,
+              0
+            ],
+            "finite_eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "held_reference": {
+              "a": [
+                3,
+                2.4,
+                -3
+              ],
+              "inverse": [
+                3,
+                2.4,
+                -3
+              ],
+              "regarded": [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            },
+            "independent_light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "station_limit": 5
+          },
+          "letter": [
+            0.68,
+            0.72
+          ],
+          "coil": {
+            "id": "snail-radial-arc-v1",
+            "source": "SnailBody.reference_arc/0",
+            "frame": "Snail-local",
+            "station": 96,
+            "samples": 145,
+            "point": [
+              0.85,
+              -1.55,
+              -2.0818995585505003e-16
+            ],
+            "tangent": [
+              2.407455373800229e-16,
+              -0.1840427034242819,
+              0.9829182485416993
+            ],
+            "developed_extent": 8.150282364316192
+          },
+          "rejected": {
+            "refusal": "Regard this exact signed source through View A first."
+          },
+          "exactReturn": true
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "coldMs": 716.5979779999998,
+        "warmMs": 443.6475989999999,
+        "immutableReadUs": 236,
+        "buttons": 282,
+        "disclosures": 20,
+        "editY": 67.171875,
+        "palette": {
+          "foreground": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "size": "16px"
+        },
+        "charts": {
+          "A": {
+            "source": "Computatorium.reference/0 · bar",
+            "from": {
+              "a": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "toward": {
+              "a": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "extent": 2.4000000000000004,
+            "through": {
+              "a": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "axis": [
+              2.4000000000000004,
+              0,
+              0
+            ],
+            "finite_eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "held_reference": {
+              "a": [
+                3,
+                2.4,
+                -3
+              ],
+              "inverse": [
+                3,
+                2.4,
+                -3
+              ],
+              "regarded": [
+                3,
+                2.4,
+                -3
+              ]
+            },
+            "independent_light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "station_limit": 5
+          },
+          "B": {
+            "source": "Computatorium.reference/0 · bar",
+            "from": {
+              "a": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                1.7999999999999998,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                4.8,
+                4.02,
+                -0.7
+              ]
+            },
+            "toward": {
+              "a": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            },
+            "extent": 2.4000000000000004,
+            "through": {
+              "a": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "inverse": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "regarded": [
+                6,
+                4.02,
+                -0.7
+              ]
+            },
+            "axis": [
+              2.4000000000000004,
+              0,
+              0
+            ],
+            "finite_eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "held_reference": {
+              "a": [
+                3,
+                2.4,
+                -3
+              ],
+              "inverse": [
+                3,
+                2.4,
+                -3
+              ],
+              "regarded": [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            },
+            "independent_light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "station_limit": 5
+          },
+          "letter": [
+            0.68,
+            0.72
+          ],
+          "coil": {
+            "id": "snail-radial-arc-v1",
+            "source": "SnailBody.reference_arc/0",
+            "frame": "Snail-local",
+            "station": 96,
+            "samples": 145,
+            "point": [
+              0.85,
+              -1.55,
+              -2.0818995585505003e-16
+            ],
+            "tangent": [
+              2.407455373800229e-16,
+              -0.1840427034242819,
+              0.9829182485416993
+            ],
+            "developed_extent": 8.150282364316192
+          },
+          "rejected": {
+            "refusal": "Regard this exact signed source through View A first."
+          },
+          "exactReturn": true
+        }
+      }
+    ]
+  },
+  "precommit": {
+    "tests": 547,
+    "failures": 0,
+    "skips": 1,
+    "result": "passed"
+  },
+  "nodeAndHallway": {
+    "tests": 273,
+    "failures": 0,
+    "result": "passed"
+  },
+  "ordinary": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ],
+  "inheritedTwoZeroCases": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "chartCases": 2,
+      "scopedRefusals": 4
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "chartCases": 2,
+      "scopedRefusals": 4
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "chartCases": 2,
+      "scopedRefusals": 4
+    }
+  ],
+  "sameServiceRestart": [
+    {
+      "fullServiceRestart": true,
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ],
+  "seatedGroundward": [
+    {
+      "seated": {
+        "posture": "CLOSED",
+        "ordinary_phase": "confirmed",
+        "needle": "YT TOWARD YT FROM HERE",
+        "authority": "docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md",
+        "computers": {
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+          "pretend_pretend": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE",
+          "real_pretend": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+          "real_real": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE"
+        },
+        "mixing": {
+          "floor": {
+            "a": [
+              3.85,
+              -0.32,
+              -2.6
+            ],
+            "inverse": [
+              3.85,
+              -0.32,
+              -2.6
+            ],
+            "regarded": [
+              3.85,
+              -0.32,
+              -2.6
+            ]
+          },
+          "source": "ClaspedSections.references/0",
+          "valve": {
+            "a": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "inverse": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "regarded": [
+              3.18,
+              1.19,
+              -3.02
+            ]
+          },
+          "authorization": "Grounding.ordinary_resources/6",
+          "axle": {
+            "a": [
+              3,
+              1.04,
+              -3
+            ],
+            "inverse": [
+              3,
+              1.04,
+              -3
+            ],
+            "regarded": [
+              3,
+              1.04,
+              -3
+            ]
+          },
+          "mounted_clearance": null
+        },
+        "originating": "XT TO XT",
+        "seat": {
+          "source": "SeatEqualization.read/1",
+          "taken": true,
+          "downward_engagement": null,
+          "pan": [
+            {
+              "a": [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              "inverse": [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              "regarded": [
+                2.65,
+                1.04,
+                -3.35
+              ]
+            },
+            {
+              "a": [
+                3.35,
+                1.1,
+                -2.65
+              ],
+              "inverse": [
+                3.35,
+                1.1,
+                -2.65
+              ],
+              "regarded": [
+                3.35,
+                1.1,
+                -2.65
+              ]
+            }
+          ],
+          "puffed": true
+        },
+        "taking_the_seat": "XT TOWARD YT FROM HERE"
+      },
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "seated": {
+        "posture": "CLOSED",
+        "ordinary_phase": "confirmed",
+        "needle": "YT TOWARD YT FROM HERE",
+        "authority": "docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md",
+        "computers": {
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+          "pretend_pretend": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE",
+          "real_pretend": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+          "real_real": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE"
+        },
+        "mixing": {
+          "floor": {
+            "a": [
+              3.85,
+              -0.32,
+              -2.6
+            ],
+            "inverse": [
+              3.85,
+              -0.32,
+              -2.6
+            ],
+            "regarded": [
+              3.85,
+              -0.32,
+              -2.6
+            ]
+          },
+          "source": "ClaspedSections.references/0",
+          "valve": {
+            "a": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "inverse": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "regarded": [
+              3.18,
+              1.19,
+              -3.02
+            ]
+          },
+          "authorization": "Grounding.ordinary_resources/6",
+          "axle": {
+            "a": [
+              3,
+              1.04,
+              -3
+            ],
+            "inverse": [
+              3,
+              1.04,
+              -3
+            ],
+            "regarded": [
+              3,
+              1.04,
+              -3
+            ]
+          },
+          "mounted_clearance": null
+        },
+        "originating": "XT TO XT",
+        "seat": {
+          "source": "SeatEqualization.read/1",
+          "taken": true,
+          "downward_engagement": null,
+          "pan": [
+            {
+              "a": [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              "inverse": [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              "regarded": [
+                2.65,
+                1.04,
+                -3.35
+              ]
+            },
+            {
+              "a": [
+                3.35,
+                1.1,
+                -2.65
+              ],
+              "inverse": [
+                3.35,
+                1.1,
+                -2.65
+              ],
+              "regarded": [
+                3.35,
+                1.1,
+                -2.65
+              ]
+            }
+          ],
+          "puffed": true
+        },
+        "taking_the_seat": "XT TOWARD YT FROM HERE"
+      },
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "seated": {
+        "posture": "CLOSED",
+        "ordinary_phase": "confirmed",
+        "needle": "YT TOWARD YT FROM HERE",
+        "authority": "docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md",
+        "computers": {
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+          "pretend_pretend": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE",
+          "real_pretend": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+          "real_real": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE"
+        },
+        "mixing": {
+          "floor": {
+            "a": [
+              3.85,
+              -0.32,
+              -2.6
+            ],
+            "inverse": [
+              3.85,
+              -0.32,
+              -2.6
+            ],
+            "regarded": [
+              3.85,
+              -0.32,
+              -2.6
+            ]
+          },
+          "source": "ClaspedSections.references/0",
+          "valve": {
+            "a": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "inverse": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "regarded": [
+              3.18,
+              1.19,
+              -3.02
+            ]
+          },
+          "authorization": "Grounding.ordinary_resources/6",
+          "axle": {
+            "a": [
+              3,
+              1.04,
+              -3
+            ],
+            "inverse": [
+              3,
+              1.04,
+              -3
+            ],
+            "regarded": [
+              3,
+              1.04,
+              -3
+            ]
+          },
+          "mounted_clearance": null
+        },
+        "originating": "XT TO XT",
+        "seat": {
+          "source": "SeatEqualization.read/1",
+          "taken": true,
+          "downward_engagement": null,
+          "pan": [
+            {
+              "a": [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              "inverse": [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              "regarded": [
+                2.65,
+                1.04,
+                -3.35
+              ]
+            },
+            {
+              "a": [
+                3.35,
+                1.1,
+                -2.65
+              ],
+              "inverse": [
+                3.35,
+                1.1,
+                -2.65
+              ],
+              "regarded": [
+                3.35,
+                1.1,
+                -2.65
+              ]
+            }
+          ],
+          "puffed": true
+        },
+        "taking_the_seat": "XT TOWARD YT FROM HERE"
+      },
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ],
+  "holds": {
+    "humanFurnishing": "suspended",
+    "productionCutover": "held",
+    "consequentialPassage": "held",
+    "independentVerification": "appointed"
+  },
+  "inauguralStringSourceReadback": {
+    "source": "InscriptionResolution.model/0, InscriptionResolution.curved_cage/1",
+    "relations": [
+      {
+        "bearing": "XT toward XT",
+        "id": "the-public-bend",
+        "through": null,
+        "words": [
+          "THE",
+          "PUBLIC"
+        ]
+      },
+      {
+        "bearing": "XT toward YT",
+        "id": "public-situation-face",
+        "through": "the-public-bend",
+        "words": [
+          "PUBLIC",
+          "SITUATION"
+        ]
+      },
+      {
+        "bearing": null,
+        "id": "situation-n-twist",
+        "through": "public-situation-face",
+        "words": [
+          "SITUATION"
+        ]
+      },
+      {
+        "bearing": "YT toward YT",
+        "id": "machine-return",
+        "through": "situation-n-twist",
+        "words": [
+          "MACHINE"
+        ]
+      }
+    ],
+    "initialOrdinaryAuthoring": "",
+    "nativeCourse": null,
+    "terminalReceipt": null,
+    "positions": [
+      {
+        "id": "inscription-letter-11",
+        "index": 11,
+        "interval": [
+          0.4,
+          0.44
+        ],
+        "letter": "I",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-16",
+        "index": 16,
+        "interval": [
+          0.6,
+          0.64
+        ],
+        "letter": "I",
+        "word": "SITUATION"
+      }
+    ],
+    "twist": {
+      "angle": null,
+      "handedness": null,
+      "letter_id": "inscription-letter-18",
+      "purchase": 18,
+      "relation": "situation-n-twist",
+      "status": "purchase established; physical twist unresolved"
+    },
+    "geometricClosure": false,
+    "currentEndpointEncoding": null,
+    "barToLetterAndCollapseRegistration": null
+  }
+}
