@@ -2329,3 +2329,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Gobbs — Integrated Projectioning and ROUNDABOUT Regarding — December 12, 2026
 
 [Human-authorized compact Commissioning](gobbs-integrated-projectioning-roundabout-commissioning-2026-12-12.md): Bill's complete charge, binding sealing and exploratory native curvature/approaching Landinging. Human furnishing pending.
+
+
+## Human appointment — Harbor Mouthing and Gauge refusal — December 12, 2026
+
+[Immediate Gobbs addendum](gobbs-harbor-mouthing-refusal-addendum-2026-12-12.md): retain the block and refusal as constitutional to Harbor/Gauge Regarding; coordinate EARLINE and Bill. Human furnishing pending.
