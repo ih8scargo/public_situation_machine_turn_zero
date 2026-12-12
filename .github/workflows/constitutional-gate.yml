@@ -538,12 +538,13 @@ jobs:
 
   verification:
     name: Constitutional origin and actual consumer
-    if: always()
-    needs: [constitutional-origin, eighteenth-private-phoenix]
+    if: ${{ always() && (github.ref_name == 'codex/engineering-succession' || github.ref_name == 'codex/gobs-aperture-reintegration' || github.base_ref == 'codex/engineering-succession') }}
+    needs: [invariants-readback, constitutional-origin, eighteenth-private-phoenix]
     runs-on: ubuntu-latest
     env:
+      INVARIANTS_READBACK: ${{ needs.invariants-readback.result }}
       CONSTITUTIONAL_ORIGIN: ${{ needs.constitutional-origin.result }}
       ACTUAL_CONSUMER: ${{ needs.eighteenth-private-phoenix.result }}
     steps:
       - name: Require both constitutional and connected verification
-        run: test "$CONSTITUTIONAL_ORIGIN" = success && test "$ACTUAL_CONSUMER" = success
+        run: test "$INVARIANTS_READBACK" = success && test "$CONSTITUTIONAL_ORIGIN" = success && test "$ACTUAL_CONSUMER" = success
