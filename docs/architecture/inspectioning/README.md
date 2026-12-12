@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Two ZERO,ZERO localities · appointed-coordinate and receipt audit](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/da7ee05dbe2fbc0c49bdf1df0fe2f2217ab6d7f3/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/null-audit.md) files the exact null/default inventory, fit boundaries and proposed native fixture for Earline. Gobbs remains HELD.
+
 [Gobbs · Constitutional Invariants inheritance and Gate restoration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/codex/gobbs-invariants-gate/docs/architecture/constitutional-invariants/restoration-2026-12-12/README.md) files the adopted crosswalk, exact historical witnesses and mandatory pre-round and post-round Invariants readback for all Engineering agents.
 
 [Bill Green the Sixteenth · Two ZERO,ZERO localities · signed origin and Presentationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31acf814891195a163a94c23409afc10a4527ae7/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/origins.md) files the numerical source sections, full TWO offset and isolated before-and-after RE-STEP for independent review. Gobbs remains HELD.
