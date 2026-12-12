@@ -1,0 +1,1618 @@
+{
+  "revision": "ab0888fa756bf6980055af78964d3b9283e9502a",
+  "phase": {
+    "source": "ClaspedSections.seat_pan/2 · Station 24",
+    "receiver": "rooming:pretend/01/pocketing/01",
+    "aimed_light": {
+      "aperture": {
+        "inside": false,
+        "parameter": 0.0,
+        "point": [
+          3.0,
+          3.63,
+          -1.0
+        ],
+        "signed": 1.0501433146141057,
+        "uv": [
+          0.5,
+          -0.3075
+        ]
+      },
+      "direction": [
+        0.4570977710858086,
+        -0.787464237895856,
+        -0.41347515246201244
+      ],
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "receiving": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "signed": -0.23352441948547564,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      }
+    },
+    "margin": -0.1499999999999999,
+    "aimed_eye": {
+      "aperture": {
+        "inside": false,
+        "parameter": 2.105580800526206,
+        "point": [
+          5.444444444444443,
+          1.63,
+          -1.0
+        ],
+        "signed": -0.9498566853858943,
+        "uv": [
+          1.1111111111111107,
+          0.1925
+        ]
+      },
+      "direction": [
+        0.7739572992033208,
+        0.0,
+        0.6332377902572627
+      ],
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "receiving": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "signed": -1.5,
+        "uv": [
+          0.49999999999999967,
+          0.5
+        ]
+      }
+    },
+    "closed_eye": {
+      "b": {
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "hit": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            6.0,
+            2.731730769230769,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        }
+      },
+      "a": {
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hit": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            3.0,
+            1.63,
+            -2.2882692307692305
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        }
+      }
+    },
+    "closed_light": {
+      "b": {
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "hit": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            5.513602075535627,
+            5.395741082975283,
+            -2.822282026605916
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      },
+      "a": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "hit": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            2.513602075535627,
+            3.222282026605916,
+            0.37574108297528297
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      }
+    },
+    "mounted_actuation": null
+  },
+  "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "cards": {
+    "table": {
+      "label": "THREE · Table and S-E-A-M",
+      "short": "Table and the working S-E-A-M stand together.",
+      "signed": {
+        "b": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "a": [
+          6,
+          3.02,
+          -2
+        ]
+      },
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+      "relief": "Exterior NINTH · mounted Cylinder label surface unregistered",
+      "anchor": [
+        6,
+        3.02,
+        -2
+      ],
+      "noticing": "The structural Table and finished Table surface are distinct."
+    },
+    "ground": {
+      "label": "ZERO · Groundward",
+      "short": "BE-HOLDING the same COB at World ZERO.",
+      "signed": {
+        "b": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "a": [
+          3,
+          0,
+          -3
+        ]
+      },
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+      "relief": "Exterior NINTH · mounted Cylinder label surface unregistered",
+      "anchor": [
+        3,
+        0,
+        -3
+      ],
+      "noticing": "The post and axle foot retain their native support address."
+    },
+    "seat": {
+      "label": "ONE · Seat",
+      "short": "BE-HOLDING at the Traversaling Seat.",
+      "signed": {
+        "b": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "a": [
+          3,
+          1,
+          -3
+        ]
+      },
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+      "relief": "Exterior NINTH · mounted Cylinder label surface unregistered",
+      "anchor": [
+        3,
+        1,
+        -3
+      ],
+      "noticing": "Seated Eye TWO and selected Traversaling Seat THREE have separate sources from physical Seat ONE."
+    },
+    "ceiling": {
+      "label": "SIX · Ceiling and Flooring",
+      "short": "Regard the prepared Ceiling and prospective Flooring.",
+      "signed": {
+        "b": [
+          6.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "a": [
+          3,
+          6,
+          -2
+        ]
+      },
+      "source": "six-frame",
+      "relief": "Exterior NINTH · mounted Cylinder label surface unregistered",
+      "anchor": [
+        3,
+        6,
+        -2
+      ],
+      "noticing": "The former Ceiling can become successor Flooring through separately qualified RE-STEP."
+    }
+  },
+  "authority": "98b8c9d00915d011e2631072d39f18b2104673a8",
+  "bar": {
+    "id": "transverse-bar",
+    "source": "Computatorium.reference/0 · bar",
+    "endpoints": [
+      [
+        1.8,
+        1.0999999999999999,
+        -1
+      ],
+      [
+        4.2,
+        1.0999999999999999,
+        -1
+      ]
+    ],
+    "center": [
+      3.0,
+      1.0999999999999999,
+      -1.0
+    ]
+  },
+  "wedging": {
+    "prepared": {
+      "source": "rooming:pretend/01/pocketing/01",
+      "face": [
+        [
+          4.255921617343571,
+          1.5299999999999998,
+          -2.1662369094946037
+        ],
+        [
+          4.065950280266392,
+          1.5299999999999998,
+          -1.9340497197336075
+        ],
+        [
+          4.065950280266392,
+          1.73,
+          -1.9340497197336075
+        ],
+        [
+          4.255921617343571,
+          1.73,
+          -2.1662369094946037
+        ]
+      ],
+      "point": {
+        "b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      }
+    },
+    "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+    "point": {
+      "b": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "a": [
+        3,
+        2.4,
+        -1
+      ]
+    },
+    "seam": {
+      "A": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ]
+      ],
+      "B": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ]
+      ]
+    },
+    "needle": {
+      "blocked": [
+        [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        [
+          3.18,
+          1.1,
+          -3.02
+        ]
+      ],
+      "root": {
+        "b": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "a": [
+          3,
+          0,
+          -3
+        ]
+      },
+      "station": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "route": [
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ],
+        [
+          3.18,
+          1.04,
+          -3.02
+        ]
+      ],
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "seat": {
+        "b": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "a": [
+          3,
+          1,
+          -3
+        ]
+      },
+      "continuation": [
+        [
+          3.18,
+          1.1,
+          -3.02
+        ],
+        [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        [
+          3.18,
+          1.47,
+          -3.02
+        ]
+      ],
+      "ordered_sites": [
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ],
+        [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        [
+          3.18,
+          1.47,
+          -3.02
+        ]
+      ],
+      "pan": [
+        [
+          2.65,
+          1.04,
+          -3.35
+        ],
+        [
+          3.35,
+          1.1,
+          -2.65
+        ]
+      ],
+      "shaft": [
+        [
+          2.3,
+          1.2,
+          -1.4
+        ],
+        [
+          2.3,
+          1.55,
+          -1.4
+        ]
+      ],
+      "tie": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3.18,
+          0,
+          -3.02
+        ],
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ]
+      ]
+    },
+    "civic": {
+      "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+      "face": [
+        [
+          2,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          3.4,
+          -1
+        ],
+        [
+          2,
+          3.4,
+          -1
+        ]
+      ],
+      "point": {
+        "b": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "a": [
+          3,
+          2.4,
+          -1
+        ]
+      }
+    },
+    "historical": {
+      "source": "CardThreshold.source/0 · historical HERE frame",
+      "corners": [
+        [
+          1.0,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5.0,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5.0,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1.0,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      ]
+    },
+    "hold": "UP UPON Needle needs signed support and contact. The right-of-Seat finite face, HALF HERE/HALF OVER ACROSS and opened-phase UP OVER remain unregistered.",
+    "projection_degrees": 135,
+    "regarding_degrees": 180,
+    "swap_residual": 45
+  },
+  "seat": {
+    "point": {
+      "b": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "a": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "eye": {
+      "b": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "a": [
+        3.0,
+        1.63,
+        -3.0
+      ]
+    },
+    "structural_table": {
+      "b": [
+        9.0,
+        3.0199999999999996,
+        -2.6
+      ],
+      "a": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "finished_table": {
+      "b": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "a": [
+        6,
+        3.02,
+        -2
+      ]
+    },
+    "axle": {
+      "b": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "a": [
+        3,
+        0,
+        -3
+      ]
+    },
+    "reference_camera": {
+      "b": [
+        9.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "a": [
+        6,
+        6,
+        -2
+      ]
+    }
+  },
+  "framing": [
+    {
+      "label": "Grounding Flooring FROM HERE",
+      "b": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "center": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "corners": [
+          [
+            3.0,
+            6.02,
+            0.3999999999999999
+          ],
+          [
+            9.0,
+            6.02,
+            0.3999999999999999
+          ],
+          [
+            9.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            3.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ]
+        ]
+      },
+      "a": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "center": [
+          3,
+          0,
+          -2
+        ],
+        "corners": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            6.0,
+            0.0,
+            1.0
+          ],
+          [
+            6.0,
+            0.0,
+            -5.0
+          ],
+          [
+            0.0,
+            0.0,
+            -5.0
+          ]
+        ]
+      },
+      "key": "floor",
+      "source": "six-frame"
+    },
+    {
+      "label": "Acquired Ceiling FROM HERE",
+      "b": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center": [
+          6.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "corners": [
+          [
+            3.0,
+            0.019999999999999574,
+            -5.6
+          ],
+          [
+            9.0,
+            0.019999999999999574,
+            -5.6
+          ],
+          [
+            9.0,
+            6.02,
+            -5.6
+          ],
+          [
+            3.0,
+            6.02,
+            -5.6
+          ]
+        ]
+      },
+      "a": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "center": [
+          3,
+          6,
+          -2
+        ],
+        "corners": [
+          [
+            0.0,
+            6.0,
+            -5.0
+          ],
+          [
+            6.0,
+            6.0,
+            -5.0
+          ],
+          [
+            6.0,
+            6.0,
+            1.0
+          ],
+          [
+            0.0,
+            6.0,
+            1.0
+          ]
+        ]
+      },
+      "key": "acquiredCeiling",
+      "source": "six-frame"
+    },
+    {
+      "label": "Approaching Flooring FROM HERE",
+      "b": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "center": [
+          6.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "corners": [
+          [
+            3.0,
+            6.02,
+            -5.6
+          ],
+          [
+            9.0,
+            6.02,
+            -5.6
+          ],
+          [
+            9.0,
+            0.019999999999999574,
+            -5.6
+          ],
+          [
+            3.0,
+            0.019999999999999574,
+            -5.6
+          ]
+        ]
+      },
+      "a": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "center": [
+          3,
+          6,
+          -2
+        ],
+        "corners": [
+          [
+            0.0,
+            6.0,
+            1.0
+          ],
+          [
+            6.0,
+            6.0,
+            1.0
+          ],
+          [
+            6.0,
+            6.0,
+            -5.0
+          ],
+          [
+            0.0,
+            6.0,
+            -5.0
+          ]
+        ]
+      },
+      "key": "approachingFloor",
+      "source": "six-frame"
+    },
+    {
+      "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+      "b": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center": [
+          6.0,
+          3.0199999999999996,
+          -11.6
+        ],
+        "corners": [
+          [
+            3.0,
+            0.019999999999999574,
+            -11.6
+          ],
+          [
+            9.0,
+            0.019999999999999574,
+            -11.6
+          ],
+          [
+            9.0,
+            6.02,
+            -11.6
+          ],
+          [
+            3.0,
+            6.02,
+            -11.6
+          ]
+        ]
+      },
+      "a": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "center": [
+          3,
+          12,
+          -2
+        ],
+        "corners": [
+          [
+            0.0,
+            12.0,
+            -5.0
+          ],
+          [
+            6.0,
+            12.0,
+            -5.0
+          ],
+          [
+            6.0,
+            12.0,
+            1.0
+          ],
+          [
+            0.0,
+            12.0,
+            1.0
+          ]
+        ]
+      },
+      "key": "nextApproachingCeiling",
+      "source": "six-frame"
+    }
+  ],
+  "affordmentings": [
+    {
+      "id": "pending",
+      "label": "PENDING UN-BUTTONING",
+      "limit": "Stage the local read before electing an opening.",
+      "source": "SeventhStaging · pending Station 24"
+    },
+    {
+      "id": "horn",
+      "label": "RE-SOUNDING Horn",
+      "limit": "Opened finite path, directed Horn and same assenting Tuple Ship monitor remain held.",
+      "source": "HornTunneling.release/1 · signed 180°"
+    },
+    {
+      "id": "observation",
+      "label": "Observationing CLASP",
+      "limit": "Read the Harbor. Signed Holding, scoped receiver and active ordinary CLASP are required for the act.",
+      "source": "AtRestHarbor.read/1 · Harbor Bellows"
+    },
+    {
+      "id": "bell",
+      "label": "Bells, SESSIONING and Lanterning",
+      "limit": "Read the separate occasion. Audible or mounted work needs its own consent, consumer and current source.",
+      "source": "AtRestSounding · ordinary Selectioning; Workshop.Lanterning"
+    },
+    {
+      "id": "foot",
+      "label": "Foot-RESTING",
+      "limit": "The Footing has a separate addressed support comparison. Loaded contact and release remain held.",
+      "source": "AtRestFootings.read/1 · prepared Footings 12 and 24"
+    },
+    {
+      "id": "step",
+      "label": "RE-STEP",
+      "limit": "Requires same Door, exact predecessor, supported receiver, explicit authority and a qualified receipt.",
+      "source": "TerminalBearinging.between/3 · receipt lineage"
+    },
+    {
+      "id": "airplane",
+      "label": "Little RE-ZIPPERING Airplane",
+      "limit": "YT TOWARD XT FROM HERE and the XT Motor carry separate PINNING. UN-CLASPING FOR Seating leaves the material position held. Departure and post-RE-STEP steering-column locality require the signed mount and receipt.",
+      "source": "TwoArrows.receipt/4 · tail/reZippering; TenthMaterial.SeventeenthTurn"
+    },
+    {
+      "id": "reseat",
+      "label": "RE-SEATING",
+      "limit": "A qualified re-entry and occupied same-Holding source are required.",
+      "source": "OrdinaryFraming.admit/2 · same occupied Door"
+    }
+  ],
+  "alongside": {
+    "source": "snail-radial-arc-v1",
+    "interval": [
+      5.4335215762107945,
+      6.791901970263494
+    ],
+    "stations": [
+      {
+        "index": 96,
+        "signed": {
+          "b": [
+            3.85,
+            5.02,
+            1.9500000000000002
+          ],
+          "a": [
+            0.85,
+            -1.55,
+            -2.0818995585505003e-16
+          ]
+        },
+        "address": 5.4335215762107945,
+        "point": [
+          0.85,
+          -1.55,
+          -2.0818995585505003e-16
+        ],
+        "tangent": [
+          2.407455373800229e-16,
+          -0.1840427034242819,
+          0.9829182485416993
+        ],
+        "binormal": [
+          4.507746153099449e-17,
+          0.9829182485416993,
+          0.1840427034242819
+        ],
+        "radial": [
+          1.0,
+          0,
+          -2.4492935982947064e-16
+        ],
+        "local_camera": {
+          "origin": {
+            "b": [
+              3.8499999999999996,
+              3.812688121694489,
+              1.062645488825115
+            ],
+            "a": [
+              0.8499999999999996,
+              -0.6626454888251149,
+              -1.207311878305511
+            ]
+          },
+          "direction": {
+            "b": [
+              4.440892098500626e-16,
+              0.9479078509667982,
+              0.3185446688857092
+            ],
+            "a": [
+              2.3217046311462717e-16,
+              -0.3185446688857094,
+              0.9479078509667982
+            ]
+          }
+        },
+        "wheel_contacts": [
+          {
+            "id": "rear-left",
+            "center": {
+              "b": [
+                3.600459242325722,
+                4.825825936405067,
+                2.106094254954998
+              ],
+              "a": [
+                0.6004592423257218,
+                -1.7060942549549978,
+                -0.19417406359493233
+              ]
+            },
+            "point": {
+              "b": [
+                3.5958274937317145,
+                4.8080140282591355,
+                2.2043860798091677
+              ],
+              "a": [
+                0.5958274937317146,
+                -1.8043860798091678,
+                -0.21198597174086364
+              ]
+            },
+            "source_frame": 5.213521576210795
+          },
+          {
+            "id": "rear-right",
+            "center": {
+              "b": [
+                4.026297346113093,
+                4.715092430352129,
+                2.106094254954998
+              ],
+              "a": [
+                1.026297346113093,
+                -1.7060942549549978,
+                -0.30490756964786986
+              ]
+            },
+            "point": {
+              "b": [
+                4.021665597519085,
+                4.697280522206198,
+                2.2043860798091677
+              ],
+              "a": [
+                1.0216655975190858,
+                -1.8043860798091678,
+                -0.32271947779380117
+              ]
+            },
+            "source_frame": 5.213521576210795
+          },
+          {
+            "id": "front-left",
+            "center": {
+              "b": [
+                3.6189862367017507,
+                5.1429264310112055,
+                2.187073044461682
+              ],
+              "a": [
+                0.6189862367017508,
+                -1.7870730444616818,
+                0.1229264310112062
+              ]
+            },
+            "point": {
+              "b": [
+                3.623617985295758,
+                5.125114522865275,
+                2.2853648693158517
+              ],
+              "a": [
+                0.623617985295758,
+                -1.8853648693158518,
+                0.1051145228652749
+              ]
+            },
+            "source_frame": 5.653521576210794
+          },
+          {
+            "id": "front-right",
+            "center": {
+              "b": [
+                4.044824340489122,
+                5.253659937064143,
+                2.187073044461682
+              ],
+              "a": [
+                1.0448243404891222,
+                -1.7870730444616818,
+                0.2336599370641432
+              ]
+            },
+            "point": {
+              "b": [
+                4.0494560890831295,
+                5.235848028918212,
+                2.2853648693158517
+              ],
+              "a": [
+                1.0494560890831295,
+                -1.8853648693158518,
+                0.2158480289182119
+              ]
+            },
+            "source_frame": 5.653521576210794
+          }
+        ]
+      },
+      {
+        "index": 108,
+        "signed": {
+          "b": [
+            3.6010407640085655,
+            5.621040764008565,
+            2.075
+          ],
+          "a": [
+            0.6010407640085655,
+            -1.675,
+            0.6010407640085652
+          ]
+        },
+        "address": 6.1127117732371445,
+        "point": [
+          0.6010407640085655,
+          -1.675,
+          0.6010407640085652
+        ],
+        "tangent": [
+          -0.6950281588958398,
+          -0.18404270342428194,
+          0.6950281588958401
+        ],
+        "binormal": [
+          -0.13013784361921435,
+          0.9829182485416995,
+          0.13013784361921443
+        ],
+        "radial": [
+          0.7071067811865477,
+          0,
+          0.7071067811865474
+        ],
+        "local_camera": {
+          "origin": {
+            "b": [
+              4.4547391801654594,
+              4.76734234785167,
+              1.1876454888251144
+            ],
+            "a": [
+              1.4547391801654599,
+              -0.7876454888251148,
+              -0.2526576521483297
+            ]
+          },
+          "direction": {
+            "b": [
+              -0.6702720693585902,
+              0.6702720693585906,
+              0.31854466888570965
+            ],
+            "a": [
+              -0.6702720693585902,
+              -0.3185446688857095,
+              0.6702720693585905
+            ]
+          }
+        },
+        "wheel_contacts": [
+          {
+            "id": "rear-left",
+            "center": {
+              "b": [
+                3.561890599173178,
+                5.30728700497613,
+                2.231094254954998
+              ],
+              "a": [
+                0.5618905991731783,
+                -1.831094254954998,
+                0.28728700497613074
+              ]
+            },
+            "point": {
+              "b": [
+                3.5712103793694645,
+                5.291416943100696,
+                2.3293860798091677
+              ],
+              "a": [
+                0.5712103793694645,
+                -1.929386079809168,
+                0.2714169431006971
+              ]
+            },
+            "source_frame": 5.892711773237145
+          },
+          {
+            "id": "rear-right",
+            "center": {
+              "b": [
+                3.941304023083443,
+                5.5300996028172085,
+                2.231094254954998
+              ],
+              "a": [
+                0.9413040230834427,
+                -1.831094254954998,
+                0.5100996028172088
+              ]
+            },
+            "point": {
+              "b": [
+                3.950623803279729,
+                5.514229540941775,
+                2.3293860798091677
+              ],
+              "a": [
+                0.950623803279729,
+                -1.929386079809168,
+                0.49422954094177507
+              ]
+            },
+            "source_frame": 5.892711773237145
+          },
+          {
+            "id": "front-left",
+            "center": {
+              "b": [
+                3.350767252477865,
+                5.544611478388033,
+                2.312073044461682
+              ],
+              "a": [
+                0.3507672524778652,
+                -1.9120730444616818,
+                0.5246114783880337
+              ]
+            },
+            "point": {
+              "b": [
+                3.366637314353299,
+                5.535291698191747,
+                2.4103648693158517
+              ],
+              "a": [
+                0.3666373143532989,
+                -2.010364869315852,
+                0.5152916981917475
+              ]
+            },
+            "source_frame": 6.332711773237144
+          },
+          {
+            "id": "front-right",
+            "center": {
+              "b": [
+                3.573579850318943,
+                5.924024902298298,
+                2.312073044461682
+              ],
+              "a": [
+                0.5735798503189431,
+                -1.9120730444616818,
+                0.9040249022982982
+              ]
+            },
+            "point": {
+              "b": [
+                3.589449912194377,
+                5.914705122102012,
+                2.4103648693158517
+              ],
+              "a": [
+                0.5894499121943768,
+                -2.010364869315852,
+                0.894705122102012
+              ]
+            },
+            "source_frame": 6.332711773237144
+          }
+        ]
+      },
+      {
+        "index": 120,
+        "signed": {
+          "b": [
+            3.0000000000000004,
+            5.869999999999999,
+            2.2
+          ],
+          "a": [
+            2.602374448188126e-16,
+            -1.8,
+            0.85
+          ]
+        },
+        "address": 6.791901970263494,
+        "point": [
+          2.602374448188126e-16,
+          -1.8,
+          0.85
+        ],
+        "tangent": [
+          -0.9829182485416993,
+          -0.1840427034242819,
+          3.0093192172502866e-16
+        ],
+        "binormal": [
+          -0.1840427034242819,
+          0.9829182485416993,
+          5.634682691374311e-17
+        ],
+        "radial": [
+          3.061616997868383e-16,
+          0,
+          1.0
+        ],
+        "local_camera": {
+          "origin": {
+            "b": [
+              4.207311878305511,
+              5.869999999999999,
+              1.312645488825115
+            ],
+            "a": [
+              1.207311878305511,
+              -0.9126454888251149,
+              0.8499999999999996
+            ]
+          },
+          "direction": {
+            "b": [
+              -0.9479078509667982,
+              0.0,
+              0.3185446688857092
+            ],
+            "a": [
+              -0.9479078509667982,
+              -0.3185446688857094,
+              2.9021307889328394e-16
+            ]
+          }
+        },
+        "wheel_contacts": [
+          {
+            "id": "rear-left",
+            "center": {
+              "b": [
+                3.194174063594932,
+                5.620459242325722,
+                2.356094254954998
+              ],
+              "a": [
+                0.19417406359493178,
+                -1.9560942549549978,
+                0.6004592423257219
+              ]
+            },
+            "point": {
+              "b": [
+                3.211985971740863,
+                5.6158274937317145,
+                2.4543860798091677
+              ],
+              "a": [
+                0.2119859717408631,
+                -2.0543860798091678,
+                0.5958274937317147
+              ]
+            },
+            "source_frame": 6.571901970263494
+          },
+          {
+            "id": "rear-right",
+            "center": {
+              "b": [
+                3.304907569647869,
+                6.046297346113093,
+                2.356094254954998
+              ],
+              "a": [
+                0.30490756964786897,
+                -1.9560942549549978,
+                1.0262973461130933
+              ]
+            },
+            "point": {
+              "b": [
+                3.3227194777938003,
+                6.041665597519086,
+                2.4543860798091677
+              ],
+              "a": [
+                0.3227194777938003,
+                -2.0543860798091678,
+                1.021665597519086
+              ]
+            },
+            "source_frame": 6.571901970263494
+          },
+          {
+            "id": "front-left",
+            "center": {
+              "b": [
+                2.8770735689887936,
+                5.638986236701751,
+                2.437073044461682
+              ],
+              "a": [
+                -0.12292643101120618,
+                -2.037073044461682,
+                0.6189862367017508
+              ]
+            },
+            "point": {
+              "b": [
+                2.894885477134725,
+                5.643617985295758,
+                2.5353648693158517
+              ],
+              "a": [
+                -0.10511452286527487,
+                -2.135364869315852,
+                0.623617985295758
+              ]
+            },
+            "source_frame": 7.0119019702634935
+          },
+          {
+            "id": "front-right",
+            "center": {
+              "b": [
+                2.766340062935857,
+                6.064824340489122,
+                2.437073044461682
+              ],
+              "a": [
+                -0.23365993706414312,
+                -2.037073044461682,
+                1.0448243404891222
+              ]
+            },
+            "point": {
+              "b": [
+                2.7841519710817884,
+                6.069456089083129,
+                2.5353648693158517
+              ],
+              "a": [
+                -0.2158480289182118,
+                -2.135364869315852,
+                1.0494560890831295
+              ]
+            },
+            "source_frame": 7.0119019702634935
+          }
+        ]
+      }
+    ],
+    "camera": {
+      "up": 0.65,
+      "source": "docs/cob-alongside.md · historical shoulder pose",
+      "behind": 1.35,
+      "depression": 0.14,
+      "installed_transform": null
+    },
+    "contacts": {
+      "source": "docs/cob-alongside.md · historical four-wheel contact",
+      "sides": [
+        -0.22,
+        0.22
+      ],
+      "axles": [
+        -0.22,
+        0.22
+      ],
+      "radial_drop": 0.3
+    },
+    "remaining": "The local finite arc is addressed. The installed Tube, traveling Camera transform, coiling Meld and common closure axis are held.",
+    "purchases": 6,
+    "letter_rail": [
+      {
+        "id": "inscription-letter-18",
+        "interval": [
+          0.68,
+          0.72
+        ],
+        "letter": "N",
+        "source": "civic-registration.json#/registration/inscription/letters"
+      },
+      {
+        "id": "inscription-letter-19",
+        "interval": [
+          0.72,
+          0.76
+        ],
+        "letter": "M",
+        "source": "civic-registration.json#/registration/inscription/letters"
+      }
+    ],
+    "sample_count": 145
+  },
+  "enrichment": "inspection/earline-final-integrationing · c401fdc1188144b6d7ebf23d5fa452431ea009a7",
+  "traction": {
+    "application": "Positive scale on each signed input delta",
+    "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+    "coefficients": {
+      "acceleration": 0.12,
+      "damping": 0.08,
+      "deceleration": 0.14,
+      "resistance": 0.03,
+      "sensitivity": 0.94
+    }
+  },
+  "wheel": {
+    "limit": 1,
+    "source": "ResponsiveApproach.control/2 · regard-toward-xt/yt",
+    "degrees": 24
+  }
+}

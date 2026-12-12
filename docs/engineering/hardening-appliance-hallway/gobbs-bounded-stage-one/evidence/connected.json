@@ -1,0 +1,144 @@
+{
+  "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+  "entry": "http://127.0.0.1:4399/machine/at-rest",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "matchedSource": true,
+      "enteringSides": [
+        "A",
+        "B"
+      ],
+      "exactReturn": true,
+      "cancelledDraft": false,
+      "draftReturn": true,
+      "protectedWrites": [],
+      "exposedRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "unregistered_chart",
+        "wrong_receiver",
+        "wrong_source",
+        "missing_election_or_assent",
+        "duplicate_roll"
+      ],
+      "stations": [
+        0,
+        1,
+        2
+      ],
+      "phase": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained. ",
+      "cutFace": {
+        "point": [
+          6.841321368725577,
+          8,
+          -0.6548214619177593
+        ],
+        "uv": [
+          0.8451785380822407,
+          0.34132136872557695
+        ],
+        "origin": [
+          -6.000000000000014,
+          12.5,
+          13.999999999999996
+        ],
+        "direction": [
+          0.6421356423241962,
+          -0.22502438086289056,
+          -0.7328204724720542
+        ],
+        "extent": 19.99783304699721,
+        "id": "EIGHT/6/7/5/face/Y/1",
+        "reciprocal": [
+          9.841321368725577,
+          4.36517853808224,
+          -7.6
+        ]
+      },
+      "lateReplyDiscarded": true,
+      "heldReconnectExact": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "matchedSource": true,
+      "enteringSides": [
+        "A",
+        "B"
+      ],
+      "exactReturn": true,
+      "cancelledDraft": true,
+      "draftReturn": true,
+      "protectedWrites": [],
+      "exposedRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "unregistered_chart",
+        "wrong_receiver",
+        "wrong_source",
+        "missing_election_or_assent",
+        "duplicate_roll"
+      ],
+      "stations": [
+        0,
+        1,
+        2
+      ],
+      "phase": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained. ",
+      "cutFace": null,
+      "lateReplyDiscarded": false,
+      "heldReconnectExact": false
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "matchedSource": true,
+      "enteringSides": [
+        "A",
+        "B"
+      ],
+      "exactReturn": true,
+      "cancelledDraft": true,
+      "draftReturn": true,
+      "protectedWrites": [],
+      "exposedRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "unregistered_chart",
+        "wrong_receiver",
+        "wrong_source",
+        "missing_election_or_assent",
+        "duplicate_roll"
+      ],
+      "stations": [
+        0,
+        1,
+        2
+      ],
+      "phase": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained. ",
+      "cutFace": null,
+      "lateReplyDiscarded": false,
+      "heldReconnectExact": false
+    }
+  ]
+}
