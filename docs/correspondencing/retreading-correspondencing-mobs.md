@@ -2344,3 +2344,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Gobbs — Ribbon Twist and RE-SOUNDING Horn — December 12, 2026
 
 [Immediate wiring addendum](gobbs-ribbon-resounding-horn-wiring-addendum-2026-12-12.md): explicit signed Ribbon twist corresponding with Horn Placementing, ordinary control and scoped refusal. Human furnishing pending.
+
+
+## Bill Sixteenth — ROUNDABOUT and Architectural Inheritance — December 12, 2026
+
+[Human-authorized Commissioning](bill-sixteenth-roundabout-inheritance-recommissioning-2026-12-12.md): independent successor replay, constitutional Gate coverage, conjoint inherited offices, COB ONWARD and integrated furnishing. Human furnishing pending.
