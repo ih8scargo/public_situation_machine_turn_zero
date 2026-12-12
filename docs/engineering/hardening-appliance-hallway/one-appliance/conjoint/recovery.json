@@ -1,0 +1,410 @@
+{
+    "here_wedging_comparison": {
+        "bounds_A": [
+            [
+                -0.6428571428571441,
+                4.928571428571431,
+                -4.285714285714286
+            ],
+            [
+                6.6428571428571415,
+                11.357142857142858,
+                3.0
+            ]
+        ],
+        "count_in_exact_EIGHT": 30,
+        "count_in_exact_SIX": 0,
+        "max_A_B_A_residual": 1.3322676295501878e-15,
+        "prior_acquisition": "not_attested",
+        "sampled_carrier_bounds_A": [
+            [
+                -0.8142857142857158,
+                4.886446360776786,
+                -4.457142857142857
+            ],
+            [
+                6.814285714285713,
+                11.3992679249375,
+                3.1714285714285717
+            ]
+        ],
+        "sampled_quad_faces_including_repeated_sections": 144,
+        "scale": 4.285714285714286,
+        "section_count": 25,
+        "sequential_sample_segments": 144,
+        "sixth_purchase": {
+            "source": [
+                2.602374448188126e-16,
+                -1.8,
+                0.85
+            ],
+            "status": "candidate_anchor_not_mechanical_seam",
+            "t": 0.8333333333333334,
+            "target": [
+                3,
+                6,
+                3
+            ]
+        },
+        "triangle": [
+            [
+                3,
+                0,
+                -4
+            ],
+            [
+                3,
+                1,
+                -4
+            ],
+            [
+                3,
+                1,
+                -3
+            ]
+        ]
+    },
+    "historical_layering_zero": {
+        "bounds_A": [
+            [
+                1.5,
+                -1.4999999999999998,
+                -4.5
+            ],
+            [
+                4.5,
+                0.0,
+                -1.5
+            ]
+        ],
+        "count_in_exact_EIGHT": 1,
+        "count_in_exact_SIX": 1,
+        "from": [
+            4.5,
+            0.0,
+            -3.0
+        ],
+        "max_A_B_A_residual": 5.438959822042073e-16,
+        "sample96": [
+            4.5,
+            -1.0,
+            -3.0000000000000004
+        ],
+        "sequential_sample_segments": 144,
+        "toward": [
+            1.5,
+            -1.4999999999999998,
+            -2.9999999999999996
+        ]
+    },
+    "local_arc": {
+        "frames": [
+            {
+                "native": {
+                    "address": 0.0,
+                    "binormal": [
+                        -0.0,
+                        0.9829182485416993,
+                        0.1840427034242819
+                    ],
+                    "point": [
+                        0.85,
+                        -0.55,
+                        0.0
+                    ],
+                    "radial": [
+                        1.0,
+                        0,
+                        0.0
+                    ],
+                    "tangent": [
+                        -0.0,
+                        -0.1840427034242819,
+                        0.9829182485416993
+                    ]
+                },
+                "t": 0
+            },
+            {
+                "native": {
+                    "address": 5.4335215762107945,
+                    "binormal": [
+                        4.507746153099449e-17,
+                        0.9829182485416993,
+                        0.1840427034242819
+                    ],
+                    "point": [
+                        0.85,
+                        -1.55,
+                        -2.0818995585505003e-16
+                    ],
+                    "radial": [
+                        1.0,
+                        0,
+                        -2.4492935982947064e-16
+                    ],
+                    "tangent": [
+                        2.407455373800229e-16,
+                        -0.1840427034242819,
+                        0.9829182485416993
+                    ]
+                },
+                "t": 0.6666666666666666
+            },
+            {
+                "native": {
+                    "address": 6.791901970263494,
+                    "binormal": [
+                        -0.1840427034242819,
+                        0.9829182485416993,
+                        5.634682691374311e-17
+                    ],
+                    "point": [
+                        2.602374448188126e-16,
+                        -1.8,
+                        0.85
+                    ],
+                    "radial": [
+                        3.061616997868383e-16,
+                        0,
+                        1.0
+                    ],
+                    "tangent": [
+                        -0.9829182485416993,
+                        -0.1840427034242819,
+                        3.0093192172502866e-16
+                    ]
+                },
+                "t": 0.8333333333333334
+            },
+            {
+                "native": {
+                    "address": 8.150282364316192,
+                    "binormal": [
+                        -6.761619229649173e-17,
+                        0.9829182485416993,
+                        -0.1840427034242819
+                    ],
+                    "point": [
+                        -0.85,
+                        -2.05,
+                        3.1228493378257504e-16
+                    ],
+                    "radial": [
+                        -1.0,
+                        0,
+                        3.6739403974420594e-16
+                    ],
+                    "tangent": [
+                        -3.611183060700344e-16,
+                        -0.1840427034242819,
+                        -0.9829182485416993
+                    ]
+                },
+                "t": 1
+            }
+        ],
+        "length": 8.150282364316192,
+        "reference_sample_count": 145,
+        "six_purchase_addresses": [
+            0.0,
+            1.3583803940526986,
+            2.7167607881053972,
+            4.075141182158096,
+            5.4335215762107945,
+            6.791901970263494
+        ],
+        "source": "snail-radial-arc-v1"
+    },
+    "mounted_join": null,
+    "quadrangling": {
+        "basis_A": {
+            "axes": [
+                [
+                    1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    1
+                ]
+            ],
+            "origin": [
+                4.5,
+                4,
+                -2.5
+            ]
+        },
+        "bounds_A": [
+            [
+                2.5,
+                2,
+                -4.5
+            ],
+            [
+                6.5,
+                6,
+                -0.5
+            ]
+        ],
+        "canonical_id": "quadrangling",
+        "high_face_signed_pairings": [
+            {
+                "from_other_side": "EIGHT/2/6/2/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/2/2",
+                "toward": "EIGHT/2/5/2/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/2/6/3/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/2/3",
+                "toward": "EIGHT/2/5/3/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/2/6/4/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/2/4",
+                "toward": "EIGHT/2/5/4/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/2/6/5/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/2/5",
+                "toward": "EIGHT/2/5/5/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/3/6/2/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/3/2",
+                "toward": "EIGHT/3/5/2/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/3/6/3/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/3/3",
+                "toward": "EIGHT/3/5/3/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/3/6/4/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/3/4",
+                "toward": "EIGHT/3/5/4/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/3/6/5/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/3/5",
+                "toward": "EIGHT/3/5/5/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/4/6/2/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/4/2",
+                "toward": "EIGHT/4/5/2/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/4/6/3/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/4/3",
+                "toward": "EIGHT/4/5/3/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/4/6/4/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/4/4",
+                "toward": "EIGHT/4/5/4/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/4/6/5/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/4/5",
+                "toward": "EIGHT/4/5/5/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/5/6/2/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/5/2",
+                "toward": "EIGHT/5/5/2/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/5/6/3/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/5/3",
+                "toward": "EIGHT/5/5/3/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/5/6/4/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/5/4",
+                "toward": "EIGHT/5/5/4/face/Y/1"
+            },
+            {
+                "from_other_side": "EIGHT/5/6/5/face/Y/-1",
+                "interface": "EIGHT/face/Y/6/5/5",
+                "toward": "EIGHT/5/5/5/face/Y/1"
+            }
+        ],
+        "native_cells": 64
+    },
+    "signed_quarter": {
+        "cage_mouth": {
+            "inside": false,
+            "parameter": -4.504820191508556,
+            "point": [
+                3.0,
+                1.9335870650649132,
+                -1.1296935767129967
+            ],
+            "signed": 0.06197714797496235,
+            "uv": [
+                -1.5048977400511394,
+                9.086094539149308
+            ]
+        },
+        "crossing": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+                3.0,
+                2.4,
+                -1.0
+            ],
+            "signed": 0.02356000236175837,
+            "uv": [
+                0.5,
+                0.5
+            ]
+        },
+        "source_segment_A": [
+            [
+                3,
+                2.315271903766348,
+                -1.0235600023617584
+            ],
+            [
+                3,
+                2.4,
+                -1
+            ]
+        ]
+    },
+    "world": {
+        "eight": [
+            [
+                0.5,
+                0,
+                -6.5
+            ],
+            [
+                8.5,
+                8,
+                1.5
+            ]
+        ],
+        "six": [
+            [
+                1.5,
+                0,
+                -5.5
+            ],
+            [
+                7.5,
+                6,
+                0.5
+            ]
+        ]
+    }
+}
