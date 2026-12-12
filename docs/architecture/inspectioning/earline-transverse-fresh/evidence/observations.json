@@ -1,0 +1,38 @@
+{
+  "timezone": "America/Los_Angeles",
+  "working_branch": "codex/gobbs-transverse-glass",
+  "remote_pointer_during_capture": "da6570d56cb097b21a966d394aa6e28294a53944",
+  "baseline": "3539f577e3732a7156b758e42cd6965e115ea525",
+  "observations": [
+    {
+      "time": "2026-12-11T19:46:08-08:00",
+      "working_head": "696aeef13f7b7f9b058ce7373c57e04c3e4a152b",
+      "served_status_and_rendered": "696aeef13f7b7f9b058ce7373c57e04c3e4a152b",
+      "staged_or_untracked": 0,
+      "dirty": {
+        "assets/js/appliance-shell.js": "0ea68a9929f02b10f43b59cb12a7b23017fdb468c8ef608bd10f10cb91fe298d",
+        "test/browser/appliance_transverse_performance.mjs": "1524d2dbd3a3929f50a5bbf9c2f07c4b803c84352f6b5a2798956da5c83e5ee3"
+      },
+      "scope": "Source hashes agreed before/after the local capture. Initial browser run stopped at subsequent build mismatch."
+    },
+    {
+      "time": "2026-12-11T19:47:49-08:00",
+      "working_head": "b9b1003321c2bba956938fb81bc49599ae0322ce",
+      "served_status_and_rendered": "b9b1003321c2bba956938fb81bc49599ae0322ce",
+      "working_tree": "clean",
+      "app_js_sha256": "d7ea73eda72c0a6c44dd8298275e79a6b7735450003205ea0a1073748935076a",
+      "app_css_sha256": "8ee35825dc7b9ae37c20e4e63661df23b118675afa3430ccbac2a11487ecb989",
+      "scope": "Guarded circuit and matched sequential Letter replays. Build and app.js hash held through 19:48:17."
+    },
+    {
+      "time": "2026-12-11T19:49:59-08:00",
+      "working_head": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "served_status_and_rendered": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "working_tree": "clean at 19:49:47",
+      "app_js_sha256": "d7ea73eda72c0a6c44dd8298275e79a6b7735450003205ea0a1073748935076a",
+      "app_css_sha256": "1f35ce2ededd36824504f79e58ac3345a5f65e96df9ffd9eb23afb96eaf5d000",
+      "shell_js_source_sha256": "490072923d4e54f9037fcda7fd99cdc84a6260fcd8fabf3762487d3bb226c3fb",
+      "scope": "Guarded direct Seat and cancellation probe and full transverse replay. Candidate differed from b9 by grip CSS specificity and a Stage ONE test expectation."
+    }
+  ]
+}

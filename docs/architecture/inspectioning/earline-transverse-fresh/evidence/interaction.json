@@ -1,0 +1,156 @@
+{
+  "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+  "entry": "http://127.0.0.1:4398/machine/at-rest",
+  "samples": [
+    {
+      "size": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "nativeSeat": true,
+      "seatSearchRadius": 0,
+      "sign": {
+        "gap": 15.1875,
+        "aspect": 1.1240045726686172,
+        "exteriorScroll": 0,
+        "active": "shell-circuit-title",
+        "viewportScroll": 0,
+        "wedgeHits": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-wedge-right"
+          ]
+        ]
+      },
+      "returnedFocus": "shell-theatre",
+      "exactReturn": true,
+      "lateReplyIgnored": true,
+      "events": [
+        {
+          "id": "seat",
+          "office": "seat",
+          "chart": "A"
+        },
+        {
+          "id": "seat",
+          "office": "seat",
+          "chart": "A"
+        }
+      ],
+      "refused": []
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "touch": true,
+      "nativeSeat": true,
+      "seatSearchRadius": 0,
+      "sign": {
+        "gap": 216.5625,
+        "aspect": 0.8339689982154729,
+        "exteriorScroll": 292,
+        "active": "shell-circuit-title",
+        "viewportScroll": 0,
+        "wedgeHits": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-wedge-right"
+          ]
+        ]
+      },
+      "returnedFocus": "shell-theatre",
+      "exactReturn": true,
+      "lateReplyIgnored": true,
+      "events": [
+        {
+          "id": "seat",
+          "office": "seat",
+          "chart": "A"
+        },
+        {
+          "id": "seat",
+          "office": "seat",
+          "chart": "A"
+        }
+      ],
+      "refused": []
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "touch": true,
+      "nativeSeat": true,
+      "seatSearchRadius": 0,
+      "sign": {
+        "gap": 15.1875,
+        "aspect": 1.8269005251618824,
+        "exteriorScroll": 411,
+        "active": "shell-circuit-title",
+        "viewportScroll": 0,
+        "wedgeHits": [
+          [
+            "shell-wedge-up",
+            "shell-wedge-up"
+          ],
+          [
+            "shell-wedge-down",
+            "shell-wedge-down"
+          ],
+          [
+            "shell-wedge-left",
+            "shell-wedge-left"
+          ],
+          [
+            "shell-wedge-right",
+            "shell-wedge-right"
+          ]
+        ]
+      },
+      "returnedFocus": "shell-theatre",
+      "exactReturn": true,
+      "lateReplyIgnored": true,
+      "events": [
+        {
+          "id": "seat",
+          "office": "seat",
+          "chart": "A"
+        },
+        {
+          "id": "seat",
+          "office": "seat",
+          "chart": "A"
+        }
+      ],
+      "refused": []
+    }
+  ]
+}
