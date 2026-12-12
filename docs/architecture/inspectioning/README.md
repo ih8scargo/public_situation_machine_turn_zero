@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · ROUNDABOUT inheritance, first Return](../../engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/checkpoint.md)
+
 [Gobbs · Integrated Projectioning and ROUNDABOUT Regarding](../../engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md) records the exact quarter-winding Regard, independent Rail registration and the binding integrated Projectioning refusal.
 
 [Gobbs · Reciprocal ON-ON and Tunneling](../../engineering/hardening-appliance-hallway/gobbs-tunneling-pivoting/README.md) records the signed off-center successor, retained issuing Head, reciprocal Bar, finite contrary controls and exact 4402 Return.
