@@ -3,8 +3,9 @@ import {writeFile} from "node:fs/promises"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const profiles = [
-  {label: "ZERO", url: process.env.PSM_ZERO_URL || "http://127.0.0.1:4396/machine/at-rest",
-    build: "e3d22bf97811f74f8a0b211cb84d28022f126050"},
+  {label: process.env.PSM_COMPARISON_BUILD ? "BASELINE" : "ZERO",
+    url: process.env.PSM_ZERO_URL || "http://127.0.0.1:4396/machine/at-rest",
+    build: process.env.PSM_COMPARISON_BUILD || "e3d22bf97811f74f8a0b211cb84d28022f126050"},
   {label: "ONE", url: process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4397/machine/at-rest",
     build: process.env.THIRTIETH_EXPECT_BUILD}
 ]

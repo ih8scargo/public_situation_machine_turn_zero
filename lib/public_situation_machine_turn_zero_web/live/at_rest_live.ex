@@ -19,7 +19,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestTableGauge,
     CardMotor,
     PrimitiveRegistration,
-    TheatreStanding
+    TheatreStanding,
+    TransverseCircuit
   }
 
   alias PublicSituationMachineTurnZero.Grounding
@@ -72,6 +73,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         primitive_registration:
           if(shell_packet,
             do: Jason.encode!(PrimitiveRegistration.index(build, scene.geometry_revision))
+          ),
+        circuit_registration:
+          if(shell_packet,
+            do: Jason.encode!(TransverseCircuit.registration(build, shell_packet))
           ),
         regard_scope: if(launch[:constitutional_shell], do: regard_scope(owner)),
         scene_read_us: elapsed,
@@ -133,6 +138,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-primitive-read", _params, socket),
+    do: {:reply, %{refusal: :unappointed_profile}, socket}
+
+  def handle_event(
+        "at-rest-circuit-read",
+        params,
+        %{assigns: %{shell_packet: shell, build: build}} = socket
+      )
+      when is_map(shell) and is_map(params) do
+    case TransverseCircuit.read(params, %{build: build, shell: shell}) do
+      {:ok, reading} -> {:reply, %{reading: reading}, socket}
+      {:error, reason} -> {:reply, %{refusal: reason}, socket}
+    end
+  end
+
+  def handle_event("at-rest-circuit-read", _params, socket),
     do: {:reply, %{refusal: :unappointed_profile}, socket}
 
   def handle_event("at-rest-context", params, socket) when is_map(params) do

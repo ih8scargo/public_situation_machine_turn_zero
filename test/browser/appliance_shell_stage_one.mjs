@@ -173,6 +173,8 @@ try {
     await click("shake-off")
 
     const grip = by("presentation-grip"), center = by("presentation-center")
+    await grip.scrollIntoViewIfNeeded()
+    assert.equal(await grip.evaluate(node => getComputedStyle(node).touchAction), "none")
     const point = await grip.boundingBox()
     const start = {x: Math.round(point.x + point.width / 2), y: Math.round(point.y + point.height / 2)}
     const move = async (mode = "release") => {

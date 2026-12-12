@@ -29,6 +29,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.InscriptionResolution do
     Enum.map(source, &curved_cage(&1, count))
   end
 
+  @doc "Resolve one native cage through the same producer as the ordered whole inscription."
+  def curved_cage(id) when is_binary(id) do
+    source = letters()
+
+    with %{} = letter <- Enum.find(source, &(&1["id"] == id)) do
+      curved_cage(letter, length(source))
+    end
+  end
+
   def leading_cage do
     source = letters()
     curved_cage(hd(source), length(source))

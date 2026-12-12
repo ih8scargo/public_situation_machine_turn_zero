@@ -6,6 +6,7 @@ import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest
 import {ShellNavigation, eyeFrom, focusFrom, initialView, railPoint} from "./appliance-shell-navigation"
 import {reviewLocality, shellSourceReadings} from "./appliance-shell-sources"
 import {PresentationPurchase, shiftPresentation} from "./appliance-presentation"
+import {TransverseSign, transverseCircuitLines} from "./appliance-transverse-circuit"
 
 const v = point => new THREE.Vector3(...point)
 const clamp = THREE.MathUtils.clamp
@@ -311,6 +312,7 @@ function buildTheatre(packet, canvas, recess) {
     if (part.isMesh && !part.material.transparent && part !== globe && !part.isLine2) opaqueStock.push(part)
   })
   const readSource = shellSourceReadings(theatre, packet.wedging_needle)
+  const circuitLines = transverseCircuitLines(theatre)
   const a = new THREE.Matrix4()
   const b = new THREE.Matrix4().makeBasis(...packet.chart.basis.map(v))
   b.setPosition(v(packet.chart.table).sub(v(packet.chart.native).applyMatrix4(b)))
@@ -387,10 +389,10 @@ function buildTheatre(packet, canvas, recess) {
     rail.material.linewidth = state.purchase ? 3.6 : 2.7
     rail.material.resolution.set(width, height)
     sign.visible = Boolean(state.purchase)
-    const elected = state.advance?.target || card.origin
+    const elected = state.circuit?.reading.anchor || state.advance?.target || card.origin
     marker.position.copy(v(elected))
     const offering = v(packet.perch.origin).addScaledVector(v(packet.perch.readable.normal), .5)
-    tether.visible = state.note || Boolean(state.advance)
+    tether.visible = state.note || Boolean(state.advance || state.circuit)
     const tetherPoints = tether.geometry.attributes.position
     for (const [index, point] of [v(elected), v(packet.perch.origin), offering].entries()) {
       tetherPoints.setXYZ(index, point.x, point.y, point.z)
@@ -429,6 +431,7 @@ function buildTheatre(packet, canvas, recess) {
     cage.mesh.material[1].opacity = state.card === "0" ? .35 : .24
     cage.grid.material.opacity = state.card === "0" ? .23 : .14
     readSource(state.sourceReview, camera, width, height)
+    circuitLines(state.circuit)
     renderer.render(scene, camera)
     const projected = points.map(projectLocal)
     const protectedBounds = [0, 1].map(axis => [
@@ -623,6 +626,7 @@ export const ShellAperture = {
   mounted() {
     this.packet = JSON.parse(this.el.dataset.source)
     this.optics = JSON.parse(this.el.dataset.opticalRegistration)
+    this.circuit = JSON.parse(this.el.dataset.circuitRegistration)
     this.steps = []
     const [low, high] = this.packet.theatre.bounds
     this.span = v(low).distanceTo(v(high))
@@ -694,6 +698,16 @@ export const ShellAperture = {
       () => this.queueUpdate(), () => Boolean(this.theatre) && !this.navigation?.gesture,
       this.abort.signal, () => this.flushUpdate())
     const control = (id, change) => action(this.el.querySelector(`#shell-${id}`), change)
+    this.transverseSign = new TransverseSign(this.el, this.circuit, action, {
+      seat: () => this.selectSeat(),
+      next: () => this.nextCircuitLeg(),
+      inverse: () => this.changeCircuit(circuit => ({inverse: !circuit.inverse})),
+      fold: () => this.changeCircuit(circuit => ({folded: !circuit.folded})),
+      turn: direction => this.turnGlass(direction),
+      glass: id => this.readCircuit("glass", id),
+      framing: () => this.readCircuit("framing", "what-for"),
+      lock: (id, station) => this.readCircuitLock(id, station)
+    })
     control("around-eight", () => this.wholeDiorama())
     control("reciprocal", () => this.changeView(() => this.reciprocate()))
     control("approach", () => this.approach(false))
@@ -796,6 +810,7 @@ export const ShellAperture = {
   },
 
   beginRegard() {
+    if (this.circuitEntry) return
     this.entry ||= {
       snapshot: this.snapshot(), history: this.state.history,
       standing: this.el.closest("main").dataset.standing
@@ -920,7 +935,9 @@ export const ShellAperture = {
   },
 
   shakeOff() {
-    if (!this.mayChange() || !this.entry) return
+    if (!this.mayChange()) return
+    if (this.circuitEntry) return this.returnCircuit()
+    if (!this.entry) return
     const entry = this.entry
     if (entry.standing !== this.el.closest("main").dataset.standing) {
       return this.refuse("Recover the exact entering Groundward Standing before SHAKING OFF.")
@@ -929,6 +946,109 @@ export const ShellAperture = {
     this.steps = []
     this.state.history = entry.history
     this.restore(entry.snapshot)
+  },
+
+  selectSeat() {
+    const {id, source} = this.circuit.seat
+    this.readCircuit("seat", id, {source})
+  },
+
+  nextCircuitLeg() {
+    const next = this.circuit.legs[(this.state.circuit?.leg ?? -1) + 1]
+    if (next) this.readCircuit("leg", next.id)
+  },
+
+  readCircuitLock(id, station) {
+    const {endpoint, station: current} = this.state.circuit
+    this.readCircuit("lock", id ?? endpoint ?? "from", {station: station ?? current ?? 0})
+  },
+
+  readCircuit(office, id, fields = {}) {
+    if (!this.mayChange() || (office !== "seat" && !this.state.circuit)) return
+    const chart = this.state.side
+    const {revision, geometry_revision} = this.circuit
+    if (this.el.closest("main").dataset.build !== revision || this.packet.revision !== geometry_revision) {
+      return this.refuse("Recover the current build and geometry before Selectioning.")
+    }
+    const query = {...fields, office, id, chart, revision, geometry_revision}
+    const key = JSON.stringify(query)
+    if (this.circuitRequest?.key === key) return
+    const previous = this.snapshot()
+    const pending = {
+      key, history: this.state.history, view: this.state.view, side: chart,
+      standing: this.el.closest("main").dataset.standing
+    }
+    this.circuitRequest = pending
+    this.pushEvent("at-rest-circuit-read", query, ({reading, refusal}) => {
+      if (this.circuitRequest !== pending) return
+      this.circuitRequest = null
+      if (!this.mayChange() || this.state.history !== pending.history ||
+          this.state.view !== pending.view || this.state.side !== pending.side ||
+          this.el.closest("main").dataset.standing !== pending.standing ||
+          previous.presentationOffset.some((value, index) => value !== this.presentation.offset[index])) return
+      if (!reading || reading.id !== id || reading.office !== office || reading.chart !== chart ||
+          reading.revision !== revision || reading.geometry_revision !== geometry_revision) {
+        return this.refuse(`The transverse read refused · ${refusal?.replaceAll("_", " ") || "source changed"}.`)
+      }
+      if (office === "seat" && reading.source !== this.circuit.seat.source) {
+        return this.refuse("The native Seat source has changed.")
+      }
+      this.openCircuitReading(reading, previous, pending.standing)
+    })
+  },
+
+  openCircuitReading(reading, previous, standing) {
+    const newCircuit = !this.circuitEntry
+    this.circuitEntry ||= {
+      snapshot: previous, history: this.state.history, steps: [...this.steps], standing,
+      continuingStep: this.steps.at(-1)?.after === this.state.view
+    }
+    const prior = this.state.circuit || {leg: -1, endpoint: null, station: null}
+    const circuit = {...prior, reading, turn: 0, inverse: false, folded: false}
+    if (reading.office === "seat") {
+      const from = eyeFrom(this.state.view)
+      const target = reading.anchor
+      Object.assign(circuit, {leg: -1, selection: reading.id})
+      this.state.advance = {kind: "transverse-seat", id: reading.id, label: reading.title, source: reading.source,
+        revision: reading.revision, frame: this.frame(), side: this.state.side, from, target,
+        direction: "ADVANCING-MENTING", nativeDirection: v(target).sub(v(from)).normalize().toArray()}
+      this.state.opticalLeg = null
+    }
+    if (reading.office === "leg") circuit.leg = reading.order - 1
+    if (reading.office === "lock") Object.assign(circuit, {endpoint: reading.id, station: reading.station})
+    this.state.circuit = circuit
+    this.commit(previous)
+    // Show the source Sign in the exterior flow without moving the Diorama.
+    const heading = this.transverseSign.title
+    heading.scrollIntoView({block: "nearest", inline: "nearest"})
+    if (newCircuit) heading.focus({preventScroll: true})
+  },
+
+  changeCircuit(change) {
+    if (!this.state.circuit) return
+    this.changeView(() => {
+      const circuit = this.state.circuit
+      this.state.circuit = {...circuit, ...change(circuit)}
+    })
+  },
+
+  turnGlass(direction) {
+    if (this.state.circuit?.reading.office !== "glass") return
+    this.changeCircuit(circuit => ({turn: (circuit.turn + direction + 4) % 4}))
+  },
+
+  returnCircuit() {
+    const entry = this.circuitEntry
+    if (entry.standing !== this.el.closest("main").dataset.standing) {
+      return this.refuse("Recover the entering Groundward Standing before SHAKING OFF.")
+    }
+    this.circuitEntry = null
+    this.steps = entry.steps
+    this.state.history = entry.history
+    this.restore(entry.snapshot)
+    if (entry.continuingStep) {
+      this.steps[this.steps.length - 1] = {...this.steps.at(-1), after: this.state.view}
+    }
   },
 
   queueUpdate() {
@@ -1024,6 +1144,7 @@ export const ShellAperture = {
   },
 
   restore(previous) {
+    this.circuitRequest = null
     const {focus, exteriorScroll = 0, presentationOffset = [0, 0], ...state} = previous
     this.presentation.fit(presentationOffset)
     this.state = {...state, history: this.state.history}
@@ -1192,6 +1313,7 @@ export const ShellAperture = {
     const hit = this.theatre.pick(event)
     const cards = {"seat": "1", "table": "3", "six": "6"}
     if (hit?.thing === "ninth-perch") this.toggleNote()
+    else if (hit?.thing === this.circuit.seat.id) this.selectSeat()
     else if (cards[hit?.thing]) this.regard(cards[hit.thing])
     else if (hit?.cell) this.inspect(hit.cell, hit.face)
   },
@@ -1218,6 +1340,10 @@ export const ShellAperture = {
   },
 
   return() {
+    this.circuitRequest = null
+    if (this.circuitEntry && this.state.history.at(-1) === this.circuitEntry.snapshot) {
+      return this.returnCircuit()
+    }
     const previous = this.state.history.pop()
     if (previous === this.steps.at(-1)?.prior) this.steps.pop()
     if (this.state.history.length <= this.entry?.history.length) this.entry = null
@@ -1239,7 +1365,7 @@ export const ShellAperture = {
     const card = this.packet.cards[state.card]
     const standing = JSON.parse(this.el.closest("main").dataset.standing)
     const authorized = ["recognized", "session_holding"].includes(standing.identity)
-    if (authorized && !this.navigation?.gesture && !this.presentation.active && !this.entry) {
+    if (authorized && !this.navigation?.gesture && !this.presentation.active && !this.entry && !this.circuitEntry) {
       try { localStorage.setItem(this.key, JSON.stringify(state)) } catch { /* Require only an available browser store. */ }
     }
     this.el.dataset.card = state.card
@@ -1256,7 +1382,7 @@ export const ShellAperture = {
     this.el.querySelector("[data-note]").textContent = readings[state.card]
     this.el.querySelector("[data-sign]").textContent = state.side === "A" ? "Regard B" : "Regard A"
     this.el.querySelector("#shell-reciprocal").textContent = state.side === "A" ? "Regard B" : "Regard A"
-    this.el.querySelector("#shell-shake-off").hidden = !this.entry
+    this.el.querySelector("#shell-shake-off").hidden = !(this.entry || this.circuitEntry)
     this.el.querySelector("#shell-table-center").hidden = state.card !== "3"
     const frame = this.frame()
     const advance = state.advance
@@ -1277,7 +1403,8 @@ export const ShellAperture = {
     const through = this.el.querySelector("[data-through]")
     through.hidden = !next[state.card]
     if (!through.hidden) through.textContent = `TOWARD ${this.packet.cards[next[state.card]].number}`
-    this.note.hidden = !state.note
+    this.note.hidden = !state.note || Boolean(state.circuit)
+    this.transverseSign.show(state.circuit, state.side)
     this.cob.setAttribute("aria-pressed", String(Boolean(state.purchase)))
     this.updateSourceReading()
     const cell = this.packet.cells.find(cell => cell.id === state.cell)
@@ -1306,10 +1433,10 @@ export const ShellAperture = {
     this.connectWedge()
     const signTie = this.el.querySelector("#shell-sign-tie")
     const [width, height] = this.stageSize
-    const [sx, sy, sz] = this.theatre.projectLocal(advance?.target || witness.offering)
+    const [sx, sy, sz] = this.theatre.projectLocal(state.circuit?.reading.anchor || advance?.target || witness.offering)
     const x = clamp(sx, 0, width), y = clamp(sy, 0, height)
     const [dx, dy] = this.signBelow ? [0, height - y] : [width - x, 0]
-    signTie.hidden = !(state.note || state.stickering || advance) || !Number.isFinite(sz) || Math.abs(sz) >= 1
+    signTie.hidden = !(state.note || state.stickering || advance || state.circuit) || !Number.isFinite(sz) || Math.abs(sz) >= 1
     if (!signTie.hidden) {
       signTie.style.width = `${Math.hypot(dx, dy)}px`
       signTie.style.transform = `translate(${x}px, ${y}px) rotate(${Math.atan2(dy, dx)}rad)`
@@ -1324,6 +1451,13 @@ export const ShellAperture = {
       stageOne: {frame, whole: state.whole, advance, leg: state.opticalLeg || null,
         protectedBounds: witness.protectedBounds},
       presentation: {offset, camera: witness.camera, cobPixel: this.theatre.projectLocal(witness.local)},
+      ...(state.circuit && {circuit: {
+        office: state.circuit.reading.office, id: state.circuit.reading.id, leg: state.circuit.leg,
+        revision: state.circuit.reading.revision, geometry_revision: state.circuit.reading.geometry_revision,
+        side: state.side, turn: state.circuit.turn, inverse: state.circuit.inverse, folded: state.circuit.folded,
+        selection: state.circuit.selection, signed: state.circuit.reading.signed?.[state.side] || null,
+        anchor: state.circuit.reading.anchor
+      }}),
       flooring: witness.flooring, illumination: witness.illumination,
       clipping: {...witness.clipping, stockStop: state.blocked || null}, railRefusal: state.railRefusal,
       sourceReview: state.sourceReview ? {
@@ -1334,7 +1468,16 @@ export const ShellAperture = {
     })
   },
 
+  disconnected() {
+    this.circuitRequest = null
+  },
+
+  reconnected() {
+    this.show()
+  },
+
   destroyed() {
+    this.circuitRequest = null
     if (this.updateFrame) cancelAnimationFrame(this.updateFrame)
     this.observer.disconnect()
     this.abort.abort()

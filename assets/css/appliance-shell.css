@@ -293,7 +293,7 @@
 #shell-exterior button { touch-action: manipulation; }
 .shell-localities #shell-cob { border-color: #bc965f; }
 .shell-route-actions button[aria-pressed=true] { color: #ffdc96; border-color: #d3ad70; }
-#shell-presentation-grip { touch-action: none; cursor: grab; }
+#shell-presentation-actions #shell-presentation-grip { touch-action: none; cursor: grab; }
 #shell-presentation-grip:active { cursor: grabbing; }
 #shell-optical-status, #shell-sticking-read {
   font: 500 .79rem/1.4 system-ui, sans-serif;
@@ -334,4 +334,37 @@
 @media (any-pointer: coarse) {
   #shell-frame { --wedge-depth: 44px; }
   .shell-route-actions button, #shell-presentation-actions button { min-height: 44px; }
+}
+
+#shell-traversaling-seat {
+  border-color: #c29b62;
+}
+#shell-circuit-sign {
+  scroll-margin-block: .6rem;
+}
+#shell-circuit-sign [hidden] {
+  display: none;
+}
+#shell-circuit-reading {
+  padding-block-start: .5rem;
+}
+#shell-circuit-operands {
+  margin-block: .7rem;
+  display: grid;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+  gap: .32rem .65rem;
+  font: 500 .79rem/1.4 system-ui, sans-serif;
+}
+#shell-circuit-operands dt {
+  font-weight: 700;
+}
+#shell-circuit-operands dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+#shell-circuit-locks {
+  margin-block-start: .58rem;
+}
+#shell-circuit-locks legend {
+  font-size: .88rem;
 }

@@ -59,6 +59,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.PrimitiveRegistration do
   def read(%{"revision" => revision}, %{build: build}) when revision != build,
     do: {:error, :stale_revision}
 
+  def read(
+        %{"revision" => revision, "geometry_revision" => supplied},
+        %{build: revision, geometry_revision: geometry}
+      )
+      when supplied != geometry,
+      do: {:error, :stale_geometry_revision}
+
   def read(%{"revision" => revision, "chart" => chart}, %{build: revision})
       when chart not in ["A", "B"],
       do: {:error, :unregistered_chart}
@@ -140,7 +147,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PrimitiveRegistration do
   end
 
   defp resolve("inscription-letter-" <> _ = id, nil, _c) do
-    case Enum.find(InscriptionResolution.curved_cages(), &(&1["id"] == id)) do
+    case InscriptionResolution.curved_cage(id) do
       nil ->
         {:error, :unregistered_letter}
 

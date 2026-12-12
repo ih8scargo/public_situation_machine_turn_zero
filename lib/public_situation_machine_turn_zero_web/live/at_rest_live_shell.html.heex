@@ -16,6 +16,7 @@
       data-source={@shell}
       data-primitive-registration={@primitive_registration}
       data-optical-registration={@optical_registration}
+      data-circuit-registration={@circuit_registration}
     >
       <header class="shell-name">
         <div>
@@ -134,6 +135,14 @@
           </button>
         </div>
         <div class="shell-route-actions" aria-label="Source-bound Regarding">
+          <button
+            id="shell-traversaling-seat"
+            type="button"
+            aria-controls="shell-circuit-sign"
+            aria-expanded="false"
+          >
+            Traversaling Seat THREE
+          </button>
           <button id="shell-advance-thing" type="button">ADVANCE from elected Thing</button>
           <button id="shell-table-center" type="button" hidden>ADVANCE to Table CENTER</button>
           <button id="shell-source-approach" type="button">APPROACH elected source</button>
@@ -189,6 +198,48 @@
           <output data-census aria-live="polite"></output>
           <p class="shell-custody" data-underside-read hidden></p>
           <p class="shell-custody" data-custody-read></p>
+        </section>
+        <section
+          id="shell-circuit-sign"
+          class="shell-ninth"
+          aria-labelledby="shell-circuit-title"
+          hidden
+        >
+          <p class="shell-inscription">NINTH · FROM THE SOURCE</p>
+          <h2 id="shell-circuit-title" tabindex="-1" aria-live="polite"></h2>
+          <p id="shell-circuit-locality"></p>
+          <div class="shell-note-actions">
+            <button id="shell-circuit-next" type="button">Regard the transverse circuit</button>
+            <button id="shell-circuit-inverse" type="button" hidden>Read the inverse</button>
+            <button id="shell-circuit-fold" type="button" aria-controls="shell-circuit-reading">Fold</button>
+          </div>
+          <div id="shell-circuit-reading">
+            <p id="shell-circuit-scope"></p>
+            <dl id="shell-circuit-operands"></dl>
+            <div id="shell-glass-turning" class="shell-note-actions" hidden>
+              <button id="shell-glass-turn" type="button">Turn Glass</button>
+              <button id="shell-glass-turn-back" type="button">Turn Glass back</button>
+            </div>
+            <div class="shell-note-actions">
+              <button id="shell-glass-from-here" type="button">
+                Looking Throughing-Throughing Glass FROM HERE
+              </button>
+              <button id="shell-glass-over-across" type="button">
+                Looking Throughing-Throughing Glass Wall FROM HERE
+              </button>
+              <button id="shell-circuit-framing" type="button">WHAT FOR UPON WHAT FOR</button>
+            </div>
+            <fieldset id="shell-circuit-locks">
+              <legend>WAISTBAND · LOCKINGS</legend>
+              <div class="shell-note-actions">
+                <button id="shell-lock-from" type="button" aria-pressed="false">Hold FROM</button>
+                <button id="shell-lock-toward" type="button" aria-pressed="false">Hold TOWARD</button>
+                <button id="shell-bar-minus" type="button" aria-pressed="false">Bar −5</button>
+                <button id="shell-bar-center" type="button" aria-pressed="false">Bar 0</button>
+                <button id="shell-bar-plus" type="button" aria-pressed="false">Bar +5</button>
+              </div>
+            </fieldset>
+          </div>
         </section>
         <p id="shell-regarding-help">
           Drag the Diorama to pivot. Drag a WEDGING to reposition. Scroll or pinch to approach. Esc or two-finger tap to Return.
