@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="t d">
+<title id="t">Traversaling Seat and MIXING REGION, signed section and plan</title>
+<desc id="d">Two orthogonal views of the signed data. U3 clears the selected stock while the vertical probe meets the Pan. The Post, sacral datum, trial hip patches and held Tail retain their own coordinates.</desc>
+<rect width="1120" height="680" fill="#fbfaf7"/>
+<text x="36" y="47" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="28">Traversaling Seat and MIXING REGION</text>
+<text x="36" y="75" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="14">World A source geometry projected into two planes. Heights, depths and contact phases retain their measured offices.</text>
+<text x="36" y="117" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="19">Sagittal projection (+Z right, +Y up)</text>
+<text x="624" y="117" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="19">Seat plan (+X right, +Z down)</text>
+<text x="36" y="142" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="12">Separate X sections.</text>
+<text x="624" y="142" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="12">Patches at Pan top. Square markers indicate the tested rear-lower corners.</text>
+<path d="M 574 102 V 536 M 36 548 H 1084" stroke="#bcc4c1" fill="none"/>
+<polyline points="92.800,481.800 323.200,481.800 323.200,292.000 92.800,292.000 92.800,481.800" fill="#e3ece7" stroke="#788c89" stroke-width="1.5"/>
+<polyline points="190.720,513.000 225.280,513.000 225.280,268.600 190.720,268.600 190.720,513.000" fill="#b6c8d5" stroke="#627887" stroke-width="1.5"/>
+<polyline points="110.080,227.000 305.920,227.000 305.920,180.200 110.080,180.200 110.080,227.000" fill="#ecdce8" stroke="#860f60" stroke-width="1.5"/>
+<polyline points="107.200,242.600 308.800,242.600 308.800,227.000 107.200,227.000 107.200,242.600" fill="#85979b" stroke="#324a51" stroke-width="1.5"/>
+<polyline points="208.000,513.000 208.000,159.400" fill="none" stroke="#385476" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="496.000,513.000 208.000,253.000" fill="none" stroke="#6a5037" stroke-width="1" stroke-dasharray="6 4"/>
+<polyline points="467.200,136.000 259.840,338.800" fill="none" stroke="#0b734f" stroke-width="3"/>
+<polyline points="259.840,136.000 259.840,338.800" fill="none" stroke="#af463e" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="202.240,273.800 202.240,130.800" fill="none" stroke="#af463e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="202.240" cy="242.600" r="4" fill="#af463e"/>
+<circle cx="157.600" cy="227.000" r="4" fill="#693880"/>
+<circle cx="208.000" cy="513.000" r="4" fill="#385476"/>
+<circle cx="225.940" cy="254.178" r="4" fill="#bc6b09"/>
+<circle cx="259.840" cy="338.800" r="4" fill="#0b734f"/>
+<text x="366" y="166" fill="#0b734f" font-family="DejaVu Sans,sans-serif" font-size="13">U3 fore-oblique</text>
+<text x="267" y="205" fill="#af463e" font-family="DejaVu Sans,sans-serif" font-size="13">Vertical control</text>
+<text x="65" y="195" fill="#860f60" font-family="DejaVu Sans,sans-serif" font-size="12">Cushion trial</text>
+<text x="65" y="225" fill="#693880" font-family="DejaVu Sans,sans-serif" font-size="12">Sacral depth .75</text>
+<text x="313" y="249" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="12">Pan</text>
+<text x="234" y="284" fill="#af463e" font-family="DejaVu Sans,sans-serif" font-size="12">Station 24</text>
+<text x="223" y="306" fill="#9c4d06" font-family="DejaVu Sans,sans-serif" font-size="12">Local edge candidate</text>
+<text x="101" y="429" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="13">MIXING survey</text>
+<text x="200" y="506" fill="#385476" font-family="DejaVu Sans,sans-serif" font-size="12">Post / Axle</text>
+<text x="485" y="524" fill="#6a5037" font-family="DejaVu Sans,sans-serif" font-size="12">World ZERO</text>
+<polyline points="731.250,201.500 986.750,201.500 986.750,460.500 731.250,460.500 731.250,201.500" fill="#eef3f1" stroke="#324a51" stroke-width="1.5"/>
+<polyline points="734.900,205.200 983.100,205.200 983.100,456.800 734.900,456.800 734.900,205.200" fill="none" stroke="#905777" stroke-width="1.5"/>
+<polyline points="900.975,275.500 944.775,275.500 944.775,319.900 900.975,319.900 900.975,275.500" fill="#f6e2ba" stroke="#975319" stroke-width="2"/>
+<polyline points="922.875,297.700 986.750,201.500" fill="none" stroke="#975319" stroke-width="1.2" stroke-dasharray="6 4"/>
+<circle cx="922.875" cy="297.700" r="4" fill="#975319"/>
+<rect x="982.75" y="197.50" width="8" height="8" fill="#975319"/>
+<polyline points="773.225,275.500 817.025,275.500 817.025,319.900 773.225,319.900 773.225,275.500" fill="#d4ebf5" stroke="#28668b" stroke-width="2"/>
+<polyline points="795.125,297.700 731.250,201.500" fill="none" stroke="#28668b" stroke-width="1.2" stroke-dasharray="6 4"/>
+<circle cx="795.125" cy="297.700" r="4" fill="#28668b"/>
+<rect x="727.25" y="197.50" width="8" height="8" fill="#28668b"/>
+<circle cx="859.000" cy="266.250" r="4" fill="#693880"/>
+<circle cx="859.000" cy="331.000" r="4" fill="#385476"/>
+<text x="664" y="196" fill="#28668b" font-family="DejaVu Sans,sans-serif" font-size="12">YT rear corner</text>
+<text x="993" y="196" fill="#975319" font-family="DejaVu Sans,sans-serif" font-size="12">XT rear corner</text>
+<text x="889" y="263" fill="#693880" font-family="DejaVu Sans,sans-serif" font-size="12">Sacral</text>
+<text x="871" y="343" fill="#385476" font-family="DejaVu Sans,sans-serif" font-size="12">Seat ONE</text>
+<text x="635" y="482" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="13">Each contact patch .12 × .12, area .0144.</text>
+<text x="635" y="504" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="13">The anatomical center is .08 above its trial patch.</text>
+<text x="635" y="526" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="13">The footprint map locates the corners; loaded corner contact is held.</text>
+<text x="36" y="582" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="17">Signed joins retained for inspection</text>
+<text x="36" y="610" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="13">Axle edge contact at t=1  ·  Tail separation 1.593165094  ·  Cushion/Pan fore-oblique clear in its tested scope</text>
+<text x="36" y="633" fill="#25353c" font-family="DejaVu Sans,sans-serif" font-size="13">Floor→Door local −90° about +Z, lower jamb +.64 UP  ·  Cage center→embodied comparison inverse available</text>
+<text x="36" y="656" fill="#52676c" font-family="DejaVu Sans,sans-serif" font-size="12">Numbers and source custody in stitch.json, native.json and the Workshop inheritance register.</text>
+</svg>
