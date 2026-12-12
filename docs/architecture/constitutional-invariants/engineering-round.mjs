@@ -2,7 +2,6 @@ import assert from "node:assert/strict"
 import {execFileSync} from "node:child_process"
 import {createHash} from "node:crypto"
 import {mkdtempSync, readFileSync, rmSync} from "node:fs"
-import {tmpdir} from "node:os"
 import {join} from "node:path"
 import {pathToFileURL} from "node:url"
 
@@ -266,16 +265,12 @@ function localReadback(entryPath) {
   }
 }
 
-function historicGate(mode) {
-  const scratch = mkdtempSync(join(tmpdir(), "psm-invariants-archive-"))
-  try {
-    shell("git", ["clone", "--quiet", "--shared", "--no-checkout", root, scratch])
-    shell("git", ["switch", "--quiet", "--detach", archivedGate], {cwd: scratch})
-    shell(process.execPath, [directory + "/constructioning-gate.mjs", mode, inheritedCheckpoint],
-      {cwd: scratch, stdio: "inherit"})
-  } finally {
-    rmSync(scratch, {recursive: true, force: true})
-  }
+function historicGate(mode, workspace, env) {
+  const scratch = join(workspace, "thirteenth")
+  shell("git", ["clone", "--quiet", "--shared", "--no-checkout", root, scratch])
+  shell("git", ["switch", "--quiet", "--detach", archivedGate], {cwd: scratch})
+  shell(process.execPath, [directory + "/constructioning-gate.mjs", mode, inheritedCheckpoint],
+    {cwd: scratch, env, stdio: "inherit"})
 }
 
 export function activeGate([mode = "preflight", file, tip] = process.argv.slice(2)) {
@@ -300,9 +295,18 @@ export function activeGate([mode = "preflight", file, tip] = process.argv.slice(
     assert.equal(mode, "local", "Choose readback, preflight, local, receipt, postflight or range for the appointed round")
     localReadback(file ?? process.env.PSM_ENGINEERING_ROUND_ENTRY ?? currentEntryPath())
   }
-  historicGate(mode)
-  shell(process.execPath, [hallway], {cwd: root, stdio: "inherit"})
-  shell(process.execPath, [directory + "/eighteenth-conformity.mjs", mode], {cwd: root, stdio: "inherit"})
+  // Historical browser and numerical lanes create nested detached checkouts.
+  // Keep their scratch space on the repository filesystem rather than the host tmpfs.
+  const gitDirectory = git("rev-parse", "--absolute-git-dir").trim()
+  const workspace = mkdtempSync(join(gitDirectory, "invariants-verification-"))
+  const env = {...process.env, TMPDIR: workspace}
+  try {
+    historicGate(mode, workspace, env)
+    shell(process.execPath, [hallway], {cwd: root, env, stdio: "inherit"})
+    shell(process.execPath, [directory + "/eighteenth-conformity.mjs", mode], {cwd: root, env, stdio: "inherit"})
+  } finally {
+    rmSync(workspace, {recursive: true, force: true})
+  }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) activeGate()
