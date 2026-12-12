@@ -1,0 +1,90 @@
+{
+  "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+  "executable": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+  "reciprocalReturn": "11643b9aa1a506ec9bdd71df797140e2bce7ad56",
+  "rail": {
+    "sourceRevision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "samples": [
+      {
+        "id": "flick-to-approach-v2/024",
+        "pointA": [
+          4,
+          1.43,
+          -2.62
+        ],
+        "pointB": [
+          7,
+          2.3999999999999995,
+          -1.03
+        ],
+        "seatDeltaA": [
+          1,
+          0.42999999999999994,
+          0.3799999999999999
+        ],
+        "seatDeltaB": [
+          1,
+          0.3799999999999999,
+          -0.42999999999999994
+        ],
+        "developed": 1.0912596416619271
+      },
+      {
+        "id": "flick-to-approach-v2/096",
+        "pointA": [
+          7.4,
+          0.71,
+          -4.52
+        ],
+        "pointB": [
+          10.4,
+          0.5,
+          -0.31000000000000005
+        ],
+        "seatDeltaA": [
+          4.4,
+          -0.29000000000000004,
+          -1.5199999999999996
+        ],
+        "seatDeltaB": [
+          4.4,
+          -1.5199999999999996,
+          0.29000000000000004
+        ],
+        "developed": 9.145395589439637
+      }
+    ]
+  },
+  "reciprocal": {
+    "station": -3,
+    "chord": 1.6860901518009055,
+    "developed": 1.825054052722123,
+    "residual": 0.13896390092121758,
+    "allocated": 0.08337834055273054,
+    "remaining": 0.05558556036848704,
+    "resolved": 1.7694684923536361
+  },
+  "sourceInscription": {
+    "letters": "THEPUBLICSITUATIONMACHINE",
+    "boundary": 0.72
+  },
+  "contrary": [
+    "reflected Rail source",
+    "wrong reciprocal inverse",
+    "wrong SEVENTH remainder sign"
+  ],
+  "integratedQualification": {
+    "standing": "INCOMPLETE",
+    "required": [
+      "Exact ordered 26-to-25 extent correspondence on the current Bar",
+      "Finite occupied N18–M19 opening and clear forward Projectioning Line",
+      "Signed moving half-twist and bend for the approaching Tuple Ship",
+      "Consistent finite Cage-to-Gallery mapping and ordinary reversible consumer tied to the exact candidate"
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · ONE integrated Appliance FOR Gobbs](../../engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/README.md) files the exact successor, ordinary sensory witness and bounded next charge.
+
 [Bill Sixteenth · Integrated Appliance, first Inspectioning Return](../../engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/inspectioning.md)
 
 [Bill Green the Sixteenth · Tunneling and Attentioning](../../engineering/hardening-appliance-hallway/one-appliance/tunneling-attentioning/README.md) files the independent 4402 readback and recommendations for the next Recommissioning.

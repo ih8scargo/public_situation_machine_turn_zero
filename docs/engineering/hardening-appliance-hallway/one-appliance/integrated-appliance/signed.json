@@ -1,0 +1,396 @@
+{
+  "executable": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+  "nativeApplicationSource": "test/browser/appliance_tunneling_pivoting.mjs",
+  "isolatedSignedBrowser": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "chartSuccession": [
+        "A",
+        "B",
+        "B",
+        "A"
+      ],
+      "folds": [
+        9,
+        9,
+        18
+      ],
+      "inverseResidual": 6.661338147750939e-16,
+      "sameHeadTailFileAndHolding": true,
+      "first": "rooming:pretend/01/pocketing/01",
+      "successor": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "materialReceipt": null,
+      "turn": 0,
+      "exactReturn": true,
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ],
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "closedLight": {
+        "signed": 0.6968493900160698,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "inside": false,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "chartSuccession": [
+        "A",
+        "B",
+        "B",
+        "A"
+      ],
+      "folds": [
+        9,
+        9,
+        18
+      ],
+      "inverseResidual": 6.661338147750939e-16,
+      "sameHeadTailFileAndHolding": true,
+      "first": "rooming:pretend/01/pocketing/01",
+      "successor": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "materialReceipt": null,
+      "turn": 0,
+      "exactReturn": true,
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ],
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "closedLight": {
+        "signed": 0.6968493900160698,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "inside": false,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "chartSuccession": [
+        "A",
+        "B",
+        "B",
+        "A"
+      ],
+      "folds": [
+        9,
+        9,
+        18
+      ],
+      "inverseResidual": 6.661338147750939e-16,
+      "sameHeadTailFileAndHolding": true,
+      "first": "rooming:pretend/01/pocketing/01",
+      "successor": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "materialReceipt": null,
+      "turn": 0,
+      "exactReturn": true,
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ],
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "closedLight": {
+        "signed": 0.6968493900160698,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "inside": false,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      }
+    }
+  ],
+  "independentNativePhaseRead": {
+    "native": {
+      "source": "ClaspedSections.seat_pan/2 · Station 24",
+      "receiver": "rooming:pretend/01/pocketing/01",
+      "closed_eye": {
+        "a": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "hit": {
+            "signed": 0.5130441023431512,
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ],
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ]
+          },
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "b": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "hit": {
+            "signed": 0.5130441023431512,
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ],
+            "point": [
+              6.0,
+              2.731730769230769,
+              -1.23
+            ]
+          },
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      },
+      "closed_light": {
+        "a": {
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "hit": {
+            "signed": 0.6968493900160698,
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ],
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ]
+          },
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ]
+        },
+        "b": {
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "hit": {
+            "signed": 0.6968493900160698,
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ],
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ]
+          },
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ]
+        }
+      },
+      "aimed_light": {
+        "aperture": {
+          "inside": false,
+          "parameter": 0.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "signed": 1.0501433146141057,
+          "uv": [
+            0.5,
+            -0.3075
+          ]
+        },
+        "direction": [
+          0.4570977710858086,
+          -0.787464237895856,
+          -0.41347515246201244
+        ],
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "signed": -0.23352441948547564,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "aimed_eye": {
+        "aperture": {
+          "inside": false,
+          "parameter": 2.105580800526206,
+          "point": [
+            5.444444444444443,
+            1.63,
+            -1.0
+          ],
+          "signed": -0.9498566853858943,
+          "uv": [
+            1.1111111111111107,
+            0.1925
+          ]
+        },
+        "direction": [
+          0.7739572992033208,
+          0.0,
+          0.6332377902572627
+        ],
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "signed": -1.5,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "margin": -0.1499999999999999,
+      "mounted_actuation": null
+    },
+    "pending": {
+      "revision": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+      "phase": "pending",
+      "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "turn": 0,
+      "draft_digest": "test",
+      "opened": false
+    },
+    "opening": {
+      "limit": "The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor.",
+      "source": "ClaspedSections.seat_pan/2 · Station 24",
+      "revision": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+      "phase": "opening-refused",
+      "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "turn": 0,
+      "draft_digest": "test",
+      "opened": false,
+      "rolled": false
+    },
+    "horn": {
+      "limit": "The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor.",
+      "source": "ClaspedSections.seat_pan/2 · Station 24",
+      "revision": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+      "phase": "horn-refused",
+      "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "turn": 0,
+      "draft_digest": "test",
+      "opened": false,
+      "rolled": false
+    }
+  }
+}

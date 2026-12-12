@@ -1,0 +1,114 @@
+{
+  "build": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "results": [
+    {
+      "setting": {
+        "width": 1180,
+        "height": 920,
+        "touch": false,
+        "motion": "no-preference"
+      },
+      "before": {
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "webgl": true,
+        "canvasCount": 1,
+        "paperHooks": 0,
+        "couponTag": "IMG",
+        "reducedMotion": false,
+        "untrustedEnableRefused": true,
+        "quiet": true
+      },
+      "result": {
+        "state": "running",
+        "gain": 0.0375,
+        "voices": 1,
+        "meterDB": -31.874622127224875,
+        "cleanedAfterVoice": true,
+        "maxGain": 0.15,
+        "foreignQuiet": true,
+        "mutedGain": 0,
+        "mutedQuiet": true,
+        "replayedQuiet": true,
+        "freshScopedVoices": 1,
+        "destroyedQuiet": true
+      },
+      "readEvents": [
+        "at-rest-context"
+      ],
+      "blockedEvents": []
+    },
+    {
+      "setting": {
+        "width": 390,
+        "height": 844,
+        "touch": true,
+        "motion": "reduce"
+      },
+      "before": {
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "webgl": true,
+        "canvasCount": 1,
+        "paperHooks": 0,
+        "couponTag": "IMG",
+        "reducedMotion": true,
+        "untrustedEnableRefused": true,
+        "quiet": true
+      },
+      "result": {
+        "state": "running",
+        "gain": 0.0375,
+        "voices": 1,
+        "meterDB": -31.874622127224875,
+        "cleanedAfterVoice": true,
+        "maxGain": 0.15,
+        "foreignQuiet": true,
+        "mutedGain": 0,
+        "mutedQuiet": true,
+        "replayedQuiet": true,
+        "freshScopedVoices": 1,
+        "destroyedQuiet": true
+      },
+      "readEvents": [
+        "at-rest-context"
+      ],
+      "blockedEvents": []
+    },
+    {
+      "setting": {
+        "width": 844,
+        "height": 390,
+        "touch": true,
+        "motion": "no-preference"
+      },
+      "before": {
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "webgl": true,
+        "canvasCount": 1,
+        "paperHooks": 0,
+        "couponTag": "IMG",
+        "reducedMotion": false,
+        "untrustedEnableRefused": true,
+        "quiet": true
+      },
+      "result": {
+        "state": "running",
+        "gain": 0.0375,
+        "voices": 1,
+        "meterDB": -31.874622127224875,
+        "cleanedAfterVoice": true,
+        "maxGain": 0.15,
+        "foreignQuiet": true,
+        "mutedGain": 0,
+        "mutedQuiet": true,
+        "replayedQuiet": true,
+        "freshScopedVoices": 1,
+        "destroyedQuiet": true
+      },
+      "readEvents": [
+        "at-rest-context"
+      ],
+      "blockedEvents": []
+    }
+  ]
+}
