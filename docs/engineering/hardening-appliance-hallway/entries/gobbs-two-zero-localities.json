@@ -1,0 +1,648 @@
+{
+  "office": "ONE conjoint Two ZERO,ZERO Constitutional Constructioning",
+  "authority": {
+    "commit": "adf32c1a9a2eab9c489b74dba3dd057c801e4039",
+    "path": "docs/correspondencing/gobbs-two-zero-localities-conjoint-constructioning-issuance.md"
+  },
+  "antecedent": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Use the existing one native aperture, renderer and COB.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "assets/js/at-rest-orbit.js"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Continuous Regarding, separately admitted directed Advance and bounded Approach and Withdraw.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-03",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Retain direct Purchase and preserve same-point inverse through exterior NINTH drag.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-04",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "The native source ties the reciprocal WEDGING Sign, String and Stickering reading.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Recede and dismiss fuller Sign independently, retain focus and exact prior arrangement.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js",
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep the mounted NINTH primitive, both finite optical depths and its exterior Purchase.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-07",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Native lower WEDGING and exact Rail Back remain reachable while the Sign is open.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-08",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rail_continuity.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Preserve the same COB, native Rail, local release and reciprocal Regard.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-09",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Eligible directed optical HALF admits current finite stock and revision.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-10",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Reuse the finite signed Navigationing interval and distinguish the historical four-wheel contact register.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-11",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Expose the source-bound Horn, Bells and Lanterning offices with their operative and refused phases.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-12",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Carry independent local Regard and exact Return and keep SWIRL and the authorized material acts distinct.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-13",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Carry directed Gallery and the separately appointed read-only ROOMING and Road holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Carried authorized Needle, open Pocketing and the material guard remain native.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-15",
+      "producers": [
+        "scripts/psm-machine",
+        "scripts/standing-appliance.exs",
+        "scripts/thirtieth-at-rest.exs"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "One isolated candidate and prior accepted, ordinary, refused and ZERO profiles in exact custody.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-16",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/grounding/continuity.ex",
+        "lib/public_situation_machine_turn_zero/grounding/standing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex"
+      ],
+      "affordmenting": "No view transition writes Holding, Cabinet, source, Bearing, receipt, material or TURN.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-17",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Carry the one source-owned ordinary Groundward writer and the addressed NINTH read.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Preserve authored draft custody through reversible Regarding and the separately held save check.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-19",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Read the two signed WAISTBAND sections and existing OUT/UP held ACROSS scan.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-20",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding/standing.ex",
+        "lib/public_situation_machine_turn_zero/grounding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex"
+      ],
+      "affordmenting": "Exact local Return including off-CENTER Presentationing and focus.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/grounding/continuity.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Reversible PRETEND optical office stays distinct from acquired material.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-22",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Keep registered native World, EIGHT/SIX and native ZEROTH identities and VA/VB.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-23",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_cutaway.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Fit exactly the native whole bounds. Keep literal source face and bounded receiver distinct.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-24",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Carry the native ONE→Glass→TWO relay with signed receiver guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Keep the finite stock hit and physical Ribbon passage held during a reversible Glass view.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-27",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Four directed EIGHT-only comparisons with signed VA/VB, opposite incidence and exact return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-28",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Keep the actual lower Eye, both finite depths, upper contrary ray and independent Light.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-29",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Keep signed HERE Squares, native Nodding Rail and qualified controls.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-30",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Keep native Seat load and intact Pan refusal during read-only operation.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-31",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Keep the distinct Nozzle datum and supported local signed √2 comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-32",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Show the native Foot-RESTING and signed Footing limits through the existing Bar.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-33",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Keep the closed Pan, Mixing, directed Light, Cage and finite receiving refusals independently sourced.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-35",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/closing_framing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Expose the prepared four signed framing offices with the actual material acquisition guard.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-37",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_cutaway.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Preserve native Flooring and the independent CENTER and optical HERE offices.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-38",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Use existing signed axes and reversals without installing a physical join.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-40",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/components/seventh_reference_view.ex"
+      ],
+      "affordmenting": "Keep prospective terminal SEVENTH at its appointed material scope.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-41",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Separate pending, authorized optical election, finite aperture, receiver, Horn and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-42",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Distinguish visual Table, Table CENTER and directed native THREE Advance.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-43",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep existing Card/source identity while Affordmentings use the same aperture and focus.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-44",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Retain independent Clock, ON-ON and local HALF from the current optical HERE.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-45",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Exactly four EIGHT-only corner elections with current frame refusal in SIX or FOUR.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep current source, signed direction and native protective limits throughout each reciprocal view.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-48",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/grounding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Preserve independent Eye and private Standing and all earlier qualified paths.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-49",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Keep precise source IDs, morphology and protected release scopes.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-50",
+      "producers": [
+        "mix.exs",
+        ".github/workflows/constitutional-gate.yml"
+      ],
+      "consumers": [
+        "test/browser/appliance_shell_navigation.mjs",
+        "test/browser/appliance_shell_wedging_needle.mjs"
+      ],
+      "affordmenting": "Measure matched source-exact results, rendering and layout, and the inherited gate.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-51",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Expose Observationing CLASP with its native receiver and ordinary guard.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-52",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rail_continuity.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex"
+      ],
+      "consumers": [
+        "assets/js/workshop/seventh-bar.js",
+        "assets/js/appliance-shell.js"
+      ],
+      "affordmenting": "Keep the eleven existing signed Bar stations and Rail Back through the same readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_cutaway.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Reserve projected action geometry and the existing reachable navigation controls from fuller Sign occlusion.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex"
+      ],
+      "affordmenting": "Keep adverse literal face, behind-origin and material receiver controls explicit.",
+      "plan": "carry"
+    }
+  ]
+}
