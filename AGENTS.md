@@ -1,5 +1,9 @@
 This is a web application written using the Phoenix web framework.
 
+## Mandatory pre-round and post-round Constitutional Invariants
+
+Every Engineering agent, including Bill, Gobbs, Earline, Engineering Mobs and Correspondencing Mobs, must use the [current Constitutional Invariants Register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2db47b62f5553b818f6d328b7bfc3d0d20d50bd2/docs/architecture/constitutional-invariants/register.json) and the [Mandatory Constructioning Gate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2db47b62f5553b818f6d328b7bfc3d0d20d50bd2/docs/architecture/constitutional-invariants/gate.md#mandatory-invariants-readback-for-every-engineering-round). This includes read-only and documentation rounds. Before work, commit the exact baseline, Human authority, register identity, affected CIs, dependency closure and witness scope. After work, commit the matching Return with the exact candidate, each CI disposition, scope of the evidence and remaining holds. The Gate computes and checks both readbacks. Use the same receipt in any applicable Hallway entry and Return. Use an appointed Engineering checkout that inherits the Gate and adopt the exact Gate source before opening a round.
+
 ## Development standing
 
 `development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**

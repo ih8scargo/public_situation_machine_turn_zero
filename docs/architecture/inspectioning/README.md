@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Constitutional Invariants inheritance and Gate restoration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/codex/gobbs-invariants-gate/docs/architecture/constitutional-invariants/restoration-2026-12-12/README.md) files the adopted crosswalk, exact historical witnesses and mandatory pre-round and post-round Invariants readback for all Engineering agents.
+
 [Bill Green the Sixteenth · Two ZERO,ZERO localities · signed origin and Presentationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31acf814891195a163a94c23409afc10a4527ae7/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/origins.md) files the numerical source sections, full TWO offset and isolated before-and-after RE-STEP for independent review. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Two ZERO,ZERO localities · read-only Constitutional Invariants declaration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfbc8e8cb5982f7f1779621c66314bfd0e187724/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/declaration.md) pins exact ordinary 4401, the Human commissioning and the measured CI dependency closure before read-only Inspectioning. Gobbs remains HELD.
