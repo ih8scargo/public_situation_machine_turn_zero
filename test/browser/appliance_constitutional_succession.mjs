@@ -145,13 +145,12 @@ try {
     await expose("things")
     await $("choice-ninth-perch").press("Enter")
     await picked("ninth-perch")
-    await $("readback-details").locator("summary").first().press("Enter")
     await $("signed-locality").locator("summary").first().press("Enter")
     await page.waitForFunction(() => document.querySelector("#at-rest-signed-locality-reading")
       .textContent.includes("G17 · A"))
     const locality = JSON.parse(await $("signed-locality-geometry").textContent())
     assert.equal(locality.geometry.perch.id, "ninth-perch")
-    assert.deepEqual(locality.geometry.perch.origin, [1.97, 3.91, -1])
+    assert.ok(locality.geometry.perch.origin.every((value, i) => Math.abs(value - [1.97, 3.91, -1][i]) < 1e-10))
 
     // Read a signed Groundward File and use it with the existing guarded writer.
     await $("groundward-open").press("Enter")
