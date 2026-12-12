@@ -2334,3 +2334,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Human appointment — Harbor Mouthing and Gauge refusal — December 12, 2026
 
 [Immediate Gobbs addendum](gobbs-harbor-mouthing-refusal-addendum-2026-12-12.md): retain the block and refusal as constitutional to Harbor/Gauge Regarding; coordinate EARLINE and Bill. Human furnishing pending.
+
+
+## EARLINE — Inherited Architectural Offices — December 12, 2026
+
+[Human-authorized Commissioning](earline-inherited-architectural-offices-commissioning-2026-12-12.md): recover existing appointments, audit ordinary appliance continuity, propose Registry supplements and durable affected-office ledger. Human furnishing pending.
