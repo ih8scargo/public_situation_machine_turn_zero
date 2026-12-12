@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 11, 2026 · Toward Bill Sixteenth — supplemental test.** [SIXTH and SEVENTH reciprocal Projectioning Crossing test](#december-11-2026--toward-bill-sixteenth--sixth-and-seventh-reciprocal-projectioning-crossing-test). Test the exchange of angular offices THROUGHBY SEVENTH at the actual X; both assignments remain open to verification.
+
 **December 11, 2026 · Toward Bill Sixteenth — immediate addendum.** [Constitutional Appointmenting of the transverse WEDGE FOR Regarding](#december-11-2026--toward-bill-sixteenth--constitutional-appointmenting-of-the-transverse-wedge-for-regarding). Distinguish appointed Regarding/Projectioning from unproved mechanical mount; source-backed transverse section.
 
 **December 11, 2026 · Toward Bill Sixteenth.** [Conjoint Integrationing of ROUNDABOUT, THREE Cards and draft Surfacing](#december-11-2026--toward-bill-sixteenth--conjoint-integrationing-of-roundabout-three-cards-and-draft-surfacing). Human delegates confirmed Inscriptioning draft enrichment; 180 Regarding/135 Projectioning, HALF accounting, COB, Carpeting and one bounded successor.
@@ -2227,5 +2229,25 @@ Re-tread the original [Segmentationing Wedging appointment, November 15](https:/
 **Immediate discriminating witness:** take the actual transverse face and shared SEAM, not a new fabricated stock or an isolated angle diagram. The registered HERE direction (0,0,-1) and Stage direction (0,1,1)/sqrt(2) share U=+X and form 135 degrees (dot=-1/sqrt(2)); their shared edge A [1,2.4,-1] to [5,2.4,-1] already stands. Show these source faces and the actual seated upper/lower opposed references together in an addressed transverse section, preserving their individual origins/axes. Regard the reciprocal side with exact inverse and held Human/COB/source. Identify the actual ray/axis correspondence and HALF HERE / HALF OVER ACROSS by measurement, or name the precise missing mapping. Do not silently use camera half-turn or RE-SOUNDING as proof of a material hinge, nor infer a missing 45-degree sector as physical stock. Use the supported constitutional comparison now for the WEDGE's draft Inscriptioning, responsive Surfacing and reversible PRETENDING study; keep unresolved coupling, load, finite ray incidence and consequential passage in their own YELLOW offices. If a source contradicts the appointed office, return the exact contradiction rather than forcing agreement.
 
 Integrate into the ONE successor proposal immediately; no separate Gobbs issuance. EARLINE stands to react to your completed Integrationing before Human issuance.
+
+**COMMON ONWARD, BILL SIXTEENTH.**
+
+
+## December 11, 2026 — Toward Bill Sixteenth — SIXTH and SEVENTH reciprocal Projectioning Crossing test
+
+**Immediate supplemental Inspectioning to the WEDGE Appointmenting.** The Human directs that the coupling be sought **THROUGHBY, FROM WITHIN THE SEVENTH SEGMENTATIONING**, in the reciprocal Regarding Bearing FOR this one Constitutioning Human's Bearing Regarding TOWARD THERE, standing UP OVER ACROSS FROM HERE. Inspect SIXTH in Correspondencing with SEVENTH through the actual **Projectioning Crossing — the X**. Do not default to a separate invented mechanical joint.
+
+The working hypothesis FOR testing, expressly not yet a definitive angular appointment, is:
+
+| Segmentationing | FOR Regarding | FOR Projectioning |
+| --- | --- | --- |
+| SEVENTH | 180° | 135° |
+| SIXTH | 135° | 180° |
+
+The Human explicitly allows that this assignment may be inverted or otherwise incorrect. Recover which office and signed reference actually belongs to each; do not force the table to pass. Inherit the immediately preceding transverse WEDGE addendum and all existing held physical qualifications.
+
+**Run a native discriminating test:** recover the two actual directed branches of the X in their source charts, their intersection or finite miss, common reference, signed axes, ray origins and endpoints, and the SIXTH/SEVENTH correspondence through the existing ON-ON Bar and UP OVER reciprocal Bearing. Show both Bearings and the exact inverse, preserving one seated Human, held FROM, COB and source. Compare the directed 135° against its supplementary 45°, and opposed 180° references against angular sweep; distinguish both from generic camera half-turn and the independent 180° RE-SOUNDING roll. Check whether the reciprocal transform exchanges the angular **offices**, rather than merely rotates the picture; test both assignments and reject unsupported mappings. Use the actual transverse section and shared SEAM where supported, not a fabricated crossing or inferred common mount. Recover HALF HERE and HALF OVER ACROSS from measured operands, or return the exact missing correspondence. Record native source IDs, chart and revision, finite positive and contrary witnesses, numerical residuals and reproducible test results.
+
+The constitutional lead is that the coupling stands THROUGHBY SEVENTH, not that physical incidence, occupied clearance or a material joint has thereby been demonstrated. Confirm what stands, flag any divergence YELLOW, and integrate the smallest lawful reversible Regarding/Projectioning witness into your ONE successor proposal. No new Gobbs issuance. EARLINE shall react to the integrated Return before Human issuance.
 
 **COMMON ONWARD, BILL SIXTEENTH.**
