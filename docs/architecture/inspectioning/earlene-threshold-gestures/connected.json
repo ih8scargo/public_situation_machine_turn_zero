@@ -1,0 +1,988 @@
+{
+  "cases": [
+    {
+      "port": 4400,
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "election": [
+        {
+          "contact": "native seat hit",
+          "dwellMs": 0,
+          "advance": "seat",
+          "chart": "A"
+        },
+        {
+          "contact": "native seat hit",
+          "dwellMs": 750,
+          "advance": "seat",
+          "chart": "A"
+        }
+      ],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "entry": {
+        "side": "B",
+        "offset": [
+          24,
+          24
+        ]
+      },
+      "framing": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "acquired": false,
+        "receipt": null
+      },
+      "locks": {
+        "from": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "toward": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "signedEndpoints": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "signedDegrees": [
+          45,
+          -45
+        ],
+        "sourceLength": [
+          1.8250540527221228,
+          1.8250540527221235
+        ],
+        "authoredRevision": [
+          null,
+          null
+        ],
+        "reversedPointOrder": true,
+        "stationRangeRefusal": "outside_bar",
+        "separateReStepRefusal": "held_consequential_or_unqualified",
+        "viewHeld": true
+      },
+      "swirl": {
+        "office": "AROUND ABOUT Wheel",
+        "degrees": -24,
+        "sameViewAsWedge": true
+      },
+      "opening": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained.",
+      "exactDragCancellation": true,
+      "exactReturnsAndFocus": true,
+      "unchangedStandingAndCustody": true,
+      "observedReadEvents": [
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "A"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 0
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "toward",
+          "chart": "B",
+          "station": -5
+        },
+        {
+          "office": "re-step",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 6
+        },
+        {
+          "action": "pending",
+          "chart": "B"
+        },
+        {
+          "action": "opening",
+          "chart": "B"
+        }
+      ]
+    },
+    {
+      "port": 4400,
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "election": [
+        {
+          "contact": "native seat hit",
+          "dwellMs": 0,
+          "advance": "seat",
+          "chart": "A"
+        },
+        {
+          "contact": "native seat hit",
+          "dwellMs": 750,
+          "advance": "seat",
+          "chart": "A"
+        }
+      ],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "entry": {
+        "side": "B",
+        "offset": [
+          24,
+          24
+        ]
+      },
+      "framing": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "acquired": false,
+        "receipt": null
+      },
+      "locks": {
+        "from": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "toward": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "signedEndpoints": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "signedDegrees": [
+          45,
+          -45
+        ],
+        "sourceLength": [
+          1.8250540527221228,
+          1.8250540527221235
+        ],
+        "authoredRevision": [
+          null,
+          null
+        ],
+        "reversedPointOrder": true,
+        "stationRangeRefusal": "outside_bar",
+        "separateReStepRefusal": "held_consequential_or_unqualified",
+        "viewHeld": true
+      },
+      "swirl": {
+        "office": "AROUND ABOUT Wheel",
+        "degrees": -24,
+        "sameViewAsWedge": true
+      },
+      "opening": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained.",
+      "exactDragCancellation": true,
+      "exactReturnsAndFocus": true,
+      "unchangedStandingAndCustody": true,
+      "observedReadEvents": [
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "A"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 0
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "toward",
+          "chart": "B",
+          "station": -5
+        },
+        {
+          "office": "re-step",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 6
+        },
+        {
+          "action": "pending",
+          "chart": "B"
+        },
+        {
+          "action": "opening",
+          "chart": "B"
+        }
+      ]
+    },
+    {
+      "port": 4400,
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "election": [
+        {
+          "contact": "native seat hit",
+          "dwellMs": 0,
+          "advance": "seat",
+          "chart": "A"
+        },
+        {
+          "contact": "native seat hit",
+          "dwellMs": 750,
+          "advance": "seat",
+          "chart": "A"
+        }
+      ],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "entry": {
+        "side": "B",
+        "offset": [
+          24,
+          24
+        ]
+      },
+      "framing": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "acquired": false,
+        "receipt": null
+      },
+      "locks": {
+        "from": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "toward": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "signedEndpoints": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "signedDegrees": [
+          45,
+          -45
+        ],
+        "sourceLength": [
+          1.8250540527221228,
+          1.8250540527221235
+        ],
+        "authoredRevision": [
+          null,
+          null
+        ],
+        "reversedPointOrder": true,
+        "stationRangeRefusal": "outside_bar",
+        "separateReStepRefusal": "held_consequential_or_unqualified",
+        "viewHeld": true
+      },
+      "swirl": {
+        "office": "AROUND ABOUT Wheel",
+        "degrees": -24,
+        "sameViewAsWedge": true
+      },
+      "opening": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained.",
+      "exactDragCancellation": true,
+      "exactReturnsAndFocus": true,
+      "unchangedStandingAndCustody": true,
+      "observedReadEvents": [
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "A"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 0
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "toward",
+          "chart": "B",
+          "station": -5
+        },
+        {
+          "office": "re-step",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 6
+        },
+        {
+          "action": "pending",
+          "chart": "B"
+        },
+        {
+          "action": "opening",
+          "chart": "B"
+        }
+      ]
+    },
+    {
+      "port": 4399,
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "election": [
+        {
+          "contact": "native seat hit",
+          "dwellMs": 0,
+          "advance": "seat",
+          "chart": "A"
+        },
+        {
+          "contact": "native seat hit",
+          "dwellMs": 750,
+          "advance": "seat",
+          "chart": "A"
+        }
+      ],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "entry": {
+        "side": "B",
+        "offset": [
+          24,
+          24
+        ]
+      },
+      "framing": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "acquired": false,
+        "receipt": null
+      },
+      "locks": {
+        "from": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "toward": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "signedEndpoints": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "signedDegrees": [
+          45,
+          -45
+        ],
+        "sourceLength": [
+          1.8250540527221228,
+          1.8250540527221235
+        ],
+        "authoredRevision": [
+          null,
+          null
+        ],
+        "reversedPointOrder": true,
+        "stationRangeRefusal": "outside_bar",
+        "separateReStepRefusal": "held_consequential_or_unqualified",
+        "viewHeld": true
+      },
+      "swirl": {
+        "office": "AROUND ABOUT Wheel",
+        "degrees": -24,
+        "sameViewAsWedge": true
+      },
+      "opening": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained.",
+      "exactDragCancellation": true,
+      "exactReturnsAndFocus": true,
+      "unchangedStandingAndCustody": true,
+      "observedReadEvents": [
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "A"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 0
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "toward",
+          "chart": "B",
+          "station": -5
+        },
+        {
+          "office": "re-step",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 6
+        },
+        {
+          "action": "pending",
+          "chart": "B"
+        },
+        {
+          "action": "opening",
+          "chart": "B"
+        }
+      ]
+    },
+    {
+      "port": 4399,
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "election": [
+        {
+          "contact": "native seat hit",
+          "dwellMs": 0,
+          "advance": "seat",
+          "chart": "A"
+        },
+        {
+          "contact": "native seat hit",
+          "dwellMs": 750,
+          "advance": "seat",
+          "chart": "A"
+        }
+      ],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "entry": {
+        "side": "B",
+        "offset": [
+          24,
+          24
+        ]
+      },
+      "framing": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "acquired": false,
+        "receipt": null
+      },
+      "locks": {
+        "from": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "toward": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "signedEndpoints": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "signedDegrees": [
+          45,
+          -45
+        ],
+        "sourceLength": [
+          1.8250540527221228,
+          1.8250540527221235
+        ],
+        "authoredRevision": [
+          null,
+          null
+        ],
+        "reversedPointOrder": true,
+        "stationRangeRefusal": "outside_bar",
+        "separateReStepRefusal": "held_consequential_or_unqualified",
+        "viewHeld": true
+      },
+      "swirl": {
+        "office": "AROUND ABOUT Wheel",
+        "degrees": -24,
+        "sameViewAsWedge": true
+      },
+      "opening": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained.",
+      "exactDragCancellation": true,
+      "exactReturnsAndFocus": true,
+      "unchangedStandingAndCustody": true,
+      "observedReadEvents": [
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "A"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 0
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "toward",
+          "chart": "B",
+          "station": -5
+        },
+        {
+          "office": "re-step",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 6
+        },
+        {
+          "action": "pending",
+          "chart": "B"
+        },
+        {
+          "action": "opening",
+          "chart": "B"
+        }
+      ]
+    },
+    {
+      "port": 4399,
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "election": [
+        {
+          "contact": "native seat hit",
+          "dwellMs": 0,
+          "advance": "seat",
+          "chart": "A"
+        },
+        {
+          "contact": "native seat hit",
+          "dwellMs": 750,
+          "advance": "seat",
+          "chart": "A"
+        }
+      ],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "entry": {
+        "side": "B",
+        "offset": [
+          24,
+          24
+        ]
+      },
+      "framing": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "acquired": false,
+        "receipt": null
+      },
+      "locks": {
+        "from": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "toward": {
+          "ACROSS": "free",
+          "OUT": "held",
+          "UP": "held"
+        },
+        "signedEndpoints": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "signedDegrees": [
+          45,
+          -45
+        ],
+        "sourceLength": [
+          1.8250540527221228,
+          1.8250540527221235
+        ],
+        "authoredRevision": [
+          null,
+          null
+        ],
+        "reversedPointOrder": true,
+        "stationRangeRefusal": "outside_bar",
+        "separateReStepRefusal": "held_consequential_or_unqualified",
+        "viewHeld": true
+      },
+      "swirl": {
+        "office": "AROUND ABOUT Wheel",
+        "degrees": -24,
+        "sameViewAsWedge": true
+      },
+      "opening": "Optical opening held · ClaspedSections.seat_pan/2 · Station 24. Station 24 -0.15. Independent Eye finite hit at t=0.711731, UV [0.5, 0.441525]. Fixed Light outside at t=1.515084, UV [0.378401, 1.217425]. The post-opening Seat Pan polygon or changed finite ray path and signed receiving ASSENT are unregistered. The independent fixed Light misses the closed face. RE-SOUNDING needs the same asymmetric Letter on the assenting Tuple Ship monitor. Aimed receiver rooming:pretend/01/pocketing/01. Eye aperture outside at t=2.105581, UV [1.111111, 0.1925]. Light aperture outside at t=0.000000, UV [0.5, -0.3075]. Draft retained.",
+      "exactDragCancellation": true,
+      "exactReturnsAndFocus": true,
+      "unchangedStandingAndCustody": true,
+      "observedReadEvents": [
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "A"
+        },
+        {
+          "office": "seat",
+          "id": "seat",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "A"
+        },
+        {
+          "office": "framing",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 0
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 5
+        },
+        {
+          "office": "lock",
+          "id": "toward",
+          "chart": "B",
+          "station": -5
+        },
+        {
+          "office": "re-step",
+          "id": "what-for",
+          "chart": "B"
+        },
+        {
+          "office": "lock",
+          "id": "from",
+          "chart": "B",
+          "station": 6
+        },
+        {
+          "action": "pending",
+          "chart": "B"
+        },
+        {
+          "action": "opening",
+          "chart": "B"
+        }
+      ]
+    }
+  ]
+}

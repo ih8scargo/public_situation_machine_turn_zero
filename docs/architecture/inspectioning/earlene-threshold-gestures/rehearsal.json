@@ -1,0 +1,55 @@
+{
+  "origin": "http://127.0.0.1:4400",
+  "cases": [
+    {
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "route": "/machine/at-rest",
+      "shortRefusal": "The signed SWIRL stopped short of the native locative threshold.",
+      "canceledTouchRestoredSeated": false,
+      "signedSwirlAndKeyboardReplay": true,
+      "surveyedDoorAndProspectiveLock": true,
+      "returnedAtRestWithStandingHeld": true,
+      "actions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "door",
+        "lock",
+        "reset",
+        "touch",
+        "swirl",
+        "reset"
+      ]
+    },
+    {
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "route": "/machine/at-rest",
+      "shortRefusal": "The signed SWIRL stopped short of the native locative threshold.",
+      "canceledTouchRestoredSeated": true,
+      "signedSwirlAndKeyboardReplay": true,
+      "surveyedDoorAndProspectiveLock": true,
+      "returnedAtRestWithStandingHeld": true,
+      "actions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "door",
+        "lock",
+        "reset",
+        "touch",
+        "swirl",
+        "reset"
+      ]
+    }
+  ]
+}
