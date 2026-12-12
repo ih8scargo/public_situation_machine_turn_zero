@@ -1,0 +1,102 @@
+{
+  "executable": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+  "practice": "read-only served inspection and isolated synthetic fixtures",
+  "authority": "549ddd723e1822b2fa4b02390384eb623350bc15",
+  "existingVerification": {
+    "compiledNativeComparison": {
+      "focused": 27,
+      "failures": 0
+    },
+    "fullExact4401ExUnit": {
+      "tests": 542,
+      "failures": 0,
+      "skips": 1
+    },
+    "exact4401JSSuite": {
+      "tests": 270,
+      "failures": 0
+    },
+    "servedBrowser": {
+      "scope": "read-only startup, no owner actions",
+      "results": [
+        {
+          "mode": "desktop",
+          "width": 1280,
+          "height": 920,
+          "touch": false,
+          "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "canvases": 1,
+          "cobs": 1,
+          "writers": 1,
+          "writerLocked": true,
+          "nativeHookMounted": true,
+          "errors": 0
+        },
+        {
+          "mode": "portrait",
+          "width": 390,
+          "height": 844,
+          "touch": true,
+          "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "canvases": 1,
+          "cobs": 1,
+          "writers": 1,
+          "writerLocked": true,
+          "nativeHookMounted": true,
+          "errors": 0
+        },
+        {
+          "mode": "landscape",
+          "width": 844,
+          "height": 390,
+          "touch": true,
+          "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "canvases": 1,
+          "cobs": 1,
+          "writers": 1,
+          "writerLocked": true,
+          "nativeHookMounted": true,
+          "errors": 0
+        }
+      ]
+    },
+    "compoundMixPrecommitOnReportingBranch": "compile and Hallway passed; inherited Eighteenth three-path inventory assertion stopped the alias",
+    "exact4401InheritedGate": "protected workflow comparison stopped before closure; recovered by separately issued Gate round",
+    "connectedOperations": "prior Gobbs browser evidence, tested separately from read-only startup in this Return"
+  },
+  "successorGate": {
+    "return": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+    "protectedRegisterBlob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "priorRecordCount": 145,
+    "priorRegisterEntriesEqual": true,
+    "sameAuthorizedOffices": 14,
+    "affectedCI": 86,
+    "dependencyClosure": 137,
+    "newCIIds": 0,
+    "originalVerificationLedger": "docs/architecture/constitutional-invariants/restoration-2026-12-12/verification.json"
+  },
+  "scope": {
+    "available": "registered reference geometry, reversible Regarding, exact scoped File custody and computational preparation in fixture",
+    "pendingIntegration": [
+      "appointed internal body origin and signed registration",
+      "actual pupil and Nozzle camera basis",
+      "CENTER elected presentation chart",
+      "native Three-Door/Square source binding",
+      "receipt-bound camera and Lanterning consumer"
+    ],
+    "pendingQualification": [
+      "loaded Foot/Pillar and hip contact",
+      "measured common camera and finite aperture",
+      "installed Valve, finite Light and same-Door route",
+      "actual acquired successor Foot, COB and Floor receipt"
+    ],
+    "humanFurnishing": "suspended",
+    "ordinaryCutover": "held",
+    "consequentialPassage": "held",
+    "constructioning": "awaiting express Human issuance"
+  }
+}

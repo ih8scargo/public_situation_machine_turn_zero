@@ -1,5 +1,7 @@
 # Repository supersession and impact ledger
 
+[Bill Sixteenth · Two ZERO,ZERO localities](../../engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/README.md) registers signed source relationships, exact File-side PINNING and remaining appointed chart and mounting evidence.
+
 [Bill Sixteenth · Appointed transverse WEDGE and reciprocal Projectioning Crossing](../../engineering/hardening-appliance-hallway/one-appliance/conjoint-surfacing/README.md) registers the native 180°/135° references, exact A/B X and Pointing-able tests, and the bounded draft Surfacing proposal through the existing Bar and aperture. The angular office exchange and fitted receiving join retain their exact holds.
 
 [Bill Sixteenth · THREE Rail Line Cards](../../engineering/hardening-appliance-hallway/one-appliance/rail-line-cards/README.md) registers ZERO–ONE, THREE and SIX against their distinct Rail and Card sources, with the exact paired Ceiling/Flooring comparison and the open consequential successor.

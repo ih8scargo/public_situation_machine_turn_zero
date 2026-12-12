@@ -4,6 +4,8 @@ Thirty-Second Compose-Menting · December 11, 2026 · Bill Green the Fifteenth
 
 This is the THROUGH-ALONG in the Engineering Hallway FOR all Constructioning TOWARD the appliance. Begin here, then follow the same Machine into the work. The maintained [Register of Acquired Recoveries](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/register.md) holds the obligations. Its [source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/sources.md) binds the original 69 requirements, sixteen discriminating witnesses and 145 protected invariants. A YELLOW Fitmenting leaves the obligation in force. Preserve prior measurements, rediscoveries, intended Refusals, displaced affordmentings and exact supersession receipts. Resolve a conflict by explicit authority at its locality.
 
+[ONE conjoint Constitutional Constructioning · Two ZERO,ZERO localities](one-appliance/two-zero-localities/README.md) consolidates the signed origin and File witnesses, audited fit boundaries, restored Gate succession and exact acceptance toward Gobbs.
+
 [Two ZERO,ZERO localities · exact File-side PINNING](one-appliance/two-zero-localities/file-pinning.md) records the isolated signed authorities, prior and succeeding XT and File guards, and outstanding Door receiver appointments.
 
 [Two ZERO,ZERO localities · appointed-coordinate and receipt audit](one-appliance/two-zero-localities/null-audit.md) files the exact 4400–4401 source census, typed omissions and native Gate fixture proposal.
