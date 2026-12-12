@@ -1,0 +1,74 @@
+{
+  "archive": "9f1e516ab3c96a2705d62ae606e34d84e4f9aeb1:docs/engineering/bill-fifteen/thirty-second-compose-menting/circumambulating-convergence/evidence/bearing.json",
+  "cases": {
+    "desktop": {
+      "a_b_equivariance_error": 0.0,
+      "bearing_degrees": [
+        50.71059313749963,
+        50.710593137499636
+      ],
+      "from_address": [
+        2,
+        "rooming:pretend/01/pocketing/01",
+        [
+          0,
+          0
+        ]
+      ],
+      "inverse_error": 1.2560739669470201e-15,
+      "seated_optical_elevation_degrees": [
+        0.0,
+        0.0
+      ],
+      "signed_rotation_about_a_up": 1.431249606658583e-14,
+      "terminal_to_head_translation_a": [
+        1.3374253673305265,
+        0.0,
+        1.0942571187249763
+      ],
+      "to_address": [
+        3,
+        "rooming:pretend/01/pocketing/02",
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "portrait": {
+      "a_b_equivariance_error": 0.0,
+      "bearing_degrees": [
+        49.53928869768182,
+        48.191192409279616
+      ],
+      "from_address": [
+        2,
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.220001,
+          0.18
+        ]
+      ],
+      "inverse_error": 9.930136612989092e-16,
+      "seated_optical_elevation_degrees": [
+        0.6388194545596338,
+        1.373506367018588
+      ],
+      "signed_rotation_about_a_up": -1.3480962884022014,
+      "terminal_to_head_translation_a": [
+        -1.3374253673305265,
+        0.0,
+        -1.0942571187249763
+      ],
+      "to_address": [
+        3,
+        "rooming:pretend/01/pocketing/01",
+        [
+          0.220001,
+          0.18
+        ]
+      ]
+    }
+  },
+  "executable": "a230c5ff83eacaf7cd250ec9197ea73d895ed85e"
+}
