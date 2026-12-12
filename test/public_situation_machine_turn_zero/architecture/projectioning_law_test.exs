@@ -80,6 +80,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
              result.charts["B"].passage.signed_block
   end
 
+  test "the elected Horn uses the signed Ribbon trial and the surveyed column with release held" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    phase = BoundedStageOne.phase_registration(sources)
+    trials = ProjectioningLaw.horn_trials()
+    cards = CardMotor.initial()
+    selected = %{"ship" => "approaching", "hand" => -1, "receiver" => phase.receiver}
+    assert {:ok, a} = ProjectioningLaw.horn_regarding(trials, phase, cards, "A", selected)
+
+    assert {:ok, b} =
+             ProjectioningLaw.horn_regarding(trials, phase, cards, "B", %{selected | "hand" => 1})
+
+    assert a.steering_column.endpoints == [[3, 1.5, -2.48], [3, 1.5, -2.36]]
+
+    assert Enum.map(a.steering_column.endpoints, &CardRelationings.point(&1, "B")) ==
+             b.steering_column.endpoints
+
+    assert Enum.map(a.receiving.prepared_face, &CardRelationings.point(&1, "B")) ==
+             b.receiving.prepared_face
+
+    assert a.ribbon.appointed_hand == nil
+    assert a.steering_column.signed_ribbon_to_column == nil
+
+    for {actual, expected} <- [
+          {Enum.take_every(a.ribbon.trace, 4), [0, -90, -180]},
+          {Enum.take_every(b.ribbon.trace, 4), [0, 90, 180]}
+        ] do
+      Enum.zip_with(actual, expected, &assert_in_delta(&1.degrees, &2, 1.0e-9))
+    end
+
+    refute Enum.at(a.ribbon.trace, 4).normal == Enum.at(b.ribbon.trace, 4).normal
+
+    own = %{selected | "ship" => "own"}
+
+    assert {:ok, %{ribbon: nil, receiving: %{own_ship_reference: "ZERO,ZERO"}}} =
+             ProjectioningLaw.horn_regarding(trials, phase, cards, "A", own)
+
+    assert {:error, "The same Letter refuses a duplicate roll."} =
+             ProjectioningLaw.horn_release(phase, Map.put(selected, "already_rolled", true))
+
+    assert {:error, "The Horn refuses the wrong receiving locality."} =
+             ProjectioningLaw.horn_release(phase, %{selected | "receiver" => "ROOMING/02"})
+
+    assert {:error, hand} = ProjectioningLaw.horn_release(phase, %{selected | "hand" => 0})
+    assert hand =~ "unregistered hand"
+    assert {:error, refusal} = ProjectioningLaw.horn_release(phase, selected)
+    assert refusal =~ "assenting"
+  end
+
   test "World coil and historical Rail rows recover separate signed course measures" do
     reference = HelicalNext.reference().roundabout
     a = RoundaboutRegarding.read(reference, "A")

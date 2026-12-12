@@ -261,8 +261,18 @@ class Aperture {
         if (motion) this.regardHelical(motion)
         const phase = event.target.closest("button[data-seat-phase]")?.dataset.seatPhase
         if (phase) this.readSeatPhase(phase)
+        const horn = event.target.closest("button[data-ribbon-horn]")?.dataset.ribbonHorn
+        if (horn) this.regardRibbonHorn(horn)
+        const sample = event.target.closest("button[data-ribbon-sample]")?.dataset.ribbonSample
+        if (sample !== undefined) this.showRibbonHorn(Number(sample))
       })
       this.listen(basis, "keydown", event => {
+        if (event.key === "Escape" && this.hornRibbon && event.target.closest("#at-rest-horn-ribbon")) {
+          event.preventDefault()
+          this.regardRibbonHorn("return")
+          this.element("horn-ribbon").querySelector("summary").focus()
+          return
+        }
         if (event.key !== "Escape" || this.helicalIndex === undefined) return
         event.preventDefault()
         this.regardHelical("return")
@@ -1205,6 +1215,8 @@ class Aperture {
     const detail = this.element("native-basis")
     if (!detail) return
     const reading = this.element("native-basis-reading")
+    this.hornRibbon = null
+    this.hornRibbonRequest = null
     reading.replaceChildren()
     const request = this.nativeBasisRequest = Symbol()
     if (!detail.open || !this.context?.selected) {
@@ -1241,6 +1253,54 @@ class Aperture {
         reading.limit + " " + reading.registration.opened_yt_toward_yt.refusal :
         `${reading.registration.source} · Pending. Seat remains closed.`)
     })
+  }
+
+  regardRibbonHorn(action) {
+    const panel = this.element("horn-ribbon")
+    if (!panel) return
+    const status = this.element("ribbon-horn-status")
+    if (action === "return") {
+      this.hornRibbonRequest = null
+      this.hornRibbon = null
+      this.showRibbonHorn(0)
+      status.textContent = "Returned to the entering Horn Regard."
+      return
+    }
+
+    const held = this.hornRibbon
+    const release = action === "re-sound"
+    if (release && !held) return
+    const ship = release ? held.ship : action === "own" ? "own" : "approaching"
+    const hand = release ? held.ribbon?.signed_hand ?? 1 : ship === "own" ? 1 : Number(action)
+    const request = this.hornRibbonRequest = Symbol()
+    this.sendPreference("at-rest-horn-ribbon", {
+      action: release ? "re-sound" : "regard", chart: this.helicalSource.chart,
+      revision: this.root.dataset.build, source: this.context.selected.source, a: this.nativeBasisA,
+      ship, hand, receiver: held?.receiving.source
+    }, ({reading, refusal}) => {
+      if (this.hornRibbonRequest !== request || !panel.isConnected || !panel.open) return
+      if (reading) {
+        this.hornRibbon = reading
+        this.showRibbonHorn(0)
+      }
+      if (refusal) status.textContent = refusal
+    })
+  }
+
+  showRibbonHorn(index) {
+    const panel = this.element("horn-ribbon")
+    const reading = this.hornRibbon
+    const station = reading?.ribbon?.trace[index]
+    this.element("ribbon-horn-samples").hidden = !station
+    panel.querySelector('[data-ribbon-horn="return"]').disabled = !reading
+    panel.querySelector('[data-ribbon-horn="re-sound"]').disabled = !reading
+    this.element("ribbon-horn-measures").textContent = reading ?
+      JSON.stringify({...reading, elected_station: station}, null, 2) : ""
+    if (!reading) return
+    this.element("ribbon-horn-status").textContent = station ?
+      `PRETEND Ribbon purchase ${station.purchase} · ${Math.round(station.degrees)}° · View ${reading.chart}. ` +
+        reading.consequential :
+      "Own Tuple Ship · ZERO,ZERO Regarding held. " + reading.consequential
   }
 
   regardHelical(motion) {

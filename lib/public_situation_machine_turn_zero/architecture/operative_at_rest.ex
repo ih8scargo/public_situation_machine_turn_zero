@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
     HelicalNext,
     InscriptionResolution,
     NinthPerch,
+    ProjectioningLaw,
     SeatEqualization,
     TraversalingPurchase
   }
@@ -42,7 +43,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
         arc: SnailBody.reference_arc(),
         letter: InscriptionResolution.curved_cage("inscription-letter-18"),
         cell: CageCensus.resolve("EIGHT/0/0/0"),
-        helical: HelicalNext.reference()
+        helical: HelicalNext.reference(),
+        horn_trials: ProjectioningLaw.horn_trials()
       }
     }
   end

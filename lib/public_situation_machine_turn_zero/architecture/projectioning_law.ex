@@ -7,10 +7,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestTableGauge,
+    AtRestNativeIII,
     CardRelationings,
     HarborMouthing,
+    HornTunneling,
     InscriptionResolution
   }
+
+  alias PublicSituationMachineTurnZero.Workshop.RailRecovery
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, norm: 1, scale: 2, sub: 2]
@@ -19,6 +23,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   @inscription "THE PUBLIC SITUATION MACHINE"
   @glyphs String.graphemes(String.replace(@inscription, " ", ""))
   @mouthing_authority "50413a6d8308522dba4876ce8d1e9ddd88879d1f"
+  @horn_authority "4bcd4d0180da2cafabc1685317a598f3e92c5944"
+  @steering_source "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json"
+  @steering_path Path.expand("../../../" <> @steering_source, __DIR__)
+  @external_resource @steering_path
+  @steering @steering_path |> File.read!() |> Jason.decode!() |> Map.take(~w(wheel horn bore))
 
   def read(phase), do: read(phase, InscriptionResolution.letters())
 
@@ -112,6 +121,102 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
       charts: charts
     }
   end
+
+  @doc "Use the retained Rail curve and both original prepared hands without assigning the physical hand."
+  def horn_trials do
+    source = InscriptionResolution.model()
+
+    Map.new([-1, 1], fn hand ->
+      ribbon = RailRecovery.ribbon(source, hand)
+
+      trace =
+        Enum.map(ribbon.twist, fn station ->
+          station
+          |> Map.take([:purchase, :point, :tangent, :normal, :left, :right])
+          |> Map.put(:degrees, station.roll * 180 / :math.pi())
+        end)
+
+      {hand,
+       %{
+         source: ribbon.source,
+         id: ribbon.id,
+         head: ribbon.head,
+         tail: ribbon.tail,
+         signed_hand: hand,
+         appointed_hand: ribbon.appointed_handedness,
+         trace: trace,
+         clearance: ribbon.clearance.status
+       }}
+    end)
+  end
+
+  def horn_regarding(trials, phase, cards, chart, %{"ship" => ship, "hand" => hand})
+      when ship in ["own", "approaching"] and hand in [-1, 1] and chart in ["A", "B"] do
+    reference = &CardRelationings.point(&1, chart)
+    column = Enum.map([@steering["wheel"], @steering["horn"]], reference)
+    retained = AtRestNativeIII.locative_receipts(cards)
+    earlier = retained.first
+    later = retained.successor
+    reading = HornTunneling.read(cards, chart)
+
+    {:ok,
+     %{
+       authority: @horn_authority,
+       chart: chart,
+       ship: ship,
+       steering_column: %{
+         source: @steering_source,
+         endpoints: column,
+         bore_radius: @steering["bore"],
+         mount: nil,
+         signed_ribbon_to_column: nil
+       },
+       ribbon: if(ship == "approaching", do: trials[hand]),
+       n18_m19: [18, 19],
+       receiving: %{
+         source: phase.receiver,
+         prepared_face: Enum.map(phase.receiver_footprint, reference),
+         prepared_normal: sub(reference.(List.last(phase.receiver_basis)), reference.([0, 0, 0])),
+         own_ship_reference: "ZERO,ZERO",
+         approaching: "FROM OVER ACROSS THERE TOWARD HERE",
+         physical_face: nil,
+         assent: nil
+       },
+       held: %{
+         first_occasion: earlier && earlier.sequence,
+         successor_occasion: later && later["occasion"],
+         native_horn_elected: is_map(reading["source"])
+       },
+       consequential:
+         "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+     }}
+  end
+
+  def horn_regarding(_, _, _, _, _),
+    do:
+      {:error,
+       "Elect the Human's own Tuple Ship or a signed PRETEND hand for the approaching Tuple Ship."}
+
+  def horn_release(_phase, %{"already_rolled" => true}),
+    do: {:error, "The same Letter refuses a duplicate roll."}
+
+  def horn_release(%{receiver: receiver}, %{
+        "receiver" => receiver,
+        "ship" => "approaching",
+        "hand" => hand
+      })
+      when hand in [-1, 1],
+      do:
+        {:error,
+         "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor."}
+
+  def horn_release(%{receiver: receiver}, %{"receiver" => receiver}),
+    do:
+      {:error,
+       "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING."}
+
+  def horn_release(_, _),
+    do: {:error, "The Horn refuses the wrong receiving locality."}
 
   def catalogue(source_letters) when is_list(source_letters) do
     identities =

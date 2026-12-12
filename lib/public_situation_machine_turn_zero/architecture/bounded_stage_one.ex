@@ -155,6 +155,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
       aimed_eye: aimed["eye"],
       aimed_light: aimed["projection"],
       receiver: pocket["key"],
+      receiver_footprint: pocket["footprint"],
+      receiver_basis: pocket["basis"],
       opened_yt_toward_yt: %{
         moving_pan_polygon: nil,
         finite_forward_interval: nil,

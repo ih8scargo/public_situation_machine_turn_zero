@@ -110,6 +110,7 @@ try {
     const beforeHarbor = await read()
     await architecture.locator(":scope > summary").press("Enter")
     await press(arch("open","harbor"))
+    await $("harbor-mouthing").waitFor()
     await $("harbor-mouthing").locator("summary").press("Enter")
     await $("harbor-regard").filter({hasText:"View A"}).waitFor()
     const harborA = JSON.parse(await $("harbor-signed").textContent())
@@ -127,14 +128,65 @@ try {
     await press(arch("return"))
     await paint()
     assert.deepEqual(await read(),beforeHarbor)
+    // Horn is expressly elected in the same source-bound ordinary aperture.
+    if (await $("draft-bearing").getAttribute("aria-pressed") === "true") await $("draft-bearing").press("Enter")
+    await $("things").locator(":scope > summary").press("Enter")
+    await $("thing-list").locator('[data-thing="transverse-bar"]').press("Enter")
+    await page.locator('#at-rest-aperture[data-selected="transverse-bar"]').waitFor()
+    await $("native-basis").locator(":scope > summary").press("Enter")
+    await basisStatus.filter({hasText:"View A"}).waitFor()
+    await $("horn-ribbon").locator(":scope > summary").press("Enter")
+    const horn = action => $("horn-ribbon").locator('[data-ribbon-horn="' + action + '"]')
+    const hornState = async () => JSON.parse(await $("ribbon-horn-measures").textContent())
+    const hornStatus = $("ribbon-horn-status")
+    const hornEntering = await read()
+    await press(horn("own"))
+    await hornStatus.filter({hasText:"Own Tuple Ship · ZERO,ZERO"}).waitFor()
+    assert.equal((await hornState()).ribbon,null)
+    const readings = []
+    for (const hand of [-1,1]) {
+      await press(horn(String(hand)))
+      await hornStatus.filter({hasText:"PRETEND Ribbon purchase 17.5"}).waitFor()
+      await press($("horn-ribbon").locator('[data-ribbon-sample="4"]'))
+      await hornStatus.filter({hasText:"PRETEND Ribbon purchase 18"}).waitFor()
+      const elected = await hornState()
+      near(elected.elected_station.degrees,hand*90)
+      assert.equal(elected.steering_column.signed_ribbon_to_column,null)
+      assert.deepEqual(elected.steering_column.endpoints,[[3,1.5,-2.48],[3,1.5,-2.36]])
+      assert.equal(elected.receiving.physical_face,null)
+      assert.equal(elected.receiving.prepared_face.length,4)
+      readings.push({hand,normal:elected.elected_station.normal,room:elected.receiving.source})
+    }
+    assert.notDeepEqual(readings[0].normal,readings[1].normal)
+    await press(horn("re-sound"))
+    await hornStatus.filter({hasText:"independently assenting receiving Monitor"}).waitFor()
+    const directHorn = options => $("hook").evaluate((el, extra) => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return new Promise(resolve => app.sendPreference("at-rest-horn-ribbon",{
+        action:"re-sound", chart:"A", revision:app.root.dataset.build, source:app.context.selected.source,
+        a:app.nativeBasisA, ship:"approaching", hand:1, receiver:app.hornRibbon.receiving.source, ...extra
+      },resolve))
+    },options)
+    const duplicate = await directHorn({already_rolled:true})
+    const wrongReceiver = await directHorn({receiver:"ROOMING/02"})
+    const wrongHand = await directHorn({hand:0})
+    const staleHorn = await directHorn({a:"old"})
+    assert.match(duplicate.refusal,/duplicate roll/)
+    assert.match(wrongReceiver.refusal,/wrong receiving locality/)
+    assert.match(wrongHand.refusal,/unregistered hand/)
+    assert.match(staleHorn.refusal,/current signed steering-column/)
+    await horn("return").press("Escape")
+    await hornStatus.filter({hasText:"Returned to the entering Horn Regard"}).waitFor()
+    await paint()
+    assert.deepEqual(await read(),hornEntering)
     assert.deepEqual(documents,[entrance])
     assert.deepEqual(errors,[])
-    assert.ok(events.every(event => ["at-rest-context","at-rest-regard","at-rest-native-basis","at-rest-roundabout-read","at-rest-architecture"].includes(event)),
+    assert.ok(events.every(event => ["at-rest-context","at-rest-regard","at-rest-native-basis","at-rest-roundabout-read","at-rest-architecture","at-rest-horn-ribbon"].includes(event)),
       JSON.stringify(events))
     results.push({viewport:[width,height],hasTouch,geometry:entering.context.geometry_revision,
       quarters:[0,24,48,72,96,120,144], rail:travelled.rail.stations, exactReturnA:true,
       exactReturnB:true, paused:true, speed:12, materialTurn:entering.context.standing.turn,
-      law:law.trim(), stale:refusal.refusal, harbor:{a:harborA,b:harborB,exactReturn:true}, events})
+      law:law.trim(), stale:refusal.refusal, harbor:{a:harborA,b:harborB,exactReturn:true}, horn:{readings,exactReturn:true, refusals:[duplicate.refusal,wrongReceiver.refusal,wrongHand.refusal,staleHorn.refusal]}, events})
     console.log(width+"×"+height+" · signed ROUNDABOUT, separate Rail and exact reciprocal Return")
     await page.close()
   }

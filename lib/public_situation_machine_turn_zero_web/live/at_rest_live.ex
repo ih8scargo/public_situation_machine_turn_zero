@@ -266,6 +266,47 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-horn-ribbon", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
+    %{
+      operative_stock: stock,
+      build: build,
+      address: id,
+      sources: sources,
+      context: context,
+      cards: cards
+    } =
+      socket.assigns
+
+    with true <- current_packet?(socket, params),
+         true <- params["revision"] == build && id in ["seat", "transverse-bar"],
+         %{source: source} <- sources[id],
+         true <- params["source"] == source,
+         {{^id, ^source, receiver}, token} <- socket.assigns.basis_a,
+         true <- receiver == context.receiver_revision && token == params["a"],
+         chart when chart in ["A", "B"] <- params["chart"],
+         %{invariant_basis: %{horn_trials: trials}} <- stock do
+      phase = BoundedStageOne.phase_registration(sources)
+
+      result =
+        case params["action"] do
+          "regard" -> ProjectioningLaw.horn_regarding(trials, phase, cards, chart, params)
+          "re-sound" -> ProjectioningLaw.horn_release(phase, params)
+          _ -> {:error, "Elect a registered Horn Regarding."}
+        end
+
+      case result do
+        {:ok, reading} -> {:reply, %{reading: reading}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current signed steering-column scope and View A."},
+         socket}
+    end
+  end
+
   def handle_event("at-rest-two-zero-read", params, socket) when is_map(params) do
     socket = refresh_context(socket)
     %{build: build, sources: sources, cards: cards} = socket.assigns
@@ -865,6 +906,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           <button type="button" data-seat-phase="horn">Compare RE-SOUNDING Horn</button>
         </div>
         <output id="at-rest-seat-phase" role="status"></output>
+      </details>
+      <details :if={@seat_comparison} id="at-rest-horn-ribbon">
+        <summary>RE-SOUNDING Horn and Ribbon</summary>
+        <div class="at-rest-draft-actions">
+          <button type="button" data-ribbon-horn="own">Regard my Tuple Ship</button>
+          <button type="button" data-ribbon-horn="-1">Regard approaching −180°</button>
+          <button type="button" data-ribbon-horn="1">Regard approaching +180°</button>
+          <button type="button" data-ribbon-horn="re-sound" disabled>Check RE-SOUNDING</button>
+          <button type="button" data-ribbon-horn="return" disabled>Return Horn Regard</button>
+        </div>
+        <div id="at-rest-ribbon-horn-samples" class="at-rest-draft-actions" hidden>
+          <button type="button" data-ribbon-sample="0">Entering N</button>
+          <button type="button" data-ribbon-sample="4">At N18/M19</button>
+          <button type="button" data-ribbon-sample="8">Succeeding M</button>
+        </div>
+        <output id="at-rest-ribbon-horn-status" role="status"></output>
+        <details>
+          <summary>Signed Ribbon and steering-column source</summary>
+          <pre id="at-rest-ribbon-horn-measures" tabindex="0"></pre>
+        </details>
       </details>
       <details>
         <summary>Source, chart and inverse</summary>
