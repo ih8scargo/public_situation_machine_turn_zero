@@ -214,9 +214,9 @@ class Aperture {
     this.listen(this.element("architecture"), "keydown", event => {
       if (event.key === "Escape" && this.escapeFurnishing()) event.preventDefault()
     })
-    for (const id of ["coming-aboard", "native-iii"]) this.listen(this.element(id), "toggle", event => {
+    for (const id of ["coming-aboard", "native-iii"]) this.element(id)?.addEventListener("toggle", event => {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
-    })
+    }, {signal: this.abort.signal})
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
@@ -250,6 +250,8 @@ class Aperture {
     if (this.element("ninth-draft")) this.mountNinthDraft()
     const twoOrigins = this.element("two-origins")
     if (twoOrigins) this.twoOrigins = new TwoOriginsRegarding(this, twoOrigins)
+    const basis = this.element("native-basis")
+    if (basis) this.listen(basis, "toggle", () => this.readNativeBasis())
 
     this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
     this.listen(this.element("ribbon"), "toggle", () => {
@@ -603,6 +605,13 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
+    const basis = this.element("native-basis")
+    if (basis) {
+      this.nativeBasisRequest = null
+      this.nativeBasisA = null
+      basis.open = false
+      basis.hidden = !["bodily-cob", "seat", "working-seam", "transverse-bar", "ninth-perch"].includes(this.selected)
+    }
     this.twoOrigins?.refresh()
     if (this.conjoint) {
       const locality = this.element("signed-locality")
@@ -1170,6 +1179,29 @@ class Aperture {
     })
   }
 
+  readNativeBasis() {
+    const detail = this.element("native-basis")
+    if (!detail) return
+    const reading = this.element("native-basis-reading")
+    reading.replaceChildren()
+    const request = this.nativeBasisRequest = Symbol()
+    if (!detail.open || !this.context?.selected) return
+    const status = this.element("native-basis-status")
+    const chart = this.reciprocalNinth ? "B" : "A"
+    status.textContent = "Read the current signed source."
+    this.sendPreference("at-rest-native-basis", {
+      chart, a: this.nativeBasisA, revision: this.root.dataset.build, source: this.context.selected.source
+    }, ({basis, refusal, token}) => {
+      if (request !== this.nativeBasisRequest || !detail.open) return
+      status.textContent = refusal ?? "View " + chart + " · " + this.context.selected.source
+      if (!basis) return
+      if (token) this.nativeBasisA = token
+      // The server renders this source-elected HEEx section. The existing hook
+      // retains its canvas and provisional pose throughout either chart.
+      reading.innerHTML = basis
+    })
+  }
+
   readLocality() {
     const details = this.element("signed-locality")
     const reading = this.element("signed-locality-reading")
@@ -1692,6 +1724,7 @@ class Aperture {
     this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
     if (this.element("signed-locality").open) this.readLocality()
     this.twoOrigins?.refresh()
+    this.readNativeBasis()
     this.invalidate()
   }
 
@@ -2819,7 +2852,7 @@ class Aperture {
     const {pointerId: id, type} = event
     const contact = this.rehearsalContact
     const native = this.native.phase === "seated" && this.element("native-iii").open
-    const rehearsal = this.rehearsal.phase === "seated" && this.element("coming-aboard").open
+    const rehearsal = this.rehearsal.phase === "seated" && this.element("coming-aboard")?.open
     if (!contact && !(type === "pointerdown" && event.isPrimary && event.button === 0 &&
         event.target === this.canvas && (native || rehearsal))) return false
     if (contact && id !== contact.id) {

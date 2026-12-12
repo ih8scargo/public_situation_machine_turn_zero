@@ -10,6 +10,7 @@
     data-identity={@identity}
     data-constitutional-succession={if @succession, do: "true"}
     data-geometry-revision={@scene.geometry_revision}
+    data-operative-at-rest={if @operative_stock, do: "true"}
     data-encompassing-context={if @encompassing_context, do: Jason.encode!(@encompassing_context)}
     data-disclosure={@disclosure}
     data-standing={Jason.encode!(@standing)}
@@ -22,6 +23,47 @@
       </div>
       <p class="at-rest-state"><span></span> AT REST</p>
     </header>
+
+    <div class="at-rest-operative-entry">
+      <details id="at-rest-native-iii" class="at-rest-help at-rest-rehearsal" phx-update="ignore">
+        <summary>Come Aboard</summary>
+        <div class="at-rest-rehearsal-instrument">
+          <button type="button" data-native-iii="touch">TOUCH · Come Aboard</button>
+          <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
+            <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
+              <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
+            <% end %>
+          </div>
+          <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
+          <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
+          <button type="button" data-native-iii="default-lock" hidden>Touch the HERE Square</button>
+          <button type="button" data-native-iii="lock" hidden>LOCK Cross</button>
+          <button type="button" data-native-iii="unlock" hidden>Release LOCK</button>
+          <button type="button" data-native-iii="confirm" hidden>Confirm ROOMING</button>
+          <button type="button" data-native-iii="close" hidden>Withdraw from ROOMING</button>
+          <button type="button" data-native-iii="return" hidden>Return to prior view</button>
+        </div>
+        <p id="at-rest-native-status" role="status">AT REST</p>
+      </details>
+      <button
+        :if={@succession}
+        id="at-rest-draft-edit"
+        type="button"
+        aria-expanded="false"
+        aria-controls="at-rest-ninth-local-draft"
+      >Edit the signed draft</button>
+      <div id="at-rest-ninth-local-draft" phx-update="ignore" hidden={@succession}>
+        <.input
+          id="at-rest-native-string"
+          name="native-string"
+          type="text"
+          value=""
+          label="Signed Stringing draft"
+          maxlength="4096"
+        />
+        <button :if={@succession} id="at-rest-draft-editor-return" type="button">Return from editor</button>
+      </div>
+    </div>
 
     <section id="at-rest-staging" class="at-rest-staging" aria-label="STAGING">
       <div class="at-rest-square-space">
@@ -207,24 +249,6 @@
       aria-label="Flat UP UPON NINTH"
     >
       <h2>Flat UP UPON NINTH · WAISTBAND</h2>
-      <button
-        :if={@succession}
-        id="at-rest-draft-edit"
-        type="button"
-        aria-expanded="false"
-        aria-controls="at-rest-ninth-local-draft"
-      >Edit the signed draft</button>
-      <div id="at-rest-ninth-local-draft" phx-update="ignore" hidden={@succession}>
-        <.input
-          id="at-rest-native-string"
-          name="native-string"
-          type="text"
-          value=""
-          label="Signed Stringing draft"
-          maxlength="4096"
-        />
-        <button :if={@succession} id="at-rest-draft-editor-return" type="button">Return from editor</button>
-      </div>
       <div class="at-rest-draft-actions">
         <button id="at-rest-draft-shade" type="button" aria-pressed="false">Shade the draft</button>
         <button id="at-rest-draft-regard" type="button" aria-expanded="false">
@@ -243,6 +267,11 @@
           }
         >Regard the seated Rail</a>
       </div>
+      <details :if={@operative_stock} id="at-rest-native-basis" hidden>
+        <summary>Needle Ruler and native basis</summary>
+        <p id="at-rest-native-basis-status" role="status"></p>
+        <div id="at-rest-native-basis-reading"></div>
+      </details>
       <details :if={@two_zero_localities} id="at-rest-two-origins">
         <summary>Two ZERO,ZERO localities</summary>
         <p id="at-rest-two-reading" role="status"></p>
@@ -443,27 +472,8 @@
         <button type="button" data-sound="mute" aria-pressed="false">Mute</button>
         <span role="status">SOUNDING off</span>
       </div>
-      <details id="at-rest-native-iii" class="at-rest-help at-rest-rehearsal" phx-update="ignore">
-        <summary>Come Aboard</summary>
-        <div class="at-rest-rehearsal-instrument">
-          <button type="button" data-native-iii="touch">TOUCH · Come Aboard</button>
-          <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
-            <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
-              <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
-            <% end %>
-          </div>
-          <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
-          <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
-          <button type="button" data-native-iii="default-lock" hidden>Touch the HERE Square</button>
-          <button type="button" data-native-iii="lock" hidden>LOCK Cross</button>
-          <button type="button" data-native-iii="unlock" hidden>Release LOCK</button>
-          <button type="button" data-native-iii="confirm" hidden>Confirm ROOMING</button>
-          <button type="button" data-native-iii="close" hidden>Withdraw from ROOMING</button>
-          <button type="button" data-native-iii="return" hidden>Return to prior view</button>
-        </div>
-        <p id="at-rest-native-status" role="status">AT REST</p>
-      </details>
       <details
+        :if={!@operative_stock}
         id="at-rest-coming-aboard"
         class="at-rest-help at-rest-rehearsal"
         phx-update="ignore"

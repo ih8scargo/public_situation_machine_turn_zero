@@ -552,3 +552,27 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+.at-rest-operative-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: .5rem 1rem;
+  margin: .25rem auto .45rem;
+}
+
+.at-rest-operative-entry summary,
+#at-rest-draft-edit { min-block-size: 44px; padding: .6rem .75rem; }
+
+#at-rest-native-string {
+  color-scheme: light;
+  color: #302a20;
+  caret-color: #302a20;
+  background: #fff8ea;
+  border: 1px solid #6f583b;
+  font-size: 16px;
+}
+
+#at-rest-native-string:focus-visible { outline: 2px solid #254a65; outline-offset: 2px; }
+#at-rest-native-string::selection { color: #fff8ea; background: #304961; }
+#at-rest-native-basis pre { max-block-size: 15rem; overflow: auto; white-space: pre-wrap; }

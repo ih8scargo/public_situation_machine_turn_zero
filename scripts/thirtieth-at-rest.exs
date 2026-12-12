@@ -23,6 +23,11 @@ end
 # The existing Grounding boundary keys its private access to the appointed database.
 System.put_env("PSM_COMPOSITION_FIXTURE_DB", database)
 
+operative = constitutional_succession and System.get_env("PSM_TWO_ZERO_LOCALITIES") == "1"
+
+stock =
+  if operative, do: PublicSituationMachineTurnZero.Architecture.OperativeAtRest.prepare(build)
+
 Application.put_env(app, :private_machine,
   database: database,
   build: build,
@@ -30,8 +35,8 @@ Application.put_env(app, :private_machine,
   port: port,
   constitutional_shell: constitutional_shell,
   constitutional_succession: constitutional_succession,
-  two_zero_localities:
-    constitutional_succession and System.get_env("PSM_TWO_ZERO_LOCALITIES") == "1",
+  two_zero_localities: operative,
+  operative_stock: stock,
   encompassing_cards:
     constitutional_succession or
       (constitutional_shell and System.get_env("PSM_ENCOMPASSING_CARDS") == "1"),

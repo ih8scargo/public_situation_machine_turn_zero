@@ -1,0 +1,143 @@
+defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
+  @moduledoc "Immutable AT REST geometry and elective native-basis readback for the ordinary aperture."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    ApplianceShell,
+    AtRestOnOn,
+    AtRestScene,
+    AtRestWedgingNeedle,
+    CageCensus,
+    CardRelationings,
+    InscriptionResolution,
+    NinthPerch,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.SnailBody
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
+  @basis_sources ~w(bodily-cob seat working-seam transverse-bar ninth-perch)
+
+  # Installation holds only owner-independent stock. The LiveView still reads each
+  # Holding, authored TURN and receiver from its own current authoritative context.
+  def prepare(build) do
+    scene = AtRestScene.read()
+
+    %{
+      build: build,
+      scene: scene,
+      sources: Map.new(scene.things, &{&1.id, &1}),
+      json: Jason.encode!(scene)
+    }
+  end
+
+  def shell(%{build: build, scene: scene}) do
+    key = {__MODULE__, :appliance_shell, build, scene.geometry_revision}
+
+    case :persistent_term.get(key, :absent) do
+      :absent ->
+        :global.trans({key, self()}, fn ->
+          case :persistent_term.get(key, :absent) do
+            :absent ->
+              shell = ApplianceShell.read(scene)
+              :persistent_term.put(key, shell)
+              shell
+
+            shell ->
+              shell
+          end
+        end)
+
+      shell ->
+        shell
+    end
+  end
+
+  def eligible?(id), do: id in @basis_sources
+
+  def basis(%{scene: scene, sources: sources}, id, chart)
+      when id in @basis_sources and chart in ["A", "B"] do
+    bar = AtRestOnOn.instrument(sources)
+    body = TraversalingPurchase.medium()
+    perch = NinthPerch.read()
+    needle = AtRestWedgingNeedle.read(scene, perch)
+    thing = sources[id]
+    arc = SnailBody.reference_arc()
+    station = Enum.at(arc.samples, 96)
+    letter = InscriptionResolution.curved_cage("inscription-letter-18")
+    cell = CageCensus.resolve("EIGHT/0/0/0")
+    [from, toward] = bar.bar.endpoints
+    cage = letter["native"]
+
+    %{
+      chart: chart,
+      source: thing.source,
+      geometry: scene.geometry_revision,
+      reference: signed(thing.origin, chart),
+      # The lower embodied pivot, R62 purchase and optical Bar retain their own
+      # bases. Their source relations do not supply a shared mounted hinge.
+      gimbalizing: %{
+        source: "continuing-relationings.json#/pivot/lower",
+        reference_source: "TraversalingPurchase.medium/0#/sacral",
+        sacral: signed(body["sacral"], chart),
+        native: body["gimbalizing"]
+      },
+      pittoning: %{
+        source: "docs/architecture/geometry/cubical-construction-2026-11-15.md",
+        office: "The cursor furnishes WHERE. The succeeding origin requires actual Landinging.",
+        pinning: "PINNING remains separately appointed."
+      },
+      piton: bar.piton,
+      on_on: %{
+        source: bar.bar.source,
+        from: signed(from, chart),
+        through: signed(bar.bar.center, chart),
+        toward: signed(toward, chart),
+        axis: sub(CardRelationings.point(toward, chart), CardRelationings.point(from, chart)),
+        extent: norm(sub(toward, from)),
+        held_reference: signed(bar.from_here, chart),
+        station_limit: bar.limit,
+        finite_eye: bar.eye,
+        independent_light: bar.light
+      },
+      needle: %{
+        source: "AtRestWedgingNeedle.read/2",
+        from: signed(needle.pocket_center.point.a, chart),
+        toward: signed(needle.localities.finite.point.a, chart),
+        address: needle.localities.finite.address,
+        direct_extent: needle.distances.finite,
+        full_two_extent: needle.distances.full_two,
+        finite_incidence: Map.take(needle.localities.finite, [:eye, :light]),
+        mounted_transfer: nil
+      },
+      letter: %{
+        id: letter["id"],
+        glyph: letter["letter"],
+        source: letter["source"],
+        frame: "Letter-local",
+        interval: letter["interval"],
+        from: cage["from"],
+        toward: cage["toward"],
+        faces: cage["faces"]
+      },
+      coil: %{
+        id: arc.version,
+        source: "SnailBody.reference_arc/0",
+        frame: "Snail-local",
+        samples: length(arc.samples),
+        developed_extent: arc.length,
+        station: 96,
+        point: station.point,
+        tangent: station.tangent
+      },
+      cell: %{id: cell["id"], center: signed(cell["center"], chart), faces: cell["faces"]},
+      mounted_junction: nil
+    }
+  end
+
+  defp signed(point, chart) do
+    regarded = CardRelationings.point(point, chart)
+
+    %{a: point, regarded: regarded, inverse: CardRelationings.native_point(regarded, chart)}
+  end
+end

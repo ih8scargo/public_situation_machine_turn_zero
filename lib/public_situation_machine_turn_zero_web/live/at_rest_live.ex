@@ -20,6 +20,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     BoundedStageOne,
     CardMotor,
     EncompassingCards,
+    OperativeAtRest,
     PrimitiveRegistration,
     TheatreStanding,
     TransverseCircuit,
@@ -47,8 +48,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       ) do
     started = System.monotonic_time()
     launch = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
-    scene = AtRestScene.read()
-    sources = Map.new(scene.things, &{&1.id, &1})
+
+    stock =
+      case launch[:operative_stock] do
+        %{build: ^build} = prepared -> prepared
+        _ -> nil
+      end
+
+    scene = if stock, do: stock.scene, else: AtRestScene.read()
+    sources = if stock, do: stock.sources, else: Map.new(scene.things, &{&1.id, &1})
 
     succession = launch[:constitutional_succession] == true
 
@@ -57,7 +65,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         (params["regard"] == "flat" || (launch[:encompassing_cards] && is_nil(params["regard"])))
 
     shell_packet =
-      if succession || (launch[:constitutional_shell] && !ninth_preview),
+      if !stock && (succession || (launch[:constitutional_shell] && !ninth_preview)),
         do: ApplianceShell.read(scene)
 
     stage_registration =
@@ -79,7 +87,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         profile_name: session["steward_profile_name"],
         profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
         scene: scene,
-        scene_json: if(succession || !shell_packet, do: Jason.encode!(scene)),
+        scene_json:
+          if(succession || !shell_packet,
+            do: if(stock, do: stock.json, else: Jason.encode!(scene))
+          ),
+        operative_stock: stock,
+        basis_a: nil,
         succession: succession,
         two_zero_localities: succession && launch[:two_zero_localities] == true,
         ninth_preview: ninth_preview,
@@ -158,6 +171,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event(
+        "at-rest-primitive-read",
+        params,
+        %{assigns: %{operative_stock: %{build: build} = stock}} = socket
+      )
+      when is_map(params) do
+    if current_packet?(socket, params) and params["revision"] == build do
+      handle_event(
+        "at-rest-primitive-read",
+        params,
+        assign(socket, :shell_packet, OperativeAtRest.shell(stock))
+      )
+    else
+      {:reply, %{refusal: :stale_executable_or_receiver}, socket}
+    end
+  end
+
   def handle_event("at-rest-primitive-read", _params, socket),
     do: {:reply, %{refusal: :unappointed_profile}, socket}
 
@@ -185,6 +215,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       _ ->
         {:reply, %{refusal: "Recover the exact elected Thing and both current revisions."},
          socket}
+    end
+  end
+
+  def handle_event("at-rest-native-basis", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{operative_stock: stock, build: build, address: id, sources: sources} = socket.assigns
+
+    with %{} <- stock,
+         true <- current_packet?(socket, params),
+         true <- params["revision"] == build,
+         true <- OperativeAtRest.eligible?(id),
+         %{source: source} <- sources[id],
+         true <- params["source"] == source do
+      boundary = {id, source, socket.assigns.context.receiver_revision}
+      native_basis_reply(params, stock, id, boundary, socket)
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current signed Thing, receiver and executable."}, socket}
     end
   end
 
@@ -556,6 +604,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-rehearsal", _params, %{assigns: %{operative_stock: %{}}} = socket),
+    do: {:reply, %{refusal: "Come Aboard through the ordinary native Seat and Door."}, socket}
+
   def handle_event("at-rest-rehearsal", params, socket) when is_map(params) do
     rehearsal = socket.assigns.rehearsal
 
@@ -668,6 +719,53 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       {:noreply, push_event(socket, "at-rest:context", socket.assigns.context)}
     end
+  end
+
+  defp native_basis_reply(%{"chart" => "A"}, stock, id, boundary, socket) do
+    token = Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false)
+
+    {:reply, %{basis: render_native_basis(stock, id, "A"), token: token},
+     assign(socket, :basis_a, {boundary, token})}
+  end
+
+  defp native_basis_reply(%{"chart" => "B", "a" => token}, stock, id, boundary, socket) do
+    if socket.assigns.basis_a == {boundary, token} do
+      {:reply, %{basis: render_native_basis(stock, id, "B")}, socket}
+    else
+      {:reply, %{refusal: "Regard this exact signed source through View A first."}, socket}
+    end
+  end
+
+  defp native_basis_reply(_, _, _, _, socket),
+    do: {:reply, %{refusal: "Use the registered course through View A toward View B."}, socket}
+
+  defp render_native_basis(stock, id, chart) do
+    %{reading: OperativeAtRest.basis(stock, id, chart)}
+    |> native_basis_section()
+    |> Phoenix.HTML.Safe.to_iodata()
+    |> IO.iodata_to_binary()
+  end
+
+  defp native_basis_section(assigns) do
+    ~H"""
+    <section id={"at-rest-basis-#{@reading.letter.id}"} data-basis={Jason.encode!(@reading)}>
+      <h3>Letter {@reading.letter.glyph} · Snail station {@reading.coil.station}</h3>
+      <dl>
+        <dt>FROM → THROUGH → TOWARD</dt>
+        <dd>{Enum.join(@reading.on_on.from.regarded, ", ")}</dd>
+        <dd>{Enum.join(@reading.on_on.through.regarded, ", ")}</dd>
+        <dd>{Enum.join(@reading.on_on.toward.regarded, ", ")}</dd>
+        <dt>Needle direct extent</dt>
+        <dd>{@reading.needle.direct_extent}</dd>
+        <dt>Gimbalizing PITON</dt>
+        <dd>{@reading.piton.refusal}</dd>
+      </dl>
+      <details>
+        <summary>Source, chart and inverse</summary>
+        <pre tabindex="0">{Jason.encode!(@reading, pretty: true)}</pre>
+      </details>
+    </section>
+    """
   end
 
   defp current_packet?(socket, params) do
