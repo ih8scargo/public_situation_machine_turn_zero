@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Three Squares, Groundward Doors and directed Seat filing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2f9c07a70802981d419acefa84224573a6c09341/docs/engineering/hardening-appliance-hallway/one-appliance/three-squares-optical/squares.md) registers the exact 4397 and 4400 Squares, distinct underside paths, compliant ordinary names and signed filing operands. Gobbs remains HELD.
+
 [Earlene · Gesture and composite Threshold Affordmenting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1d0b4f98289e839b04d683faec00c4c4cf3cff9a/docs/architecture/inspectioning/earlene-threshold-gestures/README.md) furnishes the reversible Human trial on 4400, with 4399 comparison, ordinary SWIRL to prospective Pocketing, signed Bar LOCKINGS and exact Return. The registered Selectioning, prospective pull and Resolutioning, single Fashioning path and consequential RE-STEP have separately evidenced operations.
 
 [Earlene · Interim composite Threshold and gestures](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63b3dedc08f7e401037779497f29519ba0dd6c74/docs/architecture/inspectioning/earlene-threshold-gestures/interim.md) distinguishes the current WHAT FOR read, bounded WAISTBAND LOCKINGS and the prospective signed pull, with exact 4400 off-CENTER Return.
