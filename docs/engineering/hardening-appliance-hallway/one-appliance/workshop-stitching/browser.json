@@ -1,0 +1,306 @@
+{
+  "states": [
+    {
+      "name": "a-seat",
+      "address": "1",
+      "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "side": "A",
+      "view": {
+        "center": [
+          3.8,
+          2.65,
+          -2.7
+        ],
+        "transverse": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 2.604006006931047,
+        "elevation": 0.285205030928598,
+        "range": 12.617547305241219,
+        "zoom": 1
+      },
+      "nativeEye": [
+        9.999999999999996,
+        6.2,
+        -13.099999999999998
+      ],
+      "flooring": {
+        "bounds": [
+          [
+            0.5,
+            -0.18,
+            -6.5
+          ],
+          [
+            8.5,
+            -0.035,
+            1.5
+          ]
+        ],
+        "fromUnder": false,
+        "opacity": 1,
+        "paths": []
+      },
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "a-side",
+      "address": "1",
+      "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "side": "A",
+      "view": {
+        "center": [
+          3.8,
+          2.65,
+          -2.7
+        ],
+        "transverse": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 3.4358286467603762,
+        "elevation": 0.285205030928598,
+        "range": 12.617547305241219,
+        "zoom": 1
+      },
+      "nativeEye": [
+        0.28861779009139,
+        6.2,
+        -14.287501671021985
+      ],
+      "flooring": {
+        "bounds": [
+          [
+            0.5,
+            -0.18,
+            -6.5
+          ],
+          [
+            8.5,
+            -0.035,
+            1.5
+          ]
+        ],
+        "fromUnder": false,
+        "opacity": 1,
+        "paths": []
+      },
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "a-underside",
+      "address": "1",
+      "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "side": "A",
+      "view": {
+        "center": [
+          3.8,
+          2.65,
+          -2.7
+        ],
+        "transverse": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 3.4358286467603762,
+        "elevation": -0.2622022386538174,
+        "range": 12.617547305241219,
+        "zoom": 1
+      },
+      "nativeEye": [
+        0.2658667335207707,
+        -0.6205710709966401,
+        -14.362579771402412
+      ],
+      "flooring": {
+        "bounds": [
+          [
+            0.5,
+            -0.18,
+            -6.5
+          ],
+          [
+            8.5,
+            -0.035,
+            1.5
+          ]
+        ],
+        "fromUnder": true,
+        "opacity": 0.09,
+        "paths": [
+          "here-approaching",
+          "lower-door",
+          "main-projection",
+          "next-approaching",
+          "pp-computer",
+          "rp-computer",
+          "seat-back",
+          "waistband",
+          "gallery-floor",
+          "ROOMING/01",
+          "ROOMING/02",
+          "ROOMING/03",
+          "ROOMING/04",
+          "ROOMING/05",
+          "ROOMING/06",
+          "ROOMING/07",
+          "ROOMING/08"
+        ]
+      },
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "b-underside",
+      "address": "1",
+      "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "side": "B",
+      "view": {
+        "center": [
+          3.8,
+          2.65,
+          -2.7
+        ],
+        "transverse": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 6.577421300350169,
+        "elevation": -0.2622022386538174,
+        "range": 12.617547305241219,
+        "zoom": 1
+      },
+      "nativeEye": [
+        7.334133266479222,
+        -0.6205710709966401,
+        8.962579771402414
+      ],
+      "flooring": {
+        "bounds": [
+          [
+            0.5,
+            -0.18,
+            -6.5
+          ],
+          [
+            8.5,
+            -0.035,
+            1.5
+          ]
+        ],
+        "fromUnder": true,
+        "opacity": 0.09,
+        "paths": [
+          "here-approaching",
+          "lower-door",
+          "main-projection",
+          "next-approaching",
+          "pp-computer",
+          "rp-computer",
+          "seat-back",
+          "waistband",
+          "gallery-floor",
+          "ROOMING/01",
+          "ROOMING/02",
+          "ROOMING/03",
+          "ROOMING/04",
+          "ROOMING/05",
+          "ROOMING/06",
+          "ROOMING/07",
+          "ROOMING/08"
+        ]
+      },
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "b-seat",
+      "address": "1",
+      "revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "side": "B",
+      "view": {
+        "center": [
+          3.8,
+          2.65,
+          -2.7
+        ],
+        "transverse": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 5.74559866052084,
+        "elevation": 0.285205030928598,
+        "range": 12.617547305241219,
+        "zoom": 1
+      },
+      "nativeEye": [
+        -2.3999999999999986,
+        6.2,
+        7.699999999999997
+      ],
+      "flooring": {
+        "bounds": [
+          [
+            0.5,
+            -0.18,
+            -6.5
+          ],
+          [
+            8.5,
+            -0.035,
+            1.5
+          ]
+        ],
+        "fromUnder": false,
+        "opacity": 1,
+        "paths": []
+      },
+      "cob": [
+        3,
+        6.13,
+        1.5
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "standingPreserved": true
+}
