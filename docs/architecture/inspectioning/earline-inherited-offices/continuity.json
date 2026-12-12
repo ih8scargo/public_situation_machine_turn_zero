@@ -1,0 +1,3870 @@
+{
+  "revision": "constitutional-invariants/2026-12-12.4-candidate-inherited-offices",
+  "active": false,
+  "authority": "65bd1b4bd5297a3c5b24ed11515393646596472e",
+  "governing": {
+    "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+    "path": "docs/architecture/constitutional-invariants/register.json",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "records": 145,
+    "adoptedOffices": 14
+  },
+  "pending": [
+    {
+      "commit": "b0b81fce02c992f1e81df3705b07908d181210a4",
+      "path": "docs/architecture/constitutional-invariants/helical-next-enrichment/proposal.json",
+      "blob": "0d862f9c082b241066a9e0548a50167bffc1a368"
+    },
+    {
+      "commit": "a095c093aec1b79e2355c843ceb9c5106fefff6c",
+      "path": "docs/architecture/inspectioning/earline-registry-catchup/overlay.json",
+      "blob": "bfee5ae7f1a9472342f70718025321eb723a5fd7"
+    }
+  ],
+  "identities": {
+    "declaredAudit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "harborSourceOnly": "c4c8ef1f86c66af173640a75d7d5eb7b802f6243",
+    "harborAndHornServed": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "protectedPaths": [
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "blob": "cccdc1894f15fd0e2ccbee8fb57a1f97c0b1a755"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/engineering-round.mjs",
+      "blob": "0f0a0538be24c232ea3eb46d4a25ec5d7453b6f6"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v10.json",
+      "blob": "2c71c45bf78c9fca073eea24f7df64cf64cce024"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v11.json",
+      "blob": "de0b175cad41c3cbb6c7dafad54b5f9149121e48"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v12.json",
+      "blob": "12ef250ddde2c3455b00462602d992410358b969"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v13.json",
+      "blob": "6595310a8eea099fb0887ba7f4b0f28846394d18"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v2.json",
+      "blob": "c76da7b2a385205cc20d0f2db1a563370bb39cb1"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v3.json",
+      "blob": "e3283a13d00d47b6f0de5b88b062c334b0ee0c56"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v4.json",
+      "blob": "b9b05d471d3bd34fdce04ce54083d9b0a7dd733e"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v5.json",
+      "blob": "446747bc7796a995b3fbe7d379720a139fa0724d"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v6.json",
+      "blob": "eba98dd0fee140318b9ed170e96a2e90eef183db"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v7.json",
+      "blob": "d2d42b9c1464253a3aed126554d34bf600897ab6"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v8.json",
+      "blob": "2df212aeb61938cc8f04b718738b4948e2c963af"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations-v9.json",
+      "blob": "99f6cf2858a5475db6b6a0986b846f6abd47cb64"
+    },
+    {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/expectations.json",
+      "blob": "db5bf166a77a1934da2525e4df24764fb3352de0"
+    }
+  ],
+  "artifacts": {
+    "humanLedger": "docs/architecture/inspectioning/earline-inherited-offices/ledger.md",
+    "baselineAndCandidateNative": "docs/architecture/inspectioning/earline-inherited-offices/native.json",
+    "connected": "docs/architecture/inspectioning/earline-inherited-offices/browser.json",
+    "guard": "docs/architecture/inspectioning/earline-inherited-offices/verify.mjs"
+  },
+  "refs": {
+    "commissioning": {
+      "commit": "65bd1b4bd5297a3c5b24ed11515393646596472e",
+      "path": "docs/correspondencing/earline-inherited-architectural-offices-commissioning-2026-12-12.md",
+      "blob": "3502cc03cf8bf897380ac7cb97d9d7ca64177175"
+    },
+    "harborAuthority": {
+      "commit": "50413a6d8308522dba4876ce8d1e9ddd88879d1f",
+      "path": "docs/correspondencing/gobbs-harbor-mouthing-refusal-addendum-2026-12-12.md",
+      "blob": "6b13545198ab728b2267f97f3c12f30c78d658f3"
+    },
+    "seated": {
+      "commit": "8420f5f524d7922768cf259d8ded48befa5196dc",
+      "path": "docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md",
+      "blob": "7002dba653801f250f994acec9a2672549caef80"
+    },
+    "standing": {
+      "commit": "8406fcba6b3baa8efd753fa2014a9131129b76d8",
+      "path": "docs/correspondencing/constitutional-retreading-quarter-opening-and-passage.md",
+      "blob": "6ae8e1e04840dfef4829a4fd99e4878a81de94d8"
+    },
+    "voice": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "docs/architecture/constitutional-operationings/round-seven-appointmenting.txt",
+      "blob": "070bad585bda60382382998a7b1e3a340ecd7f52"
+    },
+    "clauseRecovery": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "docs/architecture/constitutional-invariants/round-seven-embodiment.md",
+      "blob": "7e2f963f28a01188bc398c09022068ac0162a978"
+    },
+    "originalMouthing": {
+      "commit": "39f177296bf206d5375bf3638f2867f20c6f06dc",
+      "path": "docs/architecture/constitutional-invariants/twenty-fifth-harbor-mouthing.md",
+      "blob": "ca883c88bca4c872258f513191ec4c4feefbd90b"
+    },
+    "originalHornGauge": {
+      "commit": "4f683901b5c770b91cef03aa1161b1483d4aa4f9",
+      "path": "docs/architecture/constitutional-invariants/twenty-fifth-harbor-gauge.md",
+      "blob": "22152951d9b3549ce5ac352a0f2c48deafabb700"
+    },
+    "canonical": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "blob": "c67b293d28cc90cc26312a797f4680005351d3a3"
+    },
+    "gaugeOffice": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "blob": "332da2ebd8f97f475e894ce5ee4e0dd433ae372b"
+    },
+    "mixing": {
+      "commit": "59e19b2999cc24fe55e0ca5a5f85fe554fa0f27d",
+      "path": "docs/architecture/inspectioning/mixing-chamber.md",
+      "blob": "fcb90c3c7fee46515bb6a31f098634444ee52af0"
+    },
+    "stitching": {
+      "commit": "b34245247ae1a41409dac46bd29b63837d3a3283",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/seat-and-passage.md",
+      "blob": "0bacf1c2811ac57c2ebdfb5450b8177a4c903cdb"
+    },
+    "story": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/observationing-harbor/source-passages.md",
+      "blob": "931566fc8db6385983af562f8d202a6b5091e665"
+    },
+    "embodiment": {
+      "commit": "44944bb08bbead8f0237264216747b88803f62f4",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/origins.md",
+      "blob": "c40fd218fe264a65707ad59162f07bcb46c693e2"
+    },
+    "restoration": {
+      "commit": "8aec1912f7dd000b8e789c44a854a7c1ed3ad70c",
+      "path": "docs/architecture/constitutional-invariants/restoration-2026-12-12/README.md",
+      "blob": "f8aecd0df0c5bf006f7098b31f6e2a9ffa6a08ab"
+    },
+    "bill": {
+      "commit": "6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/sealing.md",
+      "blob": "dc225716d1a59900b6b524ec72c3fba2e4d67aa1"
+    },
+    "earlierPhase": {
+      "commit": "d41f56d30db572ca5dbcabd11fc2931328680e85",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/final-reinspection/phase.md",
+      "blob": "cf89a8c33ef43c1652a22aac7985a4253fd019cd"
+    },
+    "gobbs": {
+      "commit": "0b88870d6e1d2d82a1a3367181a1f4fe6cc3fb7d",
+      "path": "docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md",
+      "blob": "51980a31c5f4dd20617e04e24a06d562f64f44f5"
+    },
+    "world": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+      "blob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+    },
+    "scene": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "blob": "9f99f5496103af906581a961cdeb41d9ff8f0674"
+    },
+    "seat": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+      "blob": "d312c2ebd10313009c7e593a819e7a7cffbafefb"
+    },
+    "mixingProducer": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_furnishing.ex",
+      "blob": "7a52da571e1b8d67790f6ff0c0fb891740ae96c8"
+    },
+    "draft": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+      "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+    },
+    "recursive": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+      "blob": "18cc253e3f668725bf121c812f33db2d458f4864"
+    },
+    "door": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+      "blob": "a5c050f15475f80cb9c4b42998b3b0a69af767ef"
+    },
+    "receipt": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+      "blob": "bd2cecd9ca38a963cb351b093539ac396ce20941"
+    },
+    "seatBack": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+      "blob": "d0ce6db78158ed46602d15a968bf3f959a4428c2"
+    },
+    "framing": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex",
+      "blob": "84088e5ad73f4ddd17a6b0a776afdeae56f053f8"
+    },
+    "organs": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex",
+      "blob": "512ae17c3a3ce3dd9d31a8a113165d455c6d527e"
+    },
+    "charts": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+      "blob": "bc69bb5fd8c90489ac9f195e8b61eb32229bf614"
+    },
+    "authorizedMouth": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+      "blob": "29102ff856b76311bdbffd1e7db6903df90b4577"
+    },
+    "hornGauge": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/harbor_gauge.ex",
+      "blob": "b9a58907cb6d6e4b993e1d853feebb7552746f85"
+    },
+    "harbor": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+      "blob": "6901a9f3462a3862ffe5cfaf8240d97fbe807167"
+    },
+    "law": {
+      "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+      "blob": "17b2069993c0f94915144b7fb92eac167eed15ad"
+    },
+    "phase": {
+      "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "path": "lib/public_situation_machine_turn_zero/architecture/bounded_stage_one.ex",
+      "blob": "fd77c75f4630cee07872bdb05f83db979c605e88"
+    },
+    "directedOnOn": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+      "blob": "df5499b0fb0ace7aeff57e10fde8fc6d041d1f35"
+    },
+    "gauge": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+      "blob": "df6864c3d50f0fd2e3e7b55b3582463d71b96f90"
+    },
+    "closure": {
+      "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+      "blob": "a8f262dd9b6fff1e090d8435c1abc3c017dc21d5"
+    },
+    "route": {
+      "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+      "blob": "f50d1e29f624dc7b22fa907e95ce1ecb6198aab9"
+    },
+    "harborClient": {
+      "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "path": "assets/js/at-rest-harbor.js",
+      "blob": "1a9c80a33a99996cbf4ab2063e46741748ef1add"
+    },
+    "hornClient": {
+      "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "path": "assets/js/at-rest-aperture.js",
+      "blob": "809124b056a90f8197a345d0ddb8227149bb02be"
+    },
+    "watch": {
+      "commit": "98b8c9d00915d011e2631072d39f18b2104673a8",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/conjoint/constructioning.md",
+      "blob": "f1b44c4e660c33d0905992d70ac2885896809c59"
+    },
+    "findings": {
+      "commit": "98b8c9d00915d011e2631072d39f18b2104673a8",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/findings.tsv",
+      "blob": "5f7e6017267c563540de65891bb8b784a47df4a7"
+    }
+  },
+  "recordAnchors": {
+    "CI-001": {
+      "canonicalName": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "recordSha256": "09f844fc1cc404b17f464933cec11e2b5f9ae07f3cbc6f4f2af0a51c3de4bc86",
+      "supportingThings": [
+        "CI-011"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-011",
+          "toward": "CI-001",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE:independent circle and path match"
+    },
+    "CI-004": {
+      "canonicalName": "The two differentiated invariant FOUR × FOUR Squares",
+      "recordSha256": "e275e658a08ff4b1f1e93fa7424fb103597477f444679ad8347372e69d37ce11",
+      "supportingThings": [
+        "CI-002",
+        "CI-003"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-002",
+          "toward": "CI-004",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-003",
+          "toward": "CI-004",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE:ordered corners and transform"
+    },
+    "CI-010": {
+      "canonicalName": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing",
+      "recordSha256": "232333af3ee685c6b57458e7feac8555e6639bfa102f986730009ce983a27186",
+      "supportingThings": [
+        "CI-001",
+        "CI-011"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-010",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-011",
+          "toward": "CI-010",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VM:native frame and immutable promotions"
+    },
+    "CI-011": {
+      "canonicalName": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references",
+      "recordSha256": "c6e856278d882ef335d4f61705d1f319f98487f2b18437fcc4c51a4dbd75087d",
+      "supportingThings": [
+        "CI-001"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-011",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VO:anchors and fixed stock"
+    },
+    "CI-012": {
+      "canonicalName": "THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "recordSha256": "17a03ceb36d76cf9dfb3543fd1b4454684535ca5d0618746339680a3c92cc3e2",
+      "supportingThings": [
+        "CI-001",
+        "CI-011"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-012",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-011",
+          "toward": "CI-012",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VO:proxy/reference protection"
+    },
+    "CI-013": {
+      "canonicalName": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+      "recordSha256": "58bf01648a843e77ba21cc62fd2e96d3f6f82810a0f507da1eeaf0acea7dded5",
+      "supportingThings": [
+        "CI-011",
+        "CI-014"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-011",
+          "toward": "CI-013",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-014",
+          "toward": "CI-013",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM:native reference"
+    },
+    "CI-014": {
+      "canonicalName": "The Traversaling Seat and sacral PITTONING",
+      "recordSha256": "60734ab932c41c2380455a5962ba9a41a313a48862de2a0193c4b599872460f8",
+      "supportingThings": [
+        "CI-011",
+        "CI-013"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-011",
+          "toward": "CI-014",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-013",
+          "toward": "CI-014",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO/VE:dimension and modeled Seat/monitor"
+    },
+    "CI-015": {
+      "canonicalName": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots",
+      "recordSha256": "2e063b46f2eac9e5f6b8357db39dbf2c1b8730cedd7c8ff9dece237c55ff2460",
+      "supportingThings": [
+        "CI-012",
+        "CI-014"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-012",
+          "toward": "CI-015",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-014",
+          "toward": "CI-015",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VT:body support comparisons"
+    },
+    "CI-017": {
+      "canonicalName": "The reliable bodily-to-monitor offset and its supported transformations",
+      "recordSha256": "02cc7260912d47f97ddb0cfee5dbc2e202044d2767965f8dfedc63e749410f7f",
+      "supportingThings": [
+        "CI-014",
+        "CI-016",
+        "CI-026",
+        "CI-031"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-014",
+          "toward": "CI-017",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-016",
+          "toward": "CI-017",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-017",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-031",
+          "toward": "CI-017",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO:finite native obstruction"
+    },
+    "CI-021": {
+      "canonicalName": "The differentiated 45° Bearing and its particular constitutional office",
+      "recordSha256": "3b0a9eb25cd1cbcb47a9f794ad38670e922a94a22e2c5e93302260a09db543b3",
+      "supportingThings": [
+        "CI-014",
+        "CI-016",
+        "CI-038"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-014",
+          "toward": "CI-021",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-016",
+          "toward": "CI-021",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-038",
+          "toward": "CI-021",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO/PERCH measured trial"
+    },
+    "CI-022": {
+      "canonicalName": "The Sounding Cup",
+      "recordSha256": "b288ff6aa9151a02b4cbcad7493224405532f249cba46e1da5529954b634186b",
+      "supportingThings": [
+        "CI-014",
+        "CI-023",
+        "CI-024"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-014",
+          "toward": "CI-022",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-023",
+          "toward": "CI-022",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-024",
+          "toward": "CI-022",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE:registered endpoint; VP:offset comparison"
+    },
+    "CI-023": {
+      "canonicalName": "The JANUSITE Collar and its registered particular purchase angle",
+      "recordSha256": "9c0268e65310d7c99f68d2e19bcb33ec6a861b9e7c0e3e9975565520a442ded3",
+      "supportingThings": [
+        "CI-014",
+        "CI-022",
+        "CI-024"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-014",
+          "toward": "CI-023",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-022",
+          "toward": "CI-023",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-024",
+          "toward": "CI-023",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VP/VR:direction and source retention"
+    },
+    "CI-024": {
+      "canonicalName": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup",
+      "recordSha256": "f0b3d33e6ec57e8e3a9bf57ae8a5cfece47ea36b02f5803c3b2ac38ddcbb3761",
+      "supportingThings": [
+        "CI-022",
+        "CI-023"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-022",
+          "toward": "CI-024",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-023",
+          "toward": "CI-024",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VP/VR:impression reappointment/reverse"
+    },
+    "CI-025": {
+      "canonicalName": "Sail Cloth and the continuing acquired Projectioning surface",
+      "recordSha256": "bc672d7ffb0afbd42f28050625af6c9d14708427e8c514fbf51404fa34e62e3c",
+      "supportingThings": [
+        "CI-013",
+        "CI-022",
+        "CI-026",
+        "CI-038"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-013",
+          "toward": "CI-025",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-022",
+          "toward": "CI-025",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-025",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-038",
+          "toward": "CI-025",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO:finite obstruction"
+    },
+    "CI-026": {
+      "canonicalName": "The reliable perpendicular NINTH Flat Presentationing Plane",
+      "recordSha256": "7fd0a0ec6325796a7aba25445b53ae03984de20616303f1d36d786da5faa7ada",
+      "supportingThings": [
+        "CI-014",
+        "CI-016",
+        "CI-017"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-014",
+          "toward": "CI-026",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-016",
+          "toward": "CI-026",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-017",
+          "toward": "CI-026",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:phase and closed-seam attributes"
+    },
+    "CI-027": {
+      "canonicalName": "The INNER FACE OF NINE",
+      "recordSha256": "e585165f28c791d58e4709dd6c32af775e42153a751d558a4ca01d9a267df9ab",
+      "supportingThings": [
+        "CI-026",
+        "CI-031"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-027",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-031",
+          "toward": "CI-027",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:phase/order; physical face correspondence absent"
+    },
+    "CI-028": {
+      "canonicalName": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard",
+      "recordSha256": "b0dbe1a4dc2016d0b2cbed5f14a17f51bae590203bb667bcef065c8da9622194",
+      "supportingThings": [
+        "CI-012",
+        "CI-026",
+        "CI-027"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-012",
+          "toward": "CI-028",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-028",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-027",
+          "toward": "CI-028",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "No eligible actual composed test"
+    },
+    "CI-029": {
+      "canonicalName": "The ordered EIGHT, ZERO locality",
+      "recordSha256": "bbb5647abf09da4f965be6cf8e574fefe5ac7b5108981c715ef7180816b415c8",
+      "supportingThings": [
+        "CI-009",
+        "CI-026",
+        "CI-031"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-009",
+          "toward": "CI-029",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-029",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-031",
+          "toward": "CI-029",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "Native bounds existing; no end-to-end EIGHT,ZERO recognition"
+    },
+    "CI-031": {
+      "canonicalName": "The invariant Camera locality at the ceiling of the Snail House",
+      "recordSha256": "a7a9ba098123dc7b3088efa9e283e1309cf4b07c9f5c113f38d54b94dd330c2d",
+      "supportingThings": [
+        "CI-016",
+        "CI-017",
+        "CI-026",
+        "CI-029",
+        "CI-030",
+        "CI-063"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-016",
+          "toward": "CI-031",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-017",
+          "toward": "CI-031",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-031",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-029",
+          "toward": "CI-031",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-030",
+          "toward": "CI-031",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-063",
+          "toward": "CI-031",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:phase/door and canvas; no protected ceiling pose/ray"
+    },
+    "CI-034": {
+      "canonicalName": "The invariant Camera THREE UP FROM the Table",
+      "recordSha256": "309b03e1d29ef583ebb0e4b1ad141924c8f24351fc78af7f1c0044d2c5b5915f",
+      "supportingThings": [
+        "CI-065",
+        "CI-068"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-065",
+          "toward": "CI-034",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-068",
+          "toward": "CI-034",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA:independent native fixed camera; VE compares field and trial"
+    },
+    "CI-035": {
+      "canonicalName": "The Looking THROUGHING THROUGHING Glass",
+      "recordSha256": "1833374240b6fba8ca2ff0c63f2c26cd1d5b2de2b439d9682d9f1032788d6c1b",
+      "supportingThings": [
+        "CI-017",
+        "CI-026",
+        "CI-038"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-017",
+          "toward": "CI-035",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-035",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-038",
+          "toward": "CI-035",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VO:obstruction and stock"
+    },
+    "CI-036": {
+      "canonicalName": "The Main Projectioning-er",
+      "recordSha256": "b3f2c161b2a151b42f8f4a4b0e0ceafc07c772ba31c0ce8eab5a8caf9def1b79",
+      "supportingThings": [
+        "CI-026",
+        "CI-035",
+        "CI-038"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-036",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-035",
+          "toward": "CI-036",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-038",
+          "toward": "CI-036",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO:optical comparison only"
+    },
+    "CI-037": {
+      "canonicalName": "The Pretend Projectioning-er standing over the shoulder",
+      "recordSha256": "c6f2339496d9c5d032e012ed4d7ad4b9756fd516d68c7c5d34e5169750123932",
+      "supportingThings": [
+        "CI-012",
+        "CI-016",
+        "CI-026",
+        "CI-038"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-012",
+          "toward": "CI-037",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-016",
+          "toward": "CI-037",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-037",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-038",
+          "toward": "CI-037",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "No direct consumer check"
+    },
+    "CI-038": {
+      "canonicalName": "The differentiated Regarding ray and illumination ray",
+      "recordSha256": "75d77094a8e76004850b350f3bc42a194b67fe81dc33f327f17186af7deafa23",
+      "supportingThings": [
+        "CI-026",
+        "CI-031",
+        "CI-035",
+        "CI-036",
+        "CI-037"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-038",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-031",
+          "toward": "CI-038",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-035",
+          "toward": "CI-038",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-036",
+          "toward": "CI-038",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-037",
+          "toward": "CI-038",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO/VA:finite ray refusal"
+    },
+    "CI-039": {
+      "canonicalName": "The Projectioning Crossing and its inherited TURN succession",
+      "recordSha256": "7f385a5434d0d901bdd9a04958ab13a50d0d7286e68d3a5b796499052efb397a",
+      "supportingThings": [
+        "CI-004",
+        "CI-008",
+        "CI-038",
+        "CI-040"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-004",
+          "toward": "CI-039",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-008",
+          "toward": "CI-039",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-038",
+          "toward": "CI-039",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-040",
+          "toward": "CI-039",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VT:trusted TURN and guard"
+    },
+    "CI-040": {
+      "canonicalName": "The transverse Ribbon-shaped SEAM",
+      "recordSha256": "b2ccef9b3e4f6c5f35e815ded0b2d7819f9bede2c634994f7ebcfa4fa0bc1e8a",
+      "supportingThings": [
+        "CI-026",
+        "CI-042",
+        "CI-043"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-040",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-042",
+          "toward": "CI-040",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-043",
+          "toward": "CI-040",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE:span and modeled endpoints; BE:closed flag"
+    },
+    "CI-044": {
+      "canonicalName": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality",
+      "recordSha256": "847d26e8c9382a0a424ccde446b99f8ba75a3d1f9b6963adc83b9384a7d4bf8e",
+      "supportingThings": [
+        "CI-002",
+        "CI-014",
+        "CI-022",
+        "CI-043"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-002",
+          "toward": "CI-044",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-014",
+          "toward": "CI-044",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-022",
+          "toward": "CI-044",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-043",
+          "toward": "CI-044",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE:origin, direction and trial LOCK"
+    },
+    "CI-045": {
+      "canonicalName": "The reciprocal Fold DOWN and Fold UP",
+      "recordSha256": "722f13dda3b37b1bc3915c777322cf2fc8e7d98dff80e1c3ec80fa62b3488137",
+      "supportingThings": [
+        "CI-042",
+        "CI-043",
+        "CI-044"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-042",
+          "toward": "CI-045",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-043",
+          "toward": "CI-045",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-044",
+          "toward": "CI-045",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VT:sample endpoints; VO locked trial"
+    },
+    "CI-046": {
+      "canonicalName": "The originating circular Toy Box purchase",
+      "recordSha256": "67a7b47b32dfcca07ec9ce2e15d8d64f35157600c661d52c84faa446613fc724",
+      "supportingThings": [
+        "CI-026"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-046",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE fixture + BE visible tab"
+    },
+    "CI-049": {
+      "canonicalName": "The originating Theatre Groundward Standing",
+      "recordSha256": "fc2a0cea5d1e67166d91b01cbc77ef708950047f8d9bd5e004bb44c72e85b9c3",
+      "supportingThings": [
+        "CI-001",
+        "CI-052",
+        "CI-096"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-049",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-052",
+          "toward": "CI-049",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-096",
+          "toward": "CI-049",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:bounded approval/disclosure; Human refused full office"
+    },
+    "CI-050": {
+      "canonicalName": "The particular HERE-to-THERE Pocketing Standing",
+      "recordSha256": "1cfeda9cfb136bc2653535024d1973dfc15891a83bf4313e5a0e775f3870599d",
+      "supportingThings": [
+        "CI-049",
+        "CI-056",
+        "CI-062",
+        "CI-097"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-049",
+          "toward": "CI-050",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-056",
+          "toward": "CI-050",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-062",
+          "toward": "CI-050",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-097",
+          "toward": "CI-050",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/BH:exact material and qualification"
+    },
+    "CI-051": {
+      "canonicalName": "The differentiated incoming THROUGH and returning OVER ACROSS material courses",
+      "recordSha256": "b8e54a98c287cb9203f2336a992c90d66b9b1f5c2611ab8a7c2c83a3df0ef4cc",
+      "supportingThings": [
+        "CI-040",
+        "CI-049",
+        "CI-064",
+        "CI-065",
+        "CI-083",
+        "CI-088"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-040",
+          "toward": "CI-051",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-049",
+          "toward": "CI-051",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-064",
+          "toward": "CI-051",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-065",
+          "toward": "CI-051",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-051",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-051",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VO/BH:finite refusal and preserved exact paths"
+    },
+    "CI-052": {
+      "canonicalName": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE",
+      "recordSha256": "94ea0a93b1aa96cac4a934b11b3077d4477a9e45c17f9ac5c048e7297bd6ae3b",
+      "supportingThings": [
+        "CI-001",
+        "CI-026",
+        "CI-031",
+        "CI-053",
+        "CI-054"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-052",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-026",
+          "toward": "CI-052",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-031",
+          "toward": "CI-052",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-053",
+          "toward": "CI-052",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-054",
+          "toward": "CI-052",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:engine state/door; full inspection passes different scope"
+    },
+    "CI-053": {
+      "canonicalName": "FLOORING ZERO and the originating Gallery Floor",
+      "recordSha256": "ed5106a89eff8cc0df9ccb085972f3687df0771528ee3d3440a56dd8255c4cce",
+      "supportingThings": [
+        "CI-049",
+        "CI-052",
+        "CI-096"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-049",
+          "toward": "CI-053",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-052",
+          "toward": "CI-053",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-096",
+          "toward": "CI-053",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:floor tether and selection after inspect"
+    },
+    "CI-054": {
+      "canonicalName": "The EIGHT Gallery Doors",
+      "recordSha256": "ebe374a63a0970294a70d42d71da443ac33108dd31d877ba238d2184dd7e1396",
+      "supportingThings": [
+        "CI-052",
+        "CI-053",
+        "CI-055"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-052",
+          "toward": "CI-054",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-053",
+          "toward": "CI-054",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-055",
+          "toward": "CI-054",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:8-cycle no appointment"
+    },
+    "CI-056": {
+      "canonicalName": "The particular ROOMING WEDGING",
+      "recordSha256": "2ade25111650de2d085006390281fd1017297a4e9a2fe6f4bc11c1849c0565a8",
+      "supportingThings": [
+        "CI-050",
+        "CI-052",
+        "CI-054",
+        "CI-073"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-050",
+          "toward": "CI-056",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-052",
+          "toward": "CI-056",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-054",
+          "toward": "CI-056",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-073",
+          "toward": "CI-056",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:long hold neighbors at Table and qualify"
+    },
+    "CI-058": {
+      "canonicalName": "The successively furnished variable number of particular Pocketings",
+      "recordSha256": "85ff5bdaf725c2c345e04924a5072f6f2e0983c4f8c3f14a56ce72b967a639aa",
+      "supportingThings": [
+        "CI-056",
+        "CI-059",
+        "CI-060",
+        "CI-082"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-056",
+          "toward": "CI-058",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-059",
+          "toward": "CI-058",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-060",
+          "toward": "CI-058",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-058",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VT/BH:bounded choice and two evaluated targets"
+    },
+    "CI-059": {
+      "canonicalName": "The deterministic offsets of particular Pocketings",
+      "recordSha256": "aeab84f6f6290bf3bdfe6e331afd82bec8738ca9a8130d2686bf3ef465cf43a6",
+      "supportingThings": [
+        "CI-056",
+        "CI-058",
+        "CI-063"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-056",
+          "toward": "CI-059",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-058",
+          "toward": "CI-059",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-063",
+          "toward": "CI-059",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VT:round trips, VREG:identity"
+    },
+    "CI-060": {
+      "canonicalName": "The originating UP OVER succession of newly furnished Pocketings",
+      "recordSha256": "6932d1d6486bbd95c8c1bba4714f3ff1e5cfc992274c35732b346c44927d42cf",
+      "supportingThings": [
+        "CI-058",
+        "CI-059",
+        "CI-082"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-058",
+          "toward": "CI-060",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-059",
+          "toward": "CI-060",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-060",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VNEXT/VH:eligibility progression"
+    },
+    "CI-062": {
+      "canonicalName": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING",
+      "recordSha256": "0c3e4874a15f8d01bbc7c1510fd3128e800fe5cf9993cd805894fb3457523e37",
+      "supportingThings": [
+        "CI-050",
+        "CI-058",
+        "CI-083",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-050",
+          "toward": "CI-062",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-058",
+          "toward": "CI-062",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-062",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-062",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BE/VREG:exact identity/revision"
+    },
+    "CI-063": {
+      "canonicalName": "The Snail House and its inherited curvature",
+      "recordSha256": "594c649ec57607ee7737337a20ec0c9de06754466a9436afc640c7486a39a798",
+      "supportingThings": [
+        "CI-009",
+        "CI-031",
+        "CI-056",
+        "CI-082"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-009",
+          "toward": "CI-063",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-031",
+          "toward": "CI-063",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-056",
+          "toward": "CI-063",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-063",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VO:trace/finite cases"
+    },
+    "CI-064": {
+      "canonicalName": "LONGHOUSE Gallery and the continuing RAIL LINE",
+      "recordSha256": "df7b8fdc347eebea541bcdb3f2a979d9ef161bc9119e7f38672a888ff9e2aa5e",
+      "supportingThings": [
+        "CI-051",
+        "CI-054",
+        "CI-082",
+        "CI-088"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-051",
+          "toward": "CI-064",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-054",
+          "toward": "CI-064",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-064",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-064",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/BH/BRT:qualification and retention"
+    },
+    "CI-065": {
+      "canonicalName": "The native RE-Surfacing Table",
+      "recordSha256": "f6c227f9f95e22eda9043c1376370db44acbe6f866b36f7f9717c2d5149745da",
+      "supportingThings": [
+        "CI-051",
+        "CI-066",
+        "CI-067",
+        "CI-068"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-051",
+          "toward": "CI-065",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-066",
+          "toward": "CI-065",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-067",
+          "toward": "CI-065",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-068",
+          "toward": "CI-065",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VE/BE:native metric and finite picking"
+    },
+    "CI-067": {
+      "canonicalName": "Its four differentiated supporting offices",
+      "recordSha256": "d1bfe38d77723462a54253da9e30c73680a6bec2bd9fed56d754d9a4fb87ff2b",
+      "supportingThings": [
+        "CI-065",
+        "CI-068",
+        "CI-094",
+        "CI-095"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-065",
+          "toward": "CI-067",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-068",
+          "toward": "CI-067",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-094",
+          "toward": "CI-067",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-095",
+          "toward": "CI-067",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VO:independent support sampled"
+    },
+    "CI-068": {
+      "canonicalName": "Its central bore, axle correspondence and directed PIVOTING",
+      "recordSha256": "6fad98203047170d6339607c004f82c9ac9e15eba37cd225735930904caef69d",
+      "supportingThings": [
+        "CI-011",
+        "CI-065",
+        "CI-067"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-011",
+          "toward": "CI-068",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-065",
+          "toward": "CI-068",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-067",
+          "toward": "CI-068",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VE:geometry and bounded transform"
+    },
+    "CI-069": {
+      "canonicalName": "The COB's UP ONE Standing FROM the Table reference",
+      "recordSha256": "5fa7d8cddcdfe089e429d43c37d55782267a1d4702f5b28af9fbc64845ac7e85",
+      "supportingThings": [
+        "CI-065",
+        "CI-068",
+        "CI-070",
+        "CI-074"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-065",
+          "toward": "CI-069",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-068",
+          "toward": "CI-069",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-070",
+          "toward": "CI-069",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-074",
+          "toward": "CI-069",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE:inaugural seat offset and BE label/render"
+    },
+    "CI-070": {
+      "canonicalName": "The continuing Globular and Square COB",
+      "recordSha256": "0510d294b44a9afaef0fcfe36597a7e8305bd0cb7bbfc21b5b0775c57be396a3",
+      "supportingThings": [
+        "CI-012",
+        "CI-069",
+        "CI-071",
+        "CI-072"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-012",
+          "toward": "CI-070",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-069",
+          "toward": "CI-070",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-071",
+          "toward": "CI-070",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-072",
+          "toward": "CI-070",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/BR:working identity and revision"
+    },
+    "CI-071": {
+      "canonicalName": "The inherited articulated points of the COB",
+      "recordSha256": "9c53713a7d3d943c69862b498ab426a808cf25291df931989902ecae43c76211",
+      "supportingThings": [
+        "CI-070"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-070",
+          "toward": "CI-071",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VREG/BE:source paths and visible count"
+    },
+    "CI-074": {
+      "canonicalName": "XT TOWARD YT as the Nozzle FOR THIS TURN",
+      "recordSha256": "a03f791b7c7479fad0533c776f602e6c1acee8114682b20a7d8bec07b45f2ac6",
+      "supportingThings": [
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-070",
+        "CI-083"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-005",
+          "toward": "CI-074",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-006",
+          "toward": "CI-074",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-008",
+          "toward": "CI-074",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-070",
+          "toward": "CI-074",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-074",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VE/BE:central pin and retained readback"
+    },
+    "CI-075": {
+      "canonicalName": "YT TOWARD YT as the newly furnished material",
+      "recordSha256": "f38823c3edd9ce9285892bcfaeac8559dbef565bc54f5377398d09707a356af2",
+      "supportingThings": [
+        "CI-062",
+        "CI-074",
+        "CI-083",
+        "CI-084",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-062",
+          "toward": "CI-075",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-074",
+          "toward": "CI-075",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-075",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-084",
+          "toward": "CI-075",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-075",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BE:matching source/revision across readbacks"
+    },
+    "CI-076": {
+      "canonicalName": "THIS ONE QUILLING STITCHING NEEDLE",
+      "recordSha256": "8a84a6294f4aba4f0506c8b11516f9a31e77c545be6be9803063bbcfab400bd5",
+      "supportingThings": [
+        "CI-065",
+        "CI-074",
+        "CI-075",
+        "CI-098"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-065",
+          "toward": "CI-076",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-074",
+          "toward": "CI-076",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-075",
+          "toward": "CI-076",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-098",
+          "toward": "CI-076",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/BH:pointer and touch on finite annulus; edit/return"
+    },
+    "CI-079": {
+      "canonicalName": "The two reciprocal Consoling Surfaces",
+      "recordSha256": "f200fef3a44f98534733f2b901c011782ccc467bbb62c39ebb7ac3c61fff1daa",
+      "supportingThings": [
+        "CI-065",
+        "CI-070",
+        "CI-076",
+        "CI-100"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-065",
+          "toward": "CI-079",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-070",
+          "toward": "CI-079",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-076",
+          "toward": "CI-079",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-100",
+          "toward": "CI-079",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:dual readback on Table"
+    },
+    "CI-082": {
+      "canonicalName": "Little ROUNDING Footings and their lawful appointment and subdivision",
+      "recordSha256": "95bd073e5ad2afe9932b0343a822819ebed0446e401ba7bbe697d80d5e2e1614",
+      "supportingThings": [
+        "CI-001",
+        "CI-056",
+        "CI-060",
+        "CI-080",
+        "CI-081"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-082",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-056",
+          "toward": "CI-082",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-060",
+          "toward": "CI-082",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-080",
+          "toward": "CI-082",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-081",
+          "toward": "CI-082",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VRT/BE:finite and two-foot evidence"
+    },
+    "CI-083": {
+      "canonicalName": "JANUSITE width, thickness, developed material measure and conservation",
+      "recordSha256": "dd903131fb7ce749c4994ef44fe7efe5e4145341ee8e7c81c00288fc1f58a804",
+      "supportingThings": [
+        "CI-051",
+        "CI-062",
+        "CI-075",
+        "CI-084"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-051",
+          "toward": "CI-083",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-062",
+          "toward": "CI-083",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-075",
+          "toward": "CI-083",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-084",
+          "toward": "CI-083",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VH/BE:finite and conserved material"
+    },
+    "CI-084": {
+      "canonicalName": "The Head and Tail of String and their differentiated offices",
+      "recordSha256": "0aff005653d0954384b9712c73603af1eb29278123844ddc520462c1e9869e1c",
+      "supportingThings": [
+        "CI-062",
+        "CI-075",
+        "CI-083",
+        "CI-098",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-062",
+          "toward": "CI-084",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-075",
+          "toward": "CI-084",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-084",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-098",
+          "toward": "CI-084",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-084",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BE:exact custody and adjacency"
+    },
+    "CI-085": {
+      "canonicalName": "The twenty-five-letter Projectioning law",
+      "recordSha256": "44d9cf7f393b8126fd69b754fb67fc8aac792c165991f89a4651feda490a1840",
+      "supportingThings": [
+        "CI-008",
+        "CI-039",
+        "CI-083"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-008",
+          "toward": "CI-085",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-039",
+          "toward": "CI-085",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-085",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VO and JS:sequence measurements"
+    },
+    "CI-086": {
+      "canonicalName": "The N-to-M RETURN interval and inherited half-twist",
+      "recordSha256": "9e4335d9f1a237a1100b4d2bdc4e12bceac6fff93fa36b1ce59619a99f70d7f1",
+      "supportingThings": [
+        "CI-051",
+        "CI-083",
+        "CI-085"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-051",
+          "toward": "CI-086",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-086",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-085",
+          "toward": "CI-086",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VM/VO:retained track and material twist"
+    },
+    "CI-087": {
+      "canonicalName": "The differentiated PUFFING and POOFING offices",
+      "recordSha256": "1cef2e70f92cda81d2e51def86643dece9b85640686e8ce9b046ab24068177df",
+      "supportingThings": [
+        "CI-040",
+        "CI-049",
+        "CI-056",
+        "CI-077",
+        "CI-088"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-040",
+          "toward": "CI-087",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-049",
+          "toward": "CI-087",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-056",
+          "toward": "CI-087",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-077",
+          "toward": "CI-087",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-087",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/VE:ordered lawful named advances"
+    },
+    "CI-088": {
+      "canonicalName": "Qualified RE-STEP and consequential Standing",
+      "recordSha256": "09dca34132b725e424210eea2c2e453f394bee926f4e8b933e4b684b6f817a3d",
+      "supportingThings": [
+        "CI-051",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-087",
+        "CI-098",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-051",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-081",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-084",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-087",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-098",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-088",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BE/VRT:actual local executive consequence"
+    },
+    "CI-089": {
+      "canonicalName": "NAV-STEP and its differentiated Regarding office",
+      "recordSha256": "28f21f5effe6f4066ade201c46f8c1ebea2f8f22346d8b355394740c9c4ebfad",
+      "supportingThings": [
+        "CI-064",
+        "CI-082",
+        "CI-088",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-064",
+          "toward": "CI-089",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-089",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-089",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-089",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VT/BE/BH:recorded address, inactive terms retained"
+    },
+    "CI-091": {
+      "canonicalName": "RE-SOUNDING",
+      "recordSha256": "abddfae98582d93adff95f31e08be84fbd24dbc0980d644b586a927fd9252dcd",
+      "supportingThings": [
+        "CI-022",
+        "CI-024",
+        "CI-085",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-022",
+          "toward": "CI-091",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-024",
+          "toward": "CI-091",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-085",
+          "toward": "CI-091",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-091",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VP/VO:scoped re-reading"
+    },
+    "CI-092": {
+      "canonicalName": "Discrete TURN Registrationing and its supported interpolationing",
+      "recordSha256": "6907f4cd0bb850a59fce464ae152d363be1130e371bebddb33b6075cd114fd9d",
+      "supportingThings": [
+        "CI-008",
+        "CI-039",
+        "CI-056",
+        "CI-087",
+        "CI-088"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-008",
+          "toward": "CI-092",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-039",
+          "toward": "CI-092",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-056",
+          "toward": "CI-092",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-087",
+          "toward": "CI-092",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-092",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VT/VE/BE:no extra state consequences"
+    },
+    "CI-093": {
+      "canonicalName": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE",
+      "recordSha256": "c3b3091b8465d96e25b2e6b04f7c3c27f49cb8ec65fefc293000151e1cf609f7",
+      "supportingThings": [
+        "CI-012",
+        "CI-096",
+        "CI-103"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-012",
+          "toward": "CI-093",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-096",
+          "toward": "CI-093",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-103",
+          "toward": "CI-093",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "Existing mix test authority paths only"
+    },
+    "CI-094": {
+      "canonicalName": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+      "recordSha256": "b018f11d0ff9f9246151da13870b48c232d562a9b0f2f204ee032894d433a691",
+      "supportingThings": [
+        "CI-001",
+        "CI-049",
+        "CI-096",
+        "CI-097"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-094",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-049",
+          "toward": "CI-094",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-096",
+          "toward": "CI-094",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-097",
+          "toward": "CI-094",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VC/BH:bounded staged identity"
+    },
+    "CI-095": {
+      "canonicalName": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE",
+      "recordSha256": "e17431091e1c241eff2f6f5e52959a8d45478004aaaed1a18dfb4c4a7ffa6aa8",
+      "supportingThings": [
+        "CI-026",
+        "CI-042",
+        "CI-043",
+        "CI-056",
+        "CI-065"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-095",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-042",
+          "toward": "CI-095",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-043",
+          "toward": "CI-095",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-056",
+          "toward": "CI-095",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-065",
+          "toward": "CI-095",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA:independent THREE volume"
+    },
+    "CI-096": {
+      "canonicalName": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING",
+      "recordSha256": "25da92e7a822b80e42c4a2f3624518117c6ab6191c5d902bb61b5f4a63bcd9ab",
+      "supportingThings": [
+        "CI-001",
+        "CI-049",
+        "CI-053",
+        "CI-093",
+        "CI-094"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-096",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-049",
+          "toward": "CI-096",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-053",
+          "toward": "CI-096",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-093",
+          "toward": "CI-096",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-094",
+          "toward": "CI-096",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BA/BH/BE:explicit bounded selection; Human refused immediate ordinary locality"
+    },
+    "CI-097": {
+      "canonicalName": "The particular TOWARD File File",
+      "recordSha256": "2fc419642129c56c8fb668298372dc7aad633bd8a99462f79f3f949003e09dc3",
+      "supportingThings": [
+        "CI-050",
+        "CI-062",
+        "CI-096",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-050",
+          "toward": "CI-097",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-062",
+          "toward": "CI-097",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-096",
+          "toward": "CI-097",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-097",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BA/BE:exact recall and actual material revision"
+    },
+    "CI-098": {
+      "canonicalName": "The Constitutioning Human's held piece of Time",
+      "recordSha256": "55d7a2b39bdc0979fb7e86e2afdb1c1bf00e0add0b50573093521a654c66f3ed",
+      "supportingThings": [
+        "CI-076",
+        "CI-084",
+        "CI-088",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-076",
+          "toward": "CI-098",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-084",
+          "toward": "CI-098",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-098",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-098",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BA/BH/BE:hold, independent release, qualified explicit act"
+    },
+    "CI-099": {
+      "canonicalName": "Continuing authored material, identity, revision and provenance",
+      "recordSha256": "37979684bb813d202b032ecd0978538de80943f08b9102262d01d0b7331c3f92",
+      "supportingThings": [
+        "CI-062",
+        "CI-084",
+        "CI-088",
+        "CI-097",
+        "CI-098"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-062",
+          "toward": "CI-099",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-084",
+          "toward": "CI-099",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-099",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-097",
+          "toward": "CI-099",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-098",
+          "toward": "CI-099",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BE/BA:state integrity and earlier recall"
+    },
+    "CI-102": {
+      "canonicalName": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding",
+      "recordSha256": "ccb7dfc29f199507588af462b8a922862d80afb765a326c9831180665f057bce",
+      "supportingThings": [
+        "CI-072",
+        "CI-100",
+        "CI-101"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-072",
+          "toward": "CI-102",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-100",
+          "toward": "CI-102",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-101",
+          "toward": "CI-102",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE:Floor tether only"
+    },
+    "CI-104": {
+      "canonicalName": "The distinction between actual qualification and expressly PRETEND AT REST",
+      "recordSha256": "29e16f994f587d9f5e28e4a8e144862382123c587a34c26fb0d04341d62ce016",
+      "supportingThings": [
+        "CI-087",
+        "CI-088",
+        "CI-103"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-087",
+          "toward": "CI-104",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-104",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-103",
+          "toward": "CI-104",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/VE:distinct no fabricated records"
+    },
+    "CI-105": {
+      "canonicalName": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball",
+      "recordSha256": "448ea77c0de88cc57df72c3954cdf35d48f5c2d7b950c9c5c76cd6153e7d1027",
+      "supportingThings": [
+        "CI-026",
+        "CI-034",
+        "CI-052",
+        "CI-065",
+        "CI-070",
+        "CI-100",
+        "CI-103"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-026",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-034",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-052",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-065",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-070",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-100",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-103",
+          "toward": "CI-105",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/BR/BA:shared aperture input paths; Human refused ordinary readability"
+    },
+    "CI-106": {
+      "canonicalName": "Stringing and Chaining accounts",
+      "recordSha256": "448d4a6a3c40fb3c6ac19c6e924cafc92f1df90b606ba667dde470cc43e2524f",
+      "supportingThings": [
+        "CI-083",
+        "CI-084",
+        "CI-098",
+        "CI-099"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-083",
+          "toward": "CI-106",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-084",
+          "toward": "CI-106",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-098",
+          "toward": "CI-106",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-106",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VH/BA:retained held and exact ledger"
+    },
+    "CI-107": {
+      "canonicalName": "Lanterning Bugs and their differentiated appointments",
+      "recordSha256": "744141a9a9c3375640ee0032d21bda6016124874165fdd20cf1bd6815380d452",
+      "supportingThings": [
+        "CI-056",
+        "CI-082",
+        "CI-108",
+        "CI-109"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-056",
+          "toward": "CI-107",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-082",
+          "toward": "CI-107",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-108",
+          "toward": "CI-107",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-109",
+          "toward": "CI-107",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VH/VC/BH:count, governed branches"
+    },
+    "CI-108": {
+      "canonicalName": "THE OBSERVATIONING CLASS BELL",
+      "recordSha256": "2e419af51c8e142e2adecc4925de2536e6d0692ddacb723beb57b732585083e7",
+      "supportingThings": [
+        "CI-106",
+        "CI-107",
+        "CI-109"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-106",
+          "toward": "CI-108",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-107",
+          "toward": "CI-108",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-109",
+          "toward": "CI-108",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH/BA:independent Bell and selected data"
+    },
+    "CI-109": {
+      "canonicalName": "Observationary Netting",
+      "recordSha256": "a19a741e00920adfaa3fe60b4ba7767e97aa02d22933c054129f8547aed7526a",
+      "supportingThings": [
+        "CI-050",
+        "CI-062",
+        "CI-099",
+        "CI-107",
+        "CI-108"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-050",
+          "toward": "CI-109",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-062",
+          "toward": "CI-109",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-109",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-107",
+          "toward": "CI-109",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-108",
+          "toward": "CI-109",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VH/VC/BH:AND/OR, THEN/OTHERWISE, branches and finite tests"
+    },
+    "CI-110": {
+      "canonicalName": "Hailing",
+      "recordSha256": "daa0dbad238e7ff6e05cd3bc12af642e5da386f01bf6d23caee56ab95c1d27d8",
+      "supportingThings": [
+        "CI-099",
+        "CI-108",
+        "CI-109",
+        "CI-120"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-099",
+          "toward": "CI-110",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-108",
+          "toward": "CI-110",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-109",
+          "toward": "CI-110",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-120",
+          "toward": "CI-110",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BH:scoped inquiry family; external not executed"
+    },
+    "CI-113": {
+      "canonicalName": "Situation Particularizationing",
+      "recordSha256": "a9829cc50ff78db3782e5d74faa993ec03cbb0a9a5ea4dfb1dff803e8dd71472",
+      "supportingThings": [
+        "CI-096",
+        "CI-097",
+        "CI-099",
+        "CI-110",
+        "CI-119"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-096",
+          "toward": "CI-113",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-097",
+          "toward": "CI-113",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-113",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-110",
+          "toward": "CI-113",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-119",
+          "toward": "CI-113",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VC/BH:local exact address/term retention"
+    },
+    "CI-117": {
+      "canonicalName": "Deferred, prospective and consequential records",
+      "recordSha256": "afef4699143a764f53853aae7e74e6eb6c91021fcccf03287b7d39399658a9f7",
+      "supportingThings": [
+        "CI-084",
+        "CI-088",
+        "CI-099",
+        "CI-113",
+        "CI-120"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-084",
+          "toward": "CI-117",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-117",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-099",
+          "toward": "CI-117",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-113",
+          "toward": "CI-117",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-120",
+          "toward": "CI-117",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VH/BH/BE:exact state and explicit qualifying act"
+    },
+    "CI-120": {
+      "canonicalName": "External authority and constitutional permission",
+      "recordSha256": "fec97901e05900732886495ac25c8166838fb535dc5329a279cceddd04a98d26",
+      "supportingThings": [],
+      "directedDependencyEdges": [],
+      "verification": "Mix scoped app protections; no authorization to execute external operation"
+    },
+    "CI-123": {
+      "canonicalName": "Finite Pan, Bridge and native RAIL receiver",
+      "recordSha256": "ed7e2456859e071e0233e9153bdf1bc37a81808ad703e172412c67ae07e7406b",
+      "supportingThings": [
+        "CI-051",
+        "CI-064",
+        "CI-083",
+        "CI-088"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-051",
+          "toward": "CI-123",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-064",
+          "toward": "CI-123",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-083",
+          "toward": "CI-123",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-088",
+          "toward": "CI-123",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "VA/VO/BE:measure and refusal"
+    },
+    "CI-124": {
+      "canonicalName": "Hamster Wheel and the NINE Regarding arc",
+      "recordSha256": "168f7c4512698be11e0430a1139541b83d407cb5e3a19baef244e1096486a592",
+      "supportingThings": [
+        "CI-001",
+        "CI-010",
+        "CI-014",
+        "CI-021",
+        "CI-063"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-001",
+          "toward": "CI-124",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-010",
+          "toward": "CI-124",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-014",
+          "toward": "CI-124",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-021",
+          "toward": "CI-124",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-063",
+          "toward": "CI-124",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "V0:arc fixed ends and frozen pose"
+    },
+    "CI-125": {
+      "canonicalName": "The invariant aperture and its shared projected picking",
+      "recordSha256": "58de09e31a9dcccb63cb0070ccbd5a6428ed5eafea2bce900069b96006bc8e28",
+      "supportingThings": [
+        "CI-100",
+        "CI-105"
+      ],
+      "directedDependencyEdges": [
+        {
+          "from": "CI-100",
+          "toward": "CI-125",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        },
+        {
+          "from": "CI-105",
+          "toward": "CI-125",
+          "scope": "Source or required coupling. See named movement for any reciprocal."
+        }
+      ],
+      "verification": "BE/BA/BV:desktop/mobile specimens"
+    },
+    "CI-127": {
+      "canonicalName": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning",
+      "recordSha256": "7cd0dde407604832e3b430fab5b2b42f833f3c757f92850fb08a16b72651845f",
+      "supportingThings": [
+        "CI-001",
+        "CI-009",
+        "CI-010",
+        "CI-014",
+        "CI-053",
+        "CI-083"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "actual inspection rejects correct circle with absent or wrong SIXTH and retained reference"
+    },
+    "CI-128": {
+      "canonicalName": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "recordSha256": "b4e6dad3bb313da41837be3eeb9861d2c191312481b2711bf197cf38bfbf54b4",
+      "supportingThings": [
+        "CI-001",
+        "CI-011",
+        "CI-012",
+        "CI-014",
+        "CI-049",
+        "CI-096",
+        "CI-127"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "derived ground-to-seat purchase in actual Inspectioning"
+    },
+    "CI-132": {
+      "canonicalName": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE",
+      "recordSha256": "f8f8205546f0a043defdd2c429e18ba80163022847253d73ef87ae101f078289",
+      "supportingThings": [
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-083"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "actual camera-relative placement and detached body refuse"
+    },
+    "CI-133": {
+      "canonicalName": "One String received INTO, held WITHIN and issued FROM COB",
+      "recordSha256": "19c9d46e2328fa898ef84c14a73c7b4bc519ed8cec2bbd0d87acdd930f0ad7dd",
+      "supportingThings": [
+        "CI-062",
+        "CI-074",
+        "CI-075",
+        "CI-084",
+        "CI-098",
+        "CI-099",
+        "CI-132"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "dependent readback and actual receiving/issuing refusal"
+    },
+    "CI-134": {
+      "canonicalName": "Originating Nozzle FOR IN-Stringing-Mentings from Table center",
+      "recordSha256": "13027e2295c14ce54cce0b5fe7f73f4b360ebaaf170a3a1d75c3e026d49ef3d0",
+      "supportingThings": [
+        "CI-006",
+        "CI-034",
+        "CI-065",
+        "CI-068",
+        "CI-074",
+        "CI-132"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "actual detached Table-center substitution refuses"
+    },
+    "CI-135": {
+      "canonicalName": "Geometrical issuing cursor and separate caret",
+      "recordSha256": "6440697e056dd6a8d47ba89bac9d1da47d52e199509ad9040f95d9547cd5a809",
+      "supportingThings": [
+        "CI-039",
+        "CI-040",
+        "CI-074",
+        "CI-080",
+        "CI-085",
+        "CI-134"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "actual cursor replacement refuses, first character has reference before a TERM"
+    },
+    "CI-136": {
+      "canonicalName": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE",
+      "recordSha256": "8fc90fc3ea5a9eb556e49d19ab03394d2b1b99ad8fad3aed4f95c1fc35386180",
+      "supportingThings": [
+        "CI-051",
+        "CI-064",
+        "CI-083",
+        "CI-085",
+        "CI-086",
+        "CI-123",
+        "CI-135"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "actual Cage replacement refuses and Pan retains finite refusal"
+    },
+    "CI-137": {
+      "canonicalName": "One registered conjoint PRETEND and accountable Fold",
+      "recordSha256": "06224be5910553de8a0be34e724609c2f30981fbe32959679fa1ccb31ca274d8",
+      "supportingThings": [
+        "CI-004",
+        "CI-005",
+        "CI-016",
+        "CI-042",
+        "CI-043",
+        "CI-045",
+        "CI-052",
+        "CI-127",
+        "CI-129",
+        "CI-130",
+        "CI-131",
+        "CI-133",
+        "CI-134",
+        "CI-136"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "actual conjoint route and independently mutated movement or geometry"
+    },
+    "CI-139": {
+      "canonicalName": "THE PROJECTIONING LAW",
+      "recordSha256": "30b4e4ca92caa86f88fe6d838b0377c91199563563b3ca4ea9965faaec57de86",
+      "supportingThings": [
+        "CI-008",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-035",
+        "CI-039",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-092",
+        "CI-099",
+        "CI-123",
+        "CI-127",
+        "CI-129",
+        "CI-135",
+        "CI-136"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "verify-operationing.mjs, source-bound Elixir witnesses, inherited native and actual consumer gates"
+    },
+    "CI-140": {
+      "canonicalName": "THE ENABLING-MENTING LAW",
+      "recordSha256": "bacfbb4a0eb79c1caa1135aa50bb6765976f3074ce1e091bf6c260df707fa4eb",
+      "supportingThings": [
+        "CI-003",
+        "CI-049",
+        "CI-075",
+        "CI-081",
+        "CI-082",
+        "CI-088",
+        "CI-090",
+        "CI-096",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-107",
+        "CI-117",
+        "CI-118",
+        "CI-126"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "verify-restep.mjs and verify-harbor.mjs with missing, stale and substituted qualification refusals"
+    },
+    "CI-142": {
+      "canonicalName": "THE LAW OF RECIPROCAL PRESENTATIONING",
+      "recordSha256": "6b1168807c101cf90832ac19df2c15e1d6ddeb13ef4cfd148ccd50c3f6c84e1c",
+      "supportingThings": [
+        "CI-031",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-038",
+        "CI-055",
+        "CI-057",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-079",
+        "CI-089",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-102",
+        "CI-105",
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-138"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "verify-operationing.mjs and browser-ordinary-regarding.mjs, together with unchanged inherited browser gates"
+    },
+    "CI-144": {
+      "canonicalName": "Conjoint originating String Line and Snail House Camera Eye",
+      "recordSha256": "fb1de8fe1656f534f1ca8b6cb79d37a2fd16f9e3025c41586f7b3c91ebf1d697",
+      "supportingThings": [
+        "CI-006",
+        "CI-021",
+        "CI-026",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-034",
+        "CI-038",
+        "CI-040",
+        "CI-041",
+        "CI-074",
+        "CI-079",
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-134",
+        "CI-135",
+        "CI-136",
+        "CI-139",
+        "CI-142"
+      ],
+      "directedDependencyEdges": [],
+      "verification": "round-four.md; verify-furnishmenting.mjs and browser-coming-aboard.mjs"
+    }
+  },
+  "conjointDependencies": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "proposedNewIdentities": [],
+  "proposedAdoptedEdgeChanges": [],
+  "returnContract": {
+    "stableOfficeKeys": "Each affected office key recurs across predecessor, candidate, executable and inspection.",
+    "gobbs": [
+      "office key",
+      "exact inherited authority and supersession",
+      "former and current ordinary consumer",
+      "working and published SHA, served executable and geometry",
+      "positive, contrary, cancellation and exact Return",
+      "omissions, qualified replacement, missing signed operand and receipt"
+    ],
+    "bill": [
+      "exact candidate and exercised profile",
+      "source/phase/chart/authority",
+      "changed signed operand, positive, adverse, inverse",
+      "independent outcome and residual"
+    ],
+    "earline": [
+      "existing Registry IDs and expectations",
+      "candidate Inscriptioning and dependencies",
+      "archived evidence and scope",
+      "explicit Human succession, where issued"
+    ]
+  },
+  "offices": [
+    {
+      "key": "mixing-region",
+      "status": "retained finite comparison; physical join unqualified",
+      "ids": [
+        "CI-014",
+        "CI-015",
+        "CI-049",
+        "CI-051",
+        "CI-053",
+        "CI-062",
+        "CI-064",
+        "CI-065",
+        "CI-076",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-096",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-123"
+      ],
+      "authority": [
+        "seated",
+        "standing"
+      ],
+      "precedent": [
+        "mixing",
+        "stitching"
+      ],
+      "consumer": [
+        "scene",
+        "mixingProducer",
+        "draft"
+      ],
+      "proposedInscription": "Retain the DOWN UNDER receiving region, ordered material section, separate Wind Bag, independent authored source and YT issue. Read the UP FROM DOWN UNDER succession in its phase.",
+      "positive": "Native finite shape and through packet; preserved U3 selected-stock positive.",
+      "adverse": "Same-target vertical hit, earlier R58 stock misses and unresolved supported mounted transfer.",
+      "next": "Exercise one actual same-source chamber/Cushion/Valve section with independently authorized finite exit.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/mixing-region/positive",
+        "candidate/inherited-offices/mixing-region/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "seat-cushion-and-pan",
+      "status": "retained comparison; loaded contact unqualified",
+      "ids": [
+        "CI-011",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-022",
+        "CI-028",
+        "CI-029",
+        "CI-049",
+        "CI-051",
+        "CI-067",
+        "CI-068",
+        "CI-094",
+        "CI-095",
+        "CI-123",
+        "CI-128",
+        "CI-137"
+      ],
+      "authority": [
+        "seated",
+        "restoration"
+      ],
+      "precedent": [
+        "world",
+        "stitching"
+      ],
+      "consumer": [
+        "seat",
+        "scene",
+        "organs"
+      ],
+      "proposedInscription": "Retain the appointed Cushion as Table under the separate REAL PRETEND office, the fixed Seat, bilateral corners and separately signed Pan/axle/Needle/Wind Bag duties.",
+      "positive": "Live separate Cushion and native bounds; bounded hip and Pan source.",
+      "adverse": "Occupied displacement, transmitting ratio and downward Needle fit unset; closed Pan test refuses.",
+      "next": "Measure the actual signed contact patches and joined phase while preserving the measurable block.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/seat-cushion-and-pan/positive",
+        "candidate/inherited-offices/seat-cushion-and-pan/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "voicing-boxing",
+      "status": "input retained; source continuity narrowed",
+      "ids": [
+        "CI-012",
+        "CI-014",
+        "CI-015",
+        "CI-027",
+        "CI-028",
+        "CI-029",
+        "CI-075",
+        "CI-076",
+        "CI-084",
+        "CI-093",
+        "CI-096",
+        "CI-098",
+        "CI-099",
+        "CI-102",
+        "CI-104",
+        "CI-135",
+        "CI-139"
+      ],
+      "authority": [
+        "voice",
+        "canonical"
+      ],
+      "precedent": [
+        "clauseRecovery",
+        "embodiment"
+      ],
+      "consumer": [
+        "recursive",
+        "draft",
+        "organs"
+      ],
+      "proposedInscription": "Protect THIS ONE VOICING BOXING THING and its authoring through Human-elected typing or confirmed voicing. Retain the original Mouth-to-Staging clauses, signed separate Inkwell, modeled chest/local Mouth point, and actual internal issue office.",
+      "positive": "Ordinary typed draft authority and native Mouth/Neck/Cup trace.",
+      "adverse": "Unauthenticated/untethered authoring refuses; a chest landmark is no exact internal mount. Bodily Mouth is distinct from Harbor inlet.",
+      "next": "Bind the admitted IN-Stringing-Menting to the same source-addressed subsequent staging.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/voicing-boxing/positive",
+        "candidate/inherited-offices/voicing-boxing/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "inkwell-and-longhouse",
+      "status": "phase retained; material support unqualified",
+      "ids": [
+        "CI-001",
+        "CI-039",
+        "CI-040",
+        "CI-045",
+        "CI-046",
+        "CI-049",
+        "CI-051",
+        "CI-064",
+        "CI-075",
+        "CI-076",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-106",
+        "CI-117",
+        "CI-127",
+        "CI-136",
+        "CI-140"
+      ],
+      "authority": [
+        "voice",
+        "standing"
+      ],
+      "precedent": [
+        "mixing",
+        "stitching"
+      ],
+      "consumer": [
+        "draft",
+        "closure"
+      ],
+      "proposedInscription": "Preserve STAGING FOR STAGING at HERE-side Inkwelling and the Human-corrected UP FROM DOWN UNDER Wall-to-Road relation through the particular headed material and its exact authorized revision.",
+      "positive": "Prepared signed draft/section, historical /62–/63 and matched Floor inlet.",
+      "adverse": "Closed, exterior and misdirected stock refuse. Exact mounted Wall/Road/Gallery passage and actual acquisition remain separate.",
+      "next": "Measure one exact finite source path before allowing a consequent receipt.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/inkwell-and-longhouse/positive",
+        "candidate/inherited-offices/inkwell-and-longhouse/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "gallery-floor-door",
+      "status": "locative succession corrected; mounting unqualified",
+      "ids": [
+        "CI-049",
+        "CI-050",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-056",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-062",
+        "CI-064",
+        "CI-075",
+        "CI-082",
+        "CI-088",
+        "CI-093",
+        "CI-096",
+        "CI-097",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-123"
+      ],
+      "authority": [
+        "seated",
+        "standing"
+      ],
+      "precedent": [
+        "stitching",
+        "world"
+      ],
+      "consumer": [
+        "scene",
+        "door",
+        "receipt",
+        "seatBack",
+        "framing"
+      ],
+      "proposedInscription": "Preserve the native Gallery Floor, FLOORING ZERO and eight Doors. Carry exact first and second signed locative receipts and authored source. Keep the actual Door/Floor material support separate.",
+      "positive": "Native off-center /02 reads agreement in Framing and Seat-back on 05fd and successor. Historic Floor gauge has an independent finite positive and inverse.",
+      "adverse": "ROOMING/02 refuses. Historical +.250 outside offset fails by .010; it is no live registered aperture.",
+      "next": "Bind the named live Door and Floor actual finite occupied receivers in their correct chart.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/gallery-floor-door/positive",
+        "candidate/inherited-offices/gallery-floor-door/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "file-and-computer-offices",
+      "status": "retained with distinct held mounts",
+      "ids": [
+        "CI-011",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-036",
+        "CI-038",
+        "CI-039",
+        "CI-049",
+        "CI-050",
+        "CI-074",
+        "CI-075",
+        "CI-084",
+        "CI-093",
+        "CI-094",
+        "CI-095",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-123",
+        "CI-128",
+        "CI-134",
+        "CI-135",
+        "CI-144"
+      ],
+      "authority": [
+        "seated",
+        "restoration",
+        "canonical"
+      ],
+      "precedent": [
+        "embodiment",
+        "stitching"
+      ],
+      "consumer": [
+        "organs",
+        "draft"
+      ],
+      "proposedInscription": "Preserve the three exact Terrestrial Computer offices, independent actual File Pointer TO THIS FILE and the separate projected, authored and installed PINNING accounts.",
+      "positive": "Existing scoped File access and earlier synthetic signed receipt; distinct current TWO, chest and Nozzle readings.",
+      "adverse": "Wrong owner, substituted File/stale source, unresolved loaded Needle and undefined internal axial coupling.",
+      "next": "Follow the signed same File through its original authorized Floor/Door source without deriving access from optical view.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/file-and-computer-offices/positive",
+        "candidate/inherited-offices/file-and-computer-offices/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "mouthing-correspondencing",
+      "status": "historic local authoring retained in custody; private ordinary surface narrower",
+      "ids": [
+        "CI-039",
+        "CI-051",
+        "CI-064",
+        "CI-075",
+        "CI-076",
+        "CI-084",
+        "CI-088",
+        "CI-089",
+        "CI-091",
+        "CI-092",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-117",
+        "CI-120",
+        "CI-142"
+      ],
+      "authority": [
+        "harborAuthority",
+        "originalMouthing"
+      ],
+      "precedent": [
+        "originalHornGauge",
+        "story"
+      ],
+      "consumer": [
+        "authorizedMouth",
+        "hornGauge",
+        "route"
+      ],
+      "proposedInscription": "Retain the distinct historically authored local Mouthing, reciprocal read, express private Horn consent and independently elected outdoor OUTING AMONG WITH. The current blocked Harbor Regarding carries its own office.",
+      "positive": "Historic authored local/receiver tests and present signed survey read.",
+      "adverse": "No current fresh authored appointment or receipt. Wrong consent, wrong File, visitor scope and duplicate authored election remain refused.",
+      "next": "Account for the historical elected local action before retiring its only meaningful presentation.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/mouthing-correspondencing/positive",
+        "candidate/inherited-offices/mouthing-correspondencing/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "harbor-gauge-block",
+      "status": "appointed block retained with positive Regard",
+      "ids": [
+        "CI-014",
+        "CI-021",
+        "CI-038",
+        "CI-039",
+        "CI-051",
+        "CI-064",
+        "CI-083",
+        "CI-087",
+        "CI-088",
+        "CI-104",
+        "CI-105",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-117",
+        "CI-123",
+        "CI-125",
+        "CI-139",
+        "CI-140",
+        "CI-142"
+      ],
+      "authority": [
+        "harborAuthority"
+      ],
+      "precedent": [
+        "gobbs",
+        "earlierPhase",
+        "originalHornGauge"
+      ],
+      "consumer": [
+        "harbor",
+        "phase",
+        "law",
+        "route",
+        "harborClient"
+      ],
+      "proposedInscription": "Require positive signed Harbor FOUR Regard and the actual finite Seat-back block together, with closed Pan margin and independent Light miss kept as separate controls. Preserve surveyed Mouthing inlet separately from the R59 center ray. Any independent opened passage requires its own grant and signed geometry.",
+      "positive": "A/B finite FOUR center t≈1, exact reciprocity, visible read and measured interval .183673469388… .306122448980.",
+      "adverse": "Exterior FOUR, actual positive-length obstruction, reversed blocked interval, closed Pan −.15, fixed Light miss, no negative bypass or manufactured receipt.",
+      "next": "Repeat chart ratio, physical intersection and closed controls at exact served consumer before declaring conservation of this office.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/harbor-gauge-block/positive",
+        "candidate/inherited-offices/harbor-gauge-block/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "oscillationing-airiness-gauge",
+      "status": "canonical signed comparisons retained; fit held",
+      "ids": [
+        "CI-004",
+        "CI-010",
+        "CI-021",
+        "CI-022",
+        "CI-024",
+        "CI-025",
+        "CI-038",
+        "CI-039",
+        "CI-044",
+        "CI-051",
+        "CI-063",
+        "CI-064",
+        "CI-083",
+        "CI-084",
+        "CI-089",
+        "CI-092",
+        "CI-104",
+        "CI-106",
+        "CI-117",
+        "CI-123",
+        "CI-124",
+        "CI-139",
+        "CI-142"
+      ],
+      "authority": [
+        "canonical",
+        "harborAuthority"
+      ],
+      "precedent": [
+        "gaugeOffice",
+        "originalHornGauge"
+      ],
+      "consumer": [
+        "gauge",
+        "hornGauge",
+        "harbor"
+      ],
+      "proposedInscription": "Keep canonical Gauge FOUR relative to its fixed THREE/SIX and matched apparatus. Retain the Seat-back course and sourced Horn-to-Tongue developed-minus-chord as distinct measurements.",
+      "positive": "Prepared radii and signed offsets; one exact sourced Horn/Tongue witness; current Seat-back interval.",
+      "adverse": "Zero chord cannot supply curvature. No pressure or Airiness sensor, operationing law or Gauge/coil mount from a comparison.",
+      "next": "Verify the right comparison and blocked phase at the same committed source.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/oscillationing-airiness-gauge/positive",
+        "candidate/inherited-offices/oscillationing-airiness-gauge/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "eye-light-current-phase",
+      "status": "retained independent phase controls",
+      "ids": [
+        "CI-014",
+        "CI-026",
+        "CI-027",
+        "CI-031",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-051",
+        "CI-085",
+        "CI-086",
+        "CI-091",
+        "CI-117",
+        "CI-125",
+        "CI-139",
+        "CI-142",
+        "CI-144"
+      ],
+      "authority": [
+        "voice",
+        "harborAuthority"
+      ],
+      "precedent": [
+        "earlierPhase",
+        "bill"
+      ],
+      "consumer": [
+        "directedOnOn",
+        "phase",
+        "law"
+      ],
+      "proposedInscription": "Hold the independent source-bound Eye and fixed Light, phase, finite Crossing and Pan. Preserve the positive Eye and negative fixed Light. Recognize separately aimed optical and authorized open cases.",
+      "positive": "Closed Eye forward finite positive with exact A/B; distinct fixed Light and aimed NINTH comparison.",
+      "adverse": "Fixed Light outside face despite forward plane intersection. Separately fitted opening and no borrowed receipt.",
+      "next": "Measure the actual opened matter independently of the retained Gauge obstruction.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/eye-light-current-phase/positive",
+        "candidate/inherited-offices/eye-light-current-phase/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "bellows-knotting-resounding",
+      "status": "scoped prepared Horn available; signed continuation held",
+      "ids": [
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-038",
+        "CI-039",
+        "CI-051",
+        "CI-065",
+        "CI-075",
+        "CI-076",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-088",
+        "CI-091",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-123",
+        "CI-139",
+        "CI-142"
+      ],
+      "authority": [
+        "harborAuthority",
+        "standing"
+      ],
+      "precedent": [
+        "earlierPhase",
+        "bill"
+      ],
+      "consumer": [
+        "harbor",
+        "law",
+        "hornClient"
+      ],
+      "proposedInscription": "Preserve separate Bellows states and Knotting Rail Stitching, explicit PENDING UN-BUTTONING, the own Tuple Ship ZERO,ZERO, both prepared approaching Horn hands, actual signed source and independently receiving ASSENT.",
+      "positive": "Historical controls and current ±90° intermediate prepared samples, source-preserving exact Return.",
+      "adverse": "B Horn data requires explicit native coordinate naming or transformed display. Missing installed axis, opening, receiving face, same Letter and consent refuse actual passage.",
+      "next": "Bind finite source and phase with ordered endpoints, intermediate hand and independent assent before a consequential read.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/bellows-knotting-resounding/positive",
+        "candidate/inherited-offices/bellows-knotting-resounding/adverse"
+      ],
+      "authorizedAdoption": false
+    },
+    {
+      "key": "netting-bell-and-attending",
+      "status": "historic controls retained; ordinary conjunction incomplete",
+      "ids": [
+        "CI-064",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-079",
+        "CI-088",
+        "CI-089",
+        "CI-099",
+        "CI-104",
+        "CI-106",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-110",
+        "CI-113",
+        "CI-117",
+        "CI-125",
+        "CI-132",
+        "CI-133",
+        "CI-139",
+        "CI-142"
+      ],
+      "authority": [
+        "story",
+        "canonical"
+      ],
+      "precedent": [
+        "story",
+        "bill"
+      ],
+      "consumer": [
+        "harbor",
+        "route"
+      ],
+      "proposedInscription": "Preserve independent Observationary Netting, Lanterning Bug appointments, Bell, evaluated TERM and one continuing bodily COB. Separate authorized local observation and each explicit consequential election.",
+      "positive": "Archived signed finite encounter and refuse, Bugs and Bell. Current consumer affords bounded Harbor and directed Regard.",
+      "adverse": "A rendered Harbor comparison or selected Thing is no executed Netting act, awakened Bug or outward receipt.",
+      "next": "Wire each exact source-based control through its applicable ordinary receiver or retain its explicit outstanding obligation.",
+      "proposedExpectationKeys": [
+        "candidate/inherited-offices/netting-bell-and-attending/positive",
+        "candidate/inherited-offices/netting-bell-and-attending/adverse"
+      ],
+      "authorizedAdoption": false
+    }
+  ]
+}

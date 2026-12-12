@@ -8,7 +8,7 @@ const browser = await chromium.launch({
   executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox","--use-angle=swiftshader","--enable-unsafe-swiftshader"]
 })
-const allowed = new Set(["at-rest-context","at-rest-regard","at-rest-architecture","at-rest-native-basis"])
+const allowed = new Set(["at-rest-context","at-rest-regard","at-rest-architecture","at-rest-native-basis","at-rest-horn-ribbon"])
 const results = []
 
 try {
@@ -26,7 +26,7 @@ try {
       socket.onMessage(payload => {
         const row = JSON.parse(String(payload))
         if (row[3] === "event") {
-          if (!allowed.has(row[4]?.event)) { blocked.push(row[4]?.event); return }
+          if (!allowed.has(row[4]?.event) || (row[4]?.event === "at-rest-horn-ribbon" && row[4]?.value?.action !== "regard")) { blocked.push(row[4]?.event); return }
           events.push(row[4].event)
         }
         server.send(payload)
@@ -96,11 +96,51 @@ try {
       await activate(action("return"))
       assert.deepEqual(await appRead(),entering)
       assert.deepEqual(entering.standing,resting.standing)
+      let horn = null
+      if (joint) {
+        if (!(await things.evaluate(node => node.open))) await things.locator(":scope > summary").press("Enter")
+        await $("thing-list").locator('[data-thing="transverse-bar"]').press("Enter")
+        await page.locator('#at-rest-aperture[data-selected="transverse-bar"]').waitFor()
+        const basis = $("native-basis")
+        await basis.locator(":scope > summary").press("Enter")
+        await $("native-basis-status").filter({hasText:"View A"}).waitFor()
+        const hornPanel = $("horn-ribbon")
+        if (await hornPanel.count()) {
+          const enteringHorn = await appRead()
+          const readHorn = async (chart, hand) => {
+            await hornPanel.locator(":scope > summary").press("Enter")
+            await activate(hornPanel.locator('[data-ribbon-horn="'+hand+'"]'))
+            const status = $("ribbon-horn-status")
+            await status.filter({hasText:"View "+chart}).waitFor()
+            await activate($("ribbon-horn-samples").locator('[data-ribbon-sample="4"]'))
+            const reading = JSON.parse(await $("ribbon-horn-measures").textContent())
+            assert.equal(reading.elected_station.degrees, 90*Number(hand))
+            assert.equal(reading.receiving.physical_face,null)
+            assert.equal(reading.receiving.assent,null)
+            await activate(hornPanel.locator('[data-ribbon-horn="return"]'))
+            await status.filter({hasText:"Returned to the entering Horn Regard"}).waitFor()
+            await hornPanel.locator(":scope > summary").press("Enter")
+            return {chart,hand,point:reading.elected_station.point,normal:reading.elected_station.normal,
+              degrees:reading.elected_station.degrees,receiver:reading.receiving.prepared_face,
+              mount:reading.steering_column.signed_ribbon_to_column,consequential:reading.consequential}
+          }
+          const aRight = await readHorn("A","1")
+          const aLeft = await readHorn("A","-1")
+          assert.notDeepEqual(aRight.normal,aLeft.normal)
+          await $("draft-bearing").press("Enter")
+          await $("native-basis-status").filter({hasText:"View B"}).waitFor()
+          const bRight = await readHorn("B","1")
+          await $("draft-bearing").press("Enter")
+          await $("native-basis-status").filter({hasText:"View A"}).waitFor()
+          assert.deepEqual(await appRead(),enteringHorn)
+          horn = {aRight,aLeft,bRight,exactReturn:true}
+        }
+      }
       assert.equal(await page.locator("#at-rest canvas").count(),1)
       assert.deepEqual(blocked,[])
       assert.deepEqual(errors,[])
       results.push({viewport:[width,height,touch],build:expected,localities,scope:entering.geometry,
-        historicalHarborVisible:true,jointPresent:Boolean(joint),exactReturn:true,events,blocked,
+        historicalHarborVisible:true,jointPresent:Boolean(joint),exactReturn:true,events,blocked,horn,
         a:{side:a.side,status:a.status,block:a.gauge.seat_back,regard:a.mouthing?.regarding??null,
           passage:a.mouthing?.passage??null,stand:a.five},
         b:{side:b.side,status:b.status,block:b.gauge.seat_back,regard:b.mouthing?.regarding??null,

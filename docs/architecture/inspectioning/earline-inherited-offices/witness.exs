@@ -294,3 +294,55 @@ if options != [] do
     })
   )
 end
+
+if function_exported?(ProjectioningLaw, :horn_trials, 0) do
+  trials = apply(ProjectioningLaw, :horn_trials, [])
+  baseline = %{"ship" => "approaching", "hand" => 1}
+  {:ok, a} = apply(ProjectioningLaw, :horn_regarding, [trials, phase, cards, "A", baseline])
+  {:ok, b} = apply(ProjectioningLaw, :horn_regarding, [trials, phase, cards, "B", baseline])
+
+  {:ok, other} =
+    apply(ProjectioningLaw, :horn_regarding, [
+      trials,
+      phase,
+      cards,
+      "A",
+      %{baseline | "hand" => -1}
+    ])
+
+  {:ok, own} =
+    apply(ProjectioningLaw, :horn_regarding, [
+      trials,
+      phase,
+      cards,
+      "A",
+      %{baseline | "ship" => "own"}
+    ])
+
+  nil = own.ribbon
+  nil = b.receiving.assent
+  true = a.receiving.prepared_face != b.receiving.prepared_face
+  true = a.ribbon.trace == b.ribbon.trace
+  true = Enum.at(a.ribbon.trace, 4).normal != Enum.at(other.ribbon.trace, 4).normal
+  release = fn params -> apply(ProjectioningLaw, :horn_release, [phase, params]) end
+  request = Map.put(baseline, "receiver", phase.receiver)
+  {:error, unqualified} = release.(request)
+  {:error, duplicate} = release.(Map.put(request, "already_rolled", true))
+  {:error, outside} = release.(%{request | "receiver" => "ROOMING/02"})
+
+  IO.puts(
+    Jason.encode!(%{
+      horn: %{
+        build: build,
+        a: Enum.at(a.ribbon.trace, 4),
+        b: Enum.at(b.ribbon.trace, 4),
+        opposed: Enum.at(other.ribbon.trace, 4),
+        b_receiving: b.receiving,
+        unqualified: unqualified,
+        duplicate: duplicate,
+        wrong_receiver: outside,
+        own_ship_ribbon: own.ribbon
+      }
+    })
+  )
+end
