@@ -1,0 +1,555 @@
+{
+  "entry": {
+    "commit": "452b7ee82efb791a1566b0f99afe60652fb43ed8",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-two-zero-localities/entry.json"
+  },
+  "candidate": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+  "changedPaths": [
+    "assets/css/at_rest.css",
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-two-origins.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-two-zero-localities/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-two-zero-localities.json",
+    "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "scripts/thirtieth-at-rest.exs",
+    "test/browser/appliance_two_zero_localities.mjs",
+    "test/public_situation_machine_turn_zero/architecture/two_zero_localities_test.exs"
+  ],
+  "executable": {
+    "commit": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "Next Approaching Landinging retains its computational disclosure. A mounted same-Door route and an actual successor Floor receipt remain independently required."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-005": {
+      "standing": "integrated",
+      "account": "The exact native issuing Monitor CENTER and separately elected lower-left use one camera with native A and reciprocal B address readback and exact Return."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "The inherited computational source appointment stands. The exact same-File and XT appointment join still requires a current ordinary receiver binding."
+    },
+    "CI-008": {
+      "standing": "integrated",
+      "account": "A and B preserve the exact native point/vector transform. CENTER precedes the signed lower-left XT; the authored terminal carries to Head."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "The chest landmark is signed; the internal embodied issue and its body basis retain their distinct required measurement."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Body reference, represented and seated Eye, signed chest, and Seat are independent. Exact authored Standing is retained through reconnect."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-017": {
+      "standing": "integrated",
+      "account": "The native chest-to-stock and chest-to-Cage offsets stand in the disclosure alongside distinct Monitor and NINTH points."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-026": {
+      "standing": "integrated",
+      "account": "The native NINTH Flat has the exact inherited source. Two ZERO,ZERO disclosure is carried by this same Presentationing."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The Machine Nozzle requires the signed installed pupil, right/up/forward basis and common mount. The distinct historic invariant Camera remains inherited."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Table and fixed Camera retain the inherited geometry. The Nozzle Table reference is read independently of the held mount."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The Eye and the aimed Light retain their independent source. Following Lanterning requires an independently signed additional COB emitter."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Native stock issuing CENTER, reliable Monitor and physical SEAM preserve distinct source identities."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The inherited curvature stands. The installed Nozzle, loaded finite support and later conjoint join retain their required measurements."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "The fixed Machine appointment retains its directed XT TOWARD YT, with the actual signed camera and aperture mount required."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-084": {
+      "standing": "integrated",
+      "account": "Two exact computational receipts supply the elected Head segment and inverse. Mounted Tail, terminal and actual Landing retain their distinct requirements."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The native terminal and computational successor carry only reversible evidence. Material RE-STEP awaits all support, Light and Floor qualifications."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-092": {
+      "standing": "integrated",
+      "account": "The TURN 1→2 receipt pair carries signed phase and receiver into the disclosure; repeated and substituted attempts retain refusal."
+    },
+    "CI-093": {
+      "standing": "integrated",
+      "account": "The actual signed Groundward File surfaces the owner-authorized REAL REAL pointer without assigning a World point."
+    },
+    "CI-094": {
+      "standing": "integrated",
+      "account": "REAL PRETEND has its independent native Eighteenth source Office and signed A/B point."
+    },
+    "CI-095": {
+      "standing": "integrated",
+      "account": "PRETEND PRETEND has its independent native Eighteenth source Office and signed A/B point."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-097": {
+      "standing": "integrated",
+      "account": "A current native source election exposes the existing File pointer through the grounded lane and existing draft consumer."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Any optical or computational availability retains separate absent mounted terminal and Flooring receipt."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Three browser sizes share one renderer, source, draft, and writer. All new readings stay within the same document."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Table, axial comparison and Nozzle remain separate source offices."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "The fixed Eye remains independent of the elected computational frame. Historical 45-degree witnesses are retained."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-138": {
+      "standing": "integrated",
+      "account": "The current NINTH disclosure gives CENTER-first, signed reciprocal Regarding and exact focus and view Return."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW retains its inherited producer, provenance, qualification and adverse controls. This checkpoint changes the NINTH source disclosure and elected optical frame."
+    },
+    "CI-141": {
+      "standing": "integrated",
+      "account": "The elected segment follows one exact consecutive terminal/Head receipt pair. The optical election uses its guarded immutable signed frame."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "Reciprocal Resolutioning and A/B receipt carrier both stand through the exact same aperture. Full Threshold and WAISTBAND coupling retain their separate appointment."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Both origin records are now contrasted by source addresses in the native readback. The appointed anatomical point and installed camera still require actual signed coordinates and basis."
+    }
+  },
+  "witnesses": {
+    "protected-archive": {
+      "result": "passed",
+      "account": "The restored Gate ran the inherited Thirteenth and Eighteenth local checks with their original refusals and qualified ranges.",
+      "evidence": {
+        "commit": "2e44cc5e6226a96344025d1d6af529b61eb2a077",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-two-zero-localities/evidence/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact complete mix precommit, three new native tests, independent Node/Hallway tests and source comparisons.",
+      "evidence": {
+        "commit": "2e44cc5e6226a96344025d1d6af529b61eb2a077",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-two-zero-localities/evidence/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact 4402 shared receiver, three viewport Return and writer checks, positive elected Head, protected rollback and private restart. Release remains held.",
+      "evidence": {
+        "commit": "2e44cc5e6226a96344025d1d6af529b61eb2a077",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-two-zero-localities/evidence/connected.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The candidate awaits the hosted run of this exact filed Return; hosted release remains separately appointed."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline and Bill retain the separate changed-operand and gate qualification; inherited independent sources are pinned in the report."
+    }
+  },
+  "holds": [
+    "Human Furnishing suspended",
+    "ordinary cutover held",
+    "consequential material passage held"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-two-zero-localities.json"
+}
