@@ -235,6 +235,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             is_binary(data["holding"]) ->
           inaugural(state, operation, data)
 
+        operation == "inaugural_successor" and role == :ft and side == "A" ->
+          InauguralComingAboard.confirm_successor(state, data)
+
         operation == "ordinary_aboard" and side == "A" and is_binary(data["holding"]) ->
           ordinary_aboard(state)
 

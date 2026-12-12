@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
     CardRelationings,
     ClaspedSections,
     ConjointDiorama,
+    HelicalNext,
     InscriptionResolution,
     NinthPerch,
     SeatEqualization,
@@ -26,11 +27,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
   def prepare(build) do
     scene = AtRestScene.read()
 
+    sources = Map.new(scene.things, &{&1.id, &1})
+    perch = NinthPerch.read()
+
     %{
       build: build,
       scene: scene,
-      sources: Map.new(scene.things, &{&1.id, &1}),
-      json: Jason.encode!(scene)
+      sources: sources,
+      json: Jason.encode!(scene),
+      invariant_basis: %{
+        bar: AtRestOnOn.instrument(sources),
+        body: TraversalingPurchase.medium(),
+        needle: AtRestWedgingNeedle.read(scene, perch),
+        arc: SnailBody.reference_arc(),
+        letter: InscriptionResolution.curved_cage("inscription-letter-18"),
+        cell: CageCensus.resolve("EIGHT/0/0/0"),
+        helical: HelicalNext.reference()
+      }
     }
   end
 
@@ -58,17 +71,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
 
   def eligible?(id), do: id in @basis_sources
 
-  def basis(%{scene: scene, sources: sources}, id, chart)
+  def basis(%{scene: scene, sources: sources, invariant_basis: invariant}, id, chart)
       when id in @basis_sources and chart in ["A", "B"] do
-    bar = AtRestOnOn.instrument(sources)
-    body = TraversalingPurchase.medium()
-    perch = NinthPerch.read()
-    needle = AtRestWedgingNeedle.read(scene, perch)
+    %{bar: bar, body: body, needle: needle, arc: arc, letter: letter, cell: cell} = invariant
     thing = sources[id]
-    arc = SnailBody.reference_arc()
     station = Enum.at(arc.samples, 96)
-    letter = InscriptionResolution.curved_cage("inscription-letter-18")
-    cell = CageCensus.resolve("EIGHT/0/0/0")
     [from, toward] = bar.bar.endpoints
     cage = letter["native"]
 
@@ -134,6 +141,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
         tangent: station.tangent
       },
       cell: %{id: cell["id"], center: signed(cell["center"], chart), faces: cell["faces"]},
+      helical: HelicalNext.regarding(invariant.helical, chart),
       mounted_junction: nil
     }
   end

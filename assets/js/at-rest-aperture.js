@@ -5,7 +5,7 @@ import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {NinthInscription} from "./at-rest-ninth-inscription"
-import {discard, GlassRegarding} from "./at-rest-architecture"
+import {discard, GlassRegarding, stroke} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
@@ -251,7 +251,19 @@ class Aperture {
     const twoOrigins = this.element("two-origins")
     if (twoOrigins) this.twoOrigins = new TwoOriginsRegarding(this, twoOrigins)
     const basis = this.element("native-basis")
-    if (basis) this.listen(basis, "toggle", () => this.readNativeBasis())
+    if (basis) {
+      this.listen(basis, "toggle", () => this.readNativeBasis())
+      this.listen(basis, "click", event => {
+        const motion = event.target.closest("button[data-helical]")?.dataset.helical
+        if (motion) this.regardHelical(motion)
+      })
+      this.listen(basis, "keydown", event => {
+        if (event.key !== "Escape" || this.helicalIndex === undefined) return
+        event.preventDefault()
+        this.regardHelical("return")
+        basis.querySelector("summary").focus({preventScroll: true})
+      })
+    }
 
     this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
     this.listen(this.element("ribbon"), "toggle", () => {
@@ -609,6 +621,7 @@ class Aperture {
     if (basis) {
       this.nativeBasisRequest = null
       this.nativeBasisA = null
+      this.clearHelical()
       basis.open = false
       basis.hidden = !["bodily-cob", "seat", "working-seam", "transverse-bar", "ninth-perch"].includes(this.selected)
     }
@@ -1185,7 +1198,10 @@ class Aperture {
     const reading = this.element("native-basis-reading")
     reading.replaceChildren()
     const request = this.nativeBasisRequest = Symbol()
-    if (!detail.open || !this.context?.selected) return
+    if (!detail.open || !this.context?.selected) {
+      this.clearHelical()
+      return
+    }
     const status = this.element("native-basis-status")
     const chart = this.reciprocalNinth ? "B" : "A"
     status.textContent = "Read the current signed source."
@@ -1199,7 +1215,52 @@ class Aperture {
       // The server renders this source-elected HEEx section. The existing hook
       // retains its canvas and provisional pose throughout either chart.
       reading.innerHTML = basis
+      this.helicalSource = JSON.parse(reading.querySelector("[data-basis]").dataset.basis).helical
+      if (this.helicalIndex !== undefined) this.drawHelical()
     })
+  }
+
+  regardHelical(motion) {
+    if (!this.helicalSource || !this.scene) return
+    if (motion === "return") {
+      this.clearHelical(false)
+      this.element("helical-station").textContent = "Returned to the entering Regard."
+      return
+    }
+    const next = (this.helicalIndex ?? 0) + (motion === "previous" ? -1 : 1)
+    if (!this.helicalSource.stations[next]) {
+      this.element("helical-station").textContent = "The signed station interval ends here."
+      return
+    }
+    this.helicalIndex = next
+    this.drawHelical()
+  }
+
+  drawHelical() {
+    const {fixed_eye: eye, stations, chart} = this.helicalSource
+    const {point, index, degrees} = stations[this.helicalIndex]
+    if (this.helicalRay) {
+      this.scene.remove(this.helicalRay)
+      discard(this.helicalRay)
+    }
+    // Regarding selects the ray from the fixed Eye in the existing renderer.
+    // It does not alter Eye, Light, camera or the signed ordinary receiver.
+    this.helicalRay = stroke([eye.a, point.a], accent)
+    this.scene.add(this.helicalRay)
+    this.element("helical-station").textContent =
+      "Station " + index + " · " + degrees + "° · " + chart + " [" + point.regarded.map(x => x.toFixed(3)).join(", ") + "]"
+    this.invalidate()
+  }
+
+  clearHelical(clearSource = true) {
+    if (this.helicalRay) {
+      this.scene.remove(this.helicalRay)
+      discard(this.helicalRay)
+      this.helicalRay = null
+      this.invalidate()
+    }
+    this.helicalIndex = undefined
+    if (clearSource) this.helicalSource = null
   }
 
   readLocality() {
@@ -2749,6 +2810,13 @@ class Aperture {
   nativeAction(action, data = {}) {
     this.closeArchitecture()
     if (action === "return") {
+      if (this.successorView) {
+        this.model.view = this.successorView
+        this.successorView = null
+        this.invalidate()
+        if (this.native.successor_pending) this.nativeAction("cancel-successor")
+        return
+      }
       if (this.nativeView) {
         this.model.view = this.nativeView
         this.nativeView = null
@@ -2760,7 +2828,15 @@ class Aperture {
     if (action === "touch" && !this.nativeView)
       this.nativeView = {...this.model.view, center: this.model.view.center.clone()}
     if (action === "pocket") params.address = [0, 0]
-    if (action === "confirm") Object.assign(params, {token: this.native.token, face: "A"})
+    if (action === "successor" && this.native.successor) {
+      const view = this.model.view
+      const {door, source} = this.native.successor
+      this.successorView = {...view, center: view.center.clone()}
+      Object.assign(params, {door, source, placement: "from-within", address: [0, 0]})
+    }
+    if (action === "confirm") Object.assign(params, {
+      token: this.native.token, face: this.reciprocalNinth ? "B" : "A"
+    })
     this.sendPreference("at-rest-native-iii", params, reply => {
       if (reply.context) this.acceptReply({context:reply.context})
       if (reply.refusal) this.element("native-status").textContent = reply.refusal
@@ -2776,7 +2852,10 @@ class Aperture {
     const ordinal = selectedDoor && Number(this.selected.split("/")[1])
     const visible = {touch: native.phase === "rest" && this.context?.standing.identity !== "return_required",
       door: within && selectedDoor,
-      pocket: rooming && !native.token, lock: rooming && Boolean(native.prospect) && !native.token,
+      pocket: rooming && !native.token,
+      successor: Boolean(native.successor) && !native.successor_pending &&
+        [native.successor?.door, "ninth-perch"].includes(this.selected),
+      lock: (rooming || native.successor_pending) && Boolean(native.prospect) && !native.token,
       "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
       return: native.phase !== "rest"}
@@ -2798,7 +2877,12 @@ class Aperture {
       confirmed: `ROOMING 1 · Pocketing 1 confirmed · signed occasion ${native.receipt?.sequence}.`,
       return: "Return to the signed Groundward Standing."
     }
-    this.element("native-status").textContent = notes[native.phase]
+    const succession = native.successor_receipt
+      ? "ROOMING 1 · Pocketing 2 confirmed FROM WITHIN · signed occasion " + native.successor_receipt.occasion + "."
+      : native.successor_pending
+        ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.")
+        : null
+    this.element("native-status").textContent = succession ?? notes[native.phase]
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)

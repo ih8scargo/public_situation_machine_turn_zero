@@ -33,8 +33,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CageCensus do
     for x <- 0..7, y <- 0..7, z <- 0..7, do: Diorama.address([x, y, z]).id
   end
 
-  def summary do
-    cells = inventory()
+  def summary(cells \\ inventory()) do
     interfaces = cells |> Enum.flat_map(& &1["faces"]) |> Enum.frequencies_by(& &1["interface"])
 
     %{

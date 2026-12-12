@@ -766,6 +766,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         <dt>Gimbalizing PITON</dt>
         <dd>{@reading.piton.refusal}</dd>
       </dl>
+      <div class="at-rest-draft-actions" aria-label="Signed Helical NEXT">
+        <button type="button" data-helical="previous">Previous station</button>
+        <button type="button" data-helical="next">Regard NEXT station</button>
+        <button type="button" data-helical="return">Return from station</button>
+      </div>
+      <output id="at-rest-helical-station" role="status"></output>
       <details>
         <summary>Source, chart and inverse</summary>
         <pre tabindex="0">{Jason.encode!(@reading, pretty: true)}</pre>

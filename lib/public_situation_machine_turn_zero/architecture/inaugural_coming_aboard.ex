@@ -2,13 +2,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   @moduledoc "Inaugural locative occasions in the existing ordinary Holding and Card Motor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
     CardThreshold,
+    ClaspedPassage,
     Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
     SeatEqualization,
+    SeventhStaging,
     TheatreStanding
   }
 
@@ -151,6 +154,117 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   end
 
   def confirm(_, _), do: {:error, "No particular Pocketing has been locked FOR Confirmationing."}
+
+  def successor_candidate(cards) do
+    with %{"phase" => "confirmed", "holding" => holding, "evidence" => first} = standing <-
+           cards["inaugural_coming_aboard"],
+         true <- is_binary(holding) && not Map.has_key?(standing, "successor"),
+         true <- first["door"] == @prepared,
+         [origin, receiver] <- pockets(@prepared),
+         true <- first["pocket"] == origin["key"],
+         true <- get_in(cards, ["pocket", "key"]) == origin["key"],
+         true <- SeatEqualization.read(cards)["taken"],
+         nil <- TheatreStanding.current_turn(cards),
+         false <- !!ClaspedPassage.active(cards) || !!SeventhStaging.current(cards),
+         %{"reading" => ^first, "occasion" => occasion, "reference" => reference} <-
+           Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm")) do
+      %{
+        "door" => @prepared,
+        "holding" => holding,
+        "source" => receiver["key"],
+        "predecessor" => %{
+          "occasion" => occasion,
+          "reference" => reference,
+          "pocket" => origin["key"],
+          "commitment" => commitment(first)
+        }
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def successor_prospect(cards, %{
+        "door" => door,
+        "source" => id,
+        "address" => address,
+        "placement" => "from-within"
+      }) do
+    with %{"door" => ^door, "source" => ^id} = binding <- successor_candidate(cards),
+         {:ok, signed} <- prospect(door, id, address, successor_approach(cards)),
+         %{"reference" => %{"point" => origin}} <-
+           get_in(cards, ["inaugural_coming_aboard", "evidence"]),
+         %{"point" => point, "pocketBasis" => axes} <- signed["reference"] do
+      delta = Enum.zip_with(point, origin, &Kernel.-/2)
+      authored = FurnishingSurface.read(cards)
+
+      direction_b =
+        Enum.zip_with(
+          CardRelationings.point(point, "B"),
+          CardRelationings.point(origin, "B"),
+          &Kernel.-/2
+        )
+
+      {:ok,
+       Map.merge(binding, %{
+         "placement" => "from-within",
+         "receiver" => signed,
+         "address" => address,
+         "sequence" => cards["sequence"],
+         "authoredRevision" => commitment(Map.take(authored, ~w(text draftSource draftRegion))),
+         "through" => %{
+           "from" => origin,
+           "toward" => point,
+           "fromB" => CardRelationings.point(origin, "B"),
+           "towardB" => CardRelationings.point(point, "B"),
+           "offsetA" => delta,
+           "offsetB" => direction_b,
+           "receiverBasisA" => axes
+         },
+         "qualification" => "directed finite locative confirmation",
+         "materialReceipt" => nil
+       })}
+    else
+      _ ->
+        {:error, "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver."}
+    end
+  end
+
+  def successor_prospect(_, _),
+    do: {:error, "This placement has no registered ordinary successor."}
+
+  def confirm_successor(cards, %{"holding" => holding, "lock" => lock, "face" => "A"} = data) do
+    with true <- data["expected_sequence"] == cards["sequence"],
+         %{"holding" => ^holding} <- successor_candidate(cards),
+         {:ok, ^lock} <- successor_prospect(cards, lock),
+         {:ok, elected, _, _} <-
+           CardThreshold.change(cards, "A", "elect_pocket", %{"id" => lock["source"]}),
+         [u, v] <- lock["address"],
+         {:ok, addressed, _, _} <-
+           CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}) do
+      next = put_in(addressed, ["inaugural_coming_aboard", "successor"], lock)
+      {:ok, next, "Confirmed same-ROOMING Pocketing · FROM WITHIN", lock}
+    else
+      _ ->
+        {:error,
+         "The succeeding LOCK requires the current Holding, predecessor and authored revision."}
+    end
+  end
+
+  def confirm_successor(_, _), do: {:error, "No succeeding Pocketing has been locked."}
+
+  defp successor_approach(cards) do
+    first = get_in(cards, ["inaugural_coming_aboard", "evidence"])
+
+    ResponsiveApproach.restore(%{
+      yaw: first["regarding"],
+      human_pivot: first["pivot"],
+      seated_plane: first["monitor"]
+    })
+  end
+
+  defp commitment(record),
+    do: FurnishingSurface.digest(:erlang.term_to_binary(record, [:deterministic]))
 
   defp record(cards, phase, office, evidence) do
     {:ok, Map.put(cards, "inaugural_coming_aboard", %{"phase" => phase, "evidence" => evidence}),

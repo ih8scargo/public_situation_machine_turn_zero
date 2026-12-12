@@ -21,8 +21,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ApplianceShell do
              projectioning-crossing ninth-perch reciprocal-five six here seat-back waistband gallery-floor)
 
   def read(scene) do
-    census = CageCensus.summary()
     cells = CageCensus.inventory()
+    census = CageCensus.summary(cells)
     things = scene.things |> Enum.filter(&(&1.id in @things)) |> Map.new(&{&1.id, &1})
     perch = things["ninth-perch"].registration.perch
     reliable = ProjectioningManifold.reliable()

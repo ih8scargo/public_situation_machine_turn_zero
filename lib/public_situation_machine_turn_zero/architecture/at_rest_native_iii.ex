@@ -16,19 +16,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     phase = InauguralComingAboard.phase(cards)
     room = InauguralComingAboard.elected_rooming(cards)
 
+    successor = InauguralComingAboard.successor_candidate(cards)
+    continued = get_in(cards, ["inaugural_coming_aboard", "successor"])
+    successor_pending = match?(%{"predecessor" => _}, local.prospect)
+
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
       door: room && Map.take(room, ~w(id floorSource thresholdSource tableSource)),
       prospect:
-        if(room && local.prospect && room["id"] == local.prospect["door"],
-          do: Map.take(local.prospect, ~w(door pocket address))
-        ),
+        cond do
+          successor_pending ->
+            Map.take(local.prospect, ~w(door source address through))
+
+          room && local.prospect && room["id"] == local.prospect["door"] ->
+            Map.take(local.prospect, ~w(door pocket address))
+
+          true ->
+            nil
+        end,
       token: if(local.lock && local.lock.sequence == cards["sequence"], do: local.lock.token),
       table:
         if(room || phase == "confirmed",
           do: Map.take(FurnishingSurface.ordinary_table(cards), ~w(table tablePath tableSource))
         ),
-      receipt: receipt(cards)
+      receipt: receipt(cards),
+      successor: successor,
+      successor_pending: successor_pending,
+      successor_receipt: successor_receipt(cards, continued)
     }
   end
 
@@ -82,6 +96,72 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     else
       {:error, _} = error -> error
       _ -> {:error, "Prepare a point in the directed first Pocketing from the elected ROOMING."}
+    end
+  end
+
+  def operate(
+        _owner,
+        cards,
+        local,
+        %{
+          "action" => "successor",
+          "door" => door,
+          "source" => source,
+          "placement" => placement,
+          "address" => address
+        },
+        selected
+      )
+      when selected in ["ROOMING/01", "ninth-perch"] do
+    with {:ok, prospect} <-
+           InauguralComingAboard.successor_prospect(cards, %{
+             "door" => door,
+             "source" => source,
+             "placement" => placement,
+             "address" => address
+           }) do
+      {:ok, %{local | prospect: prospect, lock: nil}}
+    end
+  end
+
+  def operate(
+        _owner,
+        _cards,
+        %{prospect: %{"predecessor" => _}},
+        %{"action" => "cancel-successor"},
+        _selected
+      ),
+      do: {:ok, initial()}
+
+  def operate(
+        _owner,
+        cards,
+        %{prospect: %{"predecessor" => _} = prospect} = local,
+        %{"action" => "lock"},
+        selected
+      )
+      when selected in ["ROOMING/01", "ninth-perch"] do
+    case InauguralComingAboard.successor_prospect(cards, prospect) do
+      {:ok, ^prospect} ->
+        {:ok, %{local | lock: %{token: Ecto.UUID.generate(), sequence: cards["sequence"]}}}
+
+      _ ->
+        {:error, "Recover the same first Pocketing and succeeding receiver before LOCK."}
+    end
+  end
+
+  def operate(
+        owner,
+        cards,
+        %{lock: %{token: token, sequence: sequence}, prospect: %{"predecessor" => _} = prospect},
+        %{"action" => "confirm", "token" => token, "face" => "A"},
+        selected
+      )
+      when selected in ["ROOMING/01", "ninth-perch"] do
+    if cards["sequence"] == sequence do
+      advance(owner, cards, "inaugural_successor", %{"lock" => prospect, "face" => "A"})
+    else
+      {:error, "The succeeding LOCK belongs to an earlier native Standing."}
     end
   end
 
@@ -150,6 +230,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       Map.merge(data, %{"expected_holding" => holding, "expected_sequence" => cards["sequence"]})
 
     Grounding.card_event(owner, :ft, operation, data, cards)
+  end
+
+  defp successor_receipt(_cards, nil), do: nil
+
+  defp successor_receipt(cards, registered) do
+    event = Enum.find(cards["events"], &(&1["operation"] == "inaugural_successor"))
+
+    registered
+    |> Map.take(
+      ~w(holding door source predecessor address placement through qualification materialReceipt)
+    )
+    |> Map.put("occasion", event && event["occasion"])
   end
 
   defp receipt(%{"inaugural_coming_aboard" => %{"phase" => "confirmed"} = standing} = cards) do
