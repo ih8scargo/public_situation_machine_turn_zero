@@ -330,12 +330,7 @@
       </details>
       <details :if={@operative_stock} id="at-rest-table-plane" hidden>
         <summary>Signed Table plane</summary>
-        <canvas
-          id="at-rest-paper-table-canvas"
-          width="360"
-          height="228"
-          aria-label="Signed Table vertices and prospective lift"
-        ></canvas>
+        <div data-paper-surface></div>
         <div class="at-rest-draft-actions" data-table-vertices hidden>
           <button
             :for={index <- 0..3}

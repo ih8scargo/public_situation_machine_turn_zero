@@ -10,11 +10,10 @@ export class AtRestTablePlane {
   constructor(appliance, panel) {
     this.app = appliance
     this.panel = panel
-    this.canvas = panel.querySelector("canvas")
+    this.surface = panel.querySelector("[data-paper-surface]")
     this.status = panel.querySelector("output")
     this.buttons = panel.querySelector("[data-table-vertices]")
     appliance.listen(panel, "toggle", () => panel.open ? this.open() : this.release())
-    appliance.listen(this.canvas, "pointerup", event => this.pickPaper(event))
     appliance.listen(this.buttons, "click", event => {
       const key = event.target.closest("[data-table-vertex]")?.dataset.tableVertex
       if (key !== undefined && this.reading) this.elect(Number(key))
@@ -57,8 +56,17 @@ export class AtRestTablePlane {
         this.status.textContent = refusal
         return
       }
-      this.scope ??= new paper.PaperScope()
-      if (!this.scope.project) this.scope.setup(this.canvas)
+      const canvas = document.createElement("canvas")
+      canvas.id = "at-rest-paper-table-canvas"
+      canvas.width = 360
+      canvas.height = 228
+      canvas.setAttribute("aria-label","Signed Table vertices and prospective lift")
+      this.surface.replaceChildren(canvas)
+      this.canvas = canvas
+      this.events = new AbortController()
+      canvas.addEventListener("pointerup", event => this.pickPaper(event), {signal:this.events.signal})
+      this.scope = new paper.PaperScope()
+      this.scope.setup(canvas)
       this.reading = reading
       this.layout = new ResizeObserver(() => this.paint())
       this.layout.observe(this.canvas)
@@ -193,7 +201,10 @@ export class AtRestTablePlane {
     this.layout = null
     if (!this.reading) return
     this.clearDrawing()
-    this.scope?.project?.clear()
+    this.events?.abort()
+    this.scope?.remove()
+    this.scope = this.canvas = null
+    this.surface.replaceChildren()
     this.reading = this.lifted = this.vertex = undefined
     this.app.model.view = this.prior
     this.app.invalidate()
@@ -206,6 +217,5 @@ export class AtRestTablePlane {
 
   destroy() {
     this.release()
-    this.scope?.remove()
   }
 }
