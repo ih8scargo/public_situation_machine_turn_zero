@@ -1,0 +1,771 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-inherited-offices/entry.json",
+    "commit": "18c9071674da8f3497775e915218e915758c65e9"
+  },
+  "candidate": "1d7cfdccb7b042776c0bdb7ac5b320e5176df0bd",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-inherited-offices/entry.json",
+    "docs/architecture/inspectioning/earline-inherited-offices/README.md",
+    "docs/architecture/inspectioning/earline-inherited-offices/browser.json",
+    "docs/architecture/inspectioning/earline-inherited-offices/browser.mjs",
+    "docs/architecture/inspectioning/earline-inherited-offices/continuity.json",
+    "docs/architecture/inspectioning/earline-inherited-offices/ledger.md",
+    "docs/architecture/inspectioning/earline-inherited-offices/native.json",
+    "docs/architecture/inspectioning/earline-inherited-offices/verify.mjs",
+    "docs/architecture/inspectioning/earline-inherited-offices/witness.exs"
+  ],
+  "executable": {
+    "commit": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "1d7cfdccb7b042776c0bdb7ac5b320e5176df0bd",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Loaded carrier passage retains its mounted-contact qualification."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "The independent fixed Light misses the closed finite Pan. Opened Light remains separately qualified."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Installed Cushion transmission and its mounted receiver possess separate qualifications."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "Ordinary Mixing disclosure and the mounted onward material path retain separate evidentiary requirements."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "Actuated Cushion-to-Valve passage remains separately qualified."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "View B receiver geometry is transformed. Common mounted Ribbon chart qualification remains open."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "The next material passage remains subject to its directed finite receiver and phase."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The original qualification is preserved and consequential continuation remains held."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE retains its adopted identity and dependencies. Applicable office evidence and qualifications are filed in continuity.json and ledger.md."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Publication follows filing of this receipt. The indexed delivery records exact GitHub readback and hosted status."
+    },
+    "independent": {
+      "result": "passed",
+      "evidence": {
+        "commit": "1d7cfdccb7b042776c0bdb7ac5b320e5176df0bd",
+        "path": "docs/architecture/inspectioning/earline-inherited-offices/native.json"
+      },
+      "account": "Native signed positive FOUR Regard, required Gauge/Seat-back block, independent Pan/Light controls, and read-only prepared Horn controls."
+    },
+    "local": {
+      "result": "passed",
+      "evidence": {
+        "commit": "1d7cfdccb7b042776c0bdb7ac5b320e5176df0bd",
+        "path": "docs/architecture/inspectioning/earline-inherited-offices/README.md"
+      },
+      "account": "Isolated mix precommit ran 553 tests, zero failures and one skip at the declared entry. Historical witness and scoped verifier checks passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "evidence": {
+        "commit": "1d7cfdccb7b042776c0bdb7ac5b320e5176df0bd",
+        "path": "docs/architecture/inspectioning/earline-inherited-offices/browser.json"
+      },
+      "account": "Three viewport observations of both the declared and succeeding 4402 listener. The positive Harbor, exact Return and prepared Horn on the successor were individually witnessed."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "evidence": {
+        "commit": "1d7cfdccb7b042776c0bdb7ac5b320e5176df0bd",
+        "path": "docs/architecture/inspectioning/earline-inherited-offices/continuity.json"
+      },
+      "account": "Adopted Registry, Gate, prior candidates, and archived expectation identities retain their exact source custody."
+    }
+  },
+  "holds": [
+    "Human Furnishing suspended",
+    "ordinary cutover held",
+    "consequential material passage held"
+  ]
+}
