@@ -1,5 +1,7 @@
 # ONE Appliance and primitive Geometry inheritance
 
+**Current charge FOR Human issuance.** The [single final integrationing charge](transverse/constructioning.md) binds the [actual Stage ONE Return and independent exact replay](transverse/stage-one.md), the [signed circuit](transverse/circuit.md) and [Glass Inscriptionings and weaving](transverse/glass-and-weaving.md). The earlier prepared charge remains historical.
+
 **Conjoint follow-on.** The [ONE bounded successor](conjoint/constructioning.md) stands FOR conjoint Regarding after the Human-issued Stage ONE Return. The [SIX TOWARD EIGHT measurements](conjoint/geometry.md) and [RE-USING-ABLE Approach crosswalk](conjoint/approach.md) recover the scoped source and response.
 
 **Current checkpoint.** Stage ZERO qualified in the isolated aperture. The [independent Inspectioning](stage-zero-inspection.md) records bounded-mount distinctions, signed lower NINTH courses and the temporary Human Furnishing suspension. The [single Stage ONE commissioning](stage-one-constructioning.md) awaits express Human issuance.
