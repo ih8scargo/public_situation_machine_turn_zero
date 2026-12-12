@@ -1,0 +1,473 @@
+{
+  "workload": "Twelve ordinary addressed context reads and three forced reconnects to a current signed reply. Three completed and three canceled 12-move navigations in each viewport. Desktop cancellation dispatches pointercancel on the real capture. Touch cancellation uses CDP. Home is a separate explicit Return.",
+  "runs": [
+    {
+      "profile": "4401 accepted Appliance",
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "viewport": [
+        1280,
+        920
+      ],
+      "startupMs": 1707.355983,
+      "readTimesMs": [
+        2.5,
+        1.1999999955296516,
+        1.1000000014901161,
+        1,
+        0.8000000044703484,
+        0.7999999970197678,
+        0.7000000029802322,
+        1.0999999940395355,
+        0.9000000059604645,
+        0.5999999940395355,
+        0.7000000029802322,
+        0.5
+      ],
+      "reconnectMs": [
+        791.0393359999998,
+        787.7276199999997,
+        786.2498190000006
+      ],
+      "input": [
+        {
+          "canceled": false,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 53.349,
+          "layouts": 12
+        },
+        {
+          "canceled": false,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 30.572000000000003,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 32.931000000000004,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 29.715999999999994,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 36.552,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 45.447999999999986,
+          "layouts": 11
+        }
+      ]
+    },
+    {
+      "profile": "4401 accepted Appliance",
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "viewport": [
+        390,
+        844
+      ],
+      "startupMs": 1608.787147,
+      "readTimesMs": [
+        1.6000000014901161,
+        1,
+        0.8999999985098839,
+        0.8000000044703484,
+        0.6999999955296516,
+        0.6000000014901161,
+        0.8000000044703484,
+        0.7999999970197678,
+        0.8999999985098839,
+        0.6000000014901161,
+        1.5,
+        1.6000000014901161
+      ],
+      "reconnectMs": [
+        786.2065340000008,
+        786.9342479999996,
+        788.1101130000006
+      ],
+      "input": [
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 32.413,
+          "layouts": 12
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 24.851000000000006,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 24.794999999999998,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 24.659,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 23.93400000000001,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 25.48699999999998,
+          "layouts": 11
+        }
+      ]
+    },
+    {
+      "profile": "4401 accepted Appliance",
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "viewport": [
+        844,
+        390
+      ],
+      "startupMs": 1630.8617649999997,
+      "readTimesMs": [
+        1.5,
+        1.1000000014901161,
+        0.7999999970197678,
+        0.8000000044703484,
+        0.7999999970197678,
+        0.7000000029802322,
+        0.7999999970197678,
+        0.7000000029802322,
+        1,
+        0.8999999985098839,
+        0.7999999970197678,
+        0.8000000044703484
+      ],
+      "reconnectMs": [
+        788.8778270000003,
+        786.6298629999983,
+        790.3501629999992
+      ],
+      "input": [
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 32.412000000000006,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 27.511999999999993,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 25.173000000000002,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 24.88800000000001,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 31.594000000000012,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 32.635999999999996,
+          "layouts": 11
+        }
+      ]
+    },
+    {
+      "profile": "4402 Two ZERO,ZERO",
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "viewport": [
+        1280,
+        920
+      ],
+      "startupMs": 1665.2537379999994,
+      "readTimesMs": [
+        3.5999999940395355,
+        2.7000000029802322,
+        2.2999999970197678,
+        1.5,
+        1.6000000014901161,
+        1.5,
+        1.8000000044703484,
+        1.5999999940395355,
+        1.7000000029802322,
+        2.100000001490116,
+        1.7999999970197678,
+        2
+      ],
+      "reconnectMs": [
+        789.0194950000005,
+        785.2985049999988,
+        787.185389000002
+      ],
+      "input": [
+        {
+          "canceled": false,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 59.668000000000006,
+          "layouts": 12
+        },
+        {
+          "canceled": false,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 42.665000000000006,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 45.737,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 48.656999999999975,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 49.58099999999999,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": false,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 49.08800000000002,
+          "layouts": 11
+        }
+      ]
+    },
+    {
+      "profile": "4402 Two ZERO,ZERO",
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "viewport": [
+        390,
+        844
+      ],
+      "startupMs": 1661.6508719999983,
+      "readTimesMs": [
+        1.7999999970197678,
+        1.5,
+        1.2000000029802322,
+        1.1999999955296516,
+        1,
+        1.1000000014901161,
+        1.7000000029802322,
+        2.2999999970197678,
+        1.2000000029802322,
+        1,
+        1,
+        1
+      ],
+      "reconnectMs": [
+        787.9473389999985,
+        783.638372999998,
+        786.4794980000006
+      ],
+      "input": [
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 31.454000000000004,
+          "layouts": 12
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 30.158000000000005,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 26.244000000000003,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 27.068999999999996,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 24.519999999999985,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 42.14599999999999,
+          "layouts": 11
+        }
+      ]
+    },
+    {
+      "profile": "4402 Two ZERO,ZERO",
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "viewport": [
+        844,
+        390
+      ],
+      "startupMs": 1635.8260919999993,
+      "readTimesMs": [
+        2.7999999970197678,
+        1.7000000029802322,
+        1,
+        0.7999999970197678,
+        0.9000000059604645,
+        0.8999999985098839,
+        1,
+        0.7999999970197678,
+        0.8000000044703484,
+        1,
+        0.6999999955296516,
+        1.6000000014901161
+      ],
+      "reconnectMs": [
+        786.4692260000011,
+        784.5019170000014,
+        784.910441
+      ],
+      "input": [
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 37.894999999999996,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 25.645999999999994,
+          "layouts": 11
+        },
+        {
+          "canceled": false,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 28.595999999999997,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 27.70199999999999,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 24.99599999999999,
+          "layouts": 11
+        },
+        {
+          "canceled": true,
+          "nativeTouch": true,
+          "displaced": true,
+          "exactReturn": true,
+          "mainThreadMs": 32.969,
+          "layouts": 11
+        }
+      ]
+    }
+  ]
+}

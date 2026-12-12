@@ -2161,5 +2161,148 @@
       "signedSave": true,
       "reconnectSameReceipt": true
     }
-  ]
+  ],
+  "visibleFilePointer": [
+    [
+      1280,
+      920
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "positiveHead": {
+    "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "documents": [
+      "http://127.0.0.1:4402/machine/at-rest"
+    ],
+    "cases": [
+      {
+        "chart": "A",
+        "drawn": [
+          4.160935878753662,
+          1.6299999952316284,
+          -2.050143241882324,
+          4.116788387298584,
+          1.6299999952316284,
+          -2.2962143421173096
+        ],
+        "axis": {
+          "head": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.116788505925832,
+              1.63,
+              -2.296214449222032
+            ]
+          ],
+          "terminal": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.111430998309932,
+              1.63,
+              -2.2951928195646008
+            ]
+          ],
+          "source": "TerminalBearinging.read/1#terminal_basis/0",
+          "extent": 0.24999999999999997,
+          "return_residual": 8.582937747229195e-17
+        },
+        "terminal": {
+          "bearing": 50.71059313749963,
+          "material": "card-pretend/6",
+          "revision": "5e1cd36b852afb8fd384ea8ad5f35be6644eecf83cba7bf355b0a1d097904b2a",
+          "turn": 1
+        },
+        "head": {
+          "bearing": 49.46059313749963,
+          "material": "card-pretend/8",
+          "revision": "82f149dd6905aa30296d89927a38065b7303bf6cfa97e6adde8617fa39a2119b",
+          "turn": 2
+        },
+        "exactReturn": true,
+        "acquired": false,
+        "mounting": null,
+        "landing": null
+      },
+      {
+        "chart": "B",
+        "drawn": [
+          4.160935878753662,
+          1.6299999952316284,
+          -2.050143241882324,
+          4.116788387298584,
+          1.6299999952316284,
+          -2.2962143421173096
+        ],
+        "axis": {
+          "head": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.116788505925832,
+              1.63,
+              -2.296214449222032
+            ]
+          ],
+          "terminal": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.111430998309932,
+              1.63,
+              -2.2951928195646008
+            ]
+          ],
+          "source": "TerminalBearinging.read/1#terminal_basis/0",
+          "extent": 0.24999999999999997,
+          "return_residual": 1.2276156489239667e-16
+        },
+        "terminal": {
+          "bearing": 50.71059313749963,
+          "material": "card-pretend/6",
+          "revision": "5e1cd36b852afb8fd384ea8ad5f35be6644eecf83cba7bf355b0a1d097904b2a",
+          "turn": 1
+        },
+        "head": {
+          "bearing": 49.46059313749963,
+          "material": "card-pretend/8",
+          "revision": "82f149dd6905aa30296d89927a38065b7303bf6cfa97e6adde8617fa39a2119b",
+          "turn": 2
+        },
+        "exactReturn": true,
+        "acquired": false,
+        "mounting": null,
+        "landing": null
+      }
+    ]
+  },
+  "service": {
+    "candidate": "PSM private appliance 4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+    "accepted": "PSM private appliance ed022d8fb2aca38362112f00965df7c17d71f17c",
+    "service": "enabled",
+    "userLinger": "yes",
+    "stopAndStart": true,
+    "priorProcessesUnchanged": true
+  }
 }

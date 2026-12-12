@@ -1,0 +1,99 @@
+{
+  "executable": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+  "inheritedExecutable": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+  "nativeGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "declaration": "452b7ee82efb791a1566b0f99afe60652fb43ed8",
+  "invariants": {
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "preflight": "passed",
+    "adoptedOffices": 14,
+    "affected": 86,
+    "dependencies": 137,
+    "registerRecords": 145
+  },
+  "precommit": {
+    "result": "passed",
+    "seed": 585411,
+    "tests": 545,
+    "failures": 0,
+    "inheritedSkips": 1,
+    "elapsedSeconds": 129.1,
+    "includes": [
+      "compile with warnings as errors",
+      "format",
+      "Thirteenth protected archive",
+      "restored Invariants local",
+      "Hallway Registry",
+      "Eighteenth local",
+      "ExUnit"
+    ]
+  },
+  "nodeAndHallway": {
+    "result": "passed",
+    "tests": 273,
+    "failures": 0,
+    "skips": 0
+  },
+  "browser": {
+    "result": "passed",
+    "viewports": [
+      [
+        1280,
+        920
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "exactOneDocument": true,
+    "originCharts": [
+      "A",
+      "B"
+    ],
+    "exactReturn": true,
+    "ordinaryWriter": true,
+    "filePointer": true,
+    "sealedBuildAndReceiver": true,
+    "beforeReceiptRefusal": true,
+    "reconnectSameNativeReceipt": true,
+    "positiveHeadDesktop": true
+  },
+  "native": {
+    "result": "passed",
+    "fixture": "Bill’s file-pinning.exs guarded to the candidate and an isolated PostgreSQL sandbox database",
+    "records": "native.json"
+  },
+  "measurements": {
+    "pairedExactBuilds": true,
+    "ordinaryContextReads": 12,
+    "completionsPerViewport": 3,
+    "cancellationsPerViewport": 3,
+    "reconnectsPerViewport": 3,
+    "raw": "performance.json"
+  },
+  "persistent": {
+    "active": "psm-two-zero-localities.service",
+    "enabled": true,
+    "linger": true,
+    "stopStartBothUnits": true,
+    "unchangedAcceptedPeer": true
+  },
+  "protected": {
+    "watch": 11,
+    "earlineFindings": "E01–E16",
+    "scopeGuards": "executable and receiver/geometry readback",
+    "separateHumanAndMaterial": true
+  },
+  "release": {
+    "humanFurnishing": "suspended",
+    "independentVerification": "appointed",
+    "ordinaryCutover": "held",
+    "consequentialMaterialPassage": "held"
+  }
+}
