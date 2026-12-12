@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · ONE conjoint Constitutional Successioning Constructioning TOWARD Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1698ecc25c4b2fc91feaa851fde7cfe5418d401a/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/README.md) integrates the Human Appointmentings with the existing Groundward, receipt-bound camera and Lanterning, Framing and independent Verification. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · Groundward succession, PINNING and the succeeding Framing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36770e9886a209bc7c68ef74be2ba14b20419f56/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.md) preserves the exact Human Appointmentings, Groundward Manifold, Tail PINNING and computational Closure. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Directed succession, SEVENTH Bearing and carried Lanterning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e282bccc7ee4a8db07a7bf6ade345f78da4c887e/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md) registers the exact terminal-to-Head frames and separate camera and Lanterning consumers. Gobbs remains HELD.
