@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · ONE Appliance and primitive Geometry inheritance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b35947a776a6ff7e0d693ee81210b973df73def/docs/engineering/hardening-appliance-hallway/one-appliance/constructioning.md) files the single stepwise successor charge FOR Human issuance. It carries all sixteen EARLINE findings, checks EIGHT 512, SIX 216 and the ordered 25 Letter Cages in their native chart, and preserves the separate installed-geometry, ordinary continuity and release qualifications.
+
 [Bill Green the Sixteenth · Refusal and geometry-first Approach RE-COMMISSIONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb26e6f9cee549fc21b832e7a869f404df358575/docs/engineering/hardening-appliance-hallway/geometry-first/constructioning.md) files the one revised charge for Human issuance, with the 4395 obstruction and performance comparisons, directed ADVANCING, EIGHT-only cornering entrances, exact Return and the continuing material and custody gates.
 
 [Gobbs · Exterior NINTH, CENTER and Rail Back](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94f73b7b8ae48bccaa4aad662b14a6597d4896bf/docs/engineering/hardening-appliance-hallway/gobbs-final-readiness/ninth-purchase/README.md) files the first bounded Final Readiness Fitmentings and their exact desktop and emulated touch witnesses. The accepted entrances retain their custody.
