@@ -1,7 +1,11 @@
 {
-  "executable": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+  "executable": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
   "previous": "3e6096bb5a6f28c104342c34e4809456c4594b80",
   "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "intermediate": {
+    "executable": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "return": "f3279da3660fc027edefc938d3381397052797ea"
+  },
   "register": {
     "commit": "7d90d27a9cff7e50c7de2f1f71a8db3950d051fe",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
@@ -17,10 +21,12 @@
     "section": "Gobbs — ONE integrated Appliance · Projectioning and ROUNDABOUT Regarding",
     "sha256": "0c177811ceb3437e7c39b58fa1670f97d7728f3ebf4b84cb960313bcb367d988",
     "bill": "6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963",
+    "harbor": "50413a6d8308522dba4876ce8d1e9ddd88879d1f",
+    "horn": "4bcd4d0180da2cafabc1685317a598f3e92c5944",
     "earline": "a095c093aec1b79e2355c843ceb9c5106fefff6c"
   },
   "ordinary": {
-    "build": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "build": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
     "entrance": "http://127.0.0.1:4402/machine/at-rest",
     "results": [
       {
@@ -168,6 +174,200 @@
         "materialTurn": 0,
         "law": "THE PUBLIC SITUATION MACHINE · Integrated Projectioning HELD. Exact ordered Bar section bounds and signed 26-to-25 extent correspondence. Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports. Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT. Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
         "stale": "Recover the current signed native-basis source and View A.",
+        "harbor": {
+          "a": {
+            "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+            "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "passage": {
+              "interval": [
+                0.18367346938775564,
+                0.30612244897959245
+              ],
+              "standing": "REFUSED",
+              "extent": 0.06690018798194812,
+              "closed_light": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "gauge_section": [
+                [
+                  3.22,
+                  1.73,
+                  -3.49
+                ],
+                [
+                  3,
+                  1.63,
+                  -3
+                ]
+              ],
+              "opened_polygon": null,
+              "seat_pan_margin": -0.1499999999999999,
+              "signed_block": [
+                [
+                  3.179591836734694,
+                  1.7116326530612245,
+                  -3.4
+                ],
+                [
+                  3.15265306122449,
+                  1.6993877551020407,
+                  -3.34
+                ]
+              ]
+            },
+            "regarding": {
+              "available": true,
+              "from": [
+                3,
+                1.5,
+                -2.48
+              ],
+              "inverse_residual": 0,
+              "mouth": [
+                3.42,
+                1.55,
+                -2.18
+              ],
+              "appointment_occasion": null,
+              "finite_four": {
+                "source": "RE-STEP-Wall-FOUR",
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105415
+                ],
+                "exterior_uv": [
+                  1.0625000000000002,
+                  0.5
+                ],
+                "forward_parameter": 0.9999999999999999
+              }
+            },
+            "chart": "A"
+          },
+          "b": {
+            "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+            "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "passage": {
+              "interval": [
+                0.18367346938775564,
+                0.30612244897959245
+              ],
+              "standing": "REFUSED",
+              "extent": 0.06690018798194812,
+              "closed_light": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  5.513602075535627,
+                  5.395741082975283,
+                  -2.822282026605916
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "gauge_section": [
+                [
+                  6.220000000000001,
+                  1.5299999999999994,
+                  -1.33
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ]
+              ],
+              "opened_polygon": null,
+              "seat_pan_margin": -0.1499999999999999,
+              "signed_block": [
+                [
+                  6.179591836734694,
+                  1.6199999999999997,
+                  -1.3116326530612246
+                ],
+                [
+                  6.152653061224489,
+                  1.6799999999999997,
+                  -1.2993877551020407
+                ]
+              ]
+            },
+            "regarding": {
+              "available": true,
+              "from": [
+                6,
+                2.5399999999999996,
+                -1.1
+              ],
+              "inverse_residual": 0,
+              "mouth": [
+                6.42,
+                2.8399999999999994,
+                -1.1500000000000001
+              ],
+              "appointment_occasion": null,
+              "finite_four": {
+                "source": "RE-STEP-Wall-FOUR",
+                "point": [
+                  9.870501862768375,
+                  3.310167287589458,
+                  -2.9975291839975586
+                ],
+                "exterior_uv": [
+                  1.0625000000000002,
+                  0.5
+                ],
+                "forward_parameter": 0.9999999999999999
+              }
+            },
+            "chart": "B"
+          },
+          "exactReturn": true
+        },
+        "horn": {
+          "readings": [
+            {
+              "hand": -1,
+              "normal": [
+                -6.190030766476427e-17,
+                6.123233995736766e-17,
+                -1
+              ],
+              "room": "rooming:pretend/01/pocketing/01"
+            },
+            {
+              "hand": 1,
+              "normal": [
+                -6.056437224997105e-17,
+                -6.123233995736766e-17,
+                1
+              ],
+              "room": "rooming:pretend/01/pocketing/01"
+            }
+          ],
+          "exactReturn": true,
+          "refusals": [
+            "The same Letter refuses a duplicate roll.",
+            "The Horn refuses the wrong receiving locality.",
+            "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+            "Recover the current signed steering-column scope and View A."
+          ]
+        },
         "events": [
           "at-rest-context",
           "at-rest-regard",
@@ -175,7 +375,19 @@
           "at-rest-roundabout-read",
           "at-rest-roundabout-read",
           "at-rest-native-basis",
-          "at-rest-roundabout-read"
+          "at-rest-roundabout-read",
+          "at-rest-architecture",
+          "at-rest-native-basis",
+          "at-rest-regard",
+          "at-rest-native-basis",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon"
         ]
       },
       {
@@ -323,6 +535,200 @@
         "materialTurn": 0,
         "law": "THE PUBLIC SITUATION MACHINE · Integrated Projectioning HELD. Exact ordered Bar section bounds and signed 26-to-25 extent correspondence. Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports. Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT. Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
         "stale": "Recover the current signed native-basis source and View A.",
+        "harbor": {
+          "a": {
+            "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+            "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "passage": {
+              "interval": [
+                0.18367346938775564,
+                0.30612244897959245
+              ],
+              "standing": "REFUSED",
+              "extent": 0.06690018798194812,
+              "closed_light": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "gauge_section": [
+                [
+                  3.22,
+                  1.73,
+                  -3.49
+                ],
+                [
+                  3,
+                  1.63,
+                  -3
+                ]
+              ],
+              "opened_polygon": null,
+              "seat_pan_margin": -0.1499999999999999,
+              "signed_block": [
+                [
+                  3.179591836734694,
+                  1.7116326530612245,
+                  -3.4
+                ],
+                [
+                  3.15265306122449,
+                  1.6993877551020407,
+                  -3.34
+                ]
+              ]
+            },
+            "regarding": {
+              "available": true,
+              "from": [
+                3,
+                1.5,
+                -2.48
+              ],
+              "inverse_residual": 0,
+              "mouth": [
+                3.42,
+                1.55,
+                -2.18
+              ],
+              "appointment_occasion": null,
+              "finite_four": {
+                "source": "RE-STEP-Wall-FOUR",
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105415
+                ],
+                "exterior_uv": [
+                  1.0625000000000002,
+                  0.5
+                ],
+                "forward_parameter": 0.9999999999999999
+              }
+            },
+            "chart": "A"
+          },
+          "b": {
+            "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+            "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "passage": {
+              "interval": [
+                0.18367346938775564,
+                0.30612244897959245
+              ],
+              "standing": "REFUSED",
+              "extent": 0.06690018798194812,
+              "closed_light": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  5.513602075535627,
+                  5.395741082975283,
+                  -2.822282026605916
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "gauge_section": [
+                [
+                  6.220000000000001,
+                  1.5299999999999994,
+                  -1.33
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ]
+              ],
+              "opened_polygon": null,
+              "seat_pan_margin": -0.1499999999999999,
+              "signed_block": [
+                [
+                  6.179591836734694,
+                  1.6199999999999997,
+                  -1.3116326530612246
+                ],
+                [
+                  6.152653061224489,
+                  1.6799999999999997,
+                  -1.2993877551020407
+                ]
+              ]
+            },
+            "regarding": {
+              "available": true,
+              "from": [
+                6,
+                2.5399999999999996,
+                -1.1
+              ],
+              "inverse_residual": 0,
+              "mouth": [
+                6.42,
+                2.8399999999999994,
+                -1.1500000000000001
+              ],
+              "appointment_occasion": null,
+              "finite_four": {
+                "source": "RE-STEP-Wall-FOUR",
+                "point": [
+                  9.870501862768375,
+                  3.310167287589458,
+                  -2.9975291839975586
+                ],
+                "exterior_uv": [
+                  1.0625000000000002,
+                  0.5
+                ],
+                "forward_parameter": 0.9999999999999999
+              }
+            },
+            "chart": "B"
+          },
+          "exactReturn": true
+        },
+        "horn": {
+          "readings": [
+            {
+              "hand": -1,
+              "normal": [
+                -6.190030766476427e-17,
+                6.123233995736766e-17,
+                -1
+              ],
+              "room": "rooming:pretend/01/pocketing/01"
+            },
+            {
+              "hand": 1,
+              "normal": [
+                -6.056437224997105e-17,
+                -6.123233995736766e-17,
+                1
+              ],
+              "room": "rooming:pretend/01/pocketing/01"
+            }
+          ],
+          "exactReturn": true,
+          "refusals": [
+            "The same Letter refuses a duplicate roll.",
+            "The Horn refuses the wrong receiving locality.",
+            "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+            "Recover the current signed steering-column scope and View A."
+          ]
+        },
         "events": [
           "at-rest-context",
           "at-rest-regard",
@@ -330,7 +736,19 @@
           "at-rest-roundabout-read",
           "at-rest-roundabout-read",
           "at-rest-native-basis",
-          "at-rest-roundabout-read"
+          "at-rest-roundabout-read",
+          "at-rest-architecture",
+          "at-rest-native-basis",
+          "at-rest-regard",
+          "at-rest-native-basis",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon"
         ]
       },
       {
@@ -478,6 +896,200 @@
         "materialTurn": 0,
         "law": "THE PUBLIC SITUATION MACHINE · Integrated Projectioning HELD. Exact ordered Bar section bounds and signed 26-to-25 extent correspondence. Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports. Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT. Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
         "stale": "Recover the current signed native-basis source and View A.",
+        "harbor": {
+          "a": {
+            "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+            "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "passage": {
+              "interval": [
+                0.18367346938775564,
+                0.30612244897959245
+              ],
+              "standing": "REFUSED",
+              "extent": 0.06690018798194812,
+              "closed_light": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "gauge_section": [
+                [
+                  3.22,
+                  1.73,
+                  -3.49
+                ],
+                [
+                  3,
+                  1.63,
+                  -3
+                ]
+              ],
+              "opened_polygon": null,
+              "seat_pan_margin": -0.1499999999999999,
+              "signed_block": [
+                [
+                  3.179591836734694,
+                  1.7116326530612245,
+                  -3.4
+                ],
+                [
+                  3.15265306122449,
+                  1.6993877551020407,
+                  -3.34
+                ]
+              ]
+            },
+            "regarding": {
+              "available": true,
+              "from": [
+                3,
+                1.5,
+                -2.48
+              ],
+              "inverse_residual": 0,
+              "mouth": [
+                3.42,
+                1.55,
+                -2.18
+              ],
+              "appointment_occasion": null,
+              "finite_four": {
+                "source": "RE-STEP-Wall-FOUR",
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105415
+                ],
+                "exterior_uv": [
+                  1.0625000000000002,
+                  0.5
+                ],
+                "forward_parameter": 0.9999999999999999
+              }
+            },
+            "chart": "A"
+          },
+          "b": {
+            "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+            "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "passage": {
+              "interval": [
+                0.18367346938775564,
+                0.30612244897959245
+              ],
+              "standing": "REFUSED",
+              "extent": 0.06690018798194812,
+              "closed_light": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  5.513602075535627,
+                  5.395741082975283,
+                  -2.822282026605916
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "gauge_section": [
+                [
+                  6.220000000000001,
+                  1.5299999999999994,
+                  -1.33
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ]
+              ],
+              "opened_polygon": null,
+              "seat_pan_margin": -0.1499999999999999,
+              "signed_block": [
+                [
+                  6.179591836734694,
+                  1.6199999999999997,
+                  -1.3116326530612246
+                ],
+                [
+                  6.152653061224489,
+                  1.6799999999999997,
+                  -1.2993877551020407
+                ]
+              ]
+            },
+            "regarding": {
+              "available": true,
+              "from": [
+                6,
+                2.5399999999999996,
+                -1.1
+              ],
+              "inverse_residual": 0,
+              "mouth": [
+                6.42,
+                2.8399999999999994,
+                -1.1500000000000001
+              ],
+              "appointment_occasion": null,
+              "finite_four": {
+                "source": "RE-STEP-Wall-FOUR",
+                "point": [
+                  9.870501862768375,
+                  3.310167287589458,
+                  -2.9975291839975586
+                ],
+                "exterior_uv": [
+                  1.0625000000000002,
+                  0.5
+                ],
+                "forward_parameter": 0.9999999999999999
+              }
+            },
+            "chart": "B"
+          },
+          "exactReturn": true
+        },
+        "horn": {
+          "readings": [
+            {
+              "hand": -1,
+              "normal": [
+                -6.190030766476427e-17,
+                6.123233995736766e-17,
+                -1
+              ],
+              "room": "rooming:pretend/01/pocketing/01"
+            },
+            {
+              "hand": 1,
+              "normal": [
+                -6.056437224997105e-17,
+                -6.123233995736766e-17,
+                1
+              ],
+              "room": "rooming:pretend/01/pocketing/01"
+            }
+          ],
+          "exactReturn": true,
+          "refusals": [
+            "The same Letter refuses a duplicate roll.",
+            "The Horn refuses the wrong receiving locality.",
+            "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+            "Recover the current signed steering-column scope and View A."
+          ]
+        },
         "events": [
           "at-rest-context",
           "at-rest-regard",
@@ -485,13 +1097,25 @@
           "at-rest-roundabout-read",
           "at-rest-roundabout-read",
           "at-rest-native-basis",
-          "at-rest-roundabout-read"
+          "at-rest-roundabout-read",
+          "at-rest-architecture",
+          "at-rest-native-basis",
+          "at-rest-regard",
+          "at-rest-native-basis",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon",
+          "at-rest-horn-ribbon"
         ]
       }
     ]
   },
   "restart": {
-    "build": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "build": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
     "unit": "psm-two-zero-localities.service",
     "sameDatabaseProcess": true,
     "stopStartVerified": true
@@ -504,6 +1128,8 @@
       ],
       "exactReturnA": true,
       "exactReturnB": true,
+      "exactHarborReturn": true,
+      "exactHornReturn": true,
       "materialTurn": 0
     },
     {
@@ -513,6 +1139,8 @@
       ],
       "exactReturnA": true,
       "exactReturnB": true,
+      "exactHarborReturn": true,
+      "exactHornReturn": true,
       "materialTurn": 0
     },
     {
@@ -522,6 +1150,8 @@
       ],
       "exactReturnA": true,
       "exactReturnB": true,
+      "exactHarborReturn": true,
+      "exactHornReturn": true,
       "materialTurn": 0
     }
   ],
@@ -576,283 +1206,204 @@
     }
   ],
   "native": {
-    "missing": [
-      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
-      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
-      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
-      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
-    ],
-    "law": {
-      "opening": {
-        "address": [
-          18,
-          19
-        ],
-        "phase": {
-          "refusal": "Opened YT toward YT requires the moving Seat Pan polygon, supported forward Eye/Light interval and the independently assenting receiver.",
-          "carried_emitter_transform": null,
-          "finite_forward_interval": null,
-          "moving_pan_polygon": null,
-          "signed_assent": null
-        },
-        "clear_forward_line": null,
-        "registered_boundary": 0.72,
-        "signed_open_faces": null
+    "harbor": {
+      "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+      "refusal": "The Gauge section crosses the native Seat-back block. Physical passage and the closed-phase Light refuse. Any separately appointed passage requires its own finite qualification.",
+      "gauge": {
+        "title": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
       },
-      "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
-      "catalogue": {
-        "source": "civic-registration.json#/registration/inscription/letters",
-        "inscription": "THE PUBLIC SITUATION MACHINE",
-        "letters": [
-          {
-            "id": "inscription-letter-1",
-            "index": 1,
+      "authority": "50413a6d8308522dba4876ce8d1e9ddd88879d1f",
+      "charts": {
+        "A": {
+          "passage": {
             "interval": [
-              0,
-              0.04
+              0.18367346938775564,
+              0.30612244897959245
             ],
-            "glyph": "T"
+            "standing": "REFUSED",
+            "extent": 0.06690018798194812,
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ]
+            ]
           },
-          {
-            "id": "inscription-letter-2",
-            "index": 2,
-            "interval": [
-              0.04,
-              0.08
+          "chart": "A",
+          "regarding": {
+            "available": true,
+            "from": [
+              3,
+              1.5,
+              -2.48
             ],
-            "glyph": "H"
-          },
-          {
-            "id": "inscription-letter-3",
-            "index": 3,
-            "interval": [
-              0.08,
-              0.12
-            ],
-            "glyph": "E"
-          },
-          {
-            "id": "inscription-letter-4",
-            "index": 4,
-            "interval": [
-              0.12,
-              0.16
-            ],
-            "glyph": "P"
-          },
-          {
-            "id": "inscription-letter-5",
-            "index": 5,
-            "interval": [
-              0.16,
-              0.2
-            ],
-            "glyph": "U"
-          },
-          {
-            "id": "inscription-letter-6",
-            "index": 6,
-            "interval": [
-              0.2,
-              0.24
-            ],
-            "glyph": "B"
-          },
-          {
-            "id": "inscription-letter-7",
-            "index": 7,
-            "interval": [
-              0.24,
-              0.28
-            ],
-            "glyph": "L"
-          },
-          {
-            "id": "inscription-letter-8",
-            "index": 8,
-            "interval": [
-              0.28,
-              0.32
-            ],
-            "glyph": "I"
-          },
-          {
-            "id": "inscription-letter-9",
-            "index": 9,
-            "interval": [
-              0.32,
-              0.36
-            ],
-            "glyph": "C"
-          },
-          {
-            "id": "inscription-letter-10",
-            "index": 10,
-            "interval": [
-              0.36,
-              0.4
-            ],
-            "glyph": "S"
-          },
-          {
-            "id": "inscription-letter-11",
-            "index": 11,
-            "interval": [
-              0.4,
-              0.44
-            ],
-            "glyph": "I"
-          },
-          {
-            "id": "inscription-letter-12",
-            "index": 12,
-            "interval": [
-              0.44,
-              0.48
-            ],
-            "glyph": "T"
-          },
-          {
-            "id": "inscription-letter-13",
-            "index": 13,
-            "interval": [
-              0.48,
-              0.52
-            ],
-            "glyph": "U"
-          },
-          {
-            "id": "inscription-letter-14",
-            "index": 14,
-            "interval": [
-              0.52,
-              0.56
-            ],
-            "glyph": "A"
-          },
-          {
-            "id": "inscription-letter-15",
-            "index": 15,
-            "interval": [
-              0.56,
-              0.6
-            ],
-            "glyph": "T"
-          },
-          {
-            "id": "inscription-letter-16",
-            "index": 16,
-            "interval": [
-              0.6,
-              0.64
-            ],
-            "glyph": "I"
-          },
-          {
-            "id": "inscription-letter-17",
-            "index": 17,
-            "interval": [
-              0.64,
-              0.68
-            ],
-            "glyph": "O"
-          },
-          {
-            "id": "inscription-letter-18",
-            "index": 18,
-            "interval": [
-              0.68,
-              0.72
-            ],
-            "glyph": "N"
-          },
-          {
-            "id": "inscription-letter-19",
-            "index": 19,
-            "interval": [
-              0.72,
-              0.76
-            ],
-            "glyph": "M"
-          },
-          {
-            "id": "inscription-letter-20",
-            "index": 20,
-            "interval": [
-              0.76,
-              0.8
-            ],
-            "glyph": "A"
-          },
-          {
-            "id": "inscription-letter-21",
-            "index": 21,
-            "interval": [
-              0.8,
-              0.84
-            ],
-            "glyph": "C"
-          },
-          {
-            "id": "inscription-letter-22",
-            "index": 22,
-            "interval": [
-              0.84,
-              0.88
-            ],
-            "glyph": "H"
-          },
-          {
-            "id": "inscription-letter-23",
-            "index": 23,
-            "interval": [
-              0.88,
-              0.92
-            ],
-            "glyph": "I"
-          },
-          {
-            "id": "inscription-letter-24",
-            "index": 24,
-            "interval": [
-              0.92,
-              0.96
-            ],
-            "glyph": "N"
-          },
-          {
-            "id": "inscription-letter-25",
-            "index": 25,
-            "interval": [
-              0.96,
-              1
-            ],
-            "glyph": "E"
+            "inverse_residual": 0,
+            "appointment_occasion": null,
+            "finite_four": {
+              "source": "RE-STEP-Wall-FOUR",
+              "point": [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              "exterior_uv": [
+                1.0625000000000002,
+                0.5
+              ],
+              "forward_parameter": 0.9999999999999999
+            },
+            "mouth": [
+              3.42,
+              1.55,
+              -2.18
+            ]
           }
-        ]
+        },
+        "B": {
+          "passage": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "standing": "REFUSED",
+            "extent": 0.06690018798194812,
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              [
+                6.152653061224489,
+                1.6799999999999997,
+                -1.2993877551020407
+              ]
+            ]
+          },
+          "chart": "B",
+          "regarding": {
+            "available": true,
+            "from": [
+              6,
+              2.5399999999999996,
+              -1.1
+            ],
+            "inverse_residual": 0,
+            "appointment_occasion": null,
+            "finite_four": {
+              "source": "RE-STEP-Wall-FOUR",
+              "point": [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              "exterior_uv": [
+                1.0625000000000002,
+                0.5
+              ],
+              "forward_parameter": 0.9999999999999999
+            },
+            "mouth": [
+              6.42,
+              2.8399999999999994,
+              -1.1500000000000001
+            ]
+          }
+        }
       },
-      "extent_correspondence": {
-        "bar_extents": 26,
-        "letter_extents": 25,
-        "ordered_signed_measure": null
-      },
-      "gallery": {
-        "transform": "Rail Line only",
-        "signed_cage_mount": null
-      },
-      "half_turn": {
-        "degrees": 180,
-        "intermediate_normal": null,
-        "moving_axis": null,
-        "receiving_assent": null
-      },
-      "obligations": [
-        "CI-085",
-        "CI-086"
-      ]
+      "regard": "Mouthing TOWARD THIS ONE OBSERVATIONING HARBOR FROM HERE"
     },
     "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
     "closed_eye": {
+      "b": {
+        "origin": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0,
+          1,
+          0
+        ],
+        "hit": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            6,
+            2.731730769230769,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        }
+      },
       "a": {
         "origin": [
           3,
@@ -879,35 +1430,35 @@
             0.4415254948590475
           ]
         }
-      },
-      "b": {
-        "origin": [
-          6,
-          2.0199999999999996,
-          -1.23
-        ],
-        "direction": [
-          0,
-          1,
-          0
-        ],
-        "hit": {
-          "signed": 0.5130441023431512,
-          "parameter": 0.7117307692307696,
-          "point": [
-            6,
-            2.731730769230769,
-            -1.23
-          ],
-          "inside": true,
-          "uv": [
-            0.5,
-            0.4415254948590475
-          ]
-        }
       }
     },
     "closed_light": {
+      "b": {
+        "origin": [
+          6,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "hit": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            5.513602075535627,
+            5.395741082975283,
+            -2.822282026605916
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      },
       "a": {
         "origin": [
           3,
@@ -934,43 +1485,23 @@
             1.2174246911141646
           ]
         }
-      },
-      "b": {
-        "origin": [
-          6,
-          4.02,
-          -3.23
-        ],
-        "direction": [
-          -0.3210368735204261,
-          0.9080294011088865,
-          0.2691058017993422
-        ],
-        "hit": {
-          "signed": 0.6968493900160698,
-          "parameter": 1.5150842927500219,
-          "point": [
-            5.513602075535627,
-            5.395741082975283,
-            -2.822282026605916
-          ],
-          "inside": false,
-          "uv": [
-            0.3784005188839068,
-            1.2174246911141646
-          ]
-        }
       }
     },
     "margin": -0.1499999999999999,
     "opening": {
-      "refusal": "Opened YT toward YT requires the moving Seat Pan polygon, supported forward Eye/Light interval and the independently assenting receiver.",
+      "refusal": "Mouthing toward the Harbor retains the native Seat-back block. A separately appointed opened YT toward YT passage requires the moving Seat Pan polygon, its own supported forward interval and the independently assenting receiver.",
       "carried_emitter_transform": null,
       "finite_forward_interval": null,
       "moving_pan_polygon": null,
       "signed_assent": null
     },
-    "quarters": [
+    "qualifications": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+    ],
+    "quarter_stations": [
       {
         "index": 0,
         "a": [
@@ -1142,15 +1673,15 @@
       "stations": [
         {
           "id": "flick-to-approach-v2/000",
-          "a": [
-            3,
-            1.63,
-            -2.62
-          ],
           "b": [
             6,
             2.3999999999999995,
             -1.23
+          ],
+          "a": [
+            3,
+            1.63,
+            -2.62
           ],
           "developed": 0,
           "seat_offset_a": [
@@ -1166,15 +1697,15 @@
         },
         {
           "id": "flick-to-approach-v2/024",
-          "a": [
-            4,
-            1.43,
-            -2.62
-          ],
           "b": [
             7,
             2.3999999999999995,
             -1.03
+          ],
+          "a": [
+            4,
+            1.43,
+            -2.62
           ],
           "developed": 1.0912596416619271,
           "seat_offset_a": [
@@ -1190,15 +1721,15 @@
         },
         {
           "id": "flick-to-approach-v2/048",
-          "a": [
-            5,
-            1.26,
-            -0.52
-          ],
           "b": [
             8,
             4.5,
             -0.8600000000000001
+          ],
+          "a": [
+            5,
+            1.26,
+            -0.52
           ],
           "developed": 3.4463932002597413,
           "seat_offset_a": [
@@ -1214,15 +1745,15 @@
         },
         {
           "id": "flick-to-approach-v2/072",
-          "a": [
-            6.6,
-            0.8099999999999998,
-            -0.8200000000000001
-          ],
           "b": [
             9.6,
             4.199999999999999,
             -0.4099999999999999
+          ],
+          "a": [
+            6.6,
+            0.8099999999999998,
+            -0.8200000000000001
           ],
           "developed": 5.335693119793533,
           "seat_offset_a": [
@@ -1238,15 +1769,15 @@
         },
         {
           "id": "flick-to-approach-v2/096",
-          "a": [
-            7.4,
-            0.71,
-            -4.52
-          ],
           "b": [
             10.4,
             0.5,
             -0.31000000000000005
+          ],
+          "a": [
+            7.4,
+            0.71,
+            -4.52
           ],
           "developed": 9.145395589439637,
           "seat_offset_a": [
@@ -1261,17 +1792,698 @@
           ]
         }
       ]
+    },
+    "horn": {
+      "b": {
+        "held": {
+          "first_occasion": null,
+          "native_horn_elected": false,
+          "successor_occasion": null
+        },
+        "chart": "B",
+        "receiving": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "approaching": "FROM OVER ACROSS THERE TOWARD HERE",
+          "assent": null,
+          "own_ship_reference": "ZERO,ZERO",
+          "physical_face": null,
+          "prepared_face": [
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.33
+            ],
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.33
+            ]
+          ],
+          "prepared_normal": [
+            -0.773957299203321,
+            -0.6332377902572626,
+            0
+          ]
+        },
+        "authority": "4bcd4d0180da2cafabc1685317a598f3e92c5944",
+        "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered.",
+        "n18_m19": [
+          18,
+          19
+        ],
+        "ribbon": {
+          "id": "ribbon-source-25",
+          "trace": [
+            {
+              "normal": [
+                -1,
+                -5.821722166960185e-20,
+                6.654258886049987e-19
+              ],
+              "left": [
+                1.6,
+                1.444862777909168,
+                3.373226562603307
+              ],
+              "right": [
+                1.6,
+                1.4762388452983253,
+                3.014596471290279
+              ],
+              "point": [
+                1.6,
+                1.4605508116037467,
+                3.193911516946793
+              ],
+              "tangent": [
+                0,
+                0.9961946980917455,
+                0.08715574274765836
+              ],
+              "degrees": 0,
+              "purchase": 17.5
+            },
+            {
+              "normal": [
+                -0.9909026354277801,
+                -0.008801999470375788,
+                0.13429256087960934
+              ],
+              "left": [
+                1.6242245275312828,
+                1.4836895292702843,
+                3.374554863809772
+              ],
+              "right": [
+                1.5757754724687174,
+                1.5070204571932584,
+                3.018593690553759
+              ],
+              "point": [
+                1.6,
+                1.4953549932317713,
+                3.1965742771817656
+              ],
+              "tangent": [
+                0,
+                0.9978589232386037,
+                0.06540312923014306
+              ],
+              "degrees": 7.734374999999999,
+              "purchase": 17.625
+            },
+            {
+              "normal": [
+                -0.8819212643483552,
+                -0.02056203686636855,
+                0.4709480715855041
+              ],
+              "left": [
+                1.6848514126286798,
+                1.5232845844695018,
+                3.3570718912610134
+              ],
+              "right": [
+                1.5151485873713204,
+                1.5371333759614234,
+                3.0398824178009325
+              ],
+              "point": [
+                1.6,
+                1.5302089802154626,
+                3.198477154530973
+              ],
+              "tangent": [
+                0,
+                0.9990482215818578,
+                0.04361938736533601
+              ],
+              "degrees": 28.125,
+              "purchase": 17.75
+            },
+            {
+              "normal": [
+                -0.5453249884220465,
+                -0.018285775584807668,
+                0.8380252307739647
+              ],
+              "left": [
+                1.7508804469998709,
+                1.5629548675975,
+                3.297754382179442
+              ],
+              "right": [
+                1.4491195530001293,
+                1.5672375002919043,
+                3.101484104476267
+              ],
+              "point": [
+                1.6,
+                1.5650961839447022,
+                3.1996192433278545
+              ],
+              "tangent": [
+                0,
+                0.9997620270799091,
+                0.02181488503456116
+              ],
+              "degrees": 56.953125,
+              "purchase": 17.875
+            },
+            {
+              "normal": [
+                -6.056437224997105e-17,
+                -6.123233995736766e-17,
+                1
+              ],
+              "left": [
+                1.78,
+                1.5999999999999999,
+                3.2
+              ],
+              "right": [
+                1.4200000000000002,
+                1.5999999999999999,
+                3.2
+              ],
+              "point": [
+                1.6,
+                1.5999999999999999,
+                3.2
+              ],
+              "tangent": [
+                0,
+                1,
+                6.123233995736766e-17
+              ],
+              "degrees": 90,
+              "purchase": 18
+            },
+            {
+              "normal": [
+                0.5451104719589392,
+                -0.015294324378919987,
+                0.8382247055548381
+              ],
+              "left": [
+                1.7514504923998233,
+                1.6406423783578146,
+                3.101841502084032
+              ],
+              "right": [
+                1.4498083031744073,
+                1.6491056417249665,
+                3.2981584979159684
+              ],
+              "point": [
+                1.6006293977871153,
+                1.6448740100413906,
+                3.2
+              ],
+              "tangent": [
+                0.028046256275868965,
+                0.9996066263830531,
+                0
+              ],
+              "degrees": 123.04687500000001,
+              "purchase": 18.125
+            },
+            {
+              "normal": [
+                0.8805338390598139,
+                -0.04944971972000191,
+                0.47139673682599786
+              ],
+              "left": [
+                1.6872350216321088,
+                1.6849550589247093,
+                3.0412541724172963
+              ],
+              "right": [
+                1.5177991703108784,
+                1.6944703722343044,
+                3.358745827582704
+              ],
+              "point": [
+                1.6025170959714936,
+                1.6897127155795069,
+                3.2
+              ],
+              "tangent": [
+                0.05607044723719179,
+                0.9984268150178166,
+                0
+              ],
+              "degrees": 151.875,
+              "purchase": 18.25
+            },
+            {
+              "normal": [
+                0.9873963206234522,
+                -0.08328588666147971,
+                0.13458070850712628
+              ],
+              "left": [
+                1.6298004183099246,
+                1.7324447556316287,
+                3.021637525623
+              ],
+              "right": [
+                1.5815228005136939,
+                1.7365169241419636,
+                3.3783624743770004
+              ],
+              "point": [
+                1.6056616094118092,
+                1.7344808398867961,
+                3.2
+              ],
+              "tangent": [
+                0.08405052492924754,
+                0.9964614941176192,
+                0
+              ],
+              "degrees": 172.265625,
+              "purchase": 18.375
+            },
+            {
+              "normal": [
+                0.9937122098932426,
+                -0.11196447610330786,
+                1.2093787433585101e-16
+              ],
+              "left": [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.02
+              ],
+              "right": [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.3800000000000003
+              ],
+              "point": [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.2
+              ],
+              "tangent": [
+                0.11196447610330786,
+                0.9937122098932426,
+                0
+              ],
+              "degrees": 180,
+              "purchase": 18.5
+            }
+          ],
+          "head": "inscription-letter-1",
+          "tail": "inscription-letter-25",
+          "source": "InscriptionResolution original samples, piecewise-linear interpolation; no curve refit",
+          "clearance": "unqualified",
+          "appointed_hand": null,
+          "signed_hand": 1
+        },
+        "ship": "approaching",
+        "steering_column": {
+          "source": "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+          "mount": null,
+          "bore_radius": 0.04,
+          "endpoints": [
+            [
+              6,
+              2.5399999999999996,
+              -1.1
+            ],
+            [
+              6,
+              2.6599999999999997,
+              -1.1
+            ]
+          ],
+          "signed_ribbon_to_column": null
+        }
+      },
+      "a": {
+        "held": {
+          "first_occasion": null,
+          "native_horn_elected": false,
+          "successor_occasion": null
+        },
+        "chart": "A",
+        "receiving": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "approaching": "FROM OVER ACROSS THERE TOWARD HERE",
+          "assent": null,
+          "own_ship_reference": "ZERO,ZERO",
+          "physical_face": null,
+          "prepared_face": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "prepared_normal": [
+            -0.773957299203321,
+            0,
+            -0.6332377902572627
+          ]
+        },
+        "authority": "4bcd4d0180da2cafabc1685317a598f3e92c5944",
+        "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered.",
+        "n18_m19": [
+          18,
+          19
+        ],
+        "ribbon": {
+          "id": "ribbon-source-25",
+          "trace": [
+            {
+              "normal": [
+                -1,
+                -5.821722166960185e-20,
+                6.654258886049987e-19
+              ],
+              "left": [
+                1.6,
+                1.444862777909168,
+                3.373226562603307
+              ],
+              "right": [
+                1.6,
+                1.4762388452983253,
+                3.014596471290279
+              ],
+              "point": [
+                1.6,
+                1.4605508116037467,
+                3.193911516946793
+              ],
+              "tangent": [
+                0,
+                0.9961946980917455,
+                0.08715574274765836
+              ],
+              "degrees": 0,
+              "purchase": 17.5
+            },
+            {
+              "normal": [
+                -0.9909026354277801,
+                0.008801999470375788,
+                -0.13429256087960934
+              ],
+              "left": [
+                1.5757754724687174,
+                1.4836895292702843,
+                3.374554863809772
+              ],
+              "right": [
+                1.6242245275312828,
+                1.5070204571932584,
+                3.018593690553759
+              ],
+              "point": [
+                1.6,
+                1.4953549932317713,
+                3.1965742771817656
+              ],
+              "tangent": [
+                0,
+                0.9978589232386037,
+                0.06540312923014306
+              ],
+              "degrees": -7.734374999999999,
+              "purchase": 17.625
+            },
+            {
+              "normal": [
+                -0.8819212643483552,
+                0.02056203686636855,
+                -0.4709480715855041
+              ],
+              "left": [
+                1.5151485873713204,
+                1.5232845844695018,
+                3.3570718912610134
+              ],
+              "right": [
+                1.6848514126286798,
+                1.5371333759614234,
+                3.0398824178009325
+              ],
+              "point": [
+                1.6,
+                1.5302089802154626,
+                3.198477154530973
+              ],
+              "tangent": [
+                0,
+                0.9990482215818578,
+                0.04361938736533601
+              ],
+              "degrees": -28.125,
+              "purchase": 17.75
+            },
+            {
+              "normal": [
+                -0.5453249884220465,
+                0.018285775584807668,
+                -0.8380252307739647
+              ],
+              "left": [
+                1.4491195530001293,
+                1.5629548675975,
+                3.297754382179442
+              ],
+              "right": [
+                1.7508804469998709,
+                1.5672375002919043,
+                3.101484104476267
+              ],
+              "point": [
+                1.6,
+                1.5650961839447022,
+                3.1996192433278545
+              ],
+              "tangent": [
+                0,
+                0.9997620270799091,
+                0.02181488503456116
+              ],
+              "degrees": -56.953125,
+              "purchase": 17.875
+            },
+            {
+              "normal": [
+                -6.190030766476427e-17,
+                6.123233995736766e-17,
+                -1
+              ],
+              "left": [
+                1.4200000000000002,
+                1.5999999999999999,
+                3.2
+              ],
+              "right": [
+                1.78,
+                1.5999999999999999,
+                3.2
+              ],
+              "point": [
+                1.6,
+                1.5999999999999999,
+                3.2
+              ],
+              "tangent": [
+                0,
+                1,
+                6.123233995736766e-17
+              ],
+              "degrees": -90,
+              "purchase": 18
+            },
+            {
+              "normal": [
+                0.5451104719589394,
+                -0.01529432437891999,
+                -0.8382247055548381
+              ],
+              "left": [
+                1.4498083031744073,
+                1.6491056417249665,
+                3.101841502084032
+              ],
+              "right": [
+                1.7514504923998233,
+                1.6406423783578146,
+                3.2981584979159684
+              ],
+              "point": [
+                1.6006293977871153,
+                1.6448740100413906,
+                3.2
+              ],
+              "tangent": [
+                0.028046256275868965,
+                0.9996066263830531,
+                0
+              ],
+              "degrees": -123.04687500000001,
+              "purchase": 18.125
+            },
+            {
+              "normal": [
+                0.8805338390598139,
+                -0.04944971972000191,
+                -0.4713967368259979
+              ],
+              "left": [
+                1.5177991703108784,
+                1.6944703722343044,
+                3.0412541724172963
+              ],
+              "right": [
+                1.6872350216321088,
+                1.6849550589247093,
+                3.358745827582704
+              ],
+              "point": [
+                1.6025170959714936,
+                1.6897127155795069,
+                3.2
+              ],
+              "tangent": [
+                0.05607044723719179,
+                0.9984268150178166,
+                0
+              ],
+              "degrees": -151.875,
+              "purchase": 18.25
+            },
+            {
+              "normal": [
+                0.9873963206234522,
+                -0.08328588666147971,
+                -0.13458070850712628
+              ],
+              "left": [
+                1.5815228005136939,
+                1.7365169241419633,
+                3.021637525623
+              ],
+              "right": [
+                1.6298004183099246,
+                1.732444755631629,
+                3.3783624743770004
+              ],
+              "point": [
+                1.6056616094118092,
+                1.7344808398867961,
+                3.2
+              ],
+              "tangent": [
+                0.08405052492924754,
+                0.9964614941176192,
+                0
+              ],
+              "degrees": -172.265625,
+              "purchase": 18.375
+            },
+            {
+              "normal": [
+                0.9937122098932426,
+                -0.11196447610330786,
+                -1.2399148549361965e-16
+              ],
+              "left": [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.02
+              ],
+              "right": [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.3800000000000003
+              ],
+              "point": [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.2
+              ],
+              "tangent": [
+                0.11196447610330786,
+                0.9937122098932426,
+                0
+              ],
+              "degrees": -180,
+              "purchase": 18.5
+            }
+          ],
+          "head": "inscription-letter-1",
+          "tail": "inscription-letter-25",
+          "source": "InscriptionResolution original samples, piecewise-linear interpolation; no curve refit",
+          "clearance": "unqualified",
+          "appointed_hand": null,
+          "signed_hand": -1
+        },
+        "ship": "approaching",
+        "steering_column": {
+          "source": "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+          "mount": null,
+          "bore_radius": 0.04,
+          "endpoints": [
+            [
+              3,
+              1.5,
+              -2.48
+            ],
+            [
+              3,
+              1.5,
+              -2.36
+            ]
+          ],
+          "signed_ribbon_to_column": null
+        }
+      }
     }
   },
   "checks": {
     "mix_precommit": {
-      "exunit": 553,
+      "exunit": 555,
       "failed": 0,
       "skip": 1
     },
     "javascript": 273,
     "diorama": {
-      "aperture": "passed read-only",
+      "aperture": "passed read-only on isolated retry",
+      "first_aperture_sample": "The concurrent first run selected cb:monitor/face/0 at the archived Glass expectation.",
       "historical": "passed read-only"
     },
     "IA_01": {
@@ -1282,8 +2494,8 @@
       "native": "passed",
       "browser": "Three viewports, current historical Return"
     },
-    "archive": "Archived browser witnesses are kept exact. Focused invocations replaced the retired Gallery preamble and old Return URL; app browser routing was unmodified.",
-    "independent": "appointed",
+    "archive": "The archived browser witnesses are kept exact. Focused invocations updated only the retired Gallery preamble and old Return URL.",
+    "independent": "appointed, named source-addressed requests published in the Return",
     "projectioning_integrated": "refused, missing mounted operands"
   }
 }
