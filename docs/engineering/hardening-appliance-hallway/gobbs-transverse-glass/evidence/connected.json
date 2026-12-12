@@ -1,0 +1,810 @@
+{
+  "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+  "entry": "http://127.0.0.1:4398/machine/at-rest",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "nativeSeatPointer": true,
+      "signExteriorAt150Percent": true,
+      "legs": [
+        {
+          "id": "tunnel",
+          "order": 1,
+          "a": [
+            [
+              3,
+              2.4,
+              -3
+            ],
+            [
+              6.799426741543576,
+              2.4,
+              -7.643743795219926
+            ]
+          ],
+          "b": [
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            [
+              9.799426741543577,
+              -2.6237437952199265,
+              -2
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "flat",
+          "order": 2,
+          "a": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "b": [
+            [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "nozzle",
+          "order": 3,
+          "a": [
+            [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              3,
+              2.0999999999999996,
+              -1
+            ],
+            [
+              3,
+              2.0999999999999996,
+              0
+            ]
+          ],
+          "b": [
+            [
+              6,
+              4.02,
+              -0.7
+            ],
+            [
+              6,
+              4.02,
+              -1.6999999999999997
+            ],
+            [
+              6,
+              5.02,
+              -1.6999999999999997
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "wall",
+          "order": 4,
+          "a": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              7.63,
+              -2.0501433146141057
+            ]
+          ],
+          "b": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -7.23
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "road-return",
+          "order": 5,
+          "a": [
+            [
+              6,
+              6,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "b": [
+            [
+              9,
+              5.02,
+              -5.6
+            ],
+            [
+              9,
+              5.02,
+              0.3999999999999999
+            ]
+          ],
+          "relativeLevel": 1.63
+        }
+      ],
+      "glass": [
+        {
+          "id": "from-here",
+          "chart": "A",
+          "turn": 90,
+          "inverse": true,
+          "source": [
+            3,
+            2.4,
+            -1.025
+          ]
+        },
+        {
+          "id": "over-across",
+          "chart": "B",
+          "turn": 90,
+          "inverse": true,
+          "source": [
+            6,
+            3.9949999999999997,
+            -2
+          ]
+        }
+      ],
+      "locks": [
+        {
+          "endpoint": "from",
+          "station": -5,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "from",
+          "station": 0,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "from",
+          "station": 5,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": -5,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": 0,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": 5,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        }
+      ],
+      "refusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "unregistered_chart",
+        "unregistered_source",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "outside_bar",
+        "unsupported_lock"
+      ],
+      "exactHeldReturn": true,
+      "preservedStanding": true,
+      "writes": [],
+      "operations": 29
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "nativeSeatPointer": false,
+      "signExteriorAt150Percent": true,
+      "legs": [
+        {
+          "id": "tunnel",
+          "order": 1,
+          "a": [
+            [
+              3,
+              2.4,
+              -3
+            ],
+            [
+              6.799426741543576,
+              2.4,
+              -7.643743795219926
+            ]
+          ],
+          "b": [
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            [
+              9.799426741543577,
+              -2.6237437952199265,
+              -2
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "flat",
+          "order": 2,
+          "a": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "b": [
+            [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "nozzle",
+          "order": 3,
+          "a": [
+            [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              3,
+              2.0999999999999996,
+              -1
+            ],
+            [
+              3,
+              2.0999999999999996,
+              0
+            ]
+          ],
+          "b": [
+            [
+              6,
+              4.02,
+              -0.7
+            ],
+            [
+              6,
+              4.02,
+              -1.6999999999999997
+            ],
+            [
+              6,
+              5.02,
+              -1.6999999999999997
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "wall",
+          "order": 4,
+          "a": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              7.63,
+              -2.0501433146141057
+            ]
+          ],
+          "b": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -7.23
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "road-return",
+          "order": 5,
+          "a": [
+            [
+              6,
+              6,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "b": [
+            [
+              9,
+              5.02,
+              -5.6
+            ],
+            [
+              9,
+              5.02,
+              0.3999999999999999
+            ]
+          ],
+          "relativeLevel": 1.63
+        }
+      ],
+      "glass": [
+        {
+          "id": "from-here",
+          "chart": "A",
+          "turn": 90,
+          "inverse": true,
+          "source": [
+            3,
+            2.4,
+            -1.025
+          ]
+        },
+        {
+          "id": "over-across",
+          "chart": "B",
+          "turn": 90,
+          "inverse": true,
+          "source": [
+            6,
+            3.9949999999999997,
+            -2
+          ]
+        }
+      ],
+      "locks": [
+        {
+          "endpoint": "from",
+          "station": -5,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "from",
+          "station": 0,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "from",
+          "station": 5,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": -5,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": 0,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": 5,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        }
+      ],
+      "refusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "unregistered_chart",
+        "unregistered_source",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "outside_bar",
+        "unsupported_lock"
+      ],
+      "exactHeldReturn": true,
+      "preservedStanding": true,
+      "writes": [],
+      "operations": 29
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "nativeSeatPointer": false,
+      "signExteriorAt150Percent": true,
+      "legs": [
+        {
+          "id": "tunnel",
+          "order": 1,
+          "a": [
+            [
+              3,
+              2.4,
+              -3
+            ],
+            [
+              6.799426741543576,
+              2.4,
+              -7.643743795219926
+            ]
+          ],
+          "b": [
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            [
+              9.799426741543577,
+              -2.6237437952199265,
+              -2
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "flat",
+          "order": 2,
+          "a": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "b": [
+            [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "nozzle",
+          "order": 3,
+          "a": [
+            [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              3,
+              2.0999999999999996,
+              -1
+            ],
+            [
+              3,
+              2.0999999999999996,
+              0
+            ]
+          ],
+          "b": [
+            [
+              6,
+              4.02,
+              -0.7
+            ],
+            [
+              6,
+              4.02,
+              -1.6999999999999997
+            ],
+            [
+              6,
+              5.02,
+              -1.6999999999999997
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "wall",
+          "order": 4,
+          "a": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              7.63,
+              -2.0501433146141057
+            ]
+          ],
+          "b": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -7.23
+            ]
+          ],
+          "relativeLevel": 1.63
+        },
+        {
+          "id": "road-return",
+          "order": 5,
+          "a": [
+            [
+              6,
+              6,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "b": [
+            [
+              9,
+              5.02,
+              -5.6
+            ],
+            [
+              9,
+              5.02,
+              0.3999999999999999
+            ]
+          ],
+          "relativeLevel": 1.63
+        }
+      ],
+      "glass": [
+        {
+          "id": "from-here",
+          "chart": "A",
+          "turn": 90,
+          "inverse": true,
+          "source": [
+            3,
+            2.4,
+            -1.025
+          ]
+        },
+        {
+          "id": "over-across",
+          "chart": "B",
+          "turn": 90,
+          "inverse": true,
+          "source": [
+            6,
+            3.9949999999999997,
+            -2
+          ]
+        }
+      ],
+      "locks": [
+        {
+          "endpoint": "from",
+          "station": -5,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "from",
+          "station": 0,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "from",
+          "station": 5,
+          "held": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": -5,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": 0,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        },
+        {
+          "endpoint": "toward",
+          "station": 5,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "returned": true
+        }
+      ],
+      "refusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "unregistered_chart",
+        "unregistered_source",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "held_consequential_or_unqualified",
+        "outside_bar",
+        "unsupported_lock"
+      ],
+      "exactHeldReturn": true,
+      "preservedStanding": true,
+      "writes": [],
+      "operations": 29
+    }
+  ]
+}

@@ -1,0 +1,2049 @@
+{
+  "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+  "entrance": "http://127.0.0.1:4398/machine/at-rest",
+  "manifest": {
+    "revision": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+    "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "authority": {
+      "blob": "e9f4d94e8ae03492b97835e5d2f2a9240410387f",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constructioning.md",
+      "revision": "5b35947a776a6ff7e0d693ee81210b973df73def"
+    },
+    "stage": "ZERO",
+    "addresses": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G23",
+      "G24",
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29"
+    ],
+    "zeroeth": {
+      "b": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "B",
+        "from": [
+          6,
+          4.02,
+          -2
+        ],
+        "toward": [
+          7,
+          4.02,
+          -2
+        ],
+        "width": 0
+      },
+      "a": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "A",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          4,
+          2.4,
+          -1
+        ],
+        "width": 0
+      }
+    },
+    "audit_crosswalk": {
+      "blob": "356ac9094312b00edd080e92de5d07d0aacc88c0",
+      "path": "docs/architecture/inspectioning/earline-encompassing-appliance/evidence/closure-crosswalk.tsv",
+      "revision": "91b3c0ff0ce6dbfa244d9fde92e8cad45878658c"
+    },
+    "audit_rows": 306,
+    "charts": [
+      "A",
+      "B"
+    ],
+    "closures": {
+      "closure-ac": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 54,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-ac.tsv",
+        "sha256": "9a2b4e4d33d13b41ccad961fb26a2aec1aa7b72f2385e9d99fe38ec208ea11f7"
+      },
+      "closure-earline": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 22,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-earline.tsv",
+        "sha256": "5dcfd184b234df79cefa4313f674fa5a7735a13cee58b6a66214470e89c712e6"
+      },
+      "closure-invariants": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 145,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-invariants.tsv",
+        "sha256": "95440350d3a740fdf7c6daa965a0e7014dab97c24d9826b278527f5220d125ba"
+      },
+      "closure-requirements": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 69,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-requirements.tsv",
+        "sha256": "987a979e6e76d6d5c9aa08d503f1436b021792e7c480d5efe7164ec5f9f4ad59"
+      },
+      "closure-witnesses": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 16,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-witnesses.tsv",
+        "sha256": "17a9e964d39c2bd539a14799ab87d08f24f27671303a6bea70c0f5dc906d2df9"
+      },
+      "historical-test-catalog": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 162,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/historical-test-catalog.tsv",
+        "sha256": "000972c8acf21e5283b5e808b080055e009fd70ad2b4c898036b20ea90c76033"
+      },
+      "verification-inventory": {
+        "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+        "count": 160,
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/verification-inventory.tsv",
+        "sha256": "ad0d7fc23d3f4fdb17a3764b72fc8cfa801c8a38ac81318f8e8edb072990e361"
+      }
+    },
+    "lineage": {
+      "blob": "bd4ced379d8bb225c9ab970dbb8884d321e66273",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/lineage.tsv",
+      "revision": "5b35947a776a6ff7e0d693ee81210b973df73def"
+    },
+    "next_stage": "held",
+    "source_inventory": {
+      "blob": "b32ab47eaafc80ebda7d0a760f9a3263090b3ad5",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/sources.tsv",
+      "revision": "5b35947a776a6ff7e0d693ee81210b973df73def"
+    },
+    "workshop_inventory": {
+      "blob": "bd4ced379d8bb225c9ab970dbb8884d321e66273",
+      "categories": {
+        "storybooking-station": 12,
+        "workshop-browser": 55,
+        "workshop-producer": 53,
+        "workshop-register": 22,
+        "workshop-test": 36
+      },
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/lineage.tsv",
+      "revision": "5b35947a776a6ff7e0d693ee81210b973df73def",
+      "route_pairs": 15
+    }
+  },
+  "families": {
+    "G01": {
+      "digest": "46d5d38d208c3d0a57423ba836eab65671ecbb9ac8d9e2809482b9cb595986f3",
+      "purpose": "JANUSITE Ribbonating substrationing infrastructioning",
+      "source": {
+        "blob": "4ba26f5dc2c154ab008b5d13c028a789d5b63081",
+        "locator": "R07/R21–23 and exact geometric source",
+        "path": "docs/architecture/geometry/janusite-material.md",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Carry exact .04-thick finite comparison and ordered hinge; retain fold/strain/mount limits and RIBBON authority.",
+      "witness": [
+        "janusite"
+      ]
+    },
+    "G02": {
+      "digest": "e8daa50285c7be3867fb9fbb2589c61a25d16f5fd148f29894c7d8da1732f2f3",
+      "purpose": "EIGHT CUBICAL and unit faces",
+      "source": {
+        "blob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd",
+        "locator": "#/eight /six /fixed /stock and historical references",
+        "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "512 IDs, 3,072 local faces, 1,344 paired interfaces, 384 boundary; signed office assignment, seams and stitches still open.",
+      "witness": [
+        "EIGHT"
+      ]
+    },
+    "G03": {
+      "digest": "d1709fb33780db032bc7c0487a2edda6fc75a5992c2e730b040a5367c6f7300c",
+      "purpose": "SIX CUBICAL / rings / Groundward containment",
+      "source": {
+        "blob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd",
+        "locator": "#/eight /six /fixed /stock and historical references",
+        "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "216 exact cells; common base, one side clearance, two overhead; paired cylinder mount explicit hold.",
+      "witness": [
+        "SIX",
+        "SIX_rings"
+      ]
+    },
+    "G04": {
+      "digest": "3322d1a2eaabf19c729e20ef2c452156f8a4dc8ea4aafb0d7489f75a5a67e7da",
+      "purpose": "Registered FOUR square family and actual shared region",
+      "source": {
+        "blob": "9ca94aff99f2c551467dd4f3897c0c3ea54d87fc",
+        "locator": "reliable/0, incidence, receiving and square",
+        "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Native FOUR and explicit overhang in SIX; shared finite extent qualified for optical comparison, fitted relation retained.",
+      "witness": [
+        "paired_flats"
+      ]
+    },
+    "G05": {
+      "digest": "53228c12457886b3d216bdfbd6d62c2c1f9885a5193fd20fa9f6dda4475c5a4c",
+      "purpose": "ZEROETH Bearinging, native HERE, reciprocal VA/VB",
+      "source": {
+        "blob": "bc69bb5fd8c90489ac9f195e8b61eb32229bf614",
+        "locator": "point/2 and native_point/2 and chart",
+        "path": "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Origin of registered seed distinct from held Human appointment and presentation orbit. Preserve directed vectors, no reflected stock.",
+      "witness": [
+        "zeroeth",
+        "native_chart",
+        "world"
+      ]
+    },
+    "G06": {
+      "digest": "9f8d52b08c55d0bcdf05e0fba71d0b318ead809e41a6407182be75f0a8231357",
+      "purpose": "Native Rail and ordered COB course",
+      "source": {
+        "blob": "4befcbc4438e593766861c453497fe194eace609",
+        "locator": "stations/0 and registered subject",
+        "path": "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Keep fixed/ordinal references, 11-station Bar separate, acknowledge provisional theatre stations.",
+      "witness": [
+        "rail"
+      ]
+    },
+    "G07": {
+      "digest": "0e13f66be3d68a3346043dfaec458079ce3b30ce086d551573cd37ddfcae9e1c",
+      "purpose": "TWENTY-FIVE Letter Cages and exact order",
+      "source": {
+        "blob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f",
+        "locator": "letters/0, curved_cages/0, transport/4, model/0",
+        "path": "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native letter source chart",
+      "held": "Missing per-letter mounted World cell/source join. Inventory by stable IDs; explicit held addressability and label until carrier/packet qualifies.",
+      "witness": [
+        "letters"
+      ]
+    },
+    "G08": {
+      "digest": "7a8a516e4202923df1189b62bff90f42d6a120788ef1e7e85c620f987f11d050",
+      "purpose": "Individual Letter Transformation R and R/O1/O2/M opening",
+      "source": {
+        "blob": "36c23079d050f3e7f0059bf64ac30157a67e8573",
+        "locator": "record/2 for doorway:letter-R, change/2 refusal",
+        "path": "lib/public_situation_machine_turn_zero/workshop/letter_transform_inspection.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native R specimen and Opening Slice charts",
+      "held": "Do not conflate R specimen, ROOM opening allocations and 25-letter inscription; retain fixed-origin controls and refused PUFFING.",
+      "witness": [
+        "letters",
+        "terminal-authority"
+      ]
+    },
+    "G09": {
+      "digest": "c381486707b091d67df784de7f226ad0f616d9fbc5f7f0096a6422c74c8b4839",
+      "purpose": "Projectioning Cross at TWO and Crossing at FOUR",
+      "source": {
+        "blob": "5da5984a43350802814d26c028a3c80aaa719daa",
+        "locator": "cross and eye/Cob source",
+        "path": "priv/grounding/eighteenth/civic-registration.json",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Source face and signed arms; fixed incidence guards and separate local-to-encompassing nil.",
+      "witness": [
+        "native_things",
+        "crossing"
+      ]
+    },
+    "G10": {
+      "digest": "19f20d18df2d164b34c8dcd28147e965dd85fe1e06b7c35da5dcc92361a0ad26",
+      "purpose": "Table THREE, actual center, bore, support and stands",
+      "source": {
+        "blob": "df6864c3d50f0fd2e3e7b55b3582463d71b96f90",
+        "locator": "table/0, gauge/0, flats/0",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Finished and structural centers, .32 bore, signed offset independent of cabinet or VOICING source.",
+      "witness": [
+        "table",
+        "stock"
+      ]
+    },
+    "G11": {
+      "digest": "853e1c1b85648c480a2f3c21bb74411f34491e787a8323590da0aa0f6be9d4da",
+      "purpose": "SEAM, Bar, ON-ON and 11 ordered readings",
+      "source": {
+        "blob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e",
+        "locator": "native station and posture",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Retain working SEAM at lower y, reliable edge, signed 11 stops and exact inverse; original receipt guards separate.",
+      "witness": [
+        "paired_flats",
+        "ordinary_recursive_keys"
+      ]
+    },
+    "G12": {
+      "digest": "db4ff76c7adeb328d7906aba337e2b1ef5977c56b57d22bfea1a9371a519f966",
+      "purpose": "Needle/cloth contact, Eye and Light",
+      "source": {
+        "blob": "fe7abc3cc65b6b2ef3b8c9f0908d47b27acd010b",
+        "locator": "independent Eye/Light and PRETEND material limits",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_wedging_needle.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Independent origin positions, Pan margin −.15, installed load, Light receiver and latch unqualified.",
+      "witness": [
+        "native_eyes",
+        "needle"
+      ]
+    },
+    "G13": {
+      "digest": "3d8981e1d7d2f4828626671e0923333b002b3d2915ce50d9ed9eda2d44a0cfe9",
+      "purpose": "COB globe, signed Tunnel, compact and terminal receiver",
+      "source": {
+        "blob": "9a0faa8c979cad5de07f9031826e4a71ceb995d9",
+        "locator": "signed terminal Wall and continuity",
+        "path": "docs/engineering/hardening-appliance-hallway/terminal-tunnel/README.md",
+        "revision": "6ccba7d0b14b3a35830acf408de7c81d756447d4"
+      },
+      "frame": "native World",
+      "held": "Keep radius, ordered route, R80 positive sweep, finite material limits, 135 transverse and 180 roll separate.",
+      "witness": [
+        "rail",
+        "terminal-authority"
+      ]
+    },
+    "G14": {
+      "digest": "9900edbffafe31d6bef1b4eebbd3e372ac9669f14af31a7037f41c50e7b3b48b",
+      "purpose": "Wall / RE-STEPPING terminus and UPSTANDING",
+      "source": {
+        "blob": "9a0faa8c979cad5de07f9031826e4a71ceb995d9",
+        "locator": "signed terminal Wall and continuity",
+        "path": "docs/engineering/hardening-appliance-hallway/terminal-tunnel/README.md",
+        "revision": "6ccba7d0b14b3a35830acf408de7c81d756447d4"
+      },
+      "frame": "native World",
+      "held": "Retain terminal law, signed prepared section, exact stock/depth geometry and open fitted support.",
+      "witness": [
+        "terminal-authority",
+        "geometry-first"
+      ]
+    },
+    "G15": {
+      "digest": "88b5585de6d00afc0fb4a9881c10e58c00638bfcc0f19343edf8f1e2d673c1f8",
+      "purpose": "Groundward, Seat and Human posture",
+      "source": {
+        "blob": "5776bc5caf1e94ae2324ddd3c0657e7d07de3d78",
+        "locator": "physical origins and native read/4",
+        "path": "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "ONE Approach, seated TWO and standing THREE require actual appointed Eye/readback. Rails/offsets do not move adopted constitutional locality.",
+      "witness": [
+        "world",
+        "stock",
+        "native_things"
+      ]
+    },
+    "G16": {
+      "digest": "efd17f8afc5731ec1ccd474db7a810590d24639cabe44f778045a58187d3ad2f",
+      "purpose": "STANDINGING LANDINGING / SEVENTH deformationing",
+      "source": {
+        "blob": "784e7ee69dc0a5cb01afce5e3f9c1dd071ff636a",
+        "locator": "registered_zero/1 and ordinary particular reading",
+        "path": "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Retain reusable SIXTH, directed SEVENTH difference and actual receiver fit separately; historical arc stays pinned.",
+      "witness": [
+        "seventh",
+        "SIX_rings",
+        "prepared_pocket"
+      ]
+    },
+    "G17": {
+      "digest": "1dba43274ef683fb67927fa6429c121663a7dc49f3caa74634ad86ae5eccb669",
+      "purpose": "NINTH Perch and readable Plate, aperture and EIGHT read",
+      "source": {
+        "blob": "f98014dc88ed2fd80ea8147273c9c856ca8b0fef",
+        "locator": "physical/readable/independent EIGHT optical sections",
+        "path": "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Retain one aperture and COB; bounded two-depth optical positives hold independently of material-through qualification.",
+      "witness": [
+        "perch"
+      ]
+    },
+    "G18": {
+      "digest": "83fe7130241116ff7ef4ab0eca3fd696a5da5fdca5306e7d836bea830cad797e",
+      "purpose": "ROUNDABOUT Cylinder, Groundward threshold, central axle and Gallery Floor",
+      "source": {
+        "blob": "d4f5c6179cfe8bf443c2c6cbd88557f3b50e5d6e",
+        "locator": "§V, cylinder of ROUNDABOUT entrance and Gallery Floor",
+        "path": "docs/architecture/constitutional-operationings/twenty-fourth-supplemental-commissioning.md",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Keep actual SIX, native axle, Table bore and legacy threshold distinct; common installed coupling and full historical title unresolved.",
+      "witness": [
+        "SIX_rings",
+        "groundward_cylinder",
+        "axle",
+        "doors"
+      ]
+    },
+    "G19": {
+      "digest": "cbe015806c5b123a86c9d159f5b32c9f21390ab3197b869f2492fc48e607b691",
+      "purpose": "WAISTBAND, paired Flats and four carried panels",
+      "source": {
+        "blob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d",
+        "locator": "marked four-fold and waist paths",
+        "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Keep exact ordered folds and read identity separate from EIGHT corner gates.",
+      "witness": [
+        "paired_flats",
+        "native_things"
+      ]
+    },
+    "G20": {
+      "digest": "542a20e321ef1724650c6df8e5984e021d44d8c9eca515294c97b101dffbca80",
+      "purpose": "Circles, Table Gauge, three-circle Hamburger inquiry",
+      "source": {
+        "blob": "fa65be47021422f973b0c12ee17890d77ab897ca",
+        "locator": "signed Gauge and NINTH optical/physical scopes",
+        "path": "docs/engineering/hardening-appliance-hallway/oscillationing-gauge/README.md",
+        "revision": "e9c17c814b545384e4ae55fbd54d45a620de0997"
+      },
+      "frame": "native World",
+      "held": "The proposed three circles through four Squares has its own missing correspondence; no gauge pressure or numeric Airiness rule.",
+      "witness": [
+        "table",
+        "SIX_rings",
+        "gauge"
+      ]
+    },
+    "G21": {
+      "digest": "8ba659213672bb0a5c08faf4c11957c3e38a0551c28a7e3f6d37e92875f86df7",
+      "purpose": "Roller Feet, Consoling and contact recovery",
+      "source": {
+        "blob": "e6d110bef3aa077e821badddaea753591565bbe0",
+        "locator": "AC-10 source and pending scope",
+        "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-ac.tsv",
+        "revision": "6ccba7d0b14b3a35830acf408de7c81d756447d4"
+      },
+      "frame": "native World",
+      "held": "Keep historical contact and current constitutional office; loaded bearing/speed hookup and corresponding native receiver still held.",
+      "witness": [
+        "native_things",
+        "inherited-charge"
+      ]
+    },
+    "G22": {
+      "digest": "a4e6a4dae05520247787933dca83bf316ad53d4965750304bce080af57196079",
+      "purpose": "Gallery Door, ROOMING and Pocketing",
+      "source": {
+        "blob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0",
+        "locator": "doors, cylinder, floor and table",
+        "path": "priv/grounding/eighteenth/responsive-registration.json",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Eight Door identities and physical thresholds distinct from EIGHT corner gates, absolute ROOMING identity and actual receipt.",
+      "witness": [
+        "doors",
+        "prepared_pocket"
+      ]
+    },
+    "G23": {
+      "digest": "fb5edb7990277a903c60712929de5692aa204c7c2500714fb04d3378c9d39b90",
+      "purpose": "Four EIGHT-only Tunneling Affordmentings, ADVANCING, APPROACH/WITHDRAW",
+      "source": {
+        "blob": "8764bf32f1514bbad6f84f85fe606f89455b5325",
+        "locator": "ADVANCING and four EIGHT cornering entrances",
+        "path": "docs/correspondencing/retreading-correspondencing-mobs.md",
+        "revision": "d855c61cfa3a2d99b8eed8fbf9ed52d28364942b"
+      },
+      "frame": "native World",
+      "held": "Derive concrete DOWN TOWARD or UP FROM and origin for each way. Guard SIX/FOUR and material Slice; retain exact originating Return.",
+      "witness": [
+        "geometry-first"
+      ]
+    },
+    "G24": {
+      "digest": "34a8fb5fccf7a1eadff7b81d8b442e8603bb71f790c9123f036932f98aabbd99",
+      "purpose": "UN-VANISHING, fixed support and two-arrows ordinates",
+      "source": {
+        "blob": "df01ed6d04821dbe31b49bef316afc09df5d0f0b",
+        "locator": "signed Eye/Light and produced geometry",
+        "path": "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "No interchange of Needle from/toward, Eye and Light; active turnover and original support retain predicates.",
+      "witness": [
+        "native_things",
+        "native_eyes",
+        "seventh"
+      ]
+    },
+    "G25": {
+      "digest": "a772184ff80e4ec0c8aecea1fc4b5d53b941ab2bc3cd353f3b5a9abd283bf7b3",
+      "purpose": "Voice/Sound, Horn and Ear Line",
+      "source": {
+        "blob": "7d26fb2523a4a0a253aa5379fc9422eb292a4597",
+        "locator": "ordinary trusted audio consumer and cleanup",
+        "path": "assets/js/at-rest-sounding.js",
+        "revision": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08"
+      },
+      "frame": "separate native source localities",
+      "held": "One eligible event, none for silence/duplicate/stale; no new Lanterning or conditional semantics.",
+      "witness": [
+        "native_things",
+        "earline-custody"
+      ]
+    },
+    "G26": {
+      "digest": "dca511655875647c3102741b2926f570d82a523f0746fd5312d58199d52ea303",
+      "purpose": "Footings, coiling, closed Pan, Ceiling/Flooring and native operator succession",
+      "source": {
+        "blob": "20a5154ab9e2cbdbc90d17313e801c2965440ea4",
+        "locator": "ordinary recursive comparison",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "native World",
+      "held": "Retain same Door, actual qualification and bound physical refusal; fresh prospects leave native standing unchanged.",
+      "witness": [
+        "ordinary_recursive_keys",
+        "inherited-charge"
+      ]
+    },
+    "G27": {
+      "digest": "bfa1e14cc159dbe7214e1cd8a216b0131398cc5ab6effabe3e50f60e31c3db53",
+      "purpose": "RIBBON, Footing and prospective CUBICAL versus acquired material",
+      "source": {
+        "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c",
+        "locator": "save/3, authorized?/2 and exact expected Holding/sequence/occasion",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "frame": "separate native source localities",
+      "held": "One authored Road and source-preserving drafts. Historical default geometry does not issue actual CUBICAL.",
+      "witness": [
+        "ordinary_material",
+        "scoped_refusals"
+      ]
+    },
+    "G28": {
+      "digest": "7b7ef7d2fbf55d26d3edd4d63740c427ee6a8260d6883bc62b3f299b440e751d",
+      "purpose": "Standing Folder, Cabinet, File File, CSV and precise locality",
+      "source": {
+        "blob": "b88e308df59b8f48d7bd392472e4e3d1408a98aa",
+        "locator": "ordinary_resources, Cabinet and same-owner guarded operations",
+        "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+        "revision": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08"
+      },
+      "frame": "native World",
+      "held": "Grounding EN-Standing-Menting Folder remains canonical. Bind one owner, next sequence and exact verified resource; no second storage model.",
+      "witness": [
+        "earline-custody",
+        "ordinary_material"
+      ]
+    },
+    "G29": {
+      "digest": "73080b9daee0e24f565f94c31e62ce38fd31131dc8781be396e335b984e144a0",
+      "purpose": "Ten Cards, UNDERSIDES, source morphology and Storybooking",
+      "source": {
+        "blob": "118ae892e173b603dd899856fa68d2dc944a9c08",
+        "locator": "independent Card offices",
+        "path": "docs/architecture/inspectioning/earline-ten-primary-cards/README.md",
+        "revision": "780f6b50ec04e5fd812e19b17d0d9acebc84d8b8"
+      },
+      "frame": "separate native source localities",
+      "held": "Keep Thing, Stickering, Plate and fuller Sign custody; keep open historical comparisons and high-load UI yield.",
+      "witness": [
+        "earline-inheritance",
+        "earline-docket"
+      ]
+    }
+  },
+  "cages": [
+    {
+      "id": "inscription-letter-1",
+      "word": "THE",
+      "letter": "T",
+      "interval": [
+        0,
+        0.04
+      ],
+      "digest": "ea1f1ffde26163aab445549f2d5c758a27bbcce256a421883eb10d86018b1b0a"
+    },
+    {
+      "id": "inscription-letter-2",
+      "word": "THE",
+      "letter": "H",
+      "interval": [
+        0.04,
+        0.08
+      ],
+      "digest": "c9b17e9f6a0122d5abbb11f1665a4057650381848d23b9271af5edf3cbd82064"
+    },
+    {
+      "id": "inscription-letter-3",
+      "word": "THE",
+      "letter": "E",
+      "interval": [
+        0.08,
+        0.12
+      ],
+      "digest": "0d5264b145f23bc88928740430bd19368b7a273b33222042b50de65416908fa7"
+    },
+    {
+      "id": "inscription-letter-4",
+      "word": "PUBLIC",
+      "letter": "P",
+      "interval": [
+        0.12,
+        0.16
+      ],
+      "digest": "51f7a6764d1cbbfeff77240429eac1adcd9b1d48ca63097c1228a33780f35368"
+    },
+    {
+      "id": "inscription-letter-5",
+      "word": "PUBLIC",
+      "letter": "U",
+      "interval": [
+        0.16,
+        0.2
+      ],
+      "digest": "7e39cb517cc2497ccd85dd43fd22a32e92f9d0c999f63cf9e9e00866468a35d3"
+    },
+    {
+      "id": "inscription-letter-6",
+      "word": "PUBLIC",
+      "letter": "B",
+      "interval": [
+        0.2,
+        0.24
+      ],
+      "digest": "ece801ddfbe3d2acb7239b015d1b7f8f9b44bbf3bdfd223333c07dcc5909a97b"
+    },
+    {
+      "id": "inscription-letter-7",
+      "word": "PUBLIC",
+      "letter": "L",
+      "interval": [
+        0.24,
+        0.28
+      ],
+      "digest": "e476cd0697d408ba4076e624487fb3fb274ab386ccbc15548cf877b68023a924"
+    },
+    {
+      "id": "inscription-letter-8",
+      "word": "PUBLIC",
+      "letter": "I",
+      "interval": [
+        0.28,
+        0.32
+      ],
+      "digest": "a7a98de11045a1d2147b46dcb808a22d636199696924f6e322ff8cbe7a363026"
+    },
+    {
+      "id": "inscription-letter-9",
+      "word": "PUBLIC",
+      "letter": "C",
+      "interval": [
+        0.32,
+        0.36
+      ],
+      "digest": "404791b088699bc059c19ca7cfc772500199da56e6942eb6765579b0819af9dc"
+    },
+    {
+      "id": "inscription-letter-10",
+      "word": "SITUATION",
+      "letter": "S",
+      "interval": [
+        0.36,
+        0.4
+      ],
+      "digest": "ae8ecac43b53fa18b630add37f18cd5e30db4ea3a76b2f22a89ac9a29a49b4a2"
+    },
+    {
+      "id": "inscription-letter-11",
+      "word": "SITUATION",
+      "letter": "I",
+      "interval": [
+        0.4,
+        0.44
+      ],
+      "digest": "e4c11394c9be37c0f5895e21cd64217b6dbf9fe1b4221b7a6080e80b23841a3e"
+    },
+    {
+      "id": "inscription-letter-12",
+      "word": "SITUATION",
+      "letter": "T",
+      "interval": [
+        0.44,
+        0.48
+      ],
+      "digest": "df78f7df09b18d6eb940423a45c9ad68d09099bd651261dd419adf9ec6ebe1ec"
+    },
+    {
+      "id": "inscription-letter-13",
+      "word": "SITUATION",
+      "letter": "U",
+      "interval": [
+        0.48,
+        0.52
+      ],
+      "digest": "e692a271f874e5612248c362d82701e45a72ca941208c6cbe994fb682c303218"
+    },
+    {
+      "id": "inscription-letter-14",
+      "word": "SITUATION",
+      "letter": "A",
+      "interval": [
+        0.52,
+        0.56
+      ],
+      "digest": "40fb420c1e422a41da7d4f9fe6764bf01dc9abba1c3968fa061a5e7aa30a1eb7"
+    },
+    {
+      "id": "inscription-letter-15",
+      "word": "SITUATION",
+      "letter": "T",
+      "interval": [
+        0.56,
+        0.6
+      ],
+      "digest": "365fa3c541309a43c0bd719654c6aa98739eac5f8c6dc604f3e7c73f93b269e5"
+    },
+    {
+      "id": "inscription-letter-16",
+      "word": "SITUATION",
+      "letter": "I",
+      "interval": [
+        0.6,
+        0.64
+      ],
+      "digest": "43e2237784afa240c12665b37b7608594cd8bb6826cd11fb0f4781f461874dba"
+    },
+    {
+      "id": "inscription-letter-17",
+      "word": "SITUATION",
+      "letter": "O",
+      "interval": [
+        0.64,
+        0.68
+      ],
+      "digest": "e253835bfec226c9e22456955a5ff86969b1201d78a52be226fb4bf2d1768b56"
+    },
+    {
+      "id": "inscription-letter-18",
+      "word": "SITUATION",
+      "letter": "N",
+      "interval": [
+        0.68,
+        0.72
+      ],
+      "digest": "c67f779dd4df9cfed6b91ab034d7f11a5f5bf3a0ad6df4b63b154ceb3d0dd094"
+    },
+    {
+      "id": "inscription-letter-19",
+      "word": "MACHINE",
+      "letter": "M",
+      "interval": [
+        0.72,
+        0.76
+      ],
+      "digest": "c2f06a2647fe21657207b4cd89e81c670810f7badc29a7ab3ea753e5ee51b784"
+    },
+    {
+      "id": "inscription-letter-20",
+      "word": "MACHINE",
+      "letter": "A",
+      "interval": [
+        0.76,
+        0.8
+      ],
+      "digest": "d2c715a62fd4bda33f24de13c6861a1a0908769c97f3cca3fcf343289e6abfe4"
+    },
+    {
+      "id": "inscription-letter-21",
+      "word": "MACHINE",
+      "letter": "C",
+      "interval": [
+        0.8,
+        0.84
+      ],
+      "digest": "2c272d244896c4bba6b9014b5872528ffbe409f2ce8a5ad15ccb5e9175b6e0b1"
+    },
+    {
+      "id": "inscription-letter-22",
+      "word": "MACHINE",
+      "letter": "H",
+      "interval": [
+        0.84,
+        0.88
+      ],
+      "digest": "c7c4dd6ac038c79869de2b00333340117ee388341106510ad9cfbbecdc878b90"
+    },
+    {
+      "id": "inscription-letter-23",
+      "word": "MACHINE",
+      "letter": "I",
+      "interval": [
+        0.88,
+        0.92
+      ],
+      "digest": "bd3b6ba31eb1e27bf0bb7237c2f1909ac7b7e7c60a9d8aebaea9a27b64e0435b"
+    },
+    {
+      "id": "inscription-letter-24",
+      "word": "MACHINE",
+      "letter": "N",
+      "interval": [
+        0.92,
+        0.96
+      ],
+      "digest": "368d4f85bd9085373675841647dfdd0ea974169b1382eea3cb421e1cfa74b251"
+    },
+    {
+      "id": "inscription-letter-25",
+      "word": "MACHINE",
+      "letter": "E",
+      "interval": [
+        0.96,
+        1
+      ],
+      "digest": "331b44688a3c8cf06d35054f9ee8e3505add2cda9485a449acc8a5a522b4288d"
+    }
+  ],
+  "refused": [
+    {
+      "query": {
+        "id": "G02",
+        "revision": "previous"
+      },
+      "reason": "stale_revision"
+    },
+    {
+      "query": {
+        "id": "G02",
+        "chart": "C"
+      },
+      "reason": "unregistered_chart"
+    },
+    {
+      "query": {
+        "id": [
+          "G02",
+          "G03"
+        ]
+      },
+      "reason": "ambiguous_identity"
+    },
+    {
+      "query": {
+        "id": "G30"
+      },
+      "reason": "unregistered_identity"
+    },
+    {
+      "query": {
+        "id": "inscription-letter-26"
+      },
+      "reason": "unregistered_letter"
+    },
+    {
+      "query": {
+        "id": "EIGHT/8/0/0"
+      },
+      "reason": "unregistered_cell_or_face"
+    },
+    {
+      "query": {
+        "id": "EIGHT/1/0/1/face/Y/0"
+      },
+      "reason": "unregistered_cell_or_face"
+    },
+    {
+      "query": {
+        "id": "EIGHT/0/0/0",
+        "within": "SIX"
+      },
+      "reason": "outside_named_region"
+    },
+    {
+      "query": {
+        "id": "bar/6"
+      },
+      "reason": "unregistered_station"
+    }
+  ],
+  "world": {
+    "eight": 512,
+    "six": 216,
+    "census": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+  },
+  "rail": 10,
+  "theatre": 6,
+  "bar": 11,
+  "comparisonRays": [
+    {
+      "id": "EIGHT/7/0/7/face/Z/1",
+      "label": "lower-left",
+      "scope": "EIGHT optical comparison",
+      "upper": {
+        "origin": {
+          "b": [
+            7.5,
+            5.02,
+            -7.6
+          ],
+          "a": [
+            4.5,
+            8,
+            0
+          ],
+          "inverse": [
+            4.5,
+            8,
+            0
+          ]
+        },
+        "direction": {
+          "b": [
+            0.6937499999999996,
+            1.5,
+            1.65625
+          ],
+          "a": [
+            0.6937499999999996,
+            -1.65625,
+            1.5
+          ]
+        },
+        "versus_lower_plane": [
+          {
+            "signed": 1.5,
+            "parameter": -0.6666666666666666,
+            "point": [
+              4.0375000000000005,
+              9.104166666666666,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.645588235294118,
+              7.519144144144142
+            ]
+          },
+          {
+            "signed": 1.5,
+            "parameter": -0.5866666666666667,
+            "point": [
+              4.093,
+              8.971666666666668,
+              -0.88
+            ],
+            "inside": false,
+            "uv": [
+              0.6782352941176472,
+              7.34009009009009
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "origin": {
+          "b": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "a": [
+            3,
+            1.63,
+            -3
+          ],
+          "inverse": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "direction": {
+          "b": [
+            2.1937499999999996,
+            4.5,
+            -4.713749999999999
+          ],
+          "a": [
+            2.1937499999999996,
+            4.71375,
+            4.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.9749999999999996,
+              3.7249999999999996,
+              -1
+            ],
+            "inside": true,
+            "uv": [
+              0.6088235294117645,
+              0.2499999999999994
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              4.0335,
+              3.8507000000000002,
+              -0.8799999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.6432352941176472,
+              0.419864864864865
+            ]
+          }
+        ]
+      },
+      "endpoint": {
+        "b": [
+          8.19375,
+          6.52,
+          -5.94375
+        ],
+        "a": [
+          5.19375,
+          6.34375,
+          1.5
+        ],
+        "inverse": [
+          5.19375,
+          6.34375,
+          1.5
+        ]
+      },
+      "source_face": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "basisB": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "corners": [
+          [
+            7.5,
+            0,
+            1.5
+          ],
+          [
+            8.5,
+            0,
+            1.5
+          ],
+          [
+            8.5,
+            1,
+            1.5
+          ],
+          [
+            7.5,
+            1,
+            1.5
+          ]
+        ],
+        "forward": null,
+        "id": "EIGHT/7/0/7/face/Z/1",
+        "interface": "EIGHT/face/Z/8/7/0",
+        "inverse": null,
+        "neighbor": null,
+        "office": null,
+        "opposite": null,
+        "origin": [
+          8,
+          0.5,
+          1.5
+        ],
+        "originB": [
+          11,
+          6.52,
+          -0.10000000000000009
+        ],
+        "seam": null,
+        "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+        "stitch": null
+      },
+      "literal_vertex": {
+        "point": {
+          "b": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "a": [
+            8.5,
+            0,
+            1.5
+          ],
+          "inverse": [
+            8.5,
+            0,
+            1.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              5.444444444444445,
+              0.9055555555555556,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.4732026143790853,
+              -3.560060060060059
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              5.591111111111111,
+              0.8620888888888888,
+              -0.8799999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.559477124183007,
+              -3.6187987987987977
+            ]
+          }
+        ]
+      },
+      "mounted_receiver": null
+    },
+    {
+      "id": "EIGHT/0/0/7/face/Z/1",
+      "label": "lower-right",
+      "scope": "EIGHT optical comparison",
+      "upper": {
+        "origin": {
+          "b": [
+            7.5,
+            5.02,
+            -7.6
+          ],
+          "a": [
+            4.5,
+            8,
+            0
+          ],
+          "inverse": [
+            4.5,
+            8,
+            0
+          ]
+        },
+        "direction": {
+          "b": [
+            -0.13874999999999993,
+            1.5,
+            1.65625
+          ],
+          "a": [
+            -0.13874999999999993,
+            -1.65625,
+            1.5
+          ]
+        },
+        "versus_lower_plane": [
+          {
+            "signed": 1.5,
+            "parameter": -0.6666666666666666,
+            "point": [
+              4.5925,
+              9.104166666666666,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.972058823529412,
+              7.519144144144142
+            ]
+          },
+          {
+            "signed": 1.5,
+            "parameter": -0.5866666666666667,
+            "point": [
+              4.5814,
+              8.971666666666668,
+              -0.88
+            ],
+            "inside": false,
+            "uv": [
+              0.9655294117647062,
+              7.34009009009009
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "origin": {
+          "b": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "a": [
+            3,
+            1.63,
+            -3
+          ],
+          "inverse": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "direction": {
+          "b": [
+            1.36125,
+            4.5,
+            -4.713749999999999
+          ],
+          "a": [
+            1.36125,
+            4.71375,
+            4.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.605,
+              3.7249999999999996,
+              -1
+            ],
+            "inside": true,
+            "uv": [
+              0.39117647058823535,
+              0.2499999999999994
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              3.6413,
+              3.8507000000000002,
+              -0.8799999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.4125294117647061,
+              0.419864864864865
+            ]
+          }
+        ]
+      },
+      "endpoint": {
+        "b": [
+          7.36125,
+          6.52,
+          -5.94375
+        ],
+        "a": [
+          4.36125,
+          6.34375,
+          1.5
+        ],
+        "inverse": [
+          4.36125,
+          6.34375,
+          1.5
+        ]
+      },
+      "source_face": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "basisB": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "corners": [
+          [
+            0.5,
+            0,
+            1.5
+          ],
+          [
+            1.5,
+            0,
+            1.5
+          ],
+          [
+            1.5,
+            1,
+            1.5
+          ],
+          [
+            0.5,
+            1,
+            1.5
+          ]
+        ],
+        "forward": null,
+        "id": "EIGHT/0/0/7/face/Z/1",
+        "interface": "EIGHT/face/Z/8/0/0",
+        "inverse": null,
+        "neighbor": null,
+        "office": null,
+        "opposite": null,
+        "origin": [
+          1,
+          0.5,
+          1.5
+        ],
+        "originB": [
+          4,
+          6.52,
+          -0.10000000000000009
+        ],
+        "seam": null,
+        "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+        "stitch": null
+      },
+      "literal_vertex": {
+        "point": {
+          "b": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "a": [
+            0.5,
+            0,
+            1.5
+          ],
+          "inverse": [
+            0.5,
+            0,
+            1.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              1.8888888888888888,
+              0.9055555555555556,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              -0.6183006535947713,
+              -3.560060060060059
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              1.8222222222222222,
+              0.8620888888888888,
+              -0.8799999999999999
+            ],
+            "inside": false,
+            "uv": [
+              -0.657516339869281,
+              -3.6187987987987977
+            ]
+          }
+        ]
+      },
+      "mounted_receiver": null
+    },
+    {
+      "id": "EIGHT/0/7/7/face/Z/1",
+      "label": "upper-right",
+      "scope": "EIGHT optical comparison",
+      "upper": {
+        "origin": {
+          "b": [
+            7.5,
+            5.02,
+            -7.6
+          ],
+          "a": [
+            4.5,
+            8,
+            0
+          ],
+          "inverse": [
+            4.5,
+            8,
+            0
+          ]
+        },
+        "direction": {
+          "b": [
+            -0.13874999999999993,
+            1.5,
+            0.8237500000000004
+          ],
+          "a": [
+            -0.13874999999999993,
+            -0.8237500000000004,
+            1.5
+          ]
+        },
+        "versus_lower_plane": [
+          {
+            "signed": 1.5,
+            "parameter": -0.6666666666666666,
+            "point": [
+              4.5925,
+              8.549166666666666,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.972058823529412,
+              6.769144144144142
+            ]
+          },
+          {
+            "signed": 1.5,
+            "parameter": -0.5866666666666667,
+            "point": [
+              4.5814,
+              8.483266666666667,
+              -0.88
+            ],
+            "inside": false,
+            "uv": [
+              0.9655294117647062,
+              6.680090090090089
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "origin": {
+          "b": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "a": [
+            3,
+            1.63,
+            -3
+          ],
+          "inverse": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "direction": {
+          "b": [
+            1.36125,
+            4.5,
+            -5.546249999999999
+          ],
+          "a": [
+            1.36125,
+            5.54625,
+            4.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.605,
+              4.095,
+              -1
+            ],
+            "inside": true,
+            "uv": [
+              0.39117647058823535,
+              0.7499999999999994
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              3.6413,
+              4.242900000000001,
+              -0.8799999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.4125294117647061,
+              0.9498648648648653
+            ]
+          }
+        ]
+      },
+      "endpoint": {
+        "b": [
+          7.36125,
+          6.52,
+          -6.776249999999999
+        ],
+        "a": [
+          4.36125,
+          7.17625,
+          1.5
+        ],
+        "inverse": [
+          4.36125,
+          7.17625,
+          1.5
+        ]
+      },
+      "source_face": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "basisB": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "corners": [
+          [
+            0.5,
+            7,
+            1.5
+          ],
+          [
+            1.5,
+            7,
+            1.5
+          ],
+          [
+            1.5,
+            8,
+            1.5
+          ],
+          [
+            0.5,
+            8,
+            1.5
+          ]
+        ],
+        "forward": null,
+        "id": "EIGHT/0/7/7/face/Z/1",
+        "interface": "EIGHT/face/Z/8/0/7",
+        "inverse": null,
+        "neighbor": null,
+        "office": null,
+        "opposite": null,
+        "origin": [
+          1,
+          7.5,
+          1.5
+        ],
+        "originB": [
+          4,
+          6.52,
+          -7.1
+        ],
+        "seam": null,
+        "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+        "stitch": null
+      },
+      "literal_vertex": {
+        "point": {
+          "b": [
+            3.5,
+            6.52,
+            -7.6
+          ],
+          "a": [
+            0.5,
+            8,
+            1.5
+          ],
+          "inverse": [
+            0.5,
+            8,
+            1.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              1.8888888888888888,
+              4.46111111111111,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              -0.6183006535947713,
+              1.2447447447447433
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              1.8222222222222222,
+              4.630977777777778,
+              -0.8799999999999999
+            ],
+            "inside": false,
+            "uv": [
+              -0.657516339869281,
+              1.4742942942942938
+            ]
+          }
+        ]
+      },
+      "mounted_receiver": null
+    },
+    {
+      "id": "EIGHT/7/7/7/face/Z/1",
+      "label": "upper-left",
+      "scope": "EIGHT optical comparison",
+      "upper": {
+        "origin": {
+          "b": [
+            7.5,
+            5.02,
+            -7.6
+          ],
+          "a": [
+            4.5,
+            8,
+            0
+          ],
+          "inverse": [
+            4.5,
+            8,
+            0
+          ]
+        },
+        "direction": {
+          "b": [
+            0.6937499999999996,
+            1.5,
+            0.8237500000000004
+          ],
+          "a": [
+            0.6937499999999996,
+            -0.8237500000000004,
+            1.5
+          ]
+        },
+        "versus_lower_plane": [
+          {
+            "signed": 1.5,
+            "parameter": -0.6666666666666666,
+            "point": [
+              4.0375000000000005,
+              8.549166666666666,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.645588235294118,
+              6.769144144144142
+            ]
+          },
+          {
+            "signed": 1.5,
+            "parameter": -0.5866666666666667,
+            "point": [
+              4.093,
+              8.483266666666667,
+              -0.88
+            ],
+            "inside": false,
+            "uv": [
+              0.6782352941176472,
+              6.680090090090089
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "origin": {
+          "b": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "a": [
+            3,
+            1.63,
+            -3
+          ],
+          "inverse": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "direction": {
+          "b": [
+            2.1937499999999996,
+            4.5,
+            -5.546249999999999
+          ],
+          "a": [
+            2.1937499999999996,
+            5.54625,
+            4.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.9749999999999996,
+              4.095,
+              -1
+            ],
+            "inside": true,
+            "uv": [
+              0.6088235294117645,
+              0.7499999999999994
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              4.0335,
+              4.242900000000001,
+              -0.8799999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.6432352941176472,
+              0.9498648648648653
+            ]
+          }
+        ]
+      },
+      "endpoint": {
+        "b": [
+          8.19375,
+          6.52,
+          -6.776249999999999
+        ],
+        "a": [
+          5.19375,
+          7.17625,
+          1.5
+        ],
+        "inverse": [
+          5.19375,
+          7.17625,
+          1.5
+        ]
+      },
+      "source_face": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "basisB": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "corners": [
+          [
+            7.5,
+            7,
+            1.5
+          ],
+          [
+            8.5,
+            7,
+            1.5
+          ],
+          [
+            8.5,
+            8,
+            1.5
+          ],
+          [
+            7.5,
+            8,
+            1.5
+          ]
+        ],
+        "forward": null,
+        "id": "EIGHT/7/7/7/face/Z/1",
+        "interface": "EIGHT/face/Z/8/7/7",
+        "inverse": null,
+        "neighbor": null,
+        "office": null,
+        "opposite": null,
+        "origin": [
+          8,
+          7.5,
+          1.5
+        ],
+        "originB": [
+          11,
+          6.52,
+          -7.1
+        ],
+        "seam": null,
+        "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+        "stitch": null
+      },
+      "literal_vertex": {
+        "point": {
+          "b": [
+            11.5,
+            6.52,
+            -7.6
+          ],
+          "a": [
+            8.5,
+            8,
+            1.5
+          ],
+          "inverse": [
+            8.5,
+            8,
+            1.5
+          ]
+        },
+        "finite_incidence": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              5.444444444444445,
+              4.46111111111111,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.4732026143790853,
+              1.2447447447447433
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              5.591111111111111,
+              4.630977777777778,
+              -0.8799999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.559477124183007,
+              1.4742942942942938
+            ]
+          }
+        ]
+      },
+      "mounted_receiver": null
+    }
+  ],
+  "unchangedScene": true,
+  "unchangedStanding": true,
+  "unchangedPixels": true,
+  "otherEvents": [],
+  "writes": [],
+  "errors": []
+}
