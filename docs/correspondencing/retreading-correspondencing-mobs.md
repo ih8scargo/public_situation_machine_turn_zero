@@ -2314,3 +2314,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Bill Sixteenth — Integrated appliance Recommissioning — December 12, 2026
 
 [Human appointment](bill-sixteenth-integrated-appliance-recommissioning-2026-12-12.md): continuing read-only Gobbs Inspectioning, Letter Cage, Projectioning, sensory affordments and active appliance succession. Human furnishing pending.
+
+
+## Bill Sixteenth — Projectioning Law Sealing Addendum — December 12, 2026
+
+[Express Human Appointmenting](bill-sixteenth-projectioning-law-sealing-addendum-2026-12-12.md): binding CI-085 conformity, inherited geometry and sealing obligations. Human furnishing pending.
