@@ -108,7 +108,7 @@ def fittings_svg():
     def view(x0, side, ordinate, sign, center, subheading):
         def plot(point):
             x, y = point[0], sign * point[ordinate]
-            return [x0 + 21 + 180 * (x - center), 313 - 180 * (y - 1.22)]
+            return [x0 + 21 + 180 * (x - center), 343 - 180 * (y - 1.22)]
 
         sail = " ".join(f"{x:.3f},{y:.3f}" for x, y in [plot(row[side]) for row in data["sail"]])
         collar = " ".join(f"{x:.3f},{y:.3f}" for x, y in [plot(row[side]) for row in data["collar"]])
