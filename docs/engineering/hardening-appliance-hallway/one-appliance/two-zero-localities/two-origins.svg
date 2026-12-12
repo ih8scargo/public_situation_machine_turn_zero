@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="640" viewBox="0 0 1160 640" role="img" aria-labelledby="title desc">
+<title id="title">Two ZERO,ZERO localities: fixed source section and synthetic RE-STEP</title>
+<desc id="desc">The left panel uses native A world Z and Y. The right panel uses a plan projection of the computational terminal and Head in A. No installed camera is plotted.</desc>
+<rect width="1160" height="640" fill="#fbfaf7"/>
+<path d="M 579 112 V 535 M 36 553 H 1124" fill="none" stroke="#aab9bb"/>
+<text x="36" y="49" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="29">Two ZERO,ZERO localities</text>
+<text x="36" y="77" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="14">Exact 4401 source sections and an isolated computational RE-STEP</text>
+<text x="36" y="127" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="18">World A section (+Z right, +Y up)</text>
+<text x="612" y="127" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="18">Receipt transport in A plan (+X right, +Z up)</text>
+<text x="36" y="151" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="12">Independent X localities are projected into one section.</text>
+<text x="612" y="151" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="12">Fixed registers stay anchored. The small carried mark is a unit probe.</text>
+<polyline points="170.880,364.580 429.600,254.000" fill="none" stroke="#147075" stroke-width="2" />
+<polyline points="170.880,364.580 172.590,471.107" fill="none" stroke="#936320" stroke-width="2" />
+<polyline points="170.880,364.580 297.600,183.320" fill="none" stroke="#915182" stroke-width="2"  stroke-dasharray="6 4"/>
+<polyline points="429.600,254.000 429.600,356.600" fill="none" stroke="#527e65" stroke-width="2"  stroke-dasharray="6 4"/>
+<circle cx="170.880" cy="364.580" r="5" fill="#147075"/>
+<text x="77.88" y="354.58000000000004" font-family="DejaVu Sans,sans-serif" fill="#147075" font-size="12">Chest landmark</text>
+<circle cx="429.600" cy="254.000" r="5" fill="#147075"/>
+<text x="437.59999999999997" y="246.0" font-family="DejaVu Sans,sans-serif" fill="#147075" font-size="12">SEAM / Monitor CENTER</text>
+<circle cx="297.600" cy="183.320" r="5" fill="#915182"/>
+<text x="306.59999999999997" y="174.32" font-family="DejaVu Sans,sans-serif" fill="#915182" font-size="12">Finished Table / Nozzle reference</text>
+<circle cx="172.590" cy="471.107" r="5" fill="#936320"/>
+<text x="180.59026131223766" y="463.107053072337" font-family="DejaVu Sans,sans-serif" fill="#936320" font-size="12">Cage center</text>
+<circle cx="429.600" cy="356.600" r="5" fill="#527e65"/>
+<text x="438.59999999999997" y="374.6" font-family="DejaVu Sans,sans-serif" fill="#527e65" font-size="12">Stock lower-left (X also changes)</text>
+<text x="36" y="516" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="12">Chest→SEAM 2.186892773  ·  Chest→Cage 1.580921471  ·  Stock half-diagonal 1.5</text>
+<polyline points="902.637,328.018 902.637,328.018" fill="none" stroke="#254c8c" stroke-width="2" />
+<polyline points="902.637,328.018 1009.021,424.763" fill="none" stroke="#967a22" stroke-width="2"  stroke-dasharray="6 4"/>
+<polyline points="902.637,328.018 1011.832,423.013" fill="none" stroke="#967a22" stroke-width="2"  stroke-dasharray="6 4"/>
+<circle cx="902.637" cy="328.018" r="5" fill="#254c8c"/>
+<text x="872.6372393992369" y="353.0179143267632" font-family="DejaVu Sans,sans-serif" fill="#254c8c" font-size="12">TURN 1 · preceding terminal</text>
+<circle cx="902.637" cy="328.018" r="5" fill="#254c8c"/>
+<text x="910.6372393992369" y="317.0179143267632" font-family="DejaVu Sans,sans-serif" fill="#254c8c" font-size="12">TURN 2 · succeeding Head</text>
+<circle cx="1009.021" cy="424.763" r="5" fill="#967a22"/>
+<text x="961.0211881624571" y="412.7625767271783" font-family="DejaVu Sans,sans-serif" fill="#967a22" font-size="12">Before probe</text>
+<circle cx="1011.832" cy="423.013" r="5" fill="#967a22"/>
+<text x="1019.8323483001541" y="411.0128029181135" font-family="DejaVu Sans,sans-serif" fill="#967a22" font-size="12">Carried probe</text>
+<circle cx="707.600" cy="441.750" r="5" fill="#147075"/>
+<text x="695.6" y="429.75" font-family="DejaVu Sans,sans-serif" fill="#147075" font-size="12">Fixed chest</text>
+<circle cx="1211.600" cy="321.750" r="5" fill="#915182"/>
+<text x="1149.6" y="341.75" font-family="DejaVu Sans,sans-serif" fill="#915182" font-size="12">Fixed Table reference</text>
+<text x="612" y="516" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="12">Signed Δ about A +Y: −1.25°  ·  A/B inverse verified  ·  mounted receipt absent</text>
+<text x="36" y="582" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="14">The √2 witness uses the full TWO local corner (−1,−1). The finite Pocketing corner and the actual stock lower-left differ.</text>
+<text x="36" y="610" font-family="DejaVu Sans,sans-serif" fill="#243940" font-size="13">Exact machine camera basis, optical aperture and CENTER-to-lower-left presentation calibration remain unregistered.</text>
+</svg>
