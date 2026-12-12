@@ -1,0 +1,281 @@
+{
+  "otp": "27",
+  "build": "e3d22bf97811f74f8a0b211cb84d28022f126050",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "no_ecto_or_endpoint": true,
+  "runs": [
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "shell packet only",
+      "mean_us": 75559.55,
+      "reductions_per_call": 15937714.7
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "encode existing shell packet",
+      "mean_us": 1601.625,
+      "reductions_per_call": 204635.825
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "manifest build and encode",
+      "mean_us": 27.75,
+      "reductions_per_call": 7401.175
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "G02",
+      "mean_us": 44.525,
+      "reductions_per_call": 9851.85
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "G07",
+      "mean_us": 1594.425,
+      "reductions_per_call": 516295.625
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "inscription-letter-13",
+      "mean_us": 1597.375,
+      "reductions_per_call": 504618.85
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "inscription-letter-26",
+      "mean_us": 1548.325,
+      "reductions_per_call": 501031.975
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "EIGHT/1/0/1",
+      "mean_us": 75.925,
+      "reductions_per_call": 20102.6
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "EIGHT/1/0/1/face/X/1",
+      "mean_us": 61.2,
+      "reductions_per_call": 19436.775
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "vertical-rail-4",
+      "mean_us": 20.875,
+      "reductions_per_call": 5110.8
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "G26",
+      "mean_us": 1464.4,
+      "reductions_per_call": 365449.025
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "G28",
+      "mean_us": 28.575,
+      "reductions_per_call": 5075.775
+    },
+    {
+      "iterations": 40,
+      "batch": 1,
+      "subject": "scene only",
+      "mean_us": 223279.575,
+      "reductions_per_call": 62087716.925
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "encode existing shell packet",
+      "mean_us": 1639.625,
+      "reductions_per_call": 204525.85
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "manifest build and encode",
+      "mean_us": 27.725,
+      "reductions_per_call": 7395.05
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "G02",
+      "mean_us": 45.05,
+      "reductions_per_call": 10002.65
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "G07",
+      "mean_us": 1603.075,
+      "reductions_per_call": 516191.225
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "inscription-letter-13",
+      "mean_us": 1644.775,
+      "reductions_per_call": 504523.875
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "inscription-letter-26",
+      "mean_us": 1433.825,
+      "reductions_per_call": 499596.675
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "EIGHT/1/0/1",
+      "mean_us": 78.725,
+      "reductions_per_call": 20103.9
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "EIGHT/1/0/1/face/X/1",
+      "mean_us": 62.15,
+      "reductions_per_call": 19438.925
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "vertical-rail-4",
+      "mean_us": 20.025,
+      "reductions_per_call": 5118.7
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "G26",
+      "mean_us": 1449.775,
+      "reductions_per_call": 365082.45
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "G28",
+      "mean_us": 28.725,
+      "reductions_per_call": 5084.95
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "scene only",
+      "mean_us": 224057.575,
+      "reductions_per_call": 62088115.675
+    },
+    {
+      "iterations": 40,
+      "batch": 2,
+      "subject": "shell packet only",
+      "mean_us": 82925.075,
+      "reductions_per_call": 15966130.65
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "manifest build and encode",
+      "mean_us": 31.025,
+      "reductions_per_call": 7401.175
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "G02",
+      "mean_us": 45.05,
+      "reductions_per_call": 10002.675
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "G07",
+      "mean_us": 1523.175,
+      "reductions_per_call": 516141.825
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "inscription-letter-13",
+      "mean_us": 1613.575,
+      "reductions_per_call": 503796.4
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "inscription-letter-26",
+      "mean_us": 1552.675,
+      "reductions_per_call": 500847.275
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "EIGHT/1/0/1",
+      "mean_us": 88.0,
+      "reductions_per_call": 20320.625
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "EIGHT/1/0/1/face/X/1",
+      "mean_us": 78.25,
+      "reductions_per_call": 19390.5
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "vertical-rail-4",
+      "mean_us": 24.275,
+      "reductions_per_call": 5096.925
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "G26",
+      "mean_us": 1433.375,
+      "reductions_per_call": 365862.35
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "G28",
+      "mean_us": 27.4,
+      "reductions_per_call": 5087.175
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "scene only",
+      "mean_us": 223230.375,
+      "reductions_per_call": 62084953.9
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "shell packet only",
+      "mean_us": 85136.425,
+      "reductions_per_call": 15971591.9
+    },
+    {
+      "iterations": 40,
+      "batch": 3,
+      "subject": "encode existing shell packet",
+      "mean_us": 1639.425,
+      "reductions_per_call": 204665.9
+    }
+  ]
+}
