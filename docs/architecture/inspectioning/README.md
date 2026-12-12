@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Traversaling Seat, held support and conjoint passage sections](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b34245247ae1a41409dac46bd29b63837d3a3283/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/seat-and-passage.md) registers the signed body and stock interfaces, archived fore-oblique positive and exact 4400 visual readback. Gobbs's issued work proceeds. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · Workshop and archive inheritance register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b80a9bbe0e879d89dc94f6b2cadbccbabfb23a2d/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/inventory.md) registers every Workshop source in exact 4400 and the verified original archives for the conjoint Stitching. Gobbs's issued ONE Appliance work proceeds independently. Gobbs remains HELD.
 
 [Gobbs · One connected ordinary Aperture](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/codex/gobbs-constitutional-succession/docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/checkpoint.md) files the first Constitutional Successioning checkpoint, the private 4401 entrance and the connected NINTH and ordinary writer. The separate release qualifications remain held.
