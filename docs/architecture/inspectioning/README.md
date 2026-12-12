@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Integrated Appliance, first Inspectioning Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dd0b93c320f553badf9f84fd327c805cfec71028/docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/inspectioning.md) registers 4402 succession, the N18–M19 trial and the historical sensory witnesses.
+
 [Gobbs · Reciprocal ON-ON and Tunneling](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d90d27a9cff7e50c7de2f1f71a8db3950d051fe/docs/engineering/hardening-appliance-hallway/gobbs-tunneling-pivoting/README.md) files the off-center Pocketing, held Head and File, reciprocal Bar, finite controls and exact 4402 Return.
 
 [EARLINE · Standing-build Constitutional Invariants catch-up](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a095c093aec1b79e2355c843ceb9c5106fefff6c/docs/architecture/inspectioning/earline-registry-catchup/README.md) files the candidate overlay, exact build deltas, current receipt and reciprocal readback findings, and historical witness custody. Human review remains appointed.
