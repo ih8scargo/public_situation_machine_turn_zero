@@ -1,0 +1,1704 @@
+{
+    "ceiling_floor": {
+        "before": {
+            "camera": [
+                6,
+                6,
+                -2
+            ],
+            "ceiling": [
+                3,
+                6,
+                -2
+            ],
+            "floor": [
+                3,
+                0,
+                -2
+            ]
+        },
+        "offices": [
+            {
+                "a": {
+                    "center": [
+                        3,
+                        0,
+                        -2
+                    ],
+                    "corners": [
+                        [
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        [
+                            6.0,
+                            0.0,
+                            1.0
+                        ],
+                        [
+                            6.0,
+                            0.0,
+                            -5.0
+                        ],
+                        [
+                            0.0,
+                            0.0,
+                            -5.0
+                        ]
+                    ],
+                    "normal": [
+                        0,
+                        1,
+                        0
+                    ]
+                },
+                "b": {
+                    "center": [
+                        6.0,
+                        3.0199999999999996,
+                        0.3999999999999999
+                    ],
+                    "corners": [
+                        [
+                            3.0,
+                            6.02,
+                            0.3999999999999999
+                        ],
+                        [
+                            9.0,
+                            6.02,
+                            0.3999999999999999
+                        ],
+                        [
+                            9.0,
+                            0.019999999999999574,
+                            0.3999999999999999
+                        ],
+                        [
+                            3.0,
+                            0.019999999999999574,
+                            0.3999999999999999
+                        ]
+                    ],
+                    "normal": [
+                        0.0,
+                        0.0,
+                        -1.0
+                    ]
+                },
+                "key": "floor",
+                "label": "Grounding Flooring FROM HERE",
+                "source": "six-frame"
+            },
+            {
+                "a": {
+                    "center": [
+                        3,
+                        6,
+                        -2
+                    ],
+                    "corners": [
+                        [
+                            0.0,
+                            6.0,
+                            -5.0
+                        ],
+                        [
+                            6.0,
+                            6.0,
+                            -5.0
+                        ],
+                        [
+                            6.0,
+                            6.0,
+                            1.0
+                        ],
+                        [
+                            0.0,
+                            6.0,
+                            1.0
+                        ]
+                    ],
+                    "normal": [
+                        0,
+                        -1,
+                        0
+                    ]
+                },
+                "b": {
+                    "center": [
+                        6.0,
+                        3.0199999999999996,
+                        -5.6
+                    ],
+                    "corners": [
+                        [
+                            3.0,
+                            0.019999999999999574,
+                            -5.6
+                        ],
+                        [
+                            9.0,
+                            0.019999999999999574,
+                            -5.6
+                        ],
+                        [
+                            9.0,
+                            6.02,
+                            -5.6
+                        ],
+                        [
+                            3.0,
+                            6.02,
+                            -5.6
+                        ]
+                    ],
+                    "normal": [
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                },
+                "key": "acquiredCeiling",
+                "label": "Acquired Ceiling FROM HERE",
+                "source": "six-frame"
+            },
+            {
+                "a": {
+                    "center": [
+                        3,
+                        6,
+                        -2
+                    ],
+                    "corners": [
+                        [
+                            0.0,
+                            6.0,
+                            1.0
+                        ],
+                        [
+                            6.0,
+                            6.0,
+                            1.0
+                        ],
+                        [
+                            6.0,
+                            6.0,
+                            -5.0
+                        ],
+                        [
+                            0.0,
+                            6.0,
+                            -5.0
+                        ]
+                    ],
+                    "normal": [
+                        0,
+                        1,
+                        0
+                    ]
+                },
+                "b": {
+                    "center": [
+                        6.0,
+                        3.0199999999999996,
+                        -5.6
+                    ],
+                    "corners": [
+                        [
+                            3.0,
+                            6.02,
+                            -5.6
+                        ],
+                        [
+                            9.0,
+                            6.02,
+                            -5.6
+                        ],
+                        [
+                            9.0,
+                            0.019999999999999574,
+                            -5.6
+                        ],
+                        [
+                            3.0,
+                            0.019999999999999574,
+                            -5.6
+                        ]
+                    ],
+                    "normal": [
+                        0.0,
+                        0.0,
+                        -1.0
+                    ]
+                },
+                "key": "approachingFloor",
+                "label": "Approaching Flooring FROM HERE",
+                "source": "six-frame"
+            },
+            {
+                "a": {
+                    "center": [
+                        3,
+                        12,
+                        -2
+                    ],
+                    "corners": [
+                        [
+                            0.0,
+                            12.0,
+                            -5.0
+                        ],
+                        [
+                            6.0,
+                            12.0,
+                            -5.0
+                        ],
+                        [
+                            6.0,
+                            12.0,
+                            1.0
+                        ],
+                        [
+                            0.0,
+                            12.0,
+                            1.0
+                        ]
+                    ],
+                    "normal": [
+                        0,
+                        -1,
+                        0
+                    ]
+                },
+                "b": {
+                    "center": [
+                        6.0,
+                        3.0199999999999996,
+                        -11.6
+                    ],
+                    "corners": [
+                        [
+                            3.0,
+                            0.019999999999999574,
+                            -11.6
+                        ],
+                        [
+                            9.0,
+                            0.019999999999999574,
+                            -11.6
+                        ],
+                        [
+                            9.0,
+                            6.02,
+                            -11.6
+                        ],
+                        [
+                            3.0,
+                            6.02,
+                            -11.6
+                        ]
+                    ],
+                    "normal": [
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                },
+                "key": "nextApproachingCeiling",
+                "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+                "source": "six-frame"
+            }
+        ],
+        "ordinary_empty_refusal": "At the occupied Table, finish two authored occasions in one tunnel before inspecting the whole PRETEND ceiling.",
+        "prepared_and_shifted_refused": true,
+        "receipt": null,
+        "successor_comparison": {
+            "a": {
+                "camera": [
+                    6,
+                    6,
+                    -2
+                ],
+                "ceiling": [
+                    3,
+                    12,
+                    -2
+                ],
+                "floor": [
+                    3,
+                    6,
+                    -2
+                ]
+            },
+            "b": {
+                "camera": [
+                    9.0,
+                    3.0199999999999996,
+                    -5.6
+                ],
+                "ceiling": [
+                    6.0,
+                    3.0199999999999996,
+                    -11.6
+                ],
+                "floor": [
+                    6.0,
+                    3.0199999999999996,
+                    -5.6
+                ]
+            }
+        },
+        "terminal_transport": null
+    },
+    "chart": {
+        "basis": [
+            [
+                1,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                -1
+            ],
+            [
+                0,
+                1,
+                0
+            ]
+        ],
+        "native": [
+            3,
+            2.4,
+            -1
+        ],
+        "source": "seventeenth-c-quarter.mjs \u00b7 proper \u221290\u00b0 X image and ONE UP",
+        "table": [
+            6,
+            4.02,
+            -2
+        ]
+    },
+    "fixed_zero_one": [
+        {
+            "a": [
+                3,
+                0,
+                -2
+            ],
+            "b": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+            ]
+        },
+        {
+            "a": [
+                3,
+                0,
+                -3
+            ],
+            "b": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+            ]
+        },
+        {
+            "a": [
+                3,
+                1,
+                -3
+            ],
+            "b": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+            ]
+        }
+    ],
+    "rail": {
+        "theatre": [
+            {
+                "a": [
+                    3,
+                    3.63,
+                    -1
+                ],
+                "b": [
+                    6.0,
+                    4.02,
+                    -3.23
+                ],
+                "id": "crossing",
+                "point": [
+                    3,
+                    3.63,
+                    -1
+                ],
+                "provisional": false,
+                "source": "main-projection",
+                "title": "Initial Crossing"
+            },
+            {
+                "a": [
+                    3,
+                    0,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                ],
+                "id": "here",
+                "point": [
+                    3,
+                    0,
+                    -3
+                ],
+                "provisional": false,
+                "source": "zero",
+                "title": "Slides into HERE"
+            },
+            {
+                "a": [
+                    3,
+                    2.4,
+                    -1
+                ],
+                "b": [
+                    6.0,
+                    4.02,
+                    -2.0
+                ],
+                "id": "seam",
+                "point": [
+                    3,
+                    2.4,
+                    -1
+                ],
+                "provisional": false,
+                "source": "Reliable HERE\u2013Monitor SEAM",
+                "title": "Squares meet"
+            },
+            {
+                "a": [
+                    3.0,
+                    4.4,
+                    -1.0
+                ],
+                "b": [
+                    6.0,
+                    4.02,
+                    -4.0
+                ],
+                "id": "upper",
+                "point": [
+                    3.0,
+                    4.4,
+                    -1.0
+                ],
+                "provisional": true,
+                "source": "NINTH upper edge",
+                "title": "Upper tip OVER ACROSS"
+            },
+            {
+                "a": [
+                    3,
+                    3.936396103067893,
+                    -0.3636038969321072
+                ],
+                "b": [
+                    6.0,
+                    4.656396103067893,
+                    -3.536396103067893
+                ],
+                "id": "housing",
+                "point": [
+                    3,
+                    3.936396103067893,
+                    -0.3636038969321072
+                ],
+                "provisional": true,
+                "source": "F native Wall tip",
+                "title": "THROUGH the Housing tip"
+            },
+            {
+                "a": [
+                    3,
+                    6.13,
+                    1.5
+                ],
+                "b": [
+                    6.0,
+                    6.52,
+                    -5.73
+                ],
+                "id": "upward",
+                "point": [
+                    3,
+                    6.13,
+                    1.5
+                ],
+                "provisional": false,
+                "source": "cob",
+                "title": "COB UPWARD"
+            }
+        ],
+        "theatre_links": [
+            {
+                "A": [
+                    [
+                        3,
+                        3.63,
+                        -1
+                    ],
+                    [
+                        3,
+                        0,
+                        -3
+                    ]
+                ],
+                "B": [
+                    [
+                        6.0,
+                        4.02,
+                        -3.23
+                    ],
+                    [
+                        6.0,
+                        2.0199999999999996,
+                        0.3999999999999999
+                    ]
+                ],
+                "extent": 4.14450238267515,
+                "from": "crossing",
+                "toward": "here"
+            },
+            {
+                "A": [
+                    [
+                        3,
+                        0,
+                        -3
+                    ],
+                    [
+                        3,
+                        2.4,
+                        -1
+                    ]
+                ],
+                "B": [
+                    [
+                        6.0,
+                        2.0199999999999996,
+                        0.3999999999999999
+                    ],
+                    [
+                        6.0,
+                        4.02,
+                        -2.0
+                    ]
+                ],
+                "extent": 3.1240998703626617,
+                "from": "here",
+                "toward": "seam"
+            },
+            {
+                "A": [
+                    [
+                        3,
+                        2.4,
+                        -1
+                    ],
+                    [
+                        3.0,
+                        4.4,
+                        -1.0
+                    ]
+                ],
+                "B": [
+                    [
+                        6.0,
+                        4.02,
+                        -2.0
+                    ],
+                    [
+                        6.0,
+                        4.02,
+                        -4.0
+                    ]
+                ],
+                "extent": 2.0000000000000004,
+                "from": "seam",
+                "toward": "upper"
+            },
+            {
+                "A": [
+                    [
+                        3.0,
+                        4.4,
+                        -1.0
+                    ],
+                    [
+                        3,
+                        3.936396103067893,
+                        -0.3636038969321072
+                    ]
+                ],
+                "B": [
+                    [
+                        6.0,
+                        4.02,
+                        -4.0
+                    ],
+                    [
+                        6.0,
+                        4.656396103067893,
+                        -3.536396103067893
+                    ]
+                ],
+                "extent": 0.7873554300635996,
+                "from": "upper",
+                "toward": "housing"
+            },
+            {
+                "A": [
+                    [
+                        3,
+                        3.936396103067893,
+                        -0.3636038969321072
+                    ],
+                    [
+                        3,
+                        6.13,
+                        1.5
+                    ]
+                ],
+                "B": [
+                    [
+                        6.0,
+                        4.656396103067893,
+                        -3.536396103067893
+                    ],
+                    [
+                        6.0,
+                        6.52,
+                        -5.73
+                    ]
+                ],
+                "extent": 2.878353269023151,
+                "from": "housing",
+                "toward": "upward"
+            }
+        ],
+        "vertical": [
+            {
+                "a": [
+                    3,
+                    0,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                ],
+                "elevation": 0,
+                "id": "vertical-rail-0",
+                "index": 0,
+                "office": "Post foot",
+                "ordinal": "ZERO",
+                "point": [
+                    3,
+                    0,
+                    -3
+                ],
+                "predecessor": null,
+                "source": "source-world.json#/fixed/post/0"
+            },
+            {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                "elevation": 1,
+                "id": "vertical-rail-1",
+                "index": 1,
+                "office": "Seated locality",
+                "ordinal": "ONE",
+                "point": [
+                    3,
+                    1,
+                    -3
+                ],
+                "predecessor": "vertical-rail-0",
+                "source": "source-world.json#/fixed/zero_one/2"
+            },
+            {
+                "a": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                ],
+                "elevation": 1.63,
+                "id": "vertical-rail-2",
+                "index": 2,
+                "office": "Eye reference",
+                "ordinal": "TWO",
+                "point": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "predecessor": "vertical-rail-1",
+                "source": "civic-registration.json#/registration/eye"
+            },
+            {
+                "a": [
+                    3,
+                    3,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -2.6
+                ],
+                "elevation": 3,
+                "id": "vertical-rail-3",
+                "index": 3,
+                "office": "Structural Table level",
+                "ordinal": "THREE",
+                "point": [
+                    3,
+                    3,
+                    -3
+                ],
+                "predecessor": "vertical-rail-2",
+                "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+            },
+            {
+                "a": [
+                    3,
+                    4.0,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -3.6
+                ],
+                "elevation": 4.0,
+                "id": "vertical-rail-4",
+                "index": 4,
+                "office": "World mid-height",
+                "ordinal": "FOUR",
+                "point": [
+                    3,
+                    4.0,
+                    -3
+                ],
+                "predecessor": "vertical-rail-3",
+                "source": "source-world.json#/eight"
+            },
+            {
+                "a": [
+                    3,
+                    5,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -4.6
+                ],
+                "elevation": 5,
+                "id": "vertical-rail-5",
+                "index": 5,
+                "office": "ONE below the roof",
+                "ordinal": "FIVE",
+                "point": [
+                    3,
+                    5,
+                    -3
+                ],
+                "predecessor": "vertical-rail-4",
+                "source": "source-world.json#/fixed/post/1"
+            },
+            {
+                "a": [
+                    3,
+                    6,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -5.6
+                ],
+                "elevation": 6,
+                "id": "vertical-rail-6",
+                "index": 6,
+                "office": "Snail House roof \u00b7 SIX",
+                "ordinal": "SIX",
+                "point": [
+                    3,
+                    6,
+                    -3
+                ],
+                "predecessor": "vertical-rail-5",
+                "source": "source-world.json#/six/1"
+            },
+            {
+                "a": [
+                    3,
+                    6.666666666666667,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -6.2666666666666675
+                ],
+                "elevation": 6.666666666666667,
+                "id": "vertical-rail-7",
+                "index": 7,
+                "office": "First division beyond the roof",
+                "ordinal": "SEVEN",
+                "point": [
+                    3,
+                    6.666666666666667,
+                    -3
+                ],
+                "predecessor": "vertical-rail-6",
+                "source": "source-world.json#/six/1 \u2192 /eight/1"
+            },
+            {
+                "a": [
+                    3,
+                    7.333333333333333,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -6.933333333333334
+                ],
+                "elevation": 7.333333333333333,
+                "id": "vertical-rail-8",
+                "index": 8,
+                "office": "Second division beyond the roof",
+                "ordinal": "EIGHT",
+                "point": [
+                    3,
+                    7.333333333333333,
+                    -3
+                ],
+                "predecessor": "vertical-rail-7",
+                "source": "source-world.json#/six/1 \u2192 /eight/1"
+            },
+            {
+                "a": [
+                    3,
+                    8,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -7.6
+                ],
+                "elevation": 8,
+                "id": "vertical-rail-9",
+                "index": 9,
+                "office": "EIGHT roof contact \u00b7 toward NINTH Perch",
+                "ordinal": "NINE",
+                "point": [
+                    3,
+                    8,
+                    -3
+                ],
+                "predecessor": "vertical-rail-8",
+                "source": "source-world.json#/eight/1"
+            }
+        ]
+    },
+    "rail_recovery_trial": {
+        "constitutional_handedness": null,
+        "letters": 25,
+        "source_to_gallery": null
+    },
+    "shell_cards": [
+        {
+            "ordinary_a": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    0,
+                    1
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/here/0",
+                "object": "sacral",
+                "office": "FROM DOWN UNDER through sacral PITTONING",
+                "ordinal": 0,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    0,
+                    0.6
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/0",
+                "returnTo": "eighteenth:configuration/across/0",
+                "source": {
+                    "entry": "rail-line/0",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Origin retained; fitted departure YELLOW",
+                "title": "Originating Needle Purchase"
+            },
+            "ordinary_b": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    0,
+                    1
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/across/0",
+                "object": "sacral",
+                "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+                "ordinal": 0,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    0,
+                    0.6
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/0",
+                "returnTo": "eighteenth:configuration/here/0",
+                "source": {
+                    "entry": "rail-line/0",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Origin retained; fitted departure YELLOW",
+                "title": "Groundward ancestry"
+            },
+            "shell": {
+                "dim": [
+                    "eight"
+                ],
+                "number": "ZERO",
+                "origin": [
+                    3,
+                    0,
+                    -3
+                ],
+                "primary": [
+                    "rail"
+                ],
+                "secondary": [
+                    "seat"
+                ],
+                "signed": {
+                    "a": [
+                        3,
+                        0,
+                        -3
+                    ],
+                    "b": [
+                        6.0,
+                        2.0199999999999996,
+                        0.3999999999999999
+                    ]
+                },
+                "title": "Groundward"
+            }
+        },
+        {
+            "ordinary_a": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    1,
+                    2
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/here/1",
+                "object": "seat",
+                "office": "ACROSS ONE \u00b7 UP ONE \u00b7 ONE ON ONE",
+                "ordinal": 1,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    0.6,
+                    1.2
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/1",
+                "returnTo": "eighteenth:configuration/across/1",
+                "source": {
+                    "entry": "rail-line/1",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+                "title": "Seated locality"
+            },
+            "ordinary_b": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    1,
+                    2
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/across/1",
+                "object": "seat",
+                "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+                "ordinal": 1,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    0.6,
+                    1.2
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/1",
+                "returnTo": "eighteenth:configuration/here/1",
+                "source": {
+                    "entry": "rail-line/1",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+                "title": "Seated bearing"
+            },
+            "shell": {
+                "dim": [
+                    "here",
+                    "projectioning-crossing"
+                ],
+                "number": "ONE",
+                "origin": [
+                    3,
+                    1,
+                    -3
+                ],
+                "primary": [
+                    "seat",
+                    "seated-human"
+                ],
+                "secondary": [
+                    "table"
+                ],
+                "signed": {
+                    "a": [
+                        3,
+                        1,
+                        -3
+                    ],
+                    "b": [
+                        6.0,
+                        2.0199999999999996,
+                        -0.6000000000000001
+                    ]
+                },
+                "title": "Traversaling Seat"
+            }
+        },
+        {
+            "ordinary_a": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    3,
+                    4
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/here/3",
+                "object": "seam",
+                "office": "FROM TWO TOWARD THREE \u00b7 Table at TWO AND A HALF",
+                "ordinal": 3,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    1.8,
+                    2.4
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/3",
+                "returnTo": "eighteenth:configuration/across/3",
+                "source": {
+                    "entry": "rail-line/3",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Tuple address and World Table kept separately",
+                "title": "SEAM TOWARD Fashioning"
+            },
+            "ordinary_b": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    3,
+                    4
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/across/3",
+                "object": "seam",
+                "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+                "ordinal": 3,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    1.8,
+                    2.4
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/3",
+                "returnTo": "eighteenth:configuration/here/3",
+                "source": {
+                    "entry": "rail-line/3",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Tuple address and World Table kept separately",
+                "title": "Particular Table readback"
+            },
+            "shell": {
+                "dim": [
+                    "projectioning-crossing"
+                ],
+                "number": "THREE",
+                "origin": [
+                    6,
+                    3.02,
+                    -2
+                ],
+                "primary": [
+                    "table",
+                    "working-seam"
+                ],
+                "secondary": [
+                    "transverse-bar",
+                    "apron"
+                ],
+                "signed": {
+                    "a": [
+                        6,
+                        3.02,
+                        -2
+                    ],
+                    "b": [
+                        9.0,
+                        3.0199999999999996,
+                        -2.62
+                    ]
+                },
+                "title": "Table and SEAM"
+            }
+        },
+        {
+            "ordinary_a": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    6,
+                    7
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/here/6",
+                "object": "six",
+                "office": "SIX stands throughout the TURN",
+                "ordinal": 6,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    3.6,
+                    4.2
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/6",
+                "returnTo": "eighteenth:configuration/across/6",
+                "source": {
+                    "entry": "rail-line/6",
+                    "path": "docs/architecture/geometry/six-extent-framing.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Reliable framing remains present",
+                "title": "Reliable AT REST"
+            },
+            "ordinary_b": {
+                "affordments": [
+                    "point",
+                    "approach",
+                    "return"
+                ],
+                "anchoredTurnIndex": null,
+                "boundary": [
+                    6,
+                    7
+                ],
+                "filing": {
+                    "entry": "20 signed Configurationings",
+                    "path": "priv/grounding/eighteenth/configurationings.json",
+                    "revision": "eighteenth:configurationings/1"
+                },
+                "id": "eighteenth:configuration/across/6",
+                "object": "six",
+                "office": "SIX and invariant Camera persist through this comparison.",
+                "ordinal": 6,
+                "permanentStockLength": null,
+                "probeInterval": [
+                    3.6,
+                    4.2
+                ],
+                "profile": {
+                    "thickness": 0.020000000000000948,
+                    "width": 0.12000000000000005
+                },
+                "profileAuthority": "E bounded analytical comparison",
+                "register": "rail-line/6",
+                "returnTo": "eighteenth:configuration/here/6",
+                "source": {
+                    "entry": "rail-line/6",
+                    "path": "docs/architecture/geometry/six-extent-framing.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "standing": "Reliable framing remains present",
+                "title": "Reliable AT REST"
+            },
+            "shell": {
+                "dim": [
+                    "eight",
+                    "projectioning-crossing"
+                ],
+                "number": "SIX",
+                "origin": [
+                    4.5,
+                    0,
+                    -2.5
+                ],
+                "primary": [
+                    "six",
+                    "here",
+                    "there"
+                ],
+                "secondary": [
+                    "reciprocal-five",
+                    "seam-curve"
+                ],
+                "signed": {
+                    "a": [
+                        4.5,
+                        0,
+                        -2.5
+                    ],
+                    "b": [
+                        7.5,
+                        2.5199999999999996,
+                        0.3999999999999999
+                    ]
+                },
+                "title": "Standinging Landinging"
+            }
+        }
+    ],
+    "shell_things": {
+        "gallery-floor": {
+            "origin": {
+                "a": [
+                    3.8343878669267446,
+                    0.0,
+                    -2.375260705857884
+                ],
+                "b": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                ]
+            },
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+        },
+        "here": {
+            "origin": {
+                "a": [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                ]
+            },
+            "source": "ProjectioningManifold.reliable/0 \u00b7 here"
+        },
+        "ninth-perch": {
+            "origin": {
+                "a": [
+                    1.97,
+                    3.91,
+                    -1.0
+                ],
+                "b": [
+                    4.97,
+                    4.02,
+                    -3.5100000000000002
+                ]
+            },
+            "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+        },
+        "projectioning-cross": {
+            "origin": {
+                "a": [
+                    3,
+                    2.4,
+                    -1
+                ],
+                "b": [
+                    6.0,
+                    4.02,
+                    -2.0
+                ]
+            },
+            "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+        },
+        "projectioning-crossing": {
+            "origin": {
+                "a": [
+                    3,
+                    1.75,
+                    -2.0875
+                ],
+                "b": [
+                    6.0,
+                    2.9324999999999997,
+                    -1.35
+                ]
+            },
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame"
+        },
+        "rail": {
+            "origin": {
+                "a": [
+                    3,
+                    0,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                ]
+            },
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+        },
+        "reciprocal-five": {
+            "origin": {
+                "a": [
+                    7.305752794152563,
+                    3.5962937759963376,
+                    -1.564749068615812
+                ],
+                "b": [
+                    10.305752794152564,
+                    3.4552509313841875,
+                    -3.1962937759963377
+                ]
+            },
+            "source": "R59 \u00b7 TWO\u2013THREE and FOUR\u2013FIVE \u00b7 NinthPerch.read/0 negative"
+        },
+        "seat": {
+            "origin": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ]
+            },
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+        },
+        "seat-back": {
+            "origin": {
+                "a": [
+                    3.0,
+                    1.425,
+                    -3.4
+                ],
+                "b": [
+                    6.0,
+                    1.6199999999999997,
+                    -1.0250000000000001
+                ]
+            },
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat-back"
+        },
+        "seated-human": {
+            "origin": {
+                "a": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                ],
+                "b": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                ]
+            },
+            "source": "EmbodiedRegarding.read/4 \u00b7 seated landmarks"
+        },
+        "six": {
+            "origin": {
+                "a": [
+                    4.5,
+                    0,
+                    -2.5
+                ],
+                "b": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                ]
+            },
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0"
+        },
+        "table": {
+            "origin": {
+                "a": [
+                    6,
+                    3.02,
+                    -2
+                ],
+                "b": [
+                    9.0,
+                    3.0199999999999996,
+                    -2.62
+                ]
+            },
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+        },
+        "transverse-bar": {
+            "origin": {
+                "a": [
+                    1.8,
+                    1.0999999999999999,
+                    -1
+                ],
+                "b": [
+                    4.8,
+                    4.02,
+                    -0.7
+                ]
+            },
+            "source": "Computatorium.reference/0 \u00b7 bar"
+        },
+        "waistband": {
+            "origin": {
+                "a": [
+                    3.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "b": [
+                    6.0,
+                    4.02,
+                    -0.7
+                ]
+            },
+            "source": "TransverseRegarding.waistband/3 \u00b7 inaugural proposal at zero station"
+        },
+        "working-seam": {
+            "origin": {
+                "a": [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "b": [
+                    4.0,
+                    4.02,
+                    -0.7
+                ]
+            },
+            "source": "Computatorium.reference/0 \u00b7 seam"
+        }
+    },
+    "source_geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "toy_box": {
+        "events": [
+            {
+                "acquired_delta": 0,
+                "kind": "inspection",
+                "scope": "prospective_rehearsal"
+            },
+            {
+                "acquired_delta": 0,
+                "kind": "inspection",
+                "scope": "prospective_rehearsal"
+            }
+        ],
+        "out_of_order_refused": true,
+        "pieces": [
+            {
+                "id": "room:body-bearing",
+                "line_ends": [
+                    [
+                        [
+                            1.5,
+                            0,
+                            -5.5
+                        ],
+                        [
+                            7.5,
+                            6,
+                            0.5
+                        ]
+                    ]
+                ]
+            },
+            {
+                "id": "room:zero-one",
+                "line_ends": [
+                    [
+                        [
+                            3,
+                            0,
+                            -2
+                        ],
+                        [
+                            3,
+                            1,
+                            -3
+                        ]
+                    ]
+                ]
+            },
+            {
+                "id": "room:inner-u",
+                "line_ends": [
+                    [
+                        [
+                            6.316227766016838,
+                            3.0,
+                            -2.948683298050514
+                        ],
+                        [
+                            5.683772233983162,
+                            3.0,
+                            -1.051316701949486
+                        ]
+                    ]
+                ]
+            }
+        ],
+        "return_selection": "room:volume",
+        "source_pieces_preserved": true,
+        "stale_refused": true
+    }
+}
