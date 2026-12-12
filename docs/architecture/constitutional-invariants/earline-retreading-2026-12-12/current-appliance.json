@@ -1,0 +1,63 @@
+{
+  "origin": "http://127.0.0.1:4401",
+  "cases": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 920
+      },
+      "touch": false,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "addresses": [
+        "seated-human",
+        "seat",
+        "ninth-perch",
+        "working-seam",
+        "gallery-floor",
+        "bodily-cob"
+      ],
+      "oneCanvas": true,
+      "oneCOB": true,
+      "oneWriterControl": true,
+      "freshStanding": true,
+      "selectedFile": false,
+      "nativeReceipt": false,
+      "readSource": "working-seam",
+      "identicalStandingAndView": true,
+      "effects": [
+        "at-rest-context",
+        "at-rest-regard"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "addresses": [
+        "seated-human",
+        "seat",
+        "ninth-perch",
+        "working-seam",
+        "gallery-floor",
+        "bodily-cob"
+      ],
+      "oneCanvas": true,
+      "oneCOB": true,
+      "oneWriterControl": true,
+      "freshStanding": true,
+      "selectedFile": false,
+      "nativeReceipt": false,
+      "readSource": "working-seam",
+      "identicalStandingAndView": true,
+      "effects": [
+        "at-rest-context",
+        "at-rest-regard"
+      ]
+    }
+  ]
+}
