@@ -1,0 +1,66 @@
+{
+  "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+  "entrance": "http://127.0.0.1:4401/machine/at-rest",
+  "cases": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "nativeHit": "working-seam",
+      "source": "Originating File · personal · priv/grounding/garden-notes.txt · sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ]
+}
