@@ -1,0 +1,1799 @@
+{
+    "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+    "control": {
+        "eight_same_subject_as_nine": true,
+        "exact_ninth_eighth_optical_target": [
+            4.5,
+            6.5,
+            1.5
+        ],
+        "exact_ninth_flat": {
+            "origin": [
+                1.97,
+                3.91,
+                -1.0
+            ],
+            "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+        },
+        "historical_ninth": {
+            "filing": {
+                "entry": "monitor",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "id": "ninth",
+            "point": [
+                3,
+                2.4,
+                -1
+            ],
+            "registeredAddress": "eighteenth:configuration/here/9"
+        },
+        "native_turn_unchanged": true,
+        "old_center_to_physical_flat": 1.8278402556022233,
+        "the_reader_has_a_different_named_eight": true
+    },
+    "filing_revision": "sha256:e77a2e06162d308e9eb7b23a00715f8be20d2b2deef64e5e7e647f3d6a8083f7",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "native_filing_path": "priv/grounding/eighteenth/configurationings.json",
+    "pairs": [
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/0",
+                "native_object": "sacral",
+                "native_primary": [
+                    [
+                        3,
+                        1.0999999999999999,
+                        -3.175
+                    ],
+                    [
+                        3.380393222300872,
+                        1.4441458618106275,
+                        -2.863769181753831
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/0",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Axle foot",
+                        "points": [
+                            [
+                                3,
+                                0,
+                                -3
+                            ]
+                        ],
+                        "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+                    },
+                    {
+                        "label": "PRETEND Needle FOR",
+                        "points": [
+                            [
+                                3.18,
+                                0.9199999999999999,
+                                -3.02
+                            ],
+                            [
+                                3.18,
+                                1.04,
+                                -3.02
+                            ]
+                        ],
+                        "source": "ClaspedSections.valve/0 \u00b7 Station 24"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/0",
+                "resolved_subject": "sacral",
+                "served_anchor": [
+                    3,
+                    0,
+                    -3
+                ],
+                "served_anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+                "served_primary": [
+                    [
+                        3,
+                        1.0999999999999999,
+                        -3.175
+                    ],
+                    [
+                        3.380393222300872,
+                        1.4441458618106275,
+                        -2.863769181753831
+                    ]
+                ],
+                "served_thing": "rail",
+                "side": "A",
+                "story_digest": "44c89fecb66af76e7aa60a584093f6cd12cb04d340177edb94e16d11015abdd9",
+                "subject_point": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/0",
+                "native_object": "sacral",
+                "native_primary": [
+                    [
+                        3,
+                        1.0999999999999999,
+                        -3.175
+                    ],
+                    [
+                        3.380393222300872,
+                        1.4441458618106275,
+                        -2.863769181753831
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/0",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Axle foot",
+                        "points": [
+                            [
+                                6.0,
+                                2.0199999999999996,
+                                0.3999999999999999
+                            ]
+                        ],
+                        "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+                    },
+                    {
+                        "label": "PRETEND Needle FOR",
+                        "points": [
+                            [
+                                6.18,
+                                1.9999999999999996,
+                                -0.52
+                            ],
+                            [
+                                6.18,
+                                1.9999999999999996,
+                                -0.6400000000000001
+                            ]
+                        ],
+                        "source": "ClaspedSections.valve/0 \u00b7 Station 24"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/0",
+                "resolved_subject": "sacral",
+                "served_anchor": [
+                    3,
+                    0,
+                    -3
+                ],
+                "served_anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+                "served_primary": [
+                    [
+                        6,
+                        1.8449999999999998,
+                        -0.7
+                    ],
+                    [
+                        6.380393222300873,
+                        2.1562308182461685,
+                        -1.0441458618106276
+                    ]
+                ],
+                "served_thing": "rail",
+                "side": "B",
+                "story_digest": "44c89fecb66af76e7aa60a584093f6cd12cb04d340177edb94e16d11015abdd9",
+                "subject_point": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                ]
+            },
+            "ordinal": 0,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                ],
+                "world_point": [
+                    3,
+                    0,
+                    -3
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/1",
+                "native_object": "seat",
+                "native_primary": [
+                    [
+                        3.380393222300872,
+                        1.4441458618106275,
+                        -2.863769181753831
+                    ],
+                    [
+                        3.7607864446017443,
+                        1.788291723621255,
+                        -2.552538363507663
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/1",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Physical Seat ONE",
+                        "points": [
+                            [
+                                3,
+                                1,
+                                -3
+                            ]
+                        ],
+                        "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+                    },
+                    {
+                        "label": "Seated Eye TWO",
+                        "points": [
+                            [
+                                3.0,
+                                1.63,
+                                -3.0
+                            ]
+                        ],
+                        "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/1",
+                "resolved_subject": "seat",
+                "served_anchor": [
+                    3,
+                    1,
+                    -3
+                ],
+                "served_anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+                "served_primary": [
+                    [
+                        3.380393222300872,
+                        1.4441458618106275,
+                        -2.863769181753831
+                    ],
+                    [
+                        3.7607864446017443,
+                        1.788291723621255,
+                        -2.552538363507663
+                    ]
+                ],
+                "served_thing": "seat",
+                "side": "A",
+                "story_digest": "70127419ccac40c3efdf17fe3595263957161b18b37e00695cbac62f98d2a770",
+                "subject_point": [
+                    2.9999999999999996,
+                    1.227777777777778,
+                    -3.2061111111111127
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/1",
+                "native_object": "seat",
+                "native_primary": [
+                    [
+                        3.380393222300872,
+                        1.4441458618106275,
+                        -2.863769181753831
+                    ],
+                    [
+                        3.7607864446017443,
+                        1.788291723621255,
+                        -2.552538363507663
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/1",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Physical Seat ONE",
+                        "points": [
+                            [
+                                6.0,
+                                2.0199999999999996,
+                                -0.6000000000000001
+                            ]
+                        ],
+                        "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+                    },
+                    {
+                        "label": "Seated Eye TWO",
+                        "points": [
+                            [
+                                6.0,
+                                2.0199999999999996,
+                                -1.23
+                            ]
+                        ],
+                        "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/1",
+                "resolved_subject": "seat",
+                "served_anchor": [
+                    3,
+                    1,
+                    -3
+                ],
+                "served_anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+                "served_primary": [
+                    [
+                        6.380393222300873,
+                        2.1562308182461685,
+                        -1.0441458618106276
+                    ],
+                    [
+                        6.760786444601744,
+                        2.4674616364923367,
+                        -1.388291723621255
+                    ]
+                ],
+                "served_thing": "seat",
+                "side": "B",
+                "story_digest": "70127419ccac40c3efdf17fe3595263957161b18b37e00695cbac62f98d2a770",
+                "subject_point": [
+                    2.9999999999999996,
+                    1.227777777777778,
+                    -3.2061111111111127
+                ]
+            },
+            "ordinal": 1,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                "world_point": [
+                    3,
+                    1,
+                    -3
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/2",
+                "native_object": "cross",
+                "native_primary": [
+                    [
+                        3.7607864446017443,
+                        1.788291723621255,
+                        -2.552538363507663
+                    ],
+                    [
+                        4.141179666902617,
+                        2.132437585431883,
+                        -2.241307545261494
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/2",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Originating Eye",
+                        "points": [
+                            [
+                                3.0,
+                                1.63,
+                                -3.0
+                            ]
+                        ],
+                        "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing"
+                    },
+                    {
+                        "label": "Civic X",
+                        "points": [
+                            [
+                                3,
+                                2.4,
+                                -1
+                            ]
+                        ],
+                        "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+                    },
+                    {
+                        "label": "FOUR Projectioning Crossing",
+                        "points": [
+                            [
+                                3,
+                                1.75,
+                                -2.0875
+                            ]
+                        ],
+                        "source": "CardThreshold.source/0 \u00b7 historical HERE frame"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/2",
+                "resolved_subject": "cross",
+                "served_anchor": [
+                    3,
+                    2.4,
+                    -1
+                ],
+                "served_anchor_source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                "served_primary": [
+                    [
+                        3.7607864446017443,
+                        1.788291723621255,
+                        -2.552538363507663
+                    ],
+                    [
+                        4.141179666902617,
+                        2.132437585431883,
+                        -2.241307545261494
+                    ]
+                ],
+                "served_thing": "projectioning-cross",
+                "side": "A",
+                "story_digest": "766ed6d0f9c627589dbde3469bb6cc5d683b834a83954b448de92668c9558ec6",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/2",
+                "native_object": "cross",
+                "native_primary": [
+                    [
+                        3.7607864446017443,
+                        1.788291723621255,
+                        -2.552538363507663
+                    ],
+                    [
+                        4.141179666902617,
+                        2.132437585431883,
+                        -2.241307545261494
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/2",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Originating Eye",
+                        "points": [
+                            [
+                                6.0,
+                                2.0199999999999996,
+                                -1.23
+                            ]
+                        ],
+                        "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing"
+                    },
+                    {
+                        "label": "Civic X",
+                        "points": [
+                            [
+                                6.0,
+                                4.02,
+                                -2.0
+                            ]
+                        ],
+                        "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+                    },
+                    {
+                        "label": "FOUR Projectioning Crossing",
+                        "points": [
+                            [
+                                6.0,
+                                2.9324999999999997,
+                                -1.35
+                            ]
+                        ],
+                        "source": "CardThreshold.source/0 \u00b7 historical HERE frame"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/2",
+                "resolved_subject": "cross",
+                "served_anchor": [
+                    3,
+                    2.4,
+                    -1
+                ],
+                "served_anchor_source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                "served_primary": [
+                    [
+                        6.760786444601744,
+                        2.4674616364923367,
+                        -1.388291723621255
+                    ],
+                    [
+                        7.141179666902617,
+                        2.7786924547385055,
+                        -1.732437585431883
+                    ]
+                ],
+                "served_thing": "projectioning-cross",
+                "side": "B",
+                "story_digest": "766ed6d0f9c627589dbde3469bb6cc5d683b834a83954b448de92668c9558ec6",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "ordinal": 2,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    6.0,
+                    4.02,
+                    -2.0
+                ],
+                "world_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/3",
+                "native_object": "seam",
+                "native_primary": [
+                    [
+                        4.141179666902617,
+                        2.132437585431883,
+                        -2.241307545261494
+                    ],
+                    [
+                        4.5215728892034885,
+                        2.4765834472425103,
+                        -1.9300767270153258
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/3",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Structural Table \u2192 finished Table",
+                        "points": [
+                            [
+                                6,
+                                3,
+                                -2
+                            ],
+                            [
+                                6,
+                                3.02,
+                                -2
+                            ]
+                        ],
+                        "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+                    },
+                    {
+                        "label": "Working S-E-A-M",
+                        "points": [
+                            [
+                                1.0,
+                                1.0999999999999999,
+                                -1.0
+                            ]
+                        ],
+                        "source": "Computatorium.reference/0 \u00b7 seam"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/3",
+                "resolved_subject": "seam",
+                "served_anchor": [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "served_anchor_source": "Computatorium.reference/0 \u00b7 seam",
+                "served_primary": [
+                    [
+                        4.141179666902617,
+                        2.132437585431883,
+                        -2.241307545261494
+                    ],
+                    [
+                        4.5215728892034885,
+                        2.4765834472425103,
+                        -1.9300767270153258
+                    ]
+                ],
+                "served_thing": "working-seam",
+                "side": "A",
+                "story_digest": "f1696dc5a937788eda5f0bb03260c193f10a11e9857a3b84100ebb619996e549",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/3",
+                "native_object": "seam",
+                "native_primary": [
+                    [
+                        4.141179666902617,
+                        2.132437585431883,
+                        -2.241307545261494
+                    ],
+                    [
+                        4.5215728892034885,
+                        2.4765834472425103,
+                        -1.9300767270153258
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/3",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Structural Table \u2192 finished Table",
+                        "points": [
+                            [
+                                9.0,
+                                3.0199999999999996,
+                                -2.6
+                            ],
+                            [
+                                9.0,
+                                3.0199999999999996,
+                                -2.62
+                            ]
+                        ],
+                        "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+                    },
+                    {
+                        "label": "Working S-E-A-M",
+                        "points": [
+                            [
+                                4.0,
+                                4.02,
+                                -0.7
+                            ]
+                        ],
+                        "source": "Computatorium.reference/0 \u00b7 seam"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/3",
+                "resolved_subject": "seam",
+                "served_anchor": [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "served_anchor_source": "Computatorium.reference/0 \u00b7 seam",
+                "served_primary": [
+                    [
+                        7.141179666902617,
+                        2.7786924547385055,
+                        -1.732437585431883
+                    ],
+                    [
+                        7.5215728892034885,
+                        3.0899232729846737,
+                        -2.0765834472425104
+                    ]
+                ],
+                "served_thing": "working-seam",
+                "side": "B",
+                "story_digest": "f1696dc5a937788eda5f0bb03260c193f10a11e9857a3b84100ebb619996e549",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "ordinal": 3,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    4.0,
+                    4.02,
+                    -0.7
+                ],
+                "world_point": [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/4",
+                "native_object": "here-square",
+                "native_primary": [
+                    [
+                        4.5215728892034885,
+                        2.4765834472425103,
+                        -1.9300767270153258
+                    ],
+                    [
+                        4.901966111504361,
+                        2.820729309053138,
+                        -1.6188459087691571
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/4",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Finite HERE Square",
+                        "points": [
+                            [
+                                1.0,
+                                2.4,
+                                -1.0
+                            ],
+                            [
+                                5.0,
+                                2.4,
+                                -1.0
+                            ],
+                            [
+                                5.0,
+                                2.4,
+                                -5.0
+                            ],
+                            [
+                                1.0,
+                                2.4,
+                                -5.0
+                            ]
+                        ],
+                        "source": "ProjectioningManifold.reliable/0 \u00b7 HERE"
+                    },
+                    {
+                        "label": "Shared S-E-A-M",
+                        "points": [
+                            [
+                                1.0,
+                                2.4,
+                                -1.0
+                            ],
+                            [
+                                5.0,
+                                2.4,
+                                -1.0
+                            ]
+                        ],
+                        "source": "ProjectioningManifold.reliable/0 \u00b7 seam"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/4",
+                "resolved_subject": "here-square",
+                "served_anchor": [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                "served_anchor_source": "ProjectioningManifold.reliable/0 \u00b7 here",
+                "served_primary": [
+                    [
+                        4.5215728892034885,
+                        2.4765834472425103,
+                        -1.9300767270153258
+                    ],
+                    [
+                        4.901966111504361,
+                        2.820729309053138,
+                        -1.6188459087691571
+                    ]
+                ],
+                "served_thing": "here-square",
+                "side": "A",
+                "story_digest": "186a1ba2e51bf9823d361a4b6cd9bf21e326980a7ca8eb05a702a55304eb195d",
+                "subject_point": [
+                    3,
+                    1.75,
+                    -2.0875
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/4",
+                "native_object": "here-square",
+                "native_primary": [
+                    [
+                        4.5215728892034885,
+                        2.4765834472425103,
+                        -1.9300767270153258
+                    ],
+                    [
+                        4.901966111504361,
+                        2.820729309053138,
+                        -1.6188459087691571
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/4",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Finite HERE Square",
+                        "points": [
+                            [
+                                4.0,
+                                4.02,
+                                -2.0
+                            ],
+                            [
+                                8.0,
+                                4.02,
+                                -2.0
+                            ],
+                            [
+                                8.0,
+                                0.019999999999999574,
+                                -2.0
+                            ],
+                            [
+                                4.0,
+                                0.019999999999999574,
+                                -2.0
+                            ]
+                        ],
+                        "source": "ProjectioningManifold.reliable/0 \u00b7 HERE"
+                    },
+                    {
+                        "label": "Shared S-E-A-M",
+                        "points": [
+                            [
+                                4.0,
+                                4.02,
+                                -2.0
+                            ],
+                            [
+                                8.0,
+                                4.02,
+                                -2.0
+                            ]
+                        ],
+                        "source": "ProjectioningManifold.reliable/0 \u00b7 seam"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/4",
+                "resolved_subject": "here-square",
+                "served_anchor": [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                "served_anchor_source": "ProjectioningManifold.reliable/0 \u00b7 here",
+                "served_primary": [
+                    [
+                        7.5215728892034885,
+                        3.0899232729846737,
+                        -2.0765834472425104
+                    ],
+                    [
+                        7.901966111504361,
+                        3.4011540912308424,
+                        -2.420729309053138
+                    ]
+                ],
+                "served_thing": "here-square",
+                "side": "B",
+                "story_digest": "186a1ba2e51bf9823d361a4b6cd9bf21e326980a7ca8eb05a702a55304eb195d",
+                "subject_point": [
+                    3,
+                    1.75,
+                    -2.0875
+                ]
+            },
+            "ordinal": 4,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                ],
+                "world_point": [
+                    3.0,
+                    2.4,
+                    -3.0
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/5",
+                "native_object": "five",
+                "native_primary": [
+                    [
+                        4.901966111504361,
+                        2.820729309053138,
+                        -1.6188459087691571
+                    ],
+                    [
+                        5.282359333805234,
+                        3.164875170863766,
+                        -1.3076150905229886
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/5",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Structural FIVE \u2192 FOUR \u2192 THREE",
+                        "points": [
+                            [
+                                7.305752794152563,
+                                3.5962937759963376,
+                                -1.564749068615812
+                            ],
+                            [
+                                6.870501862768376,
+                                3.3975291839975585,
+                                -1.7098327124105415
+                            ],
+                            [
+                                6,
+                                3,
+                                -2
+                            ]
+                        ],
+                        "source": "R59 \u00b7 TWO\u2013THREE and FOUR\u2013FIVE \u00b7 NinthPerch.read/0 negative"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/5",
+                "resolved_subject": "five",
+                "served_anchor": [
+                    6,
+                    3.02,
+                    -2
+                ],
+                "served_anchor_source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+                "served_primary": [
+                    [
+                        4.901966111504361,
+                        2.820729309053138,
+                        -1.6188459087691571
+                    ],
+                    [
+                        5.282359333805234,
+                        3.164875170863766,
+                        -1.3076150905229886
+                    ]
+                ],
+                "served_thing": "purchase-surface-five",
+                "side": "A",
+                "story_digest": "6cf92f4ecc6739c1c4f53c7f50a16ced43b59f9135c0933ef1909e0f4c41283f",
+                "subject_point": [
+                    1,
+                    2.7760882046863022,
+                    -0.37077550369791723
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/5",
+                "native_object": "five",
+                "native_primary": [
+                    [
+                        4.901966111504361,
+                        2.820729309053138,
+                        -1.6188459087691571
+                    ],
+                    [
+                        5.282359333805234,
+                        3.164875170863766,
+                        -1.3076150905229886
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/5",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Structural FIVE \u2192 FOUR \u2192 THREE",
+                        "points": [
+                            [
+                                10.305752794152564,
+                                3.4552509313841875,
+                                -3.1962937759963377
+                            ],
+                            [
+                                9.870501862768375,
+                                3.310167287589458,
+                                -2.9975291839975586
+                            ],
+                            [
+                                9.0,
+                                3.0199999999999996,
+                                -2.6
+                            ]
+                        ],
+                        "source": "R59 \u00b7 TWO\u2013THREE and FOUR\u2013FIVE \u00b7 NinthPerch.read/0 negative"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/5",
+                "resolved_subject": "five",
+                "served_anchor": [
+                    6,
+                    3.02,
+                    -2
+                ],
+                "served_anchor_source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+                "served_primary": [
+                    [
+                        7.901966111504361,
+                        3.4011540912308424,
+                        -2.420729309053138
+                    ],
+                    [
+                        8.282359333805234,
+                        3.712384909477011,
+                        -2.764875170863766
+                    ]
+                ],
+                "served_thing": "purchase-surface-five",
+                "side": "B",
+                "story_digest": "6cf92f4ecc6739c1c4f53c7f50a16ced43b59f9135c0933ef1909e0f4c41283f",
+                "subject_point": [
+                    1,
+                    2.7760882046863022,
+                    -0.37077550369791723
+                ]
+            },
+            "ordinal": 5,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    9.0,
+                    3.0199999999999996,
+                    -2.62
+                ],
+                "world_point": [
+                    6,
+                    3.02,
+                    -2
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/6",
+                "native_object": "six",
+                "native_primary": [
+                    [
+                        5.282359333805234,
+                        3.164875170863766,
+                        -1.3076150905229886
+                    ],
+                    [
+                        5.662752556106106,
+                        3.5090210326743936,
+                        -0.9963842722768201
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/6",
+                    "path": "docs/architecture/geometry/six-extent-framing.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Grounding Flooring FROM HERE",
+                        "points": [
+                            [
+                                3,
+                                0,
+                                -2
+                            ]
+                        ],
+                        "source": "six-frame"
+                    },
+                    {
+                        "label": "Acquired Ceiling FROM HERE",
+                        "points": [
+                            [
+                                3,
+                                6,
+                                -2
+                            ]
+                        ],
+                        "source": "six-frame"
+                    },
+                    {
+                        "label": "Approaching Flooring FROM HERE",
+                        "points": [
+                            [
+                                3,
+                                6,
+                                -2
+                            ]
+                        ],
+                        "source": "six-frame"
+                    },
+                    {
+                        "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+                        "points": [
+                            [
+                                3,
+                                12,
+                                -2
+                            ]
+                        ],
+                        "source": "six-frame"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/6",
+                "resolved_subject": "six",
+                "served_anchor": [
+                    4.5,
+                    0,
+                    -2.5
+                ],
+                "served_anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                "served_primary": [
+                    [
+                        5.282359333805234,
+                        3.164875170863766,
+                        -1.3076150905229886
+                    ],
+                    [
+                        5.662752556106106,
+                        3.5090210326743936,
+                        -0.9963842722768201
+                    ]
+                ],
+                "served_thing": "six",
+                "side": "A",
+                "story_digest": "de167d4f24846bfea9ef9367727f97f95fccbd9a19ce4c0ff8f9b49e95b7f300",
+                "subject_point": [
+                    4.5,
+                    2.6666666666666665,
+                    -2.833333333333333
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/6",
+                "native_object": "six",
+                "native_primary": [
+                    [
+                        5.282359333805234,
+                        3.164875170863766,
+                        -1.3076150905229886
+                    ],
+                    [
+                        5.662752556106106,
+                        3.5090210326743936,
+                        -0.9963842722768201
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/6",
+                    "path": "docs/architecture/geometry/six-extent-framing.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "Grounding Flooring FROM HERE",
+                        "points": [
+                            [
+                                6.0,
+                                3.0199999999999996,
+                                0.3999999999999999
+                            ]
+                        ],
+                        "source": "six-frame"
+                    },
+                    {
+                        "label": "Acquired Ceiling FROM HERE",
+                        "points": [
+                            [
+                                6.0,
+                                3.0199999999999996,
+                                -5.6
+                            ]
+                        ],
+                        "source": "six-frame"
+                    },
+                    {
+                        "label": "Approaching Flooring FROM HERE",
+                        "points": [
+                            [
+                                6.0,
+                                3.0199999999999996,
+                                -5.6
+                            ]
+                        ],
+                        "source": "six-frame"
+                    },
+                    {
+                        "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+                        "points": [
+                            [
+                                6.0,
+                                3.0199999999999996,
+                                -11.6
+                            ]
+                        ],
+                        "source": "six-frame"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/6",
+                "resolved_subject": "six",
+                "served_anchor": [
+                    4.5,
+                    0,
+                    -2.5
+                ],
+                "served_anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                "served_primary": [
+                    [
+                        8.282359333805234,
+                        3.712384909477011,
+                        -2.764875170863766
+                    ],
+                    [
+                        8.662752556106106,
+                        4.023615727723179,
+                        -3.1090210326743937
+                    ]
+                ],
+                "served_thing": "six",
+                "side": "B",
+                "story_digest": "de167d4f24846bfea9ef9367727f97f95fccbd9a19ce4c0ff8f9b49e95b7f300",
+                "subject_point": [
+                    4.5,
+                    2.6666666666666665,
+                    -2.833333333333333
+                ]
+            },
+            "ordinal": 6,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                ],
+                "world_point": [
+                    4.5,
+                    0,
+                    -2.5
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/7",
+                "native_object": "seven",
+                "native_primary": [
+                    [
+                        5.662752556106106,
+                        3.5090210326743936,
+                        -0.9963842722768201
+                    ],
+                    [
+                        6.043145778406978,
+                        3.853166894485021,
+                        -0.6851534540306519
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/7",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [],
+                "reciprocal_card": "eighteenth:configuration/across/7",
+                "resolved_subject": "seven",
+                "served_anchor": [
+                    5.662752556106106,
+                    3.5090210326743936,
+                    -0.9963842722768201
+                ],
+                "served_anchor_source": "eighteenth:configuration/here/7",
+                "served_primary": [
+                    [
+                        5.662752556106106,
+                        3.5090210326743936,
+                        -0.9963842722768201
+                    ],
+                    [
+                        6.043145778406978,
+                        3.853166894485021,
+                        -0.6851534540306519
+                    ]
+                ],
+                "served_thing": "particular-deformationing",
+                "side": "A",
+                "story_digest": "2384664b51d2aec4c682eaef9dc4fe4e9dcf2c9da37138cb8e4b3ee60e0ff87a",
+                "subject_point": [
+                    4.5,
+                    1.5999999999999996,
+                    -1.5900000000000003
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/7",
+                "native_object": "seven",
+                "native_primary": [
+                    [
+                        5.662752556106106,
+                        3.5090210326743936,
+                        -0.9963842722768201
+                    ],
+                    [
+                        6.043145778406978,
+                        3.853166894485021,
+                        -0.6851534540306519
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/7",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [],
+                "reciprocal_card": "eighteenth:configuration/here/7",
+                "resolved_subject": "seven",
+                "served_anchor": [
+                    5.662752556106106,
+                    3.5090210326743936,
+                    -0.9963842722768201
+                ],
+                "served_anchor_source": "eighteenth:configuration/across/7",
+                "served_primary": [
+                    [
+                        8.662752556106106,
+                        4.023615727723179,
+                        -3.1090210326743937
+                    ],
+                    [
+                        9.043145778406977,
+                        4.334846545969348,
+                        -3.453166894485021
+                    ]
+                ],
+                "served_thing": "particular-deformationing",
+                "side": "B",
+                "story_digest": "2384664b51d2aec4c682eaef9dc4fe4e9dcf2c9da37138cb8e4b3ee60e0ff87a",
+                "subject_point": [
+                    4.5,
+                    1.5999999999999996,
+                    -1.5900000000000003
+                ]
+            },
+            "ordinal": 7,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    8.662752556106106,
+                    4.023615727723179,
+                    -3.1090210326743937
+                ],
+                "world_point": [
+                    5.662752556106106,
+                    3.5090210326743936,
+                    -0.9963842722768201
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": {
+                    "chord": 0.7496665925596523,
+                    "developed": 0.7969971277010066,
+                    "endpoints": [
+                        [
+                            3,
+                            1.63,
+                            -2.59
+                        ],
+                        [
+                            3.12,
+                            1.63,
+                            -1.85
+                        ]
+                    ],
+                    "remainder": 0.047330535141354324,
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+                    "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json#/composition/closure/bow"
+                },
+                "native_card": "eighteenth:configuration/here/8",
+                "native_object": "ninth",
+                "native_primary": [
+                    [
+                        6.043145778406978,
+                        3.853166894485021,
+                        -0.6851534540306519
+                    ],
+                    [
+                        6.4235390007078506,
+                        4.1973127562956485,
+                        -0.37392263578448315
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/8",
+                    "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [],
+                "reciprocal_card": "eighteenth:configuration/across/8",
+                "resolved_subject": "ninth",
+                "served_anchor": [
+                    3,
+                    1.63,
+                    -2.59
+                ],
+                "served_anchor_source": "eighteenth:configuration/here/8",
+                "served_primary": [
+                    [
+                        6.043145778406978,
+                        3.853166894485021,
+                        -0.6851534540306519
+                    ],
+                    [
+                        6.4235390007078506,
+                        4.1973127562956485,
+                        -0.37392263578448315
+                    ]
+                ],
+                "served_thing": "bow-string",
+                "side": "A",
+                "story_digest": "7fb22da09dd4a0687b6b0793bf36eabab7a77e591f730cad55e650e4c7faabbe",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "b": {
+                "bow": {
+                    "chord": 0.7496665925596523,
+                    "developed": 0.7969971277010066,
+                    "endpoints": [
+                        [
+                            6.12,
+                            3.1699999999999995,
+                            -1.23
+                        ],
+                        [
+                            6.0,
+                            2.4299999999999997,
+                            -1.23
+                        ]
+                    ],
+                    "remainder": 0.047330535141354324,
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+                    "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json#/composition/closure/bow"
+                },
+                "native_card": "eighteenth:configuration/across/8",
+                "native_object": "ninth",
+                "native_primary": [
+                    [
+                        6.043145778406978,
+                        3.853166894485021,
+                        -0.6851534540306519
+                    ],
+                    [
+                        6.4235390007078506,
+                        4.1973127562956485,
+                        -0.37392263578448315
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/8",
+                    "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [],
+                "reciprocal_card": "eighteenth:configuration/here/8",
+                "resolved_subject": "ninth",
+                "served_anchor": [
+                    3,
+                    1.63,
+                    -2.59
+                ],
+                "served_anchor_source": "eighteenth:configuration/across/8",
+                "served_primary": [
+                    [
+                        9.043145778406977,
+                        4.334846545969348,
+                        -3.453166894485021
+                    ],
+                    [
+                        9.423539000707851,
+                        4.646077364215516,
+                        -3.7973127562956486
+                    ]
+                ],
+                "served_thing": "bow-string",
+                "side": "B",
+                "story_digest": "7fb22da09dd4a0687b6b0793bf36eabab7a77e591f730cad55e650e4c7faabbe",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "ordinal": 8,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    6.0,
+                    2.4299999999999997,
+                    -1.23
+                ],
+                "world_point": [
+                    3,
+                    1.63,
+                    -2.59
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        },
+        {
+            "a": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/here/9",
+                "native_object": "ninth",
+                "native_primary": [
+                    [
+                        6.4235390007078506,
+                        4.1973127562956485,
+                        -0.37392263578448315
+                    ],
+                    [
+                        6.803932223008722,
+                        4.541458618106276,
+                        -0.06269181753831443
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/9",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "NINTH Flat",
+                        "points": [
+                            [
+                                2.82,
+                                3.54,
+                                -1
+                            ],
+                            [
+                                1.12,
+                                3.54,
+                                -1
+                            ],
+                            [
+                                1.12,
+                                4.28,
+                                -1
+                            ],
+                            [
+                                2.82,
+                                4.28,
+                                -1
+                            ]
+                        ],
+                        "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+                    },
+                    {
+                        "label": "NINTH / EIGHTH \u00b7 signed Eye course",
+                        "points": [
+                            [
+                                3.0,
+                                1.63,
+                                -3.0
+                            ],
+                            [
+                                4.5,
+                                6.5,
+                                1.5
+                            ]
+                        ],
+                        "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+                    },
+                    {
+                        "label": "NINTH and TENTH Regard",
+                        "points": [],
+                        "source": "docs/engineering/hardening-appliance-hallway/one-appliance/encompassing-integrationing/regarding.md"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/across/9",
+                "resolved_subject": "ninth",
+                "served_anchor": [
+                    1.97,
+                    3.91,
+                    -1.0
+                ],
+                "served_anchor_source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+                "served_primary": [
+                    [
+                        6.4235390007078506,
+                        4.1973127562956485,
+                        -0.37392263578448315
+                    ],
+                    [
+                        6.803932223008722,
+                        4.541458618106276,
+                        -0.06269181753831443
+                    ]
+                ],
+                "served_thing": "ninth-perch",
+                "side": "A",
+                "story_digest": "3b5eceda9d079e568e0f9f63155f9e180a3405519d14c70fd53da76d5063944a",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "b": {
+                "bow": null,
+                "native_card": "eighteenth:configuration/across/9",
+                "native_object": "ninth",
+                "native_primary": [
+                    [
+                        6.4235390007078506,
+                        4.1973127562956485,
+                        -0.37392263578448315
+                    ],
+                    [
+                        6.803932223008722,
+                        4.541458618106276,
+                        -0.06269181753831443
+                    ]
+                ],
+                "native_source": {
+                    "entry": "rail-line/9",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                },
+                "observations": [
+                    {
+                        "label": "NINTH Flat",
+                        "points": [
+                            [
+                                5.82,
+                                4.02,
+                                -3.14
+                            ],
+                            [
+                                4.12,
+                                4.02,
+                                -3.14
+                            ],
+                            [
+                                4.12,
+                                4.02,
+                                -3.8800000000000003
+                            ],
+                            [
+                                5.82,
+                                4.02,
+                                -3.8800000000000003
+                            ]
+                        ],
+                        "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+                    },
+                    {
+                        "label": "NINTH / EIGHTH \u00b7 signed Eye course",
+                        "points": [
+                            [
+                                7.5,
+                                6.52,
+                                -6.1
+                            ],
+                            [
+                                6.0,
+                                2.0199999999999996,
+                                -1.23
+                            ]
+                        ],
+                        "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+                    },
+                    {
+                        "label": "NINTH and TENTH Regard",
+                        "points": [],
+                        "source": "docs/engineering/hardening-appliance-hallway/one-appliance/encompassing-integrationing/regarding.md"
+                    }
+                ],
+                "reciprocal_card": "eighteenth:configuration/here/9",
+                "resolved_subject": "ninth",
+                "served_anchor": [
+                    1.97,
+                    3.91,
+                    -1.0
+                ],
+                "served_anchor_source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+                "served_primary": [
+                    [
+                        9.423539000707851,
+                        4.646077364215516,
+                        -3.7973127562956486
+                    ],
+                    [
+                        9.803932223008722,
+                        4.957308182461685,
+                        -4.141458618106276
+                    ]
+                ],
+                "served_thing": "ninth-perch",
+                "side": "B",
+                "story_digest": "3b5eceda9d079e568e0f9f63155f9e180a3405519d14c70fd53da76d5063944a",
+                "subject_point": [
+                    3,
+                    2.4,
+                    -1
+                ]
+            },
+            "ordinal": 9,
+            "served_anchor_frame": {
+                "b_chart_required_if_displayed": [
+                    4.97,
+                    4.02,
+                    -3.5100000000000002
+                ],
+                "world_point": [
+                    1.97,
+                    3.91,
+                    -1.0
+                ]
+            },
+            "served_primary_b_transform_residual": 0.0
+        }
+    ]
+}
