@@ -15,6 +15,7 @@ import {RibbonPreview} from "./at-rest-ribbon"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
+import {RoundaboutRegarding} from "./at-rest-roundabout"
 import {AtRestSounding} from "./at-rest-sounding"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
@@ -252,6 +253,8 @@ class Aperture {
     if (twoOrigins) this.twoOrigins = new TwoOriginsRegarding(this, twoOrigins)
     const basis = this.element("native-basis")
     if (basis) {
+      const roundabout = this.element("roundabout")
+      if (roundabout) this.roundabout = new RoundaboutRegarding(this, roundabout)
       this.listen(basis, "toggle", () => this.readNativeBasis())
       this.listen(basis, "click", event => {
         const motion = event.target.closest("button[data-helical]")?.dataset.helical
@@ -621,6 +624,7 @@ class Aperture {
     this.selected = packet.selected?.id
     const basis = this.element("native-basis")
     if (basis) {
+      this.roundabout?.release()
       this.nativeBasisRequest = null
       this.nativeBasisA = null
       this.clearHelical()
@@ -697,6 +701,7 @@ class Aperture {
   }
 
   fallback() {
+    this.roundabout?.release()
     this.closeArchitecture()
     this.aperture.dataset.renderer = "fallback"
     this.element("fallback").hidden = false
@@ -1179,6 +1184,7 @@ class Aperture {
 
   select(id, fromSign = false, onReply) {
     if (!this.things.has(id)) return
+    this.roundabout?.release()
     this.closeArchitecture(false)
     if (this.theatreMode !== "machine") this.showTheatre("machine")
     this.element("pick-status").textContent = ""
@@ -1195,6 +1201,7 @@ class Aperture {
   }
 
   readNativeBasis() {
+    this.roundabout?.release()
     const detail = this.element("native-basis")
     if (!detail) return
     const reading = this.element("native-basis-reading")
@@ -1230,7 +1237,9 @@ class Aperture {
       source: this.context.selected.source
     }, ({reading, refusal}) => {
       if (request !== this.seatPhaseRequest || !output.isConnected) return
-      output.textContent = refusal ?? (reading.limit || `${reading.registration.source} · Pending. Seat remains closed.`)
+      output.textContent = refusal ?? (reading.limit ?
+        reading.limit + " " + reading.registration.opened_yt_toward_yt.refusal :
+        `${reading.registration.source} · Pending. Seat remains closed.`)
     })
   }
 
@@ -1617,6 +1626,7 @@ class Aperture {
   }
 
   pointer(event) {
+    if (event.type === "pointerdown") this.roundabout?.release()
     if (this.purchaseOnOn(event)) return
     const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
     if (purchased || this.rehearseGesture(event)) return
@@ -2783,6 +2793,7 @@ class Aperture {
   }
 
   viewFrom(eye, center) {
+    this.roundabout?.release()
     const view = this.model.view
     const original = {...view, center:view.center.clone()}
     view.center.copy(vector(center))
@@ -3061,10 +3072,12 @@ class Aperture {
   }
 
   orbit(dx, dy) {
+    this.roundabout?.release()
     pivotOrbit(this.model.view, dx, dy, this.canvas.clientWidth, this.canvas.clientHeight)
   }
 
   pan(dx, dy) {
+    this.roundabout?.release()
     const view = this.model.view
     const scale = orbitPanScale(view, this.camera.getEffectiveFOV(), this.canvas.clientHeight)
     const across = new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld, 0)
@@ -3077,6 +3090,7 @@ class Aperture {
   }
 
   act(action) {
+    this.roundabout?.release()
     if (!this.renderer || this.aperture.dataset.renderer === "fallback") return
     const model = this.model
     switch (action) {
@@ -3138,6 +3152,7 @@ class Aperture {
   }
 
   destroy() {
+    this.roundabout?.release()
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
     this.sounding.destroy()
     this.abort.abort()

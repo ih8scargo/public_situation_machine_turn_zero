@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
     EmbodiedRegarding,
     ProjectioningManifold,
     ReciprocalRegistration,
+    RoundaboutRegarding,
     TraversalCourse
   }
 
@@ -50,6 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       light: light,
       station_step: %{degrees: 45, up: scale(pitch, 1 / @stations_per_winding)},
       courses: courses(native, placed, pitch),
+      roundabout: RoundaboutRegarding.register(placed, native, seat),
       next_pitch: pitch,
       opening: %{
         mechanism_degrees: 180,

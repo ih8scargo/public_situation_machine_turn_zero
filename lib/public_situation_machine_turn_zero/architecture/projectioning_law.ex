@@ -1,0 +1,88 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
+  @moduledoc """
+  The native acceptance read for CI-085 and CI-086. An authored Letter register
+  and prepared geometric comparison furnish Regarding. Installed Projectioning
+  requires the signed operands named in the binding Human appointment.
+  """
+
+  alias PublicSituationMachineTurnZero.Architecture.InscriptionResolution
+
+  @authority "37c049fd798ce9bf1016d5070f3accc5de9d3247"
+  @inscription "THE PUBLIC SITUATION MACHINE"
+  @glyphs String.graphemes(String.replace(@inscription, " ", ""))
+
+  def read(phase), do: read(phase, InscriptionResolution.letters())
+
+  def read(phase, source_letters) do
+    %{
+      authority: @authority,
+      obligations: ["CI-085", "CI-086"],
+      catalogue: catalogue(source_letters),
+      opening: %{
+        address: [18, 19],
+        registered_boundary: 18 / 25,
+        signed_open_faces: nil,
+        phase: phase.opened_yt_toward_yt,
+        clear_forward_line: nil
+      },
+      extent_correspondence: %{bar_extents: 26, letter_extents: 25, ordered_signed_measure: nil},
+      half_turn: %{
+        degrees: 180,
+        moving_axis: nil,
+        intermediate_normal: nil,
+        receiving_assent: nil
+      },
+      gallery: %{transform: "Rail Line only", signed_cage_mount: nil}
+    }
+  end
+
+  @doc "Require native source identity before evaluating the incomplete installed qualification."
+  def require_integrated(%{catalogue: %{refusal: refusal}}), do: {:error, [refusal]}
+
+  def require_integrated(%{catalogue: %{letters: [_ | _]}}) do
+    {:error,
+     [
+       "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+       "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+       "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+       "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+     ]}
+  end
+
+  def catalogue(source_letters) when is_list(source_letters) do
+    identities =
+      source_letters
+      |> Enum.with_index(1)
+      |> Enum.map(fn {letter, index} ->
+        samples = letter["samples"] || []
+
+        interval =
+          Enum.map([List.first(samples), List.last(samples)], fn sample ->
+            if is_number(sample && sample["purchase"]), do: sample["purchase"] / 25
+          end)
+
+        %{id: letter["id"], glyph: letter["letter"], index: index, interval: interval}
+      end)
+
+    valid =
+      length(identities) == length(@glyphs) &&
+        Enum.zip_with(identities, @glyphs, fn letter, glyph ->
+          letter.id == "inscription-letter-#{letter.index}" && letter.glyph == glyph &&
+            letter.interval == [(letter.index - 1) / 25, letter.index / 25]
+        end)
+        |> Enum.all?()
+
+    if valid do
+      %{
+        inscription: @inscription,
+        source: "civic-registration.json#/registration/inscription/letters",
+        letters: identities
+      }
+    else
+      %{
+        refusal:
+          "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required."
+      }
+    end
+  end
+end

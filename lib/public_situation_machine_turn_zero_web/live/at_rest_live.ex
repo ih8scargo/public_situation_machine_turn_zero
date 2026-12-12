@@ -22,8 +22,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     EncompassingCards,
     OperativeAtRest,
     PrimitiveRegistration,
+    ProjectioningLaw,
     TheatreStanding,
     TransverseCircuit,
+    RoundaboutRegarding,
     TunnelingReference,
     TwoZeroLocalities
   }
@@ -234,6 +236,33 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ ->
         {:reply, %{refusal: "Recover the current signed Thing, receiver and executable."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-roundabout-read", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
+    %{operative_stock: stock, build: build, address: id, sources: sources, context: context} =
+      socket.assigns
+
+    with %{invariant_basis: %{helical: %{roundabout: roundabout}}} <- stock,
+         true <- current_packet?(socket, params),
+         true <- params["revision"] == build,
+         true <- OperativeAtRest.eligible?(id),
+         %{source: source} <- sources[id],
+         true <- params["source"] == source,
+         chart when chart in ["A", "B"] <- params["chart"],
+         {{^id, ^source, receiver}, token} <- socket.assigns.basis_a,
+         true <- receiver == context.receiver_revision && token == params["a"] do
+      law = ProjectioningLaw.read(BoundedStageOne.phase_registration(sources))
+      {:error, missing} = ProjectioningLaw.require_integrated(law)
+
+      {:reply,
+       %{reading: RoundaboutRegarding.read(roundabout, chart), law: law, missing: missing},
+       socket}
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current signed native-basis source and View A."}, socket}
     end
   end
 

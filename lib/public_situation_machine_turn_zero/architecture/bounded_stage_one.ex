@@ -154,7 +154,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
       closed_light: finite(instrument.light, instrument.crossing.corners),
       aimed_eye: aimed["eye"],
       aimed_light: aimed["projection"],
-      receiver: pocket["key"]
+      receiver: pocket["key"],
+      opened_yt_toward_yt: %{
+        moving_pan_polygon: nil,
+        finite_forward_interval: nil,
+        carried_emitter_transform: nil,
+        signed_assent: nil,
+        refusal:
+          "Opened YT toward YT requires the moving Seat Pan polygon, supported forward Eye/Light interval and the independently assenting receiver."
+      }
     }
   end
 

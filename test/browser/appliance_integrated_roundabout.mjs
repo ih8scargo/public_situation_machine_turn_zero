@@ -1,0 +1,121 @@
+import assert from "node:assert/strict"
+import {writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const build = process.env.THIRTIETH_EXPECT_BUILD
+assert.match(build, /^[a-f0-9]{40}$/)
+const entrance = process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4402/machine/at-rest"
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--use-angle=swiftshader","--enable-unsafe-swiftshader"]
+})
+const results = []
+try {
+  for (const [width,height,hasTouch] of [[1280,920,false],[390,844,true],[844,390,true]]) {
+    const page = await browser.newPage({viewport:{width,height},hasTouch,reducedMotion:"reduce"})
+    const documents = [], errors = [], events = []
+    page.on("domcontentloaded", () => documents.push(page.url()))
+    page.on("pageerror", error => errors.push(error.message))
+    page.on("websocket", socket => socket.on("framesent", ({payload}) => {
+      const frame = JSON.parse(payload.toString())
+      if (frame[3] === "event") events.push(frame[4].event)
+    }))
+    const $ = id => page.locator("#at-rest-" + id)
+    const button = action => $("roundabout").locator('[data-roundabout="' + action + '"]')
+    const press = node => hasTouch ? node.tap() : node.press("Enter")
+    const basisStatus = $("native-basis-status")
+    const read = () => $("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return {context:app.context, view:app.aperture.dataset.view}
+    })
+    const waitStatus = expected => $("roundabout-status").filter({hasText:expected}).waitFor()
+    const paint = () => page.evaluate(() => new Promise(resolve =>
+      requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    const near = (a,b) => assert.ok(Math.abs(a-b) < 1e-9, a+" differs from "+b)
+
+    assert.equal((await page.goto(entrance)).status(),200)
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
+    assert.equal(await page.locator("#at-rest canvas").count(),1)
+    assert.equal(await $("cob").count(),1)
+
+    await $("things").locator(":scope > summary").press("Enter")
+    await $("thing-list").locator('[data-thing="bodily-cob"]').press("Enter")
+    await page.locator('#at-rest-aperture[data-selected="bodily-cob"]').waitFor()
+    await $("native-basis").locator(":scope > summary").press("Enter")
+    await basisStatus.filter({hasText:"View A"}).waitFor()
+    await $("roundabout").locator(":scope > summary").press("Enter")
+    await paint()
+    const entering = await read()
+    await press(button("elect"))
+    await waitStatus("Placed ZERO")
+    for (const [station,angle] of [[24,90],[48,180],[72,270],[96,360],[120,450],[144,540]]) {
+      await press(button("next"))
+      await waitStatus("Placed " + station + " · " + angle.toFixed(2))
+      await paint()
+      near(JSON.parse((await read()).view).yaw - JSON.parse(entering.view).yaw, angle*Math.PI/180)
+    }
+    await press(button("previous"))
+    await waitStatus("Placed 120")
+    const travelled = JSON.parse(await $("roundabout-measures").textContent())
+    assert.equal(travelled.rail.count,169)
+    assert.equal(travelled.placed.index,120)
+    assert.deepEqual(travelled.rail.stations.find(row => row.id.endsWith("/024")).a,[4,1.43,-2.62])
+    assert.deepEqual(travelled.rail.stations.find(row => row.id.endsWith("/096")).a,[7.4,.71,-4.52])
+    await press(button("reverse"))
+    assert.equal(await button("reverse").getAttribute("aria-pressed"),"true")
+    await $("roundabout-speed").selectOption("12")
+    await press(button("play"))
+    await page.waitForFunction(() => {
+      const panel = document.querySelector("#at-rest-roundabout")
+      return window.liveSocket.owner(panel).getHook(document.querySelector("#at-rest-hook")).appliance.roundabout.index < 120
+    })
+    await press(button("play"))
+    assert.match(await button("play").textContent(), /Play course/)
+    await press(button("landing"))
+    await $("roundabout-condition").filter({hasText:"measured receiving junction"}).waitFor()
+    await press(button("occupied"))
+    await $("roundabout-condition").filter({hasText:"Roller Feet and continuing Line"}).waitFor()
+    await $("roundabout").locator("details summary").press("Enter")
+    const law = await $("roundabout-law").textContent()
+    assert.match(law,/THE PUBLIC SITUATION MACHINE/)
+    assert.match(law,/26-to-25/)
+    assert.match(law,/ASSENT/)
+    await press(button("return"))
+    await waitStatus("Returned to the entering Regard")
+    await paint()
+    assert.deepEqual(await read(),entering)
+
+    const refusal = await $("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return new Promise(resolve => app.sendPreference("at-rest-roundabout-read",{
+        chart:"B", a:"old", revision:app.root.dataset.build, source:app.context.selected.source
+      }, resolve))
+    })
+    assert.match(refusal.refusal,/View A/)
+    await $("draft-bearing").press("Enter")
+    await basisStatus.filter({hasText:"View B"}).waitFor()
+    const reciprocal = await read()
+    await press(button("elect"))
+    await waitStatus("View B")
+    await press(button("next"))
+    await waitStatus("Placed 24")
+    await button("next").press("Escape")
+    await waitStatus("Returned to the entering Regard")
+    await paint()
+    assert.deepEqual(await read(),reciprocal)
+    assert.deepEqual(documents,[entrance])
+    assert.deepEqual(errors,[])
+    assert.ok(events.every(event => ["at-rest-context","at-rest-regard","at-rest-native-basis","at-rest-roundabout-read"].includes(event)),
+      JSON.stringify(events))
+    results.push({viewport:[width,height],hasTouch,geometry:entering.context.geometry_revision,
+      quarters:[0,24,48,72,96,120,144], rail:travelled.rail.stations, exactReturnA:true,
+      exactReturnB:true, paused:true, speed:12, materialTurn:entering.context.standing.turn,
+      law:law.trim(), stale:refusal.refusal, events})
+    console.log(width+"×"+height+" · signed ROUNDABOUT, separate Rail and exact reciprocal Return")
+    await page.close()
+  }
+} finally {
+  await browser.close()
+}
+if (process.env.PSM_EVIDENCE) await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,entrance,results},null,2)+"\n")

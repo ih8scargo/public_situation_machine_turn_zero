@@ -277,6 +277,42 @@
         <summary>Needle Ruler and native basis</summary>
         <p id="at-rest-native-basis-status" role="status"></p>
         <div id="at-rest-native-basis-reading"></div>
+        <details id="at-rest-roundabout">
+          <summary>ROUNDABOUT Regarding</summary>
+          <div class="at-rest-draft-actions">
+            <button type="button" data-roundabout="elect">Take ROUNDABOUT Regard</button>
+            <button type="button" data-roundabout="previous" disabled>Previous quarter</button>
+            <button type="button" data-roundabout="next" disabled>Next quarter</button>
+            <button type="button" data-roundabout="play" disabled>Play course</button>
+            <button type="button" data-roundabout="reverse" disabled aria-pressed="false">
+              Reverse
+            </button>
+            <label>
+              Speed
+              <select id="at-rest-roundabout-speed" data-roundabout-speed>
+                <option value="3">Slow</option>
+                <option value="6" selected>Medium</option>
+                <option value="12">Fast</option>
+              </select>
+            </label>
+            <button type="button" data-roundabout="return" disabled>Exact Return</button>
+          </div>
+          <output id="at-rest-roundabout-status" role="status"></output>
+          <div class="at-rest-draft-actions">
+            <button type="button" data-roundabout="landing" disabled>
+              Regard THIS NEXT APPROACHING LANDINGING FROM HERE
+            </button>
+            <button type="button" data-roundabout="occupied" disabled>
+              COB and material passage conditions
+            </button>
+          </div>
+          <output id="at-rest-roundabout-condition" role="status"></output>
+          <details>
+            <summary>Rail Line and Projectioning Law</summary>
+            <p id="at-rest-roundabout-law"></p>
+            <pre id="at-rest-roundabout-measures" tabindex="0"></pre>
+          </details>
+        </details>
       </details>
       <details :if={@two_zero_localities} id="at-rest-two-origins">
         <summary>Two ZERO,ZERO localities</summary>

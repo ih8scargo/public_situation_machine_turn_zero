@@ -1,0 +1,83 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestScene,
+    BoundedStageOne,
+    CardRelationings,
+    HelicalNext,
+    InscriptionResolution,
+    ProjectioningLaw,
+    RoundaboutRegarding
+  }
+
+  test "the available Cage and signed phase observations keep integrated qualification closed" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    phase = BoundedStageOne.phase_registration(sources)
+    law = ProjectioningLaw.read(phase)
+    assert law.catalogue.inscription == "THE PUBLIC SITUATION MACHINE"
+    assert length(law.catalogue.letters) == 25
+
+    assert [
+             %{id: "inscription-letter-18", glyph: "N", interval: [0.68, 0.72]},
+             %{id: "inscription-letter-19", glyph: "M", interval: [0.72, 0.76]}
+           ] = Enum.slice(law.catalogue.letters, 17, 2)
+
+    assert_in_delta phase.margin, -0.15, 1.0e-9
+    assert phase.closed_eye.a.hit.inside
+    refute phase.closed_light.a.hit.inside
+    refute phase.closed_light.b.hit.inside
+    assert law.opening.phase.moving_pan_polygon == nil
+    assert {:error, [bar, opening, half_turn, gallery]} = ProjectioningLaw.require_integrated(law)
+    assert bar =~ "26-to-25"
+    assert opening =~ "forward"
+    assert half_turn =~ "ASSENT"
+    assert gallery =~ "Cage-to-Gallery"
+
+    letters = InscriptionResolution.letters()
+    [first, second | remaining] = letters
+
+    for changed <- [
+          Enum.drop(letters, 3),
+          [second, first | remaining],
+          [first, first | remaining],
+          put_in(letters, [Access.at(17), "samples", Access.at(-1), "purchase"], 17.5)
+        ] do
+      assert {:error, [refusal]} =
+               phase |> ProjectioningLaw.read(changed) |> ProjectioningLaw.require_integrated()
+
+      assert refusal =~ "ordered native 25-letter"
+    end
+  end
+
+  test "World coil and historical Rail rows recover separate signed course measures" do
+    reference = HelicalNext.reference().roundabout
+    a = RoundaboutRegarding.read(reference, "A")
+    b = RoundaboutRegarding.read(reference, "B")
+    assert a.quarters == [0, 24, 48, 72, 96, 120, 144]
+    assert length(a.stations) == 145
+    station = Enum.at(a.stations, 96)
+    assert station.degrees == 360
+    assert_in_delta station.axial_a, -1, 1.0e-12
+    assert_in_delta station.developed, 5.433521576, 1.0e-9
+    assert_in_delta station.chord, 1, 1.0e-12
+    assert Enum.at(b.stations, 96).regarded == CardRelationings.point(station.a, "B")
+    assert a.rail.count == 169
+    [_, at_24, _, _, at_96] = a.rail.stations
+    assert at_24.a == [4, 1.43, -2.62]
+    assert at_96.a == [7.4, 0.71, -4.52]
+    assert station.a != at_96.a
+    assert a.next_landing.receiving == nil
+
+    rows =
+      "docs/architecture/inspectioning/machine-atlas/third/rail-source.json"
+      |> File.read!()
+      |> Jason.decode!()
+      |> Map.fetch!("samples")
+
+    assert %{refusal: _} = RoundaboutRegarding.register_rail(Enum.reverse(rows), reference.seat)
+
+    reflected = update_in(rows, [Access.at(96), "source", Access.at(0)], &(-&1))
+    assert %{refusal: _} = RoundaboutRegarding.register_rail(reflected, reference.seat)
+  end
+end
