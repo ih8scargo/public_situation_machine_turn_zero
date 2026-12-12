@@ -8,8 +8,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
     AtRestWedgingNeedle,
     CageCensus,
     CardRelationings,
+    ClaspedSections,
+    ConjointDiorama,
     InscriptionResolution,
     NinthPerch,
+    SeatEqualization,
     TraversalingPurchase
   }
 
@@ -132,6 +135,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
       },
       cell: %{id: cell["id"], center: signed(cell["center"], chart), faces: cell["faces"]},
       mounted_junction: nil
+    }
+  end
+
+  # The appointed seated engagement is an ordered read of native offices.
+  # The authorized physical operation and any new receipt stay with their native producers.
+  def seated_groundward(cards, native_phase, chart) do
+    seat = SeatEqualization.read(cards)
+    refs = ClaspedSections.references()
+    pan = seat["airCourse"]["seatPan"]
+
+    %{
+      authority: "docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md",
+      posture: ConjointDiorama.valve(cards),
+      ordinary_phase: native_phase,
+      originating: "XT TO XT",
+      taking_the_seat: "XT TOWARD YT FROM HERE",
+      needle: "YT TOWARD YT FROM HERE",
+      seat: %{
+        taken: seat["taken"],
+        puffed: seat["puffed"],
+        source: "SeatEqualization.read/1",
+        pan: Enum.map(pan, &signed(&1, chart)),
+        downward_engagement: nil
+      },
+      mixing: %{
+        source: "ClaspedSections.references/0",
+        axle: signed(refs["Pan axle underside"], chart),
+        valve: signed(refs["Valve site"], chart),
+        floor: signed(refs["Gallery Floor (native trial)"], chart),
+        authorization: "Grounding.ordinary_resources/6",
+        mounted_clearance: nil
+      },
+      computers: %{
+        source: "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+        real_real: "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE",
+        real_pretend: "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+        pretend_pretend: "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE"
+      }
     }
   end
 

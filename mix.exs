@@ -96,11 +96,6 @@ defmodule PublicSituationMachineTurnZero.MixProject do
         "tailwind public_situation_machine_turn_zero",
         "esbuild public_situation_machine_turn_zero"
       ],
-      "assets.ordinary": [
-        "compile",
-        "tailwind public_situation_machine_turn_zero --minify",
-        "esbuild public_situation_machine_turn_zero --minify --sourcemap=external"
-      ],
       "assets.deploy": [
         "compile",
         "tailwind public_situation_machine_turn_zero --minify",

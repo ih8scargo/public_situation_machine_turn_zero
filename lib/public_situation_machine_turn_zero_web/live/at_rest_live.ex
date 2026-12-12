@@ -724,13 +724,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp native_basis_reply(%{"chart" => "A"}, stock, id, boundary, socket) do
     token = Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false)
 
-    {:reply, %{basis: render_native_basis(stock, id, "A"), token: token},
+    {:reply, %{basis: render_native_basis(stock, id, "A", socket), token: token},
      assign(socket, :basis_a, {boundary, token})}
   end
 
   defp native_basis_reply(%{"chart" => "B", "a" => token}, stock, id, boundary, socket) do
     if socket.assigns.basis_a == {boundary, token} do
-      {:reply, %{basis: render_native_basis(stock, id, "B")}, socket}
+      {:reply, %{basis: render_native_basis(stock, id, "B", socket)}, socket}
     else
       {:reply, %{refusal: "Regard this exact signed source through View A first."}, socket}
     end
@@ -739,8 +739,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp native_basis_reply(_, _, _, _, socket),
     do: {:reply, %{refusal: "Use the registered course through View A toward View B."}, socket}
 
-  defp render_native_basis(stock, id, chart) do
-    %{reading: OperativeAtRest.basis(stock, id, chart)}
+  defp render_native_basis(stock, id, chart, socket) do
+    %{cards: cards, context: context} = socket.assigns
+    reading = OperativeAtRest.basis(stock, id, chart)
+    seated = OperativeAtRest.seated_groundward(cards, context.native_iii.phase, chart)
+
+    %{reading: Map.put(reading, :seated_groundward, seated)}
     |> native_basis_section()
     |> Phoenix.HTML.Safe.to_iodata()
     |> IO.iodata_to_binary()
@@ -755,6 +759,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         <dd>{Enum.join(@reading.on_on.from.regarded, ", ")}</dd>
         <dd>{Enum.join(@reading.on_on.through.regarded, ", ")}</dd>
         <dd>{Enum.join(@reading.on_on.toward.regarded, ", ")}</dd>
+        <dt>Seated Groundward Standing</dt>
+        <dd>{@reading.seated_groundward.posture} · {@reading.seated_groundward.ordinary_phase}</dd>
         <dt>Needle direct extent</dt>
         <dd>{@reading.needle.direct_extent}</dd>
         <dt>Gimbalizing PITON</dt>
