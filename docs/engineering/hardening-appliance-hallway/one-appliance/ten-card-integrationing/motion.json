@@ -1,0 +1,863 @@
+{
+  "workload": "Twelve pointer moves in one browser task after actual pointer capture. Equal viewport and raw deltas, native ZERO source and initial orbit. Each host layout keeps its own canvas bounds.",
+  "cases": [
+    {
+      "label": "BASELINE",
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "measures": [
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 25.600000001490116,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.17,
+          "scriptMs": 6.699999999999983,
+          "mainThreadMs": 11.54999999999995,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            50
+          ],
+          "elapsedMs": 47.70000000298023,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.1540000000000005,
+          "scriptMs": 3.4250000000000114,
+          "mainThreadMs": 16.54699999999998,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 30,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.20799999999999985,
+          "scriptMs": 3.642000000000034,
+          "mainThreadMs": 8.612000000000064,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.699999999999818
+          ],
+          "elapsedMs": 25,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.20700000000000057,
+          "scriptMs": 4.269999999999996,
+          "mainThreadMs": 9.610000000000007,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 45.29999999701977,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.15800000000000014,
+          "scriptMs": 2.2889999999999855,
+          "mainThreadMs": 7.342999999999988,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.699999999999818
+          ],
+          "elapsedMs": 28.399999998509884,
+          "layouts": 1,
+          "styleRecalculations": 3,
+          "layoutMs": 0.3030000000000003,
+          "scriptMs": 3.6129999999999773,
+          "mainThreadMs": 7.796999999999943,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        }
+      ]
+    },
+    {
+      "label": "ONE",
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "measures": [
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 24.100000001490116,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.379,
+          "scriptMs": 7.245000000000001,
+          "mainThreadMs": 13.490000000000002,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 62,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.1429999999999999,
+          "scriptMs": 3.7470000000000003,
+          "mainThreadMs": 9.44200000000006,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 26,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.1860000000000004,
+          "scriptMs": 7.705999999999991,
+          "mainThreadMs": 18.41400000000004,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 34.900000005960464,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.14999999999999997,
+          "scriptMs": 3.292000000000017,
+          "mainThreadMs": 8.44199999999995,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 25.600000001490116,
+          "layouts": 1,
+          "styleRecalculations": 3,
+          "layoutMs": 0.2279999999999999,
+          "scriptMs": 2.811000000000008,
+          "mainThreadMs": 7.1750000000000425,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000273
+          ],
+          "elapsedMs": 27.299999997019768,
+          "layouts": 1,
+          "styleRecalculations": 3,
+          "layoutMs": 0.1529999999999995,
+          "scriptMs": 2.0090000000000385,
+          "mainThreadMs": 6.244999999999945,
+          "canvas": [
+            906.421875,
+            806.421875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        }
+      ]
+    },
+    {
+      "label": "BASELINE",
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "measures": [
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.600000000000136
+          ],
+          "elapsedMs": 24,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.1640000000000001,
+          "scriptMs": 10.457999999999966,
+          "mainThreadMs": 15.813000000000077,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 28,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.15400000000000005,
+          "scriptMs": 3.0769999999999964,
+          "mainThreadMs": 6.925999999999988,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 27.700000002980232,
+          "layouts": 2,
+          "styleRecalculations": 3,
+          "layoutMs": 0.23999999999999977,
+          "scriptMs": 2.614000000000005,
+          "mainThreadMs": 6.116999999999928,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 24.5,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.1479999999999997,
+          "scriptMs": 2.7399999999999647,
+          "mainThreadMs": 6.3870000000000315,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.699999999999818
+          ],
+          "elapsedMs": 23.80000000447035,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.1849999999999994,
+          "scriptMs": 3.2480000000000286,
+          "mainThreadMs": 7.284999999999986,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.699999999999818
+          ],
+          "elapsedMs": 24.100000001490116,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.13400000000000045,
+          "scriptMs": 3.043000000000018,
+          "mainThreadMs": 6.4469999999999805,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        }
+      ]
+    },
+    {
+      "label": "ONE",
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "measures": [
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 24.399999998509884,
+          "layouts": 1,
+          "styleRecalculations": 7,
+          "layoutMs": 0.15700000000000003,
+          "scriptMs": 9.404999999999998,
+          "mainThreadMs": 14.589999999999993,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.600000000000136
+          ],
+          "elapsedMs": 27,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.1380000000000001,
+          "scriptMs": 5.043999999999993,
+          "mainThreadMs": 8.797999999999973,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 27.099999994039536,
+          "layouts": 2,
+          "styleRecalculations": 3,
+          "layoutMs": 0.17899999999999947,
+          "scriptMs": 2.5189999999999935,
+          "mainThreadMs": 5.917000000000061,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 28.80000000447035,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.1460000000000003,
+          "scriptMs": 2.3619999999999752,
+          "mainThreadMs": 5.468000000000028,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000273
+          ],
+          "elapsedMs": 25.399999998509884,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.18000000000000047,
+          "scriptMs": 2.4440000000000017,
+          "mainThreadMs": 5.947999999999953,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 29,
+          "frames": 2,
+          "frameMs": [
+            16.699999999999818
+          ],
+          "elapsedMs": 25.600000001490116,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.13900000000000023,
+          "scriptMs": 2.7679999999999927,
+          "mainThreadMs": 6.353999999999971,
+          "canvas": [
+            372.40625,
+            446.546875
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        }
+      ]
+    },
+    {
+      "label": "BASELINE",
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "measures": [
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 21.899999998509884,
+          "layouts": 1,
+          "styleRecalculations": 7,
+          "layoutMs": 0.1529999999999999,
+          "scriptMs": 8.583000000000007,
+          "mainThreadMs": 15.643000000000074,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 26.400000005960464,
+          "layouts": 2,
+          "styleRecalculations": 6,
+          "layoutMs": 0.1719999999999994,
+          "scriptMs": 4.333000000000031,
+          "mainThreadMs": 8.941999999999894,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 24.5,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.1640000000000001,
+          "scriptMs": 3.00499999999998,
+          "mainThreadMs": 7.156999999999969,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.600000000000136
+          ],
+          "elapsedMs": 28.899999998509884,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.22500000000000037,
+          "scriptMs": 2.756000000000036,
+          "mainThreadMs": 6.313999999999931,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.699999999999818
+          ],
+          "elapsedMs": 26.299999997019768,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.22199999999999998,
+          "scriptMs": 1.7420000000000213,
+          "mainThreadMs": 4.996,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000273
+          ],
+          "elapsedMs": 26.700000002980232,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.1559999999999999,
+          "scriptMs": 1.9259999999999833,
+          "mainThreadMs": 5.391999999999952,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        }
+      ]
+    },
+    {
+      "label": "ONE",
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "measures": [
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 24.69999999552965,
+          "layouts": 1,
+          "styleRecalculations": 6,
+          "layoutMs": 0.13699999999999996,
+          "scriptMs": 9.075999999999972,
+          "mainThreadMs": 14.462000000000085,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.799999999999955
+          ],
+          "elapsedMs": 27.700000002980232,
+          "layouts": 1,
+          "styleRecalculations": 5,
+          "layoutMs": 0.2529999999999998,
+          "scriptMs": 3.17400000000001,
+          "mainThreadMs": 8.112000000000009,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 28,
+          "layouts": 2,
+          "styleRecalculations": 3,
+          "layoutMs": 0.23599999999999924,
+          "scriptMs": 2.6289999999999925,
+          "mainThreadMs": 6.159999999999943,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": false
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.600000000000136
+          ],
+          "elapsedMs": 29,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.16699999999999962,
+          "scriptMs": 2.3170000000000135,
+          "mainThreadMs": 5.269000000000079,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.700000000000045
+          ],
+          "elapsedMs": 26.5,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.1619999999999998,
+          "scriptMs": 1.7920000000000158,
+          "mainThreadMs": 5.287000000000042,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        },
+        {
+          "moves": 12,
+          "updates": 1,
+          "draws": 28,
+          "frames": 2,
+          "frameMs": [
+            16.59999999999991
+          ],
+          "elapsedMs": 26.5,
+          "layouts": 1,
+          "styleRecalculations": 2,
+          "layoutMs": 0.13400000000000045,
+          "scriptMs": 2.034000000000036,
+          "mainThreadMs": 5.087000000000064,
+          "canvas": [
+            559.859375,
+            306.453125
+          ],
+          "fullInputConsumed": true,
+          "returnedExactly": true,
+          "canceledCapture": true
+        }
+      ]
+    }
+  ]
+}

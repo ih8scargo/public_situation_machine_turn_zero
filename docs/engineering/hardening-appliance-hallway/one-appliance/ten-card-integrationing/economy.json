@@ -1,0 +1,339 @@
+{
+  "workload": "twelve sequential middle Letter reads after 25 exact digest reads",
+  "viewports": [
+    1280,
+    900
+  ],
+  "read_sockets": [
+    {
+      "office": "Exact baseline",
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "htmlBytes": 295769,
+      "sourceBytes": 190977,
+      "mountedMs": 1690.4990109999999,
+      "firstSignMs": 87.03962300000012,
+      "reconnectMs": 335.28729799999974,
+      "repeated": [
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.9000000059604645,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1.1999999955296516,
+          "bytes": 20774
+        }
+      ],
+      "exactCages": [
+        [
+          "inscription-letter-1",
+          "ea1f1ffde26163aab445549f2d5c758a27bbcce256a421883eb10d86018b1b0a"
+        ],
+        [
+          "inscription-letter-2",
+          "c9b17e9f6a0122d5abbb11f1665a4057650381848d23b9271af5edf3cbd82064"
+        ],
+        [
+          "inscription-letter-3",
+          "0d5264b145f23bc88928740430bd19368b7a273b33222042b50de65416908fa7"
+        ],
+        [
+          "inscription-letter-4",
+          "51f7a6764d1cbbfeff77240429eac1adcd9b1d48ca63097c1228a33780f35368"
+        ],
+        [
+          "inscription-letter-5",
+          "7e39cb517cc2497ccd85dd43fd22a32e92f9d0c999f63cf9e9e00866468a35d3"
+        ],
+        [
+          "inscription-letter-6",
+          "ece801ddfbe3d2acb7239b015d1b7f8f9b44bbf3bdfd223333c07dcc5909a97b"
+        ],
+        [
+          "inscription-letter-7",
+          "e476cd0697d408ba4076e624487fb3fb274ab386ccbc15548cf877b68023a924"
+        ],
+        [
+          "inscription-letter-8",
+          "a7a98de11045a1d2147b46dcb808a22d636199696924f6e322ff8cbe7a363026"
+        ],
+        [
+          "inscription-letter-9",
+          "404791b088699bc059c19ca7cfc772500199da56e6942eb6765579b0819af9dc"
+        ],
+        [
+          "inscription-letter-10",
+          "ae8ecac43b53fa18b630add37f18cd5e30db4ea3a76b2f22a89ac9a29a49b4a2"
+        ],
+        [
+          "inscription-letter-11",
+          "e4c11394c9be37c0f5895e21cd64217b6dbf9fe1b4221b7a6080e80b23841a3e"
+        ],
+        [
+          "inscription-letter-12",
+          "df78f7df09b18d6eb940423a45c9ad68d09099bd651261dd419adf9ec6ebe1ec"
+        ],
+        [
+          "inscription-letter-13",
+          "e692a271f874e5612248c362d82701e45a72ca941208c6cbe994fb682c303218"
+        ],
+        [
+          "inscription-letter-14",
+          "40fb420c1e422a41da7d4f9fe6764bf01dc9abba1c3968fa061a5e7aa30a1eb7"
+        ],
+        [
+          "inscription-letter-15",
+          "365fa3c541309a43c0bd719654c6aa98739eac5f8c6dc604f3e7c73f93b269e5"
+        ],
+        [
+          "inscription-letter-16",
+          "43e2237784afa240c12665b37b7608594cd8bb6826cd11fb0f4781f461874dba"
+        ],
+        [
+          "inscription-letter-17",
+          "e253835bfec226c9e22456955a5ff86969b1201d78a52be226fb4bf2d1768b56"
+        ],
+        [
+          "inscription-letter-18",
+          "c67f779dd4df9cfed6b91ab034d7f11a5f5bf3a0ad6df4b63b154ceb3d0dd094"
+        ],
+        [
+          "inscription-letter-19",
+          "c2f06a2647fe21657207b4cd89e81c670810f7badc29a7ab3ea753e5ee51b784"
+        ],
+        [
+          "inscription-letter-20",
+          "d2c715a62fd4bda33f24de13c6861a1a0908769c97f3cca3fcf343289e6abfe4"
+        ],
+        [
+          "inscription-letter-21",
+          "2c272d244896c4bba6b9014b5872528ffbe409f2ce8a5ad15ccb5e9175b6e0b1"
+        ],
+        [
+          "inscription-letter-22",
+          "c7c4dd6ac038c79869de2b00333340117ee388341106510ad9cfbbecdc878b90"
+        ],
+        [
+          "inscription-letter-23",
+          "bd3b6ba31eb1e27bf0bb7237c2f1909ac7b7e7c60a9d8aebaea9a27b64e0435b"
+        ],
+        [
+          "inscription-letter-24",
+          "368d4f85bd9085373675841647dfdd0ea974169b1382eea3cb421e1cfa74b251"
+        ],
+        [
+          "inscription-letter-25",
+          "331b44688a3c8cf06d35054f9ee8e3505add2cda9485a449acc8a5a522b4288d"
+        ]
+      ],
+      "invalid": "unregistered_letter",
+      "reconnectExact": true,
+      "staleGeometryRefused": false
+    },
+    {
+      "office": "Transverse",
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "htmlBytes": 324595,
+      "sourceBytes": 190977,
+      "mountedMs": 1610.2146639999996,
+      "firstSignMs": 57.3267050000004,
+      "reconnectMs": 339.57698000000073,
+      "repeated": [
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1.1000000014901161,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.9000000059604645,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 0.8999999985098839,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1.2000000029802322,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        },
+        {
+          "elapsedMs": 1,
+          "bytes": 20774
+        }
+      ],
+      "exactCages": [
+        [
+          "inscription-letter-1",
+          "ea1f1ffde26163aab445549f2d5c758a27bbcce256a421883eb10d86018b1b0a"
+        ],
+        [
+          "inscription-letter-2",
+          "c9b17e9f6a0122d5abbb11f1665a4057650381848d23b9271af5edf3cbd82064"
+        ],
+        [
+          "inscription-letter-3",
+          "0d5264b145f23bc88928740430bd19368b7a273b33222042b50de65416908fa7"
+        ],
+        [
+          "inscription-letter-4",
+          "51f7a6764d1cbbfeff77240429eac1adcd9b1d48ca63097c1228a33780f35368"
+        ],
+        [
+          "inscription-letter-5",
+          "7e39cb517cc2497ccd85dd43fd22a32e92f9d0c999f63cf9e9e00866468a35d3"
+        ],
+        [
+          "inscription-letter-6",
+          "ece801ddfbe3d2acb7239b015d1b7f8f9b44bbf3bdfd223333c07dcc5909a97b"
+        ],
+        [
+          "inscription-letter-7",
+          "e476cd0697d408ba4076e624487fb3fb274ab386ccbc15548cf877b68023a924"
+        ],
+        [
+          "inscription-letter-8",
+          "a7a98de11045a1d2147b46dcb808a22d636199696924f6e322ff8cbe7a363026"
+        ],
+        [
+          "inscription-letter-9",
+          "404791b088699bc059c19ca7cfc772500199da56e6942eb6765579b0819af9dc"
+        ],
+        [
+          "inscription-letter-10",
+          "ae8ecac43b53fa18b630add37f18cd5e30db4ea3a76b2f22a89ac9a29a49b4a2"
+        ],
+        [
+          "inscription-letter-11",
+          "e4c11394c9be37c0f5895e21cd64217b6dbf9fe1b4221b7a6080e80b23841a3e"
+        ],
+        [
+          "inscription-letter-12",
+          "df78f7df09b18d6eb940423a45c9ad68d09099bd651261dd419adf9ec6ebe1ec"
+        ],
+        [
+          "inscription-letter-13",
+          "e692a271f874e5612248c362d82701e45a72ca941208c6cbe994fb682c303218"
+        ],
+        [
+          "inscription-letter-14",
+          "40fb420c1e422a41da7d4f9fe6764bf01dc9abba1c3968fa061a5e7aa30a1eb7"
+        ],
+        [
+          "inscription-letter-15",
+          "365fa3c541309a43c0bd719654c6aa98739eac5f8c6dc604f3e7c73f93b269e5"
+        ],
+        [
+          "inscription-letter-16",
+          "43e2237784afa240c12665b37b7608594cd8bb6826cd11fb0f4781f461874dba"
+        ],
+        [
+          "inscription-letter-17",
+          "e253835bfec226c9e22456955a5ff86969b1201d78a52be226fb4bf2d1768b56"
+        ],
+        [
+          "inscription-letter-18",
+          "c67f779dd4df9cfed6b91ab034d7f11a5f5bf3a0ad6df4b63b154ceb3d0dd094"
+        ],
+        [
+          "inscription-letter-19",
+          "c2f06a2647fe21657207b4cd89e81c670810f7badc29a7ab3ea753e5ee51b784"
+        ],
+        [
+          "inscription-letter-20",
+          "d2c715a62fd4bda33f24de13c6861a1a0908769c97f3cca3fcf343289e6abfe4"
+        ],
+        [
+          "inscription-letter-21",
+          "2c272d244896c4bba6b9014b5872528ffbe409f2ce8a5ad15ccb5e9175b6e0b1"
+        ],
+        [
+          "inscription-letter-22",
+          "c7c4dd6ac038c79869de2b00333340117ee388341106510ad9cfbbecdc878b90"
+        ],
+        [
+          "inscription-letter-23",
+          "bd3b6ba31eb1e27bf0bb7237c2f1909ac7b7e7c60a9d8aebaea9a27b64e0435b"
+        ],
+        [
+          "inscription-letter-24",
+          "368d4f85bd9085373675841647dfdd0ea974169b1382eea3cb421e1cfa74b251"
+        ],
+        [
+          "inscription-letter-25",
+          "331b44688a3c8cf06d35054f9ee8e3505add2cda9485a449acc8a5a522b4288d"
+        ]
+      ],
+      "invalid": "unregistered_letter",
+      "reconnectExact": true,
+      "staleGeometryRefused": true
+    }
+  ]
+}
