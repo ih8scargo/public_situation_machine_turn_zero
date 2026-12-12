@@ -2,7 +2,7 @@
 
 [Gobbs · Integrated ROUNDABOUT, Harbor and Horn Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7013d4217988a146c8712b2249cb013986a843b/docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md) files exact reciprocal Regard, the appointed Seat-back block and source-bound PRETEND Horn and Ribbon. The complete record carries both Human addenda and the independent handoff.
 
-[EARLINE · Inherited offices, Harbor block interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39fe19c03abcef7e9901f31ae195cd3cc93bf72c/docs/architecture/inspectioning/earline-inherited-offices/README.md) files the independent positive FOUR Regard and exact Gauge/Seat-back obstruction for Gobbs and Bill.
+[EARLINE · Inherited architectural offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/27ef012bb66181ec1409034faaea7bb6c62fe06a/docs/architecture/inspectioning/earline-inherited-offices/README.md) files the continuing inheritance ledger, the candidate Registry enrichments, the measured Harbor block and its positive FOUR Regard, and the native and ordinary regression witnesses. Human review remains appointed.
 
 [Gobbs · Integrated ROUNDABOUT checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f3279da3660fc027edefc938d3381397052797ea/docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/verification.json) files the exact ordinary course, independent Rail Line and retained Projectioning refusal.
 
