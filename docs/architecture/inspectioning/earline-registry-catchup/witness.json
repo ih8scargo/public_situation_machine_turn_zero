@@ -1,0 +1,479 @@
+{
+  "builds": [
+    {
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "eye": {
+        "signed": 0.5130441023431512,
+        "inside": true,
+        "parameter": 0.7117307692307696,
+        "point": [
+          3,
+          1.63,
+          -2.2882692307692305
+        ],
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ]
+      },
+      "light": {
+        "signed": 0.6968493900160698,
+        "inside": false,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      },
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "baseline": {
+        "first": "rooming:pretend/01/pocketing/01",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "successor_source": null,
+        "framing_receipts": {
+          "rooming:pretend/01/pocketing/01": true,
+          "rooming:pretend/01/pocketing/02": false
+        },
+        "seatback_address": "rooming:pretend/01/pocketing/01",
+        "seatback_receivers": {
+          "rooming:pretend/01/pocketing/01": {
+            "address": [
+              0,
+              0
+            ],
+            "present": true
+          },
+          "rooming:pretend/01/pocketing/02": {
+            "address": [
+              0,
+              0
+            ],
+            "present": false
+          }
+        },
+        "authored_turn": null
+      },
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sample_count": 145,
+      "native_span_degrees": 540,
+      "sample_winding_endpoints": [
+        [
+          0.85,
+          -0.55,
+          0
+        ],
+        [
+          0.85,
+          -1.55,
+          -2.0818995585505003e-16
+        ]
+      ],
+      "sample_max_inverse": 5.551115123125783e-16,
+      "civic_tunneling_things": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+      "historical_second_as_alternative": {
+        "first": "rooming:pretend/01/pocketing/02",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "successor_source": null,
+        "framing_receipts": {
+          "rooming:pretend/01/pocketing/01": false,
+          "rooming:pretend/01/pocketing/02": true
+        },
+        "seatback_address": "rooming:pretend/01/pocketing/02",
+        "seatback_receivers": {
+          "rooming:pretend/01/pocketing/01": {
+            "address": [
+              0,
+              0
+            ],
+            "present": false
+          },
+          "rooming:pretend/01/pocketing/02": {
+            "address": [
+              0,
+              0
+            ],
+            "present": true
+          }
+        },
+        "authored_turn": null
+      },
+      "repeated_inaugural_confirmation": "Confirmationing requires the exact current prospective LOCK in this inaugural Holding.",
+      "confirmed_same_room_successor": null,
+      "helical": null,
+      "phase": {
+        "fields": [
+          "affordmentings",
+          "alongside",
+          "authority",
+          "bar",
+          "cards",
+          "enrichment",
+          "framing",
+          "geometry_revision",
+          "phase",
+          "revision",
+          "seat",
+          "traction",
+          "wedging",
+          "wheel"
+        ],
+        "comparison_survives": true
+      }
+    },
+    {
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "eye": {
+        "signed": 0.5130441023431512,
+        "inside": true,
+        "parameter": 0.7117307692307696,
+        "point": [
+          3,
+          1.63,
+          -2.2882692307692305
+        ],
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ]
+      },
+      "light": {
+        "signed": 0.6968493900160698,
+        "inside": false,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      },
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "baseline": {
+        "first": "rooming:pretend/01/pocketing/01",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "successor_source": null,
+        "framing_receipts": {
+          "rooming:pretend/01/pocketing/01": true,
+          "rooming:pretend/01/pocketing/02": false
+        },
+        "seatback_address": "rooming:pretend/01/pocketing/01",
+        "seatback_receivers": {
+          "rooming:pretend/01/pocketing/01": {
+            "address": [
+              0,
+              0
+            ],
+            "present": true
+          },
+          "rooming:pretend/01/pocketing/02": {
+            "address": [
+              0,
+              0
+            ],
+            "present": false
+          }
+        },
+        "authored_turn": null
+      },
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sample_count": 145,
+      "native_span_degrees": 540,
+      "sample_winding_endpoints": [
+        [
+          0.85,
+          -0.55,
+          0
+        ],
+        [
+          0.85,
+          -1.55,
+          -2.0818995585505003e-16
+        ]
+      ],
+      "sample_max_inverse": 5.551115123125783e-16,
+      "civic_tunneling_things": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+      "historical_second_as_alternative": {
+        "first": "rooming:pretend/01/pocketing/02",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "successor_source": null,
+        "framing_receipts": {
+          "rooming:pretend/01/pocketing/01": false,
+          "rooming:pretend/01/pocketing/02": true
+        },
+        "seatback_address": "rooming:pretend/01/pocketing/02",
+        "seatback_receivers": {
+          "rooming:pretend/01/pocketing/01": {
+            "address": [
+              0,
+              0
+            ],
+            "present": false
+          },
+          "rooming:pretend/01/pocketing/02": {
+            "address": [
+              0,
+              0
+            ],
+            "present": true
+          }
+        },
+        "authored_turn": null
+      },
+      "repeated_inaugural_confirmation": "Confirmationing requires the exact current prospective LOCK in this inaugural Holding.",
+      "confirmed_same_room_successor": null,
+      "helical": null,
+      "phase": {
+        "fields": [
+          "affordmentings",
+          "alongside",
+          "authority",
+          "bar",
+          "cards",
+          "enrichment",
+          "framing",
+          "geometry_revision",
+          "phase",
+          "revision",
+          "seat",
+          "traction",
+          "wedging",
+          "wheel"
+        ],
+        "comparison_survives": true
+      }
+    },
+    {
+      "build": "8b7fae43f2e8dffb5a5169516180e5e1461ad6ff",
+      "eye": {
+        "signed": 0.5130441023431512,
+        "inside": true,
+        "parameter": 0.7117307692307696,
+        "point": [
+          3,
+          1.63,
+          -2.2882692307692305
+        ],
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ]
+      },
+      "light": {
+        "signed": 0.6968493900160698,
+        "inside": false,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      },
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "baseline": {
+        "first": "rooming:pretend/01/pocketing/01",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "successor_source": null,
+        "framing_receipts": {
+          "rooming:pretend/01/pocketing/01": true,
+          "rooming:pretend/01/pocketing/02": false
+        },
+        "seatback_address": "rooming:pretend/01/pocketing/01",
+        "seatback_receivers": {
+          "rooming:pretend/01/pocketing/01": {
+            "address": [
+              0,
+              0
+            ],
+            "present": true
+          },
+          "rooming:pretend/01/pocketing/02": {
+            "address": [
+              0,
+              0
+            ],
+            "present": false
+          }
+        },
+        "authored_turn": null
+      },
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sample_count": 145,
+      "native_span_degrees": 540,
+      "sample_winding_endpoints": [
+        [
+          0.85,
+          -0.55,
+          0
+        ],
+        [
+          0.85,
+          -1.55,
+          -2.0818995585505003e-16
+        ]
+      ],
+      "sample_max_inverse": 5.551115123125783e-16,
+      "civic_tunneling_things": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+      "historical_second_as_alternative": {
+        "first": "rooming:pretend/01/pocketing/02",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "successor_source": null,
+        "framing_receipts": {
+          "rooming:pretend/01/pocketing/01": false,
+          "rooming:pretend/01/pocketing/02": true
+        },
+        "seatback_address": "rooming:pretend/01/pocketing/02",
+        "seatback_receivers": {
+          "rooming:pretend/01/pocketing/01": {
+            "address": [
+              0,
+              0
+            ],
+            "present": false
+          },
+          "rooming:pretend/01/pocketing/02": {
+            "address": [
+              0,
+              0
+            ],
+            "present": true
+          }
+        },
+        "authored_turn": null
+      },
+      "repeated_inaugural_confirmation": "Confirmationing requires the exact current prospective LOCK in this inaugural Holding.",
+      "confirmed_same_room_successor": {
+        "duplicate": "The succeeding LOCK requires the current Holding, predecessor and authored revision.",
+        "wrong_face": "No succeeding Pocketing has been locked.",
+        "readback": {
+          "first": "rooming:pretend/01/pocketing/01",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "successor_source": "rooming:pretend/01/pocketing/02",
+          "framing_receipts": {
+            "rooming:pretend/01/pocketing/01": true,
+            "rooming:pretend/01/pocketing/02": false
+          },
+          "seatback_address": "rooming:pretend/01/pocketing/01",
+          "seatback_receivers": {
+            "rooming:pretend/01/pocketing/01": {
+              "address": [
+                0,
+                0
+              ],
+              "present": true
+            },
+            "rooming:pretend/01/pocketing/02": {
+              "address": [
+                0,
+                0
+              ],
+              "present": false
+            }
+          },
+          "authored_turn": null
+        },
+        "authorized_locative_address": [
+          0.03,
+          -0.02
+        ],
+        "exact_predecessor": "rooming:pretend/01/pocketing/01",
+        "offset_from_predecessor": [
+          1.331726227218211,
+          -0.0040000000000000036,
+          1.1012227344178063
+        ],
+        "material_receipt": null
+      },
+      "helical": {
+        "max_inverse": 4.440892098500626e-16,
+        "native_prepared_count": 17,
+        "fixed_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "independent_light": [
+          3,
+          3.63,
+          -1
+        ],
+        "a_station_step": {
+          "up": [
+            0,
+            0.125,
+            5.551115123125783e-17
+          ],
+          "degrees": 45
+        },
+        "b_station_step_as_returned": {
+          "up": [
+            0,
+            0.125,
+            5.551115123125783e-17
+          ],
+          "degrees": 45
+        },
+        "a_net_pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "b_net_pitch": [
+          0,
+          0,
+          -1
+        ],
+        "opening": {
+          "for_passage_degrees": 270,
+          "mechanism_degrees": 180,
+          "mounted_boundary": null,
+          "seated_extent_degrees": 90
+        },
+        "mounted_wheel": null,
+        "gauge_binding": null
+      },
+      "phase": {
+        "fields": [
+          "affordmentings",
+          "alongside",
+          "authority",
+          "bar",
+          "cards",
+          "enrichment",
+          "framing",
+          "geometry_revision",
+          "phase",
+          "revision",
+          "seat",
+          "traction",
+          "wedging",
+          "wheel"
+        ],
+        "comparison_survives": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "origin": "http://127.0.0.1:4402",
+  "browser": "156.0.8078.4",
+  "evidence": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "build": "8b7fae43f2e8dffb5a5169516180e5e1461ad6ff",
+      "enter": {
+        "standing": {
+          "identity": "fresh",
+          "revision": 0,
+          "holding": false,
+          "sequence": 0,
+          "turn": 0,
+          "material_present": false
+        },
+        "pose": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "receipt": null,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "cob": [
+          6,
+          4,
+          -2
+        ],
+        "tunnelReference": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+        "ray": null
+      },
+      "fixedEyeRayAt8": 2,
+      "exactReturn": true,
+      "phaseRefusal": "unappointed_profile",
+      "phaseControlsOnOrdinary": 0,
+      "stations": 17,
+      "stepA": {
+        "up": [
+          0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "stepBReturned": {
+        "up": [
+          0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "pitchA": [
+        0,
+        1,
+        4.440892098500626e-16
+      ],
+      "pitchB": [
+        0,
+        0,
+        -1
+      ],
+      "sent": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-stage-one-read",
+        "at-rest-native-basis",
+        "at-rest-native-basis",
+        "at-rest-native-basis"
+      ],
+      "blocked": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "build": "8b7fae43f2e8dffb5a5169516180e5e1461ad6ff",
+      "enter": {
+        "standing": {
+          "identity": "fresh",
+          "revision": 0,
+          "holding": false,
+          "sequence": 0,
+          "turn": 0,
+          "material_present": false
+        },
+        "pose": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "receipt": null,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "cob": [
+          6,
+          4,
+          -2
+        ],
+        "tunnelReference": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+        "ray": null
+      },
+      "fixedEyeRayAt8": 2,
+      "exactReturn": true,
+      "phaseRefusal": "unappointed_profile",
+      "phaseControlsOnOrdinary": 0,
+      "stations": 17,
+      "stepA": {
+        "up": [
+          0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "stepBReturned": {
+        "up": [
+          0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "pitchA": [
+        0,
+        1,
+        4.440892098500626e-16
+      ],
+      "pitchB": [
+        0,
+        0,
+        -1
+      ],
+      "sent": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-stage-one-read",
+        "at-rest-native-basis",
+        "at-rest-native-basis",
+        "at-rest-native-basis"
+      ],
+      "blocked": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "build": "8b7fae43f2e8dffb5a5169516180e5e1461ad6ff",
+      "enter": {
+        "standing": {
+          "identity": "fresh",
+          "revision": 0,
+          "holding": false,
+          "sequence": 0,
+          "turn": 0,
+          "material_present": false
+        },
+        "pose": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "receipt": null,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "cob": [
+          6,
+          4,
+          -2
+        ],
+        "tunnelReference": "priv/grounding/eighteenth/civic-registration.json#/card/paths",
+        "ray": null
+      },
+      "fixedEyeRayAt8": 2,
+      "exactReturn": true,
+      "phaseRefusal": "unappointed_profile",
+      "phaseControlsOnOrdinary": 0,
+      "stations": 17,
+      "stepA": {
+        "up": [
+          0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "stepBReturned": {
+        "up": [
+          0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "pitchA": [
+        0,
+        1,
+        4.440892098500626e-16
+      ],
+      "pitchB": [
+        0,
+        0,
+        -1
+      ],
+      "sent": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-stage-one-read",
+        "at-rest-native-basis",
+        "at-rest-native-basis",
+        "at-rest-native-basis"
+      ],
+      "blocked": []
+    }
+  ]
+}
