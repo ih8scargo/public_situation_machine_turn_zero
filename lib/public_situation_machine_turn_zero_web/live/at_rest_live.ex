@@ -530,7 +530,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             AtRestGlass.read(socket.assigns.cards)
 
           "harbor" ->
-            AtRestHarbor.read(socket.assigns.sources)
+            %{cards: cards, sources: sources} = socket.assigns
+            source = AtRestHarbor.read(sources)
+            phase = BoundedStageOne.phase_registration(sources)
+            Map.put(source, :mouthing, ProjectioningLaw.harbor_mouthing(source, phase, cards))
 
           "civic" ->
             AtRestFurnishing.read(socket.assigns.sources, socket.assigns.cards)

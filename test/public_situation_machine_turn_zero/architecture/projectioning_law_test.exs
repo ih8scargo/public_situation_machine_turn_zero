@@ -2,8 +2,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestHarbor,
     AtRestScene,
     BoundedStageOne,
+    CardMotor,
     CardRelationings,
     HelicalNext,
     InscriptionResolution,
@@ -48,6 +50,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
 
       assert refusal =~ "ordered native 25-letter"
     end
+  end
+
+  test "Harbor and Gauge Regarding keep the positive signed read and the actual block" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    harbor = AtRestHarbor.read(sources)
+    phase = BoundedStageOne.phase_registration(sources)
+    result = ProjectioningLaw.harbor_mouthing(harbor, phase, CardMotor.initial())
+    assert result.gauge.title == "THIS ONE OSCILLATIONING AIRINESS GAUGE"
+    assert result.authority == "50413a6d8308522dba4876ce8d1e9ddd88879d1f"
+
+    for face <- ["A", "B"] do
+      sign = result.charts[face]
+      assert sign.regarding.available
+      assert_in_delta sign.regarding.finite_four.forward_parameter, 1.0, 1.0e-12
+      assert sign.regarding.finite_four.exterior_uv |> hd() > 1
+      assert sign.regarding.inverse_residual < 1.0e-12
+      assert sign.passage.standing == "REFUSED"
+      [entry, exit] = sign.passage.interval
+      assert_in_delta entry, 0.18367346938775564, 1.0e-12
+      assert_in_delta exit, 0.30612244897959245, 1.0e-12
+      assert sign.passage.extent > 0
+      assert_in_delta sign.passage.seat_pan_margin, -0.15, 1.0e-9
+      refute sign.passage.closed_light.inside
+      assert sign.passage.opened_polygon == nil
+    end
+
+    assert Enum.map(result.charts["A"].passage.signed_block, &CardRelationings.point(&1, "B")) ==
+             result.charts["B"].passage.signed_block
   end
 
   test "World coil and historical Rail rows recover separate signed course measures" do

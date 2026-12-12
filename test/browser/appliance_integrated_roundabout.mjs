@@ -104,14 +104,37 @@ try {
     await waitStatus("Returned to the entering Regard")
     await paint()
     assert.deepEqual(await read(),reciprocal)
+    const architecture = $("architecture")
+    const arch = (action,value) => architecture.locator('[data-architecture="' + action + '"]' +
+      (value ? '[data-value="' + value + '"]' : "")).filter({visible:true})
+    const beforeHarbor = await read()
+    await architecture.locator(":scope > summary").press("Enter")
+    await press(arch("open","harbor"))
+    await $("harbor-mouthing").locator("summary").press("Enter")
+    await $("harbor-regard").filter({hasText:"View A"}).waitFor()
+    const harborA = JSON.parse(await $("harbor-signed").textContent())
+    assert.ok(harborA.regarding.available)
+    assert.equal(harborA.passage.standing,"REFUSED")
+    near(harborA.passage.seat_pan_margin,-.15)
+    assert.equal(harborA.passage.closed_light.inside,false)
+    await press(arch("side"))
+    await $("harbor-regard").filter({hasText:"View B"}).waitFor()
+    const harborB = JSON.parse(await $("harbor-signed").textContent())
+    assert.deepEqual(harborB.passage.interval,harborA.passage.interval)
+    assert.notDeepEqual(harborB.passage.signed_block,harborA.passage.signed_block)
+    assert.equal(harborB.passage.closed_light.inside,false)
+    assert.ok(harborB.regarding.available)
+    await press(arch("return"))
+    await paint()
+    assert.deepEqual(await read(),beforeHarbor)
     assert.deepEqual(documents,[entrance])
     assert.deepEqual(errors,[])
-    assert.ok(events.every(event => ["at-rest-context","at-rest-regard","at-rest-native-basis","at-rest-roundabout-read"].includes(event)),
+    assert.ok(events.every(event => ["at-rest-context","at-rest-regard","at-rest-native-basis","at-rest-roundabout-read","at-rest-architecture"].includes(event)),
       JSON.stringify(events))
     results.push({viewport:[width,height],hasTouch,geometry:entering.context.geometry_revision,
       quarters:[0,24,48,72,96,120,144], rail:travelled.rail.stations, exactReturnA:true,
       exactReturnB:true, paused:true, speed:12, materialTurn:entering.context.standing.turn,
-      law:law.trim(), stale:refusal.refusal, events})
+      law:law.trim(), stale:refusal.refusal, harbor:{a:harborA,b:harborB,exactReturn:true}, events})
     console.log(width+"×"+height+" · signed ROUNDABOUT, separate Rail and exact reciprocal Return")
     await page.close()
   }

@@ -5,11 +5,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   requires the signed operands named in the binding Human appointment.
   """
 
-  alias PublicSituationMachineTurnZero.Architecture.InscriptionResolution
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
+    CardRelationings,
+    HarborMouthing,
+    InscriptionResolution
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, norm: 1, scale: 2, sub: 2]
 
   @authority "37c049fd798ce9bf1016d5070f3accc5de9d3247"
   @inscription "THE PUBLIC SITUATION MACHINE"
   @glyphs String.graphemes(String.replace(@inscription, " ", ""))
+  @mouthing_authority "50413a6d8308522dba4876ce8d1e9ddd88879d1f"
 
   def read(phase), do: read(phase, InscriptionResolution.letters())
 
@@ -47,6 +56,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
        "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
        "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
      ]}
+  end
+
+  @doc "Read the appointed block with the positive Harbor Regard in each existing chart."
+  def harbor_mouthing(%{harbor: harbor}, phase, cards) do
+    {source, from, mouth} = HarborMouthing.inlet_mark()
+    [gauge_from, gauge_toward] = harbor.gauge.section
+    [entry, exit] = harbor.gauge.seat_back
+    segment = sub(gauge_toward, gauge_from)
+    blocked = Enum.map([entry, exit], &add(gauge_from, scale(segment, &1)))
+    gauge = AtRestTableGauge.gauge()
+
+    charts =
+      Map.new(["A", "B"], fn face ->
+        project = &CardRelationings.point(&1, face)
+        registered = HarborMouthing.read(cards, face)
+        restored = mouth |> project.() |> CardRelationings.native_point(face)
+
+        {face,
+         %{
+           chart: face,
+           regarding: %{
+             available: harbor.four.center.inside && harbor.four.center.parameter > 0,
+             from: project.(from),
+             mouth: registered["inlet"],
+             inverse_residual: norm(sub(mouth, restored)),
+             finite_four: %{
+               source: harbor.four.source_id,
+               forward_parameter: harbor.four.center.parameter,
+               point: project.(harbor.four.center.point),
+               exterior_uv: harbor.four.off_face.uv
+             },
+             appointment_occasion: registered["occasion"]
+           },
+           passage: %{
+             standing: "REFUSED",
+             signed_block: Enum.map(blocked, project),
+             gauge_section: Enum.map([gauge_from, gauge_toward], project),
+             interval: [entry, exit],
+             extent: norm(sub(List.last(blocked), hd(blocked))),
+             seat_pan_margin: phase.margin,
+             closed_light: phase.closed_light[if(face == "A", do: :a, else: :b)].hit,
+             opened_polygon: phase.opened_yt_toward_yt.moving_pan_polygon
+           }
+         }}
+      end)
+
+    %{
+      authority: @mouthing_authority,
+      source: source,
+      gauge: %{title: gauge.title, source: gauge.source},
+      regard: "Mouthing TOWARD THIS ONE OBSERVATIONING HARBOR FROM HERE",
+      refusal:
+        "The Gauge section crosses the native Seat-back block. Physical passage and the closed-phase Light refuse. Any separately appointed passage requires its own finite qualification.",
+      charts: charts
+    }
   end
 
   def catalogue(source_letters) when is_list(source_letters) do

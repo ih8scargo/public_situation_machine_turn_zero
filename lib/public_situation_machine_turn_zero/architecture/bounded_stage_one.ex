@@ -161,7 +161,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
         carried_emitter_transform: nil,
         signed_assent: nil,
         refusal:
-          "Opened YT toward YT requires the moving Seat Pan polygon, supported forward Eye/Light interval and the independently assenting receiver."
+          "Mouthing toward the Harbor retains the native Seat-back block. A separately appointed opened YT toward YT passage requires the moving Seat Pan polygon, its own supported forward interval and the independently assenting receiver."
       }
     }
   end

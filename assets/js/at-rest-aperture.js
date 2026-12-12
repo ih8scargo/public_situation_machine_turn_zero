@@ -2483,6 +2483,21 @@ class Aperture {
   renderArchitecture(redraw = true) {
     const reading = this.architecture.read()
     const furnishing = this.furnishing?.read()
+    const mouthing = reading.mode === "harbor" && reading.section === "five" &&
+      this.architecture.source.mouthing
+    if (mouthing) {
+      const signed = mouthing.charts[reading.side]
+      reading.mouthing = signed
+      reading.status = signed.regarding.available ?
+        "Observationing Harbor · Gauge Regard available · passage REFUSED" :
+        "Observationing Harbor · finite Regard unavailable · passage REFUSED"
+      this.element("harbor-regard").textContent = mouthing.gauge.title +
+        " · View " + signed.chart + " · " + mouthing.regard
+      this.element("harbor-refusal").textContent = mouthing.refusal
+      this.element("harbor-signed").textContent = JSON.stringify({
+        source: mouthing.source, gauge: mouthing.gauge.source, ...signed
+      }, null, 2)
+    }
     this.aperture.dataset.architectureReading = JSON.stringify(reading)
     if (furnishing) this.aperture.dataset.furnishingReading = JSON.stringify(furnishing)
     const panel = this.element("architecture")
