@@ -135,6 +135,7 @@
                 <h3 id="at-rest-groundward-title" tabindex="-1"></h3>
                 <p id="at-rest-groundward-source"></p>
                 <pre id="at-rest-groundward-preview"></pre>
+                <p :if={@two_zero_localities} id="at-rest-groundward-pointer" hidden></p>
                 <button id="at-rest-groundward-use" type="button" hidden>Use File for Stringing</button>
               </div>
               <p id="at-rest-groundward-status" role="status"></p>
@@ -242,6 +243,29 @@
           }
         >Regard the seated Rail</a>
       </div>
+      <details :if={@two_zero_localities} id="at-rest-two-origins" class="at-rest-help">
+        <summary>Two ZERO,ZERO localities</summary>
+        <p id="at-rest-two-reading" role="status"></p>
+        <div class="at-rest-draft-actions">
+          <button id="at-rest-two-center" type="button" disabled>Regard Monitor CENTER</button>
+          <button id="at-rest-two-lower" type="button" disabled>Regard lower-left XT</button>
+          <button id="at-rest-two-return" type="button" hidden>SHAKING OFF</button>
+        </div>
+        <details>
+          <summary>Signed origins and transverse sections</summary>
+          <pre id="at-rest-two-measures" tabindex="0"></pre>
+        </details>
+        <details id="at-rest-two-computering">
+          <summary>Three Computering offices</summary>
+          <p id="at-rest-two-computering-standing" role="status"></p>
+          <pre id="at-rest-two-computering-measures" tabindex="0"></pre>
+        </details>
+        <details id="at-rest-two-succession">
+          <summary>Receipt-bound Bearing</summary>
+          <p id="at-rest-two-succession-standing" role="status"></p>
+          <pre id="at-rest-two-succession-measures" tabindex="0"></pre>
+        </details>
+      </details>
       <.at_rest_live_encompassing
         :if={@encompassing_cards}
         cards={@encompassing_cards}

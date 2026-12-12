@@ -22,7 +22,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     EncompassingCards,
     PrimitiveRegistration,
     TheatreStanding,
-    TransverseCircuit
+    TransverseCircuit,
+    TwoZeroLocalities
   }
 
   alias PublicSituationMachineTurnZero.Grounding
@@ -80,6 +81,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scene: scene,
         scene_json: if(succession || !shell_packet, do: Jason.encode!(scene)),
         succession: succession,
+        two_zero_localities: succession && launch[:two_zero_localities] == true,
         ninth_preview: ninth_preview,
         encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
         stage_registration: stage_registration,
@@ -182,6 +184,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ ->
         {:reply, %{refusal: "Recover the exact elected Thing and both current revisions."},
+         socket}
+    end
+  end
+
+  def handle_event("at-rest-two-zero-read", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{build: build, sources: sources, cards: cards} = socket.assigns
+
+    with true <- socket.assigns.two_zero_localities,
+         true <- current_packet?(socket, params),
+         true <- params["revision"] == build,
+         %{source: source} <- sources["ninth-perch"],
+         true <- source == params["source"] do
+      case TwoZeroLocalities.read(params["office"], params["chart"], cards) do
+        %{refusal: _} = refusal -> {:reply, refusal, socket}
+        reading -> {:reply, %{reading: reading}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the signed NINTH source and both current revisions."},
          socket}
     end
   end
@@ -346,7 +368,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             file: resource
           }
 
-          {:reply, %{reading: next}, assign(socket, :groundward_reading, next)}
+          reply = %{reading: next}
+
+          reply =
+            if socket.assigns.two_zero_localities,
+              do: Map.put(reply, :file_pointer, TwoZeroLocalities.pointer(resource)),
+              else: reply
+
+          {:reply, reply, assign(socket, :groundward_reading, next)}
         else
           {:error, :folder} ->
             {:reply, %{refusal: "Elect a Folder adjoining the current authorized Folder."},

@@ -30,6 +30,8 @@ Application.put_env(app, :private_machine,
   port: port,
   constitutional_shell: constitutional_shell,
   constitutional_succession: constitutional_succession,
+  two_zero_localities:
+    constitutional_succession and System.get_env("PSM_TWO_ZERO_LOCALITIES") == "1",
   encompassing_cards:
     constitutional_succession or
       (constitutional_shell and System.get_env("PSM_ENCOMPASSING_CARDS") == "1"),

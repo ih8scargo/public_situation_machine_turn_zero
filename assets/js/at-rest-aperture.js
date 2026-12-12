@@ -9,6 +9,7 @@ import {discard, GlassRegarding} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
+import {TwoOriginsRegarding} from "./at-rest-two-origins"
 import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
@@ -247,6 +248,8 @@ class Aperture {
     }
     this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
     if (this.element("ninth-draft")) this.mountNinthDraft()
+    const twoOrigins = this.element("two-origins")
+    if (twoOrigins) this.twoOrigins = new TwoOriginsRegarding(this, twoOrigins)
 
     this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
     this.listen(this.element("ribbon"), "toggle", () => {
@@ -409,6 +412,11 @@ class Aperture {
       }
       this.groundward = reply.reading
       this.renderGroundward(holding)
+      const pointer = this.element("groundward-pointer")
+      if (pointer) {
+        pointer.hidden = !reply.file_pointer
+        pointer.textContent = reply.file_pointer?.text ?? ""
+      }
       panel.hidden = false
       status.textContent = ""
       this.element("groundward-open").setAttribute("aria-expanded", "true")
@@ -595,6 +603,7 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
+    this.twoOrigins?.refresh()
     if (this.conjoint) {
       const locality = this.element("signed-locality")
       locality.open = false
@@ -1669,6 +1678,7 @@ class Aperture {
   regardReciprocalNinth() {
     if (!this.context || this.contacts.size || this.ninthDrag || this.ninthDraftPrior ||
         this.architecture || this.ribbonPreview || this.groundwardBrowse) return
+    this.twoOrigins?.shakeOff(false)
     if (!this.reciprocalNinth) {
       const perch = this.things.get("ninth-perch").registration.perch
       const {from, toward} = perch.optics.reciprocal_eye
@@ -1681,6 +1691,7 @@ class Aperture {
     }
     this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
     if (this.element("signed-locality").open) this.readLocality()
+    this.twoOrigins?.refresh()
     this.invalidate()
   }
 
