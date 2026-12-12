@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · ROUNDABOUT and architectural inheritance FOR Gobbs](../../engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/README.md) closes the independent Inspectioning and files the integrated recommendation.
+
 [Bill Sixteenth · ROUNDABOUT inheritance, first Return](../../engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/checkpoint.md)
 
 [Gobbs · Integrated Projectioning and ROUNDABOUT Regarding](../../engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md) records the exact quarter-winding Regard, independent Rail registration and the binding integrated Projectioning refusal.

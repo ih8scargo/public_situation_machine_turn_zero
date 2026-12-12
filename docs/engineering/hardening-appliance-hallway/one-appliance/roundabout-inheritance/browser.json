@@ -1,0 +1,2009 @@
+{
+  "build": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+  "disposableRoundabout": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "quarters": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "turn": 0,
+      "harbor": [
+        {
+          "chart": "A",
+          "FOUR": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          },
+          "block": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ]
+            ]
+          }
+        },
+        {
+          "chart": "B",
+          "FOUR": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          },
+          "block": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              [
+                6.152653061224489,
+                1.6799999999999997,
+                -1.2993877551020407
+              ]
+            ]
+          }
+        }
+      ],
+      "horn": {
+        "readings": [
+          {
+            "hand": -1,
+            "normal": [
+              -6.190030766476427e-17,
+              6.123233995736766e-17,
+              -1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "hand": 1,
+            "normal": [
+              -6.056437224997105e-17,
+              -6.123233995736766e-17,
+              1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      },
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-roundabout-read",
+        "at-rest-roundabout-read",
+        "at-rest-native-basis",
+        "at-rest-roundabout-read",
+        "at-rest-architecture",
+        "at-rest-native-basis",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "quarters": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "turn": 0,
+      "harbor": [
+        {
+          "chart": "A",
+          "FOUR": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          },
+          "block": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ]
+            ]
+          }
+        },
+        {
+          "chart": "B",
+          "FOUR": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          },
+          "block": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              [
+                6.152653061224489,
+                1.6799999999999997,
+                -1.2993877551020407
+              ]
+            ]
+          }
+        }
+      ],
+      "horn": {
+        "readings": [
+          {
+            "hand": -1,
+            "normal": [
+              -6.190030766476427e-17,
+              6.123233995736766e-17,
+              -1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "hand": 1,
+            "normal": [
+              -6.056437224997105e-17,
+              -6.123233995736766e-17,
+              1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      },
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-roundabout-read",
+        "at-rest-roundabout-read",
+        "at-rest-native-basis",
+        "at-rest-roundabout-read",
+        "at-rest-architecture",
+        "at-rest-native-basis",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon"
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "quarters": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "turn": 0,
+      "harbor": [
+        {
+          "chart": "A",
+          "FOUR": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          },
+          "block": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ]
+            ]
+          }
+        },
+        {
+          "chart": "B",
+          "FOUR": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          },
+          "block": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "gauge_section": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              [
+                6.152653061224489,
+                1.6799999999999997,
+                -1.2993877551020407
+              ]
+            ]
+          }
+        }
+      ],
+      "horn": {
+        "readings": [
+          {
+            "hand": -1,
+            "normal": [
+              -6.190030766476427e-17,
+              6.123233995736766e-17,
+              -1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "hand": 1,
+            "normal": [
+              -6.056437224997105e-17,
+              -6.123233995736766e-17,
+              1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      },
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-roundabout-read",
+        "at-rest-roundabout-read",
+        "at-rest-native-basis",
+        "at-rest-roundabout-read",
+        "at-rest-architecture",
+        "at-rest-native-basis",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon"
+      ]
+    }
+  ],
+  "disposableCustody": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "folds": [
+        9,
+        9,
+        18
+      ],
+      "inverse": 6.661338147750939e-16,
+      "first": "rooming:pretend/01/pocketing/01",
+      "successor": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "exactReturn": true,
+      "holdingPreserved": true,
+      "turn": 0,
+      "materialReceipt": null
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "folds": [
+        9,
+        9,
+        18
+      ],
+      "inverse": 6.661338147750939e-16,
+      "first": "rooming:pretend/01/pocketing/01",
+      "successor": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "exactReturn": true,
+      "holdingPreserved": true,
+      "turn": 0,
+      "materialReceipt": null
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "folds": [
+        9,
+        9,
+        18
+      ],
+      "inverse": 6.661338147750939e-16,
+      "first": "rooming:pretend/01/pocketing/01",
+      "successor": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "exactReturn": true,
+      "holdingPreserved": true,
+      "turn": 0,
+      "materialReceipt": null
+    }
+  ],
+  "persistentReadOnlyHarborHarborAndHorn": [
+    {
+      "viewport": [
+        1280,
+        920,
+        false
+      ],
+      "build": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "localities": {
+        "seat-cushion": {
+          "source": "SeatEqualization.read/1 · airCourse/cushionTrial",
+          "origin": [
+            3,
+            1.19,
+            -3
+          ]
+        },
+        "mixing-down-under": {
+          "source": "nineteenth-registration.json#/mixing",
+          "origin": [
+            3,
+            0.5215,
+            -2.6087876341103406
+          ]
+        },
+        "gallery-floor": {
+          "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+          "origin": [
+            3.8343878669267446,
+            0,
+            -2.375260705857884
+          ]
+        },
+        "ROOMING/01": {
+          "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/0",
+          "origin": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659182
+          ]
+        },
+        "regarding-eye": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "origin": [
+            3,
+            1.63,
+            -3
+          ]
+        }
+      },
+      "scope": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "historicalHarborVisible": true,
+      "jointPresent": true,
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-architecture",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-native-basis"
+      ],
+      "blocked": [],
+      "horn": {
+        "aRight": {
+          "chart": "A",
+          "hand": "1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.056437224997105e-17,
+            -6.123233995736766e-17,
+            1
+          ],
+          "degrees": 90,
+          "receiver": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "aLeft": {
+          "chart": "A",
+          "hand": "-1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.190030766476427e-17,
+            6.123233995736766e-17,
+            -1
+          ],
+          "degrees": -90,
+          "receiver": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "bRight": {
+          "chart": "B",
+          "hand": "1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.056437224997105e-17,
+            -6.123233995736766e-17,
+            1
+          ],
+          "degrees": 90,
+          "receiver": [
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.33
+            ],
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.33
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "exactReturn": true
+      },
+      "a": {
+        "side": "A",
+        "status": "Observationing Harbor · Gauge Regard available · passage REFUSED",
+        "block": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "regard": {
+          "available": true,
+          "from": [
+            3,
+            1.5,
+            -2.48
+          ],
+          "inverse_residual": 0,
+          "mouth": [
+            3.42,
+            1.55,
+            -2.18
+          ],
+          "appointment_occasion": null,
+          "finite_four": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          }
+        },
+        "passage": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "standing": "REFUSED",
+          "extent": 0.06690018798194812,
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              3.179591836734694,
+              1.7116326530612245,
+              -3.4
+            ],
+            [
+              3.15265306122449,
+              1.6993877551020407,
+              -3.34
+            ]
+          ]
+        },
+        "stand": [
+          [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          [
+            6,
+            3,
+            -2
+          ]
+        ]
+      },
+      "b": {
+        "side": "B",
+        "status": "Observationing Harbor · Gauge Regard available · passage REFUSED",
+        "block": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "regard": {
+          "available": true,
+          "from": [
+            6,
+            2.5399999999999996,
+            -1.1
+          ],
+          "inverse_residual": 0,
+          "mouth": [
+            6.42,
+            2.8399999999999994,
+            -1.1500000000000001
+          ],
+          "appointment_occasion": null,
+          "finite_four": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          }
+        },
+        "passage": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "standing": "REFUSED",
+          "extent": 0.06690018798194812,
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              6.179591836734694,
+              1.6199999999999997,
+              -1.3116326530612246
+            ],
+            [
+              6.152653061224489,
+              1.6799999999999997,
+              -1.2993877551020407
+            ]
+          ]
+        },
+        "stand": [
+          [
+            9,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ]
+        ]
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844,
+        true
+      ],
+      "build": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "localities": {
+        "seat-cushion": {
+          "source": "SeatEqualization.read/1 · airCourse/cushionTrial",
+          "origin": [
+            3,
+            1.19,
+            -3
+          ]
+        },
+        "mixing-down-under": {
+          "source": "nineteenth-registration.json#/mixing",
+          "origin": [
+            3,
+            0.5215,
+            -2.6087876341103406
+          ]
+        },
+        "gallery-floor": {
+          "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+          "origin": [
+            3.8343878669267446,
+            0,
+            -2.375260705857884
+          ]
+        },
+        "ROOMING/01": {
+          "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/0",
+          "origin": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659182
+          ]
+        },
+        "regarding-eye": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "origin": [
+            3,
+            1.63,
+            -3
+          ]
+        }
+      },
+      "scope": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "historicalHarborVisible": true,
+      "jointPresent": true,
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-architecture",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-native-basis"
+      ],
+      "blocked": [],
+      "horn": {
+        "aRight": {
+          "chart": "A",
+          "hand": "1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.056437224997105e-17,
+            -6.123233995736766e-17,
+            1
+          ],
+          "degrees": 90,
+          "receiver": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "aLeft": {
+          "chart": "A",
+          "hand": "-1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.190030766476427e-17,
+            6.123233995736766e-17,
+            -1
+          ],
+          "degrees": -90,
+          "receiver": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "bRight": {
+          "chart": "B",
+          "hand": "1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.056437224997105e-17,
+            -6.123233995736766e-17,
+            1
+          ],
+          "degrees": 90,
+          "receiver": [
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.33
+            ],
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.33
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "exactReturn": true
+      },
+      "a": {
+        "side": "A",
+        "status": "Observationing Harbor · Gauge Regard available · passage REFUSED",
+        "block": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "regard": {
+          "available": true,
+          "from": [
+            3,
+            1.5,
+            -2.48
+          ],
+          "inverse_residual": 0,
+          "mouth": [
+            3.42,
+            1.55,
+            -2.18
+          ],
+          "appointment_occasion": null,
+          "finite_four": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          }
+        },
+        "passage": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "standing": "REFUSED",
+          "extent": 0.06690018798194812,
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              3.179591836734694,
+              1.7116326530612245,
+              -3.4
+            ],
+            [
+              3.15265306122449,
+              1.6993877551020407,
+              -3.34
+            ]
+          ]
+        },
+        "stand": [
+          [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          [
+            6,
+            3,
+            -2
+          ]
+        ]
+      },
+      "b": {
+        "side": "B",
+        "status": "Observationing Harbor · Gauge Regard available · passage REFUSED",
+        "block": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "regard": {
+          "available": true,
+          "from": [
+            6,
+            2.5399999999999996,
+            -1.1
+          ],
+          "inverse_residual": 0,
+          "mouth": [
+            6.42,
+            2.8399999999999994,
+            -1.1500000000000001
+          ],
+          "appointment_occasion": null,
+          "finite_four": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          }
+        },
+        "passage": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "standing": "REFUSED",
+          "extent": 0.06690018798194812,
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              6.179591836734694,
+              1.6199999999999997,
+              -1.3116326530612246
+            ],
+            [
+              6.152653061224489,
+              1.6799999999999997,
+              -1.2993877551020407
+            ]
+          ]
+        },
+        "stand": [
+          [
+            9,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ]
+        ]
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390,
+        true
+      ],
+      "build": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+      "localities": {
+        "seat-cushion": {
+          "source": "SeatEqualization.read/1 · airCourse/cushionTrial",
+          "origin": [
+            3,
+            1.19,
+            -3
+          ]
+        },
+        "mixing-down-under": {
+          "source": "nineteenth-registration.json#/mixing",
+          "origin": [
+            3,
+            0.5215,
+            -2.6087876341103406
+          ]
+        },
+        "gallery-floor": {
+          "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+          "origin": [
+            3.8343878669267446,
+            0,
+            -2.375260705857884
+          ]
+        },
+        "ROOMING/01": {
+          "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/0",
+          "origin": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659182
+          ]
+        },
+        "regarding-eye": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "origin": [
+            3,
+            1.63,
+            -3
+          ]
+        }
+      },
+      "scope": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "historicalHarborVisible": true,
+      "jointPresent": true,
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-regard",
+        "at-rest-architecture",
+        "at-rest-regard",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-horn-ribbon",
+        "at-rest-native-basis",
+        "at-rest-horn-ribbon",
+        "at-rest-native-basis"
+      ],
+      "blocked": [],
+      "horn": {
+        "aRight": {
+          "chart": "A",
+          "hand": "1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.056437224997105e-17,
+            -6.123233995736766e-17,
+            1
+          ],
+          "degrees": 90,
+          "receiver": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "aLeft": {
+          "chart": "A",
+          "hand": "-1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.190030766476427e-17,
+            6.123233995736766e-17,
+            -1
+          ],
+          "degrees": -90,
+          "receiver": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "bRight": {
+          "chart": "B",
+          "hand": "1",
+          "point": [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          "normal": [
+            -6.056437224997105e-17,
+            -6.123233995736766e-17,
+            1
+          ],
+          "degrees": 90,
+          "receiver": [
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.13
+            ],
+            [
+              7.065950280266392,
+              3.085950280266392,
+              -1.33
+            ],
+            [
+              7.255921617343571,
+              2.853763090505396,
+              -1.33
+            ]
+          ],
+          "mount": null,
+          "consequential": "RE-SOUNDING remains REFUSED until the signed moving axis, receiving face, finite transfer and same-Letter ASSENT are registered."
+        },
+        "exactReturn": true
+      },
+      "a": {
+        "side": "A",
+        "status": "Observationing Harbor · Gauge Regard available · passage REFUSED",
+        "block": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "regard": {
+          "available": true,
+          "from": [
+            3,
+            1.5,
+            -2.48
+          ],
+          "inverse_residual": 0,
+          "mouth": [
+            3.42,
+            1.55,
+            -2.18
+          ],
+          "appointment_occasion": null,
+          "finite_four": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          }
+        },
+        "passage": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "standing": "REFUSED",
+          "extent": 0.06690018798194812,
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              3.179591836734694,
+              1.7116326530612245,
+              -3.4
+            ],
+            [
+              3.15265306122449,
+              1.6993877551020407,
+              -3.34
+            ]
+          ]
+        },
+        "stand": [
+          [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          [
+            6,
+            3,
+            -2
+          ]
+        ]
+      },
+      "b": {
+        "side": "B",
+        "status": "Observationing Harbor · Gauge Regard available · passage REFUSED",
+        "block": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "regard": {
+          "available": true,
+          "from": [
+            6,
+            2.5399999999999996,
+            -1.1
+          ],
+          "inverse_residual": 0,
+          "mouth": [
+            6.42,
+            2.8399999999999994,
+            -1.1500000000000001
+          ],
+          "appointment_occasion": null,
+          "finite_four": {
+            "source": "RE-STEP-Wall-FOUR",
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "exterior_uv": [
+              1.0625000000000002,
+              0.5
+            ],
+            "forward_parameter": 0.9999999999999999
+          }
+        },
+        "passage": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "standing": "REFUSED",
+          "extent": 0.06690018798194812,
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              6.179591836734694,
+              1.6199999999999997,
+              -1.3116326530612246
+            ],
+            [
+              6.152653061224489,
+              1.6799999999999997,
+              -1.2993877551020407
+            ]
+          ]
+        },
+        "stand": [
+          [
+            9,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ]
+        ]
+      }
+    }
+  ],
+  "persistentReadOnlySensory": [
+    {
+      "setting": {
+        "width": 1180,
+        "height": 920,
+        "touch": false,
+        "motion": "no-preference"
+      },
+      "before": {
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "webgl": true,
+        "canvasCount": 1,
+        "paperHooks": 0,
+        "couponTag": "IMG",
+        "reducedMotion": false,
+        "untrustedEnableRefused": true,
+        "quiet": true
+      },
+      "result": {
+        "state": "running",
+        "gain": 0.0375,
+        "voices": 1,
+        "meterDB": -31.874622127224875,
+        "cleanedAfterVoice": true,
+        "maxGain": 0.15,
+        "foreignQuiet": true,
+        "mutedGain": 0,
+        "mutedQuiet": true,
+        "replayedQuiet": true,
+        "freshScopedVoices": 1,
+        "destroyedQuiet": true
+      },
+      "readEvents": [
+        "at-rest-context"
+      ],
+      "blockedEvents": []
+    },
+    {
+      "setting": {
+        "width": 390,
+        "height": 844,
+        "touch": true,
+        "motion": "reduce"
+      },
+      "before": {
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "webgl": true,
+        "canvasCount": 1,
+        "paperHooks": 0,
+        "couponTag": "IMG",
+        "reducedMotion": true,
+        "untrustedEnableRefused": true,
+        "quiet": true
+      },
+      "result": {
+        "state": "running",
+        "gain": 0.0375,
+        "voices": 1,
+        "meterDB": -31.874622127224875,
+        "cleanedAfterVoice": true,
+        "maxGain": 0.15,
+        "foreignQuiet": true,
+        "mutedGain": 0,
+        "mutedQuiet": true,
+        "replayedQuiet": true,
+        "freshScopedVoices": 1,
+        "destroyedQuiet": true
+      },
+      "readEvents": [
+        "at-rest-context"
+      ],
+      "blockedEvents": []
+    },
+    {
+      "setting": {
+        "width": 844,
+        "height": 390,
+        "touch": true,
+        "motion": "no-preference"
+      },
+      "before": {
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "webgl": true,
+        "canvasCount": 1,
+        "paperHooks": 0,
+        "couponTag": "IMG",
+        "reducedMotion": false,
+        "untrustedEnableRefused": true,
+        "quiet": true
+      },
+      "result": {
+        "state": "running",
+        "gain": 0.0375,
+        "voices": 1,
+        "meterDB": -31.874622127224875,
+        "cleanedAfterVoice": true,
+        "maxGain": 0.15,
+        "foreignQuiet": true,
+        "mutedGain": 0,
+        "mutedQuiet": true,
+        "replayedQuiet": true,
+        "freshScopedVoices": 1,
+        "destroyedQuiet": true
+      },
+      "readEvents": [
+        "at-rest-context"
+      ],
+      "blockedEvents": []
+    }
+  ],
+  "protectedInspectioning": {
+    "entrance": "/machine/inaugural-inspectioning",
+    "return": "/machine/engineering/history#machine-gallery",
+    "scope": "Exact source compiled. A temporary fixture profile exposes the protected route. The IA-01 obsolete Gallery lead-in was bypassed in a scratch runner. The existing link and redirect were exercised. Original archived scripts and ordinary endpoint were left in their source scope.",
+    "results": {
+      "ia-01": {
+        "passedLayouts": [
+          [
+            1180,
+            920
+          ],
+          [
+            390,
+            844
+          ],
+          [
+            844,
+            390
+          ]
+        ],
+        "standing": "Passed in disposable protected fixture"
+      },
+      "ia-03": {
+        "passedLayouts": [
+          [
+            1180,
+            920
+          ],
+          [
+            390,
+            844
+          ],
+          [
+            844,
+            390
+          ]
+        ],
+        "standing": "Passed in disposable protected fixture"
+      }
+    },
+    "focusedControls": [
+      "independent IA-01 source and IA-03 morphology objections",
+      "IA-02 scoped PRETEND override",
+      "stale revision",
+      "external and foreign boundaries",
+      "Return to historical Gallery"
+    ]
+  }
+}

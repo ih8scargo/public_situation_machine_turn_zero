@@ -1,0 +1,11 @@
+{
+  "baseline": "a7013d4217988a146c8712b2249cb013986a843b",
+  "earline": "27ef012bb66181ec1409034faaea7bb6c62fe06a",
+  "adoptedRange": "passed",
+  "scopedCitationPresent": "passed",
+  "missingCitation": "refused",
+  "contradictoryMeasurementWithinCitedPacket": "outside structural check",
+  "earlineSemanticControl": "passed",
+  "shiftedHarborBlockByPointTwo": "refused by Earline candidate verifier",
+  "conclusion": "The structural Gate and the proposed semantic verifier enforce different contracts. No integrated acceptance or adopted Gate defect follows from the documentary scope comparison."
+}
