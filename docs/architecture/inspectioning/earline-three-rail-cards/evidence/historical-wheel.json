@@ -1,0 +1,28 @@
+{
+  "source": "cde6ad66d68d83f1a80fc335f69bc164797cd4aa",
+  "scope": "detached Steering Storybooking without a custody directory",
+  "start": {
+    "level": "LEVEL ZERO · AT reference",
+    "room": "0",
+    "reference": "0",
+    "scene": "frames"
+  },
+  "around": {
+    "level": "LEVEL ZERO · AT reference",
+    "room": "1",
+    "reference": "0",
+    "scene": "regard"
+  },
+  "up": {
+    "level": "LEVEL +1 · 1 ABOVE LEVEL ZERO",
+    "room": "8",
+    "reference": "0",
+    "scene": "regard"
+  },
+  "stationAndLevelReturn": true,
+  "changedScene": true,
+  "sceneRestoredByExplicitElection": true,
+  "unchangedFolderReadback": true,
+  "denied": [],
+  "errors": []
+}

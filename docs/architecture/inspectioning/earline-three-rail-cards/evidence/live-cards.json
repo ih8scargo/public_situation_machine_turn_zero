@@ -1,0 +1,443 @@
+{
+  "entry": "http://127.0.0.1:4398/machine/at-rest",
+  "cases": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "labels": [
+        "ZERO Groundward",
+        "ONE Traversaling Seat",
+        "THREE Table and SEAM",
+        "SIX Standinging Landinging"
+      ],
+      "affordments": [
+        "PRETEND Needle"
+      ],
+      "cards": [
+        {
+          "selection": "1",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        },
+        {
+          "selection": "3",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        },
+        {
+          "selection": "6",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        }
+      ],
+      "keyboardRange": {
+        "before": 21.514529973950165,
+        "after": 18.07220517811814,
+        "advance": false,
+        "leg": false
+      },
+      "rail": {
+        "held": [
+          3,
+          6.13,
+          1.5
+        ],
+        "down": [
+          3,
+          8,
+          -3
+        ],
+        "up": [
+          3,
+          6.13,
+          1.5
+        ],
+        "rightKeptHeld": true,
+        "rightChangedPresentationView": true
+      },
+      "whatFor": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "old": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "receiving": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ]
+        },
+        "receipt": false,
+        "acquired": false,
+        "innerEntryFocus": "shell-regard-6",
+        "innerReturnFocus": "shell-regard-6",
+        "outerEntryFocus": "shell-cob",
+        "outerReturnFocus": "shell-cob",
+        "exactOuterReturn": true
+      },
+      "unchangedStandingAndPacket": true,
+      "events": [
+        [
+          "seat",
+          "seat",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "B"
+        ]
+      ],
+      "denied": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "labels": [
+        "ZERO Groundward",
+        "ONE Traversaling Seat",
+        "THREE Table and SEAM",
+        "SIX Standinging Landinging"
+      ],
+      "affordments": [
+        "PRETEND Needle"
+      ],
+      "cards": [
+        {
+          "selection": "1",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        },
+        {
+          "selection": "3",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        },
+        {
+          "selection": "6",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        }
+      ],
+      "keyboardRange": {
+        "before": 21.514529973950165,
+        "after": 18.07220517811814,
+        "advance": false,
+        "leg": false
+      },
+      "rail": {
+        "held": [
+          3,
+          6.13,
+          1.5
+        ],
+        "down": [
+          3,
+          8,
+          -3
+        ],
+        "up": [
+          3,
+          6.13,
+          1.5
+        ],
+        "rightKeptHeld": true,
+        "rightChangedPresentationView": true
+      },
+      "whatFor": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "old": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "receiving": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ]
+        },
+        "receipt": false,
+        "acquired": false,
+        "innerEntryFocus": "shell-cob",
+        "innerReturnFocus": "shell-cob",
+        "outerEntryFocus": "shell-cob",
+        "outerReturnFocus": "shell-cob",
+        "exactOuterReturn": true
+      },
+      "unchangedStandingAndPacket": true,
+      "events": [
+        [
+          "seat",
+          "seat",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "B"
+        ]
+      ],
+      "denied": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "labels": [
+        "ZERO Groundward",
+        "ONE Traversaling Seat",
+        "THREE Table and SEAM",
+        "SIX Standinging Landinging"
+      ],
+      "affordments": [
+        "PRETEND Needle"
+      ],
+      "cards": [
+        {
+          "selection": "1",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        },
+        {
+          "selection": "3",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        },
+        {
+          "selection": "6",
+          "visibleExteriorEightActions": 0,
+          "restored": true
+        }
+      ],
+      "keyboardRange": {
+        "before": 21.514529973950165,
+        "after": 18.07220517811814,
+        "advance": false,
+        "leg": false
+      },
+      "rail": {
+        "held": [
+          3,
+          6.13,
+          1.5
+        ],
+        "down": [
+          3,
+          8,
+          -3
+        ],
+        "up": [
+          3,
+          6.13,
+          1.5
+        ],
+        "rightKeptHeld": true,
+        "rightChangedPresentationView": true
+      },
+      "whatFor": {
+        "interval": [
+          6,
+          0,
+          6
+        ],
+        "old": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "normals": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "receiving": {
+          "a": [
+            3,
+            6,
+            -2
+          ],
+          "b": [
+            6,
+            3.0199999999999996,
+            -5.6
+          ],
+          "normals": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ]
+        },
+        "receipt": false,
+        "acquired": false,
+        "innerEntryFocus": "shell-cob",
+        "innerReturnFocus": "shell-cob",
+        "outerEntryFocus": "shell-cob",
+        "outerReturnFocus": "shell-cob",
+        "exactOuterReturn": true
+      },
+      "unchangedStandingAndPacket": true,
+      "events": [
+        [
+          "seat",
+          "seat",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "A"
+        ],
+        [
+          "framing",
+          "what-for",
+          "B"
+        ]
+      ],
+      "denied": []
+    }
+  ]
+}

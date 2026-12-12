@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: 28–29 · the exact 86 offices govern localized signed Stationings and core Storybooking
+ok 1 - 28–29 · the exact 86 offices govern localized signed Stationings and core Storybooking
+  ---
+  duration_ms: 4.623205
+  type: 'test'
+  ...
+# Subtest: 30–33 · a square Rail Stationing, circular disc and return retain the same source
+ok 2 - 30–33 · a square Rail Stationing, circular disc and return retain the same source
+  ---
+  duration_ms: 1.113617
+  type: 'test'
+  ...
+# Subtest: continuing octagonal Standing · the receiving setback retains all originating Bearings and conflicts
+ok 3 - continuing octagonal Standing · the receiving setback retains all originating Bearings and conflicts
+  ---
+  duration_ms: 6.608097
+  type: 'test'
+  ...
+# Subtest: raw predecessor records are exact and keep independent native references
+ok 4 - raw predecessor records are exact and keep independent native references
+  ---
+  duration_ms: 14.368899
+  type: 'test'
+  ...
+# Subtest: independent waist Reach and Regarding carry a COB bearing at the fixed Seat
+ok 5 - independent waist Reach and Regarding carry a COB bearing at the fixed Seat
+  ---
+  duration_ms: 4.573478
+  type: 'test'
+  ...
+# Subtest: each materially different signed WEDGING recalculates the staged Table plane independently of exact B custody
+ok 6 - each materially different signed WEDGING recalculates the staged Table plane independently of exact B custody
+  ---
+  duration_ms: 4.966613
+  type: 'test'
+  ...
+# Subtest: native Bellows succession conducts the same computational record and Gauge Pivot UP is independent
+ok 7 - native Bellows succession conducts the same computational record and Gauge Pivot UP is independent
+  ---
+  duration_ms: 2.814869
+  type: 'test'
+  ...
+# Subtest: the model reproduces signed Table contact, both inherited controls and the bounded elevated alternative
+ok 8 - the model reproduces signed Table contact, both inherited controls and the bounded elevated alternative
+  ---
+  duration_ms: 9.21066
+  type: 'test'
+  ...
+# Subtest: independent omissions and substitutions refuse
+ok 9 - independent omissions and substitutions refuse
+  ---
+  duration_ms: 12.770499
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 184.942547
