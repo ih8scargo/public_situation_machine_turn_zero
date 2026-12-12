@@ -1,0 +1,37 @@
+# Gobbs · Integrated Projectioning and ROUNDABOUT Regarding
+
+December 12, 2026. First operative checkpoint under the [Human-authorized Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4ede97d48320f962f75a325e2d32cef7dd63788a/docs/correspondencing/gobbs-integrated-projectioning-roundabout-commissioning-2026-12-12.md), [Bill Sixteenth’s full charge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963/docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/README.md) and [binding Projectioning acceptance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963/docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/sealing.md). Inherited executable `3e6096bb5a6f28c104342c34e4809456c4594b80` and filed Return `7d90d27a9cff7e50c7de2f1f71a8db3950d051fe`. [Exact checkpoint witness](verification.json) · [Private ordinary entrance](http://127.0.0.1:4402/machine/at-rest)
+
+## GREEN · Native reversible Regarding
+
+- Elect the existing bodily COB through its ordinary Thing, open **Needle Ruler and native basis**, then **ROUNDABOUT Regarding**. Follow ZERO, 24, 48, 72, 96, 120 and 144 on the same centered camera, or run the continuous sampled course with pause, speed and reverse. The entered Regard returns exactly from either signed chart. The ordinary renderer, fixed physical Eye, independent Light, Thing, Holding, File and material TURN hold their native identities. The optional camera continues through 540° with no new cabinet or scene. [Native placed course][spatial] · [Existing camera consumer][js]
+- The placed source uses 145 spatial samples, 3.75° per interval, `8.150282364` developed units and `−1` axial A Y at sample 96. At that winding the chord is one extent, and the developed length is `5.433521576`. The signed [Rail Line producer][rail] independently verifies all 169 rows for row identity, directed Gallery map `(x,y,z) → (z+.4,y+1.31,−x−2.62)` and A/B inverse. The two world courses register separately. In A, `/024` (4,1.43,−2.62) and `/096` (7.4,.71,−4.52) recover their own Seat offsets; intermediate `/000`, `/048` and `/072` carry their native identities. The fixed-Eye 17 prepared addresses and historic bodily NAV keep their independent scopes. [Registration and refusal][spatial] · [Signed position evidence](verification.json)
+- **THIS NEXT APPROACHING LANDINGING FROM HERE** points the existing Regard toward the historical Rail destination. Qualified transfer from the current placed coil to that destination still requires the exact receiving junction. The eye of the renderer can inspect the next reference while the body's locality, authored source and issued receipts hold. [Native next-reference read][spatial]
+- The source-bound Projectioning Law evaluates the ordered **THE PUBLIC SITUATION MACHINE** Cage and the exact shared N18/M19 boundary at `.72`. It refuses incomplete or reordered identities and altered boundaries. The ordinary read supports the same current source/geometry and elected View A/B guards. The positive closed Eye and negative independent Light are preserved in both charts. The Station 24 margin is `−.15`. Pending is a closed state. Opened YT toward YT and RE-SOUNDING furnish their separate refusal and missing operands. [Native Projectioning acceptance][law] · [Signed phase source][phase]
+
+## YELLOW and HELD · Missing operands
+
+| Office | Exact outstanding qualification |
+| --- | --- |
+| Opened YT toward YT and the two Eyes through U | Signed moving Seat Pan polygon, measured forward entry and exit clearance for the two independent optics, emitter transform if carried, signed middle-U faces/pivot and common receiver. RE-SOUNDING additionally requires the same asymmetric Letter and separate ASSENT. |
+| Integrated Projectioning | Signed ordered 26→25 Bar section bounds, occupied N18/M19 letter and support faces, clear opening sweep, signed moving half-turn axis and intermediate normal, and native Cage-side fiducials tying the opening to the Gallery and the assenting receiver. The known Rail-Line/Gallery map applies to the Rail source. |
+| Conjoint geometry and occupation | Common Bar/R62 PITON mount, coupled actual Roller Feet and continuing Line, Gauge-to-station attachment and supported √2 transfer (AC-31), two intervening Hamburger Squares with signed incidence, and a Common Door-to-computer face map. Signed original and succeeding Head custody retain the exact inherited ON-ON scope (AC-40). |
+| Further appliance furnishing | A single signed Paper.js Table-plane pick/lift in the ordinary consumer, its source-bound Three pick correspondence, native Tone comparison and the opt-in globular COB phase remain for the next operative integration. AC-07 carries its existing NINTH Flat and Chaining/Stickering scope. |
+
+The pre- and post-Gate read the adopted `constitutional-invariants/2026-12-12.1`, blob `fdd906f1a20ed1e527e398b93149864167841756`, with all 145 identities and 14 adopted offices. EARLINE’s candidate catch-up at `a095c093aec1b79e2355c843ceb9c5106fefff6c` and the earlier Helical enrichment `b0b81fce02c992f1e81df3705b07908d181210a4` remain proposals. [Adopted readback](../../../architecture/constitutional-invariants/rounds/gobbs-integrated-roundabout/return.json) · [EARLINE’s published catch-up](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a095c093aec1b79e2355c843ceb9c5106fefff6c/docs/architecture/inspectioning/earline-registry-catchup/README.md)
+
+Human Furnishing remains SUSPENDED. Production cutover, unqualified material passage and consequential RE-STEP remain HELD. Full integrated Projectioning acceptance is REFUSED on the exact current source until the listed operands stand.
+
+## Verification and startup
+
+Run `mix precommit`, the [ordinary signed browser witness][browser], and the [two separately retained Diorama modes](../../../development.md#verify-through-the-appliance). The witness accepts `THIRTIETH_EXPECT_BUILD`, `STEERING_PLAYWRIGHT`, `STEERING_CHROMIUM` and optional `PSM_BROWSER_MACHINE_URL`. The read-only play, frame comparison and signed-refusal path is reversible in 4402. Use a disposable Cabinet for the [inherited authoring and custody witness][custody]. Focused IA-01 and IA-03 exercised the native operations directly at the fixture entrance using the current historical Gallery Return. The original Gallery and viewport scripts stay exact.
+
+The enabled `psm-two-zero-localities.service` keeps the [same private entrance](http://127.0.0.1:4402/machine/at-rest). After shutdown, start it with `systemctl --user start psm-two-zero-localities.service`. The attached database service, signing identity and Groundward Cabinet retain their existing paths. Verify `/machine/status` for the exact executable. Rollback uses the retained previous clean runtime.
+
+[spatial]: ../../../../lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex
+[js]: ../../../../assets/js/at-rest-roundabout.js
+[rail]: ../../../architecture/inspectioning/machine-atlas/third/rail-source.json
+[law]: ../../../../lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex
+[phase]: ../../../../lib/public_situation_machine_turn_zero/architecture/bounded_stage_one.ex
+[browser]: ../../../../test/browser/appliance_integrated_roundabout.mjs
+[custody]: ../../../../test/browser/appliance_tunneling_pivoting.mjs

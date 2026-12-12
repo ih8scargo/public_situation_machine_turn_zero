@@ -1,0 +1,1289 @@
+{
+  "executable": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+  "previous": "3e6096bb5a6f28c104342c34e4809456c4594b80",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "register": {
+    "commit": "7d90d27a9cff7e50c7de2f1f71a8db3950d051fe",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "identities": 145,
+    "adopted": 14,
+    "affected": 102,
+    "closed": 140
+  },
+  "authority": {
+    "commit": "4ede97d48320f962f75a325e2d32cef7dd63788a",
+    "path": "docs/correspondencing/gobbs-integrated-projectioning-roundabout-commissioning-2026-12-12.md",
+    "section": "Gobbs — ONE integrated Appliance · Projectioning and ROUNDABOUT Regarding",
+    "sha256": "0c177811ceb3437e7c39b58fa1670f97d7728f3ebf4b84cb960313bcb367d988",
+    "bill": "6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963",
+    "earline": "a095c093aec1b79e2355c843ceb9c5106fefff6c"
+  },
+  "ordinary": {
+    "build": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "results": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "hasTouch": false,
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "quarters": [
+          0,
+          24,
+          48,
+          72,
+          96,
+          120,
+          144
+        ],
+        "rail": [
+          {
+            "id": "flick-to-approach-v2/000",
+            "a": [
+              3,
+              1.63,
+              -2.62
+            ],
+            "b": [
+              6,
+              2.3999999999999995,
+              -1.23
+            ],
+            "developed": 0,
+            "seat_offset_a": [
+              0,
+              0.6299999999999999,
+              0.3799999999999999
+            ],
+            "seat_offset_b": [
+              0,
+              0.3799999999999999,
+              -0.6299999999999999
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/024",
+            "a": [
+              4,
+              1.43,
+              -2.62
+            ],
+            "b": [
+              7,
+              2.3999999999999995,
+              -1.03
+            ],
+            "developed": 1.0912596416619271,
+            "seat_offset_a": [
+              1,
+              0.42999999999999994,
+              0.3799999999999999
+            ],
+            "seat_offset_b": [
+              1,
+              0.3799999999999999,
+              -0.42999999999999994
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/048",
+            "a": [
+              5,
+              1.26,
+              -0.52
+            ],
+            "b": [
+              8,
+              4.5,
+              -0.8600000000000001
+            ],
+            "developed": 3.4463932002597413,
+            "seat_offset_a": [
+              2,
+              0.26,
+              2.48
+            ],
+            "seat_offset_b": [
+              2,
+              2.4800000000000004,
+              -0.26
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/072",
+            "a": [
+              6.6,
+              0.8099999999999998,
+              -0.8200000000000001
+            ],
+            "b": [
+              9.6,
+              4.199999999999999,
+              -0.4099999999999999
+            ],
+            "developed": 5.335693119793533,
+            "seat_offset_a": [
+              3.5999999999999996,
+              -0.19000000000000017,
+              2.1799999999999997
+            ],
+            "seat_offset_b": [
+              3.5999999999999996,
+              2.1799999999999997,
+              0.19000000000000017
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/096",
+            "a": [
+              7.4,
+              0.71,
+              -4.52
+            ],
+            "b": [
+              10.4,
+              0.5,
+              -0.31000000000000005
+            ],
+            "developed": 9.145395589439637,
+            "seat_offset_a": [
+              4.4,
+              -0.29000000000000004,
+              -1.5199999999999996
+            ],
+            "seat_offset_b": [
+              4.4,
+              -1.5199999999999996,
+              0.29000000000000004
+            ]
+          }
+        ],
+        "exactReturnA": true,
+        "exactReturnB": true,
+        "paused": true,
+        "speed": 12,
+        "materialTurn": 0,
+        "law": "THE PUBLIC SITUATION MACHINE · Integrated Projectioning HELD. Exact ordered Bar section bounds and signed 26-to-25 extent correspondence. Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports. Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT. Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+        "stale": "Recover the current signed native-basis source and View A.",
+        "events": [
+          "at-rest-context",
+          "at-rest-regard",
+          "at-rest-native-basis",
+          "at-rest-roundabout-read",
+          "at-rest-roundabout-read",
+          "at-rest-native-basis",
+          "at-rest-roundabout-read"
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hasTouch": true,
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "quarters": [
+          0,
+          24,
+          48,
+          72,
+          96,
+          120,
+          144
+        ],
+        "rail": [
+          {
+            "id": "flick-to-approach-v2/000",
+            "a": [
+              3,
+              1.63,
+              -2.62
+            ],
+            "b": [
+              6,
+              2.3999999999999995,
+              -1.23
+            ],
+            "developed": 0,
+            "seat_offset_a": [
+              0,
+              0.6299999999999999,
+              0.3799999999999999
+            ],
+            "seat_offset_b": [
+              0,
+              0.3799999999999999,
+              -0.6299999999999999
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/024",
+            "a": [
+              4,
+              1.43,
+              -2.62
+            ],
+            "b": [
+              7,
+              2.3999999999999995,
+              -1.03
+            ],
+            "developed": 1.0912596416619271,
+            "seat_offset_a": [
+              1,
+              0.42999999999999994,
+              0.3799999999999999
+            ],
+            "seat_offset_b": [
+              1,
+              0.3799999999999999,
+              -0.42999999999999994
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/048",
+            "a": [
+              5,
+              1.26,
+              -0.52
+            ],
+            "b": [
+              8,
+              4.5,
+              -0.8600000000000001
+            ],
+            "developed": 3.4463932002597413,
+            "seat_offset_a": [
+              2,
+              0.26,
+              2.48
+            ],
+            "seat_offset_b": [
+              2,
+              2.4800000000000004,
+              -0.26
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/072",
+            "a": [
+              6.6,
+              0.8099999999999998,
+              -0.8200000000000001
+            ],
+            "b": [
+              9.6,
+              4.199999999999999,
+              -0.4099999999999999
+            ],
+            "developed": 5.335693119793533,
+            "seat_offset_a": [
+              3.5999999999999996,
+              -0.19000000000000017,
+              2.1799999999999997
+            ],
+            "seat_offset_b": [
+              3.5999999999999996,
+              2.1799999999999997,
+              0.19000000000000017
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/096",
+            "a": [
+              7.4,
+              0.71,
+              -4.52
+            ],
+            "b": [
+              10.4,
+              0.5,
+              -0.31000000000000005
+            ],
+            "developed": 9.145395589439637,
+            "seat_offset_a": [
+              4.4,
+              -0.29000000000000004,
+              -1.5199999999999996
+            ],
+            "seat_offset_b": [
+              4.4,
+              -1.5199999999999996,
+              0.29000000000000004
+            ]
+          }
+        ],
+        "exactReturnA": true,
+        "exactReturnB": true,
+        "paused": true,
+        "speed": 12,
+        "materialTurn": 0,
+        "law": "THE PUBLIC SITUATION MACHINE · Integrated Projectioning HELD. Exact ordered Bar section bounds and signed 26-to-25 extent correspondence. Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports. Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT. Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+        "stale": "Recover the current signed native-basis source and View A.",
+        "events": [
+          "at-rest-context",
+          "at-rest-regard",
+          "at-rest-native-basis",
+          "at-rest-roundabout-read",
+          "at-rest-roundabout-read",
+          "at-rest-native-basis",
+          "at-rest-roundabout-read"
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hasTouch": true,
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "quarters": [
+          0,
+          24,
+          48,
+          72,
+          96,
+          120,
+          144
+        ],
+        "rail": [
+          {
+            "id": "flick-to-approach-v2/000",
+            "a": [
+              3,
+              1.63,
+              -2.62
+            ],
+            "b": [
+              6,
+              2.3999999999999995,
+              -1.23
+            ],
+            "developed": 0,
+            "seat_offset_a": [
+              0,
+              0.6299999999999999,
+              0.3799999999999999
+            ],
+            "seat_offset_b": [
+              0,
+              0.3799999999999999,
+              -0.6299999999999999
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/024",
+            "a": [
+              4,
+              1.43,
+              -2.62
+            ],
+            "b": [
+              7,
+              2.3999999999999995,
+              -1.03
+            ],
+            "developed": 1.0912596416619271,
+            "seat_offset_a": [
+              1,
+              0.42999999999999994,
+              0.3799999999999999
+            ],
+            "seat_offset_b": [
+              1,
+              0.3799999999999999,
+              -0.42999999999999994
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/048",
+            "a": [
+              5,
+              1.26,
+              -0.52
+            ],
+            "b": [
+              8,
+              4.5,
+              -0.8600000000000001
+            ],
+            "developed": 3.4463932002597413,
+            "seat_offset_a": [
+              2,
+              0.26,
+              2.48
+            ],
+            "seat_offset_b": [
+              2,
+              2.4800000000000004,
+              -0.26
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/072",
+            "a": [
+              6.6,
+              0.8099999999999998,
+              -0.8200000000000001
+            ],
+            "b": [
+              9.6,
+              4.199999999999999,
+              -0.4099999999999999
+            ],
+            "developed": 5.335693119793533,
+            "seat_offset_a": [
+              3.5999999999999996,
+              -0.19000000000000017,
+              2.1799999999999997
+            ],
+            "seat_offset_b": [
+              3.5999999999999996,
+              2.1799999999999997,
+              0.19000000000000017
+            ]
+          },
+          {
+            "id": "flick-to-approach-v2/096",
+            "a": [
+              7.4,
+              0.71,
+              -4.52
+            ],
+            "b": [
+              10.4,
+              0.5,
+              -0.31000000000000005
+            ],
+            "developed": 9.145395589439637,
+            "seat_offset_a": [
+              4.4,
+              -0.29000000000000004,
+              -1.5199999999999996
+            ],
+            "seat_offset_b": [
+              4.4,
+              -1.5199999999999996,
+              0.29000000000000004
+            ]
+          }
+        ],
+        "exactReturnA": true,
+        "exactReturnB": true,
+        "paused": true,
+        "speed": 12,
+        "materialTurn": 0,
+        "law": "THE PUBLIC SITUATION MACHINE · Integrated Projectioning HELD. Exact ordered Bar section bounds and signed 26-to-25 extent correspondence. Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports. Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT. Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+        "stale": "Recover the current signed native-basis source and View A.",
+        "events": [
+          "at-rest-context",
+          "at-rest-regard",
+          "at-rest-native-basis",
+          "at-rest-roundabout-read",
+          "at-rest-roundabout-read",
+          "at-rest-native-basis",
+          "at-rest-roundabout-read"
+        ]
+      }
+    ]
+  },
+  "restart": {
+    "build": "05fd894810b014c017536cf5eb4fdd9ecc11f37b",
+    "unit": "psm-two-zero-localities.service",
+    "sameDatabaseProcess": true,
+    "stopStartVerified": true
+  },
+  "signed_fixture": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "materialTurn": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "materialTurn": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "materialTurn": 0
+    }
+  ],
+  "inherited_custody": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "exactReturn": true,
+      "source": "rooming:pretend/01/pocketing/02",
+      "materialReceipt": null,
+      "turn": 0,
+      "file": "garden-notes",
+      "head": "twentieth-c-relationings.json#/paths/c-cage/0"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "exactReturn": true,
+      "source": "rooming:pretend/01/pocketing/02",
+      "materialReceipt": null,
+      "turn": 0,
+      "file": "garden-notes",
+      "head": "twentieth-c-relationings.json#/paths/c-cage/0"
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "exactReturn": true,
+      "source": "rooming:pretend/01/pocketing/02",
+      "materialReceipt": null,
+      "turn": 0,
+      "file": "garden-notes",
+      "head": "twentieth-c-relationings.json#/paths/c-cage/0"
+    }
+  ],
+  "native": {
+    "missing": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+    ],
+    "law": {
+      "opening": {
+        "address": [
+          18,
+          19
+        ],
+        "phase": {
+          "refusal": "Opened YT toward YT requires the moving Seat Pan polygon, supported forward Eye/Light interval and the independently assenting receiver.",
+          "carried_emitter_transform": null,
+          "finite_forward_interval": null,
+          "moving_pan_polygon": null,
+          "signed_assent": null
+        },
+        "clear_forward_line": null,
+        "registered_boundary": 0.72,
+        "signed_open_faces": null
+      },
+      "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+      "catalogue": {
+        "source": "civic-registration.json#/registration/inscription/letters",
+        "inscription": "THE PUBLIC SITUATION MACHINE",
+        "letters": [
+          {
+            "id": "inscription-letter-1",
+            "index": 1,
+            "interval": [
+              0,
+              0.04
+            ],
+            "glyph": "T"
+          },
+          {
+            "id": "inscription-letter-2",
+            "index": 2,
+            "interval": [
+              0.04,
+              0.08
+            ],
+            "glyph": "H"
+          },
+          {
+            "id": "inscription-letter-3",
+            "index": 3,
+            "interval": [
+              0.08,
+              0.12
+            ],
+            "glyph": "E"
+          },
+          {
+            "id": "inscription-letter-4",
+            "index": 4,
+            "interval": [
+              0.12,
+              0.16
+            ],
+            "glyph": "P"
+          },
+          {
+            "id": "inscription-letter-5",
+            "index": 5,
+            "interval": [
+              0.16,
+              0.2
+            ],
+            "glyph": "U"
+          },
+          {
+            "id": "inscription-letter-6",
+            "index": 6,
+            "interval": [
+              0.2,
+              0.24
+            ],
+            "glyph": "B"
+          },
+          {
+            "id": "inscription-letter-7",
+            "index": 7,
+            "interval": [
+              0.24,
+              0.28
+            ],
+            "glyph": "L"
+          },
+          {
+            "id": "inscription-letter-8",
+            "index": 8,
+            "interval": [
+              0.28,
+              0.32
+            ],
+            "glyph": "I"
+          },
+          {
+            "id": "inscription-letter-9",
+            "index": 9,
+            "interval": [
+              0.32,
+              0.36
+            ],
+            "glyph": "C"
+          },
+          {
+            "id": "inscription-letter-10",
+            "index": 10,
+            "interval": [
+              0.36,
+              0.4
+            ],
+            "glyph": "S"
+          },
+          {
+            "id": "inscription-letter-11",
+            "index": 11,
+            "interval": [
+              0.4,
+              0.44
+            ],
+            "glyph": "I"
+          },
+          {
+            "id": "inscription-letter-12",
+            "index": 12,
+            "interval": [
+              0.44,
+              0.48
+            ],
+            "glyph": "T"
+          },
+          {
+            "id": "inscription-letter-13",
+            "index": 13,
+            "interval": [
+              0.48,
+              0.52
+            ],
+            "glyph": "U"
+          },
+          {
+            "id": "inscription-letter-14",
+            "index": 14,
+            "interval": [
+              0.52,
+              0.56
+            ],
+            "glyph": "A"
+          },
+          {
+            "id": "inscription-letter-15",
+            "index": 15,
+            "interval": [
+              0.56,
+              0.6
+            ],
+            "glyph": "T"
+          },
+          {
+            "id": "inscription-letter-16",
+            "index": 16,
+            "interval": [
+              0.6,
+              0.64
+            ],
+            "glyph": "I"
+          },
+          {
+            "id": "inscription-letter-17",
+            "index": 17,
+            "interval": [
+              0.64,
+              0.68
+            ],
+            "glyph": "O"
+          },
+          {
+            "id": "inscription-letter-18",
+            "index": 18,
+            "interval": [
+              0.68,
+              0.72
+            ],
+            "glyph": "N"
+          },
+          {
+            "id": "inscription-letter-19",
+            "index": 19,
+            "interval": [
+              0.72,
+              0.76
+            ],
+            "glyph": "M"
+          },
+          {
+            "id": "inscription-letter-20",
+            "index": 20,
+            "interval": [
+              0.76,
+              0.8
+            ],
+            "glyph": "A"
+          },
+          {
+            "id": "inscription-letter-21",
+            "index": 21,
+            "interval": [
+              0.8,
+              0.84
+            ],
+            "glyph": "C"
+          },
+          {
+            "id": "inscription-letter-22",
+            "index": 22,
+            "interval": [
+              0.84,
+              0.88
+            ],
+            "glyph": "H"
+          },
+          {
+            "id": "inscription-letter-23",
+            "index": 23,
+            "interval": [
+              0.88,
+              0.92
+            ],
+            "glyph": "I"
+          },
+          {
+            "id": "inscription-letter-24",
+            "index": 24,
+            "interval": [
+              0.92,
+              0.96
+            ],
+            "glyph": "N"
+          },
+          {
+            "id": "inscription-letter-25",
+            "index": 25,
+            "interval": [
+              0.96,
+              1
+            ],
+            "glyph": "E"
+          }
+        ]
+      },
+      "extent_correspondence": {
+        "bar_extents": 26,
+        "letter_extents": 25,
+        "ordered_signed_measure": null
+      },
+      "gallery": {
+        "transform": "Rail Line only",
+        "signed_cage_mount": null
+      },
+      "half_turn": {
+        "degrees": 180,
+        "intermediate_normal": null,
+        "moving_axis": null,
+        "receiving_assent": null
+      },
+      "obligations": [
+        "CI-085",
+        "CI-086"
+      ]
+    },
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "closed_eye": {
+      "a": {
+        "origin": [
+          3,
+          1.63,
+          -3
+        ],
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "hit": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            3,
+            1.63,
+            -2.2882692307692305
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        }
+      },
+      "b": {
+        "origin": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0,
+          1,
+          0
+        ],
+        "hit": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            6,
+            2.731730769230769,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        }
+      }
+    },
+    "closed_light": {
+      "a": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "hit": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            2.513602075535627,
+            3.222282026605916,
+            0.37574108297528297
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      },
+      "b": {
+        "origin": [
+          6,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "hit": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            5.513602075535627,
+            5.395741082975283,
+            -2.822282026605916
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      }
+    },
+    "margin": -0.1499999999999999,
+    "opening": {
+      "refusal": "Opened YT toward YT requires the moving Seat Pan polygon, supported forward Eye/Light interval and the independently assenting receiver.",
+      "carried_emitter_transform": null,
+      "finite_forward_interval": null,
+      "moving_pan_polygon": null,
+      "signed_assent": null
+    },
+    "quarters": [
+      {
+        "index": 0,
+        "a": [
+          4.5,
+          0,
+          -3
+        ],
+        "regarded": [
+          4.5,
+          0,
+          -3
+        ],
+        "chord": 0,
+        "degrees": 0,
+        "developed": 0,
+        "axial_a": 0,
+        "seat_offset": [
+          1.5,
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 24,
+        "a": [
+          3,
+          -0.25,
+          -1.5
+        ],
+        "regarded": [
+          3,
+          -0.25,
+          -1.5
+        ],
+        "chord": 2.1360009363293826,
+        "degrees": 90,
+        "developed": 1.3583803940526986,
+        "axial_a": -0.25,
+        "seat_offset": [
+          0,
+          -1.25,
+          1.5
+        ]
+      },
+      {
+        "index": 48,
+        "a": [
+          1.5,
+          -0.5,
+          -3
+        ],
+        "regarded": [
+          1.5,
+          -0.5,
+          -3
+        ],
+        "chord": 3.0413812651491097,
+        "degrees": 180,
+        "developed": 2.7167607881053972,
+        "axial_a": -0.5,
+        "seat_offset": [
+          -1.5,
+          -1.5,
+          0
+        ]
+      },
+      {
+        "index": 72,
+        "a": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ],
+        "regarded": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ],
+        "chord": 2.2500000000000004,
+        "degrees": 270,
+        "developed": 4.075141182158096,
+        "axial_a": -0.75,
+        "seat_offset": [
+          -4.440892098500626e-16,
+          -1.75,
+          -1.5
+        ]
+      },
+      {
+        "index": 96,
+        "a": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "regarded": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "chord": 1,
+        "degrees": 360,
+        "developed": 5.4335215762107945,
+        "axial_a": -1,
+        "seat_offset": [
+          1.5,
+          -2,
+          -4.440892098500626e-16
+        ]
+      },
+      {
+        "index": 120,
+        "a": [
+          3.0000000000000004,
+          -1.25,
+          -1.5
+        ],
+        "regarded": [
+          3.0000000000000004,
+          -1.25,
+          -1.5
+        ],
+        "chord": 2.462214450449026,
+        "degrees": 450,
+        "developed": 6.791901970263494,
+        "axial_a": -1.25,
+        "seat_offset": [
+          4.440892098500626e-16,
+          -2.25,
+          1.5
+        ]
+      },
+      {
+        "index": 144,
+        "a": [
+          1.5,
+          -1.4999999999999998,
+          -2.9999999999999996
+        ],
+        "regarded": [
+          1.5,
+          -1.4999999999999998,
+          -2.9999999999999996
+        ],
+        "chord": 3.3541019662496847,
+        "degrees": 540,
+        "developed": 8.150282364316192,
+        "axial_a": -1.4999999999999998,
+        "seat_offset": [
+          -1.5,
+          -2.5,
+          4.440892098500626e-16
+        ]
+      }
+    ],
+    "rail": {
+      "count": 169,
+      "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+      "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+      "destination": {
+        "distance": 14.534458157304666,
+        "id": "flick-to-approach-v2/168",
+        "point": [
+          11.6,
+          0.45999999999999996,
+          -2.62
+        ]
+      },
+      "stations": [
+        {
+          "id": "flick-to-approach-v2/000",
+          "a": [
+            3,
+            1.63,
+            -2.62
+          ],
+          "b": [
+            6,
+            2.3999999999999995,
+            -1.23
+          ],
+          "developed": 0,
+          "seat_offset_a": [
+            0,
+            0.6299999999999999,
+            0.3799999999999999
+          ],
+          "seat_offset_b": [
+            0,
+            0.3799999999999999,
+            -0.6299999999999999
+          ]
+        },
+        {
+          "id": "flick-to-approach-v2/024",
+          "a": [
+            4,
+            1.43,
+            -2.62
+          ],
+          "b": [
+            7,
+            2.3999999999999995,
+            -1.03
+          ],
+          "developed": 1.0912596416619271,
+          "seat_offset_a": [
+            1,
+            0.42999999999999994,
+            0.3799999999999999
+          ],
+          "seat_offset_b": [
+            1,
+            0.3799999999999999,
+            -0.42999999999999994
+          ]
+        },
+        {
+          "id": "flick-to-approach-v2/048",
+          "a": [
+            5,
+            1.26,
+            -0.52
+          ],
+          "b": [
+            8,
+            4.5,
+            -0.8600000000000001
+          ],
+          "developed": 3.4463932002597413,
+          "seat_offset_a": [
+            2,
+            0.26,
+            2.48
+          ],
+          "seat_offset_b": [
+            2,
+            2.4800000000000004,
+            -0.26
+          ]
+        },
+        {
+          "id": "flick-to-approach-v2/072",
+          "a": [
+            6.6,
+            0.8099999999999998,
+            -0.8200000000000001
+          ],
+          "b": [
+            9.6,
+            4.199999999999999,
+            -0.4099999999999999
+          ],
+          "developed": 5.335693119793533,
+          "seat_offset_a": [
+            3.5999999999999996,
+            -0.19000000000000017,
+            2.1799999999999997
+          ],
+          "seat_offset_b": [
+            3.5999999999999996,
+            2.1799999999999997,
+            0.19000000000000017
+          ]
+        },
+        {
+          "id": "flick-to-approach-v2/096",
+          "a": [
+            7.4,
+            0.71,
+            -4.52
+          ],
+          "b": [
+            10.4,
+            0.5,
+            -0.31000000000000005
+          ],
+          "developed": 9.145395589439637,
+          "seat_offset_a": [
+            4.4,
+            -0.29000000000000004,
+            -1.5199999999999996
+          ],
+          "seat_offset_b": [
+            4.4,
+            -1.5199999999999996,
+            0.29000000000000004
+          ]
+        }
+      ]
+    }
+  },
+  "checks": {
+    "mix_precommit": {
+      "exunit": 553,
+      "failed": 0,
+      "skip": 1
+    },
+    "javascript": 273,
+    "diorama": {
+      "aperture": "passed read-only",
+      "historical": "passed read-only"
+    },
+    "IA_01": {
+      "native": "passed",
+      "browser": "Three viewports, direct fixture entrance, existing historical Return"
+    },
+    "IA_03": {
+      "native": "passed",
+      "browser": "Three viewports, current historical Return"
+    },
+    "archive": "Archived browser witnesses are kept exact. Focused invocations replaced the retired Gallery preamble and old Return URL; app browser routing was unmodified.",
+    "independent": "appointed",
+    "projectioning_integrated": "refused, missing mounted operands"
+  }
+}
