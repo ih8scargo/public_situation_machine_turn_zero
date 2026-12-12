@@ -1,0 +1,410 @@
+{
+  "build": "3539f577e3732a7156b758e42cd6965e115ea525",
+  "route": "http://127.0.0.1:4397/machine/at-rest",
+  "typography": 1.5,
+  "results": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "orbitYawDelta": 0.176738318716402,
+      "pitchDelta": 0.09733316489327554,
+      "pan": [
+        0.9834389671682534,
+        0,
+        0.6109242068772486
+      ],
+      "rail": [
+        [
+          3,
+          6.13,
+          1.5
+        ],
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          3,
+          6.13,
+          1.5
+        ]
+      ],
+      "limitRefused": true,
+      "presentations": [
+        {
+          "expectedSide": "A",
+          "actualSide": "A",
+          "face": "seat",
+          "canvas": [
+            853.21875,
+            774.640625
+          ],
+          "seatAnchor": [
+            488.07514576750776,
+            499.8654625012091,
+            0.9932705849494962
+          ],
+          "seatBounds": [
+            452.81987292050337,
+            460.6520058013258,
+            73.60969667580707,
+            106.1959395364022
+          ],
+          "hitBeforeAndWithDecorativeRelief": [
+            "shell-theatre",
+            "shell-theatre"
+          ],
+          "sign": {
+            "body": [
+              345.625,
+              706.28125
+            ],
+            "exterior": true
+          },
+          "circleSamplesVisible": 64,
+          "fullInteriorStations": [],
+          "titleInteriorStations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        },
+        {
+          "expectedSide": "B",
+          "actualSide": "B",
+          "face": "seat",
+          "canvas": [
+            853.21875,
+            774.640625
+          ],
+          "seatAnchor": [
+            363.7577811934992,
+            508.7908173497115,
+            0.9931000654521127
+          ],
+          "seatBounds": [
+            326.970831299197,
+            444.0659390714253,
+            72.35295983442927,
+            131.5833319211206
+          ],
+          "hitBeforeAndWithDecorativeRelief": [
+            "shell-theatre",
+            "shell-theatre"
+          ],
+          "sign": {
+            "body": [
+              345.625,
+              706.28125
+            ],
+            "exterior": true
+          },
+          "circleSamplesVisible": 64,
+          "fullInteriorStations": [],
+          "titleInteriorStations": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "orbitYawDelta": 0.41470318974853226,
+      "pitchDelta": 0.2786077549603881,
+      "pan": [
+        3.7261225190846323,
+        0,
+        2.3147124739768183
+      ],
+      "rail": [
+        [
+          3,
+          6.13,
+          1.5
+        ],
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          3,
+          6.13,
+          1.5
+        ]
+      ],
+      "limitRefused": true,
+      "presentations": [
+        {
+          "expectedSide": "A",
+          "actualSide": "A",
+          "face": "seat",
+          "canvas": [
+            363.625,
+            270.625
+          ],
+          "seatAnchor": [
+            202.57655769801906,
+            173.3458644021647,
+            0.9932705849494962
+          ],
+          "seatBounds": [
+            190.66679864979153,
+            160.0941188749772,
+            24.86645770198504,
+            35.88772031824419
+          ],
+          "hitBeforeAndWithDecorativeRelief": [
+            "shell-theatre",
+            "shell-theatre"
+          ],
+          "sign": {
+            "body": [
+              358.84375,
+              675.828125
+            ],
+            "exterior": true
+          },
+          "circleSamplesVisible": 64,
+          "fullInteriorStations": [],
+          "titleInteriorStations": []
+        },
+        {
+          "expectedSide": "B",
+          "actualSide": "B",
+          "face": "seat",
+          "canvas": [
+            363.625,
+            270.625
+          ],
+          "seatAnchor": [
+            160.58029052935066,
+            176.36208743237145,
+            0.9931000654521127
+          ],
+          "seatBounds": [
+            148.15310804060178,
+            154.48904464538887,
+            24.441913179728886,
+            44.46710331056656
+          ],
+          "hitBeforeAndWithDecorativeRelief": [
+            "shell-theatre",
+            "shell-theatre"
+          ],
+          "sign": {
+            "body": [
+              358.84375,
+              675.828125
+            ],
+            "exterior": true
+          },
+          "circleSamplesVisible": 64,
+          "fullInteriorStations": [],
+          "titleInteriorStations": []
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "orbitYawDelta": 0.3469326562595385,
+      "pitchDelta": 0.3214633479391061,
+      "pan": [
+        4.872420626878751,
+        0,
+        3.026806753061044
+      ],
+      "rail": [
+        [
+          3,
+          6.13,
+          1.5
+        ],
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          3,
+          6.13,
+          1.5
+        ]
+      ],
+      "limitRefused": true,
+      "presentations": [
+        {
+          "expectedSide": "A",
+          "actualSide": "A",
+          "face": "seat",
+          "canvas": [
+            434.65625,
+            234.546875
+          ],
+          "seatAnchor": [
+            235.18864800155043,
+            149.9627309719403,
+            0.9932705849494962
+          ],
+          "seatBounds": [
+            224.94428591599893,
+            138.57298921853786,
+            21.389265345556936,
+            30.845134001745805
+          ],
+          "hitBeforeAndWithDecorativeRelief": [
+            "shell-theatre",
+            "shell-theatre"
+          ],
+          "sign": {
+            "body": [
+              345.625,
+              706.28125
+            ],
+            "exterior": true
+          },
+          "circleSamplesVisible": 64,
+          "fullInteriorStations": [],
+          "titleInteriorStations": []
+        },
+        {
+          "expectedSide": "B",
+          "actualSide": "B",
+          "face": "seat",
+          "canvas": [
+            434.65625,
+            234.546875
+          ],
+          "seatAnchor": [
+            199.06491406409282,
+            152.55514427434173,
+            0.9931000654521127
+          ],
+          "seatBounds": [
+            188.37548226262274,
+            133.75548439604594,
+            21.02408685707391,
+            38.21902723608281
+          ],
+          "hitBeforeAndWithDecorativeRelief": [
+            "shell-theatre",
+            "shell-theatre"
+          ],
+          "sign": {
+            "body": [
+              345.625,
+              706.28125
+            ],
+            "exterior": true
+          },
+          "circleSamplesVisible": 64,
+          "fullInteriorStations": [],
+          "titleInteriorStations": []
+        }
+      ],
+      "exactReturn": true
+    }
+  ]
+}
