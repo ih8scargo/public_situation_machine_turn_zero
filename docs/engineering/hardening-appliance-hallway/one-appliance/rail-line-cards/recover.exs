@@ -55,13 +55,23 @@ cards =
 
 toy = RoomToyBox.new()
 model = RoomToyBox.model(toy)
-wanted = ~w(room:zero-one room:inner-u room:body-bearing toybox:regarding-five)
+wanted = ~w(room:zero-one room:inner-u room:body-bearing)
 
 pieces =
   for p <- model.pieces, p.id in wanted do
-    Map.take(p, [:id, :office, :definition, :ancestry, :ledger])
+    Map.take(p, [:id, :source_identity, :material_office, :attachment, :evidence, :yellow])
     |> Map.put(:line_ends, Enum.map(p.lines, &[hd(&1), List.last(&1)]))
   end
+
+two = Enum.find(model.stands, &(&1.id == "TWO"))
+five = Enum.find(model.stands, &(&1.id == "FIVE"))
+
+view_direction = fn stand ->
+  MaterialRibbon.unit(MaterialRibbon.sub(stand.target, stand.point))
+end
+
+true = near?.(view_direction.(two), MaterialRibbon.scale(view_direction.(five), -1))
+toy_stands = Enum.filter(model.stands, &(&1.id in ~w(TWO FIVE SIX)))
 
 {:error, :preceding_hold_required} = RoomToyBox.change(toy, toy.revision, {:pin, 2})
 {:ok, elected_toy} = RoomToyBox.change(toy, toy.revision, {:select, "room:zero-one"})
@@ -115,6 +125,8 @@ result = %{
   rail: %{vertical: native_rail, theatre: theatre, theatre_links: shell.line.chain},
   toy_box: %{
     pieces: pieces,
+    stands: toy_stands,
+    reciprocal_view_directions: %{two: view_direction.(two), five: view_direction.(five)},
     return_selection: returned_toy.selected,
     source_pieces_preserved: true,
     out_of_order_refused: true,

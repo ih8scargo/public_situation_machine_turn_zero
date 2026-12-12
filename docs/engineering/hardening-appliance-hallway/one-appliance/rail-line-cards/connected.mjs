@@ -48,6 +48,7 @@ try {
     await note.waitFor()
     assert.equal((await observe()).title, "Groundward")
     const starting = await state()
+    const startingFocus = await focus()
     const readA = []
     for (const [index, card] of native.shell_cards.entries()) {
       if (index === 1) await activate(id("regard-1"))
@@ -82,6 +83,7 @@ try {
     assert.deepEqual(await state(), starting)
     assert.equal(await note.isVisible(), true)
     const restoredFocus = await focus()
+    assert.equal(restoredFocus, startingFocus)
     await canvas.press("Home")
     assert.deepEqual(await state(), initial)
     assert.equal(await note.isVisible(), false)
