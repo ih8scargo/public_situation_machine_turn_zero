@@ -323,6 +323,21 @@
       >
         Regard COB UNDULATIONING
       </button>
+      <details :if={@operative_stock} id="at-rest-tamping" hidden>
+        <summary>TAMPING the reliable center</summary>
+        <div class="at-rest-draft-actions">
+          <button type="button" data-tamping="elect">RE-Reference the reliable center</button>
+          <button type="button" data-tamping="toward" data-tamping-move disabled>Pull TOWARD HERE</button>
+          <button type="button" data-tamping="away" data-tamping-move disabled>Push AWAY FROM HERE</button>
+          <button type="button" data-tamping="chart" data-tamping-move disabled>Reciprocal View</button>
+          <button type="button" data-tamping="return" data-tamping-move disabled>Return TAMPING Regard</button>
+        </div>
+        <output role="status" id="at-rest-tamping-status"></output>
+        <details>
+          <summary>Signed center, HERE and independent Rays</summary>
+          <pre id="at-rest-tamping-measures" tabindex="0"></pre>
+        </details>
+      </details>
       <details :if={@operative_stock} id="at-rest-inherited-offices" hidden>
         <summary>Inherited offices of this Thing</summary>
         <p id="at-rest-inherited-offices-status" role="status"></p>

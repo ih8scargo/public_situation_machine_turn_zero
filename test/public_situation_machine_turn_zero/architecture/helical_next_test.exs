@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     AtRestScene,
     AtRestSeatBack,
     AtRestSuccessor,
+    CageCensus,
     CardMotor,
     CardRelationings,
     FurnishingSurface,
@@ -15,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     InauguralComingAboard,
     ResponsiveApproach,
     RoundaboutRegarding,
+    SituatedCamera,
     TheatreStanding,
     TunnelingReference
   }
@@ -272,8 +274,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
 
   test "ordinary Table lift retains the current receipt and refuses stale or off-plane proposals" do
     cards = first_pocketing()
-    assert {:error, _} = AtRestSensory.table(cards, "foreign", :current)
-    assert {:ok, table} = AtRestSensory.table(cards, "personal", :current)
+    census = CageCensus.summary()
+    cell = CageCensus.resolve("EIGHT/0/0/0")
+    assert {:error, _} = AtRestSensory.table(cards, "foreign", :current, census, cell)
+    assert {:ok, table} = AtRestSensory.table(cards, "personal", :current, census, cell)
     assert [_, _, _, _] = table["native"]
     assert_in_delta table["table"]["contourLength"], 16, 1.0e-9
 
@@ -300,6 +304,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     Enum.zip_with(a.junction.signed_offset, [10.1, 1.96, 0.38], &assert_in_delta(&1, &2, 1.0e-9))
     Enum.zip_with(b.junction.signed_offset, [10.1, 0.38, -1.96], &assert_in_delta(&1, &2, 1.0e-9))
     assert a.junction.support == nil
+  end
+
+  test "TAMPING carries the native bounded push, reciprocal chart and pull with the authored source held" do
+    {:ok, cards} =
+      CardMotor.command(first_pocketing(), :ft, "ordinary_text", %{
+        "text" => "The same authored Thing through TAMPING",
+        "turn" => "0"
+      })
+
+    reference = SituatedCamera.tamping_reference(cards, sources(), "personal")
+    assert reference.out_is_away
+    square = SituatedCamera.tamping_comparison(reference, "square", "A")
+    assert {:ok, "tamp"} = SituatedCamera.tamping_step(reference, "square", "away")
+    assert {:error, _} = SituatedCamera.tamping_step(reference, "tamp", "away")
+    assert {:error, _} = SituatedCamera.tamping_step(reference, "square", "toward")
+    a = SituatedCamera.tamping_comparison(reference, "tamp", "A")
+    b = SituatedCamera.tamping_comparison(reference, "tamp", "B")
+    assert a.center == [3, 2.263044102343151, -1.2291377518489586]
+    assert_in_delta a.interval.extent, 1, 1.0e-12
+    assert a.held_here == square.held_here
+    assert b.held_here == CardRelationings.point(a.held_here, "B")
+    assert b.center == CardRelationings.point(a.center, "B")
+    assert a.regarding.origin_a == b.regarding.origin_a
+    assert a.projectioning.origin_a == b.projectioning.origin_a
+    assert square.projectioning.crossing == a.projectioning.crossing
+    assert b.joint == nil
+    assert a.authored.head == b.authored.head
+    assert a.authored.tail == square.authored.tail
+    assert {:ok, "square"} = SituatedCamera.tamping_step(reference, "tamp", "toward")
+    assert square == SituatedCamera.tamping_comparison(reference, "square", "A")
   end
 
   defp sources, do: Map.new(AtRestScene.read().things, &{&1.id, &1})

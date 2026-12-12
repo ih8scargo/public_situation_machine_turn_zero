@@ -20,6 +20,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestStringing,
     AtRestTableGauge,
     BoundedStageOne,
+    SituatedCamera,
     HelicalNext,
     CardMotor,
     EncompassingCards,
@@ -127,6 +128,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
         on_on: nil,
+        tamping_session: nil,
         selection_sequence: 0,
         groundward_reading: nil,
         draft_source: nil,
@@ -263,11 +265,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       result =
         case {id, params["action"]} do
           {"table", "table"} ->
-            AtRestSensory.table(cards, holding, {build, context.receiver_revision})
+            AtRestSensory.table(cards, holding, {build, context.receiver_revision}, census, cell)
 
           {"table", "lift"} ->
             with {:ok, reading} <-
-                   AtRestSensory.table(cards, holding, {build, context.receiver_revision}),
+                   AtRestSensory.table(
+                     cards,
+                     holding,
+                     {build, context.receiver_revision},
+                     census,
+                     cell
+                   ),
                  do: AtRestSensory.lift(reading, params)
 
           {id, "phase"} when id in ["cob", "bodily-cob"] ->
@@ -327,6 +335,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:reply, %{refusal: refusal}, socket}
     else
       {:reply, %{refusal: "Recover the current signed native Regarding and predecessor."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-tamping", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{address: id, context: context, build: build, operative_stock: stock} = socket.assigns
+
+    if stock && id == "pointingable" && current_packet?(socket, params) &&
+         params["revision"] == build && params["source"] == context.selected.source do
+      tamping_reply(socket, context.receiver_revision, params)
+    else
+      {:reply,
+       %{refusal: "Recover the current signed Pointing-able Thing and receiver to RE-Reference."},
+       socket}
     end
   end
 
@@ -1028,6 +1050,58 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       </details>
     </section>
     """
+  end
+
+  defp tamping_reply(socket, receiver, %{"action" => "elect"}) do
+    %{cards: cards, sources: sources, holding: holding} = socket.assigns
+    reference = SituatedCamera.tamping_reference(cards, sources, holding)
+    session = %{receiver: receiver, reference: reference, position: "square", chart: "A"}
+    put_tamping_reply(socket, session)
+  end
+
+  defp tamping_reply(socket, receiver, %{"action" => action, "token" => token}) do
+    with %{receiver: ^receiver, token: ^token} = session <- socket.assigns.tamping_session do
+      case action do
+        "return" ->
+          {:reply,
+           %{
+             reading: SituatedCamera.tamping_comparison(session.reference, "square", "A"),
+             returned: true
+           }, assign(socket, tamping_session: nil)}
+
+        "chart" ->
+          chart = if session.chart == "A", do: "B", else: "A"
+          put_tamping_reply(socket, %{session | chart: chart})
+
+        direction when direction in ["toward", "away"] ->
+          case SituatedCamera.tamping_step(session.reference, session.position, direction) do
+            {:ok, position} -> put_tamping_reply(socket, %{session | position: position})
+            {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+          end
+
+        _ ->
+          {:reply, %{refusal: "Elect a registered TAMPING direction."}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "The TAMPING election is stale. Recover the original reference."},
+         socket}
+    end
+  end
+
+  defp tamping_reply(socket, _receiver, _params),
+    do:
+      {:reply, %{refusal: "Elect TAMPING through the signed Pointing-able Thing first."}, socket}
+
+  defp put_tamping_reply(socket, session) do
+    next =
+      Map.put(session, :token, Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false))
+
+    {:reply,
+     %{
+       token: next.token,
+       reading: SituatedCamera.tamping_comparison(next.reference, next.position, next.chart)
+     }, assign(socket, tamping_session: next)}
   end
 
   defp current_packet?(socket, params) do

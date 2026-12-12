@@ -285,6 +285,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   defp closure_step(_, _, _, _), do: {:error, "Open the held Footing fitting first."}
 
+  def reference_subject(cards, holding) do
+    if AtRestStringing.authorized?(cards, holding) do
+      case authored_subject(cards, holding) do
+        %{} = subject ->
+          Map.take(subject, [:source, :revision, :pocket, :address, :turn, :head, :tail, :file])
+
+        nil ->
+          nil
+      end
+    end
+  end
+
   defp authored_subject(cards, holding) do
     proposal = FurnishingSurface.ordinary_proposal(cards)
 

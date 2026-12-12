@@ -2,15 +2,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
   @moduledoc "Finite computational sight through the retained HERE aperture and TAMPING."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestNativeIII,
+    AtRestOnOn,
     CardRelationings,
     Computatorium,
+    NinthPerch,
     ProjectioningManifold,
     ReciprocalRegistration,
+    ResponsiveApproach,
     TransverseRegarding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [sub: 2]
+    only: [dot: 2, norm: 1, sub: 2]
 
   @source Path.expand(
             "../../../docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
@@ -71,6 +75,98 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
             uv: entrance.uv
           }
         end
+    }
+  end
+
+  @doc "Recover the two registered ends of the reliable-center TAMP OUT comparison."
+  def tamping_reference(cards, sources, holding) do
+    native =
+      ReciprocalRegistration.initial()
+      |> ReciprocalRegistration.command("plane", %{"plane" => "constitutional:HERE"})
+
+    square = ReciprocalRegistration.read(native).tamping
+
+    tamp =
+      native
+      |> ReciprocalRegistration.command("pose", %{"pose" => "tamp"})
+      |> ReciprocalRegistration.read()
+      |> Map.fetch!(:tamping)
+
+    axis = sub(tamp.where, square.where)
+    here = NinthPerch.read().groundward.here["center"]
+    optics = AtRestOnOn.instrument(sources)
+
+    %{
+      source:
+        "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+      appointment: "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+      pointingable: sources["pointingable"].source,
+      here: here,
+      axis: axis,
+      out_is_away: dot(sub(square.where, here), axis) > @epsilon,
+      frames: %{"square" => square, "tamp" => tamp},
+      optics: Map.take(optics, [:eye, :light]),
+      situated: ResponsiveApproach.restore(get_in(cards, ["native", "A"])),
+      authored: AtRestOnOn.reference_subject(cards, holding),
+      locative: AtRestNativeIII.locative_receipts(cards)
+    }
+  end
+
+  def tamping_step(%{out_is_away: true}, "square", "away"), do: {:ok, "tamp"}
+  def tamping_step(%{out_is_away: true}, "tamp", "toward"), do: {:ok, "square"}
+
+  def tamping_step(_, _, _),
+    do: {:error, "TAMPING refuses beyond the registered Square–TAMP OUT interval."}
+
+  def tamping_comparison(reference, position, chart) do
+    frame = reference.frames[position]
+    project = &CardRelationings.point(&1, chart)
+    native = reference.frames["square"].where
+    face = Enum.take(frame.boundary, 4)
+
+    [[p, q], [r, s]] =
+      Enum.map(["square", "tamp"], fn section ->
+        point = reference.frames[section].where
+        [point, project.(point)]
+      end)
+
+    %{
+      source: reference.source,
+      appointment: reference.appointment,
+      pointingable: reference.pointingable,
+      chart: chart,
+      position: position,
+      center: project.(frame.where),
+      native_center: frame.where,
+      boundary: Enum.map(face, project),
+      native_boundary: face,
+      held_here: project.(reference.here),
+      interval: %{from: q, toward: s, a: [p, r], extent: norm(reference.axis)},
+      axis: sub(project.(r), project.(p)),
+      displacement: sub(project.(frame.where), project.(native)),
+      inverse_residual:
+        norm(sub(frame.where, CardRelationings.native_point(project.(frame.where), chart))),
+      regarding: tamp_ray(reference.optics.eye, face),
+      projectioning: tamp_ray(reference.optics.light, face),
+      independent_camera: read(Computatorium.reference(), reference.situated, chart),
+      authored: reference.authored,
+      locative: %{
+        first: reference.locative.first && reference.locative.first.sequence,
+        successor: reference.locative.successor && reference.locative.successor["occasion"]
+      },
+      joint: nil,
+      refusal:
+        "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered."
+    }
+  end
+
+  defp tamp_ray(ray, face) do
+    %{
+      source: ray.source,
+      origin_a: ray.origin,
+      direction_a: ray.direction,
+      crossing: ray.hit,
+      proposed_plane: ProjectioningManifold.incidence(face, ray.origin, ray.direction)
     }
   end
 

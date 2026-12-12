@@ -15,7 +15,7 @@ import {RibbonPreview} from "./at-rest-ribbon"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
-import {RoundaboutRegarding} from "./at-rest-roundabout"
+import {AtRestTamping, RoundaboutRegarding} from "./at-rest-roundabout"
 import {AtRestTablePlane} from "./at-rest-table-plane"
 import {AtRestUndulation} from "./at-rest-undulation"
 import {AtRestSounding} from "./at-rest-sounding"
@@ -315,6 +315,8 @@ class Aperture {
     }
     const tablePlane = this.element("table-plane")
     if (tablePlane) this.tablePlane = new AtRestTablePlane(this, tablePlane)
+    const tamping = this.element("tamping")
+    if (tamping) this.tamping = new AtRestTamping(this, tamping)
     const offices = this.element("inherited-offices")
     if (offices) this.listen(offices, "toggle", () => {
       if (offices.open) this.readInheritedOffices(offices)
@@ -644,6 +646,7 @@ class Aperture {
     this.selected = packet.selected?.id
     this.tablePlane?.synchronize(this.selected)
     this.undulation?.synchronize(this.selected)
+    this.tamping?.synchronize(this.selected)
     const offices = this.element("inherited-offices")
     if (offices) {
       offices.open = false
@@ -3277,6 +3280,7 @@ class Aperture {
   }
 
   destroy() {
+    this.tamping?.clear()
     this.tablePlane?.destroy()
     this.undulation?.finish()
     this.roundabout?.release()

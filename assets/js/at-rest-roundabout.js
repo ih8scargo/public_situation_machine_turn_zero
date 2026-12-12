@@ -171,3 +171,92 @@ export class RoundaboutRegarding {
     }
   }
 }
+
+export class AtRestTamping {
+  constructor(app, panel) {
+    this.app = app
+    this.panel = panel
+    this.output = panel.querySelector("output")
+    this.measures = panel.querySelector("pre")
+    app.listen(panel, "click", event => {
+      const action = event.target.closest("[data-tamping]")?.dataset.tamping
+      if (action) this.request(action)
+    })
+    app.listen(panel, "toggle", () => {
+      if (!panel.open && this.token) this.request("return")
+    })
+    app.listen(panel, "keydown", event => {
+      if (event.key === "Escape" && this.token) {
+        event.preventDefault()
+        this.request("return")
+        panel.querySelector("summary").focus()
+      }
+    })
+  }
+
+  synchronize(id) {
+    this.clear()
+    this.panel.open = false
+    this.panel.hidden = id !== "pointingable"
+  }
+
+  request(action) {
+    if (this.pending || this.app.selected !== "pointingable") return
+    if (action !== "elect" && !this.token) return
+    const context = this.app.context
+    const request = this.pending = Symbol()
+    this.app.sendPreference("at-rest-tamping", {
+      revision:this.app.root.dataset.build, source:context.selected.source, action, token:this.token
+    }, ({token,reading,returned,refusal}) => {
+      if (request !== this.pending) return
+      this.pending = null
+      if (this.app.context !== context) return
+      if (refusal) {
+        this.output.textContent = refusal
+        return
+      }
+      if (returned || !this.panel.open) {
+        this.clear()
+        this.output.textContent = "Returned to the entering reliable-center Regard."
+        return
+      }
+      this.token = token
+      this.paint(reading)
+    })
+  }
+
+  paint(reading) {
+    this.clearMark()
+    this.marking = stroke(reading.native_boundary,0x83dfd3,{closed:true})
+    this.app.scene.add(this.marking)
+    this.app.invalidate()
+    this.panel.dataset.position = reading.position
+    this.panel.dataset.chart = reading.chart
+    this.measures.textContent = JSON.stringify(reading,null,2)
+    const position = reading.position === "square" ? "Held Square" : "Registered TAMP OUT"
+    this.output.textContent = "View " + reading.chart + " · " + position +
+      " · Independent finite Ray meeting remains held."
+    this.panel.querySelector('[data-tamping="elect"]').disabled = true
+    for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = false
+  }
+
+  clearMark() {
+    if (!this.marking) return
+    this.marking.removeFromParent()
+    discard(this.marking)
+    this.marking = null
+    this.app.invalidate()
+  }
+
+  clear() {
+    this.pending = null
+    this.token = null
+    this.clearMark()
+    delete this.panel.dataset.position
+    delete this.panel.dataset.chart
+    this.output.textContent = ""
+    this.measures.textContent = ""
+    this.panel.querySelector('[data-tamping="elect"]').disabled = false
+    for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = true
+  }
+}
