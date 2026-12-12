@@ -1,0 +1,36 @@
+# EARLINE · Independent Regarding during Final Integrationing
+
+December 11, 2026 · Interim Return for the Constitutioning Human, Correspondencing Mobs and Bill Green the Sixteenth.
+
+The original closed/refused phase reproduces. The independent Light crosses the historical receiver plane beyond its finite face. The Eye meets that face. A lifted Seat Pan is constitutionally appointed after the explicit Human election from PENDING UN-BUTTONING, THROUGH YT TOWARD YT FROM HERE. The changed-phase Light and receiver still need a connected witness. Carry that witness in Bill’s integrated charge before calling the phase opened and RE-SOUNDED. A read-only draft or reversible Regarding can proceed through its own already qualified sources. [Human appointment and scope](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0a638c5be1be85045cc164ba771798aa06fb8cf/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--toward-earline--standing-regarding-bill-throughout-final-integrationing)
+
+## Baseline and live evidence
+
+At 9:50:55 p.m. Pacific, Bill’s shared `codex/bill-sixteen-final-readiness` worktree and its GitHub branch agreed at `a358a0094f111db451b684bff080e6a872a6d625`. At 9:54:56 p.m. the same head had one uncommitted recovery script at `docs/engineering/hardening-appliance-hallway/one-appliance/final-reinspection/recover.exs`. Its synthetic staging checks distinguish a reducer’s authorized release from movement of the installed valve. This is a working observation. [Bill’s published integrated antecedent](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a358a0094f111db451b684bff080e6a872a6d625/docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-surfacing/README.md)
+
+The private [4398 AT REST entrance](http://127.0.0.1:4398/machine/at-rest) returned build `29bc8b90bd4423037b66eda384acda5275f75f7d` in status and the connected aperture. All three independent Chromium contexts, desktop and touch portrait and landscape, returned a fresh Standing with the same view and Standing after reads. They report Station 24 at −0.15 margin and occupied passage refused. The exact prepared Seat read returns both the 135° WEDGING and the 180° Horn axis. Letter N18 has identical local digest and interval .68–.72 in A/B. Both stale geometry probes were refused. The trace admits only the two read offices on the existing LiveView socket. [Connected results](connected.json) · [Reproduction](connected.mjs)
+
+## Two receivers and two rotations
+
+| Comparison | Source result |
+| --- | --- |
+| Closed ON-ON finite receiver | Eye `t=.711730769`, UV `[.500000000,.441525495]`, inside. Independently sourced Light `t=1.515084293`, UV `[.378400519,1.217424691]`, outside. The Light exceeds the V edge by 0.869698764 native extents. Both charts agree. |
+| Prepared Seat, distinct from that receiver | The seated Eye meets the prepared waist receiving patch at its center and misses the separately registered front aperture at `U=1.111111111`. Keep source and receiver labels on all three readings. |
+| Three finite X controls | Historical X, civic Cross/SEAM and prepared waist give six in-segment A/B intersections at 90°. They retain distinct midpoints. |
+| Encompassing comparison | Regarding 180° and Projectioning 135° occupy different appointed offices. A simple substitution loses 45° in each. The signed Horn half-turn about the forward generator also measures 180° and keeps determinant +1. Receiver readability still needs the actual Letter and mounted reciprocal frame. |
+
+A clearance change by itself leaves the old ray–face intersection fixed whenever both operands stay fixed. Repeat the signed incidence with the opened-phase source, ray endpoints and receiver bounds before judging the Human’s lead. Also measure eye and Light separately in that phase. Camera evidence can establish a presentation viewpoint. Only the appropriate signed ray establishes that ray’s incidence. [Bill’s three Xs and signed controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a358a0094f111db451b684bff080e6a872a6d625/docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-surfacing/crossing.md) · [Independent calculation](crossing.py) · [Numerical results](crossing.json)
+
+| Phase | Acceptance evidence for Bill’s integrated charge |
+| --- | --- |
+| Closed and PENDING UN-BUTTONING | Record exact valve source, closed refusal, old signed Eye/Light intersections, current TURN and material revision. The pending selector and its qualifying antecedents need observable readback. |
+| Explicit authorized release | Bind the seated owner, appointed condition, signed THROUGH YT TOWARD YT FROM HERE, current TURN, pending revision and a positive Human election. Probe stale TURN/revision, missing election and unavailable material passage independently. |
+| Opened | Witness the actual Seat Pan position and forward finite incidence for each ray and each relevant phase’s receiver. Retain the refusal when the source does not provide the mount, clearance or a directed receiving frame. |
+| RE-SOUNDED | Record one Letter’s address, local axes, directed signed roll, corresponding Tuple Ship and receiving ASSENT. Read a deliberately asymmetric Letter from that receiving monitor. Forward orientation and unchanged handedness alone cannot establish the resulting glyph is readable. Retain wrong receiver/owner and duplicate-roll controls. |
+| Exact Return | For reversible Regarding, compare the entering and returned view, bearing, signed chart, focus and ordinary draft. For a properly qualified operation, verify durable material and receipt against original custody and the authorized TURN. Require the separate acquisition guard before any consequential advance. |
+
+The earlier Seventh RE-SOUNDING fixture passed. It exercises express appointment, receiving ASSENT, signed apertures, one exact material, and privacy and authority refusals. It supplies a useful antecedent and leaves the opened mounted sequence above to a connected fixture. [Historical executable witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0a638c5be1be85045cc164ba771798aa06fb8cf/docs/architecture/constitutional-invariants/verify-seventh-resounding.mjs) · [PENDING UN-BUTTONING and Return conditions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0a638c5be1be85045cc164ba771798aa06fb8cf/docs/architecture/geometry/pending-return-conditions.md)
+
+## Reproduce the interim checks
+
+From this repository with Bill’s antecedent fetched, run `python3 docs/architecture/inspectioning/earline-final-integrationing/crossing.py`. For the live read, use Node and Playwright on the authorized private host. Run `node docs/architecture/inspectioning/earline-final-integrationing/connected.mjs /tmp/earline-connected.json`. Set `STEERING_PLAYWRIGHT` to the absolute module entry if Playwright is installed outside the repository. Set `STEERING_CHROMIUM` only when selecting a particular Chromium binary. The script asserts the exact build and geometry reads, checks three viewport classes, and rejects any nonread LiveView event. No construction, cutover, Holding operation or service restart took place. Formal independent executable Verification is separately appointed.

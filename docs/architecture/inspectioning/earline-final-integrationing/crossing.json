@@ -1,0 +1,204 @@
+{
+  "bill_source": "a358a0094f111db451b684bff080e6a872a6d625",
+  "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "rays": [
+    {
+      "office": "eye",
+      "origin_a": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "direction_a": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "closed_a": {
+        "parameter": 0.7117307692307694,
+        "point": [
+          3.0,
+          1.63,
+          -2.2882692307692305
+        ],
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ],
+        "finite_forward": true,
+        "v_overrun_extent": 0.0
+      },
+      "closed_b": {
+        "parameter": 0.7117307692307694,
+        "point": [
+          6.0,
+          2.731730769230769,
+          -1.23
+        ],
+        "uv": [
+          0.5,
+          0.44152549485904746
+        ],
+        "finite_forward": true,
+        "v_overrun_extent": 0.0
+      },
+      "opened_source_witness": null
+    },
+    {
+      "office": "light",
+      "origin_a": [
+        3,
+        3.63,
+        -1
+      ],
+      "direction_a": [
+        -0.32103687352042604,
+        -0.2691058017993423,
+        0.9080294011088863
+      ],
+      "closed_a": {
+        "parameter": 1.5150842927500214,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.3757410829752825
+        ],
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141644
+        ],
+        "finite_forward": false,
+        "v_overrun_extent": 0.8696987644566574
+      },
+      "closed_b": {
+        "parameter": 1.5150842927500214,
+        "point": [
+          5.513602075535627,
+          5.395741082975282,
+          -2.822282026605916
+        ],
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141642
+        ],
+        "finite_forward": false,
+        "v_overrun_extent": 0.8696987644566566
+      },
+      "opened_source_witness": null
+    }
+  ],
+  "finite_X_midpoint_checks": [
+    {
+      "source": "civic-projectioning-cross",
+      "chart": "a",
+      "midpoint": [
+        3.0,
+        2.4,
+        -1.0
+      ],
+      "angle_degrees": 90.0
+    },
+    {
+      "source": "civic-projectioning-cross",
+      "chart": "b",
+      "midpoint": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "angle_degrees": 90.0
+    },
+    {
+      "source": "projectioning-crossing",
+      "chart": "a",
+      "midpoint": [
+        3.0,
+        1.7499999999999998,
+        -2.0875
+      ],
+      "angle_degrees": 90.00000000000001
+    },
+    {
+      "source": "projectioning-crossing",
+      "chart": "b",
+      "midpoint": [
+        6.0,
+        2.9324999999999997,
+        -1.3499999999999999
+      ],
+      "angle_degrees": 90.00000000000001
+    },
+    {
+      "source": "waistband",
+      "chart": "a",
+      "midpoint": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "angle_degrees": 90.0
+    },
+    {
+      "source": "waistband",
+      "chart": "b",
+      "midpoint": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "angle_degrees": 90.0
+    }
+  ],
+  "regarding_projection_degrees": [
+    180,
+    135
+  ],
+  "swap_error_degrees": [
+    45,
+    45
+  ],
+  "roll": {
+    "generator_tangent": [
+      0.5773502691896258,
+      0.5773502691896258,
+      0.5773502691896258
+    ],
+    "before": [
+      [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      [
+        -0.7071067811865475,
+        0.7071067811865475,
+        0
+      ],
+      [
+        -0.408248290463863,
+        -0.408248290463863,
+        0.816496580927726
+      ]
+    ],
+    "after": [
+      [
+        0.5773502691896261,
+        0.5773502691896261,
+        0.5773502691896261
+      ],
+      [
+        0.7071067811865475,
+        -0.7071067811865475,
+        0.0
+      ],
+      [
+        0.408248290463863,
+        0.408248290463863,
+        -0.816496580927726
+      ]
+    ],
+    "determinant": 1.0000000000000004,
+    "receiver_readability_witness": null
+  }
+}
