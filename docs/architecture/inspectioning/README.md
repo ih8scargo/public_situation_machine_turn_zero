@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earlene · Interim composite Threshold and gestures](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63b3dedc08f7e401037779497f29519ba0dd6c74/docs/architecture/inspectioning/earlene-threshold-gestures/interim.md) distinguishes the current WHAT FOR read, bounded WAISTBAND LOCKINGS and the prospective signed pull, with exact 4400 off-CENTER Return.
+
 [Bill Green the Sixteenth · ONE conjoint Threshold, Resolutioning and ordinary Computering Constructioning TOWARD Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/88347819c80bb93d572e0754bbb7ca59818d5b11/docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/README.md) integrates the JANUSITE Meld, ordinary source custody and release, the Three Door offices, recurring TURN and the Threshold, signed reciprocal Resolutioning and Gauge. It files executable acceptance and the remaining material operands. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Threshold, recurring TURN and signed Resolutioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/829cfcabdc9eb8832927056195958bb072e3e369/docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md) registers the source-bound Head and Tail, measured Eye/Light refusal, and signed Letter and Gauge replay. Gobbs remains HELD.
