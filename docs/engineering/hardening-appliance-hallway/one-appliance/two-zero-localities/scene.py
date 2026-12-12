@@ -38,7 +38,7 @@ def side(p):
 
 
 def plan(p):
-    return 674 + (p[0] - 2.8) * 168, 478 - (p[2] + 3.25) * 125
+    return 674 + (p[0] - 2.8) * 125, 478 - (p[2] + 3.25) * 125
 
 
 text(36, 49, "Two ZERO,ZERO localities", 29)
@@ -65,7 +65,7 @@ line([frame["head"], points[1]], plan, "#967a22", True)
 point(frame["terminal"], plan, "#254c8c", "TURN 1 · preceding terminal", -30, 25)
 point(frame["head"], plan, "#254c8c", "TURN 2 · succeeding Head", 8, -11)
 point(points[0], plan, "#967a22", "Before probe", -48, -12)
-point(points[1], plan, "#967a22", "Carried probe", 8, -12)
+point(points[1], plan, "#967a22", "Carried probe", 8, 17)
 point(change["fixed_chest"], plan, "#147075", "Fixed chest", -12, -12)
 point(change["fixed_nozzle_reference"], plan, "#915182", "Fixed Table reference", -62, 20)
 text(612, 516, "Signed Δ about A +Y: −1.25°  ·  A/B inverse verified  ·  mounted receipt absent", 12)

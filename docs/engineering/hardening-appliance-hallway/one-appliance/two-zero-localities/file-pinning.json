@@ -1,0 +1,471 @@
+{
+    "file": {
+        "folder": "garden",
+        "id": "garden-notes",
+        "label": "Garden Notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "scope": "personal",
+        "source": "priv/grounding/garden-notes.txt"
+    },
+    "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+    "folder": {
+        "id": "garden",
+        "label": "Garden Situationing",
+        "parent": "personal"
+    },
+    "receipt": {
+        "address": [
+            0.0,
+            0.0
+        ],
+        "source": "eighteenth:configuration/here/0",
+        "holding": "personal",
+        "sequence": 4,
+        "door": "ROOMING/01",
+        "pocket": "rooming:pretend/01/pocketing/01"
+    },
+    "transport": {
+        "head": {
+            "bearing": 49.46059313749963,
+            "material": "card-pretend/8",
+            "revision": "82f149dd6905aa30296d89927a38065b7303bf6cfa97e6adde8617fa39a2119b",
+            "turn": 2
+        },
+        "terminal": {
+            "bearing": 50.71059313749963,
+            "material": "card-pretend/6",
+            "revision": "5e1cd36b852afb8fd384ea8ad5f35be6644eecf83cba7bf355b0a1d097904b2a",
+            "turn": 1
+        },
+        "mounted_terminal": null,
+        "landing_receipt": null
+    },
+    "fixture": "isolated disposable signed owners and public Garden Notes fixture",
+    "authored": [
+        "FIRST \u00b7 authorized isolated Stringing witness",
+        "SECOND \u00b7 recognized successor Stringing witness"
+    ],
+    "draft_revisions": [
+        "5e1cd36b852afb8fd384ea8ad5f35be6644eecf83cba7bf355b0a1d097904b2a",
+        "82f149dd6905aa30296d89927a38065b7303bf6cfa97e6adde8617fa39a2119b"
+    ],
+    "turns": [
+        {
+            "turn": 1,
+            "bearing": 50.71059313749963,
+            "needles": {
+                "acquired": null,
+                "aperture": {
+                    "basis": [
+                        [
+                            -0.19801980198019764,
+                            0.0,
+                            -0.9801980198019802
+                        ],
+                        [
+                            0.0,
+                            1.0,
+                            0.0
+                        ],
+                        [
+                            0.9801980198019802,
+                            0.0,
+                            -0.19801980198019764
+                        ]
+                    ],
+                    "center": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "corners": [
+                        [
+                            4.556975552765377,
+                            -0.3700000000000001,
+                            -0.08974727501014534
+                        ],
+                        [
+                            3.764896344844586,
+                            -0.3700000000000001,
+                            -4.010539354218066
+                        ],
+                        [
+                            3.764896344844586,
+                            3.63,
+                            -4.010539354218066
+                        ],
+                        [
+                            4.556975552765377,
+                            3.63,
+                            -0.08974727501014534
+                        ]
+                    ],
+                    "extent": 4
+                },
+                "entry": [
+                    3.0,
+                    2.4,
+                    -3.0
+                ],
+                "from": {
+                    "address": [
+                        0,
+                        "constitutional:HERE",
+                        [
+                            0,
+                            0
+                        ]
+                    ],
+                    "axis": [
+                        0,
+                        1,
+                        0
+                    ],
+                    "basis": [
+                        [
+                            1,
+                            0,
+                            0
+                        ],
+                        [
+                            0,
+                            0,
+                            -1
+                        ],
+                        [
+                            0,
+                            1,
+                            0
+                        ]
+                    ],
+                    "point": [
+                        3.0,
+                        2.4,
+                        -3.0
+                    ],
+                    "reciprocal": [
+                        6.0,
+                        2.0199999999999996,
+                        -2.0
+                    ]
+                },
+                "preceding": null,
+                "toward": {
+                    "address": [
+                        1,
+                        "rooming:pretend/01/pocketing/01",
+                        [
+                            0.0,
+                            0.0
+                        ]
+                    ],
+                    "axis": [
+                        0.9801980198019802,
+                        0.0,
+                        -0.19801980198019764
+                    ],
+                    "basis": [
+                        [
+                            -0.19801980198019764,
+                            0.0,
+                            -0.9801980198019802
+                        ],
+                        [
+                            0.0,
+                            1.0,
+                            0.0
+                        ],
+                        [
+                            0.9801980198019802,
+                            0.0,
+                            -0.19801980198019764
+                        ]
+                    ],
+                    "point": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "reciprocal": [
+                        7.1609359488049815,
+                        2.969856685385894,
+                        -1.23
+                    ]
+                }
+            },
+            "ordinaryFile": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+            },
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+        },
+        {
+            "turn": 2,
+            "bearing": 49.46059313749963,
+            "needles": {
+                "acquired": null,
+                "aperture": {
+                    "basis": [
+                        [
+                            -0.17658977151660002,
+                            0.0,
+                            -0.984284538431705
+                        ],
+                        [
+                            0.0,
+                            1.0,
+                            0.0
+                        ],
+                        [
+                            0.984284538431705,
+                            0.0,
+                            -0.17658977151660002
+                        ]
+                    ],
+                    "center": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "corners": [
+                        [
+                            4.514115491838181,
+                            -0.3700000000000001,
+                            -0.08157423775069561
+                        ],
+                        [
+                            3.8077564057717814,
+                            -0.3700000000000001,
+                            -4.018712391477516
+                        ],
+                        [
+                            3.8077564057717814,
+                            3.63,
+                            -4.018712391477516
+                        ],
+                        [
+                            4.514115491838181,
+                            3.63,
+                            -0.08157423775069561
+                        ]
+                    ],
+                    "extent": 4
+                },
+                "entry": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                "from": {
+                    "address": [
+                        1,
+                        "rooming:pretend/01/pocketing/01",
+                        [
+                            0.0,
+                            0.0
+                        ]
+                    ],
+                    "axis": [
+                        0.9801980198019802,
+                        0.0,
+                        -0.19801980198019764
+                    ],
+                    "basis": [
+                        [
+                            -0.19801980198019764,
+                            0.0,
+                            -0.9801980198019802
+                        ],
+                        [
+                            0.0,
+                            1.0,
+                            0.0
+                        ],
+                        [
+                            0.9801980198019802,
+                            0.0,
+                            -0.19801980198019764
+                        ]
+                    ],
+                    "point": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "reciprocal": [
+                        7.1609359488049815,
+                        2.969856685385894,
+                        -1.23
+                    ]
+                },
+                "preceding": null,
+                "toward": {
+                    "address": [
+                        2,
+                        "rooming:pretend/01/pocketing/01",
+                        [
+                            0.0,
+                            0.0
+                        ]
+                    ],
+                    "axis": [
+                        0.984284538431705,
+                        0.0,
+                        -0.17658977151660002
+                    ],
+                    "basis": [
+                        [
+                            -0.17658977151660002,
+                            0.0,
+                            -0.984284538431705
+                        ],
+                        [
+                            0.0,
+                            1.0,
+                            0.0
+                        ],
+                        [
+                            0.984284538431705,
+                            0.0,
+                            -0.17658977151660002
+                        ]
+                    ],
+                    "point": [
+                        4.1609359488049815,
+                        1.63,
+                        -2.0501433146141057
+                    ],
+                    "reciprocal": [
+                        7.1609359488049815,
+                        2.969856685385894,
+                        -1.23
+                    ]
+                }
+            },
+            "ordinaryFile": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+            },
+            "road": "b06f175e32aaa7d73c167f56d825cf4b9261e254bff514f1b6f618be82ec045d"
+        }
+    ],
+    "historical_groundward_office": {
+        "references": [
+            {
+                "address": [
+                    0.18,
+                    -0.1
+                ],
+                "anchor": [
+                    3.18,
+                    2.3,
+                    -1
+                ],
+                "hereHere": "eighth:TWO-projectioning-cross",
+                "id": "here-here:2c5632d094abb48a68a4a7822e952250dc38563f19f7ddb508ba7d695695b236",
+                "pittoning": "pittoning:871e346dd90076502584771ddd4f2c426a9a052df0e63274b97c4d7e2614d795",
+                "predecessor": null,
+                "revision": 4
+            },
+            {
+                "address": [
+                    -0.25,
+                    -0.1
+                ],
+                "anchor": [
+                    2.75,
+                    2.3,
+                    -1
+                ],
+                "hereHere": "eighth:TWO-projectioning-cross",
+                "id": "here-here:afdcfb728b2e15010116af6cd765b3464e12cbc363ced3ef277f6a307f880b7f",
+                "pittoning": "pittoning:871e346dd90076502584771ddd4f2c426a9a052df0e63274b97c4d7e2614d795",
+                "predecessor": "here-here:2c5632d094abb48a68a4a7822e952250dc38563f19f7ddb508ba7d695695b236",
+                "revision": 5
+            }
+        ],
+        "pinning": [
+            {
+                "bearing": "XT TOWARD YT",
+                "disposition": "appointed computational Standing",
+                "file": {
+                    "audience": "Only this signed private Human session",
+                    "authority": "Personal originating Standing",
+                    "id": "garden-notes",
+                    "kind": "text",
+                    "label": "Garden Notes",
+                    "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                    "scope": "personal",
+                    "source": "priv/grounding/garden-notes.txt"
+                },
+                "folder": {
+                    "audience": "Only this signed private Human session",
+                    "authority": "Personal originating Standing",
+                    "id": "garden",
+                    "kind": "folder",
+                    "label": "Garden Situationing",
+                    "revision": "sha256:bb6bfe3fbaf06b1855f2280c7a167c25e20bdf7bb4a5259af5df5f4048352641",
+                    "scope": "personal",
+                    "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/garden"
+                },
+                "id": "pittoning:871e346dd90076502584771ddd4f2c426a9a052df0e63274b97c4d7e2614d795",
+                "predecessor": null,
+                "revision": 3
+            },
+            {
+                "bearing": "OVER ACROSS",
+                "disposition": "appointed computational Standing",
+                "file": {
+                    "audience": "Only this signed private Human session",
+                    "authority": "Personal originating Standing",
+                    "id": "garden-notes",
+                    "kind": "text",
+                    "label": "Garden Notes",
+                    "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                    "scope": "personal",
+                    "source": "priv/grounding/garden-notes.txt"
+                },
+                "folder": {
+                    "audience": "Only this signed private Human session",
+                    "authority": "Personal originating Standing",
+                    "id": "garden",
+                    "kind": "folder",
+                    "label": "Garden Situationing",
+                    "revision": "sha256:bb6bfe3fbaf06b1855f2280c7a167c25e20bdf7bb4a5259af5df5f4048352641",
+                    "scope": "personal",
+                    "source": "lib/public_situation_machine_turn_zero/grounding/resources.ex#folder/garden"
+                },
+                "id": "pittoning:56d05d8768047e48a0f28d9a39ed5bc5cdf8466301419c34654e8210402acc62",
+                "predecessor": "pittoning:871e346dd90076502584771ddd4f2c426a9a052df0e63274b97c4d7e2614d795",
+                "revision": 6
+            }
+        ]
+    },
+    "refused": [
+        "wrong-owner",
+        "wrong-folder",
+        "wrong-file-revision",
+        "empty-material",
+        "geometric-pointer-only",
+        "wrong-xt",
+        "wrong-receiver",
+        "duplicate-confirm",
+        "replayed-save",
+        "replayed-surface",
+        "foreign-holding"
+    ]
+}
