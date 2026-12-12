@@ -2324,3 +2324,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Bill Sixteenth — Completed Gobbs Return Addendum — December 12, 2026
 
 [Current Inspectioning addendum](bill-sixteenth-gobbs-completed-return-addendum-2026-12-12.md): exact successor, conjoint geometry, phase-specific Light, Projectioning Law and test rationalization. Human furnishing pending.
+
+
+## Gobbs — Integrated Projectioning and ROUNDABOUT Regarding — December 12, 2026
+
+[Human-authorized compact Commissioning](gobbs-integrated-projectioning-roundabout-commissioning-2026-12-12.md): Bill's complete charge, binding sealing and exploratory native curvature/approaching Landinging. Human furnishing pending.
