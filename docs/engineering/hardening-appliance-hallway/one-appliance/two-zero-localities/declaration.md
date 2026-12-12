@@ -1,0 +1,22 @@
+# Two ZERO,ZERO localities · read-only Constitutional Invariants declaration
+
+**Bill Green the Sixteenth · December 12, 2026.** The inspection uses the private ordinary ONE Aperture at 4401. The listener and compiled fixture identify **`ed022d8fb2aca38362112f00965df7c17d71f17c`**, geometry **`b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741`**. [Gobbs’s exact completed held Return][gobbs] · [Machine-readable declaration and full CI closure](declaration.json)
+
+| Office | Governing custody |
+| --- | --- |
+| Human authority | [Commissioning at `549ddd723e1822b2fa4b02390384eb623350bc15`][human], §§ONE–FOUR, SHA-256 `a53fcd395268dd159269e26a1a23a90c6fa63375ef8a176dac3ae360f15f955b`. |
+| Existing register | [Register in exact executable][register], Git blob `653995ee4c278019f66ad13d0ec012d4cc02ab0b`, SHA-256 `74573b40be134dfe9967bdf60ec5e1116c0b043678e095225957c161b95c822e`, 145 records. The register preserves accepted /1 as historical metadata. The live Gate declaration names **originating-relationings/13**. The in-progress Gate branch still carries the same register blob. |
+| Authorized crosswalk | Earline's [14-office crosswalk][crosswalk] at `553bfb9a9672a6f0412311213ce7e50f9d52a599`, Git blob `982cab869ca320a45b06fb63f010a03ba08cba00`, under [Human issuance][gate-issue]. Original immutable bytes and expected comparisons remain in custody. |
+| Affected CI and closure | The origin office directly names **CI-012, CI-015, CI-031, CI-034, CI-037, CI-038, CI-063, CI-085, CI-130, CI-131 and CI-144**. This integrated inspection inherits all **86 affected CIs**. A read-only reconstruction of the existing Gate’s `supportingThings` chain and authorized Round Five–Nine additions returns **137 inherited dependencies**, equal to Earline’s authorized crosswalk. The same closure is reached from the origin office alone. [Reproduction](declaration.py) |
+| Existing blocker | Exact 4401 `constructioning-gate.mjs preflight` stops at the protected `.github/workflows/constitutional-gate.yml` comparison against the /13 governing Machine predecessor `885e34efa6288e259414961ed10263298ea3e01a`. It stops before CI closure. The reported 137-set is the read-only dependency reconstruction. Gobbs’s separately issued Gate restoration governs changes to those protected bytes and closed Eighteenth historical ranges. |
+| Scope and adjudication | Read public exact source, inspect the private renderer read-only, and compare numerical, explicitly synthetic fixture states. No owner writes, production mutation, native control changes, alternate authority or Geometry issuance. Review fixed Human origin/Seat and independent Eye/Light, the Machine-relative Nozzle/camera pair, independently carried frames, authored and reciprocal source/custody, prior TURN and receipt. Require source, phase, finite incidence and inverse. The after-work receipt will report each applicable verification result against this declaration. |
+
+[Original Gate audit and assurance scope][audit] · [Authorized before/after discipline][receipt]
+
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/38c930f53ef2bd72d7fc86ee7577fe62048afa96/docs/engineering/hardening-appliance-hallway/returns/gobbs-constitutional-succession.json
+[human]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/549ddd723e1822b2fa4b02390384eb623350bc15/docs/correspondencing/bill-sixteenth-two-origins-conjoint-recommissioning.md
+[register]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed022d8fb2aca38362112f00965df7c17d71f17c/docs/architecture/constitutional-invariants/register.json
+[crosswalk]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/proposed-inheritance.json
+[gate-issue]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8ae7a479614a713a32ee1410daffd151f4538a2/docs/correspondencing/gobbs-constitutional-invariants-gate-issuance.md
+[audit]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/gate-audit.md
+[receipt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/receipt-proposal.md
