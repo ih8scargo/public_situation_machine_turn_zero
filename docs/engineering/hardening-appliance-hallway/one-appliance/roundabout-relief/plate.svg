@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" role="img" aria-labelledby="title description">
+  <title id="title">Existing roof offsets and reciprocal Regarding through the OAG</title>
+  <desc id="description">Four discrete offsets between the native FOUR roof and SIX framing. The upper-right offset is a proposed layout. The adjoining diagram shows the appointed order through Eighth toward Sixth and Fourth, directed toward held HERE. It gives no new trajectory.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#94602e"/>
+    </marker>
+  </defs>
+  <rect width="820" height="370" fill="#f8f5ef"/>
+  <path d="M392 33V337" stroke="#c6bba8"/>
+  <g fill="#292621" font-family="system-ui, sans-serif">
+    <text x="46" y="46" font-size="19" font-weight="600">Four offsets on the existing roof</text>
+    <text x="46" y="72" font-size="13">A plan at Y = 6 · +X right, −Z up</text>
+    <path d="M75 102H303V330H75Z M113 140H265V292H113Z" fill="none" stroke="#6b6d5b" stroke-width="1.5"/>
+    <g fill="none" stroke="#94602e" stroke-width="2.6" marker-end="url(#arrow)">
+      <path d="M258 147L298 107"/>
+      <path d="M120 147L80 107"/>
+      <path d="M120 285L80 325"/>
+      <path d="M258 285L298 325"/>
+    </g>
+    <circle cx="265" cy="140" r="8" fill="#f8f5ef" stroke="#94602e" stroke-width="2"/>
+    <text x="275" y="159" font-size="12">Upper-right</text>
+    <text x="275" y="177" font-size="12">layout candidate</text>
+    <text x="170" y="210" font-size="17" font-weight="600">FOUR</text>
+    <text x="176" y="123" font-size="14">SIX</text>
+    <text x="148" y="238" font-size="13">Each offset √2</text>
+
+    <text x="428" y="46" font-size="19" font-weight="600">Regarding through the OAG</text>
+    <text x="428" y="72" font-size="13">UP OVER · order of appointed Relationings</text>
+    <text x="428" y="116" font-size="14">FROM the existing ON-ON Bar · through SEVENTH</text>
+    <path d="M438 138V260" fill="none" stroke="#94602e" stroke-width="2" marker-end="url(#arrow)"/>
+    <g fill="#f8f5ef" stroke="#94602e" stroke-width="2">
+      <circle cx="438" cy="155" r="4"/>
+      <circle cx="438" cy="192" r="4"/>
+      <circle cx="438" cy="229" r="4"/>
+    </g>
+    <text x="456" y="160" font-size="15">THROUGH EIGHTH</text>
+    <text x="456" y="197" font-size="15">TOWARD SIXTH</text>
+    <text x="456" y="234" font-size="15">TOWARD FOURTH</text>
+    <text x="428" y="288" font-size="15" font-weight="600">YT TOWARD YT TOWARD HERE</text>
+    <text x="428" y="321" font-size="13">Held FROM · reciprocal A/B · exact Return</text>
+  </g>
+</svg>

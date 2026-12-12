@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Sixteenth · UP OVER through the OAG](../../engineering/hardening-appliance-hallway/one-appliance/roundabout-relief/README.md) registers the four signed roof offsets FOR reciprocal Regarding, the held FROM through the existing Bar and Gauge, the upper-right finite negatives and the independently replayed Seat relief. The EIGHTH–SIXTH–FOURTH receiving binding is a bounded follow-on.
+
 [WHAT FOR UPON WHAT FOR and reciprocal Glass](../../engineering/hardening-appliance-hallway/one-appliance/transverse/what-for.md) registers exact opposed Ceiling/Flooring, the distinct WAISTBAND and endpoint LOCKINGS, and reversible FOUR-based Glass Presentationing. Physical passage and the right-side Road successor retain separate holds.
 
 [Bill Sixteenth · Final transverse circuit and Glass](../../engineering/hardening-appliance-hallway/one-appliance/transverse/circuit.md) carries the signed Collar inverse, canonical diagonals, neutral Eye and Light, exact Glass stock and separate mounted qualifications.

@@ -2,12 +2,16 @@ alias PublicSituationMachineTurnZero.Architecture.{
   ApplianceShell,
   AtRestScene,
   CageCensus,
+  CardMotor,
   CardRelationings,
   CivicInstrument,
   Computatorium,
   EmbodiedRegarding,
+  FurnishingSurface,
   ProjectioningManifold,
   ResponsiveApproach,
+  TransverseRegarding,
+  UpstandingRegarding,
   VolumetricStanding
 }
 
@@ -132,6 +136,107 @@ true = abs(V.dot(d135, tail_axis)) < 1.0e-12
 rolled = RoomRibbon.rotate(d135, tail_axis, :math.pi())
 true = V.norm(V.add(d135, rolled)) < 1.0e-12
 
+fixture =
+  Enum.reduce(
+    [
+      {"ordinary_aboard", %{}},
+      {"ordinary_text", %{"text" => "G", "turn" => "0"}},
+      {"ordinary_square", %{"index" => 3}}
+    ],
+    CardMotor.initial(),
+    fn {op, data}, cards ->
+      {:ok, next} = CardMotor.command(cards, :ft, op, Map.put(data, "holding", "test"))
+      next
+    end
+  )
+
+proposal = FurnishingSurface.ordinary_proposal(fixture)
+
+{:ok, acquired_fixture} =
+  CardMotor.command(fixture, :ft, "surface_open", %{
+    "holding" => "test",
+    "token" => FurnishingSurface.token(fixture, proposal)
+  })
+
+oag =
+  UpstandingRegarding.source(
+    acquired_fixture,
+    ResponsiveApproach.restore(acquired_fixture["native"]["A"])
+  )
+
+gauge_start = UpstandingRegarding.initial()
+baseline = UpstandingRegarding.read(oag, gauge_start)
+%{refusal: stale} = UpstandingRegarding.apply(oag, gauge_start, "grip", %{"token" => "older"})
+true = is_binary(stale)
+grip = UpstandingRegarding.apply(oag, gauge_start, "grip", %{"token" => oag["token"]})
+elected = UpstandingRegarding.apply(oag, grip, "elect", %{"wedging" => "SEVEN"})
+limit = UpstandingRegarding.read(oag, elected)["gauge"]["available"]
+true = limit > 0
+
+measure = fn state, amount ->
+  UpstandingRegarding.apply(oag, state, "gauge", %{"extent" => Float.to_string(amount)})
+end
+
+zero_gauge = UpstandingRegarding.read(oag, measure.(elected, 0.0))["gauge"]
+measured = measure.(elected, limit / 2)
+gauge_b = UpstandingRegarding.read(oag, measured)
+
+gauge_a =
+  UpstandingRegarding.read(
+    oag,
+    UpstandingRegarding.apply(oag, measured, "face", %{"face" => "A"})
+  )
+
+true = gauge_b["identity"] == baseline["identity"]
+true = gauge_a["identity"] == baseline["identity"]
+true = gauge_a["gauge"]["cobPath"] != zero_gauge["cobPath"]
+
+true =
+  Enum.zip_with(gauge_b["gauge"]["enVizionizing"], gauge_a["gauge"]["cobPath"], fn b, a ->
+    V.norm(V.sub(a, to_a.(b))) < 1.0e-12
+  end)
+  |> Enum.all?()
+
+denied = measure.(measured, -1.0)
+true = is_binary(denied.refusal) and denied.value == measured.value
+restored = UpstandingRegarding.read(oag, UpstandingRegarding.apply(oag, denied, "return", %{}))
+true = restored["identity"] == baseline["identity"] and restored["table"] == baseline["table"]
+nil = restored["gauge"]
+
+ref = Computatorium.reference()
+from_hold = ResponsiveApproach.command(turn, "curvature-lock", %{"reference" => "from"})
+^from_hold = ResponsiveApproach.command(from_hold, "bar-regarding", %{"station" => "6"})
+
+bar_reads =
+  for station <- [-5, 0, 5] do
+    pose =
+      ResponsiveApproach.command(from_hold, "bar-regarding", %{"station" => to_string(station)})
+
+    a = TransverseRegarding.locked_curve(ref, pose, proposal, "A")
+    b = TransverseRegarding.locked_curve(ref, pose, proposal, "B")
+    true = a.held == hd(a.approaching) and b.held == hd(b.approaching)
+
+    true =
+      a.approaching == Enum.reverse(a.returning) and b.approaching == Enum.reverse(b.returning)
+
+    true =
+      Enum.zip_with(a.approaching, b.approaching, fn p, q ->
+        V.norm(V.sub(p, to_a.(q))) < 1.0e-12
+      end)
+      |> Enum.all?()
+
+    %{
+      station: station,
+      fold: a.degrees,
+      axis_a: a.axis,
+      axis_b: b.axis,
+      from_a: a.held,
+      from_b: b.held,
+      end_a: List.last(a.approaching),
+      end_b: List.last(b.approaching)
+    }
+  end
+
 result = %{
   source: %{
     native: scene.geometry_revision,
@@ -157,6 +262,16 @@ result = %{
   },
   six_rings: Map.take(land, ~w(base top diameter axisA axisB inverseResidual)),
   seat: %{source: seat.source, origin: seat.origin, shapes: seat.shapes},
+  oag: %{
+    source: baseline["identity"],
+    bar_seventh: bar_reads,
+    exact_return: true,
+    stale_refusal: stale,
+    negative_refusal: denied.refusal,
+    gauge_a: gauge_a["gauge"],
+    gauge_b: gauge_b["gauge"],
+    actual_material_passage: false
+  },
   independent_indexing: %{
     rail: shell.line.rail,
     theatre: shell.line.stations,

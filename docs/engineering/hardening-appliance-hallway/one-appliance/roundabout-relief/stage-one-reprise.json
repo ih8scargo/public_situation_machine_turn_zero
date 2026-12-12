@@ -1,0 +1,76 @@
+{
+  "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+  "entry": "http://127.0.0.1:4398/machine/at-rest",
+  "viewports": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "exterior": {
+        "x": 22.78125,
+        "y": -11.609375
+      },
+      "typography": 1.5,
+      "exteriorDrag": [
+        42,
+        56
+      ],
+      "exactReturn": true,
+      "exactNestedShakeOff": true,
+      "standingEqual": true,
+      "sourceEqual": true,
+      "errors": [],
+      "operations": [],
+      "writes": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "exterior": {
+        "x": -361.234375,
+        "y": 756.0625
+      },
+      "typography": 1.5,
+      "exteriorDrag": [
+        42,
+        56
+      ],
+      "exactReturn": true,
+      "exactNestedShakeOff": true,
+      "standingEqual": true,
+      "sourceEqual": true,
+      "errors": [],
+      "operations": [],
+      "writes": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "exterior": {
+        "x": 22.78125,
+        "y": 285.484375
+      },
+      "typography": 1.5,
+      "exteriorDrag": [
+        42,
+        56
+      ],
+      "exactReturn": true,
+      "exactNestedShakeOff": true,
+      "standingEqual": true,
+      "sourceEqual": true,
+      "errors": [],
+      "operations": [],
+      "writes": []
+    }
+  ],
+  "check": "test/browser/appliance_shell_stage_one.mjs"
+}
