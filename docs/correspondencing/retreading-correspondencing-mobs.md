@@ -2349,3 +2349,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Bill Sixteenth — ROUNDABOUT and Architectural Inheritance — December 12, 2026
 
 [Human-authorized Commissioning](bill-sixteenth-roundabout-inheritance-recommissioning-2026-12-12.md): independent successor replay, constitutional Gate coverage, conjoint inherited offices, COB ONWARD and integrated furnishing. Human furnishing pending.
+
+
+## Gobbs — ROUNDABOUT succession and conjoint architectural furnishing — December 12, 2026
+
+[Human-authorized Commissioning](gobbs-roundabout-inheritance-successor-commissioning-2026-12-12.md): incorporates Bill's complete prioritized charge, native consumption, COB ONWARD, measured joints and constitutional continuity. Human furnishing pending.
