@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · ROUNDABOUT succession and reliable-center TAMPING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7aa85e3cdf269f5c8e2628379fc77662fd3b54d/docs/engineering/hardening-appliance-hallway/gobbs-roundabout-succession/README.md) files the signed Table and ON-ON Regarding, bounded reciprocal TAMPING, held succession and independent handoff for EARLINE and Bill.
+
 [Bill Sixteenth · ROUNDABOUT and architectural inheritance FOR Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c950237d18d4085f13f5a55ead504d1715ecdc4/docs/engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/README.md) files independent signed replay, the registered-versus-missing geometry ledger, the exact Gate-scope finding and one successor recommendation.
 
 [Bill Sixteenth · ROUNDABOUT inheritance, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d327e600748a973a2bc04e70837431d4db496e67/docs/engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/checkpoint.md) registers exact successor custody and recovered versus open geometry.
