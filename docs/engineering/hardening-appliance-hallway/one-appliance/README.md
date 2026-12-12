@@ -1,6 +1,6 @@
 # ONE Appliance and primitive Geometry inheritance
 
-**Current charge FOR Human issuance.** The [single final integrationing charge](transverse/constructioning.md) binds the [actual Stage ONE Return and independent exact replay](transverse/stage-one.md), the [signed circuit](transverse/circuit.md) and [Glass Inscriptionings and weaving](transverse/glass-and-weaving.md). The earlier prepared charge remains historical.
+**Current charge FOR Human issuance.** The [single final integrationing charge](transverse/constructioning.md) binds the [actual Stage ONE Return and independent exact replay](transverse/stage-one.md), the [signed circuit](transverse/circuit.md) and [Glass Inscriptionings and weaving](transverse/glass-and-weaving.md). [WHAT FOR UPON WHAT FOR](transverse/what-for.md) records the final clarified signed succession, two LOCKINGS and turnable Glass reads while physical passage remains held. The earlier prepared charge remains historical.
 
 **Conjoint follow-on.** The [ONE bounded successor](conjoint/constructioning.md) stands FOR conjoint Regarding after the Human-issued Stage ONE Return. The [SIX TOWARD EIGHT measurements](conjoint/geometry.md) and [RE-USING-ABLE Approach crosswalk](conjoint/approach.md) recover the scoped source and response.
 

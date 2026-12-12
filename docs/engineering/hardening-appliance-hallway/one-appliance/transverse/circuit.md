@@ -1,6 +1,6 @@
 # Transverse circuit · one signed source through the Crossing
 
-**Bill Sixteenth · Final Integrationing.** The Human appoints four Approach offices through the existing Bar, transverse S-E-A-M and Projectioning Crossing. Keep these four offices, the five ordered XT/YT Relationings and the four Stage ONE EIGHT corner elections in their own registers. The same source and seated reference govern each reply. [Human Appointmenting][human] · [Exact native replay](recovery.json)
+**Bill Sixteenth · Final Integrationing.** The Human appoints four Approach offices through the existing Bar, transverse S-E-A-M and Projectioning Crossing. Keep these four offices, the five ordered XT/YT Relationings and the four Stage ONE EIGHT corner elections in their own registers. The same source and seated reference govern each reply. The final Human clarification adds the directed Ceiling/Flooring reading, existing LOCKINGS and FOUR TOWARD SIX with SEVENTH Regarding the bend. [Source crosswalk](what-for.md) [Human Appointmenting][human] · [Exact native replay](recovery.json)
 
 ## Directed register
 
