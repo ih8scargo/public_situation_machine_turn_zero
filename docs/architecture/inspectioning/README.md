@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Responsive 4402 and String legibility, interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/352dc7b1bafae01c17955a3307ef42c18d46d88b/docs/architecture/inspectioning/earline-responsive-4402/interim.md) independently measures the visible connected draw, identifies the inherited dark String contrast failure and records a scoped palette replay at the same persistent entrance.
+
 [Bill Green the Sixteenth · Operative Machine AT REST](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf91842d60c1f38d18bbf320ca2aa844332ac624/docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md) files the exact 4402 persistent-entrance readback and the bounded HEEx EN-VOLUMING and Human APPROACHING charge.
 
 [Gobbs · Two ZERO,ZERO Constitutional Constructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/176b281ee3eb222eed546d0c373b59bb81d78642/docs/engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the exact 4402 candidate, signed origin and Head readbacks, connected Return and retained qualifications.
