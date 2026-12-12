@@ -1,0 +1,303 @@
+{
+  "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "routes": {
+    "/machine/status": {
+      "status": 200
+    },
+    "/machine": {
+      "status": 302,
+      "redirect": "/machine/at-rest"
+    },
+    "/machine/tf": {
+      "status": 404
+    },
+    "/machine/inspectioning": {
+      "status": 404
+    },
+    "/machine/engineering/history": {
+      "status": 404
+    },
+    "/machine/at-rest?regard=flat": {
+      "status": 200
+    },
+    "/machine/at-rest?regard=diorama": {
+      "status": 200
+    }
+  },
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "before": {
+        "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "identity": "fresh",
+        "turn": 0,
+        "focus": "at-rest-draft-regard",
+        "pose": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1
+        },
+        "regarding": null,
+        "counts": {
+          "canvas": 1,
+          "cob": 1,
+          "nativeWriterField": 1,
+          "signedSave": 1,
+          "prospectiveCeilingInput": 1
+        },
+        "nativeAndRehearsal": [
+          [
+            "at-rest-native-iii",
+            true
+          ],
+          [
+            "at-rest-coming-aboard",
+            true
+          ],
+          [
+            "at-rest-ribbon",
+            true
+          ],
+          [
+            "at-rest-architecture",
+            true
+          ]
+        ],
+        "initialVisibleDisclosures": [
+          "Regard a Thing",
+          "Two ZERO,ZERO localities",
+          "Groundward Return",
+          "Theatre Regarding",
+          "Come Aboard",
+          "Rehearse Coming-Aboard",
+          "RIBBON and prepared T",
+          "Registered architecture",
+          "Build and entrance",
+          "Controls"
+        ],
+        "workshopChoices": [
+          "Glass and Letter Cage",
+          "Harbor and Bellows",
+          "COB, Lettering and Gallery",
+          "Recursive framing"
+        ],
+        "persistenceDisabled": true,
+        "ordinaryFileReader": true
+      },
+      "during": {
+        "center": [
+          1.97,
+          3.91,
+          -1
+        ],
+        "yaw": 2.666017180872416,
+        "elevation": -0.792099600959901,
+        "range": 3.2030142054009065,
+        "zoom": 1
+      },
+      "after": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "before": {
+        "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "identity": "fresh",
+        "turn": 0,
+        "focus": "at-rest-draft-regard",
+        "pose": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1
+        },
+        "regarding": null,
+        "counts": {
+          "canvas": 1,
+          "cob": 1,
+          "nativeWriterField": 1,
+          "signedSave": 1,
+          "prospectiveCeilingInput": 1
+        },
+        "nativeAndRehearsal": [
+          [
+            "at-rest-native-iii",
+            true
+          ],
+          [
+            "at-rest-coming-aboard",
+            true
+          ],
+          [
+            "at-rest-ribbon",
+            true
+          ],
+          [
+            "at-rest-architecture",
+            true
+          ]
+        ],
+        "initialVisibleDisclosures": [
+          "Regard a Thing",
+          "Two ZERO,ZERO localities",
+          "Groundward Return",
+          "Theatre Regarding",
+          "Come Aboard",
+          "Rehearse Coming-Aboard",
+          "RIBBON and prepared T",
+          "Registered architecture",
+          "Build and entrance",
+          "Controls"
+        ],
+        "workshopChoices": [
+          "Glass and Letter Cage",
+          "Harbor and Bellows",
+          "COB, Lettering and Gallery",
+          "Recursive framing"
+        ],
+        "persistenceDisabled": true,
+        "ordinaryFileReader": true
+      },
+      "during": {
+        "center": [
+          1.97,
+          3.91,
+          -1
+        ],
+        "yaw": 2.666017180872416,
+        "elevation": -0.792099600959901,
+        "range": 3.2030142054009065,
+        "zoom": 1
+      },
+      "after": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "before": {
+        "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "identity": "fresh",
+        "turn": 0,
+        "focus": "at-rest-draft-regard",
+        "pose": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1
+        },
+        "regarding": null,
+        "counts": {
+          "canvas": 1,
+          "cob": 1,
+          "nativeWriterField": 1,
+          "signedSave": 1,
+          "prospectiveCeilingInput": 1
+        },
+        "nativeAndRehearsal": [
+          [
+            "at-rest-native-iii",
+            true
+          ],
+          [
+            "at-rest-coming-aboard",
+            true
+          ],
+          [
+            "at-rest-ribbon",
+            true
+          ],
+          [
+            "at-rest-architecture",
+            true
+          ]
+        ],
+        "initialVisibleDisclosures": [
+          "Regard a Thing",
+          "Two ZERO,ZERO localities",
+          "Groundward Return",
+          "Theatre Regarding",
+          "Come Aboard",
+          "Rehearse Coming-Aboard",
+          "RIBBON and prepared T",
+          "Registered architecture",
+          "Build and entrance",
+          "Controls"
+        ],
+        "workshopChoices": [
+          "Glass and Letter Cage",
+          "Harbor and Bellows",
+          "COB, Lettering and Gallery",
+          "Recursive framing"
+        ],
+        "persistenceDisabled": true,
+        "ordinaryFileReader": true
+      },
+      "during": {
+        "center": [
+          1.97,
+          3.91,
+          -1
+        ],
+        "yaw": 2.666017180872416,
+        "elevation": -0.792099600959901,
+        "range": 3.2030142054009065,
+        "zoom": 1
+      },
+      "after": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1
+      }
+    }
+  ]
+}

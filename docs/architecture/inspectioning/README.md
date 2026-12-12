@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Operative Machine AT REST](../../engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md) registers the exact 4402 ordinary witness and the bounded successor charge.
+
 [Gobbs · Two ZERO,ZERO Constitutional Constructioning](../../engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the NINTH comparisons, reciprocal Return, File offices and receipt-bound Head readback.
 
 [Gobbs · Constitutional Invariants inheritance and Gate restoration](../constitutional-invariants/restoration-2026-12-12/README.md) carries the adopted crosswalk and the required Engineering round receipts.
