@@ -729,7 +729,7 @@
   "witnesses": {
     "hosted": {
       "result": "unexecuted",
-      "account": "Exact hosted report structural check runs after filing. Human adoption and production acceptance remain separate."
+      "account": "First branch-push run 49026057346 used the development fork and rejected an inherited range outside declared rounds. The exact scoped Gate passed locally. The follow-up hosted range from the published audit checkpoint runs on push. Hosted integration and Human adoption remain separate."
     },
     "independent": {
       "result": "passed",
