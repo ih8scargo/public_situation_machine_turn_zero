@@ -33,6 +33,10 @@ The ordinary viewer on rollback 4400 and the candidate were measured with the sa
 
 Desktop cancellation dispatched pointercancel to the active capture. Touch used native touch cancel. This timed workload uses the comparable ordinary receiver. It carries the separate matched 4397–4400 seated and Letter evidence under its own appointment. [Raw performance](evidence/performance.json) · [Reproduction](evidence/replay-performance.mjs) · [Prior measured witness](../gobbs-encompassing/first-checkpoint.md)
 
+## Verification
+
+The exact candidate ran 542 ExUnit tests with zero failures and one skip in an isolated database. The Node and Hallway suites ran 271 tests with zero failures. `mix precommit` passed compilation and reached the inherited Bill Fourteenth Seat changed-file inventory stop. Bill's separate Eighteenth Engineering inventory stop remains recorded. The closed historical inventories still match 20, 22 and 3 paths. Bill's signed Groundward and independent Closure computational replay matched the 4400 witness after binding the candidate's executable identity. [Verification ledger](evidence/verification.json) · [Groundward and Closure replay](evidence/standing-replay.json)
+
 ## Remaining qualifications
 
 The full native Square and Computer election course, directed PINNING through the signed groundward endpoint, recurring YT course with receipt-bound Camera and Lanterning, the complete three WAISTBAND posture sequence, and the two-occasion Closure witness retain their appointments. The receipt-bound Camera and Lanterning consumer still needs the elected signed consecutive Road and Head with their independent emitter and assent. Signed support at the terminal and the fitted same-Door material course remain HELD. [Signed transport and conditional offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e282bccc7ee4a8db07a7bf6ade345f78da4c887e/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md)
