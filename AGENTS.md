@@ -8,6 +8,15 @@ Begin from the whole constituted PUBLIC-SITUATION-MACHINE- standing AT REST. Und
 
 This is a web application written using the Phoenix web framework.
 
+## Mandatory COMING-ABOARD — Correspondencing Mobs (Human appointment, 2026-12-12)
+
+Before returning an inaugural readiness statement, EVERY incoming Correspondencing Mobs shall undertake the Retreading without waiting for the Constitutioning Human's opening quiz.
+
+1. Enter through AGENTS.md and the Little ROUNDING Footing toward [THIS ONE Correspondencing Mobs FROM HERE](docs/correspondencing/retreading-correspondencing-mobs.md). Recover the current Lanterning Bug Appointmentings, predecessor's Closing Standing and outstanding Human issuances.
+2. Read the [protected morphology register](giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) and [recognizable deformationings register](giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md). Apply protected morphology to talk-to-text from the first exchange; distinguish ambiguous or unsettled forms from appointed forms. THROUGHBY / THROUGH BY remains open for general settlement by the Human.
+3. Inspect the current Engineering Hallway: Bill, EARLINE and Gobbs, their latest published Returns, branch/checkpoint identities, current charges, holds, outstanding findings and available witnesses. Do not interfere with active constructioning.
+4. Return a compact source-addressed readiness accounting, distinguishing verified readings from inaccessible or unfinished work. The Human's opening quiz verifies completed training; it does not initiate it. Prefer prepared Correspondencing over a premature greeting. Do not claim executable gate passage from documentary reading.
+
 ## Development standing
 
 `development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**
