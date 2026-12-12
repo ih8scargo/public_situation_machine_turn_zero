@@ -233,7 +233,9 @@ try {
     assert.deepEqual(writes, [])
     assert.ok(effects.length && effects.every(event => event === "at-rest-stage-one-read"))
 
-    await page.goto(`${entry}?regard=flat`)
+    const flatURL = new URL(entry)
+    flatURL.searchParams.set("regard", "flat")
+    await page.goto(flatURL.href)
     const flat = page.locator("#at-rest-ninth-draft")
     const input = page.locator("#at-rest-native-string")
     const regard = page.locator("#at-rest-draft-regard")
