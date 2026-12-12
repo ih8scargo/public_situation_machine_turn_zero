@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · OUT-READING-MENTING and constitutional recoveries](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/71499c40dfdcb78b84dc4587ddc51638f1331e65/docs/engineering/hardening-appliance-hallway/one-appliance/root-consolidation-4400/recoveries.md) files the source, Bearing and actual operation requirements, the distinct Table and Footing offices, TABLING and Netting inquiry, and directed Tuple and morphology antecedents. The encompassing root charge remains in preparation.
+
 [Bill Green the Sixteenth · Exact 4400 root Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a582e650e9e1a26474f2a83bc424ad42c0ab4d6/docs/engineering/hardening-appliance-hallway/one-appliance/root-consolidation-4400/inspectioning.md) files the all-TEN public-source replay, EIGHT/NINE native identity disagreement and the provisional reappointmenting for express Human decision. The independent connected evidence retains the useful signed reader and exact Return. Gobbs remains HELD.
 
 [Gobbs · First encompassing Appliance checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0cdff45f7c5ea4137d2001f381ff1d962c8108c4/docs/engineering/hardening-appliance-hallway/gobbs-encompassing/first-checkpoint.md) files the exact private 4400 fixture, the shared NINTH TEN-Thing readings and the signed View B Needle with independent release gates held.
