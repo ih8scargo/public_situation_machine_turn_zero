@@ -41,6 +41,11 @@ const exact = value => {
 }
 const ancestry = (base, head) => git("merge-base", "--is-ancestor", exact(base), exact(head))
 const head = () => git("rev-parse", "HEAD").trim()
+const workingPaths = () => [
+  ...git("diff", "--name-only", "-z", "HEAD", "--").split("\0").filter(Boolean),
+  ...git("ls-files", "--others", "--exclude-standard", "-z").split("\0").filter(Boolean)
+]
+
 
 export function dependencyClosure(register, affected) {
   assert.ok(Array.isArray(affected) && affected.length > 0, "Declare the affected CI identities")
@@ -128,7 +133,10 @@ function verifyInheritance() {
         "Inheritance source differs at office " + (id + 1))
     }
   }
-  const edited = git("diff", "--name-only", "-z", assurancePrior, "--").split("\0").filter(Boolean)
+  const edited = [
+    ...git("diff", "--name-only", "-z", assurancePrior, "--").split("\0").filter(Boolean),
+    ...workingPaths()
+  ]
   const unauthorized = edited.filter(path => protectedPath(path) && !entry.permittedPaths.includes(path))
   assert.deepEqual(unauthorized, [], "Protected assurance edits require a separately adopted Human succession")
   console.log("Constitutional Invariants · " + predecessor.records.length + " inherited records · " +
@@ -230,6 +238,34 @@ export function verifyRange(base, tip) {
     "Changed protected assurance requires independent Human succession")
 }
 
+function currentEntryPath() {
+  return git("log", "-1", "--diff-filter=A", "--format=", "--name-only", "HEAD", "--",
+    ":(glob)" + directory + "/rounds/*/entry.json").trim()
+}
+
+function entryReadback(entryPath, explicitCommit) {
+  const commit = explicitCommit ?? git("log", "-1", "--diff-filter=A", "--format=%H",
+    "HEAD", "--", entryPath).trim()
+  const entry = verifyEntry(entryPath, commit)
+  const inception = [entryPath, ...(entry.hallwayEntry ? [entry.hallwayEntry] : [])].sort()
+  assert.deepEqual(paths(entry.baseline, commit), inception, "Entry must precede scoped work")
+  return {entry, commit}
+}
+
+function localReadback(entryPath) {
+  const {entry, commit} = entryReadback(entryPath)
+  const returnPath = entryPath.replace("entry.json", "return.json")
+  const filedAt = git("log", "-1", "--diff-filter=A", "--format=%H", "HEAD", "--", returnPath).trim()
+  if (filedAt) {
+    verifyRoundReturn(returnPath, head())
+    assert.deepEqual(workingPaths(), [], "File the next pre-round entry before changing a closed round")
+  } else {
+    const changed = new Set([...paths(commit, head()), ...workingPaths()])
+    assert.deepEqual([...changed].filter(path => !entry.permittedPaths.includes(path)), [],
+      "Work lies outside the active pre-round declaration")
+  }
+}
+
 function historicGate(mode) {
   const scratch = mkdtempSync(join(tmpdir(), "psm-invariants-archive-"))
   try {
@@ -252,11 +288,7 @@ export function activeGate([mode = "preflight", file, tip] = process.argv.slice(
     return
   }
   if (mode === "preflight") {
-    const entryPath = file ?? openingPath
-    const entryCommit = tip ?? git("log", "-1", "--diff-filter=A", "--format=%H", "HEAD", "--", entryPath).trim()
-    const entry = verifyEntry(entryPath, entryCommit)
-    const inception = [entryPath, ...(entry.hallwayEntry ? [entry.hallwayEntry] : [])].sort()
-    assert.deepEqual(paths(entry.baseline, entryCommit), inception, "Entry must precede scoped work")
+    const {entry} = entryReadback(file ?? currentEntryPath(), tip)
     console.log("Pre-round Invariants readback passed · " + entry.agent + " · " + entry.dependencyClosure.length + " dependencies")
     return
   }
@@ -266,7 +298,7 @@ export function activeGate([mode = "preflight", file, tip] = process.argv.slice(
     if (mode === "receipt") return
   } else {
     assert.equal(mode, "local", "Choose readback, preflight, local, receipt, postflight or range for the appointed round")
-    verifyEntry(file ?? openingPath)
+    localReadback(file ?? process.env.PSM_ENGINEERING_ROUND_ENTRY ?? currentEntryPath())
   }
   historicGate(mode)
   shell(process.execPath, [hallway], {cwd: root, stdio: "inherit"})
