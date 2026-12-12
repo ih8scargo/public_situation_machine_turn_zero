@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" aria-labelledby="title description">
+  <title id="title">Common Footing boundary · same finite mouth</title>
+  <desc id="description">Prepared Ceiling → approaching Flooring, with opposed receiving normals</desc>
+  <style>
+    text {font-family: sans-serif; fill:#172b3d} .title {font-size:27px; font-weight:bold} .heading {font-size:18px; font-weight:bold} .small {font-size:14px}
+    .panel {fill:#f7fafc; stroke:#b6c6d0} polyline {fill:none; stroke-width:2.4; stroke-linejoin:round}
+    .outer {stroke:#465c73; stroke-dasharray:5 4} .inner {stroke:#176e88} .six {stroke:#8c572b; stroke-dasharray:3 4}
+    .road {stroke:#176e88; stroke-width:3.2} .toes {stroke:#bb6036; stroke-dasharray:4 3} .guide {stroke:#7961a2}
+    .center {fill:#176e88} .mark {fill:#bb6036} .head {fill:#0d7c65; stroke:white; stroke-width:1.2}
+  </style>
+  <rect width="960" height="490" fill="#ffffff"/>
+  <text x="24" y="44" class="title">Common Footing boundary · same finite mouth</text>
+  <text x="24" y="74" class="small">Prepared Ceiling → approaching Flooring, with opposed receiving normals</text>
+  <rect x="24" y="102" width="440" height="310" class="panel"/><text x="40" y="130" class="heading">A · native mouth</text><text x="40" y="153" class="small">X →  ·  Z ↑  ·  entry +Y</text><polyline class="outer" points="249.024,366.996 147.959,243.473 238.976,169.004 340.041,292.527 249.024,366.996"/><polyline class="inner" points="251.388,343.355 171.600,245.837 236.612,192.645 316.400,290.163 251.388,343.355"/><circle cx="244.000" cy="268.000" r="4" class="center"/><text x="40" y="377" class="small">Blue finite mouth .30 × .20 · dashed outside .38 × .28</text><text x="40" y="399" class="small">Lower and upper faces bound the .08 axial trial.</text><rect x="496" y="102" width="440" height="310" class="panel"/><text x="512" y="130" class="heading">B · reciprocal mouth</text><text x="512" y="153" class="small">X →  ·  Y ↑  ·  entry −Z</text><polyline class="outer" points="721.024,366.996 619.959,243.473 710.976,169.004 812.041,292.527 721.024,366.996"/><polyline class="inner" points="723.388,343.355 643.600,245.837 708.612,192.645 788.400,290.163 723.388,343.355"/><circle cx="716.000" cy="268.000" r="4" class="center"/><text x="512" y="377" class="small">Blue finite mouth .30 × .20 · dashed outside .38 × .28</text><text x="512" y="399" class="small">Lower and upper faces bound the .08 axial trial.</text>
+  <text x="24" y="436" class="small">Geometric coincidence is exact in this source. Installed Door-to-mouth support and a loaded fit remain held.</text><text x="24" y="459" class="small">Continuous straight sweep: ALONGSIDE clears its trial; the posed FROM WITHIN pair intersects.</text>
+</svg>
