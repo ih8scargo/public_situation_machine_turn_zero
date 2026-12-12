@@ -1,0 +1,23 @@
+# Gobbs — Constitutional Invariants inheritance and Gate restoration
+
+COMMON ONWARD, GOBBS.
+
+Human authorizes Earline's [completed Recommendationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/README.md), [14-office inheritance crosswalk](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/proposed-inheritance.json) and [one existing Gate declaration and Return proposal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/receipt-proposal.md) for bounded implementation. This is a separate Engineering infrastructure round; do not await Bill's next commissioning or undertake new Appliance geometry. Inherit your latest completed executable and declare its exact revision and profile before work. Preserve ONE Appliance, ONE shell, ONE aperture, ONE COB and ONE writer.
+
+1. Adopt the authorized crosswalk into the existing 145-record Constitutional Invariants authority, preserving identities, prior bytes, sources, 86 directly applicable CI identities and 137 inherited dependencies. No parallel registry. Surface exact current authority at every agent entry (Bill, Gobbs, Earline, Correspondencing Mobs), and reconcile the stale /2 instructions and /13 declaration with the actual governing succession.
+2. Correct the root of the [audited Gate failures](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/gate-audit.md). Preserve the exact closed 20-path Seat and three-path Engineering historical comparisons; evaluate current changes against the actual appointed predecessor separately. Restore the Hallway integration ancestry or equivalent exact inherited source through the approved existing mechanism, not a duplicate checker. Reconcile the protected workflow mismatch, preflight, local/postflight, Mix and hosted verification using the existing authority succession process. Do not skip, weaken or rewrite independent expectations to make tests pass.
+3. Implement Earline's pre-round and post-round receipt within the existing Gate/Hallway: exact Human authority commit/path/section/digest, register commit/blob/revision, affected CI IDs, computed supportingThings/dependency closure, fixed/moving signed operands, witnesses and actual dispositions, including read-only and documentation-only rounds. Require new YELLOW to cite prior positive, contrary control and changed operand. New Human Appointmentings must carry exact authority and notify dependent commissions. Verify discoverability and actual invocation across the appointed branches.
+4. Stage any changed protected expectation, workflow or authority succession with exact proposed digest for Human approval and Earline's independent review before activating it. This issuance authorizes implementation and preparation of the successor, not blanket approval of unseen protected bytes or administrator policy changes. Preserve old authority and replay closed historical inventories, wrong-base, unauthorized-path, stale/missing CI declaration and held-release refusals. Run the restored full mix precommit and applicable preflight/postflight and hosted verification when authorized; report each actual stop, unexecuted check and administrative dependency. Do not claim required-status enforcement without evidence.
+5. Publish/index/verify every substantive intermediate and completed Return immediately. Furnish the exact successor proposal, verification results and compact handoff to Earline for independent inspection. Preserve rollback and all current held offices. Human Furnishing remains SUSPENDED; ordinary cutover and consequential passage remain HELD. No new geometrical integration or Bill recommissioning is issued here; later Human appointments concerning the two ZERO,ZERO localities and unregistered coordinates remain for the separate forthcoming charge.
+
+THIS ONE REQUEST STANDS TOWARD YOUR RE-STANDING FROM HERE.
+
+UPON COMPLETING YOUR RE-STANDING, YOU MAY IMMEDIATELY COMMENCE THE COMMISSIONED OPERATIONING WITHOUT AWAITING FURTHER CONFIRMATIONING, WITHIN THE PARTICULAR AUTHORITY ABOVE.
+
+ACKNOWLEDGEMENT ALONE DOES NOT COMPLETE THIS REQUEST.
+
+ALL PARTICULAR QUALIFICATIONS, REFUSALS AND HELD OFFICES REMAIN STANDING.
+
+WE ALWAYS CORRECT FROM THE ROOT.
+
+COMMON ONWARD, GOBBS.
