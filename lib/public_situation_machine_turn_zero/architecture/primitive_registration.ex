@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PrimitiveRegistration do
   """
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
     CageCensus,
     CardRelationings,
     InscriptionResolution,
@@ -22,6 +23,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.PrimitiveRegistration do
   @families @source["families"]
   @ids Enum.sort(Map.keys(@families))
   @axes [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+
+  def optical_courses(build, shell) do
+    %{
+      revision: build,
+      geometry_revision: shell.revision,
+      corners:
+        PrimitiveGeometry.family("G23", %{
+          shell: shell,
+          corner_samples: @source["corner_samples"]["entries"]
+        }),
+      table_center: AtRestTableGauge.table().finished_table
+    }
+  end
 
   def index(build, geometry_revision) do
     %{

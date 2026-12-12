@@ -62,7 +62,7 @@ export class ShellNavigation {
     const surface = event.currentTarget
     if (event.type === "pointerdown") {
       this.suppressWedge = null
-      if (event.button !== 0 || contacts.size >= 2 || this.gesture?.ending ||
+      if (!commands.available() || event.button !== 0 || contacts.size >= 2 || this.gesture?.ending ||
           (this.gesture && (this.gesture.wedge || surface !== canvas))) return
       if (!this.gesture) {
         const wedge = surface.dataset.wedge

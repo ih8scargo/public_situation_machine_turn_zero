@@ -65,6 +65,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scene_json: if(!launch[:constitutional_shell], do: Jason.encode!(scene)),
         shell: if(shell_packet, do: Jason.encode!(shell_packet)),
         shell_packet: shell_packet,
+        optical_registration:
+          if(shell_packet,
+            do: Jason.encode!(PrimitiveRegistration.optical_courses(build, shell_packet))
+          ),
         primitive_registration:
           if(shell_packet,
             do: Jason.encode!(PrimitiveRegistration.index(build, scene.geometry_revision))

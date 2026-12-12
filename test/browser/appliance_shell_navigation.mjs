@@ -85,11 +85,11 @@ try {
     assert.ok(before.viewport[0] > before.aperture[0] || before.viewport[1] > before.aperture[1])
     const screen = (x, y) => ({x: rect.x + x * rect.width, y: rect.y + y * rect.height})
 
-    await drag(screen(.12, .18), screen(.70, .18))
+    await drag(screen(.12, touch ? .30 : .18), screen(.70, touch ? .30 : .18))
     const opposite = await current()
     assert.equal(opposite.side, "B")
     assert.equal(opposite.address, before.address)
-    await drag(screen(.12, .18), screen(.70, .18))
+    await drag(screen(.12, touch ? .30 : .18), screen(.70, touch ? .30 : .18))
     const circuit = await current()
     assert.ok(Math.abs(circuit.view.yaw - before.view.yaw) > 2 * Math.PI)
     assert.deepEqual(circuit.view.center, before.view.center)
@@ -187,12 +187,17 @@ try {
 
     await page.evaluate(() => { document.documentElement.style.fontSize = "125%" })
     await page.setViewportSize({width: width + 50, height: height - 21})
-    await page.waitForFunction(target => JSON.parse(document.querySelector("#shell-aperture").dataset.witness).viewport[0] === target, width + 50)
+    const awaitMeasuredCanvas = target => page.waitForFunction(viewportWidth => {
+      const width = document.querySelector("#shell-theatre").getBoundingClientRect().width
+      return window.innerWidth === viewportWidth &&
+        JSON.parse(document.querySelector("#shell-aperture").dataset.witness).viewport[0] === Math.round(width)
+    }, target)
+    await awaitMeasuredCanvas(width + 50)
     assert.deepEqual((await current()).view, transverse.view)
     assert.deepEqual((await current()).purchase, transverse.purchase)
     await page.setViewportSize({width, height})
     await page.evaluate(() => { document.documentElement.style.fontSize = "" })
-    await page.waitForFunction(target => JSON.parse(document.querySelector("#shell-aperture").dataset.witness).viewport[0] === target, width)
+    await awaitMeasuredCanvas(width)
     await back()
     assert.deepEqual(await current(), held)
     assert.equal(await pixels(), heldPixels)
@@ -228,7 +233,7 @@ try {
     assert.deepEqual(await current(), held)
     assert.equal(await pixels(), heldPixels)
 
-    await drag(screen(.12, .18), screen(.70, .18))
+    await drag(screen(.12, touch ? .30 : .18), screen(.70, touch ? .30 : .18))
     const heldOpposite = await current()
     assert.notEqual(heldOpposite.side, held.side)
     assert.deepEqual(heldOpposite.purchase, held.purchase)
