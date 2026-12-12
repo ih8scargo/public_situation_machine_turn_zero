@@ -1,0 +1,113 @@
+{
+  "candidate": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+  "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "prior_processes_unchanged": true,
+  "served": {
+    "4351": {
+      "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+      "url": "http://127.0.0.1:4351/machine",
+      "rendered": true
+    },
+    "4390": {
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "url": "http://127.0.0.1:4390/machine/at-rest",
+      "rendered": true
+    },
+    "4395": {
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "url": "http://127.0.0.1:4395/machine/at-rest",
+      "rendered": true
+    },
+    "4396": {
+      "build": "e3d22bf97811f74f8a0b211cb84d28022f126050",
+      "url": "http://127.0.0.1:4396/machine/at-rest",
+      "rendered": true
+    },
+    "4397": {
+      "build": "3539f577e3732a7156b758e42cd6965e115ea525",
+      "url": "http://127.0.0.1:4397/machine/at-rest",
+      "rendered": true
+    },
+    "4398": {
+      "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+      "url": "http://127.0.0.1:4398/machine/at-rest",
+      "rendered": true
+    },
+    "4399": {
+      "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+      "url": "http://127.0.0.1:4399/machine/at-rest",
+      "rendered": true
+    },
+    "4400": {
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "url": "http://127.0.0.1:4400/machine/at-rest",
+      "rendered": true
+    }
+  },
+  "replay": {
+    "shared_cards": {
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "faces_per_witness": 20,
+      "viewports": 5,
+      "refusals": 11
+    },
+    "primitive_registration": {
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "families": 29,
+      "letters": 25,
+      "source_links": 306,
+      "exact_4399_match": true
+    },
+    "stage_one": {
+      "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+      "navigation_and_return": true
+    },
+    "bounded_stage_one": {
+      "build": "03c8c467803fabf08394110dd1258a5d449e7c6d",
+      "same_runtime_source": true,
+      "viewports": 3
+    },
+    "transverse_and_glass": {
+      "build": "03c8c467803fabf08394110dd1258a5d449e7c6d",
+      "same_runtime_source": true,
+      "viewports": 3
+    }
+  },
+  "node": {
+    "tests": 271,
+    "failures": 0
+  },
+  "exunit": {
+    "tests": 541,
+    "failures": 0,
+    "skipped": 1
+  },
+  "precommit": {
+    "candidate_stop": "Bill Fourteenth’s seated section matches its exact source inventory.",
+    "bill_branch_stop": "Historical Eighteenth Engineering changed-file assertion (line 71 on Bill’s declared branch).",
+    "closed_inventories": {
+      "Seat": {
+        "from": "b7626d36a3605f56e293aa49ecbb50a5939eebc4",
+        "through": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+        "paths": 20,
+        "result": "passed"
+      },
+      "Twentieth C": {
+        "from": "d9e483157e0600b0c3f9a4cce482adc8049966e9",
+        "through": "579fe908f99a1ed99085c3e96a5e3f653e43d466",
+        "paths": 22,
+        "result": "passed"
+      },
+      "Engineering": {
+        "from": "579fe908f99a1ed99085c3e96a5e3f653e43d466",
+        "through": "0966b960c82356ee2d23e1241589a9c1a5eb2d62",
+        "paths": 3,
+        "result": "passed"
+      }
+    }
+  },
+  "earline": "appointed",
+  "human": "suspended",
+  "ordinary_cutover": "held",
+  "consequential_material": "held"
+}

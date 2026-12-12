@@ -15,7 +15,7 @@ Executable **`241d61a88a580ba00dc1bfe206568cb56e92a969`** serves the shared TEN-
 
 Chromium traversed all twenty faces in five cases across ordinary Flat and seated Diorama. The cases include nondefault B entry, desktop, touch portrait, touch landscape and 150% text with keyboard entry. Each face replayed a reciprocal round trip and returned the same signed data in both modes. Eleven adverse elections refused. SHAKING OFF, delayed reply suppression, touch cancellation and a local draft with backward selection survived their separate checks. [Connected browser evidence](evidence/connected.json)
 
-All 29 primitive families, 25 Letter IDs and 306 source links matched the qualified 4399 browser witness. [Primitive browser witness](evidence/primitive-browser.json) The candidate's `mix precommit` compiles and reaches the inherited Bill Fourteenth Seat inventory stop. The Seat, Twentieth C and Eighteenth Engineering closed-range inventories still count 20, 22 and 3 exactly. Bill's separate Eighteenth Engineering inventory stop remains recorded at its source. [Prior technical evidence and historical stops](../gobbs-bounded-stage-one/evidence/verification.json)
+All 29 primitive families, 25 Letter IDs and 306 source links matched the qualified 4399 browser witness. [Primitive browser witness](evidence/primitive-browser.json) The candidate's `mix precommit` compiles and reaches the inherited Bill Fourteenth Seat inventory stop. The Seat, Twentieth C and Eighteenth Engineering closed-range inventories still count 20, 22 and 3 exactly. Bill's separate Eighteenth Engineering inventory stop remains recorded at its source. ExUnit ran 541 tests with zero failures and one skip. The Node and Hallway suites ran 271 tests with zero failures. [Verification ledger](evidence/verification.json) [Prior technical evidence and historical stops](../gobbs-bounded-stage-one/evidence/verification.json)
 
 ## Matched performance against 4399
 
@@ -28,6 +28,26 @@ Chromium with SwiftShader measured mount to usable Sign at 1816.2 → 1754.8 ms,
 | Touch landscape 844×390 | 8.55 [6.70–9.04] → 7.29 [7.25–9.87] | 5.80 [5.68–6.08] → 5.42 [5.39–5.59] |
 
 Each host and viewport supplied three completed and three canceled twelve-move trials. Both outcomes returned to the exact starting witness. Desktop cancellation went from 1, 2, 1 layouts to 1, 1, 1. The completed landscape witness retained the observed two-layout trial on both builds. [Raw input and layout witness](evidence/performance-input-4399.json)
+
+## Matched performance against 4397 and 4398
+
+The additional paired runs use the same inherited Sign and Letter sequence. Wall-clock timings are in milliseconds and vary between paired runs.
+
+| Pair | Usable Sign | First election | Reconnect | Median Letter reply | Evidence |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 4397 → 4400 | 1789.1 → 1719.0 | 46.8 → 44.3 | 342.6 → 341.4 | 2.65 → 1.00 | [Read witness](evidence/performance-read-4397.json) |
+| 4398 → 4400 | 1685.0 → 1619.7 | 60.1 → 51.6 | 328.0 → 343.2 | 1.00 → 1.00 | [Read witness](evidence/performance-read-4398.json) |
+
+| Pair and viewport | Completed main-thread ms median [range] | Canceled main-thread ms median [range] |
+| --- | ---: | ---: |
+| 4397 → 4400 · 1280×900 | 12.26 [10.77–17.13] → 10.37 [8.01–11.56] | 7.97 [7.47–9.91] → 8.43 [7.91–17.30] |
+| 4397 → 4400 · 390×844 | 8.96 [7.98–16.86] → 8.82 [7.86–13.41] | 6.61 [5.02–7.19] → 6.18 [5.47–6.57] |
+| 4397 → 4400 · 844×390 | 8.64 [7.28–12.31] → 8.71 [6.95–13.14] | 5.31 [5.26–5.35] → 5.44 [5.36–6.20] |
+| 4398 → 4400 · 1280×900 | 14.03 [8.31–16.23] → 15.05 [8.36–16.87] | 7.07 [6.69–8.16] → 7.05 [6.85–7.33] |
+| 4398 → 4400 · 390×844 | 7.20 [6.37–15.02] → 10.27 [6.94–14.89] | 6.38 [5.14–8.53] → 6.40 [5.15–8.48] |
+| 4398 → 4400 · 844×390 | 8.82 [6.39–15.33] → 8.52 [8.15–11.95] | 6.62 [5.17–8.60] → 6.01 [5.87–6.76] |
+
+The raw witnesses retain completed displacement, canceled input and the layout count for every trial. [4397 input](evidence/performance-input-4397.json) · [4398 input](evidence/performance-input-4398.json)
 
 ## Qualification and custody
 
