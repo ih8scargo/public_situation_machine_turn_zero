@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Helical NEXT signed geometry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3acb2a90b7e7277a130af258edac989bf9c4bd23/docs/engineering/hardening-appliance-hallway/one-appliance/helical-next/geometry.md) files the exact signed witness for conjoint Regarding. Gobbs’s next Constructioning remains HELD.
+
 [EARLINE · Corrected 4402 startup asset attribution](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8caf994da9f636ff4d41de279d8032ecd831e5b1/docs/architecture/inspectioning/earline-emergent-4402/interim.md) files the independently verified byte reduction and corrects the earlier inline source-map attribution.
 
 [Gobbs · Gauge, Standinging Landinging and Toy Box source checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2819cbee452b78bfdfc374dff3bc002dbb09fb46/docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/gauge/README.md) files the distinct signed Gauge and helical frames, recovered Seat and NINTH sources, and the required connecting operands.
