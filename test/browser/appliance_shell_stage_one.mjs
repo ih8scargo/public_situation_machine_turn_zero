@@ -246,7 +246,7 @@ try {
     assert.ok(held.purchase)
     if (!await note.isVisible()) await click("regard-0")
     assert.ok(await note.isVisible())
-    await page.evaluate(() => { document.documentElement.style.fontSize = "125%" })
+    await page.evaluate(() => { document.documentElement.style.fontSize = "150%" })
     const stage = await canvas.boundingBox()
     const box = await note.boundingBox()
     const clear = {x: box.x - stage.x - stage.width, y: box.y - stage.y - stage.height}
@@ -262,7 +262,7 @@ try {
     assert.deepEqual(operations, [])
     assert.deepEqual(writes, [])
     report.push({viewport: [width, height], touch, courseSamples, fit: zero.stageOne.protectedBounds,
-      exterior: clear, typography: 1.25, exteriorDrag: [42, 56], exactReturn: true,
+      exterior: clear, typography: 1.50, exteriorDrag: [42, 56], exactReturn: true,
       exactNestedShakeOff: true, standingEqual: true, sourceEqual: true, errors, operations, writes})
     await page.close()
   }

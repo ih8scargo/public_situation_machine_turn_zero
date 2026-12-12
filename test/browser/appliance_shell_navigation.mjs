@@ -60,8 +60,8 @@ try {
     const back = async () => {
       if (touch) {
         const rect = await canvas.boundingBox()
-        const y = rect.y + rect.height * .24
-        await fingers("touchStart", [{x: rect.x + 21, y}, {x: rect.x + 49, y}])
+        const y = rect.y + rect.height * .30
+        await fingers("touchStart", [{x: rect.x + rect.width * .20, y}, {x: rect.x + rect.width * .29, y}])
         await fingers("touchEnd")
       } else {
         await page.keyboard.press("Escape")
@@ -84,12 +84,14 @@ try {
     assert.equal(before.aperture[0], before.aperture[1])
     assert.ok(before.viewport[0] > before.aperture[0] || before.viewport[1] > before.aperture[1])
     const screen = (x, y) => ({x: rect.x + x * rect.width, y: rect.y + y * rect.height})
+    // The portrait recess places the directional WEDGINGS over the outer part of the canvas.
+    const rotate = () => touch ? drag(screen(.19, .30), screen(.77, .30)) : drag(screen(.12, .18), screen(.70, .18))
 
-    await drag(screen(.12, touch ? .30 : .18), screen(.70, touch ? .30 : .18))
+    await rotate()
     const opposite = await current()
     assert.equal(opposite.side, "B")
     assert.equal(opposite.address, before.address)
-    await drag(screen(.12, touch ? .30 : .18), screen(.70, touch ? .30 : .18))
+    await rotate()
     const circuit = await current()
     assert.ok(Math.abs(circuit.view.yaw - before.view.yaw) > 2 * Math.PI)
     assert.deepEqual(circuit.view.center, before.view.center)
@@ -203,7 +205,7 @@ try {
     assert.equal(await pixels(), heldPixels)
 
     const pinch = async (apart, spread) => {
-      const pair = fraction => [screen(.47 - fraction, .20), screen(.47 + fraction, .20)]
+      const pair = fraction => [screen(.47 - fraction, .30), screen(.47 + fraction, .30)]
       await fingers("touchStart", pair(apart))
       for (const step of [.35, .7, 1]) await fingers("touchMove", pair(apart + step * (spread - apart)))
       await fingers("touchEnd")
@@ -233,13 +235,13 @@ try {
     assert.deepEqual(await current(), held)
     assert.equal(await pixels(), heldPixels)
 
-    await drag(screen(.12, touch ? .30 : .18), screen(.70, touch ? .30 : .18))
+    await rotate()
     const heldOpposite = await current()
     assert.notEqual(heldOpposite.side, held.side)
     assert.deepEqual(heldOpposite.purchase, held.purchase)
     assert.equal(heldOpposite.address, held.address)
     await shot("held-reciprocal")
-    await drag(screen(.14, .34), screen(.43, .51), true)
+    await drag(screen(.19, .34), screen(.43, .51), true)
     assert.deepEqual(await current(), heldOpposite)
     await tapLocal(page.locator("#shell-cob"))
     const released = await current()
