@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · WAISTBAND, three postures and Earline's independent Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/72a9edca538e91a61faef0db0a810024332101e6/docs/engineering/hardening-appliance-hallway/one-appliance/three-squares-optical/postures.md) registers the native posture intervals, Hamburger qualifications, and connected composite Threshold and post-SWIRL witness. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · MIXING REGION and the directed Eye and Light succession](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2fac3508e282d6819762812adf025c595306a430/docs/engineering/hardening-appliance-hallway/one-appliance/three-squares-optical/optics.md) registers earlier finite independent Light, preserved current misses, and the native prepared two-turn Tunnel. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Three Squares, Groundward Doors and directed Seat filing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2f9c07a70802981d419acefa84224573a6c09341/docs/engineering/hardening-appliance-hallway/one-appliance/three-squares-optical/squares.md) registers the exact 4397 and 4400 Squares, distinct underside paths, compliant ordinary names and signed filing operands. Gobbs remains HELD.
