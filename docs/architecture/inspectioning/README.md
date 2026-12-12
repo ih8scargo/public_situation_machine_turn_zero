@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Signed Helical NEXT and the same-room second candidate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5244ad3f3437f537a69b77985113285c36129e28/docs/architecture/inspectioning/earline-emergent-4402/bill-watch.md) files independent numeric verification of Bill’s published reference and preserves the distinct native continuation and Door refusals.
+
 [Bill Green the Sixteenth · Helical NEXT signed geometry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3acb2a90b7e7277a130af258edac989bf9c4bd23/docs/engineering/hardening-appliance-hallway/one-appliance/helical-next/geometry.md) files the exact signed witness for conjoint Regarding. Gobbs’s next Constructioning remains HELD.
 
 [EARLINE · Corrected 4402 startup asset attribution](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8caf994da9f636ff4d41de279d8032ecd831e5b1/docs/architecture/inspectioning/earline-emergent-4402/interim.md) files the independently verified byte reduction and corrects the earlier inline source-map attribution.
