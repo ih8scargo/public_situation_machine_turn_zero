@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestStringing,
     AtRestTableGauge,
     CardMotor,
+    PrimitiveRegistration,
     TheatreStanding
   }
 
@@ -44,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     launch = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
+    shell_packet = if launch[:constitutional_shell], do: ApplianceShell.read(scene)
     elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
 
     if connected?(socket) and is_binary(owner) do
@@ -61,7 +63,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
         scene: scene,
         scene_json: if(!launch[:constitutional_shell], do: Jason.encode!(scene)),
-        shell: if(launch[:constitutional_shell], do: Jason.encode!(ApplianceShell.read(scene))),
+        shell: if(shell_packet, do: Jason.encode!(shell_packet)),
+        shell_packet: shell_packet,
+        primitive_registration:
+          if(shell_packet,
+            do: Jason.encode!(PrimitiveRegistration.index(build, scene.geometry_revision))
+          ),
         regard_scope: if(launch[:constitutional_shell], do: regard_scope(owner)),
         scene_read_us: elapsed,
         sources: sources,
@@ -91,6 +98,39 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   @impl true
+  def handle_event(
+        "at-rest-primitive-read",
+        params,
+        %{assigns: %{shell_packet: shell_packet}} = socket
+      )
+      when is_map(shell_packet) do
+    %{
+      build: build,
+      scene: scene,
+      sources: sources,
+      standing: standing,
+      cards: cards,
+      address: address
+    } = socket.assigns
+
+    context = %{
+      build: build,
+      geometry_revision: scene.geometry_revision,
+      shell: shell_packet,
+      things: sources,
+      standing: Map.put(standing, :elected_locality, address),
+      cards: cards
+    }
+
+    case PrimitiveRegistration.read(params, context) do
+      {:ok, registration} -> {:reply, %{registration: registration}, socket}
+      {:error, reason} -> {:reply, %{refusal: reason}, socket}
+    end
+  end
+
+  def handle_event("at-rest-primitive-read", _params, socket),
+    do: {:reply, %{refusal: :unappointed_profile}, socket}
+
   def handle_event("at-rest-context", params, socket) when is_map(params) do
     address = params["restore"]
     source = params["source"]

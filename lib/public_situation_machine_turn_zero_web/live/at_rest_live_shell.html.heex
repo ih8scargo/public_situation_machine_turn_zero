@@ -9,7 +9,13 @@
     data-regard-scope={@regard_scope}
     data-standing={Jason.encode!(@standing)}
   >
-    <div id="shell-aperture" phx-hook=".ShellAperture" phx-update="ignore" data-source={@shell}>
+    <div
+      id="shell-aperture"
+      phx-hook=".ShellAperture"
+      phx-update="ignore"
+      data-source={@shell}
+      data-primitive-registration={@primitive_registration}
+    >
       <canvas
         id="shell-theatre"
         tabindex="0"
