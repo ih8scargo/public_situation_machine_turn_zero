@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 11, 2026 · Inscriptioning ledger.** [COB BE-HOLDING and Centering Ray](#december-11-2026--inscriptioning-ledger--cob-be-holding-and-centering-ray). Two Human-authored working snippets retained verbatim for the continuing stack.
+
 **December 11, 2026 · Toward Bill Sixteenth.** [Constitutional stack and three Rail Line Cards Inspectioning](#december-11-2026--toward-bill-sixteenth--constitutional-stack-and-three-rail-line-cards-inspectioning). Independent constitutional genealogy, reciprocal and source Inscriptionings.
 
 **December 11, 2026 · Toward EARLINE.** [Experiencing the constitutional stack through three Rail Line Cards](#december-11-2026--toward-earline--experiencing-the-constitutional-stack-through-three-rail-line-cards). Independent Storybooking and Fashioning strategy for optional PRETENDING and exact SHAKING OFF.
@@ -2167,3 +2169,19 @@ Recover the reciprocal especially closely, including HERE HERE, THERE THERE, HER
 **EARLINE's particular office:** independently recover the Fashioning and Experiencing strategy: how the Human discovers ZERO–ONE, THREE and SIX through the Rail Line, the actual steering Wheel/ROUNDABOUT Indexing and the Toy Box; how the immediate curved Sign situates the Human, optional deeper Card/OUT-Reading-Menting reveals constitutional genealogy, how a Human elects a particular PRETENDING FOR PRETENDING affordmenting and SHAKES OFF exactly. Propose a coherent progressive disclosure, relief and source-attached readable Inscriptioning strategy, including Ceiling Wall/Flooring before/after and reciprocal views, no hidden geometry/hits, keyboard/touch and viewport checks. Identify where the historical Storybooking offers reusable experiences rather than merely descriptions; distinguish actual native availability, emerging recommendation, superseded precedent and unqualified material operation. Audit misleading operation labels (camera range versus Approach, reference extent versus actual movement). Use exact source/geometry generation and return focus, view, held origin, authored draft and TURN; no forced disclosure or consequence. Compare actual latest Gobbs Return if available, preserve noninterference. Return a compact independently sourced first-three-Card Fashioning proposal and discriminating witnesses; do not wait for Bill or issue Gobbs. Human Furnishing suspended unless separately resumed; no ordinary cutover or consequential passage. Publish, index and verify exact readback.
 
 **COMMON ONWARD, EARLINE.**
+
+
+## December 11, 2026 — Inscriptioning ledger — COB BE-HOLDING and Centering Ray
+
+**Human-authored working snippets, retained verbatim FOR RE-TREADING.** Not a new Constructioning charge, completed geometrical witness or final morphology adjudication. This ledger supplements the independent Bill and EARLINE three-Card inquiries without interrupting them.
+
+### COB, BE-HOLDING, Centering Ray, Rounding Footing and Floatationing Tuple Ship
+
+> THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING STANDS UP FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE BY-WAY-OF STANDING UP FROM HERE FOR THIS ONE CONSTITUTIONING HUMAN'S BE-HOLDING FROM HERE AT HERE ON HERE FROM HERE HERE HERE ON BY-WAY-OF STANDING UP BY ONE-HALF EXTENT FROM THIS ONE CENTERING RAY FOR REGARDING STANDING UP AROUND ABOUT FROM HERE TOWARD ITS STANDING FOR THIS ONE STANDINGING LANDINGING FROM HERE BY WAY OF STANDING STANDING THROUGHING ALONG THROUGHING THROUGH THIS ONE ROUNDING FOOTING STANDING STAND FOR STANDING UP FOOTINGS TABLING AROUND ABOUT 3 EXTENTS FROM THIS ONE PROJECTIONING RAY ILLUMINATIONING STANDING AROUND ABOUT THIS ONE CENTERING RAY FOR REGARDING STANDING BY-WAY-OF ILLUMINATIONING THIS ONE CENTERING RAY FOR REGARDING THROUGH ALONG STANDING STANDING UP FOR REGARDING TOWARD THIS ONE CONSTITUTIONING HUMAN FROM HERE SEATED SITUATIONING FROM UP HERE WITHIN THIS ONE FLOATATIONING TUPLE SHIP.
+
+### FROM the Regarding Standing, TOWARD the Human's Signs
+
+> FROM THE STANDING FROM THE REGARDING STANDING STANDING FROM THIS ONE CONSTITUTIONING HUMAN'S BE-HOLDING FROM HERE UP FROM HERE BY THREE EXTENTS FROM THE GROUND FROM HERE OVER ACROSS TOWARD THERE. TOWARD STANDING FROM HERE. ON TO YOUR VERY OWN SIGNS FROM STRINGING ALONG THROUGH  BE-HOLDING HERE.
+
+**Correspondencing reading FOR later Verification:** retain BE-HOLDING as the Human's newly explicit hyphenated expression; distinguish the Centering Ray FOR Regarding from Projectioning Ray Illuminationing, HALF from THREE extents, actual native source and encompassing constitutional framing, seated Human from geometric height reference, and the friendly COB voice from official Noticing-Mentings. These snippets may supply the opening of the Rail Line and the progressive ZERO–ONE/THREE/SIX Card stack. No inference of radius versus diameter, physical ray incidence, shared mount, or new acquired Standing from the wording alone. Retain the Human's repetitions and exact spacing; proposed editorial or geometrical readings must remain separate from the authored text. No additional Bill, EARLINE or Gobbs issuance.
+
