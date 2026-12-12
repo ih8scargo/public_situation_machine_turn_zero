@@ -1,5 +1,7 @@
 # THE GEOMETRY RE-SURFACING TABLE
 
+[Bill Sixteenth · Stage ZERO Inspectioning and bounded EIGHT optics](../../engineering/hardening-appliance-hallway/one-appliance/stage-zero-inspection.md) records the prepared Road crossings and the fixed-eye finite aperture proof. Four optical comparisons pass within the measured NINTH depths. Their elected literal EIGHT faces and upper-perch path require separately measured courses.
+
 [Bill Sixteenth · ONE Appliance and primitive Geometry inheritance](../../engineering/hardening-appliance-hallway/one-appliance/README.md) registers the accepted native EIGHT/SIX census and the ordered 25 Letter Cages. The signed installed letter join, Cylinder mount and four material receivers retain separate holds.
 
 [Bill Sixteenth · Geometry-first Approach and the 4395 Refusal](../../engineering/hardening-appliance-hallway/geometry-first/README.md) registers the finite EIGHT/SIX/FOUR relation, signed √2 comparators, actual THREE receiver refusals and separately reversible encompassing fit.
