@@ -9,15 +9,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestFurnishing,
     AtRestGlass,
     AtRestHarbor,
+    AtRestInheritedOffices,
     AtRestNativeIII,
     AtRestOnOn,
     AtRestRecursive,
     AtRestRibbon,
     AtRestSeatBack,
     AtRestScene,
+    AtRestSensory,
     AtRestStringing,
     AtRestTableGauge,
     BoundedStageOne,
+    HelicalNext,
     CardMotor,
     EncompassingCards,
     OperativeAtRest,
@@ -236,6 +239,94 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ ->
         {:reply, %{refusal: "Recover the current signed Thing, receiver and executable."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-sensory", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
+    %{
+      operative_stock: stock,
+      build: build,
+      address: id,
+      context: context,
+      cards: cards,
+      holding: holding
+    } =
+      socket.assigns
+
+    with %{invariant_basis: %{cell: cell}, census: census} <- stock,
+         true <- current_packet?(socket, params),
+         true <-
+           params["revision"] == build &&
+             params["source"] == get_in(context, [:selected, :source]) do
+      result =
+        case {id, params["action"]} do
+          {"table", "table"} ->
+            AtRestSensory.table(cards, holding, {build, context.receiver_revision})
+
+          {"table", "lift"} ->
+            with {:ok, reading} <-
+                   AtRestSensory.table(cards, holding, {build, context.receiver_revision}),
+                 do: AtRestSensory.lift(reading, params)
+
+          {id, "phase"} when id in ["cob", "bodily-cob"] ->
+            {:ok, AtRestSensory.phase(census, cell, cards)}
+
+          _ ->
+            {:error, "Elect the native Table or COB source to furnish this Regarding."}
+        end
+
+      case result do
+        {:ok, reading} -> {:reply, %{reading: reading}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      _ -> {:reply, %{refusal: "Recover the current signed sensory source and receiver."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-inherited-offices", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+
+    %{build: build, address: id, sources: sources, cards: cards, operative_stock: stock} =
+      socket.assigns
+
+    with %{} <- stock,
+         true <- current_packet?(socket, params),
+         true <- params["revision"] == build,
+         %{source: source} <- sources[id],
+         true <- params["source"] == source,
+         chart when chart in ["A", "B"] <- params["chart"] do
+      case AtRestInheritedOffices.read(id, sources, cards, chart) do
+        {:ok, reading} -> {:reply, %{reading: reading}, socket}
+        {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current elected office, source and receiver."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-onward", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{build: build, cards: cards, context: context, operative_stock: stock} = socket.assigns
+
+    if stock && context.selected && current_packet?(socket, params) && params["revision"] == build &&
+         context.selected.id in [
+           "bodily-cob",
+           "cob",
+           "pointingable",
+           "transverse-bar",
+           "ninth-perch",
+           "seat",
+           "working-seam"
+         ] &&
+         params["source"] == context.selected.source do
+      {:error, refusal} = HelicalNext.onward(cards)
+      {:reply, %{refusal: refusal}, socket}
+    else
+      {:reply, %{refusal: "Recover the current signed native Regarding and predecessor."}, socket}
     end
   end
 
@@ -698,6 +789,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
 
+        params["operation"] == "sound" ->
+          AtRestOnOn.sound(state, context.receiver_revision, params)
+
         params["operation"] == "scan" ->
           AtRestOnOn.scan(state, context.receiver_revision, params)
 
@@ -891,6 +985,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       <div class="at-rest-draft-actions" aria-label="Signed Helical NEXT">
         <button type="button" data-helical="previous">Previous station</button>
         <button type="button" data-helical="next">Regard NEXT station</button>
+        <button type="button" data-helical="onward">COB ONWARD</button>
         <button type="button" data-helical="return">Return from station</button>
       </div>
       <output id="at-rest-helical-station" role="status"></output>

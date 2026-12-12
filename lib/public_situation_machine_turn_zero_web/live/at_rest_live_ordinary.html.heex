@@ -314,6 +314,41 @@
           </details>
         </details>
       </details>
+      <button
+        :if={@operative_stock}
+        type="button"
+        id="at-rest-undulation"
+        aria-pressed="false"
+        hidden
+      >
+        Regard COB UNDULATIONING
+      </button>
+      <details :if={@operative_stock} id="at-rest-inherited-offices" hidden>
+        <summary>Inherited offices of this Thing</summary>
+        <p id="at-rest-inherited-offices-status" role="status"></p>
+        <pre id="at-rest-inherited-offices-measures" tabindex="0"></pre>
+      </details>
+      <details :if={@operative_stock} id="at-rest-table-plane" hidden>
+        <summary>Signed Table plane</summary>
+        <canvas
+          id="at-rest-paper-table-canvas"
+          width="360"
+          height="228"
+          aria-label="Signed Table vertices and prospective lift"
+        ></canvas>
+        <div class="at-rest-draft-actions" data-table-vertices hidden>
+          <button
+            :for={index <- 0..3}
+            type="button"
+            data-table-vertex={index}
+            aria-pressed="false"
+          >
+            Vertex {index + 1}
+          </button>
+        </div>
+        <output id="at-rest-table-plane-status" role="status"></output>
+        <button type="button" data-table-return>Return Table Regard</button>
+      </details>
       <details :if={@two_zero_localities} id="at-rest-two-origins">
         <summary>Two ZERO,ZERO localities</summary>
         <p id="at-rest-two-reading" role="status"></p>
@@ -766,6 +801,15 @@
               Check Projectioning Light Scan
             </button>
             <p id="at-rest-on-on-scan-reading" hidden></p>
+            <button
+              type="button"
+              id="at-rest-on-on-sound"
+              data-architecture="on-on-sound"
+              disabled
+            >
+              Hear native length comparison
+            </button>
+            <output id="at-rest-on-on-sound-reading" role="status"></output>
             <button
               type="button"
               id="at-rest-open-closure"

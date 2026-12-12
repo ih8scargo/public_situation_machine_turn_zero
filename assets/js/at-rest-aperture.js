@@ -16,6 +16,8 @@ import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
 import {RoundaboutRegarding} from "./at-rest-roundabout"
+import {AtRestTablePlane} from "./at-rest-table-plane"
+import {AtRestUndulation} from "./at-rest-undulation"
 import {AtRestSounding} from "./at-rest-sounding"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
@@ -311,6 +313,14 @@ class Aperture {
         this.placeLabelsIfReady()
       })
     }
+    const tablePlane = this.element("table-plane")
+    if (tablePlane) this.tablePlane = new AtRestTablePlane(this, tablePlane)
+    const offices = this.element("inherited-offices")
+    if (offices) this.listen(offices, "toggle", () => {
+      if (offices.open) this.readInheritedOffices(offices)
+    })
+    const undulation = this.element("undulation")
+    if (undulation) this.undulation = new AtRestUndulation(this, undulation)
     this.sounding = new AtRestSounding(this.element("sounding"), this.abort.signal,
       changes => this.sendPreference("at-rest-sounding-preference", {changes}))
     this.listen(this.aperture, "pointerleave", () => this.hover(null))
@@ -632,6 +642,15 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
+    this.tablePlane?.synchronize(this.selected)
+    this.undulation?.synchronize(this.selected)
+    const offices = this.element("inherited-offices")
+    if (offices) {
+      offices.open = false
+      offices.hidden = !["seat","seat-cushion","mixing-down-under","table","working-seam","ninth-perch",
+        "gallery-floor","groundward-cylinder","transverse-bar","pointingable"].includes(this.selected) &&
+        !this.selected?.startsWith("ROOMING/")
+    }
     const basis = this.element("native-basis")
     if (basis) {
       this.roundabout?.release()
@@ -1152,7 +1171,7 @@ class Aperture {
     const ribbon = event.target.closest("button[data-ribbon]")
     const architecture = event.target.closest("button[data-architecture]")
     if (architecture && (architecture.dataset.architecture !== "furnishing-pedal" || event.detail === 0))
-      this.architectureAction(architecture.dataset.architecture, architecture.dataset.value)
+      this.architectureAction(architecture.dataset.architecture, architecture.dataset.value, undefined, event)
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
@@ -1303,8 +1322,27 @@ class Aperture {
       "Own Tuple Ship · ZERO,ZERO Regarding held. " + reading.consequential
   }
 
+  readInheritedOffices(panel) {
+    const context = this.context
+    this.sendPreference("at-rest-inherited-offices", {
+      source:context.selected.source, revision:this.root.dataset.build, chart:this.reciprocalNinth ? "B" : "A"
+    }, ({reading,refusal}) => {
+      if (!panel.open || context !== this.context) return
+      this.element("inherited-offices-status").textContent = refusal || reading.offices.map(office => office.name).join(" · ")
+      this.element("inherited-offices-measures").textContent = reading ? JSON.stringify(reading,null,2) : ""
+    })
+  }
+
   regardHelical(motion) {
     if (!this.helicalSource || !this.scene) return
+    if (motion === "onward") {
+      const source = this.context.selected.source
+      this.sendPreference("at-rest-onward", {source,revision:this.root.dataset.build}, ({refusal}) => {
+        if (this.context.selected.source === source && this.element("helical-station"))
+          this.element("helical-station").textContent = refusal
+      })
+      return
+    }
     if (motion === "return") {
       this.clearHelical(false)
       this.element("helical-station").textContent = "Returned to the entering Regard."
@@ -1762,7 +1800,7 @@ class Aperture {
       if (this.architecture) {
         if (this.architecture.pick?.(event, this.canvas, this.camera)) this.renderArchitecture()
       } else if (contact.thing) this.select(contact.thing)
-      else this.pick(event)
+      else if (!this.tablePlane?.pickThree(event)) this.pick(event)
     }
   }
 
@@ -2099,7 +2137,7 @@ class Aperture {
     this.renderRibbon()
   }
 
-  architectureAction(action, value, initialSection) {
+  architectureAction(action, value, initialSection, event) {
     if (action === "return") return this.closeArchitecture()
     if (action === "open") {
       if (this.aperture.dataset.renderer !== "three") return
@@ -2168,6 +2206,10 @@ class Aperture {
     }
     if (action === "on-on-return") {
       this.requestOnOn("return")
+      return
+    }
+    if (action === "on-on-sound") {
+      if (event?.isTrusted) this.requestOnOn("sound")
       return
     }
     if (action === "on-on-scan") {
@@ -2471,6 +2513,7 @@ class Aperture {
   requestOnOn(operation, data = {}, then) {
     if (this.onOnRequest) return
     const architecture = this.architecture
+    if (operation !== "scan" && operation !== "sound") this.sounding.stopNative()
     const request = this.onOnRequest = Symbol()
     const context = this.context
     const view = operation === "move" && !architecture.onOn ?
@@ -2504,6 +2547,10 @@ class Aperture {
         architecture.closure = null
       }
       if (reply.selectioning) this.sounding.selection(reply.selectioning)
+      if (operation === "sound") {
+        this.element("on-on-sound-reading").textContent = reply.refusal ??
+          ("c/(c+q) = " + reply.sound.ratio.toFixed(6) + " · " + this.sounding.native(reply.sound))
+      }
       architecture.draw()
       this.renderArchitecture()
       if (reply.token) then?.()
@@ -2528,6 +2575,7 @@ class Aperture {
   }
 
   resetOnOn() {
+    this.sounding.stopNative()
     this.cancelOnOnDrag()
     if (this.onOnToken) this.sendPreference("at-rest-on-on", {operation: "return", token: this.onOnToken}, () => {})
     this.onOnRequest = null
@@ -2615,6 +2663,8 @@ class Aperture {
       reciprocal.disabled = !reading.readback || Boolean(reading.closure)
       reciprocal.textContent = reading.readback?.side === "B" ? "Regard FROM HERE" : "Regard FROM OVER ACROSS"
       this.element("on-on-scan").disabled = !reading.readback
+      this.element("on-on-sound").disabled = !reading.readback || Boolean(reading.closure)
+      if (!reading.readback) this.element("on-on-sound-reading").textContent = ""
       this.element("on-on-scan-reading").hidden = !reading.scan
       this.element("on-on-scan-reading").textContent = reading.scan ? `${reading.scan.source}. ${reading.scan.refusal}` : ""
       if (reading.section === "on-on") {
@@ -3227,6 +3277,8 @@ class Aperture {
   }
 
   destroy() {
+    this.tablePlane?.destroy()
+    this.undulation?.finish()
     this.roundabout?.release()
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
     this.sounding.destroy()

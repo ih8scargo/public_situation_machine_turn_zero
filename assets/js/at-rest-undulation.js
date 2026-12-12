@@ -1,0 +1,77 @@
+export class AtRestUndulation {
+  constructor(app, control) {
+    this.app = app
+    this.control = control
+    this.motion = matchMedia("(prefers-reduced-motion: reduce)")
+    app.listen(control, "click", () => this.phase ? this.finish() : this.start())
+    this.motion.addEventListener("change", () => {
+      if (this.phase) this.run()
+    }, {signal:app.abort.signal})
+  }
+
+  synchronize(id) {
+    this.finish()
+    this.control.hidden = !["cob","bodily-cob"].includes(id)
+  }
+
+  start() {
+    if (this.pending || !this.app.meshes) return
+    const globe = this.app.meshes.get("cob")?.children.find(part => part.geometry?.type === "SphereGeometry")
+    if (!globe) return
+    const context = this.app.context
+    const token = this.pending = Symbol()
+    this.app.sendPreference("at-rest-sensory", {
+      source:context.selected.source, action:"phase", revision:this.app.root.dataset.build
+    }, ({reading}) => {
+      if (token !== this.pending) return
+      this.pending = null
+      if (!reading || context !== this.app.context) return
+      this.globe = globe
+      this.prior = globe.material.emissiveIntensity
+      this.phase = reading
+      this.control.textContent = "Still COB"
+      this.control.setAttribute("aria-pressed","true")
+      this.run()
+    })
+  }
+
+  sample(milliseconds) {
+    const {faces,periodMs} = this.phase
+    // Average the exact six inherited interface values on the existing globe.
+    const level = faces.reduce((sum,face) => sum + .45 + .30 *
+      Math.cos(2*Math.PI*(milliseconds/periodMs+face.phase)),0)/faces.length
+    this.globe.material.emissiveIntensity = level
+    this.control.dataset.level = String(level)
+    this.control.dataset.seed = this.phase.seed
+    this.app.invalidate()
+  }
+
+  run() {
+    cancelAnimationFrame(this.frame)
+    this.frame = null
+    this.sample(0)
+    if (this.motion.matches) return
+    const start = performance.now()
+    const tick = now => {
+      if (!this.phase) return
+      this.sample(now-start)
+      this.frame = requestAnimationFrame(tick)
+    }
+    this.frame = requestAnimationFrame(tick)
+  }
+
+  finish() {
+    this.pending = null
+    cancelAnimationFrame(this.frame)
+    this.frame = null
+    if (this.phase) {
+      this.globe.material.emissiveIntensity = this.prior
+      this.phase = null
+      this.app.invalidate()
+    }
+    delete this.control.dataset.level
+    delete this.control.dataset.seed
+    this.control.textContent = "Regard COB UNDULATIONING"
+    this.control.setAttribute("aria-pressed","false")
+  }
+}

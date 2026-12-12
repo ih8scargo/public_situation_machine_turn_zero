@@ -36,6 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
       scene: scene,
       sources: sources,
       json: Jason.encode!(scene),
+      census: Map.take(CageCensus.summary(), ["sourceDigest"]),
       invariant_basis: %{
         bar: AtRestOnOn.instrument(sources),
         body: TraversalingPurchase.medium(),

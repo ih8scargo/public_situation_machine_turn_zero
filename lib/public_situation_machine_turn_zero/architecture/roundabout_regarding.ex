@@ -51,6 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutRegarding do
       quarters: @quarters,
       stations: stations,
       rail: reference.rail,
+      junction: junction(reference, chart),
       next_landing: %{
         source: "flick-to-approach-v2 · NEXT APPROACHINGING LANDINGING",
         standing: "Historical Rail endpoint",
@@ -66,6 +67,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutRegarding do
       }
     }
   end
+
+  defp junction(%{spatial: spatial, rail: %{destination: %{"point" => toward}}}, chart) do
+    from = List.last(spatial).a
+    point = &CardRelationings.point(&1, chart)
+
+    %{
+      placed_terminal: point.(from),
+      rail_endpoint: point.(toward),
+      signed_offset: sub(point.(toward), point.(from)),
+      finite_entry: nil,
+      support: nil,
+      exit: nil
+    }
+  end
+
+  defp junction(_, _), do: nil
 
   @doc "Check the exact Gallery map and the reciprocal inverse for every retained Rail row."
   def register_rail(rows, seat) do

@@ -46,6 +46,7 @@ export class AtRestSounding {
     Object.assign(this.preferences, preferences)
     const {level, muted} = this.preferences
     this.output?.gain.rampTo(muted ? 0 : level * 0.0015, 0.025)
+    if (muted || level === 0) this.stopNative()
     this.render()
   }
 
@@ -85,7 +86,29 @@ export class AtRestSounding {
     this.play(120, 46, .17)
   }
 
-  play(from, toward, duration) {
+  native(measurement) {
+    if (this.test.disabled) return "SOUNDING is off, muted or at zero output."
+    const ratio = measurement.ratio
+    if (!Number.isFinite(ratio) || ratio <= 0 || ratio > 1) return "The native length ratio refuses."
+    this.stopNative()
+    const base = Math.min(880, Math.max(80 / ratio, 440))
+    if (base * ratio < 80) return "The ratio falls outside the appointed 80–880 Hz range."
+    // The existing master tops out at .15. The native preview remains at .10 or lower.
+    this.nativeVoice = this.play(base, base * ratio, .27, 2 / 3)
+    return "Sounding " + base.toFixed(1) + " → " + (base * ratio).toFixed(1) + " Hz."
+  }
+
+  stopNative() {
+    const oscillator = this.nativeVoice
+    this.nativeVoice = null
+    const envelope = this.voices.get(oscillator)
+    if (!envelope) return
+    this.voices.delete(oscillator)
+    oscillator.dispose()
+    envelope.dispose()
+  }
+
+  play(from, toward, duration, gain = 1) {
     if (this.test.disabled) return
     const envelope = new Gain(0).connect(this.output)
     const oscillator = new Oscillator(from, "sine").connect(envelope)
@@ -93,7 +116,7 @@ export class AtRestSounding {
     oscillator.frequency.setValueAtTime(from, time)
     oscillator.frequency.exponentialRampToValueAtTime(toward, time + duration)
     envelope.gain.setValueAtTime(0, time)
-    envelope.gain.linearRampToValueAtTime(1, time + 0.02)
+    envelope.gain.linearRampToValueAtTime(gain, time + 0.02)
     envelope.gain.linearRampToValueAtTime(0, time + duration - 0.02)
     oscillator.onstop = () => {
       if (!this.voices.delete(oscillator)) return
@@ -102,6 +125,7 @@ export class AtRestSounding {
     }
     this.voices.set(oscillator, envelope)
     oscillator.start(time).stop(time + duration)
+    return oscillator
   }
 
   destroy() {

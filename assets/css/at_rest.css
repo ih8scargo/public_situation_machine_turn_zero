@@ -577,3 +577,19 @@
 #at-rest-native-string:focus-visible { outline: 2px solid #254a65; outline-offset: 2px; }
 #at-rest-native-string::selection { color: #fff8ea; background: #304961; }
 #at-rest-native-basis pre { max-block-size: 15rem; overflow: auto; white-space: pre-wrap; }
+
+
+#at-rest-paper-table-canvas {
+  display: block;
+  width: min(100%, 360px);
+  height: 228px;
+  background: #1d2b3a;
+  border: 1px solid #51677c;
+  border-radius: .45rem;
+  touch-action: manipulation;
+}
+
+#at-rest-table-plane output, #at-rest-on-on-sound-reading {
+  display: block;
+  margin-block: .4rem;
+}

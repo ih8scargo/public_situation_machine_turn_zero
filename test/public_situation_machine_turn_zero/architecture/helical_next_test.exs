@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
+    AtRestSensory,
     AtRestOnOn,
     AtRestScene,
     AtRestSeatBack,
@@ -13,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     HelicalNext,
     InauguralComingAboard,
     ResponsiveApproach,
+    RoundaboutRegarding,
     TheatreStanding,
     TunnelingReference
   }
@@ -236,6 +238,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     assert moved.subject == b.subject
     assert moved.head == a.head
     assert moved.tail == a.tail
+
+    assert {:ok, ^from_b, %{sound: measure}} =
+             AtRestOnOn.sound(from_b, :current, %{"token" => from_b.token})
+
+    assert_in_delta measure["ratio"],
+                    measure["chord"] / (measure["chord"] + measure["entered"]),
+                    1.0e-9
+
+    assert measure["source"] == moved.subject.source
+    assert {:error, _} = AtRestOnOn.sound(from_b, :current, %{"token" => opposite.token})
+
     assert moved.return_residual < 1.0e-10
 
     assert {:ok, back, %{reading: restored}} = reciprocal(from_b, :current, "A")
@@ -255,6 +268,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
       "operation" => "reciprocal",
       "side" => side
     })
+  end
+
+  test "ordinary Table lift retains the current receipt and refuses stale or off-plane proposals" do
+    cards = first_pocketing()
+    assert {:error, _} = AtRestSensory.table(cards, "foreign", :current)
+    assert {:ok, table} = AtRestSensory.table(cards, "personal", :current)
+    assert [_, _, _, _] = table["native"]
+    assert_in_delta table["table"]["contourLength"], 16, 1.0e-9
+
+    request = %{
+      "token" => table["token"],
+      "point" => "0",
+      "x" => 0.25,
+      "y" => -0.25,
+      "depth" => 0
+    }
+
+    assert {:ok, lifted} = AtRestSensory.lift(table, request)
+    assert lifted["towardLocal"] == [0.25, -0.25, 0]
+    assert lifted["acquisition"] == "refused"
+    assert {:error, _} = AtRestSensory.lift(table, %{request | "token" => "earlier"})
+    assert {:error, _} = AtRestSensory.lift(table, %{request | "depth" => 0.01})
+    assert {:error, _} = AtRestSensory.lift(table, %{request | "x" => 9})
+
+    assert AtRestNativeIII.locative_receipts(cards).first.holding == "personal"
+    assert {:error, refusal} = HelicalNext.onward(cards)
+    assert refusal =~ "acquired source"
+    a = RoundaboutRegarding.read(HelicalNext.reference().roundabout, "A")
+    b = RoundaboutRegarding.read(HelicalNext.reference().roundabout, "B")
+    Enum.zip_with(a.junction.signed_offset, [10.1, 1.96, 0.38], &assert_in_delta(&1, &2, 1.0e-9))
+    Enum.zip_with(b.junction.signed_offset, [10.1, 0.38, -1.96], &assert_in_delta(&1, &2, 1.0e-9))
+    assert a.junction.support == nil
   end
 
   defp sources, do: Map.new(AtRestScene.read().things, &{&1.id, &1})

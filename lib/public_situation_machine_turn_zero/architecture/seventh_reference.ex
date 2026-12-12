@@ -278,7 +278,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
     }
   end
 
-  defp table_comparison(cards, proposal) do
+  @doc "Transport the same elected native panel into its signed working Table plane."
+  def table_comparison(cards, proposal) do
     table = proposal["workingTable"]
     panel = Enum.at(SheetAugmentation.panels("A"), FurnishingSurface.read(cards)["square"] || 0)
     [a, b, _, d | _] = panel["native"]

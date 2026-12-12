@@ -3,6 +3,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
+    TerminalBearinging,
+    TheatreStanding,
     EmbodiedRegarding,
     ProjectioningManifold,
     ReciprocalRegistration,
@@ -97,6 +99,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
           }
         end)
     })
+  end
+
+  @doc "Check the consequential predecessor before electing ordinary representative movement."
+  def onward(cards) do
+    case {TheatreStanding.current_turn(cards), TerminalBearinging.read(cards)} do
+      {nil, _} ->
+        {:error,
+         "COB ONWARD requires the acquired source and its signed receipt. The prepared Eye course remains available for Regarding."}
+
+      {_, nil} ->
+        {:error, "COB ONWARD requires a receipt-bound terminal bearing in the same Holding."}
+
+      {_, %{}} ->
+        {:error,
+         "The exact terminal-to-helical address, finite entry, loaded Roller Feet and continuing Line are unregistered."}
+    end
   end
 
   defp courses(native, placed, pitch) do

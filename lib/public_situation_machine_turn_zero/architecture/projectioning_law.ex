@@ -139,6 +139,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
       {hand,
        %{
          source: ribbon.source,
+         frame: "N18/M19 prepared Ribbon source coordinates",
          id: ribbon.id,
          head: ribbon.head,
          tail: ribbon.tail,

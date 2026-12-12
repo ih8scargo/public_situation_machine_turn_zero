@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     ProjectioningManifold,
     ResponsiveApproach,
     RibbonSection,
+    SensoryRegarding,
     SeventhStaging,
     TheatreStanding,
     TransverseRegarding
@@ -196,6 +197,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   def operate(_, _, _),
     do: {:error, "The ON-ON election is stale. Recover the current signed source."}
+
+  def sound(
+        %{revision: revision, token: token, contact: [_ | _], closure: nil} = state,
+        revision,
+        %{"token" => token}
+      ) do
+    %{seven: length, subject: subject} = reading(state)
+
+    with %{"eligible" => true} = measured <-
+           SensoryRegarding.ratio(
+             length["three"]["reliable"],
+             length["four"]["developed"],
+             length["particular"]
+           ) do
+      {:ok, state,
+       %{
+         sound:
+           Map.merge(measured, %{
+             "source" => subject.source,
+             "revision" => subject.revision,
+             "station" => state.approach.bar_scan
+           })
+       }}
+    else
+      _ -> {:error, "The held Bar has no positive SEVENTH extent for native length Sounding."}
+    end
+  end
+
+  def sound(_, _, _),
+    do:
+      {:error,
+       "Recover the current held authored section and signed Bar station before Sounding."}
 
   def scan(%{revision: revision, token: token, contact: [_ | _]} = state, revision, %{
         "token" => token

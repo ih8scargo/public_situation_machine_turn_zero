@@ -19,7 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SensoryRegarding do
   def initial, do: %{profile: nil, sound: nil, vector: nil, last: nil, still: false, browser: nil}
 
   def read(cards, reference, upstanding, census, cell, state) do
-    table = table(reference)
+    table = table_plane(reference)
     acquired = reference["acquired"]
     prospect = reference["prospect"]
     context = Map.take(prospect, ~w(from draftDigest pocket address bearing))
@@ -63,7 +63,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SensoryRegarding do
       },
       "table" => table,
       "vector" => vector,
-      "shimmer" => shimmer(census, cell, reference, state.still),
+      "shimmer" => display_phase(census, cell, reference, state.still),
       "jacket" => %{"acquired" => stitches, "prospect" => pending},
       "lanterning" => %{
         "office" => TheatreMotor.stationary_rule(cards),
@@ -337,7 +337,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SensoryRegarding do
 
   defp gauge_comparison(_, _), do: nil
 
-  defp table(reference) do
+  def table_plane(reference) do
     table = reference["table"]
     panel = table["panelComparison"]
     points = Enum.map(Enum.take(panel["local"], 4), &canonical_coordinates/1)
@@ -386,7 +386,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SensoryRegarding do
 
   defp proposal(_, _), do: nil
 
-  defp shimmer(census, cell, reference, still) do
+  @doc "Shared-face phase from the native census and exact acquired Road."
+  def display_phase(census, cell, reference, still) do
     seed = digest({census["sourceDigest"], get_in(reference, ["acquired", "road"])})
 
     faces =

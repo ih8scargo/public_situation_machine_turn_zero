@@ -120,7 +120,7 @@ export class RoundaboutRegarding {
     this.status.textContent = "Placed " + name + " · " + station.degrees.toFixed(2) + "° · View " + this.course.chart
     this.measures.textContent = JSON.stringify({
       placed: station, spatial_source: this.course.spatial_source,
-      rail: this.course.rail
+      rail: this.course.rail, junction: this.course.junction
     }, null, 2)
   }
 
