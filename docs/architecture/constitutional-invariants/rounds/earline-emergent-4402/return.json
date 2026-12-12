@@ -1,0 +1,559 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-emergent-4402/entry.json",
+    "commit": "126e5632df4964d872cc71a619679a3fe9a70d79"
+  },
+  "candidate": "90502d9525ae16ef1480668ee80962b52a7d2c7b",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-emergent-4402/entry.json",
+    "docs/architecture/inspectioning/earline-emergent-4402/README.md",
+    "docs/architecture/inspectioning/earline-emergent-4402/assets.json",
+    "docs/architecture/inspectioning/earline-emergent-4402/assets.mjs",
+    "docs/architecture/inspectioning/earline-emergent-4402/bill-watch.md",
+    "docs/architecture/inspectioning/earline-emergent-4402/browser.json",
+    "docs/architecture/inspectioning/earline-emergent-4402/browser.mjs",
+    "docs/architecture/inspectioning/earline-emergent-4402/economy.md",
+    "docs/architecture/inspectioning/earline-emergent-4402/interim.md",
+    "docs/architecture/inspectioning/earline-emergent-4402/native.exs",
+    "docs/architecture/inspectioning/earline-emergent-4402/native.json",
+    "docs/architecture/inspectioning/earline-emergent-4402/operations.md"
+  ],
+  "executable": {
+    "commit": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "90502d9525ae16ef1480668ee80962b52a7d2c7b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "Same-room next candidate is measured; authorized continuing receiver binding remains open."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Installed Copper/Groundward path, supported receiver and independent Light remain to qualify."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "ROOMING/02 returns no directed receiver. The same-room second source remains an alternative inaugural under the current guard."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Only an independently elected guarded consequential RE-STEP can advance the appropriate authored receipt."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Physical Stitching and actual material passage retain the registered finite support and release conditions."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "Ordinary cutover, Human Furnishing and consequential material passage retain their exact holds."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye retains its registered authority in this read-only audit; any existing unreleased fitment retains its disposition."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted structural job for this Return follows publication. Hosted integration and administrative acceptance retain separate authority."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Source-root signed inverse, two finite same-room receivers, adverse guards, fixed Seat and Eye, prepared I spans and a disposable signed ON-ON selection/Return.",
+      "evidence": {
+        "commit": "90502d9525ae16ef1480668ee80962b52a7d2c7b",
+        "path": "docs/architecture/inspectioning/earline-emergent-4402/native.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Isolated mix precommit: 547 ExUnit tests, zero failures, one skip. Scoped preflight and exact pre-publication receipt readback.",
+      "evidence": {
+        "commit": "90502d9525ae16ef1480668ee80962b52a7d2c7b",
+        "path": "docs/architecture/inspectioning/earline-emergent-4402/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Matched ordinary startup with exact active corroboration, one renderer, native first Pocketing, qualified next-Door refusal, exact exterior and A/B Return, typed String, disposable File/Holding and restart recovery.",
+      "evidence": {
+        "commit": "90502d9525ae16ef1480668ee80962b52a7d2c7b",
+        "path": "docs/architecture/inspectioning/earline-emergent-4402/browser.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Restored 145 inherited and 14 adopted offices verified, 137 dependency closure, exact earlier WATCH and E01–E16 protected; read-only published Bill provenance.",
+      "evidence": {
+        "commit": "90502d9525ae16ef1480668ee80962b52a7d2c7b",
+        "path": "docs/architecture/inspectioning/earline-emergent-4402/bill-watch.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing suspended",
+    "ordinary cutover held",
+    "consequential material passage held"
+  ]
+}
