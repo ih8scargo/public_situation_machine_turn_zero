@@ -204,14 +204,16 @@
       aria-label="Flat UP UPON NINTH"
     >
       <h2>Flat UP UPON NINTH · WAISTBAND</h2>
-      <.input
-        id="at-rest-native-string"
-        name="native-string"
-        type="text"
-        value=""
-        label="Signed Stringing draft"
-        maxlength="4096"
-      />
+      <div id="at-rest-ninth-local-draft" phx-update="ignore">
+        <.input
+          id="at-rest-native-string"
+          name="native-string"
+          type="text"
+          value=""
+          label="Signed Stringing draft"
+          maxlength="4096"
+        />
+      </div>
       <div class="at-rest-draft-actions">
         <button id="at-rest-draft-shade" type="button" aria-pressed="false">Shade the draft</button>
         <button id="at-rest-draft-regard" type="button" aria-expanded="false">Regard my draft in the Diorama</button>
