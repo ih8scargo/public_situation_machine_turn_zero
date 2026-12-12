@@ -1,0 +1,772 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-registry-catchup/entry.json",
+    "commit": "1459831f5cd105058cb68a1b0ec586a984b2d566"
+  },
+  "candidate": "bcef5c9dc0cd66db790794da937cc910b39ab716",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-registry-catchup/entry.json",
+    "docs/architecture/inspectioning/earline-registry-catchup/README.md",
+    "docs/architecture/inspectioning/earline-registry-catchup/browser.json",
+    "docs/architecture/inspectioning/earline-registry-catchup/browser.mjs",
+    "docs/architecture/inspectioning/earline-registry-catchup/history.md",
+    "docs/architecture/inspectioning/earline-registry-catchup/overlay.json",
+    "docs/architecture/inspectioning/earline-registry-catchup/verify.mjs",
+    "docs/architecture/inspectioning/earline-registry-catchup/witness.exs",
+    "docs/architecture/inspectioning/earline-registry-catchup/witness.json"
+  ],
+  "executable": {
+    "commit": "8b7fae43f2e8dffb5a5169516180e5e1461ad6ff",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "bcef5c9dc0cd66db790794da937cc910b39ab716",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE retains its original obligation. Candidate supplement references helical-chart-and-stations, continuing-here-and-longhouse."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains its original obligation. Candidate supplement references helical-chart-and-stations."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE retains its original obligation. Candidate supplement references helical-chart-and-stations."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains its original obligation. Candidate supplement references seated-opening."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its original obligation. Candidate supplement references seated-opening."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references retains its original obligation. Candidate supplement references seated-opening, helical-chart-and-stations."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its original obligation. Candidate supplement references seated-opening, continuing-here-and-longhouse."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its original obligation. Candidate supplement references emergent-three-u-two-i."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING retains its original obligation. Candidate supplement references seated-opening, independent-light-and-pending."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar retains its original obligation. Candidate supplement references emergent-three-u-two-i."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup retains its original obligation. Candidate supplement references independent-light-and-pending, re-sounding."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its original obligation. Candidate supplement references re-sounding."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its original obligation. Candidate supplement references independent-light-and-pending, re-sounding."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its original obligation. Candidate supplement references independent-light-and-pending."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE retains its original obligation. Candidate supplement references native-tunneling."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama retains its original obligation. Candidate supplement references native-tunneling."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er retains its original obligation. Candidate supplement references independent-light-and-pending."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its original obligation. Candidate supplement references independent-light-and-pending."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "Independent Light remains a finite miss. A signed post-opening light path remains held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its original obligation. Candidate supplement references seated-opening, independent-light-and-pending, re-sounding, native-tunneling."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM retains its original obligation. Candidate supplement references seated-opening."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its original obligation. Candidate supplement references continuing-here-and-longhouse."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP retains its original obligation. Candidate supplement references seated-opening."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase retains its original obligation. Candidate supplement references independent-light-and-pending."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square retains its original obligation. Candidate supplement references continuing-here-and-longhouse."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains its original obligation. Candidate supplement references seated-opening, continuing-here-and-longhouse."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its original obligation. Candidate supplement references through-the-first-pocketing, continuing-pocketing-readback."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Installed THROUGH or returning OVER ACROSS occupied passage remains held."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor retains its original obligation. Candidate supplement references independent-light-and-pending, continuing-here-and-longhouse, native-tunneling."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre retains its original obligation. Candidate supplement references seated-opening."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING retains its original obligation. Candidate supplement references through-the-first-pocketing, continuing-pocketing-readback, native-tunneling."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-058": {
+      "standing": "held",
+      "account": "Locative succession passes in the native writer. The Framing and Seat-back consumers do not yet account for its current receipt."
+    },
+    "CI-059": {
+      "standing": "held",
+      "account": "Retain the measurable A/B recurrence and review the untagged A one-step vector in the B reading."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings retains its original obligation. Candidate supplement references helical-chart-and-stations, through-the-first-pocketing, continuing-pocketing-readback."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry retains its original obligation. Candidate supplement references through-the-first-pocketing."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "Retain the first receipt and preserve the later locative receipt. The separately qualified material way remains held."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature retains its original obligation. Candidate supplement references helical-chart-and-stations, native-tunneling."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "The Human’s corrected Wall/Road STAGING direction governs the proposed wording; supported installed continuation remains held."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table retains its original obligation. Candidate supplement references native-tunneling."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices retains its original obligation. Candidate supplement references native-tunneling."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its original obligation. Candidate supplement references native-tunneling, cob-navigation-and-attention."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains its original obligation. Candidate supplement references cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains its original obligation. Candidate supplement references native-tunneling, cob-navigation-and-attention."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing retains its original obligation. Candidate supplement references cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing retains its original obligation. Candidate supplement references cob-navigation-and-attention."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN retains its original obligation. Candidate supplement references cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material retains its original obligation. Candidate supplement references continuing-here-and-longhouse, emergent-three-u-two-i."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE retains its original obligation. Candidate supplement references independent-light-and-pending, continuing-here-and-longhouse."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB retains its original obligation. Candidate supplement references cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces retains its original obligation. Candidate supplement references cob-navigation-and-attention."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its original obligation. Candidate supplement references continuing-here-and-longhouse, native-tunneling."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its original obligation. Candidate supplement references continuing-here-and-longhouse."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices retains its original obligation. Candidate supplement references through-the-first-pocketing, continuing-here-and-longhouse, cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law retains its original obligation. Candidate supplement references re-sounding, emergent-three-u-two-i."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist retains its original obligation. Candidate supplement references re-sounding, emergent-three-u-two-i."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing retains its original obligation. Candidate supplement references through-the-first-pocketing, independent-light-and-pending, continuing-here-and-longhouse."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "The historical optically planned TOWARD and bodily NAV witnesses retain their native scope; connected ordinary body transfer remains open."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Earlier bounded pending/Horn proofs are retained. The ordinary phase affordance and opened finite conjoint receiver remain unqualified."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains its original obligation. Candidate supplement references helical-chart-and-stations, through-the-first-pocketing, continuing-pocketing-readback."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains its original obligation. Candidate supplement references continuing-here-and-longhouse."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File retains its original obligation. Candidate supplement references through-the-first-pocketing."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains its original obligation. Candidate supplement references cob-navigation-and-attention."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains its original obligation. Candidate supplement references through-the-first-pocketing, continuing-pocketing-readback, re-sounding, continuing-here-and-longhouse, cob-navigation-and-attention."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings retains its original obligation. Candidate supplement references continuing-pocketing-readback, cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings retains its original obligation. Candidate supplement references emergent-three-u-two-i."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding retains its original obligation. Candidate supplement references emergent-three-u-two-i."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST retains its original obligation. Candidate supplement references independent-light-and-pending, re-sounding, continuing-here-and-longhouse, emergent-three-u-two-i."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its original obligation. Candidate supplement references continuing-pocketing-readback, cob-navigation-and-attention."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts retains its original obligation. Candidate supplement references continuing-here-and-longhouse, cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains its original obligation. Candidate supplement references cob-navigation-and-attention."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing retains its original obligation. Candidate supplement references through-the-first-pocketing."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "No active authorizing scope advances from this overlay."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its original obligation. Candidate supplement references continuing-pocketing-readback."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains its original obligation. Candidate supplement references cob-navigation-and-attention."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices retains its original obligation. Candidate supplement references native-tunneling."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc retains its original obligation. Candidate supplement references seated-opening, helical-chart-and-stations, native-tunneling, cob-navigation-and-attention."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking retains its original obligation. Candidate supplement references seated-opening, continuing-pocketing-readback, independent-light-and-pending, cob-navigation-and-attention."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning retains its original obligation. Candidate supplement references helical-chart-and-stations, continuing-here-and-longhouse."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its original obligation. Candidate supplement references continuing-here-and-longhouse."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains its original obligation. Candidate supplement references native-tunneling, cob-navigation-and-attention."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its original obligation. Candidate supplement references cob-navigation-and-attention."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains its original obligation. Candidate supplement references cob-navigation-and-attention, emergent-three-u-two-i."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE retains its original obligation. Candidate supplement references continuing-here-and-longhouse."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW retains its original obligation. Candidate supplement references helical-chart-and-stations, independent-light-and-pending, native-tunneling, emergent-three-u-two-i."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW retains its original obligation. Candidate supplement references independent-light-and-pending, continuing-here-and-longhouse, emergent-three-u-two-i."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its original obligation. Candidate supplement references helical-chart-and-stations, continuing-pocketing-readback, re-sounding, native-tunneling, cob-navigation-and-attention."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama stays in its existing verification and scope across the audited build succession."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye retains its original obligation. Candidate supplement references seated-opening, cob-navigation-and-attention."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE stays in its existing verification and scope across the audited build succession."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted report structural check runs after filing. Human adoption and production acceptance remain separate."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Three exact compiled build sources, 145 sample inverses, 17 prepared addresses, off-center locative receipt and contradictory downstream readers.",
+      "evidence": {
+        "commit": "bcef5c9dc0cd66db790794da937cc910b39ab716",
+        "path": "docs/architecture/inspectioning/earline-registry-catchup/witness.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Isolated mix precommit completed 549 tests, zero failures, one skip. Independent overlay, Navigationing, Harbor and Seventh RE-SOUNDING verifiers passed.",
+      "evidence": {
+        "commit": "bcef5c9dc0cd66db790794da937cc910b39ab716",
+        "path": "docs/architecture/inspectioning/earline-registry-catchup/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Persistent 4402, three read-only viewports, unchanged context and exact A/B stack Return; historical phase read returns unappointed_profile.",
+      "evidence": {
+        "commit": "bcef5c9dc0cd66db790794da937cc910b39ab716",
+        "path": "docs/architecture/inspectioning/earline-registry-catchup/browser.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "All 145 identity records, 14 adopted offices, protected expectations, dependency edges, Gate and the prior pending proposal are pinned and retained.",
+      "evidence": {
+        "commit": "bcef5c9dc0cd66db790794da937cc910b39ab716",
+        "path": "docs/architecture/inspectioning/earline-registry-catchup/overlay.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing suspended",
+    "ordinary cutover held",
+    "consequential material passage held"
+  ]
+}
