@@ -5,7 +5,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
     CardRelationings,
     EmbodiedRegarding,
     ProjectioningManifold,
-    ReciprocalRegistration
+    ReciprocalRegistration,
+    TraversalCourse
   }
 
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
@@ -17,6 +18,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
   @path Path.expand("../../../" <> @source, __DIR__)
   @external_resource @path
   @native @path |> File.read!() |> Jason.decode!()
+  @snail_source "lib/public_situation_machine_turn_zero/workshop/snail_body.ex#reference_arc"
+  @nav_source "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex#initial"
   @samples_per_winding 96
   @stations_per_winding 8
 
@@ -46,6 +49,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       eye: eye,
       light: light,
       station_step: %{degrees: 45, up: scale(pitch, 1 / @stations_per_winding)},
+      courses: courses(native, placed, pitch),
       next_pitch: pitch,
       opening: %{
         mechanism_degrees: 180,
@@ -68,13 +72,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       :monitor,
       :seam,
       :ground_to_seam,
-      :station_step,
       :opening,
+      :courses,
       :mounted_wheel,
       :gauge_station_binding
     ])
     |> Map.merge(%{
       chart: chart,
+      reference_chart: "A",
+      station_step: Map.update!(reference.station_step, :up, &direction(&1, chart)),
       fixed_seat: signed(reference.seat, chart),
       fixed_eye: signed(reference.eye, chart),
       independent_light: signed(reference.light, chart),
@@ -89,6 +95,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
           }
         end)
     })
+  end
+
+  defp courses(native, placed, pitch) do
+    historical =
+      TraversalCourse.initial(%{
+        standing: %{
+          "opening_geometry" => %{
+            "stick" => %{"cob_center" => [0, 0, 1], "direction" => [0, 0, 1]}
+          }
+        }
+      })
+
+    last = length(native.samples) - 1
+    step = 360 / @samples_per_winding
+
+    %{
+      spatial: %{
+        source: @snail_source,
+        placement: @source <> "#/assembly/coil",
+        indices: [0, last],
+        count: last + 1,
+        degrees: last * step,
+        step_degrees: step,
+        developed: native.length,
+        winding: [0, @samples_per_winding],
+        winding_developed: Enum.at(native.samples, @samples_per_winding).address,
+        descending_pitch_a: scale(pitch, -1),
+        endpoints_a: [hd(placed), List.last(placed)]
+      },
+      prepared: %{
+        source: "HelicalNext.reference/0 · fixed Eye TWO",
+        indices: [0, 16],
+        count: 17,
+        first_native_sample: @samples_per_winding,
+        final_native_sample: @samples_per_winding,
+        step_samples: -div(@samples_per_winding, @stations_per_winding),
+        prepared_levels: [0, 2]
+      },
+      historical_nav: %{
+        source: @nav_source,
+        id: historical["id"],
+        count: length(historical["samples"]),
+        reference_operands: "Historical detached NAV witness",
+        mounted_here: false
+      }
+    }
   end
 
   defp station(index, placed, samples, pitch, radius_scale, eye) do

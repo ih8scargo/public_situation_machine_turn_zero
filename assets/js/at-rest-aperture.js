@@ -256,6 +256,8 @@ class Aperture {
       this.listen(basis, "click", event => {
         const motion = event.target.closest("button[data-helical]")?.dataset.helical
         if (motion) this.regardHelical(motion)
+        const phase = event.target.closest("button[data-seat-phase]")?.dataset.seatPhase
+        if (phase) this.readSeatPhase(phase)
       })
       this.listen(basis, "keydown", event => {
         if (event.key !== "Escape" || this.helicalIndex === undefined) return
@@ -1220,6 +1222,18 @@ class Aperture {
     })
   }
 
+  readSeatPhase(action) {
+    const output = this.element("seat-phase")
+    const request = this.seatPhaseRequest = Symbol()
+    this.sendPreference("at-rest-stage-one-read", {
+      action, chart: this.helicalSource.chart, revision: this.root.dataset.build,
+      source: this.context.selected.source
+    }, ({reading, refusal}) => {
+      if (request !== this.seatPhaseRequest || !output.isConnected) return
+      output.textContent = refusal ?? (reading.limit || `${reading.registration.source} · Pending. Seat remains closed.`)
+    })
+  }
+
   regardHelical(motion) {
     if (!this.helicalSource || !this.scene) return
     if (motion === "return") {
@@ -2074,6 +2088,14 @@ class Aperture {
       this.moveOnOn((reading?.station ?? this.architecture.source.on_on.station) + Number(value), contact)
       return
     }
+    if (action === "on-on-reciprocal") {
+      const reading = this.architecture.onOn
+      if (reading) {
+        this.cancelOnOnDrag()
+        this.requestOnOn("reciprocal", {side: reading.side === "A" ? "B" : "A"})
+      }
+      return
+    }
     if (action === "on-on-return") {
       this.requestOnOn("return")
       return
@@ -2370,7 +2392,8 @@ class Aperture {
   moveOnOn(station, point) {
     if (this.onOnRequest || this.architecture?.section !== "on-on") return
     const {bar} = this.architecture.source.on_on
-    const input = {station, point, source: bar.source, side: this.architecture.side}
+    const side = this.architecture.onOn?.side ?? this.architecture.side
+    const input = {station, point, source: bar.source, side}
     if (this.onOnToken) this.requestOnOn("move", input)
     else this.requestOnOn("begin", {}, () => this.requestOnOn("move", input))
   }
@@ -2503,6 +2526,9 @@ class Aperture {
       }
       panel.querySelector('[data-architecture="seat-return"]').disabled = !this.architecture.seatReading
       this.element("on-on-return").disabled = !reading.readback
+      const reciprocal = this.element("on-on-reciprocal")
+      reciprocal.disabled = !reading.readback || Boolean(reading.closure)
+      reciprocal.textContent = reading.readback?.side === "B" ? "Regard FROM HERE" : "Regard FROM OVER ACROSS"
       this.element("on-on-scan").disabled = !reading.readback
       this.element("on-on-scan-reading").hidden = !reading.scan
       this.element("on-on-scan-reading").textContent = reading.scan ? `${reading.scan.source}. ${reading.scan.refusal}` : ""
@@ -2515,7 +2541,8 @@ class Aperture {
           `${receiver.office} ${receiver.finite ? "finite hit" : "finite refusal"} at ${receiver.source}`)
         this.element("on-on-detail").textContent = `${bar.source}. Eye ${hit(eye)}. ` +
           `Projectioning Light ${hit(light)}. Table HALF ${half.extent}. ` +
-          (receivers ? `${receivers.join(". ")}. Mounted passage held. ` : "") +
+          (receivers ? `View ${reading.readback.side} · Bar purchase ${reading.readback.purchase_side}. ` +
+            `${receivers.join(". ")}. Mounted passage held. ` : "") +
           `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal}`
       }
       const list = this.element("framing-history")

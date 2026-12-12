@@ -3,12 +3,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
+    AtRestOnOn,
+    AtRestScene,
+    AtRestSeatBack,
+    AtRestSuccessor,
     CardMotor,
+    CardRelationings,
     FurnishingSurface,
     HelicalNext,
     InauguralComingAboard,
     ResponsiveApproach,
-    TheatreStanding
+    TheatreStanding,
+    TunnelingReference
   }
 
   test "prepared NEXT carries signed station recurrence and the fixed seated Eye" do
@@ -19,11 +25,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     for {measured, expected} <- [
           {a.next_pitch, [0, 1, 0]},
           {b.next_pitch, [0, 0, -1]},
-          {a.station_step.up, [0, 0.125, 0]}
+          {a.station_step.up, [0, 0.125, 0]},
+          {b.station_step.up, [0, 0, -0.125]}
         ] do
       Enum.zip_with(measured, expected, &assert_in_delta(&1, &2, 1.0e-12))
     end
 
+    assert a.courses.spatial.count == 145
+    assert a.courses.spatial.indices == [0, 144]
+    assert a.courses.spatial.degrees == 540
+    assert a.courses.spatial.winding == [0, 96]
+    assert a.courses.prepared.count == length(a.stations)
+    assert a.courses.historical_nav.count == 169
+    refute a.courses.historical_nav.mounted_here
     assert a.opening.mounted_boundary == nil
     assert a.gauge_station_binding == nil
     assert a.fixed_eye.a == b.fixed_eye.a
@@ -102,6 +116,123 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     refute later.successor
     assert {:error, _} = CardMotor.command(next, :ft, "inaugural_successor", request)
   end
+
+  test "the exact off-center successor appears in Framing, Seat-back and the directed finite comparison" do
+    first = first_pocketing()
+
+    candidate = InauguralComingAboard.successor_candidate(first)
+
+    {:ok, lock} =
+      InauguralComingAboard.successor_prospect(
+        first,
+        Map.merge(candidate, %{"address" => [0.03, -0.02], "placement" => "from-within"})
+      )
+
+    assert {:ok, next} =
+             CardMotor.command(first, :ft, "inaugural_successor", %{
+               "holding" => "personal",
+               "face" => "A",
+               "lock" => lock,
+               "expected_sequence" => first["sequence"]
+             })
+
+    receipts = AtRestNativeIII.locative_receipts(next)
+    assert [0.03, -0.02] == receipts.successor["address"]
+
+    assert [true, true] ==
+             Enum.map(AtRestSuccessor.read(next, "personal").pockets, & &1.native_receipt)
+
+    seat = AtRestSeatBack.read(next, sources())
+    assert seat.pocket == candidate["source"]
+    assert Enum.map(seat.receivers, & &1.address) == [[0, 0], [0.03, -0.02]]
+
+    a = TunnelingReference.read(receipts, "A")
+    b = TunnelingReference.read(receipts, "B")
+    assert Enum.map(a.through, &CardRelationings.point(&1, "B")) == b.through
+    assert_in_delta a.entry.center_forward.parameter, 1.5, 1.0e-9
+    assert_in_delta a.exit.center_forward.parameter, 3.228035085, 1.0e-9
+
+    for comparison <- [a.entry, a.exit] do
+      assert comparison.elected_ray.inside
+      assert_in_delta comparison.elected_ray.parameter, 1.0, 1.0e-9
+      assert comparison.center_reverse.parameter < 0
+      refute comparison.exterior.inside
+    end
+
+    assert a.contrary.directed_receivers == []
+    assert a.occupied == nil
+  end
+
+  test "ON-ON carries the one authored extent through both charts and returns to the exact station" do
+    {:ok, cards} =
+      CardMotor.command(first_pocketing(), :ft, "ordinary_text", %{
+        "text" => "An authored finite section through the native Table",
+        "turn" => "0"
+      })
+
+    sources = sources()
+    assert {:ok, state} = AtRestOnOn.begin(cards, sources, "personal", :current)
+    assert {:error, _} = AtRestOnOn.begin(cards, sources, "foreign", :current)
+    assert {:error, _} = reciprocal(state, :current, "B")
+    bar = state.instrument.bar
+
+    params = %{
+      "operation" => "move",
+      "side" => "A",
+      "source" => bar.source,
+      "point" => bar.center,
+      "station" => 1,
+      "token" => state.token
+    }
+
+    assert {:ok, drawn, %{reading: a}} = AtRestOnOn.operate(state, :current, params)
+    assert {:ok, opposite, %{reading: b}} = reciprocal(drawn, :current, "B")
+    assert {:error, _} = reciprocal(opposite, :current, "B")
+    assert {:error, _} = reciprocal(opposite, :stale, "A")
+    assert {:error, _} = AtRestOnOn.operate(opposite, :current, %{params | "side" => "B"})
+
+    assert a.section == b.section
+    assert a.head == b.head
+    assert a.tail == b.tail
+    assert b.purchase_side == "A"
+    assert a.optics.eye.incidence.inside
+    refute b.optics.light.incidence.inside
+    assert Enum.map(a.section, &CardRelationings.point(&1, "B")) == b.chart_section
+
+    assert {:ok, from_b, %{reading: moved}} =
+             AtRestOnOn.operate(opposite, :current, %{
+               params
+               | "station" => 2,
+                 "side" => "B",
+                 "token" => opposite.token
+             })
+
+    assert moved.section != b.section
+    assert moved.subject == b.subject
+    assert moved.head == a.head
+    assert moved.tail == a.tail
+    assert moved.return_residual < 1.0e-10
+
+    assert {:ok, back, %{reading: restored}} = reciprocal(from_b, :current, "A")
+    assert restored.section == moved.section
+
+    assert {:ok, cleared, %{returned: true}} =
+             AtRestOnOn.operate(back, :current, %{"operation" => "return", "token" => back.token})
+
+    assert cleared.approach == state.prior
+    assert cleared.contact == nil
+    assert cleared.regarding_side == nil
+  end
+
+  defp reciprocal(state, revision, side) do
+    AtRestOnOn.operate(state, revision, %{
+      "token" => state.token,
+      "operation" => "reciprocal",
+      "side" => side
+    })
+  end
+
+  defp sources, do: Map.new(AtRestScene.read().things, &{&1.id, &1})
 
   defp first_pocketing do
     door = InauguralComingAboard.prepared()

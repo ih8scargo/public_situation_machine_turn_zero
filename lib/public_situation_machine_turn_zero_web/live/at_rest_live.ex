@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     PrimitiveRegistration,
     TheatreStanding,
     TransverseCircuit,
+    TunnelingReference,
     TwoZeroLocalities
   }
 
@@ -282,6 +283,49 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     case BoundedStageOne.read(params, socket.assigns.stage_context, registration) do
       {:ok, phase} -> {:reply, %{reading: phase}, socket}
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+    end
+  end
+
+  def handle_event(
+        "at-rest-stage-one-read",
+        %{"action" => action} = params,
+        %{assigns: %{operative_stock: %{}, address: address}} = socket
+      )
+      when action in ["pending", "opening", "horn"] and address in ["seat", "transverse-bar"] do
+    socket = refresh_context(socket)
+
+    %{build: build, sources: sources, context: context, encompassing_context: stage_context} =
+      socket.assigns
+
+    with true <- current_packet?(socket, params),
+         true <- params["revision"] == build,
+         true <- params["source"] == context.selected.source,
+         %{} <- stage_context do
+      phase = BoundedStageOne.phase_registration(sources)
+
+      # This is the historical comparison. Its flags cannot act upon the Seat,
+      # operate the Horn, elect a receiver or create a consequential receipt.
+      comparison =
+        params
+        |> Map.merge(%{
+          "source" => phase.source,
+          "receiver" => phase.receiver,
+          "owner_scope" => stage_context.owner_scope,
+          "turn" => stage_context.turn,
+          "draft_digest" => stage_context.draft_digest,
+          "elected" => true,
+          "pending" => true
+        })
+
+      case BoundedStageOne.read(comparison, stage_context, %{phase: phase}) do
+        {:ok, reading} ->
+          {:reply, %{reading: Map.put(reading, :registration, phase)}, socket}
+
+        {:error, refusal} ->
+          {:reply, %{refusal: refusal}, socket}
+      end
+    else
+      _ -> {:reply, %{refusal: :stale_executable_or_receiver}, socket}
     end
   end
 
@@ -743,8 +787,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     %{cards: cards, context: context} = socket.assigns
     reading = OperativeAtRest.basis(stock, id, chart)
     seated = OperativeAtRest.seated_groundward(cards, context.native_iii.phase, chart)
+    passage = TunnelingReference.read(AtRestNativeIII.locative_receipts(cards), chart)
+    reading = Map.merge(reading, %{seated_groundward: seated, passage: passage})
 
-    %{reading: Map.put(reading, :seated_groundward, seated)}
+    %{
+      reading: reading,
+      seat_comparison: id in ["seat", "transverse-bar"]
+    }
     |> native_basis_section()
     |> Phoenix.HTML.Safe.to_iodata()
     |> IO.iodata_to_binary()
@@ -772,6 +821,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         <button type="button" data-helical="return">Return from station</button>
       </div>
       <output id="at-rest-helical-station" role="status"></output>
+      <p :if={@reading.passage} id="at-rest-tunneling-passage">
+        {@reading.passage.entry.source} → {@reading.passage.exit.source} ·
+        signed FROM WITHIN. {@reading.passage.refusal}
+      </p>
+      <details :if={@seat_comparison}>
+        <summary>Seat phase comparisons</summary>
+        <div class="at-rest-draft-actions">
+          <button type="button" data-seat-phase="pending">Pending UN-BUTTONING</button>
+          <button type="button" data-seat-phase="opening">Compare optical opening</button>
+          <button type="button" data-seat-phase="horn">Compare RE-SOUNDING Horn</button>
+        </div>
+        <output id="at-rest-seat-phase" role="status"></output>
+      </details>
       <details>
         <summary>Source, chart and inverse</summary>
         <pre tabindex="0">{Jason.encode!(@reading, pretty: true)}</pre>

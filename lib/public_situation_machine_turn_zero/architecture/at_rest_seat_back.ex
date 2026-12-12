@@ -16,16 +16,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
   def read(cards, sources) do
     seat = sources["seat-back"]
     [a, b, c, _] = seat.registration.corners
-    receipt = AtRestNativeIII.read(cards, AtRestNativeIII.initial()).receipt
+    receipts = AtRestNativeIII.locative_receipts(cards)
+    first = receipts.first
+    successor = receipts.successor
     perch = NinthPerch.read()
     here = perch.groundward.here["center"]
-    door = (receipt && receipt.door) || InauguralComingAboard.prepared()
+    door = (first && first.door) || InauguralComingAboard.prepared()
     approach = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
 
     receivers =
-      Enum.map(InauguralComingAboard.pockets(door), &receiver(&1, seat, here, receipt, approach))
+      Enum.map(InauguralComingAboard.pockets(door), &receiver(&1, seat, here, receipts, approach))
 
-    current = Enum.find(receivers, hd(receivers), & &1.native_receipt)
+    current_key = (successor && successor["source"]) || (first && first.pocket)
+    current = Enum.find(receivers, hd(receivers), &(&1.key == current_key))
 
     %{
       source: seat.source,
@@ -47,7 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
 
   def elect(cards, sources, holding, id) do
     with %{holding: ^holding} when is_binary(holding) <-
-           AtRestNativeIII.read(cards, AtRestNativeIII.initial()).receipt,
+           AtRestNativeIII.locative_receipts(cards).first,
          source = read(cards, sources),
          %{directed: true} = elected <- Enum.find(source.receivers, &(&1.key == id)) do
       {:ok,
@@ -62,17 +65,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
     end
   end
 
-  defp receiver(pocket, seat, here, receipt, approach) do
+  defp receiver(pocket, seat, here, receipts, approach) do
     center = pocket["center"]
     key = pocket["key"]
-    native_receipt = is_map(receipt) && receipt.pocket == key
-    address = if native_receipt, do: receipt.address, else: [0, 0]
+    address = signed_address(receipts, key)
     corners = ProjectioningManifold.square(center, pocket["basis"], 2)["corners"]
 
     optical =
       EmbodiedRegarding.receiving(
         pocket,
-        address,
+        address || [0, 0],
         approach.human_pivot,
         "A",
         approach.seated_plane
@@ -88,7 +90,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
     %{
       key: key,
       ordinal: pocket["ordinal"],
-      address: address,
+      address: address || [0, 0],
       center: center,
       corners: corners,
       corners_b: Enum.map(corners, &CardRelationings.point(&1, "B")),
@@ -104,9 +106,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
       monitor: optical["monitorObstruction"],
       monitor_through: optical["monitorThrough"],
       directed: optical["directedReceiving"],
-      native_receipt: native_receipt
+      native_receipt: is_list(address)
     }
   end
+
+  defp signed_address(%{successor: %{"source" => key, "address" => address}}, key), do: address
+  defp signed_address(%{first: %{pocket: key, address: address}}, key), do: address
+  defp signed_address(_, _), do: nil
 
   defp triangles([a, b, c, d]), do: [[a, b, c], [a, c, d]]
 end

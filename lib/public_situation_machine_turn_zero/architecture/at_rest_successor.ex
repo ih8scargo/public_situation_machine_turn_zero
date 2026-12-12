@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
   @moduledoc "Separate Ceiling and successor Flooring conditions for a prepared recursive ROOMING."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestNativeIII,
     CardRelationings,
     ClosingFraming,
     ConjointDiorama,
@@ -20,7 +21,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
     comparison_a = ClosingFraming.read("A")
     comparison_b = ClosingFraming.read("B")
     staircase = RoomFromHere.staircase()
-    receipt = get_in(cards, ~w(inaugural_coming_aboard evidence))
+    receipts = AtRestNativeIII.locative_receipts(cards)
     preceding = TheatreStanding.current_turn(cards)
 
     pockets =
@@ -31,7 +32,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
           key: key,
           center: pocket["center"],
           ordinal: pocket["ordinal"],
-          native_receipt: is_map(receipt) && receipt["pocket"] == key,
+          native_receipt:
+            key in [
+              receipts.first && receipts.first.pocket,
+              receipts.successor && receipts.successor["source"]
+            ],
           material:
             Enum.filter(turns, &(&1["pocket"] == key))
             |> Enum.map(&Map.take(&1, ~w(index revision material)))
@@ -58,7 +63,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
         mounted_entry: nil
       },
       inherited_room: InauguralComingAboard.prepared(),
-      receipt_present: is_map(receipt),
+      receipt_present: is_map(receipts.first),
       pockets: pockets,
       prior_turn: preceding && preceding["index"],
       prior_boundary_b: CardRelationings.point(frame.ceiling, "B"),

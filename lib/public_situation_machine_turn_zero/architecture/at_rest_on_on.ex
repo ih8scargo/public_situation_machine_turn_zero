@@ -80,7 +80,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
          prior: approach,
          closure: nil,
          contact: nil,
-         side: nil
+         side: nil,
+         regarding_side: nil
        }}
     else
       {:error, _} = error ->
@@ -114,9 +115,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         "token" => token,
         "operation" => "return"
       }) do
-    next = %{state | token: token(), approach: state.prior, contact: nil, side: nil, closure: nil}
+    next = %{
+      state
+      | token: token(),
+        approach: state.prior,
+        contact: nil,
+        side: nil,
+        regarding_side: nil,
+        closure: nil
+    }
+
     {:ok, next, %{token: next.token, returned: true, station: state.prior.bar_scan}}
   end
+
+  def operate(
+        %{revision: revision, token: token, closure: nil, contact: [_ | _]} = state,
+        revision,
+        %{"token" => token, "operation" => "reciprocal", "side" => side}
+      )
+      when side in ["A", "B"] and side != state.regarding_side do
+    next = %{state | token: token(), regarding_side: side}
+    {:ok, next, %{token: next.token, reading: reading(next)}}
+  end
+
+  def operate(%{revision: revision, token: token}, revision, %{
+        "token" => token,
+        "operation" => "reciprocal"
+      }),
+      do:
+        {:error,
+         "Reciprocal Regarding needs the opposite Face of the current held Bar without an active Footing trial."}
 
   def operate(%{revision: revision, token: token, closure: nil} = state, revision, %{
         "token" => token,
@@ -131,7 +159,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
          {:ok, contact} <- contact(point, left, right),
          true <-
            is_nil(state.contact) ||
-             (norm(sub(state.contact, contact)) <= @position_tolerance && state.side == side),
+             (norm(sub(state.contact, contact)) <= @position_tolerance &&
+                state.regarding_side == side),
          true <- abs(station) <= state.instrument.limit,
          true <- station != state.approach.bar_scan do
       approach =
@@ -139,10 +168,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
           "station" => Integer.to_string(station)
         })
 
-      reading = reading(state, approach, contact, side)
-      next = %{state | token: token(), approach: approach, contact: contact, side: side}
+      next = %{
+        state
+        | token: token(),
+          approach: approach,
+          contact: contact,
+          side: state.side || side,
+          regarding_side: side
+      }
+
       event = %{kind: "Selectioning", sound: "THUMP/CLUNK", id: next.token}
-      {:ok, next, %{token: next.token, reading: reading, selectioning: event}}
+      {:ok, next, %{token: next.token, reading: reading(next), selectioning: event}}
     else
       false when abs(station) > state.instrument.limit ->
         {:error,
@@ -232,7 +268,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
             source: RibbonSection.identity(road),
             revision: proposal["draftDigest"],
             section: hd(cage["native"]["faces"]),
+            head: registration["head"],
             tail: tail,
+            file:
+              Map.take(
+                get_in(FurnishingSurface.read(cards), ~w(draftSource descriptor)) || %{},
+                ~w(id source revision)
+              ),
             pocket: proposal["pocket"],
             address: proposal["address"],
             receiver: proposal["plane"],
@@ -246,8 +288,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     end
   end
 
-  defp reading(state, approach, contact, side) do
-    %{subject: subject, instrument: instrument} = state
+  defp reading(state) do
+    %{subject: subject, instrument: instrument, approach: approach, contact: contact} = state
+    side = state.regarding_side
     reference = Computatorium.reference()
     moved = TransverseRegarding.move_section(reference, approach, subject.section)
     sign = &CardRelationings.point(&1, side)
@@ -267,6 +310,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       grip: moved.grip,
       contact: contact,
       side: side,
+      purchase_side: state.side,
       subject: Map.take(subject, [:source, :revision, :pocket, :address, :turn]),
       original: subject.section,
       section: moved.points,
@@ -274,7 +318,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       restored: moved.inverse,
       return_residual:
         Enum.zip_with(moved.inverse, subject.section, &norm(sub(&1, &2))) |> Enum.max(),
+      head: subject.head,
       tail: subject.tail,
+      file: subject.file,
+      optics: %{eye: signed_ray(instrument.eye, side), light: signed_ray(instrument.light, side)},
       draw: [from, toward],
       receivers: [
         receiver(
@@ -313,6 +360,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       finite:
         match?(%{inside: true, parameter: t} when t > 0 and t <= 1 + @position_tolerance, hit)
     }
+  end
+
+  defp signed_ray(ray, side) do
+    from = CardRelationings.point(ray.origin, side)
+    toward = CardRelationings.point(add(ray.origin, ray.direction), side)
+    %{source: ray.source, from: from, direction: sub(toward, from), incidence: ray.hit}
   end
 
   defp ray(thing, corners) do

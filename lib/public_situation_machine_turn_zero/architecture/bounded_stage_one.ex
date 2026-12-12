@@ -29,9 +29,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
     instrument = AtRestOnOn.instrument(sources)
     bar = instrument.bar
     [pocket | _] = CardThreshold.source()["pockets"]
-    aimed = EmbodiedRegarding.receiving(pocket, [0, 0], 0, "A")
-    pan = ClaspedSections.valve()
-    closed = ClaspedSections.seat_pan(pan.references["Station 24"], "A")
     [opening | _] = CivicInstrument.source()["cross"]["paths"]
     civic = Enum.take(opening, 4)
     framework = ClosingFraming.offices()
@@ -133,18 +130,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
         hold:
           "UP UPON Needle needs signed support and contact. The right-of-Seat finite face, HALF HERE/HALF OVER ACROSS and opened-phase UP OVER remain unregistered."
       },
-      phase: %{
-        source: @phase_source,
-        margin: closed["nativeStation24"]["margin"] || pan.native_margin,
-        mounted_actuation: pan.installed_actuation,
-        closed_eye: finite(instrument.eye, instrument.crossing.corners),
-        closed_light: finite(instrument.light, instrument.crossing.corners),
-        aimed_eye: aimed["eye"],
-        aimed_light: aimed["projection"],
-        receiver: pocket["key"]
-      },
+      phase: phase_registration(instrument, pocket),
       alongside: alongside(),
       affordmentings: affordmentings()
+    }
+  end
+
+  def phase_registration(sources) do
+    [pocket | _] = CardThreshold.source()["pockets"]
+    phase_registration(AtRestOnOn.instrument(sources), pocket)
+  end
+
+  defp phase_registration(instrument, pocket) do
+    aimed = EmbodiedRegarding.receiving(pocket, [0, 0], 0, "A")
+    pan = ClaspedSections.valve()
+    closed = ClaspedSections.seat_pan(pan.references["Station 24"], "A")
+
+    %{
+      source: @phase_source,
+      margin: closed["nativeStation24"]["margin"] || pan.native_margin,
+      mounted_actuation: pan.installed_actuation,
+      closed_eye: finite(instrument.eye, instrument.crossing.corners),
+      closed_light: finite(instrument.light, instrument.crossing.corners),
+      aimed_eye: aimed["eye"],
+      aimed_light: aimed["projection"],
+      receiver: pocket["key"]
     }
   end
 

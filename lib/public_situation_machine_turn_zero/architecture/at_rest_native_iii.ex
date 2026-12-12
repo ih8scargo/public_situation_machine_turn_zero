@@ -17,7 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     room = InauguralComingAboard.elected_rooming(cards)
 
     successor = InauguralComingAboard.successor_candidate(cards)
-    continued = get_in(cards, ["inaugural_coming_aboard", "successor"])
+    receipts = locative_receipts(cards)
     successor_pending = match?(%{"predecessor" => _}, local.prospect)
 
     %{
@@ -39,10 +39,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
         if(room || phase == "confirmed",
           do: Map.take(FurnishingSurface.ordinary_table(cards), ~w(table tablePath tableSource))
         ),
-      receipt: receipt(cards),
+      receipt: receipts.first,
       successor: successor,
       successor_pending: successor_pending,
-      successor_receipt: successor_receipt(cards, continued)
+      successor_receipt: receipts.successor
     }
   end
 
@@ -232,16 +232,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     Grounding.card_event(owner, :ft, operation, data, cards)
   end
 
+  def locative_receipts(cards) do
+    %{
+      first: receipt(cards),
+      successor: successor_receipt(cards, get_in(cards, ~w(inaugural_coming_aboard successor)))
+    }
+  end
+
   defp successor_receipt(_cards, nil), do: nil
 
   defp successor_receipt(cards, registered) do
-    event = Enum.find(cards["events"], &(&1["operation"] == "inaugural_successor"))
+    event =
+      Enum.find(cards["events"], fn event ->
+        event["operation"] == "inaugural_successor" && event["reading"] == registered
+      end)
 
-    registered
-    |> Map.take(
-      ~w(holding door source predecessor address placement through qualification materialReceipt)
-    )
-    |> Map.put("occasion", event && event["occasion"])
+    if event do
+      registered
+      |> Map.take(
+        ~w(holding door source predecessor address placement through qualification materialReceipt)
+      )
+      |> Map.put("occasion", event["occasion"])
+    end
   end
 
   defp receipt(%{"inaugural_coming_aboard" => %{"phase" => "confirmed"} = standing} = cards) do
