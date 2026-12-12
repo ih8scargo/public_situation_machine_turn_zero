@@ -271,3 +271,64 @@ IO.puts(
     three_four: study |> Map.keys() |> Enum.map(&to_string/1)
   })
 )
+
+# Optional native ON-ON verification after the published custody fixture writes
+# an authorized draft. The optional branch is confined to that disposable database.
+if System.get_env("PSM_EARLINE_ON_ON_FIXTURE") == "1" do
+  alias PublicSituationMachineTurnZero.{Grounding, Repo}
+  alias PublicSituationMachineTurnZero.Architecture.AtRestOnOn
+
+  "psm_helical_4402_restart" = Repo.config()[:database]
+  owner = System.fetch_env!("PSM_HELICAL_FIXTURE_OWNER")
+  System.put_env("PSM_COMPOSITION_FIXTURE_DB", "psm_helical_4402_restart")
+  {:ok, _} = Application.ensure_all_started(:public_situation_machine_turn_zero)
+
+  cards = fn -> Grounding.diorama_standing(owner).cards end
+  {:ok, %{"folder" => %{"id" => holding}}} = Grounding.read(owner)
+  current = cards.()
+  revision = ["fixture", 1, current["sequence"], "transverse-bar"]
+  {:error, unconfirmed} = AtRestOnOn.begin(CardMotor.initial(), stock.sources, holding, revision)
+  {:error, foreign} = AtRestOnOn.begin(current, stock.sources, "other-holding", revision)
+  {:ok, election} = AtRestOnOn.begin(current, stock.sources, holding, revision)
+  instrument = election.instrument
+
+  move = %{
+    "token" => election.token,
+    "operation" => "move",
+    "station" => 1,
+    "source" => instrument.bar.source,
+    "point" => instrument.bar.center,
+    "side" => "A"
+  }
+
+  {:error, stale} = AtRestOnOn.operate(election, ["stale"], move)
+  {:error, exterior} = AtRestOnOn.operate(election, revision, %{move | "point" => [99, 99, 99]})
+  {:ok, advanced, movement} = AtRestOnOn.operate(election, revision, move)
+
+  {:ok, _, %{scan: %{receipt: nil, refusal: light}}} =
+    AtRestOnOn.scan(advanced, revision, %{"token" => advanced.token})
+
+  {:ok, returned, %{returned: true}} =
+    AtRestOnOn.operate(advanced, revision, %{"token" => advanced.token, "operation" => "return"})
+
+  true = returned.approach == election.approach
+  true = current == cards.()
+  nil = TheatreStanding.current_turn(current)
+
+  IO.puts(
+    Jason.encode!(%{
+      on_on: %{
+        signed_station: advanced.approach.bar_scan,
+        selection: movement.selectioning.kind,
+        exact_return: true,
+        authored_receipt_held: true,
+        no_material_turn: true,
+        unconfirmed: unconfirmed,
+        foreign_holding: foreign,
+        stale: stale,
+        exterior: exterior,
+        light: light
+      }
+    })
+  )
+end

@@ -1,0 +1,2129 @@
+{
+  "browser": "156.0.8078.4",
+  "cases": [
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1375,
+          "ttfbMs": 388.40000000037253,
+          "dclMs": 866.5,
+          "longMs": 418,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 344923,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 552.296875,
+          "editBottom": 588.296875,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1032.2999999988824,
+          "ttfbMs": 429.2999999988824,
+          "dclMs": 569.2999999988824,
+          "longMs": 101,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 344276,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 552.296875,
+          "editBottom": 588.296875,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          19.300000000745058,
+          18.299999998882413,
+          14.200000001117587,
+          17.5,
+          15.400000000372529,
+          16.59999999962747,
+          20.40000000037253,
+          17.299999998882413,
+          12.800000000745058,
+          17.90000000037253,
+          16.5
+        ],
+        "poses": 12,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 227.8278879999998,
+        "taskMs": 65.17200000000001,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.21 0.006 285.885)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.21 0.006 285.885)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 681.1999999992549,
+          "ttfbMs": 107.69999999925494,
+          "dclMs": 460.2999999988824,
+          "longMs": 384,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 168,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 469.8999999985099,
+          "ttfbMs": 100,
+          "dclMs": 220.89999999850988,
+          "longMs": 230,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 197,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          11.5,
+          18,
+          15.099999999627471,
+          16.09999999962747,
+          17.800000000745058,
+          15.199999999254942,
+          16.59999999962747,
+          18,
+          16,
+          15.900000000372529,
+          16.800000000745058
+        ],
+        "poses": 12,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 214.65121100000033,
+        "taskMs": 38.904,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "persistent",
+      "port": 4402,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 697.5999999996275,
+          "ttfbMs": 107.59999999962747,
+          "dclMs": 475.80000000074506,
+          "longMs": 397,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 161,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154888,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 472.2999999988824,
+          "ttfbMs": 93.39999999850988,
+          "dclMs": 220.09999999962747,
+          "longMs": 226,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 183,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154888,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          12.599999999627471,
+          16.5,
+          16.09999999962747,
+          16.800000000745058,
+          17.399999998509884,
+          15.700000001117587,
+          17.299999998882413,
+          16,
+          16.300000000745058,
+          16.90000000037253,
+          16.40000000037253
+        ],
+        "poses": 12,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 215.69271000000026,
+        "taskMs": 37.006,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1323.5,
+          "ttfbMs": 435.2000000011176,
+          "dclMs": 855.2000000011176,
+          "longMs": 282,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 335627,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 517.765625,
+          "editBottom": 553.765625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1044.4000000003725,
+          "ttfbMs": 444.30000000074506,
+          "dclMs": 587.5,
+          "longMs": 110,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 343256,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 517.765625,
+          "editBottom": 553.765625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          21,
+          15.800000000745058,
+          15,
+          16.399999998509884,
+          16.40000000037253,
+          18.59999999962747,
+          15.600000001490116,
+          16.199999999254942,
+          19.59999999962747,
+          17.09999999962747,
+          14.5
+        ],
+        "poses": 12,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 251.83876000000055,
+        "taskMs": 66.816,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.21 0.006 285.885)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.21 0.006 285.885)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 739.9000000003725,
+          "ttfbMs": 112.09999999962747,
+          "dclMs": 485,
+          "longMs": 461,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 177,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 471.7000000011176,
+          "ttfbMs": 105.60000000149012,
+          "dclMs": 262.80000000074506,
+          "longMs": 247,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 312,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          19.5,
+          16.199999999254942,
+          16.600000001490116,
+          17.09999999962747,
+          16.90000000037253,
+          16.299999998882413,
+          15.599999999627471,
+          17.100000001490116,
+          16.59999999962747,
+          16.799999998882413,
+          16.5
+        ],
+        "poses": 12,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 232.15361699999994,
+        "taskMs": 45.705000000000005,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "persistent",
+      "port": 4402,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 661.8000000007451,
+          "ttfbMs": 120.40000000037253,
+          "dclMs": 489.5,
+          "longMs": 333,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 180,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 497.59999999962747,
+          "ttfbMs": 104.19999999925494,
+          "dclMs": 256.19999999925494,
+          "longMs": 243,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 184,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          5.400000000372529,
+          16.700000001117587,
+          16.5,
+          15.699999999254942,
+          16.300000000745058,
+          16.699999999254942,
+          16.699999999254942,
+          17.200000001117587,
+          16.299999998882413,
+          16.5,
+          16.40000000037253
+        ],
+        "poses": 12,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 208.76277700000173,
+        "taskMs": 41.239000000000004,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1334,
+          "ttfbMs": 435.59999999962747,
+          "dclMs": 855.5,
+          "longMs": 282,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 340315,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 445.5625,
+          "editBottom": 481.5625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1137.699999999255,
+          "ttfbMs": 503.5,
+          "dclMs": 669.4000000003725,
+          "longMs": 113,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 357248,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 445.5625,
+          "editBottom": 481.5625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          19,
+          16.90000000037253,
+          15.799999998882413,
+          16.59999999962747,
+          16.600000001490116,
+          16.399999998509884,
+          17.100000001490116,
+          17.5,
+          17.5,
+          14.599999999627471,
+          18.5
+        ],
+        "poses": 11,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 230.5766079999994,
+        "taskMs": 59.198,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.21 0.006 285.885)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.3033 0.016 252.42)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "oklch(0.98 0 0)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "oklch(0.21 0.006 285.885)",
+          "outlineWidth": "2px",
+          "fontSize": "12px",
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 747.5,
+          "ttfbMs": 117.20000000111759,
+          "dclMs": 496.5,
+          "longMs": 406,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 197,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 484.30000000074506,
+          "ttfbMs": 99.59999999962747,
+          "dclMs": 231.40000000037253,
+          "longMs": 187,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 188,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          12.599999999627471,
+          16.40000000037253,
+          17,
+          17.59999999962747,
+          16.299999998882413,
+          16.300000000745058,
+          17.699999999254942,
+          14.900000000372529,
+          16.700000001117587,
+          16.09999999962747,
+          16.699999999254942
+        ],
+        "poses": 11,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 216.07145300000047,
+        "taskMs": 43.676,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "persistent",
+      "port": 4402,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 1,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 734.5,
+          "ttfbMs": 110.70000000111759,
+          "dclMs": 489.5,
+          "longMs": 410,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 189,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 499.2999999988824,
+          "ttfbMs": 109.5,
+          "dclMs": 257.7999999988824,
+          "longMs": 238,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 215,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ],
+      "motion": {
+        "deltas": [
+          9,
+          16.199999999254942,
+          16.5,
+          16.200000001117587,
+          16.699999999254942,
+          16.59999999962747,
+          16.700000001117587,
+          16.699999999254942,
+          17.09999999962747,
+          17.200000001117587,
+          17.09999999962747
+        ],
+        "poses": 11,
+        "rendererHeld": true,
+        "sceneHeld": true,
+        "seatHeld": true,
+        "geometries": 235,
+        "textures": 2,
+        "elapsedMs": 213.16095599999971,
+        "taskMs": 40.61600000000001,
+        "events": []
+      },
+      "palette": [
+        {
+          "theme": "dark",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "light",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "dark",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        },
+        {
+          "theme": "system",
+          "scheme": "light",
+          "ink": "rgb(48, 42, 32)",
+          "surface": "rgb(255, 248, 234)",
+          "caret": "rgb(48, 42, 32)",
+          "outline": "rgb(37, 74, 101)",
+          "outlineWidth": "2px",
+          "fontSize": "16px",
+          "selection": [
+            "rgb(255, 248, 234)",
+            "rgb(48, 73, 97)"
+          ],
+          "range": [
+            2,
+            9,
+            "backward"
+          ]
+        }
+      ],
+      "focusReturned": true
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 2,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 708.9000000003725,
+          "ttfbMs": 106,
+          "dclMs": 483.40000000037253,
+          "longMs": 438,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 203,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 508.90000000037253,
+          "ttfbMs": 103.80000000074506,
+          "dclMs": 230,
+          "longMs": 245,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 242,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 2,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1421.5999999996275,
+          "ttfbMs": 457.30000000074506,
+          "dclMs": 906.5999999996275,
+          "longMs": 304,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 384076,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 552.296875,
+          "editBottom": 588.296875,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1115.5999999996275,
+          "ttfbMs": 507.09999999962747,
+          "dclMs": 633,
+          "longMs": 103,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 367654,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 552.296875,
+          "editBottom": 588.296875,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 2,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 702.5,
+          "ttfbMs": 105.70000000111759,
+          "dclMs": 478.90000000037253,
+          "longMs": 384,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 190,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 466.59999999962747,
+          "ttfbMs": 97.19999999925494,
+          "dclMs": 222.30000000074506,
+          "longMs": 214,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 167,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 2,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1331.699999999255,
+          "ttfbMs": 436.09999999962747,
+          "dclMs": 854.6999999992549,
+          "longMs": 282,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 343242,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 517.765625,
+          "editBottom": 553.765625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1044.9000000003725,
+          "ttfbMs": 457.7000000011176,
+          "dclMs": 588.7000000011176,
+          "longMs": 107,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 342513,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 517.765625,
+          "editBottom": 553.765625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 2,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 691.9000000003725,
+          "ttfbMs": 99.09999999962747,
+          "dclMs": 467.69999999925494,
+          "longMs": 382,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 204,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 453.7999999988824,
+          "ttfbMs": 100.90000000037253,
+          "dclMs": 222.90000000037253,
+          "longMs": 215,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 281,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 2,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1341,
+          "ttfbMs": 439.80000000074506,
+          "dclMs": 862.7000000011176,
+          "longMs": 281,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 342351,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 445.5625,
+          "editBottom": 481.5625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1021.0999999996275,
+          "ttfbMs": 443.30000000074506,
+          "dclMs": 563.8000000007451,
+          "longMs": 100,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 345538,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 445.5625,
+          "editBottom": 481.5625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 3,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1381,
+          "ttfbMs": 453.90000000037253,
+          "dclMs": 886,
+          "longMs": 289,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 362051,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 552.296875,
+          "editBottom": 588.296875,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1109.4000000003725,
+          "ttfbMs": 487.40000000037253,
+          "dclMs": 634.8000000007451,
+          "longMs": 110,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 360299,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 552.296875,
+          "editBottom": 588.296875,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "iteration": 3,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 733,
+          "ttfbMs": 114,
+          "dclMs": 499.5,
+          "longMs": 403,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 198,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 495.7000000011176,
+          "ttfbMs": 126.90000000037253,
+          "dclMs": 274.6000000014901,
+          "longMs": 228,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 220,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 89.375,
+          "editBottom": 133.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 3,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1330.300000000745,
+          "ttfbMs": 444,
+          "dclMs": 858.8000000007451,
+          "longMs": 277,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 340761,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 517.765625,
+          "editBottom": 553.765625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1059.5999999996275,
+          "ttfbMs": 459.5,
+          "dclMs": 606.3000000007451,
+          "longMs": 107,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 341696,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 517.765625,
+          "editBottom": 553.765625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "iteration": 3,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 711.6999999992549,
+          "ttfbMs": 106.80000000074506,
+          "dclMs": 482.90000000037253,
+          "longMs": 387,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 244,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 470.6000000014901,
+          "ttfbMs": 105.5,
+          "dclMs": 250.30000000074506,
+          "longMs": 238,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 225,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 93.375,
+          "editBottom": 137.375,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "before",
+      "port": 14521,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 3,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 1342.6000000014901,
+          "ttfbMs": 442.6000000014901,
+          "dclMs": 869.1000000014901,
+          "longMs": 283,
+          "jsEncoded": 18074254,
+          "jsTransfer": 18074554,
+          "immutableUs": 341432,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 445.5625,
+          "editBottom": 481.5625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 1102.7999999988824,
+          "ttfbMs": 478.7999999988824,
+          "dclMs": 625.5999999996275,
+          "longMs": 112,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 362989,
+          "buttons": 289,
+          "disclosures": 20,
+          "editY": 445.5625,
+          "editBottom": 481.5625,
+          "replies": [
+            155624,
+            63,
+            563
+          ]
+        }
+      ]
+    },
+    {
+      "role": "after",
+      "port": 14522,
+      "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "iteration": 3,
+      "startup": [
+        {
+          "temperature": "cold",
+          "readyMs": 716.4000000003725,
+          "ttfbMs": 105.30000000074506,
+          "dclMs": 478.59999999962747,
+          "longMs": 398,
+          "jsEncoded": 7549094,
+          "jsTransfer": 7549394,
+          "immutableUs": 182,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        },
+        {
+          "temperature": "warm",
+          "readyMs": 470.5,
+          "ttfbMs": 93.40000000037253,
+          "dclMs": 222.69999999925494,
+          "longMs": 179,
+          "jsEncoded": 0,
+          "jsTransfer": 300,
+          "immutableUs": 323,
+          "buttons": 282,
+          "disclosures": 20,
+          "editY": 67.171875,
+          "editBottom": 111.171875,
+          "replies": [
+            154889,
+            63,
+            563
+          ]
+        }
+      ]
+    }
+  ],
+  "custody": {
+    "build": "4d1c591cc39bedbd4766af5552883ed8771bec23",
+    "entrance": "http://127.0.0.1:14522/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "doorInput": "pointer",
+        "nativeHit": "working-seam",
+        "source": "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true,
+        "nativeReturnToEntry": true,
+        "nextDoorRefusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING."
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "doorInput": "Enter",
+        "nativeHit": "working-seam",
+        "source": "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true,
+        "nativeReturnToEntry": true,
+        "nextDoorRefusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING."
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "doorInput": "Space",
+        "nativeHit": "working-seam",
+        "source": "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true,
+        "nativeReturnToEntry": true,
+        "nextDoorRefusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING."
+      }
+    ]
+  },
+  "wheel": [
+    {
+      "profile": "desktop",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "span": 367.19999999999993,
+      "residual": 3.885780586188048e-16,
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "standingHeld": true
+    },
+    {
+      "profile": "portrait",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "span": 377.7049180327869,
+      "residual": 1.1102230246251565e-16,
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "standingHeld": true
+    },
+    {
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "span": 378,
+      "residual": 5.551115123125783e-17,
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "standingHeld": true
+    }
+  ],
+  "newBrowserAfterFixtureWrites": {
+    "identity": "fresh",
+    "revision": 0,
+    "holding": false,
+    "sequence": 0,
+    "turn": 0,
+    "material_present": false
+  },
+  "isolatedRestartReplay": {
+    "scope": "separate BEAM runs on one isolated migrated PostgreSQL fixture",
+    "exact_restart": true,
+    "wrong_holding_refused": true,
+    "publishedMethod": "cf10c66e26a6a6c5753b9b40d73aec9092934282",
+    "file": "garden-notes",
+    "draftDigest": "9bed189b969247b463cfd0b98ca91a4f413192c74e669f3a53b315faec671148"
+  }
+}
