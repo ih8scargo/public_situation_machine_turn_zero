@@ -1,0 +1,1102 @@
+{
+    "build": "ab0888fa756bf6980055af78964d3b9283e9502a",
+    "current_draft_controls": {
+        "ceiling": {
+            "anchor": [
+                3,
+                6,
+                -2
+            ],
+            "label": "SIX \u00b7 Ceiling and Flooring",
+            "noticing": "The former Ceiling can become successor Flooring through separately qualified RE-STEP.",
+            "relief": "Exterior NINTH \u00b7 mounted Cylinder label surface unregistered",
+            "short": "Regard the prepared Ceiling and prospective Flooring.",
+            "signed": {
+                "a": [
+                    3,
+                    6,
+                    -2
+                ],
+                "b": [
+                    6.0,
+                    3.0199999999999996,
+                    -5.6
+                ]
+            },
+            "source": "six-frame"
+        },
+        "ground": {
+            "anchor": [
+                3,
+                0,
+                -3
+            ],
+            "label": "ZERO \u00b7 Groundward",
+            "noticing": "The post and axle foot retain their native support address.",
+            "relief": "Exterior NINTH \u00b7 mounted Cylinder label surface unregistered",
+            "short": "BE-HOLDING the same COB at World ZERO.",
+            "signed": {
+                "a": [
+                    3,
+                    0,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                ]
+            },
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+        },
+        "seat": {
+            "anchor": [
+                3,
+                1,
+                -3
+            ],
+            "label": "ONE \u00b7 Seat",
+            "noticing": "Seated Eye TWO and selected Traversaling Seat THREE have separate sources from physical Seat ONE.",
+            "relief": "Exterior NINTH \u00b7 mounted Cylinder label surface unregistered",
+            "short": "BE-HOLDING at the Traversaling Seat.",
+            "signed": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ]
+            },
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+        },
+        "table": {
+            "anchor": [
+                6,
+                3.02,
+                -2
+            ],
+            "label": "THREE \u00b7 Table and S-E-A-M",
+            "noticing": "The structural Table and finished Table surface are distinct.",
+            "relief": "Exterior NINTH \u00b7 mounted Cylinder label surface unregistered",
+            "short": "Table and the working S-E-A-M stand together.",
+            "signed": {
+                "a": [
+                    6,
+                    3.02,
+                    -2
+                ],
+                "b": [
+                    9.0,
+                    3.0199999999999996,
+                    -2.62
+                ]
+            },
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+        }
+    },
+    "fifth_and_ninth": {
+        "finite_optics": {
+            "aimed_light": {
+                "from": [
+                    3,
+                    3.63,
+                    -1
+                ],
+                "hits": [
+                    {
+                        "inside": true,
+                        "parameter": 0.0,
+                        "point": [
+                            3.0,
+                            3.63,
+                            -1.0
+                        ],
+                        "signed": 2.5,
+                        "uv": [
+                            0.03529411764705886,
+                            0.12162162162162139
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 0.048,
+                        "point": [
+                            3.072,
+                            3.76776,
+                            -0.88
+                        ],
+                        "signed": 2.5,
+                        "uv": [
+                            0.07764705882352949,
+                            0.3077837837837836
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 1.0,
+                        "point": [
+                            4.5,
+                            6.5,
+                            1.5
+                        ],
+                        "signed": 2.5,
+                        "uv": [
+                            0.45098039215686286,
+                            0.43126177024482076
+                        ]
+                    }
+                ],
+                "through": true,
+                "toward": [
+                    4.5,
+                    6.5,
+                    1.5
+                ]
+            },
+            "eye": {
+                "from": [
+                    3.0,
+                    1.63,
+                    -3.0
+                ],
+                "hits": [
+                    {
+                        "inside": true,
+                        "parameter": 0.4444444444444444,
+                        "point": [
+                            3.6666666666666665,
+                            3.7944444444444443,
+                            -1.0
+                        ],
+                        "signed": 4.5,
+                        "uv": [
+                            0.42745098039215684,
+                            0.34384384384384353
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 0.47111111111111115,
+                        "point": [
+                            3.706666666666667,
+                            3.9243111111111113,
+                            -0.8799999999999999
+                        ],
+                        "signed": 4.5,
+                        "uv": [
+                            0.450980392156863,
+                            0.5193393393393394
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 1.0,
+                        "point": [
+                            4.5,
+                            6.5,
+                            1.5
+                        ],
+                        "signed": 4.5,
+                        "uv": [
+                            0.45098039215686286,
+                            0.43126177024482076
+                        ]
+                    }
+                ],
+                "through": true,
+                "toward": [
+                    4.5,
+                    6.5,
+                    1.5
+                ]
+            },
+            "five_control": {
+                "from": [
+                    7.305752794152563,
+                    3.5962937759963376,
+                    -1.564749068615812
+                ],
+                "hits": [
+                    {
+                        "inside": false,
+                        "parameter": 0.18427253128129015,
+                        "point": [
+                            6.7887296246245175,
+                            4.131367071990729,
+                            -1.0
+                        ],
+                        "signed": 3.064749068615812,
+                        "uv": [
+                            2.2639586027203045,
+                            0.7991446918793631
+                        ]
+                    },
+                    {
+                        "inside": false,
+                        "parameter": 0.22342744977978823,
+                        "point": [
+                            6.678870602642541,
+                            4.245061452535174,
+                            -0.88
+                        ],
+                        "signed": 3.064749068615812,
+                        "uv": [
+                            2.1993356486132596,
+                            0.9527857466691543
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 1.0,
+                        "point": [
+                            4.5,
+                            6.5,
+                            1.5
+                        ],
+                        "signed": 3.064749068615812,
+                        "uv": [
+                            0.45098039215686286,
+                            0.43126177024482076
+                        ]
+                    }
+                ],
+                "through": false,
+                "toward": [
+                    4.5,
+                    6.5,
+                    1.5
+                ]
+            },
+            "reciprocal_eye": {
+                "from": [
+                    4.5,
+                    6.5,
+                    1.5
+                ],
+                "hits": [
+                    {
+                        "inside": true,
+                        "parameter": 0.5288888888888889,
+                        "point": [
+                            3.706666666666667,
+                            3.9243111111111113,
+                            -0.8799999999999999
+                        ],
+                        "signed": -4.5,
+                        "uv": [
+                            0.450980392156863,
+                            0.5193393393393394
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 0.5555555555555556,
+                        "point": [
+                            3.6666666666666665,
+                            3.7944444444444443,
+                            -1.0
+                        ],
+                        "signed": -4.5,
+                        "uv": [
+                            0.42745098039215684,
+                            0.34384384384384353
+                        ]
+                    }
+                ],
+                "through": true,
+                "toward": [
+                    3.0,
+                    1.63,
+                    -3.0
+                ]
+            }
+        },
+        "ninth_eighth": [
+            4.5,
+            6.5,
+            1.5
+        ],
+        "ninth_flat": {
+            "corners": [
+                [
+                    2.82,
+                    3.54,
+                    -1
+                ],
+                [
+                    1.12,
+                    3.54,
+                    -1
+                ],
+                [
+                    1.12,
+                    4.28,
+                    -1
+                ],
+                [
+                    2.82,
+                    4.28,
+                    -1
+                ]
+            ],
+            "id": "ninth-flat",
+            "normal": [
+                0,
+                0,
+                -1
+            ],
+            "thickness": 0.02
+        },
+        "ninth_origin": [
+            1.97,
+            3.91,
+            -1.0
+        ],
+        "ordinary_rail_three": {
+            "mounted_rail_transfer": null,
+            "sight": [
+                [
+                    1.97,
+                    3.91,
+                    -1.0
+                ],
+                [
+                    3,
+                    3,
+                    -3
+                ],
+                [
+                    6,
+                    3,
+                    -2
+                ]
+            ],
+            "station": {
+                "elevation": 3,
+                "id": "vertical-rail-3",
+                "index": 3,
+                "office": "Structural Table level",
+                "ordinal": "THREE",
+                "point": [
+                    3,
+                    3,
+                    -3
+                ],
+                "predecessor": "vertical-rail-2",
+                "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+            },
+            "table": {
+                "point": [
+                    6,
+                    3,
+                    -2
+                ],
+                "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+            }
+        },
+        "structural_five": {
+            "direct_miss": {
+                "from": [
+                    7.305752794152563,
+                    3.5962937759963376,
+                    -1.564749068615812
+                ],
+                "hits": [
+                    {
+                        "inside": false,
+                        "parameter": 0.18427253128129015,
+                        "point": [
+                            6.7887296246245175,
+                            4.131367071990729,
+                            -1.0
+                        ],
+                        "signed": 3.064749068615812,
+                        "uv": [
+                            2.2639586027203045,
+                            0.7991446918793631
+                        ]
+                    },
+                    {
+                        "inside": false,
+                        "parameter": 0.22342744977978823,
+                        "point": [
+                            6.678870602642541,
+                            4.245061452535174,
+                            -0.88
+                        ],
+                        "signed": 3.064749068615812,
+                        "uv": [
+                            2.1993356486132596,
+                            0.9527857466691543
+                        ]
+                    },
+                    {
+                        "inside": true,
+                        "parameter": 1.0,
+                        "point": [
+                            4.5,
+                            6.5,
+                            1.5
+                        ],
+                        "signed": 3.064749068615812,
+                        "uv": [
+                            0.45098039215686286,
+                            0.43126177024482076
+                        ]
+                    }
+                ],
+                "through": false,
+                "toward": [
+                    4.5,
+                    6.5,
+                    1.5
+                ]
+            },
+            "elective": true,
+            "from": [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+            ],
+            "reciprocal_five": [
+                [
+                    7.305752794152563,
+                    3.5962937759963376,
+                    -1.564749068615812
+                ],
+                [
+                    6.870501862768376,
+                    3.3975291839975585,
+                    -1.7098327124105415
+                ],
+                [
+                    6,
+                    3,
+                    -2
+                ]
+            ],
+            "toward": [
+                6,
+                3,
+                -2
+            ]
+        }
+    },
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "needle_route": {
+        "a": [
+            [
+                3.18,
+                0.9199999999999999,
+                -3.02
+            ],
+            [
+                3.18,
+                1.04,
+                -3.02
+            ]
+        ],
+        "b": [
+            [
+                6.18,
+                1.9999999999999996,
+                -0.52
+            ],
+            [
+                6.18,
+                1.9999999999999996,
+                -0.6400000000000001
+            ]
+        ]
+    },
+    "pairs": [
+        {
+            "a": {
+                "half_length": 0.4999999999999998,
+                "id": "eighteenth:configuration/here/0",
+                "inverse_residual": 0.0,
+                "object": "sacral",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/0",
+                "source": {
+                    "entry": "rail-line/0",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.4999999999999998,
+                "id": "eighteenth:configuration/across/0",
+                "inverse_residual": 0.0,
+                "object": "sacral",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/0",
+                "source": {
+                    "entry": "rail-line/0",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 0,
+                "id": "vertical-rail-0",
+                "index": 0,
+                "office": "Post foot",
+                "ordinal": "ZERO",
+                "point": [
+                    3,
+                    0,
+                    -3
+                ],
+                "predecessor": null,
+                "source": "source-world.json#/fixed/post/0"
+            },
+            "ordinal": 0
+        },
+        {
+            "a": {
+                "half_length": 0.5000000000000001,
+                "id": "eighteenth:configuration/here/1",
+                "inverse_residual": 0.0,
+                "object": "seat",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/1",
+                "source": {
+                    "entry": "rail-line/1",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.5000000000000001,
+                "id": "eighteenth:configuration/across/1",
+                "inverse_residual": 0.0,
+                "object": "seat",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/1",
+                "source": {
+                    "entry": "rail-line/1",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 1,
+                "id": "vertical-rail-1",
+                "index": 1,
+                "office": "Seated locality",
+                "ordinal": "ONE",
+                "point": [
+                    3,
+                    1,
+                    -3
+                ],
+                "predecessor": "vertical-rail-0",
+                "source": "source-world.json#/fixed/zero_one/2"
+            },
+            "ordinal": 1
+        },
+        {
+            "a": {
+                "half_length": 0.49999999999999994,
+                "id": "eighteenth:configuration/here/2",
+                "inverse_residual": 0.0,
+                "object": "cross",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/2",
+                "source": {
+                    "entry": "rail-line/2",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.49999999999999994,
+                "id": "eighteenth:configuration/across/2",
+                "inverse_residual": 0.0,
+                "object": "cross",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/2",
+                "source": {
+                    "entry": "rail-line/2",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 1.63,
+                "id": "vertical-rail-2",
+                "index": 2,
+                "office": "Eye reference",
+                "ordinal": "TWO",
+                "point": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "predecessor": "vertical-rail-1",
+                "source": "civic-registration.json#/registration/eye"
+            },
+            "ordinal": 2
+        },
+        {
+            "a": {
+                "half_length": 0.5000000000000001,
+                "id": "eighteenth:configuration/here/3",
+                "inverse_residual": 0.0,
+                "object": "seam",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/3",
+                "source": {
+                    "entry": "rail-line/3",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.5000000000000001,
+                "id": "eighteenth:configuration/across/3",
+                "inverse_residual": 0.0,
+                "object": "seam",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/3",
+                "source": {
+                    "entry": "rail-line/3",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 3,
+                "id": "vertical-rail-3",
+                "index": 3,
+                "office": "Structural Table level",
+                "ordinal": "THREE",
+                "point": [
+                    3,
+                    3,
+                    -3
+                ],
+                "predecessor": "vertical-rail-2",
+                "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+            },
+            "ordinal": 3
+        },
+        {
+            "a": {
+                "half_length": 0.49999999999999994,
+                "id": "eighteenth:configuration/here/4",
+                "inverse_residual": 0.0,
+                "object": "here-square",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/4",
+                "source": {
+                    "entry": "rail-line/4",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.49999999999999994,
+                "id": "eighteenth:configuration/across/4",
+                "inverse_residual": 0.0,
+                "object": "here-square",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/4",
+                "source": {
+                    "entry": "rail-line/4",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 4.0,
+                "id": "vertical-rail-4",
+                "index": 4,
+                "office": "World mid-height",
+                "ordinal": "FOUR",
+                "point": [
+                    3,
+                    4.0,
+                    -3
+                ],
+                "predecessor": "vertical-rail-3",
+                "source": "source-world.json#/eight"
+            },
+            "ordinal": 4
+        },
+        {
+            "a": {
+                "half_length": 0.5000000000000001,
+                "id": "eighteenth:configuration/here/5",
+                "inverse_residual": 2.220446049250313e-16,
+                "object": "five",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/5",
+                "source": {
+                    "entry": "rail-line/5",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.5000000000000001,
+                "id": "eighteenth:configuration/across/5",
+                "inverse_residual": 2.220446049250313e-16,
+                "object": "five",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/5",
+                "source": {
+                    "entry": "rail-line/5",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 5,
+                "id": "vertical-rail-5",
+                "index": 5,
+                "office": "ONE below the roof",
+                "ordinal": "FIVE",
+                "point": [
+                    3,
+                    5,
+                    -3
+                ],
+                "predecessor": "vertical-rail-4",
+                "source": "source-world.json#/fixed/post/1"
+            },
+            "ordinal": 5
+        },
+        {
+            "a": {
+                "half_length": 0.5,
+                "id": "eighteenth:configuration/here/6",
+                "inverse_residual": 2.220446049250313e-16,
+                "object": "six",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/6",
+                "source": {
+                    "entry": "rail-line/6",
+                    "path": "docs/architecture/geometry/six-extent-framing.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.5,
+                "id": "eighteenth:configuration/across/6",
+                "inverse_residual": 2.220446049250313e-16,
+                "object": "six",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/6",
+                "source": {
+                    "entry": "rail-line/6",
+                    "path": "docs/architecture/geometry/six-extent-framing.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 6,
+                "id": "vertical-rail-6",
+                "index": 6,
+                "office": "Snail House roof \u00b7 SIX",
+                "ordinal": "SIX",
+                "point": [
+                    3,
+                    6,
+                    -3
+                ],
+                "predecessor": "vertical-rail-5",
+                "source": "source-world.json#/six/1"
+            },
+            "ordinal": 6
+        },
+        {
+            "a": {
+                "half_length": 0.5000000000000003,
+                "id": "eighteenth:configuration/here/7",
+                "inverse_residual": 2.220446049250313e-16,
+                "object": "seven",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/7",
+                "source": {
+                    "entry": "rail-line/7",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.5000000000000003,
+                "id": "eighteenth:configuration/across/7",
+                "inverse_residual": 2.220446049250313e-16,
+                "object": "seven",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/7",
+                "source": {
+                    "entry": "rail-line/7",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 6.666666666666667,
+                "id": "vertical-rail-7",
+                "index": 7,
+                "office": "First division beyond the roof",
+                "ordinal": "SEVEN",
+                "point": [
+                    3,
+                    6.666666666666667,
+                    -3
+                ],
+                "predecessor": "vertical-rail-6",
+                "source": "source-world.json#/six/1 \u2192 /eight/1"
+            },
+            "ordinal": 7
+        },
+        {
+            "a": {
+                "half_length": 0.49999999999999967,
+                "id": "eighteenth:configuration/here/8",
+                "inverse_residual": 3.885780586188048e-16,
+                "object": "ninth",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/8",
+                "source": {
+                    "entry": "rail-line/8",
+                    "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.49999999999999967,
+                "id": "eighteenth:configuration/across/8",
+                "inverse_residual": 3.885780586188048e-16,
+                "object": "ninth",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/8",
+                "source": {
+                    "entry": "rail-line/8",
+                    "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 7.333333333333333,
+                "id": "vertical-rail-8",
+                "index": 8,
+                "office": "Second division beyond the roof",
+                "ordinal": "EIGHT",
+                "point": [
+                    3,
+                    7.333333333333333,
+                    -3
+                ],
+                "predecessor": "vertical-rail-7",
+                "source": "source-world.json#/six/1 \u2192 /eight/1"
+            },
+            "ordinal": 8
+        },
+        {
+            "a": {
+                "half_length": 0.5000000000000002,
+                "id": "eighteenth:configuration/here/9",
+                "inverse_residual": 8.899114524108741e-16,
+                "object": "ninth",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    -3
+                ],
+                "returnTo": "eighteenth:configuration/across/9",
+                "source": {
+                    "entry": "rail-line/9",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "b": {
+                "half_length": 0.5000000000000002,
+                "id": "eighteenth:configuration/across/9",
+                "inverse_residual": 8.899114524108741e-16,
+                "object": "ninth",
+                "paired_eye": [
+                    3,
+                    1.63,
+                    1
+                ],
+                "returnTo": "eighteenth:configuration/here/9",
+                "source": {
+                    "entry": "rail-line/9",
+                    "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+                    "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+                }
+            },
+            "height_station": {
+                "elevation": 8,
+                "id": "vertical-rail-9",
+                "index": 9,
+                "office": "EIGHT roof contact \u00b7 toward NINTH Perch",
+                "ordinal": "NINE",
+                "point": [
+                    3,
+                    8,
+                    -3
+                ],
+                "predecessor": "vertical-rail-8",
+                "source": "source-world.json#/eight/1"
+            },
+            "ordinal": 9
+        }
+    ],
+    "seat": {
+        "axle": {
+            "a": [
+                3,
+                0,
+                -3
+            ],
+            "b": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+            ]
+        },
+        "eye": {
+            "a": [
+                3.0,
+                1.63,
+                -3.0
+            ],
+            "b": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+            ]
+        },
+        "finished_table": {
+            "a": [
+                6,
+                3.02,
+                -2
+            ],
+            "b": [
+                9.0,
+                3.0199999999999996,
+                -2.62
+            ]
+        },
+        "point": {
+            "a": [
+                3,
+                1,
+                -3
+            ],
+            "b": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+            ]
+        },
+        "reference_camera": {
+            "a": [
+                6,
+                6,
+                -2
+            ],
+            "b": [
+                9.0,
+                3.0199999999999996,
+                -5.6
+            ]
+        },
+        "structural_table": {
+            "a": [
+                6,
+                3,
+                -2
+            ],
+            "b": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+            ]
+        }
+    }
+}
