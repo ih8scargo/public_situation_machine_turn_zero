@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Operative Machine AT REST](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf91842d60c1f38d18bbf320ca2aa844332ac624/docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md) files the exact 4402 persistent-entrance readback and the bounded HEEx EN-VOLUMING and Human APPROACHING charge.
+
 [Gobbs · Two ZERO,ZERO Constitutional Constructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/176b281ee3eb222eed546d0c373b59bb81d78642/docs/engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the exact 4402 candidate, signed origin and Head readbacks, connected Return and retained qualifications.
 
 [Bill Green the Sixteenth · ONE conjoint Two ZERO,ZERO Constructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/44944bb08bbead8f0237264216747b88803f62f4/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/README.md) furnishes the completed signed origin, File, null-audit and Gate readbacks for conjoint Human issuance and Earline’s independent review. Gobbs remains HELD.
