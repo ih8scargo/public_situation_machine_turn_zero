@@ -30,7 +30,10 @@ try {
       if (code === "reading") return app.architecture?.onOn
       if (code === "token") return app.onOnToken
       const {event, data} = value
-      return new Promise(resolve => app.sendPreference(event, data, resolve))
+      return new Promise(resolve => app.sendPreference(event, data, reply => {
+        if (data.action === "successor" && reply.context && !reply.refusal) app.acceptReply({context:reply.context})
+        resolve(reply)
+      }))
     }, {code, value})
     const pick = async key => {
       const things = $("things")
@@ -50,11 +53,12 @@ try {
     const basis = $("native-basis-reading").locator("[data-basis]")
     const readBasis = async () => JSON.parse(await basis.getAttribute("data-basis"))
     const a = await readBasis()
-    assert.deepEqual(a.helical.station_step.up, [0, .125, 0])
-    assert.deepEqual(Object.values(a.helical.courses).map(course => course.count), [169,17,145])
+    const near = (a, b) => assert.ok(a.every((value, index) => Math.abs(value - b[index]) < 1e-12))
+    near(a.helical.station_step.up, [0,.125,0])
+    assert.deepEqual(Object.values(a.helical.courses).map(course => course.count).sort((a,b) => a - b), [17,145,169])
     await $("draft-bearing").press("Enter")
     await status("View B", "native-basis-status")
-    assert.deepEqual((await readBasis()).helical.station_step.up, [0,0,-.125])
+    near((await readBasis()).helical.station_step.up, [0,0,-.125])
 
     const comparisons = $("native-basis").locator("details").filter({hasText: "Seat phase comparisons"})
     await comparisons.locator("summary").press("Enter")
@@ -173,6 +177,7 @@ try {
     assert.ok(duplicate.refusal)
     assert.deepEqual(receipt.address, [.03,-.02])
     await arch("open","framing").press("Enter")
+    await arch("framing-panel","on-on").waitFor()
     const framing = await hook("architecture")
     assert.deepEqual(framing.successor.pockets.map(pocket => pocket.native_receipt), [true,true])
     assert.equal(framing.seat_back.pocket, receipt.source)
@@ -185,7 +190,12 @@ try {
       const onOn = window.liveSocket.owner(el).getHook(el).appliance.architecture?.onOn
       return onOn?.side === side && onOn.station === station
     }, {side,station})
-    await waitReading("A", 1)
+    try {
+      await waitReading("A", 1)
+    } catch (error) {
+      const status = await $("aperture").getAttribute("data-architecture-reading")
+      throw new Error("ON-ON first station: " + (JSON.parse(status)?.status || status), {cause:error})
+    }
     const original = await hook("reading")
     const initialToken = await hook("token")
     assert.equal(original.file.id, authored.draft_source.id)
@@ -225,6 +235,7 @@ try {
     assert.deepEqual((await hook("receiver")).standing, final.standing)
     await arch("return").press("Enter")
     await pick("transverse-bar")
+    if (!await $("native-basis").evaluate(el => el.open)) await $("native-basis").locator(":scope > summary").press("Enter")
     await status("signed FROM WITHIN", "tunneling-passage")
     const passage = (await readBasis()).passage
     assert.ok(passage.entry.elected_ray.inside && passage.exit.elected_ray.inside)

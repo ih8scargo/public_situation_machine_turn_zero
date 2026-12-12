@@ -4,14 +4,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
     AtRestClosure,
+    AtRestNativeIII,
     AtRestStringing,
     AtRestTableGauge,
     Bearingings,
     CardRelationings,
+    CardThreshold,
     ClaspedPassage,
     Computatorium,
     FurnishingSurface,
     HeadTailRegistration,
+    InauguralComingAboard,
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -64,10 +67,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     instrument = instrument(sources)
 
     with :ok <- eligible(cards, holding),
-         proposal = FurnishingSurface.ordinary_proposal(cards),
-         %{"region" => %{"holding" => ^holding}} <- proposal["authoringFrame"],
          %{inside: true, parameter: t} when t > 0 <- instrument.eye.hit,
-         %{} = subject <- subject(cards, proposal) do
+         %{} = subject <- authored_subject(cards, holding) do
       approach = approach(cards)
 
       {:ok,
@@ -251,7 +252,55 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   defp closure_step(_, _, _, _), do: {:error, "Open the held Footing fitting first."}
 
-  defp subject(cards, proposal) do
+  defp authored_subject(cards, holding) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+
+    case proposal["authoringFrame"] do
+      %{"region" => %{"holding" => ^holding}} -> subject(cards, proposal, nil)
+      _ -> retained_subject(cards, holding)
+    end
+  end
+
+  defp retained_subject(cards, holding) do
+    with nil <- TheatreStanding.current_turn(cards),
+         %{
+           first: %{
+             holding: ^holding,
+             door: door,
+             pocket: first,
+             address: [u, v],
+             sequence: occasion
+           },
+           successor: %{
+             "holding" => ^holding,
+             "door" => door,
+             "source" => next,
+             "predecessor" => %{"pocket" => first, "occasion" => occasion},
+             "through" => %{"toward" => target},
+             "materialReceipt" => nil
+           }
+         } <-
+           AtRestNativeIII.locative_receipts(cards),
+         ^next <- get_in(cards, ["pocket", "key"]),
+         %{"draftRegion" => %{"holding" => ^holding, "pocket" => ^first}} <-
+           FurnishingSurface.read(cards),
+         %{"footprint" => footprint} <-
+           Enum.find(InauguralComingAboard.pockets(door), &(&1["key"] == next)),
+         {:ok, elected, _, _} <-
+           CardThreshold.change(cards, "A", "elect_pocket", %{"id" => first}),
+         {:ok, origin, _, _} <-
+           CardThreshold.change(elected, "A", "particularize", %{"u" => u, "v" => v}),
+         proposal = FurnishingSurface.ordinary_proposal(origin),
+         %{"region" => %{"holding" => ^holding, "pocket" => ^first}} <- proposal["authoringFrame"] do
+      # Reconstruct the elected origin in memory for measurement. The persisted
+      # receiver and authored draft both stay in the sole Groundward writer.
+      subject(cards, proposal, %{source: next, point: target, corners: footprint})
+    else
+      _ -> nil
+    end
+  end
+
+  defp subject(cards, proposal, successor) do
     road = FurnishingSurface.road_registration(proposal)
 
     case road do
@@ -278,6 +327,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
             pocket: proposal["pocket"],
             address: proposal["address"],
             receiver: proposal["plane"],
+            successor: successor,
             course: Enum.map(proposal["wedgings"], & &1["center"]),
             turn: proposal["from"]
           }
@@ -323,6 +373,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       file: subject.file,
       optics: %{eye: signed_ray(instrument.eye, side), light: signed_ray(instrument.light, side)},
       draw: [from, toward],
+      succeeding_projection: succeeding_projection(subject, side),
       receivers: [
         receiver(
           "TWO–THREE",
@@ -342,6 +393,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         ),
       reading: "Prospective signed section. Occupied Footing and installed receipt remain held."
     }
+  end
+
+  defp succeeding_projection(%{successor: nil}, _side), do: nil
+
+  defp succeeding_projection(%{successor: next, tail: tail}, side) do
+    receiver("FROM WITHIN", next.source, next.corners, tail["point"], next.point, side)
   end
 
   defp receiver(office, source, corners, from, toward, side) do

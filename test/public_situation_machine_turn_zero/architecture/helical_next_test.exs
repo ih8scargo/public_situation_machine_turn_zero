@@ -118,7 +118,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
   end
 
   test "the exact off-center successor appears in Framing, Seat-back and the directed finite comparison" do
-    first = first_pocketing()
+    {:ok, first} =
+      CardMotor.command(first_pocketing(), :ft, "ordinary_text", %{
+        "text" => "The same authored draft and Head",
+        "turn" => "0"
+      })
 
     candidate = InauguralComingAboard.successor_candidate(first)
 
@@ -161,6 +165,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
 
     assert a.contrary.directed_receivers == []
     assert a.occupied == nil
+
+    sources = sources()
+    assert {:ok, before} = AtRestOnOn.begin(first, sources, "personal", :first)
+    assert {:ok, after_successor} = AtRestOnOn.begin(next, sources, "personal", :successor)
+    assert before.subject.head == after_successor.subject.head
+    assert before.subject.tail == after_successor.subject.tail
+    assert before.subject.section == after_successor.subject.section
+
+    assert {:ok, _, %{reading: pivot}} =
+             AtRestOnOn.operate(after_successor, :successor, %{
+               "operation" => "move",
+               "source" => after_successor.instrument.bar.source,
+               "point" => after_successor.instrument.bar.center,
+               "station" => 1,
+               "side" => "A",
+               "token" => after_successor.token
+             })
+
+    assert pivot.succeeding_projection.source == candidate["source"]
+    assert pivot.succeeding_projection.finite
+    assert pivot.succeeding_projection.mounted == false
   end
 
   test "ON-ON carries the one authored extent through both charts and returns to the exact station" do

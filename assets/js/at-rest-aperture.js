@@ -2539,10 +2539,12 @@ class Aperture {
           `at ${formatValue(sight.hit.point)} · t ${formatValue(sight.hit.parameter)}` : "parallel"
         const receivers = reading.readback?.receivers.map(receiver =>
           `${receiver.office} ${receiver.finite ? "finite hit" : "finite refusal"} at ${receiver.source}`)
+        const projection = reading.readback?.succeeding_projection
         this.element("on-on-detail").textContent = `${bar.source}. Eye ${hit(eye)}. ` +
           `Projectioning Light ${hit(light)}. Table HALF ${half.extent}. ` +
           (receivers ? `View ${reading.readback.side} · Bar purchase ${reading.readback.purchase_side}. ` +
             `${receivers.join(". ")}. Mounted passage held. ` : "") +
+          (projection ? `Successor ${projection.source} · Tail ${projection.finite ? "finite hit" : "finite refusal"}. ` : "") +
           `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal}`
       }
       const list = this.element("framing-history")
