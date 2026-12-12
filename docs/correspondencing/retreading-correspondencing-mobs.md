@@ -2319,3 +2319,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Bill Sixteenth — Projectioning Law Sealing Addendum — December 12, 2026
 
 [Express Human Appointmenting](bill-sixteenth-projectioning-law-sealing-addendum-2026-12-12.md): binding CI-085 conformity, inherited geometry and sealing obligations. Human furnishing pending.
+
+
+## Bill Sixteenth — Completed Gobbs Return Addendum — December 12, 2026
+
+[Current Inspectioning addendum](bill-sixteenth-gobbs-completed-return-addendum-2026-12-12.md): exact successor, conjoint geometry, phase-specific Light, Projectioning Law and test rationalization. Human furnishing pending.
