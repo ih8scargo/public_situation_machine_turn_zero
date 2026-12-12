@@ -1,0 +1,53 @@
+[
+  {
+    "build": "3539f577e3732a7156b758e42cd6965e115ea525",
+    "route": "http://127.0.0.1:4397/machine/at-rest",
+    "viewport": [
+      844,
+      390
+    ],
+    "touch": true,
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "pageUpRange": [
+      21.514529973950165,
+      18.07220517811814
+    ],
+    "directedAdvance": false,
+    "reciprocalDegrees": 180.00000000000003,
+    "cameraFocusHeld": true,
+    "exactReturn": true,
+    "letters": {},
+    "events": [],
+    "writes": []
+  },
+  {
+    "build": "29bc8b90bd4423037b66eda384acda5275f75f7d",
+    "route": "http://127.0.0.1:4398/machine/at-rest",
+    "viewport": [
+      844,
+      390
+    ],
+    "touch": true,
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "pageUpRange": [
+      21.514529973950165,
+      18.07220517811814
+    ],
+    "directedAdvance": false,
+    "reciprocalDegrees": 180.00000000000003,
+    "cameraFocusHeld": true,
+    "exactReturn": true,
+    "letters": {
+      "digest": "c67f779dd4df9cfed6b91ab034d7f11a5f5bf3a0ad6df4b63b154ceb3d0dd094",
+      "staleBuild": "stale_revision",
+      "staleGeometry": "stale_geometry_revision"
+    },
+    "events": [
+      "at-rest-primitive-read",
+      "at-rest-primitive-read",
+      "at-rest-primitive-read",
+      "at-rest-primitive-read"
+    ],
+    "writes": []
+  }
+]
