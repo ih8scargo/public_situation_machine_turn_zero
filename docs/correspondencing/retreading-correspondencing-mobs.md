@@ -2339,3 +2339,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## EARLINE — Inherited Architectural Offices — December 12, 2026
 
 [Human-authorized Commissioning](earline-inherited-architectural-offices-commissioning-2026-12-12.md): recover existing appointments, audit ordinary appliance continuity, propose Registry supplements and durable affected-office ledger. Human furnishing pending.
+
+
+## Gobbs — Ribbon Twist and RE-SOUNDING Horn — December 12, 2026
+
+[Immediate wiring addendum](gobbs-ribbon-resounding-horn-wiring-addendum-2026-12-12.md): explicit signed Ribbon twist corresponding with Horn Placementing, ordinary control and scoped refusal. Human furnishing pending.
