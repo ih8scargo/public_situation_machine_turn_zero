@@ -1,0 +1,79 @@
+{
+  "origin": "http://127.0.0.1:4402",
+  "cases": [
+    {
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "viewport": [
+        1280,
+        900
+      ],
+      "touch": false,
+      "route": "/machine/at-rest",
+      "shortRefusal": "The signed SWIRL stopped short of the native locative threshold.",
+      "nextDoorRefusal": "This surveyed Door has no signed Pocketing in the inaugural rehearsal.",
+      "timingsMs": {
+        "firstPocketing": 32.12785399999984,
+        "pivot": 17.142852999999832,
+        "nextDoorRefusal": 32.888946999999916,
+        "longPress": 475.3171709999997
+      },
+      "longPress": {
+        "source": "eight",
+        "preferenceBlocked": true
+      },
+      "canceledTouchRestoredSeated": false,
+      "signedSwirlAndKeyboardReplay": true,
+      "surveyedDoorAndProspectiveLock": true,
+      "returnedAtRestWithStandingHeld": true,
+      "actions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "door",
+        "door",
+        "lock",
+        "reset",
+        "touch",
+        "swirl",
+        "reset"
+      ]
+    },
+    {
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "route": "/machine/at-rest",
+      "shortRefusal": "The signed SWIRL stopped short of the native locative threshold.",
+      "nextDoorRefusal": "This surveyed Door has no signed Pocketing in the inaugural rehearsal.",
+      "timingsMs": {
+        "firstPocketing": 31.173023000000285,
+        "pivot": 17.927953000000343,
+        "nextDoorRefusal": 32.29132899999968,
+        "longPress": 477.6671749999987
+      },
+      "longPress": {
+        "source": "eight",
+        "preferenceBlocked": true
+      },
+      "canceledTouchRestoredSeated": true,
+      "signedSwirlAndKeyboardReplay": true,
+      "surveyedDoorAndProspectiveLock": true,
+      "returnedAtRestWithStandingHeld": true,
+      "actions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "door",
+        "door",
+        "lock",
+        "reset",
+        "touch",
+        "swirl",
+        "reset"
+      ]
+    }
+  ]
+}

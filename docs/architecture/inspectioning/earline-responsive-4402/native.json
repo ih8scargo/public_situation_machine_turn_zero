@@ -1,0 +1,625 @@
+{
+    "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+    "scene": {
+        "things": 43,
+        "json_bytes": 62586,
+        "shell_json_bytes": 190977,
+        "stage_json_bytes": 17531
+    },
+    "crossing": {
+        "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+        "prepared_A": {
+            "aperture": {
+                "inside": false,
+                "parameter": 2.105580800526206,
+                "point": [
+                    5.444444444444443,
+                    1.63,
+                    -1.0
+                ],
+                "signed": -0.9498566853858943,
+                "uv": [
+                    1.1111111111111107,
+                    0.1925
+                ]
+            },
+            "direction": [
+                0.7739572992033208,
+                0.0,
+                0.6332377902572627
+            ],
+            "origin": [
+                3.0,
+                1.63,
+                -3.0
+            ],
+            "receiving": {
+                "inside": true,
+                "parameter": 1.0,
+                "point": [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                ],
+                "signed": -1.5,
+                "uv": [
+                    0.49999999999999967,
+                    0.5
+                ]
+            }
+        },
+        "prepared_B": {
+            "aperture": {
+                "inside": false,
+                "parameter": 2.105580800526206,
+                "point": [
+                    8.444444444444443,
+                    4.02,
+                    -1.23
+                ],
+                "signed": -0.9498566853858943,
+                "uv": [
+                    1.1111111111111107,
+                    0.1925
+                ]
+            },
+            "direction": [
+                0.773957299203321,
+                0.6332377902572626,
+                0.0
+            ],
+            "origin": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+            ],
+            "receiving": {
+                "inside": true,
+                "parameter": 1.0,
+                "point": [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                ],
+                "signed": -1.5,
+                "uv": [
+                    0.49999999999999967,
+                    0.5
+                ]
+            }
+        },
+        "historical_eye": {
+            "signed": 0.5130441023431512,
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+                3.0,
+                1.63,
+                -2.2882692307692305
+            ],
+            "uv": [
+                0.5,
+                0.4415254948590475
+            ]
+        },
+        "historical_forward_light": {
+            "signed": 0.6968493900160698,
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+            ],
+            "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+            ]
+        },
+        "reversed_eye_from_original_origin": {
+            "signed": -0.5130441023431512,
+            "inside": true,
+            "parameter": -0.7117307692307696,
+            "point": [
+                3.0,
+                1.63,
+                -2.2882692307692305
+            ],
+            "uv": [
+                0.5,
+                0.4415254948590475
+            ]
+        },
+        "no_fitted_traversal": true
+    },
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "timings": [
+        {
+            "name": "AtRestScene.read",
+            "samples_us": [
+                230272,
+                246006,
+                232679,
+                246105,
+                231999,
+                242803,
+                233085
+            ],
+            "median_us": 233085
+        },
+        {
+            "name": "CageCensus.inventory",
+            "samples_us": [
+                28541,
+                30313,
+                32113,
+                28714,
+                33211,
+                27599,
+                32376
+            ],
+            "median_us": 30313
+        },
+        {
+            "name": "ApplianceShell.read",
+            "samples_us": [
+                72487,
+                74978,
+                71166,
+                74393,
+                75704,
+                69480,
+                75013
+            ],
+            "median_us": 74393
+        },
+        {
+            "name": "BoundedStageOne.registration",
+            "samples_us": [
+                2439,
+                1464,
+                1550,
+                1083,
+                1168,
+                1160,
+                1242
+            ],
+            "median_us": 1242
+        },
+        {
+            "name": "PrimitiveRegistration.optical_courses",
+            "samples_us": [
+                414,
+                390,
+                410,
+                368,
+                385,
+                373,
+                427
+            ],
+            "median_us": 390
+        },
+        {
+            "name": "PrimitiveRegistration.index",
+            "samples_us": [
+                16,
+                10,
+                17,
+                7,
+                6,
+                7,
+                15
+            ],
+            "median_us": 10
+        },
+        {
+            "name": "TransverseCircuit.registration",
+            "samples_us": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "median_us": 0
+        },
+        {
+            "name": "Jason.encode scene",
+            "samples_us": [
+                361,
+                408,
+                297,
+                477,
+                294,
+                322,
+                365
+            ],
+            "median_us": 361
+        },
+        {
+            "name": "Jason.encode optical courses",
+            "samples_us": [
+                525,
+                430,
+                517,
+                523,
+                371,
+                478,
+                511
+            ],
+            "median_us": 511
+        }
+    ],
+    "addresses": {
+        "census": {
+            "addresses": 512,
+            "boundaryFaces": 384,
+            "bounds": [
+                [
+                    0.5,
+                    0,
+                    -6.5
+                ],
+                [
+                    8.5,
+                    8,
+                    1.5
+                ]
+            ],
+            "curvedInscriptionPositions": 25,
+            "geometrySource": "source-world.json#/eight \u00b7 Floatationing.Diorama.address/1",
+            "interiorInterfaces": 1344,
+            "localFaces": 3072,
+            "missing": [
+                "signedFaceOfficeAssignment",
+                "interfaceSeamAndStitchRegistration"
+            ],
+            "officeAppointments": [
+                {
+                    "office": "First Projectioning \u00b7 FROM HERE",
+                    "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+                },
+                {
+                    "office": "Second Projectioning \u00b7 THROUGH Regarding",
+                    "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+                },
+                {
+                    "office": "Third Projectioning \u00b7 THROUGH Appointmenting TOWARD the LONGHOUSE Gallery Road",
+                    "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+                },
+                {
+                    "office": "HOLDING THE LINE",
+                    "source": "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+                },
+                {
+                    "office": "PURCHASING SURFACE \u00b7 Reciprocal Bearing",
+                    "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+                },
+                {
+                    "office": "RESONANCING THROUGH THE RETURN \u00b7 STANDINGING LANDINGING",
+                    "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+                }
+            ],
+            "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+        },
+        "letters": 25,
+        "poses": {
+            "gallery-floor": {
+                "a": [
+                    3.8343878669267446,
+                    0.0,
+                    -2.375260705857884
+                ],
+                "b": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                ],
+                "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+            },
+            "mixing-down-under": {
+                "a": [
+                    3,
+                    0.5215,
+                    -2.6087876341103406
+                ],
+                "b": [
+                    6.0,
+                    2.411212365889659,
+                    -0.12150000000000016
+                ],
+                "source": "nineteenth-registration.json#/mixing"
+            },
+            "ninth-perch": {
+                "a": [
+                    1.97,
+                    3.91,
+                    -1.0
+                ],
+                "b": [
+                    4.97,
+                    4.02,
+                    -3.5100000000000002
+                ],
+                "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+            },
+            "projectioning-crossing": {
+                "a": [
+                    3,
+                    1.75,
+                    -2.0875
+                ],
+                "b": [
+                    6.0,
+                    2.9324999999999997,
+                    -1.35
+                ],
+                "source": "CardThreshold.source/0 \u00b7 historical HERE frame"
+            },
+            "regarding-eye": {
+                "a": [
+                    3.0,
+                    1.63,
+                    -3.0
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing"
+            },
+            "seat": {
+                "a": [
+                    3,
+                    1,
+                    -3
+                ],
+                "b": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+            },
+            "seat-back": {
+                "a": [
+                    3.0,
+                    1.425,
+                    -3.4
+                ],
+                "b": [
+                    6.0,
+                    1.6199999999999997,
+                    -1.0250000000000001
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat-back"
+            },
+            "seated-human": {
+                "a": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                ],
+                "b": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                ],
+                "source": "EmbodiedRegarding.read/4 \u00b7 seated landmarks"
+            },
+            "table": {
+                "a": [
+                    6,
+                    3.02,
+                    -2
+                ],
+                "b": [
+                    9.0,
+                    3.0199999999999996,
+                    -2.62
+                ],
+                "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+            },
+            "un-vanishing": {
+                "a": [
+                    3,
+                    1.43,
+                    -2.96
+                ],
+                "b": [
+                    6.0,
+                    2.0599999999999996,
+                    -1.03
+                ],
+                "source": "StringingStanding.read/3 \u00b7 unVanishing/chestLandmark"
+            },
+            "working-seam": {
+                "a": [
+                    1.0,
+                    1.0999999999999999,
+                    -1.0
+                ],
+                "b": [
+                    4.0,
+                    4.02,
+                    -0.7
+                ],
+                "source": "Computatorium.reference/0 \u00b7 seam"
+            }
+        },
+        "first_letter_keys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+        ],
+        "coil_samples": 145,
+        "coil_purchases": 6,
+        "coil_length": 8.150282364316192,
+        "absent_scene_ids": [
+            "table-camera"
+        ]
+    },
+    "ninth": {
+        "origin": [
+            1.97,
+            3.91,
+            -1.0
+        ],
+        "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+        "readable": {
+            "normal": [
+                0,
+                0,
+                -1
+            ],
+            "id": "ninth-flat",
+            "corners": [
+                [
+                    2.82,
+                    3.54,
+                    -1
+                ],
+                [
+                    1.12,
+                    3.54,
+                    -1
+                ],
+                [
+                    1.12,
+                    4.28,
+                    -1
+                ],
+                [
+                    2.82,
+                    4.28,
+                    -1
+                ]
+            ],
+            "basis": [
+                [
+                    -1,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    -1
+                ]
+            ],
+            "thickness": 0.02
+        },
+        "reciprocal": {
+            "normal": [
+                0.0,
+                -1.0,
+                0.0
+            ],
+            "readable": [
+                [
+                    5.82,
+                    4.02,
+                    -3.14
+                ],
+                [
+                    4.12,
+                    4.02,
+                    -3.14
+                ],
+                [
+                    4.12,
+                    4.02,
+                    -3.8800000000000003
+                ],
+                [
+                    5.82,
+                    4.02,
+                    -3.8800000000000003
+                ]
+            ],
+            "aperture": [
+                [
+                    [
+                        5.9399999999999995,
+                        4.02,
+                        -3.14
+                    ],
+                    [
+                        7.64,
+                        4.02,
+                        -3.14
+                    ],
+                    [
+                        7.64,
+                        4.02,
+                        -3.8800000000000003
+                    ],
+                    [
+                        5.9399999999999995,
+                        4.02,
+                        -3.8800000000000003
+                    ]
+                ],
+                [
+                    [
+                        5.9399999999999995,
+                        4.14,
+                        -3.14
+                    ],
+                    [
+                        7.64,
+                        4.14,
+                        -3.14
+                    ],
+                    [
+                        7.64,
+                        4.14,
+                        -3.8800000000000003
+                    ],
+                    [
+                        5.9399999999999995,
+                        4.14,
+                        -3.8800000000000003
+                    ]
+                ]
+            ],
+            "eighth": [
+                [
+                    5.872641509433962,
+                    6.52,
+                    -5.5275
+                ],
+                [
+                    9.481132075471697,
+                    6.52,
+                    -5.5275
+                ],
+                [
+                    9.481132075471697,
+                    6.52,
+                    -6.855
+                ],
+                [
+                    5.872641509433962,
+                    6.52,
+                    -6.855
+                ]
+            ],
+            "residual": 4.577566798522237e-16
+        }
+    }
+}
