@@ -160,6 +160,33 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     do: {:reply, %{refusal: :unappointed_profile}, socket}
 
   def handle_event(
+        "at-rest-succession-locality",
+        params,
+        %{assigns: %{succession: true}} = socket
+      )
+      when is_map(params) do
+    socket = refresh_context(socket)
+    %{address: address, sources: sources, build: build} = socket.assigns
+    chart = params["chart"]
+
+    with true <- current_packet?(socket, params),
+         true <- params["revision"] == build,
+         %{source: source} <- sources[address],
+         true <- source == params["source"],
+         {id, _label} <- PrimitiveRegistration.succession_localities()[address] do
+      handle_event(
+        "at-rest-primitive-read",
+        Map.merge(params, %{"id" => id, "chart" => chart}),
+        socket
+      )
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the exact elected Thing and both current revisions."},
+         socket}
+    end
+  end
+
+  def handle_event(
         "at-rest-circuit-read",
         params,
         %{assigns: %{shell_packet: shell, build: build}} = socket

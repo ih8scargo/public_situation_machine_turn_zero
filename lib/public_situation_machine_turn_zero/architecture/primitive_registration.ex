@@ -24,6 +24,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.PrimitiveRegistration do
   @ids Enum.sort(Map.keys(@families))
   @axes [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
 
+  @succession_localities %{
+    "here" => {"G04", "Reliable HERE, Monitor and STAGING"},
+    "six" => {"G16", "SIX Landinging and SEVENTH ZERO"},
+    "ninth-perch" => {"G17", "Mounted NINTH"},
+    "groundward-cylinder" => {"G18", "Groundward Cylinder and Floor"},
+    "gallery-floor" => {"G18", "Groundward Cylinder and Floor"},
+    "seat-back" => {"G19", "Seat-back and WAISTBAND"},
+    "waistband" => {"G19", "Seat-back and WAISTBAND"},
+    "gauge" => {"G20", "Gauge, Table and SIX rings"}
+  }
+
+  def succession_localities, do: @succession_localities
+
   def optical_courses(build, shell) do
     %{
       revision: build,

@@ -12,6 +12,7 @@ try {
   for (const [width, height, touch, doorInput] of [
     [1280, 920, false, "pointer"], [390, 844, true, "Enter"], [844, 390, true, "Space"]
   ]) {
+    if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
     const page = await browser.newPage({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
     page.setDefaultTimeout(15000)
     const errors = [], events = [], documents = []
@@ -97,20 +98,38 @@ try {
     await nativeAct("touch").press("Enter")
     await phase("seated")
     await canvas.scrollIntoViewIfNeeded()
-    const b = await canvas.boundingBox()
     const spin = async (cancel = false) => {
+      await canvas.evaluate(el => el.scrollIntoView({block: "center", inline: "center"}))
+      await painted()
+      const b = await canvas.boundingBox()
+      const start = await canvas.evaluate((el, b) => {
+        for (let i = 0; i < 12; i++) {
+          const angle = i * Math.PI / 6
+          const x = b.x + b.width * (.5 + .18 * Math.cos(angle))
+          const y = b.y + b.height * (.5 + .18 * Math.sin(angle))
+          if (document.elementFromPoint(x, y) === el) return angle
+        }
+        return null
+      }, b)
+      assert.notEqual(start, null, "The signed SWIRL has an exposed native starting point")
       for (let i = 0; i <= 25; i++) {
-        const angle = i * Math.PI * 1.75 / 25
+        const angle = start + i * Math.PI * 1.75 / 25
         await page.mouse.move(b.x + b.width * (.5 + .18 * Math.cos(angle)), b.y + b.height * (.5 + .18 * Math.sin(angle)))
-        if (i === 0) await page.mouse.down()
+        if (i === 0) {
+          await page.mouse.down()
+          assert.ok(await $("hook").evaluate(el =>
+            window.liveSocket.owner(el).getHook(el).appliance.rehearsalContact))
+        }
       }
-      if (cancel) await canvas.press("Escape")
+      if (cancel) await page.keyboard.press("Escape")
       await page.mouse.up()
     }
     await spin(true)
     await phase("seated")
     await spin()
-    await phase("within")
+    await phase("within").catch(async error => {
+      throw new Error(await $("native-status").textContent(), {cause: error})
+    })
     const door = native.locator('[data-native-door="ROOMING/01"]')
     const beforeDoor = events.filter(event => event === "at-rest-regard").length
     if (doorInput === "pointer") await door.click()
@@ -126,6 +145,13 @@ try {
     await expose("things")
     await $("choice-ninth-perch").press("Enter")
     await picked("ninth-perch")
+    await $("readback-details").locator("summary").first().press("Enter")
+    await $("signed-locality").locator("summary").first().press("Enter")
+    await page.waitForFunction(() => document.querySelector("#at-rest-signed-locality-reading")
+      .textContent.includes("G17 · A"))
+    const locality = JSON.parse(await $("signed-locality-geometry").textContent())
+    assert.equal(locality.geometry.perch.id, "ninth-perch")
+    assert.deepEqual(locality.geometry.perch.origin, [1.97, 3.91, -1])
 
     // Read a signed Groundward File and use it with the existing guarded writer.
     await $("groundward-open").press("Enter")
@@ -212,7 +238,8 @@ try {
     assert.deepEqual(errors, [])
     cases.push({viewport: [width, height], touch, doorInput, nativeHit: seam.id, source: fileSource,
       geometry: scene.geometry_revision, sameDocument: true, oneAperture: true, oneEditor: true,
-      canceledSwirl: true, gaugeReturn: true, reciprocalReturn: true, signedSave: true, reconnectSameReceipt: true})
+      canceledSwirl: true, nativeRegistration: "G17", gaugeReturn: true, reciprocalReturn: true,
+      signedSave: true, reconnectSameReceipt: true})
     console.log(`Connected ${width}×${height}`)
     await page.close()
   }

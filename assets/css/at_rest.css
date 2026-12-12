@@ -534,3 +534,11 @@
   margin-block-start: .5rem;
 }
 #at-rest-ninth-draft [hidden] { display: none; }
+
+#at-rest-signed-locality-geometry {
+  max-height: 16rem;
+  max-width: 100%;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

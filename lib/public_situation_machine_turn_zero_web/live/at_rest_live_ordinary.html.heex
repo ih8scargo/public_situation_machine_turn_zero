@@ -97,6 +97,24 @@
                     <summary>Source and frame</summary>
                     <p id="at-rest-source"></p>
                   </details>
+                  <details
+                    :if={@succession}
+                    id="at-rest-signed-locality"
+                    data-localities={
+                      Jason.encode!(
+                        PublicSituationMachineTurnZero.Architecture.PrimitiveRegistration.succession_localities()
+                        |> Map.new(fn {address, {id, label}} -> {address, [id, label]} end)
+                      )
+                    }
+                    hidden
+                  >
+                    <summary>Signed native registration</summary>
+                    <p id="at-rest-signed-locality-reading" role="status"></p>
+                    <details id="at-rest-signed-locality-measures" hidden>
+                      <summary>Registered measurements</summary>
+                      <pre id="at-rest-signed-locality-geometry" tabindex="0"></pre>
+                    </details>
+                  </details>
                   <div class="at-rest-sign-tools" aria-label="Arrange this Inscriptioning">
                     <button type="button" data-sign-width="-24">Narrower</button>
                     <button type="button" data-sign-width="24">Wider</button>

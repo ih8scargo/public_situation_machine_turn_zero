@@ -240,6 +240,11 @@ class Aperture {
       this.element("things").querySelector("summary").focus()
       this.sendPreference("at-rest-reopen", {address}, reply => this.acceptReply(reply))
     })
+    if (this.conjoint) {
+      const locality = this.element("signed-locality")
+      this.localityFamilies = JSON.parse(locality.dataset.localities)
+      this.listen(locality, "toggle", () => this.readLocality())
+    }
     this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
     if (this.element("ninth-draft")) this.mountNinthDraft()
 
@@ -590,6 +595,12 @@ class Aperture {
     this.aperture.dataset.contextGeneration = String(packet.generation)
     this.aperture.dataset.receiverRevision = JSON.stringify(packet.receiver_revision)
     this.selected = packet.selected?.id
+    if (this.conjoint) {
+      const locality = this.element("signed-locality")
+      locality.open = false
+      locality.hidden = !this.localityFamilies[this.selected]
+      this.localityRead = null
+    }
     this.native = packet.native_iii
     this.renderNative()
     const ribbonPrepare = this.element("ribbon").querySelector('[data-ribbon="prepare"]')
@@ -1150,6 +1161,31 @@ class Aperture {
     })
   }
 
+  readLocality() {
+    const details = this.element("signed-locality")
+    const reading = this.element("signed-locality-reading")
+    const measures = this.element("signed-locality-measures")
+    const election = this.localityFamilies[this.selected]
+    this.localityRead = null
+    measures.hidden = true
+    if (!details.open || !election || !this.context) return
+    const signature = this.localityRead = Symbol()
+    const chart = this.reciprocalNinth ? "B" : "A"
+    reading.textContent = "Reading the elected native source…"
+    this.sendPreference("at-rest-succession-locality", {
+      revision: this.root.dataset.build, chart, source: this.context.selected.source
+    }, ({registration, refusal}) => {
+      if (signature !== this.localityRead) return
+      reading.textContent = refusal ?? `${election[1]} · ${registration.id} · ${registration.chart} · ${registration.digest}`
+      if (!registration) return
+      this.element("signed-locality-geometry").textContent = JSON.stringify({
+        source: registration.source, frame: registration.frame,
+        geometry: registration.geometry, qualification: registration.consequential.boundary
+      }, null, 2)
+      measures.hidden = false
+    })
+  }
+
   renderReadback(thing) {
     this.fillSign(this.things.get(thing.id), this.element("current"), thing.groundward)
     this.placeLabelsIfReady()
@@ -1644,6 +1680,7 @@ class Aperture {
       delete this.aperture.dataset.regardChart
     }
     this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
+    if (this.element("signed-locality").open) this.readLocality()
     this.invalidate()
   }
 
