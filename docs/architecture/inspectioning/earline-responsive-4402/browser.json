@@ -1,0 +1,5261 @@
+{
+  "browser": "156.0.8078.4",
+  "cases": [
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "desktop",
+      "trial": 1,
+      "touch": false,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 314366,
+          "ttfbMs": 406.40000000037253,
+          "documentEndMs": 407,
+          "htmlEncoded": 30047,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 847.6000000000931,
+          "firstOperableMs": 1292.4000000003725,
+          "paints": [
+            [
+              "first-paint",
+              800
+            ],
+            [
+              "first-contentful-paint",
+              800
+            ]
+          ],
+          "longTasks": [
+            [
+              533.8000000002794,
+              318
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 415.40000000037253
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 494.10000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 552.296875,
+            "bottom": 588.296875,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 483.296875,
+            "height": 397.921875
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 323106,
+          "ttfbMs": 405.60000000009313,
+          "documentEndMs": 406.3000000002794,
+          "htmlEncoded": 30049,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 520.8999999999069,
+          "firstOperableMs": 943.3000000002794,
+          "paints": [
+            [
+              "first-paint",
+              452
+            ],
+            [
+              "first-contentful-paint",
+              452
+            ]
+          ],
+          "longTasks": [
+            [
+              427.89999999990687,
+              95
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 417.10000000009313
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 417.3000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 552.296875,
+            "bottom": 588.296875,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 483.296875,
+            "height": 397.921875
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ],
+      "editorStartsHidden": true,
+      "editorOpen": {
+        "elapsedMs": 62.72449400000005,
+        "scriptMs": 9.850999999999999,
+        "layoutMs": 0.3370000000000001,
+        "taskMs": 18.511,
+        "layouts": 2
+      },
+      "contrast": [
+        {
+          "mode": "system-light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 505.296875,
+            "width": 488.59375,
+            "height": 35,
+            "top": 505.296875,
+            "right": 884.296875,
+            "bottom": 540.296875,
+            "left": 395.703125
+          }
+        },
+        {
+          "mode": "system-dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 505.296875,
+            "width": 488.59375,
+            "height": 35,
+            "top": 505.296875,
+            "right": 884.296875,
+            "bottom": 540.296875,
+            "left": 395.703125
+          }
+        },
+        {
+          "mode": "light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 505.296875,
+            "width": 488.59375,
+            "height": 35,
+            "top": 505.296875,
+            "right": 884.296875,
+            "bottom": 540.296875,
+            "left": 395.703125
+          }
+        },
+        {
+          "mode": "dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 505.296875,
+            "width": 488.59375,
+            "height": 35,
+            "top": 505.296875,
+            "right": 884.296875,
+            "bottom": 540.296875,
+            "left": 395.703125
+          }
+        }
+      ],
+      "palettePreview": {
+        "scheme": "light",
+        "theme": "dark",
+        "systemDark": true,
+        "background": "rgb(255, 248, 234)",
+        "panel": "rgb(240, 228, 199)",
+        "surface": [
+          255,
+          248,
+          234
+        ],
+        "text": {
+          "color": "rgb(48, 42, 32)",
+          "ratio": 13.444418344417878
+        },
+        "caret": {
+          "color": "rgb(48, 42, 32)",
+          "ratio": 13.444418344417878
+        },
+        "border": {
+          "color": "rgb(111, 88, 59)",
+          "ratio": 6.337293935930405
+        },
+        "placeholder": "rgb(48, 42, 32)",
+        "placeholderOpacity": "1",
+        "hasPlaceholder": false,
+        "selection": [
+          "rgb(255, 248, 234)",
+          "rgb(48, 73, 97)"
+        ],
+        "outline": "rgb(37, 74, 101)",
+        "borderWidth": "1px",
+        "outlineWidth": "2px",
+        "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+        "inputFont": "16px",
+        "disabled": false,
+        "autofill": false,
+        "box": {
+          "x": 395.703125,
+          "y": 505.296875,
+          "width": 488.59375,
+          "height": 35,
+          "top": 505.296875,
+          "right": 884.296875,
+          "bottom": 540.296875,
+          "left": 395.703125
+        }
+      },
+      "reciprocal": {
+        "elapsedMs": 95.58250700000008,
+        "scriptMs": 5.135000000000001,
+        "layoutMs": 0.14899999999999983,
+        "taskMs": 14.72800000000002,
+        "layouts": 2
+      },
+      "frameIntervalsMs": [
+        17.799999999813735,
+        16.799999999813735,
+        16.600000000093132,
+        18.600000000093132,
+        16,
+        16.600000000093132,
+        15.399999999906868,
+        17,
+        16.299999999813735,
+        16.90000000037253,
+        17
+      ],
+      "motion": {
+        "elapsedMs": 232.71748200000002,
+        "scriptMs": 18.977999999999994,
+        "layoutMs": 0.667,
+        "taskMs": 33.64600000000001,
+        "layouts": 12
+      },
+      "motionDraws": 15,
+      "motionMessages": [],
+      "renderer": {
+        "geometries": 235,
+        "textures": 2,
+        "calls": 252,
+        "triangles": 5940,
+        "things": 43,
+        "pendingContacts": 0
+      },
+      "viewReturn": true,
+      "sameSceneAndRenderer": true,
+      "reconnect": {
+        "elapsedMs": 374.5907380000008,
+        "scriptMs": 13.414000000000009,
+        "layoutMs": 0.4849999999999993,
+        "taskMs": 32.61999999999998,
+        "layouts": 4
+      },
+      "reconnectMessages": [
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 155626,
+          "diff": false,
+          "reply": "17",
+          "ref": "17"
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 63,
+          "diff": false,
+          "reply": "18",
+          "ref": "18"
+        },
+        {
+          "dir": "up",
+          "kind": "at-rest-context",
+          "bytes": 121
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 564,
+          "diff": true,
+          "reply": "20",
+          "ref": "20"
+        }
+      ],
+      "draftAfterReconnect": true,
+      "standingSame": true
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "desktop",
+      "trial": 2,
+      "touch": false,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 306079,
+          "ttfbMs": 400.70000000018626,
+          "documentEndMs": 401.40000000037253,
+          "htmlEncoded": 30041,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 793.3000000002794,
+          "firstOperableMs": 1219.8000000002794,
+          "paints": [
+            [
+              "first-paint",
+              464
+            ],
+            [
+              "first-contentful-paint",
+              464
+            ]
+          ],
+          "longTasks": [
+            [
+              523.3000000002794,
+              274
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 410.10000000009313
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 484.8000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 552.296875,
+            "bottom": 588.296875,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 483.296875,
+            "height": 397.921875
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 316969,
+          "ttfbMs": 421.29999999981374,
+          "documentEndMs": 422,
+          "htmlEncoded": 30047,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 538.8999999999069,
+          "firstOperableMs": 956.7999999998137,
+          "paints": [
+            [
+              "first-paint",
+              468
+            ],
+            [
+              "first-contentful-paint",
+              468
+            ]
+          ],
+          "longTasks": [
+            [
+              444,
+              97
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 433.39999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 433.5
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 552.296875,
+            "bottom": 588.296875,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 483.296875,
+            "height": 397.921875
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "desktop",
+      "trial": 3,
+      "touch": false,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 318553,
+          "ttfbMs": 397.89999999990687,
+          "documentEndMs": 398.5,
+          "htmlEncoded": 30049,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 802.5,
+          "firstOperableMs": 1242.5,
+          "paints": [
+            [
+              "first-paint",
+              464
+            ],
+            [
+              "first-contentful-paint",
+              464
+            ]
+          ],
+          "longTasks": [
+            [
+              531.0999999996275,
+              276
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 407.09999999962747
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 490.29999999981374
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 552.296875,
+            "bottom": 588.296875,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 483.296875,
+            "height": 397.921875
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 325203,
+          "ttfbMs": 426,
+          "documentEndMs": 426.70000000018626,
+          "htmlEncoded": 30049,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 553.8999999999069,
+          "firstOperableMs": 982,
+          "paints": [
+            [
+              "first-paint",
+              596
+            ],
+            [
+              "first-contentful-paint",
+              596
+            ]
+          ],
+          "longTasks": [
+            [
+              465.60000000009313,
+              94
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 460
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 460.3000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 552.296875,
+            "bottom": 588.296875,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 483.296875,
+            "height": 397.921875
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "portrait",
+      "trial": 1,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 300006,
+          "ttfbMs": 388.70000000018626,
+          "documentEndMs": 389.5,
+          "htmlEncoded": 30048,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 780.9000000003725,
+          "firstOperableMs": 1202,
+          "paints": [
+            [
+              "first-paint",
+              456
+            ],
+            [
+              "first-contentful-paint",
+              456
+            ]
+          ],
+          "longTasks": [
+            [
+              514.6000000000931,
+              272
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 398.70000000018626
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 476.60000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1223,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 302473,
+          "ttfbMs": 409.5,
+          "documentEndMs": 410.20000000018626,
+          "htmlEncoded": 30051,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 521.7999999998137,
+          "firstOperableMs": 925.7999999998137,
+          "paints": [
+            [
+              "first-paint",
+              468
+            ],
+            [
+              "first-contentful-paint",
+              468
+            ]
+          ],
+          "longTasks": [
+            [
+              432.70000000018626,
+              91
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 423.29999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 423.5
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1223,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ],
+      "editorStartsHidden": true,
+      "editorOpen": {
+        "elapsedMs": 115.64166600000135,
+        "scriptMs": 2.592999999999998,
+        "layoutMs": 0.5640000000000003,
+        "taskMs": 14.94799999999999,
+        "layouts": 1
+      },
+      "contrast": [
+        {
+          "mode": "system-light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        },
+        {
+          "mode": "system-dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        },
+        {
+          "mode": "light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        },
+        {
+          "mode": "dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        }
+      ],
+      "palettePreview": {
+        "scheme": "light",
+        "theme": "dark",
+        "systemDark": true,
+        "background": "rgb(255, 248, 234)",
+        "panel": "rgb(240, 228, 199)",
+        "surface": [
+          255,
+          248,
+          234
+        ],
+        "text": {
+          "color": "rgb(48, 42, 32)",
+          "ratio": 13.444418344417878
+        },
+        "caret": {
+          "color": "rgb(48, 42, 32)",
+          "ratio": 13.444418344417878
+        },
+        "border": {
+          "color": "rgb(111, 88, 59)",
+          "ratio": 6.337293935930405
+        },
+        "placeholder": "rgb(48, 42, 32)",
+        "placeholderOpacity": "1",
+        "hasPlaceholder": false,
+        "selection": [
+          "rgb(255, 248, 234)",
+          "rgb(48, 73, 97)"
+        ],
+        "outline": "rgb(37, 74, 101)",
+        "borderWidth": "1px",
+        "outlineWidth": "2px",
+        "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+        "inputFont": "16px",
+        "disabled": false,
+        "autofill": false,
+        "box": {
+          "x": 29,
+          "y": 578.5625,
+          "width": 332,
+          "height": 35,
+          "top": 578.5625,
+          "right": 361,
+          "bottom": 613.5625,
+          "left": 29
+        }
+      },
+      "reciprocal": {
+        "elapsedMs": 130.38534999999865,
+        "scriptMs": 5.0049999999999955,
+        "layoutMs": 0.1609999999999997,
+        "taskMs": 15.14099999999996,
+        "layouts": 2
+      },
+      "frameIntervalsMs": [
+        18.100000000093132,
+        18.200000000186265,
+        14.299999999813735,
+        17,
+        17.100000000093132,
+        17.600000000093132,
+        15.599999999627471,
+        16.100000000093132,
+        16.600000000093132,
+        16.799999999813735,
+        17.90000000037253
+      ],
+      "motion": {
+        "elapsedMs": 230.35714499999995,
+        "scriptMs": 21.320999999999994,
+        "layoutMs": 0.6370000000000005,
+        "taskMs": 35.37899999999999,
+        "layouts": 12
+      },
+      "motionDraws": 14,
+      "motionMessages": [],
+      "renderer": {
+        "geometries": 235,
+        "textures": 2,
+        "calls": 252,
+        "triangles": 5940,
+        "things": 43,
+        "pendingContacts": 0
+      },
+      "viewReturn": true,
+      "sameSceneAndRenderer": true,
+      "reconnect": {
+        "elapsedMs": 375.98583099999996,
+        "scriptMs": 13.981000000000021,
+        "layoutMs": 0.6509999999999988,
+        "taskMs": 30.308,
+        "layouts": 5
+      },
+      "reconnectMessages": [
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 155626,
+          "diff": false,
+          "reply": "17",
+          "ref": "17"
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 63,
+          "diff": false,
+          "reply": "18",
+          "ref": "18"
+        },
+        {
+          "dir": "up",
+          "kind": "at-rest-context",
+          "bytes": 121
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 564,
+          "diff": true,
+          "reply": "20",
+          "ref": "20"
+        }
+      ],
+      "draftAfterReconnect": true,
+      "standingSame": true
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "portrait",
+      "trial": 2,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 302095,
+          "ttfbMs": 391.10000000009313,
+          "documentEndMs": 391.6999999997206,
+          "htmlEncoded": 30047,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 788.8999999999069,
+          "firstOperableMs": 1208.2999999998137,
+          "paints": [
+            [
+              "first-paint",
+              456
+            ],
+            [
+              "first-contentful-paint",
+              456
+            ]
+          ],
+          "longTasks": [
+            [
+              519.3999999999069,
+              274
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 401.10000000009313
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 477.89999999990687
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1223,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 301684,
+          "ttfbMs": 397.60000000009313,
+          "documentEndMs": 398.1999999997206,
+          "htmlEncoded": 30052,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 514.7999999998137,
+          "firstOperableMs": 915.1999999997206,
+          "paints": [
+            [
+              "first-paint",
+              440
+            ],
+            [
+              "first-contentful-paint",
+              440
+            ]
+          ],
+          "longTasks": [
+            [
+              419.6999999997206,
+              97
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 410.29999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 410.39999999990687
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1223,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "portrait",
+      "trial": 3,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 301431,
+          "ttfbMs": 395.8000000002794,
+          "documentEndMs": 396.39999999990687,
+          "htmlEncoded": 30040,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 790.8000000002794,
+          "firstOperableMs": 1209.3999999999069,
+          "paints": [
+            [
+              "first-paint",
+              460
+            ],
+            [
+              "first-contentful-paint",
+              460
+            ]
+          ],
+          "longTasks": [
+            [
+              523.8999999999069,
+              272
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 406.8000000002794
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 485.39999999990687
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1223,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 306646,
+          "ttfbMs": 402,
+          "documentEndMs": 402.70000000018626,
+          "htmlEncoded": 30050,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 516,
+          "firstOperableMs": 928.4000000003725,
+          "paints": [
+            [
+              "first-paint",
+              476
+            ],
+            [
+              "first-contentful-paint",
+              476
+            ]
+          ],
+          "longTasks": [
+            [
+              426,
+              92
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 416.20000000018626
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 416.40000000037253
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1223,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "landscape",
+      "trial": 1,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 304757,
+          "ttfbMs": 392.89999999990687,
+          "documentEndMs": 393.5,
+          "htmlEncoded": 30038,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 785.0999999996275,
+          "firstOperableMs": 1208.8999999999069,
+          "paints": [
+            [
+              "first-paint",
+              456
+            ],
+            [
+              "first-contentful-paint",
+              456
+            ]
+          ],
+          "longTasks": [
+            [
+              518.5999999996275,
+              271
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 403.29999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 478.29999999981374
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 880,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 310735,
+          "ttfbMs": 398.60000000009313,
+          "documentEndMs": 399.40000000037253,
+          "htmlEncoded": 30044,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 500.10000000009313,
+          "firstOperableMs": 917.4000000003725,
+          "paints": [
+            [
+              "first-paint",
+              528
+            ],
+            [
+              "first-contentful-paint",
+              528
+            ]
+          ],
+          "longTasks": [
+            [
+              415.70000000018626,
+              90
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 411.10000000009313
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 411.3000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 880,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ],
+      "editorStartsHidden": true,
+      "editorOpen": {
+        "elapsedMs": 98.30986900000062,
+        "scriptMs": 2.476999999999993,
+        "layoutMs": 0.464,
+        "taskMs": 15.266000000000002,
+        "layouts": 1
+      },
+      "contrast": [
+        {
+          "mode": "system-light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        },
+        {
+          "mode": "system-dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        },
+        {
+          "mode": "light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        },
+        {
+          "mode": "dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        }
+      ],
+      "palettePreview": {
+        "scheme": "light",
+        "theme": "dark",
+        "systemDark": true,
+        "background": "rgb(255, 248, 234)",
+        "panel": "rgb(240, 228, 199)",
+        "surface": [
+          255,
+          248,
+          234
+        ],
+        "text": {
+          "color": "rgb(48, 42, 32)",
+          "ratio": 13.444418344417878
+        },
+        "caret": {
+          "color": "rgb(48, 42, 32)",
+          "ratio": 13.444418344417878
+        },
+        "border": {
+          "color": "rgb(111, 88, 59)",
+          "ratio": 6.337293935930405
+        },
+        "placeholder": "rgb(48, 42, 32)",
+        "placeholderOpacity": "1",
+        "hasPlaceholder": false,
+        "selection": [
+          "rgb(255, 248, 234)",
+          "rgb(48, 73, 97)"
+        ],
+        "outline": "rgb(37, 74, 101)",
+        "borderWidth": "1px",
+        "outlineWidth": "2px",
+        "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+        "inputFont": "16px",
+        "disabled": false,
+        "autofill": false,
+        "box": {
+          "x": 177.703125,
+          "y": 237.359375,
+          "width": 488.59375,
+          "height": 35,
+          "top": 237.359375,
+          "right": 666.296875,
+          "bottom": 272.359375,
+          "left": 177.703125
+        }
+      },
+      "reciprocal": {
+        "elapsedMs": 133.51666199999818,
+        "scriptMs": 6.3679999999999986,
+        "layoutMs": 0.23500000000000257,
+        "taskMs": 17.806000000000044,
+        "layouts": 2
+      },
+      "frameIntervalsMs": [
+        18.09999999962747,
+        18.200000000186265,
+        15.200000000186265,
+        16.299999999813735,
+        16.899999999906868,
+        16.399999999906868,
+        16.90000000037253,
+        16.5,
+        16.799999999813735,
+        16.399999999906868,
+        16.700000000186265
+      ],
+      "motion": {
+        "elapsedMs": 231.31457600000067,
+        "scriptMs": 17.449000000000005,
+        "layoutMs": 0.9149999999999991,
+        "taskMs": 32.06500000000001,
+        "layouts": 13
+      },
+      "motionDraws": 14,
+      "motionMessages": [],
+      "renderer": {
+        "geometries": 235,
+        "textures": 2,
+        "calls": 252,
+        "triangles": 5940,
+        "things": 43,
+        "pendingContacts": 0
+      },
+      "viewReturn": true,
+      "sameSceneAndRenderer": true,
+      "reconnect": {
+        "elapsedMs": 360.5321409999997,
+        "scriptMs": 13.357999999999981,
+        "layoutMs": 0.6749999999999985,
+        "taskMs": 30.54800000000002,
+        "layouts": 5
+      },
+      "reconnectMessages": [
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 155626,
+          "diff": false,
+          "reply": "17",
+          "ref": "17"
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 63,
+          "diff": false,
+          "reply": "18",
+          "ref": "18"
+        },
+        {
+          "dir": "up",
+          "kind": "at-rest-context",
+          "bytes": 121
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 564,
+          "diff": true,
+          "reply": "20",
+          "ref": "20"
+        }
+      ],
+      "draftAfterReconnect": true,
+      "standingSame": true
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "landscape",
+      "trial": 2,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 308626,
+          "ttfbMs": 387,
+          "documentEndMs": 387.70000000018626,
+          "htmlEncoded": 30047,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 779.3000000002794,
+          "firstOperableMs": 1207,
+          "paints": [
+            [
+              "first-paint",
+              440
+            ],
+            [
+              "first-contentful-paint",
+              440
+            ]
+          ],
+          "longTasks": [
+            [
+              518,
+              268
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 397.39999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 477.8000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 880,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 302814,
+          "ttfbMs": 394.5,
+          "documentEndMs": 395.10000000009313,
+          "htmlEncoded": 30045,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 508.90000000037253,
+          "firstOperableMs": 914.5,
+          "paints": [
+            [
+              "first-paint",
+              440
+            ],
+            [
+              "first-contentful-paint",
+              440
+            ]
+          ],
+          "longTasks": [
+            [
+              418.10000000009313,
+              93
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 408.70000000018626
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 408.8000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 880,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4402,
+      "build": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+      "profile": "landscape",
+      "trial": 3,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 300705,
+          "ttfbMs": 381.5,
+          "documentEndMs": 382.10000000009313,
+          "htmlEncoded": 30049,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 779.3999999999069,
+          "firstOperableMs": 1199.7000000001863,
+          "paints": [
+            [
+              "first-paint",
+              432
+            ],
+            [
+              "first-contentful-paint",
+              432
+            ]
+          ],
+          "longTasks": [
+            [
+              510.5,
+              273
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663986,
+              "encoded": 663686,
+              "decoded": 663686,
+              "end": 391.89999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18074554,
+              "encoded": 18074254,
+              "decoded": 18074254,
+              "end": 471.29999999981374
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 880,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 308199,
+          "ttfbMs": 408.60000000009313,
+          "documentEndMs": 409.20000000018626,
+          "htmlEncoded": 30044,
+          "htmlDecoded": 166305,
+          "domContentLoadedMs": 520.7000000001863,
+          "firstOperableMs": 925.1000000000931,
+          "paints": [
+            [
+              "first-paint",
+              448
+            ],
+            [
+              "first-contentful-paint",
+              448
+            ]
+          ],
+          "longTasks": [
+            [
+              430.90000000037253,
+              92
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 421.3000000002794
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 421.60000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 880,
+          "domElements": 545,
+          "disclosureGroups": 20,
+          "controls": 289,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 155624,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "desktop",
+      "trial": 1,
+      "touch": false,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 325579,
+          "ttfbMs": 522,
+          "documentEndMs": 522.7000000001863,
+          "htmlEncoded": 29719,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 934.6000000000931,
+          "firstOperableMs": 1396.2000000001863,
+          "paints": [
+            [
+              "first-paint",
+              588
+            ],
+            [
+              "first-contentful-paint",
+              588
+            ]
+          ],
+          "longTasks": [
+            [
+              662.6000000000931,
+              278
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 532
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 618.3999999999069
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 579.890625,
+            "bottom": 615.890625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 510.890625,
+            "height": 425.515625
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 333255,
+          "ttfbMs": 388.29999999981374,
+          "documentEndMs": 388.89999999990687,
+          "htmlEncoded": 29727,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 517.1999999997206,
+          "firstOperableMs": 954.0999999996275,
+          "paints": [
+            [
+              "first-paint",
+              552
+            ],
+            [
+              "first-contentful-paint",
+              552
+            ]
+          ],
+          "longTasks": [
+            [
+              430.39999999990687,
+              92
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 425.29999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 425.39999999990687
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 579.890625,
+            "bottom": 615.890625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 510.890625,
+            "height": 425.515625
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ],
+      "editorStartsHidden": true,
+      "editorOpen": {
+        "elapsedMs": 63.68460100000084,
+        "scriptMs": 9.812000000000001,
+        "layoutMs": 0.317,
+        "taskMs": 19.295000000000005,
+        "layouts": 2
+      },
+      "contrast": [
+        {
+          "mode": "system-light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 532.890625,
+            "width": 488.59375,
+            "height": 35,
+            "top": 532.890625,
+            "right": 884.296875,
+            "bottom": 567.890625,
+            "left": 395.703125
+          }
+        },
+        {
+          "mode": "system-dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 532.890625,
+            "width": 488.59375,
+            "height": 35,
+            "top": 532.890625,
+            "right": 884.296875,
+            "bottom": 567.890625,
+            "left": 395.703125
+          }
+        },
+        {
+          "mode": "light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 532.890625,
+            "width": 488.59375,
+            "height": 35,
+            "top": 532.890625,
+            "right": 884.296875,
+            "bottom": 567.890625,
+            "left": 395.703125
+          }
+        },
+        {
+          "mode": "dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 395.703125,
+            "y": 532.890625,
+            "width": 488.59375,
+            "height": 35,
+            "top": 532.890625,
+            "right": 884.296875,
+            "bottom": 567.890625,
+            "left": 395.703125
+          }
+        }
+      ],
+      "reciprocal": {
+        "elapsedMs": 102.45400700000027,
+        "scriptMs": 6.642999999999982,
+        "layoutMs": 0.18399999999999928,
+        "taskMs": 16.454000000000025,
+        "layouts": 3
+      },
+      "frameIntervalsMs": [
+        17.699999999720603,
+        17.800000000279397,
+        15.799999999813735,
+        16.799999999813735,
+        16.200000000186265,
+        17.899999999906868,
+        17,
+        15.200000000186265,
+        17,
+        16.199999999720603,
+        17
+      ],
+      "motion": {
+        "elapsedMs": 230.2395749999996,
+        "scriptMs": 18.009000000000025,
+        "layoutMs": 0.6350000000000001,
+        "taskMs": 32.665,
+        "layouts": 12
+      },
+      "motionDraws": 15,
+      "motionMessages": [],
+      "renderer": {
+        "geometries": 235,
+        "textures": 2,
+        "calls": 252,
+        "triangles": 5940,
+        "things": 43,
+        "pendingContacts": 0
+      },
+      "viewReturn": true,
+      "sameSceneAndRenderer": true,
+      "reconnect": {
+        "elapsedMs": 377.6496929999994,
+        "scriptMs": 12.91199999999998,
+        "layoutMs": 0.3870000000000002,
+        "taskMs": 30.936000000000018,
+        "layouts": 5
+      },
+      "reconnectMessages": [
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 153588,
+          "diff": false,
+          "reply": "17",
+          "ref": "17"
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 63,
+          "diff": false,
+          "reply": "18",
+          "ref": "18"
+        },
+        {
+          "dir": "up",
+          "kind": "at-rest-context",
+          "bytes": 121
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 564,
+          "diff": true,
+          "reply": "20",
+          "ref": "20"
+        }
+      ],
+      "draftAfterReconnect": true,
+      "standingSame": true
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "desktop",
+      "trial": 2,
+      "touch": false,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 319667,
+          "ttfbMs": 401.60000000009313,
+          "documentEndMs": 402.3000000002794,
+          "htmlEncoded": 29721,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 807,
+          "firstOperableMs": 1247.8000000002794,
+          "paints": [
+            [
+              "first-paint",
+              464
+            ],
+            [
+              "first-contentful-paint",
+              464
+            ]
+          ],
+          "longTasks": [
+            [
+              536.7000000001863,
+              274
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 411
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 497.90000000037253
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 579.890625,
+            "bottom": 615.890625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 510.890625,
+            "height": 425.515625
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 329394,
+          "ttfbMs": 421.3000000002794,
+          "documentEndMs": 422,
+          "htmlEncoded": 29715,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 536.1000000000931,
+          "firstOperableMs": 964.9000000003725,
+          "paints": [
+            [
+              "first-paint",
+              480
+            ],
+            [
+              "first-contentful-paint",
+              480
+            ]
+          ],
+          "longTasks": [
+            [
+              445,
+              93
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 434.20000000018626
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 434.40000000037253
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 579.890625,
+            "bottom": 615.890625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 510.890625,
+            "height": 425.515625
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "desktop",
+      "trial": 3,
+      "touch": false,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 325348,
+          "ttfbMs": 392.29999999981374,
+          "documentEndMs": 393,
+          "htmlEncoded": 29718,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 786.6999999997206,
+          "firstOperableMs": 1228.1999999997206,
+          "paints": [
+            [
+              "first-paint",
+              464
+            ],
+            [
+              "first-contentful-paint",
+              464
+            ]
+          ],
+          "longTasks": [
+            [
+              519.1999999997206,
+              272
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 402.10000000009313
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 478.60000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 579.890625,
+            "bottom": 615.890625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 510.890625,
+            "height": 425.515625
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 333923,
+          "ttfbMs": 404.20000000018626,
+          "documentEndMs": 404.79999999981374,
+          "htmlEncoded": 29728,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 506.5,
+          "firstOperableMs": 945.5,
+          "paints": [
+            [
+              "first-paint",
+              548
+            ],
+            [
+              "first-contentful-paint",
+              548
+            ]
+          ],
+          "longTasks": [
+            [
+              421.79999999981374,
+              91
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 415.89999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 416
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 579.890625,
+            "bottom": 615.890625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 85.375,
+            "bottom": 510.890625,
+            "height": 425.515625
+          },
+          "layoutHeight": 920,
+          "viewportHeight": 920,
+          "docHeight": 920,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "portrait",
+      "trial": 1,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 307353,
+          "ttfbMs": 402.59999999962747,
+          "documentEndMs": 403.29999999981374,
+          "htmlEncoded": 29722,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 793.7999999998137,
+          "firstOperableMs": 1223.1999999997206,
+          "paints": [
+            [
+              "first-paint",
+              460
+            ],
+            [
+              "first-contentful-paint",
+              460
+            ]
+          ],
+          "longTasks": [
+            [
+              532.7999999998137,
+              266
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 413.6999999997206
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 493.09999999962747
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1195,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 312669,
+          "ttfbMs": 413.6999999997206,
+          "documentEndMs": 414.29999999981374,
+          "htmlEncoded": 29722,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 529.7999999998137,
+          "firstOperableMs": 939.8999999999069,
+          "paints": [
+            [
+              "first-paint",
+              452
+            ],
+            [
+              "first-contentful-paint",
+              452
+            ]
+          ],
+          "longTasks": [
+            [
+              437.29999999981374,
+              94
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 427.89999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 428
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1195,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ],
+      "editorStartsHidden": true,
+      "editorOpen": {
+        "elapsedMs": 93.69108299999789,
+        "scriptMs": 2.1530000000000022,
+        "layoutMs": 0.4359999999999998,
+        "taskMs": 13.474000000000014,
+        "layouts": 1
+      },
+      "contrast": [
+        {
+          "mode": "system-light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        },
+        {
+          "mode": "system-dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        },
+        {
+          "mode": "light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        },
+        {
+          "mode": "dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 29,
+            "y": 578.5625,
+            "width": 332,
+            "height": 35,
+            "top": 578.5625,
+            "right": 361,
+            "bottom": 613.5625,
+            "left": 29
+          }
+        }
+      ],
+      "reciprocal": {
+        "elapsedMs": 135.85102100000222,
+        "scriptMs": 5.609000000000003,
+        "layoutMs": 0.15399999999999964,
+        "taskMs": 16.80200000000004,
+        "layouts": 2
+      },
+      "frameIntervalsMs": [
+        18.399999999906868,
+        16.300000000279397,
+        16.5,
+        16.799999999813735,
+        16.5,
+        16.600000000093132,
+        17.299999999813735,
+        16.100000000093132,
+        16.600000000093132,
+        16.899999999906868,
+        16.399999999906868
+      ],
+      "motion": {
+        "elapsedMs": 231.35577799999737,
+        "scriptMs": 15.65599999999999,
+        "layoutMs": 0.6290000000000011,
+        "taskMs": 30.10799999999997,
+        "layouts": 12
+      },
+      "motionDraws": 14,
+      "motionMessages": [],
+      "renderer": {
+        "geometries": 235,
+        "textures": 2,
+        "calls": 252,
+        "triangles": 5940,
+        "things": 43,
+        "pendingContacts": 0
+      },
+      "viewReturn": true,
+      "sameSceneAndRenderer": true,
+      "reconnect": {
+        "elapsedMs": 360.4831389999963,
+        "scriptMs": 13.555000000000012,
+        "layoutMs": 0.6259999999999998,
+        "taskMs": 30.59799999999996,
+        "layouts": 5
+      },
+      "reconnectMessages": [
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 153588,
+          "diff": false,
+          "reply": "17",
+          "ref": "17"
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 63,
+          "diff": false,
+          "reply": "18",
+          "ref": "18"
+        },
+        {
+          "dir": "up",
+          "kind": "at-rest-context",
+          "bytes": 121
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 564,
+          "diff": true,
+          "reply": "20",
+          "ref": "20"
+        }
+      ],
+      "draftAfterReconnect": true,
+      "standingSame": true
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "portrait",
+      "trial": 2,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 312695,
+          "ttfbMs": 389,
+          "documentEndMs": 389.89999999990687,
+          "htmlEncoded": 29723,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 788.2999999998137,
+          "firstOperableMs": 1223.8999999999069,
+          "paints": [
+            [
+              "first-paint",
+              444
+            ],
+            [
+              "first-contentful-paint",
+              444
+            ]
+          ],
+          "longTasks": [
+            [
+              520.0999999996275,
+              273
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 399.79999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 481.6999999997206
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1195,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 312846,
+          "ttfbMs": 397.3000000002794,
+          "documentEndMs": 397.90000000037253,
+          "htmlEncoded": 29713,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 508.40000000037253,
+          "firstOperableMs": 920.8000000002794,
+          "paints": [
+            [
+              "first-paint",
+              436
+            ],
+            [
+              "first-contentful-paint",
+              436
+            ]
+          ],
+          "longTasks": [
+            [
+              420.60000000009313,
+              90
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 411.10000000009313
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 411.20000000018626
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1195,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "portrait",
+      "trial": 3,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 307676,
+          "ttfbMs": 382.10000000009313,
+          "documentEndMs": 383,
+          "htmlEncoded": 29721,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 781.2000000001863,
+          "firstOperableMs": 1206.9000000003725,
+          "paints": [
+            [
+              "first-paint",
+              436
+            ],
+            [
+              "first-contentful-paint",
+              436
+            ]
+          ],
+          "longTasks": [
+            [
+              512.4000000003725,
+              274
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 392.5
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 472.60000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1195,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 314032,
+          "ttfbMs": 402.29999999981374,
+          "documentEndMs": 402.89999999990687,
+          "htmlEncoded": 29722,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 517.2999999998137,
+          "firstOperableMs": 929.2000000001863,
+          "paints": [
+            [
+              "first-paint",
+              460
+            ],
+            [
+              "first-contentful-paint",
+              460
+            ]
+          ],
+          "longTasks": [
+            [
+              425.5,
+              94
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 415.79999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 415.89999999990687
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 517.765625,
+            "bottom": 553.765625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 89.375,
+            "bottom": 455.375,
+            "height": 366
+          },
+          "layoutHeight": 844,
+          "viewportHeight": 844,
+          "docHeight": 1195,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "landscape",
+      "trial": 1,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 309983,
+          "ttfbMs": 401.89999999990687,
+          "documentEndMs": 402.60000000009313,
+          "htmlEncoded": 29722,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 798.5,
+          "firstOperableMs": 1229.8999999999069,
+          "paints": [
+            [
+              "first-paint",
+              456
+            ],
+            [
+              "first-contentful-paint",
+              456
+            ]
+          ],
+          "longTasks": [
+            [
+              530.8999999999069,
+              272
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 412.39999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 490.79999999981374
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 853,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 309788,
+          "ttfbMs": 411.60000000009313,
+          "documentEndMs": 412.1999999997206,
+          "htmlEncoded": 29724,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 525.5,
+          "firstOperableMs": 934.5,
+          "paints": [
+            [
+              "first-paint",
+              452
+            ],
+            [
+              "first-contentful-paint",
+              452
+            ]
+          ],
+          "longTasks": [
+            [
+              434.89999999990687,
+              93
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 425.39999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 425.60000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 853,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ],
+      "editorStartsHidden": true,
+      "editorOpen": {
+        "elapsedMs": 95.52517300000181,
+        "scriptMs": 1.9500000000000073,
+        "layoutMs": 0.3600000000000001,
+        "taskMs": 11.048000000000002,
+        "layouts": 1
+      },
+      "contrast": [
+        {
+          "mode": "system-light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        },
+        {
+          "mode": "system-dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        },
+        {
+          "mode": "light",
+          "scheme": "dark",
+          "theme": "light",
+          "systemDark": false,
+          "background": "oklch(0.98 0 0)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            248,
+            248,
+            248
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 13.381247495962484
+          },
+          "border": {
+            "color": "oklch(0.21 0.006 285.885)",
+            "ratio": 16.682202654401074
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.21 0.006 285.885)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.21 0.00164224 -0.00577088 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        },
+        {
+          "mode": "dark",
+          "scheme": "dark",
+          "theme": "dark",
+          "systemDark": true,
+          "background": "oklch(0.3033 0.016 252.42)",
+          "panel": "rgb(240, 228, 199)",
+          "surface": [
+            41,
+            47,
+            55
+          ],
+          "text": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "caret": {
+            "color": "rgb(48, 42, 32)",
+            "ratio": 1.053012958384859
+          },
+          "border": {
+            "color": "oklch(0.97807 0.029 256.847)",
+            "ratio": 12.570781073233205
+          },
+          "placeholder": "rgb(48, 42, 32)",
+          "placeholderOpacity": "1",
+          "hasPlaceholder": false,
+          "selection": [
+            "rgb(48, 42, 32)",
+            "rgba(0, 0, 0, 0)"
+          ],
+          "outline": "oklch(0.97807 0.029 256.847)",
+          "borderWidth": "1px",
+          "outlineWidth": "2px",
+          "shadow": "oklab(0.97807 -0.00659902 -0.0282392 / 0.1) 0px 1px 0px 0px",
+          "inputFont": "12px",
+          "disabled": false,
+          "autofill": false,
+          "box": {
+            "x": 177.703125,
+            "y": 237.359375,
+            "width": 488.59375,
+            "height": 35,
+            "top": 237.359375,
+            "right": 666.296875,
+            "bottom": 272.359375,
+            "left": 177.703125
+          }
+        }
+      ],
+      "reciprocal": {
+        "elapsedMs": 135.37262900000496,
+        "scriptMs": 5.516000000000007,
+        "layoutMs": 0.1849999999999994,
+        "taskMs": 16.22499999999999,
+        "layouts": 2
+      },
+      "frameIntervalsMs": [
+        17.699999999720603,
+        16.90000000037253,
+        16.5,
+        16.59999999962747,
+        17.100000000093132,
+        16.100000000093132,
+        17.200000000186265,
+        16.5,
+        16.199999999720603,
+        17,
+        16.300000000279397
+      ],
+      "motion": {
+        "elapsedMs": 231.74546199999895,
+        "scriptMs": 16.010999999999996,
+        "layoutMs": 0.8809999999999998,
+        "taskMs": 30.561999999999976,
+        "layouts": 13
+      },
+      "motionDraws": 14,
+      "motionMessages": [],
+      "renderer": {
+        "geometries": 235,
+        "textures": 2,
+        "calls": 252,
+        "triangles": 5940,
+        "things": 43,
+        "pendingContacts": 0
+      },
+      "viewReturn": true,
+      "sameSceneAndRenderer": true,
+      "reconnect": {
+        "elapsedMs": 360.8789240000042,
+        "scriptMs": 13.08100000000001,
+        "layoutMs": 0.6280000000000001,
+        "taskMs": 29.154000000000014,
+        "layouts": 5
+      },
+      "reconnectMessages": [
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 153588,
+          "diff": false,
+          "reply": "17",
+          "ref": "17"
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 63,
+          "diff": false,
+          "reply": "18",
+          "ref": "18"
+        },
+        {
+          "dir": "up",
+          "kind": "at-rest-context",
+          "bytes": 121
+        },
+        {
+          "dir": "down",
+          "kind": "phx_reply",
+          "bytes": 564,
+          "diff": true,
+          "reply": "20",
+          "ref": "20"
+        }
+      ],
+      "draftAfterReconnect": true,
+      "standingSame": true
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "landscape",
+      "trial": 2,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 305594,
+          "ttfbMs": 385.8000000002794,
+          "documentEndMs": 386.40000000037253,
+          "htmlEncoded": 29716,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 776.9000000003725,
+          "firstOperableMs": 1204.1000000000931,
+          "paints": [
+            [
+              "first-paint",
+              436
+            ],
+            [
+              "first-contentful-paint",
+              436
+            ]
+          ],
+          "longTasks": [
+            [
+              514.2000000001863,
+              267
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 396.20000000018626
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 475.3000000002794
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 853,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 311767,
+          "ttfbMs": 406,
+          "documentEndMs": 406.60000000009313,
+          "htmlEncoded": 29724,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 520.7999999998137,
+          "firstOperableMs": 929.8999999999069,
+          "paints": [
+            [
+              "first-paint",
+              448
+            ],
+            [
+              "first-contentful-paint",
+              448
+            ]
+          ],
+          "longTasks": [
+            [
+              428.20000000018626,
+              94
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 418.89999999990687
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 419.10000000009313
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 853,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 4401,
+      "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+      "profile": "landscape",
+      "trial": 3,
+      "touch": true,
+      "startup": [
+        {
+          "temperature": "cold",
+          "sceneReadUs": 308681,
+          "ttfbMs": 393.20000000018626,
+          "documentEndMs": 393.70000000018626,
+          "htmlEncoded": 29715,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 783.5,
+          "firstOperableMs": 1213.6000000000931,
+          "paints": [
+            [
+              "first-paint",
+              448
+            ],
+            [
+              "first-contentful-paint",
+              448
+            ]
+          ],
+          "longTasks": [
+            [
+              517,
+              272
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 663692,
+              "encoded": 663392,
+              "decoded": 663392,
+              "end": 404.29999999981374
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 18067746,
+              "encoded": 18067446,
+              "decoded": 18067446,
+              "end": 477.29999999981374
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 853,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        },
+        {
+          "temperature": "warm",
+          "sceneReadUs": 317277,
+          "ttfbMs": 394.5,
+          "documentEndMs": 395.09999999962747,
+          "htmlEncoded": 29710,
+          "htmlDecoded": 164446,
+          "domContentLoadedMs": 507.59999999962747,
+          "firstOperableMs": 922,
+          "paints": [
+            [
+              "first-paint",
+              432
+            ],
+            [
+              "first-contentful-paint",
+              432
+            ]
+          ],
+          "longTasks": [
+            [
+              417.6999999997206,
+              92
+            ]
+          ],
+          "resources": [
+            {
+              "path": "/assets/css/app.css",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 408.5
+            },
+            {
+              "path": "/assets/js/app.js",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0,
+              "end": 408.59999999962747
+            }
+          ],
+          "initialScroll": 0,
+          "initialEditControl": {
+            "top": 445.5625,
+            "bottom": 481.5625,
+            "height": 36
+          },
+          "initialCanvas": {
+            "top": 63.171875,
+            "bottom": 383.171875,
+            "height": 320
+          },
+          "layoutHeight": 390,
+          "viewportHeight": 390,
+          "docHeight": 853,
+          "domElements": 524,
+          "disclosureGroups": 16,
+          "controls": 285,
+          "websocket": [
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 153586,
+              "diff": false,
+              "reply": "4",
+              "ref": "4"
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 63,
+              "diff": false,
+              "reply": "10",
+              "ref": "10"
+            },
+            {
+              "dir": "up",
+              "kind": "at-rest-context",
+              "bytes": 97
+            },
+            {
+              "dir": "down",
+              "kind": "phx_reply",
+              "bytes": 563,
+              "diff": true,
+              "reply": "12",
+              "ref": "12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
