@@ -1,0 +1,204 @@
+import assert from "node:assert/strict"
+import {writeFile} from "node:fs/promises"
+import {PerspectiveCamera, Vector3} from "../../assets/node_modules/three/build/three.module.js"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4401/machine/at-rest"
+const build = process.env.THIRTIETH_EXPECT_BUILD
+assert.match(build, /^[a-f0-9]{40}$/)
+const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
+const cases = []
+try {
+  for (const [width, height, touch, doorInput] of [
+    [1280, 920, false, "pointer"], [390, 844, true, "Enter"], [844, 390, true, "Space"]
+  ]) {
+    const page = await browser.newPage({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
+    page.setDefaultTimeout(15000)
+    const errors = [], events = [], documents = []
+    page.on("pageerror", error => errors.push(error.message))
+    page.on("framenavigated", frame => { if (frame === page.mainFrame()) documents.push(frame.url()) })
+    page.on("websocket", socket => socket.on("framesent", ({payload}) => {
+      const frame = JSON.parse(payload.toString())
+      if (frame[3] === "event") events.push(frame[4].event)
+    }))
+    const $ = name => page.locator(`#at-rest-${name}`)
+    const expose = name => $(name).locator("summary").first().press("Enter")
+    const activate = node => touch ? node.tap() : node.click()
+    const apply = name => activate($(name))
+    const canvas = $("canvas"), aperture = $("aperture"), root = page.locator("#at-rest")
+    const native = $("native-iii"), nativeAct = name => native.locator(`[data-native-iii="${name}"]`)
+    const phase = name => native.and(page.locator(`[data-phase="${name}"]`)).waitFor()
+    const picked = id => aperture.and(page.locator(`[data-selected="${id}"]`)).waitFor()
+    const state = () => aperture.getAttribute("data-view")
+    const awaitView = view => page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, view)
+    const joined = () => page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    const field = $("native-string")
+    const reading = async () => JSON.parse(await aperture.getAttribute("data-architecture-reading"))
+    const appData = () => $("hook").evaluate(el => {
+      const {context} = window.liveSocket.owner(el).getHook(el).appliance
+      return {address: context.selected?.id, source: context.selected?.source,
+        standing: context.standing, receiver: context.receiver_revision, native: context.native_iii}
+    })
+    const sameDocument = async () => {
+      assert.equal(page.url(), entrance)
+      assert.equal(documents.length, 1)
+      assert.equal(await page.locator("main[data-constitutional-succession]").count(), 1)
+      assert.equal(await page.locator("canvas").count(), 1)
+      assert.equal(await page.locator("#at-rest-cob").count(), 1)
+      assert.equal(await field.count(), 1)
+      assert.equal(await page.locator("#shell-aperture").count(), 0)
+    }
+
+    assert.equal((await page.goto(entrance)).status(), 200)
+    await joined()
+    assert.equal(await root.getAttribute("data-build"), build)
+    await sameDocument()
+
+    // Select the structural SEAM through the live canvas's native finite hit.
+    await canvas.scrollIntoViewIfNeeded()
+    const box = await canvas.boundingBox()
+    const scene = JSON.parse(await $("scene-source").getAttribute("data-scene"))
+    const seam = scene.things.find(thing => thing.id === "working-seam")
+    const view = JSON.parse(await state())
+    const camera = new PerspectiveCamera(44, box.width / box.height, .025, 250)
+    camera.position.fromArray(view.eye)
+    camera.lookAt(new Vector3(...view.center))
+    camera.zoom = view.zoom
+    camera.updateMatrixWorld()
+    camera.updateProjectionMatrix()
+    const sample = new Vector3(...seam.registration.from).lerp(new Vector3(...seam.registration.toward), .28).project(camera)
+    const p = {x: box.x + box.width * (1 + sample.x) / 2, y: box.y + box.height * (1 - sample.y) / 2}
+    assert.equal(await page.evaluate(p => document.elementFromPoint(p.x, p.y)?.id, p), "at-rest-canvas")
+    if (touch) await page.touchscreen.tap(p.x, p.y)
+    else await page.mouse.click(p.x, p.y)
+    if (await $("hit-choices").isVisible()) await activate($("hit-choices").locator('[data-thing="working-seam"]'))
+    await picked("working-seam")
+    await canvas.press("ArrowLeft")
+    const entryPose = await state()
+
+    // Take up the native Seat and draw the SWIRL. Test all three Door activations.
+    await expose("native-iii")
+    await nativeAct("touch").press("Enter")
+    await phase("seated")
+    await canvas.scrollIntoViewIfNeeded()
+    const b = await canvas.boundingBox()
+    const spin = async (cancel = false) => {
+      for (let i = 0; i <= 25; i++) {
+        const angle = i * Math.PI * 1.75 / 25
+        await page.mouse.move(b.x + b.width * (.5 + .18 * Math.cos(angle)), b.y + b.height * (.5 + .18 * Math.sin(angle)))
+        if (i === 0) await page.mouse.down()
+      }
+      if (cancel) await canvas.press("Escape")
+      await page.mouse.up()
+    }
+    await spin(true)
+    await phase("seated")
+    await spin()
+    await phase("within")
+    const door = native.locator('[data-native-door="ROOMING/01"]')
+    const beforeDoor = events.filter(event => event === "at-rest-regard").length
+    if (doorInput === "pointer") await door.click()
+    else await door.press(doorInput)
+    await picked("ROOMING/01")
+    assert.equal(events.filter(event => event === "at-rest-regard").length - beforeDoor, 1)
+    for (const action of ["door", "pocket", "lock", "confirm"]) {
+      await nativeAct(action).waitFor()
+      await nativeAct(action).press("Enter")
+    }
+    await phase("confirmed")
+    await expose("native-iii")
+    await expose("things")
+    await $("choice-ninth-perch").press("Enter")
+    await picked("ninth-perch")
+
+    // Read a signed Groundward File and use it with the existing guarded writer.
+    await $("groundward-open").press("Enter")
+    const groundward = $("groundward")
+    await groundward.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
+    await groundward.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
+    await $("groundward-title").waitFor()
+    const fileSource = await $("groundward-source").textContent()
+    assert.match(fileSource, /Originating File.*garden-notes\.txt.*sha256:/)
+    await $("groundward-use").press("Enter")
+    await groundward.waitFor({state: "hidden"})
+    const authorized = await appData()
+    assert.ok(authorized.standing.holding)
+    assert.ok(authorized.native.receipt)
+
+    const arch = $("architecture")
+    const archAction = (action, value) => arch.locator(`[data-architecture="${action}"]` +
+      (value ? `[data-value="${value}"]` : "")).filter({visible: true})
+    await expose("architecture")
+    await archAction("open", "framing").press("Enter")
+    const awaitSection = section => page.waitForFunction(section => {
+      return JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading || "null")?.section === section
+    }, section)
+    await awaitSection("diorama")
+    const gaugePose = await state()
+    await archAction("furnishing-open", "gauge").press("Enter")
+    await page.locator("#at-rest-aperture[data-furnishing-reading]").waitFor()
+    const gauge = JSON.parse(await aperture.getAttribute("data-furnishing-reading"))
+    assert.equal(gauge.mode, "gauge")
+    await archAction("furnishing-gauge", "bearing").press("Enter")
+    assert.notDeepEqual(JSON.parse(await aperture.getAttribute("data-furnishing-reading")), gauge)
+    await archAction("furnishing-return").press("Enter")
+    await awaitView(gaugePose)
+    await archAction("framing-panel", "stringing").press("Enter")
+    await awaitSection("stringing")
+    assert.match(await $("native-string-source").textContent(), /Garden Notes/)
+    await $("signed-editor-link").press("Enter")
+    await field.fill("Synthetic single-source constitutional draft")
+    await field.evaluate(el => el.setSelectionRange(2, 11, "backward"))
+    await $("draft-editor-return").press("Enter")
+    assert.equal(await page.evaluate(() => document.activeElement.id), "at-rest-signed-editor-link")
+    assert.ok(await field.isHidden())
+    await archAction("stringing-save").press("Enter")
+    await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading || "null")
+      ?.material?.draft_source?.id === "garden-notes")
+    assert.equal((await reading()).material.draft, "Synthetic single-source constitutional draft")
+    await archAction("return").press("Enter")
+
+    // Two Regardings share one canvas, draft, source and ordinary receiver.
+    await apply("draft-bearing")
+    await page.locator('#at-rest-aperture[data-regard-chart="B"]').waitFor()
+    const heldB = await state()
+    const held = await appData()
+    const draft = await field.evaluate(el => [el.value, el.selectionStart, el.selectionEnd, el.selectionDirection])
+    await (touch ? $("draft-regard").tap() : $("draft-regard").press("Enter"))
+    await page.locator('#at-rest-aperture[data-regarding="ninth-flat"]').waitFor()
+    assert.notEqual(await state(), heldB)
+    assert.equal((await appData()).address, "ninth-perch")
+    assert.match(await $("draft-regarding").textContent(), /Synthetic single-source/)
+    await apply("draft-return")
+    await awaitView(heldB)
+    assert.deepEqual(await appData(), held)
+    assert.deepEqual(await field.evaluate(el => [el.value, el.selectionStart, el.selectionEnd, el.selectionDirection]), draft)
+    await apply("draft-bearing")
+    await page.locator('#at-rest-aperture:not([data-regard-chart])').waitFor()
+    await sameDocument()
+    const preReconnect = await state()
+    await page.evaluate(() => window.liveSocket.disconnect())
+    await page.waitForFunction(() => !window.liveSocket.isConnected())
+    await page.evaluate(() => window.liveSocket.connect())
+    await joined()
+    await awaitView(preReconnect)
+    const after = await appData()
+    assert.equal(after.address, held.address)
+    assert.equal(after.source, held.source)
+    assert.deepEqual(after.standing, held.standing)
+    assert.deepEqual(after.native.receipt, held.native.receipt)
+    assert.deepEqual(await field.evaluate(el => [el.value, el.selectionStart, el.selectionEnd, el.selectionDirection]), draft)
+    await sameDocument()
+    assert.notEqual(entryPose, heldB)
+    assert.deepEqual(errors, [])
+    cases.push({viewport: [width, height], touch, doorInput, nativeHit: seam.id, source: fileSource,
+      geometry: scene.geometry_revision, sameDocument: true, oneAperture: true, oneEditor: true,
+      canceledSwirl: true, gaugeReturn: true, reciprocalReturn: true, signedSave: true, reconnectSameReceipt: true})
+    console.log(`Connected ${width}×${height}`)
+    await page.close()
+  }
+} finally {
+  await browser.close()
+}
+if (process.env.PSM_EVIDENCE) await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, entrance, cases}, null, 2) + "\n")

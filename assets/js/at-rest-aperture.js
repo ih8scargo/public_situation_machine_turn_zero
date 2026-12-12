@@ -2918,6 +2918,11 @@ class Aperture {
 
   key(event) {
     if (!this.renderer || this.aperture.dataset.renderer === "fallback" || event.ctrlKey || event.metaKey) return
+    if (event.key === "Escape" && this.rehearsalContact) {
+      this.cancelRehearsalGesture()
+      event.preventDefault()
+      return
+    }
     if (event.key === "Escape" && this.escapeFurnishing()) {
       event.preventDefault()
       return
